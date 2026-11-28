@@ -448,32 +448,6 @@
       ]
     },
     {
-      "id": "861eeb29f88878d61ae01448",
-      "topic": "F1",
-      "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mclaren News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-11-26T17:39:22+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T17:39:22+00:00",
-          "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1867ae2ac797930e50c12b9c",
       "topic": "F1",
       "title": "Hamilton convinced Ferrari will \"figure it out\" following Leclerc skirmish",
@@ -6228,7 +6202,7 @@
     {
       "id": "2b0371a1d19f4ce2ce18a113",
       "topic": "F1",
-      "title": "Marquez surprised Ducati with retirement decision: 'That's my way'",
+      "title": "Marquez reveals how he shared his decision to retire: 'Only Alex knew'",
       "url": "https://www.gpblog.com/en/motogp/marquez-surprised-ducati-with-retirement-decision-thats-my-way",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -6247,7 +6221,7 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T13:01:00+00:00",
-          "title": "Marquez surprised Ducati with retirement decision: 'That's my way'"
+          "title": "Marquez reveals how he shared his decision to retire: 'Only Alex knew'"
         }
       ]
     },
@@ -6390,6 +6364,32 @@
       ]
     },
     {
+      "id": "96a8d8773af9a30c9cda4d73",
+      "topic": "F1",
+      "title": "Bezzecchi tops Marquez in Valencia FP1 after shock retirement announcement",
+      "url": "https://www.gpblog.com/en/motogp/motogp-fp1-results-marquez-just-misses-out-on-p1-after-announcing-retirement",
+      "source": "GPblog",
+      "publisher": "GPblog",
+      "description": "Marco Bezzecchi topped the first free practice session in Valencia ahead of Marc Marquez, who announced that this will be his final MotoGP race. Only a 0.010 seconds separated the two riders. The first session at the Circuit Ricardo Tormo got off to a shocking start as Marc Marquez announced his ret...",
+      "published_utc": "2026-11-27T10:34:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://www.gpblog.com/en/motogp/motogp-fp1-results-marquez-just-misses-out-on-p1-after-announcing-retirement",
+          "source": "GPblog",
+          "publisher": "GPblog",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T10:34:00+00:00",
+          "title": "Bezzecchi tops Marquez in Valencia FP1 after shock retirement announcement"
+        }
+      ]
+    },
+    {
       "id": "7ae0ee95db226f19e6616c87",
       "topic": "F1",
       "title": "Russell fires another shot at Verstappen over his on-track behaviour",
@@ -6418,7 +6418,7 @@
     {
       "id": "1eab6a8ccff46b1d9e4da1be",
       "topic": "F1",
-      "title": "Antonelli must 'convince the big boss' to make Verstappen dream a reality",
+      "title": "Antonelli reveals what stands in the way of dream Verstappen partnership",
       "url": "https://www.gpblog.com/en/news/antonelli-must-convince-the-big-boss-to-make-verstappen-dream-a-reality",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -6437,14 +6437,14 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T09:38:00+00:00",
-          "title": "Antonelli must 'convince the big boss' to make Verstappen dream a reality"
+          "title": "Antonelli reveals what stands in the way of dream Verstappen partnership"
         }
       ]
     },
     {
       "id": "cd7b88e097f5c92984ad8e7c",
       "topic": "F1",
-      "title": "Gasly amused by Verstappen and Russell feud: 'I'm just eating my popcorn'",
+      "title": "Gasly delivers amusing verdict on Verstappen and Russell's bitter feud",
       "url": "https://www.gpblog.com/en/news/gasly-amused-by-verstappen-and-russell-feud-im-just-eating-my-popcorn",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -6463,7 +6463,7 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T08:57:00+00:00",
-          "title": "Gasly amused by Verstappen and Russell feud: 'I'm just eating my popcorn'"
+          "title": "Gasly delivers amusing verdict on Verstappen and Russell's bitter feud"
         }
       ]
     },
@@ -10512,32 +10512,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T13:15:13+00:00",
           "title": "George Russell says Lewis Hamilton is a 'ruthless competitor' like Max Verstappen but has 'incredible grace and values' - Sky Sports"
-        }
-      ]
-    },
-    {
-      "id": "edf912ef16a7020d2b2fa5a4",
-      "topic": "F1",
-      "title": "Look back and watch the best video from Friday at the Qatar Grand Prix. - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNb01sUVdMSGNxdkh3dVFxTG1BOFBrTmdYZTRxVExlY1JMZE9nckNOSVRFWVZQdm5hSVZhVHo3Q1ByVDNLMWdZUmU0c1VfeW1EbURuUUhvT3RadGU1NTZwZS1XRVh0aVVRREFieUFOZU95UFI4UGNERGt2WVMtR2FDYnNRSXVnSUh6U1cwRjFaVElKVE1ta0hDMzQ0Ym5QOFZQZVdGM3hzQUgweXhBemg2S2cwSlBQcWRVRDBzdHQzczZtbmJtOE91dFJFQkE2c2JWMVQzNl83Y2xkTW81NTNXbnJGV1VSOVRNMW05TkVYYlN1akdQNUlIOGxTOHpxbEwwQ3BqRA?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "Look back and watch the best video from Friday at the Qatar Grand Prix. Sky Sports",
-      "published_utc": "2026-11-27T12:54:00+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNb01sUVdMSGNxdkh3dVFxTG1BOFBrTmdYZTRxVExlY1JMZE9nckNOSVRFWVZQdm5hSVZhVHo3Q1ByVDNLMWdZUmU0c1VfeW1EbURuUUhvT3RadGU1NTZwZS1XRVh0aVVRREFieUFOZU95UFI4UGNERGt2WVMtR2FDYnNRSXVnSUh6U1cwRjFaVElKVE1ta0hDMzQ0Ym5QOFZQZVdGM3hzQUgweXhBemg2S2cwSlBQcWRVRDBzdHQzczZtbmJtOE91dFJFQkE2c2JWMVQzNl83Y2xkTW81NTNXbnJGV1VSOVRNMW05TkVYYlN1akdQNUlIOGxTOHpxbEwwQ3BqRA?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T12:54:00+00:00",
-          "title": "Look back and watch the best video from Friday at the Qatar Grand Prix. - Sky Sports"
         }
       ]
     },

@@ -3863,7 +3863,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Google is rolling out new privacy settings for the Gemini app that will let you “keep your history while independently controlling generative AI model training.” more…",
-      "published_utc": "2026-11-24T21:11:00+00:00",
+      "published_utc": "2026-11-24T21:11:31+00:00",
       "date_jst": "2026-11-25",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -3876,7 +3876,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-11-24T21:11:00+00:00",
+          "published_utc": "2026-11-24T21:11:31+00:00",
           "title": "New Gemini setting lets you keep chat history, but turn off AI training [U]"
         }
       ],
@@ -16442,11 +16442,11 @@
     {
       "id": "029edb93f2147e2c333374ef",
       "topic": "pc",
-      "title": "Product Development Engineer Failure analysis (Shift Role) in Singapore, Singapore | Advanced Micro Devices, Inc - AMD",
+      "title": "Senior Product Development Engineer Failure analysis (Shift Role) - AMD",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5seVNrVVY0aEZITjBUYlp5SmU0MDNZLUp2TlNmMzZURU1ndDhVcGlGMmQ0ZzV0M2JCWlZJa2JHSEUwTVFMZlVMSDhoM0JUOWJMeEY2UGJTNk15c1N3c0ViWU8yNWF6SkQyZlcw?oc=5",
       "source": "AMD",
       "publisher": "AMD",
-      "description": "Product Development Engineer Failure analysis (Shift Role) in Singapore, Singapore | Advanced Micro Devices, Inc AMD",
+      "description": "Senior Product Development Engineer Failure analysis (Shift Role) AMD",
       "published_utc": "2026-11-25T07:45:54+00:00",
       "date_jst": "2026-11-25",
       "timestamp_basis": "google_news_index",
@@ -16461,7 +16461,7 @@
           "publisher": "AMD",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T07:45:54+00:00",
-          "title": "Product Development Engineer Failure analysis (Shift Role) in Singapore, Singapore | Advanced Micro Devices, Inc - AMD"
+          "title": "Senior Product Development Engineer Failure analysis (Shift Role) - AMD"
         }
       ]
     },
@@ -18775,6 +18775,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c95309c859b6",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFUbFhZN1pKSTF2T3V3blV2SVZtOEtpX0MwVHY5eDItTFZKSWNOVlY3NmlvYnJ0TVdOOGp6dWpLZXdJVkdrVEo4M01iaC1UR1pwRU1laTNkel92aUpqc3dlX2M3bGhQUGxjWU9vaDB5MkFOM0oxQ2lZVUdMNzJlaGpUVkxNQmZVM0d5MGFGbXVWSmFUNDhldWdpVGhxMEktek5oSHZ3?oc=5",
@@ -19043,6 +19044,920 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T07:43:00+00:00",
           "title": "CD Projekt RED sees no material fourth-quarter hit from GTA VI - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "ae578e43929d0220d3d9698d",
+      "topic": "pc",
+      "title": "Download Microsoft Integration Runtime from Official Microsoft Download Center - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrMW02MnlreGw0ZFBibUdGTnp6akpzUWRaTS1LaGNmMjhoRU0waEU3ODlKV09pWTE0ZUpoZUI5TkRqTVFlaWlhblFDZGlSWUhWc3NicGhWT2NKdFk3bnJUTEZnLUl3TEZKaFVzOGxoWQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Download Microsoft Integration Runtime from Official Microsoft Download Center Microsoft",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrMW02MnlreGw0ZFBibUdGTnp6akpzUWRaTS1LaGNmMjhoRU0waEU3ODlKV09pWTE0ZUpoZUI5TkRqTVFlaWlhblFDZGlSWUhWc3NicGhWT2NKdFk3bnJUTEZnLUl3TEZKaFVzOGxoWQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Download Microsoft Integration Runtime from Official Microsoft Download Center - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "7a48d8b209569f87aaab2eb3",
+      "topic": "pc",
+      "title": "End User License Agreement — NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjQi1ZdmJYTjhRc3RmQVRPLVF2MWlLVGJTV3RNZkw0V2Y0YXZ0dFhhVHRlaFl1RlZvM3RSM0VRU0ZjQ20wVFV5MVIxOVlkQTlHamVQREt6d29nc2RDbDBLMFZfVDUzcEpSc3NFc0FRaw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "End User License Agreement — NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjQi1ZdmJYTjhRc3RmQVRPLVF2MWlLVGJTV3RNZkw0V2Y0YXZ0dFhhVHRlaFl1RlZvM3RSM0VRU0ZjQ20wVFV5MVIxOVlkQTlHamVQREt6d29nc2RDbDBLMFZfVDUzcEpSc3NFc0FRaw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "End User License Agreement — NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "e0dc2f4f54678fcf8da03b03",
+      "topic": "pc",
+      "title": "Prerequisites — NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfcHJrQVBuS1BXYXlEUUNMdHpTUjVYOVNEaUkxZnhPdDU2ZldONkl3ZTNxLUV3RVg5SG5FQTc2VGY1THc5ZUpQa2ZlRFF0UmxjdG1nWGJEXzFza0UyTm9Fa01GdFhFNkZQNmRMdzZLaXhjZjdvQng2YzF6dDFjdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Prerequisites — NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfcHJrQVBuS1BXYXlEUUNMdHpTUjVYOVNEaUkxZnhPdDU2ZldONkl3ZTNxLUV3RVg5SG5FQTc2VGY1THc5ZUpQa2ZlRFF0UmxjdG1nWGJEXzFza0UyTm9Fa01GdFhFNkZQNmRMdzZLaXhjZjdvQng2YzF6dDFjdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Prerequisites — NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "a22061ca2511df23bc1e2ec0",
+      "topic": "pc",
+      "title": "Clemson University — Aerial Testbed - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1pYb0owSm05bWhFWTF4RUZpeHB3bWloM19iLWQwVDJqYkhiYTNLQTJvSVN2Vk1xa3Vib2xvS1lFRWxjTkNHendrQWp2VktDR1BpOWhFQnFTQzdhWXRZXzFpYU1ieTZIVnFiMlBYSG82aVYzXzNFcDRFM19TRFZFYVF0M0hBX3FK?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Clemson University — Aerial Testbed NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1pYb0owSm05bWhFWTF4RUZpeHB3bWloM19iLWQwVDJqYkhiYTNLQTJvSVN2Vk1xa3Vib2xvS1lFRWxjTkNHendrQWp2VktDR1BpOWhFQnFTQzdhWXRZXzFpYU1ieTZIVnFiMlBYSG82aVYzXzNFcDRFM19TRFZFYVF0M0hBX3FK?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Clemson University — Aerial Testbed - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "1d2cdf9a01407dc849112388",
+      "topic": "pc",
+      "title": "— NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjhJSm1WOVQtSVBqN0ZIVjAtTDVkdGhxRk9mVzREOVRBSnpnam11TGxHXzBQdFVSdmFnOG11MGlodllUelB0blkwMXNKZVk1ME1Bb3VzNmtWMTN5UUljbEJRZHFVa09yeWpiWlJaMXFqS2RoZWJXZ25pdGtNdHBQXzEyMVNGTVUzT3c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "— NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "e28673292e2b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjhJSm1WOVQtSVBqN0ZIVjAtTDVkdGhxRk9mVzREOVRBSnpnam11TGxHXzBQdFVSdmFnOG11MGlodllUelB0blkwMXNKZVk1ME1Bb3VzNmtWMTN5UUljbEJRZHFVa09yeWpiWlJaMXFqS2RoZWJXZ25pdGtNdHBQXzEyMVNGTVUzT3c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "— NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "32fdf030ad9c329700a2d53c",
+      "topic": "pc",
+      "title": "Stop the NVIDIA Speech NIM Microservice - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0g4WEpGLVVPcVZyZTNPN0JVVXNtSFNqalZqZy1UajUzb3VqTlVLM1d4cjRLWmhvZEU1Y2I1VVhBVi1SaFZ6NHlZOE05QUhSLXpzVUVUbGg0bkV1MndGT0NUTUVLTDMzN25GdVNtY01rMjlhZlRMekpPT203anNaYmpOVmFjRXVPQngxdTBxT1N1VG5sT3JV?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Stop the NVIDIA Speech NIM Microservice NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0g4WEpGLVVPcVZyZTNPN0JVVXNtSFNqalZqZy1UajUzb3VqTlVLM1d4cjRLWmhvZEU1Y2I1VVhBVi1SaFZ6NHlZOE05QUhSLXpzVUVUbGg0bkV1MndGT0NUTUVLTDMzN25GdVNtY01rMjlhZlRMekpPT203anNaYmpOVmFjRXVPQngxdTBxT1N1VG5sT3JV?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Stop the NVIDIA Speech NIM Microservice - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "4d61e9d5ba592c5ee60db9fc",
+      "topic": "pc",
+      "title": "HHI Fraunhofer — Aerial Testbed - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3B0ZFh1SUhvT3dBOHYwNWVuUkNMQXdxWGY5djJmQ2VIbTRrLUYxV1RaR0Vtb3RZV1VnOW1oemhjZXZNQ3FMUEphREZzWVdvb1JUclY2aTdBTzVBemNPV21vampQaHdhU05ITDk0ZDhJSVlzT2hfZ1JDelpMSU84UVhBVXBkY3NVMDAzMVJYUkIzQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "HHI Fraunhofer — Aerial Testbed NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3B0ZFh1SUhvT3dBOHYwNWVuUkNMQXdxWGY5djJmQ2VIbTRrLUYxV1RaR0Vtb3RZV1VnOW1oemhjZXZNQ3FMUEphREZzWVdvb1JUclY2aTdBTzVBemNPV21vampQaHdhU05ITDk0ZDhJSVlzT2hfZ1JDelpMSU84UVhBVXBkY3NVMDAzMVJYUkIzQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "HHI Fraunhofer — Aerial Testbed - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "2989ae6a1a02ffa327a3c891",
+      "topic": "pc",
+      "title": "Nemotron ASR Streaming — NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHVTRDNHSTBoM3lTajJQUjdQbTFKMG1hVHRZbWtLSGV2VEthNy1qNE9XcVE5Qm9MUUIxQXFUMjFBd2tSMEFNYjFlaWJWZC0xT3JieHdkT3BuX09TU0FKSDdGZ2ZtMjE2OG44cXZSbnlhdkp1RDRxM3BEUEJPSENPQWtpLWFnZkpRV0dKbXZod3l0anpYUzlz?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Nemotron ASR Streaming — NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHVTRDNHSTBoM3lTajJQUjdQbTFKMG1hVHRZbWtLSGV2VEthNy1qNE9XcVE5Qm9MUUIxQXFUMjFBd2tSMEFNYjFlaWJWZC0xT3JieHdkT3BuX09TU0FKSDdGZ2ZtMjE2OG44cXZSbnlhdkp1RDRxM3BEUEJPSENPQWtpLWFnZkpRV0dKbXZod3l0anpYUzlz?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Nemotron ASR Streaming — NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "f04033616e1674bcde228f54",
+      "topic": "pc",
+      "title": "AlpaJudge Prerequisites - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvS1hub3ZlNTcxTUo3SEJUY2k5NGRZc3VZVjVKZmFtdkhWeHlzNU93ODhoSXI0RHFIM1k1cmVqOUFnTEd6Z1A4aTZLY0NzenpSbEdXdEc4OWFDZURFR0psTWpJVWlVSEhzVklpVHFSU1Y?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "AlpaJudge Prerequisites NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvS1hub3ZlNTcxTUo3SEJUY2k5NGRZc3VZVjVKZmFtdkhWeHlzNU93ODhoSXI0RHFIM1k1cmVqOUFnTEd6Z1A4aTZLY0NzenpSbEdXdEc4OWFDZURFR0psTWpJVWlVSEhzVklpVHFSU1Y?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "AlpaJudge Prerequisites - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "2aee7d88b58b782a5b0b863f",
+      "topic": "pc",
+      "title": "Deploying Custom Models as NIM — NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFVBQnFHN1FfdWRFUGZDR05Kb19LQlZqRHc3Qk1XVTNvcmpWZ0pKZ3J0Uzladm03LWwyalRDeWdHZ21IaFNkelBqUHpaWUswdGE1R29hb0I0dk4xbVZTS1BKLVdoSUlmVzVaS3NWbURyY212WExQOG1YdFA3WHpTbzNZMFhqVW1PaXhj?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Deploying Custom Models as NIM — NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFVBQnFHN1FfdWRFUGZDR05Kb19LQlZqRHc3Qk1XVTNvcmpWZ0pKZ3J0Uzladm03LWwyalRDeWdHZ21IaFNkelBqUHpaWUswdGE1R29hb0I0dk4xbVZTS1BKLVdoSUlmVzVaS3NWbURyY212WExQOG1YdFA3WHpTbzNZMFhqVW1PaXhj?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Deploying Custom Models as NIM — NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "033d6f3ba9069fc8453c16ed",
+      "topic": "pc",
+      "title": "SynaXG — Aerial Testbed - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVDdmUGRJTlIzMzRtZ0NoOWh1R0ZPTHdlSVV2QkV5TnRtRXdnTWJ4aEtkV19VVmwzRVlpM1NUd3JYcVhEWVE1MUZVSGJ6OVAtRVlIOWFwd3l6aWFTVDFQZm1NT3U1ZDJ1Z053TFA0QXo3RGtNX1JkYWplTVB2QXlzZ2dZbmRVX2s?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "SynaXG — Aerial Testbed NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVDdmUGRJTlIzMzRtZ0NoOWh1R0ZPTHdlSVV2QkV5TnRtRXdnTWJ4aEtkV19VVmwzRVlpM1NUd3JYcVhEWVE1MUZVSGJ6OVAtRVlIOWFwd3l6aWFTVDFQZm1NT3U1ZDJ1Z053TFA0QXo3RGtNX1JkYWplTVB2QXlzZ2dZbmRVX2s?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "SynaXG — Aerial Testbed - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "1e975f7926b6cc26a1568469",
+      "topic": "pc",
+      "title": "AlpaJudge - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wcUFfNUlubFdJdjRPbkhXdWVOb0Z6dFVVT2doRUt4ZF92ZkhGMXdnMFpXRTJDSkpVQWM0TWlfNWFVOWlJMWFrczE2S1puaktjT19MSFNsM25PdTZkWjJ3Y0pWdUs?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "AlpaJudge NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wcUFfNUlubFdJdjRPbkhXdWVOb0Z6dFVVT2doRUt4ZF92ZkhGMXdnMFpXRTJDSkpVQWM0TWlfNWFVOWlJMWFrczE2S1puaktjT19MSFNsM25PdTZkWjJ3Y0pWdUs?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "AlpaJudge - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "c0d4c2a299f4bc016d4d4e57",
+      "topic": "pc",
+      "title": "NVIDIA TTS NIM Microservice API References - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3NZQms2aXFsMElTRWlsSFRZVlVZcm50WjJfRXZxVjl5Mk9LbDB5NHRqWTdEY2lNNl9ESk01aW5JLVNsd1RTY040WGlwTTFMNmVtVXZ0eTlYc2RPSnY1dVpTYzF0NkVSbXdwZXdZOHczV0swR3hhbmxnc2R5cmFIYlJxQVF4Z3hOSnc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "NVIDIA TTS NIM Microservice API References NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3NZQms2aXFsMElTRWlsSFRZVlVZcm50WjJfRXZxVjl5Mk9LbDB5NHRqWTdEY2lNNl9ESk01aW5JLVNsd1RTY040WGlwTTFMNmVtVXZ0eTlYc2RPSnY1dVpTYzF0NkVSbXdwZXdZOHczV0swR3hhbmxnc2R5cmFIYlJxQVF4Z3hOSnc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "NVIDIA TTS NIM Microservice API References - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "486615fb848c93ebd32b1639",
+      "topic": "pc",
+      "title": "NVIDIA NMT NIM Microservice API References - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjhJWjlXZGJOQWIzQUhHWkVGUDZXb2pxUmlWYUxNMThwM0dPN0ZCMWVNUGxCZWdZeEVLV1hoM3FIVUhIRE9tdDMxdGVUak1IUnFXSWw3X2taU0d2eFl3S2F0ck5VUWRDcE9hQ25RU2hybm9Vdno4MGFUTHE1bzUyVXEtRlBIMU1xeTQ0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "NVIDIA NMT NIM Microservice API References NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjhJWjlXZGJOQWIzQUhHWkVGUDZXb2pxUmlWYUxNMThwM0dPN0ZCMWVNUGxCZWdZeEVLV1hoM3FIVUhIRE9tdDMxdGVUak1IUnFXSWw3X2taU0d2eFl3S2F0ck5VUWRDcE9hQ25RU2hybm9Vdno4MGFUTHE1bzUyVXEtRlBIMU1xeTQ0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "NVIDIA NMT NIM Microservice API References - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "c0402f7e02079769a3835056",
+      "topic": "pc",
+      "title": "GeForce Game Ready Driver 621.40 | Windows 11 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LUG42TjluRF9TZzJ3VERQSlc4OG1semJFa2hVd240VXVGTEFzMXdhMzdfMWYtYkhrRnlWZ3BJU0h2UEs1Skp2cGlhRnZ6WXo5a3lVM2lYN0p6SlN0NXZWRV9DZjVCUWZ3M3Z3cg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Game Ready Driver 621.40 | Windows 11 NVIDIA",
+      "published_utc": "2026-11-25T06:44:24+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "c09c496d4c46",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LUG42TjluRF9TZzJ3VERQSlc4OG1semJFa2hVd240VXVGTEFzMXdhMzdfMWYtYkhrRnlWZ3BJU0h2UEs1Skp2cGlhRnZ6WXo5a3lVM2lYN0p6SlN0NXZWRV9DZjVCUWZ3M3Z3cg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T06:44:24+00:00",
+          "title": "GeForce Game Ready Driver 621.40 | Windows 11 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "460e295caf3139642af12bda",
+      "topic": "pc",
+      "title": "About Getting Started with NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZUljSHNIcThxb1JtSlhiS1ZoTkx1SVJWSkNIdjRfdXloc1VSOW9TQ0tLbTVReWZFZ1FvU0ctRmFqcnQwbnpROHNZbXVsNVl3VFY0SGNlTml6U0lzamhSTy1sUlpadEFKUHZXOVA5T1pFdmc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "About Getting Started with NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZUljSHNIcThxb1JtSlhiS1ZoTkx1SVJWSkNIdjRfdXloc1VSOW9TQ0tLbTVReWZFZ1FvU0ctRmFqcnQwbnpROHNZbXVsNVl3VFY0SGNlTml6U0lzamhSTy1sUlpadEFKUHZXOVA5T1pFdmc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "About Getting Started with NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "ec365929f2709e3a1790b3da",
+      "topic": "pc",
+      "title": "Model Caching for Speech NIM Containers - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmdKZXQxWjY2dWxhbWxRdGsyQ2M3b0lrLThLN0t4bXRua3F3eU5oM2FwUlktLXE4Wm1RVVYtVEloaFg3SjdkdTR3ekMzR1VoS21SYVpZYklOZHdpUXNCaUt6SWlTVllkRU9YeFJYN0FtM2xGa05CM2hSV2tpbS1tZWNiMGRQdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Model Caching for Speech NIM Containers NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmdKZXQxWjY2dWxhbWxRdGsyQ2M3b0lrLThLN0t4bXRua3F3eU5oM2FwUlktLXE4Wm1RVVYtVEloaFg3SjdkdTR3ekMzR1VoS21SYVpZYklOZHdpUXNCaUt6SWlTVllkRU9YeFJYN0FtM2xGa05CM2hSV2tpbS1tZWNiMGRQdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Model Caching for Speech NIM Containers - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "8ff7397f0feba15e0aab62ab",
+      "topic": "pc",
+      "title": "NVIDIA ASR NIM Microservice API References - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQclNuZmgtY0FEcElDQ3lNbWtKd2JxU25FdTVXN09pNC1ycXdQQXdSdzJsR0JTd091alFGeW1nSHNwZXhNNUVIY0NQNU5QVTd2amU1ZDNjcnV2SFVHRk9BTnhzaVBzQUd5elBabjFzaFMxbjdaVE9panl1NHEzZDBzSEQ1TFc0NUtJLVE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "NVIDIA ASR NIM Microservice API References NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQclNuZmgtY0FEcElDQ3lNbWtKd2JxU25FdTVXN09pNC1ycXdQQXdSdzJsR0JTd091alFGeW1nSHNwZXhNNUVIY0NQNU5QVTd2amU1ZDNjcnV2SFVHRk9BTnhzaVBzQUd5elBabjFzaFMxbjdaVE9panl1NHEzZDBzSEQ1TFc0NUtJLVE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "NVIDIA ASR NIM Microservice API References - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "a1f22f03b42d847e4998e875",
+      "topic": "pc",
+      "title": "Tutorials for NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXFrWm9DQ3gtdnVDUDJzbkxrQXpNbTQ4ZGF4Ny1kRFVhY2lXTTBDWl85OFl1bHNwQXV4blVvRHg5bHhXME1GUjYwRDdsQmpRWHVjbms0eVVJZ1FqNEtGSkY3YmQ0UzJzYXhaQ19uNDdLTG85YlJ5dkJNTFZZaHgzdg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Tutorials for NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXFrWm9DQ3gtdnVDUDJzbkxrQXpNbTQ4ZGF4Ny1kRFVhY2lXTTBDWl85OFl1bHNwQXV4blVvRHg5bHhXME1GUjYwRDdsQmpRWHVjbms0eVVJZ1FqNEtGSkY3YmQ0UzJzYXhaQ19uNDdLTG85YlJ5dkJNTFZZaHgzdg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Tutorials for NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "ba062a8f2524683050abad7e",
+      "topic": "pc",
+      "title": "NVIDIA RTX Driver Release 620 R620 U3 (621.40) | Windows 11 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNb3VxU2s4T1pNdXNVWmZRMkg1aENGeVRXRWozWXVaZEFLRmZKZUhLVnFDQ05XZ0JFLU43bnBaMGs5Ukg2anJ0T2JSOTJWd2s0MWNGaGZ4YlhjdWJlZUtmZWVB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA RTX Driver Release 620 R620 U3 (621.40) | Windows 11 NVIDIA",
+      "published_utc": "2026-11-25T04:01:33+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNb3VxU2s4T1pNdXNVWmZRMkg1aENGeVRXRWozWXVaZEFLRmZKZUhLVnFDQ05XZ0JFLU43bnBaMGs5Ukg2anJ0T2JSOTJWd2s0MWNGaGZ4YlhjdWJlZUtmZWVB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T04:01:33+00:00",
+          "title": "NVIDIA RTX Driver Release 620 R620 U3 (621.40) | Windows 11 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "d3fd665b369604463774fb0a",
+      "topic": "pc",
+      "title": "Security for AlpaJudge - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qaloyWnYxN2tzY25HMWJLdkhSd01ocmN6TmdHUlBaR1BiajNYOHhIV1l4bkpFN2lwOGItU1JrUG8zMjVwY29TOEozVVBTcW84RFhmQVpVUUZfSWUyVjV4MVBzM2FzYXFj?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Security for AlpaJudge NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qaloyWnYxN2tzY25HMWJLdkhSd01ocmN6TmdHUlBaR1BiajNYOHhIV1l4bkpFN2lwOGItU1JrUG8zMjVwY29TOEozVVBTcW84RFhmQVpVUUZfSWUyVjV4MVBzM2FzYXFj?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Security for AlpaJudge - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "d3d16e993573cb2f48e74b07",
+      "topic": "pc",
+      "title": "NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yemgzdWtubFhoVERfeXQ2Y0dWOGY2aWViTTNvZUtMemlUTXowTGdkWW50bTBVYVliaG5sbzk3U3pGWldaRW1NMklFM2lzcTJWQzNZaF9GTTJ4TFFTbnVjUTFzQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "e28673292e2b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yemgzdWtubFhoVERfeXQ2Y0dWOGY2aWViTTNvZUtMemlUTXowTGdkWW50bTBVYVliaG5sbzk3U3pGWldaRW1NMklFM2lzcTJWQzNZaF9GTTJ4TFFTbnVjUTFzQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "b9c917348f8d78249da993d4",
+      "topic": "pc",
+      "title": "Acknowledgments and Licenses for AlpaJudge - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUzRMa0t0VlVlT05ZNkJLdlBJZTFCbUpvWGJaUW1LdE5PRGhGZm5xcExBVWNqX0JyalhCMldqU1lfNW5OcXBPQTEtUVFjZU93Z1dTOUlmbU5vTl9XWDZYelQ1WnpzYTRIbFZIclJ0ZWY1WVE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Acknowledgments and Licenses for AlpaJudge NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUzRMa0t0VlVlT05ZNkJLdlBJZTFCbUpvWGJaUW1LdE5PRGhGZm5xcExBVWNqX0JyalhCMldqU1lfNW5OcXBPQTEtUVFjZU93Z1dTOUlmbU5vTl9XWDZYelQ1WnpzYTRIbFZIclJ0ZWY1WVE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Acknowledgments and Licenses for AlpaJudge - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "e70292df15468418db7ee5bd",
+      "topic": "pc",
+      "title": "Search - AlpaJudge - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uMm9uN3NTVk41TURadURIUGNvb3J4a1FodWJHMFhLMTVRM2ZiUmQ3QnFMUTBycEc4VHl1M0FPMHgwRTBtemJPcHdCb0pTNDB2WDlRUFZMWFRTZERJZlBtSWlmaWRtUEE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Search - AlpaJudge NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uMm9uN3NTVk41TURadURIUGNvb3J4a1FodWJHMFhLMTVRM2ZiUmQ3QnFMUTBycEc4VHl1M0FPMHgwRTBtemJPcHdCb0pTNDB2WDlRUFZMWFRTZERJZlBtSWlmaWRtUEE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Search - AlpaJudge - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "bad3b55756b0356297e1931e",
+      "topic": "pc",
+      "title": "NVIDIA Nemotron Speech NIM API References - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOajY5ZEl4ZW9RN1B1Tmp6ZnZTZTYyR1ZGaUJoMHM4ZmlnQmxqak5HbHRtMmNiT1QtX1R5YU1tMk9HU1ZUbzF5bk1ZNU9pUXhpTUlKam1Sc21rNjEzc01jTlZyRW9xT1k4bWlrdy1sbE43ektGN1VoRnBoSzdrTXlOZmZteUs?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "NVIDIA Nemotron Speech NIM API References NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOajY5ZEl4ZW9RN1B1Tmp6ZnZTZTYyR1ZGaUJoMHM4ZmlnQmxqak5HbHRtMmNiT1QtX1R5YU1tMk9HU1ZUbzF5bk1ZNU9pUXhpTUlKam1Sc21rNjEzc01jTlZyRW9xT1k4bWlrdy1sbE43ektGN1VoRnBoSzdrTXlOZmZteUs?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "NVIDIA Nemotron Speech NIM API References - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "4162bdc57a230e579d3ee9fe",
+      "topic": "pc",
+      "title": "OpenAirInterface Software Alliance — Aerial Testbed - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbG9sOWFuZDdwVDlzQ2FRdDdndXNIYjhkajhCeTlYa1hpdlBsWld5X3l3ZlhJZVdueGVtVXp4a2lKVjEwLVl0Y3BQRzJ5MFNiOVNWRW9WUDJSQnQ4VGZXMUJjTHRPdFZWQ2FtRnZIa1lhUV9NWng3YUdCVTYwQXRSUV9WS3RWc0dBRHVWdFRNdTlmVFU?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "OpenAirInterface Software Alliance — Aerial Testbed NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbG9sOWFuZDdwVDlzQ2FRdDdndXNIYjhkajhCeTlYa1hpdlBsWld5X3l3ZlhJZVdueGVtVXp4a2lKVjEwLVl0Y3BQRzJ5MFNiOVNWRW9WUDJSQnQ4VGZXMUJjTHRPdFZWQ2FtRnZIa1lhUV9NWng3YUdCVTYwQXRSUV9WS3RWc0dBRHVWdFRNdTlmVFU?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "OpenAirInterface Software Alliance — Aerial Testbed - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "fe011e5887259c85e07ee101",
+      "topic": "pc",
+      "title": "Allbesmart — Aerial Testbed - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlUxU0ZFZzloQW8xMGF0aGo0SVFCbi1FU25UYTFBc2docmhTZDY5M1lQTEZhaFJBMUMtOEQzeDhJNTh4OG9fOWFBS19MOWlKdlBUTE5HTWJndFU1SUVyRDBQLVRnbmQxVWpYRjlueUpubEc0aWIwZDBpcUtjWEVkOFBkcndJYzlxdzF5Uw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Allbesmart — Aerial Testbed NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlUxU0ZFZzloQW8xMGF0aGo0SVFCbi1FU25UYTFBc2docmhTZDY5M1lQTEZhaFJBMUMtOEQzeDhJNTh4OG9fOWFBS19MOWlKdlBUTE5HTWJndFU1SUVyRDBQLVRnbmQxVWpYRjlueUpubEc0aWIwZDBpcUtjWEVkOFBkcndJYzlxdzF5Uw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Allbesmart — Aerial Testbed - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "41fd1658357a869112cde23f",
+      "topic": "pc",
+      "title": "About Configuring Speech NIM Deployment - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nbE83Tm5JQ0VtaGFEaVZ0N1liX1BJSkZ5bXlxMWJvQWk2MDZpcUFqdF80a0Y1WXhDdGxUQWRoWE8wZHEtdVMteFJIcjVSOFRMY3pQSm1mNDRuWXZDNC1KNkFKMWpzZktyNFlTLU9yMGlqdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "About Configuring Speech NIM Deployment NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nbE83Tm5JQ0VtaGFEaVZ0N1liX1BJSkZ5bXlxMWJvQWk2MDZpcUFqdF80a0Y1WXhDdGxUQWRoWE8wZHEtdVMteFJIcjVSOFRMY3pQSm1mNDRuWXZDNC1KNkFKMWpzZktyNFlTLU9yMGlqdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "About Configuring Speech NIM Deployment - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "6c52665de3c94d01455c3214",
+      "topic": "pc",
+      "title": "Deploying NVIDIA Speech NIM Microservices with Docker - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kVjNRMy11U29EVll1bDU2eWd0OURlR2RNX1d3QVUyR2NUdjh0WllaUllvbWxPTjg3eEdRMnpJYUttajhOQndja2hzRXNlMmxlbnpuVUlkSXNMRGFQTVlHRWxMbTRuTXVQUG1FU0w5a0dYRkZnUnhWXzNKaw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Deploying NVIDIA Speech NIM Microservices with Docker NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kVjNRMy11U29EVll1bDU2eWd0OURlR2RNX1d3QVUyR2NUdjh0WllaUllvbWxPTjg3eEdRMnpJYUttajhOQndja2hzRXNlMmxlbnpuVUlkSXNMRGFQTVlHRWxMbTRuTXVQUG1FU0w5a0dYRkZnUnhWXzNKaw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Deploying NVIDIA Speech NIM Microservices with Docker - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "024b46e1eccc2d73ffa55883",
+      "topic": "pc",
+      "title": "Install the NVIDIA Riva Python Client — NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnajZhbWgwbmpIU0JKXzA0cWYwVXF6QjlUV3hXTlZjT21qbkZIcG55LVZQQ0pIZVZldWVHdGljMi13NGYtQnMxLXZnQ1ZRMkc3RlVYN2NnYmNWM3RQOXd0akZ2YnR5azh3eHlOT0s1VnZOa2laYS1QRDMzUQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Install the NVIDIA Riva Python Client — NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnajZhbWgwbmpIU0JKXzA0cWYwVXF6QjlUV3hXTlZjT21qbkZIcG55LVZQQ0pIZVZldWVHdGljMi13NGYtQnMxLXZnQ1ZRMkc3RlVYN2NnYmNWM3RQOXd0akZ2YnR5azh3eHlOT0s1VnZOa2laYS1QRDMzUQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Install the NVIDIA Riva Python Client — NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "4edb5be4949f3b12b5c9df5e",
+      "topic": "pc",
+      "title": "Index — AlpaJudge - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BVjB5aHQya3g1aExqRHRfb1A0UHJTZnQ0S1pBZThwTWJfb2lacFY4OEpfODBNWGRGWFRwRXBiTFpwQUNXeFZaUzRVQlJXTWRCWndYeE56UDdOSzFjbnRFQVpiZXNma2NRdEE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Index — AlpaJudge NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BVjB5aHQya3g1aExqRHRfb1A0UHJTZnQ0S1pBZThwTWJfb2lacFY4OEpfODBNWGRGWFRwRXBiTFpwQUNXeFZaUzRVQlJXTWRCWndYeE56UDdOSzFjbnRFQVpiZXNma2NRdEE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Index — AlpaJudge - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "41f4659fc86ba37f8cbe4b3f",
+      "topic": "pc",
+      "title": "About Customizing ASR Models — NVIDIA Speech NIM Microservices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsZk1MRXN5RDZpaTRnMG1xMkJiSThDbkw1WTI1UU50aEkyWG5nLVBnckUxQWUtdVF4eWtjTHZmLTR4d1VwMkxWNjktazU5U2l4STMteVNodFFsdU9XLUNoQXduSGVNSDc5MzE0QUplc3RwOF9vZVZsRkxNSQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "About Customizing ASR Models — NVIDIA Speech NIM Microservices NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsZk1MRXN5RDZpaTRnMG1xMkJiSThDbkw1WTI1UU50aEkyWG5nLVBnckUxQWUtdVF4eWtjTHZmLTR4d1VwMkxWNjktazU5U2l4STMteVNodFFsdU9XLUNoQXduSGVNSDc5MzE0QUplc3RwOF9vZVZsRkxNSQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "About Customizing ASR Models — NVIDIA Speech NIM Microservices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "4f9cc8ab904506894b68ecb6",
+      "topic": "pc",
+      "title": "AlpaJudge Support Matrix - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IdkFpbmpxR2dpdERqYnQ2R2ltTDJ1N3R1Ty1YQWlmWjh3eG52VW9zZFlnallFOEVIWjFvQ0tuSXlXZ1pQM2RCUlNMZmJxWW1kTVVaSXBqQk5DbnY3SUUza2k1UExDdFVPdURlYWVlbXhmUQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "AlpaJudge Support Matrix NVIDIA Docs",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IdkFpbmpxR2dpdERqYnQ2R2ltTDJ1N3R1Ty1YQWlmWjh3eG52VW9zZFlnallFOEVIWjFvQ0tuSXlXZ1pQM2RCUlNMZmJxWW1kTVVaSXBqQk5DbnY3SUUza2k1UExDdFVPdURlYWVlbXhmUQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "AlpaJudge Support Matrix - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "1a7173724a268477562f5e9e",
+      "topic": "pc",
+      "title": "Programming FTDI Devices for Vivado Hardware Manager Support - 2026.2 English - UG908 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTF3S1FiSGNxU0JwWmNSY2h5bW9MakJSM2Jlal9fOUtLdzJaX1poR2E3SXlxUzJjWUE4eE5SbFY0MGlkcFJfTy01MHF5bGwxWFRpQWthLWJfNjF1QzFYUjRoSVNPdkNxQlhPMW9scDFtZ1pLRUYxY3hsLThSMGpHVE44ejJ4anVRRHlTNGJPWHhTVnpOQ2EtLTRxYS1oalNNcWlfZG4ybnpneC05d0NBSDZRSDktQ1pRRHpaMkd6OXZmdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Programming FTDI Devices for Vivado Hardware Manager Support - 2026.2 English - UG908 AMD Technical Information Portal",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTF3S1FiSGNxU0JwWmNSY2h5bW9MakJSM2Jlal9fOUtLdzJaX1poR2E3SXlxUzJjWUE4eE5SbFY0MGlkcFJfTy01MHF5bGwxWFRpQWthLWJfNjF1QzFYUjRoSVNPdkNxQlhPMW9scDFtZ1pLRUYxY3hsLThSMGpHVE44ejJ4anVRRHlTNGJPWHhTVnpOQ2EtLTRxYS1oalNNcWlfZG4ybnpneC05d0NBSDZRSDktQ1pRRHpaMkd6OXZmdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Programming FTDI Devices for Vivado Hardware Manager Support - 2026.2 English - UG908 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "d3bde0438feb79f7dcae54d5",
+      "topic": "pc",
+      "title": "High-Performance Compact Edge AI System with Active Cooling - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmRpTXRaSFcyM1UtWW8yXzNXLVprMmIxc29DSFFfSENRMFFodVMzTTN5bDlzcF9sTEIxZW1vVG8xYXRSMUpQUnE3bHJHMWp3ZG1ySklsenBkUE1HUmtwaDh2R3VIb2ttVjVycFY3U3czR0s2dEozLWdSbFZYTExuZlhRUHFmWm9vaGF0V1A4d1V5NXptcjN4LUpVMFJXd1JKcXF4cklvQlNaNE9scTMxZlROX2J5U0RBbVVXRGtUVQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "High-Performance Compact Edge AI System with Active Cooling Intel® Industry Solution Builders",
+      "published_utc": "2026-11-25T10:30:07+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c95309c859b6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmRpTXRaSFcyM1UtWW8yXzNXLVprMmIxc29DSFFfSENRMFFodVMzTTN5bDlzcF9sTEIxZW1vVG8xYXRSMUpQUnE3bHJHMWp3ZG1ySklsenBkUE1HUmtwaDh2R3VIb2ttVjVycFY3U3czR0s2dEozLWdSbFZYTExuZlhRUHFmWm9vaGF0V1A4d1V5NXptcjN4LUpVMFJXd1JKcXF4cklvQlNaNE9scTMxZlROX2J5U0RBbVVXRGtUVQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T10:30:07+00:00",
+          "title": "High-Performance Compact Edge AI System with Active Cooling - Intel® Industry Solution Builders"
         }
       ]
     }

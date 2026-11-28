@@ -1,14 +1,5 @@
 [
   {
-    "id": "b62b4188835ae8fcf5b48a04",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "- Federation Internationale de l'Automobile",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55azk4bWw5QkZ4c3ljUGljYUdZamNfNjZmcGhfQm0zZUJwZkhYazNaSzQtUHRTQW9qSDlLRFpuVEdYdw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "671d7cfecf2907de4da7a1bb",
     "group": "motorsport",
     "topic": "WRC",
@@ -32,6 +23,15 @@
     "topic": "WRC",
     "title": "- WRC.com",
     "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxPUncxQUg2eDZHU1UxTHBqZXVTSEdXakVteGhNQlBMLUFEd2duenExbXJjRVZmQ3ZGMGM0TmxiM0FBU0VFMURNbzRYTFJnNWRVQWs1VENyLW9LY3lUN2t1TkhtNHU0YWZ2QmVXTUprMVBkOXVuWjc3ekhNZFpIeW9jY3FiUW9zYThvVGtaT3FOU3BybFZ6NWFrNER3bXp3M0VhV3pPS2tqcno3UjRoVk5zTHV4SU5VeGo1d2VzZXpBNFMycW5wS2pfb05JVEdpMEE2N0tFZUJEa2RDdHNHOE5PSmZQemI5cjJoZXlNVExWZTZLMjhUV1lHOVZ0S2FJNFNjYlhsbU9xdUNoNzVMeEZlM3c3MDVLQ1NjanFzVU1kSzFYUzMxWnlLYmJRMHFJZU8zeXZQUno2ekd3c1FaeXlTeTJxR09pTi1Kck5TQUpMSTNfVy16V2ZLUmNEX2hralBiMG5qUWxTc2gyaEV5RUpWdmt3ZEVCRExQNjVTSklkaW9wRm9TN3p0WDRQMUFCTm1iamNKVjdWLURMTUo4QkdDNld4TURRTlBzRWtWNWUyTUpjX1o5bkxpRXVoR3RKNkxVYkZXZFVBdEZOa3p6YXJhM1pvMHRYZmdHTGdCcVVONTdHQU50ZC10Ujg1NE4xUl94MWF5QUtjNmNQSzNFYjFYbGtHSmZOZ2o3enFvRUFhemoyRXpzQVNZOUI4ckZKS05oU01oaTcwd1RaRDJuOW41WUhYMUVPTjhJLVZDdE1RY2FMbHFrSzJJRmhNU3dqbW9BOXBZeUxacFNOVTFhTDN4N3NpSWZBUEFKVXYtNm5xTjMtaml4TVhHWlZ1Zmw0Y0dSeWtUQ1JlSGx3VXlKanZHQmtsQ2FKRUx0bmpNYmEzQkpBY21OZEpzRUIwUWpFcGRoRFJTeXpNbS02Z1hiWGxQVzlXWlJVdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c1ad7655e6e14a2ec1ca2553",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -63,15 +63,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "e8cdbefddeb2390ce779953b",
     "group": "motorsport",
     "topic": "NASCAR",
@@ -99,6 +90,24 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "5759694f8a1b0d7e4ff61150",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85YmlZZWdCZ0dUbDJvT0k5VVp1TVp4c2NRMHJ3dUxzdmZNWWVYRkppT0R6UzJ6Z0E3dThuQkgtTHo3dkVkZzJVcGdjNmpSdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b9f51d181d4f1fea40156da3",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yOHJ5U1dYNk9NbnZPSEdGa2hiMGl3OGNhR3FCdThBS3hPWEh1aEVVMUs1ZmN1LWx4V2JYcGQyYzBxS2RUamJYdmVOZ1RUdFRz?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "8f1649bb537db63d04b0acc1",
     "group": "pc_ai",
     "topic": "pc",
@@ -117,6 +126,33 @@
     "reason": "通常セール・販促・中古"
   },
   {
+    "id": "f5de2729cc47d970c05406c8",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGQya2FtT0VCQ0dJRm8weVpUMjRwNjBpcHVBdjNDYjJHSm5kYWtuUWRId0I2QVY3NXJXa29DZmFWakhSY25xck5OTWdDcmwzQjBCNmJDbGQxaVhwTk5fN1JRQ3dIZkp0TzA3MXVQNHBSLW05RExZSUpQbVJyNjlRMFY3LU5qNG9tZ2c?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "cef457a0f86498958ca2a914",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS081T0tKWE5rU1R6TkNDejhaRVlBeUxWTm9kWW1xdkVYRHJYNDZoVndvUi1sZUVlYm9zR0F3S1FaNUNwWmlKSUtFT3lNMFBnUmtBOHdhSDR4dTNrRURtWWt3TVN0QUE1XzlrZV9kV0FseHctYkFiS1F5MUR3U3UxVGRsTHJXVlNRSjNKM0VuLWFuX25MU0NqZzgxUTVTN1ZjeWJTQktrSDI4d1Rm?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "83e84a7229f2da0adf46dc16",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVgxV2xwYjliMTZGR21QSEI3ODVjcW5GeHJUQmI5aHBsSUtSWC04NVN1UTNOZDRibVYtVE5uUlg2OGxxRlhTS3NmZHJBVmdtc1BCcWdKZWV5SThnTGM4NkE4d3ZXZ041VDJPeTZnNEoxWnloRk5KcmtTWnAwN3BuMURjTC01dDdqclpsV1dLYTlOOWZIOXl3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "d18b1598b49eca649fccc65f",
     "group": "audio",
     "topic": "tws",
@@ -131,6 +167,15 @@
     "topic": "F1",
     "title": "News - PlanetF1",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxLUx1cS1XR2dpNGFMZ0cxQ0k3OUFhYmhScHNMM1JjV21zUHpSTUhPUXdRajZHWDlHcTMyVHJ4Qm9zS3pNeFNTMDV6cGs?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7dff06ee12612f28268c8e92",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WTJSOGozbnl5QmZ3SkxzX3ZlNmhXbHV5VVVNZTB1UFdMemc1TUs1Ty00ME8yQWk4b1Q1TTRHOGpaU3dfNDlCcE44dDdtV1hzWWhYUmJfeFo2N2E1UmZlTGJyV2VlWURCOEdLSw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -153,11 +198,11 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c287cfb073161c2e45deb491",
+    "id": "e4ba3d4f55de03dd4dc3ecd8",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "KAMRUI Black Friday Mini PC Deals Bring Ryzen 9 and Core 5 Systems Down to $396",
-    "url": "https://www.techpowerup.com/355232/kamrui-black-friday-mini-pc-deals-bring-ryzen-9-and-core-5-systems-down-to-usd-396",
+    "title": "Amazonビッグセール、『ブラックフライデー2026』先行セール開催！",
+    "url": "https://www.nichepcgamer.com/archives/post-134178.html",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
@@ -340,6 +385,15 @@
     "url": "https://www.soundguys.com/brane-x-black-friday-deal-167028",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "b6c3c3d999f324b1c99a1c9c",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Samsung's 49-inch OLED gaming monitor returns to its lowest price ever at Amazon — take your GPU on an ultrawide Odyssey for $854",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-49-inch-oled-gaming-monitor-returns-to-its-lowest-price-ever-at-amazon-take-your-gpu-on-an-ultrawide-odyssey-for-usd854",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
   },
   {
     "id": "9c161f50a818479e5132f601",
@@ -621,6 +675,15 @@
     "reason": "対象外競技"
   },
   {
+    "id": "e375db12cc1d9684c2e746ac",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL Boombox 4 | Most powerful JBL portable waterproof speaker with massive JBL Pro Sound - JBL",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HT2swS0NTV2VMMVNqdjJReGtSRTROdFpNcXdERG0tdDUzdm8ySWRTS0VNU1dJYzd2eVRWa0lDME16cFl3NWdzbUxuZktwNkhVQTFweld4dDJIcG05aGF4V0daakVMTnRJT0QxbjZwSWhRMUNaMjR3bkFWMkRxYUk?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
     "id": "42cfe156f56939f8a8e03a65",
     "group": "audio",
     "topic": "tws",
@@ -655,24 +718,6 @@
     "url": "https://www.tomshardware.com/pc-components/cpus/amds-ultimate-ryzen-9-9950x3d2-cpu-is-down-to-its-lowest-price-with-usd140-savings-single-cache-ryzen-9-9950x3d-is-also-on-a-deep-usd115-discount",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "09ab9565c049d2ca096542bd",
-    "group": "games_handhelds",
-    "topic": "handhelds",
-    "title": "Anbernic RG47G1 Pika Yellow is awesome & Retroid/AYN Black Friday Sales - Joey's Retro Handhelds",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTkdxQXhaNFNFUWZWRnV1RHBDV2FDbU9ucV9wNmVMUEs4OFlOVTROWUh5NDFnZFJ5R1N4R2xySzJnYjVUS1RsRmNFOGk4b04ydC1YQi10WXFjcS1KbmVmX0lkcnNRWjNWNUtuWkhoLWNfYVZ4WmJJSzR6dy0tZmd3VHFaVS01S1ZKcTUxejNrMExOckFMTkJTR3ZUcXpsemhFdUhQdTFfcEliZDRsNko3M056dkFvbVI4VnZ1NWRxQ1Z1YlFZNnlzNWtYNWlVVTduSlpVUGVR?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "d2a0a34a55a36170c885d1eb",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "- F1 US Store",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DTk44SF9WejF0ZV9zblRKZS14d1B6bjV3MVpmTjMtcXo4VnJmODMxb1JCeXZVc3NRZEtBSXlCdC10aDdmUmZiMm1ERmU0MllV?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "29c556674a9242cc5d22da14",
@@ -1492,5 +1537,203 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41aGtGa18wRGFLWk0xemVYY2poSGdDWFFOcWVubFN5dU4xSmtpQzIwT0RqLUx3M3R4dndWSEFPUFFYU0tzZE9yLVZGQWsxR21fTUktbVFtM3NvX0h3elBlVVg4bnRxZFFLZ3VpaU1FSnc?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "912d5c3bea437363306a4947",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more",
+    "url": "https://9to5mac.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-3-macbook",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "7ada8bf9919752a221798baa",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves",
+    "url": "https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "a461c2d98040ab46bf029d02",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "MotoGP Valencia GP: Bezzecchi takes stunning pole, Marquez second",
+    "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marco-bezzecchi-scorches-to-pole-position-marc-marquez-second/10878555",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "d21ef64584789d53072d9b83",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "MotoGP and Liberty bosses to hold summit with teams to explain series' future",
+    "url": "https://www.autosport.com/motogp/news/motogp-and-liberty-bosses-to-hold-summit-with-teams-to-explain-series-future/10878515",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "46c61a1800cb5797a7e45278",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "ゲーミングデバイスが最大約63%オフ！「SteelSeries ブラックフライデーSALE 2026」",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160167.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "d83005f0e16734db65f12b67",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Core i5-8500やDVDマルチドライブ搭載のDELL製スリムPCが19,800円、Qualitの中古Cランク品が期間限定セール",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2159629.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "5f81408ad0ce85fc03df1f3f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "「razr 50s」の中古品が42,900円、「moto g05」の未使用品が21,800円など！秋葉原でモトローラ製スマホがお買い得",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160178.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "f7dfb624cb3f15abc1c3d050",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "「iPhone 16 Pro Max 256GB」の中古品が140,000円！秋葉原で期間限定セール",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160176.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "b9b327f852c5ae2760d36622",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Apple M1搭載のiPad Air Wi-Fi + Cellularモデル 256GBが89,800円、期間限定セール",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160051.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "b5664a510a0747fa34638982",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "初代「Apple Watch Ultra」のセルラーモデルが44,800円！中古品の期間限定セール",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160177.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "58d593deffa95236b552f011",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "第9世代Core i7/16GBメモリ/512GB SSDを搭載したNECのデスクトップPCが54,980円、パソコン工房で中古品が販売中",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2160179.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "121c2b162d5b19f0d736ec61",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "マルケス、引退戦で2番手フロントロウ！ ベッツェッキが圧倒的タイムでポール獲得＆小椋11番手｜MotoGPバレンシアGP予選",
+    "url": "https://jp.motorsport.com/motogp/news/motogp-2026-rd22-valencia-qf/10878524",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "2a9c6826679abc874d0b6302",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Marc Marquez reveals motivation behind unexpected MotoGP retirement",
+    "url": "https://racingnews365.com/marc-marquez-reveals-motivation-behind-unexpected-motogp-retirement",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "aabce2f00c62d1f47970dbbe",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "MotoGP Sprint Race Results | Bezzecchi wins, Marquez hit with penalty",
+    "url": "https://www.gpblog.com/en/motogp/motogp-sprint-race-results-bezzecchi-wins-marquez-hit-with-penalty",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "30361b4ba886325e3ea3312f",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Marquez's bike catches fire as MotoGP Sprint start gets delayed",
+    "url": "https://www.gpblog.com/en/motogp/marquezs-bike-catches-fire-as-motogp-sprint-start-gets-delayed",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "7a2beda44950400cfbb2db5e",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "MotoGP Full Qualifying Results | Bezzecchi steals pole from Marc Marquez",
+    "url": "https://www.gpblog.com/en/motogp/motogp-full-qualifying-results-bezzecchi-steals-pole-from-marc-marquez",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "6d1dd6bbd857f83c264ae86a",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXF0Z2FSWlo0YUhPdDFIeVNIYmxYSkpELUR4a2h3WEpKaXVUNmVidjdhZnNWVklfYWllQmRCLWVvMENZSXF4ZmllZTlaTll5VTZIZE9ZS1hEcG1OVjVDYlVoRjBKemctZ29JVU1jLVpnTU1YZEpmZ2tpZEtqcDh1Wml3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ebec2ecc04c16468668a4bd2",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT0dJQnVsRTNUNU9fNzVaNGFiY093aUhxdjJHSTJ6M001WXIzbnlTUDdDSVAxYk15dWY4ZHg1NEFzZ0hPZnlpZ2JaY3d5dGJxanhXUUl4T2Rvdks2SDNhODdOUDltSkpOdFQyLUVuQzQyVzhoc2VZNzlWRVkzc242aFlPQUZlMnRsRko3MURlWUhKaWhiZEk5Tjh6ZDdONDhjMlNTZVdwTFhvRUdIc2RxaDdEYTBrLW1WeXNRaG5TbjBXYmc2OXRNVDBGM191WmR2MDBoRlpOeWNwVnJZcFJqU2pGZUl3Q1BrS0toOHNBck9HN2EwN2ZJ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8788470c841abd6c67a184b9",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNC11U01oQ2tzQVBINFB0aC0zTmlRZHl4YjZNVmZMUEo5cVFUVWh4QUNzalRkd0pESHRzVldzT3V6eDNkRWMzdVc5V09BZUJKSXlCd1I4Zmt1ZF9Zczc5UFNBWHlQNzA3cUJac08tRnlBc2k0WktqZC1mQzJwSm5vSHRsWExHVGd6YWpkOUZ6LW85dVg4WTdPWmtuX2tFOXdaWkxjSXllRERGWk9oRkpLeXlWYzc1Tmdz?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7318f8712cb225317229b9ca",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL Uruguay",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUJSZ3hsdk1uaFcyS0wtMi1pU0NEemN1WXVMaHpEUlduWEViYWF2ZWlpeEtnZWNMZ01Za3g1anlXVlhvSWJ4R3pYd28zRENkNmtZMFpNVldENXdOTkppbDQxTEpjdmhpTjYzNHVCOWp0V0dfcU9FRFFrX0VjZFd2dEJtdEVfOHJjckNWbDd1SnYyeTVOODEyS0ZZcmRWWmJRSk9DUWFDNnlSelpMWlVlTDAtM0RSSFBVaUliczVlR3RXQlQzTmY0?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c8a7f6921f3f7951aa198725",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Senior Circuit & Timing Modeling Engineer in CALIFORNIA, California | Advanced Micro Devices, Inc - AMD",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mMWZDZ0p1RUlTZHZPWnNCdEhnWk12MUd4aGl0b0huN1NvWFNVUlE3dHYzV21kQy16VDU1LS15a0hCMG9JM0dDOHJmUWVWSE9WTmpJT1ZPSzU?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
+  },
+  {
+    "id": "725ced765b8e8081d965a92f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZWZDMUJsLWJidm1Ha3VmZlgzUjgxY3lfblhWSF90Rlc3QU9tRGZ4VS1LbmNmSE41ZTRTQVU5Skllc2tMTEQ0TWRWM2tOX3hITjBlQ1EtUlNRd0hNQkJ5QnZCeG8xMzhCMnBUX1pmY2pPMm94TUtUWHlUcVJRSXQyT2QzVGdJRXdFRmJQRXZycjc0dzlMNUFkS01za1RzRUVEdzNNX2dKYWxfSnJOb3pTb0V5dHBEdmRYWUIwY2ZzUnltN0tRUUpuR0dyT2pIZmpsN2ZWSjdHQXZWbXpGUmhNU0tlTkpwOFVYSm84bC04eFFIU21FMzdV?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

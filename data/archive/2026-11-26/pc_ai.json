@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "3f2fefd100ccb92fc0ed1d2e",
+      "topic": "pc",
+      "title": "uBlock Origin - Microsoft Edge Add-ons",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQzhvckNQMzdabXZYTnhqdUFZbnhLN2E2SzVGekFTLTlzYW5qZ0taemh3SU00VG1CVl9rQTdzbnVudDRLVHBKUHBKaFo0OVZxMHhYaXd0eDVpLXZDaG5iR25SYlZmelhuOFlWT2I0Z3AzRDhmZlFfVWo1T2V5b2NwWTVKUmRQWFZOdkFGUWd6S25HLTZ5UnBaODgyTGc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Edge Add-ons",
+      "description": "uBlock Origin Microsoft Edge Add-ons",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQzhvckNQMzdabXZYTnhqdUFZbnhLN2E2SzVGekFTLTlzYW5qZ0taemh3SU00VG1CVl9rQTdzbnVudDRLVHBKUHBKaFo0OVZxMHhYaXd0eDVpLXZDaG5iR25SYlZmelhuOFlWT2I0Z3AzRDhmZlFfVWo1T2V5b2NwWTVKUmRQWFZOdkFGUWd6S25HLTZ5UnBaODgyTGc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Edge Add-ons",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "uBlock Origin - Microsoft Edge Add-ons"
+        }
+      ]
+    },
+    {
       "id": "252b5abe2c9613a724ec12f4",
       "topic": "pc",
       "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel",
@@ -210,6 +236,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T20:41:21+00:00",
           "title": "EXCLUSIVE: Alice Huang-linked firms listed $270 million in AI servers in China, records show - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "4bc20b587e7fcf302ba6eb1d",
+      "topic": "pc",
+      "title": "Developer Programs - Intel - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUh6WjZzdjItSThNRENwVFN3M2lKZWtMSWExNS1GUjFjN0pOT3VIcXFoWkxyZy02M1RJZ3ptOWIybENaUGpoWFgyQW5NX1JlNG1IRndSUFVLb1lnR0FtMFpzVEt6T3hLY2J2UTByRGh1aUxCT2dpVUdLaWZ1ZDJmdXVnV09LelFT?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Developer Programs - Intel Intel",
+      "published_utc": "2026-11-26T00:09:01+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUh6WjZzdjItSThNRENwVFN3M2lKZWtMSWExNS1GUjFjN0pOT3VIcXFoWkxyZy02M1RJZ3ptOWIybENaUGpoWFgyQW5NX1JlNG1IRndSUFVLb1lnR0FtMFpzVEt6T3hLY2J2UTByRGh1aUxCT2dpVUdLaWZ1ZDJmdXVnV09LelFT?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T00:09:01+00:00",
+          "title": "Developer Programs - Intel - Intel"
         }
       ]
     },
@@ -11591,6 +11643,266 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T08:00:00+00:00",
           "title": "Qwen4 Max: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6478a11d57a12844b1d7d59c",
+      "topic": "pc",
+      "title": "November 25, 2026—Hotpatch KB5138318 (OS Build 26100.33732) Out-of-band - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXVQWlpINVdCWjNjS3pGVXlCOUhkRTZVRFZGMXU2QlZSVVJua0IxYy0yTGZFelEzT3BEUVRtYnJIYkxRTk5ZWl9neVQxbTlPRXo2NW5aVjlMVmRma3ZoUmJ2REJkZXlaSS0wdTdFUmtaNTJuQ1R2Y0xYc1dnRUg2eXZZLWI0QzlnNHpXemU2bnZWMnhVMDk4UUpWbHNRQWtTcjE0aldvRFFyV04xd0dQT1JHWHVFLWxfTEdhOUFtS2JiaDFNMGdv?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "November 25, 2026—Hotpatch KB5138318 (OS Build 26100.33732) Out-of-band Microsoft Support",
+      "published_utc": "2026-11-25T18:58:15+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXVQWlpINVdCWjNjS3pGVXlCOUhkRTZVRFZGMXU2QlZSVVJua0IxYy0yTGZFelEzT3BEUVRtYnJIYkxRTk5ZWl9neVQxbTlPRXo2NW5aVjlMVmRma3ZoUmJ2REJkZXlaSS0wdTdFUmtaNTJuQ1R2Y0xYc1dnRUg2eXZZLWI0QzlnNHpXemU2bnZWMnhVMDk4UUpWbHNRQWtTcjE0aldvRFFyV04xd0dQT1JHWHVFLWxfTEdhOUFtS2JiaDFNMGdv?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T18:58:15+00:00",
+          "title": "November 25, 2026—Hotpatch KB5138318 (OS Build 26100.33732) Out-of-band - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "951e24490de7a8cd8540aef9",
+      "topic": "pc",
+      "title": "QuantForge – Material Calculator - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16bjJwZ1hWaFJsVUR2V2JRUThCNnpqNy15T05ac2MxMi1yUUI5MENQMWxLNTh5MHFzUlIyOWtQVHlvVWxyR29lQ2JJYkxRUHVmTVlqcWp3U0pUZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "QuantForge – Material Calculator Microsoft Store",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16bjJwZ1hWaFJsVUR2V2JRUThCNnpqNy15T05ac2MxMi1yUUI5MENQMWxLNTh5MHFzUlIyOWtQVHlvVWxyR29lQ2JJYkxRUHVmTVlqcWp3U0pUZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "QuantForge – Material Calculator - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "0b2f5a4d4de1124b550bb96c",
+      "topic": "pc",
+      "title": "Glifo 3D - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzeElEWWlBbndqWFJWWU42blZQSmd3QWNRcnhMU3h3WGxRRm1GSFlOYlBTdVAtSk1BeFpOdTRScFF5LTZmZGhoSkptdzYyUEhXTHlNUlZ0WXZlQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Glifo 3D Microsoft Store",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzeElEWWlBbndqWFJWWU42blZQSmd3QWNRcnhMU3h3WGxRRm1GSFlOYlBTdVAtSk1BeFpOdTRScFF5LTZmZGhoSkptdzYyUEhXTHlNUlZ0WXZlQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "Glifo 3D - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "b64ed4b3f8f13cd02145f2ff",
+      "topic": "pc",
+      "title": "Vacuum the Desert - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11M0t1UndnaXlscTROUGdqWXlwNlc0Q1NiNHUySTZGRXExTFRfU0xNSmJ6elhKbmpGdG5FVGNxeVdDb0xwMllMSUd4c3Zlc3lQX2tiN09hNExCUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Vacuum the Desert Microsoft Store",
+      "published_utc": "2026-11-26T07:06:24+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11M0t1UndnaXlscTROUGdqWXlwNlc0Q1NiNHUySTZGRXExTFRfU0xNSmJ6elhKbmpGdG5FVGNxeVdDb0xwMllMSUd4c3Zlc3lQX2tiN09hNExCUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T07:06:24+00:00",
+          "title": "Vacuum the Desert - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "be827a5c86eeea855eeda66a",
+      "topic": "pc",
+      "title": "AI solutions - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYS1jaHdUQ1lBOVhEZVBZMzktSS1ZNWNTUEI4RnJuY282Mmd5enBiX1VkUzItS3lGMFNuRnV1Q1puNGdsSFNQb0ZIVDNYQzRjME9pWnpEMFhhQ2hFU04wOTFYME9BcVFRR3pzT2hqbmFxM2wzY0E?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "AI solutions - NVIDIA NVIDIA",
+      "published_utc": "2026-11-25T16:52:17+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYS1jaHdUQ1lBOVhEZVBZMzktSS1ZNWNTUEI4RnJuY282Mmd5enBiX1VkUzItS3lGMFNuRnV1Q1puNGdsSFNQb0ZIVDNYQzRjME9pWnpEMFhhQ2hFU04wOTFYME9BcVFRR3pzT2hqbmFxM2wzY0E?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T16:52:17+00:00",
+          "title": "AI solutions - NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "28e5954cd753aafe4b04e99d",
+      "topic": "pc",
+      "title": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHh1NTJ0QVdnakQ4bENuSVBZNU5WTk85Qzhqdjh1SDdKV01YMEREVUtiNzU5NkVvYnVSbnFUZHRYUDNxdFp0RTY5OEhIaW9KcG1hdm9MQ1FzZ1VGMlpWalJFS0RsODBZZDVvMDd5OGJQQkVMS3dCaWFGeVhIMnhvd1EybWdtQWc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing NVIDIA",
+      "published_utc": "2026-11-25T18:59:45+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHh1NTJ0QVdnakQ4bENuSVBZNU5WTk85Qzhqdjh1SDdKV01YMEREVUtiNzU5NkVvYnVSbnFUZHRYUDNxdFp0RTY5OEhIaW9KcG1hdm9MQ1FzZ1VGMlpWalJFS0RsODBZZDVvMDd5OGJQQkVMS3dCaWFGeVhIMnhvd1EybWdtQWc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T18:59:45+00:00",
+          "title": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "0fc61e6f4b3bea1990635f9f",
+      "topic": "pc",
+      "title": "Lead User Experience Researcher - IT and Employee Productivity - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53YTdZSW9ERXlBV2xMMExNMFliaUFOSGlwZ0FwZzVGUzJEWXpqY0xRRnFoZXlvbkZOWDY1OVgwZ3VIQ0FBa2FNWXR5Qmw4b3luS0dWa2JLckFlZlll?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Lead User Experience Researcher - IT and Employee Productivity NVIDIA",
+      "published_utc": "2026-11-26T02:51:20+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53YTdZSW9ERXlBV2xMMExNMFliaUFOSGlwZ0FwZzVGUzJEWXpqY0xRRnFoZXlvbkZOWDY1OVgwZ3VIQ0FBa2FNWXR5Qmw4b3luS0dWa2JLckFlZlll?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T02:51:20+00:00",
+          "title": "Lead User Experience Researcher - IT and Employee Productivity - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "2b96f239bb3f99d151f2e04a",
+      "topic": "pc",
+      "title": "Memory Validation Lead – GPU/CPU in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teURUY3gwcDVWMGJTaFRYSVNsaVZKX0pPampVOUVCMUF5aXlIM3RHYnBKV0NUel9YNExJME56T2htX2pvWnlOU1FZTG1SLTZPajBVZUdaNjZ2dw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Memory Validation Lead – GPU/CPU in Austin, Texas | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-11-26T04:42:40+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teURUY3gwcDVWMGJTaFRYSVNsaVZKX0pPampVOUVCMUF5aXlIM3RHYnBKV0NUel9YNExJME56T2htX2pvWnlOU1FZTG1SLTZPajBVZUdaNjZ2dw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T04:42:40+00:00",
+          "title": "Memory Validation Lead – GPU/CPU in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "5361222c744945ab2dac2862",
+      "topic": "ai",
+      "title": "BOK raises base rate by 25 bps to 3.25% as expected - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGZ4ajJzLU5oLXdIVy1SU1lPX0kzaTBGZ1VrY2k0M0NhU00zY2l5bkxsb3JKb2xfTWlzc0FSOTByR0xBeWkybFZDZVhDY3hkb3ZYeC1RRVdwMVI3cmJyNEktVXdkVXpQa1BTZjVXVUU2THVTZ2p1OEtmazhEXzJIemJVblZxREVtQVdURWpR?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "BOK raises base rate by 25 bps to 3.25% as expected Reuters",
+      "published_utc": "2026-11-26T00:58:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGZ4ajJzLU5oLXdIVy1SU1lPX0kzaTBGZ1VrY2k0M0NhU00zY2l5bkxsb3JKb2xfTWlzc0FSOTByR0xBeWkybFZDZVhDY3hkb3ZYeC1RRVdwMVI3cmJyNEktVXdkVXpQa1BTZjVXVUU2THVTZ2p1OEtmazhEXzJIemJVblZxREVtQVdURWpR?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T00:58:00+00:00",
+          "title": "BOK raises base rate by 25 bps to 3.25% as expected - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "bfa7d40d56f17a33aaaedba0",
+      "topic": "ai",
+      "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelVSdGZIMFMxelZ3SVpNZHYyYzRTZWN4S010bExkN0lmVVk5eng2VWp0VUszQXhGVDF5TUFxTDQzSXFuNmxHazV3d1VSR1BWMFRIeFBMQzJDeUM0RG5Cazhya0dpdDA2ZzJDSnd0WGVvVGItS0ttemdLUGhUbUwwbjBWbUk2VktZQUxsa0haX290d21lVFg5Ri1UZ0FkcFo1ZUpnSUNTd1ZudHJWYnQ5T0U4X0w2aExZRXBSOE9ETlEwa2ljRmxF?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Airline Norse Atlantic flags bankruptcy risk as flights suspended Reuters",
+      "published_utc": "2026-11-26T13:58:06+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelVSdGZIMFMxelZ3SVpNZHYyYzRTZWN4S010bExkN0lmVVk5eng2VWp0VUszQXhGVDF5TUFxTDQzSXFuNmxHazV3d1VSR1BWMFRIeFBMQzJDeUM0RG5Cazhya0dpdDA2ZzJDSnd0WGVvVGItS0ttemdLUGhUbUwwbjBWbUk2VktZQUxsa0haX290d21lVFg5Ri1UZ0FkcFo1ZUpnSUNTd1ZudHJWYnQ5T0U4X0w2aExZRXBSOE9ETlEwa2ljRmxF?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T13:58:06+00:00",
+          "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended - Reuters"
         }
       ]
     }

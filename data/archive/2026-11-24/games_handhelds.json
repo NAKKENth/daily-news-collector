@@ -1508,6 +1508,32 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "d6989f525d3cc614e75730d3",
+      "topic": "handhelds",
+      "title": "Lavender's The One Stop Potion Shop - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVm52Tk11TE1DeV9lUEUwdW84cUpPSGRJZ3FicHhHTnItQ1dUMF9TRDE0aDZOZTNSOEFnUXdYZHFhTEo2U1F6ZmFRUjB2RmxmZGlBN1FiYlF3MWNseHViWG9yTmtlRkg4bUR2SlNBRkRfc0lyOEJVM1ppT3k4dkFtUUk3d2g?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Lavender's The One Stop Potion Shop Steam",
+      "published_utc": "2026-11-23T22:29:20+00:00",
+      "date_jst": "2026-11-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVm52Tk11TE1DeV9lUEUwdW84cUpPSGRJZ3FicHhHTnItQ1dUMF9TRDE0aDZOZTNSOEFnUXdYZHFhTEo2U1F6ZmFRUjB2RmxmZGlBN1FiYlF3MWNseHViWG9yTmtlRkg4bUR2SlNBRkRfc0lyOEJVM1ppT3k4dkFtUUk3d2g?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-23T22:29:20+00:00",
+          "title": "Lavender's The One Stop Potion Shop - Steam"
+        }
+      ]
+    },
+    {
       "id": "a645ca507ae3b8c293e919e8",
       "topic": "handhelds",
       "title": "Symphony of War II: Dominion - Steam",

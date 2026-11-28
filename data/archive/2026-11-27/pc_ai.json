@@ -162,84 +162,6 @@
       ]
     },
     {
-      "id": "4e778748b9c43230852e9f0f",
-      "topic": "pc",
-      "title": "PC Processor and Graphics Community - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "PC Processor and Graphics Community AMD",
-      "published_utc": "2026-11-27T11:16:03+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T11:16:03+00:00",
-          "title": "PC Processor and Graphics Community - AMD"
-        }
-      ]
-    },
-    {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-11-27T09:12:18+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T09:12:18+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
-      "id": "3c20943867b765933830d790",
-      "topic": "pc",
-      "title": "download the Global IME - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "download the Global IME - Microsoft Microsoft",
-      "published_utc": "2026-11-26T20:39:33+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T20:39:33+00:00",
-          "title": "download the Global IME - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "8ae4f83c7a6573d58f2f2e9d",
       "topic": "pc",
       "title": "Max Out Your Gen 4 Slot: Predator GM7 NVMe SSD (Up to 7400 MB/s)",
@@ -7167,13 +7089,13 @@
       "url": "https://www.storagereview.com/news/kioxia-gp2-ssd-18-million-iops-xl-flash-gen-3",
       "source": "StorageReview",
       "publisher": "StorageReview",
-      "description": "KIOXIA GP2 targets over 18 million 512-byte random read IOPS on XL-FLASH Gen 3 and PCIe 6.0, with evaluation samples by the end of 2027.",
+      "description": "KIOXIA has announced the GP2 Series, the second drive in its GP Series of Super High IOPS SSDs built for direct GPU access. The company rates the GP2 at more than 18 million random read IOPS at a 512-byte block size, nearly double the 10 million of the GP1 Series it introduced in August. Evaluation The post KIOXIA GP2 SSD Nearly Doubles the GP1 to ",
       "published_utc": "2026-11-26T23:07:20+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -9159,32 +9081,6 @@
       ]
     },
     {
-      "id": "010a6dd34611b61a95d04692",
-      "topic": "pc",
-      "title": "社区论坛 - AMD",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "社区论坛 AMD",
-      "published_utc": "2026-11-27T08:00:02+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T08:00:02+00:00",
-          "title": "社区论坛 - AMD"
-        }
-      ]
-    },
-    {
       "id": "aa8d223c75d7b8285adebe3d",
       "topic": "pc",
       "title": "Posts by Vladimir Indic - ROCm™ Blogs",
@@ -9966,6 +9862,812 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T13:40:39+00:00",
           "title": "Managing app permissions in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "16b057a311130d739f1281de",
+      "topic": "pc",
+      "title": "AgenticAI Results Page - Microsoft UK Stories",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GN3NKTm01N0hNUHlzbE91NEVhN1hkNkg2Tk00QklqZmFHOUVXLXNYRzlPZnVLRUVaVUF6eC1qemZ6RmJGVno3cS10bTdMOEg4SXRYa21wLVFDdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft UK Stories",
+      "description": "AgenticAI Results Page Microsoft UK Stories",
+      "published_utc": "2026-11-26T22:58:46+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GN3NKTm01N0hNUHlzbE91NEVhN1hkNkg2Tk00QklqZmFHOUVXLXNYRzlPZnVLRUVaVUF6eC1qemZ6RmJGVno3cS10bTdMOEg4SXRYa21wLVFDdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft UK Stories",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T22:58:46+00:00",
+          "title": "AgenticAI Results Page - Microsoft UK Stories"
+        }
+      ]
+    },
+    {
+      "id": "867acd777ec0834eaec1a87a",
+      "topic": "pc",
+      "title": "Ling-3.2-air (NVFP4-A16) on a single DGX Spark: installed, measured, working - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUU1iQXdEYUFIWWRNNHpNS1hsUUpCV2JIZjNfWXN6UzQ1aElaLUt0OHVpT2tZQXNfLVpOdGFuZGxSb3JPZlZMa2FOVExfbUxzR0U3QVdydkNISnJEdTdjbEVMY191MlVIV3BGMGQ5eHNoSkVDUERXdmRGeUVRcXRvVmlrVE1HR1lTQ1NHaUlBNVlMTmJpMDJhSzZuWGJzQjN2akx2Ukg1VDFoN1F4cDhwel9NVVlYcmc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Ling-3.2-air (NVFP4-A16) on a single DGX Spark: installed, measured, working NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T02:51:03+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUU1iQXdEYUFIWWRNNHpNS1hsUUpCV2JIZjNfWXN6UzQ1aElaLUt0OHVpT2tZQXNfLVpOdGFuZGxSb3JPZlZMa2FOVExfbUxzR0U3QVdydkNISnJEdTdjbEVMY191MlVIV3BGMGQ5eHNoSkVDUERXdmRGeUVRcXRvVmlrVE1HR1lTQ1NHaUlBNVlMTmJpMDJhSzZuWGJzQjN2akx2Ukg1VDFoN1F4cDhwel9NVVlYcmc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T02:51:03+00:00",
+          "title": "Ling-3.2-air (NVFP4-A16) on a single DGX Spark: installed, measured, working - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "bb4f4b87da7bc3ee3f59fd67",
+      "topic": "pc",
+      "title": "Google/gemma-3-12b-it returns 404 \"Function not found for account\" — provisioning / Public API Endpoints check request - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdXhPX1ZnS0gxTkZrb2RjQjduc0hNZ3ZNZVhJX1lRcTZFWUdrWFY5NE5TQWEyeGNmSG43U3FhQng2R3ZwamhXbm8tSkViNm5fenA1bmtoWVFVLUViaDhqNmJtZXpwZmRQQThDY1MzYXFxVkZILXdlc0JMeWdTdEhHeng2QjhtZW9yTUVQdy1mY0pRbnVfaElheElGcXpZSTJpZGdJQ3pUa3NpeDd4ZnJKSDB1dm1Ibkp3bkJDVkFid1NkcGR5emxrU2JiNVhsSWlwNXJNaFg4eFljSER5VFppeHlrUTB4OWs1Wjkwenh3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Google/gemma-3-12b-it returns 404 \"Function not found for account\" — provisioning / Public API Endpoints check request NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T06:43:43+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdXhPX1ZnS0gxTkZrb2RjQjduc0hNZ3ZNZVhJX1lRcTZFWUdrWFY5NE5TQWEyeGNmSG43U3FhQng2R3ZwamhXbm8tSkViNm5fenA1bmtoWVFVLUViaDhqNmJtZXpwZmRQQThDY1MzYXFxVkZILXdlc0JMeWdTdEhHeng2QjhtZW9yTUVQdy1mY0pRbnVfaElheElGcXpZSTJpZGdJQ3pUa3NpeDd4ZnJKSDB1dm1Ibkp3bkJDVkFid1NkcGR5emxrU2JiNVhsSWlwNXJNaFg4eFljSER5VFppeHlrUTB4OWs1Wjkwenh3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T06:43:43+00:00",
+          "title": "Google/gemma-3-12b-it returns 404 \"Function not found for account\" — provisioning / Public API Endpoints check request - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "36de731c2403f1c51b827029",
+      "topic": "pc",
+      "title": "Hello NVIDIA Support Team - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqUnI1X1pKb2VUMVdWeV96RTZSSC00NVZ2cjBVWXI2LTlxMENMNGVocFFVeFY0XzRrVENua3gyTU9GNC04bEVpbzRaVkd6dUFhY0Rta1hKeml1T2RGYkMtLUhzdndXLWJNY3cxWHhHdjEwRmxINGtUM2t3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Hello NVIDIA Support Team NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T02:52:27+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqUnI1X1pKb2VUMVdWeV96RTZSSC00NVZ2cjBVWXI2LTlxMENMNGVocFFVeFY0XzRrVENua3gyTU9GNC04bEVpbzRaVkd6dUFhY0Rta1hKeml1T2RGYkMtLUhzdndXLWJNY3cxWHhHdjEwRmxINGtUM2t3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T02:52:27+00:00",
+          "title": "Hello NVIDIA Support Team - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "fe94c9f1a885bd44281def82",
+      "topic": "pc",
+      "title": "IGX Thor Developer Kit — ConnectX-7 PCIe Gen5 x8 to x4/x4 Bifurcation Support - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONDF2dHh4UV84TFdZY3NqTlVuYmlvSGhwenJWdkNLcUpfbWc2bnhyS3ZUd1JteHhQeUx1bzYzQ3lPRWJKak1Eem9vcGpocE9maXE2QWRReUM2TjZ6TjFmV3Nld2hiM0JEV05hM0UtZVo3SkpDZ2MycXZ3X2lNNUdmQUxLZmNtSk9MamI3cWt3XzNkYTF3MTFYUGdzMDBJVUQtYVN0WU01MWtUUTZZRTVGMl9CazdOc01LZlFWOQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "IGX Thor Developer Kit — ConnectX-7 PCIe Gen5 x8 to x4/x4 Bifurcation Support NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T08:37:43+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONDF2dHh4UV84TFdZY3NqTlVuYmlvSGhwenJWdkNLcUpfbWc2bnhyS3ZUd1JteHhQeUx1bzYzQ3lPRWJKak1Eem9vcGpocE9maXE2QWRReUM2TjZ6TjFmV3Nld2hiM0JEV05hM0UtZVo3SkpDZ2MycXZ3X2lNNUdmQUxLZmNtSk9MamI3cWt3XzNkYTF3MTFYUGdzMDBJVUQtYVN0WU01MWtUUTZZRTVGMl9CazdOc01LZlFWOQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:37:43+00:00",
+          "title": "IGX Thor Developer Kit — ConnectX-7 PCIe Gen5 x8 to x4/x4 Bifurcation Support - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "fad248db4f6493409aec61c2",
+      "topic": "pc",
+      "title": "580.178.04, GTX 1080: resume from hibernate hangs in EvoCheckNotifier() with console_lock held (core channel GET stuck) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWNUM3d5NEdaM2R5Q0IwRG1iNk5Tdi1hbmp3ZDZ6ZGF1cVFGeG05WVhneTZzMW5KSzRBbmJuWnhobWpZSFhPcTdnaWppaWgtUXB5cHVfWll1ZzA2bVhzb2pSem9rNlNCS1ozdklHV3N4eDFrbGdPbldDdEI1VjFDdUpYYXZ6ZkhDZVNfT0hWb203amlyOGdFR1NhRXNIUk80VFdsVzEzclJvdERhcUMteThHYWJqRF82XzU2UkxOTVFhSkZEc2hqREotb0duam51a2x1Y2xuT1dnQTFzSGluc1g5LTlGamFnT2xkekdsbw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "580.178.04, GTX 1080: resume from hibernate hangs in EvoCheckNotifier() with console_lock held (core channel GET stuck) NVIDIA Developer Forums",
+      "published_utc": "2026-11-26T22:38:30+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObWNUM3d5NEdaM2R5Q0IwRG1iNk5Tdi1hbmp3ZDZ6ZGF1cVFGeG05WVhneTZzMW5KSzRBbmJuWnhobWpZSFhPcTdnaWppaWgtUXB5cHVfWll1ZzA2bVhzb2pSem9rNlNCS1ozdklHV3N4eDFrbGdPbldDdEI1VjFDdUpYYXZ6ZkhDZVNfT0hWb203amlyOGdFR1NhRXNIUk80VFdsVzEzclJvdERhcUMteThHYWJqRF82XzU2UkxOTVFhSkZEc2hqREotb0duam51a2x1Y2xuT1dnQTFzSGluc1g5LTlGamFnT2xkekdsbw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T22:38:30+00:00",
+          "title": "580.178.04, GTX 1080: resume from hibernate hangs in EvoCheckNotifier() with console_lock held (core channel GET stuck) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "2002256d1a65908b7dba76d3",
+      "topic": "pc",
+      "title": "Manual Account Verification Request - Mainland China (+86): OTP SMS never arrives (email follow-up already sent) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbXl3WTZOc0NHQ3hYbGdEbWZMM25VSVl0VDVWR1B1ZElNTV9zVGJ1N2UxT3Yxb3dIbHJjT2pGRXRZYnRQdUk1ZmdPeGgyUWQyUUxEcndhdkVDeE9rWHAyTW90TFJVZDNQZ29wa3Q5MVF2b3FIY0IzVkJpR3VXc3VBQjZLNUdudnRpTVdqQld5VmlMd2ViV01lUUo0YjhONHpDSWpsRW1mUEk0a3Q3R2IzdDh0VmRGRlg2R1liVFdQTHQwYVZ5c1dmSUZSTjUyOUVVRTZBQm1vRXlhZmdFVjNMd3czTQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request - Mainland China (+86): OTP SMS never arrives (email follow-up already sent) NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T14:46:42+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbXl3WTZOc0NHQ3hYbGdEbWZMM25VSVl0VDVWR1B1ZElNTV9zVGJ1N2UxT3Yxb3dIbHJjT2pGRXRZYnRQdUk1ZmdPeGgyUWQyUUxEcndhdkVDeE9rWHAyTW90TFJVZDNQZ29wa3Q5MVF2b3FIY0IzVkJpR3VXc3VBQjZLNUdudnRpTVdqQld5VmlMd2ViV01lUUo0YjhONHpDSWpsRW1mUEk0a3Q3R2IzdDh0VmRGRlg2R1liVFdQTHQwYVZ5c1dmSUZSTjUyOUVVRTZBQm1vRXlhZmdFVjNMd3czTQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T14:46:42+00:00",
+          "title": "Manual Account Verification Request - Mainland China (+86): OTP SMS never arrives (email follow-up already sent) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "8995acb85b88587dbc425a83",
+      "topic": "pc",
+      "title": "Request to enable \"Public API Endpoints\" for Personal Account - No API Key Permissions - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0JYaEFqVWpEWllZNlpObDV2Zk1fbkFDYUNjZ2xMTXc5TUx2MF9xaDllNnphdzA0YlZiRGdMUUJVV1RrTGZRZFN6TVo4dk83SS1zdU9nZDdpdUhyend6ck9VTkw4ZTUtMDRScTRnYmRrbHJVcHNSZVJkNEhoZU5hU2lvQUFJWndUME5vdldUM1BzTzFZVTFWM180M2N4WXNLY0VmMXhaZllaUEF0ZDlRa25fTUdfTXFvLU5pbHRMM20wRzlGZ3c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Request to enable \"Public API Endpoints\" for Personal Account - No API Key Permissions NVIDIA Developer Forums",
+      "published_utc": "2026-11-26T21:56:48+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0JYaEFqVWpEWllZNlpObDV2Zk1fbkFDYUNjZ2xMTXc5TUx2MF9xaDllNnphdzA0YlZiRGdMUUJVV1RrTGZRZFN6TVo4dk83SS1zdU9nZDdpdUhyend6ck9VTkw4ZTUtMDRScTRnYmRrbHJVcHNSZVJkNEhoZU5hU2lvQUFJWndUME5vdldUM1BzTzFZVTFWM180M2N4WXNLY0VmMXhaZllaUEF0ZDlRa25fTUdfTXFvLU5pbHRMM20wRzlGZ3c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T21:56:48+00:00",
+          "title": "Request to enable \"Public API Endpoints\" for Personal Account - No API Key Permissions - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "72a43c6330ae78940ed9f988",
+      "topic": "pc",
+      "title": "Manual Account Verification Request — Kazakhstan (+7) for NVIDIA NIM API Key - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODJJUG9qUHBXUG5JdXdvdnZQc3RqUlY4MTF6dWR1WWNJZTM1Rzc5cmRVbzMtRnZqRUxHY0Q4Q0Y2T3JyWk5saS10NGJyMDR2cy1vZzFxS2l4dXE3OFNqQTdOeG1BVGtoUUtkbmxMUzlfMzE0YVJrMVVlWUptd0pnQnhMTmp2bnNJaXZHSm1QcS01SEZYbmMzcy1fYUVmMmIwQUFPTnpUd2pvSXI2dXl5eklHRU9PbGM?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request — Kazakhstan (+7) for NVIDIA NIM API Key NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T13:01:39+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODJJUG9qUHBXUG5JdXdvdnZQc3RqUlY4MTF6dWR1WWNJZTM1Rzc5cmRVbzMtRnZqRUxHY0Q4Q0Y2T3JyWk5saS10NGJyMDR2cy1vZzFxS2l4dXE3OFNqQTdOeG1BVGtoUUtkbmxMUzlfMzE0YVJrMVVlWUptd0pnQnhMTmp2bnNJaXZHSm1QcS01SEZYbmMzcy1fYUVmMmIwQUFPTnpUd2pvSXI2dXl5eklHRU9PbGM?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:01:39+00:00",
+          "title": "Manual Account Verification Request — Kazakhstan (+7) for NVIDIA NIM API Key - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "83c25325f4d6cbece7589acc",
+      "topic": "pc",
+      "title": "[595.99.02] Kernel NULL pointer dereference during nvidia_init_module on Ubuntu 24.04 HWE 7.0.0-44-generic (RTX 4070 Ti) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd3B6eDVTdjhXNnJTSXdkc1FiY3BfSmlNbnBnZ1ZJemplal9aZTFReWlPbHZPSWJFQlVFS2hKQmUtWEg5cEdxLU1lZThBYjZqUTVlcTNBQTZxQVczbVZDMnQzSjVVY2Ztd2dDTE82blNIWFVzM1ViRk5BenMwVWhOY3dzbno2aVVUOWY4cy1tRTQzYmtBSGhjY3dCMGtDTjlrRk9LZXdLNTRaSmxCamg3SGNuemdwekhkdmhlRzhiZmVZbDJ0aXZuSzY0ZzZoRHA4RnBTMkJCWmhhY2sya1lNMzBtVVJaZE1OelVseXNleVlMS0E?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "[595.99.02] Kernel NULL pointer dereference during nvidia_init_module on Ubuntu 24.04 HWE 7.0.0-44-generic (RTX 4070 Ti) NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T09:47:46+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd3B6eDVTdjhXNnJTSXdkc1FiY3BfSmlNbnBnZ1ZJemplal9aZTFReWlPbHZPSWJFQlVFS2hKQmUtWEg5cEdxLU1lZThBYjZqUTVlcTNBQTZxQVczbVZDMnQzSjVVY2Ztd2dDTE82blNIWFVzM1ViRk5BenMwVWhOY3dzbno2aVVUOWY4cy1tRTQzYmtBSGhjY3dCMGtDTjlrRk9LZXdLNTRaSmxCamg3SGNuemdwekhkdmhlRzhiZmVZbDJ0aXZuSzY0ZzZoRHA4RnBTMkJCWmhhY2sya1lNMzBtVVJaZE1OelVseXNleVlMS0E?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T09:47:46+00:00",
+          "title": "[595.99.02] Kernel NULL pointer dereference during nvidia_init_module on Ubuntu 24.04 HWE 7.0.0-44-generic (RTX 4070 Ti) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "92e30ba2e2a331123b6df5c6",
+      "topic": "pc",
+      "title": "Suspend freezes ThinkPad P15v Gen 3 in NVIDIA Performance Mode — works with integrated graphics - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTnQzM19kNzFZZVBOc09DNy1fSDZ6TVZ2N0w4SE9XakZabTJQTDZUakthemNlUHdJS2wxQzJ4amI1SElpT0VHWkFjSFZ0RW1NWUVSSkQ2ZmNqek1MYlQzMk1hNlJTYmt5VkJjSFpodmlzQmdJd1FRbjNPeERCemFvWHBvWERST25oblhLMFpXMWR5R0ZmdDB0cHA1N1lnMnJqd0pGZTVVYmRKeXBHQmp6dGlVdWNMaXNCWjl4aUk2VFJuVERSS3UzQUhDMnJzdFN4dG1ITQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Suspend freezes ThinkPad P15v Gen 3 in NVIDIA Performance Mode — works with integrated graphics NVIDIA Developer Forums",
+      "published_utc": "2026-11-26T23:02:34+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTnQzM19kNzFZZVBOc09DNy1fSDZ6TVZ2N0w4SE9XakZabTJQTDZUakthemNlUHdJS2wxQzJ4amI1SElpT0VHWkFjSFZ0RW1NWUVSSkQ2ZmNqek1MYlQzMk1hNlJTYmt5VkJjSFpodmlzQmdJd1FRbjNPeERCemFvWHBvWERST25oblhLMFpXMWR5R0ZmdDB0cHA1N1lnMnJqd0pGZTVVYmRKeXBHQmp6dGlVdWNMaXNCWjl4aUk2VFJuVERSS3UzQUhDMnJzdFN4dG1ITQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T23:02:34+00:00",
+          "title": "Suspend freezes ThinkPad P15v Gen 3 in NVIDIA Performance Mode — works with integrated graphics - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "19c6b739c0721ab669550cad",
+      "topic": "pc",
+      "title": "\"Please contact support to verify ur account\" build.nvidia.com - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdDZXMy1XY3RDRDRiRG5Xd1dwSW1DRi1tbVNfWFJMYTg5WU1nRDFyamMxR3Y5MWtSU196S3lwckdCLUtUMmRrbVhBbDJuS29pNUFWcU0zWVRNaWhaM3BvMHJVeUpIVkk4NUduZEtYRmxkWldwdEdFZGM2SmFSVW1qcXVIUDZtZVJyMVVKS09Ic0s3RnZibXFER3NIdE1NSDlJb2ZjTWwtMWM?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "\"Please contact support to verify ur account\" build.nvidia.com NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T13:35:14+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdDZXMy1XY3RDRDRiRG5Xd1dwSW1DRi1tbVNfWFJMYTg5WU1nRDFyamMxR3Y5MWtSU196S3lwckdCLUtUMmRrbVhBbDJuS29pNUFWcU0zWVRNaWhaM3BvMHJVeUpIVkk4NUduZEtYRmxkWldwdEdFZGM2SmFSVW1qcXVIUDZtZVJyMVVKS09Ic0s3RnZibXFER3NIdE1NSDlJb2ZjTWwtMWM?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:35:14+00:00",
+          "title": "\"Please contact support to verify ur account\" build.nvidia.com - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "c4dd92c49d01cc8c48ee1f7a",
+      "topic": "pc",
+      "title": "[615.78.08] DisplayPort monitor comes back with a 640x480 fallback EDID after being off, and keeps it until the cable is replugged - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM2hIallCWkpJUUJvMlptY1NmT3QtNWJLYm94c1FsQW5yQ3R3X1VDT2U4OWFqY3FhcDI2RjlKWUZtcVc3MmNTTjk4ZENkbVBSSkpleEVXNWR1b0pvSEd3cVJ5UU8xc25WcDlIR2xzNGdxLUU1SEJ6TVh3Yk1GVzd4RlFta2xsUTVQUmhaa2g2TmVWSUw2ZGtIdEhVRXJJZ2hieVk4WkpHYWZCWmthRUFqU19LUGliaF9qT3ZNRkUtSVEwUW9UNGx0MmJLb2tDVm5VWXFVOHJ0VEZ2N2pzTy1aSTd2WVpUMFFPaVBqRWNMaDE1dk5wUVpQNnotM3oxd1dIN2c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "[615.78.08] DisplayPort monitor comes back with a 640x480 fallback EDID after being off, and keeps it until the cable is replugged NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T00:16:28+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM2hIallCWkpJUUJvMlptY1NmT3QtNWJLYm94c1FsQW5yQ3R3X1VDT2U4OWFqY3FhcDI2RjlKWUZtcVc3MmNTTjk4ZENkbVBSSkpleEVXNWR1b0pvSEd3cVJ5UU8xc25WcDlIR2xzNGdxLUU1SEJ6TVh3Yk1GVzd4RlFta2xsUTVQUmhaa2g2TmVWSUw2ZGtIdEhVRXJJZ2hieVk4WkpHYWZCWmthRUFqU19LUGliaF9qT3ZNRkUtSVEwUW9UNGx0MmJLb2tDVm5VWXFVOHJ0VEZ2N2pzTy1aSTd2WVpUMFFPaVBqRWNMaDE1dk5wUVpQNnotM3oxd1dIN2c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T00:16:28+00:00",
+          "title": "[615.78.08] DisplayPort monitor comes back with a 640x480 fallback EDID after being off, and keeps it until the cable is replugged - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "6021a73c1554a93f993743c0",
+      "topic": "pc",
+      "title": "On-Demand - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rdDB3VU92RmZHSEp4YkhsVTJTck9pRHhMOVp1ZFc5N2tqTmlOdmM0enQtdllxb18yNHRGOEVnNDBHM3I4cm1lWnlKb0Vwa2V2eVlfRFlqNFRkcnh4d1NSRm9VTWEwNTdvMV9B?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "On-Demand - NVIDIA NVIDIA",
+      "published_utc": "2026-11-27T10:04:40+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rdDB3VU92RmZHSEp4YkhsVTJTck9pRHhMOVp1ZFc5N2tqTmlOdmM0enQtdllxb18yNHRGOEVnNDBHM3I4cm1lWnlKb0Vwa2V2eVlfRFlqNFRkcnh4d1NSRm9VTWEwNTdvMV9B?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T10:04:40+00:00",
+          "title": "On-Demand - NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "ec14f4fbb3b33a836844ea7c",
+      "topic": "pc",
+      "title": "Nvethernet 6800000.ethernet link down - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdl9KelRYMTlvV1BiOTFjczk3TnN4eVVFLUpEX0xBMTVNeXF1bkNwTnF6enVJTmtBZHBpNEtTUTV5WTNtZlg2UFNFdllNN2F6LTFCTlBMem4tN0ZobENkVnNaRjdneGpuR0pNazVEVzcwOEQ4ZzFhYS1ILVVJMlVtLUZvTHplNDNRWHc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Nvethernet 6800000.ethernet link down NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T05:44:51+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdl9KelRYMTlvV1BiOTFjczk3TnN4eVVFLUpEX0xBMTVNeXF1bkNwTnF6enVJTmtBZHBpNEtTUTV5WTNtZlg2UFNFdllNN2F6LTFCTlBMem4tN0ZobENkVnNaRjdneGpuR0pNazVEVzcwOEQ4ZzFhYS1ILVVJMlVtLUZvTHplNDNRWHc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:44:51+00:00",
+          "title": "Nvethernet 6800000.ethernet link down - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "95c41607f7eba0f28a8e3cb5",
+      "topic": "pc",
+      "title": "Same RL sampling code on a DGX Spark and a rented H100 PCIe: measured 1x to 4x, not the 7x bandwidth ratio, and the cost per answer - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdG9HZFJ6VEFXSV9WTktpOFVfWkZFMEZ3c2JHbl9iblhYcWtOU2lVOVVMTXpJZzZMeXRiSzVvM19QVEt3WGJhczRpNG9TVmk1UXNMS0ZhZGg5MXRjV2gxSTRjTUNsai10ZERsZHduelAxb3hKV0lBSEwtdDN5RkNoZlNuQjdBMmlVUmNwcDFGd1h6YzJCcVFNRWVCMzFaZmdxSmNZS2FraG5SM1o4TmNJaUpOT2NGRmp0V0ItZ0JKUnJvOFgtX3Ywc0ZKNGxjck5GMEU2SC11c2tHZDRHcUIzZmQ3NDNkS0o2cTdLc1VqZG1aMGNucFN0cU5UQXpjenZFallr?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Same RL sampling code on a DGX Spark and a rented H100 PCIe: measured 1x to 4x, not the 7x bandwidth ratio, and the cost per answer NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T14:19:30+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdG9HZFJ6VEFXSV9WTktpOFVfWkZFMEZ3c2JHbl9iblhYcWtOU2lVOVVMTXpJZzZMeXRiSzVvM19QVEt3WGJhczRpNG9TVmk1UXNMS0ZhZGg5MXRjV2gxSTRjTUNsai10ZERsZHduelAxb3hKV0lBSEwtdDN5RkNoZlNuQjdBMmlVUmNwcDFGd1h6YzJCcVFNRWVCMzFaZmdxSmNZS2FraG5SM1o4TmNJaUpOT2NGRmp0V0ItZ0JKUnJvOFgtX3Ywc0ZKNGxjck5GMEU2SC11c2tHZDRHcUIzZmQ3NDNkS0o2cTdLc1VqZG1aMGNucFN0cU5UQXpjenZFallr?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T14:19:30+00:00",
+          "title": "Same RL sampling code on a DGX Spark and a rented H100 PCIe: measured 1x to 4x, not the 7x bandwidth ratio, and the cost per answer - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "4f8efcf99156fbdc1d293566",
+      "topic": "pc",
+      "title": "Unable to verify phone number Vietnam (+84) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXp0aHlDM3FBc2djM3NEbkhUb29SVzNoNDJHWVRBQW5Ea0dkNjdEdGRUNWFGMTRJZmtjeG4zTWtwRFhKSVhwaDRNdG1oZ2Z6Sk85aFQ4dU9sMV9VdjBCWlBQYjlSbTliYnFJY0VjYWxlSDRnSHRTN3AtTHFoa1d4YXhsdkJEMlF5cmJOUXZ3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Unable to verify phone number Vietnam (+84) NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T03:49:06+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXp0aHlDM3FBc2djM3NEbkhUb29SVzNoNDJHWVRBQW5Ea0dkNjdEdGRUNWFGMTRJZmtjeG4zTWtwRFhKSVhwaDRNdG1oZ2Z6Sk85aFQ4dU9sMV9VdjBCWlBQYjlSbTliYnFJY0VjYWxlSDRnSHRTN3AtTHFoa1d4YXhsdkJEMlF5cmJOUXZ3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T03:49:06+00:00",
+          "title": "Unable to verify phone number Vietnam (+84) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "4e09a85693688e559cb87649",
+      "topic": "pc",
+      "title": "Manual Account Verification Request - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHQwd3Q3VWI5dnk2TXZ3Rldaa1ozQ01GY3RCTkV4eEVmOFZvbW5pYkZ0UkhFNkl5bHdEMDJ0aU9KSmduekRJajhOOWZZV2Q3WW5hZVlUUk02bURlRHVEX1BhRGZWeFJybzduSDVTUm94RGNnQUF4QU9GZWROSTZXa0JHSGRwTWs?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T05:51:20+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHQwd3Q3VWI5dnk2TXZ3Rldaa1ozQ01GY3RCTkV4eEVmOFZvbW5pYkZ0UkhFNkl5bHdEMDJ0aU9KSmduekRJajhOOWZZV2Q3WW5hZVlUUk02bURlRHVEX1BhRGZWeFJybzduSDVTUm94RGNnQUF4QU9GZWROSTZXa0JHSGRwTWs?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:51:20+00:00",
+          "title": "Manual Account Verification Request - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "f345118ce5d013f2ca6dbf95",
+      "topic": "pc",
+      "title": "PVA RasterDataFlow: Last byte unavailable for double buffering - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTJnTEZNT1FjTER4V1Brc3lKQldkV3I1VzRiMWU4S1FfYkJWb0pvZld1ZVBHeVdjRnRHNWN2Nm1laEwtWVVEbE1Nb0ZtRm1HLV9ZTWxpbzFBdWpHUm16SlhBUm84MzFnR010NjlYU0xOd3ZjdmdtZTdGTFA0N1F1ZTNtLWMyVlU2Yk05WjAtNmNLVW1aYUg4UDdYc2pSXzh1d0JEUnBkd3I2UQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "PVA RasterDataFlow: Last byte unavailable for double buffering NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T13:26:35+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTJnTEZNT1FjTER4V1Brc3lKQldkV3I1VzRiMWU4S1FfYkJWb0pvZld1ZVBHeVdjRnRHNWN2Nm1laEwtWVVEbE1Nb0ZtRm1HLV9ZTWxpbzFBdWpHUm16SlhBUm84MzFnR010NjlYU0xOd3ZjdmdtZTdGTFA0N1F1ZTNtLWMyVlU2Yk05WjAtNmNLVW1aYUg4UDdYc2pSXzh1d0JEUnBkd3I2UQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:26:35+00:00",
+          "title": "PVA RasterDataFlow: Last byte unavailable for double buffering - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "a2f9c3d9b08f5d39eca22af0",
+      "topic": "pc",
+      "title": "Jetson Orin Nano boot failure at −40°C during low-temperature cranking test - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2RPZUNVLVhfOVRIMld4bjVabnA5QW96RzRtRFVHVWNzQkJBWXZ5NnBVTkxMck9OSThqNjVkYlRqY1RjMVRwZVdRcmtyeFhwUEIyNU9OMC1oQUJZRXVpc1Jpb0tTTlM0U2Zva01zRWhSLVNieEFvUzhqaXQ5WF9GNTVrRjNmS3J6RUFFdWZKVlFpTWdBS3ZEbDR2UFlCaHMyY0UxUWRmaEZZU2tIc2JXSVVGaGV3ak9PdElj?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Jetson Orin Nano boot failure at −40°C during low-temperature cranking test NVIDIA Developer Forums",
+      "published_utc": "2026-11-27T07:41:35+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2RPZUNVLVhfOVRIMld4bjVabnA5QW96RzRtRFVHVWNzQkJBWXZ5NnBVTkxMck9OSThqNjVkYlRqY1RjMVRwZVdRcmtyeFhwUEIyNU9OMC1oQUJZRXVpc1Jpb0tTTlM0U2Zva01zRWhSLVNieEFvUzhqaXQ5WF9GNTVrRjNmS3J6RUFFdWZKVlFpTWdBS3ZEbDR2UFlCaHMyY0UxUWRmaEZZU2tIc2JXSVVGaGV3ak9PdElj?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T07:41:35+00:00",
+          "title": "Jetson Orin Nano boot failure at −40°C during low-temperature cranking test - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "21ce475a75b060fdaea20c83",
+      "topic": "pc",
+      "title": "Sr Build Reliability Engineer in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NEJIZ0ZUbG1uellrV3EtaUczaUlGckFxLUstN29iREh6TVJrZ2tHVWZtNmhXTl9BMGxNTUFzN3pabGpVX3JnekZVWHU2T0dDXzdCbmpMV21KVDEweWJWM1hrQ0VDNnJMTWc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Sr Build Reliability Engineer in Austin, Texas | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-11-27T01:13:27+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NEJIZ0ZUbG1uellrV3EtaUczaUlGckFxLUstN29iREh6TVJrZ2tHVWZtNmhXTl9BMGxNTUFzN3pabGpVX3JnekZVWHU2T0dDXzdCbmpMV21KVDEweWJWM1hrQ0VDNnJMTWc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T01:13:27+00:00",
+          "title": "Sr Build Reliability Engineer in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "f8644a62a12509bd2ddd4d8f",
+      "topic": "pc",
+      "title": "Transform Wireless Networks with Real-Time Intelligence - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkFmRHktOExWY29SYkJTb3RYR3FWdldWbk8zRTlkNlhEQmlHTXl6Z0ZBQVdPczVJQ2ZuMWpXMER2NW9BY2dxUkJyUEZrSVdSRW41WDlvUHVqb01iV014YWRya0dubXY0Ykt2aDBWNkRpWkFGMU9jV0Fia3A3Y0U3bnd6WWF1Q2xnX1duZUFfVjIxRVJUNU13OVZJS0hTekFzclNUdHY0LVdocTEySy0xOXhIRlE4MnNDYWc?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "Transform Wireless Networks with Real-Time Intelligence Intel® Industry Solution Builders",
+      "published_utc": "2026-11-27T05:22:36+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkFmRHktOExWY29SYkJTb3RYR3FWdldWbk8zRTlkNlhEQmlHTXl6Z0ZBQVdPczVJQ2ZuMWpXMER2NW9BY2dxUkJyUEZrSVdSRW41WDlvUHVqb01iV014YWRya0dubXY0Ykt2aDBWNkRpWkFGMU9jV0Fia3A3Y0U3bnd6WWF1Q2xnX1duZUFfVjIxRVJUNU13OVZJS0hTekFzclNUdHY0LVdocTEySy0xOXhIRlE4MnNDYWc?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:22:36+00:00",
+          "title": "Transform Wireless Networks with Real-Time Intelligence - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "ddc520d2c7dda726285f625d",
+      "topic": "pc",
+      "title": "Private On-Premise AI for Cameras, Documents and Voice - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkxVaTdkR2tCaHhKckRiRWduUWVneFBLSWNQeks5bG1lbU16NUdzb2Njb0Y4aU5DSW1YRmh4LU04bWFNVXVYQ2YwdUZIRUVzTmlwMm9CakVFRWZ3SHZQZkU0Mk9URWZzMm9ISFNqbFg4OG9JMW12RTF0VXBZY2tEbE94SmtzR3ZoX3ZqTDE0d2FsV2Fic2Jnc2l5QmxVamVuejdycm9ObUlEeTBQQVc5d2NFRXdBRE0?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "Private On-Premise AI for Cameras, Documents and Voice Intel® Industry Solution Builders",
+      "published_utc": "2026-11-27T05:20:36+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkxVaTdkR2tCaHhKckRiRWduUWVneFBLSWNQeks5bG1lbU16NUdzb2Njb0Y4aU5DSW1YRmh4LU04bWFNVXVYQ2YwdUZIRUVzTmlwMm9CakVFRWZ3SHZQZkU0Mk9URWZzMm9ISFNqbFg4OG9JMW12RTF0VXBZY2tEbE94SmtzR3ZoX3ZqTDE0d2FsV2Fic2Jnc2l5QmxVamVuejdycm9ObUlEeTBQQVc5d2NFRXdBRE0?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:20:36+00:00",
+          "title": "Private On-Premise AI for Cameras, Documents and Voice - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "ef8b8729ba6d2832b435feee",
+      "topic": "pc",
+      "title": "AI Kiosks Elevate Retail and Guest Experiences - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGNCQ3E5bDlJWnZQUWhsLXRzR1lPcmc2TTZsZl93c0FuRW5Ta0QxVFlEdE1LMk1xd1Rtay1hSmlTWDVhajEydzRGWlJid0dQZ255SDFQaldJZG1ISWRPbldoWkN4eC1KRDZZbkpXUGl2emJGU3pmZy05bVMzVE9kZXRzcWdyX05mallpNnVZX0lnamp6VXRaNTRSN3JYR1ZLQ2dwV284eGl5Qy1pakE?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "AI Kiosks Elevate Retail and Guest Experiences Intel® Industry Solution Builders",
+      "published_utc": "2026-11-27T05:20:39+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGNCQ3E5bDlJWnZQUWhsLXRzR1lPcmc2TTZsZl93c0FuRW5Ta0QxVFlEdE1LMk1xd1Rtay1hSmlTWDVhajEydzRGWlJid0dQZ255SDFQaldJZG1ISWRPbldoWkN4eC1KRDZZbkpXUGl2emJGU3pmZy05bVMzVE9kZXRzcWdyX05mallpNnVZX0lnamp6VXRaNTRSN3JYR1ZLQ2dwV284eGl5Qy1pakE?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:20:39+00:00",
+          "title": "AI Kiosks Elevate Retail and Guest Experiences - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "b3f3cfa76440bd98cb2161fb",
+      "topic": "pc",
+      "title": "Real-Time Retail Operational Intelligence - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2RicjZ3S19LV3QySjV3MzFDOXNGLWw1OGMzd0JvLVhvSDZHVXQ5YXVvdFowYmxMRDBkVVM5LU5JRHphR0hZUGxjX0d0eERaOTUySDlyX2laWHBmZjVQc011Vmx3Sl9aY2lYZTN3VGpZTHFsczl1SDNDcWlSM1VyTW93ZVdqVERDcExuQmMyVlBPX1c0VVdXVTRQdG9ZTFUzUEV6UXJ4MA?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "Real-Time Retail Operational Intelligence Intel® Industry Solution Builders",
+      "published_utc": "2026-11-27T05:20:35+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2RicjZ3S19LV3QySjV3MzFDOXNGLWw1OGMzd0JvLVhvSDZHVXQ5YXVvdFowYmxMRDBkVVM5LU5JRHphR0hZUGxjX0d0eERaOTUySDlyX2laWHBmZjVQc011Vmx3Sl9aY2lYZTN3VGpZTHFsczl1SDNDcWlSM1VyTW93ZVdqVERDcExuQmMyVlBPX1c0VVdXVTRQdG9ZTFUzUEV6UXJ4MA?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:20:35+00:00",
+          "title": "Real-Time Retail Operational Intelligence - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "83874935fd62f2f2e3540858",
+      "topic": "pc",
+      "title": "Segmentation fault when constructing a large integer array - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NhTll2NmduQWdaempLYklZVzZvVE9UNklsV3R5aG1vM0RIN2xPekhMOGdhbE9BR0xxekhOSDIyZFhlbHY0b3VEdUFILUIwSFhRMWNXTXd5LXRzVmhUVG1lX0UxX0JFOFJMSk1hSTRmNHlISkdIYmx1UWx3SjNydlpGZHczYXBjTmQ5djJfVXkzRmhPU01EcUZrMA?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Segmentation fault when constructing a large integer array Intel Community",
+      "published_utc": "2026-11-27T12:20:34+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NhTll2NmduQWdaempLYklZVzZvVE9UNklsV3R5aG1vM0RIN2xPekhMOGdhbE9BR0xxekhOSDIyZFhlbHY0b3VEdUFILUIwSFhRMWNXTXd5LXRzVmhUVG1lX0UxX0JFOFJMSk1hSTRmNHlISkdIYmx1UWx3SjNydlpGZHczYXBjTmQ5djJfVXkzRmhPU01EcUZrMA?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T12:20:34+00:00",
+          "title": "Segmentation fault when constructing a large integer array - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "a826583e1ecdf84cbcba5994",
+      "topic": "pc",
+      "title": "Wrong result: PDT function result keeps the length parameter of the first reference - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDFycDB3ODNROWRwYTA3T3lfemIyN1dfNTBGUlVVVlVUSG9McDFSSXJ1aXVHMlFXUHFXYUFmMUttWFV6aXdyYjVZZTdrRjFlMFF4V3Q2UUpmZUUyS0xOV21NSzBqS0hOQ2ZPRWNrVVBBTk82bkw1bG5obHc5YVFiRGFMSXRSTFd6LS0wR2MxNnhtc3pzX1l1Mk0xNDVVdi1iMGJTdzBlelg0SXRKdnBidXpNVlQxdDE0QmlB?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Wrong result: PDT function result keeps the length parameter of the first reference Intel Community",
+      "published_utc": "2026-11-27T10:37:01+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDFycDB3ODNROWRwYTA3T3lfemIyN1dfNTBGUlVVVlVUSG9McDFSSXJ1aXVHMlFXUHFXYUFmMUttWFV6aXdyYjVZZTdrRjFlMFF4V3Q2UUpmZUUyS0xOV21NSzBqS0hOQ2ZPRWNrVVBBTk82bkw1bG5obHc5YVFiRGFMSXRSTFd6LS0wR2MxNnhtc3pzX1l1Mk0xNDVVdi1iMGJTdzBlelg0SXRKdnBidXpNVlQxdDE0QmlB?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T10:37:01+00:00",
+          "title": "Wrong result: PDT function result keeps the length parameter of the first reference - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "0d2ebf8465be8805f6572afe",
+      "topic": "pc",
+      "title": "Graphic Driverf - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UWEFlV3RGVm5MOGppY2xQamZRT19oUHF6emV1UGdad2pOdEV3enQ3Z0RxUW5zNlYwZnVsX25sSy1MQ0pVM0ZCVlFXM0Jpa045djYtUHFIWFF6eUxtM3lMT0Fn?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Graphic Driverf Intel Community",
+      "published_utc": "2026-11-27T14:25:27+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UWEFlV3RGVm5MOGppY2xQamZRT19oUHF6emV1UGdad2pOdEV3enQ3Z0RxUW5zNlYwZnVsX25sSy1MQ0pVM0ZCVlFXM0Jpa045djYtUHFIWFF6eUxtM3lMT0Fn?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T14:25:27+00:00",
+          "title": "Graphic Driverf - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "24c7ab0a9fd52263c0efaceb",
+      "topic": "pc",
+      "title": "ICE #5623 ASSOCIATE selector is a function returning a PDT with a length parameter from the dummy argument - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnREZmFJajJSVm8yRk8zeVdUR3k0MVpUN1JjRDhHZl8yOFpxZkV3QWhSYnFRVzhIRG5iMm1mMkRnb1RkS0lybk1VbHF6a21fc0VxdnQ3X1FWd1lyaEJrY1c2V182R2EzV3E1NmR3bHFfcGFQcjBickt0MW1vQnJSN1VYa0szenNfSDBPRFYybkFUaE9JWWM4MnBDdTJXZlhBTGtPQ2JPdU5RVnp5T0wzcXdJSG5PdF9fUF9majVkaEVYaGZCMWhJanVhdG9UN0M3aDU0MmVZS3VuZw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "ICE #5623 ASSOCIATE selector is a function returning a PDT with a length parameter from the dummy argument Intel Community",
+      "published_utc": "2026-11-27T10:35:18+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnREZmFJajJSVm8yRk8zeVdUR3k0MVpUN1JjRDhHZl8yOFpxZkV3QWhSYnFRVzhIRG5iMm1mMkRnb1RkS0lybk1VbHF6a21fc0VxdnQ3X1FWd1lyaEJrY1c2V182R2EzV3E1NmR3bHFfcGFQcjBickt0MW1vQnJSN1VYa0szenNfSDBPRFYybkFUaE9JWWM4MnBDdTJXZlhBTGtPQ2JPdU5RVnp5T0wzcXdJSG5PdF9fUF9majVkaEVYaGZCMWhJanVhdG9UN0M3aDU0MmVZS3VuZw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T10:35:18+00:00",
+          "title": "ICE #5623 ASSOCIATE selector is a function returning a PDT with a length parameter from the dummy argument - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "112f2249be571ce36ba10ce2",
+      "topic": "pc",
+      "title": "Edge AI Defect Detection for Pharma Manufacturing - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlE0MnBwTnJ0YWVtU2w4bXZmRENZZENwTmN2VTFNUTlaeFR1ZUpaZjk5Qlp1Z1hYUHMtNFc4TWFnNHdWYk9fZjNOWmJVbllkcEJoX1RKRW9CYUpkYTVSeHlkd2JpYmtpYTFCQzlyLXF2UjdTY1hJQURwcHRyVktneC16ODhSZVhOU3oyMGp3Y05oLXoxV1JjWHlkVFpBeC02YmdxcXBkVEpRdDJISEp1dTBR?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "Edge AI Defect Detection for Pharma Manufacturing Intel® Industry Solution Builders",
+      "published_utc": "2026-11-27T05:20:39+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlE0MnBwTnJ0YWVtU2w4bXZmRENZZENwTmN2VTFNUTlaeFR1ZUpaZjk5Qlp1Z1hYUHMtNFc4TWFnNHdWYk9fZjNOWmJVbllkcEJoX1RKRW9CYUpkYTVSeHlkd2JpYmtpYTFCQzlyLXF2UjdTY1hJQURwcHRyVktneC16ODhSZVhOU3oyMGp3Y05oLXoxV1JjWHlkVFpBeC02YmdxcXBkVEpRdDJISEp1dTBR?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:20:39+00:00",
+          "title": "Edge AI Defect Detection for Pharma Manufacturing - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "4ce6764fabfa873cafcd7a4c",
+      "topic": "ai",
+      "title": "PODCAST: China boost lifts tech - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxDcmFlaWNUU0dyU1hBUHdKX1BNV1QwUGxaSVlOTmNaNTQ3Rmd4WHpCMHRCbFBteFVTS1pyN2VMWjZsOXE1REg5cGcza213R21MbDJtWGxjTzE5VHBEYUU5eHpyVkZkZThSS203R3lteFVZOUJEc01XdUhocUxBOEN0aFVRdlZtQ0JjYXpZdlM?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "PODCAST: China boost lifts tech Reuters",
+      "published_utc": "2026-11-27T12:41:50+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxDcmFlaWNUU0dyU1hBUHdKX1BNV1QwUGxaSVlOTmNaNTQ3Rmd4WHpCMHRCbFBteFVTS1pyN2VMWjZsOXE1REg5cGcza213R21MbDJtWGxjTzE5VHBEYUU5eHpyVkZkZThSS203R3lteFVZOUJEc01XdUhocUxBOEN0aFVRdlZtQ0JjYXpZdlM?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T12:41:50+00:00",
+          "title": "PODCAST: China boost lifts tech - Reuters"
         }
       ]
     }

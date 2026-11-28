@@ -1,5 +1,6 @@
-# handhelds / 2026-11-24 / 候補 51–62
+# handhelds / 2026-11-24 / 候補 51–63
 
+- [TBH: Task Bar Hero - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ibUp6Sm5aQjZ2VjNaZmUwNkFsZ3RsajhYNEFMcWpFaWVtUkEtRUVMY1kyOFRWT0tGSHo4eEhCamNSLVN4R095aWIzdWlWN3kxUlVDOHpxRHRGcXh5NUw3bmpxcURnT08wY1VKN01B?oc=5) — Valve Steam Deck｜要確認｜2026-11-24T01:43:54+00:00 UTC｜discovery_index
 - [The Usual, Please - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE5WMS1paFpTbVhYQWlnTmZ4bTNLQ0t2bDl6eEVWM1plclpzcS10VGVFanhyNWVPQVJzZHRwa3hjUUZMWXpXM0RBSGlsTmowR1ZUYWp3Wl9RX01acXItUGluUE5fR3JSaEhscXowTw?oc=5) — Valve Steam Deck｜要確認｜2026-11-24T01:35:41+00:00 UTC｜discovery_index
 - [The Witness - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVLVJ0YmRkUS1WaWZYVkhuN3pLTDJiVUhzU1pmMUg2alNwTkFuWDhFemd0OWVpU1E4UjhPaktpZFRyS21RaTVjaEZYRGpOOEN1Z0VXMmUySjJqNTZseFJENmRFQXI?oc=5) — Valve Steam Deck｜要確認｜2026-11-23T15:44:19+00:00 UTC｜discovery_index
 - [Tiny Bookshop - Arts and Crafts - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE04VjBWQjRRNC1tTzlFdDhza21Cc0lFaS1kYXoyOTBOV2tsNll0V2d3NjFBSWVIYTVWV0FUck9qV1BjWkRCN0NoOVo3Y3RyQm15bzdtUS1sT2M3QjJmLWU0aDlRcFNaMHhfOUkwZi1zaUpPcVRmQ3JZb0JGUDZGZw?oc=5) — Valve Steam Deck｜要確認｜2026-11-23T18:14:56+00:00 UTC｜discovery_index

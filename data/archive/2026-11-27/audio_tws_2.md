@@ -1,0 +1,4 @@
+# tws / 2026-11-27 / 候補 51–52
+
+- [XGIMI Vibe One battery-powered projector hits a record low under $200 - Android Authority](https://news.google.com/rss/articles/CBMibkFVX3lxTE5penZxMUNPUHlSaGFXM0xBWEE1Q0xRUTJrYVlGMXoyUnEwSkpNdUtmV2JRLWxCTzVjeHJvME53ckFPTHBBUFNmdGhFa3U1eHEwQ2d6UlFnOFpPbGdXdHJXVFNLcFhrbXpna0tfZlpR?oc=5) — Android Authority TWS｜要確認｜2026-11-26T19:42:00+00:00 UTC｜discovery_index
+- [\[SOLVED\] Galaxy Buds3 FE "Set up your earbuds" Unresponsive & "Hey Google" Not Working (One UI 8.5) - samsung.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxPbVNSamxtYlVaQUxrV1Mzc0l0dElKeTc3SHQxT0l6d3pOcWw3Z3piOXB6ZkZZSlc4cEc5M3pQc0FmSVBGa0w1SXh3Q2hfN3UyQk1pWGh6cS12ZnpDRUwyNldfMUNUenh0UHRKODc0aDdTd2lQWTBwSjhjbUtiWWUzNC13Ql8xYTdPVVZyT1BrdlVhOXg4eHdnZlJoVkRfeUZuUmdOYk1KM2MzS2pnNjJBX0tKQ0JBOU12TVVqMElFVjcxb3NvYUFZOERPN0pIcko3RW1BOVR0ajFsMWtGOXA5UVhVOVlieEN3enRfTlpvN0hxek56bDE5TTRRMC1wck1zUGc?oc=5) — Samsung Audio｜要確認｜2026-11-27T00:13:28+00:00 UTC｜discovery_index

@@ -1,5 +1,6 @@
-# other_motorsport / 2026-11-28 / 候補 1–43
+# other_motorsport / 2026-11-28 / 候補 1–44
 
+- [Supercars Adelaide: Title fight goes down to Sunday after Feeney win in Race 2](https://www.autosport.com/supercars/news/supercars-adelaide-title-fight-goes-down-to-sunday-after-broc-feeney-win-in-race-2/10878579) — Autosport all｜要確認｜2026-11-28T11:56:26+00:00 UTC｜feed_published
 - [2度の赤旗によりセッションは13分延長、初日はミディアム勢のメルセデスがワン・ツー／F1カタールGP FP2 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JdXdIc3NWcXZTWl9uUjNEQzRSN2JOdGN0ekltWWtHUFAxTUZxVVJNYUpESE0yOFV3eTZTd1VYdmxyb29aajg0?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T18:25:00+00:00 UTC｜discovery_index
 - [F12026第22戦カタールGP ニュース - autosport web](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGZxTGp3UHcxRjlkZHRQWm9TSnExTnY2UEhyZlBieUFkY2tVcnJBQ01TejVqY1FrMHZYek0xRnVhZlNEaGhjcHV2U2tvVlU1ekVzR1ZzUGdiLTZXcWVpUW9ZcGRGYUFxSnVVaVR4X1pHbk5OWUdya3VpdjZBN185QVFIRVQ1aUNmcHFabG45YUQyVDh1?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T15:11:20+00:00 UTC｜discovery_index
 - [FP1／2026 F1第22戦カタールGP - autosport web](https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3BNZW1GaGdzdVhEbkQ0bjljdkk0X0pCYS15WjYyY2U2UHRMYjgyd0w0TGktSWhTUEF6bVhCZEZCTjdveFVBYktOOVh5RVRQNGhNam1yd2w5Q2dUNXhyZW9manA3WjRpVER3MEdDZng0WHFhSnVMc0JtaV96dUprTkxTZnJFY3Q1TlV4ekx3Rkd2eFlxSGV2TDNEdlpmNGVzRWVCZ2lseWRKdWtOQkExdg?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T15:01:00+00:00 UTC｜discovery_index

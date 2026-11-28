@@ -6,84 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f139943ba66bc0dc4388b18d",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-11-27T23:33:38+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T23:33:38+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "344cfbb9203b18829db4c472",
-      "topic": "tws",
-      "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Working Group events calendar - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-11-27T20:09:25+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T20:09:25+00:00",
-          "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "f87378393004ea4aaf39c3ba",
-      "topic": "tws",
-      "title": "Open Earbuds - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Open Earbuds JBL",
-      "published_utc": "2026-11-28T11:50:56+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T11:50:56+00:00",
-          "title": "Open Earbuds - JBL"
-        }
-      ]
-    },
-    {
       "id": "884a7b1cd46b34f15ca6aec3",
       "topic": "wired",
       "title": "Refurbished Headphones - JBL",
@@ -111,8 +33,8 @@
     },
     {
       "id": "b31e54074a67a8ed81195062",
-      "topic": "tws",
-      "title": "Audio-Technica ATH-AL5NC Review",
+      "topic": "wired",
+      "title": "Audio-Technica ATH-AL5NC Headphones Review",
       "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-al5nc",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -122,8 +44,8 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-al5nc",
@@ -131,7 +53,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T18:49:13+00:00",
-          "title": "Audio-Technica ATH-AL5NC Review"
+          "title": "Audio-Technica ATH-AL5NC Headphones Review"
         },
         {
           "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-al5nc",
@@ -139,7 +61,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T18:49:13+00:00",
-          "title": "Audio-Technica ATH-AL5NC Review"
+          "title": "Audio-Technica ATH-AL5NC Headphones Review"
         }
       ],
       "discovery_url": null,
@@ -150,7 +72,7 @@
     {
       "id": "4b2482d63f1bd3c13cc367b4",
       "topic": "tws",
-      "title": "Vitamix VX3 Review",
+      "title": "Vitamix VX3 Blender Review",
       "url": "https://www.rtings.com/blender/reviews/vitamix/vx3",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -169,7 +91,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T17:57:50+00:00",
-          "title": "Vitamix VX3 Review"
+          "title": "Vitamix VX3 Blender Review"
         },
         {
           "url": "https://www.rtings.com/blender/reviews/vitamix/vx3",
@@ -192,12 +114,12 @@
       "url": "https://www.soundguys.com/jbl-vibe-beam-2-deal-166935",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "JBL's Vibe Beam 2 earbuds are $25 off on Amazon, with active noise canceling and up to 40 hours of playback.",
+      "description": "The JBL Vibe Beam 2 are 38% off on Amazon this Black Friday season, a budget way to get noise canceling, JBL Pure Bass, and IP54 protection.",
       "published_utc": "2026-11-27T16:52:02+00:00",
       "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -205,37 +127,45 @@
           "url": "https://www.soundguys.com/jbl-vibe-beam-2-deal-166935",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-27T16:52:02+00:00",
           "title": "JBL Vibe Beam 2 noise canceling earbuds are under $40"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-27T16:52:02+00:00",
+      "article_modified_raw": "2026-11-27T16:52:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bafad74e1a41203fd9ae01c5",
       "topic": "wired",
-      "title": "JBL’s Quantum 100M2 gaming headset hits a record low under $25",
+      "title": "JBL&#8217;s Quantum 100M2 gaming headset hits a record low under $25",
       "url": "https://www.soundguys.com/jbl-quantum-100m2-deal-166936",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "JBL's wired Quantum 100M2 headset is $20 off, with a detachable mic and memory foam ear cushions.",
+      "description": "The JBL Quantum 100M2 wired gaming headset is 44% off on Amazon, a new low for this PC, PlayStation, Xbox, and Switch compatible headset.",
       "published_utc": "2026-11-27T15:38:08+00:00",
       "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.soundguys.com/jbl-quantum-100m2-deal-166936",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-27T15:38:08+00:00",
-          "title": "JBL’s Quantum 100M2 gaming headset hits a record low under $25"
+          "title": "JBL&#8217;s Quantum 100M2 gaming headset hits a record low under $25"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-27T15:38:08+00:00",
+      "article_modified_raw": "2026-11-27T15:38:08+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "937726e6dada5ebe096b64c7",
@@ -244,12 +174,12 @@
       "url": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies",
+      "description": "Hardware EQ puts this set a cut above many other pricier, fruitier offerings.",
       "published_utc": "2026-11-27T19:49:01+00:00",
       "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "オーディオへ再分類",
       "sources": [
@@ -257,11 +187,15 @@
           "url": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-27T19:49:01+00:00",
           "title": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-27T19:49:01+00:00",
+      "article_modified_raw": "2026-11-27T19:49:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8b2b59282309dced85841a20",
@@ -296,8 +230,8 @@
           "title": "AirPods Pro 3 one year later: Still the best, and getting even better"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a44b6a38eeba90e047d58bac",
@@ -337,8 +271,8 @@
     },
     {
       "id": "0f6807a67d2614f4cd4f0861",
-      "topic": "tws",
-      "title": "Logitech G PRO X3 LIGHTSPEED Review",
+      "topic": "wired",
+      "title": "Logitech G PRO X3 LIGHTSPEED Headphones Review",
       "url": "https://www.rtings.com/headphones/reviews/logitech/g-pro-x3-lightspeed",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -348,8 +282,8 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.rtings.com/headphones/reviews/logitech/g-pro-x3-lightspeed",
@@ -357,7 +291,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T20:58:22+00:00",
-          "title": "Logitech G PRO X3 LIGHTSPEED Review"
+          "title": "Logitech G PRO X3 LIGHTSPEED Headphones Review"
         },
         {
           "url": "https://www.rtings.com/headphones/reviews/logitech/g-pro-x3-lightspeed",
@@ -365,7 +299,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T20:58:22+00:00",
-          "title": "Logitech G PRO X3 LIGHTSPEED Review"
+          "title": "Logitech G PRO X3 LIGHTSPEED Headphones Review"
         }
       ],
       "discovery_url": null,
@@ -454,7 +388,7 @@
     {
       "id": "bf643618e27bcff3a2b1456f",
       "topic": "tws",
-      "title": "XTEP 2000km 5.0 Pro Running Shoe Review",
+      "title": "XTEP 2000km 5.0 Pro Review",
       "url": "https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -473,9 +407,21 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T21:29:02+00:00",
+          "title": "XTEP 2000km 5.0 Pro Review"
+        },
+        {
+          "url": "https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T21:29:02+00:00",
           "title": "XTEP 2000km 5.0 Pro Running Shoe Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-27T16:29:02-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "b515c18be1c91e8ca697cafe",
@@ -1238,16 +1184,16 @@
     {
       "id": "a071afe802a1535ca58902f0",
       "topic": "wired",
-      "title": "4 reasons I’ll always pick Bose over Sony headphones",
+      "title": "4 reasons I&#8217;ll always pick Bose over Sony headphones",
       "url": "https://www.soundguys.com/bose-vs-sony-headphones-167065",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Sony wins plenty of spec-sheet battles, but comfort, durability, and connectivity across Bose's lineup keep me coming back.",
+      "description": "From the Bose QC Ultra to the standard headphones, Bose keeps winning me over. Here are 4 reasons I'll always pick Bose over Sony headphones.",
       "published_utc": "2026-11-28T10:00:16+00:00",
       "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1255,11 +1201,15 @@
           "url": "https://www.soundguys.com/bose-vs-sony-headphones-167065",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T10:00:16+00:00",
-          "title": "4 reasons I’ll always pick Bose over Sony headphones"
+          "title": "4 reasons I&#8217;ll always pick Bose over Sony headphones"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T10:00:16+00:00",
+      "article_modified_raw": "2026-11-27T21:53:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1cdcce45ad6967a9b404ecf0",
@@ -1276,6 +1226,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "7c55d31d4905",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
@@ -1290,16 +1241,16 @@
     {
       "id": "d0bc35fbe9ed26da4ce77690",
       "topic": "tws",
-      "title": "I’ve tested dozens of open-ear headphones and earbuds, and these are the best in 2026",
+      "title": "I&#8217;ve tested dozens of open-ear headphones and earbuds, and these are the best in 2026",
       "url": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Stay alert to your surroundings with these top open-ear picks.",
+      "description": "Discover the top open-ear headphones, designed for safety and environmental awareness without compromising sound quality.",
       "published_utc": "2026-11-28T14:19:22+00:00",
       "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1307,11 +1258,15 @@
           "url": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T14:19:22+00:00",
-          "title": "I’ve tested dozens of open-ear headphones and earbuds, and these are the best in 2026"
+          "title": "I&#8217;ve tested dozens of open-ear headphones and earbuds, and these are the best in 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T14:19:22+00:00",
+      "article_modified_raw": "2026-11-28T16:20:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "be75b2d66be17b606e53901b",
@@ -2740,6 +2695,319 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:46:00+00:00",
           "title": "SanDisk's new 2TB Portable SSD is 33% cheaper right now - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "35fde59e742ce71e8a604586",
+      "topic": "portable_dac",
+      "title": "The audio world has changed - Help with new system - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUEwTXVKakFuZU95NjZZcXlIUmN1R0pkaHEwd2NrbE5sTDB2LUFWNEV5M1lLQkdpRVc5eUdrR0R2VjdTTEJ6d3U2OUFvY3NydUdWMkYtLVloVm9RbFBRc3MwbWc5TDVGSXh0MzJPV29hM2NkRzltZFplMUR4WGNMRnBrb0JFNTJrb016QUVJcVFHU2VOckxubWRsSlJKUXFYb0hmaGZxT1FBYU42T1JSTU9FTW4?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "The audio world has changed - Help with new system Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-28T05:58:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUEwTXVKakFuZU95NjZZcXlIUmN1R0pkaHEwd2NrbE5sTDB2LUFWNEV5M1lLQkdpRVc5eUdrR0R2VjdTTEJ6d3U2OUFvY3NydUdWMkYtLVloVm9RbFBRc3MwbWc5TDVGSXh0MzJPV29hM2NkRzltZFplMUR4WGNMRnBrb0JFNTJrb016QUVJcVFHU2VOckxubWRsSlJKUXFYb0hmaGZxT1FBYU42T1JSTU9FTW4?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T05:58:35+00:00",
+          "title": "The audio world has changed - Help with new system - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "0ce7032ef37e9d493de38b4c",
+      "topic": "wired",
+      "title": "XDUOO MT-04 Balanced tube headphone amplifier: measurements and review - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVp0NWZSSGZjaTVmNlZIbzQ4MFNZSW54WEh0NHJyUG1fU1ZxcDlWbjdYUmJfQk5qWF9qdG50UEZZU1N4ay00Nk14UlNuZU5KWTJyZEw3OHVoRVRGLUg3M3ZPRFVjN2txN1B2WXR1MmJjQWNCeGROV1RkM2FySlBnREhJeUJDVnNjQjMwUzZ1dVpPV29oZDhodFNJV0tIQzlIN0FkZFZNaC0ycXlrbUgwSUZfb2JaRkNjM1k3YzQ4YzI1cjVMOWFxZ1FiLXE2Slhp?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "XDUOO MT-04 Balanced tube headphone amplifier: measurements and review Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-28T07:38:39+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVp0NWZSSGZjaTVmNlZIbzQ4MFNZSW54WEh0NHJyUG1fU1ZxcDlWbjdYUmJfQk5qWF9qdG50UEZZU1N4ay00Nk14UlNuZU5KWTJyZEw3OHVoRVRGLUg3M3ZPRFVjN2txN1B2WXR1MmJjQWNCeGROV1RkM2FySlBnREhJeUJDVnNjQjMwUzZ1dVpPV29oZDhodFNJV0tIQzlIN0FkZFZNaC0ycXlrbUgwSUZfb2JaRkNjM1k3YzQ4YzI1cjVMOWFxZ1FiLXE2Slhp?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T07:38:39+00:00",
+          "title": "XDUOO MT-04 Balanced tube headphone amplifier: measurements and review - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "9bb46fe4b96592efbef9449f",
+      "topic": "portable_dac",
+      "title": "Eversolo T8 LHY PSU upgrade: worth it? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUZ1VHdqTkZJZTRoUlJ1Sy1LMFFoLU92N1hLemJJU3JrMEM1VzZ4T2s2bEFuNm5Fd2t1eGlpSWxpNXFRM2lIZGRmY0w5MU5GUEs5UEF6Smg1OXIxRGx2QkNQVjIxZWxPbzN4LWMzMTVJZ0c5Z1RpVDM3TThvMFZnSmt6Wk9lSEgtekF6S0ZRVHZacUZpWFVKay02X1hkUFFiTmxVXw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Eversolo T8 LHY PSU upgrade: worth it? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-28T06:02:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUZ1VHdqTkZJZTRoUlJ1Sy1LMFFoLU92N1hLemJJU3JrMEM1VzZ4T2s2bEFuNm5Fd2t1eGlpSWxpNXFRM2lIZGRmY0w5MU5GUEs5UEF6Smg1OXIxRGx2QkNQVjIxZWxPbzN4LWMzMTVJZ0c5Z1RpVDM3TThvMFZnSmt6Wk9lSEgtekF6S0ZRVHZacUZpWFVKay02X1hkUFFiTmxVXw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T06:02:38+00:00",
+          "title": "Eversolo T8 LHY PSU upgrade: worth it? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "613df14413e83f0cebbd5ea9",
+      "topic": "portable_dac",
+      "title": "Sica 5.5 coax in a concrete enclosure. Can AI calculations be trusted? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSUlNSFNKSW9lRFZLT1FEcXFmdHlyOVVycWtsQ2VjMEJ2NVoxeHp2VWgwcXY5c0lRWXNsQkhWT3M5Vld0X293SFdtd1JBZmJITmhWTW4waHRQR3R0OEhLdV9sRVBVbTFsQ2IwcHMxYXFkWms1VlJOdWJNSFR5OWUyc2VzcUhrUTVBSHNkMHVxQjdPZDRRVGNhRkFsMTI2Z0g2MkMyZWJLTzNfUC1FbnplX29sWTc2NDd1TWI3cnRKb2QwWTVDMEwyc05jdGRuSmM?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Sica 5.5 coax in a concrete enclosure. Can AI calculations be trusted? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-28T01:10:41+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSUlNSFNKSW9lRFZLT1FEcXFmdHlyOVVycWtsQ2VjMEJ2NVoxeHp2VWgwcXY5c0lRWXNsQkhWT3M5Vld0X293SFdtd1JBZmJITmhWTW4waHRQR3R0OEhLdV9sRVBVbTFsQ2IwcHMxYXFkWms1VlJOdWJNSFR5OWUyc2VzcUhrUTVBSHNkMHVxQjdPZDRRVGNhRkFsMTI2Z0g2MkMyZWJLTzNfUC1FbnplX29sWTc2NDd1TWI3cnRKb2QwWTVDMEwyc05jdGRuSmM?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T01:10:41+00:00",
+          "title": "Sica 5.5 coax in a concrete enclosure. Can AI calculations be trusted? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "7028e7bd4da7d14718206b7f",
+      "topic": "tws",
+      "title": "SIGN UP FOR THE LATEST HARMAN NEWS & OFFERS! - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xTS00cG81SEFWVlhBSE81OW01WTJsUElZY0tPZjVnczN0bzY0aHU1aDYtLXdoZ0hMRmRGT2RmOWF4eExqcU1HUGc1NGlXYUoyZ2E1bmRR?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "SIGN UP FOR THE LATEST HARMAN NEWS & OFFERS! JBL",
+      "published_utc": "2026-11-27T16:47:51+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xTS00cG81SEFWVlhBSE81OW01WTJsUElZY0tPZjVnczN0bzY0aHU1aDYtLXdoZ0hMRmRGT2RmOWF4eExqcU1HUGc1NGlXYUoyZ2E1bmRR?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:47:51+00:00",
+          "title": "SIGN UP FOR THE LATEST HARMAN NEWS & OFFERS! - JBL"
+        }
+      ]
+    },
+    {
+      "id": "52ee199543c32d68f07bc0ed",
+      "topic": "tws",
+      "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVWdTbjZpelJCeDU5V0NrX2xqQlpGc0s0Mmc5d1oyWmF0cWRwMjBZWVZieGhfSEY3MkpIY0ZXRmRqR1AxVDhDU2tVTjdkNGtHUXVXSlpLZk43M3I5eXlwZWxOcEtDODZUbFFIY2xMQkpacUpfNWwyWkJ5V3NRT3c?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones JBL",
+      "published_utc": "2026-11-28T14:10:23+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVWdTbjZpelJCeDU5V0NrX2xqQlpGc0s0Mmc5d1oyWmF0cWRwMjBZWVZieGhfSEY3MkpIY0ZXRmRqR1AxVDhDU2tVTjdkNGtHUXVXSlpLZk43M3I5eXlwZWxOcEtDODZUbFFIY2xMQkpacUpfNWwyWkJ5V3NRT3c?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:10:23+00:00",
+          "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "55cc09e4c89dda4d8aefeb97",
+      "topic": "tws",
+      "title": "Adaptive Noise Cancelling with Smart Ambient - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yYWtObExQWXFmTHpJcGVfUGpIZm1XWDFOQzFPMDBGdDN2MHd3ZG1UYXdYMG1odFNsYlRNRWdmLWJLdTJQQTRJMWVnVVFZc1pk?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Adaptive Noise Cancelling with Smart Ambient JBL",
+      "published_utc": "2026-11-28T13:47:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "7c55d31d4905",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yYWtObExQWXFmTHpJcGVfUGpIZm1XWDFOQzFPMDBGdDN2MHd3ZG1UYXdYMG1odFNsYlRNRWdmLWJLdTJQQTRJMWVnVVFZc1pk?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T13:47:35+00:00",
+          "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
+        }
+      ]
+    },
+    {
+      "id": "3792e05a4afc0eeaa8401027",
+      "topic": "tws",
+      "title": "JBL Quantum for macOS - JBL",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUc5b0lKX2ZlemIweDJXWWV2Sk40cEY2dE1xb21iRVhWekZ4LXJlYUoyNFUxcHhsRjZhQWtzdTJFRUZZVEl2V2ZoQlotZ2poVU1SNUY5eGR4RnFINWFBUzlzeFVFbGdCNDhoakROY1o4NWFkTVlyeGQ5TU5lV0poNG44T0VFMExGUTVaUA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Quantum for macOS JBL",
+      "published_utc": "2026-11-27T20:13:33+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUc5b0lKX2ZlemIweDJXWWV2Sk40cEY2dE1xb21iRVhWekZ4LXJlYUoyNFUxcHhsRjZhQWtzdTJFRUZZVEl2V2ZoQlotZ2poVU1SNUY5eGR4RnFINWFBUzlzeFVFbGdCNDhoakROY1o4NWFkTVlyeGQ5TU5lV0poNG44T0VFMExGUTVaUA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:13:33+00:00",
+          "title": "JBL Quantum for macOS - JBL"
+        }
+      ]
+    },
+    {
+      "id": "a41e5fda14de07bcfa77aa07",
+      "topic": "wired",
+      "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones eu.sennheiser-hearing.com",
+      "published_utc": "2026-11-27T15:07:46+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:07:46+00:00",
+          "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "6749b3012fbc1834a079b967",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM 4 Wireless – Adaptive ANC, 60h Battery - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tWXNXcnoyTGVLai04WlVhRnhjLU15S3czV09sWXVoVlFYS00yTGp1bkVxRC1Ua1FHb045SHRXOHlEbW4yYjR4MS14dy0wc0tQMWlIMDN2alBQM016OGVfb0dkVVluUVRHRmdzVEYyTQ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 4 Wireless – Adaptive ANC, 60h Battery uk.sennheiser-hearing.com",
+      "published_utc": "2026-11-27T19:58:54+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tWXNXcnoyTGVLai04WlVhRnhjLU15S3czV09sWXVoVlFYS00yTGp1bkVxRC1Ua1FHb045SHRXOHlEbW4yYjR4MS14dy0wc0tQMWlIMDN2alBQM016OGVfb0dkVVluUVRHRmdzVEYyTQ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:58:54+00:00",
+          "title": "Sennheiser MOMENTUM 4 Wireless – Adaptive ANC, 60h Battery - uk.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "b5db837c11f249811d42e40d",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM 5 Wireless – Hybrid ANC Headphones - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VVWptTUpCNmRmcl9VTVRXTldrUXZWY1M2b0FjZ1BHV3FOak9aV0V2MVJYRXJQem1VVmRCdENQVnBQeE1VVHc5ZHdhelJDeS00UmlrdTVlWE5ldDZFYU4yWGttb0ZEUkkyTHU2NFAtTQ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 5 Wireless – Hybrid ANC Headphones uk.sennheiser-hearing.com",
+      "published_utc": "2026-11-28T09:54:03+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VVWptTUpCNmRmcl9VTVRXTldrUXZWY1M2b0FjZ1BHV3FOak9aV0V2MVJYRXJQem1VVmRCdENQVnBQeE1VVHc5ZHdhelJDeS00UmlrdTVlWE5ldDZFYU4yWGttb0ZEUkkyTHU2NFAtTQ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T09:54:03+00:00",
+          "title": "Sennheiser MOMENTUM 5 Wireless – Hybrid ANC Headphones - uk.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "73e6c365832d46dae8e6c93f",
+      "topic": "portable_dac",
+      "title": "FiiO AIR AMP Review : Four in one! - Headfonia",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT1RIa3NQTndoVE5qbXNxSWg1QXZ0RFVaTDhsbXl6WXBOM0VIemNEeTVqWE5INVY1UlF2MEpRMzB0U2lLTHRNaFFOaFVVNWRURlVUTG8wQjBxZw?oc=5",
+      "source": "Headfonia",
+      "publisher": "Headfonia",
+      "description": "FiiO AIR AMP Review : Four in one! Headfonia",
+      "published_utc": "2026-11-28T08:13:14+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT1RIa3NQTndoVE5qbXNxSWg1QXZ0RFVaTDhsbXl6WXBOM0VIemNEeTVqWE5INVY1UlF2MEpRMzB0U2lLTHRNaFFOaFVVNWRURlVUTG8wQjBxZw?oc=5",
+          "source": "Headfonia",
+          "publisher": "Headfonia",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:13:14+00:00",
+          "title": "FiiO AIR AMP Review : Four in one! - Headfonia"
         }
       ]
     }
