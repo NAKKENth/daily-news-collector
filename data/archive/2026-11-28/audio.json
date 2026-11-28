@@ -1,0 +1,2749 @@
+{
+  "schema_version": 2,
+  "date_jst": "2026-11-28",
+  "group": "audio",
+  "title": "オーディオ",
+  "status": "candidate_collection_only",
+  "items": [
+    {
+      "id": "f139943ba66bc0dc4388b18d",
+      "topic": "tws",
+      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-11-27T23:33:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T23:33:38+00:00",
+          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "344cfbb9203b18829db4c472",
+      "topic": "tws",
+      "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Working Group events calendar - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-11-27T20:09:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:09:25+00:00",
+          "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "f87378393004ea4aaf39c3ba",
+      "topic": "tws",
+      "title": "Open Earbuds - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Open Earbuds JBL",
+      "published_utc": "2026-11-28T11:50:56+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T11:50:56+00:00",
+          "title": "Open Earbuds - JBL"
+        }
+      ]
+    },
+    {
+      "id": "884a7b1cd46b34f15ca6aec3",
+      "topic": "wired",
+      "title": "Refurbished Headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Refurbished Headphones JBL",
+      "published_utc": "2026-11-28T11:44:01+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T11:44:01+00:00",
+          "title": "Refurbished Headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "b31e54074a67a8ed81195062",
+      "topic": "tws",
+      "title": "Audio-Technica ATH-AL5NC Review",
+      "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-al5nc",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The Audio-Technica ATH-AL5NC are wireless open-back headphones for people who want the spacious sound of open-backs at home, but without the limitations that com...",
+      "published_utc": "2026-11-27T18:49:13+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-al5nc",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T18:49:13+00:00",
+          "title": "Audio-Technica ATH-AL5NC Review"
+        },
+        {
+          "url": "https://www.rtings.com/headphones/reviews/audio-technica/ath-al5nc",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T18:49:13+00:00",
+          "title": "Audio-Technica ATH-AL5NC Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-27T13:49:13-05:00",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "4b2482d63f1bd3c13cc367b4",
+      "topic": "tws",
+      "title": "Vitamix VX3 Review",
+      "url": "https://www.rtings.com/blender/reviews/vitamix/vx3",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The Vitamix VX3 is a high-end full-sized blender with a 48-ounce (1.4 L) jar. It sits above the Vitamix VX1 in the brand's VX-series lineup and sets itself apart...",
+      "published_utc": "2026-11-27T17:57:50+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/blender/reviews/vitamix/vx3",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T17:57:50+00:00",
+          "title": "Vitamix VX3 Review"
+        },
+        {
+          "url": "https://www.rtings.com/blender/reviews/vitamix/vx3",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T17:57:50+00:00",
+          "title": "Vitamix VX3 Blender Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-27T12:57:50-05:00",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "2318e10941d0b96a18f90413",
+      "topic": "tws",
+      "title": "JBL Vibe Beam 2 noise canceling earbuds are under $40",
+      "url": "https://www.soundguys.com/jbl-vibe-beam-2-deal-166935",
+      "source": "SoundGuys",
+      "publisher": "SoundGuys",
+      "description": "JBL's Vibe Beam 2 earbuds are $25 off on Amazon, with active noise canceling and up to 40 hours of playback.",
+      "published_utc": "2026-11-27T16:52:02+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.soundguys.com/jbl-vibe-beam-2-deal-166935",
+          "source": "SoundGuys",
+          "publisher": "SoundGuys",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T16:52:02+00:00",
+          "title": "JBL Vibe Beam 2 noise canceling earbuds are under $40"
+        }
+      ]
+    },
+    {
+      "id": "bafad74e1a41203fd9ae01c5",
+      "topic": "wired",
+      "title": "JBL’s Quantum 100M2 gaming headset hits a record low under $25",
+      "url": "https://www.soundguys.com/jbl-quantum-100m2-deal-166936",
+      "source": "SoundGuys",
+      "publisher": "SoundGuys",
+      "description": "JBL's wired Quantum 100M2 headset is $20 off, with a detachable mic and memory foam ear cushions.",
+      "published_utc": "2026-11-27T15:38:08+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.soundguys.com/jbl-quantum-100m2-deal-166936",
+          "source": "SoundGuys",
+          "publisher": "SoundGuys",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T15:38:08+00:00",
+          "title": "JBL’s Quantum 100M2 gaming headset hits a record low under $25"
+        }
+      ]
+    },
+    {
+      "id": "937726e6dada5ebe096b64c7",
+      "topic": "wired",
+      "title": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies",
+      "url": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
+      "source": "Tom’s Hardware",
+      "publisher": "Tom’s Hardware",
+      "description": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies",
+      "published_utc": "2026-11-27T19:49:01+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
+          "source": "Tom’s Hardware",
+          "publisher": "Tom’s Hardware",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T19:49:01+00:00",
+          "title": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies"
+        }
+      ]
+    },
+    {
+      "id": "8b2b59282309dced85841a20",
+      "topic": "tws",
+      "title": "AirPods Pro 3 one year later: Still the best, and getting even better",
+      "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later",
+      "source": "9to5Mac AirPods",
+      "publisher": "9to5Mac AirPods",
+      "description": "It’s been just over a year since Apple released AirPods Pro 3, and I can confidently say I’ve worn them every day since. After a year of heavy use, I’m even more convinced that AirPods Pro 3 are the best money you can spend on Apple gear (especially at current sale pricing). Buy AirPods Pro 3: $149 (Reg. $249) more…",
+      "published_utc": "2026-11-27T15:55:08+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T15:55:08+00:00",
+          "title": "AirPods Pro 3 one year later: Still the best, and getting even better"
+        },
+        {
+          "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later",
+          "source": "9to5Mac AirPods",
+          "publisher": "9to5Mac AirPods",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T15:55:08+00:00",
+          "title": "AirPods Pro 3 one year later: Still the best, and getting even better"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later"
+    },
+    {
+      "id": "a44b6a38eeba90e047d58bac",
+      "topic": "tws",
+      "title": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3",
+      "url": "https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "On this week’s Overtime, we talk Magic Mouse vs. MX Master, the smart glasses everyone keeps asking about, and what Jeff found when he tested the HomePod mini 2’s latency. Then we get into the best Black Friday Apple deals, like AirPods Pro 3 for $149 and why you should skip the MacBook Neo for a $999 MacBook Air . Sponsored by Memoket : Memoket Ge",
+      "published_utc": "2026-11-27T15:31:45+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T15:31:45+00:00",
+          "title": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3"
+        },
+        {
+          "url": "https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3",
+          "source": "9to5Mac AirPods",
+          "publisher": "9to5Mac AirPods",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T15:31:45+00:00",
+          "title": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3"
+        }
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
+    },
+    {
+      "id": "0f6807a67d2614f4cd4f0861",
+      "topic": "tws",
+      "title": "Logitech G PRO X3 LIGHTSPEED Review",
+      "url": "https://www.rtings.com/headphones/reviews/logitech/g-pro-x3-lightspeed",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The Logitech G PRO X3 LIGHTSPEED are the brand's 2026 flagship gaming headphones, succeeding the Logitech G PRO X 2 LIGHTSPEED Wireless. There have been very few...",
+      "published_utc": "2026-11-27T20:58:22+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/headphones/reviews/logitech/g-pro-x3-lightspeed",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T20:58:22+00:00",
+          "title": "Logitech G PRO X3 LIGHTSPEED Review"
+        },
+        {
+          "url": "https://www.rtings.com/headphones/reviews/logitech/g-pro-x3-lightspeed",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T20:58:22+00:00",
+          "title": "Logitech G PRO X3 LIGHTSPEED Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-27T15:58:22-05:00",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "f301e16cc2ba9c809eb075ca",
+      "topic": "wired",
+      "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "In-ear Headphone - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-11-28T08:42:24+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:42:24+00:00",
+          "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "cd60655f65b96db69f12762a",
+      "topic": "tws",
+      "title": "LineageOS 24 PC port brings Android 17 to your spare laptop - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VTBnTUhRRDlfa2EteGR2WGtGSndpLVRWbjdiLU1jZVNRY1laS0FFVGxoaDZSOTVLWnhRTlhhcmpoUG9IQ3NFVkh2ZjAzMkxfZzVPMng1MmgyaHJOMlI5TGN5bXhzQURXWWpv?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "LineageOS 24 PC port brings Android 17 to your spare laptop Android Authority",
+      "published_utc": "2026-11-27T19:26:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VTBnTUhRRDlfa2EteGR2WGtGSndpLVRWbjdiLU1jZVNRY1laS0FFVGxoaDZSOTVLWnhRTlhhcmpoUG9IQ3NFVkh2ZjAzMkxfZzVPMng1MmgyaHJOMlI5TGN5bXhzQURXWWpv?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:26:00+00:00",
+          "title": "LineageOS 24 PC port brings Android 17 to your spare laptop - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "6b234c3643ef7a8b0b801066",
+      "topic": "tws",
+      "title": "Bluetooth - JBL Support - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jeGFHME1ZX0hfeEJpZFBSeTAzOW4xQjlCbHB3dmdFUnpGV1RhUFdWR2d2aVBMbGZROW9UUTRzNTNkZHJiQjhtSGJLRjQwZHhtR3NGbV9QNGFROVdfZHdV?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Bluetooth - JBL Support JBL",
+      "published_utc": "2026-11-27T18:04:28+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jeGFHME1ZX0hfeEJpZFBSeTAzOW4xQjlCbHB3dmdFUnpGV1RhUFdWR2d2aVBMbGZROW9UUTRzNTNkZHJiQjhtSGJLRjQwZHhtR3NGbV9QNGFROVdfZHdV?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T18:04:28+00:00",
+          "title": "Bluetooth - JBL Support - JBL"
+        }
+      ]
+    },
+    {
+      "id": "bf643618e27bcff3a2b1456f",
+      "topic": "tws",
+      "title": "XTEP 2000km 5.0 Pro Running Shoe Review",
+      "url": "https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The XTEP 2000km 5.0 Pro is a lightweight daily trainer designed for runners who want one shoe to handle all of their training. It sits above the standard XTEP 20...",
+      "published_utc": "2026-11-27T21:29:02+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T21:29:02+00:00",
+          "title": "XTEP 2000km 5.0 Pro Running Shoe Review"
+        }
+      ]
+    },
+    {
+      "id": "b515c18be1c91e8ca697cafe",
+      "topic": "wired",
+      "title": "Soranik Voix 4 - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUczdMVTI3bWk5d2g4WWZ2azk2eHg2RGx3MEROSWFpbW9Hd2NkZ0JMVGd1VzhsRjFSdEVHMjgycmZFZVFfYy1WZi1abzJ3T0VJNXpnN0ZzSnJLM2V0aVJNRzhNVUZ3SHdoSk14OU5n?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Soranik Voix 4 - Reviews Head-Fi.org",
+      "published_utc": "2026-11-27T19:11:52+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUczdMVTI3bWk5d2g4WWZ2azk2eHg2RGx3MEROSWFpbW9Hd2NkZ0JMVGd1VzhsRjFSdEVHMjgycmZFZVFfYy1WZi1abzJ3T0VJNXpnN0ZzSnJLM2V0aVJNRzhNVUZ3SHdoSk14OU5n?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:11:52+00:00",
+          "title": "Soranik Voix 4 - Reviews - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "49d36a2f5844be53f2b68a27",
+      "topic": "wired",
+      "title": "Soranik Voix 3 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53S2xLUGREb0JiTXZIX3RZS1d5WkpqTTBaZVhublNYaDZqbkZ3NHltQUhUclg1UWgzQTVhd2NjWmRXRENtcDJrUmFJRnZ6OHZWci1LTUpZaDNVVDliRURGbzBSb0o?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Soranik Voix 3 Head-Fi.org",
+      "published_utc": "2026-11-27T19:08:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53S2xLUGREb0JiTXZIX3RZS1d5WkpqTTBaZVhublNYaDZqbkZ3NHltQUhUclg1UWgzQTVhd2NjWmRXRENtcDJrUmFJRnZ6OHZWci1LTUpZaDNVVDliRURGbzBSb0o?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:08:38+00:00",
+          "title": "Soranik Voix 3 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fc4d275c788205d3a6899b7b",
+      "topic": "wired",
+      "title": "EPZ TP65 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXT2lxemJlSkc0Z1lxbVBvX2NpNVZDcGtZUlFmZGMtVU1MQlM1eHRFUV9kTzJNMXNjUlpzU2Y3cTNGVjNnTFFJWms1dFdOMVZQWFF0bkJBWG9kd0R6?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "EPZ TP65 Head-Fi.org",
+      "published_utc": "2026-11-27T20:13:26+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXT2lxemJlSkc0Z1lxbVBvX2NpNVZDcGtZUlFmZGMtVU1MQlM1eHRFUV9kTzJNMXNjUlpzU2Y3cTNGVjNnTFFJWms1dFdOMVZQWFF0bkJBWG9kd0R6?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:13:26+00:00",
+          "title": "EPZ TP65 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2dc5dfe16d15112c88f21f13",
+      "topic": "wired",
+      "title": "Focal Nutopia # New Pads # - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaXpjWlprd3RnYzFNNDV1ekNZZjA1N2pybzkyajQ5V25BSTducFp0WEVJdlZRcFVJUnktU09BUkgteUVacVlpc3g0NThvanA4aGNvZmg2U2xMdGtBd0VTanZGR3NwTmJueHFHenBwaXFROUlh?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Focal Nutopia # New Pads # Head-Fi.org",
+      "published_utc": "2026-11-27T19:12:40+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaXpjWlprd3RnYzFNNDV1ekNZZjA1N2pybzkyajQ5V25BSTducFp0WEVJdlZRcFVJUnktU09BUkgteUVacVlpc3g0NThvanA4aGNvZmg2U2xMdGtBd0VTanZGR3NwTmJueHFHenBwaXFROUlh?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:12:40+00:00",
+          "title": "Focal Nutopia # New Pads # - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8ac8b902e61bb0f945d92264",
+      "topic": "wired",
+      "title": "iBasso AMP18 Balanced Amp Card for DX340(DX300,DX320) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDF4bTczb0l1UWFqd3JTVUdIWG1FakU2NG1oYkUzZkhUWHFBbGJ3bFhMT01uSzBLTXhVNEJzN21Nb1RGODhERlJBQzdoVk02SlhFUjdYNlpONUJ0d3NmNEV3aEhqWWtYWWpHX0ZoUGxxVUpleUY3YUJ0N21DcDIxRmtjY051RFVRdlpoelVRazZUY2JQSnRGWE55b0w?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iBasso AMP18 Balanced Amp Card for DX340(DX300,DX320) Head-Fi.org",
+      "published_utc": "2026-11-27T15:56:04+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDF4bTczb0l1UWFqd3JTVUdIWG1FakU2NG1oYkUzZkhUWHFBbGJ3bFhMT01uSzBLTXhVNEJzN21Nb1RGODhERlJBQzdoVk02SlhFUjdYNlpONUJ0d3NmNEV3aEhqWWtYWWpHX0ZoUGxxVUpleUY3YUJ0N21DcDIxRmtjY051RFVRdlpoelVRazZUY2JQSnRGWE55b0w?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:56:04+00:00",
+          "title": "iBasso AMP18 Balanced Amp Card for DX340(DX300,DX320) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "21c1060d4acad5f6859fa8bf",
+      "topic": "wired",
+      "title": "Nightcraft Vesper 8W Unshielded - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ093UG52d0dyRjZQaFg0ZE4xSlhra2xqei1kbUhqOUs0VDZNVGJTOW9MZXlxV1g1aC1CeWdMNW8yaHlKRS1EZXlOYlFmZFgyY19JckFWUjYzNmlMOU0xZ1Z6cGw4ZTVHQ3FCRThZN0VnTndJZWlPVHYzQVNXb3N4dQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Nightcraft Vesper 8W Unshielded Head-Fi.org",
+      "published_utc": "2026-11-27T15:56:04+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ093UG52d0dyRjZQaFg0ZE4xSlhra2xqei1kbUhqOUs0VDZNVGJTOW9MZXlxV1g1aC1CeWdMNW8yaHlKRS1EZXlOYlFmZFgyY19JckFWUjYzNmlMOU0xZ1Z6cGw4ZTVHQ3FCRThZN0VnTndJZWlPVHYzQVNXb3N4dQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:56:04+00:00",
+          "title": "Nightcraft Vesper 8W Unshielded - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "9355af162c2a1a90ed6e1cd7",
+      "topic": "portable_dac",
+      "title": "APOS.audio GREMLIN + MERLIN – Amplifier & DAC - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTFMWTctYkhrN3RyTlVqSzlIWDYzZzJ5VWpvREVuLUpmdTh2S2JwU09qUWtvM1Vhb2MwR29mSTZESXdqbmVRcWVNZE9WajNwVE1vSjRXOTRtbWswVGp1alBpUGltRUlaWWwwZTVWdnFaOHZRb1I2RFYxdmpMbXI1eHdVMWhWb3pEY2tOYmV4bmpUOTctZ2JTYQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "APOS.audio GREMLIN + MERLIN – Amplifier & DAC Head-Fi.org",
+      "published_utc": "2026-11-27T15:56:04+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTFMWTctYkhrN3RyTlVqSzlIWDYzZzJ5VWpvREVuLUpmdTh2S2JwU09qUWtvM1Vhb2MwR29mSTZESXdqbmVRcWVNZE9WajNwVE1vSjRXOTRtbWswVGp1alBpUGltRUlaWWwwZTVWdnFaOHZRb1I2RFYxdmpMbXI1eHdVMWhWb3pEY2tOYmV4bmpUOTctZ2JTYQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:56:04+00:00",
+          "title": "APOS.audio GREMLIN + MERLIN – Amplifier & DAC - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "29731f53919a91b6cf1b4aa8",
+      "topic": "wired",
+      "title": "iBasso DC-Elite - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ISGFycHF3d2NPLUVYeDlDNDJJcVZiS1VCN1ZZdUFZbHRqTDdkSVZfSkppQ2RHZnF6NFlWVi0tMEFzeTBJY08xQVBHNlpOMHoxbFlOc2pvZnA0MlNZVTZwZ1d2dHNEck1oam9v?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iBasso DC-Elite Head-Fi.org",
+      "published_utc": "2026-11-27T15:56:04+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ISGFycHF3d2NPLUVYeDlDNDJJcVZiS1VCN1ZZdUFZbHRqTDdkSVZfSkppQ2RHZnF6NFlWVi0tMEFzeTBJY08xQVBHNlpOMHoxbFlOc2pvZnA0MlNZVTZwZ1d2dHNEck1oam9v?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:56:04+00:00",
+          "title": "iBasso DC-Elite - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8da36c735457168dec6c36a5",
+      "topic": "wired",
+      "title": "IBasso DC-Tonfa - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYnBoRl93VWFNN0JJcUNtaXhmZXZJSFVpaTd2YjV3TWsyTExaNjh0aFQzdnd3QXVJUEZkcnpfU1pBWkpxMlVtSXlUOEVKaDlKTUtISzZoSFAzcjdsR19jdlZhZXFNcW0zSWxZ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "IBasso DC-Tonfa Head-Fi.org",
+      "published_utc": "2026-11-27T19:12:40+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYnBoRl93VWFNN0JJcUNtaXhmZXZJSFVpaTd2YjV3TWsyTExaNjh0aFQzdnd3QXVJUEZkcnpfU1pBWkpxMlVtSXlUOEVKaDlKTUtISzZoSFAzcjdsR19jdlZhZXFNcW0zSWxZ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:12:40+00:00",
+          "title": "IBasso DC-Tonfa - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "dc6467359bfad742cf253b38",
+      "topic": "wired",
+      "title": "SAINT XIII - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQUDlieW5qaVU2bEltc0l3VFRKWXRHM3ZkbnlPU2RIZHcySXdOdzRpS25PM0tXYThyajZMLUlYR1ZkajRRRDZuQTEyb0xUUkJzc0QtdnFLOENnYkh5elE?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "SAINT XIII MusicTeck",
+      "published_utc": "2026-11-27T16:08:02+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQUDlieW5qaVU2bEltc0l3VFRKWXRHM3ZkbnlPU2RIZHcySXdOdzRpS25PM0tXYThyajZMLUlYR1ZkajRRRDZuQTEyb0xUUkJzc0QtdnFLOENnYkh5elE?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:08:02+00:00",
+          "title": "SAINT XIII - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "29e97b6e85fc6ec8abdf5dcb",
+      "topic": "tws",
+      "title": "Google’s AI Mode could soon get a dedicated Library, pinned chats, and thread renaming - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYlZhaHVTbjZ0WllPS0VpV1duU0xBU2Zqa0xkMnVPUFh1dzdrdkVtTDc3bEJhVmx0c21aVlAtckcxRTBReGxTdVY0YjlxSENKbzV3Ny1BdDdVTUlhNnNKSUlwYjlub3FqWkM2UlZaNDBNZDN2XzJZWmZJUHYyYlJEbjRTcFRsSHlnN284?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google’s AI Mode could soon get a dedicated Library, pinned chats, and thread renaming Android Authority",
+      "published_utc": "2026-11-27T16:04:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYlZhaHVTbjZ0WllPS0VpV1duU0xBU2Zqa0xkMnVPUFh1dzdrdkVtTDc3bEJhVmx0c21aVlAtckcxRTBReGxTdVY0YjlxSENKbzV3Ny1BdDdVTUlhNnNKSUlwYjlub3FqWkM2UlZaNDBNZDN2XzJZWmZJUHYyYlJEbjRTcFRsSHlnN284?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:04:00+00:00",
+          "title": "Google’s AI Mode could soon get a dedicated Library, pinned chats, and thread renaming - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "52d557d015f0ef9229e0d24f",
+      "topic": "tws",
+      "title": "The best gaming headsets of 2026: Top picks for every platform",
+      "url": "https://www.soundguys.com/best-gaming-headsets-12877",
+      "source": "SoundGuys",
+      "publisher": "SoundGuys",
+      "description": "We've tested over 100 gaming headsets in our lab. Here are the top picks that you should check out to upgrade your gaming setup.",
+      "published_utc": "2026-11-28T02:29:48+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.soundguys.com/best-gaming-headsets-12877",
+          "source": "SoundGuys",
+          "publisher": "SoundGuys",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-28T02:29:48+00:00",
+          "title": "The best gaming headsets of 2026: Top picks for every platform"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T02:29:48+00:00",
+      "article_modified_raw": "2026-11-28T04:39:04+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "041510aba45bb7a1feb1f531",
+      "topic": "wired",
+      "title": "Jomo Nautilus - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYWFZRZFVoc0lWNzVfLXVpT3dGNnZYcXpyNGVpLUlEMmpzVHZpU19JTUNpZEtrT2thTHUyZ2VKY1ZVRERyX245andIcHl3T3ZoWDA3Q0YyTVJ1ckp5OVVaOFk0RUxXeVIz?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Jomo Nautilus Head-Fi.org",
+      "published_utc": "2026-11-27T22:25:03+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYWFZRZFVoc0lWNzVfLXVpT3dGNnZYcXpyNGVpLUlEMmpzVHZpU19JTUNpZEtrT2thTHUyZ2VKY1ZVRERyX245andIcHl3T3ZoWDA3Q0YyTVJ1ckp5OVVaOFk0RUxXeVIz?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:25:03+00:00",
+          "title": "Jomo Nautilus - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1ed161ad1f2b47e72d0a1c7f",
+      "topic": "wired",
+      "title": "Ice Lab Lumira - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdG1BRVM2SE9KUXNtY3pOQlVfRU5lNVBleURQTzlhRlhCbURaOFlyZDNSX19Sa3VnU1dab245MzhTU2t4X0xDWTlPVXR6TkFKOV9NYnRvMUotTWFXUkxuaklaX24tMDBMRkE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Ice Lab Lumira Head-Fi.org",
+      "published_utc": "2026-11-27T22:25:03+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdG1BRVM2SE9KUXNtY3pOQlVfRU5lNVBleURQTzlhRlhCbURaOFlyZDNSX19Sa3VnU1dab245MzhTU2t4X0xDWTlPVXR6TkFKOV9NYnRvMUotTWFXUkxuaklaX24tMDBMRkE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:25:03+00:00",
+          "title": "Ice Lab Lumira - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "81d3787b40c0768a7d84868e",
+      "topic": "wired",
+      "title": "Crinear Reference - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1odnpSV09tc3E1Uy13d0hNS1Q2M0hMQ3BicUh3SkRVaXVVcVUwcmlTc1pJSndQNVdJeVFKRDdubkt3WWotdlI3c0pBanQzWHdXTUhRcThpcXlBazNhNzYyTDZYdFBpNFhBYkZMT25n?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Crinear Reference Head-Fi.org",
+      "published_utc": "2026-11-28T02:51:41+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1odnpSV09tc3E1Uy13d0hNS1Q2M0hMQ3BicUh3SkRVaXVVcVUwcmlTc1pJSndQNVdJeVFKRDdubkt3WWotdlI3c0pBanQzWHdXTUhRcThpcXlBazNhNzYyTDZYdFBpNFhBYkZMT25n?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T02:51:41+00:00",
+          "title": "Crinear Reference - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "864c546d515ab2de51ef47fe",
+      "topic": "wired",
+      "title": "Nightjar Blue Hour cable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGbFBVV1dab2IweTVCeTNjOTJNRkpWUzRDdjQ2MWh4c1FrMGFYdTZXX2IxQkw0R0RJRFNpcW1XbzNoZkZDeXMwT003RzI2SHdWekJEam1HR202WGhVMzFaMlJiemdxRVZpekFfVDNuNFVXekR6NW1V?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Nightjar Blue Hour cable Head-Fi.org",
+      "published_utc": "2026-11-28T01:25:06+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGbFBVV1dab2IweTVCeTNjOTJNRkpWUzRDdjQ2MWh4c1FrMGFYdTZXX2IxQkw0R0RJRFNpcW1XbzNoZkZDeXMwT003RzI2SHdWekJEam1HR202WGhVMzFaMlJiemdxRVZpekFfVDNuNFVXekR6NW1V?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T01:25:06+00:00",
+          "title": "Nightjar Blue Hour cable - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "89f986e21d0a5d45ae4a858e",
+      "topic": "wired",
+      "title": "Brise Audio Ibuki (Limited Launch Edition) + Watatsumi Bundle (Mint Condition / Fresh Service) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGduTVVibHdLd2ZEbUExUlpNbk1yUlVrRFNSY3BDOEJId2ViODg1aUowVlZnUTlSZjIzYmFQMVRFb0UydE1HTV92dVUwaVdZRDR2b0lSelUyX3I1ZGU5SHUyTGdyWHNSRVJOWjlldjRBdVFDVFpVUzJLakUtYktXd2Q1d0R0V0Y0Z0EtQUVxN3ZWNXIxbktqR3pxc29PVUU4bkk1S0J3bU15Q2FKcjA2VkltREdBU2oxNTNjOXRFWXJZamMxN1U0Y0pR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Brise Audio Ibuki (Limited Launch Edition) + Watatsumi Bundle (Mint Condition / Fresh Service) Head-Fi.org",
+      "published_utc": "2026-11-27T22:25:02+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGduTVVibHdLd2ZEbUExUlpNbk1yUlVrRFNSY3BDOEJId2ViODg1aUowVlZnUTlSZjIzYmFQMVRFb0UydE1HTV92dVUwaVdZRDR2b0lSelUyX3I1ZGU5SHUyTGdyWHNSRVJOWjlldjRBdVFDVFpVUzJLakUtYktXd2Q1d0R0V0Y0Z0EtQUVxN3ZWNXIxbktqR3pxc29PVUU4bkk1S0J3bU15Q2FKcjA2VkltREdBU2oxNTNjOXRFWXJZamMxN1U0Y0pR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:25:02+00:00",
+          "title": "Brise Audio Ibuki (Limited Launch Edition) + Watatsumi Bundle (Mint Condition / Fresh Service) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "74582df08ec9ec9667bcccf7",
+      "topic": "wired",
+      "title": "Burson Soloist Stellar MAX Headphone Amp - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSEN2ZEhzR2Z3RjNGaFdrdEtlRXdfcXNuSTJaMXZQdTdUMjI5WDllc1ZQSjY3YmxFOElIeE9TU0hPNnBoV05GOG5za1pPS1F6OGo4RUlBUFZuOHpFQThxUTBOdXRUc09lU0NEc2tOSDF4UHpySGozc3FLRUpjcWtaNlUzdU9fWEl4bFB0RQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Burson Soloist Stellar MAX Headphone Amp Head-Fi.org",
+      "published_utc": "2026-11-28T01:25:06+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSEN2ZEhzR2Z3RjNGaFdrdEtlRXdfcXNuSTJaMXZQdTdUMjI5WDllc1ZQSjY3YmxFOElIeE9TU0hPNnBoV05GOG5za1pPS1F6OGo4RUlBUFZuOHpFQThxUTBOdXRUc09lU0NEc2tOSDF4UHpySGozc3FLRUpjcWtaNlUzdU9fWEl4bFB0RQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T01:25:06+00:00",
+          "title": "Burson Soloist Stellar MAX Headphone Amp - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e8202a29dc3ccf3fb47c0519",
+      "topic": "wired",
+      "title": "Chord Hugo TT2 - Black - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CNVZjcnUyREt2LVpNcDd3eE5UeFlRVFh0blRISkxWWlBsZzlaV2lkRV9GVjdFSFZvcnk2T2drV1pSU0JJOFp0V2xnSm9SVHlsQl9qMmdFQjczeEE3YV9wMk9rb0xFbzVwdDhiZVREU0hNQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Chord Hugo TT2 - Black Head-Fi.org",
+      "published_utc": "2026-11-28T04:07:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CNVZjcnUyREt2LVpNcDd3eE5UeFlRVFh0blRISkxWWlBsZzlaV2lkRV9GVjdFSFZvcnk2T2drV1pSU0JJOFp0V2xnSm9SVHlsQl9qMmdFQjczeEE3YV9wMk9rb0xFbzVwdDhiZVREU0hNQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T04:07:29+00:00",
+          "title": "Chord Hugo TT2 - Black - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "079c4e6f8f0d47d5fa847f5d",
+      "topic": "wired",
+      "title": "ZMF Atrium Open Blackwood MG12 (used, in very good condition) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObURId3dvaTJEMzVqSjhsUVUxWTlqMWtTN3dpS2JidzdRbk5NNDBNQXVVVG11S0dPTE1iS3J1akoySWdsWTdjU09sOW15aGc0RXI4MjB6YjIzNzVtRXdpb1BPS3hsNjRYYnZDbVJlZ21YSEVtczkwNUY2SXBkMWJQcjhUTTA0SHEweWRKRFVkcXdEZWtBOVFBdXgxaHY1OV9VTnUwRw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZMF Atrium Open Blackwood MG12 (used, in very good condition) Head-Fi.org",
+      "published_utc": "2026-11-27T17:08:23+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObURId3dvaTJEMzVqSjhsUVUxWTlqMWtTN3dpS2JidzdRbk5NNDBNQXVVVG11S0dPTE1iS3J1akoySWdsWTdjU09sOW15aGc0RXI4MjB6YjIzNzVtRXdpb1BPS3hsNjRYYnZDbVJlZ21YSEVtczkwNUY2SXBkMWJQcjhUTTA0SHEweWRKRFVkcXdEZWtBOVFBdXgxaHY1OV9VTnUwRw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:08:23+00:00",
+          "title": "ZMF Atrium Open Blackwood MG12 (used, in very good condition) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6b81b175d28cd79c665072c8",
+      "topic": "wired",
+      "title": "iBasso DX180 (Green) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zaFc0cHU4WlAzbnJjSnBuR2pJSGRVZTRQdXB2WEZ1M0NQVmJpRXc3NEJwclptLUNYNkFqbVAtNkF4M1NtaDlweDM5alBWY1hVc1k3NWZlczdFaWR1ejNuMEFkdnRNdFlmZzBlajVpZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iBasso DX180 (Green) Head-Fi.org",
+      "published_utc": "2026-11-28T04:07:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zaFc0cHU4WlAzbnJjSnBuR2pJSGRVZTRQdXB2WEZ1M0NQVmJpRXc3NEJwclptLUNYNkFqbVAtNkF4M1NtaDlweDM5alBWY1hVc1k3NWZlczdFaWR1ejNuMEFkdnRNdFlmZzBlajVpZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T04:07:29+00:00",
+          "title": "iBasso DX180 (Green) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "207904bedb4e4596e7f95dcc",
+      "topic": "wired",
+      "title": "Dekoni Ensemble Cable (4.4mm, Sennheiser HD 600, 650, 6XX) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHNYcGNTdjY0WXp1eEY0R3NNMlR1bVMxZjFYaUxDb2wtS3FNZFA5alU1eFVIVjl6eXFteF85dS1pdncwcjg5Ymo4bjN2bE1EZFZUYW9vYUE5ajg2djI1dC04b0h3alhabUhyaUxOdko0N09Mc3pQbUJKbFJxcmYtNXFxLVg2TDJwOEEycVgwSGpGWTdjRDIyTlZqNzhOUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Dekoni Ensemble Cable (4.4mm, Sennheiser HD 600, 650, 6XX) Head-Fi.org",
+      "published_utc": "2026-11-28T02:31:10+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHNYcGNTdjY0WXp1eEY0R3NNMlR1bVMxZjFYaUxDb2wtS3FNZFA5alU1eFVIVjl6eXFteF85dS1pdncwcjg5Ymo4bjN2bE1EZFZUYW9vYUE5ajg2djI1dC04b0h3alhabUhyaUxOdko0N09Mc3pQbUJKbFJxcmYtNXFxLVg2TDJwOEEycVgwSGpGWTdjRDIyTlZqNzhOUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T02:31:10+00:00",
+          "title": "Dekoni Ensemble Cable (4.4mm, Sennheiser HD 600, 650, 6XX) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a75dec96f427eb484da8c30e",
+      "topic": "wired",
+      "title": "EPZ TP65 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRWTR3WXlNeEtPZXRPLXZaS3FuRktOb1BnQWpYTWtjdEg4VFJBY2s3SHdRa2pGRTFucVA5NE9BeDZjNEdQbTJHa3EybzlhOWs3UTFfQ2ZOME41M2Ztdkg5emk4LW5qUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "EPZ TP65 Head-Fi.org",
+      "published_utc": "2026-11-27T20:13:26+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRWTR3WXlNeEtPZXRPLXZaS3FuRktOb1BnQWpYTWtjdEg4VFJBY2s3SHdRa2pGRTFucVA5NE9BeDZjNEdQbTJHa3EybzlhOWs3UTFfQ2ZOME41M2Ztdkg5emk4LW5qUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:13:26+00:00",
+          "title": "EPZ TP65 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "508be4528bdce62f67787a3a",
+      "topic": "wired",
+      "title": "Account - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81TEJxaDRneDN2WHFXemtIYnYxc0ZYZEdzOFNXQ3dpVDJrdnphcENvd3czN2ptM01pZ0wzSTZ1UkM2ODRrYXc?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Account - Linsoul Audio Linsoul Audio",
+      "published_utc": "2026-11-28T02:54:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81TEJxaDRneDN2WHFXemtIYnYxc0ZYZEdzOFNXQ3dpVDJrdnphcENvd3czN2ptM01pZ0wzSTZ1UkM2ODRrYXc?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T02:54:35+00:00",
+          "title": "Account - Linsoul Audio - Linsoul Audio"
+        }
+      ]
+    },
+    {
+      "id": "0ab0273d499cec73eb7cdb8e",
+      "topic": "wired",
+      "title": "Rossi&Wing FOUR WINDS First Impressions: A Stylized, Atmosphere-First Presentation - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGhlWXZuNjNhdTA3RHA5NVBFbkZqWVlwd3JaN1llTC1ESzhGVjVnRTF3VDBlTWgwZDNzcEdjdjUxUFRMYTFxZzEzbGlxbjFZV2dnNUxmb2hVaWV5YkdpaFRTbEx0dzM0dGJDUEJUZnoxYlpuR0xCY3ZDN3lLU1g5UklWTWZDcGsybUVINkhEc2xQRkhxNF9SNC11ODNrWm9oMEJuZ0FfcUJtLVYwWXlJX2x5WEhuZmlMRWpvVUJqR09pRU1kZXdDQQ?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Rossi&Wing FOUR WINDS First Impressions: A Stylized, Atmosphere-First Presentation MusicTeck",
+      "published_utc": "2026-11-27T18:27:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGhlWXZuNjNhdTA3RHA5NVBFbkZqWVlwd3JaN1llTC1ESzhGVjVnRTF3VDBlTWgwZDNzcEdjdjUxUFRMYTFxZzEzbGlxbjFZV2dnNUxmb2hVaWV5YkdpaFRTbEx0dzM0dGJDUEJUZnoxYlpuR0xCY3ZDN3lLU1g5UklWTWZDcGsybUVINkhEc2xQRkhxNF9SNC11ODNrWm9oMEJuZ0FfcUJtLVYwWXlJX2x5WEhuZmlMRWpvVUJqR09pRU1kZXdDQQ?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T18:27:35+00:00",
+          "title": "Rossi&Wing FOUR WINDS First Impressions: A Stylized, Atmosphere-First Presentation - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "7bac0f494c5c88a3974f1754",
+      "topic": "wired",
+      "title": "SAINT XIII BRAVER - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xS0FQalkyZktGWmRUb0RyRXFtN1lydTdILURQZEFrSkstUlMxSG1MaVNXdy0tclB1MGN3Z1RaM3l4Z2dYUllfbUtjOXQ3V1BPeGRCaE9BdWNXYlh2ejgyN2Zidw?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "SAINT XIII BRAVER MusicTeck",
+      "published_utc": "2026-11-28T05:13:20+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xS0FQalkyZktGWmRUb0RyRXFtN1lydTdILURQZEFrSkstUlMxSG1MaVNXdy0tclB1MGN3Z1RaM3l4Z2dYUllfbUtjOXQ3V1BPeGRCaE9BdWNXYlh2ejgyN2Zidw?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T05:13:20+00:00",
+          "title": "SAINT XIII BRAVER - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "9c0e80ca12e98cae98fc6f06",
+      "topic": "tws",
+      "title": "YouTube’s latest mobile redesign lets you like videos without opening them - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3BDWFFCUTM1R3Bfbmhwbm1GN1ROaDVRUGpxYTNOa2xNdThIeVQxWGZLWFpUTmUxaktNeE9HeVFPekJweVpXTktpclRkX0VoanBmS2EzM1Vkbkp0ZzNTc1BIWUIzTVB5c3dDZ29xSkc5d29IemZwNFpjMGZYb05QQXBkZHRHc1BDRHNxUFZlUm04T1FOc0NLMVln?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "YouTube’s latest mobile redesign lets you like videos without opening them Android Authority",
+      "published_utc": "2026-11-27T18:38:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3BDWFFCUTM1R3Bfbmhwbm1GN1ROaDVRUGpxYTNOa2xNdThIeVQxWGZLWFpUTmUxaktNeE9HeVFPekJweVpXTktpclRkX0VoanBmS2EzM1Vkbkp0ZzNTc1BIWUIzTVB5c3dDZ29xSkc5d29IemZwNFpjMGZYb05QQXBkZHRHc1BDRHNxUFZlUm04T1FOc0NLMVln?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T18:38:00+00:00",
+          "title": "YouTube’s latest mobile redesign lets you like videos without opening them - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "cadeff4b8ffe9c85802db9c5",
+      "topic": "tws",
+      "title": "Google app’s Images tab may get a major redesign with more control over your feed - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlBRcmhMUXd6SGxXNjFuU2NveXZ4UEU4YUdmVDg2c3F2V295SWY2dlZuMDlvWS1iaUhjRExNb1ZSTXVBbHZXdkVDR0prejhJaF92X1ZtQ0M4VXBzMHV5bVNndzhsZG9iaGdudF93cmRiV2x6WU4tMzczbUI5amxrV1lrRGRGQ0p1SzFYUWhyZnRETmpZRXcxZ193M1Y?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google app’s Images tab may get a major redesign with more control over your feed Android Authority",
+      "published_utc": "2026-11-27T16:17:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlBRcmhMUXd6SGxXNjFuU2NveXZ4UEU4YUdmVDg2c3F2V295SWY2dlZuMDlvWS1iaUhjRExNb1ZSTXVBbHZXdkVDR0prejhJaF92X1ZtQ0M4VXBzMHV5bVNndzhsZG9iaGdudF93cmRiV2x6WU4tMzczbUI5amxrV1lrRGRGQ0p1SzFYUWhyZnRETmpZRXcxZ193M1Y?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:17:00+00:00",
+          "title": "Google app’s Images tab may get a major redesign with more control over your feed - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8ef966b45d85e43436d8f918",
+      "topic": "portable_dac",
+      "title": "Are audio reviewers full of shyt? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVd6ZVlRemlwVEVFQk81R0VjbERmenozVGMtQnlPNUV1dENzdGE3MlRGWVUwaC1xRy00RU5wVGlDdXRTaWhsWTg1cmZtUWtxU2M4T05qMDJUSkNyY19vR1dILVBscE9SellaQW5INFpNM21Ud2FOaDQ5R0Z0cHYwU29Dcmdlc29MSHZUMWhvMzVjaF9kTEZEWWY5ek5nWGc?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Are audio reviewers full of shyt? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-27T17:19:18+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVd6ZVlRemlwVEVFQk81R0VjbERmenozVGMtQnlPNUV1dENzdGE3MlRGWVUwaC1xRy00RU5wVGlDdXRTaWhsWTg1cmZtUWtxU2M4T05qMDJUSkNyY19vR1dILVBscE9SellaQW5INFpNM21Ud2FOaDQ5R0Z0cHYwU29Dcmdlc29MSHZUMWhvMzVjaF9kTEZEWWY5ek5nWGc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:19:18+00:00",
+          "title": "Are audio reviewers full of shyt? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "a071afe802a1535ca58902f0",
+      "topic": "wired",
+      "title": "4 reasons I’ll always pick Bose over Sony headphones",
+      "url": "https://www.soundguys.com/bose-vs-sony-headphones-167065",
+      "source": "SoundGuys",
+      "publisher": "SoundGuys",
+      "description": "Sony wins plenty of spec-sheet battles, but comfort, durability, and connectivity across Bose's lineup keep me coming back.",
+      "published_utc": "2026-11-28T10:00:16+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.soundguys.com/bose-vs-sony-headphones-167065",
+          "source": "SoundGuys",
+          "publisher": "SoundGuys",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-28T10:00:16+00:00",
+          "title": "4 reasons I’ll always pick Bose over Sony headphones"
+        }
+      ]
+    },
+    {
+      "id": "1cdcce45ad6967a9b404ecf0",
+      "topic": "tws",
+      "title": "Adaptive Noise Cancelling with Smart Ambient - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Adaptive Noise Cancelling with Smart Ambient JBL",
+      "published_utc": "2026-11-28T10:58:08+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:58:08+00:00",
+          "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
+        }
+      ]
+    },
+    {
+      "id": "d0bc35fbe9ed26da4ce77690",
+      "topic": "tws",
+      "title": "I’ve tested dozens of open-ear headphones and earbuds, and these are the best in 2026",
+      "url": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102",
+      "source": "SoundGuys",
+      "publisher": "SoundGuys",
+      "description": "Stay alert to your surroundings with these top open-ear picks.",
+      "published_utc": "2026-11-28T14:19:22+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102",
+          "source": "SoundGuys",
+          "publisher": "SoundGuys",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-28T14:19:22+00:00",
+          "title": "I’ve tested dozens of open-ear headphones and earbuds, and these are the best in 2026"
+        }
+      ]
+    },
+    {
+      "id": "be75b2d66be17b606e53901b",
+      "topic": "wired",
+      "title": "Myer Audio CKLVX × Soundcheck39 Hydra - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaTBMSnU3Y041ZlJ6Ny1nbkxNZkN3bmsxbGE3c3E5Z1dEQmRLRlQ0RjJ5R3Jtemo4OFN1MWI1R0ppNXlVWU9TLXRVZUZNZWxPVDdzNmFiNTE0VElndGtKRTI3WGhia2RRS21qTHc0bjNvQkNDdzFzMmRibXppU2xtSlBpRmplTzFSd2otR0EzU09mams?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Myer Audio CKLVX × Soundcheck39 Hydra - Reviews Head-Fi.org",
+      "published_utc": "2026-11-28T10:50:34+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaTBMSnU3Y041ZlJ6Ny1nbkxNZkN3bmsxbGE3c3E5Z1dEQmRLRlQ0RjJ5R3Jtemo4OFN1MWI1R0ppNXlVWU9TLXRVZUZNZWxPVDdzNmFiNTE0VElndGtKRTI3WGhia2RRS21qTHc0bjNvQkNDdzFzMmRibXppU2xtSlBpRmplTzFSd2otR0EzU09mams?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:50:34+00:00",
+          "title": "Myer Audio CKLVX × Soundcheck39 Hydra - Reviews - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3660536a80a341ae7d835044",
+      "topic": "wired",
+      "title": "Soranik Voix 3 - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQmhYelVaeXVSZTY5MG1jY3RKalFKaDZNWXhSNUVuRkU1dFNsNGhDMGFXMHNyMmN0UzRFaUpqZ0ZQdDV6dFBRdjRhRnhBc0Z6MVl4VHBQTXY1amZrdGZLeUJoSUtTSDl5VjB6YkRR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Soranik Voix 3 - Reviews Head-Fi.org",
+      "published_utc": "2026-11-27T19:08:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQmhYelVaeXVSZTY5MG1jY3RKalFKaDZNWXhSNUVuRkU1dFNsNGhDMGFXMHNyMmN0UzRFaUpqZ0ZQdDV6dFBRdjRhRnhBc0Z6MVl4VHBQTXY1amZrdGZLeUJoSUtTSDl5VjB6YkRR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:08:38+00:00",
+          "title": "Soranik Voix 3 - Reviews - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d84e61c6ca37c02d99ac46b9",
+      "topic": "wired",
+      "title": "Myer Audio CKLVX × Soundcheck39 Hydra - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTE1pdjFVcmVTV1Qzci1XLXZuNmFTLVFHQlNrYXdYZm16XzNiVUN4MzZaekROOVpxbUhBT2YwdFNWZ0p2ZDMwS012X0w1d2w1VkxESE14ZWpwdHdRV09waUNLcFcwazNWdzc1dTZMbTVLeXpJbWJZOHJsdUd0WmU2TGNvYjFsV2xlaUE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Myer Audio CKLVX × Soundcheck39 Hydra Head-Fi.org",
+      "published_utc": "2026-11-28T10:50:34+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTE1pdjFVcmVTV1Qzci1XLXZuNmFTLVFHQlNrYXdYZm16XzNiVUN4MzZaekROOVpxbUhBT2YwdFNWZ0p2ZDMwS012X0w1d2w1VkxESE14ZWpwdHdRV09waUNLcFcwazNWdzc1dTZMbTVLeXpJbWJZOHJsdUd0WmU2TGNvYjFsV2xlaUE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:50:34+00:00",
+          "title": "Myer Audio CKLVX × Soundcheck39 Hydra - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "9ec7731ccfa39af3e4a5c7aa",
+      "topic": "wired",
+      "title": "Sony HAP S-1 Question - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNlB0cmNRODY5WlZDeXE0bjEyVEJXQU1QN1M1VVNqZ19Uc3F4eXBlX0REUUowdFNHMDRQNFhFaXJKcjJhUWtGdGExVTFMNTdLbXllYmc2QWZSbDhSQkRyaUEtNW9iM0M5OEFPTDZpV2pZNVRUYllBWXl2WmtFQzA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sony HAP S-1 Question Head-Fi.org",
+      "published_utc": "2026-11-27T20:02:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNlB0cmNRODY5WlZDeXE0bjEyVEJXQU1QN1M1VVNqZ19Uc3F4eXBlX0REUUowdFNHMDRQNFhFaXJKcjJhUWtGdGExVTFMNTdLbXllYmc2QWZSbDhSQkRyaUEtNW9iM0M5OEFPTDZpV2pZNVRUYllBWXl2WmtFQzA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:02:29+00:00",
+          "title": "Sony HAP S-1 Question - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "227e1fbb945cabfda58714de",
+      "topic": "wired",
+      "title": "Fiio M11Pro (it glitches...) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3UXN2R1puV2U1UHNPV2JRbExOU3VZZGtuUVUtWXlVUUdtMHVHd0pjekZrUk1MS2kzV2hKYjdDdDh5a3VFM0NGTnhGOXBYOHBtZzRtN2xLQ3gtSHpUMXltOVJlcGhZT3kwNGJZejF1YThGek4wRnc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Fiio M11Pro (it glitches...) Head-Fi.org",
+      "published_utc": "2026-11-27T21:51:56+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3UXN2R1puV2U1UHNPV2JRbExOU3VZZGtuUVUtWXlVUUdtMHVHd0pjekZrUk1MS2kzV2hKYjdDdDh5a3VFM0NGTnhGOXBYOHBtZzRtN2xLQ3gtSHpUMXltOVJlcGhZT3kwNGJZejF1YThGek4wRnc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T21:51:56+00:00",
+          "title": "Fiio M11Pro (it glitches...) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6cab546b9511c3fb3fbd3735",
+      "topic": "wired",
+      "title": "Aur Audio Aehta - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQXVlQmh6NXNvSWhvMTVndElOaTJjSzV0N0tna2tFMWxvMnZTaHpWWHVDdl91akFUV1I1N2czSHJZcUxYZDRCT2J2QVc4ZkZSM2cteWVxUTVXUmhWMF94aGYyckZZM0dqSm1F?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Aur Audio Aehta Head-Fi.org",
+      "published_utc": "2026-11-28T02:31:10+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQXVlQmh6NXNvSWhvMTVndElOaTJjSzV0N0tna2tFMWxvMnZTaHpWWHVDdl91akFUV1I1N2czSHJZcUxYZDRCT2J2QVc4ZkZSM2cteWVxUTVXUmhWMF94aGYyckZZM0dqSm1F?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T02:31:10+00:00",
+          "title": "Aur Audio Aehta - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "875d3ee89dc5315a81f513c6",
+      "topic": "wired",
+      "title": "Sennheiser IE 600 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTUk9wTVhmVnFYSTVzdWt3cEctR0xQNU03V0J3QXFIUl9yaFBVODBaeW9LenVWaExPeDdyM2pOUUwyakVqOEIwRXRuSWI3UHZDSnVuZFN6bWR3dUF1U09jZDNsSkJpNlhRV0NKbUpR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sennheiser IE 600 Head-Fi.org",
+      "published_utc": "2026-11-28T04:07:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTUk9wTVhmVnFYSTVzdWt3cEctR0xQNU03V0J3QXFIUl9yaFBVODBaeW9LenVWaExPeDdyM2pOUUwyakVqOEIwRXRuSWI3UHZDSnVuZFN6bWR3dUF1U09jZDNsSkJpNlhRV0NKbUpR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T04:07:29+00:00",
+          "title": "Sennheiser IE 600 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3b81c6b4ce5ba7ca12772526",
+      "topic": "wired",
+      "title": "Fishy ad on head-fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZWVuUzlhQk1IWWF6QjBRMnhRbEwwR00wWnlCaVpBYXZPSmJNRE5QTkd4Zi1xemN4VGJOTW5LQUczejFyVHEzeEFHbjZna0dpRXIwSHIxSlpPM0w0Mjk5OWhJZmFueDU1R0Jv?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Fishy ad on head-fi Head-Fi.org",
+      "published_utc": "2026-11-27T19:56:18+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZWVuUzlhQk1IWWF6QjBRMnhRbEwwR00wWnlCaVpBYXZPSmJNRE5QTkd4Zi1xemN4VGJOTW5LQUczejFyVHEzeEFHbjZna0dpRXIwSHIxSlpPM0w0Mjk5OWhJZmFueDU1R0Jv?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:56:18+00:00",
+          "title": "Fishy ad on head-fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "85f6e7d433863de93384a1f5",
+      "topic": "wired",
+      "title": "ZMF Boken Open Amboyna Burl Custom - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWRTQzdoQ0VIYVU1Vzd1U2otWnM2NGZGeXNFeW9MeEc3Qjl3RF9vTGV6d0Jkd3l1RHN3c1ZSakFtQmtvOFVIdUtQaFdhNXpUOXNkaVZJQW5lVV9kZjNncXdZRWJhQ2M2RnZVVEVWVVNnWkxjY0Y1eXRGUGtLOC1JZjNWQWc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZMF Boken Open Amboyna Burl Custom Head-Fi.org",
+      "published_utc": "2026-11-27T15:56:04+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWRTQzdoQ0VIYVU1Vzd1U2otWnM2NGZGeXNFeW9MeEc3Qjl3RF9vTGV6d0Jkd3l1RHN3c1ZSakFtQmtvOFVIdUtQaFdhNXpUOXNkaVZJQW5lVV9kZjNncXdZRWJhQ2M2RnZVVEVWVVNnWkxjY0Y1eXRGUGtLOC1JZjNWQWc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:56:04+00:00",
+          "title": "ZMF Boken Open Amboyna Burl Custom - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0ee838b228eaba7ab4c68654",
+      "topic": "wired",
+      "title": "Tung Sol code decoder needed - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XUi0tSW5keldaQUhPTG5TcWN6cEluMEFBQzZVTHR6SlRCRm8tallETXlLemQ5LTVBbjBZOFhuSzF5WFZxMGJOZmJoYUlpZS1SaFpUbjhDS2J4RWUwZGthUER6eUFkQjlGMGRsdWJ4TXBSYTByZVFlZUZOS3NKRms?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Tung Sol code decoder needed Head-Fi.org",
+      "published_utc": "2026-11-27T17:00:30+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XUi0tSW5keldaQUhPTG5TcWN6cEluMEFBQzZVTHR6SlRCRm8tallETXlLemQ5LTVBbjBZOFhuSzF5WFZxMGJOZmJoYUlpZS1SaFpUbjhDS2J4RWUwZGthUER6eUFkQjlGMGRsdWJ4TXBSYTByZVFlZUZOS3NKRms?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:00:30+00:00",
+          "title": "Tung Sol code decoder needed - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "379de7bab0d674539c7cd131",
+      "topic": "wired",
+      "title": "Beats Studio Pro - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVWpJV182N1RpN2s4aTRCMG5XMEdoVTBLY3B0ZV9Vby1SUzQ3a2JRdHNwaUpRUjZ0MFZWY3hFMGdiRTBibDNoZDNHYnowTjNzbk5mSElxWXVXUGtqczQxblNpMGhnajctVGFhaQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Beats Studio Pro Head-Fi.org",
+      "published_utc": "2026-11-27T17:08:23+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVWpJV182N1RpN2s4aTRCMG5XMEdoVTBLY3B0ZV9Vby1SUzQ3a2JRdHNwaUpRUjZ0MFZWY3hFMGdiRTBibDNoZDNHYnowTjNzbk5mSElxWXVXUGtqczQxblNpMGhnajctVGFhaQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:08:23+00:00",
+          "title": "Beats Studio Pro - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "5a10ac447135822202114567",
+      "topic": "wired",
+      "title": "ZMF Aeolus Cocobolo (overrun/Bstock Unit) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlpMQVJhVElhS0p6RGlmUnNLSkpNbkRWbWxPVFFfS1YxV28zRVZ0NUZoNkpCQ0ptU0VLcWVVcEtsdnN6bm1YMzVHNnRZV2NXMlZZN1hLb2JUdDBYVllrMDJ6Y2xRNFh4bHJoMFc4OWZPOVEyb2NvME16Mm1XUnBZQWhSdk5oTWs4Z3U4?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZMF Aeolus Cocobolo (overrun/Bstock Unit) Head-Fi.org",
+      "published_utc": "2026-11-27T15:56:03+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlpMQVJhVElhS0p6RGlmUnNLSkpNbkRWbWxPVFFfS1YxV28zRVZ0NUZoNkpCQ0ptU0VLcWVVcEtsdnN6bm1YMzVHNnRZV2NXMlZZN1hLb2JUdDBYVllrMDJ6Y2xRNFh4bHJoMFc4OWZPOVEyb2NvME16Mm1XUnBZQWhSdk5oTWs4Z3U4?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:56:03+00:00",
+          "title": "ZMF Aeolus Cocobolo (overrun/Bstock Unit) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "88fa79e93901d6bcef0a1f89",
+      "topic": "wired",
+      "title": "Mysticraft Hex for PMG APX SE - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MQ05xSFNqWjBDVldBWjlaakp1UG9FdnFpZnlMZUg0QlNFWGxVVXdva3JfMWlIS3RQTWNiNGxPblZzRlhCYV9ORHAtbTNFUUc1S29kVHE4WGJqdktBQXpqUmllWDB4dVg5WmR6aVpPT0ZpcDhHWk12Wm02Sko2Zw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Mysticraft Hex for PMG APX SE Head-Fi.org",
+      "published_utc": "2026-11-28T10:11:33+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MQ05xSFNqWjBDVldBWjlaakp1UG9FdnFpZnlMZUg0QlNFWGxVVXdva3JfMWlIS3RQTWNiNGxPblZzRlhCYV9ORHAtbTNFUUc1S29kVHE4WGJqdktBQXpqUmllWDB4dVg5WmR6aVpPT0ZpcDhHWk12Wm02Sko2Zw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:11:33+00:00",
+          "title": "Mysticraft Hex for PMG APX SE - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c86b88203faed746dad1961d",
+      "topic": "wired",
+      "title": "aaronthenry - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wRjlnQ3g2eE5yb3FhTWZPZmRuYW1jNlZsYmN3cDZ4VzZHZ2hma3pMU0FYUzlfY29wQ1lKMHdZWndpUDUtQmtVN0lmaVVGdGd1LWNTNHFCdXRJOERaNGpZdA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "aaronthenry Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wRjlnQ3g2eE5yb3FhTWZPZmRuYW1jNlZsYmN3cDZ4VzZHZ2hma3pMU0FYUzlfY29wQ1lKMHdZWndpUDUtQmtVN0lmaVVGdGd1LWNTNHFCdXRJOERaNGpZdA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "aaronthenry - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c479577f6deac8e65bc6d8b9",
+      "topic": "wired",
+      "title": "nyjndallas - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fN3V2eExVTjdBMGZkX2RpOFYtZk45Z0hVb3cxOUpDeGxVU2dxVVRkWFRwTW9TNV9WNVBvSHR2NW9QMk8wQ1V3eTFmRkdRZUYtbDI2NnVPMllJUkJvWGZn?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "nyjndallas Head-Fi.org",
+      "published_utc": "2026-11-27T22:55:53+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fN3V2eExVTjdBMGZkX2RpOFYtZk45Z0hVb3cxOUpDeGxVU2dxVVRkWFRwTW9TNV9WNVBvSHR2NW9QMk8wQ1V3eTFmRkdRZUYtbDI2NnVPMllJUkJvWGZn?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:55:53+00:00",
+          "title": "nyjndallas - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "131834a63a2c3a78a299871a",
+      "topic": "wired",
+      "title": "xenonauth9k - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VNFRHQ0YwNkJTOGd2V3NZc2dRelUtMVVFSjUwQjZVejNUUmhPRl9aN1pKNFg3YWdMSEhWZWpPMEtZY0dFbGZEQVpjU2ZIZUk2eGxYZjcxUnNLTTFIbGdWWA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "xenonauth9k Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:24+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VNFRHQ0YwNkJTOGd2V3NZc2dRelUtMVVFSjUwQjZVejNUUmhPRl9aN1pKNFg3YWdMSEhWZWpPMEtZY0dFbGZEQVpjU2ZIZUk2eGxYZjcxUnNLTTFIbGdWWA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:24+00:00",
+          "title": "xenonauth9k - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b4605fcd2086bf7bbf192f3f",
+      "topic": "wired",
+      "title": "BobsterTwo - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tMi1QenhfQUZEendqMl9wN2FDdFZyQmFTTVJUZVBYWXV2NC05SlBIekZpZ0xLOUc4WmhhUElLekhuSW5iT3E3TFNJbXNmb3NXRG9pZVZsOXBqdmcyTC1j?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "BobsterTwo Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tMi1QenhfQUZEendqMl9wN2FDdFZyQmFTTVJUZVBYWXV2NC05SlBIekZpZ0xLOUc4WmhhUElLekhuSW5iT3E3TFNJbXNmb3NXRG9pZVZsOXBqdmcyTC1j?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "BobsterTwo - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b62832c8c9e26c8cf163152d",
+      "topic": "wired",
+      "title": "MattDore - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUDlWOER0UUhjdUJyUnBzV2RfVHllenBRa2lTVnNSNU5TYnhJWWJNZzZjeTJfa3NBSXBvZkd3Q1dvNGk2V1RNRG8wZ2ZvRm9HY2MzUXBqNGt2a09B?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "MattDore Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:28+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUDlWOER0UUhjdUJyUnBzV2RfVHllenBRa2lTVnNSNU5TYnhJWWJNZzZjeTJfa3NBSXBvZkd3Q1dvNGk2V1RNRG8wZ2ZvRm9HY2MzUXBqNGt2a09B?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:28+00:00",
+          "title": "MattDore - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "85ce00f78641347307083432",
+      "topic": "wired",
+      "title": "alvarojmejias - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQnUwWHF0c0NYMTZpLTlpc2pmZ1FMQkpZLVdqQ0RyVkNoNkRCb2ZZV05yM2RmRUE2S2I0TF84djNqMWltWmlBMnNOVS1hUVRSbGN2ZTdJM3N3cTNYSHRUR3Nlaw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "alvarojmejias Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:30+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQnUwWHF0c0NYMTZpLTlpc2pmZ1FMQkpZLVdqQ0RyVkNoNkRCb2ZZV05yM2RmRUE2S2I0TF84djNqMWltWmlBMnNOVS1hUVRSbGN2ZTdJM3N3cTNYSHRUR3Nlaw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:30+00:00",
+          "title": "alvarojmejias - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7bb00caf070a77815c0bf171",
+      "topic": "wired",
+      "title": "magbjo - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56NGdranN6ak5wWVpHd2dhY0QzZWhZX2VaRXdQc0hrTDNNZDJtZnJ5dmVTSWYzeWRWUkkxTHdleDk5emNxTC1KeU1wallLVmd5Nm14cm55SDg4UQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "magbjo Head-Fi.org",
+      "published_utc": "2026-11-27T22:55:52+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56NGdranN6ak5wWVpHd2dhY0QzZWhZX2VaRXdQc0hrTDNNZDJtZnJ5dmVTSWYzeWRWUkkxTHdleDk5emNxTC1KeU1wallLVmd5Nm14cm55SDg4UQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:55:52+00:00",
+          "title": "magbjo - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ae8cd8c96c43795bfdfdf01f",
+      "topic": "wired",
+      "title": "iliaspap - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JQlhVbVVxZG9nRWNwZHdId2JLak8zTXplV2l3RFRQbkFCUzkydXk0RWw0UnNHeXBzSVY5bi1xLURCYlpPVFZXWkszR0d6Sk93bEk1NUpPSF9BZ2lY?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iliaspap Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:32+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JQlhVbVVxZG9nRWNwZHdId2JLak8zTXplV2l3RFRQbkFCUzkydXk0RWw0UnNHeXBzSVY5bi1xLURCYlpPVFZXWkszR0d6Sk93bEk1NUpPSF9BZ2lY?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:32+00:00",
+          "title": "iliaspap - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "98289b0667ff4bfe889d85ae",
+      "topic": "wired",
+      "title": "kd8705 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ncUpTUWxCNjBHcnhPU0hKc2NkNnRNakJCR0stVVpaTXlwZFFOaTJPTm1nYVA3X2FleW1tTmxGNlNxUC1ONEVKTEJ0bVRrMVRvel9oU3c2ekpvQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "kd8705 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:30+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ncUpTUWxCNjBHcnhPU0hKc2NkNnRNakJCR0stVVpaTXlwZFFOaTJPTm1nYVA3X2FleW1tTmxGNlNxUC1ONEVKTEJ0bVRrMVRvel9oU3c2ekpvQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:30+00:00",
+          "title": "kd8705 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "df159b7ac05ecb02c4a8c099",
+      "topic": "wired",
+      "title": "Portuga - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZTjJUeGNSSWZMajB5djE2TkZWVGQyVUxkZmlXTmJVTDJnVk5aQUdiaTM4R0s2X1Z4SlhDTWZzYmo0YTh2UUZNRHlEQVk0QVhPdjZjSmZDblFmZVU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Portuga Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:34+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZTjJUeGNSSWZMajB5djE2TkZWVGQyVUxkZmlXTmJVTDJnVk5aQUdiaTM4R0s2X1Z4SlhDTWZzYmo0YTh2UUZNRHlEQVk0QVhPdjZjSmZDblFmZVU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:34+00:00",
+          "title": "Portuga - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d343f711cdc522c3fbddedb5",
+      "topic": "wired",
+      "title": "charliessoftkiwis - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01dEpWUmpGY0FkUHBPb0RBMV9qU1J5RHotaDM4VXBHMWxxT0Y0Z0M2X2Rvb0M4Vmk5b0stTmhUWGgway10akVxSnJHNGtvbm04TTJMeUJDaEZJRERJX1d3OUpfZVl4TXQ3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "charliessoftkiwis Head-Fi.org",
+      "published_utc": "2026-11-27T22:55:53+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01dEpWUmpGY0FkUHBPb0RBMV9qU1J5RHotaDM4VXBHMWxxT0Y0Z0M2X2Rvb0M4Vmk5b0stTmhUWGgway10akVxSnJHNGtvbm04TTJMeUJDaEZJRERJX1d3OUpfZVl4TXQ3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:55:53+00:00",
+          "title": "charliessoftkiwis - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "5746cf292b53170a0738402f",
+      "topic": "wired",
+      "title": "MuvLuv - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVXlxQkFCMkw3UzJTeWZoeWlkZTMyN3dSRTc4TjVnZ1A0cHEwQVlQd2RFRThOdW9qU0JJOU1lcnlJbC0ydW0xQ2RwZER6VkZXTmQ1ekxtY1NOQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "MuvLuv Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:26+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVXlxQkFCMkw3UzJTeWZoeWlkZTMyN3dSRTc4TjVnZ1A0cHEwQVlQd2RFRThOdW9qU0JJOU1lcnlJbC0ydW0xQ2RwZER6VkZXTmQ1ekxtY1NOQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:26+00:00",
+          "title": "MuvLuv - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "daeb575a05377a145dcccbd9",
+      "topic": "wired",
+      "title": "balazsaaaa - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UdmdyQjVTY0dGODhEYUZRZGVEVENtX0tRZFdPUE5pMTNNanJPZWN6UkxSN1V4SkdtR1doSVdwQWdPVFRYWHJRVVRtZG1pSEs5clFhd2dfSFl0QnlUS2RB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "balazsaaaa Head-Fi.org",
+      "published_utc": "2026-11-27T22:55:52+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UdmdyQjVTY0dGODhEYUZRZGVEVENtX0tRZFdPUE5pMTNNanJPZWN6UkxSN1V4SkdtR1doSVdwQWdPVFRYWHJRVVRtZG1pSEs5clFhd2dfSFl0QnlUS2RB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:55:52+00:00",
+          "title": "balazsaaaa - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4c34bbe523ed63723d774255",
+      "topic": "wired",
+      "title": "broskii27 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wMGJWV041ang3Z1lVS2pTNUhib0ZCOUpNQlI5Wm5DdUczY1IzNWRjNFppeEM1THRFSkpYaVpjSEZlOHBwQXgwTVhOLWw5VmNWc3dTTFRMbGdDSE8tb0E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "broskii27 Head-Fi.org",
+      "published_utc": "2026-11-27T22:55:53+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wMGJWV041ang3Z1lVS2pTNUhib0ZCOUpNQlI5Wm5DdUczY1IzNWRjNFppeEM1THRFSkpYaVpjSEZlOHBwQXgwTVhOLWw5VmNWc3dTTFRMbGdDSE8tb0E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:55:53+00:00",
+          "title": "broskii27 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "80be7610cc73a825b8a66f19",
+      "topic": "wired",
+      "title": "ChristoN922 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQV1F2eHZkLTJlV1RhTDFMSTZvc0lVcTlfdVhzaDExV3RESEtNQjM0dE9MLVFSc3hoU2pveUlrM1dhXzFSaFFrbmZ2UGkyUFFmRTEwazRHZFBBajdxYURhVA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ChristoN922 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:30+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQV1F2eHZkLTJlV1RhTDFMSTZvc0lVcTlfdVhzaDExV3RESEtNQjM0dE9MLVFSc3hoU2pveUlrM1dhXzFSaFFrbmZ2UGkyUFFmRTEwazRHZFBBajdxYURhVA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:30+00:00",
+          "title": "ChristoN922 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "79d3e59357cae28fb5b8d8c7",
+      "topic": "wired",
+      "title": "Sid1618 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YWp0UWlzSF93bjhpbDRsOHJpU1h6ZnpPM2Fqb2xnR19yNUlCVUVld3lqclZGeG40SWZKaWtKMTJGQlJIMHV0Q2oxa2o0dGR4bjFsaXFWdTcxN3c?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sid1618 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YWp0UWlzSF93bjhpbDRsOHJpU1h6ZnpPM2Fqb2xnR19yNUlCVUVld3lqclZGeG40SWZKaWtKMTJGQlJIMHV0Q2oxa2o0dGR4bjFsaXFWdTcxN3c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "Sid1618 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ba401dbf369ea7c1bf799812",
+      "topic": "wired",
+      "title": "YOUICHI SAIJO - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90NzZfVEhJVElDVnlPMzF6TV9wZzJDU0VjRmFUTk8zUHhKMDZsbnMzemNJQTJLN3pQQ19sNkhRdTF5LXNzb1QzYkNFQVNWc3RSWk41N3hMdjN5NldmRnB6SmM2NA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "YOUICHI SAIJO Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:33+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90NzZfVEhJVElDVnlPMzF6TV9wZzJDU0VjRmFUTk8zUHhKMDZsbnMzemNJQTJLN3pQQ19sNkhRdTF5LXNzb1QzYkNFQVNWc3RSWk41N3hMdjN5NldmRnB6SmM2NA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:33+00:00",
+          "title": "YOUICHI SAIJO - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b487776198424fb6b5e0d53a",
+      "topic": "wired",
+      "title": "a5hthayer - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CbHRVSVBMZVlvOE5YZEtndlFLRmphcGU5MmZfYVhib3RjZ2ZjTFFIeTRKSUI0STRzaGdacHdvMks3SThSNmY1VS1jSUVKbTBFYjFSTUI1ZUkydTNnV3c?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "a5hthayer Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CbHRVSVBMZVlvOE5YZEtndlFLRmphcGU5MmZfYVhib3RjZ2ZjTFFIeTRKSUI0STRzaGdacHdvMks3SThSNmY1VS1jSUVKbTBFYjFSTUI1ZUkydTNnV3c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "a5hthayer - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "04ee4c4baee1820477f472e9",
+      "topic": "wired",
+      "title": "ashrafakon - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NW5NOS13dmMyVjZIdVFtTzY2VUpib05LOHM5R1ZpZlpGRF95dldFX3k1dFRIWklLcEhfbkhzLXJaSm1NNHBZVXphaVZzS2JzTHBWOW9vaUl4aDVkbi1J?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ashrafakon Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NW5NOS13dmMyVjZIdVFtTzY2VUpib05LOHM5R1ZpZlpGRF95dldFX3k1dFRIWklLcEhfbkhzLXJaSm1NNHBZVXphaVZzS2JzTHBWOW9vaUl4aDVkbi1J?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:25+00:00",
+          "title": "ashrafakon - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a2d86bd830afc624fbb5a9a9",
+      "topic": "wired",
+      "title": "Caelumii - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qTURyb0FYbkpSLUdDMHphLU8yNHRHa2NqaXFFVUV5TzVuRUVxN3h4bkZtNEQ3TzV1ZjRPQVlPQXZZUVlFY05sZ1F6WnczUjlIaTZoSnI1SGNNZWM1?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Caelumii Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qTURyb0FYbkpSLUdDMHphLU8yNHRHa2NqaXFFVUV5TzVuRUVxN3h4bkZtNEQ3TzV1ZjRPQVlPQXZZUVlFY05sZ1F6WnczUjlIaTZoSnI1SGNNZWM1?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "Caelumii - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2a7bca21cd6d4932cfaacade",
+      "topic": "wired",
+      "title": "G Schiller - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5idTRRVzFMWGdzdVpyX3F2Z3ZueEMzeFBnWVRDTVJPZ2wzZXVKY3JDY1B4R3NKdE1BX29ZVEtfMG1QTlVQNHBmOHJ4SXpMOGlzX3AzTFc0eThuQVlLb0FN?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "G Schiller Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:28+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5idTRRVzFMWGdzdVpyX3F2Z3ZueEMzeFBnWVRDTVJPZ2wzZXVKY3JDY1B4R3NKdE1BX29ZVEtfMG1QTlVQNHBmOHJ4SXpMOGlzX3AzTFc0eThuQVlLb0FN?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:28+00:00",
+          "title": "G Schiller - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "918d99e667fc493ab053a117",
+      "topic": "wired",
+      "title": "Max78 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4Y1pRMUZ1SFpPaEhvMF9QLW42eTRWbDZLVTRBRGtTWGw2VFpzRWw0eXFDZXFyS2lzbmJsdFNYQ3VuVFVyY1FlMnl4OHVGZjRDX1RRMDhRNTE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Max78 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4Y1pRMUZ1SFpPaEhvMF9QLW42eTRWbDZLVTRBRGtTWGw2VFpzRWw0eXFDZXFyS2lzbmJsdFNYQ3VuVFVyY1FlMnl4OHVGZjRDX1RRMDhRNTE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:25+00:00",
+          "title": "Max78 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "db5897a5c10106c8b43658e9",
+      "topic": "wired",
+      "title": "windblum - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNW5JSUpBdEtVVlBfVXBHS1ZFTFFmbWVwa2Q1cjg4Y19nbG55Vzc2bHNMd1QtZS1NaVkwaDZnMV9XRGVGNFY4QkdYZ1FnVHhfaWJLaW52T252dEFU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "windblum Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:36+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNW5JSUpBdEtVVlBfVXBHS1ZFTFFmbWVwa2Q1cjg4Y19nbG55Vzc2bHNMd1QtZS1NaVkwaDZnMV9XRGVGNFY4QkdYZ1FnVHhfaWJLaW52T252dEFU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:36+00:00",
+          "title": "windblum - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a7ffba3d15f511af74a90b80",
+      "topic": "wired",
+      "title": "Solenite - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50S0k1VUxSZFFZVm9UR1RmVzNCSEttRDhHd1p2SXhOQWYwQkF1T2V1NXZqbnJiTlFWRUVwckRsd29hdzR2UUFka25JSVQ5TFlndEdKaUQ3ckE4a1dO?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Solenite Head-Fi.org",
+      "published_utc": "2026-11-27T22:55:52+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50S0k1VUxSZFFZVm9UR1RmVzNCSEttRDhHd1p2SXhOQWYwQkF1T2V1NXZqbnJiTlFWRUVwckRsd29hdzR2UUFka25JSVQ5TFlndEdKaUQ3ckE4a1dO?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:55:52+00:00",
+          "title": "Solenite - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0eddf5c67d8d8d3aa1e661d5",
+      "topic": "wired",
+      "title": "jne100 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VTDlKU1pUejZKbnMwY3UxaWlvWWt2UnZkRHBYZnhkZDNNcENOVEhNQ1BUMmphbmxiUG9jMkhId1JrUjVTSV9NSFlab1BQQjRWblhlSjRMcVQ2Zw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "jne100 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:32+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VTDlKU1pUejZKbnMwY3UxaWlvWWt2UnZkRHBYZnhkZDNNcENOVEhNQ1BUMmphbmxiUG9jMkhId1JrUjVTSV9NSFlab1BQQjRWblhlSjRMcVQ2Zw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:32+00:00",
+          "title": "jne100 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1f4c93a0d1131b3134095bb1",
+      "topic": "wired",
+      "title": "JarzynaB - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LYlVKRE1NMFJ0UWZGQVFPZXNpalcyeU1TMVdJcHg2NVh2bGctYW1nTmJPdmJqTlhfbHgybGdjQ0p3eDgzaHhnUlhLc052dUFGeE02QThaV2lxZUlC?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "JarzynaB Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:27+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LYlVKRE1NMFJ0UWZGQVFPZXNpalcyeU1TMVdJcHg2NVh2bGctYW1nTmJPdmJqTlhfbHgybGdjQ0p3eDgzaHhnUlhLc052dUFGeE02QThaV2lxZUlC?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:27+00:00",
+          "title": "JarzynaB - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6fe9a3833297476eb9d6ed15",
+      "topic": "wired",
+      "title": "muza2026 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yN19pbTFJR1NCaUh5NFdlTDFpNW9zdTZSWWtMN0ZmTDhqbXpHRWhhNVNUZURCWXBmTVFZTmxOZDRMQmV5ZkYwUTVhQTN6SmlhN0ozWllycl90RzZt?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "muza2026 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yN19pbTFJR1NCaUh5NFdlTDFpNW9zdTZSWWtMN0ZmTDhqbXpHRWhhNVNUZURCWXBmTVFZTmxOZDRMQmV5ZkYwUTVhQTN6SmlhN0ozWllycl90RzZt?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:35+00:00",
+          "title": "muza2026 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "48fe96afe9adf35c6edb7d36",
+      "topic": "wired",
+      "title": "Zoomstuh - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOGpxc0tQTXFncl9YeTh5amx3NjkxNHZBdHZvTFM1VVpBdUEzaTNjb0N4cVVzM3c3Z2hFMm41NHE2UHNYTmV0QmRKbmgzMWFHd185WWJjZmgwekFq?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Zoomstuh Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:27+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOGpxc0tQTXFncl9YeTh5amx3NjkxNHZBdHZvTFM1VVpBdUEzaTNjb0N4cVVzM3c3Z2hFMm41NHE2UHNYTmV0QmRKbmgzMWFHd185WWJjZmgwekFq?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:27+00:00",
+          "title": "Zoomstuh - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e225187132075e0c892e428a",
+      "topic": "wired",
+      "title": "TimQueenPhotos - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wclVrY0pCcHlzT0otbmcwVVAzMUNla0VxbkY2WUp2TDJuWnpUVjBTYlpqUnllUEp3Q3BIUmx5UkZtZ0tnOUM5ZFVqSzIxczBkejRsYmdUWGRMc1g5MDcwRWV3TFM?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "TimQueenPhotos Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:28+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wclVrY0pCcHlzT0otbmcwVVAzMUNla0VxbkY2WUp2TDJuWnpUVjBTYlpqUnllUEp3Q3BIUmx5UkZtZ0tnOUM5ZFVqSzIxczBkejRsYmdUWGRMc1g5MDcwRWV3TFM?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:28+00:00",
+          "title": "TimQueenPhotos - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c67c7688a28aeeb48b8bf034",
+      "topic": "wired",
+      "title": "skyneymar96978 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00M1d4ODBMa2R5Y0JLVnVqenNmT1JNbTF6RW95Sk9IWkxOVjNUZnhXRlYzbzNoUmJkVjFDdlpwaF9OVzFGUEJkRkpjODRyTlJhR0JaNjU1QUZldHZFWXl0eHdETlg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "skyneymar96978 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:27+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00M1d4ODBMa2R5Y0JLVnVqenNmT1JNbTF6RW95Sk9IWkxOVjNUZnhXRlYzbzNoUmJkVjFDdlpwaF9OVzFGUEJkRkpjODRyTlJhR0JaNjU1QUZldHZFWXl0eHdETlg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:27+00:00",
+          "title": "skyneymar96978 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1c4e924dca7f5dee845165de",
+      "topic": "wired",
+      "title": "huczek92 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiSEc5UXBPTWoyWTRiTUZqTnNuZkc0N1V0dUg0MGxfVl9WbWdTZFBDeVppNnl1Z3pEaTBqVGpQQkVTa0VfMGFFUnVaNlR6U0I1NXRNSHFNYUZjQ1cw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "huczek92 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiSEc5UXBPTWoyWTRiTUZqTnNuZkc0N1V0dUg0MGxfVl9WbWdTZFBDeVppNnl1Z3pEaTBqVGpQQkVTa0VfMGFFUnVaNlR6U0I1NXRNSHFNYUZjQ1cw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:25+00:00",
+          "title": "huczek92 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c1062f5267fb9eb97428a139",
+      "topic": "wired",
+      "title": "Helenchen900 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Rb2pkY1kzdTdQWXg3NlNwVVZ3RjZWMTdjcms4TGVHbzA2cW5IRFFPcEppR1hEYWRFWWk2eFZOZDhCdDNtNUk1ZXpDckUtVjBvYzNDWUIwaVpNdlNjRGpkcmt3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Helenchen900 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Rb2pkY1kzdTdQWXg3NlNwVVZ3RjZWMTdjcms4TGVHbzA2cW5IRFFPcEppR1hEYWRFWWk2eFZOZDhCdDNtNUk1ZXpDckUtVjBvYzNDWUIwaVpNdlNjRGpkcmt3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "Helenchen900 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0684d5c714a0eb1bd3f7d89b",
+      "topic": "wired",
+      "title": "Kunesp - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JdFlIWHYyWkdtaml2ZE5jZ0l4OGE1TG8zZXFmbGNhMFJtdTBvaGQ1dXNxRHVEOGZwczNhUnBsZlNhZkZ5eTFXTHhSd25zaERVU2JzOUdMN1d4Zw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Kunesp Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:24+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JdFlIWHYyWkdtaml2ZE5jZ0l4OGE1TG8zZXFmbGNhMFJtdTBvaGQ1dXNxRHVEOGZwczNhUnBsZlNhZkZ5eTFXTHhSd25zaERVU2JzOUdMN1d4Zw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:24+00:00",
+          "title": "Kunesp - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "56c8f5a022a9eb1954cbf5e2",
+      "topic": "wired",
+      "title": "alohahehe - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aSlN4RFNhZ2tqNWpfZ1BESnpCYVVxQXR5c0pqdEhTemVLYzVlaXpFcTZGSEJNd01iNHBvWmpHODR3eXhTYnpQT2dBV2dNN2RtZ29HOFI5dkh0SWtGLXc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "alohahehe Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aSlN4RFNhZ2tqNWpfZ1BESnpCYVVxQXR5c0pqdEhTemVLYzVlaXpFcTZGSEJNd01iNHBvWmpHODR3eXhTYnpQT2dBV2dNN2RtZ29HOFI5dkh0SWtGLXc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "alohahehe - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3b9b5296b2f47ce1e05b4652",
+      "topic": "wired",
+      "title": "jhkss90 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZkFRd3ptVkRKckl1SnVrS3JTQ01kVkVCMFVrbWtWR1FacTFFT21kVF9oX0lWVEpiV0stS3lpUGEyT2ZTMUlGT3o2T1RIcjlPdUZfTDRCYW9rNG8?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "jhkss90 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:31+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZkFRd3ptVkRKckl1SnVrS3JTQ01kVkVCMFVrbWtWR1FacTFFT21kVF9oX0lWVEpiV0stS3lpUGEyT2ZTMUlGT3o2T1RIcjlPdUZfTDRCYW9rNG8?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:31+00:00",
+          "title": "jhkss90 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "468772b3f51a95ea863fbc47",
+      "topic": "wired",
+      "title": "miro7274 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2ZFh5MmEtWnJtWHUwa0Q2RTFHUFFHaVJTUURkcnZaYmNLaFJBaTJ3Q1pLSzN1aVMxd0RhcmYyRVM0VzFTaUVlcEsyZGxTWTd4MEFDRXljQWZNZjZG?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "miro7274 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2ZFh5MmEtWnJtWHUwa0Q2RTFHUFFHaVJTUURkcnZaYmNLaFJBaTJ3Q1pLSzN1aVMxd0RhcmYyRVM0VzFTaUVlcEsyZGxTWTd4MEFDRXljQWZNZjZG?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "miro7274 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "24e2dd72b55b66ab5dc1064e",
+      "topic": "wired",
+      "title": "ckrug1124 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YZFVXTmpZcWc5eC05eldjeGNZLXlobG91NXRkTDFZTHg5MUlZTFEzT0FXdFBhVU5ZS2x0VzVMQXA2QjduMV96ZmRuQlY5a2d0ZzR5MkRURTVFR1FwQ1E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ckrug1124 Head-Fi.org",
+      "published_utc": "2026-11-27T22:56:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YZFVXTmpZcWc5eC05eldjeGNZLXlobG91NXRkTDFZTHg5MUlZTFEzT0FXdFBhVU5ZS2x0VzVMQXA2QjduMV96ZmRuQlY5a2d0ZzR5MkRURTVFR1FwQ1E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:56:29+00:00",
+          "title": "ckrug1124 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "159239df7b80d94f8cd07d17",
+      "topic": "tws",
+      "title": "Clip-On Comfort Meets Galaxy Ecosystem: 3 Smart Tricks for the New Galaxy Buds - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNkJJaWV2N1VPWEViRDJlS1JCYzB2SEtHQ1RsaWtlMkR2V1o0TkJSSnIzak54VEJCRVlNZGhlUlVzZWRPRWNxbzBMampSYl8xeTk0UTFENVRmYV9xQ3NNazczZW5Gd2xFTk1xakRJTmFMR1hZbi1nVGRCaG5yNmJIdjZaZ2JfY1J3UEVvaGVRYzlyTUdmRXdnNmd3aHNJTE9MVkIwV3Vkd1VMZEVaeEFScUxtbXhLMFhEbjBLeHk0djJ3bUp5S2MwS3RkbnI0NzB3M1hsdTlIOXZWMDg2UnZ6WDl5XzBraDdmeWxUanNGNA?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Clip-On Comfort Meets Galaxy Ecosystem: 3 Smart Tricks for the New Galaxy Buds samsung.com",
+      "published_utc": "2026-11-28T12:31:49+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNkJJaWV2N1VPWEViRDJlS1JCYzB2SEtHQ1RsaWtlMkR2V1o0TkJSSnIzak54VEJCRVlNZGhlUlVzZWRPRWNxbzBMampSYl8xeTk0UTFENVRmYV9xQ3NNazczZW5Gd2xFTk1xakRJTmFMR1hZbi1nVGRCaG5yNmJIdjZaZ2JfY1J3UEVvaGVRYzlyTUdmRXdnNmd3aHNJTE9MVkIwV3Vkd1VMZEVaeEFScUxtbXhLMFhEbjBLeHk0djJ3bUp5S2MwS3RkbnI0NzB3M1hsdTlIOXZWMDg2UnZ6WDl5XzBraDdmeWxUanNGNA?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T12:31:49+00:00",
+          "title": "Clip-On Comfort Meets Galaxy Ecosystem: 3 Smart Tricks for the New Galaxy Buds - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "001a348f066f391c05b39a2b",
+      "topic": "tws",
+      "title": "I finally switched from Google Authenticator to Ente Auth, and I wish I'd done it sooner - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLU1fN3FxQWJYa3N6Qm9ZWWYzTDRXSXNIV3loNXFJbDJGeUY4VjBMbC1YelE3ckxmaVlJS2FXZU1XYmlTYUNZaVc5NmRYVXlLaktaMkhWV3dVMGl5MTUwZWJNaGJOX0ctZGJ3N1J4TGZIX0dYQ0s1ZFdyN3JJMmhkMg?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "I finally switched from Google Authenticator to Ente Auth, and I wish I'd done it sooner Android Authority",
+      "published_utc": "2026-11-28T11:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLU1fN3FxQWJYa3N6Qm9ZWWYzTDRXSXNIV3loNXFJbDJGeUY4VjBMbC1YelE3ckxmaVlJS2FXZU1XYmlTYUNZaVc5NmRYVXlLaktaMkhWV3dVMGl5MTUwZWJNaGJOX0ctZGJ3N1J4TGZIX0dYQ0s1ZFdyN3JJMmhkMg?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T11:00:00+00:00",
+          "title": "I finally switched from Google Authenticator to Ente Auth, and I wish I'd done it sooner - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "14e300bf98e3c1e12f14864a",
+      "topic": "tws",
+      "title": "XREAL AURA review: Is Android XR really worth it? - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UUmVZcU11ZWJ5bkY4RHBxZWg1VS1CeWdBOTJjUjBORWdxaE5Hb3BNN3N3THZwQmZfQlNNU1NJaUIwMVMwdkp4RW0yZFlkOFZpdHFPb0xmbnhDOC0xOGp4ZWY0SkRfejhyZlRF?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "XREAL AURA review: Is Android XR really worth it? Android Authority",
+      "published_utc": "2026-11-28T11:30:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UUmVZcU11ZWJ5bkY4RHBxZWg1VS1CeWdBOTJjUjBORWdxaE5Hb3BNN3N3THZwQmZfQlNNU1NJaUIwMVMwdkp4RW0yZFlkOFZpdHFPb0xmbnhDOC0xOGp4ZWY0SkRfejhyZlRF?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T11:30:00+00:00",
+          "title": "XREAL AURA review: Is Android XR really worth it? - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "aa840d7176168814b027d081",
+      "topic": "tws",
+      "title": "General technology - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYbVdicngyRzBETXhKNk0yZU9xTlJTRi1BTElKOFYxNWxPZEtTZ0dPeXNQcWlrVlhMd0VtVjdfdVF5QXhlR0hydlBBS2xUNHBydV9GNE1aWQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "General technology Android Authority",
+      "published_utc": "2026-11-28T12:12:41+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYbVdicngyRzBETXhKNk0yZU9xTlJTRi1BTElKOFYxNWxPZEtTZ0dPeXNQcWlrVlhMd0VtVjdfdVF5QXhlR0hydlBBS2xUNHBydV9GNE1aWQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T12:12:41+00:00",
+          "title": "General technology - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "6aadf2a3b2da4637487c0d39",
+      "topic": "tws",
+      "title": "SanDisk's new 2TB Portable SSD is 33% cheaper right now - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmQlJYNW9NazQ3amdVbi01VktITDAtX3oxM3I3Zlo3UDlac1ZXMGFkV05WSk5zSnZEWXVBbm9tZTB0ZXNRS0JjMkZOSWJjeTd4ZzJCdkV1TXhoRUxYN2ctMWphT2hjR0VYZUV5aWpLYlRUbXNRbTlQU2NUbw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "SanDisk's new 2TB Portable SSD is 33% cheaper right now Android Authority",
+      "published_utc": "2026-11-27T21:46:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmQlJYNW9NazQ3amdVbi01VktITDAtX3oxM3I3Zlo3UDlac1ZXMGFkV05WSk5zSnZEWXVBbm9tZTB0ZXNRS0JjMkZOSWJjeTd4ZzJCdkV1TXhoRUxYN2ctMWphT2hjR0VYZUV5aWpLYlRUbXNRbTlQU2NUbw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T21:46:00+00:00",
+          "title": "SanDisk's new 2TB Portable SSD is 33% cheaper right now - Android Authority"
+        }
+      ]
+    }
+  ],
+  "date_unknown": [],
+  "health": {}
+}

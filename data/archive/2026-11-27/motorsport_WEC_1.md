@@ -1,7 +1,7 @@
 # WEC / 2026-11-27 / 候補 1–23
 
 - [Ford pays tribute to its legendary GT40 with WEC 2027 hypercar](https://www.autosport.com/wec/news/ford-pays-tribute-to-gt40-with-wec-2027-car/10877998) — Autosport all｜優先｜2026-11-26T18:00:20+00:00 UTC｜feed_published
-- [Ford GT41 Hypercar gets big-ticket launch in Detroit - RACER - Racing News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWl9TSnA3TlBvVDBpNUNhOTRkTTRMSmYxWW1qZ0ZBNDFZcERkd2Z4VW9BbDE2LVAzUGZyMDVOQlNCdVpmampkcTZoTDRHSlZWUDB1QnotVXQ3ZkxYTEN4N0JGeUNVYkpKcldBOTc3LXVnWVA5bUVZU2tsTWNabXptdENvQl9SbVBy?oc=5) — RACER｜優先｜2026-11-26T18:00:00+00:00 UTC｜discovery_index
+- [Ford GT41 Hypercar gets big-ticket launch in Detroit - Racer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWl9TSnA3TlBvVDBpNUNhOTRkTTRMSmYxWW1qZ0ZBNDFZcERkd2Z4VW9BbDE2LVAzUGZyMDVOQlNCdVpmampkcTZoTDRHSlZWUDB1QnotVXQ3ZkxYTEN4N0JGeUNVYkpKcldBOTc3LXVnWVA5bUVZU2tsTWNabXptdENvQl9SbVBy?oc=5) — RACER｜優先｜2026-11-26T18:00:00+00:00 UTC｜discovery_index
 - [BMW Discussing “Similar Approach” for HMI BMW Effort](https://sportscar365.com/imsa/iwsc/bmw-discussing-similar-approach-for-hanley-bmw-effort) — Sportscar365｜要確認｜2026-11-27T11:47:04+00:00 UTC｜feed_published
 - [Ben Green Completes Inception Racing Corvette Crew For Rolex 24](https://www.dailysportscar.com/2026/11/26/ben-green-completes-inception-racing-corvette-crew-for-rolex-24.html) — DailySportscar｜要確認｜2026-11-26T16:22:27+00:00 UTC｜feed_published
 - [Ford GT41, verso la conquista della 24 Ore di Le Mans](https://www.formulapassion.it/wec/ford-gt41-hypercar-24-ore-le-mans-wec-2027) — FormulaPassion｜要確認｜2026-11-26T18:01:00+00:00 UTC｜feed_published

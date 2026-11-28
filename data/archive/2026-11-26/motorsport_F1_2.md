@@ -1,5 +1,6 @@
 # F1 / 2026-11-26 / 候補 51–100
 
+- [Bagnaia to miss what should've been his final Ducati race](https://www.the-race.com/motogp/pecco-bagnaia-to-miss-what-should-have-been-final-ducati-motogp-race) — The Race｜要確認｜2026-11-25T16:37:01+00:00 UTC｜feed_published
 - [Bagnaia: &#8220;Il piede è relativamente ok. Sono fermo per un&#8217;emorragia cerebrale&#8221;](https://www.formulapassion.it/motogp/motogp-news/bagnaia-il-piede-e-relativamente-ok-sono-fermo-per-emorragia-cerebrale-ducati-valencia) — FormulaPassion｜要確認｜2026-11-26T14:45:36+00:00 UTC｜article_metadata
 - [Bearman's Haas contract talks reportedly held up by financial terms](https://www.gpblog.com/en/news/bearmans-haas-contract-talks-reportedly-held-up-by-financial-terms) — GPblog｜要確認｜2026-11-25T18:00:00+00:00 UTC｜article_metadata
 - [Bearman's decision to stay buys him time while Ferrari resolve their mess](https://www.gpblog.com/en/column/why-ollie-bearman-stayed-at-haas-for-another-season-as-ferrari-figure-out-their-problems) — GPblog｜要確認｜2026-11-26T09:45:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Retroscena Hamilton: si può autoconfermare in Ferrari anche per il 2028](https://www.formulapassion.it/f1/f1-news/retroscena-hamilton-si-puo-autoconfermare-in-ferrari-anche-per-il-2028) — FormulaPassion｜要確認｜2026-11-26T10:20:05+00:00 UTC｜article_metadata
 - [Russell vs Verstappen: Every flashpoint in F1's increasingly bitter rivalry](https://www.gpblog.com/en/features/george-russell-vs-max-verstappen-every-flashpoint-in-f1s-increasingly-bitter-rivalry) — GPblog｜要確認｜2026-11-26T11:00:00+00:00 UTC｜article_metadata
 - [Toto Wolff issues 'fierce' Mercedes prediction ahead of unique F1 weekend](https://racingnews365.com/toto-wolff-issues-fierce-mercedes-prediction-ahead-of-unique-f1-weekend) — RacingNews365｜要確認｜2026-11-26T07:20:00+00:00 UTC｜article_metadata
-- [Two F1 teams hit with FIA punishment while Ferrari row rumbles on | F1 Today](https://www.gpblog.com/en/news/two-f1-teams-hit-with-fia-punishment-while-ferrari-row-rumbles-on-f1-today) — GPblog｜要確認｜2026-11-25T20:15:00+00:00 UTC｜article_metadata

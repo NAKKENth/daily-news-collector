@@ -3143,32 +3143,6 @@
       ]
     },
     {
-      "id": "6e912739c6c54b3f24233798",
-      "topic": "wired",
-      "title": "[PD x3] Fir E12 Single DD - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82azI1b3dlQWppMWN6ZHIyQ2FGYjM5ZHpJV3pRZEo0eTQ3Y04xMVFYYkVXcDBzUVBESVdyNDZHVF91WWo2a3Q1d3h5anpoblo1bDQ2V0pPb05EMkVyMS1aLUlxdkNWd2J4Y1I3SmVVLXd0a2Z1cFE?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "[PD x3] Fir E12 Single DD Head-Fi.org",
-      "published_utc": "2026-11-26T00:46:30+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82azI1b3dlQWppMWN6ZHIyQ2FGYjM5ZHpJV3pRZEo0eTQ3Y04xMVFYYkVXcDBzUVBESVdyNDZHVF91WWo2a3Q1d3h5anpoblo1bDQ2V0pPb05EMkVyMS1aLUlxdkNWd2J4Y1I3SmVVLXd0a2Z1cFE?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T00:46:30+00:00",
-          "title": "[PD x3] Fir E12 Single DD - Head-Fi.org"
-        }
-      ]
-    },
-    {
       "id": "0b995f2b74c174d940fd0117",
       "topic": "tws",
       "title": "Huawei Freebuds SE 5 MAX review: Superb sound!",
@@ -4633,6 +4607,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T00:21:29+00:00",
           "title": "Product Specifications | Lifestyle® 38 Series IV DVD home entertainment system - Bose"
+        }
+      ]
+    },
+    {
+      "id": "16eb12a8cfb186b4b62483af",
+      "topic": "wired",
+      "title": "A Rad - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11Um94V25kRVpRcDE3QnZ0eTVmQWtQVFpoMnNnQmdnaWkzaUlYblJwSVhjTnhCVDU5UjFsM29mVXpzZWxwRGFJVF9LNks5VUh0blBWcTBYM1A?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "A Rad Head-Fi.org",
+      "published_utc": "2026-11-25T19:49:45+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11Um94V25kRVpRcDE3QnZ0eTVmQWtQVFpoMnNnQmdnaWkzaUlYblJwSVhjTnhCVDU5UjFsM29mVXpzZWxwRGFJVF9LNks5VUh0blBWcTBYM1A?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T19:49:45+00:00",
+          "title": "A Rad - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "01aff9d773f1cba91e3883c1",
+      "topic": "tws",
+      "title": "How to use, maintain, and safely charge your Galaxy Buds4 series - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUC1yamoxd24wOEFpelZKT3JYLW0yemlnMmU3ZnhwV2NVSVhpbmhvUUVnN1pFUjlieWxUVTRUUm12My1MYnlnNFp5a1NjQWt2dGJMMVBBUnJKX1k5Yld6dFVUb0FlRHFUM2g2bWdrZjBLbWVXWUluR0g4T2Z4SmZaam0xb0VxOWVuazdaUmFjQTA4WDFyWXdN?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "How to use, maintain, and safely charge your Galaxy Buds4 series samsung.com",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b6c863ca4988",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUC1yamoxd24wOEFpelZKT3JYLW0yemlnMmU3ZnhwV2NVSVhpbmhvUUVnN1pFUjlieWxUVTRUUm12My1MYnlnNFp5a1NjQWt2dGJMMVBBUnJKX1k5Yld6dFVUb0FlRHFUM2g2bWdrZjBLbWVXWUluR0g4T2Z4SmZaam0xb0VxOWVuazdaUmFjQTA4WDFyWXdN?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "How to use, maintain, and safely charge your Galaxy Buds4 series - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "eb00123c80b658681b73702b",
+      "topic": "tws",
+      "title": "These are the best times to buy a new phone if you want to save money - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE4tbzJRZFMzMVljU083X21WSTBfZEFoRE01bFdhNWJlZk1YNmRPU1NZRl9UT0YzLUNrNkkwaW1nV1dhSFRMdWJSWFZoMWtIVmx0SGYtUGFwRlJ5eUE2Q3oyTUNJYi1CRDdKOTB5UHdEVV9wSkFYWEVONmttcEltMGk5cw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "These are the best times to buy a new phone if you want to save money Android Authority",
+      "published_utc": "2026-11-26T12:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE4tbzJRZFMzMVljU083X21WSTBfZEFoRE01bFdhNWJlZk1YNmRPU1NZRl9UT0YzLUNrNkkwaW1nV1dhSFRMdWJSWFZoMWtIVmx0SGYtUGFwRlJ5eUE2Q3oyTUNJYi1CRDdKOTB5UHdEVV9wSkFYWEVONmttcEltMGk5cw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T12:00:00+00:00",
+          "title": "These are the best times to buy a new phone if you want to save money - Android Authority"
         }
       ]
     }
