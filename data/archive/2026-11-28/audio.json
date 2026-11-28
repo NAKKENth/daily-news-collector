@@ -99,7 +99,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T17:57:50+00:00",
-          "title": "Vitamix VX3 Blender Review"
+          "title": "Vitamix VX3 Review"
         }
       ],
       "discovery_url": null,
@@ -388,7 +388,7 @@
     {
       "id": "bf643618e27bcff3a2b1456f",
       "topic": "tws",
-      "title": "XTEP 2000km 5.0 Pro Review",
+      "title": "XTEP 2000km 5.0 Pro Running Shoe Review",
       "url": "https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -407,7 +407,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T21:29:02+00:00",
-          "title": "XTEP 2000km 5.0 Pro Review"
+          "title": "XTEP 2000km 5.0 Pro Running Shoe Review"
         },
         {
           "url": "https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro",
@@ -415,7 +415,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T21:29:02+00:00",
-          "title": "XTEP 2000km 5.0 Pro Running Shoe Review"
+          "title": "XTEP 2000km 5.0 Pro Review"
         }
       ],
       "discovery_url": null,
@@ -2654,7 +2654,7 @@
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
       "description": "General technology Android Authority",
-      "published_utc": "2026-11-28T12:12:41+00:00",
+      "published_utc": "2026-11-28T12:09:07+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2667,7 +2667,7 @@
           "source": "Android Authority TWS",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T12:12:41+00:00",
+          "published_utc": "2026-11-28T12:09:07+00:00",
           "title": "General technology - Android Authority"
         }
       ]
@@ -3010,6 +3010,36 @@
           "title": "FiiO AIR AMP Review : Four in one! - Headfonia"
         }
       ]
+    },
+    {
+      "id": "7ca55ca9cf9f7b34d45f9fed",
+      "topic": "portable_dac",
+      "title": "FiiO AIR AMP Review",
+      "url": "https://www.headfonia.com/fiio-air-amp-review",
+      "source": "Headfonia",
+      "publisher": "Headfonia",
+      "description": "Discover the FiiO AIR AMP, a powerful DAC/Streamer and Power Amp that enhances your audio experience for just $249. Now on Headfonia!",
+      "published_utc": "2026-11-28T08:00:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.headfonia.com/fiio-air-amp-review",
+          "source": "Headfonia",
+          "publisher": "Headfonia",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-28T08:00:25+00:00",
+          "title": "FiiO AIR AMP Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T08:00:25+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

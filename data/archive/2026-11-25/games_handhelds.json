@@ -5192,32 +5192,6 @@
       ]
     },
     {
-      "id": "1ed46440c0aafad36cf52567",
-      "topic": "racing_games",
-      "title": "Arctic Drive on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Arctic Drive on Steam Steam",
-      "published_utc": "2026-11-25T08:00:00+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-25T08:00:00+00:00",
-          "title": "Arctic Drive on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "f6c656b0882b2fdec336f1da",
       "topic": "racing_games",
       "title": "Startlight sound 1 - overtake.gg",
@@ -5467,6 +5441,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "914dbc2dd2ac",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejRyS3A0MVViRFh3WlA3U1ZDcl9TX3V0R29vblJLME5QQUh6U3BKdGVZSGkyWTIzbXBFeTNnUFN6alR1VWhyc2dISDFBLVVaZktzNWZhRVllZ0JGVlFlMWRTYUhTem5Ndk5MS3hkQ2Q5a2JfY1dsdm9JMkFILWNvdjV5bw?oc=5",
@@ -5710,6 +5685,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T14:09:24+00:00",
           "title": "Apps - Spots by Wachoo - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "adc6aea59961c11215db58e0",
+      "topic": "racing_games",
+      "title": "KICKDOWN: Highway Traffic Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR29EaFFRMm1ha2pxcjdnY0o2YkxaSUFaYUdvNmRsZF9mZC12cUcxVG1KOEFSSXk1Q1Bjb2ZUZVhXNmZtbENiRjdkSDkya0o0am9QaEh6TGc0Z1hrVEQ5a0dwTHRzLTdxLUhaelFJVHBYY3FaZTdRd1E1TVVtaXhuNg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "KICKDOWN: Highway Traffic Racing Steam",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR29EaFFRMm1ha2pxcjdnY0o2YkxaSUFaYUdvNmRsZF9mZC12cUcxVG1KOEFSSXk1Q1Bjb2ZUZVhXNmZtbENiRjdkSDkya0o0am9QaEh6TGc0Z1hrVEQ5a0dwTHRzLTdxLUhaelFJVHBYY3FaZTdRd1E1TVVtaXhuNg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "KICKDOWN: Highway Traffic Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "de1a5f759de0786b9bbc5410",
+      "topic": "racing_games",
+      "title": "UNCHARTED™: Legacy of Thieves Collection - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cGlEajRZQTVPZjM2b082dk1PT0VWbXU2M1dsSU1Xa3lGbnAzYm9ZcGlyUEpHcGJZN2NHMVlJa2Q4aEJvSHRzazl6dG53Zkw0eFZKcGFobFZMQVVHalJMckpVcw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "UNCHARTED™: Legacy of Thieves Collection Steam",
+      "published_utc": "2026-11-25T01:54:35+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "914dbc2dd2ac",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cGlEajRZQTVPZjM2b082dk1PT0VWbXU2M1dsSU1Xa3lGbnAzYm9ZcGlyUEpHcGJZN2NHMVlJa2Q4aEJvSHRzazl6dG53Zkw0eFZKcGFobFZMQVVHalJMckpVcw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T01:54:35+00:00",
+          "title": "UNCHARTED™: Legacy of Thieves Collection - Steam"
         }
       ]
     }

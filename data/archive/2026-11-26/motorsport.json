@@ -7426,32 +7426,6 @@
       ]
     },
     {
-      "id": "f56de3a37732efd7a61d3213",
-      "topic": "F1",
-      "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTcmpjeHY2XzB5UVBDTXVsYUU1bUlwS0swMlphVjhBZGhuRlhQdTJOYjBUdEVHNV9QaGQ0NWFqMFdhMm1NZXRYbE9wdVRnM0Y4U1ZjeHQ2dEg?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 Formula 1",
-      "published_utc": "2026-11-26T07:25:02+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTcmpjeHY2XzB5UVBDTXVsYUU1bUlwS0swMlphVjhBZGhuRlhQdTJOYjBUdEVHNV9QaGQ0NWFqMFdhMm1NZXRYbE9wdVRnM0Y4U1ZjeHQ2dEg?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T07:25:02+00:00",
-          "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "91d72c4603e650141d5beb2b",
       "topic": "F1",
       "title": "Track View: Onboard with Oscar Piastri around the Lusail International Circuit - Formula 1",
@@ -11780,6 +11754,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T08:00:00+00:00",
           "title": "F1 driver contracts: What is the contract status of every driver on the F1 2026 grid? - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "12b53ba4f5ec9c9abee5b5b0",
+      "topic": "IndyCar",
+      "title": "Indy 500 debut - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkR3c2MEt5UFFydlNoNEpQMlNGSU0ySFlFY05qMVBwcElxb0ZyZ2FkQ1NOMVdCQUI4dFNrTGxBcThEdlRocDNjdURyVEs3NkFIMEdr?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Indy 500 debut RACER - Racing News",
+      "published_utc": "2026-11-25T15:37:22+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkR3c2MEt5UFFydlNoNEpQMlNGSU0ySFlFY05qMVBwcElxb0ZyZ2FkQ1NOMVdCQUI4dFNrTGxBcThEdlRocDNjdURyVEs3NkFIMEdr?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T15:37:22+00:00",
+          "title": "Indy 500 debut - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "90d1bbb70546bb961c63c17c",
+      "topic": "WRC",
+      "title": "Stats 35 Abu Dhabi Desert Challenge - FIA 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXdNeHRwMnNYNkxRY2lqVXJFVDhVd2tyVkhUVk4zNFB3QkROb0t3dVRFS0tDU19HR1E4bklpQnZKelFjOUdDd2o1aG9Lc01QaDBqeFJ4VTB5cTJmMG5LN1RNeHRaZW1MTGk2YVhiNFVLUlQ3WUtfVlFCM0F3OHZJcHZVYng?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Stats 35 Abu Dhabi Desert Challenge - FIA 2026 eWRC-results.com",
+      "published_utc": "2026-11-26T04:54:01+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXdNeHRwMnNYNkxRY2lqVXJFVDhVd2tyVkhUVk4zNFB3QkROb0t3dVRFS0tDU19HR1E4bklpQnZKelFjOUdDd2o1aG9Lc01QaDBqeFJ4VTB5cTJmMG5LN1RNeHRaZW1MTGk2YVhiNFVLUlQ3WUtfVlFCM0F3OHZJcHZVYng?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T04:54:01+00:00",
+          "title": "Stats 35 Abu Dhabi Desert Challenge - FIA 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "738af88a3684d36c5cd8280e",
+      "topic": "WRC",
+      "title": "Theiler H. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaMUg5enFUX0l1aXQyUklraG5GQzNoOUVKcFFWNkhDbFZOV1dXbm5SOXBldWpleHljLTVXMHk0aUhIV1gwSkJhSFVIdG51eGpXWTdZclVscEViOTVoTEE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Theiler H. eWRC-results.com",
+      "published_utc": "2026-11-26T11:33:10+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaMUg5enFUX0l1aXQyUklraG5GQzNoOUVKcFFWNkhDbFZOV1dXbm5SOXBldWpleHljLTVXMHk0aUhIV1gwSkJhSFVIdG51eGpXWTdZclVscEViOTVoTEE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T11:33:10+00:00",
+          "title": "Theiler H. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6478065c38c867baef4f1a36",
+      "topic": "F1",
+      "title": "2026 LUSAIL EVENT - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeG1nVW5odUZienF2d2lNdmluaGRMV1BmZXpkSy13VV9QeEtCb09ISDU2S3JJVjk5eUplTTJxaFBJVUtmTTRJNFh6RWt2eHVnd0Q5alE0YkM0T2dDWkJEcGtNVW9jRWRDS3A4Q2VvTVRCUUYxR1IwamVYU0pkc09jYTZoWGNYYi1KSDlZbm5adWg5M2tabmhvcUFZVURVNmFkc0hkcFZjaVM4cHJWcTlj?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 LUSAIL EVENT Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeG1nVW5odUZienF2d2lNdmluaGRMV1BmZXpkSy13VV9QeEtCb09ISDU2S3JJVjk5eUplTTJxaFBJVUtmTTRJNFh6RWt2eHVnd0Q5alE0YkM0T2dDWkJEcGtNVW9jRWRDS3A4Q2VvTVRCUUYxR1IwamVYU0pkc09jYTZoWGNYYi1KSDlZbm5adWg5M2tabmhvcUFZVURVNmFkc0hkcFZjaVM4cHJWcTlj?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "2026 LUSAIL EVENT - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "88cdc45dc45707388b645df4",
+      "topic": "F1",
+      "title": "2026 LUSAIL EVENT - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHlRQU9RZkh0dGtYdlVmQ0tpMGxQOTVJTHNKcHF5RlBqU241M3Jrd0cwOXp3OEdvTzdDRTg5N0t0emx3OENBTHZ4S1Voay1GcUppS3dCTVVJMGtkaFhDcmhZSW82V1F3U0VaTEpULWEyVjNSVG8teHJWR1FzWVF4LWJYOGdxbVBVOTJPMXptcWxleTNkTUNTSDR6ckVvSEF5SklaZ21BSHhHT1VtUktQRHZQT3Blc3laUkh2cQ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 LUSAIL EVENT Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHlRQU9RZkh0dGtYdlVmQ0tpMGxQOTVJTHNKcHF5RlBqU241M3Jrd0cwOXp3OEdvTzdDRTg5N0t0emx3OENBTHZ4S1Voay1GcUppS3dCTVVJMGtkaFhDcmhZSW82V1F3U0VaTEpULWEyVjNSVG8teHJWR1FzWVF4LWJYOGdxbVBVOTJPMXptcWxleTNkTUNTSDR6ckVvSEF5SklaZ21BSHhHT1VtUktQRHZQT3Blc3laUkh2cQ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "2026 LUSAIL EVENT - Federation Internationale de l'Automobile"
         }
       ]
     }

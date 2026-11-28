@@ -1,5 +1,6 @@
-# WRC / 2026-11-25 / 候補 101–104
+# WRC / 2026-11-25 / 候補 101–105
 
+- [Várpalota /2 (8.8km) - 29 Mikulás Rallye 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5UcGVDNVM5NkwyLU5pT3o2V3BjbUNoNjUwXy10N21lMGhHR3FMRnU3Tm0tdE16LVltOEx3dmJkMUE4SXVOYkdMc0Qta19zY1lVRndTUzQyLV9tZHZEaTFQNm1UeWoyVTRmWHVZNGNNT1NvNHpOS3h1eHBpWjM?oc=5) — eWRC results｜要確認｜2026-11-24T20:53:35+00:00 UTC｜discovery_index
 - [Walther Jean-Jacques - eWRC-results.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBhdXA0VEpGNWMtM0lvZ1ZrcURMTGNJZUVPUkozbHA3aktSTGZiWGNoQ3E0YURXVk9Rb3hYRzZLb2V1WlpjYzZ2QmZnbmtJZ3BPOGtiNHdmUDZoWlZaaXQtUTNtS1J0eUNHSG5Xcw?oc=5) — eWRC results｜要確認｜2026-11-25T10:24:49+00:00 UTC｜discovery_index
 - [de Wet Juan / Nienaber Gert | TRAC4N Rally - Club 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5tWGtxcU9wNnNvQmREb09GaEFwdlMwUjZ4Ymw3ei11MWV2NGdJeHhMYjNGWmttNmZwUG0xWTNsQjlpTElFZ0NMZVFkUEpndDNHcE5RUXJfT2VnQWJBd0ZvSGd0VTItT2tTZFFydzl4NEYtSUZMSGc5R0pFM255Vjg?oc=5) — eWRC results｜要確認｜2026-11-24T23:03:32+00:00 UTC｜discovery_index
 - [de Wet Juan / Nienaber Gert | TRAC4N Rally - Day 2 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMzFPZmlXcV8zOEFEYVRjRllsdkNYbzFOSzlmVmR3a3l6aTQ0VkR5bk4tUzZKdHdkd3dmX2x4OEllb244QWhHbUx0a1dHSElkcE9xdUlSZERxaTlQX3lCWk9JdVRRejRfVUJmOEhkclQ1U0lCeWlZVElta3hGeURsdg?oc=5) — eWRC results｜要確認｜2026-11-24T22:26:58+00:00 UTC｜discovery_index

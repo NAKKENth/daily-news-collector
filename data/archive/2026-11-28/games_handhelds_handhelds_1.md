@@ -1,6 +1,7 @@
 # handhelds / 2026-11-28 / 候補 1–50
 
 - [AYANEO Finally Announces ICE Blue KONKR Pocket Advance](https://retrohandhelds.gg/ayaneo-finally-announces-ice-blue-konkr-pocket-advance) — Retro Handhelds｜優先｜2026-11-27T15:49:54+00:00 UTC｜article_metadata
+- [A mopping monster with a water pistol: Ecovacs Deebot X12S OmniCyclone review](https://www.notebookcheck.net/A-mopping-monster-with-a-water-pistol-Ecovacs-Deebot-X12S-OmniCyclone-review.1461694.0.html) — Notebookcheck Handheld｜要確認｜2026-11-27T17:30:00+00:00 UTC｜article_metadata
 - [GameNative v1.4.1 is Here, and It&#8217;s a Holiday Treat](https://retrohandhelds.gg/gamenative-v1-4-1-is-here-and-its-a-holiday-treat) — Retro Handhelds｜要確認｜2026-11-27T20:16:46+00:00 UTC｜article_metadata
 - [Merged PR #3702: duckstation-sa: bump version and resolve ci failure](https://github.com/ROCKNIX/distribution/pull/3702) — ROCKNIX merged PR｜要確認｜2026-11-27T19:32:02+00:00 UTC｜github_event
 - [Super-thin Galaxy tablet with an unexpected weakness: Samsung Galaxy Tab S12+ review](https://www.notebookcheck.net/Super-thin-Galaxy-tablet-with-an-unexpected-weakness-Samsung-Galaxy-Tab-S12-review.1462168.0.html) — Notebookcheck Handheld｜要確認｜2026-11-28T14:20:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Save 50% on DuneCrawl on Steam - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pT1dLQ0dWSmRhdllMUFpMUnJxVFVJYXZPcHF4UVROWjFxRUU1SFVSNUhwZFoxTm1KQ0RLRG9rRjktTXV3V0xua2RLNVZNazZkWklxdjM4VG5CZ3RIQnA4V2JSUQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:51:41+00:00 UTC｜discovery_index
 - [Save 50% on STARSEEKER: Astroneer Expeditions on Steam - Steam](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEhlbWYxM090UEY1MUc4a3JSOVRfemF3OTAtRnAzM0lxczNzdFdsM3loOU8yUTVzR3M1ang3U2t1WG5xVmZqbW5Ib29qUlNTdjNNSTV2T2VlXzNCUzdLTi1oalZxVERNSzlEb3NGX1dUM0hKbDhOd2FsbEhMcEJMSkd3?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T18:53:01+00:00 UTC｜discovery_index
 - [Save 55% on NBA 2K27 on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DRFd3UU1ROXdnQ2I1cHJseTBJbjB5bzh5QUFNLUpvbTFGNk5XUjlULVd5R2tZQXFqRl9wWHdmLWpzX2U1YlpkOEtHOXlfRVU2UGhsYlI1c016RFA3YkFKb29R?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T17:56:07+00:00 UTC｜discovery_index
-- [Save 70% on Atomfall on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zQXIxNlZ5N2RZTmk4X2w4Wm44amphd0otVDI3QklHV3hORWVFYjE2RXo0TTdidUxWN2UtUm1rNWcwREM3aFlEQm8yUUk0VW5NSW5vYnhCLXZwNGJUajNNbg?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:16:11+00:00 UTC｜discovery_index

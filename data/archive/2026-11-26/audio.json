@@ -1466,6 +1466,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "2624253b449f",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmNoT0ExeHZTUk5ZQmlNUjVyVFZmTjZzTEYyLXZKSmdHWVhTczhwQ3NqSW9iNVJ3WExaZUM3cmtTUE9TU2liVzVCLWVkeTJqc0tiZnF2bFV3TTYwT2U1ZTZWT3hFT2t3VGYxVDJkRmtOa2hNMjJsMFdsX09tQ0lTY25XS0U?oc=5",
@@ -4712,6 +4713,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T07:26:10+00:00",
           "title": "jds labs atom - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "a920cc810cb4cfd04952d93e",
+      "topic": "bluetooth_dac",
+      "title": "FIIO BTR17 quits randomly - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGRma3dqVm9XdXM3d0tIaUZUSDJlNm5fbVJOSG45cWJMODlWbkk5eHNaaVZKTUhleXZTTV9ZZnFsSXZaU2ZVN0hLOEVnZUtxTHJaZE1rQ2JROHM1eW9yRW5jTkN2TlFRMHBlQlk0Q0RrVDJweXBuMUVCdXl4cFJnUVF6bGU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "FIIO BTR17 quits randomly Head-Fi.org",
+      "published_utc": "2026-11-25T18:07:38+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "2624253b449f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGRma3dqVm9XdXM3d0tIaUZUSDJlNm5fbVJOSG45cWJMODlWbkk5eHNaaVZKTUhleXZTTV9ZZnFsSXZaU2ZVN0hLOEVnZUtxTHJaZE1rQ2JROHM1eW9yRW5jTkN2TlFRMHBlQlk0Q0RrVDJweXBuMUVCdXl4cFJnUVF6bGU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T18:07:38+00:00",
+          "title": "FIIO BTR17 quits randomly - Head-Fi.org"
         }
       ]
     }

@@ -3863,7 +3863,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Google is rolling out new privacy settings for the Gemini app that will let you “keep your history while independently controlling generative AI model training.” more…",
-      "published_utc": "2026-11-24T21:11:31+00:00",
+      "published_utc": "2026-11-24T21:11:00+00:00",
       "date_jst": "2026-11-25",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -3876,7 +3876,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-11-24T21:11:31+00:00",
+          "published_utc": "2026-11-24T21:11:00+00:00",
           "title": "New Gemini setting lets you keep chat history, but turn off AI training [U]"
         }
       ],
@@ -16800,32 +16800,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T09:37:00+00:00",
           "title": "ChatGPT and Codex will share usage limits for paid users starting in December - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "2752ee65208179a93ddcc3d5",
-      "topic": "ai",
-      "title": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXlabXh1MWFtTlJjbmJNZmZ1MlRfczh2RFIyT3ZOdDQxNDNtQUtfOF9keFdXMmtTZDFIN0xvenVELXNNYVdsQzZnT3Jud3phMTcxTVEtanVsRmJZeXJZYlI4RVRySkpwQmUxT3JjVGJUTlNQNDF0LXJiSkF2aDdBRzczbVhyVXlHNzNpZlp6UWpyQTg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-24T20:06:57+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXlabXh1MWFtTlJjbmJNZmZ1MlRfczh2RFIyT3ZOdDQxNDNtQUtfOF9keFdXMmtTZDFIN0xvenVELXNNYVdsQzZnT3Jud3phMTcxTVEtanVsRmJZeXJZYlI4RVRySkpwQmUxT3JjVGJUTlNQNDF0LXJiSkF2aDdBRzczbVhyVXlHNzNpZlp6UWpyQTg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T20:06:57+00:00",
-          "title": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
