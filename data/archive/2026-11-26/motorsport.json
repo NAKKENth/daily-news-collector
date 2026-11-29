@@ -6490,32 +6490,6 @@
       ]
     },
     {
-      "id": "ecea2e4df6fd51d502c438ec",
-      "topic": "F1",
-      "title": "BMW Update Dezember 2026: Neue Funktionen für Operating System 8.5, 9 und X - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX1FudHIyUy0zUl8yVERKY0hoV0VyQzlWM0l0b215aHQtZU9nTUEtYW9KYkpEQXpRRlpvbG54eC1feWpsZ0dvb05aY2ZKazdnaHZxbTVZYkRqbmd2aFRCcllZYWhQM2dIQWd2YTJ5R3Bxdm9qVUxwT2dISlZ0UzJIWDhCSzdoc0ZBZEM3ZkxlbGZaY2g4Q1FGckVQa0FmbFYyVi1xM0s2OWZDYmlCR0NQWmpsaVVpMC1ldDdnMXc1QTVCMVlkaDlzbkZn?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "BMW Update Dezember 2026: Neue Funktionen für Operating System 8.5, 9 und X Auto Motor und Sport",
-      "published_utc": "2026-11-26T13:25:24+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX1FudHIyUy0zUl8yVERKY0hoV0VyQzlWM0l0b215aHQtZU9nTUEtYW9KYkpEQXpRRlpvbG54eC1feWpsZ0dvb05aY2ZKazdnaHZxbTVZYkRqbmd2aFRCcllZYWhQM2dIQWd2YTJ5R3Bxdm9qVUxwT2dISlZ0UzJIWDhCSzdoc0ZBZEM3ZkxlbGZaY2g4Q1FGckVQa0FmbFYyVi1xM0s2OWZDYmlCR0NQWmpsaVVpMC1ldDdnMXc1QTVCMVlkaDlzbkZn?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T13:25:24+00:00",
-          "title": "BMW Update Dezember 2026: Neue Funktionen für Operating System 8.5, 9 und X - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "7cf4a076bc95f0c3d2b3239e",
       "topic": "F1",
       "title": "Opel erreicht 4,6 Prozent: Wie private E-Auto-Umsteiger ihre Marke wählen - Auto Motor und Sport",
@@ -11728,6 +11702,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T16:06:42+00:00",
           "title": "Scott Dixon News - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "1a2483f35fa0f384e0958c75",
+      "topic": "NASCAR",
+      "title": "Chris Buescher - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydk1McndqLWN2WEliZ29NVUx4WGRQUTVMcll3R0d0ZTI0QU12LU9CVFNVUWhFNUNrUUNkQmItUkJuVlhYN0VGb25QNG9pTlRGeU5KbWQtb3JPZw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Chris Buescher NASCAR.com",
+      "published_utc": "2026-11-26T12:50:09+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydk1McndqLWN2WEliZ29NVUx4WGRQUTVMcll3R0d0ZTI0QU12LU9CVFNVUWhFNUNrUUNkQmItUkJuVlhYN0VGb25QNG9pTlRGeU5KbWQtb3JPZw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T12:50:09+00:00",
+          "title": "Chris Buescher - NASCAR.com"
         }
       ]
     },

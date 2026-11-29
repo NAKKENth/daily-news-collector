@@ -504,32 +504,6 @@
       ]
     },
     {
-      "id": "283858ca2a079542643956e0",
-      "topic": "racing_games",
-      "title": "Bar After Bar - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRmFwX1pETHY2ZjJrblBsU0lKVXVzenZGRVEyZTlSVl81R191Y01yZVhILU9SLTFENWFBbmRNd2tvUi1odWhoQXlHSXhOTTZ6UGxNcU0xWDd3cS04M2J1bGhId2s5UHhq?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Bar After Bar Steam",
-      "published_utc": "2026-11-26T15:58:02+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRmFwX1pETHY2ZjJrblBsU0lKVXVzenZGRVEyZTlSVl81R191Y01yZVhILU9SLTFENWFBbmRNd2tvUi1odWhoQXlHSXhOTTZ6UGxNcU0xWDd3cS04M2J1bGhId2s5UHhq?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T15:58:02+00:00",
-          "title": "Bar After Bar - Steam"
-        }
-      ]
-    },
-    {
       "id": "8920272aa8d7be33871297ab",
       "topic": "racing_games",
       "title": "Car For Sale Simulator - Steam",
@@ -2125,11 +2099,11 @@
     {
       "id": "0e9767dbb8a5091489f1c751",
       "topic": "racing_games",
-      "title": "Teammate Tracker 1.0.0 - overtake.gg",
+      "title": "Teammate Tracker v1.0.1 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LYmJld19hYzg1NzFqRzY2bEN4OGJOaGFkVjZCTVpsWVdoT0xaLVM3Skh5bTl4MWdmaEY4QndfUXEtVDd6X1Brd0hqNV9fVDVjWmVYOGZNOHNKdFB5MURXamNDcEdmSVdE?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Teammate Tracker 1.0.0 overtake.gg",
+      "description": "Teammate Tracker v1.0.1 overtake.gg",
       "published_utc": "2026-11-27T05:27:44+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
@@ -2144,7 +2118,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T05:27:44+00:00",
-          "title": "Teammate Tracker 1.0.0 - overtake.gg"
+          "title": "Teammate Tracker v1.0.1 - overtake.gg"
         }
       ]
     },
@@ -3969,32 +3943,6 @@
       ]
     },
     {
-      "id": "0058fe7970420b3c940244a0",
-      "topic": "racing_games",
-      "title": "Uncrashed : FPV Drone Simulator - Steam",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb3kySEloSmxEVXlhdHAtdkowUFAwTFd4VUo4ZzE3R0Zrb1pMLV9ja0lkN1FueGRNd0l1OWhDNDFZeEQ1WWQ3b3dGRW5vRGNSOXJ0T01qRERORGg5M1dfbkpDa2FfU0FNczZkTkUwbUN3R1JDR1d0bUJHTE0yUQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Uncrashed : FPV Drone Simulator Steam",
-      "published_utc": "2026-11-27T13:23:52+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb3kySEloSmxEVXlhdHAtdkowUFAwTFd4VUo4ZzE3R0Zrb1pMLV9ja0lkN1FueGRNd0l1OWhDNDFZeEQ1WWQ3b3dGRW5vRGNSOXJ0T01qRERORGg5M1dfbkpDa2FfU0FNczZkTkUwbUN3R1JDR1d0bUJHTE0yUQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T13:23:52+00:00",
-          "title": "Uncrashed : FPV Drone Simulator - Steam"
-        }
-      ]
-    },
-    {
       "id": "19e849915f9f26d850ae40b3",
       "topic": "racing_games",
       "title": "Remothered: Tormented Fathers - Steam",
@@ -4460,6 +4408,164 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T17:15:58+00:00",
           "title": "Apps - AWE – Apocalypse Weather Engine | v0.2.9 – Early Access - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e291a3c1bcb13b42a2e31337",
+      "topic": "racing_games",
+      "title": "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDJURUlVa3poeE5aLXVkSVJuT3NqanVrcjNSeHdMdEZXa3BSNG9TM3FrNGkzeVVnNkVCSXd4MU9xaE5CMkE2QWJ0TmhoeDNjVHdibnppVGRmTjZkTmY0enJockpmVmRSOVRXWVpuQVNySGRrUmYwb3dEQ2FxNGxWVElYa2NIakhlQV9laWpR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans Steam",
+      "published_utc": "2026-11-26T15:41:08+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "75fc138e3ac3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDJURUlVa3poeE5aLXVkSVJuT3NqanVrcjNSeHdMdEZXa3BSNG9TM3FrNGkzeVVnNkVCSXd4MU9xaE5CMkE2QWJ0TmhoeDNjVHdibnppVGRmTjZkTmY0enJockpmVmRSOVRXWVpuQVNySGRrUmYwb3dEQ2FxNGxWVElYa2NIakhlQV9laWpR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T15:41:08+00:00",
+          "title": "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans - Steam"
+        }
+      ]
+    },
+    {
+      "id": "59f742ee3f2d2bd9c6993ba6",
+      "topic": "racing_games",
+      "title": "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFEyZ1hQUktuLUFJLW1oVmdNSnl5aWktMm1wcTNOYWNad28zUnlUZ3o5N1JUYWdRd0h0QmVUM3lXVXZLcUN1OHZOWkxpa016ZFVpQ1doZjZCd3pWR0RGanpnRmQxM3BtSHFrbUlESFI3WW1FaWZMNEVXSzVneVcwV000Wi1IQXdOYm9mQ0Jn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans Steam",
+      "published_utc": "2026-11-26T15:44:27+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "75fc138e3ac3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFEyZ1hQUktuLUFJLW1oVmdNSnl5aWktMm1wcTNOYWNad28zUnlUZ3o5N1JUYWdRd0h0QmVUM3lXVXZLcUN1OHZOWkxpa016ZFVpQ1doZjZCd3pWR0RGanpnRmQxM3BtSHFrbUlESFI3WW1FaWZMNEVXSzVneVcwV000Wi1IQXdOYm9mQ0Jn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T15:44:27+00:00",
+          "title": "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans - Steam"
+        }
+      ]
+    },
+    {
+      "id": "df0e9c8a5d872959143ec3dc",
+      "topic": "peripherals",
+      "title": "Improved Force Feedback for F1 25 / 26 DLC - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1sUVVWeC1oZHRtSkJ3S3I2bi1GRkc0UWZ4YjJweXRHSnFEX0hPR2NyXzVrV3RUM21zVUtiZHl4UE9uNEhLUzljZkZzUEtLdlFHYXNiY1lQVTVIbXdrMVBQVkh3WWdMeVdscHlkamJ5V0pBd3ZEdUZjMGVrM3pjMWdsTVExWVQxNV9UaXA1SVVFUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Improved Force Feedback for F1 25 / 26 DLC - Reviews overtake.gg",
+      "published_utc": "2026-11-26T19:00:16+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1sUVVWeC1oZHRtSkJ3S3I2bi1GRkc0UWZ4YjJweXRHSnFEX0hPR2NyXzVrV3RUM21zVUtiZHl4UE9uNEhLUzljZkZzUEtLdlFHYXNiY1lQVTVIbXdrMVBQVkh3WWdMeVdscHlkamJ5V0pBd3ZEdUZjMGVrM3pjMWdsTVExWVQxNV9UaXA1SVVFUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T19:00:16+00:00",
+          "title": "Improved Force Feedback for F1 25 / 26 DLC - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b4148cce9157c6d92851f6ec",
+      "topic": "racing_games",
+      "title": "Mercedes Las Vegas GP Complete Pack - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVdXY2JiUTg2a2F3TlJLeXhqNUFnSHpveFRpSGkyaTdKRjQySUhsUV9vbHNVTDVueTZURGdmNWN0TklWV1c1RnRWTGVKS3N3Y3ROVC01Q0xJdWc2N1hBTzVwTW9jczg4UzhfaGVOS1NrYWF3dEx2TnJhdTZ5bTgwbWY1VlE3NzlVaVBv?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mercedes Las Vegas GP Complete Pack - Updates overtake.gg",
+      "published_utc": "2026-11-27T03:30:09+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVdXY2JiUTg2a2F3TlJLeXhqNUFnSHpveFRpSGkyaTdKRjQySUhsUV9vbHNVTDVueTZURGdmNWN0TklWV1c1RnRWTGVKS3N3Y3ROVC01Q0xJdWc2N1hBTzVwTW9jczg4UzhfaGVOS1NrYWF3dEx2TnJhdTZ5bTgwbWY1VlE3NzlVaVBv?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T03:30:09+00:00",
+          "title": "Mercedes Las Vegas GP Complete Pack - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "85d339b9ae91dde9cb19e6e3",
+      "topic": "racing_games",
+      "title": "Fictional Valvoline Fiat Uno Livery 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2NTNXhtUmNsemRzQkwwNzhNVWV6UUE1di1WQXJSdG9pMzNsMDJ2aXFNcTVQRjlxVTNEOXdqSWt4XzhNNjhJcENpbjc4QlFVU2F5eXdYYk1sTVFDOUx1V25HNlhWbjZ1a2R6TTlNcE05bGZUNjNBQmhKcHpKQndpdlZR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Fictional Valvoline Fiat Uno Livery 1.0 overtake.gg",
+      "published_utc": "2026-11-27T01:17:46+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2NTNXhtUmNsemRzQkwwNzhNVWV6UUE1di1WQXJSdG9pMzNsMDJ2aXFNcTVQRjlxVTNEOXdqSWt4XzhNNjhJcENpbjc4QlFVU2F5eXdYYk1sTVFDOUx1V25HNlhWbjZ1a2R6TTlNcE05bGZUNjNBQmhKcHpKQndpdlZR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T01:17:46+00:00",
+          "title": "Fictional Valvoline Fiat Uno Livery 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "7b945b855b844d186264b8d1",
+      "topic": "racing_games",
+      "title": "TK LMU Suite - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZFBROE1CUXpKMUxnenJJRmQwNDVuU1F3MUtmVGF5Q1RxckdzZmU2VDNLV0dMRXNUWVA5VHJIZkh3eXNkc3Q3Mm9iSUFlUU1NY1VCZ29YSXFnZ0FfN3RSM0hSSzlVTGM4aUJfSw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "TK LMU Suite - Updates overtake.gg",
+      "published_utc": "2026-11-27T13:14:11+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZFBROE1CUXpKMUxnenJJRmQwNDVuU1F3MUtmVGF5Q1RxckdzZmU2VDNLV0dMRXNUWVA5VHJIZkh3eXNkc3Q3Mm9iSUFlUU1NY1VCZ29YSXFnZ0FfN3RSM0hSSzlVTGM4aUJfSw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:14:11+00:00",
+          "title": "TK LMU Suite - Updates - overtake.gg"
         }
       ]
     }

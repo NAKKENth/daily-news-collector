@@ -1,4 +1,4 @@
-# other_motorsport / 2026-11-28 / 候補 1–47
+# other_motorsport / 2026-11-28 / 候補 1–46
 
 - [Supercars Adelaide: Title fight goes down to Sunday after Feeney win in Race 2](https://www.autosport.com/supercars/news/supercars-adelaide-title-fight-goes-down-to-sunday-after-broc-feeney-win-in-race-2/10878579) — Autosport all｜要確認｜2026-11-28T11:56:26+00:00 UTC｜feed_published
 - [2度の赤旗によりセッションは13分延長、初日はミディアム勢のメルセデスがワン・ツー／F1カタールGP FP2 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JdXdIc3NWcXZTWl9uUjNEQzRSN2JOdGN0ekltWWtHUFAxTUZxVVJNYUpESE0yOFV3eTZTd1VYdmxyb29aajg0?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T18:25:00+00:00 UTC｜discovery_index
@@ -46,4 +46,3 @@
 - [池永百合 - autosport web](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Dd1pWV2p5bndXekhPeXRUdVlOYkN2dUx4TklnRDFrRkFNN2pCSVM2SEgtQ0lXdHV0eEowRU9Lc0ZNb01HMXdzMEhlTHVHcnp1WkdxMTRob1ByNUc1Vk8yNk5rZElHV1NBQUlyN0ZtVWZXS3drREhENGFDMWp5dw?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T02:59:53+00:00 UTC｜discovery_index
 - [第22戦バレンシアGP ニュース - autosport web](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDFmaWJJc01QdkVUM0lvZGJYSDZ4MVVBTF9WY0FaaC1tY1pWYWY2RXJhcDNENGZieUdtNTVDTHhLM3ZvaENXbGRwQVkzT0xOMnhmSmZnblpxRXJweFpmYkNCdUk3SjBFQmx2MHZyUlpZT1M5Z0dCQXFNcGZZb1g2MWZsZmxjTklMV05qTXJydnhZRXNNZFBlNHI5dE1fNkwtZmc?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T22:43:33+00:00 UTC｜discovery_index
 - [苦しむフェラーリ。メルセデスとの「不可解なタイム差」に困惑するルクレール。ハミルトンはPUトラブルでストップ - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xaXNXQ25BZlJhZ0xJSzR6LXc4ZVV5a0pvbjFBQWYtUlFjaGItdk95bm5wR2hVM2MzMzRXVVg3MnB2ZHB1VHVn?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T07:49:00+00:00 UTC｜discovery_index
-- [菊池ゆう - autosport web](https://news.google.com/rss/articles/CBMifkFVX3lxTE90VUNiWkNYVHBER1k3RDgzX2RkWW9LTURfaXljQlpuNnBNQUZvRTFzdlhKeHFsMVI5a21zOFFNbG5IeTFtMHFEcUxpN2xEb2FWOTRiWDFBZlhCUWs3RUVrRkw4MzJHWXNESUJVMEp1Y04xa09OcWw2aU5lbTNUUQ?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T03:05:34+00:00 UTC｜discovery_index

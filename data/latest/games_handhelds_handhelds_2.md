@@ -1,5 +1,6 @@
-# handhelds / 2026-11-28 / 候補 51–71
+# handhelds / 2026-11-28 / 候補 51–72
 
+- [Save 55% on NBA 2K27 on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DRFd3UU1ROXdnQ2I1cHJseTBJbjB5bzh5QUFNLUpvbTFGNk5XUjlULVd5R2tZQXFqRl9wWHdmLWpzX2U1YlpkOEtHOXlfRVU2UGhsYlI1c016RFA3YkFKb29R?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T17:56:07+00:00 UTC｜discovery_index
 - [Save 70% on Atomfall on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zQXIxNlZ5N2RZTmk4X2w4Wm44amphd0otVDI3QklHV3hORWVFYjE2RXo0TTdidUxWN2UtUm1rNWcwREM3aFlEQm8yUUk0VW5NSW5vYnhCLXZwNGJUajNNbg?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:16:11+00:00 UTC｜discovery_index
 - [Save 70% on Prototype™ on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xZ2I2OFNJaXdwbHBEVldTNHNUeVRqSTdCeGt6eFNEQzZWQ1VVbzRzM2k4Y252MzhkWnZWOE9JVF84djIxWkNQdk56cVE5S2ptcXZlNXB2dFZjUnhGODY2bQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:07:36+00:00 UTC｜discovery_index
 - [Save 75% on Pentiment on Steam - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5VnZsaDJORkhaOVlqcTR6VnNDR3N5bTktTmxBbjBVdlV1eTgyYkVva0NXSkxCajZjVTlxU3gwUXRtd0Q3bGUwWnNGRzhVeGwwajhscXZLUXozSl9USWJMNzBSYw?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T18:21:16+00:00 UTC｜discovery_index

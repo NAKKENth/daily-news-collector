@@ -1,4 +1,4 @@
-# NASCAR / 2026-11-26 / 候補 1–29
+# NASCAR / 2026-11-26 / 候補 1–30
 
 - [Austin Cindric Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZVFJaHpGMXpVV0Q4M1VZYjlOb3NhcmZLaVFYcV9iYUVIXzRVZUNsY3hLdEJJS2dRMjhYWXh3VWdkb1hXX3o2ZDE1U2g1TmNqd2MwN3F4VzlOQ3NsRTdXME9zZHl1RzhWR3p3OTFzWDNLd25k?oc=5) — NASCAR Official｜要確認｜2026-11-26T05:11:20+00:00 UTC｜discovery_index
 - [Austin Hill - NASCAR.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uekxPMmFwOFJWWDBCZzZwSGxvTVdWa25YNUROblQ5VmU0WkVlQ3llcnhiVlNQc0w5cEVKZnZJallXNkIySG0waHFfRDZJNTMwTXFfNlFB?oc=5) — NASCAR Official｜要確認｜2026-11-26T12:16:55+00:00 UTC｜discovery_index
@@ -7,6 +7,7 @@
 - [CR7 Motorsports Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XdVRveE9yVFJmZTQtYUp3LXNLWGNEc1dKeWpsd243YW9UMXVua0xUamRLbHdGdVRHdnRrMnF5TlpGZ0ZCLUJzNWNYa0lyQTJ0dEVfQW5Fc3RMelk0US10aEkwZ3dTbjZIVnlqb3M3WXY4ZkE?oc=5) — NASCAR Official｜要確認｜2026-11-25T22:07:21+00:00 UTC｜discovery_index
 - [Chandler Smith Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1RVzhpd0Riakd2Wll5djFmYXRac2dvTUotZUh4TnJiWmEtU3lSWUQ2dzhWMk81TUVqb056dUZxWDltU3JIRlJ2VjRPaHlZSUx6TXpub3k3ZzRvSmZJNGZTMl92WHVCTU43dmRoU0F5WHUwNUo4?oc=5) — NASCAR Official｜要確認｜2026-11-25T22:07:21+00:00 UTC｜discovery_index
 - [Chase Briscoe Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5) — NASCAR Official｜要確認｜2026-11-26T05:15:20+00:00 UTC｜discovery_index
+- [Chris Buescher - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydk1McndqLWN2WEliZ29NVUx4WGRQUTVMcll3R0d0ZTI0QU12LU9CVFNVUWhFNUNrUUNkQmItUkJuVlhYN0VGb25QNG9pTlRGeU5KbWQtb3JPZw?oc=5) — NASCAR Official｜要確認｜2026-11-26T12:50:09+00:00 UTC｜discovery_index
 - [Chris Buescher Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBRRTJ1Q0YtcWp5Wk4yZzlsdnM5RmxoZGltNUJ2VDJvWHNUdER4c1NvaURSTnNtaV9RdkRRMUthaHFPa1MyQklaTHhhdDdjalJFUXVsSEdFclJQTVF6ZE5vQzJQUEJnYU1yYXdIMVotdzc5QXBr?oc=5) — NASCAR Official｜要確認｜2026-11-26T05:17:20+00:00 UTC｜discovery_index
 - [Christian Eckes Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZHF4RXl4M1g5cHB4RUdqU2h6VVQwQld5cmJJdGEzY2F4bnZleHlRYlJrd2QwV3hEenJqYWkxYUJGelN2VmVsRWhXR0pMdkxiaTdOZFpUUHluOF9CLUlaNE5UQnZoM2FzYzRlcTNFSS1jTmtQcGc?oc=5) — NASCAR Official｜要確認｜2026-11-25T22:07:20+00:00 UTC｜discovery_index
 - [Erik Jones - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pdl9ZRklIZE5FOE0wVDRFY1FHWFZJaUYwMXRoOFo3aUFMQWJ3dXJGdlE4Rmx6OWJERFFOal9jdmRkcWJIN0JmdjFCRlY3ZGs0dlZCLQ?oc=5) — NASCAR Official｜要確認｜2026-11-26T13:13:24+00:00 UTC｜discovery_index
