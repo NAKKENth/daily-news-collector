@@ -1,5 +1,6 @@
-# NASCAR / 2026-11-28 / 候補 1–5
+# NASCAR / 2026-11-28 / 候補 1–6
 
+- [Bubba Wallace Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5) — NASCAR Official｜要確認｜2026-11-27T20:19:56+00:00 UTC｜discovery_index
 - [Carson Hocevar Archives - NASCAR.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SS1PRFRYTEpLc003eWVZeWtjYVJNRXNndUxUcmxzZVFBY1NBbmpROUhBT3VsMWZfU2NSanJFZ1ZyTXdzY2NDWlN4d21QMkVBNE9DaXNSaW5wbXlMWUk4LTRqV0JoNE5VTnMwSHB5bThvWWpPQ1FYcmItMThqVmc?oc=5) — NASCAR Official｜要確認｜2026-11-27T18:34:28+00:00 UTC｜discovery_index
 - [Corey Heim Archives - NASCAR.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE9wZktPVy1yQW51dkx1Zzd2akxxVmdxekNPODJKM3p6SEU2eWtObi15U3pNR3lCUmZ6Wm9VTnVMTkU0S3JwUzVkNm5maU5oWHBzdEIyTDEtNGNBUFhRWEJWY3haVXllOG8tSkQtUXYtQ3pvOXlRSHJVX3B3?oc=5) — NASCAR Official｜要確認｜2026-11-28T06:04:16+00:00 UTC｜discovery_index
 - [F1’s ‘NASCAR-style’ racing at Las Vegas won’t disappear in 2027, say teams - RaceFans](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFQzZjJ0SUFTblEtMkIwb01TRnF5aUpLaUVSNUJBN1Z4Z0ZWdGk0Snl2XzBlaEN5MHZkNlcwOEc2T0xtdkpXSE45YmF6Y0pBZUpBMW50Z3lrNmZxNnJjWDNBN0w2MGx6OXBIRGdFZ3pmc1RrV2Y3eDhxdU93Rm1tNEhXZnhqTjZKZGNlOGpySXJGTVUxV3d4b3FVSHlUZnJjMzJwUGZ6VGdtdw?oc=5) — RaceFans｜要確認｜2026-11-27T20:46:32+00:00 UTC｜discovery_index

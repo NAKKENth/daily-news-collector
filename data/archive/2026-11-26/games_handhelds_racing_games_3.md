@@ -1,6 +1,5 @@
-# racing_games / 2026-11-26 / 候補 101–106
+# racing_games / 2026-11-26 / 候補 101–105
 
-- [skidpan - overtake.gg](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BZ1Z1emVqZDF4WHZPcmZPM0VyVWlIbmFXc2dac3F3SFBrTVVaLThOb2FSUmx4dzUyU09LWnVicUdJc2NUMVV2YXo0NjktQQ?oc=5) — OverTake｜要確認｜2026-11-26T02:17:04+00:00 UTC｜discovery_index
 - [ŠKODA FABIA RS Rally2 - Sarah Rumeau - CFRT 2026 v 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMingFBVV95cUxQWmtLbnV5eHpFc255WDl0T1dBOVVYTHExX1o5aG0zRUJEM2hWdzN0NVlNQkllaEN4d05wc05UdHRvekU2NnpjSmUyNHVORWhuWTJBLTRLMDBzZllwLUZjcHBOYWpLZjlzVzZjS2hoaDFvdTVyTE5yTEVXVkxTSGhjc09INXdBUy1TSkRFMFU2bFFLVlJ3X2FfSTV3N3g1QQ?oc=5) — OverTake｜要確認｜2026-11-26T00:36:20+00:00 UTC｜discovery_index｜同一話題候補 6d95961170e9
 - [ŠKODA FABIA RS Rally2 - Sarah Rumeau - CFRT 2026 v 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWx3akZpcWVpbkpha2JaSVlHYU5ITEtobG5ZTUxFbkhzZWxqRnZXcHFBbklKbFRvQW1vR21BaDJ2RnFrNHFERm9ucEk2YWkyZDVxLTljY1JLZlo2aDFCYXVIckM0VC14MG1DRDRUaFlodE9UaTdGNFhoZTg0SDBvYlBqN1ZNVWdkT1VDUFFBcFpfdG9G?oc=5) — OverTake｜要確認｜2026-11-26T00:18:49+00:00 UTC｜discovery_index｜同一話題候補 6d95961170e9
 - [Избранные новости — Новостной центр Steam - Steam](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUjhVNl9zRFhiemk1MDJ3ekVYZVpSSERFWktFLUZJdHdXQXB5Q0NaU3dGT0pqUy1TMk9ta1lZbEI4bDJhMGY2d3FySG5SMHNnYzBuMnBCTHdRdw?oc=5) — Steam racing updates｜要確認｜2026-11-26T05:59:33+00:00 UTC｜discovery_index

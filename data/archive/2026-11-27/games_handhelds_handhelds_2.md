@@ -1,5 +1,6 @@
-# handhelds / 2026-11-27 / 候補 51–70
+# handhelds / 2026-11-27 / 候補 51–71
 
+- [Resident Evil Village - Steam](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rR0hsNnRlUUFmaXVsc0w2enVEVEZfNk8xaGI0d1hmOTdiQVlmUGJlUVN1Wlgya1hobkp3dmdlRnlZenBCSWF5TnVKTHhkVTdmRUxUcmNFNHpXRmV1RGJBWlVBNWQ1ZWM5blFoR0hjalVYOU0?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T21:39:24+00:00 UTC｜discovery_index
 - [SILENT HILL 2 - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aMmRGVTZlT2VIdHJaR1RmWXROTk1FMUswWHhRSnZWeTRudFNmV21FQ2RRbGFJeGQ3OHMzRW81c0NkS3NOaWJSNWczdFF0Q0VoZVB0M1V5emRTTko0VUxUSElWLThicmY4?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T21:43:00+00:00 UTC｜discovery_index
 - [SILENT HILL: Townfall - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTFBFTkFkRHVmV3RYQWk1eUdYYWI5aURKUENXZmVWcTNjcHplUVlFekpReDFrWXZ5YWJYcTUxdlhtdF9TVTBTTzlKR1JmOXlxS09BVGlwa0k1Ymo2Y2lraXlsUXNPbnRYcVhKYndNU09UcG9Hdw?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T19:59:34+00:00 UTC｜discovery_index
 - [STEINS;GATE RE:BOOT - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE95SFFiMVJhR0NJSGt0c09RREUydVhfcUFtVjU2dnh1OFZrQWFtc29wbE10d0FEUEhVck9ZSnc1UmQ1V0MtZHloWkNtNjNLWllsSkFsTEVEQ0tINHV4d1BlQ0dfdnlGTEF5bkFsY2l3?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T17:10:07+00:00 UTC｜discovery_index

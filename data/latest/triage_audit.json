@@ -99,15 +99,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "c32e37f839958c96aedcde79",
     "group": "audio",
     "topic": "tws",
@@ -160,15 +151,6 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51MlNTYUdTNFRxVEJpdUlzcVZucVpLZkZhYXBBa21oTmp1Vk9UQVgzdkpuSTlIZldQXy0zcEpFSVR5WTY1VHBNaVdESDVDaVpwVkJIQktwTEdsQldnYjhOLWNMMG9CS2hJOWhPTEthc3Y2SjZpamxISg?oc=5",
     "triage": "exclude",
     "reason": "中古・施設一覧・一般資料"
-  },
-  {
-    "id": "31451806029c44afe4322547",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdlVLZTAwdkVWWEI3Qmo4Wmx3NVJXMEp4aV8tV0dMcEs1amxuSm15Q3dzZFRaVERsNFJjeklXSXRmRXc4TURrSlA0YnA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "7dff06ee12612f28268c8e92",
@@ -284,15 +266,6 @@
     "topic": "pc",
     "title": "PCパーツ・周辺機器が大特価！CPUやグラボ、SSDにHDD、DDR5メモリなど。Amazonブラックフライデー先行セールにて",
     "url": "https://www.nichepcgamer.com/archives/post-134187.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "8d47cde8c161f0376cc14152",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "ACEMAGIC Mini PC Deals Start at $489.99 for Black Friday and Cyber Monday",
-    "url": "https://www.techpowerup.com/355231/acemagic-mini-pc-deals-start-at-usd-489-99-for-black-friday-and-cyber-monday",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
@@ -684,6 +657,15 @@
     "reason": "通常セール・販促・中古"
   },
   {
+    "id": "dd7b7a45c0ba5a7683121631",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo — for 40% off, you get a 120 Hz IPS display, aluminum shell, and 21-hour battery",
+    "url": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
     "id": "f19bc5554a85ba488817d2ed",
     "group": "audio",
     "topic": "wired",
@@ -851,6 +833,15 @@
     "topic": "pc",
     "title": "Grab this RTX 5070 for just $799 — MSI Ventus 2X OC card hits the lowest price we've seen all week",
     "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "5d86dacb9ed2250e82f85286",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "This $1799 MSI RTX 5080 is the cheapest we've seen all week — get epic 4K gaming performance for the lowest price around [Updated]",
+    "url": "https://www.tomshardware.com/pc-components/this-usd1799-msi-rtx-5080-is-the-cheapest-weve-seen-all-week-get-epic-4k-gaming-performance-for-the-lowest-price-around",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },

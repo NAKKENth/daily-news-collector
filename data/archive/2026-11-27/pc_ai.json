@@ -86,12 +86,12 @@
     {
       "id": "dc914a105aa13a646a556133",
       "topic": "ai",
-      "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center",
+      "title": "ChatGPT for Academic Researchers - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-26T16:44:48+00:00",
+      "description": "ChatGPT for Academic Researchers OpenAI Help Center",
+      "published_utc": "2026-11-26T19:50:43+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,8 +104,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T16:44:48+00:00",
-          "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-11-26T19:50:43+00:00",
+          "title": "ChatGPT for Academic Researchers - OpenAI Help Center"
         }
       ]
     },
@@ -4422,6 +4422,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fa2b11ed877e",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YTzVWUzFNeFZCMEx4eURBYnNpOV9YRlhqOU9wcncySEZpRFZUbmpoSWxERjU5V2ZYc1FfQ2pqVklfNUZVSW8tLUxlQ0ROR2JtSHBKSm01SFpld3pzMnZGZmtlS0N0WDBBUkZ1ZnpDa0QzNXNPRVE?oc=5",
@@ -6103,32 +6104,6 @@
       "article_published_raw": "2026-11-27T10:05:00+01:00",
       "article_modified_raw": "2026-11-27T10:05:32+01:00",
       "enrichment": "article_metadata"
-    },
-    {
-      "id": "b1af2040332376580b7c700c",
-      "topic": "ai",
-      "title": "The Meetings plugin in ChatGPT - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlUzbGp3WmQ3SjFPNmQyQi1CRlZZNWN4X0Z5M0JxdXdmTlJERHB5WDliaFZPNVVMRENsNGhUTjUxbkdRdE00R2dsQU5OVUxiVjNKV19wa1oyTS02RHltektIWnN0aG9FMnVNdHNpN08xZUVmZVk3QTNSek9TUlRMTw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "The Meetings plugin in ChatGPT OpenAI Help Center",
-      "published_utc": "2026-11-27T07:20:59+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlUzbGp3WmQ3SjFPNmQyQi1CRlZZNWN4X0Z5M0JxdXdmTlJERHB5WDliaFZPNVVMRENsNGhUTjUxbkdRdE00R2dsQU5OVUxiVjNKV19wa1oyTS02RHltektIWnN0aG9FMnVNdHNpN08xZUVmZVk3QTNSek9TUlRMTw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T07:20:59+00:00",
-          "title": "The Meetings plugin in ChatGPT - OpenAI Help Center"
-        }
-      ]
     },
     {
       "id": "8dcebad9d4dd142ada2d1aca",
@@ -11008,6 +10983,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T07:27:02+00:00",
           "title": "AI Start Up Collective - AMD"
+        }
+      ]
+    },
+    {
+      "id": "69164a99696c0a80f1eb1b7c",
+      "topic": "ai",
+      "title": "Centre-right leader Feijoo pitches himself as the manager Spain needs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVJ6YS0tTzRFQzNnVC1vOWNDTUYxTkJYQ1F1TUJ3NFJkWXZQQUowMFlMOHFHTHRRRi1icXBIckZuREZhd0xJMTNERlpJZEN4RGl5aFZjQWd0ZDQtczlEUDVma1A4TllFNjVjYVMyUGVCWGNDclI4X2lMTHdzeU9JOG5RR3RDN3pMNU16R1FNSXdyRXBBUEtQLTJVTVdrLXhoVFNiUDN0ejdEZXM5aFVPeDlRRQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Centre-right leader Feijoo pitches himself as the manager Spain needs Reuters",
+      "published_utc": "2026-11-27T10:08:28+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVJ6YS0tTzRFQzNnVC1vOWNDTUYxTkJYQ1F1TUJ3NFJkWXZQQUowMFlMOHFHTHRRRi1icXBIckZuREZhd0xJMTNERlpJZEN4RGl5aFZjQWd0ZDQtczlEUDVma1A4TllFNjVjYVMyUGVCWGNDclI4X2lMTHdzeU9JOG5RR3RDN3pMNU16R1FNSXdyRXBBUEtQLTJVTVdrLXhoVFNiUDN0ejdEZXM5aFVPeDlRRQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T10:08:28+00:00",
+          "title": "Centre-right leader Feijoo pitches himself as the manager Spain needs - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "843ea531965b86f3438b2304",
+      "topic": "ai",
+      "title": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight Reuters",
+      "published_utc": "2026-11-27T11:45:57+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T11:45:57+00:00",
+          "title": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "79dfa2e848e5063d28c95364",
+      "topic": "ai",
+      "title": "European stocks end higher on easing tariff fears, ECB leadership continuity - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDAyOS03ZTA0ZzRTRmR6d2diZDJ5X0V0ejhjSlg1MzhMaTlCNU1LNTBCYVlJS2VhVV9USmNxYnNGYk9CaTdYckN1NVBZLWNKQm9BYXB5SEpNYVMyN3hzbFRjaExPY3piakNDakM1Qm1NSDJ1MFJLZzF3NGN5TFVCYThrYmNzZFhyVzN1bVBhaXh6a2t4cUxNQzBGUnpWVVFxb1l2cFR5WE1UZ0tvUEpDcw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "European stocks end higher on easing tariff fears, ECB leadership continuity Reuters",
+      "published_utc": "2026-11-26T17:43:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDAyOS03ZTA0ZzRTRmR6d2diZDJ5X0V0ejhjSlg1MzhMaTlCNU1LNTBCYVlJS2VhVV9USmNxYnNGYk9CaTdYckN1NVBZLWNKQm9BYXB5SEpNYVMyN3hzbFRjaExPY3piakNDakM1Qm1NSDJ1MFJLZzF3NGN5TFVCYThrYmNzZFhyVzN1bVBhaXh6a2t4cUxNQzBGUnpWVVFxb1l2cFR5WE1UZ0tvUEpDcw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T17:43:00+00:00",
+          "title": "European stocks end higher on easing tariff fears, ECB leadership continuity - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "d7db998c772ac4891e519abf",
+      "topic": "ai",
+      "title": "Decision Model Evaluations - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOTlhSE5KV0RkbUkyUDZGRXV3ZE1TZDcxa0FSRGEzcWpYQkxIaWx4Nm4tTF9DVnY2REprTHZmSXJ6R2JvWnpDYkFSVmcxeEljNVNwM2xhSktPaTNjUDFF?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Decision Model Evaluations Artificial Analysis",
+      "published_utc": "2026-11-26T22:18:06+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fa2b11ed877e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOTlhSE5KV0RkbUkyUDZGRXV3ZE1TZDcxa0FSRGEzcWpYQkxIaWx4Nm4tTF9DVnY2REprTHZmSXJ6R2JvWnpDYkFSVmcxeEljNVNwM2xhSktPaTNjUDFF?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T22:18:06+00:00",
+          "title": "Decision Model Evaluations - Artificial Analysis"
         }
       ]
     }

@@ -1,4 +1,4 @@
-# other_motorsport / 2026-11-28 / 候補 1–47
+# other_motorsport / 2026-11-28 / 候補 1–46
 
 - [Supercars Adelaide: Title fight goes down to Sunday after Feeney win in Race 2](https://www.autosport.com/supercars/news/supercars-adelaide-title-fight-goes-down-to-sunday-after-broc-feeney-win-in-race-2/10878579) — Autosport all｜要確認｜2026-11-28T11:56:26+00:00 UTC｜feed_published
 - [2度の赤旗によりセッションは13分延長、初日はミディアム勢のメルセデスがワン・ツー／F1カタールGP FP2 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JdXdIc3NWcXZTWl9uUjNEQzRSN2JOdGN0ekltWWtHUFAxTUZxVVJNYUpESE0yOFV3eTZTd1VYdmxyb29aajg0?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T18:25:00+00:00 UTC｜discovery_index
@@ -44,6 +44,5 @@
 - [再現度、高！／へっぴり／御朱印集めてます【レースアンバサダーSNSピックアップ】 - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NRHc5T2NpZ1pUTEcyb2J6Z3JMM05UVWliZFFZYVZhaFZZSlhtNXdTaXVqLWxReFdZeUJJTHo2TS02NDY1MVB5bG1QbnZGRDBVQnc?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T03:00:00+00:00 UTC｜discovery_index
 - [初日1-2のメルセデス「今シーズンの中でも特に好調」ミディアムタイヤでソフトのライバルを0.4秒以上引き離す - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYZWxBVzJkYXlZNzNyUE5aZGxJcnptMmgzTkZDMExDeGtjNDFBbzBsUVpva0RENTBBMDd3MHlqQUQ5dTRTdVBZ?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T05:01:00+00:00 UTC｜discovery_index
 - [初日トップ10入り達成を喜ぶ小椋藍、王者の引退は「祝福したい反面、寂しさもある」／第22戦バレンシアGP - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE90Q1l0d1ZBQ3NuaENKQkJ4YXQyT2tORnlQRUZ6dmxkOE12bHd3Rzd4OTlpSnB3bGhvNHF6WTNDMnJKXzVRWElXWEZ3?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T00:14:00+00:00 UTC｜discovery_index
-- [池永百合 - autosport web](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Dd1pWV2p5bndXekhPeXRUdVlOYkN2dUx4TklnRDFrRkFNN2pCSVM2SEgtQ0lXdHV0eEowRU9Lc0ZNb01HMXdzMEhlTHVHcnp1WkdxMTRob1ByNUc1Vk8yNk5rZElHV1NBQUlyN0ZtVWZXS3drREhENGFDMWp5dw?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T02:59:53+00:00 UTC｜discovery_index
 - [第22戦バレンシアGP ニュース - autosport web](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDFmaWJJc01QdkVUM0lvZGJYSDZ4MVVBTF9WY0FaaC1tY1pWYWY2RXJhcDNENGZieUdtNTVDTHhLM3ZvaENXbGRwQVkzT0xOMnhmSmZnblpxRXJweFpmYkNCdUk3SjBFQmx2MHZyUlpZT1M5Z0dCQXFNcGZZb1g2MWZsZmxjTklMV05qTXJydnhZRXNNZFBlNHI5dE1fNkwtZmc?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T22:43:33+00:00 UTC｜discovery_index
 - [苦しむフェラーリ。メルセデスとの「不可解なタイム差」に困惑するルクレール。ハミルトンはPUトラブルでストップ - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xaXNXQ25BZlJhZ0xJSzR6LXc4ZVV5a0pvbjFBQWYtUlFjaGItdk95bm5wR2hVM2MzMzRXVVg3MnB2ZHB1VHVn?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T07:49:00+00:00 UTC｜discovery_index

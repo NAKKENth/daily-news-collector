@@ -214,14 +214,14 @@
       ]
     },
     {
-      "id": "671d5f9e14fed1bac303d6be",
-      "topic": "other_motorsport",
-      "title": "池永百合 - autosport web",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Dd1pWV2p5bndXekhPeXRUdVlOYkN2dUx4TklnRDFrRkFNN2pCSVM2SEgtQ0lXdHV0eEowRU9Lc0ZNb01HMXdzMEhlTHVHcnp1WkdxMTRob1ByNUc1Vk8yNk5rZElHV1NBQUlyN0ZtVWZXS3drREhENGFDMWp5dw?oc=5",
-      "source": "AUTOSPORT web",
-      "publisher": "autosport web",
-      "description": "池永百合 autosport web",
-      "published_utc": "2026-11-28T02:59:53+00:00",
+      "id": "0516a1a90905f67dc5bf7f71",
+      "topic": "NASCAR",
+      "title": "Bubba Wallace Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Bubba Wallace Archives NASCAR.com",
+      "published_utc": "2026-11-27T20:19:56+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -230,12 +230,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Dd1pWV2p5bndXekhPeXRUdVlOYkN2dUx4TklnRDFrRkFNN2pCSVM2SEgtQ0lXdHV0eEowRU9Lc0ZNb01HMXdzMEhlTHVHcnp1WkdxMTRob1ByNUc1Vk8yNk5rZElHV1NBQUlyN0ZtVWZXS3drREhENGFDMWp5dw?oc=5",
-          "source": "AUTOSPORT web",
-          "publisher": "autosport web",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T02:59:53+00:00",
-          "title": "池永百合 - autosport web"
+          "published_utc": "2026-11-27T20:19:56+00:00",
+          "title": "Bubba Wallace Archives - NASCAR.com"
         }
       ]
     },
@@ -9392,7 +9392,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "F1 Qatar GP: Qualifying and final practice updates, results, stream and highlights from Formula 1 race weekend in Doha Sky Sports",
-      "published_utc": "2026-11-28T14:14:00+00:00",
+      "published_utc": "2026-11-28T14:28:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9405,7 +9405,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T14:14:00+00:00",
+          "published_utc": "2026-11-28T14:28:00+00:00",
           "title": "F1 Qatar GP: Qualifying and final practice updates, results, stream and highlights from Formula 1 race weekend in Doha - Sky Sports"
         }
       ]
@@ -13405,6 +13405,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T11:33:46+00:00",
           "title": "Sarraipa Francisco / Sarraipa Pedro | 7 Templários Rally Classic 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "87cc1d01c8da212f3fdc65f0",
+      "topic": "WRC",
+      "title": "Martens Thomas / Buyse Tom | 11 Spa Rally 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0QlYzV2k0blI4RFVkWDBUNW4xbGYxeTAtSjFfX19CaTUyVTg2YXc2SUM5ZWZhMmpRNW1wUjJxelgyOFFPcXN2YlFiMWZDUVNHenJFemNabW5uLUZpVzR4WFYtQk8tcDZVRkF0Ul96c05jTUE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Martens Thomas / Buyse Tom | 11 Spa Rally 2026 eWRC-results.com",
+      "published_utc": "2026-11-28T13:34:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0QlYzV2k0blI4RFVkWDBUNW4xbGYxeTAtSjFfX19CaTUyVTg2YXc2SUM5ZWZhMmpRNW1wUjJxelgyOFFPcXN2YlFiMWZDUVNHenJFemNabW5uLUZpVzR4WFYtQk8tcDZVRkF0Ul96c05jTUE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T13:34:35+00:00",
+          "title": "Martens Thomas / Buyse Tom | 11 Spa Rally 2026 - eWRC-results.com"
         }
       ]
     }

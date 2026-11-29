@@ -2085,6 +2085,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2bdf48a51547",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qeVJBb3p3ZnB6WEFlbmNHVVZfNFJYblEwLXdfa095aGQ4RGtScVBwZWVGc1RTR3ZFSUxpZ2dQaVdxSlJzY0ZEMjZFTkdlajZiLW5McFlOQU16RWthbXFNWjJ2dEJ0YmdDd0dQTlBJZ2hFYm5XaDBlWERSai1QeDg?oc=5",
@@ -4567,6 +4568,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T08:00:00+00:00",
           "title": "Broken Oath - Steam"
+        }
+      ]
+    },
+    {
+      "id": "805e46059eab6a415b67465e",
+      "topic": "handhelds",
+      "title": "ANBERNIC’s next Snapdragon-powered Game Boy-like handheld comes with active cooling - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVld1YWsxQXZucVRITzA4a09YYk1TbmdYeU5Jb0ZZbDFrQThZaW9KOWRMclEwbXJIbnZQRFdSQ3ZHY0g1M05RaW9oMUcta296bFludFc1V05qSndzU01xdEpuZ0lLbXFrX202VXVVdWJZSXRGZDR4bHl6bjd0a0lzdFE2M3Q4ZFp5NlE?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "ANBERNIC’s next Snapdragon-powered Game Boy-like handheld comes with active cooling Android Authority",
+      "published_utc": "2026-11-27T04:24:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVld1YWsxQXZucVRITzA4a09YYk1TbmdYeU5Jb0ZZbDFrQThZaW9KOWRMclEwbXJIbnZQRFdSQ3ZHY0g1M05RaW9oMUcta296bFludFc1V05qSndzU01xdEpuZ0lLbXFrX202VXVVdWJZSXRGZDR4bHl6bjd0a0lzdFE2M3Q4ZFp5NlE?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T04:24:00+00:00",
+          "title": "ANBERNIC’s next Snapdragon-powered Game Boy-like handheld comes with active cooling - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "31a03a4b5e1bc147d6c67332",
+      "topic": "racing_games",
+      "title": "Kirigoe_touge_wide_style_VR46kazu 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmU3b0Nkb1lpUUlqNGVyZV8wM0RGYUNYeFI5UlpDaWZNMnhudGlRNnctbHRTTk8zN1pHNDhGQmE4cER6dzkyWDZMejQxUFVyTm5xMU5ldkkyX1hXcEhqMHJwczlRWE9ZZHRfbHZJUzc0QUlrQUhNbXZEWnRGZm00cXRzZm5ZUVVx?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Kirigoe_touge_wide_style_VR46kazu 1.0 overtake.gg",
+      "published_utc": "2026-11-27T12:42:26+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2bdf48a51547",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmU3b0Nkb1lpUUlqNGVyZV8wM0RGYUNYeFI5UlpDaWZNMnhudGlRNnctbHRTTk8zN1pHNDhGQmE4cER6dzkyWDZMejQxUFVyTm5xMU5ldkkyX1hXcEhqMHJwczlRWE9ZZHRfbHZJUzc0QUlrQUhNbXZEWnRGZm00cXRzZm5ZUVVx?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T12:42:26+00:00",
+          "title": "Kirigoe_touge_wide_style_VR46kazu 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9d4b061e075d00052ab11058",
+      "topic": "racing_games",
+      "title": "Need for Speed: Underground 2 - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaDhEdXFoNzFmSTlDNVRxYUhTbXlKLWdwYWlQOGtRV2lxdG5UQkREMm5UbjdYWFFHRndPZVd0ZTB6TFEwWHVuUXRLUk5nZXhKbnJNUmJaeTduNnpBNTZsTWhmTlpvSlJtWlFBa2JXMm4?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Need for Speed: Underground 2 PCGamingWiki",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaDhEdXFoNzFmSTlDNVRxYUhTbXlKLWdwYWlQOGtRV2lxdG5UQkREMm5UbjdYWFFHRndPZVd0ZTB6TFEwWHVuUXRLUk5nZXhKbnJNUmJaeTduNnpBNTZsTWhmTlpvSlJtWlFBa2JXMm4?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Need for Speed: Underground 2 - PCGamingWiki"
         }
       ]
     }
