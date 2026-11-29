@@ -5703,32 +5703,6 @@
       ]
     },
     {
-      "id": "f71f0f633394a94c7d923417",
-      "topic": "F1",
-      "title": "Red Bull News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIcnpkcXBoaURJVF9HVTUzQUYwbko0OWJlenFqTkFkX1lMREVaTndBbzUxY0JNWm13VjRwb3JjU2txakNzdDMzanI0c096RE0?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-11-24T14:48:16+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIcnpkcXBoaURJVF9HVTUzQUYwbko0OWJlenFqTkFkX1lMREVaTndBbzUxY0JNWm13VjRwb3JjU2txakNzdDMzanI0c096RE0?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T14:48:16+00:00",
-          "title": "Red Bull News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "c981910d8e938a8a1cdcdb20",
       "topic": "F1",
       "title": "Spanish Grand Prix: Latest news, results, standings and schedules - PlanetF1",
@@ -5833,34 +5807,6 @@
           "title": "Oscar Piastri News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
-    },
-    {
-      "id": "9004383be61a562482fe7ce7",
-      "topic": "F1",
-      "title": "Max Verstappen News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News & Rumours PlanetF1",
-      "published_utc": "2026-11-24T00:07:26+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T00:07:26+00:00",
-          "title": "Max Verstappen News & Rumours - PlanetF1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
       "id": "08005a4232d4fdea55a22683",
@@ -8145,32 +8091,6 @@
       ]
     },
     {
-      "id": "af87ec1919e2ec44857e087b",
-      "topic": "IndyCar",
-      "title": "IMSA class guide - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWlPMmVzX25WYnJGbVNBTTZidHlDQ1g1bk5Hbi1kTGlWelYzQTVaUDREOERucnhaOTRocDRhTGs5R2duWUd1ZllGNTZKTlJjQkllWmJfT0Z2ZDIxeUNSaTc4dXl4dFRuSkpYdW1yQ2s1M0YwSmRkV3Bn?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "IMSA class guide RACER - Racing News",
-      "published_utc": "2026-11-23T16:20:42+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWlPMmVzX25WYnJGbVNBTTZidHlDQ1g1bk5Hbi1kTGlWelYzQTVaUDREOERucnhaOTRocDRhTGs5R2duWUd1ZllGNTZKTlJjQkllWmJfT0Z2ZDIxeUNSaTc4dXl4dFRuSkpYdW1yQ2s1M0YwSmRkV3Bn?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-23T16:20:42+00:00",
-          "title": "IMSA class guide - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "a3c3a7efc23ff2b2d86d6826",
       "topic": "NASCAR",
       "title": "Turkey Derby at Wall Stadium: Entry list, schedule, more for 2026 race - NASCAR.com",
@@ -8718,32 +8638,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T10:13:49+00:00",
           "title": "‘I’d rather blow up the f***ing engine’: Gasly’s fury over cooling problems - RaceFans"
-        }
-      ]
-    },
-    {
-      "id": "cfa27e13aa118d733722357a",
-      "topic": "F1",
-      "title": "Keith Collantine - RaceFans",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
-      "source": "RaceFans",
-      "publisher": "RaceFans",
-      "description": "Keith Collantine RaceFans",
-      "published_utc": "2026-11-24T11:10:46+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
-          "source": "RaceFans",
-          "publisher": "RaceFans",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T11:10:46+00:00",
-          "title": "Keith Collantine - RaceFans"
         }
       ]
     },

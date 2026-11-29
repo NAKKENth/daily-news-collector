@@ -1,5 +1,6 @@
-# other_motorsport / 2026-11-27 / 候補 51–62
+# other_motorsport / 2026-11-27 / 候補 51–63
 
+- [キャデラックF1 CEO、チーム売却騒動の影響を否定「レースのパフォーマンスに集中している」噂の真偽にはノーコメント - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlSVdualpZd0hkWkF2elJXT05qYTJpd0hrcjBFMklzZUg1NUZ4amFZdmVEd3Zyd1J0WWVTRk1GUEdWUlZUeGdJ?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T02:47:00+00:00 UTC｜discovery_index
 - [ステンスホーンが最速。2カ月ぶりのフリー走行は赤旗で終了／FIA F2第13戦ルサイル - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JZXlIRDR6X1gyZDNvc2NRa3hacmxLR2hxWXotVE95QnlLUVpFczNWcy1pMElMLWFlNENMcHFLY2o2d2RtSmJFUnRTVExqZm8?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T12:03:00+00:00 UTC｜discovery_index
 - [フォードGT41 ニュース - autosport web](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aaExfS1cwMXZUU2MyeU8wSWZYakFDZVRXVWJvV0F4OUUwcndacW5Bb1htZWJFWFJVRG1fRnJOeUxVbnlnMHlqQ0owREdNVjk0bzk3V2hRX05scVh4TDJtSVJWUWJvczdpckFiQW5EdGMyaWla?oc=5) — AUTOSPORT web｜要確認｜2026-11-26T23:33:01+00:00 UTC｜discovery_index
 - [フォード、新型LMDh『GT41』を正式発表。ネーミングは寸法に由来、2027年WECデビューへ - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OYm5fWFhDZHc5WW96Y3oyYS1jWFBTZGtUQ01WenAzUUttNkkxLTU3Qi1nLTRKRUR4QUNDb09xSUc5bVJFMlp4RmZqaUpGVERBV1E?oc=5) — AUTOSPORT web｜要確認｜2026-11-26T23:31:00+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
-# wired / 2026-11-26 / 候補 51–86
+# wired / 2026-11-26 / 候補 51–85
 
-- [Fosi i5 + extras - Head-Fi.org](https://news.google.com/rss/articles/CBMiakFVX3lxTE1INUh4dE1SaXJpMUlSZHhzeHRKMG9qbGNod0c1RUV4MG9WYmdvaklQQVBQMXhTdWVzWHQzd0FZU0JKTk9tTzVUZzhfdE5wR3VGZzlmdTE1dnpVbjNKTkc0MXY2X29TQy1lR3c?oc=5) — Head-Fi｜要確認｜2026-11-26T01:32:58+00:00 UTC｜discovery_index
 - [GUSTARD C26 C26 Ultra 10MHz Audio Clock - shenzhenaudio](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUzNYOVNRc1BkTV95ZUlwQnRJdEQ5am91c21pa0I5ek15OTdUdlhLOWtEYzQ2NUdNZkswMEl3NkNHUFpCQlVIckVUR2tmTTFYY3FLaHYtMUdHSDBKZVoyY1RpWDFuOVlhaHdFT2h0ZkFKaE9qRko1VmhiTG5sb2c?oc=5) — SHENZHENAUDIO｜要確認｜2026-11-26T02:17:11+00:00 UTC｜discovery_index
 - [HIFIMAN HE600 - Head-Fi.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VME45aEtGLW1zNE9uS0lyU0l4aTFmZjBCWlZQVjhGbE95Q1VPWnkyRTJsaHNEYThKN2ZnVDRlWlZiSUZsUkpjREFUdk5JYUNYNU5iZ3BoWWNjLTZJZkV6d2o5S0dGQTNH?oc=5) — Head-Fi｜要確認｜2026-11-25T17:12:20+00:00 UTC｜discovery_index
 - [Headphone Stands by Borykworkshop - Head-Fi.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0hQbWR3Mjh6TUItUHh4Ri15YTI3dWlYaUNudXZhdFViN3NUc1VvOXlqZUUxaUd2dF8wVHJ5VXRpZDNOZkdMUnBJeWhZcnhIdFRrWVVaOW91dUdGUExBUnpyWl94VzdxLVNnZ3I0VXJ3SVdZV0duSGpjbkQ4TjJWb1hCcw?oc=5) — Head-Fi｜要確認｜2026-11-25T21:35:51+00:00 UTC｜discovery_index

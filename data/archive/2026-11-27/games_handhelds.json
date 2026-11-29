@@ -400,6 +400,32 @@
       ]
     },
     {
+      "id": "03bd402795dffa6945326fef",
+      "topic": "racing_games",
+      "title": "GTR2 Hxk7 FX DLL 1.05 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kUDhpNDdyYnN5bDlDbmRXSU95cUg3UkQ1SnUwREpuUDZYXzhlQ0lEZ2tMRG5iQTZveVpiY0hKQ0RjeW1ka2xPWTdNaEEtZ2pWRGJabmo2alBCeVpKVFhNSUQ5ZGdWd2N6?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GTR2 Hxk7 FX DLL 1.05 overtake.gg",
+      "published_utc": "2026-11-26T23:58:49+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kUDhpNDdyYnN5bDlDbmRXSU95cUg3UkQ1SnUwREpuUDZYXzhlQ0lEZ2tMRG5iQTZveVpiY0hKQ0RjeW1ka2xPWTdNaEEtZ2pWRGJabmo2alBCeVpKVFhNSUQ5ZGdWd2N6?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T23:58:49+00:00",
+          "title": "GTR2 Hxk7 FX DLL 1.05 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "da016983ac5fcd2ed0ffe603",
       "topic": "handhelds",
       "title": "The Elder Scrolls® Online - Steam",
@@ -1961,32 +1987,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T06:06:58+00:00",
           "title": "Blue Archive - Steam"
-        }
-      ]
-    },
-    {
-      "id": "3f31028732bcf544cac31ded",
-      "topic": "racing_games",
-      "title": "HOT WHEELS™ Infinite Rush - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyaWQzWnpaQlAyLWdwNUljRWFsX2g1V2NUNlJWdXhCWXVDWVNFZmZydV8tSmxValBCaE1fcjV0N2hhUHY0bU4zZ0dRQUM2MFFnV0V4dkVlRXFUYzNVNy1ZMmFDLXJ5b0VUemxEQnhSMHZVSDdGRzVz?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "HOT WHEELS™ Infinite Rush Steam",
-      "published_utc": "2026-11-26T23:18:30+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyaWQzWnpaQlAyLWdwNUljRWFsX2g1V2NUNlJWdXhCWXVDWVNFZmZydV8tSmxValBCaE1fcjV0N2hhUHY0bU4zZ0dRQUM2MFFnV0V4dkVlRXFUYzNVNy1ZMmFDLXJ5b0VUemxEQnhSMHZVSDdGRzVz?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T23:18:30+00:00",
-          "title": "HOT WHEELS™ Infinite Rush - Steam"
         }
       ]
     },
@@ -4566,6 +4566,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T13:14:11+00:00",
           "title": "TK LMU Suite - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c17b8cd1d9409a68c5c57cff",
+      "topic": "racing_games",
+      "title": "Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOTJHV3Nld29hR1d1ZGduODQ4cU93djRDWXdha09JVW9JT1dNS3FmSmtybThvUkwya2V6eGY4RTBCOWZKazUxcUpHcDVhYnpsbW9tWkRLYXhJbkdDMHhIbzlCSUl6RHNLcHNiVDQ5Y3FJMmFYc0xHY1djcw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5 Steam",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOTJHV3Nld29hR1d1ZGduODQ4cU93djRDWXdha09JVW9JT1dNS3FmSmtybThvUkwya2V6eGY4RTBCOWZKazUxcUpHcDVhYnpsbW9tWkRLYXhJbkdDMHhIbzlCSUl6RHNLcHNiVDQ5Y3FJMmFYc0xHY1djcw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Forza Horizon 5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1caed7ae5d02235ed2161b06",
+      "topic": "racing_games",
+      "title": "Ferrari 488 Competizione – SimHub Racing Dashboard for ACC - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcTJ4bFUtYU9yeVp3NDkwWXk4RmYtSERVNWNfM29ySzBUcTBEZ2hUTGM2aDhkWWdsQm9qM1hWZUxFNEpsaVZCOVRhdTFSTmtLVUdERUlCZkRxV3JLRVZOUG85SHdndk5BRkIzeGdaa3hCeExOT01pV3NPMURpaUZjcGRVR0ZQY2ZjWnFmOVQwY19hZjZfSjdSLUJUb0NvbmxwS3o1QXpnUVdKcXVuSWRkQ3NLWkQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Ferrari 488 Competizione – SimHub Racing Dashboard for ACC overtake.gg",
+      "published_utc": "2026-11-27T13:43:34+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "3f6933a16afd",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcTJ4bFUtYU9yeVp3NDkwWXk4RmYtSERVNWNfM29ySzBUcTBEZ2hUTGM2aDhkWWdsQm9qM1hWZUxFNEpsaVZCOVRhdTFSTmtLVUdERUlCZkRxV3JLRVZOUG85SHdndk5BRkIzeGdaa3hCeExOT01pV3NPMURpaUZjcGRVR0ZQY2ZjWnFmOVQwY19hZjZfSjdSLUJUb0NvbmxwS3o1QXpnUVdKcXVuSWRkQ3NLWkQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:43:34+00:00",
+          "title": "Ferrari 488 Competizione – SimHub Racing Dashboard for ACC - overtake.gg"
         }
       ]
     }

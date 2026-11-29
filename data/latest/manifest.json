@@ -8,69 +8,68 @@
   "google_retry_after_utc": null,
   "enrichment_errors": [
     {
-      "url": "https://jp.motorsport.com/motogp/news/marc-marquez-reveals-double-vision-issues-contributed-to-retirement/10878478",
-      "error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/motogp/news/marc-marquez-reveals-double-vision-issues-contributed-to-retirement/10878478"
-    },
-    {
       "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later",
       "error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later"
     },
     {
-      "url": "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479",
-      "error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/1087"
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436",
+      "error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar"
+    },
+    {
+      "url": "https://jp.motorsport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878428",
+      "error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878428"
     }
   ],
-  "generated_at_utc": "2026-11-29T07:32:54+00:00",
+  "generated_at_utc": "2026-11-29T13:19:36+00:00",
   "target_date_jst": "2026-11-28",
   "scope": "core",
   "catalog_sources": 168,
   "attempted_sources": 114,
   "status_counts": {
-    "ok": 46,
-    "partial": 47,
-    "deferred": 5,
-    "failed": 14,
-    "empty": 2,
+    "partial": 36,
+    "ok": 56,
+    "deferred": 11,
+    "empty": 11,
     "skipped": 45,
     "manual": 9
   },
-  "new_unique_articles": 151,
+  "new_unique_articles": 178,
   "candidates_per_group": {
-    "motorsport": 487,
-    "pc_ai": 290,
-    "games_handhelds": 205,
+    "motorsport": 491,
+    "pc_ai": 286,
+    "games_handhelds": 210,
     "audio": 117
   },
   "triage_counts": {
     "motorsport": {
-      "exclude": 37,
-      "review": 452,
+      "exclude": 38,
+      "review": 456,
       "priority": 35
     },
     "pc_ai": {
       "exclude": 80,
-      "review": 287,
+      "review": 284,
       "priority": 24
     },
     "games_handhelds": {
-      "review": 195,
+      "review": 200,
       "priority": 10,
       "exclude": 2
     },
     "audio": {
-      "exclude": 113,
+      "exclude": 121,
       "review": 115,
       "priority": 7
     }
   },
-  "raw_target_rows": 1380,
-  "curated_rows": 1357,
+  "raw_target_rows": 1395,
+  "curated_rows": 1372,
   "enrichment_attempted": 40,
   "enrichment_counts": {
-    "url_only": 2,
+    "article_metadata": 30,
+    "url_only": 1,
     "failed": 3,
-    "deferred_host": 11,
-    "article_metadata": 24,
+    "deferred_host": 6,
     "feed_title_match": 7
   },
   "overall_status": "partial",
@@ -78,7 +77,7 @@
     {
       "source_id": "pc_ai-openai-help",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "source_id": "pc_ai-openai-help",
@@ -89,7 +88,7 @@
     {
       "source_id": "pc_ai-openai-help",
       "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "source_id": "pc_ai-openai-help",
@@ -128,8 +127,8 @@
     {
       "source_id": "audio-android-authority-tws",
       "group": "audio",
-      "status": "partial",
-      "items": 95,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://androidauthority.com/"
@@ -138,7 +137,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-apple-airpods",
@@ -159,8 +158,8 @@
     {
       "source_id": "audio-audio-science-review",
       "group": "audio",
-      "status": "partial",
-      "items": 28,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -169,7 +168,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-av-watch-audio",
@@ -205,8 +204,8 @@
     {
       "source_id": "audio-bluetooth-sig",
       "group": "audio",
-      "status": "partial",
-      "items": 18,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://www.bluetooth.com/"
@@ -215,13 +214,13 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-bose",
       "group": "audio",
-      "status": "partial",
-      "items": 3,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -230,13 +229,13 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-canjam",
       "group": "audio",
-      "status": "partial",
-      "items": 1,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -245,14 +244,14 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-dunu",
       "group": "audio",
       "status": "partial",
       "items": 37,
-      "method": "listing",
+      "method": "listing+news",
       "errors": [
         "direct RSS: no usable declared feed"
       ],
@@ -262,7 +261,7 @@
       "direct_methods": [
         "listing"
       ],
-      "search_status": "deferred_budget",
+      "search_status": "empty",
       "listing_baseline_created": false
     },
     {
@@ -284,7 +283,7 @@
       "group": "audio",
       "status": "partial",
       "items": 6,
-      "method": "listing",
+      "method": "listing+news",
       "errors": [
         "direct RSS: no usable declared feed"
       ],
@@ -294,7 +293,7 @@
       "direct_methods": [
         "listing"
       ],
-      "search_status": "deferred_budget",
+      "search_status": "empty",
       "listing_baseline_created": false
     },
     {
@@ -302,7 +301,7 @@
       "group": "audio",
       "status": "partial",
       "items": 276,
-      "method": "listing",
+      "method": "listing+news",
       "errors": [
         "direct RSS: no usable declared feed"
       ],
@@ -312,11 +311,96 @@
       "direct_methods": [
         "listing"
       ],
-      "search_status": "deferred_budget",
+      "search_status": "empty",
       "listing_baseline_created": false
     },
     {
       "source_id": "audio-head-fi",
+      "group": "audio",
+      "status": "partial",
+      "items": 52,
+      "method": "news",
+      "errors": [
+        "direct RSS: no usable declared feed"
+      ],
+      "error": "direct RSS: no usable declared feed",
+      "hit_cap": false,
+      "search_needed": true,
+      "direct_methods": [],
+      "search_status": "ok"
+    },
+    {
+      "source_id": "audio-headfonia",
+      "group": "audio",
+      "status": "skipped",
+      "items": 0,
+      "previous_status": "ok"
+    },
+    {
+      "source_id": "audio-headfonics",
+      "group": "audio",
+      "status": "ok",
+      "items": 4,
+      "method": "rss",
+      "errors": [],
+      "error": "",
+      "hit_cap": false,
+      "search_needed": false,
+      "direct_methods": [
+        "rss"
+      ]
+    },
+    {
+      "source_id": "audio-hifigo",
+      "group": "audio",
+      "status": "ok",
+      "items": 30,
+      "method": "rss_discovered+listing+news",
+      "errors": [],
+      "error": "",
+      "hit_cap": false,
+      "search_needed": true,
+      "direct_methods": [
+        "rss_discovered",
+        "listing"
+      ],
+      "search_status": "ok",
+      "listing_baseline_created": false
+    },
+    {
+      "source_id": "audio-ibasso",
+      "group": "audio",
+      "status": "ok",
+      "items": 28,
+      "method": "rss_discovered+listing+news",
+      "errors": [],
+      "error": "",
+      "hit_cap": false,
+      "search_needed": true,
+      "direct_methods": [
+        "rss_discovered",
+        "listing"
+      ],
+      "search_status": "empty",
+      "listing_baseline_created": false
+    },
+    {
+      "source_id": "audio-jbl",
+      "group": "audio",
+      "status": "deferred",
+      "items": 0,
+      "method": "news",
+      "errors": [
+        "direct RSS: HTTPSConnectionPool(host='jbl.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI"
+      ],
+      "error": "direct RSS: HTTPSConnectionPool(host='jbl.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI",
+      "hit_cap": false,
+      "search_needed": true,
+      "direct_methods": [],
+      "search_status": "deferred_budget"
+    },
+    {
+      "source_id": "audio-l7audiolab",
       "group": "audio",
       "status": "deferred",
       "items": 0,
@@ -331,97 +415,11 @@
       "search_status": "deferred_budget"
     },
     {
-      "source_id": "audio-headfonia",
-      "group": "audio",
-      "status": "skipped",
-      "items": 0,
-      "previous_status": "ok"
-    },
-    {
-      "source_id": "audio-headfonics",
-      "group": "audio",
-      "status": "ok",
-      "items": 3,
-      "method": "rss",
-      "errors": [],
-      "error": "",
-      "hit_cap": false,
-      "search_needed": false,
-      "direct_methods": [
-        "rss"
-      ]
-    },
-    {
-      "source_id": "audio-hifigo",
-      "group": "audio",
-      "status": "partial",
-      "items": 26,
-      "method": "rss_discovered+listing",
-      "errors": [],
-      "error": "",
-      "hit_cap": false,
-      "search_needed": true,
-      "direct_methods": [
-        "rss_discovered",
-        "listing"
-      ],
-      "search_status": "deferred_budget",
-      "listing_baseline_created": false
-    },
-    {
-      "source_id": "audio-ibasso",
-      "group": "audio",
-      "status": "partial",
-      "items": 28,
-      "method": "listing",
-      "errors": [
-        "direct RSS: no usable declared feed"
-      ],
-      "error": "direct RSS: no usable declared feed",
-      "hit_cap": false,
-      "search_needed": true,
-      "direct_methods": [
-        "listing"
-      ],
-      "search_status": "deferred_budget",
-      "listing_baseline_created": false
-    },
-    {
-      "source_id": "audio-jbl",
-      "group": "audio",
-      "status": "partial",
-      "items": 94,
-      "method": "news",
-      "errors": [
-        "direct RSS: HTTPSConnectionPool(host='jbl.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI"
-      ],
-      "error": "direct RSS: HTTPSConnectionPool(host='jbl.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI",
-      "hit_cap": false,
-      "search_needed": true,
-      "direct_methods": [],
-      "search_status": "ok"
-    },
-    {
-      "source_id": "audio-l7audiolab",
-      "group": "audio",
-      "status": "partial",
-      "items": 0,
-      "method": "news",
-      "errors": [
-        "direct RSS: no usable declared feed"
-      ],
-      "error": "direct RSS: no usable declared feed",
-      "hit_cap": false,
-      "search_needed": true,
-      "direct_methods": [],
-      "search_status": "empty"
-    },
-    {
       "source_id": "audio-linsoul",
       "group": "audio",
-      "status": "partial",
-      "items": 107,
-      "method": "rss_discovered+listing",
+      "status": "ok",
+      "items": 115,
+      "method": "rss_discovered+listing+news",
       "errors": [],
       "error": "",
       "hit_cap": true,
@@ -430,7 +428,7 @@
         "rss_discovered",
         "listing"
       ],
-      "search_status": "deferred_budget",
+      "search_status": "ok",
       "listing_baseline_created": false
     },
     {
@@ -456,7 +454,7 @@
     {
       "source_id": "audio-moondrop",
       "group": "audio",
-      "status": "deferred",
+      "status": "partial",
       "items": 0,
       "method": "news",
       "errors": [
@@ -467,13 +465,13 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_budget"
+      "search_status": "empty"
     },
     {
       "source_id": "audio-musicteck",
       "group": "audio",
       "status": "partial",
-      "items": 115,
+      "items": 155,
       "method": "rss_discovered+listing+news",
       "errors": [
         "listing: https://musicteck.com/: listing selector found no candidate links"
@@ -508,8 +506,8 @@
     {
       "source_id": "audio-oneplus-audio",
       "group": "audio",
-      "status": "partial",
-      "items": 6,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -518,13 +516,13 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-phile-web",
       "group": "audio",
       "status": "ok",
-      "items": 112,
+      "items": 104,
       "method": "rss_discovered",
       "errors": [],
       "error": "",
@@ -630,8 +628,8 @@
     {
       "source_id": "audio-sennheiser",
       "group": "audio",
-      "status": "partial",
-      "items": 15,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -640,7 +638,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "audio-shanling",
@@ -664,7 +662,7 @@
       "source_id": "audio-shenzhenaudio",
       "group": "audio",
       "status": "ok",
-      "items": 59,
+      "items": 58,
       "method": "rss_discovered+listing+news",
       "errors": [],
       "error": "",
@@ -681,7 +679,7 @@
       "source_id": "audio-sony-audio",
       "group": "audio",
       "status": "partial",
-      "items": 4,
+      "items": 2,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://www.sony.com:443/"
@@ -709,8 +707,8 @@
     {
       "source_id": "audio-technics",
       "group": "audio",
-      "status": "deferred",
-      "items": 0,
+      "status": "partial",
+      "items": 3,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://www.technics.com/"
@@ -719,7 +717,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_budget"
+      "search_status": "ok"
     },
     {
       "source_id": "audio-the-walkman-blog",
@@ -768,7 +766,7 @@
       "source_id": "games_handhelds-android-authority-handheld",
       "group": "games_handhelds",
       "status": "partial",
-      "items": 0,
+      "items": 1,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://androidauthority.com/"
@@ -777,7 +775,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "empty"
+      "search_status": "ok"
     },
     {
       "source_id": "games_handhelds-ayaneo",
@@ -813,16 +811,16 @@
     {
       "source_id": "games_handhelds-azahar",
       "group": "games_handhelds",
-      "status": "failed",
-      "items": 0,
+      "status": "ok",
+      "items": 2,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-azur-lane-jp",
@@ -842,44 +840,44 @@
     {
       "source_id": "games_handhelds-batocera",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-cemu",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-dolphin",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-dolphin-merged-pr",
@@ -891,30 +889,30 @@
     {
       "source_id": "games_handhelds-eden-mirror",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-fex",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-gammaos-merged-pr",
@@ -926,16 +924,16 @@
     {
       "source_id": "games_handhelds-gammaos-next",
       "group": "games_handhelds",
-      "status": "failed",
-      "items": 0,
+      "status": "ok",
+      "items": 1,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-gpd",
@@ -968,22 +966,22 @@
     {
       "source_id": "games_handhelds-knulli",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-notebookcheck-handheld",
       "group": "games_handhelds",
       "status": "ok",
-      "items": 8,
+      "items": 9,
       "method": "rss_discovered",
       "errors": [],
       "error": "",
@@ -1028,7 +1026,7 @@
       "source_id": "games_handhelds-pcgamingwiki",
       "group": "games_handhelds",
       "status": "partial",
-      "items": 4,
+      "items": 1,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1058,16 +1056,16 @@
     {
       "source_id": "games_handhelds-proton",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-r-sbcgaming",
@@ -1157,16 +1155,16 @@
     {
       "source_id": "games_handhelds-rocknix",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-rocknix-merged-pr",
@@ -1178,30 +1176,30 @@
     {
       "source_id": "games_handhelds-rocknix-nightly",
       "group": "games_handhelds",
-      "status": "failed",
-      "items": 0,
+      "status": "ok",
+      "items": 3,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-rpcs3",
       "group": "games_handhelds",
-      "status": "failed",
+      "status": "empty",
       "items": 0,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-rpcs3-merged-pr",
@@ -1214,7 +1212,7 @@
       "source_id": "games_handhelds-steam-racing-updates",
       "group": "games_handhelds",
       "status": "partial",
-      "items": 52,
+      "items": 38,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1271,30 +1269,32 @@
     {
       "source_id": "games_handhelds-xemu",
       "group": "games_handhelds",
-      "status": "failed",
-      "items": 0,
+      "status": "ok",
+      "items": 1,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases",
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-xenia-canary",
       "group": "games_handhelds",
-      "status": "failed",
-      "items": 0,
+      "status": "ok",
+      "items": 12,
       "method": "github_releases",
-      "errors": [
-        "non-public address"
-      ],
-      "error": "non-public address",
+      "errors": [],
+      "error": "",
       "hit_cap": false,
       "search_needed": false,
-      "direct_methods": []
+      "direct_methods": [
+        "github_releases",
+        "github_releases"
+      ]
     },
     {
       "source_id": "games_handhelds-yostar-jp",
@@ -1306,8 +1306,8 @@
     {
       "source_id": "motorsport-amus",
       "group": "motorsport",
-      "status": "partial",
-      "items": 100,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1316,7 +1316,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "motorsport-autoracer",
@@ -1343,7 +1343,7 @@
       "source_id": "motorsport-autosport-f1",
       "group": "motorsport",
       "status": "ok",
-      "items": 26,
+      "items": 28,
       "method": "rss",
       "errors": [],
       "error": "",
@@ -1378,15 +1378,15 @@
     {
       "source_id": "motorsport-dakar-official",
       "group": "motorsport",
-      "status": "deferred",
-      "items": 0,
+      "status": "ok",
+      "items": 2,
       "method": "news",
       "errors": [],
       "error": "",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_budget"
+      "search_status": "ok"
     },
     {
       "source_id": "motorsport-dirtfish",
@@ -1435,21 +1435,21 @@
     {
       "source_id": "motorsport-fia",
       "group": "motorsport",
-      "status": "deferred",
-      "items": 0,
+      "status": "ok",
+      "items": 97,
       "method": "news",
       "errors": [],
       "error": "",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_budget"
+      "search_status": "ok"
     },
     {
       "source_id": "motorsport-fia-wec",
       "group": "motorsport",
       "status": "partial",
-      "items": 2,
+      "items": 1,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1525,7 +1525,7 @@
       "source_id": "motorsport-nascar-official",
       "group": "motorsport",
       "status": "ok",
-      "items": 33,
+      "items": 34,
       "method": "news",
       "errors": [],
       "error": "",
@@ -1538,7 +1538,7 @@
       "source_id": "motorsport-planetf1",
       "group": "motorsport",
       "status": "partial",
-      "items": 83,
+      "items": 99,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1553,7 +1553,7 @@
       "source_id": "motorsport-racefans",
       "group": "motorsport",
       "status": "partial",
-      "items": 38,
+      "items": 37,
       "method": "news",
       "errors": [
         "direct RSS: 429 Client Error: Too Many Requests for url: https://www.racefans.net/"
@@ -1568,7 +1568,7 @@
       "source_id": "motorsport-racer",
       "group": "motorsport",
       "status": "partial",
-      "items": 68,
+      "items": 67,
       "method": "news",
       "errors": [
         "direct RSS: 429 Client Error: Too Many Requests for url: https://racer.com/"
@@ -1624,8 +1624,8 @@
     {
       "source_id": "motorsport-sky-sports-f1",
       "group": "motorsport",
-      "status": "partial",
-      "items": 27,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1634,7 +1634,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_budget"
     },
     {
       "source_id": "motorsport-sportscar365",
@@ -1667,7 +1667,7 @@
       "source_id": "motorsport-super-gt-official",
       "group": "motorsport",
       "status": "ok",
-      "items": 10,
+      "items": 11,
       "method": "news",
       "errors": [],
       "error": "",
@@ -1862,7 +1862,7 @@
       "source_id": "pc_ai-google-deepmind",
       "group": "pc_ai",
       "status": "partial",
-      "items": 1,
+      "items": 0,
       "method": "rss_discovered",
       "errors": [
         "listing: https://deepmind.google/blog/: listing selector found no candidate links"
@@ -1976,7 +1976,7 @@
       "source_id": "pc_ai-openai",
       "group": "pc_ai",
       "status": "partial",
-      "items": 2,
+      "items": 0,
       "method": "rss_discovered",
       "errors": [
         "listing: https://openai.com/news/: listing selector found no candidate links"
@@ -1992,7 +1992,7 @@
       "source_id": "pc_ai-openai-help",
       "group": "pc_ai",
       "status": "ok",
-      "items": 35,
+      "items": 33,
       "method": "news",
       "errors": [],
       "error": "",
@@ -2069,7 +2069,7 @@
       "source_id": "pc_ai-techpowerup",
       "group": "pc_ai",
       "status": "ok",
-      "items": 91,
+      "items": 88,
       "method": "rss",
       "errors": [],
       "error": "",
@@ -2138,7 +2138,7 @@
       "source_id": "pc_ai-trendforce",
       "group": "pc_ai",
       "status": "partial",
-      "items": 10,
+      "items": 7,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -2180,9 +2180,9 @@
   ],
   "successful_route_24h": 159,
   "recovery_counts": {
-    "motorsport": 999,
-    "pc_ai": 739,
-    "games_handhelds": 387,
-    "audio": 328
+    "motorsport": 1006,
+    "pc_ai": 745,
+    "games_handhelds": 389,
+    "audio": 331
   }
 }

@@ -5374,32 +5374,6 @@
       ]
     },
     {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-11-25T13:36:41+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-25T13:36:41+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "0e4b9eb040688f3a014da9f1",
       "topic": "F1",
       "title": "George Russell and Max Verstappen Las Vegas clash under Toto Wolff microscope - PlanetF1",
@@ -9580,32 +9554,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T22:05:54+00:00",
           "title": "第21戦ポルトガルGP ニュース - autosport web"
-        }
-      ]
-    },
-    {
-      "id": "21263410766cbbd877553367",
-      "topic": "F1",
-      "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mercedes News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-11-25T11:49:57+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-25T11:49:57+00:00",
-          "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
     },

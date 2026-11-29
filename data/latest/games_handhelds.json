@@ -351,7 +351,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "CPM 2 Steam",
-      "published_utc": "2026-11-28T05:53:59+00:00",
+      "published_utc": "2026-11-28T12:01:18+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -364,7 +364,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T05:53:59+00:00",
+          "published_utc": "2026-11-28T12:01:18+00:00",
           "title": "CPM 2 - Steam"
         }
       ],
@@ -849,7 +849,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Arma Reforger - Rally Steam",
-      "published_utc": "2026-11-28T00:05:45+00:00",
+      "published_utc": "2026-11-28T07:46:21+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -862,7 +862,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T00:05:45+00:00",
+          "published_utc": "2026-11-28T07:46:21+00:00",
           "title": "Arma Reforger - Rally - Steam"
         }
       ]
@@ -946,32 +946,6 @@
       ]
     },
     {
-      "id": "283858ca2a079542643956e0",
-      "topic": "racing_games",
-      "title": "Bar After Bar - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRmFwX1pETHY2ZjJrblBsU0lKVXVzenZGRVEyZTlSVl81R191Y01yZVhILU9SLTFENWFBbmRNd2tvUi1odWhoQXlHSXhOTTZ6UGxNcU0xWDd3cS04M2J1bGhId2s5UHhq?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Bar After Bar Steam",
-      "published_utc": "2026-11-28T05:09:08+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRmFwX1pETHY2ZjJrblBsU0lKVXVzenZGRVEyZTlSVl81R191Y01yZVhILU9SLTFENWFBbmRNd2tvUi1odWhoQXlHSXhOTTZ6UGxNcU0xWDd3cS04M2J1bGhId2s5UHhq?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T05:09:08+00:00",
-          "title": "Bar After Bar - Steam"
-        }
-      ]
-    },
-    {
       "id": "0ddbfd0e47e26cc68813bd06",
       "topic": "racing_games",
       "title": "FEED IT - Steam",
@@ -994,6 +968,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:51:28+00:00",
           "title": "FEED IT - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0e1723741b18d0ac78e7af3e",
+      "topic": "racing_games",
+      "title": "GC Auto Replay – automatic TV director for your replays - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1Zoa1BrdkxOOWJLT2NfMGVmRzFKZzlWbjNYelo5bTg5LXRDOHZZQ1lrSjVCdzNESW1LdGd2VWJiaTh4cmlzOUlyb2hBS3Bfa2gxUDQ2aERnamJYT0dkNllYY2R2N0dVT3ltQXZPVXpjWTlGdW1ZU1ktRFlyTF9vU3ZJMXlsMW04VFFtbXMwemg2eW5OZjNJOHZ1NGJDcTVJcTljdV94M25fUDgyZ2FYWQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GC Auto Replay – automatic TV director for your replays - Updates overtake.gg",
+      "published_utc": "2026-11-27T15:00:58+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1Zoa1BrdkxOOWJLT2NfMGVmRzFKZzlWbjNYelo5bTg5LXRDOHZZQ1lrSjVCdzNESW1LdGd2VWJiaTh4cmlzOUlyb2hBS3Bfa2gxUDQ2aERnamJYT0dkNllYY2R2N0dVT3ltQXZPVXpjWTlGdW1ZU1ktRFlyTF9vU3ZJMXlsMW04VFFtbXMwemg2eW5OZjNJOHZ1NGJDcTVJcTljdV94M25fUDgyZ2FYWQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:00:58+00:00",
+          "title": "GC Auto Replay – automatic TV director for your replays - Updates - overtake.gg"
         }
       ]
     },
@@ -1403,6 +1403,32 @@
           "timestamp_basis": "github_pr_merged",
           "published_utc": "2026-11-27T19:32:02+00:00",
           "title": "Merged PR #3702: duckstation-sa: bump version and resolve ci failure"
+        }
+      ]
+    },
+    {
+      "id": "3f31028732bcf544cac31ded",
+      "topic": "racing_games",
+      "title": "HOT WHEELS™ Infinite Rush - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyaWQzWnpaQlAyLWdwNUljRWFsX2g1V2NUNlJWdXhCWXVDWVNFZmZydV8tSmxValBCaE1fcjV0N2hhUHY0bU4zZ0dRQUM2MFFnV0V4dkVlRXFUYzNVNy1ZMmFDLXJ5b0VUemxEQnhSMHZVSDdGRzVz?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "HOT WHEELS™ Infinite Rush Steam",
+      "published_utc": "2026-11-28T07:25:40+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyaWQzWnpaQlAyLWdwNUljRWFsX2g1V2NUNlJWdXhCWXVDWVNFZmZydV8tSmxValBCaE1fcjV0N2hhUHY0bU4zZ0dRQUM2MFFnV0V4dkVlRXFUYzNVNy1ZMmFDLXJ5b0VUemxEQnhSMHZVSDdGRzVz?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T07:25:40+00:00",
+          "title": "HOT WHEELS™ Infinite Rush - Steam"
         }
       ]
     },
@@ -3178,7 +3204,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-11-28T07:33:05+00:00",
+      "published_utc": "2026-11-28T13:19:55+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3191,7 +3217,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T07:33:05+00:00",
+          "published_utc": "2026-11-28T13:19:55+00:00",
           "title": "Assetto Corsa EVO - Steam"
         }
       ]
@@ -3230,7 +3256,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "WRC 7 FIA World Rally Championship Steam",
-      "published_utc": "2026-11-28T02:01:29+00:00",
+      "published_utc": "2026-11-28T07:26:55+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3243,7 +3269,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T02:01:29+00:00",
+          "published_utc": "2026-11-28T07:26:55+00:00",
           "title": "WRC 7 FIA World Rally Championship - Steam"
         }
       ]
@@ -3573,32 +3599,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T09:58:57+00:00",
           "title": "make_ab_sectors – sector & start line data for A-to-B tracks 1.2 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "8166b50068b45428b741d9b4",
-      "topic": "racing_games",
-      "title": "RaceRoom Racing Experience - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "RaceRoom Racing Experience Steam",
-      "published_utc": "2026-11-27T17:37:14+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:37:14+00:00",
-          "title": "RaceRoom Racing Experience - Steam"
         }
       ]
     },
@@ -4606,6 +4606,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4443105c7177",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV0VJSkRwTDN5WDVoRG02Z3doR0tBT01fcTYxUFh4XzdqblBTalRtMzdVTVBmcUV3NXVKX1lKNmZLd3pWR1VxVFZEa1hRSXRXaVRJbDg1dFpkMDVMa1lBZ195TUZwU1BBaXBuczRyY3hvay04NmhtbjFsUkVYc1dBRU1n?oc=5",
@@ -4888,7 +4889,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Race Max Pro Steam",
-      "published_utc": "2026-11-27T17:12:46+00:00",
+      "published_utc": "2026-11-28T07:13:32+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4901,7 +4902,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:12:46+00:00",
+          "published_utc": "2026-11-28T07:13:32+00:00",
           "title": "Race Max Pro - Steam"
         }
       ]
@@ -5405,13 +5406,144 @@
           "title": "Update to the latest 24H Pack by Redline73 - Reviews - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "18f58ce6d0f5ab023791341f",
+      "topic": "racing_games",
+      "title": "My Summer Car - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WM3E1dFlhbWZEY0d5aGhFaks0eHlCX05zT0duXzJqYUR5M29KcE9iNGZfUFVIbWJoa2R0cW42TlZyZWltRmhkVmxMY285alpxOER6dkwtNVphS3NMN2J5ZGxEMTdLVms?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "My Summer Car Steam",
+      "published_utc": "2026-11-28T13:13:51+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WM3E1dFlhbWZEY0d5aGhFaks0eHlCX05zT0duXzJqYUR5M29KcE9iNGZfUFVIbWJoa2R0cW42TlZyZWltRmhkVmxMY285alpxOER6dkwtNVphS3NMN2J5ZGxEMTdLVms?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T13:13:51+00:00",
+          "title": "My Summer Car - Steam"
+        }
+      ]
+    },
+    {
+      "id": "35b9c4e7c161e764196dfec0",
+      "topic": "racing_games",
+      "title": "Save 34% on Bus Simulator 27 on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTl9mS2kzcXBsMklFOVRkeUlSRV9BeHZXdEFiV2xZZ0NQemJYOXhnWXlfT0NZZmotWUdzUS0xOEFQMVJEa0pVSGEyV2tFQWUtRXBEaS1fSkdqSWF5bFZwWUpfYU1NQnd3WjByTA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Save 34% on Bus Simulator 27 on Steam Steam",
+      "published_utc": "2026-11-28T12:30:39+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTl9mS2kzcXBsMklFOVRkeUlSRV9BeHZXdEFiV2xZZ0NQemJYOXhnWXlfT0NZZmotWUdzUS0xOEFQMVJEa0pVSGEyV2tFQWUtRXBEaS1fSkdqSWF5bFZwWUpfYU1NQnd3WjByTA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T12:30:39+00:00",
+          "title": "Save 34% on Bus Simulator 27 on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "797e62ea2d3290fca8a0913c",
+      "topic": "racing_games",
+      "title": "Save 50% on City Car Driving on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CRW1qbGhWazRQS3VzRU0tVEhqSjcxMHl0LW5QVDRBeXA1bzFZOHNKTmZjdlU1Y3Z5eF9qU3JsdGZqYVp5YXNVaC1ha2V0UkZpTGhBTlZ6b28yc0xiSGNEMTdNa1F1NW9ibUZr?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Save 50% on City Car Driving on Steam Steam",
+      "published_utc": "2026-11-28T12:46:09+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CRW1qbGhWazRQS3VzRU0tVEhqSjcxMHl0LW5QVDRBeXA1bzFZOHNKTmZjdlU1Y3Z5eF9qU3JsdGZqYVp5YXNVaC1ha2V0UkZpTGhBTlZ6b28yc0xiSGNEMTdNa1F1NW9ibUZr?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T12:46:09+00:00",
+          "title": "Save 50% on City Car Driving on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c8161b3357bf315948790b3c",
+      "topic": "racing_games",
+      "title": "AC FSR FG 0.2.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YLWRKUmVUd0kyNmN3RWhwU2d2NlBiRWgxa3MtZnF0aE8tLWdJNF90Zlo1M2o5Q0lJZEQtSU9JeFBBdHg2M1pnOTJrbjZQVm5GZW5sSUxIRy1tVnlfYnJB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AC FSR FG 0.2.0 overtake.gg",
+      "published_utc": "2026-11-27T21:11:37+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YLWRKUmVUd0kyNmN3RWhwU2d2NlBiRWgxa3MtZnF0aE8tLWdJNF90Zlo1M2o5Q0lJZEQtSU9JeFBBdHg2M1pnOTJrbjZQVm5GZW5sSUxIRy1tVnlfYnJB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T21:11:37+00:00",
+          "title": "AC FSR FG 0.2.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "73edee7a2a6390f9caf70346",
+      "topic": "racing_games",
+      "title": "Mar del Plata 2026 | Argentina 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mSUphdzdDRzMtZmwtUDRnTVlyVnpTMHJOYjRYYU9RQnoydnJiUkRVOGtqMmVQYllGY2hrQWxxbTMtRlVONDlkc19LaUxiUE0taGFYU0pfMWVNYklXWWlseUV0MENqdlR6cy1odkNkODQ4VkhSRDRsdg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mar del Plata 2026 | Argentina 1.0 overtake.gg",
+      "published_utc": "2026-11-27T16:54:27+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4443105c7177",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mSUphdzdDRzMtZmwtUDRnTVlyVnpTMHJOYjRYYU9RQnoydnJiUkRVOGtqMmVQYllGY2hrQWxxbTMtRlVONDlkc19LaUxiUE0taGFYU0pfMWVNYklXWWlseUV0MENqdlR6cy1odkNkODQ4VkhSRDRsdg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:54:27+00:00",
+          "title": "Mar del Plata 2026 | Argentina 1.0 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
     "partial": 8,
-    "ok": 10,
-    "failed": 14,
+    "ok": 15,
+    "empty": 9,
     "skipped": 9,
     "manual": 4
   }

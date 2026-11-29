@@ -4314,32 +4314,6 @@
       ]
     },
     {
-      "id": "d684997c77317ca1e2c9a124",
-      "topic": "racing_games",
-      "title": "NGL Biathlon 2027 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYSGFySnBRVGpYSEYxYUFwdmJLSnpuUzdlYmFXVjA3eERYMDFNclF4S3A0ZUtVWmRnQjRPS3NsMVFhWUhTZW9GOE1mek00ODlJWGtBUWtnWXl6Y1JJZC1lZGtvUGFlSXZNeVRfazJ3?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "NGL Biathlon 2027 Steam",
-      "published_utc": "2026-11-26T08:00:00+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYSGFySnBRVGpYSEYxYUFwdmJLSnpuUzdlYmFXVjA3eERYMDFNclF4S3A0ZUtVWmRnQjRPS3NsMVFhWUhTZW9GOE1mek00ODlJWGtBUWtnWXl6Y1JJZC1lZGtvUGFlSXZNeVRfazJ3?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T08:00:00+00:00",
-          "title": "NGL Biathlon 2027 - Steam"
-        }
-      ]
-    },
-    {
       "id": "56e11bb9a1fbd37f75b3e196",
       "topic": "racing_games",
       "title": "Forza Horizon 6 - Steam",
@@ -4493,6 +4467,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T22:20:33+00:00",
           "title": "RallyPortugal 2 Stages 0.7 ready! - History - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4dac2099d586f35b4653de90",
+      "topic": "racing_games",
+      "title": "F1 26 DLC cars to F1 2020 (No Cadillac) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVF6aXBDNEU3Smg4c0VTZFh5QUl6dEQ0Q0MtY0ozZTEzZU42X09tNlp4R1U5Si1sN2pQeElpNFJzREhNVGxFU0FfY1RQamNMUG1SUjNfQTZzbTlnbllfWlRDeGQ2ZERqSk9KZUxESnZkT3daLXhiNUg5Zk5aSEdaM0Z5cVhjVWtORFNXN3R3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 26 DLC cars to F1 2020 (No Cadillac) - Reviews overtake.gg",
+      "published_utc": "2026-11-26T13:31:57+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVF6aXBDNEU3Smg4c0VTZFh5QUl6dEQ0Q0MtY0ozZTEzZU42X09tNlp4R1U5Si1sN2pQeElpNFJzREhNVGxFU0FfY1RQamNMUG1SUjNfQTZzbTlnbllfWlRDeGQ2ZERqSk9KZUxESnZkT3daLXhiNUg5Zk5aSEdaM0Z5cVhjVWtORFNXN3R3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T13:31:57+00:00",
+          "title": "F1 26 DLC cars to F1 2020 (No Cadillac) - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1503d23867c6703044fca0ee",
+      "topic": "racing_games",
+      "title": "Audi Revolut 2027 F1 Concept Full Team Package - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV18xY3JmdGJYYTVyMnI4cUJvc0hURml6S191WUpNRHV3WTJPbHQzT0N5TTM4bHpzeUxXWGJQTWlBanh1Y1J3Znc4SXVqUk1sSUo0dkRidjk1SWZSU0ZTMlZsdERBYkpiWDBjUV9CQjFIeUdGMy1uZGM4TnpiUldSVG54ZkhuMzZOOG9lMFRsMEhBdHlocEtNRTNB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Audi Revolut 2027 F1 Concept Full Team Package - Reviews overtake.gg",
+      "published_utc": "2026-11-25T19:26:50+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV18xY3JmdGJYYTVyMnI4cUJvc0hURml6S191WUpNRHV3WTJPbHQzT0N5TTM4bHpzeUxXWGJQTWlBanh1Y1J3Znc4SXVqUk1sSUo0dkRidjk1SWZSU0ZTMlZsdERBYkpiWDBjUV9CQjFIeUdGMy1uZGM4TnpiUldSVG54ZkhuMzZOOG9lMFRsMEhBdHlocEtNRTNB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T19:26:50+00:00",
+          "title": "Audi Revolut 2027 F1 Concept Full Team Package - Reviews - overtake.gg"
         }
       ]
     }

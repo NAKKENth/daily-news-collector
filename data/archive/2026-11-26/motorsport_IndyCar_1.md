@@ -1,4 +1,4 @@
-# IndyCar / 2026-11-26 / 候補 1–29
+# IndyCar / 2026-11-26 / 候補 1–30
 
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-11-26T06:01:08+00:00 UTC｜discovery_index
 - [AF Corse confirms full-time IMSA GTD program - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNU11azg2UGF6ZmxMcVdGSG1TMDcyeXhvRkoyaFNJb1JfU2RtbkllOGJKbGR4WmZUNDdlZzJTb2gwbl9lMm1CMkRzVlpRUmJwWk1YcHI4RGVJV3dJSzdCbnhHYU5xVElkMkVzX3VWS2JRRm8xWmhGcmdRZVN3dWppWWNMNA?oc=5) — RACER｜要確認｜2026-11-25T16:45:00+00:00 UTC｜discovery_index
@@ -21,6 +21,7 @@
 - [Special advisor - RACER - Racing News](https://news.google.com/rss/articles/CBMiUkFVX3lxTE82OGNZZEhlTU9PVWZtNnRJX2tob29GYnJTaXY0QmRTZWV1d2hLYXZ6ZW5fS1NnSXE5RHZpVWlFdnBHNGZRSEFtc25jSkNNb1ZhMlE?oc=5) — RACER｜要確認｜2026-11-25T18:28:07+00:00 UTC｜discovery_index
 - [Special advisor - RACER - Racing News](https://news.google.com/rss/articles/CBMiUEFVX3lxTE05UnVUNWRwdHBhUUdHNlJjWjBrOVZjcXk0V2lIQ3diYlZzNko2T2ItN296TjctemdfVmNKa3dCTFh3eXFQUV9QSnJteWR5dEY3?oc=5) — RACER｜要確認｜2026-11-25T18:28:07+00:00 UTC｜discovery_index
 - [Sponsor interest - RACER - Racing News](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xdjBOUnIySG9ndVZPVHJpbWpnRDFaaUVpRmNaOGdMTW00dFFZeE9rWmhSSTIySmlYWV8tcDhrckhWcXBDUkhVSS1yTElNVDhZbG53?oc=5) — RACER｜要確認｜2026-11-25T16:53:55+00:00 UTC｜discovery_index
+- [Sponsor interest - RACER - Racing News](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HOHBtWnlyd2FUQWVwQVIzZjRfMFdPX1p2UW84UTJIWi1UTGwtdW5QOWNfdkdheG5MYzdvaUNJb210NFlhQnAzZ29NSExBZzFuSXc?oc=5) — RACER｜要確認｜2026-11-25T16:53:55+00:00 UTC｜discovery_index
 - [Tortious interference - RACER - Racing News](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11WWY3WEJMMlFpekhJV2dPV3BVNHgzNzBsLTgxb1FfbUlqY09wdzdNOGl1ZFJpaG9qY3RfNE95WWVJU0NOZFp4ajJEaU9aYk1SVHBtdGpIM3c?oc=5) — RACER｜要確認｜2026-11-26T03:35:12+00:00 UTC｜discovery_index
 - [What are team orders? - RACER - Racing News](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tOHRzUGkzbnNEdFhSU05oMFhLN0tkNm5kNDVZU05yNmZvYkpPbzZzODBCaTY1dUxfVWh5X1kyelpEVUNyZ0ZmN1QzOU15OG5CbDRkVXVEaFJaM205azQzbEo2Sk5rYlRZbXJSVA?oc=5) — RACER｜要確認｜2026-11-25T17:15:29+00:00 UTC｜discovery_index
 - [What are ‘undercut’ and ‘overcut’? - RACER - Racing News](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5) — RACER｜要確認｜2026-11-26T14:38:17+00:00 UTC｜discovery_index

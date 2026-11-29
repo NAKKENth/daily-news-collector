@@ -162,32 +162,6 @@
       ]
     },
     {
-      "id": "70480ccd9020f99179378468",
-      "topic": "F1",
-      "title": "George Russell News, Results, Career, Biography & Standings archives - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jZS1EUFJyZkMwN1QzN19vUW4yLWVJdDJlaU1vZGJPVWNEVlhraWlPNDRubDRwclRaOUpPemtuWlpDNnN2cERodEtwbEVwQVR2RGxjSFZaWC1XUQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell News, Results, Career, Biography & Standings archives PlanetF1",
-      "published_utc": "2026-11-26T23:54:26+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jZS1EUFJyZkMwN1QzN19vUW4yLWVJdDJlaU1vZGJPVWNEVlhraWlPNDRubDRwclRaOUpPemtuWlpDNnN2cERodEtwbEVwQVR2RGxjSFZaWC1XUQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T23:54:26+00:00",
-          "title": "George Russell News, Results, Career, Biography & Standings archives - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "f6d0cc4b73ff92f34294de51",
       "topic": "NASCAR",
       "title": "Hendrick Motorsports Archives - NASCAR.com",
@@ -444,6 +418,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T17:13:35+00:00",
           "title": "What is a green-white-checker? - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "6133165da6334fbe369a75ad",
+      "topic": "NASCAR",
+      "title": "Hyak Motorsports Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjYU1TNFBRYVY0cFh4M0Nrd2hiNXZIQkZJbVdkYkFvSElFMWxfRVBFR2NSdU9UcUtQOUZHSzd0em9EVVNVdmdBV0dpVW1sY09VWWk5aUNuWVFIMXhrdVVMNDN1NFdrVmk1UFpIQVNKT3lXVXRn?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Hyak Motorsports Archives NASCAR.com",
+      "published_utc": "2026-11-27T11:42:43+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjYU1TNFBRYVY0cFh4M0Nrd2hiNXZIQkZJbVdkYkFvSElFMWxfRVBFR2NSdU9UcUtQOUZHSzd0em9EVVNVdmdBV0dpVW1sY09VWWk5aUNuWVFIMXhrdVVMNDN1NFdrVmk1UFpIQVNKT3lXVXRn?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T11:42:43+00:00",
+          "title": "Hyak Motorsports Archives - NASCAR.com"
         }
       ]
     },
@@ -13571,7 +13571,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Shane van Gisbergen NASCAR.com",
-      "published_utc": "2026-11-27T06:38:24+00:00",
+      "published_utc": "2026-11-26T16:38:24+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -13584,7 +13584,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T06:38:24+00:00",
+          "published_utc": "2026-11-26T16:38:24+00:00",
           "title": "Shane van Gisbergen - NASCAR.com"
         }
       ]
@@ -13924,6 +13924,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T21:50:17+00:00",
           "title": "Ford gt41 - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "44a5bc44317b52ad95b86d17",
+      "topic": "F1",
+      "title": "THE BRITISH MOTOR MUSEUM - UNITED KINGDOM - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkVxN3NiR3ozbU9mdWVVWU9CU2Y4TmFzOXpudjliaTRQVXFfY0VZMXV2NGsxRDZVSkFWajhqSndUaEE1ZzNqWEh4NlFha1VoU09Vb3paYzhMSkt3U1dFRGRMc3hxOHpLZ05WeHF4NHl6VVZzSFFmZXNRUW9qN1kxX2t3ak5ETTQ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "THE BRITISH MOTOR MUSEUM - UNITED KINGDOM Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-27T13:54:24+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkVxN3NiR3ozbU9mdWVVWU9CU2Y4TmFzOXpudjliaTRQVXFfY0VZMXV2NGsxRDZVSkFWajhqSndUaEE1ZzNqWEh4NlFha1VoU09Vb3paYzhMSkt3U1dFRGRMc3hxOHpLZ05WeHF4NHl6VVZzSFFmZXNRUW9qN1kxX2t3ak5ETTQ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:54:24+00:00",
+          "title": "THE BRITISH MOTOR MUSEUM - UNITED KINGDOM - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "89f62758f41df8b0b9e6d876",
+      "topic": "NASCAR",
+      "title": "Joey Logano - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ja0RxZldONFFqNXpXUDQ3VWRhUnpVWm1XZ3RUMWdVRS1iSm1vWDdVQlE0ZC1ZRklITkFya2w3VXpXckpXU1VUQnNuUG9XMUctOFBVek5R?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano NASCAR.com",
+      "published_utc": "2026-11-27T09:42:25+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ja0RxZldONFFqNXpXUDQ3VWRhUnpVWm1XZ3RUMWdVRS1iSm1vWDdVQlE0ZC1ZRklITkFya2w3VXpXckpXU1VUQnNuUG9XMUctOFBVek5R?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T09:42:25+00:00",
+          "title": "Joey Logano - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "7ffca1aaa028559929e14b73",
+      "topic": "other_motorsport",
+      "title": "【写真3】フォードGT41 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83WWNpeWNzZEVaUGFCLUU3Ym9veWtLbi0xX24wZG5udGNYbURSUzZwOVFiTDl2RHNBekJxVjc3NFJldzU1NjVoaC1LSGNJNk9NcmhTa2QyamZUbWdCYWE1andtelR2clV6ZUZV?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】フォードGT41 autosport web",
+      "published_utc": "2026-11-26T23:35:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83WWNpeWNzZEVaUGFCLUU3Ym9veWtLbi0xX24wZG5udGNYbURSUzZwOVFiTDl2RHNBekJxVjc3NFJldzU1NjVoaC1LSGNJNk9NcmhTa2QyamZUbWdCYWE1andtelR2clV6ZUZV?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T23:35:00+00:00",
+          "title": "【写真3】フォードGT41 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "e91a1cb5fe38a63ec018a3c0",
+      "topic": "WRC",
+      "title": "Kamabuye 2 (24.2km) - Women in Motorsport Sprint Rally 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXZZM21WVDV2b05RM3JGZll6MXpZV3pJWGRxUElKaEdOUVh2dkozbUxzOE9Cdy1pVFRMRUxNOGNFaXN1WVRRdDhyanJzNlZqYTFLQ3d5Yzk5ekozZUVZYlhucVlVM3BEbGhnS0QwNWVHdS1uYnNwaTVUY0ZfQXRYOGFudzg0YVJ1Sm1xRW9Ra05vdm5i?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Kamabuye 2 (24.2km) - Women in Motorsport Sprint Rally 2026 eWRC-results.com",
+      "published_utc": "2026-11-27T12:43:23+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXZZM21WVDV2b05RM3JGZll6MXpZV3pJWGRxUElKaEdOUVh2dkozbUxzOE9Cdy1pVFRMRUxNOGNFaXN1WVRRdDhyanJzNlZqYTFLQ3d5Yzk5ekozZUVZYlhucVlVM3BEbGhnS0QwNWVHdS1uYnNwaTVUY0ZfQXRYOGFudzg0YVJ1Sm1xRW9Ra05vdm5i?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T12:43:23+00:00",
+          "title": "Kamabuye 2 (24.2km) - Women in Motorsport Sprint Rally 2026 - eWRC-results.com"
         }
       ]
     }
