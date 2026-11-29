@@ -1,4 +1,4 @@
-# other_motorsport / 2026-11-25 / 候補 1–38
+# other_motorsport / 2026-11-25 / 候補 1–39
 
 - [Alonso: “We can't be competitive with the power unit we have”](https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607) — Autosport all｜要確認｜2026-11-25T09:16:47+00:00 UTC｜feed_published
 - [Opel and Citroen exit is not a betrayal of Formula E, but a major blow at the worst possible time](https://www.autosport.com/formula-e/news/opel-and-citroen-exit-is-not-a-betrayal-of-formula-e-but-a-major-blow-at-the-worst-possible-time/10877649) — Autosport all｜要確認｜2026-11-25T11:04:50+00:00 UTC｜feed_published
@@ -32,6 +32,7 @@
 - [【写真5】オスカー・ピアストリ（マクラーレン） - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lVkVHaTdwZlVKOXUxMElPenhvZS1ZVHRIRlFMQzBDTEFJcTdkTVJ0d1VNbWo3RUU0Tk1MZFR3OVNLcXAyWFdnZkZKckRzbmhkQWsxNTZ0clZ1ZlgyVWFEX0JkV1lVeno2OVF2UnFR?oc=5) — AUTOSPORT web｜要確認｜2026-11-25T02:40:00+00:00 UTC｜discovery_index
 - [トヨタ、米国生産の新型『カムリ』を12月23日に日本発売。ハンマーヘッドでスポーティさを表現、右ハンドルで登場へ - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yeDdnWWlMZVJ1RTlxSzJRNDYtbFlhVUhVbEFUbHU2Vm1SLV9wXy1DY0JaWm5JREQ3dVhIY05hemVveFdieUZTNg?oc=5) — AUTOSPORT web｜要確認｜2026-11-25T08:32:00+00:00 UTC｜discovery_index
 - [トヨタ勢最上位の福住仁嶺、予選2番手も表彰台届かず「相変わらずホンダが強い。アウトラップで差を感じる」と指摘 - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFZDVGNLT2tWQkVhVGRNX2FBV0FEcFE3MHVTdmlaaEtVQmU2YzQ4eklCUWd4LXUtZWVEc3lvSmRXZ3lfV0lRbEQzS1daa3c5SzVhVklR?oc=5) — AUTOSPORT web｜要確認｜2026-11-24T22:00:00+00:00 UTC｜discovery_index
+- [ペナルティの大きな影響を受けずに済んだレッドブル。分配金をかけた選手権3位争いは9ポイント差【チーム・フォーカス】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qTmxMTmhnZ1ZJR1FIVG9MZUhVOGhIbXVjTkJxdkpZWGd2Wmd0WVZHWm1XV2xpUEJQZmhPVVA0MTdVU0k3WFpJ?oc=5) — AUTOSPORT web｜要確認｜2026-11-25T10:07:00+00:00 UTC｜discovery_index
 - [ランボルギーニ『テメラリオ・スパイダー』を発表。V8ターボ＋3モーターと初の電動格納式ハードトップ搭載 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUWDA0VmVaQWpZX01TX2kwWXk5VVltbzJZSFNKUnBfT2RMeWJrT2NvOXY5cElVOEphaHpOaVItdEVFalJqaF9BWg?oc=5) — AUTOSPORT web｜要確認｜2026-11-25T08:24:00+00:00 UTC｜discovery_index
 - [レッドブル代表、順位維持の指示を説明。ハジャーを擁護「協力して後続からポジションを守る方がいい戦略だった」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUGk3MXlvVUk5TUZwX1RSR0NPUmxTRkpYbGtoRkotSzB3YW5NaFU3WHBzb2FvUFVJaWhSOEhZSzlfQnVlNEJJ?oc=5) — AUTOSPORT web｜要確認｜2026-11-25T09:00:00+00:00 UTC｜discovery_index
 - [ヴァルキリーの2027年仕様が確定。操縦性の改善を図った改良型はデイトナテストで初公開へ - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HX1dPOUowMUFnUkROdDhMRUU5b1RsQ3dsWWI2c2t6WV90VHZBVzMzZG53eENQMURLcHh0NktDYmlCVHl0UDc0MnRqSjYzaFRtVXc?oc=5) — AUTOSPORT web｜要確認｜2026-11-25T02:53:00+00:00 UTC｜discovery_index

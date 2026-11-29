@@ -2001,7 +2001,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
-      "possible_event_id": "60815817b41a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOVFWUjIzT09wOUVsdE5ZUFljZ1VDWE9nOVZUcGJ2MmIwdEcwTHNwMkZ2R3hZdTFTYnExenU1SHdCeEd3Qnp5aTdpRHNQTlVoR3BDODVNOTVhMEtEcnE3Vl9iY21hQ2psaHpuS3FlTG01QU5tMlN2MjFkb2NzUXM2Qw?oc=5",
@@ -2820,33 +2819,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T21:45:41+00:00",
           "title": "Hyundai i20 N Rally2 - Pelamourgues - Monte-Carlo 2026 v 0.2 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "c9fb2cb7c5588b609df8bf3a",
-      "topic": "racing_games",
-      "title": "F1 2026 (2027) V10 No ERS Mod 1.8.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZmhEci04UmRqWFlxVzFfMGhvbnA3dGdJd2NSYlJCV2NXWDlOV19jSXBnQXZxYUhqY2VQZXg4aUVTUHpqWkthWk1CNVItRHhSUEFYZ0R6b2M3N2FIQVItOGs0RGoxQlptYlJORGcwYk1WMDNabk0w?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2026 (2027) V10 No ERS Mod 1.8.0 overtake.gg",
-      "published_utc": "2026-11-24T19:36:41+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "possible_event_id": "60815817b41a",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZmhEci04UmRqWFlxVzFfMGhvbnA3dGdJd2NSYlJCV2NXWDlOV19jSXBnQXZxYUhqY2VQZXg4aUVTUHpqWkthWk1CNVItRHhSUEFYZ0R6b2M3N2FIQVItOGs0RGoxQlptYlJORGcwYk1WMDNabk0w?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T19:36:41+00:00",
-          "title": "F1 2026 (2027) V10 No ERS Mod 1.8.0 - overtake.gg"
         }
       ]
     },
@@ -5192,6 +5164,32 @@
       ]
     },
     {
+      "id": "1ed46440c0aafad36cf52567",
+      "topic": "racing_games",
+      "title": "Arctic Drive on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Arctic Drive on Steam Steam",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Arctic Drive on Steam - Steam"
+        }
+      ]
+    },
+    {
       "id": "f6c656b0882b2fdec336f1da",
       "topic": "racing_games",
       "title": "Startlight sound 1 - overtake.gg",
@@ -5738,6 +5736,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T01:54:35+00:00",
           "title": "UNCHARTED™: Legacy of Thieves Collection - Steam"
+        }
+      ]
+    },
+    {
+      "id": "81d4e3e768fb948e5a2468eb",
+      "topic": "racing_games",
+      "title": "Hot Wheels Unleashed - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vaWtoWklfODRGdWhrVjhuelZ0LVg3Qy1UMXNrZW1aYjRRTGFRU2FKcGNZMGpIVkVEdjR1QXVGWFhUVjNBMGY3Z0oyRkVaOFkzUW1kSjZoa0NfTnY4dXRGcExOdDc?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Hot Wheels Unleashed PCGamingWiki",
+      "published_utc": "2026-11-25T08:00:00+00:00",
+      "date_jst": "2026-11-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vaWtoWklfODRGdWhrVjhuelZ0LVg3Qy1UMXNrZW1aYjRRTGFRU2FKcGNZMGpIVkVEdjR1QXVGWFhUVjNBMGY3Z0oyRkVaOFkzUW1kSjZoa0NfTnY4dXRGcExOdDc?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-25T08:00:00+00:00",
+          "title": "Hot Wheels Unleashed - PCGamingWiki"
         }
       ]
     }

@@ -1,4 +1,4 @@
-# IndyCar / 2026-11-28 / 候補 1–12
+# IndyCar / 2026-11-28 / 候補 1–13
 
 - [America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER - Racing News](https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXNLVWVvN1pBYnZkWXZ6NmIzX29kYWZWdUFpMThvU2V0VE1OdEdpNHM4RlNfRzloT1h0RS1HbThsQVRIMDN2RmNmVUFiZ18yMF8xU05HR2F3YVMzYTh2ZFRpcTNNWmE2WkoyZUNGQzhJRTRGYUFNLVo1dVJzajNJMThRMHRwTElIZ0VpZE54dHFuSjdIcDJoUFlRRGNQZlEy?oc=5) — RACER｜要確認｜2026-11-27T17:22:00+00:00 UTC｜discovery_index
 - [Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice - RACER - Racing News](https://news.google.com/rss/articles/CBMingFBVV95cUxNNk1VOGdzcjllVk9pSC1jWHBrNXhTVzdYWC1oYnV0c0ZpQWdfVkZnaTN3VVNTcHF6WHZoODc0bkt2Skp1VnpyTkRnZjdIYWhHa2ltNERJN0l0MWdLTFJMb0k5bXVydGdSYWE5czN1UFNIaHFuTzJJSGQ0dWVma2RVZjNRdmdtMlduRGRSVXQxSE5IZWMyU2VMWmczVGY2dw?oc=5) — RACER｜要確認｜2026-11-27T18:17:00+00:00 UTC｜discovery_index
@@ -12,3 +12,4 @@
 - [Testing procedures - RACER - Racing News](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HZkt1UFJINEVPZUU5UWdKb21VOFhlaF9vZ1pTcEZqSHpKaE1Vay1CU1ZLOWcyeXJJTW4wWVZYVU5tWXUzYWtpNUIzWWo3Mm5BMEd2Qw?oc=5) — RACER｜要確認｜2026-11-27T18:35:49+00:00 UTC｜discovery_index
 - [What is clipping and super clipping? - RACER - Racing News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0NZVnpPay1Oc1BYUUs0SE4tTWpPRzFneVhhU3dEYzAxNThQQklXem9QeWhOLTFPd1M3YWd5M3hxbWdGSWYxd1pwUGgwT1pIMFE4S1pUOVFZM0IyQVp1d2hEdzN6YXhubUhydS1FTWpCOWsyMnpHWVJMSDg1eTNYWi1ERHVXMXJkdnZBODdKeWJiZw?oc=5) — RACER｜要確認｜2026-11-27T19:53:40+00:00 UTC｜discovery_index
 - [What is dirty air? - RACER - Racing News](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZ1o0a0pnZkNleXlUa1hzQW1NSFNJSXo0LWVLOUduVklleU1PY25QaGgyWmxwYmRaRFhFeXF2V1hlbjdYZ3ZLMUd3UkxWVHlydzR3Wjh3OFVQUm1rd0lxckZSWEZ4bFNC?oc=5) — RACER｜要確認｜2026-11-27T16:36:04+00:00 UTC｜discovery_index
+- [What was ‘The Split’? - RACER - Racing News](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZZnRRMV9hUUo0ZXRNWGliUUJzdGpJSmpqUmFnNDNCRTZqSFpPbUtJcGlYWFp4RWpqdC1yVjJQbURpTDg3U0tRNXpEOTVIV1dVc2E3T21Pa3dhTlFGNFZ0NktkQVIwUEhlZkl2M1dvVlk0MnpURGlNdw?oc=5) — RACER｜要確認｜2026-11-27T20:37:56+00:00 UTC｜discovery_index

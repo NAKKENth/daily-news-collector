@@ -1411,32 +1411,6 @@
       ]
     },
     {
-      "id": "d6aebe8ece9a174a4b52f29c",
-      "topic": "racing_games",
-      "title": "Taxi Life: A City Driving Simulator - Steam",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzFsVEl0ZFZIOUtYQlM0Rm5oVlM3d2tLRXRpbzNIWl80NW5YQ3l1S3d3OTZnRjlpOHZrZExQcmt5MXhudDBLT2tyc29MYll5bVZ5LXNfWUFDUGluRW1zVXd3LUN6ME5YdzdnTFMzd2gxZkRjRmJaeDZWb3NIZENSYTItOS0?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Taxi Life: A City Driving Simulator Steam",
-      "published_utc": "2026-11-25T19:20:35+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzFsVEl0ZFZIOUtYQlM0Rm5oVlM3d2tLRXRpbzNIWl80NW5YQ3l1S3d3OTZnRjlpOHZrZExQcmt5MXhudDBLT2tyc29MYll5bVZ5LXNfWUFDUGluRW1zVXd3LUN6ME5YdzdnTFMzd2gxZkRjRmJaeDZWb3NIZENSYTItOS0?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-25T19:20:35+00:00",
-          "title": "Taxi Life: A City Driving Simulator - Steam"
-        }
-      ]
-    },
-    {
       "id": "ff7664959b4fd44b037d5e09",
       "topic": "racing_games",
       "title": "Forza Let's Go Returns for Día de Muertos - Steam",
@@ -1477,6 +1451,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9d511d4c3870",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjNjVllYOGlyemxwakw5d05LRlE4YUlROHliUDRIc093Q0JveHd5d0FVSl9faURFalFPa204bTdlQXZJWUlfanp0QzJITDU0dEVQNHNsa0hKYXJYSjQxdnlwelVMemRsS0tGRHluejhaOVdSNWZPWk1lOXY2dV9ONWFZalhVSHlCbkROclFJeVNRdlM5TWhZUmV3V0ZXaFlaa19OenZ1YkVaanF0VkxUMDFGdHZyRFNXN3A1RlB0Xzl4b3V6a2Y3SHkyeGxtc1cwUjRmMDVB?oc=5",
@@ -4387,6 +4362,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T08:00:00+00:00",
           "title": "NGL Biathlon 2027 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "56e11bb9a1fbd37f75b3e196",
+      "topic": "racing_games",
+      "title": "Forza Horizon 6 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkpVSFk4SG1KbzB4OFpmX2F2dmxUdDYtUVEtM3VfVWNQcVhtTkNHelN4SERyY1lNclFqbkpWa1RoR3FuRmZUVFVkVzQ5RlVMbWE2UGpXdmxyVmNGWnczMHNJNU52c0NGc1V0eXhNc25Rb055UnRrX2x3d09TOEJUaGdNZnVHQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 6 Steam",
+      "published_utc": "2026-11-26T08:00:00+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkpVSFk4SG1KbzB4OFpmX2F2dmxUdDYtUVEtM3VfVWNQcVhtTkNHelN4SERyY1lNclFqbkpWa1RoR3FuRmZUVFVkVzQ5RlVMbWE2UGpXdmxyVmNGWnczMHNJNU52c0NGc1V0eXhNc25Rb055UnRrX2x3d09TOEJUaGdNZnVHQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T08:00:00+00:00",
+          "title": "Forza Horizon 6 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7c93e15ebe4f9a04b4a0d995",
+      "topic": "racing_games",
+      "title": "내일의 챔피언 (Tomorrow's Champion) - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMExZZ0dTV2lfZ0M2UlFTNGNTclNqZlVPOFdia3hLWDA3cVE3UmJwSnNmWnBCUGtNeHJaM1BwODl1SHMxZ1NDaFppWVBjVHVrSXJkNktLbFdMSXlfZTFjZ0VjNV9zcDhvWmYwN3JCOEctenpycldJak05QldDeFNSSThIZ0JsdWpJa1pzUjhBT0h0d0NVelVyeklVQnhkUnNYX0xTYUFpcjNpN0w1SDZtR3AwMTl1c29UaTllbGhfWndiZGRvc2hISGNYMDRxM2ZVdEhoQnBnb2FwM1pfNklTZUk2S3laSm8?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "내일의 챔피언 (Tomorrow's Champion) Steam",
+      "published_utc": "2026-11-26T04:35:15+00:00",
+      "date_jst": "2026-11-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9d511d4c3870",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMExZZ0dTV2lfZ0M2UlFTNGNTclNqZlVPOFdia3hLWDA3cVE3UmJwSnNmWnBCUGtNeHJaM1BwODl1SHMxZ1NDaFppWVBjVHVrSXJkNktLbFdMSXlfZTFjZ0VjNV9zcDhvWmYwN3JCOEctenpycldJak05QldDeFNSSThIZ0JsdWpJa1pzUjhBT0h0d0NVelVyeklVQnhkUnNYX0xTYUFpcjNpN0w1SDZtR3AwMTl1c29UaTllbGhfWndiZGRvc2hISGNYMDRxM2ZVdEhoQnBnb2FwM1pfNklTZUk2S3laSm8?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T04:35:15+00:00",
+          "title": "내일의 챔피언 (Tomorrow's Champion) - Steam"
         }
       ]
     }

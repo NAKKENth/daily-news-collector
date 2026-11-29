@@ -1,6 +1,6 @@
 # F1 / 2026-11-28 / 候補 101–150
 
-- [Mercedes make eye-catching Qatar prediction despite day of domination](https://racingnews365.com/mercedes-make-eye-catching-qatar-prediction-despite-day-of-domination) — RacingNews365｜要確認｜2026-11-28T10:30:00+00:00 UTC｜feed_published
+- [Mercedes make eye-catching Qatar prediction despite day of domination](https://racingnews365.com/mercedes-make-eye-catching-qatar-prediction-despite-day-of-domination) — RacingNews365｜要確認｜2026-11-28T10:30:00+00:00 UTC｜article_metadata
 - [Mercedes reign supreme in Qatar GP FP2 as Hamilton and Verstappen trade blows](https://www.gpblog.com/en/breaking-news/mercedes-reign-supreme-in-qatar-gp-fp2-as-hamilton-and-verstappen-trade-blows) — GPblog｜要確認｜2026-11-27T18:12:00+00:00 UTC｜feed_published
 - [Mercedes vola, Ferrari da ribaltare: le pressioni azzoppano la SF-26?](https://autoracer.it/mercedes-qatar-ferrari-pressioni-analisi) — AutoRacer｜要確認｜2026-11-27T20:13:56+00:00 UTC｜feed_published
 - [Mercedes vola, Ferrari parte col freno a mano](https://www.formulapassion.it/f1/f1-analisi-tecnica/gp-qatar-prove-libere-mercedes-vola-ferrari-parte-col-freno-a-mano-telemetria-antonelli) — FormulaPassion｜要確認｜2026-11-27T15:54:43+00:00 UTC｜article_metadata
@@ -11,7 +11,7 @@
 - [Moto3バレンシア予選｜今季最後の予選はウリアルテ最速！ 三谷然12番手＆山中は早期シーズン終了](https://jp.motorsport.com/moto3/news/moto3-2026-rd22-valencia-qf/10878572) — Motorsport JP｜要確認｜2026-11-28T12:41:38+00:00 UTC｜feed_published
 - [Norris fearful of Mercedes at Qatar GP: 'They're in a different category'](https://www.gpblog.com/en/news/norris-fearful-of-mercedes-at-qatar-gp-theyre-in-a-different-category) — GPblog｜要確認｜2026-11-28T12:45:00+00:00 UTC｜feed_published
 - [Piastri explains sweary McLaren radio in Las Vegas after Stella praise](https://www.gpblog.com/en/news/piastri-explains-sweary-mclaren-radio-in-las-vegas-after-stella-praise) — GPblog｜要確認｜2026-11-28T02:30:00+00:00 UTC｜feed_published
-- [Pirelli evaluating last-minute Qatar F1 change after concerning '100% wear' discovery](https://racingnews365.com/pirelli-evaluating-last-minute-qatar-f1-change-after-concerning-100-wear-discovery) — RacingNews365｜要確認｜2026-11-28T08:50:00+00:00 UTC｜feed_published
+- [Pirelli evaluating last-minute Qatar F1 change after concerning '100% wear' discovery](https://racingnews365.com/pirelli-evaluating-last-minute-qatar-f1-change-after-concerning-100-wear-discovery) — RacingNews365｜要確認｜2026-11-28T08:50:00+00:00 UTC｜article_metadata
 - [Qatar 2026, Qualifiche: Ugochukwu conquista la pole all’esordio](https://www.formulapassion.it/f2/f2-risultati/qatar-2026-qualifiche-ugochukwu-conquista-la-pole-esordio) — FormulaPassion｜要確認｜2026-11-27T16:01:47+00:00 UTC｜feed_published
 - [Qatar GP schedule: What time is Hamilton racing in Qualifying today?](https://www.gpblog.com/en/news/schedule-what-time-is-verstappen-racing-in-qualifying-for-the-qatar-grand-prix-today) — GPblog｜要確認｜2026-11-28T11:35:00+00:00 UTC｜feed_published
 - [Qatar GP second practice suffers rapid back-to-back red flags](https://racingnews365.com/qatar-gp-second-practice-suffers-rapid-back-to-back-red-flags) — RacingNews365｜要確認｜2026-11-27T17:42:00+00:00 UTC｜feed_published

@@ -325,7 +325,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "CPM 2 Steam",
-      "published_utc": "2026-11-27T20:51:15+00:00",
+      "published_utc": "2026-11-27T23:58:28+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,7 +338,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T20:51:15+00:00",
+          "published_utc": "2026-11-27T23:58:28+00:00",
           "title": "CPM 2 - Steam"
         }
       ],
@@ -379,7 +379,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Food Devils Steam",
-      "published_utc": "2026-11-27T19:44:22+00:00",
+      "published_utc": "2026-11-27T23:01:21+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -392,8 +392,34 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T19:44:22+00:00",
+          "published_utc": "2026-11-27T23:01:21+00:00",
           "title": "Food Devils - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b5243d2f0420c4cff645a5e9",
+      "topic": "racing_games",
+      "title": "Slow Roads - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Slow Roads Steam",
+      "published_utc": "2026-11-27T23:01:20+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T23:01:20+00:00",
+          "title": "Slow Roads - Steam"
         }
       ]
     },
@@ -448,6 +474,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:37:15+00:00",
           "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c9fb2cb7c5588b609df8bf3a",
+      "topic": "racing_games",
+      "title": "F1 2026 (2027) V10 No ERS Mod 1.8.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZmhEci04UmRqWFlxVzFfMGhvbnA3dGdJd2NSYlJCV2NXWDlOV19jSXBnQXZxYUhqY2VQZXg4aUVTUHpqWkthWk1CNVItRHhSUEFYZ0R6b2M3N2FIQVItOGs0RGoxQlptYlJORGcwYk1WMDNabk0w?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 (2027) V10 No ERS Mod 1.8.1 overtake.gg",
+      "published_utc": "2026-11-27T18:19:52+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZmhEci04UmRqWFlxVzFfMGhvbnA3dGdJd2NSYlJCV2NXWDlOV19jSXBnQXZxYUhqY2VQZXg4aUVTUHpqWkthWk1CNVItRHhSUEFYZ0R6b2M3N2FIQVItOGs0RGoxQlptYlJORGcwYk1WMDNabk0w?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T18:19:52+00:00",
+          "title": "F1 2026 (2027) V10 No ERS Mod 1.8.1 - overtake.gg"
         }
       ]
     },
@@ -693,7 +745,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa Rally Steam",
-      "published_utc": "2026-11-27T20:28:59+00:00",
+      "published_utc": "2026-11-27T23:38:15+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -706,7 +758,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T20:28:59+00:00",
+          "published_utc": "2026-11-27T23:38:15+00:00",
           "title": "Assetto Corsa Rally - Steam"
         }
       ]
@@ -764,6 +816,58 @@
       ]
     },
     {
+      "id": "e96b361b273c951a45c8f58d",
+      "topic": "racing_games",
+      "title": "F1® 25 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1® 25 Steam",
+      "published_utc": "2026-11-27T23:59:19+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T23:59:19+00:00",
+          "title": "F1® 25 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d6aebe8ece9a174a4b52f29c",
+      "topic": "racing_games",
+      "title": "Taxi Life: A City Driving Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzFsVEl0ZFZIOUtYQlM0Rm5oVlM3d2tLRXRpbzNIWl80NW5YQ3l1S3d3OTZnRjlpOHZrZExQcmt5MXhudDBLT2tyc29MYll5bVZ5LXNfWUFDUGluRW1zVXd3LUN6ME5YdzdnTFMzd2gxZkRjRmJaeDZWb3NIZENSYTItOS0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Taxi Life: A City Driving Simulator Steam",
+      "published_utc": "2026-11-28T00:13:07+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzFsVEl0ZFZIOUtYQlM0Rm5oVlM3d2tLRXRpbzNIWl80NW5YQ3l1S3d3OTZnRjlpOHZrZExQcmt5MXhudDBLT2tyc29MYll5bVZ5LXNfWUFDUGluRW1zVXd3LUN6ME5YdzdnTFMzd2gxZkRjRmJaeDZWb3NIZENSYTItOS0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T00:13:07+00:00",
+          "title": "Taxi Life: A City Driving Simulator - Steam"
+        }
+      ]
+    },
+    {
       "id": "0ddbfd0e47e26cc68813bd06",
       "topic": "racing_games",
       "title": "FEED IT - Steam",
@@ -792,11 +896,11 @@
     {
       "id": "be702f4eeecdb4eefb91f70f",
       "topic": "racing_games",
-      "title": "Save 80% on The Saboteur™ on Steam - Steam",
+      "title": "Save 80% on The Saboteur - Steam",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lZFZfZFk3VzlKdE9OWF9aeE4tNjNQSWl6LS16c2otVU8zTHFwN1dhQ21UUjVBcmMwZlFMTi1POEF2Q2hPZ3pmam9OcE00M3RzT21mbm5NdnJza2hGU0JqTkF0VnM?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Save 80% on The Saboteur™ on Steam Steam",
+      "description": "Save 80% on The Saboteur Steam",
       "published_utc": "2026-11-27T21:41:20+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -811,7 +915,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:41:20+00:00",
-          "title": "Save 80% on The Saboteur™ on Steam - Steam"
+          "title": "Save 80% on The Saboteur - Steam"
         }
       ]
     },
@@ -1020,32 +1124,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T17:09:44+00:00",
           "title": "F1 FANTASY 27 (VRC FORMULA ALPHA 26) V2 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "1ed46440c0aafad36cf52567",
-      "topic": "racing_games",
-      "title": "Arctic Drive on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Arctic Drive on Steam Steam",
-      "published_utc": "2026-11-27T21:41:20+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T21:41:20+00:00",
-          "title": "Arctic Drive on Steam - Steam"
         }
       ]
     },
@@ -2202,7 +2280,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Liftoff®: FPV Drone Racing Steam",
-      "published_utc": "2026-11-27T20:33:14+00:00",
+      "published_utc": "2026-11-27T21:02:34+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2215,7 +2293,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T20:33:14+00:00",
+          "published_utc": "2026-11-27T21:02:34+00:00",
           "title": "Liftoff®: FPV Drone Racing - Steam"
         }
       ]
@@ -2674,6 +2752,32 @@
       ]
     },
     {
+      "id": "09bf19f3342dd06ca2ed5e3f",
+      "topic": "racing_games",
+      "title": "MX vs ATV Legends - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BR2pRS3N3SjEtbHNncWEyeDR5MXJkYjFpWGt1S3VHbGdub2RIcTM0Mms3blY4NkVuMFhUM2RHUDVScE9JdDVkQUxvVW5sb3NGcndtWVdNWG1mV2VvU1hqWUtlQTZWN2VQeFZKbXFB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "MX vs ATV Legends Steam",
+      "published_utc": "2026-11-27T22:47:58+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BR2pRS3N3SjEtbHNncWEyeDR5MXJkYjFpWGt1S3VHbGdub2RIcTM0Mms3blY4NkVuMFhUM2RHUDVScE9JdDVkQUxvVW5sb3NGcndtWVdNWG1mV2VvU1hqWUtlQTZWN2VQeFZKbXFB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:47:58+00:00",
+          "title": "MX vs ATV Legends - Steam"
+        }
+      ]
+    },
+    {
       "id": "dab019dd3c5018d6703020d0",
       "topic": "racing_games",
       "title": "MXGP 26 - The Official Game - Steam",
@@ -2785,7 +2889,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "NIRC Circuit, modern and 1962-1969 0.1 overtake.gg",
-      "published_utc": "2026-11-28T06:26:10+00:00",
+      "published_utc": "2026-11-28T06:13:47+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2798,7 +2902,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T06:26:10+00:00",
+          "published_utc": "2026-11-28T06:13:47+00:00",
           "title": "NIRC Circuit, modern and 1962-1969 0.1 - overtake.gg"
         }
       ]
@@ -2970,7 +3074,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-11-28T11:35:06+00:00",
+      "published_utc": "2026-11-28T00:02:56+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2983,7 +3087,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T11:35:06+00:00",
+          "published_utc": "2026-11-28T00:02:56+00:00",
           "title": "Assetto Corsa EVO - Steam"
         }
       ]
@@ -2996,7 +3100,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Save 80% on MudRunner on Steam Steam",
-      "published_utc": "2026-11-27T18:49:05+00:00",
+      "published_utc": "2026-11-27T21:53:54+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3009,7 +3113,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T18:49:05+00:00",
+          "published_utc": "2026-11-27T21:53:54+00:00",
           "title": "Save 80% on MudRunner on Steam - Steam"
         }
       ]
@@ -3375,7 +3479,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "SimplePlanes 2 Steam",
-      "published_utc": "2026-11-27T18:56:28+00:00",
+      "published_utc": "2026-11-27T22:02:29+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3388,7 +3492,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T18:56:28+00:00",
+          "published_utc": "2026-11-27T22:02:29+00:00",
           "title": "SimplePlanes 2 - Steam"
         }
       ]
@@ -4722,14 +4826,119 @@
           "title": "Easy Delivery Co. - Steam"
         }
       ]
+    },
+    {
+      "id": "57161a90a6cfee3a1f888c78",
+      "topic": "racing_games",
+      "title": "The Crew Motorfest - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Crew Motorfest Steam",
+      "published_utc": "2026-11-28T00:20:40+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T00:20:40+00:00",
+          "title": "The Crew Motorfest - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7ea29e838f9b20bf03c87cea",
+      "topic": "racing_games",
+      "title": "FULL THROTTLE RALLY - Steam",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41SlB4cFQ0S0lvWUh1di0xbExrUHc3dmtqb1pkV3hVVHNqbkVudlRxNXBMZ1pCUGhrVVhpbW1EYmx5RXpubDB4elh2Z1pfZmJCLXNZTS1lNTBUT2N3TVVDYnlPYVk1aDdYVEItanlDVEM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FULL THROTTLE RALLY Steam",
+      "published_utc": "2026-11-27T20:41:36+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41SlB4cFQ0S0lvWUh1di0xbExrUHc3dmtqb1pkV3hVVHNqbkVudlRxNXBMZ1pCUGhrVVhpbW1EYmx5RXpubDB4elh2Z1pfZmJCLXNZTS1lNTBUT2N3TVVDYnlPYVk1aDdYVEItanlDVEM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:41:36+00:00",
+          "title": "FULL THROTTLE RALLY - Steam"
+        }
+      ]
+    },
+    {
+      "id": "acc89a0abff65ab818940ae4",
+      "topic": "racing_games",
+      "title": "Tracks - YPRES Rally 🇧🇪 2 Stages 0.7 ready! - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVYwb2wtZmJKWG1NRkVad1RpRmxrZGp1RDRiZzVOcV9fTzVKT0M2UHVZTXVPR05reFJMNDNmVE9LRTduV052NzdnVXBPdkM4THhhV3N4XzlVOGFoWnVTU1RoVXJtbXVBUWxaWmpKbjFpWjdfQ1JMNGNRcjRhd3B5SnZ2Wnk2V1ROWmdGRDRBclZLMXgwalhyYmdDMA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Tracks - YPRES Rally 🇧🇪 2 Stages 0.7 ready! overtake.gg",
+      "published_utc": "2026-11-28T10:53:17+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVYwb2wtZmJKWG1NRkVad1RpRmxrZGp1RDRiZzVOcV9fTzVKT0M2UHVZTXVPR05reFJMNDNmVE9LRTduV052NzdnVXBPdkM4THhhV3N4XzlVOGFoWnVTU1RoVXJtbXVBUWxaWmpKbjFpWjdfQ1JMNGNRcjRhd3B5SnZ2Wnk2V1ROWmdGRDRBclZLMXgwalhyYmdDMA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:53:17+00:00",
+          "title": "Tracks - YPRES Rally 🇧🇪 2 Stages 0.7 ready! - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0de0ee7350f426814cdf92af",
+      "topic": "racing_games",
+      "title": "F1 2025 TV Broadcast Timing Tower 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdTExOGZOZUxXaGhyNU85d3FaWVFEaXNXYXoyRXFNdzAtS0V6ODc1NHhkQk5OY1BiSFlZNVZmN1hVV1I2Q3Y2S3Z4amhNU0ZZblBLRjhnUWpWZUJ0OTQ2ZkRPMnlkQnFYUGhENmlrX2Y5RVlfN3FNVGUyMXFRdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2025 TV Broadcast Timing Tower 1.0 overtake.gg",
+      "published_utc": "2026-11-28T05:12:47+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "3b2a31bd1278",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdTExOGZOZUxXaGhyNU85d3FaWVFEaXNXYXoyRXFNdzAtS0V6ODc1NHhkQk5OY1BiSFlZNVZmN1hVV1I2Q3Y2S3Z4amhNU0ZZblBLRjhnUWpWZUJ0OTQ2ZkRPMnlkQnFYUGhENmlrX2Y5RVlfN3FNVGUyMXFRdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T05:12:47+00:00",
+          "title": "F1 2025 TV Broadcast Timing Tower 1.0 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
     "partial": 8,
     "ok": 16,
-    "empty": 9,
-    "skipped": 8,
+    "empty": 8,
+    "skipped": 9,
     "manual": 4
   }
 }

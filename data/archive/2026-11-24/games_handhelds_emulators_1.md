@@ -1,7 +1,6 @@
-# emulators / 2026-11-24 / 候補 1–17
+# emulators / 2026-11-24 / 候補 1–16
 
 - [Azahar 2127.0](https://github.com/azahar-emu/azahar/releases/tag/2127.0) — Azahar｜優先｜2026-11-23T18:58:11+00:00 UTC｜github_event
-- [Latest Development Build](https://github.com/xemu-project/xemu/releases/tag/pre-release) — xemu｜優先｜2026-11-23T16:13:20+00:00 UTC｜github_event
 - [Merged PR #20150: Update zstd to 1.6.0](https://github.com/RPCS3/rpcs3/pull/20150) — RPCS3 merged PR｜優先｜2026-11-24T08:06:44+00:00 UTC｜github_event
 - [Merged PR #20151: overlays: add more font dirs for APPLE](https://github.com/RPCS3/rpcs3/pull/20151) — RPCS3 merged PR｜優先｜2026-11-24T06:03:59+00:00 UTC｜github_event
 - [Merged PR #20152: qt: always mark database settings on match](https://github.com/RPCS3/rpcs3/pull/20152) — RPCS3 merged PR｜優先｜2026-11-24T06:36:39+00:00 UTC｜github_event

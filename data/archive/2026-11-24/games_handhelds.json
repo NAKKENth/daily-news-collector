@@ -761,33 +761,6 @@
       "prerelease": false
     },
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3187 - meson: Bump tomlplusplus to v3.5.1 (@xemu-robot) * #3185 - build: Set macOS SDL_FILESYSTEM_BASE_DIR_TYPE to parent (@squidbus) * #3176 - ui: Show nav cursor when popup menu sets focus (@anaveto) * #3175 - ci: Update cv2pdb to 0.54 (@anaveto) * #3172 - Remove incorrect assert preventing use of linear texture for point spri",
-      "published_utc": "2026-11-23T16:13:20+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-11-23T16:13:20+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "888ce64965abb317ee2854af",
       "topic": "emulators",
       "title": "Azahar 2127.0",
