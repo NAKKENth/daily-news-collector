@@ -73,7 +73,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T17:57:50+00:00",
-          "title": "Vitamix VX3 Review"
+          "title": "Vitamix VX3 Blender Review"
         }
       ],
       "discovery_url": null,
@@ -389,7 +389,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-27T21:29:02+00:00",
-          "title": "XTEP 2000km 5.0 Pro Review"
+          "title": "XTEP 2000km 5.0 Pro Running Shoe Review"
         }
       ],
       "discovery_url": null,
@@ -3352,6 +3352,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T14:22:16+00:00",
           "title": "Sennheiser CX 80 Wired Headphones - us.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "0141801486d6533992ae27a8",
+      "topic": "wired",
+      "title": "[PD] GSAudio Headphone Cable 5ft | 7N OCC Cryo Copper + Silver | Dual 3.5mm / 4.4mm - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRjEybm5PRUxneXVuQmNOeFA1X3doNzZ6SVdDSEJPSUt0cEVOU2ppZFhJZXVGd2trbVB5cnZwbWFJNjByODdzZkVFNk4tVUJlZDh5czZ5MFA4S0RJbUpIbTNGSnZ0OWtFX1p3Nm1hR1JyOE51M2VjUmVrVG93bTZ5VHViR0x6TmNxNEVKWWJySTZ2RzR2bU9MQWk1cDhLZ3lpcjhmMTlndHpvQ3BXcTdDNmE0a2ZFbDJf?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[PD] GSAudio Headphone Cable 5ft | 7N OCC Cryo Copper + Silver | Dual 3.5mm / 4.4mm Head-Fi.org",
+      "published_utc": "2026-11-28T00:33:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRjEybm5PRUxneXVuQmNOeFA1X3doNzZ6SVdDSEJPSUt0cEVOU2ppZFhJZXVGd2trbVB5cnZwbWFJNjByODdzZkVFNk4tVUJlZDh5czZ5MFA4S0RJbUpIbTNGSnZ0OWtFX1p3Nm1hR1JyOE51M2VjUmVrVG93bTZ5VHViR0x6TmNxNEVKWWJySTZ2RzR2bU9MQWk1cDhLZ3lpcjhmMTlndHpvQ3BXcTdDNmE0a2ZFbDJf?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T00:33:38+00:00",
+          "title": "[PD] GSAudio Headphone Cable 5ft | 7N OCC Cryo Copper + Silver | Dual 3.5mm / 4.4mm - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c926f69800bbf7e11be7715a",
+      "topic": "wired",
+      "title": "Hifiman Edition XS + Capra Comfort Strap - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZi1zQlZ2TlhTXzhXd29hZE1ZZ09mbUFwcDVGWEhhZlk5NGprQTlDdm1lcks0VWZIWlNtLURHaDM1d1dFbTBUbjFnMFB2X0h5R0NSaEZXVk5ndEFNdC1vOTFqVmxnR1NVZzdmVUU3QlJlNTFrVmlzYlF3aEtvV1haM1FFNkQ2NGxmN0E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Hifiman Edition XS + Capra Comfort Strap Head-Fi.org",
+      "published_utc": "2026-11-27T22:07:21+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZi1zQlZ2TlhTXzhXd29hZE1ZZ09mbUFwcDVGWEhhZlk5NGprQTlDdm1lcks0VWZIWlNtLURHaDM1d1dFbTBUbjFnMFB2X0h5R0NSaEZXVk5ndEFNdC1vOTFqVmxnR1NVZzdmVUU3QlJlNTFrVmlzYlF3aEtvV1haM1FFNkQ2NGxmN0E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:07:21+00:00",
+          "title": "Hifiman Edition XS + Capra Comfort Strap - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3b94ee6fd8ca1ffc9ff7c86b",
+      "topic": "wired",
+      "title": "Grado PS2000e — Late Production, Polished Chrome Cups - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVBZOHQ0QjZ0N2RzZHJKU3dlLXUwSmlmUGhaWGpuZEp0TncwN0xiLTJNNFFfdEMwd01mSExmUzRkekVrc1NYdmxQMXdQMFVDN3ZtbFNRcGRyZ0pNUUh5SEhteVB4VXp0Vkk5WmFXb0lvTHZLQzRwekI3anFLM2FSMUk2ZWI1d1VDeGM0WVhJOWJ5bXYzVjAwdEFNX1hzOVpvZnFtWWxySQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Grado PS2000e — Late Production, Polished Chrome Cups Head-Fi.org",
+      "published_utc": "2026-11-28T07:08:09+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVBZOHQ0QjZ0N2RzZHJKU3dlLXUwSmlmUGhaWGpuZEp0TncwN0xiLTJNNFFfdEMwd01mSExmUzRkekVrc1NYdmxQMXdQMFVDN3ZtbFNRcGRyZ0pNUUh5SEhteVB4VXp0Vkk5WmFXb0lvTHZLQzRwekI3anFLM2FSMUk2ZWI1d1VDeGM0WVhJOWJ5bXYzVjAwdEFNX1hzOVpvZnFtWWxySQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T07:08:09+00:00",
+          "title": "Grado PS2000e — Late Production, Polished Chrome Cups - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e6c533e19fd3a4f54bfa3e1e",
+      "topic": "wired",
+      "title": "Veritus V18 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OSXFSSWZ1WXlTaWJYZGRmWDNfRkJPdWFIT2lMcXkwR1UyNmU5N3hEYW1KMERDUVhydE5sRnMwd2dPWk9KWVUwZG93c2w1S0hyOVM0b1R3RmNmMTZkRy00ckRERGFmdw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Veritus V18 Head-Fi.org",
+      "published_utc": "2026-11-28T06:24:18+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OSXFSSWZ1WXlTaWJYZGRmWDNfRkJPdWFIT2lMcXkwR1UyNmU5N3hEYW1KMERDUVhydE5sRnMwd2dPWk9KWVUwZG93c2w1S0hyOVM0b1R3RmNmMTZkRy00ckRERGFmdw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T06:24:18+00:00",
+          "title": "Veritus V18 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ba764b51c0c2886d8b1b77dc",
+      "topic": "wired",
+      "title": "[H] DCA E3 [W] Verite Closed / Ori 3.0 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajFMXzBvZ2dEalcwM1NGdHZEcHB3WkgyUkJOVHRaeDVMbEZ2LURwUEl5X1NxbUpFOERpQTRzcFF1SS1ZR1VOenZ4eHJ3b0pnZDZkdWtBcXJmRDJTcWVDcGtWQ1lIMFE5ampvYnlRNDFNcnhKREoxd3NKRkgwejdXZ2dB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[H] DCA E3 [W] Verite Closed / Ori 3.0 Head-Fi.org",
+      "published_utc": "2026-11-28T07:08:08+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajFMXzBvZ2dEalcwM1NGdHZEcHB3WkgyUkJOVHRaeDVMbEZ2LURwUEl5X1NxbUpFOERpQTRzcFF1SS1ZR1VOenZ4eHJ3b0pnZDZkdWtBcXJmRDJTcWVDcGtWQ1lIMFE5ampvYnlRNDFNcnhKREoxd3NKRkgwejdXZ2dB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T07:08:08+00:00",
+          "title": "[H] DCA E3 [W] Verite Closed / Ori 3.0 - Head-Fi.org"
         }
       ]
     }

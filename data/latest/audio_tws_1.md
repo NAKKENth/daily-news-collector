@@ -1,5 +1,6 @@
-# tws / 2026-11-29 / 候補 1–20
+# tws / 2026-11-29 / 候補 1–21
 
+- [Google、Pixel でヘッドホンの Bluetooth 音声が別のデバイスに自動で切り替わるのを防ぐ設定を開発中](https://helentech.jp/news-pixel-keep-audio-in-headphones-may-add-apk-94138) — HelenTech｜要確認｜2026-11-29T02:34:52+00:00 UTC｜article_metadata
 - [Amazon's Alexa Tablet 11 drops to a new low of $219.99 - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaHdpQTk5MTFzV1RteUE5bWU0TjJLaWpwc1gzX3ZsQUVEcTVpQUpzZ3FLQWJvdVRocFpLXzIxWGlEdnBDUVFMeDFqYmJpc3F0SndYcEJYYVJIQ0VZYzVhTmtLYzhncXY4dUVFcXMya3lzaGhKMVg3SDZ0ZVVjQm9YR1RRT0h6UHc?oc=5) — Android Authority TWS｜要確認｜2026-11-29T12:18:00+00:00 UTC｜discovery_index
 - [Automotive blueprint - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5) — Bluetooth SIG｜要確認｜2026-11-29T03:26:49+00:00 UTC｜discovery_index｜同一話題候補 8a3eab521609
 - [Automotive blueprint - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Oa2xuU00yVW8xdi1tYm9yVjdSaWQzZ3pwR0E4RHEyNmxTZHZORXJ4c2FJWnlBRUFnRUE3QVBOUWs5ZFk0WGxGN2dqYUhxWVVSOC1SNV9hYnRuYlBYaE1iTE11Mmw5Z1p0MUZUdw?oc=5) — Bluetooth SIG｜要確認｜2026-11-29T11:24:15+00:00 UTC｜discovery_index｜同一話題候補 8a3eab521609

@@ -1,5 +1,7 @@
-# wired / 2026-11-27 / 候補 51–64
+# wired / 2026-11-27 / 候補 51–66
 
+- [Oriolus Traillii JP - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNXQ4Y08tTWtXenlZdkpWUW1JVTNXdWMyN2JhQ3BmY1FDdVZJc0ZlU1lpTEhNYzNzaXU0Q0pnNm1JeTZMeVVMbTJETzlsck9xTXBqWnlDTnJ5ZjJCajJDdkNXTHB6b2FxeGxUUWRnVjk?oc=5) — Head-Fi｜要確認｜2026-11-27T08:00:00+00:00 UTC｜discovery_index
+- [Rhapsodio Scarlet Beast IEM with RSD Giant cable in great condition - Head-Fi.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXJmTER6ZFJseXBLQllBNjRpanhxeWJWeThrWDB5NC1sdFdPMThOaDZteHBuejRPQTgxRXJpWDNGQXo3YWdldjNMZ01nYi1ITHh4Wm1iLXZwUUkzZzNHbGZ1aDhybTREQTlaSm0wVEU4Q19FOEZoSTFiTnI2T0ZHeDhtRXN0X3hRemJCZ1RoVndnZFVNR0dPajY1Wm5QVy1UdFQ1YkgxN0ZGdDlYZk40NQ?oc=5) — Head-Fi｜要確認｜2026-11-27T13:09:31+00:00 UTC｜discovery_index
 - [Search Results - HiFiGo](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LazB4Q2ZJWG1aa0sxYzR5VHkyT2pMSTZCdXlOMngzQmdUcU5SeVlzZVFCNWpld0ZOVUhrYU9aaGx1a2J5aWhMNG9ZZThsTlBySFRlTlpZalZlNDhCMHNlTVNnUFVJSThUeEQ5QnZ3?oc=5) — HiFiGo｜要確認｜2026-11-26T17:02:03+00:00 UTC｜discovery_index
 - [Search Results - HiFiGo](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS3o5TkU2dVNGUS1RZ0czZl93dWtla2s1bmFPSzFMOENEZlc0endOUUk4V2wzbnRUVmZMTUFiV19nMVVfSkthalZXazBPY2ZKR21YX2RGTmtNZTZ5aXZBZkM5Rk9BSGl6R0Fj?oc=5) — HiFiGo｜要確認｜2026-11-26T19:16:32+00:00 UTC｜discovery_index
 - [Sennheiser Momentum 4 headphones hit a record low with $140 off - Android Authority](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZThvajY4d0FEMW5GOW5uZ0d0SWx6YWFibXFTUkZzcV9rOUxSM01hMERWd3BHVm81NDIzQ2c5MVQ2amozTVlGQzgwQl9hZVMxTzE1OXh0bzY3NVl5UnhPUEtWQ1A3aUVWLWRrci05aXFERFlRRWExWHNVSE1POHRCQXY4MWRPQQ?oc=5) — Android Authority TWS｜要確認｜2026-11-27T14:14:00+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
 # pc / 2026-11-25 / 候補 101–150
 
-- [Roborock H60 Hub Ultra Vacuum Review](https://www.rtings.com/vacuum/reviews/roborock/h60-hub-ultra) — RTINGS Monitor｜要確認｜2026-11-24T20:29:58+00:00 UTC｜feed_published
 - [Rockstar Still Isn’t Interested in a Grand Theft Auto Adaptation, but Red Dead Redemption Is Reportedly a Different Story (For a Licensing Fee of $100-Plus Million)](https://wccftech.com/rockstar-gta-adaptation-red-dead-redemption-100-million) — Wccftech｜要確認｜2026-11-25T09:00:00+00:00 UTC｜feed_published
 - [Rockstar nukes 15-year-old’s GTA 6 recompilation project, Discord and GitHub servers taken down](https://www.tomshardware.com/video-games/pc-gaming/rockstar-nukes-15-year-olds-gta-6-recompilation-project-discord-and-github-servers-taken-down-project-leonida-had-almost-180-000-discord-members-host-account-banned-for-two-years) — Tom’s Hardware｜要確認｜2026-11-24T15:24:03+00:00 UTC｜feed_published
 - [Samsung Doubles Down on V9 NAND in China](https://www.techpowerup.com/355189/samsung-doubles-down-on-v9-nand-in-china) — TechPowerUp｜要確認｜2026-11-25T02:10:48+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [管理画面は本体ボタンを押さないと開かない、アイオーデータの新NAS「HDL-LH」](https://pc.watch.impress.co.jp/docs/news/2158654.html) — PC Watch｜要確認｜2026-11-25T02:00:00+00:00 UTC｜article_metadata
 - [腕時計風デザインのトイカメラ「スマートウォッチ型TOYカメラ2」が800円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2158380.html) — AKIBA PC Hotline｜要確認｜2026-11-25T01:30:00+00:00 UTC｜article_metadata
 - [自作VRMキャラがウィンドウに座る！「VRM Mate」30日Steam発売](https://pc.watch.impress.co.jp/docs/news/2159182.html) — PC Watch｜要確認｜2026-11-25T07:32:06+00:00 UTC｜article_metadata
+- [24/7 Unattended AI Video Call Identity Verification - Intel® Industry Solution Builders](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0JDTjAydExrTGIzY3pkYzQzcmFWUDU2RTF4aXVUdWtDOGtCR2lzOWdYeHl0U25aalRJdFZnNnlKb1I3Vy1kcUZ2ZU1VblUyYTlGMnFUVkFSQ2FQS2RieWlfWWVNck1reU5UT3BtNWtfQjhOSC1ONlY2NkRzaVdTV0FVX1hDdmpseUZxVUtHbVZKQWFwTnptN2VBRQ?oc=5) — Intel｜要確認｜2026-11-25T04:16:26+00:00 UTC｜discovery_index

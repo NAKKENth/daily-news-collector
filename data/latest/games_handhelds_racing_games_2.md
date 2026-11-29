@@ -1,5 +1,6 @@
-# racing_games / 2026-11-29 / 候補 51–67
+# racing_games / 2026-11-29 / 候補 51–68
 
+- [Schumacher Ferrari Livery 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTE9iVzZFODl4REVSbllXU1U2SXlGczQyTzM4VTdnNnBvT2JrWGRpTW1zdmRrbnROX0J0VjBkRXV3NmREem1Zc3lxamdEVUhIS3lSZTRobWhaTENZRFUxZWFYZV8zdUdjcDh3TEpjeHBCSF9HMkRLMGxiZ244elJSdw?oc=5) — OverTake｜要確認｜2026-11-29T09:28:14+00:00 UTC｜discovery_index｜同一話題候補 be8a3733d320
 - [Senna Helmet For 2026 McLaren - Extra info - overtake.gg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQTF5OVVaOHk3b2RnOW1wS1g3TU9aVnRoVlpCZnY4aE1VRWpRLXk0dFZoWnhaT3RhUEhpN2toYllmRGszUjZYdnZOeUd4al9hLW9uaWxxdS1vcGU0bnZSdGJwSUlrVGtUdW5IUnlsclNqUGp3VHpwT21idENtenJwaWJQVmxnOHloTXZqT3pXcllPMThpdUYw?oc=5) — OverTake｜要確認｜2026-11-29T11:53:32+00:00 UTC｜discovery_index
 - [Senna Helmet For 2026 McLaren 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tVXJaU2M2U0JPZXgxRDhNSHpGSmtfVzktZ25SMWsxVDk3T0hlVnpQbGFjRzZTc2dBMGtCcUxZVWNYX05ELTI1eXVvRjJCdTdjLWNKX2ExTmRaaFFCN0lwR3p1ajJoZGNsUmpVUEYtYWVKZzZFZWVDZ0pn?oc=5) — OverTake｜要確認｜2026-11-28T15:42:51+00:00 UTC｜discovery_index
 - [Sick Nametags Mod 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTFB1U0pxQW9jZTJkMzlNSXRpc0o2U0p2T2o2dFRwalVwRUd4VnVSLS1waTNFcGFnOHhWTzE3RHdrM2thbDE3bGxmWlVzOHBaRXRQQlBwRW5IZmpLRFBTYmRLRFFYSzRibVpYcmc?oc=5) — OverTake｜要確認｜2026-11-29T11:54:47+00:00 UTC｜discovery_index

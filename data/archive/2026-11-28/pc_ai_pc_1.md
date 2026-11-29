@@ -1,8 +1,9 @@
 # pc / 2026-11-28 / 候補 1–50
 
 - [AMD Ryzen 9やGeForce RTX 50シリーズ搭載のゲーミングミニPC「ROG GR70」が発売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160174.html) — AKIBA PC Hotline｜優先｜2026-11-27T15:07:00+00:00 UTC｜article_metadata
-- [ASUS ROG Strix OLED XG32UQWMS Review](https://www.rtings.com/monitor/reviews/asus/rog-strix-oled-xg32uqwms) — RTINGS Monitor｜優先｜2026-11-27T17:13:25+00:00 UTC｜feed_published
+- [ASUS ROG Strix OLED XG32UQWMS Monitor Review](https://www.rtings.com/monitor/reviews/asus/rog-strix-oled-xg32uqwms) — RTINGS Monitor｜優先｜2026-11-27T17:13:25+00:00 UTC｜feed_published
 - [All the Latest Monitor News \[Round-up Nov 2026\]](https://tftcentral.co.uk/videos/all-the-latest-monitor-news-round-up-nov-2026) — TFTCentral｜優先｜2026-11-27T16:46:07+00:00 UTC｜feed_published｜同一話題候補 d35012f56b28
+- [An excellent Galaxy tablet with a bright OLED display and unmatched features - Samsung Galaxy Tab S12 Plus review](https://www.notebookcheck.net/An-excellent-Galaxy-tablet-with-a-bright-OLED-display-and-unmatched-features-Samsung-Galaxy-Tab-S12-Plus-review.1462168.0.html) — Notebookcheck mobile｜優先｜2026-11-28T14:20:00+00:00 UTC｜feed_published
 - [Apple MacBook Pro with PROLED XDR Display (M5, 2026) Laptop Review](https://www.rtings.com/laptop/reviews/apple/macbook-pro-with-proled-xdr-display-m5-2026) — RTINGS Monitor｜優先｜2026-11-27T16:29:25+00:00 UTC｜feed_published
 - [Hollow Knight: Silksong&#8217;s Free Sea of Sorrow Expansion Takes On Path of Exile 2 Directly, as Both Land December 11 on PC and Consoles](https://wccftech.com/hollow-knight-silksong-path-of-exile-2-december-11-free-expansion) — Wccftech｜優先｜2026-11-27T15:42:12+00:00 UTC｜article_metadata
 - [Intel Names "Raptor Lake-S NEXT" Alongside Bartlett Lake-S in New Driver Update](https://www.techpowerup.com/355276/intel-names-raptor-lake-s-next-alongside-bartlett-lake-s-in-new-driver-update) — TechPowerUp｜優先｜2026-11-27T19:47:57+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Hardware-Bäckerei: Bei Thermal Grizzly kommen CPUs in den Ofen](https://www.computerbase.de/news/prozessoren/delid-heat-mate-thermal-grizzly-bringt-cpus-in-den-backofen.100577) — ComputerBase｜要確認｜2026-11-28T14:00:00+00:00 UTC｜article_metadata
 - [Hollow Knight: Silksong Sea of Sorrow Free DLC Gets December Release Date](https://www.techpowerup.com/355271/hollow-knight-silksong-sea-of-sorrow-free-dlc-gets-december-release-date) — TechPowerUp｜要確認｜2026-11-27T20:54:20+00:00 UTC｜feed_published
 - [Intel "Razor Lake-AX" Split Into MoP and MoB Lines, iGPU Tipped at RTX 5070 Ti Laptop Level](https://www.techpowerup.com/355272/intel-razor-lake-ax-split-into-mop-and-mob-lines-igpu-tipped-at-rtx-5070-ti-laptop-level) — TechPowerUp｜要確認｜2026-11-27T17:54:09+00:00 UTC｜feed_published
-- [Intel Puts Raptor Lake-S NEXT on the Record for the First Time, Tucked Inside a VM Display Driver](https://hwbusters.com/news/intel-puts-raptor-lake-s-next-on-the-record-for-the-first-time-tucked-inside-a-vm-display-driver) — Hardware Busters｜要確認｜2026-11-28T10:10:48+00:00 UTC｜article_metadata

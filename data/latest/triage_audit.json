@@ -18,6 +18,42 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "76a7cc35030743490240b283",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONFlwM29Id3ZaUVgzSlFyTjdER3drSzlERlBYcGNHdEhZVnVxNktMSVRwUFVjNlotQW9UUmVFUXRRZlhySVFSLVdJZVl4OGFfcDBsUk9aUHlIQ2tuV2dGcmsyeWRGcXhwYTg5RGVMVkhRdnVzVTE1VWtieTdUYUJDTjJKRno3UWtta0FGT2oyck04bzRfU3lCWHdQa3RsME5Gc25qdGl6eDk4UlRGNWFvUG1OLW5ld1BCcHpwckZoa0l2LVpYTTBqaDFyNTkwOGpsQjNmaGk0M2RfQ2xWRHdCR0w5TG5JTHlNakJkd040VnNsV2JkRVZpaEwzODRXSVJ6cDgyNkM0dXBrdGdZY2dydjh4QkIzUjJ1UVlWR2N6LWEyWGZOR3czOVFNeTNuVDkxa2JyWHBLeVhobUViQVgwVS1ZYVJGaE4z?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2b2c93b489bf958cd106e827",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWVkOERoa1c1a2tPZjZFM3ZPWlgtaHJGYnNzWUNGYnJfNlB3NjBBZXlWX0pjVEZ3bkYzZU1xSVlFZlZLN1ZORUE1WGJZRFJpdERlYjh6UHFFZ3A5dTktNTdpT0pKRGgwOTVOWkwzcU01Q1ZwenF6cmFFcklMR2dCRGdwSTVZejBDOE1RQ1NvdW1WNklBMTNFTjEzU0JPRHBfZzNHZkhRQ3dIV0VweDN4YzN4VTJpVTE2eFZMVnVJclk0Zmw5d1E?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c1ad7655e6e14a2ec1ca2553",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0de34794d384bee699d86283",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- NVIDIA",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "0c8d245cd83724a8404703d3",
     "group": "audio",
     "topic": "wired",
@@ -25,6 +61,15 @@
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZVJvUWVBR1d4Vy1EUXpUSHJCckNNT3c3dWd2X3ctOWVRdDJqZUNsQW1hRWFXWEJiZTRjNjNMRGhMMkx0SzNiVTdkWGd1WUpVM2FrZFRGVGN3UnZCMW5MR0VSTU5qX3J3eWduZnFyWDRRbTVDUTl2NzNBdnY1V2NmRkpidGQzSnRpc3VPaHlPVTQ0d0hzUGNRMkxxdHJKWFE1amVlRjBqdzRSRTZ2UGV6ZFZTTEhDcHNNZ1ZoWnE4UmxIdjZMNC1FQ2FGdGI4M18tUjNya1ZDNk1MZTk5UkQwTlZYV0NldVZzTFRjYWVR?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "352b7db2e6948439845d7d83",
+    "group": "audio",
+    "topic": "wired",
+    "title": "GUSTARD U18 II USB Digital Audio Interface - shenzhenaudio",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPME1fUlUtanhLN0Z1eU1BYk02b20yTFh0Y2JLbzA2clBTVTFKZXpHZXRsMVF4MXJieGdIWUxaMmg0dmlXVU5OQTdKZHItc2cyLU9OSllsZUF3c3NDbGdsaTVaQ1F2QXlUSG1kbVpfT1dCNHE3eVdhdWRVUGRBcFY1Q0ZENE5xT25QVHAzTl9GTHY5S3VYaUFDTWNvNlpyNmVST3pjWA?oc=5",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
   },
   {
     "id": "51d61e16f395e2f258a37168",
@@ -72,11 +117,38 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "bc7ca19a291d4c69c58eb7ed",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90RTV1TUJYam1CQ0ZfdzZhTUFKYTZ2NUhmRjV3RDRoWUVjNHF3ajZIaWV4eGRWLWF5S2tzQllmajJqaVhfQ1BORnpSc1JkMUJEM0l4NXJfcTNDWXJKM0tEVTRUbURITGJubWh4amdpWGhfLU95eFFKZ25iYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a1d6a287bc093f79aad133ed",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "最大70％オフ！Kindle本 冬のビッグセール マンガ特集開催中",
+    "url": "https://www.nichepcgamer.com/archives/post-134175.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
     "id": "8a044f4de6a6baee9bec8c28",
     "group": "pc_ai",
     "topic": "pc",
     "title": "- AMD",
     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "012aba24fe09d994f302fac9",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HR1NTYVFxb29kT3FtVGFBYWlxRGhxR0xob1ZhNTVEX1ZnaUlib1JmM0ZoS09YeHdpbmR5bDRDVWVmTXJ5cTJVXzVtaFlzWjVZeV9kdDZVbHVVbTg?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -169,15 +241,6 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWtlUm9ILWpJX19OblNTcFhKZFdFZWVBMVp0SHRHUGQyWEVONjZWY0ZOV0NYS182MFphYW9Md2hWNmV0N21CcUdMTFhCSERVUDVEcndkMWNwcjhJN21DWDVSSklKNUh4YVNUM1lnRTFsbzY0X2w1eWZmTVRFTEdPLUczU0Y?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "8e18b21384f5cb960d503ae5",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "2026年MotoGP第22戦バレンシアGP TV放送＆タイムスケジュール - autosport web",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4OUF0bFFnNDZhQzh2TnNqN3RQSWpISVlYdFFUeFlkQlptWHItakY5a21QdzRpRkdlODJ2UXFranZOcGlGVkVhRXNn?oc=5",
-    "triage": "exclude",
-    "reason": "対象外競技"
   },
   {
     "id": "9fcae5acd6c0cf4e5b544dc7",
@@ -783,6 +846,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "ae09614d9e1ec68ca3da79a9",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Grab this RTX 5070 for just $799 — MSI Ventus 2X OC card hits the lowest price we've seen all week",
+    "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
     "id": "03f0f4b6957e4d64bcd86d49",
     "group": "pc_ai",
     "topic": "pc",
@@ -1060,5 +1132,248 @@
     "url": "https://shop.musicteck.com/products/artpical-raphael-like-new",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "6bd87260eb9d4ec152d75b88",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "These are the best AirPods deals for Black Friday",
+    "url": "https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "66e8802f75327967b7babc6c",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "MotoGP Valencia GP: Fernandez wins finale with Marquez second on farewell",
+    "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-fernandez-wins-finale-with-marquez-second-on-farewell/10879044",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "1953f43f751326f6048dce68",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Core i5-9500T搭載のHP製ミニPCが25,740円、Qualitの中古Cランク品が期間限定セール",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2159634.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "ff5ab60434407706925eaf9a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Core i7-1165G7や32GBメモリ搭載の「ThinkPad P14s」が73,980円、パソコン工房で中古品が販売中",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2160233.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "65816699e1d4ee439f393e35",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Marc Marquez caps off his MotoGP career with a podium in Valencia",
+    "url": "https://www.gpblog.com/en/motogp/motogp-full-race-results-marquez-finishes-on-the-podium-in-his-final-race",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "14373aa132e33e685a40718d",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Marc Marquez sports special livery for final MotoGP race of his career",
+    "url": "https://www.gpblog.com/en/motogp/marc-marquez-sports-special-livery-for-final-motogp-race-of-his-career",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "0cf5bd8c632da83076ee8e24",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Alex Marquez forced to skip brother Marc's final race in MotoGP",
+    "url": "https://www.gpblog.com/en/motogp/alex-marquez-forced-to-skip-brother-marcs-final-race-in-motogp",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "9612a7678cba4f5f4d1ca28e",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "マルク・マルケス、引退レースで激走2位表彰台！ 1000ccマシン最後のレースはフェルナンデスが独走勝利｜MotoGPバレンシアGP決勝",
+    "url": "https://jp.motorsport.com/motogp/news/motogp-2026-rd22-valencia-race/10879038",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "502c31d2edf59a3a235c5849",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "最後は金ピカバイクでラストラン！ マルク・マルケス、MotoGP引退レースで纏うゴールドのカラーリングがお披露目",
+    "url": "https://jp.motorsport.com/motogp/news/marquez-se-despide-con-una-ducati-dorada-en-su-ultima-carrera/10878929",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "cd9c23677a52ea1b810b4a06",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "マルク・マルケス、MotoGP最後のレースを前に”感情の高ぶり”に苦戦「僕も人間だからね」",
+    "url": "https://jp.motorsport.com/motogp/news/marc-marquez-ahead-of-motogp-farewell-emotions-making-it-difficult-to-perform/10878879",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "fc39e46aa506cef03f4aa8eb",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "MotoGPライダー、バレンシアGPスプリントの運営に不満。マシン炎上マルケスへのペナルティにも同情の声多数",
+    "url": "https://jp.motorsport.com/motogp/news/riders-back-marc-marquez-and-hit-out-at-race-control-after-valencia-gp-sprint-fiasco/10878873",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "ff064b2c976070aacc7d37b7",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Isack Hadjar rips into MotoGP 's*** show' on Marc Marquez retirement-eve",
+    "url": "https://racingnews365.com/isack-hadjar-rips-into-motogp-s-show-on-marc-marquez-retirement-eve",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "981433b8d607c3350bc5901c",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Apple’s Most Affordable Notebook, The MacBook Neo, Is Now $100 Cheaper Thanks To Amazon’s Cyber Monday 2026; Get Yours From $599 Onwards",
+    "url": "https://wccftech.com/apple-2026-macbook-neo-13-a18-pro-cyber-monday-deal",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "710bd15913c78bc5e0d1d86e",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: 634Ears ROXA-S100 Open (Itaya-Maple Spalted) - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPME93UDUyUlpiSXNXem1WM3h3V1dQN2VTZ3RmV3ZSSVVIQmlTQXZGZUQtbUh0VFZfekFJSDM2bV9vVFBnUUNPWjRoNnRPcklvUmZwQ09XZDFnSElQWGdBSW4xTHRON2pnUVNNSjNkV3BqTi14N29SOTZsQmJSc19BUHo3cDQ5SXpOLUNHV0tYZw?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "3445144a8aea30da8a647e80",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: Eletech Raphael (Versa/4.4mm) - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Zd0FVQWNwRFRrai00V1VwTnV6WF9ndEVSbXczVnVyQmpfbW93UjVJVjlwY3d4aGgzOU95Qmt4Z3dJRVllR0dVMkloRXZMUG1IRFZjM3p6RC1BWVMxUFVwS3dEcEpNNVVDaXpIM3YwZjJaeGM5STdQUnYxNA?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "ca7740983bf7ef405dd635f5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "BLACK FRIDAY SALE PRICE !! HiFi Rose RS520 Network Streamer/Integrated Amplifier - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkVRYldvYm54V3Y5OXprSmhhMzdZN3o4ODUtNmdVSUw2azFpV2U3eVh1d2U0TkI2cElRLVpudFJKUjQ5c2VMbVBvZ3hjYjFCUXlOcGVxMlhXcmk4OVNqMC0zWW91Zms0d2ZRQkdjWUlaTXlKNUVEaHRiYTdMTWQ4X0R2d1pyY1NCbGN6dS1BeG1tTDVUdzE1VjVjZmlwZGtMQ3ZiREJHN0pCZWcteXFkVnF2clM5TlQ5REZTWjNR?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "428833d8fc01aad4bb5b79b7",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: iBasso DX270 - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80eGlNdHpDcTJxYTBLbEhSOGtQOEw2QWx5dlNOSG5ZLXNjTXZ5SkdGc2dEUGw1WGJiZWIwUUY5dC1GUFNxYUpIMnRPNTJyOW5XdS1qeWNvRnB6Szk3RXRWN09mSWYtUTQ?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "38ad0fb6db827c3d18df8792",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Audeze LCD-5s (like new) - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZSXdXQTIxMm1OUVdfNnJSTWJoZFM4WjNQZGhvcHRSZFBYQ0lkelUwRzgxb2pram5qWnlwMDVBdFI5d0h0U1hWQi1ST21QOXJCZ0JMSUxxUEtrWl9lMWRVX29uUlZJYWIyajE5WFlJbW1Ob3Zw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "5b455b29d6858089297e866f",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "決勝レース／2026MotoGP第22戦バレンシアGP - autosport web",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZUpQTEd4TjFHR0xaUlhCemZaOWxjTlFiLW02VjQ0Y19yc3dyN0pFVlhuRzROeExBa2NhbHZHTWVZUl9zbmx2LVZ3NE9lMFEzMU9Da213VDQ5Rm1NRERZSkM3NHNPUTdKT29jcThQNGtTamFabENRU0hYZEs5UGtzeGZRTEdmY0dkc0MzT3JNbmxheWt6ZkRDOU0xcHlvQWZfWng2ekswdGRYcmJ4Rno5Z1oyNWpxVTJfRHFmTFdTRTkwNjU4Wkk0V0JZb0pkNjVXaEtjcGxzTU1yd2xXVFRRWDZtZUJ6YXBGSy04SWw1UEVlTkdGZDBBUg?oc=5",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "fa8fc1a99f7bb3ef82dd498d",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "【順位結果】2026MotoGP第22戦バレンシアGP 決勝 - autosport web",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44LXluaVF5V2p1OF8wRFF3aS15TFlfQnV1S2lXV0VvVkhZQmFCbVFBeXF5aUh5d09laVYwM3J1bDhIYUU0dkVIVHd3?oc=5",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "8000e93af3ad10be2ea791f2",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1dDRET19GOUc0MjBka19yRmFwV2RvMGJ1WktRME5nSjdqQ05ONktkamJnOFEzTy1FU3F5aGdQRk95dEZHa1JZaHEtOHNZNDdVX1M5Q1QtMWNXeUU?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c329da0eb77584dd424da468",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- NVIDIA",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUFpZE9vM3pCTGlacVBJOXRWdVZKcjZjUkRRM29jZlRBT3dBVlE0LWpFWkZTVFFZUHp6dzBjSmxvN29SOG1PR2JWVUhtejJnVEstZmo4M0FuSmloMTVPRkE2bXBsRHVoRE9qaDV2ZmNrQ1dPXzl5NWpnT0I1ak1qNzhkcnE5S3Byc0EzU3V3Z0duQVk?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c3457615fe465d3061c9888c",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPUnJCS2dnekd2MXpmeTZxbThma2JvckNPNFAxbzVuNTB6cTJ4Z1ZiTi1fMmRkcEJRYWVHRklScWZlTEYzZC05VGFEamZudDFISWJGc0RQYlVtek0xQmx2b3B2WEZNczhsQ29fV25oaDU0RHlYQ0dqcUxRODY4dmdUei1ZMW56VUJuN3hmb3FLb0hQTGViUE0wMWh0VVhGMXByOENkV0YxaV9YX2RPNF9VWmVkMFVXaFVqUXFXZmFVc2x4SFFreTdwT0Z4dXV2X3RlMHBnOVlOZ0pHUDc0aDVITXAwUEhtOXpORU9VTUJNZ0lXODAydlhjSzNpOE9IRUxjQzlLdDhNc04yZlN6a21tenlpLWd4bkk0YjFIMmhPbjNsXzNna3JfVzNOTy1wbzg5WmUxLVNEX3I2WE5nSURqbUI2N2hpc3FfZWJVdUhjMUJCb0c5WnFnMko1TDlRcnUtVnpnNXBR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "827a8f4baae9a434bc43098b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1hwU2N3VFhKNEhKb3M5aVFEMXBpNncxcm1KZXc5M3JEQjdPakxNZ3FkNUtUelZCdVNDMWU0LVRXNEVmT2NBOGYxOEk0dUVXeXVOTWdSNVp0X1RhWnpaQVUxRGh6NlhUN2dpRFNlU21md2RsTnlxYTVDMl9VWFMyOE01STNXMUNBZ0ppNGlDUmJZdTRu?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9c1ffcc3f7476895704ccbd0",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbnRlOFlLT01iNmNUUEpYdWQzT3pwamNIZjZVYmpWODJmTkV0VlpKQ1EtTlJjRDQzSThoMlpUVDNKOHN6MUtKdkNtQmNBRlc3S3NlM3FBdVA2Q2ZRY2hhYzBVbENLSVlyMC1vTlpqTTVHRTVhYkVQS1RVZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f555b539206c3ee6c0ba079a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjJuV0NYMTNYWWhYNlMtaXRxSGZNaTgwMURfYlJiRUFSM1NFZXN5dUxmOGlCYmxUVnd1bk9xNDE2TndMeTFmbkpKdzkycG14aFhFOVRaZ3Rlcloza3A0cnc4V3ZqNkZYdDI0UVdsTzVtSmNMdG9GNC1OamNob1lPVmFSQTlLMjIwWW1XRUl1ckh6UjdYajUwVG9Vc25QQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c17d4c5cdfdf108a2d8a737e",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDlqNGtONGFlZ3VGS21lcGdYQXpidDUzTVBqYnBqVWZIMV9teFd4YzJDdmpmbXhIX0xDc3BHVkNxeElIUUNCalZUWDRBQ09HM3ItbVVUaS1hcTFXUktyU1BDUHpFSzBpU3htT3ZNYTVoWlo5OUIzLS05VTJCU2p3RU8zVHNfMkU?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

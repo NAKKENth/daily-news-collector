@@ -1,6 +1,5 @@
-# racing_games / 2026-11-28 / 候補 101–129
+# racing_games / 2026-11-28 / 候補 101–128
 
-- [Sviestad Linkopings Motorstadion 2026-11-28 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTE1ET0FZaEtERFM4ZmNNYU8xMmd1Y1JHN1E4VVdOY0U2cm5YOFZETmF0WFR2cTc2LTJTajJXWjRUM2syN0Q0NlozSzh1MTRtb2wzN0RDcXQ4em8wRmN0bFhlRUtKeDlpZHhpV2pJRm8xdUFIcjhuZFl1MzFPaktxZw?oc=5) — OverTake｜要確認｜2026-11-28T06:42:07+00:00 UTC｜discovery_index
 - [TANUKI: Pon's Summer - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DLTREZkt3Zjhwa2I5NEZ4bVpPZ21uaWFSdUJ1dkQ5SUhPZks3WlFQeHNsODViLTN0VDk3eG1zamxVQUJRRFprWE43WXN6dUpDbjYxTUR3cTJfZXFOSERjWlBfV0VhWUNBbDg5cUsyOA?oc=5) — Steam racing updates｜要確認｜2026-11-28T04:10:22+00:00 UTC｜discovery_index
 - [Taxi Life: A City Driving Simulator - Steam](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzFsVEl0ZFZIOUtYQlM0Rm5oVlM3d2tLRXRpbzNIWl80NW5YQ3l1S3d3OTZnRjlpOHZrZExQcmt5MXhudDBLT2tyc29MYll5bVZ5LXNfWUFDUGluRW1zVXd3LUN6ME5YdzdnTFMzd2gxZkRjRmJaeDZWb3NIZENSYTItOS0?oc=5) — Steam racing updates｜要確認｜2026-11-28T00:13:07+00:00 UTC｜discovery_index
 - [The Crew Motorfest - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5) — Steam racing updates｜要確認｜2026-11-28T00:20:40+00:00 UTC｜discovery_index

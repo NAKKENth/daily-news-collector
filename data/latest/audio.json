@@ -1394,6 +1394,612 @@
           "title": "EarFun K1 - Green Violet - EarFun"
         }
       ]
+    },
+    {
+      "id": "703d35ee2334f3b1674a9e66",
+      "topic": "tws",
+      "title": "Google、Pixel でヘッドホンの Bluetooth 音声が別のデバイスに自動で切り替わるのを防ぐ設定を開発中",
+      "url": "https://helentech.jp/news-pixel-keep-audio-in-headphones-may-add-apk-94138",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "Pixel 向け Android 17 QPR3 Beta 4 で、別のデバイスに Bluetooth 接続したときもイヤホンやヘッドホンでの再生を維持する「Keep audio in headphones」設定が開発中。",
+      "published_utc": "2026-11-29T02:34:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-pixel-keep-audio-in-headphones-may-add-apk-94138",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T02:34:52+00:00",
+          "title": "Google、Pixel でヘッドホンの Bluetooth 音声が別のデバイスに自動で切り替わるのを防ぐ設定を開発中"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T11:34:52+0900",
+      "article_modified_raw": "2026-11-29T11:34:55+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "da21877d464c0f2a01e4aefa",
+      "topic": "portable_dac",
+      "title": "Moondrop Authentic Review",
+      "url": "https://www.headfonia.com/moondrop-authentic-review",
+      "source": "Headfonia",
+      "publisher": "Headfonia",
+      "description": "Pure diamond drivers, steel ear shells - can Moondrop Authentic survive in the high-end IEM space? Now on Headfonia! Where else?",
+      "published_utc": "2026-11-29T09:13:23+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.headfonia.com/moondrop-authentic-review",
+          "source": "Headfonia",
+          "publisher": "Headfonia",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T09:13:23+00:00",
+          "title": "Moondrop Authentic Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T09:13:23+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2b4a108300f90ea915f4c149",
+      "topic": "wired",
+      "title": "Dedicated HQPlayer Audio Server - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWdYa2pyNmItc2RFQllWUDdDRWpfXzFSV1p0aGZoLWpuTzFoUjFxamZrQ3Mwb0ZqMnQ3NzJtWUxrYThuTFNrTTJlOUluYW1sOGg0YmN5NHlXUUNhUkEtOXZ1NUd4TzY4cTgwX2puZTcxQTJyeVJ3cmJCWjEyelR1Vg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Dedicated HQPlayer Audio Server Head-Fi.org",
+      "published_utc": "2026-11-29T13:28:09+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWdYa2pyNmItc2RFQllWUDdDRWpfXzFSV1p0aGZoLWpuTzFoUjFxamZrQ3Mwb0ZqMnQ3NzJtWUxrYThuTFNrTTJlOUluYW1sOGg0YmN5NHlXUUNhUkEtOXZ1NUd4TzY4cTgwX2puZTcxQTJyeVJ3cmJCWjEyelR1Vg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:28:09+00:00",
+          "title": "Dedicated HQPlayer Audio Server - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "97274ac933c4ce2cbae74e6b",
+      "topic": "wired",
+      "title": "Sony NW-WM1A - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MeVNsd0hESkUtOGRuTXNXOFN2SXZkajVNLWdwemx1OEJXV3JreHo2WHFWWkh5Z2w2Z3FqWC1UMHk5RkV1TUl1T3RiRF9xYTlmY040OWdsUTVhQlFwSjkyQW13d2p0NUk?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sony NW-WM1A Head-Fi.org",
+      "published_utc": "2026-11-29T13:28:09+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MeVNsd0hESkUtOGRuTXNXOFN2SXZkajVNLWdwemx1OEJXV3JreHo2WHFWWkh5Z2w2Z3FqWC1UMHk5RkV1TUl1T3RiRF9xYTlmY040OWdsUTVhQlFwSjkyQW13d2p0NUk?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:28:09+00:00",
+          "title": "Sony NW-WM1A - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e5c9b3998ca6ba95e3262ae2",
+      "topic": "wired",
+      "title": "(MINT) Meze Elite Hybrid Pads - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LYkdBMVNUTUIxWGFqOHhWSDRuWmItZWt1YWlFci02Q0ozQ1U1bUpJQzk1TlBtczhVWVNyQW1ra21xSzlGN0ZqeHBkRWpaNHNuYnZDdEFub3NZR01RLTJrb3BOdjB3M2FYVmpTbEJLSVdjYjBLaldidndJVQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "(MINT) Meze Elite Hybrid Pads Head-Fi.org",
+      "published_utc": "2026-11-28T18:49:18+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LYkdBMVNUTUIxWGFqOHhWSDRuWmItZWt1YWlFci02Q0ozQ1U1bUpJQzk1TlBtczhVWVNyQW1ra21xSzlGN0ZqeHBkRWpaNHNuYnZDdEFub3NZR01RLTJrb3BOdjB3M2FYVmpTbEJLSVdjYjBLaldidndJVQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T18:49:18+00:00",
+          "title": "(MINT) Meze Elite Hybrid Pads - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "121dbfa9d37d2325e68db97c",
+      "topic": "wired",
+      "title": "Nightjar Blue Hour 2w - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NdVB1Ylk5Vjl1RXFiOV9nb2JVVzNuNzktYzU5WGphcTZyLXptTENXaHJ5Tm1DZGMyWjd1SEtPQks4WTQ3SGdGakdEd1VBRnpyUzdZQUgyMDVvTWxxNnRENXcyS2lXMWV1a1FEb0hCems1MUU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Nightjar Blue Hour 2w Head-Fi.org",
+      "published_utc": "2026-11-29T04:25:41+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NdVB1Ylk5Vjl1RXFiOV9nb2JVVzNuNzktYzU5WGphcTZyLXptTENXaHJ5Tm1DZGMyWjd1SEtPQks4WTQ3SGdGakdEd1VBRnpyUzdZQUgyMDVvTWxxNnRENXcyS2lXMWV1a1FEb0hCems1MUU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T04:25:41+00:00",
+          "title": "Nightjar Blue Hour 2w - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "9d79e32f8ee1a62791758859",
+      "topic": "wired",
+      "title": "Noble Viking Ragnar Prestige - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zWFZnQTVud2dvLVJPVDJKdzhrbzdZSFEwTlpTT3ZCTG5nQTcyU0RxTWIzdllGenBnV2hFSEtwSjhDbHlvWGdibHVzNGVxcVlpR3B0c1BTcjd5ZFFOdFFHLVRTZThPdnZtc21DRjZPemswWS1rb3ZIbVdidGU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Noble Viking Ragnar Prestige Head-Fi.org",
+      "published_utc": "2026-11-29T13:05:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zWFZnQTVud2dvLVJPVDJKdzhrbzdZSFEwTlpTT3ZCTG5nQTcyU0RxTWIzdllGenBnV2hFSEtwSjhDbHlvWGdibHVzNGVxcVlpR3B0c1BTcjd5ZFFOdFFHLVRTZThPdnZtc21DRjZPemswWS1rb3ZIbVdidGU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:05:52+00:00",
+          "title": "Noble Viking Ragnar Prestige - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "86e94a039ea804396c3c62b5",
+      "topic": "wired",
+      "title": "Beyerdynamic DT 700 Pro X - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EVWJuWmVpTE1sZmpHYkczT19KQy1SVmxCc2RhdE04NU5VNFZRdzBDVHNJNW5xVDJOWWVkWmNVOEFPQVg3aGVYUHpFZjRxMG02SzgybVJIY08zSEx1TzJja3NmcVdnbWZXQ1ROSHNxQ3JVejRESDlpMQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Beyerdynamic DT 700 Pro X Head-Fi.org",
+      "published_utc": "2026-11-28T20:18:53+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EVWJuWmVpTE1sZmpHYkczT19KQy1SVmxCc2RhdE04NU5VNFZRdzBDVHNJNW5xVDJOWWVkWmNVOEFPQVg3aGVYUHpFZjRxMG02SzgybVJIY08zSEx1TzJja3NmcVdnbWZXQ1ROSHNxQ3JVejRESDlpMQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:18:53+00:00",
+          "title": "Beyerdynamic DT 700 Pro X - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "538940f525d2e39d5303725a",
+      "topic": "wired",
+      "title": "Flux Labs Fa-22 never used - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84NzNrX2xobWduMWFwZWhlSGlENFhPNDVZRHVmQkFCczlUT0VabVBJcm1Bc0JQd3MtdVhTZlFVaFl1TkkwcnpUTDlEUVBtb3FGczZQTXpvNDN0akVMNkhXajdtSEYtZU5ydEMtNEJHYnh6MzBZb19FZHR3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Flux Labs Fa-22 never used Head-Fi.org",
+      "published_utc": "2026-11-29T13:28:09+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84NzNrX2xobWduMWFwZWhlSGlENFhPNDVZRHVmQkFCczlUT0VabVBJcm1Bc0JQd3MtdVhTZlFVaFl1TkkwcnpUTDlEUVBtb3FGczZQTXpvNDN0akVMNkhXajdtSEYtZU5ydEMtNEJHYnh6MzBZb19FZHR3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:28:09+00:00",
+          "title": "Flux Labs Fa-22 never used - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6686025816eb278ca93ca0cf",
+      "topic": "wired",
+      "title": "EarMen L-Amp MK2 w/ Burgundy Case - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGt6WjVhQkp1ejR1X1FIQkJyXy1WRVFReS12Uy14STVLOFh0QnZlN3Ixb28tOUplVWVkNmdOZExCbW5kbkplT1NvV2U3YXdVYVB6QUJyU0FsWVZodnlVZklTNnFselE2R21hTm42alJIWlRCZzRwNHd6T2l0bHFzbUJB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "EarMen L-Amp MK2 w/ Burgundy Case Head-Fi.org",
+      "published_utc": "2026-11-28T22:52:56+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGt6WjVhQkp1ejR1X1FIQkJyXy1WRVFReS12Uy14STVLOFh0QnZlN3Ixb28tOUplVWVkNmdOZExCbW5kbkplT1NvV2U3YXdVYVB6QUJyU0FsWVZodnlVZklTNnFselE2R21hTm42alJIWlRCZzRwNHd6T2l0bHFzbUJB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T22:52:56+00:00",
+          "title": "EarMen L-Amp MK2 w/ Burgundy Case - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "26562e0fb5678e5ef4420a3c",
+      "topic": "wired",
+      "title": "Ibasso Nunchaku - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGRHJwcXEwUG5NVHMyOG43eXVwWi04eHhFVE80Ri0tZkctUG9tOGd3YkdBQ1M4NG1tQkNHY3kwMEU1X0ZMREpfdnB1V1E5ZGNSQU0wd00yVTJjczdSbnhjendhNlkwVDBOQnlF?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Ibasso Nunchaku Head-Fi.org",
+      "published_utc": "2026-11-29T01:12:46+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGRHJwcXEwUG5NVHMyOG43eXVwWi04eHhFVE80Ri0tZkctUG9tOGd3YkdBQ1M4NG1tQkNHY3kwMEU1X0ZMREpfdnB1V1E5ZGNSQU0wd00yVTJjczdSbnhjendhNlkwVDBOQnlF?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:12:46+00:00",
+          "title": "Ibasso Nunchaku - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7648628f8cc8fbebbe162d62",
+      "topic": "wired",
+      "title": "NEW Stealth Audio USB-T Select V3 USB cable (type A to B) 1m - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVBNZ0NTZkt1cDZZajdwc1JZN0F0N0FSNFJPTlBsQUpucFJHSmF4ZmtrMGlUZEw4cTAwT24tczhsSmNWZkt6bWlYN0hBWlVzSGgtdU1QOVZOek9oTTBTbWE0ZVltSGVmQzJTVEhzckVOTjl3aW9VTnVJVDNBWUtQcC1hWWh5MUpmSXR1NXZhenZjc0VJckdnUFZlVGx3dVN5NDJCLQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "NEW Stealth Audio USB-T Select V3 USB cable (type A to B) 1m Head-Fi.org",
+      "published_utc": "2026-11-28T20:18:53+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVBNZ0NTZkt1cDZZajdwc1JZN0F0N0FSNFJPTlBsQUpucFJHSmF4ZmtrMGlUZEw4cTAwT24tczhsSmNWZkt6bWlYN0hBWlVzSGgtdU1QOVZOek9oTTBTbWE0ZVltSGVmQzJTVEhzckVOTjl3aW9VTnVJVDNBWUtQcC1hWWh5MUpmSXR1NXZhenZjc0VJckdnUFZlVGx3dVN5NDJCLQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:18:53+00:00",
+          "title": "NEW Stealth Audio USB-T Select V3 USB cable (type A to B) 1m - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "dfbf06a15df70676929038c2",
+      "topic": "wired",
+      "title": "Modhouse Tungsten V1 DS + 2 Sets extra grills - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYS1iaV9wQzRSNlBXWnZDR0xDWmJ0TmFCM09rT1FTeHFkME5pWVBKZnZZRlhBeXFOMkdoUm4tLVJUNU43X3NuOGd5aUs3VTRTLV8yaFRQdGwtYWlmZkF0SW0wWkprck1EaUd4LVJ2SWJXaEJlT2toSlExODhSN215MDFURmhLa05JcTJzdjBpX3g?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Modhouse Tungsten V1 DS + 2 Sets extra grills Head-Fi.org",
+      "published_utc": "2026-11-29T13:28:09+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYS1iaV9wQzRSNlBXWnZDR0xDWmJ0TmFCM09rT1FTeHFkME5pWVBKZnZZRlhBeXFOMkdoUm4tLVJUNU43X3NuOGd5aUs3VTRTLV8yaFRQdGwtYWlmZkF0SW0wWkprck1EaUd4LVJ2SWJXaEJlT2toSlExODhSN215MDFURmhLa05JcTJzdjBpX3g?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:28:09+00:00",
+          "title": "Modhouse Tungsten V1 DS + 2 Sets extra grills - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0387a3dae9b33f2dd8f8276e",
+      "topic": "wired",
+      "title": "iBasso DC-Tonfa - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1taXVwQ09WbF9rUE1vWWtzem91TmNUYWktYldnOWEwdWxtUnlXUDZKdUVjcUpHaDFZcmt3VHBQNFFCb3VjWUtTWl9kNHp1Q0poeHVodUFBOWZxRWluRDZLdnVIVjdOUUZnUWVB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iBasso DC-Tonfa Head-Fi.org",
+      "published_utc": "2026-11-29T01:12:46+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1taXVwQ09WbF9rUE1vWWtzem91TmNUYWktYldnOWEwdWxtUnlXUDZKdUVjcUpHaDFZcmt3VHBQNFFCb3VjWUtTWl9kNHp1Q0poeHVodUFBOWZxRWluRDZLdnVIVjdOUUZnUWVB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:12:46+00:00",
+          "title": "iBasso DC-Tonfa - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "5cf234bcd31e4df61ba5bd76",
+      "topic": "wired",
+      "title": "SoftEars Volume S - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dHZfdkI4ZGVwSXRlTWZkMnItU1hyQlNwcW9lMTRUamdHS0tER0JNS2M0N2Z3RnhlVkFxNzUtZVFyOG5CVnFvakp2ZXR6SGQ5ZFM4Y3lSS1FDWWl0R0JocEtVX3Vyc2kwUjNxQ1R3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "SoftEars Volume S Head-Fi.org",
+      "published_utc": "2026-11-28T20:32:59+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dHZfdkI4ZGVwSXRlTWZkMnItU1hyQlNwcW9lMTRUamdHS0tER0JNS2M0N2Z3RnhlVkFxNzUtZVFyOG5CVnFvakp2ZXR6SGQ5ZFM4Y3lSS1FDWWl0R0JocEtVX3Vyc2kwUjNxQ1R3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:32:59+00:00",
+          "title": "SoftEars Volume S - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "eb5b74d48bf8de1c143b678c",
+      "topic": "wired",
+      "title": "Nightjar Acoustics Duality - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tc2hBcndGRi1GU3dQTUgyZU5NV3A0QnJJbXVyeEVYN2pjeDBOUDNrWDdMSkl6cEVuU0ExcmZ2T1QweHFLc0s5REhzMFBMdE05TGh6d3k5Mm1MWDRZaVZwanBKY3J3MERlNEhrOXRXMFctOXRKcFlsbXZn?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Nightjar Acoustics Duality Head-Fi.org",
+      "published_utc": "2026-11-28T16:09:49+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tc2hBcndGRi1GU3dQTUgyZU5NV3A0QnJJbXVyeEVYN2pjeDBOUDNrWDdMSkl6cEVuU0ExcmZ2T1QweHFLc0s5REhzMFBMdE05TGh6d3k5Mm1MWDRZaVZwanBKY3J3MERlNEhrOXRXMFctOXRKcFlsbXZn?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T16:09:49+00:00",
+          "title": "Nightjar Acoustics Duality - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fe6b1384f635c3781291fdc5",
+      "topic": "wired",
+      "title": "4.4mm Cable for Sennheiser IE Series - IE200 IE600 IE900 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXdHbE9EQkdoZVpsb1NwNzFFTXl5RExHakYxVE1PcGVGY1JPYk5COFhTSjdBNUdCNmtPT1lZZEUwTzE4UzF5eGEwOXVuMmpvSHRJaHlJbU4xUWVqNl9aVFVnSEI1YVpRMXgtaUhjRG1WNWdibDU5TGxFLTRNUUphODBtUnNzZlhtTlJraFV0LTdTS2EwbF9QdWNjSmhidm8?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "4.4mm Cable for Sennheiser IE Series - IE200 IE600 IE900 Head-Fi.org",
+      "published_utc": "2026-11-28T23:44:20+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXdHbE9EQkdoZVpsb1NwNzFFTXl5RExHakYxVE1PcGVGY1JPYk5COFhTSjdBNUdCNmtPT1lZZEUwTzE4UzF5eGEwOXVuMmpvSHRJaHlJbU4xUWVqNl9aVFVnSEI1YVpRMXgtaUhjRG1WNWdibDU5TGxFLTRNUUphODBtUnNzZlhtTlJraFV0LTdTS2EwbF9QdWNjSmhidm8?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T23:44:20+00:00",
+          "title": "4.4mm Cable for Sennheiser IE Series - IE200 IE600 IE900 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7911ae09f55baa359c431bac",
+      "topic": "wired",
+      "title": "Tanzio Mirai Land (Custom Color) 2 EST + 3 BA + 1 Dynamic Driver - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdl9VZ1ZySm1DeHEwOW81VlNwbzgwcDd6ZmF2YTlWdTBncHl6azcyWV82ZHdCRWZHa1IzY0pSZENRTnJ1MHVHUWRkZDlpbl9FVEVCYm10aGdZVjdIcC1iYkFmQ2JyUzBSQzk2cDh2NkYzRjlGWnF6M3lhY1dWUXQ3STMxaFMwc283RkMzOFo2dFJDc0RxeDNXT3pXTUd3cmR1UEVvYQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Tanzio Mirai Land (Custom Color) 2 EST + 3 BA + 1 Dynamic Driver Head-Fi.org",
+      "published_utc": "2026-11-29T00:59:47+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdl9VZ1ZySm1DeHEwOW81VlNwbzgwcDd6ZmF2YTlWdTBncHl6azcyWV82ZHdCRWZHa1IzY0pSZENRTnJ1MHVHUWRkZDlpbl9FVEVCYm10aGdZVjdIcC1iYkFmQ2JyUzBSQzk2cDh2NkYzRjlGWnF6M3lhY1dWUXQ3STMxaFMwc283RkMzOFo2dFJDc0RxeDNXT3pXTUd3cmR1UEVvYQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:59:47+00:00",
+          "title": "Tanzio Mirai Land (Custom Color) 2 EST + 3 BA + 1 Dynamic Driver - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0b614daec8ac687a4a083090",
+      "topic": "wired",
+      "title": "Unique Melody MEST MKII - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TXzNIQkw2WjktM292aXhXWDhzTVNXNW5NMWZzbTQ5MUdVR1hVZGZJOGx0ZEd3OGN0Y3M1TnBkLU9UazZPU2dPeDlyLWRsQ2JJdnNOWks0UWR1cnMxR2JVMjdOTmMzNDVlVFBlM1BmLWlCaURRX3c?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Unique Melody MEST MKII Head-Fi.org",
+      "published_utc": "2026-11-28T20:32:59+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TXzNIQkw2WjktM292aXhXWDhzTVNXNW5NMWZzbTQ5MUdVR1hVZGZJOGx0ZEd3OGN0Y3M1TnBkLU9UazZPU2dPeDlyLWRsQ2JJdnNOWks0UWR1cnMxR2JVMjdOTmMzNDVlVFBlM1BmLWlCaURRX3c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:32:59+00:00",
+          "title": "Unique Melody MEST MKII - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ce0115167a335fbf1db784ad",
+      "topic": "wired",
+      "title": "[H] DCA E3 [W] ZMF Bokeh, Atrium, Verite Closed, Ori 3.0 & Others - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOamg0N0JGTTQ0c1BrcVJBejZVZWZBd3F2aTUyWE81TWZiUzAtaFFlWXZmd180b0xCZUtMcTZKNkVscVBaZXdld0JMeUZCc0hOSkJSdU5UWTgzTlZWODFvVm45d1U2T3hXZzYxRzRhWEl6dGdjNXJvdzFJZVU0RUxYOWNZclhwckpvYTRncTZlbGdvdmpEd2txRDFPUmlDc2dXb0E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[H] DCA E3 [W] ZMF Bokeh, Atrium, Verite Closed, Ori 3.0 & Others Head-Fi.org",
+      "published_utc": "2026-11-28T18:49:18+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOamg0N0JGTTQ0c1BrcVJBejZVZWZBd3F2aTUyWE81TWZiUzAtaFFlWXZmd180b0xCZUtMcTZKNkVscVBaZXdld0JMeUZCc0hOSkJSdU5UWTgzTlZWODFvVm45d1U2T3hXZzYxRzRhWEl6dGdjNXJvdzFJZVU0RUxYOWNZclhwckpvYTRncTZlbGdvdmpEd2txRDFPUmlDc2dXb0E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T18:49:18+00:00",
+          "title": "[H] DCA E3 [W] ZMF Bokeh, Atrium, Verite Closed, Ori 3.0 & Others - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e98dc06816f3447553557119",
+      "topic": "wired",
+      "title": "Thieaudio Monarch MK3 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNXNOemhrOTZabGpYTFFmUFFFUXhHTUtYVm8wamstNlVqN19NTkpLSDN5YW5YZFdld3VnM2gwRjhodDd0d2IyTU1kUmRzRmJWa2h3bnA3NVppeHpWV3dsVTg0NnZZcXdnUzd5MDVXM3o4M3c?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Thieaudio Monarch MK3 Head-Fi.org",
+      "published_utc": "2026-11-29T07:16:21+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNXNOemhrOTZabGpYTFFmUFFFUXhHTUtYVm8wamstNlVqN19NTkpLSDN5YW5YZFdld3VnM2gwRjhodDd0d2IyTU1kUmRzRmJWa2h3bnA3NVppeHpWV3dsVTg0NnZZcXdnUzd5MDVXM3o4M3c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T07:16:21+00:00",
+          "title": "Thieaudio Monarch MK3 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "451837de90eec2420d7cc28c",
+      "topic": "wired",
+      "title": "Search Results - HiFiGo",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QemZ4ZG9FTVdsd0VvOUNacGFYTmhXN1p5bkVUbmt6Y0lrR3UxUG9NX3VyMjFpR0V6cXoxU1Y2d1VIX0Y5bTgzdHQ2OW43NXpHNU8wX3JVclptamZOTmlTLW8yeGFCQQ?oc=5",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "Search Results HiFiGo",
+      "published_utc": "2026-11-28T21:06:09+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QemZ4ZG9FTVdsd0VvOUNacGFYTmhXN1p5bkVUbmt6Y0lrR3UxUG9NX3VyMjFpR0V6cXoxU1Y2d1VIX0Y5bTgzdHQ2OW43NXpHNU8wX3JVclptamZOTmlTLW8yeGFCQQ?oc=5",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T21:06:09+00:00",
+          "title": "Search Results - HiFiGo"
+        }
+      ]
+    },
+    {
+      "id": "9f81688c4d52b7e9354e7931",
+      "topic": "wired",
+      "title": "MDR-ZX310 FOLDING HEADPHONES - Sony",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkpuNnAxdFNnLVN3ZEpFUEp3Vng2T3NfZ01CdXVZSU9CdTZrOV9iQlEwYURSNVJfN1V1MG5SMTJBdHF6bV93MzEtaFhMaEhZLUJueTk2ZUhTMnVrenpQekdsSF8ya3VwTkhLdlVKRVVuMndqQ3U3Ml95U2M0d3VHVXZpNGJIRnluVGhVeHR2SlJhRHN2?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "MDR-ZX310 FOLDING HEADPHONES Sony",
+      "published_utc": "2026-11-28T16:30:19+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkpuNnAxdFNnLVN3ZEpFUEp3Vng2T3NfZ01CdXVZSU9CdTZrOV9iQlEwYURSNVJfN1V1MG5SMTJBdHF6bV93MzEtaFhMaEhZLUJueTk2ZUhTMnVrenpQekdsSF8ya3VwTkhLdlVKRVVuMndqQ3U3Ml95U2M0d3VHVXZpNGJIRnluVGhVeHR2SlJhRHN2?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T16:30:19+00:00",
+          "title": "MDR-ZX310 FOLDING HEADPHONES - Sony"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -1563,11 +2169,10 @@
     }
   ],
   "health": {
-    "partial": 24,
-    "ok": 8,
-    "deferred": 4,
-    "empty": 1,
-    "skipped": 5,
+    "partial": 14,
+    "ok": 16,
+    "empty": 2,
+    "deferred": 10,
     "manual": 2
   }
 }

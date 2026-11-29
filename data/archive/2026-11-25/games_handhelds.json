@@ -1382,34 +1382,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "ca0f3c5a78957dbe6a0f427e",
-      "topic": "handhelds",
-      "title": "THE FINALS - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XTGJMNmNZU1VNbXBGXzlPZjN3QXRldjRGTEdJSWNPaVhLbHJmZUVManRCU0p1Vlo2RU9jckVDaXFhbjVWSVVrajFqcFV0ZjROODNHWERBOE9PeVRWMkxHNTIyTW4?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "THE FINALS Steam",
-      "published_utc": "2026-11-24T16:31:09+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XTGJMNmNZU1VNbXBGXzlPZjN3QXRldjRGTEdJSWNPaVhLbHJmZUVManRCU0p1Vlo2RU9jckVDaXFhbjVWSVVrajFqcFV0ZjROODNHWERBOE9PeVRWMkxHNTIyTW4?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T16:31:09+00:00",
-          "title": "THE FINALS - Steam"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "a9c7f764f498b5a4e87df8de",
       "topic": "handhelds",
       "title": "Aimlabs - Steam",
@@ -1590,32 +1562,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T15:38:37+00:00",
           "title": "Elite Dangerous - Steam"
-        }
-      ]
-    },
-    {
-      "id": "eeaddc56c71dc1a4fa448175",
-      "topic": "handhelds",
-      "title": "Save 40% on BOMBANANA! on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5UkxuU1Y4Y3Y0YzRKaXRWMTNjUHZpVHBIQ1pTeHhNZzZnY083S2VPOE8waWNiUG9PUW1xT1BsOHd3alhTaU9NaWg2V0NKbGdrSUVBV1IxRmJsZUVSMWJtWDVOYw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 40% on BOMBANANA! on Steam Steam",
-      "published_utc": "2026-11-24T18:19:38+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5UkxuU1Y4Y3Y0YzRKaXRWMTNjUHZpVHBIQ1pTeHhNZzZnY083S2VPOE8waWNiUG9PUW1xT1BsOHd3alhTaU9NaWg2V0NKbGdrSUVBV1IxRmJsZUVSMWJtWDVOYw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T18:19:38+00:00",
-          "title": "Save 40% on BOMBANANA! on Steam - Steam"
         }
       ]
     },
@@ -2875,32 +2821,6 @@
       ]
     },
     {
-      "id": "3bfd0d03401527479b5dad9d",
-      "topic": "handhelds",
-      "title": "No Asteroids - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cVJRc2EyeTB1SlpBUnYtME12QmpsUVdIYWNEc0FiZElBWXEzS2ppNHFFRkNudmVuUU0zNW1feERaV2FEVVVhTHNaQ3lDWVF6X0NYWnJLbGdLZDVVZHJnbXVwbWFfWTQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "No Asteroids Steam",
-      "published_utc": "2026-11-25T08:00:00+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cVJRc2EyeTB1SlpBUnYtME12QmpsUVdIYWNEc0FiZElBWXEzS2ppNHFFRkNudmVuUU0zNW1feERaV2FEVVVhTHNaQ3lDWVF6X0NYWnJLbGdLZDVVZHJnbXVwbWFfWTQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-25T08:00:00+00:00",
-          "title": "No Asteroids - Steam"
-        }
-      ]
-    },
-    {
       "id": "1479635d2e28a6bad4ba7b36",
       "topic": "handhelds",
       "title": "Marvel Rivals - Steam",
@@ -2953,32 +2873,6 @@
       ]
     },
     {
-      "id": "b52e137d88501af1bbc0794e",
-      "topic": "handhelds",
-      "title": "The Last of Us™ Part I - Steam",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HNnFpUHdvUWVMSEROZG5tVnJlWlgtVlFyMTBSZU8xeWlndGpUVGZjU3VLUl9pQVFsak9sbTMwWkpiUUw4UzFoSFVud0pzWjhJcVdBS3pIajFQaXJIdWdYTUtieXNtN0ZPZW40V21SYjlQYjQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "The Last of Us™ Part I Steam",
-      "published_utc": "2026-11-24T17:09:18+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HNnFpUHdvUWVMSEROZG5tVnJlWlgtVlFyMTBSZU8xeWlndGpUVGZjU3VLUl9pQVFsak9sbTMwWkpiUUw4UzFoSFVud0pzWjhJcVdBS3pIajFQaXJIdWdYTUtieXNtN0ZPZW40V21SYjlQYjQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T17:09:18+00:00",
-          "title": "The Last of Us™ Part I - Steam"
-        }
-      ]
-    },
-    {
       "id": "eb732fab215e55ce10d20843",
       "topic": "handhelds",
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Steam",
@@ -3027,32 +2921,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T18:48:07+00:00",
           "title": "Librarian: Tidy Up the Arcane Library! - Steam"
-        }
-      ]
-    },
-    {
-      "id": "7069e69c308a25b629716673",
-      "topic": "handhelds",
-      "title": "Asobi: Remote Play - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WdEhGbFE4WnBGUFVVWHVoamFYZE1wbkpXSjE4LXBOZnBIanBveU1IY2JrUS1LX2RtTXJpcEt5MjJWdnFSWkJkR1RFWWZKTmxMUmR2NG5pTFo3dm1OajlKY3l3ZVRVa3VaUE5HcEp3?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Asobi: Remote Play Steam",
-      "published_utc": "2026-11-24T18:10:37+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WdEhGbFE4WnBGUFVVWHVoamFYZE1wbkpXSjE4LXBOZnBIanBveU1IY2JrUS1LX2RtTXJpcEt5MjJWdnFSWkJkR1RFWWZKTmxMUmR2NG5pTFo3dm1OajlKY3l3ZVRVa3VaUE5HcEp3?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T18:10:37+00:00",
-          "title": "Asobi: Remote Play - Steam"
         }
       ]
     },
@@ -3417,32 +3285,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T18:01:35+00:00",
           "title": "Save 20% on Drawquarium on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "844072591cb125a950185584",
-      "topic": "handhelds",
-      "title": "Save 85% on Machinarium on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aQmZSSGgtd3FvWGFxMkFQRVpqSnJ2UVRHaVM5ZVJReGxvQUtiREg2RDdWckYzTUJpSVFFLUpFa0ducnR1LVNaSktTVW8tdlI1cUp2YURJSDZFOUhiUlllWVBEZw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 85% on Machinarium on Steam Steam",
-      "published_utc": "2026-11-24T16:07:11+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aQmZSSGgtd3FvWGFxMkFQRVpqSnJ2UVRHaVM5ZVJReGxvQUtiREg2RDdWckYzTUJpSVFFLUpFa0ducnR1LVNaSktTVW8tdlI1cUp2YURJSDZFOUhiUlllWVBEZw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T16:07:11+00:00",
-          "title": "Save 85% on Machinarium on Steam - Steam"
         }
       ]
     },
@@ -3968,32 +3810,6 @@
       ]
     },
     {
-      "id": "aa8b840ef1c33e0b63c90620",
-      "topic": "handhelds",
-      "title": "Phasmophobia - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16MEwxNDE4ZlFmZURoSWsxMVM1OTVmQVVNOE9TVFBrcEtvV21xUWZ3b3dnZ1p5N3RkQnVjWXpXcmhLMGhLVkptMm1POXZ6R0tucjFSRVBGVERnNmR5RjVjd1g2RUpRdw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Phasmophobia Steam",
-      "published_utc": "2026-11-24T19:49:50+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16MEwxNDE4ZlFmZURoSWsxMVM1OTVmQVVNOE9TVFBrcEtvV21xUWZ3b3dnZ1p5N3RkQnVjWXpXcmhLMGhLVkptMm1POXZ6R0tucjFSRVBGVERnNmR5RjVjd1g2RUpRdw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T19:49:50+00:00",
-          "title": "Phasmophobia - Steam"
-        }
-      ]
-    },
-    {
       "id": "c50a6dd2e33b83d7a840e1ed",
       "topic": "handhelds",
       "title": "Save 33% on Constance on Steam - Steam",
@@ -4146,32 +3962,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-24T19:37:49+00:00",
           "title": "Workers & Resources: Soviet Republic - Steam"
-        }
-      ]
-    },
-    {
-      "id": "66a776ca83a843634f4a9a39",
-      "topic": "handhelds",
-      "title": "Dice Hoarder - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84M1J6YlFjNnIwQXNDR0IxNHNONE41c0VWQlZEb09nQ0RnVFRBemROWmpVUURPWERTRjBoNzFYbWpOVXVHTDI1eFlLZ21lbmxUUlJteG1jeHhQbnhnWldXcXE2NWRZN28?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Dice Hoarder Steam",
-      "published_utc": "2026-11-24T21:46:42+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84M1J6YlFjNnIwQXNDR0IxNHNONE41c0VWQlZEb09nQ0RnVFRBemROWmpVUURPWERTRjBoNzFYbWpOVXVHTDI1eFlLZ21lbmxUUlJteG1jeHhQbnhnWldXcXE2NWRZN28?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T21:46:42+00:00",
-          "title": "Dice Hoarder - Steam"
         }
       ]
     },

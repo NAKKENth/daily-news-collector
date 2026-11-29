@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "6be2c763c268fafc862d4d28",
-      "topic": "pc",
-      "title": "Release Notes - Nvidia Download - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1piU2VFLUlDbVNIUk1TZHJmQlFvZW9xeHdJR1UwdVlCLUFWNUFaY3plSTRLZV81aXBwMGk1QVZ2ZkdDaGpJMnRtRHg2dXJXLUpmZzRGVjVDRVAySjBCbWlQSzg4SUFJcFN5eHBaaWdkcjBRVzhxOWtPLU4teE9NbDgwRE1fVVc2VXNneXJVZkl1QQ?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "Release Notes - Nvidia Download NVIDIA",
-      "published_utc": "2026-11-26T15:46:16+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1piU2VFLUlDbVNIUk1TZHJmQlFvZW9xeHdJR1UwdVlCLUFWNUFaY3plSTRLZV81aXBwMGk1QVZ2ZkdDaGpJMnRtRHg2dXJXLUpmZzRGVjVDRVAySjBCbWlQSzg4SUFJcFN5eHBaaWdkcjBRVzhxOWtPLU4teE9NbDgwRE1fVVc2VXNneXJVZkl1QQ?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T15:46:16+00:00",
-          "title": "Release Notes - Nvidia Download - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "c6964aa4a06e01d27f42f602",
       "topic": "pc",
       "title": "TSMC Online - TSMC",
@@ -80,6 +54,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T04:22:04+00:00",
           "title": "TSMC Online - TSMC"
+        }
+      ]
+    },
+    {
+      "id": "6be95d95447ab72f48538241",
+      "topic": "ai",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-26T17:20:33+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T17:20:33+00:00",
+          "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "dc914a105aa13a646a556133",
+      "topic": "ai",
+      "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-26T16:44:48+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T16:44:48+00:00",
+          "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -188,32 +214,6 @@
       ]
     },
     {
-      "id": "348123e2ac32f1a4f1c92c03",
-      "topic": "ai",
-      "title": "ChatGPT Work and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdmNxc1ZRV1ZUazhMY3VGR2NDeEtvTk96ZkJMRHhYczhuZ29tSVJfNnJXN1ZzanVFVFN0dE5pMGg5ZTJiU3Yzb1hFM1czamFpdkxIaFdla2d1UVo2LVZiVTV3cnN5ZmJkeU9LLXp0Z0hvY2pyR0E?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Work and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-27T14:56:39+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdmNxc1ZRV1ZUazhMY3VGR2NDeEtvTk96ZkJMRHhYczhuZ29tSVJfNnJXN1ZzanVFVFN0dE5pMGg5ZTJiU3Yzb1hFM1czamFpdkxIaFdla2d1UVo2LVZiVTV3cnN5ZmJkeU9LLXp0Z0hvY2pyR0E?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T14:56:39+00:00",
-          "title": "ChatGPT Work and Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "839653ec9cd5f3bcbbfaf73f",
       "topic": "ai",
       "title": "Ads in ChatGPT: The Basics | OpenAI Help Center - OpenAI Help Center",
@@ -314,32 +314,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T08:21:38+00:00",
           "title": "Launch Campaigns | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "3bc47abb7978f3ebe0a4752d",
-      "topic": "pc",
-      "title": "Developer technologies - Microsoft Q&A - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Developer technologies - Microsoft Q&A Microsoft",
-      "published_utc": "2026-11-27T08:16:25+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T08:16:25+00:00",
-          "title": "Developer technologies - Microsoft Q&A - Microsoft"
         }
       ]
     },
@@ -6133,11 +6107,11 @@
     {
       "id": "b1af2040332376580b7c700c",
       "topic": "ai",
-      "title": "The Meetings plugin in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "title": "The Meetings plugin in ChatGPT - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlUzbGp3WmQ3SjFPNmQyQi1CRlZZNWN4X0Z5M0JxdXdmTlJERHB5WDliaFZPNVVMRENsNGhUTjUxbkdRdE00R2dsQU5OVUxiVjNKV19wa1oyTS02RHltektIWnN0aG9FMnVNdHNpN08xZUVmZVk3QTNSek9TUlRMTw?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "The Meetings plugin in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "description": "The Meetings plugin in ChatGPT OpenAI Help Center",
       "published_utc": "2026-11-27T07:20:59+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
@@ -6152,33 +6126,7 @@
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T07:20:59+00:00",
-          "title": "The Meetings plugin in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "ca9bd7d6cc3300668287cde2",
-      "topic": "ai",
-      "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-27T01:24:25+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T01:24:25+00:00",
-          "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center"
+          "title": "The Meetings plugin in ChatGPT - OpenAI Help Center"
         }
       ]
     },
@@ -6205,32 +6153,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T09:36:45+00:00",
           "title": "Set up the Databricks app template in ChatGPT - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "812a6846222f5c1cc7b405be",
-      "topic": "ai",
-      "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Creating and managing team tasks in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-27T10:17:40+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T10:17:40+00:00",
-          "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -7951,6 +7873,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "bbe596065a0d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcXFqNzdHZi13ZXNXaS1VNldJaVh2WlpXazloVGR2c3NBY3NvRThRai1KSGZ0b2VKVGsyaEh2WEVVWDNES2xBQlU0ME1Eb0JIQjZPdGg4WEtIN1diQjFRR2ZnZDBmbF9RNklBZURSaXZ0ZXJYMHZVSUZ6WXhTeGVMZ2htUEszUERCUjF5T240NDlaU01rQWRoWEg0WUhCRHc1NlpIMVhBMkpTdEN2NFBERXpuS1U0andZenJSQ1ZHTkFxRlVjLXgxM2pxU2pvVmZq?oc=5",
@@ -9606,6 +9529,32 @@
       ]
     },
     {
+      "id": "021965cf4d786766700d8721",
+      "topic": "pc",
+      "title": "Hermes Agent - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNU3hUeTlNS1JwWmQxd0hDYVh5SE9lX2FENmlzbS1HUTFPUmoyMlZ5eDdrTUcxZjM3VHd1Q2hlYTl4UHJfck5fSWZNcHNUeFV1UkwxMnJfM3pHTVl6VWpBWXlUOXhDYlpnQThfRmNR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Hermes Agent - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNU3hUeTlNS1JwWmQxd0hDYVh5SE9lX2FENmlzbS1HUTFPUmoyMlZ5eDdrTUcxZjM3VHd1Q2hlYTl4UHJfck5fSWZNcHNUeFV1UkwxMnJfM3pHTVl6VWpBWXlUOXhDYlpnQThfRmNR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Hermes Agent - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
       "id": "16b057a311130d739f1281de",
       "topic": "pc",
       "title": "AgenticAI Results Page - Microsoft UK Stories",
@@ -10564,6 +10513,501 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T11:50:26+00:00",
           "title": "France in technical recession after quarterly revisions - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "649a64bffe77c2677983443f",
+      "topic": "pc",
+      "title": "Jennifer De La Cruz - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkVHd3NjNlpBVUxxRm9yOHJPeVFteFptZV9ZM1NjV1E2eFVFUEhoX3EzTUxKMGMtRi1WbE1RRWM0eE1NWGQ3cnRSNzlNbS1MdXNEcnNNS25BX1o0UF9CUjYyZlJ1OHVvN25PWVNxNzI1ZVF4QkhrYnh5b3I1U01pRnpR?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Jennifer De La Cruz Micron",
+      "published_utc": "2026-11-27T05:03:10+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkVHd3NjNlpBVUxxRm9yOHJPeVFteFptZV9ZM1NjV1E2eFVFUEhoX3EzTUxKMGMtRi1WbE1RRWM0eE1NWGQ3cnRSNzlNbS1MdXNEcnNNS25BX1o0UF9CUjYyZlJ1OHVvN25PWVNxNzI1ZVF4QkhrYnh5b3I1U01pRnpR?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:03:10+00:00",
+          "title": "Jennifer De La Cruz - Micron"
+        }
+      ]
+    },
+    {
+      "id": "5b7ecb086f99d145781fc451",
+      "topic": "ai",
+      "title": "Choose an architecture to connect Copilot Studio agents to Microsoft Fabric data - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFNPTm8xNDR2RGozcEhzZlc0dDNmWG93SnVycEEwUXlvSUhoazVHeUtPbUhBYm4xZ2Y5Y0VjWW9lRUdqYWtRbnJjdkRoOU5ZdDZfdlNRelUtZm9KSkEzdHVJc1FQOXdlVTFCYXRad3hQNjlwX3YzVmU5U1piYWFZdUliOTh1QnVaMm5MNG10RVJEUXFaU2VHSkFhN2tqdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Choose an architecture to connect Copilot Studio agents to Microsoft Fabric data Microsoft Learn",
+      "published_utc": "2026-11-26T21:01:24+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFNPTm8xNDR2RGozcEhzZlc0dDNmWG93SnVycEEwUXlvSUhoazVHeUtPbUhBYm4xZ2Y5Y0VjWW9lRUdqYWtRbnJjdkRoOU5ZdDZfdlNRelUtZm9KSkEzdHVJc1FQOXdlVTFCYXRad3hQNjlwX3YzVmU5U1piYWFZdUliOTh1QnVaMm5MNG10RVJEUXFaU2VHSkFhN2tqdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T21:01:24+00:00",
+          "title": "Choose an architecture to connect Copilot Studio agents to Microsoft Fabric data - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "e602469dfbc4145000d89305",
+      "topic": "pc",
+      "title": "FreeLLMAPI - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VEtXb3VLR3lXOUt1ZHBCcnBxbnV2bDFuWlFPWWlTNHZGZHgzTlIxcGY0dUxjcUluNDN4YmJYcW9hbndhSW5fUlNfaWFvbnJnRzFyNVczXzFzdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "FreeLLMAPI Microsoft Store",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VEtXb3VLR3lXOUt1ZHBCcnBxbnV2bDFuWlFPWWlTNHZGZHgzTlIxcGY0dUxjcUluNDN4YmJYcW9hbndhSW5fUlNfaWFvbnJnRzFyNVczXzFzdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "FreeLLMAPI - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "3da84c13c684795bdc343bff",
+      "topic": "pc",
+      "title": "Cue by Manus - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcnBvV2xoa3JxN1FrQUhXYkpyd0FHNjZwSWdxY202bU55b0FZd1duM0dTT2lPUHRVVjZta2RfUmYtemg1THItUWtpOUM3b0RTRGllRHoxV0ZxQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Cue by Manus - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcnBvV2xoa3JxN1FrQUhXYkpyd0FHNjZwSWdxY202bU55b0FZd1duM0dTT2lPUHRVVjZta2RfUmYtemg1THItUWtpOUM3b0RTRGllRHoxV0ZxQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Cue by Manus - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "99bdd554a2f54587390e6812",
+      "topic": "pc",
+      "title": "Spotify - Music and Podcasts - Free download and install on Windows - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1XzRGa3pMckFGSVI3NXZOMzUwbmN0LVlVUFhpRXM1UTJwODh0TENPcEQ2VXR0N1lha0FFWGpsNGt6Sm9CUjREOWh3SHF3Y2xkakY1Nnc4WlpiS2s0SWk1TjhqSEFBdEU2TExJNkRuWXQ2aUdfcXU4cGszQ1dwQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Spotify - Music and Podcasts - Free download and install on Windows Microsoft",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1XzRGa3pMckFGSVI3NXZOMzUwbmN0LVlVUFhpRXM1UTJwODh0TENPcEQ2VXR0N1lha0FFWGpsNGt6Sm9CUjREOWh3SHF3Y2xkakY1Nnc4WlpiS2s0SWk1TjhqSEFBdEU2TExJNkRuWXQ2aUdfcXU4cGszQ1dwQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Spotify - Music and Podcasts - Free download and install on Windows - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "f513cda6a761c4538c68ac51",
+      "topic": "pc",
+      "title": "Why screen goes black on ASUS Laptop when it turns on? - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWHgyRjhsTVFqM1lleldmV3V1Vm5tUE9Wb3hHYUFOS211dmlpR0dKSDBxR0FvZGxQQ3VlSXJ3Y1JtREgtcjdxSG9wcmd3SENkTGdTVmVhSXh2WmxDUmlDWUMyTnBWc241MEJGSU5iUlh1Q05GNk5pVm00Q3RoYmJhb190VmRpQUdmWUVFTWpycXR4emN4V0Z0b20tN3d1STdCZVEwRlZueGJxT2ZQNzktc01BTzlpX0owd0M5S01xaGlvTmJicVh4N21yR3I4UDhL?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Why screen goes black on ASUS Laptop when it turns on? Microsoft Community Hub",
+      "published_utc": "2026-11-27T02:24:24+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "bbe596065a0d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWHgyRjhsTVFqM1lleldmV3V1Vm5tUE9Wb3hHYUFOS211dmlpR0dKSDBxR0FvZGxQQ3VlSXJ3Y1JtREgtcjdxSG9wcmd3SENkTGdTVmVhSXh2WmxDUmlDWUMyTnBWc241MEJGSU5iUlh1Q05GNk5pVm00Q3RoYmJhb190VmRpQUdmWUVFTWpycXR4emN4V0Z0b20tN3d1STdCZVEwRlZueGJxT2ZQNzktc01BTzlpX0owd0M5S01xaGlvTmJicVh4N21yR3I4UDhL?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T02:24:24+00:00",
+          "title": "Why screen goes black on ASUS Laptop when it turns on? - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "0918df13c589f3c9bfa0f523",
+      "topic": "pc",
+      "title": "Most popular apps - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEVmOHI5WkZRSnVDdVJ5b2pISmY5MHA4TE5lQ0hCY3R0Z3F4NnpidndRMjlVMHVQUlQ0R1lTRUw1NXcyVXczVWFQbFk5eHZCQzdObXVhVng5Ql96aTJQMmZqaDhPQU5xX01RSmxGdGtvaVk3Yk13REhsOUFXT2owM1J4SDJlY1E?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Most popular apps Microsoft",
+      "published_utc": "2026-11-27T05:02:48+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEVmOHI5WkZRSnVDdVJ5b2pISmY5MHA4TE5lQ0hCY3R0Z3F4NnpidndRMjlVMHVQUlQ0R1lTRUw1NXcyVXczVWFQbFk5eHZCQzdObXVhVng5Ql96aTJQMmZqaDhPQU5xX01RSmxGdGtvaVk3Yk13REhsOUFXT2owM1J4SDJlY1E?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:02:48+00:00",
+          "title": "Most popular apps - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "f360a2dfef2bede8de77494a",
+      "topic": "pc",
+      "title": "now stuck in a BIO loop when secure boot is enabled - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2prbHB3V25lUWtFWUhtTUpMWTFrcGdZVjlBWHUyQy1jek5xNGhqSFVkNkJfMUFrWUNhU2owNWl6UTlqeHMtbVRvdTYwblZCTUhzUWNoT2xIb1dxRTgwTWlKT3NWUXdoajhUMjIxcjE3SVE1VElZb243TDNfakxQRzNNRVN2LXpta3RWVk5tRDZvZkh5amtzU1hSYi1tcG5UREstazBLUUh4STV2QmI4?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "now stuck in a BIO loop when secure boot is enabled Microsoft Learn",
+      "published_utc": "2026-11-27T06:19:49+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2prbHB3V25lUWtFWUhtTUpMWTFrcGdZVjlBWHUyQy1jek5xNGhqSFVkNkJfMUFrWUNhU2owNWl6UTlqeHMtbVRvdTYwblZCTUhzUWNoT2xIb1dxRTgwTWlKT3NWUXdoajhUMjIxcjE3SVE1VElZb243TDNfakxQRzNNRVN2LXpta3RWVk5tRDZvZkh5amtzU1hSYi1tcG5UREstazBLUUh4STV2QmI4?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T06:19:49+00:00",
+          "title": "now stuck in a BIO loop when secure boot is enabled - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "751460ba4cb22f7e53bdd14c",
+      "topic": "pc",
+      "title": "Most popular apps - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWhObEpZb3BLTEhtQ2hEZ3RTQWgteWZnVjkxNlRlWVRSajlNMWE2ZUx0X1MzY3F6a0JNbHR0SFBxV1VQY1Awbmlkb1JmbkcyVE9PNnQzTllQMXE2dFdMNzR0QkxhOUFQWmU4MUZoTUU0ZmQtUlNwMUdpTU80S1QwRXptWm9UTFNLTUpFbWY4ZUF1cHlyWkN2dXBVZ3V2ZmZVMmc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Most popular apps Microsoft",
+      "published_utc": "2026-11-27T05:55:54+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWhObEpZb3BLTEhtQ2hEZ3RTQWgteWZnVjkxNlRlWVRSajlNMWE2ZUx0X1MzY3F6a0JNbHR0SFBxV1VQY1Awbmlkb1JmbkcyVE9PNnQzTllQMXE2dFdMNzR0QkxhOUFQWmU4MUZoTUU0ZmQtUlNwMUdpTU80S1QwRXptWm9UTFNLTUpFbWY4ZUF1cHlyWkN2dXBVZ3V2ZmZVMmc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:55:54+00:00",
+          "title": "Most popular apps - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "70507011c944a5f2c8c38263",
+      "topic": "ai",
+      "title": "GPT5 Sol in Copilot - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanc3UmFmMXZDbVJud1F5OW4yV0FZb0g0dDZDMENUcnZ4XzRRV0NBRndpSjZuMTY3dDVyZ1AwSjNWSTBtajNQcms2UGd2ZklwRnQ2WkxGb1QzWU1hdHlsLUZ1MGNNLXdic1p5SHNVamJkd2RILS01TGdFWl9sTzZWS1JGZ3hrWC1YYUlfVmxlUG5CamhqVHJTSg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "GPT5 Sol in Copilot Microsoft Community Hub",
+      "published_utc": "2026-11-27T07:50:18+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanc3UmFmMXZDbVJud1F5OW4yV0FZb0g0dDZDMENUcnZ4XzRRV0NBRndpSjZuMTY3dDVyZ1AwSjNWSTBtajNQcms2UGd2ZklwRnQ2WkxGb1QzWU1hdHlsLUZ1MGNNLXdic1p5SHNVamJkd2RILS01TGdFWl9sTzZWS1JGZ3hrWC1YYUlfVmxlUG5CamhqVHJTSg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T07:50:18+00:00",
+          "title": "GPT5 Sol in Copilot - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "4198d3f76fb32c249027a5a5",
+      "topic": "pc",
+      "title": "Senior Mask Design Engineer – Hardware - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16bDVQUlBXR2dIMXJCdDBudVk2VDJDbmpLb2RUM1Rkb0djMVBZZDJNMUk4c0dGR2t3aDVrOUhKVTE2QkYxVkFCbmlqZlBpTnpNSV9ZYjMycDlzZW8teV9jeTFzTjRUdmU3em5WVWg2RHlhSDdu?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Mask Design Engineer – Hardware NVIDIA",
+      "published_utc": "2026-11-26T22:31:33+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16bDVQUlBXR2dIMXJCdDBudVk2VDJDbmpLb2RUM1Rkb0djMVBZZDJNMUk4c0dGR2t3aDVrOUhKVTE2QkYxVkFCbmlqZlBpTnpNSV9ZYjMycDlzZW8teV9jeTFzTjRUdmU3em5WVWg2RHlhSDdu?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T22:31:33+00:00",
+          "title": "Senior Mask Design Engineer – Hardware - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "494f35dcc2bccd8c8915b778",
+      "topic": "pc",
+      "title": "2060 Super Showing error on NVDEC - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWFFYjBEanZITTlHNFBLSXd5OE1OREZHM21qZUlhUE9UTW9DTERWMUJPdE1nNmt1Mkp4M3VDM2wwaHZIY3hmbTRKRzc1eUdCRTRYa1ZrWllqVzdZTmFGYlFBN1pxbFM3c1lEal9LcVNyb200alhZbDdxdkllSHl6WmRTbXpwMlNqbTV0Q0wzZGo1VUJKNlJEWjZMVnVIMC04N0lhUUsyY2VRSGdnQWdF?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "2060 Super Showing error on NVDEC NVIDIA",
+      "published_utc": "2026-11-27T14:33:54+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWFFYjBEanZITTlHNFBLSXd5OE1OREZHM21qZUlhUE9UTW9DTERWMUJPdE1nNmt1Mkp4M3VDM2wwaHZIY3hmbTRKRzc1eUdCRTRYa1ZrWllqVzdZTmFGYlFBN1pxbFM3c1lEal9LcVNyb200alhZbDdxdkllSHl6WmRTbXpwMlNqbTV0Q0wzZGo1VUJKNlJEWjZMVnVIMC04N0lhUUsyY2VRSGdnQWdF?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T14:33:54+00:00",
+          "title": "2060 Super Showing error on NVDEC - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "c18025249b870509ce4eb570",
+      "topic": "pc",
+      "title": "GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVzNTa3JGYWh3Q0VPU09JM2w2bmFpOWU0OG5GQ0ZXMVdXQ3Z3d2xmWmlhdDlIaVkwR1M2MDFlNEx4dFlIaDdxT1JOSmtaT2x0c1BsaVcxTUZtdzRBMWJlREE4eTdCU3ZP?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Forums NVIDIA",
+      "published_utc": "2026-11-26T16:50:21+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVzNTa3JGYWh3Q0VPU09JM2w2bmFpOWU0OG5GQ0ZXMVdXQ3Z3d2xmWmlhdDlIaVkwR1M2MDFlNEx4dFlIaDdxT1JOSmtaT2x0c1BsaVcxTUZtdzRBMWJlREE4eTdCU3ZP?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T16:50:21+00:00",
+          "title": "GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "c2d700f73ce6831a29db5a6f",
+      "topic": "pc",
+      "title": "GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vX0FRZEcwSV9vMWE4cmNxMFFLNVY3QXEtVnVJMk5acWwtd1pTZjlVcEd3VFZXMUxOOTd3RUpiWEt3bk5GZkNpTmxaY180bGx1MjVObFZXdk4yRjdlYVhoWEtFaEFWRjhm?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Forums NVIDIA",
+      "published_utc": "2026-11-26T16:50:21+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vX0FRZEcwSV9vMWE4cmNxMFFLNVY3QXEtVnVJMk5acWwtd1pTZjlVcEd3VFZXMUxOOTd3RUpiWEt3bk5GZkNpTmxaY180bGx1MjVObFZXdk4yRjdlYVhoWEtFaEFWRjhm?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T16:50:21+00:00",
+          "title": "GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "5822e6370f242c2398420679",
+      "topic": "pc",
+      "title": "GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CaVhFOEMteGNRY1J4T3ViTTQ4M1RFRER1TmFmMnZKajJLZk0wazJDY2lTa1RwcEhTNjRXM1NwM3ZoYklwWEg3VTdQVlUyNTZTRm4zR2ZHMVUxSDdMQ3RUdXREakNpZmtK?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Forums NVIDIA",
+      "published_utc": "2026-11-26T16:50:21+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CaVhFOEMteGNRY1J4T3ViTTQ4M1RFRER1TmFmMnZKajJLZk0wazJDY2lTa1RwcEhTNjRXM1NwM3ZoYklwWEg3VTdQVlUyNTZTRm4zR2ZHMVUxSDdMQ3RUdXREakNpZmtK?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T16:50:21+00:00",
+          "title": "GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "7ec05c869bfaabded5a46813",
+      "topic": "pc",
+      "title": "Bug Causing RTX VSR Settings to Disa - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFpuaGpfUDVrR1dDc2lFMGZtZmk4d1o0X2JVWDZtN2ZYc1BnZEZVRE9ZbVh4d25IaklWRmVyVklTejBRWjY2MFF1ZXhFMVl1ekdhX09Xc3Vzb1ZaUUktZUxZQU5aLXhkaFA2UDI5YzBmWGx4cW0zZkwxNlRjNmdfWG1SeWlYQXMxdTBLWFpkUklkSUhnN0NkOE9Ia3Z6XzQ1S3RqVy1kRmgyV21EMDFUZFJ2YnpsZV9hWEdlTlRUTW93enNxQUZkdWpiYVVGRDh2ckJv?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Bug Causing RTX VSR Settings to Disa NVIDIA",
+      "published_utc": "2026-11-26T22:33:21+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFpuaGpfUDVrR1dDc2lFMGZtZmk4d1o0X2JVWDZtN2ZYc1BnZEZVRE9ZbVh4d25IaklWRmVyVklTejBRWjY2MFF1ZXhFMVl1ekdhX09Xc3Vzb1ZaUUktZUxZQU5aLXhkaFA2UDI5YzBmWGx4cW0zZkwxNlRjNmdfWG1SeWlYQXMxdTBLWFpkUklkSUhnN0NkOE9Ia3Z6XzQ1S3RqVy1kRmgyV21EMDFUZFJ2YnpsZV9hWEdlTlRUTW93enNxQUZkdWpiYVVGRDh2ckJv?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T22:33:21+00:00",
+          "title": "Bug Causing RTX VSR Settings to Disa - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "2b22a95817eb90166781dc0f",
+      "topic": "pc",
+      "title": "Global Fps capped at 288 issue - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUF3X2NYYmJTXzlyV0J4N3B4M2R4RTVOeXVLakxiZWoway1vUmg5c1lpNnpfREpXazJmWTdfTW5DQmFiVE1yMWdkVjBPWVdxSVlveWdLSHJWb3prejg1NEpHQVp0eHU0bWFFM3BwTmdnRTlZUUZmZTlHdG1pX29ya20wdFU3dXk2ZXhNbk5fdTNaYkFrczRGU0tKWDdlRUFZZWVRX0M4VVRyN0k?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Global Fps capped at 288 issue NVIDIA",
+      "published_utc": "2026-11-27T12:25:31+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUF3X2NYYmJTXzlyV0J4N3B4M2R4RTVOeXVLakxiZWoway1vUmg5c1lpNnpfREpXazJmWTdfTW5DQmFiVE1yMWdkVjBPWVdxSVlveWdLSHJWb3prejg1NEpHQVp0eHU0bWFFM3BwTmdnRTlZUUZmZTlHdG1pX29ya20wdFU3dXk2ZXhNbk5fdTNaYkFrczRGU0tKWDdlRUFZZWVRX0M4VVRyN0k?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T12:25:31+00:00",
+          "title": "Global Fps capped at 288 issue - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "cc1d5dc6900e38567ed6208c",
+      "topic": "pc",
+      "title": "GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTkU0VXJ0VXRBRHhCdXI4T1Q0Q3RmWXJWUzBUMmhINGZUczkyejFuR1lxTWpDUXM4MXdjRHRlczRCanE1S25sSl9rZ3MyRE9EaVcwUGxabzR2TllWYUptak5RUGJQU3U3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Forums NVIDIA",
+      "published_utc": "2026-11-26T16:50:21+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTkU0VXJ0VXRBRHhCdXI4T1Q0Q3RmWXJWUzBUMmhINGZUczkyejFuR1lxTWpDUXM4MXdjRHRlczRCanE1S25sSl9rZ3MyRE9EaVcwUGxabzR2TllWYUptak5RUGJQU3U3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T16:50:21+00:00",
+          "title": "GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "50c7ec803178e2972d1bd073",
+      "topic": "pc",
+      "title": "AI Start Up Collective - AMD",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52amxBbGlUUlFjUFNpTENrNWVpOER6b1R0TF85QlFJWE50OEl4a1ZscnlRUzRudHFxWlFCNTdiMzdSYm16LXB3MUhiQXN2NEFscUhpMkM4YU95UzRuak9GUEM4QmtZcDBGREtKY3UyY1haTG5S?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AI Start Up Collective AMD",
+      "published_utc": "2026-11-27T07:27:02+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52amxBbGlUUlFjUFNpTENrNWVpOER6b1R0TF85QlFJWE50OEl4a1ZscnlRUzRudHFxWlFCNTdiMzdSYm16LXB3MUhiQXN2NEFscUhpMkM4YU95UzRuak9GUEM4QmtZcDBGREtKY3UyY1haTG5S?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T07:27:02+00:00",
+          "title": "AI Start Up Collective - AMD"
         }
       ]
     }

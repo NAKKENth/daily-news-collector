@@ -6,6 +6,84 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "05fa10f3c9a2101c70b655d4",
+      "topic": "pc",
+      "title": "RTX Remix for Minecraft - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblpXRVpvajVUMy1ZSVRKaVhjSVI3VXhzYW9HWlE4WXRuRVZ0T1lHenMwWUVpYUN3aXJFNlV6ZnRTQUlhVkx3RkRraGduTUtkSEJCaXluRFZYbUFfbHptTFVfc29Rb3lEQm9meGlUY3ZpM09QV043S0xxcnI0Tnh0NE96eXNkRW5hSzFnMC1GYUVrRDVYWmx2dzhEaU1kb2tFc2s5VzYzWFV0NmJIUUs0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "RTX Remix for Minecraft - NVIDIA NVIDIA",
+      "published_utc": "2026-11-29T02:56:43+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblpXRVpvajVUMy1ZSVRKaVhjSVI3VXhzYW9HWlE4WXRuRVZ0T1lHenMwWUVpYUN3aXJFNlV6ZnRTQUlhVkx3RkRraGduTUtkSEJCaXluRFZYbUFfbHptTFVfc29Rb3lEQm9meGlUY3ZpM09QV043S0xxcnI0Tnh0NE96eXNkRW5hSzFnMC1GYUVrRDVYWmx2dzhEaU1kb2tFc2s5VzYzWFV0NmJIUUs0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T02:56:43+00:00",
+          "title": "RTX Remix for Minecraft - NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "503a04457b5a117f2475be7a",
+      "topic": "pc",
+      "title": "Open Weights - NVIDIA Build - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaFppXzBRSWhDV2t6WjF1ZWk1OVlENlJmQlczU19KUTl0dTk5ZTZ6WUVhOVdubm56WEwydnM2NklVQ0NjZFpkdzhLdElsNEtBeUdEdTI5RHlISkQ2RlQ0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Build",
+      "description": "Open Weights - NVIDIA Build NVIDIA",
+      "published_utc": "2026-11-29T05:53:32+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaFppXzBRSWhDV2t6WjF1ZWk1OVlENlJmQlczU19KUTl0dTk5ZTZ6WUVhOVdubm56WEwydnM2NklVQ0NjZFpkdzhLdElsNEtBeUdEdTI5RHlISkQ2RlQ0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Build",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:53:32+00:00",
+          "title": "Open Weights - NVIDIA Build - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "a06ebaa12079cfad3869933a",
+      "topic": "pc",
+      "title": "621.40-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdE9ZS05WQzE2S0VHYlc5TEczbUhMZlkxcndNc1pkWktTUlZoWjNFWERlR045LXVFc1ZNTFBlaEdsVnVzVHB0ZDY1RTBZbmVpTk1DOXJ5OXVzZXNuNE9wdWJhUWlRVEtldEVxbG1yaTBLcWt2LUdYemNDQXY2ODBfMlRxV2N0OXFteUZNYg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "621.40-win11-x64-nsd-release-notes.pdf - Nvidia Download NVIDIA",
+      "published_utc": "2026-11-28T20:57:14+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdE9ZS05WQzE2S0VHYlc5TEczbUhMZlkxcndNc1pkWktTUlZoWjNFWERlR045LXVFc1ZNTFBlaEdsVnVzVHB0ZDY1RTBZbmVpTk1DOXJ5OXVzZXNuNE9wdWJhUWlRVEtldEVxbG1yaTBLcWt2LUdYemNDQXY2ODBfMlRxV2N0OXFteUZNYg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:57:14+00:00",
+          "title": "621.40-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA"
+        }
+      ]
+    },
+    {
       "id": "390fb27a851426eb2ae51133",
       "topic": "pc",
       "title": "Outlook - Microsoft - Microsoft",
@@ -32,13 +110,39 @@
       ]
     },
     {
+      "id": "252b5abe2c9613a724ec12f4",
+      "topic": "pc",
+      "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcU9wTk1aajNBOW1yRkllankxbGRaQ0ZWbTV3TVhXdDhobXp4ZVVXNUs5aS1Hdl91V0NBdnlXWGxGMGg4VkxOV2NkWm5YbXI4SlBXb3J2TldJSFNnZXlDOWN0Nm1YYmJRUENyLWJkbW9tN2VVTmtfcmFHYV9WdVB5anVvTUdfZHdPaFZSUWdPeEh2a1psX2pYWmlMcGxxcjNJM08tNlIwcUw3V1pxOW1nUGZtREt0WlZrc3ZKT1hn?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Congratulations to Intel AI Global Impact Festival Winners Intel",
+      "published_utc": "2026-11-29T06:53:49+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcU9wTk1aajNBOW1yRkllankxbGRaQ0ZWbTV3TVhXdDhobXp4ZVVXNUs5aS1Hdl91V0NBdnlXWGxGMGg4VkxOV2NkWm5YbXI4SlBXb3J2TldJSFNnZXlDOWN0Nm1YYmJRUENyLWJkbW9tN2VVTmtfcmFHYV9WdVB5anVvTUdfZHdPaFZSUWdPeEh2a1psX2pYWmlMcGxxcjNJM08tNlIwcUw3V1pxOW1nUGZtREt0WlZrc3ZKT1hn?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:53:49+00:00",
+          "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel"
+        }
+      ]
+    },
+    {
       "id": "fbf09d1cd7a58a6f7c157a94",
       "topic": "ai",
-      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
+      "title": "Using the new experience in the ChatGPT mobile app - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
+      "description": "Using the new experience in the ChatGPT mobile app OpenAI Help Center",
       "published_utc": "2026-11-29T04:55:33+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
@@ -53,19 +157,19 @@
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T04:55:33+00:00",
-          "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center"
+          "title": "Using the new experience in the ChatGPT mobile app - OpenAI Help Center"
         }
       ]
     },
     {
       "id": "1b5e0407568a1686dcbf0050",
       "topic": "ai",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "title": "Setting up your business on ChatGPT - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-28T16:42:43+00:00",
+      "description": "Setting up your business on ChatGPT OpenAI Help Center",
+      "published_utc": "2026-11-28T19:45:14+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,19 +182,19 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T16:42:43+00:00",
-          "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-11-28T19:45:14+00:00",
+          "title": "Setting up your business on ChatGPT - OpenAI Help Center"
         }
       ]
     },
     {
       "id": "6c1b62b4b3d2c74c4873d378",
       "topic": "ai",
-      "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center",
+      "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWtUc05MdGdDeks3Tm1XTjVXcE1JTkhxdENHc1lCTGlGQXJZbGJUNGUwdVdqVWhqaHBkMTk0WmU3a2xQQllmN29SUHBMbXpPUlVXaTNlWDJyWk5LX29rRjBZR091T012QzBjM3otZnRTdTlQLVRuZ0xGYVNEcEx3RjJva2R1NndRTGlZTVZuU3k4azhqR3VkS2txUEtPS1pzN2V1eFJSMEc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center OpenAI Help Center",
+      "description": "Why does ChatGPT say “Context window full” or “Chat memory full”? OpenAI Help Center",
       "published_utc": "2026-11-29T02:38:39+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
@@ -105,7 +209,33 @@
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T02:38:39+00:00",
-          "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center"
+          "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "4e778748b9c43230852e9f0f",
+      "topic": "pc",
+      "title": "PC Processor and Graphics Community - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "PC Processor and Graphics Community AMD",
+      "published_utc": "2026-11-29T05:22:50+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:22:50+00:00",
+          "title": "PC Processor and Graphics Community - AMD"
         }
       ]
     },
@@ -117,7 +247,7 @@
       "source": "AMD",
       "publisher": "AMD",
       "description": "Community Forums AMD",
-      "published_utc": "2026-11-28T15:35:05+00:00",
+      "published_utc": "2026-11-29T12:22:50+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,8 +260,34 @@
           "source": "AMD",
           "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T15:35:05+00:00",
+          "published_utc": "2026-11-29T12:22:50+00:00",
           "title": "Community Forums - AMD"
+        }
+      ]
+    },
+    {
+      "id": "77ea168110302a36986e6971",
+      "topic": "pc",
+      "title": "export-compliance-review - AMD - AMD",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "export-compliance-review - AMD AMD",
+      "published_utc": "2026-11-29T05:25:37+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:25:37+00:00",
+          "title": "export-compliance-review - AMD - AMD"
         }
       ]
     },
@@ -162,14 +318,96 @@
       ]
     },
     {
+      "id": "c232aeccdf3dc4fbe7abfe11",
+      "topic": "pc",
+      "title": "OpenVINO Toolkit - Intel - Intel",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3pPYWxjaWdRZlByS2VJV3hwbzQ0eHZYYndVRzhEZVkzbnZKT3NDT1ktdnRvejJOQVlZbTRNaF8wanFGSFJ0dzhGdnN1bkdjMkw5dGZReUpuU0pOUThWNEJWN2x1R3lQWXBWUmVMVWVTNGlCLTZnRFJpdDNwblZZVUhwMDdJV0ZRa0YxTVFHNTJkMjBlSHlCdVdZWQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "OpenVINO Toolkit - Intel Intel",
+      "published_utc": "2026-11-29T09:47:41+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3pPYWxjaWdRZlByS2VJV3hwbzQ0eHZYYndVRzhEZVkzbnZKT3NDT1ktdnRvejJOQVlZbTRNaF8wanFGSFJ0dzhGdnN1bkdjMkw5dGZReUpuU0pOUThWNEJWN2x1R3lQWXBWUmVMVWVTNGlCLTZnRFJpdDNwblZZVUhwMDdJV0ZRa0YxTVFHNTJkMjBlSHlCdVdZWQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T09:47:41+00:00",
+          "title": "OpenVINO Toolkit - Intel - Intel"
+        }
+      ]
+    },
+    {
+      "id": "4bc20b587e7fcf302ba6eb1d",
+      "topic": "pc",
+      "title": "Developer Programs - Intel - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUh6WjZzdjItSThNRENwVFN3M2lKZWtMSWExNS1GUjFjN0pOT3VIcXFoWkxyZy02M1RJZ3ptOWIybENaUGpoWFgyQW5NX1JlNG1IRndSUFVLb1lnR0FtMFpzVEt6T3hLY2J2UTByRGh1aUxCT2dpVUdLaWZ1ZDJmdXVnV09LelFT?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Developer Programs - Intel Intel",
+      "published_utc": "2026-11-29T02:11:55+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUh6WjZzdjItSThNRENwVFN3M2lKZWtMSWExNS1GUjFjN0pOT3VIcXFoWkxyZy02M1RJZ3ptOWIybENaUGpoWFgyQW5NX1JlNG1IRndSUFVLb1lnR0FtMFpzVEt6T3hLY2J2UTByRGh1aUxCT2dpVUdLaWZ1ZDJmdXVnV09LelFT?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T02:11:55+00:00",
+          "title": "Developer Programs - Intel - Intel"
+        }
+      ]
+    },
+    {
+      "id": "6ca1d2cb5abda58bbdfcaa57",
+      "topic": "pc",
+      "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
+      "url": "https://www.nichepcgamer.com/archives/post-134081.html",
+      "source": "NichePCGamer",
+      "publisher": "NichePCGamer",
+      "description": "Amazonにて、1億曲以上が聴ける定額制音楽ストリーミングサービス『Amazon Music Unlimited』の長期無料キャンペーンが開催されています。通常、Amazon Music Unlimitedは月額1,1 […]",
+      "published_utc": "2026-11-28T16:34:30+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.nichepcgamer.com/archives/post-134081.html",
+          "source": "NichePCGamer",
+          "publisher": "NichePCGamer",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-28T16:34:30+00:00",
+          "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/11/24",
+      "article_modified_raw": "2026/11/24",
+      "enrichment": "url_only"
+    },
+    {
       "id": "f1762d4218fb1abf882c4f2d",
       "topic": "ai",
-      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "title": "Connecting and managing app accounts in ChatGPT - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
-      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-29T06:00:55+00:00",
+      "description": "Connecting and managing app accounts in ChatGPT OpenAI Help Center",
+      "published_utc": "2026-11-29T06:23:28+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,20 +420,20 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T06:00:55+00:00",
-          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-11-29T06:23:28+00:00",
+          "title": "Connecting and managing app accounts in ChatGPT - OpenAI Help Center"
         }
       ]
     },
     {
       "id": "048704cef30e565495385595",
       "topic": "ai",
-      "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "title": "Using locked chats in ChatGPT - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5",
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
-      "description": "Using locked chats in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-29T13:32:46+00:00",
+      "description": "Using locked chats in ChatGPT OpenAI Help Center",
+      "published_utc": "2026-11-29T13:29:45+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -208,8 +446,8 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T13:32:46+00:00",
-          "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-11-29T13:29:45+00:00",
+          "title": "Using locked chats in ChatGPT - OpenAI Help Center"
         }
       ]
     },
@@ -236,6 +474,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T23:52:58+00:00",
           "title": "Using College Planner in ChatGPT - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "3bc47abb7978f3ebe0a4752d",
+      "topic": "pc",
+      "title": "Developer technologies - Microsoft Q&A - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Developer technologies - Microsoft Q&A Microsoft",
+      "published_utc": "2026-11-29T08:10:38+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:10:38+00:00",
+          "title": "Developer technologies - Microsoft Q&A - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "f0922625b18e4ad45c32d50e",
+      "topic": "pc",
+      "title": "Microsoft Perception - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZThuZVV6OHBCZWVtZXNQTHNsXzVyR0c1OVM3c3FWOExWZnpPRnBOczBDMUZkT0ppS1Rndk5wWkRmTFdKb2lqdC1EUkJ6Y2s5MGFWM3lxZHpDMzUtV1M0aGNFSThtS0VHMVZPWUlBbG12R0hVblVCLUhfc0JGOUpZX01hYUMtUURmb0czVFJB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Microsoft Perception Microsoft",
+      "published_utc": "2026-11-29T12:12:54+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZThuZVV6OHBCZWVtZXNQTHNsXzVyR0c1OVM3c3FWOExWZnpPRnBOczBDMUZkT0ppS1Rndk5wWkRmTFdKb2lqdC1EUkJ6Y2s5MGFWM3lxZHpDMzUtV1M0aGNFSThtS0VHMVZPWUlBbG12R0hVblVCLUhfc0JGOUpZX01hYUMtUURmb0czVFJB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T12:12:54+00:00",
+          "title": "Microsoft Perception - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "f1f9af9d51c3e8f1877c8581",
+      "topic": "pc",
+      "title": "Technical Workshops for Microsoft Partners | FY27 Guide - partner.microsoft.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMnFnWk84LXEwd0N3QWY2M1NCUmd3cFFKWE4weXc2TThlcXNncG9SbnEzcXFJUEdXZjR5R0FoZ3hfMGl4OTNvc0FwY3QzMV83ckM3UndpSFYwcTIycmZuRlRkQWlVN0MyckdLUXNRNFRyZ2gxUHc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "partner.microsoft.com",
+      "description": "Technical Workshops for Microsoft Partners | FY27 Guide partner.microsoft.com",
+      "published_utc": "2026-11-29T00:08:57+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMnFnWk84LXEwd0N3QWY2M1NCUmd3cFFKWE4weXc2TThlcXNncG9SbnEzcXFJUEdXZjR5R0FoZ3hfMGl4OTNvc0FwY3QzMV83ckM3UndpSFYwcTIycmZuRlRkQWlVN0MyckdLUXNRNFRyZ2gxUHc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "partner.microsoft.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:08:57+00:00",
+          "title": "Technical Workshops for Microsoft Partners | FY27 Guide - partner.microsoft.com"
+        }
+      ]
+    },
+    {
+      "id": "e5263270146ff9b21773e3f2",
+      "topic": "pc",
+      "title": "Physical AI - NVIDIA Build - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42TlR2ZU1JYjAxM2hwamNDNlVSSERNdnNpaGs3TWtGRXpKY0lWQ2lyR3BVTFplakpRU2NNS25VS0NHTDJXNXJxb191X0FUWFdQTmJsNnV4d2pTWnJOTTJLTEcyZ0wyU0dta2pWWlQ0aWdYeC10ZGc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Build",
+      "description": "Physical AI - NVIDIA Build NVIDIA",
+      "published_utc": "2026-11-29T03:30:51+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42TlR2ZU1JYjAxM2hwamNDNlVSSERNdnNpaGs3TWtGRXpKY0lWQ2lyR3BVTFplakpRU2NNS25VS0NHTDJXNXJxb191X0FUWFdQTmJsNnV4d2pTWnJOTTJLTEcyZ0wyU0dta2pWWlQ0aWdYeC10ZGc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Build",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T03:30:51+00:00",
+          "title": "Physical AI - NVIDIA Build - NVIDIA"
         }
       ]
     },
@@ -273,7 +615,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Archiving and deleting Codex chats in the ChatGPT app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-29T03:21:08+00:00",
+      "published_utc": "2026-11-29T07:26:55+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -286,20 +628,46 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T03:21:08+00:00",
+          "published_utc": "2026-11-29T07:26:55+00:00",
           "title": "Archiving and deleting Codex chats in the ChatGPT app | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "ca9bd7d6cc3300668287cde2",
+      "topic": "ai",
+      "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop OpenAI Help Center",
+      "published_utc": "2026-11-29T02:14:57+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T02:14:57+00:00",
+          "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop - OpenAI Help Center"
         }
       ]
     },
     {
       "id": "d91b2418ae600e9cf902811b",
       "topic": "ai",
-      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
+      "title": "Creating and using ChatGPT Sites - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-29T14:27:45+00:00",
+      "description": "Creating and using ChatGPT Sites OpenAI Help Center",
+      "published_utc": "2026-11-29T14:36:44+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -312,8 +680,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T14:27:45+00:00",
-          "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-11-29T14:36:44+00:00",
+          "title": "Creating and using ChatGPT Sites - OpenAI Help Center"
         }
       ]
     },
@@ -366,6 +734,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T00:31:55+00:00",
           "title": "ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "812a6846222f5c1cc7b405be",
+      "topic": "ai",
+      "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating and managing team tasks in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-29T14:37:28+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T14:37:28+00:00",
+          "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -448,6 +842,58 @@
       ]
     },
     {
+      "id": "c6b4fb1161390b0651083616",
+      "topic": "pc",
+      "title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee - NVIDIA Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWFQ0dktmeW5HV2hJVVduUkF6N1BRNzd2bi1oa1BXY1hPeEgxZjc4eDdoTUMzUGpDWEh1cWFuaHg4NGVKZlZmdHNfQkcwMDRqY01KYm9ERUc4d2FxUl8tVUFud1BDRGxuZ29mUGZJeHo1TjBWcnprWmQyeldwQU1nME9oRQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Newsroom",
+      "description": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee NVIDIA Newsroom",
+      "published_utc": "2026-11-29T12:35:04+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWFQ0dktmeW5HV2hJVVduUkF6N1BRNzd2bi1oa1BXY1hPeEgxZjc4eDdoTUMzUGpDWEh1cWFuaHg4NGVKZlZmdHNfQkcwMDRqY01KYm9ERUc4d2FxUl8tVUFud1BDRGxuZ29mUGZJeHo1TjBWcnprWmQyeldwQU1nME9oRQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T12:35:04+00:00",
+          "title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee - NVIDIA Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "010a6dd34611b61a95d04692",
+      "topic": "pc",
+      "title": "社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "社区论坛 AMD",
+      "published_utc": "2026-11-29T08:05:27+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:05:27+00:00",
+          "title": "社区论坛 - AMD"
+        }
+      ]
+    },
+    {
       "id": "5c1f2f66eb86fba55be1099e",
       "topic": "smartphones",
       "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
@@ -484,7 +930,7 @@
       "url": "https://www.techpowerup.com/355279/intel-moon-lake-and-wildcat-lake-refresh-compute-tile-sizes-leaked",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We have some more information about Intel's upcoming \"Wildcat Lake Refresh\" and \"Moon Lake\" lineups, courtesy of reliable Intel leaker Jaykihn , who shared some die sizes on X. Apparently, the \"Moon Lake\" compute tile measures just 62.70 mm², which is roughly 19% smaller than the current \"Wildcat Lake\" compute tile. That one measures 77.42 mm², whi",
+      "description": "We have some more information about Intel's upcoming \"Wildcat Lake Refresh\" and \"Moon Lake\" lineups, courtesy of reliable Intel leaker Jaykihn, who shared some die sizes on X. Apparently, the \"Moon Lake\" compute tile measures just 62.70 mm², which is roughly 19% smaller than the current \"Wildcat...",
       "published_utc": "2026-11-28T15:46:58+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -501,7 +947,11 @@
           "published_utc": "2026-11-28T15:46:58+00:00",
           "title": "Intel \"Moon Lake\" and \"Wildcat Lake Refresh\" Compute Tile Sizes Leaked"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ea3004e19bfc98610c28e6fe",
@@ -510,12 +960,12 @@
       "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
+      "description": "So, who’s going to be right?",
       "published_utc": "2026-11-28T17:20:55+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -523,11 +973,15 @@
           "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T17:20:55+00:00",
           "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T17:20:55+00:00",
+      "article_modified_raw": "2026-11-28T17:20:55+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fa27bfa6d70a7f13cf10e153",
@@ -592,7 +1046,7 @@
       "url": "https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We have heard several predictions from industry leaders about how long the DRAM shortage is expected to last. SK hynix expects the shortage to last through 2030 , Micron's CEO expects things to get worse in 2027 and 2028 , and Dell's CEO also said something similar. However, it looks like that timeline might be a bit overblown. According to the lat",
+      "description": "We have heard several predictions from industry leaders about how long the DRAM shortage is expected to last. SK hynix expects the shortage to last through 2030, Micron's CEO expects things to get worse in 2027 and 2028, and Dell's CEO also said something similar. However, it looks like that...",
       "published_utc": "2026-11-28T19:33:26+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -609,7 +1063,11 @@
           "published_utc": "2026-11-28T19:33:26+00:00",
           "title": "DRAM Prices May Level Off in Late 2027 Before Dropping in 2028"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ecaff04a5cef5f7f3238d956",
@@ -734,7 +1192,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134352.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "GigabyteのGeForce環境でゲームがカクつく不具合の原因が判明しました。海外メディアのVideoCardzが報じました [shudoxxx] 中国bilibiliのコンテンツクリエイター51972氏は、視聴者か […]",
+      "description": "Gigabyte製のGeForce環境でPCゲームがカクつく不具合が発生しています。そしてその原因が判明しました。海外メディアのVideoCardzが報じました 中国bilibiliのコンテンツクリ...",
       "published_utc": "2026-11-28T16:35:01+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -751,7 +1209,11 @@
           "published_utc": "2026-11-28T16:35:01+00:00",
           "title": "GigabyteのGeForce環境でゲームがカクつく不具合。原因はGIGABYTE Control CenterとGeForceドライバと判明。対処方法あり"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/11/29",
+      "article_modified_raw": "2026/11/29",
+      "enrichment": "url_only"
     },
     {
       "id": "6bd16ddf2382692d677d1264",
@@ -850,12 +1312,12 @@
       "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+      "description": "Shrek’s cast is getting a modern make over and fans want nothing to do with it.",
       "published_utc": "2026-11-28T20:04:57+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -863,11 +1325,15 @@
           "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T20:04:57+00:00",
           "title": "People are pissed about Shrek 5’s new look"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:04:57+00:00",
+      "article_modified_raw": "2026-11-28T20:04:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "792db1a0caf7f1febe7f2c97",
@@ -876,12 +1342,12 @@
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "description": "A new AI Recompose feature for Samsung’s One UI could let you change the angle of photos after the fact in 3D.",
       "published_utc": "2026-11-28T18:54:58+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -889,11 +1355,15 @@
           "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T18:54:58+00:00",
           "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T18:54:58+00:00",
+      "article_modified_raw": "2026-11-28T18:54:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "654a327420d98d63f09d28b6",
@@ -932,12 +1402,12 @@
       "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress ",
+      "description": "India’s opposition Congress party continues to pressure Meta over censorship accusations as police response escalates.",
       "published_utc": "2026-11-28T16:04:47+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -945,11 +1415,15 @@
           "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T16:04:47+00:00",
           "title": "Police reportedly turn water cannons on protesters outside Meta offices in India"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T16:04:47+00:00",
+      "article_modified_raw": "2026-11-28T16:04:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e5d277feb140593a98e607f7",
@@ -958,12 +1432,12 @@
       "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves […]",
+      "description": "Kodak’s Charmera keychain cam is on sale for $29.74 at Amazon and B&H Photo for Black Friday, making the tiny retro camera a fun, if imperfect, stocking stuffer.",
       "published_utc": "2026-11-28T15:13:51+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -971,11 +1445,15 @@
           "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T15:13:51+00:00",
           "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T15:13:51+00:00",
+      "article_modified_raw": "2026-11-28T15:13:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "598253208d590b5d88ca9620",
@@ -1006,6 +1484,32 @@
       "article_published_raw": "2026-11-28T15:30:00+00:00",
       "article_modified_raw": "2026-11-28T15:46:10+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "7c3420d7ee9330e44d4c1ebe",
+      "topic": "pc",
+      "title": "Moving from Microsoft To Do to Microsoft Planner - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZF9lOTFid3M0S19tNzFwemhXN3Q5WURpTXFzbEZmZmxWS080U3RLWUxCMjFmNG1oQ184YkFJdkZ0UUNVTkhBeTBRbk9yRHo5aEtIczVrRFE4NjdRUTV3NFhtVXFsdUQzSnJ3Xw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Moving from Microsoft To Do to Microsoft Planner Microsoft Support",
+      "published_utc": "2026-11-29T13:16:53+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZF9lOTFid3M0S19tNzFwemhXN3Q5WURpTXFzbEZmZmxWS080U3RLWUxCMjFmNG1oQ184YkFJdkZ0UUNVTkhBeTBRbk9yRHo5aEtIczVrRFE4NjdRUTV3NFhtVXFsdUQzSnJ3Xw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:16:53+00:00",
+          "title": "Moving from Microsoft To Do to Microsoft Planner - Microsoft Support"
+        }
+      ]
     },
     {
       "id": "b9f4c2fcfdef373c8be2b87d",
@@ -2132,7 +2636,7 @@
       "url": "https://www.techpowerup.com/355290/intels-12-p-core-razor-lake-chip-reportedly-gets-120-mb-of-bllc",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Although Razor Lake is still quite some time away, more information has surfaced regarding two of its chips. Reliable Intel leaker Jaykihn has outlined the cache size of the 12 P-core SKU we covered before. It looks like the 12 P-core chip (12P + 0E) gets 120 MB of bLLC (big last-level cache), which, as a reminder, is Intel's answer to AMD's 3D V-C",
+      "description": "Although Razor Lake is still quite some time away, more information has surfaced regarding two of its chips. Reliable Intel leaker Jaykihn has outlined the cache size of the 12 P-core SKU we covered before. It looks like the 12 P-core chip (12P + 0E) gets 120 MB of bLLC (big last-level cache),...",
       "published_utc": "2026-11-28T21:26:07+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -2149,7 +2653,11 @@
           "published_utc": "2026-11-28T21:26:07+00:00",
           "title": "Intel's 12 P-Core \"Razor Lake\" Chip Reportedly Gets 120 MB of bLLC"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "dd7b7a45c0ba5a7683121631",
@@ -2180,16 +2688,16 @@
     {
       "id": "39e4a6fffed2b56cbb016eaf",
       "topic": "smartphones",
-      "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
+      "title": "The iPhone Air 2 won&#039;t bring the upgrades everyone is hoping for",
       "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air 2 everyone is anticipating. Earlier rumors suggested that the company is planning to cram in a second speaker and make the phone even thinner, but the most recent report claims that none of these will actually happen. One of the biggest drawbacks about",
+      "description": "Still, it will bring some notable upgrades to the table. According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air...",
       "published_utc": "2026-11-29T00:09:02+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -2197,11 +2705,15 @@
           "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T00:09:02+00:00",
-          "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for"
+          "title": "The iPhone Air 2 won&#039;t bring the upgrades everyone is hoping for"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T01:09:02+01:00",
+      "article_modified_raw": "2026-11-29T01:09:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bf1796253ae230668d91ae5b",
@@ -2210,7 +2722,7 @@
       "url": "https://www.techpowerup.com/355292/intels-arc-b580-listed-for-usd-599-99-on-newegg-amid-end-of-life-rumors",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Intel's Arc B580 has been the center of some speculation lately. It all stemmed from a rumor from leaker Haze (@Haze2K1) in early November, who claimed that Intel may move the Arc B580 to end-of-life so it can prioritize higher-margin Arc Pro cards. This coincided with the Arc B580's stock dwindling, and prices also shot up around the same time. Th",
+      "description": "Intel's Arc B580 has been the center of some speculation lately. It all stemmed from a rumor from leaker Haze (@Haze2K1) in early November, who claimed that Intel may move the Arc B580 to end-of-life so it can prioritize higher-margin Arc Pro cards. This coincided with the Arc B580's stock...",
       "published_utc": "2026-11-28T23:58:52+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -2227,7 +2739,11 @@
           "published_utc": "2026-11-28T23:58:52+00:00",
           "title": "Intel's Arc B580 Listed for $599.99 on Newegg Amid End-of-Life Rumors"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "4970064e67df08361c43e6fe",
@@ -2236,7 +2752,7 @@
       "url": "https://www.techpowerup.com/355291/gigabyte-rgb-effects-caught-causing-stutter-team-allegedly-fired",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Gamers who dislike RGB lighting will probably love this one. GIGABYTE's RGB software was traced to be the reason behind a user's stuttering issues. Bilibili creator 51972 reportedly got a message from a viewer whose GIGABYTE flagship build, featuring a Ryzen 7 9800X3D, stuttered in every game they played. First, the viewer blamed the 9800X3D, but t",
+      "description": "Gamers who dislike RGB lighting will probably love this one. GIGABYTE's RGB software was traced to be the reason behind a user's stuttering issues. Bilibili creator 51972 reportedly got a message from a viewer whose GIGABYTE flagship build, featuring a Ryzen 7 9800X3D, stuttered in every game...",
       "published_utc": "2026-11-28T23:08:51+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -2253,7 +2769,11 @@
           "published_utc": "2026-11-28T23:08:51+00:00",
           "title": "GIGABYTE RGB Effects Caught Causing Stutter, Team Allegedly Fired"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "319e9aa6b02994e856e26474",
@@ -2288,12 +2808,12 @@
       "url": "https://www.computerbase.de/news/grafikkarten/wochenrueckblick-und-ausblick-2026-w48.100565",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Radeon RX 9070 XT und GeForce RTX 5070 Ti sind direkte Gegenspieler, die aktuell 400 Euro trennen. Zum Start lagen sie bei der Leistung dicht beieinander, aber wie sieht es mit aktuellen Treibern, Spielen und DLSS 4(.5) und FSR 4.1 aus? Welche lohnt sich eher „für GTA VI“ zum Weihnachtsfest? Wir haben es getestet.",
+      "description": "RX 9070 XT und RTX 5070 Ti sind direkte Gegenspieler, die aktuell 400 Euro trennen. Welche lohnt sich eher für GTA VI zum Weihnachtsfest?",
       "published_utc": "2026-11-29T07:00:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2301,11 +2821,15 @@
           "url": "https://www.computerbase.de/news/grafikkarten/wochenrueckblick-und-ausblick-2026-w48.100565",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T07:00:00+00:00",
           "title": "Wochenrück- und Ausblick: RX 9070 XT oder RTX 5070 Ti für GTA VI zum Fest?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T08:00:00+01:00",
+      "article_modified_raw": "2026-11-29T08:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80282e93a7c249751b136e6f",
@@ -2340,16 +2864,16 @@
     {
       "id": "0fdb7a045b9f9d1d175df980",
       "topic": "smartphones",
-      "title": "Realme 17 Ultra's specs and image surface",
+      "title": "Realme 17 Ultra&#039;s specs and image surface",
       "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "We recently heard about the Realme 17 Ultra, said to launch as the first Ultra smartphone in Realme's number series. It's tipped to have model code RMX5341, come with 12GB RAM and up to 512GB of storage, and have two color options: Ultra Silver and Ultra Red. Now, the same source has shared more details about the Realme 17 Ultra. According to this ",
+      "description": "It's said to have a Snapdragon chip at the helm. We recently heard about the Realme 17 Ultra, said to launch as the first Ultra smartphone in Realme's...",
       "published_utc": "2026-11-29T03:09:02+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2357,11 +2881,15 @@
           "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T03:09:02+00:00",
-          "title": "Realme 17 Ultra's specs and image surface"
+          "title": "Realme 17 Ultra&#039;s specs and image surface"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T04:09:02+01:00",
+      "article_modified_raw": "2026-11-29T04:09:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1107b1446d20f0035ada572c",
@@ -2387,7 +2915,9 @@
           "published_utc": "2026-11-29T01:45:07+00:00",
           "title": "TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14"
     },
     {
       "id": "600fc9838bbd0b399f14e76c",
@@ -2448,12 +2978,12 @@
       "url": "https://www.computerbase.de/news/prozessoren/intels-gamer-cpu-fuer-2028-razor-lake-mit-12-p-kernen-hat-nur-120-mb-l3-cache.100582",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Dass Intel eine echte Gamer-CPU ohne E-Cores auflegt, ist nun bereits länger bekannt. Doch diese wird etwas vom großen L3-Cache einbüßen, sodass sie letztlich weniger bietet als ein regulärer Chip mit E-Cores. Das könnte dem geringeren Platzbedarf geschuldet sein.",
+      "description": "Dass Intel eine echte Gamer-CPU ohne E-Cores auflegt, ist nun bereits länger bekannt. Doch die wird etwas vom großen L3-Cache einbüßen.",
       "published_utc": "2026-11-29T12:30:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2461,11 +2991,15 @@
           "url": "https://www.computerbase.de/news/prozessoren/intels-gamer-cpu-fuer-2028-razor-lake-mit-12-p-kernen-hat-nur-120-mb-l3-cache.100582",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T12:30:00+00:00",
           "title": "Intels Gamer-CPU für 2028: Razor Lake mit 12 P-Kernen hat „nur“ 120 MB L3-Cache"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T13:30:00+01:00",
+      "article_modified_raw": "2026-11-29T13:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b9526fbefc7912bf62449132",
@@ -2504,12 +3038,12 @@
       "url": "https://www.computerbase.de/news/pc-systeme/gaming-pcs-im-eigenbau-von-welchen-herstellern-stammt-eure-wahl-hardware.100571",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Von welchem Hersteller kommt eure CPU im Eigenbau-Gaming-PC, von welchem das Mainboard, was ist mit dem Gehäuse und wer zeichnet für die Grafikkarte verantwortlich? Diese Woche geht es in der Sonntagsfrage um die Hersteller eurer Wahl, wenn es um die Konfiguration eines Gaming-Rechners geht.",
+      "description": "Von welchem Hersteller kommt eure CPU im Eigenbau-Gaming-PC, von welchem das Mainboard und wer zeichnet für die Grafikkarte verantwortlich?",
       "published_utc": "2026-11-29T11:00:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2517,11 +3051,15 @@
           "url": "https://www.computerbase.de/news/pc-systeme/gaming-pcs-im-eigenbau-von-welchen-herstellern-stammt-eure-wahl-hardware.100571",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T11:00:00+00:00",
           "title": "Gaming-PCs im Eigenbau: Von welchen Herstellern stammt eure Wahl-Hardware?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T12:00:00+01:00",
+      "article_modified_raw": "2026-11-29T12:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cbdff8ab35a28ba74fa518bf",
@@ -2530,12 +3068,12 @@
       "url": "https://www.computerbase.de/news/betriebssysteme/linux-kernel-ki-fehlerberichte-besiegeln-das-aus-eines-alten-treibers.100578",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Wenn niemand mehr einen Treiber nutzt, wohl aber KI-Sprachmodelle darin nach Sicherheitslücken suchen, wird er für die Linux-Entwickler zum Ballast. Mit Linux 7.4-rc5 verschwindet deshalb der letzte verbliebene VMEbus-Treiber aus dem Kernel.",
+      "description": "Weil KI-Sprachmodelle immer wieder nach Sicherheitslücken in einem ungenutzten Linux-Treiber suchen, wird dieser kurzerhand gestrichen.",
       "published_utc": "2026-11-29T08:30:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2543,11 +3081,15 @@
           "url": "https://www.computerbase.de/news/betriebssysteme/linux-kernel-ki-fehlerberichte-besiegeln-das-aus-eines-alten-treibers.100578",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T08:30:00+00:00",
           "title": "Linux-Kernel: Wo kein Treiber mehr ist, findet die KI auch keine Fehler"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T09:30:00+01:00",
+      "article_modified_raw": "2026-11-29T09:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4dc2cb653f75e0345a5384df",
@@ -2556,12 +3098,12 @@
       "url": "https://www.computerbase.de/news/grafikkarten/rgb-statt-fps-gigabyte-control-center-bringt-geforce-grafikkarten-ins-stocken.100580",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Dass RGB-Beleuchtung keine zusätzlichen FPS bringt, dürfte sich mittlerweile herumgesprochen haben. Auf GeForce-Grafikkarten von Gigabyte kann sie einer Untersuchung zufolge sogar den Spielfluss stören: Die RGB-Steuerung soll im Zusammenspiel mit neueren Nvidia-Treibern Mikroruckler verursachen.",
+      "description": "Ein chinesischer Hardware-Tester suchte Wochen lang nach der Ursache für Mikroruckler beim Spielen. Schuld war offenbar die RGB-Steuerung.",
       "published_utc": "2026-11-29T07:44:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2569,11 +3111,15 @@
           "url": "https://www.computerbase.de/news/grafikkarten/rgb-statt-fps-gigabyte-control-center-bringt-geforce-grafikkarten-ins-stocken.100580",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T07:44:00+00:00",
           "title": "RGB statt FPS: Gigabyte Control Center bringt GeForce-Grafikkarten ins Stocken"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T08:44:00+01:00",
+      "article_modified_raw": "2026-11-29T08:44:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c76ada5e39ff942a945175a3",
@@ -2612,12 +3158,12 @@
       "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last week, we asked you what you think of the Xiaomi 18 Pro and the 18 Pro Max. That was the second time we had asked you about these two phones – the first time was after their launch in China, the second time came after the global pricing was announced and after we had published our reviews. Xiaomi 18 Pro Max and Xiaomi 18 Pro This gives us an in",
+      "description": "People's feelings have changed quite significantly since the first time we asked about these two flagships. Last week, we asked you what you think of the...",
       "published_utc": "2026-11-29T09:04:02+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2625,11 +3171,15 @@
           "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T09:04:02+00:00",
           "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T10:04:02+01:00",
+      "article_modified_raw": "2026-11-29T10:04:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "711a3bc7c5fec077f9fdb29b",
@@ -2844,32 +3394,6 @@
       ]
     },
     {
-      "id": "ae09614d9e1ec68ca3da79a9",
-      "topic": "pc",
-      "title": "Grab this RTX 5070 for just $799",
-      "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
-      "source": "Tom’s Hardware",
-      "publisher": "Tom’s Hardware",
-      "description": "MSI's Ventus 2X RTX 5070 is just $799 at Best Buy right now, making it the cheapest such card we've seen this week.",
-      "published_utc": "2026-11-29T10:18:32+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
-          "source": "Tom’s Hardware",
-          "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-11-29T10:18:32+00:00",
-          "title": "Grab this RTX 5070 for just $799"
-        }
-      ]
-    },
-    {
       "id": "5d86dacb9ed2250e82f85286",
       "topic": "pc",
       "title": "This $1799 MSI RTX 5080 is the cheapest we've seen all week [Updated]",
@@ -2902,12 +3426,12 @@
       "url": "https://www.computerbase.de/news/gaming/gta-6-dataminer-enthuellt-grafikeinstellungen-aller-konsolen.100583",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Selbst auf der PlayStation 5 Pro stehen die Reflexionen in GTA 6 auf „Niedrig“. Vom Dataminer Tex2 ausgelesene Konfigurationsdateien verraten, welche Grafikdetails Rockstar auf den vier Konsolen herunterregelt und wofür die zusätzliche GPU-Leistung der PS5 Pro genutzt wird.",
+      "description": "Ausgelesene Grafikeinstellungen von GTA 6 zeigen, wo Rockstar auf den einzelnen Konsolen bei Grafik, KI und Physik Abstriche macht.",
       "published_utc": "2026-11-29T13:30:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2915,11 +3439,15 @@
           "url": "https://www.computerbase.de/news/gaming/gta-6-dataminer-enthuellt-grafikeinstellungen-aller-konsolen.100583",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T13:30:00+00:00",
           "title": "GTA 6: Selbst Sonys PS5 Pro ist weit von „Ultra“ entfernt"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T14:30:00+01:00",
+      "article_modified_raw": "2026-11-29T14:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "517974e6517a0bbcb3b440fb",
@@ -4192,6 +4720,1810 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T14:54:03+00:00",
           "title": "ERNIE 5.5 Flash Preview vs. MiMo-V2.6-Pro: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "9df4cb740c0014747b9e4ab2",
+      "topic": "ai",
+      "title": "BMW explains why it&#8217;s skipping CarPlay Ultra",
+      "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not...",
+      "published_utc": "2026-11-28T23:42:46+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-28T23:42:46+00:00",
+          "title": "BMW explains why it&#8217;s skipping CarPlay Ultra"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T23:42:46+00:00",
+      "article_modified_raw": "2026-11-29T01:58:22+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "9b4f4d17a6626719208c517c",
+      "topic": "pc",
+      "title": "サンコー×特撮ドラマコラボの自家製シャケパイメーカー「飢えたシャケのように Une faim de Saumon Tourte」",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160214.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "「快盗戦隊ルパンレンジャーVS警察戦隊パトレンジャー」コラボモデルの『自家製シャケパイメーカー「飢えたシャケのように Une faim de Saumon Tourte」』（型番：HMPM26SBK-CTE）がサンコーから発売された。",
+      "published_utc": "2026-11-29T02:05:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160214.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T02:05:00+00:00",
+          "title": "サンコー×特撮ドラマコラボの自家製シャケパイメーカー「飢えたシャケのように Une faim de Saumon Tourte」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T11:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8a16912c10153294e62a52c1",
+      "topic": "pc",
+      "title": "磁石でくっつく充電式伸縮LEDライト「じゃばらンタン」がサンコーから",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160210.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "蛇腹を伸ばしたり曲げたりして角度調整ができる『充電式伸縮LEDライト「じゃばらンタン」』（型番：JBRL26SWH）がサンコーから登場した。",
+      "published_utc": "2026-11-29T01:05:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160210.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T01:05:00+00:00",
+          "title": "磁石でくっつく充電式伸縮LEDライト「じゃばらンタン」がサンコーから"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T10:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3b0b0a9f78379b53ec803720",
+      "topic": "pc",
+      "title": "ロジクールのマウス「MX MASTER 4」に数量限定の特別モデルが登場、計2種類",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160231.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "ロジクール製ワイヤレスマウス「MX MASTER 4」の特別モデルが登場。「MX MASTER 4 Creator Edition（MX2400SER）」と「MX MASTER 4 Developer Edition（MX2400SEG）」が発売された。",
+      "published_utc": "2026-11-29T00:05:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160231.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T00:05:00+00:00",
+          "title": "ロジクールのマウス「MX MASTER 4」に数量限定の特別モデルが登場、計2種類"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T09:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "63017e542abced66cfeaa605",
+      "topic": "pc",
+      "title": "CORSAIRのUSBコンデンサーマイク「Voxara」が発売、カラーは2色",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160205.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "CORSAIRのUSBコンデンサーマイク「Voxara」が発売された。本体カラーはBlackとWhiteの2色展開。",
+      "published_utc": "2026-11-28T23:30:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160205.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-28T23:30:00+00:00",
+          "title": "CORSAIRのUSBコンデンサーマイク「Voxara」が発売、カラーは2色"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T08:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "f36e5e89c16deb91ff160888",
+      "topic": "pc",
+      "title": "SCUFの競技向けゲームパッド「Nemesis Pro」が発売、8Kポーリングレート対応で有線/無線の2モデル",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160202.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "CORSAIR傘下のゲームパッドブランド「SCUF」から、有線ゲームパッド「Nemesis Pro Wired」と、ワイヤレスゲームパッド「Nemesis Pro Wireless」の2製品が登場。秋葉原の一部ショップに入荷している。",
+      "published_utc": "2026-11-28T23:05:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160202.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-28T23:05:00+00:00",
+          "title": "SCUFの競技向けゲームパッド「Nemesis Pro」が発売、8Kポーリングレート対応で有線/無線の2モデル"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T08:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "09697839a0dc2866ff8e60a7",
+      "topic": "pc",
+      "title": "Atari Homebrew Awards Suspended for 2026 After AI-Coded Games Swamp the Retro Scene",
+      "url": "https://hwbusters.com/news/atari-homebrew-awards-suspended-for-2026-after-ai-coded-games-swamp-the-retro-scene",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "The Atari Homebrew Awards are suspended for 2026 after a flood of AI-coded games left the organiser no fair way to tell who wrote the code.",
+      "published_utc": "2026-11-29T13:11:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/atari-homebrew-awards-suspended-for-2026-after-ai-coded-games-swamp-the-retro-scene",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T13:11:00+00:00",
+          "title": "Atari Homebrew Awards Suspended for 2026 After AI-Coded Games Swamp the Retro Scene"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T13:11:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "9a605dc5d6725fc25cd153c4",
+      "topic": "pc",
+      "title": "ESGAMING FLOAT M360 Micro-ATX Case Floats on a Recessed Base",
+      "url": "https://hwbusters.com/news/esgaming-float-m360-micro-atx-case-recessed-base",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "The ESGAMING FLOAT M360 is a micro-ATX case with a recessed, floating PSU base, a mesh panel that feeds the GPU and six preinstalled 120mm ARGB PWM fans.",
+      "published_utc": "2026-11-29T10:59:13+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/esgaming-float-m360-micro-atx-case-recessed-base",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T10:59:13+00:00",
+          "title": "ESGAMING FLOAT M360 Micro-ATX Case Floats on a Recessed Base"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T10:59:13+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "dcfdf11ab8b3a7840844d150",
+      "topic": "pc",
+      "title": "The Protector Is a $120 LED Pin That Flashes a New Code Every Second to Prove a Video Is Really You",
+      "url": "https://hwbusters.com/news/the-protector-is-a-120-led-pin-that-flashes-a-new-code-every-second-to-prove-a-video-is-really-you",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "The Protector is a $120 deepfake pin: an ESP32-S3 LED badge that flashes a key-derived light code every second so videos of its wearer can be verified.",
+      "published_utc": "2026-11-29T10:10:14+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/the-protector-is-a-120-led-pin-that-flashes-a-new-code-every-second-to-prove-a-video-is-really-you",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T10:10:14+00:00",
+          "title": "The Protector Is a $120 LED Pin That Flashes a New Code Every Second to Prove a Video Is Really You"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T10:10:14+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "ce3816956b30d786e1de2191",
+      "topic": "pc",
+      "title": "Conductive Hair Dye Turns Strands Into Gel-Free EEG Electrodes, but So Far Only in Rats",
+      "url": "https://hwbusters.com/news/conductive-hair-dye-turns-strands-into-gel-free-eeg-electrodes-but-so-far-only-in-rats",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "Ghent and Linköping researchers built eHAIR, a conductive hair dye EEG interface that records brain signals without gel. So far it has been tested only in rats.",
+      "published_utc": "2026-11-29T07:10:24+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/conductive-hair-dye-turns-strands-into-gel-free-eeg-electrodes-but-so-far-only-in-rats",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T07:10:24+00:00",
+          "title": "Conductive Hair Dye Turns Strands Into Gel-Free EEG Electrodes, but So Far Only in Rats"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T07:10:24+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "fa66748fb414b13527dda88f",
+      "topic": "ai",
+      "title": "Chromebook・Googlebook 週間まとめ : 2026年11月23日〜29日",
+      "url": "https://helentech.jp/news-weekly-chromebook-googlebook-recap-261129-94151",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "2026 年 11 月 23 日〜 29 日の Chromebook・Googlebook 週間まとめ。ChromeOS 158・LTS 150 更新、Amazon 最安値セール、Pelion の Acer 製説やカーソル不具合の回避策など",
+      "published_utc": "2026-11-29T04:48:41+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-weekly-chromebook-googlebook-recap-261129-94151",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T04:48:41+00:00",
+          "title": "Chromebook・Googlebook 週間まとめ : 2026年11月23日〜29日"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T13:48:41+0900",
+      "article_modified_raw": "2026-11-29T13:48:43+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "4da1a92d2cbcec8c28321bc1",
+      "topic": "ai",
+      "title": "Android のコントローラーリマッピング、複数プロファイルの管理機能を開発中か。ボタン配置を保存して切り替え",
+      "url": "https://helentech.jp/news-android-gamepad-profiles-in-development-apk-94145",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "Android 17 QPR3 Beta 4 のコード解析から、コントローラーのリマッピング機能で複数プロファイルを保存・切り替えできる機能の開発が確認されました。デフォルトとグローバルに加え、任意のプロファイルを管理する設計とみられます。",
+      "published_utc": "2026-11-29T04:07:36+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-android-gamepad-profiles-in-development-apk-94145",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T04:07:36+00:00",
+          "title": "Android のコントローラーリマッピング、複数プロファイルの管理機能を開発中か。ボタン配置を保存して切り替え"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T13:07:36+0900",
+      "article_modified_raw": "2026-11-29T13:07:39+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "371e1d89bef1b5ed04b96ccb",
+      "topic": "smartphones",
+      "title": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "東京・お台場エリアで道に迷う韓国人観光客に対し、筆者が所持する「Galaxy Z Fold8」のGalaxy AI通訳アプリを活用して道案内を行った体験をレポートする。クイック設定パネルからの素早い起動や、折りたたみ構造を生かしたデュアル画面モード、Googleマップとのマルチウィンドウ連携がシームレスな対話を実現した。オフラインでも動作するオンデバイスAIの信頼性を含め、対面コミュニケーションの新たな可能性を探る。",
+      "published_utc": "2026-11-29T11:30:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T11:30:00+00:00",
+          "title": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T11:30:00Z",
+      "article_modified_raw": "2026-11-29T11:53:00Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "6aa93373b35c9722d006a041",
+      "topic": "smartphones",
+      "title": "日本人が海外に出ないのは「国の危機」　エクスペディア日本法人トップの有給改革論（1/2 ページ）",
+      "url": "https://www.itmedia.co.jp/business/articles/2611/29/news009.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "2025年の旅行収支は6兆3429億円と過去最大の黒字を更新した。その一方で、日本人の海外旅行は回復が鈍い。エクスペディアの木村奈津子代表取締役は、外の世界を知る「外国人になる経験」の喪失は日本の産業競争力や投資誘致に関わる「国の危機」だと警鐘を鳴らす。ピーク時に旅費が高騰する一斉休暇の企業体質を改め、社員の長期休暇を「人材投資」へと変える組織改革の処方箋を聞いた。",
+      "published_utc": "2026-11-29T07:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/business/articles/2611/29/news009.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T07:00:00+00:00",
+          "title": "日本人が海外に出ないのは「国の危機」　エクスペディア日本法人トップの有給改革論（1/2 ページ）"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T07:00:00Z",
+      "article_modified_raw": "2026-11-29T07:00:00Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8e510075a68edc13eb8f5ca2",
+      "topic": "smartphones",
+      "title": "「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ）",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/29/news006.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "うっかり見逃していたけれど、ちょっと気になる――そんなニュースを週末に“一気読み”する連載。今回は、11月22日週を中心に公開された主なニュースを一気にチェックしましょう！",
+      "published_utc": "2026-11-29T06:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2611/29/news006.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T06:00:00+00:00",
+          "title": "「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ）"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T06:00:00Z",
+      "article_modified_raw": "2026-11-29T06:00:00Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "f61106c8668b27855757dcce",
+      "topic": "pc",
+      "title": "Micron、DRAM需給は2027年も2028年も「2026年比で一段と厳しくなる」との見解。待てば待つほど高くなる",
+      "url": "https://www.nichepcgamer.com/archives/post-134401.html",
+      "source": "NichePCGamer",
+      "publisher": "NichePCGamer",
+      "description": "Micronは、DRAM (メモリ)の需給は2027年も2028年も厳しくなるとの見解を示しました。 米Micronの日本法人であるマイクロンメモリジャパン株式会社の野坂耕太代表取締役が、日本経済新...",
+      "published_utc": "2026-11-28T23:30:20+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.nichepcgamer.com/archives/post-134401.html",
+          "source": "NichePCGamer",
+          "publisher": "NichePCGamer",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-28T23:30:20+00:00",
+          "title": "Micron、DRAM需給は2027年も2028年も「2026年比で一段と厳しくなる」との見解。待てば待つほど高くなる"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/11/29",
+      "article_modified_raw": "2026/11/29",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "6f1fe8a14cba4468ba96ad54",
+      "topic": "pc",
+      "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs",
+      "url": "https://wccftech.com/apple-non-memory-suppliers-refusing-price-cut-demands-dram-costs",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Samsung Electro-Mechanics is reportedly refusing Apple’s demands for price cuts on multilayer ceramic capacitors (MLCCs) as the iPhone maker attempts to offset surging DRAM costs",
+      "published_utc": "2026-11-29T13:25:17+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/apple-non-memory-suppliers-refusing-price-cut-demands-dram-costs",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T13:25:17+00:00",
+          "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T13:25:17+00:00",
+      "article_modified_raw": "2026-11-29T13:25:23+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "1e275920bd4da79b98066db5",
+      "topic": "pc",
+      "title": "HP&#8217;s OmniBook X Laptop With OLED Touchscreen, Arc B390, And 32 GB RAM Goes On Sale For Just $999",
+      "url": "https://wccftech.com/hp-omnibook-x-laptop-with-oled-touchscreen-arc-b390-and-32-gb-ram-goes-on-sale-for-just-999",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Grab the HP OmniBook X 16-inch 2K OLED Laptop for $999, down from $2000, featuring Intel Core Ultra X7, 32GB RAM, and 1TB SSD at Best Buy.",
+      "published_utc": "2026-11-29T12:27:34+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/hp-omnibook-x-laptop-with-oled-touchscreen-arc-b390-and-32-gb-ram-goes-on-sale-for-just-999",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T12:27:34+00:00",
+          "title": "HP&#8217;s OmniBook X Laptop With OLED Touchscreen, Arc B390, And 32 GB RAM Goes On Sale For Just $999"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T12:27:34+00:00",
+      "article_modified_raw": "2026-11-29T12:27:40+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "d27dfe8ad081ecf734147787",
+      "topic": "pc",
+      "title": "AMD Radeon RX 7650 GRE Is Not Being Discontinued, But Board Partners Reportedly Can No Longer Place Orders For It",
+      "url": "https://wccftech.com/board-channels-refute-radeon-rx-7650-gre-discontinuation-rumors",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "AMD may halt RX 7650 GRE GPU orders but will continue supply until Q2 2027 despite a 20-50% cut in GPU supply affecting prices.",
+      "published_utc": "2026-11-29T11:52:58+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/board-channels-refute-radeon-rx-7650-gre-discontinuation-rumors",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T11:52:58+00:00",
+          "title": "AMD Radeon RX 7650 GRE Is Not Being Discontinued, But Board Partners Reportedly Can No Longer Place Orders For It"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T11:52:58+00:00",
+      "article_modified_raw": "2026-11-29T12:23:29+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "42cd944387e6507bbdd9899a",
+      "topic": "pc",
+      "title": "Samsung Capitalizes On TSMC’s Chip Capacity Crunch; Becomes Contender for Amazon Graviton 6 &amp; Google Axion 3 Server CPUs Using Its 2nm Node",
+      "url": "https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Samsung is capitalizing on TSMC’s chip capacity crunch, emerging as a contender to produce Amazon Graviton 6 and Google Axion 3 server CPUs on its 2nm node",
+      "published_utc": "2026-11-29T09:39:56+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T09:39:56+00:00",
+          "title": "Samsung Capitalizes On TSMC’s Chip Capacity Crunch; Becomes Contender for Amazon Graviton 6 &amp; Google Axion 3 Server CPUs Using Its 2nm Node"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T09:39:56+00:00",
+      "article_modified_raw": "2026-11-29T09:40:02+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "bc4af1d8789cc2af47421702",
+      "topic": "pc",
+      "title": "Windows 11 Has A Built-In Wi-Fi Drop Log That Most Users Never Open, And One Command Unlocks It To Help Troubleshoot Random Disconnects",
+      "url": "https://wccftech.com/windows-11-built-in-wi-fi-drop-log-command-troubleshoot-disconnects",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Running a command in an elevated Command Prompt unlocks a built-in three-day Wi-Fi drop log in Windows 11 to help troubleshoot random disconnects",
+      "published_utc": "2026-11-29T03:30:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/windows-11-built-in-wi-fi-drop-log-command-troubleshoot-disconnects",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T03:30:00+00:00",
+          "title": "Windows 11 Has A Built-In Wi-Fi Drop Log That Most Users Never Open, And One Command Unlocks It To Help Troubleshoot Random Disconnects"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T03:30:00+00:00",
+      "article_modified_raw": "2026-11-29T03:02:39+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "d4821d398e1effa0b29c81a7",
+      "topic": "pc",
+      "title": "Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More",
+      "url": "https://wccftech.com/silent-hill-3-gets-free-fan-made-definitive-edition-with-ray-tracing-nvidia-dlss-amd-fsr-frame-generation-and-more",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Silent Hill 3 Definitive Edition is a free fan-made PC remaster featuring DirectX 12, ray tracing, DLSS, FSR, Frame Generation, and uncapped FPS.",
+      "published_utc": "2026-11-28T21:47:50+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/silent-hill-3-gets-free-fan-made-definitive-edition-with-ray-tracing-nvidia-dlss-amd-fsr-frame-generation-and-more",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-28T21:47:50+00:00",
+          "title": "Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T21:47:50+00:00",
+      "article_modified_raw": "2026-11-28T21:47:56+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "73fe330ccb60aa735ac7f7b8",
+      "topic": "pc",
+      "title": "Themes Gallery - Fabric Community",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3RmVmowUW9MWjhlX3ROVmRDVGdmdmhNdVJiVm9yU0RpdjRteVo0emJpRmQ5SzFxNThSVXRILXJpLVBaNTdFR01ueV9RWmNNX3dPcVFsbS1hQThxNElyX2F5d3FjZFBheG03aWFjXzIyMTkwbGhJSDdveU8wWHZIenh1aXpIR1VKb21OZEJJZDdyaGx4dTJR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Fabric Community",
+      "description": "Themes Gallery Fabric Community",
+      "published_utc": "2026-11-28T18:05:38+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3RmVmowUW9MWjhlX3ROVmRDVGdmdmhNdVJiVm9yU0RpdjRteVo0emJpRmQ5SzFxNThSVXRILXJpLVBaNTdFR01ueV9RWmNNX3dPcVFsbS1hQThxNElyX2F5d3FjZFBheG03aWFjXzIyMTkwbGhJSDdveU8wWHZIenh1aXpIR1VKb21OZEJJZDdyaGx4dTJR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Fabric Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T18:05:38+00:00",
+          "title": "Themes Gallery - Fabric Community"
+        }
+      ]
+    },
+    {
+      "id": "80908b5cbf495e6475fe20b7",
+      "topic": "pc",
+      "title": "Request to Open a Microsoft 365 Education Support Ticket for Tenant Recovery - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWRYbFY4NlU5Y1Z3MnFtNW5nbTg3bGY1dklCcDA1aWljRzYxTjlmaThZaVNuMDlCWEdHQXlJLUNjWFVCYXN5R1c5U1ZMRWM5MVloUzlWSGczRFpkVC1xelp2SnhpQXpaVWZrNC03ZmVLR1BCT1BOOVczQUt0Q2ZBYmxVNVJqdHNkU2dSMGYwUlNLTnBDc05fcHR0MVRMekVVclp1eWc3eEJ4NE41YXc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Request to Open a Microsoft 365 Education Support Ticket for Tenant Recovery Microsoft Learn",
+      "published_utc": "2026-11-29T06:13:08+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWRYbFY4NlU5Y1Z3MnFtNW5nbTg3bGY1dklCcDA1aWljRzYxTjlmaThZaVNuMDlCWEdHQXlJLUNjWFVCYXN5R1c5U1ZMRWM5MVloUzlWSGczRFpkVC1xelp2SnhpQXpaVWZrNC03ZmVLR1BCT1BOOVczQUt0Q2ZBYmxVNVJqdHNkU2dSMGYwUlNLTnBDc05fcHR0MVRMekVVclp1eWc3eEJ4NE41YXc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:13:08+00:00",
+          "title": "Request to Open a Microsoft 365 Education Support Ticket for Tenant Recovery - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "07a84aa82d1d65f46b5b5414",
+      "topic": "pc",
+      "title": "Testing date changes - Microsoft Developer",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kWVJ0algtaUhaV0tSaUs0TEl1X3VnTmVxek85S2YxVHlNVm9mS2pFb0YwS0JVTmQ1OGlJd3R2bV9wSUF1R0J0TTR1bmZJNFZhNkZTTWdpVll6VmJ3SVU5ckhCYUt3ZjM5OWVN?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Developer",
+      "description": "Testing date changes Microsoft Developer",
+      "published_utc": "2026-11-29T02:08:12+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kWVJ0algtaUhaV0tSaUs0TEl1X3VnTmVxek85S2YxVHlNVm9mS2pFb0YwS0JVTmQ1OGlJd3R2bV9wSUF1R0J0TTR1bmZJNFZhNkZTTWdpVll6VmJ3SVU5ckhCYUt3ZjM5OWVN?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Developer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T02:08:12+00:00",
+          "title": "Testing date changes - Microsoft Developer"
+        }
+      ]
+    },
+    {
+      "id": "b927fa0d7fb7c2a270fccf4a",
+      "topic": "pc",
+      "title": "Shut it OFF! - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUlXV2Z1TzhUU0p5UGJ0UWgwR05SVTZDdzh5RjJvNy0tZURSNjhZc2NFcFJFZ0xrLWdhNkdNeUlrV2xieU1YNEloY3p2bU5xdVJTVVdRdnYxUWl3MmROXy1qVkhXdFplbW02dW1ta1hkTG9Yd2g0UWV5WHc1VktFVTVqQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Shut it OFF! Microsoft Community Hub",
+      "published_utc": "2026-11-29T05:06:40+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUlXV2Z1TzhUU0p5UGJ0UWgwR05SVTZDdzh5RjJvNy0tZURSNjhZc2NFcFJFZ0xrLWdhNkdNeUlrV2xieU1YNEloY3p2bU5xdVJTVVdRdnYxUWl3MmROXy1qVkhXdFplbW02dW1ta1hkTG9Yd2g0UWV5WHc1VktFVTVqQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:06:40+00:00",
+          "title": "Shut it OFF! - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "cbc69cb510cc06432663bc58",
+      "topic": "pc",
+      "title": "minecraft hack - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aa0VNVWhoaDYybXA5NTBneGZlRWJzZnpTSHY4OVUwRF9tM1BGdTM3Yjc2RzRRc2IxZ0YzUUowaFJpN0NQVk9ySUNWMmpOYXhlb09MaUppcG05QWgtLVlNNzdvVnA2VDJDeDJFV1JMVFh1ZE5oUEZ2NHJTMTNBYjA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "minecraft hack Microsoft Learn",
+      "published_utc": "2026-11-29T10:13:35+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aa0VNVWhoaDYybXA5NTBneGZlRWJzZnpTSHY4OVUwRF9tM1BGdTM3Yjc2RzRRc2IxZ0YzUUowaFJpN0NQVk9ySUNWMmpOYXhlb09MaUppcG05QWgtLVlNNzdvVnA2VDJDeDJFV1JMVFh1ZE5oUEZ2NHJTMTNBYjA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:13:35+00:00",
+          "title": "minecraft hack - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "cd2e72e6db545c98840d0bb0",
+      "topic": "pc",
+      "title": "Personal One Drive Account - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXRaTExvWXJ5c0dJLUk2c0YwRUNXNEtmWWF6Sy1UVjdwYTJwa3Y1WlNiYnZRRjl2b0RtSXA5MXpmVTMybWFvZi1KeDdfT1Z6RFFtNzJaQWVzSnpWR2FGWHBaamRRUkczYXlRSU53bDlhUHBfcmlUMVhPemdLcFlXUFZ3MHNEYmNKd3ZZTmFtMA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Personal One Drive Account Microsoft Learn",
+      "published_utc": "2026-11-29T13:43:16+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXRaTExvWXJ5c0dJLUk2c0YwRUNXNEtmWWF6Sy1UVjdwYTJwa3Y1WlNiYnZRRjl2b0RtSXA5MXpmVTMybWFvZi1KeDdfT1Z6RFFtNzJaQWVzSnpWR2FGWHBaamRRUkczYXlRSU53bDlhUHBfcmlUMVhPemdLcFlXUFZ3MHNEYmNKd3ZZTmFtMA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:43:16+00:00",
+          "title": "Personal One Drive Account - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "59b3f5772f76a7299d6908a4",
+      "topic": "pc",
+      "title": "copy and paste stopped working in google docs - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGpaa0JGbi1QVVVFX1BoYXJDbUhFSG5HVDVKVk1iVnhtZ3pfZXJEQl9EZ1FhLVNpTG13WmRodFdMeVh3Mzh4M3dGSUhvaWlUb2xhY20xRTR5S0JNbWxPOHY0cTM2X2QwNHBicEFlUUNkMElhMVJ2RGhqZ3BWd01kTFF1Vlp1T1NLRTVXYm1FV0ZzTXU0WF9mOEdNQzBjLW1iQUtrR3pnZTk?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "copy and paste stopped working in google docs Microsoft Learn",
+      "published_utc": "2026-11-29T10:29:33+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGpaa0JGbi1QVVVFX1BoYXJDbUhFSG5HVDVKVk1iVnhtZ3pfZXJEQl9EZ1FhLVNpTG13WmRodFdMeVh3Mzh4M3dGSUhvaWlUb2xhY20xRTR5S0JNbWxPOHY0cTM2X2QwNHBicEFlUUNkMElhMVJ2RGhqZ3BWd01kTFF1Vlp1T1NLRTVXYm1FV0ZzTXU0WF9mOEdNQzBjLW1iQUtrR3pnZTk?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:29:33+00:00",
+          "title": "copy and paste stopped working in google docs - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "22fd104b60a5ca72e0ea507e",
+      "topic": "pc",
+      "title": "While playing Solitaire, Your app keeps freezing. - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVlla2hyZkVaX3F3VlNFaWJkZ3A3XzVTNVVRdE0yYTRETER6cEQyRWxDSzktMmF6YmlfWHoxdzlhMjkwcER0RzZWZlNIV2dsN3RfSkd3NVFvbkp2NFRRcDBHU05KOElHVElGd3E1bFJYLTA5bjRVdDlEMjRISFBydF9uZzM3NWZQNU45cEdCaEkxYm96LWM4dnJHVlF0TEd1b0ZiT2ZZbGtlX28?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "While playing Solitaire, Your app keeps freezing. Microsoft Learn",
+      "published_utc": "2026-11-29T14:14:37+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVlla2hyZkVaX3F3VlNFaWJkZ3A3XzVTNVVRdE0yYTRETER6cEQyRWxDSzktMmF6YmlfWHoxdzlhMjkwcER0RzZWZlNIV2dsN3RfSkd3NVFvbkp2NFRRcDBHU05KOElHVElGd3E1bFJYLTA5bjRVdDlEMjRISFBydF9uZzM3NWZQNU45cEdCaEkxYm96LWM4dnJHVlF0TEd1b0ZiT2ZZbGtlX28?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T14:14:37+00:00",
+          "title": "While playing Solitaire, Your app keeps freezing. - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "a819027c1b766ddf13ab45ed",
+      "topic": "pc",
+      "title": "FW Browser Extension Backup - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tTkM1LUZ1MXgwQ3RUR29ZRl9Odk96aHo3NzQ2MXpidjBIc2dMYnE0bXV0Sm9NQUZrU013bnZvSWQ1Zlhzc3k0dFN1TXdhZG81UWdQQ2E0TnNGaTYzS1dVWEpzQV9Xak1nVmlCYUpB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "FW Browser Extension Backup Microsoft Store",
+      "published_utc": "2026-11-29T10:16:57+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tTkM1LUZ1MXgwQ3RUR29ZRl9Odk96aHo3NzQ2MXpidjBIc2dMYnE0bXV0Sm9NQUZrU013bnZvSWQ1Zlhzc3k0dFN1TXdhZG81UWdQQ2E0TnNGaTYzS1dVWEpzQV9Xak1nVmlCYUpB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:16:57+00:00",
+          "title": "FW Browser Extension Backup - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "987b3d8bea4d40611ddb1930",
+      "topic": "pc",
+      "title": "Context menu in Windows 10 - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJXbHNhVXotSEk0NnB3QzFFR0cza3pVcm1MN2lIM1VrdnBhajBuZ29YQ1c0eWU3WFl3Qm82dUdRZ1pnYThsQU5kcFVIRzBuSlFRWXlRR3JCaGtybHdOSFpzZ3ctR0UwMnlxdzNxVXgwRnRhMjNpTmNqMmNGZGpnWWp4V2k0OE95UlA1QVpkUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Context menu in Windows 10 Microsoft Learn",
+      "published_utc": "2026-11-29T10:13:35+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJXbHNhVXotSEk0NnB3QzFFR0cza3pVcm1MN2lIM1VrdnBhajBuZ29YQ1c0eWU3WFl3Qm82dUdRZ1pnYThsQU5kcFVIRzBuSlFRWXlRR3JCaGtybHdOSFpzZ3ctR0UwMnlxdzNxVXgwRnRhMjNpTmNqMmNGZGpnWWp4V2k0OE95UlA1QVpkUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:13:35+00:00",
+          "title": "Context menu in Windows 10 - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "00fba67e2af23030b878d42a",
+      "topic": "pc",
+      "title": "Why can't MSN have thumbs down like thumbs up? - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1Y3cE9XcF9tbTYxeG5rbHVMLU9xZ2lQU2poY2lLb0xjY2txc0xoQ0w4Ry1KU1pIOTRpQkwyV0VjQ0NCbGNJSVJYV0NvZEl5a3BDQWplVDdFbklhajZoOHJOZ3pSN2NhTTY0ekJYZlE1VHUzbUhmZ2NOcHFwc0c4S0ZyaHNIdVJiRTRlZVBqSXpSdTFGUmZodGptajdpenRNZF82YjlNMA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Why can't MSN have thumbs down like thumbs up? Microsoft Learn",
+      "published_utc": "2026-11-29T05:14:03+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1Y3cE9XcF9tbTYxeG5rbHVMLU9xZ2lQU2poY2lLb0xjY2txc0xoQ0w4Ry1KU1pIOTRpQkwyV0VjQ0NCbGNJSVJYV0NvZEl5a3BDQWplVDdFbklhajZoOHJOZ3pSN2NhTTY0ekJYZlE1VHUzbUhmZ2NOcHFwc0c4S0ZyaHNIdVJiRTRlZVBqSXpSdTFGUmZodGptajdpenRNZF82YjlNMA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:14:03+00:00",
+          "title": "Why can't MSN have thumbs down like thumbs up? - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "7956ac6dbf10f5a00d60aec7",
+      "topic": "pc",
+      "title": "Windows 11, version 26H2 Failed to install - 0x800704c7 - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmpGNXJiQVd3R01HOVFTZzVEWjgzbXp1bGRBQkRidWVESTdFLVhuU3Z4amNodW93WjNwV3dzY1I2eVBjSmVhakk4MzVYYS1LLS05aW42NXpqVkRtLXl4WlhGTGc1cVJBR3lpdHFUb1FydW1xdXZET08yVElXdFpGRkllOW9uQ2sxNWY4ZnhKXy1MN3RGQ3dwb0IzbEtHQlZOMkRJaEdsNzFBZ0VFMlBj?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Windows 11, version 26H2 Failed to install - 0x800704c7 Microsoft Learn",
+      "published_utc": "2026-11-29T10:13:35+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmpGNXJiQVd3R01HOVFTZzVEWjgzbXp1bGRBQkRidWVESTdFLVhuU3Z4amNodW93WjNwV3dzY1I2eVBjSmVhakk4MzVYYS1LLS05aW42NXpqVkRtLXl4WlhGTGc1cVJBR3lpdHFUb1FydW1xdXZET08yVElXdFpGRkllOW9uQ2sxNWY4ZnhKXy1MN3RGQ3dwb0IzbEtHQlZOMkRJaEdsNzFBZ0VFMlBj?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:13:35+00:00",
+          "title": "Windows 11, version 26H2 Failed to install - 0x800704c7 - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "337c353c1160f7b240b22865",
+      "topic": "pc",
+      "title": "Chrome freezes when triggering Windows Hello PIN prompt for password autofill; Microsoft Autofill extension keeps increasing memory usage - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkE2Vkh6RWJmMmJZWG1jN1RBWjU4QzJidFpTYVpyYUxrbFlsUHZZTHczT09JSmdiRHF3aDBsZWNXRXJxLURWR21LRzZjT2lYeENZMGh2aF8tRk1QZlVxaEl3NW1jN29RY010ODJGNGsyRzc0QmcxLWVsd2JVTGJRZzByYTRRZHRMX29FUDFOaUxmeFJMbGZ3NEhRTl9zcmRrTmNsSExoRS1YTnpMY3NZ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Chrome freezes when triggering Windows Hello PIN prompt for password autofill; Microsoft Autofill extension keeps increasing memory usage Microsoft Learn",
+      "published_utc": "2026-11-29T13:14:48+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkE2Vkh6RWJmMmJZWG1jN1RBWjU4QzJidFpTYVpyYUxrbFlsUHZZTHczT09JSmdiRHF3aDBsZWNXRXJxLURWR21LRzZjT2lYeENZMGh2aF8tRk1QZlVxaEl3NW1jN29RY010ODJGNGsyRzc0QmcxLWVsd2JVTGJRZzByYTRRZHRMX29FUDFOaUxmeFJMbGZ3NEhRTl9zcmRrTmNsSExoRS1YTnpMY3NZ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:14:48+00:00",
+          "title": "Chrome freezes when triggering Windows Hello PIN prompt for password autofill; Microsoft Autofill extension keeps increasing memory usage - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "7576a75aaf3a3cbcee9d9078",
+      "topic": "pc",
+      "title": "SOLVED: Excel for Mac crashes when opening Excel Find / Replace – macOS scrollbar setting is the cause! - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUlyMWdiV1RrU0hCSlN5WktTdzd6NmhPLVh6bm5MR2JSWFVTbk40NThYNmxkLUdrdzhUUGZoNS1rVnFuSUNGTTlOWnh6Z2tJYWxreXc5SnBVTF9nck9OUkZ6M3FBTDctRG9VSmVMdkVtelZGVnhRaEdmNzR0alZMYWZJeUh3M1JGUWtvMWMzZDA2NU5DWmpQN2pxRk9ncHVVeEVQLThLNGNvMGRPX21R?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "SOLVED: Excel for Mac crashes when opening Excel Find / Replace – macOS scrollbar setting is the cause! Microsoft Learn",
+      "published_utc": "2026-11-29T11:11:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUlyMWdiV1RrU0hCSlN5WktTdzd6NmhPLVh6bm5MR2JSWFVTbk40NThYNmxkLUdrdzhUUGZoNS1rVnFuSUNGTTlOWnh6Z2tJYWxreXc5SnBVTF9nck9OUkZ6M3FBTDctRG9VSmVMdkVtelZGVnhRaEdmNzR0alZMYWZJeUh3M1JGUWtvMWMzZDA2NU5DWmpQN2pxRk9ncHVVeEVQLThLNGNvMGRPX21R?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T11:11:52+00:00",
+          "title": "SOLVED: Excel for Mac crashes when opening Excel Find / Replace – macOS scrollbar setting is the cause! - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "26974cd55c5a399141c95c84",
+      "topic": "pc",
+      "title": "Subscripton Personal plan - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWRwLUEzUlUtdUxfeDNIOXZCVWY5SzJKbENoRkx4eWlkcVF3eUI5OVhlaldWaVNNT3FoT0RVVVRhRU4ydWFodlBna05Da0d4ZEQ2anljaTY0RXp4WWdRQWRpYXY2WHV2aFp2TWJ2bVJaWnhoVkxSTXc3VVNaS0lkeFctYm5Xb3IyRzhvZlZ3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Subscripton Personal plan Microsoft Learn",
+      "published_utc": "2026-11-29T11:11:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWRwLUEzUlUtdUxfeDNIOXZCVWY5SzJKbENoRkx4eWlkcVF3eUI5OVhlaldWaVNNT3FoT0RVVVRhRU4ydWFodlBna05Da0d4ZEQ2anljaTY0RXp4WWdRQWRpYXY2WHV2aFp2TWJ2bVJaWnhoVkxSTXc3VVNaS0lkeFctYm5Xb3IyRzhvZlZ3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T11:11:52+00:00",
+          "title": "Subscripton Personal plan - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "10502465772df91c44db9b77",
+      "topic": "pc",
+      "title": "600 random images appeared in my OneDrive photo gallery - What should I do? - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUdURHljR1d4OXNWQVpMVXJOWTdvUTJFU2pOV0lBUWdKR2RhUHpITUJPdC1jcE56TjN5b2w4d1hJS3dtLVZVTXEzdmlRTUZKMUxEX3hXcG1yTmhwdDlFQjJ0YzhOZ2VURlFzSHN2em5CLWV6Tnl3SUpWZExGSHdHMGlUYTJpNU9JOE5aWENlN0dvRzBTSXp1dUhtS2VyUWY0amgzbHVtNmVRbVRBM3R3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "600 random images appeared in my OneDrive photo gallery - What should I do? Microsoft Learn",
+      "published_utc": "2026-11-29T14:14:37+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUdURHljR1d4OXNWQVpMVXJOWTdvUTJFU2pOV0lBUWdKR2RhUHpITUJPdC1jcE56TjN5b2w4d1hJS3dtLVZVTXEzdmlRTUZKMUxEX3hXcG1yTmhwdDlFQjJ0YzhOZ2VURlFzSHN2em5CLWV6Tnl3SUpWZExGSHdHMGlUYTJpNU9JOE5aWENlN0dvRzBTSXp1dUhtS2VyUWY0amgzbHVtNmVRbVRBM3R3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T14:14:37+00:00",
+          "title": "600 random images appeared in my OneDrive photo gallery - What should I do? - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "34ec75652c502be8c8edd1d5",
+      "topic": "pc",
+      "title": "word , excel and powerpoint and all services are not working - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjloME5OX2l3TmpaUXhQVi1KU2R5a2hxNkdPX05lVVJaZXR1VGNJVEJSZHo4XzdqOU1FNVV2ZVJPTFhmTF9RbGU5cVo3VGpxS1dYa0lRYjI5RnVLV25VcmxSMWJYT01iTUpUMl96RFJ3NkJOb1RQYzhvZ0xabjlEZzBBcXRMUGl6dE9WZ0dtdGZGY2R2RURuVVo4TWJLbWE3MDl0V1VjbVViWjUyLWk0?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "word , excel and powerpoint and all services are not working Microsoft Learn",
+      "published_utc": "2026-11-29T13:14:48+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjloME5OX2l3TmpaUXhQVi1KU2R5a2hxNkdPX05lVVJaZXR1VGNJVEJSZHo4XzdqOU1FNVV2ZVJPTFhmTF9RbGU5cVo3VGpxS1dYa0lRYjI5RnVLV25VcmxSMWJYT01iTUpUMl96RFJ3NkJOb1RQYzhvZ0xabjlEZzBBcXRMUGl6dE9WZ0dtdGZGY2R2RURuVVo4TWJLbWE3MDl0V1VjbVViWjUyLWk0?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:14:48+00:00",
+          "title": "word , excel and powerpoint and all services are not working - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "c290850cb3fdf016e45683b8",
+      "topic": "pc",
+      "title": "Excel Stocks: Warsaw Stock Exchange (XWAR) data frozen for over 2 weeks – no response from Microsoft - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0U5cERiaDl6WDZMNnBnNHN5bFZBRWEyY0wwZUlVNXRjTEh5YmZjSzlyUUpMUjEwLUg5bUhqSmlzWTd5bGJkWHlselBhTHR0M2dOdkRiLVo5cHR0TkJ0VU5JeEZveVlibXVUYkRNX2FBc0RNczlLbmdtU1pBMFlTd0xNZEI0SE10bnozM3hiS0ZaZ3VpbGl1TzlBNVFfUUE2X3BuTGRwVW9mcWZySHVR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Excel Stocks: Warsaw Stock Exchange (XWAR) data frozen for over 2 weeks – no response from Microsoft Microsoft Learn",
+      "published_utc": "2026-11-29T11:11:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0U5cERiaDl6WDZMNnBnNHN5bFZBRWEyY0wwZUlVNXRjTEh5YmZjSzlyUUpMUjEwLUg5bUhqSmlzWTd5bGJkWHlselBhTHR0M2dOdkRiLVo5cHR0TkJ0VU5JeEZveVlibXVUYkRNX2FBc0RNczlLbmdtU1pBMFlTd0xNZEI0SE10bnozM3hiS0ZaZ3VpbGl1TzlBNVFfUUE2X3BuTGRwVW9mcWZySHVR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T11:11:52+00:00",
+          "title": "Excel Stocks: Warsaw Stock Exchange (XWAR) data frozen for over 2 weeks – no response from Microsoft - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "6781201fc8505f64132c801d",
+      "topic": "pc",
+      "title": "Microsoft Store - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycTBkNVdHMmlwSDVHT1FNdW0zMjFBdy0yZDIyZmk3YmNXQVdJbFB6U1huaHYyNUFKQW5aTFZkLXFVMU9XaUVqZE8zQ2k5WG44WlpwVVgxSkpvYUE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Microsoft Store Microsoft",
+      "published_utc": "2026-11-29T07:59:20+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycTBkNVdHMmlwSDVHT1FNdW0zMjFBdy0yZDIyZmk3YmNXQVdJbFB6U1huaHYyNUFKQW5aTFZkLXFVMU9XaUVqZE8zQ2k5WG44WlpwVVgxSkpvYUE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T07:59:20+00:00",
+          "title": "Microsoft Store - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "4510224f49cd30f76abda412",
+      "topic": "pc",
+      "title": "Future Visions - Microsoft - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eG1sbEVJUjJBLUkwMzV3OWdCVDRRSGwzdHgwWDhxUGRUaHdTZC1UdzA2aHBLdjVXR1BKa1IwWkxhZ0E4Nm5IMUVmbw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Future Visions - Microsoft Microsoft",
+      "published_utc": "2026-11-29T12:24:30+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eG1sbEVJUjJBLUkwMzV3OWdCVDRRSGwzdHgwWDhxUGRUaHdTZC1UdzA2aHBLdjVXR1BKa1IwWkxhZ0E4Nm5IMUVmbw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T12:24:30+00:00",
+          "title": "Future Visions - Microsoft - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "68f60309d0c5d84e1378bb70",
+      "topic": "pc",
+      "title": "NVIDIA GeForce - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQU9PTmdrZmUtYWNIU2lyN2ZiTDR6bEtNNzRfb2RTTnlpQlhrV0tLUm96b3BRZE1ma21YczdjTXlBRFEzckhkOVoxYVJuU2E3SlBUdWhlbzBrdzB3b3Vha19DUW92cVRKbG8zcGJ1YXlqYVVaS2VraHRWM1gwWHVpYzl2OGZGRE5nT3gwS1Nvemw1ZmxrOEtSM01Nc09yVUk3eEtzLUt3dmdzT2JJaS1OY3NJVHktOGFrMElN?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA GeForce NVIDIA",
+      "published_utc": "2026-11-29T03:08:50+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQU9PTmdrZmUtYWNIU2lyN2ZiTDR6bEtNNzRfb2RTTnlpQlhrV0tLUm96b3BRZE1ma21YczdjTXlBRFEzckhkOVoxYVJuU2E3SlBUdWhlbzBrdzB3b3Vha19DUW92cVRKbG8zcGJ1YXlqYVVaS2VraHRWM1gwWHVpYzl2OGZGRE5nT3gwS1Nvemw1ZmxrOEtSM01Nc09yVUk3eEtzLUt3dmdzT2JJaS1OY3NJVHktOGFrMElN?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T03:08:50+00:00",
+          "title": "NVIDIA GeForce - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "7a970b51facf8f3067527a44",
+      "topic": "pc",
+      "title": "Software Engineering Intern | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2RVNm1pSW9VZTd0d1FtaE1TNjBIS2R3cklwb1BsYjN2NE9WU1RLZ3U1TXp6cWhBUE1IbHhWb3FPRGJfOHdxNjdCdktKelFCZzRNeERYT184ei1DWE8xMTNyZFpQUzctMmlQTG5nZFhuOHAzSk1KaFJqWEVhYUs0RUhjTWd4WU84WFM1N05jM0pjOTBIemNQWEFONVIzeXdDdzZEeERtWHBlMllWQUxSaW41TjgxSERIazZFaGh5MllfREk2WHhNUURkdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Software Engineering Intern | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-11-29T13:44:20+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2RVNm1pSW9VZTd0d1FtaE1TNjBIS2R3cklwb1BsYjN2NE9WU1RLZ3U1TXp6cWhBUE1IbHhWb3FPRGJfOHdxNjdCdktKelFCZzRNeERYT184ei1DWE8xMTNyZFpQUzctMmlQTG5nZFhuOHAzSk1KaFJqWEVhYUs0RUhjTWd4WU84WFM1N05jM0pjOTBIemNQWEFONVIzeXdDdzZEeERtWHBlMllWQUxSaW41TjgxSERIazZFaGh5MllfREk2WHhNUURkdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:44:20+00:00",
+          "title": "Software Engineering Intern | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "3d520bb37ddcf0719ef0769e",
+      "topic": "pc",
+      "title": "Entity Extraction - NVIDIA Build - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UQlk2TWNtRDhMc2VoU0Nyb3VNdDJMeEJsWmVISHFRaVRRN3M5NjZaeWw3MjRLb2NZbFBwNkVTNEhxNTRwandCZVZTNk1Vb0d5cE11UXRNbHliZXVoVzdwMEc4STctQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Entity Extraction - NVIDIA Build NVIDIA",
+      "published_utc": "2026-11-28T18:10:25+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UQlk2TWNtRDhMc2VoU0Nyb3VNdDJMeEJsWmVISHFRaVRRN3M5NjZaeWw3MjRLb2NZbFBwNkVTNEhxNTRwandCZVZTNk1Vb0d5cE11UXRNbHliZXVoVzdwMEc4STctQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T18:10:25+00:00",
+          "title": "Entity Extraction - NVIDIA Build - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "db80033df4c5c3a9091d13bd",
+      "topic": "pc",
+      "title": "Topic: NVIDIA App 11.0.9.585 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0xWZkZqY0dlMEp2SkV5NUpicW04UXliSTlzZ19LQ1F3NzQ1OWxIVjdmbWgxWEJtLWtfNC1ZRVFNQk9WS01BbXdhODd1bkJVSFZYWW9abVRsVi16TWpzMWlFLTdvc0taSlhpZFVFSHJKYmpLWnNTM0oyWnNibnpGWW9jTnBVRTlZRGpNQWVDNF9lRDQyaDlqYjVJUHhuWlVMbG5lckM2Wmg0LWxRWk5VUE9ONlBNYk9h?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Topic: NVIDIA App 11.0.9.585 NVIDIA",
+      "published_utc": "2026-11-29T03:25:06+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0xWZkZqY0dlMEp2SkV5NUpicW04UXliSTlzZ19LQ1F3NzQ1OWxIVjdmbWgxWEJtLWtfNC1ZRVFNQk9WS01BbXdhODd1bkJVSFZYWW9abVRsVi16TWpzMWlFLTdvc0taSlhpZFVFSHJKYmpLWnNTM0oyWnNibnpGWW9jTnBVRTlZRGpNQWVDNF9lRDQyaDlqYjVJUHhuWlVMbG5lckM2Wmg0LWxRWk5VUE9ONlBNYk9h?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T03:25:06+00:00",
+          "title": "Topic: NVIDIA App 11.0.9.585 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "b20642b3bf1a529421a177aa",
+      "topic": "pc",
+      "title": "Topic: GeForce NOW on Linux - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0pEMG9zREpBQUV0a2dIMWtrdnhMZENtTDRSMnRjWll1cHBXVDlSWjVsYXVGOGdLdWdsT0c5SUdwbjlNcFViSW9BdURSMHRyWnF3LW14djVyMExmaENPVUVmbDJtX2ExNms1a2VUcFAzTHU1bzgzNlJmV3ZZN2szT01CUHU1N0V1NllnQlBEd2FQRUVkOV9OSXd3R1A0TDItX2VyTHgxVXkxeVNabUtkODBiVTN5a2JNWVFycUl1dw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Topic: GeForce NOW on Linux NVIDIA",
+      "published_utc": "2026-11-29T05:13:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0pEMG9zREpBQUV0a2dIMWtrdnhMZENtTDRSMnRjWll1cHBXVDlSWjVsYXVGOGdLdWdsT0c5SUdwbjlNcFViSW9BdURSMHRyWnF3LW14djVyMExmaENPVUVmbDJtX2ExNms1a2VUcFAzTHU1bzgzNlJmV3ZZN2szT01CUHU1N0V1NllnQlBEd2FQRUVkOV9OSXd3R1A0TDItX2VyTHgxVXkxeVNabUtkODBiVTN5a2JNWVFycUl1dw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:13:52+00:00",
+          "title": "Topic: GeForce NOW on Linux - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "9d9318e5ff5a1e2c56be5142",
+      "topic": "pc",
+      "title": "Serious Complaint: Suspected SSD Deg - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMGl2Z2Zka1FydEpXNXRZS0lORE1YNEthdllIMk1RX1FicUJESVJkc0lMOGI1ZktZd1JudDlZdVN5UkR4RGhHb0F6SkFsR2x6MHJBN2NrcG0wZFZNOE5sNkRvcnBxRmN6bnpzR25iWXNGSDBWVUpQNW84RVBNWW51c1I5UHpkWjZHNzM5Ri1Tc1JGTWJyTnAzQmhhRHdENFZNdDI5V29DN2NtRVU0RFU1bk1XUWM3LVpQZ1dsaGdsdVJ2UQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Serious Complaint: Suspected SSD Deg NVIDIA",
+      "published_utc": "2026-11-29T12:48:57+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMGl2Z2Zka1FydEpXNXRZS0lORE1YNEthdllIMk1RX1FicUJESVJkc0lMOGI1ZktZd1JudDlZdVN5UkR4RGhHb0F6SkFsR2x6MHJBN2NrcG0wZFZNOE5sNkRvcnBxRmN6bnpzR25iWXNGSDBWVUpQNW84RVBNWW51c1I5UHpkWjZHNzM5Ri1Tc1JGTWJyTnAzQmhhRHdENFZNdDI5V29DN2NtRVU0RFU1bk1XUWM3LVpQZ1dsaGdsdVJ2UQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T12:48:57+00:00",
+          "title": "Serious Complaint: Suspected SSD Deg - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "b73e745c5f8163f78bec9e53",
+      "topic": "pc",
+      "title": "Jetson Orin does not detect DisplayPort dummy plug; AnyDesk shows NVIDIA logo - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzhoMEROX2pvV01fTVRuRENkcmUteUFhTEl2aURLVTQ5ZFRPS1N4Qzg0V1ZSWGxqQmpmMWkxb2UwM25pMTc5WHQ4OTdIVElhT2ZqRzQtT3NJSGxjMjJIV2lIMlRMX29EUHBTd05wWTBOOHllY1N6aUZ6b2gtcHlwb2RYU1dtR1M5Y1ZGTXNjdU9wcnpZVDhKV2J4c1lqdFNxMWt6emd1RDkyTF93aEU5Zl9mMGJZV1RkVXlaWk93?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Jetson Orin does not detect DisplayPort dummy plug; AnyDesk shows NVIDIA logo NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T09:10:33+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzhoMEROX2pvV01fTVRuRENkcmUteUFhTEl2aURLVTQ5ZFRPS1N4Qzg0V1ZSWGxqQmpmMWkxb2UwM25pMTc5WHQ4OTdIVElhT2ZqRzQtT3NJSGxjMjJIV2lIMlRMX29EUHBTd05wWTBOOHllY1N6aUZ6b2gtcHlwb2RYU1dtR1M5Y1ZGTXNjdU9wcnpZVDhKV2J4c1lqdFNxMWt6emd1RDkyTF93aEU5Zl9mMGJZV1RkVXlaWk93?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T09:10:33+00:00",
+          "title": "Jetson Orin does not detect DisplayPort dummy plug; AnyDesk shows NVIDIA logo - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "dd7b12201446794d1094f5b4",
+      "topic": "pc",
+      "title": "Fedora Silverblue on the ASUS ProArt P14 (H7407BA) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaldzcTVhNi0zVnNZaDFLS1RwaFdxeXNTTTd6TUhELUFpbUk1VVpXQmhrc1FNT24zTlFYeHZNZEhULUw5aUFLeWgwVXZnSVk1SmNvOFhqTGotb2xwMUtMbThUNXhqUXQxQ3djUmVoMklhc01WdkhsdFJrbFFJNktoUnR5YmJwNm04ZjlSQ2YtN0doX3YycWxHYw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Fedora Silverblue on the ASUS ProArt P14 (H7407BA) NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T00:47:27+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaldzcTVhNi0zVnNZaDFLS1RwaFdxeXNTTTd6TUhELUFpbUk1VVpXQmhrc1FNT24zTlFYeHZNZEhULUw5aUFLeWgwVXZnSVk1SmNvOFhqTGotb2xwMUtMbThUNXhqUXQxQ3djUmVoMklhc01WdkhsdFJrbFFJNktoUnR5YmJwNm04ZjlSQ2YtN0doX3YycWxHYw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:47:27+00:00",
+          "title": "Fedora Silverblue on the ASUS ProArt P14 (H7407BA) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "771ead01b1a03ca83c02dc13",
+      "topic": "pc",
+      "title": "Support Matrix - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iYzcwcVJlajY4OUtITDIwLWt3YzJhSmJTQnY2Rkk3dWR0MTMzMEl2RVRHazBkTV9DNjVSWF9YZlZNMzhMT0pnUnNLbDBHMHBiOVRfRHFCRGM3T25US0lKaGU0Y19HM3BVRlpPNE5sOHlsaHI2c200?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Support Matrix NVIDIA Docs",
+      "published_utc": "2026-11-28T23:41:48+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iYzcwcVJlajY4OUtITDIwLWt3YzJhSmJTQnY2Rkk3dWR0MTMzMEl2RVRHazBkTV9DNjVSWF9YZlZNMzhMT0pnUnNLbDBHMHBiOVRfRHFCRGM3T25US0lKaGU0Y19HM3BVRlpPNE5sOHlsaHI2c200?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T23:41:48+00:00",
+          "title": "Support Matrix - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "ef49269c35c0b40142a3b3b2",
+      "topic": "pc",
+      "title": "Delta Force down for \"compatibility issues since the afternoon of November 27th - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORE1CSkdyZURBRFNxT3Q2a09aQWJnR0V3cDN5UVpvOXIwbGdwb2FWT3hPQjNzMzJlekV1b2ZIR0dHYTE2M1pSODIxbzBKdGxRSDBTMlE1MWsxZEgtcVBxNHpyZFZNOUlFLWdxN1FKNnUzWlBSeG43eEJnYnhjQ1RNZ1ZWZllLdTgyQ1oyUVE5OGNqR3VsTDh0ZEJrdGNQMU11dFNmMGlJWlgyYTVUQm1lRlU4dDhsU1hIWWdEeXktVQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Delta Force down for \"compatibility issues since the afternoon of November 27th NVIDIA",
+      "published_utc": "2026-11-29T05:13:53+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORE1CSkdyZURBRFNxT3Q2a09aQWJnR0V3cDN5UVpvOXIwbGdwb2FWT3hPQjNzMzJlekV1b2ZIR0dHYTE2M1pSODIxbzBKdGxRSDBTMlE1MWsxZEgtcVBxNHpyZFZNOUlFLWdxN1FKNnUzWlBSeG43eEJnYnhjQ1RNZ1ZWZllLdTgyQ1oyUVE5OGNqR3VsTDh0ZEJrdGNQMU11dFNmMGlJWlgyYTVUQm1lRlU4dDhsU1hIWWdEeXktVQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:13:53+00:00",
+          "title": "Delta Force down for \"compatibility issues since the afternoon of November 27th - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e53fe59aa37667163c5fabc8",
+      "topic": "pc",
+      "title": "Verification request for NIM api access - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUJVLUhmMjNVWjZYWjdmblk5aHNYZEJmbURXRF84Q2xWdGVNd2t4QUkwVjRvd19GWjVVN1RDVUM1TEdhQ25VN2ljTC1LOURnbU1Nc2pMU09YTDd6SU9zNWM3ODU3LUdNUEtIRndGVHdMY2otNzN3TFV4bjBtbmNYd0dyQndXUTFJT01tVA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Verification request for NIM api access NVIDIA Developer Forums",
+      "published_utc": "2026-11-28T22:27:57+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUJVLUhmMjNVWjZYWjdmblk5aHNYZEJmbURXRF84Q2xWdGVNd2t4QUkwVjRvd19GWjVVN1RDVUM1TEdhQ25VN2ljTC1LOURnbU1Nc2pMU09YTDd6SU9zNWM3ODU3LUdNUEtIRndGVHdMY2otNzN3TFV4bjBtbmNYd0dyQndXUTFJT01tVA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T22:27:57+00:00",
+          "title": "Verification request for NIM api access - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "4f9ce17a16dec0f3102242ff",
+      "topic": "pc",
+      "title": "Senior Business Solution Architect - PLM - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sc2VWcDRQbG5sUU9hRmhxSzNmYW9oVFZQSEQ5bGl4ZFlFdEFXRWtBVmR0OGR6TENqTlBvSzhRTGd6TlRpbHV2akNyZU9oeXhueVBvUTdTMXMzSWR5?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Business Solution Architect - PLM NVIDIA",
+      "published_utc": "2026-11-29T00:06:24+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sc2VWcDRQbG5sUU9hRmhxSzNmYW9oVFZQSEQ5bGl4ZFlFdEFXRWtBVmR0OGR6TENqTlBvSzhRTGd6TlRpbHV2akNyZU9oeXhueVBvUTdTMXMzSWR5?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:06:24+00:00",
+          "title": "Senior Business Solution Architect - PLM - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "f7064a66758b7744a5d5a4b4",
+      "topic": "pc",
+      "title": "Request for manual account verification - API Access - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1kyYzBGZlNJLWw5Yk9ESXNJSUp3eGNsRkpnclR4S3F4OHYzV0hhdHh4d1BGR093S2RyMHcxNzBzUXJERFFUSEIybXNpMVNCN19STE5Ba25oTXpQbC1MaWxsTE9XSkRyajhiOFNQVS1fVDBGTVNVb0tJTVIwZkgwb1J3aFRKYkRSZ1V6Q00wMFpWNmpzZnE5YUs0WQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Request for manual account verification - API Access NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T10:29:55+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1kyYzBGZlNJLWw5Yk9ESXNJSUp3eGNsRkpnclR4S3F4OHYzV0hhdHh4d1BGR093S2RyMHcxNzBzUXJERFFUSEIybXNpMVNCN19STE5Ba25oTXpQbC1MaWxsTE9XSkRyajhiOFNQVS1fVDBGTVNVb0tJTVIwZkgwb1J3aFRKYkRSZ1V6Q00wMFpWNmpzZnE5YUs0WQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:29:55+00:00",
+          "title": "Request for manual account verification - API Access - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "c02f734737f48f387aad49d7",
+      "topic": "pc",
+      "title": "Requesting Public API Endpoints Access for Kimi K3.1 Pro (NVIDIA NIM) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEVlRWhydU9sb0N1RTVKb1BITWstbXB0NWVhZDVfNzFZdE1YaE1JaHIzQmdMeUd1V2VWQzdBOTItR3hPNlFMcllBbXVJWTVMWE5QdlNfWFAxeEkyQVNGeDlNdmtJclhCT1JnXzYtRlhSb1RlWHJvcG9tU2tTWnAxZHpBaWFlVW9CRzQwRGhteF8wZ01Dbkl5SnVmTFlKNHcxdTJvMDBUUVEtVXpsY2Jfam93?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Requesting Public API Endpoints Access for Kimi K3.1 Pro (NVIDIA NIM) NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T00:43:20+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEVlRWhydU9sb0N1RTVKb1BITWstbXB0NWVhZDVfNzFZdE1YaE1JaHIzQmdMeUd1V2VWQzdBOTItR3hPNlFMcllBbXVJWTVMWE5QdlNfWFAxeEkyQVNGeDlNdmtJclhCT1JnXzYtRlhSb1RlWHJvcG9tU2tTWnAxZHpBaWFlVW9CRzQwRGhteF8wZ01Dbkl5SnVmTFlKNHcxdTJvMDBUUVEtVXpsY2Jfam93?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:43:20+00:00",
+          "title": "Requesting Public API Endpoints Access for Kimi K3.1 Pro (NVIDIA NIM) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "1f012bdb6924aca26f2cc1bc",
+      "topic": "pc",
+      "title": "Manual Phone Verification Request – Unable to receive SMS (+55) for NVIDIA NIM API KEY - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWV91OG1HdWJMVE9HMHpaQnBJQnhSVnpzLTY0bUtCaGM4X215UDVJTlJ6VEpoSnNWTEJrYTVXRlExM2NqUVFDbTU0MHRfRDhUbnpYeUVtMnFrSkVKSTBta2JzczRVR0tkTmJtOEJTMlZSOTNrbUV3Xzd4djRCOUVPaHVJU0YwT21JcHJpMmJMbjBodllxODBhNEdpYVZ5UzdoY0ZQY016NDFYRlZSVGFqN0NoWU9DTE9sVjYxR01CQ3lVWGhR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Phone Verification Request – Unable to receive SMS (+55) for NVIDIA NIM API KEY NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T01:11:08+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWV91OG1HdWJMVE9HMHpaQnBJQnhSVnpzLTY0bUtCaGM4X215UDVJTlJ6VEpoSnNWTEJrYTVXRlExM2NqUVFDbTU0MHRfRDhUbnpYeUVtMnFrSkVKSTBta2JzczRVR0tkTmJtOEJTMlZSOTNrbUV3Xzd4djRCOUVPaHVJU0YwT21JcHJpMmJMbjBodllxODBhNEdpYVZ5UzdoY0ZQY016NDFYRlZSVGFqN0NoWU9DTE9sVjYxR01CQ3lVWGhR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:11:08+00:00",
+          "title": "Manual Phone Verification Request – Unable to receive SMS (+55) for NVIDIA NIM API KEY - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "f60c2472ea0cce7cf8c12573",
+      "topic": "pc",
+      "title": "Senior Materials Engineer - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNldZajFPSW9fNml6MndwUU9KSFdYQm8wa0xNNjd6UW1kQ1pfazhqbVAyWFB4MHFaUFhibFZWNWVrbXdzV2NieUdYaUp0N3BHNjcwM2R1RS02cjctOHRpX0VaLUJnd1Nqd3Z2ZFhtZGJ2R0JL?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Materials Engineer NVIDIA",
+      "published_utc": "2026-11-29T01:44:18+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNldZajFPSW9fNml6MndwUU9KSFdYQm8wa0xNNjd6UW1kQ1pfazhqbVAyWFB4MHFaUFhibFZWNWVrbXdzV2NieUdYaUp0N3BHNjcwM2R1RS02cjctOHRpX0VaLUJnd1Nqd3Z2ZFhtZGJ2R0JL?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:44:18+00:00",
+          "title": "Senior Materials Engineer - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "b2e642419d5a7bb1661686b5",
+      "topic": "pc",
+      "title": "5070ti or 5080 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFlUdkVnZDNCTnN5NmUxY21Fc0VzOGpmOTIzYUprMFRIeVNFTWg2elZRb2gtWlJaSGloYnB6bHNrWGYzNF91SEMxRWdRYWhkbVF6dFltMzJ0VnFqdm9xdmJickp3eWdiNFJqMDExMUQ0YTJwOGtJX0lZbEZvVUx3eVY3aHFsYWlscF9zRQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "5070ti or 5080 NVIDIA",
+      "published_utc": "2026-11-28T15:48:18+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFlUdkVnZDNCTnN5NmUxY21Fc0VzOGpmOTIzYUprMFRIeVNFTWg2elZRb2gtWlJaSGloYnB6bHNrWGYzNF91SEMxRWdRYWhkbVF6dFltMzJ0VnFqdm9xdmJickp3eWdiNFJqMDExMUQ0YTJwOGtJX0lZbEZvVUx3eVY3aHFsYWlscF9zRQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T15:48:18+00:00",
+          "title": "5070ti or 5080 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "642d0bf25adea311abc13c5a",
+      "topic": "pc",
+      "title": "GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42UVBHSjBiMjRPRnZYX2NZdkQzU2tkU0swRUUzY0FoQmkxV3BVT0RKcGJLenAwZmNzaGhrQjFVbkxQdFY1akdJd1NkeTJpVUxXZUJnVnNpaGdCM3FvUm5xQmVJeVpSaVgy?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Forums NVIDIA",
+      "published_utc": "2026-11-29T13:39:49+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42UVBHSjBiMjRPRnZYX2NZdkQzU2tkU0swRUUzY0FoQmkxV3BVT0RKcGJLenAwZmNzaGhrQjFVbkxQdFY1akdJd1NkeTJpVUxXZUJnVnNpaGdCM3FvUm5xQmVJeVpSaVgy?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T13:39:49+00:00",
+          "title": "GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "cafd94a053609536b385f5a5",
+      "topic": "pc",
+      "title": "EPYC Embedded 9006 Series SP7 Processors - AMD",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaVdoTEZmRzlZNnZ2QVMtNlNtS0d4aXdzY3UxR3ZpdlgzemlDSlp3d3BXZVB5OGlMdFpYa0tmWEpBMk1FMUZWeGRvdzZGT2xnMHhoSTBGbFJ4UC1BY3hHQmgzZUZFcDAwOVBiem5KQ25PZWhJU05UejJzZHdZR2c?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "EPYC Embedded 9006 Series SP7 Processors AMD",
+      "published_utc": "2026-11-28T22:52:59+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaVdoTEZmRzlZNnZ2QVMtNlNtS0d4aXdzY3UxR3ZpdlgzemlDSlp3d3BXZVB5OGlMdFpYa0tmWEpBMk1FMUZWeGRvdzZGT2xnMHhoSTBGbFJ4UC1BY3hHQmgzZUZFcDAwOVBiem5KQ25PZWhJU05UejJzZHdZR2c?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T22:52:59+00:00",
+          "title": "EPYC Embedded 9006 Series SP7 Processors - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d583f938888fa1c4ac842711",
+      "topic": "pc",
+      "title": "AMD Zen HPCG optimized for AMD “Zen3”-based processors EULA - AMD",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeXpUR29HY3Njbko5a19QVUUzTzU1WkstbE4tV3hlcEFTSEtqRktlY1lSVDRvQUp1X3dkT25EenpyZGpJR25oYVB4R29ZNHEzWFpQbFNZeTRLc1BBdnlJX2FmQ3VHd2x0dzdnUUNRd2VWOWR6d0NTTzJHVG1PVFUya1dpa0twSHlWQU1OQ3pvUkFpc0s5cV9ORFVBakMteEZhUFRoc1hrZmJDOW8yckE3OC1yS0JyT2x1SWhTR0l6NVdxazJC?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AMD Zen HPCG optimized for AMD “Zen3”-based processors EULA AMD",
+      "published_utc": "2026-11-28T20:38:44+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeXpUR29HY3Njbko5a19QVUUzTzU1WkstbE4tV3hlcEFTSEtqRktlY1lSVDRvQUp1X3dkT25EenpyZGpJR25oYVB4R29ZNHEzWFpQbFNZeTRLc1BBdnlJX2FmQ3VHd2x0dzdnUUNRd2VWOWR6d0NTTzJHVG1PVFUya1dpa0twSHlWQU1OQ3pvUkFpc0s5cV9ORFVBakMteEZhUFRoc1hrZmJDOW8yckE3OC1yS0JyT2x1SWhTR0l6NVdxazJC?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:38:44+00:00",
+          "title": "AMD Zen HPCG optimized for AMD “Zen3”-based processors EULA - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d1901688edb8e7fc1d3ffa1b",
+      "topic": "pc",
+      "title": "Runtime Configuration - Intel",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjJaNF9JdDAxR1BkTnMxbUhlVENqR1pkM0N5d1JKQ2dVZVFDN01RWmJubDlQbTExSGVIbjhjM0xUUHNxMlpJRU1jTHZqR0F6YnRFTkFDYklac0lTZnoycENxc2xrSEt0SUp0WUhBMjRxc19ZTHVSdXJPb0RiQUFncEhuYWt4VVRSN2RNR2l4Q1JSaUdZdzM0eU90R3gzd1VHSzNieHhTUnh5dHpjVHprZU05WV8xUGd5QlZXaQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Runtime Configuration Intel",
+      "published_utc": "2026-11-29T06:54:35+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjJaNF9JdDAxR1BkTnMxbUhlVENqR1pkM0N5d1JKQ2dVZVFDN01RWmJubDlQbTExSGVIbjhjM0xUUHNxMlpJRU1jTHZqR0F6YnRFTkFDYklac0lTZnoycENxc2xrSEt0SUp0WUhBMjRxc19ZTHVSdXJPb0RiQUFncEhuYWt4VVRSN2RNR2l4Q1JSaUdZdzM0eU90R3gzd1VHSzNieHhTUnh5dHpjVHprZU05WV8xUGd5QlZXaQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:54:35+00:00",
+          "title": "Runtime Configuration - Intel"
+        }
+      ]
+    },
+    {
+      "id": "6a77c3f4004e2aea7cdbe782",
+      "topic": "pc",
+      "title": "OEP CLI Installer - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzduMUh1eVJCcEliZGtxcVBoN1lra1dvV1RlZVJJTWFodkloY0VQMG1wQnQ2LWZ1WmhLZDFpd0F0LTFBTUJ3MENSZzdtb3p0TEt1ZkxnWTFGT25XTWIyNVNqVklHZUJvanVHWWcxNjNfSk5fRVE0enYyci1CYmpxbFZQSlBZcHRTUy1oOGtfS0c3d1ZtNzZvV3VSQjlJTV9CVlE?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "OEP CLI Installer Intel",
+      "published_utc": "2026-11-29T06:54:36+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzduMUh1eVJCcEliZGtxcVBoN1lra1dvV1RlZVJJTWFodkloY0VQMG1wQnQ2LWZ1WmhLZDFpd0F0LTFBTUJ3MENSZzdtb3p0TEt1ZkxnWTFGT25XTWIyNVNqVklHZUJvanVHWWcxNjNfSk5fRVE0enYyci1CYmpxbFZQSlBZcHRTUy1oOGtfS0c3d1ZtNzZvV3VSQjlJTV9CVlE?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:54:36+00:00",
+          "title": "OEP CLI Installer - Intel"
+        }
+      ]
+    },
+    {
+      "id": "23b091fec161b26366659434",
+      "topic": "pc",
+      "title": "System Requirements - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3VJZFo2WmJwbjNWTWpyMl9BQnBQaGxjZ0VpOHNYenlTQU1nMFREUkpwdmRNeFdhWnhpWEJvdlJHUWZLU21WeExTX3BRcXZMXzlNckRqN0NnbW9xSk52OXpCQU9JaVZaT0Zxc2E4Ynpzb3B6NERmVU1seVN4TkpieXRyUFlxLUxXX2EwaXc4LXBKZVYzTmFrbHA3N05maHBUTzdiS2FnZ0ljSWd1X0dtcm1tWQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "System Requirements Intel",
+      "published_utc": "2026-11-29T06:52:35+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3VJZFo2WmJwbjNWTWpyMl9BQnBQaGxjZ0VpOHNYenlTQU1nMFREUkpwdmRNeFdhWnhpWEJvdlJHUWZLU21WeExTX3BRcXZMXzlNckRqN0NnbW9xSk52OXpCQU9JaVZaT0Zxc2E4Ynpzb3B6NERmVU1seVN4TkpieXRyUFlxLUxXX2EwaXc4LXBKZVYzTmFrbHA3N05maHBUTzdiS2FnZ0ljSWd1X0dtcm1tWQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:52:35+00:00",
+          "title": "System Requirements - Intel"
+        }
+      ]
+    },
+    {
+      "id": "4a3e27732faf4eec7075ed94",
+      "topic": "pc",
+      "title": "Ace Combat 8 crashes with Intel B580 - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNVmdqTnZsMHY5X0RWUmZXbjE4ZzdGVlRMMHpRb3FDbkpMWkdmRWYxUVc5UWVHaWtMMktrV3VqODJBOGJpYXV5U1JYN2IyLXBmaFNiYVFHNjcycmJCWWI0OGxkdl9xbi1YRFBxSXhLVTFaQmFVNlJDOU8xVllKUQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Ace Combat 8 crashes with Intel B580 Intel Community",
+      "published_utc": "2026-11-28T15:57:31+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNVmdqTnZsMHY5X0RWUmZXbjE4ZzdGVlRMMHpRb3FDbkpMWkdmRWYxUVc5UWVHaWtMMktrV3VqODJBOGJpYXV5U1JYN2IyLXBmaFNiYVFHNjcycmJCWWI0OGxkdl9xbi1YRFBxSXhLVTFaQmFVNlJDOU8xVllKUQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T15:57:31+00:00",
+          "title": "Ace Combat 8 crashes with Intel B580 - Intel Community"
         }
       ]
     }
