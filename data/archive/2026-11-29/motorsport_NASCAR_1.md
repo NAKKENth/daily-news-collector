@@ -1,0 +1,6 @@
+# NASCAR / 2026-11-29 / 候補 1–4
+
+- [By the numbers: 2026 O’Reilly Series, Truck Series season - NASCAR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0pQZ0Q2QzVSVnhmd0pMV3k5VmtoNV9vT241OXhEeWpzTmNaMU1mYXl3MldFMlVmMkRFSkRUM09iRVZVSnR2Nmp2VnVHLTJwOWNfMk1NUWVXeGU3Uldsa1N4N3JBMXdaVGI0aDhnSHNPRmNfOEhNd2I4UmgyNGxJU3pEN09hQUp4Wm9JNm52SQ?oc=5) — NASCAR Official｜要確認｜2026-11-28T15:44:40+00:00 UTC｜discovery_index
+- [NASCAR Cup Series Archives - NASCAR.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE16aVR5R0lGSklIRUNMTU03MWpqcE5RRkVWeXRpaFlYRUxqQ3pSV0lCUkhONE9tU2tNc0JVZkNudzhKcVNTYUJkcFU0YThQLS16Y1pDQmVhS2N6SFpaUzV2LVZFVXgtLVhRMnhNNGp3aWVtMXBZclpn?oc=5) — NASCAR Official｜要確認｜2026-11-29T13:41:40+00:00 UTC｜discovery_index
+- [Series Archives - NASCAR.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tNU0tOUNhamZrSXBCdnFPWUFKekxNUjVITnR0VFp4STJYQ1JkM0UwQTFmbmFKb0tiMlpZRHBZSzN1bGNRTHFqcGJ4eS1xd2VDSXdVT2xlOE94UDBPRm1R?oc=5) — NASCAR Official｜要確認｜2026-11-29T12:59:33+00:00 UTC｜discovery_index
+- [Tracks Archives - NASCAR.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwR2sydHNZZU02dXRSUTc5WUhTYjFaVk9LTjBTa21jWHFVYU9LVElmVUhtc1FQRnBuRnVUdVliOE9BbzIzZEVuTFRXQlhYRUJwc3dXYmZST3hSdEJIWFMw?oc=5) — NASCAR Official｜要確認｜2026-11-29T13:15:37+00:00 UTC｜discovery_index

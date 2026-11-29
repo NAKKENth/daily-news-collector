@@ -1,5 +1,6 @@
-# wired / 2026-11-28 / 候補 51–82
+# wired / 2026-11-28 / 候補 51–83
 
+- [Soranik Voix 3 - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQmhYelVaeXVSZTY5MG1jY3RKalFKaDZNWXhSNUVuRkU1dFNsNGhDMGFXMHNyMmN0UzRFaUpqZ0ZQdDV6dFBRdjRhRnhBc0Z6MVl4VHBQTXY1amZrdGZLeUJoSUtTSDl5VjB6YkRR?oc=5) — Head-Fi｜要確認｜2026-11-27T19:08:38+00:00 UTC｜discovery_index
 - [Soranik Voix 4 - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUczdMVTI3bWk5d2g4WWZ2azk2eHg2RGx3MEROSWFpbW9Hd2NkZ0JMVGd1VzhsRjFSdEVHMjgycmZFZVFfYy1WZi1abzJ3T0VJNXpnN0ZzSnJLM2V0aVJNRzhNVUZ3SHdoSk14OU5n?oc=5) — Head-Fi｜要確認｜2026-11-27T19:11:52+00:00 UTC｜discovery_index
 - [TimQueenPhotos - Head-Fi.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wclVrY0pCcHlzT0otbmcwVVAzMUNla0VxbkY2WUp2TDJuWnpUVjBTYlpqUnllUEp3Q3BIUmx5UkZtZ0tnOUM5ZFVqSzIxczBkejRsYmdUWGRMc1g5MDcwRWV3TFM?oc=5) — Head-Fi｜要確認｜2026-11-27T22:56:28+00:00 UTC｜discovery_index
 - [Tung Sol code decoder needed - Head-Fi.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XUi0tSW5keldaQUhPTG5TcWN6cEluMEFBQzZVTHR6SlRCRm8tallETXlLemQ5LTVBbjBZOFhuSzF5WFZxMGJOZmJoYUlpZS1SaFpUbjhDS2J4RWUwZGthUER6eUFkQjlGMGRsdWJ4TXBSYTByZVFlZUZOS3NKRms?oc=5) — Head-Fi｜要確認｜2026-11-27T17:00:30+00:00 UTC｜discovery_index

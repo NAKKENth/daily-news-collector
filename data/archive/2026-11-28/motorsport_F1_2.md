@@ -1,5 +1,6 @@
 # F1 / 2026-11-28 / 候補 51–100
 
+- [Charles Leclerc expresses key worry over baffling Ferrari problems](https://racingnews365.com/charles-leclerc-expresses-key-worry-over-baffling-ferrari-problems) — RacingNews365｜要確認｜2026-11-28T13:00:00+00:00 UTC｜article_metadata
 - [Crisi Ferrari, Hamilton è solo 8°: &#8220;Eppure in FP1 la vettura andava bene&#8221;](https://www.formulapassion.it/f1/f1-news/crisi-ferrari-hamilton-e-solo-8-eppure-in-fp1-la-vettura-andava-bene-gp-qatar-prove) — FormulaPassion｜要確認｜2026-11-27T20:51:28+00:00 UTC｜article_metadata
 - [Dall&#8217;Igna: &#8220;Il sostituto di Marquez? Ci penserò da lunedì, dobbiamo rispettare la sua decisione&#8221;](https://www.formulapassion.it/motogp/motogp-news/ritiro-marquez-dalligna-sostituto-ci-pensero-lunedi-rispetto-decisione-ducati) — FormulaPassion｜要確認｜2026-11-27T16:45:00+00:00 UTC｜article_metadata
 - [F1 GP Qatar 2026, Lusail: la cronaca delle FP2, minuto per minuto](https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-qatar-2026-lusail-prove-libere-2-fp2-aggiornamenti-ferrari-leclerc-hamilton-antonelli) — FormulaPassion｜要確認｜2026-11-27T18:15:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Max Verstappen feels a “disconnect” as Red Bull looks to solve “massive limitation” in Qatar GP practice](https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436) — Motorsport EN F1｜要確認｜2026-11-27T20:13:38+00:00 UTC｜feed_published
 - [Max Verstappen pinpoints specific area Red Bull must fix in Mercedes pursuit](https://racingnews365.com/max-verstappen-pinpoints-specific-area-red-bull-must-fix-in-mercedes-pursuit) — RacingNews365｜要確認｜2026-11-27T19:15:00+00:00 UTC｜article_metadata
 - [Max Verstappenilta ehdoton ei – ”Olen nähnyt, miten hän on joutunut elämään”](https://www.rallit.fi/max-verstappenilta-ehdoton-ei-olen-nahnyt-miten-han-on-joutunut-elamaan) — Rallit｜要確認｜2026-11-28T14:43:36+00:00 UTC｜article_metadata
-- [McLaren non vuole danni: niente fondo nuovo nelle FP1](https://www.formulapassion.it/f1/f1-analisi-tecnica/mclaren-non-vuole-danni-niente-fondo-nuovo-fp1) — FormulaPassion｜要確認｜2026-11-27T16:31:44+00:00 UTC｜article_metadata

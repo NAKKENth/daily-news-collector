@@ -1,0 +1,9 @@
+# handhelds / 2026-11-29 / 候補 1–7
+
+- [Merged PR #3704: sm6450: fix missing config](https://github.com/ROCKNIX/distribution/pull/3704) — ROCKNIX merged PR｜優先｜2026-11-28T18:22:06+00:00 UTC｜github_event
+- [nightly-20261129](https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261129) — ROCKNIX nightly｜優先｜2026-11-29T13:06:19+00:00 UTC｜github_event
+- [BodyPark Atom review: AI camera tracks your reps and analyzes lifting form](https://www.notebookcheck.net/BodyPark-Atom-review-AI-camera-tracks-your-reps-and-analyzes-lifting-form.1462408.0.html) — Notebookcheck Handheld｜要確認｜2026-11-29T08:30:00+00:00 UTC｜article_metadata
+- [FRONTLINERS - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aTHU1V0hjOEhWUG9PUHBXVHZJTWxuZXZTc2FsSUkweHhhTllYXzJyZ1FON3RJZW8xNEtUTGRtV3pZM2RTSlMtbEJlMGdrRmFkY20yXzRPZEhBMVdTa29xcXNQQ0dVUQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-28T17:03:01+00:00 UTC｜discovery_index
+- [No Asteroids - Steam](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjTHV3ZW51dm9kWkdqTVhfUWdNbGZ1dmhJcGZPYnlMUWVxYnlGZ3lLZHNyeWN6Y2FVRG80eXMxX2U2RkY0YzYwS3laOUFFd3A0cUliVA?oc=5) — Valve Steam Deck｜要確認｜2026-11-28T20:24:54+00:00 UTC｜discovery_index
+- [Paint the Town - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FM1JoOFE0WXh1QUVSbG5lSnNxVVlPb2R5eXd5bjAtTnA2dERtQ0dHb0hWbHc4QlBSeklOQWltMkp0U0V2X2ZPXzUtVlpteURWYmxVdGZIU0ZULXVKWGJqUmFvT3lPY1N5ZWc?oc=5) — Valve Steam Deck｜要確認｜2026-11-28T19:09:30+00:00 UTC｜discovery_index
+- [These are the best new emulators for Android in 2026 - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTYxUnphM29odFJ4UU41ckFzdl9TTHlZSTNJQzZGMmRKQUxQUE9qVEpjSmRwcGxaazBwTE5xenJ5bGFiekZRWXVTMlQ1cWUtUjYtRFFyaDRuTXpGbkt3M282bjVrbXp1V01BVjI3M2tiNGlCdFJtOERTTVo1b0FjcUQ5cFRWcGs?oc=5) — Android Authority Handheld｜要確認｜2026-11-29T11:00:00+00:00 UTC｜discovery_index

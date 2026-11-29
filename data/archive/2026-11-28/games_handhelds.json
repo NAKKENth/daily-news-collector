@@ -65,7 +65,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Police Simulator: Patrol Officers Steam",
-      "published_utc": "2026-11-27T19:13:55+00:00",
+      "published_utc": "2026-11-28T13:28:31+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +78,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T19:13:55+00:00",
+          "published_utc": "2026-11-28T13:28:31+00:00",
           "title": "Police Simulator: Patrol Officers - Steam"
         }
       ]
@@ -764,6 +764,32 @@
       ]
     },
     {
+      "id": "c8fb09598c1431b6612b40e0",
+      "topic": "racing_games",
+      "title": "SMART GRID​ - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nWFBfXzdibDlrYjBqSU9Wc1lYT0w0WnR3U3JlYlZDa29kV3llbWl0NXc3YkFVT1BoSFB4OHpOZFUtbnp4M19ZTDNpYk9Xb0tiY0dSdEF0dk1RRlBxODVCVg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "SMART GRID​ overtake.gg",
+      "published_utc": "2026-11-28T13:49:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nWFBfXzdibDlrYjBqSU9Wc1lYT0w0WnR3U3JlYlZDa29kV3llbWl0NXc3YkFVT1BoSFB4OHpOZFUtbnp4M19ZTDNpYk9Xb0tiY0dSdEF0dk1RRlBxODVCVg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T13:49:25+00:00",
+          "title": "SMART GRID​ - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "003107708d01602a8e7eecee",
       "topic": "handhelds",
       "title": "Warhammer 40,000: Rogue Trader - Steam",
@@ -875,7 +901,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Easy Delivery Co. Steam",
-      "published_utc": "2026-11-28T11:27:35+00:00",
+      "published_utc": "2026-11-28T09:23:58+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -888,7 +914,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T11:27:35+00:00",
+          "published_utc": "2026-11-28T09:23:58+00:00",
           "title": "Easy Delivery Co. - Steam"
         }
       ]
@@ -1929,32 +1955,6 @@
       ]
     },
     {
-      "id": "e3721af621a77c29f3eb1406",
-      "topic": "racing_games",
-      "title": "F1 2026 Qatar extension - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZVlTZlRBS0xiZ0VZbmFCYUUxMEhXb2haUXVWVWQ4MnhMZkJ1T2p2YUFGU25yMTJ1V0NFendxZnNraW1SRUFZZW1OODgxYjlRZjMxelBfVVRWYlhLbmhDRFpKdnhMTU9nYWZReGtNTkp4UQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2026 Qatar extension overtake.gg",
-      "published_utc": "2026-11-27T16:24:01+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZVlTZlRBS0xiZ0VZbmFCYUUxMEhXb2haUXVWVWQ4MnhMZkJ1T2p2YUFGU25yMTJ1V0NFendxZnNraW1SRUFZZW1OODgxYjlRZjMxelBfVVRWYlhLbmhDRFpKdnhMTU9nYWZReGtNTkp4UQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T16:24:01+00:00",
-          "title": "F1 2026 Qatar extension - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "61d053589d2dc7329ed2b4bd",
       "topic": "racing_games",
       "title": "Ken Block FORD racesuit - Helmet / Suit / Glooves / Boots v1.01 - overtake.gg",
@@ -2564,6 +2564,32 @@
         }
       ],
       "prerelease": false
+    },
+    {
+      "id": "8760ceb25c76a94ec63eb94f",
+      "topic": "racing_games",
+      "title": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGhWMUIzdnBMNWNSUFpxRG1zZHpqVlU2VGdrb2dfWXhiSDZpcjEybU93XzA3TnJ1R0Q0OVJrTmFqOG9ZbzRCM3RyN09UamFNajg1d19ZN2JWeW93bW5zZi0yZVJveW5TV1JXdjhNbk9vUHBaZXNGOFNSRTJUbDFYTER5VFZSS21weXFkOWlocFNEbHN5eFpzQTR5NG1KT2lJVlV5V3B6enJHLVZqaEVsVFhBalkyVWdm?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews overtake.gg",
+      "published_utc": "2026-11-27T20:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGhWMUIzdnBMNWNSUFpxRG1zZHpqVlU2VGdrb2dfWXhiSDZpcjEybU93XzA3TnJ1R0Q0OVJrTmFqOG9ZbzRCM3RyN09UamFNajg1d19ZN2JWeW93bW5zZi0yZVJveW5TV1JXdjhNbk9vUHBaZXNGOFNSRTJUbDFYTER5VFZSS21weXFkOWlocFNEbHN5eFpzQTR5NG1KT2lJVlV5V3B6enJHLVZqaEVsVFhBalkyVWdm?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:00:00+00:00",
+          "title": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews - overtake.gg"
+        }
+      ]
     },
     {
       "id": "f9d5f3f41d7b1fc5f4260953",
@@ -3197,32 +3223,6 @@
       ]
     },
     {
-      "id": "f050c8fd9b1dc6866dae00a2",
-      "topic": "racing_games",
-      "title": "Assetto Corsa EVO - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-11-28T13:19:55+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T13:19:55+00:00",
-          "title": "Assetto Corsa EVO - Steam"
-        }
-      ]
-    },
-    {
       "id": "be453e49052c24eeae621e0f",
       "topic": "racing_games",
       "title": "Save 80% on MudRunner on Steam - Steam",
@@ -3245,32 +3245,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:53:54+00:00",
           "title": "Save 80% on MudRunner on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "388c1d8f06024810f9d7b956",
-      "topic": "racing_games",
-      "title": "WRC 7 FIA World Rally Championship - Steam",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRvcUJNOGN1ZkMwNERUTWdLbzY4WG4zQzVhV0x1MS11MkFzUGY2Z2RxckFlZFNLdWFrZDdTNENkc05wS0Vwb3VFSHdOMjNpdUZ0bXpWMGxmWmp1T3NCNWZSMlR3Uk0yTUdBRkxndjIzQkZVQjA5eXlYZ0ZqaUNOU2duQQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "WRC 7 FIA World Rally Championship Steam",
-      "published_utc": "2026-11-28T07:26:55+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRvcUJNOGN1ZkMwNERUTWdLbzY4WG4zQzVhV0x1MS11MkFzUGY2Z2RxckFlZFNLdWFrZDdTNENkc05wS0Vwb3VFSHdOMjNpdUZ0bXpWMGxmWmp1T3NCNWZSMlR3Uk0yTUdBRkxndjIzQkZVQjA5eXlYZ0ZqaUNOU2duQQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T07:26:55+00:00",
-          "title": "WRC 7 FIA World Rally Championship - Steam"
         }
       ]
     },
@@ -3360,7 +3334,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "F1® 25: 2026 Season Pack Steam",
-      "published_utc": "2026-11-28T05:41:32+00:00",
+      "published_utc": "2026-11-28T13:24:16+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3373,7 +3347,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T05:41:32+00:00",
+          "published_utc": "2026-11-28T13:24:16+00:00",
           "title": "F1® 25: 2026 Season Pack - Steam"
         }
       ]
@@ -5102,7 +5076,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Road Rash™: 30th Anniversary Edition Steam",
-      "published_utc": "2026-11-28T06:30:54+00:00",
+      "published_utc": "2026-11-28T07:52:14+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5115,60 +5089,8 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T06:30:54+00:00",
+          "published_utc": "2026-11-28T07:52:14+00:00",
           "title": "Road Rash™: 30th Anniversary Edition - Steam"
-        }
-      ]
-    },
-    {
-      "id": "f5e23eac0284834bf864dc21",
-      "topic": "racing_games",
-      "title": "Granny - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NaFFSYWxVOG9pVDFnREZDRUVvZkc3WkZuaE54X1VHZTd5UHZueDlGLWptZFpXUU5BNHEzd2tZUjh3LTdPT19zRVkyX3ZQN05RS1BDdDRKNk9Od3EwM1E?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Granny Steam",
-      "published_utc": "2026-11-28T06:04:16+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NaFFSYWxVOG9pVDFnREZDRUVvZkc3WkZuaE54X1VHZTd5UHZueDlGLWptZFpXUU5BNHEzd2tZUjh3LTdPT19zRVkyX3ZQN05RS1BDdDRKNk9Od3EwM1E?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T06:04:16+00:00",
-          "title": "Granny - Steam"
-        }
-      ]
-    },
-    {
-      "id": "bf6392009db19f2c6a3590a5",
-      "topic": "racing_games",
-      "title": "Rising Storm 2: Vietnam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTlppR1dKN3JtRXY5MW13ZVE2UFNMTUhNcnR5Z0ZsZGpZbFF1QlRTNnpXMnpka1RTRmUtNUNSaXBHTjN2NmNHVnBMamR1akxvSGNQMHFsZDBrOTZzc3psdU1EZGxucUNDSXFvOGQwUEd0b00?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Rising Storm 2: Vietnam Steam",
-      "published_utc": "2026-11-28T00:47:31+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTlppR1dKN3JtRXY5MW13ZVE2UFNMTUhNcnR5Z0ZsZGpZbFF1QlRTNnpXMnpka1RTRmUtNUNSaXBHTjN2NmNHVnBMamR1akxvSGNQMHFsZDBrOTZzc3psdU1EZGxucUNDSXFvOGQwUEd0b00?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T00:47:31+00:00",
-          "title": "Rising Storm 2: Vietnam - Steam"
         }
       ]
     },
@@ -5247,32 +5169,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T03:18:29+00:00",
           "title": "Forza Horizon 5 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "cf38a4ec13759a3ef30754e6",
-      "topic": "racing_games",
-      "title": "MiniRacingOnline - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa1RwbzZMcjJYNUs4dlE1N2J5X1RSbU0zRElaeWprV3d6Mm9KSzRPc3BkcTY5VGZyZ1lLTnFlWXloajZrNWdncS16QkNsNWJpY2JibXZsSVlKSmpteWNMcHZRRjl0Q0Q3N09Edg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "MiniRacingOnline Steam",
-      "published_utc": "2026-11-28T05:11:39+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa1RwbzZMcjJYNUs4dlE1N2J5X1RSbU0zRElaeWprV3d6Mm9KSzRPc3BkcTY5VGZyZ1lLTnFlWXloajZrNWdncS16QkNsNWJpY2JibXZsSVlKSmpteWNMcHZRRjl0Q0Q3N09Edg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T05:11:39+00:00",
-          "title": "MiniRacingOnline - Steam"
         }
       ]
     },
@@ -5434,14 +5330,14 @@
       ]
     },
     {
-      "id": "35b9c4e7c161e764196dfec0",
+      "id": "777c963014c32c70596e722c",
       "topic": "racing_games",
-      "title": "Save 34% on Bus Simulator 27 on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTl9mS2kzcXBsMklFOVRkeUlSRV9BeHZXdEFiV2xZZ0NQemJYOXhnWXlfT0NZZmotWUdzUS0xOEFQMVJEa0pVSGEyV2tFQWUtRXBEaS1fSkdqSWF5bFZwWUpfYU1NQnd3WjByTA?oc=5",
+      "title": "art of rally - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2NWtCamZ0bUszOW95QnFDUmlaQjRLaTFPTWxjVDBBZEg5MnVDZ1BYeWg5THlNcFp3WVpGRldodUlabGdXYm5hek0xTU5CVUFHVnVDZEFLWU5Fd0Yxd3R0aERnejM2Zw?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Save 34% on Bus Simulator 27 on Steam Steam",
-      "published_utc": "2026-11-28T12:30:39+00:00",
+      "description": "art of rally Steam",
+      "published_utc": "2026-11-28T14:22:48+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5450,12 +5346,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTl9mS2kzcXBsMklFOVRkeUlSRV9BeHZXdEFiV2xZZ0NQemJYOXhnWXlfT0NZZmotWUdzUS0xOEFQMVJEa0pVSGEyV2tFQWUtRXBEaS1fSkdqSWF5bFZwWUpfYU1NQnd3WjByTA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2NWtCamZ0bUszOW95QnFDUmlaQjRLaTFPTWxjVDBBZEg5MnVDZ1BYeWg5THlNcFp3WVpGRldodUlabGdXYm5hek0xTU5CVUFHVnVDZEFLWU5Fd0Yxd3R0aERnejM2Zw?oc=5",
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T12:30:39+00:00",
-          "title": "Save 34% on Bus Simulator 27 on Steam - Steam"
+          "published_utc": "2026-11-28T14:22:48+00:00",
+          "title": "art of rally - Steam"
         }
       ]
     },
@@ -5535,6 +5431,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:54:27+00:00",
           "title": "Mar del Plata 2026 | Argentina 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0b1f3e44b767d0bc1795c546",
+      "topic": "racing_games",
+      "title": "The Crew™ 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Crew™ 2 Steam",
+      "published_utc": "2026-11-28T14:22:41+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:22:41+00:00",
+          "title": "The Crew™ 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "81d50612464d32d1b2418e22",
+      "topic": "racing_games",
+      "title": "Disney Speedstorm - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTXpybU5zNVhWa1FhQUlfZlhhWHY1Y1FRd2Jod3BmQXppaVFpRHUtX0dYUENSYWdxc1F6bFhxblE0cTFvS2FMYVkyV2daN2h3V3RwWk9FQ1VmTnFQelY5VG9fQlV0TW9hclpCNnlLWEt4ampTZkhKNGV3SDlsVThKSnZHOXppaUxoUk1WQ3hVM0lEbjd2Ql9xM2c3eGI1S2cxcGVRNzRPMkowdlpzYnQzSExIRkdPSGI0Q1NPMGtBLUMwUWhRMDZ3dXo5dHp4X3NRbm1aRTE5aEZRVm9tMm5jR1FKb0ZnVXdQXzM5TWkwUlNHelpxdW52VjdIZ3NuU2ZzQW4tMjhNZWZiZmRj?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Disney Speedstorm Steam",
+      "published_utc": "2026-11-27T23:42:45+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTXpybU5zNVhWa1FhQUlfZlhhWHY1Y1FRd2Jod3BmQXppaVFpRHUtX0dYUENSYWdxc1F6bFhxblE0cTFvS2FMYVkyV2daN2h3V3RwWk9FQ1VmTnFQelY5VG9fQlV0TW9hclpCNnlLWEt4ampTZkhKNGV3SDlsVThKSnZHOXppaUxoUk1WQ3hVM0lEbjd2Ql9xM2c3eGI1S2cxcGVRNzRPMkowdlpzYnQzSExIRkdPSGI0Q1NPMGtBLUMwUWhRMDZ3dXo5dHp4X3NRbm1aRTE5aEZRVm9tMm5jR1FKb0ZnVXdQXzM5TWkwUlNHelpxdW52VjdIZ3NuU2ZzQW4tMjhNZWZiZmRj?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T23:42:45+00:00",
+          "title": "Disney Speedstorm - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6b2821f05fc49f33d905e7bc",
+      "topic": "racing_games",
+      "title": "Project East Kyoto 1:1 .003 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vcHRLTHRReXFBUW5GNk90VXBuc01xdGxJSGRhNVhqdVBTN3FiWURyZjFlWHhPaVZ3QmhZSFRqNzJTTUpKVEpGb0Q2cHotbmFsZW9rZHdSbklITDh5OWlpaGd2aGpoVW9BNVhuMDY2bTQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Project East Kyoto 1:1 .003 overtake.gg",
+      "published_utc": "2026-11-28T01:57:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vcHRLTHRReXFBUW5GNk90VXBuc01xdGxJSGRhNVhqdVBTN3FiWURyZjFlWHhPaVZ3QmhZSFRqNzJTTUpKVEpGb0Q2cHotbmFsZW9rZHdSbklITDh5OWlpaGd2aGpoVW9BNVhuMDY2bTQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T01:57:38+00:00",
+          "title": "Project East Kyoto 1:1 .003 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "597dfdcbbc5ec8934bc4538f",
+      "topic": "racing_games",
+      "title": "Pannonia-Ring 2026 1.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdmgta1hlYmI3YXFXT3hTTW5vdk9SVGdmaFhwdlg5b1BUNXQtSEZmbnU4RFE2RDVnOEJJMHpIUk0wZVB1NkJBS2I5VXJ0bWJuSmlFRi1pandlY3BPS1RmcVBmVzhVT1JXd0xJ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Pannonia-Ring 2026 1.2 overtake.gg",
+      "published_utc": "2026-11-27T15:35:36+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdmgta1hlYmI3YXFXT3hTTW5vdk9SVGdmaFhwdlg5b1BUNXQtSEZmbnU4RFE2RDVnOEJJMHpIUk0wZVB1NkJBS2I5VXJ0bWJuSmlFRi1pandlY3BPS1RmcVBmVzhVT1JXd0xJ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:35:36+00:00",
+          "title": "Pannonia-Ring 2026 1.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "7fe0d393e495cd67b5688fe4",
+      "topic": "racing_games",
+      "title": "CineDrift Cam 1.8.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRTVGSjF2bFVhejZ3SUhxSFhSVDNwMWh1NjZxU1NzQkZ5OXNhZVNLb3JrNVNNMkNfZUQtbTJSMVZLQzhlSHB1UjJvMUhybEVoWElXck1jdDV6VzR0amV6YWJTZFE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "CineDrift Cam 1.8.3 overtake.gg",
+      "published_utc": "2026-11-27T17:13:57+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRTVGSjF2bFVhejZ3SUhxSFhSVDNwMWh1NjZxU1NzQkZ5OXNhZVNLb3JrNVNNMkNfZUQtbTJSMVZLQzhlSHB1UjJvMUhybEVoWElXck1jdDV6VzR0amV6YWJTZFE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:13:57+00:00",
+          "title": "CineDrift Cam 1.8.3 - overtake.gg"
         }
       ]
     }

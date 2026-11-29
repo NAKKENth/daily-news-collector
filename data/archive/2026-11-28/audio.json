@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "884a7b1cd46b34f15ca6aec3",
-      "topic": "wired",
-      "title": "Refurbished Headphones - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Refurbished Headphones JBL",
-      "published_utc": "2026-11-28T11:44:01+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T11:44:01+00:00",
-          "title": "Refurbished Headphones - JBL"
-        }
-      ]
-    },
-    {
       "id": "b31e54074a67a8ed81195062",
       "topic": "wired",
       "title": "Audio-Technica ATH-AL5NC Headphones Review",
@@ -3144,6 +3118,240 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T01:30:02+00:00",
           "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
+        }
+      ]
+    },
+    {
+      "id": "7d0139fa160ab5c41066f56e",
+      "topic": "wired",
+      "title": "台湾Rossi & Wingのイヤホンが国内上陸。最上位の「Celestisiumシリーズ」とアーティスティックな「LUAシリーズ」計7モデル",
+      "url": "http://www.phileweb.com/news/d-av/202611/30/66499.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "サウンドアースは、台湾のオーディオブランドRossi & Wing（ロッシ・アンド・ウィング）より、有線イヤホン7モデルを11月30日（月）から順次発売する。",
+      "published_utc": "2026-11-27T17:43:55+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202611/30/66499.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-27T17:43:55+00:00",
+          "title": "台湾Rossi & Wingのイヤホンが国内上陸。最上位の「Celestisiumシリーズ」とアーティスティックな「LUAシリーズ」計7モデル"
+        }
+      ]
+    },
+    {
+      "id": "d8a885454ad49e683a668b02",
+      "topic": "tws",
+      "title": "TCL's Note A1 NXTPAPER note-taking tablet is $150 off - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IVTlNTWRjT1ZDYjIySWFXX0U2RTFqRnlDc09hUFk3ZGdBb1VOYmZwbDBPZ3NhMk05V3pLVHZVQlk4ZlZFRm1pR0hIaFhwS1BGOHRLM2FUYXNxOW5JM0tSVVNGQ2ctalBRN3dsN3c3R3FPWmhUYVE?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "TCL's Note A1 NXTPAPER note-taking tablet is $150 off Android Authority",
+      "published_utc": "2026-11-27T16:50:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IVTlNTWRjT1ZDYjIySWFXX0U2RTFqRnlDc09hUFk3ZGdBb1VOYmZwbDBPZ3NhMk05V3pLVHZVQlk4ZlZFRm1pR0hIaFhwS1BGOHRLM2FUYXNxOW5JM0tSVVNGQ2ctalBRN3dsN3c3R3FPWmhUYVE?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:50:00+00:00",
+          "title": "TCL's Note A1 NXTPAPER note-taking tablet is $150 off - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "2fbb5e33dea7296caaeee31d",
+      "topic": "tws",
+      "title": "Microsoft's 2026 Surface Laptop gets a record $500 price cut - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVdwaDRmX252SEVvSFZ0MEVzUnpSOW5Ybi1oQ1RPYmpERGhDSzIySHZIeHFDcnAzMXRiOXBSSWN6NlNUWXRqblIza21GNDNtdHJDY3l0c05McjlVak5CRGtPaXFvUURJRm5qLUlSVnQ0dHZFTWtId2NYbVlFa0hLeDlpdUZNdw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Microsoft's 2026 Surface Laptop gets a record $500 price cut Android Authority",
+      "published_utc": "2026-11-27T15:15:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVdwaDRmX252SEVvSFZ0MEVzUnpSOW5Ybi1oQ1RPYmpERGhDSzIySHZIeHFDcnAzMXRiOXBSSWN6NlNUWXRqblIza21GNDNtdHJDY3l0c05McjlVak5CRGtPaXFvUURJRm5qLUlSVnQ0dHZFTWtId2NYbVlFa0hLeDlpdUZNdw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:15:00+00:00",
+          "title": "Microsoft's 2026 Surface Laptop gets a record $500 price cut - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "fbdce5f0b2e56fba574f8e41",
+      "topic": "tws",
+      "title": "Belkin's 45W USB-C charger two-pack hits a record low of $24.99 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90eUJ5bFpETm9CRl9oZ2Y5Mlp4SGd3MjNzTGZRNXZYcWtJaExoRjBJQ3VIaktyWTVocWVITGJidHJXWXF2TWRnVzY3bWxkUWdDYUd0N3I0eVNGQ0JOY1lPS0UyZC1zT2gzS1d0VUtUZWhiWDFOYzJsQ01TTWQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Belkin's 45W USB-C charger two-pack hits a record low of $24.99 Android Authority",
+      "published_utc": "2026-11-27T15:38:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90eUJ5bFpETm9CRl9oZ2Y5Mlp4SGd3MjNzTGZRNXZYcWtJaExoRjBJQ3VIaktyWTVocWVITGJidHJXWXF2TWRnVzY3bWxkUWdDYUd0N3I0eVNGQ0JOY1lPS0UyZC1zT2gzS1d0VUtUZWhiWDFOYzJsQ01TTWQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:38:00+00:00",
+          "title": "Belkin's 45W USB-C charger two-pack hits a record low of $24.99 - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "9552e845da8d930ef2bf1ea3",
+      "topic": "portable_dac",
+      "title": "Should you upgrade the quality of your music studio? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOajZsQld2dFBPbEszRVJrbk1va2ZmWEZfS1F3c01Bb1VmdHJ1YTEyOFdjR1IwZkRURnpPNlQ4OUVkUzlaWE90MkxfOTI3QUo5Wl9IOXYtOGNCQ2ZaZ3ZaaG1PSS1hekNHSG9jZmEtZmNGRU0waUszUGk2VGVPOEsxYjQ5R2J5eVJ1NDdobDE1enpid2p1Y0FsaEk3ejM2aU9NeFlYNlo2MzN5SlhiZW9wdEttN2FCRlVO?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Should you upgrade the quality of your music studio? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-28T14:02:52+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOajZsQld2dFBPbEszRVJrbk1va2ZmWEZfS1F3c01Bb1VmdHJ1YTEyOFdjR1IwZkRURnpPNlQ4OUVkUzlaWE90MkxfOTI3QUo5Wl9IOXYtOGNCQ2ZaZ3ZaaG1PSS1hekNHSG9jZmEtZmNGRU0waUszUGk2VGVPOEsxYjQ5R2J5eVJ1NDdobDE1enpid2p1Y0FsaEk3ejM2aU9NeFlYNlo2MzN5SlhiZW9wdEttN2FCRlVO?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:02:52+00:00",
+          "title": "Should you upgrade the quality of your music studio? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "6f99748c4e7247eab5c385f5",
+      "topic": "portable_dac",
+      "title": "Eversolo T8 LHY PSU upgrade: worth it? | Page 2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTFkRG1mTV9rNVdMOVFoQnItQ1drVjVFeEkwWlRqQ0pxS0hHUnBzaWc2cm1RajFzcGczQlNmSWJWelUwZFlYSVR1cHJ2TWdxaE9pRVUxeXpCTkt5bGtUQU1fNzNSbnZIcDFWTWtoMHVoNGNsVFNzX0dmcXBCSk4yVzZmY0V5VVFlSmZwQ2ZMSGZobWItZzRmdVZFdHY5TXhhbWZHbGRvT3M5bmtP?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Eversolo T8 LHY PSU upgrade: worth it? | Page 2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-28T06:02:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTFkRG1mTV9rNVdMOVFoQnItQ1drVjVFeEkwWlRqQ0pxS0hHUnBzaWc2cm1RajFzcGczQlNmSWJWelUwZFlYSVR1cHJ2TWdxaE9pRVUxeXpCTkt5bGtUQU1fNzNSbnZIcDFWTWtoMHVoNGNsVFNzX0dmcXBCSk4yVzZmY0V5VVFlSmZwQ2ZMSGZobWItZzRmdVZFdHY5TXhhbWZHbGRvT3M5bmtP?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T06:02:38+00:00",
+          "title": "Eversolo T8 LHY PSU upgrade: worth it? | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "0695ec8d086052e0967558c0",
+      "topic": "tws",
+      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
+      "published_utc": "2026-11-27T16:58:57+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:57+00:00",
+          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "63901f6ae3a8da8e6b6cb9e6",
+      "topic": "tws",
+      "title": "Let's make great things happen - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHU21DOEM4djZoN2dKN0U0SjlTZnYtcElwRVJBOHViekJ0d1BMRkppUk9lbUJQbnJfQlhId2RFam1WbDRvSF9HTWY4VUkyRG1SblhtWnFDN0NQdm55aEktWjRBWGRqdlk?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Let's make great things happen OnePlus Community",
+      "published_utc": "2026-11-28T12:19:06+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHU21DOEM4djZoN2dKN0U0SjlTZnYtcElwRVJBOHViekJ0d1BMRkppUk9lbUJQbnJfQlhId2RFam1WbDRvSF9HTWY4VUkyRG1SblhtWnFDN0NQdm55aEktWjRBWGRqdlk?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T12:19:06+00:00",
+          "title": "Let's make great things happen - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "48b2253f5384253fdc7255fc",
+      "topic": "wired",
+      "title": "Sennheiser CX 80 Wired Headphones - us.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrczVHOVdLSFFfWFAwOXpSclprVUdPZmR0S29TTXh5VW01bXhqQ3hTck9IZkZDdTRrd3BJYWMtWWw4MDNZQ09IZmhhWVFFVm5tZ29aR0k5WWRscFRWSGZzNk9jT1MtM1hpMEtTX05aczhRUDdnc2dFSXAtOA?oc=5",
+      "source": "Sennheiser",
+      "publisher": "us.sennheiser-hearing.com",
+      "description": "Sennheiser CX 80 Wired Headphones us.sennheiser-hearing.com",
+      "published_utc": "2026-11-28T14:22:16+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrczVHOVdLSFFfWFAwOXpSclprVUdPZmR0S29TTXh5VW01bXhqQ3hTck9IZkZDdTRrd3BJYWMtWWw4MDNZQ09IZmhhWVFFVm5tZ29aR0k5WWRscFRWSGZzNk9jT1MtM1hpMEtTX05aczhRUDdnc2dFSXAtOA?oc=5",
+          "source": "Sennheiser",
+          "publisher": "us.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:22:16+00:00",
+          "title": "Sennheiser CX 80 Wired Headphones - us.sennheiser-hearing.com"
         }
       ]
     }

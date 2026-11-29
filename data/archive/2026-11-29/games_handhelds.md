@@ -1,0 +1,8 @@
+# ゲーム・ハンドヘルド｜2026-11-29 JST 候補（v0.3）
+候補のみ。記事の日時・出来事・重要度は要検証。検索索引時刻・更新時刻・観測時刻は正式発表時刻ではない。
+日付付き候補 77件／日時不明 0件。全文はJSON・下記の分割ファイル。
+
+- [emulators 1–3件](games_handhelds_emulators_1.md)
+- [handhelds 1–7件](games_handhelds_handhelds_1.md)
+- [racing_games 1–50件](games_handhelds_racing_games_1.md)
+- [racing_games 51–67件](games_handhelds_racing_games_2.md)
