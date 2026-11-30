@@ -1,5 +1,6 @@
-# wired / 2026-11-28 / 候補 51–88
+# wired / 2026-11-28 / 候補 51–89
 
+- [Solenite - Head-Fi.org](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50S0k1VUxSZFFZVm9UR1RmVzNCSEttRDhHd1p2SXhOQWYwQkF1T2V1NXZqbnJiTlFWRUVwckRsd29hdzR2UUFka25JSVQ5TFlndEdKaUQ3ckE4a1dO?oc=5) — Head-Fi｜要確認｜2026-11-27T22:55:52+00:00 UTC｜discovery_index
 - [Sony HAP S-1 Question - Head-Fi.org](https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNlB0cmNRODY5WlZDeXE0bjEyVEJXQU1QN1M1VVNqZ19Uc3F4eXBlX0REUUowdFNHMDRQNFhFaXJKcjJhUWtGdGExVTFMNTdLbXllYmc2QWZSbDhSQkRyaUEtNW9iM0M5OEFPTDZpV2pZNVRUYllBWXl2WmtFQzA?oc=5) — Head-Fi｜要確認｜2026-11-27T20:02:29+00:00 UTC｜discovery_index
 - [Soranik Voix 3 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE53S2xLUGREb0JiTXZIX3RZS1d5WkpqTTBaZVhublNYaDZqbkZ3NHltQUhUclg1UWgzQTVhd2NjWmRXRENtcDJrUmFJRnZ6OHZWci1LTUpZaDNVVDliRURGbzBSb0o?oc=5) — Head-Fi｜要確認｜2026-11-27T19:08:38+00:00 UTC｜discovery_index
 - [Soranik Voix 3 - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQmhYelVaeXVSZTY5MG1jY3RKalFKaDZNWXhSNUVuRkU1dFNsNGhDMGFXMHNyMmN0UzRFaUpqZ0ZQdDV6dFBRdjRhRnhBc0Z6MVl4VHBQTXY1amZrdGZLeUJoSUtTSDl5VjB6YkRR?oc=5) — Head-Fi｜要確認｜2026-11-27T19:08:38+00:00 UTC｜discovery_index

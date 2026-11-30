@@ -2,7 +2,7 @@
 
 - [モータースポーツ](motorsport.md)：476件
 - [PC・AI・スマートフォン](pc_ai.md)：245件
-- [ゲーム・ハンドヘルド](games_handhelds.md)：160件
+- [ゲーム・ハンドヘルド](games_handhelds.md)：163件
 - [オーディオ](audio.md)：77件
 
 候補であり確認済みニュースではありません。manifest.jsonで収集状態を確認。

@@ -1,5 +1,6 @@
-# racing_games / 2026-11-28 / 候補 101–132
+# racing_games / 2026-11-28 / 候補 101–134
 
+- [SimplePlanes 2 - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1nNUg3NFAzVkp6WGt3YXF1X3RQSDJDcVp6OFdyNUlxN0JQYnEzWkJEbV9xWWQ4LTMxdTV6WFNjeEd5aE9xR0VDTHlIbHVxMVFWZnVVZjdyWTF4V0JnNVhrLUsyWVdfOWRQN1E?oc=5) — Steam racing updates｜要確認｜2026-11-27T22:02:29+00:00 UTC｜discovery_index
 - [Sledders - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE50MjFoUnEyV3RuRS1nd2p5OWg0NWItWUhPUHRHcmlIT2RXOUtsNXVVSEduNkhvbzFnWGw2MnNpbnI2LXcxSE5tYWkyR0JuT1NOaTlwbkRDQWhkclpWSXE2MW9n?oc=5) — Steam racing updates｜要確認｜2026-11-27T18:32:59+00:00 UTC｜discovery_index
 - [Slow Roads - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5) — Steam racing updates｜要確認｜2026-11-27T23:01:20+00:00 UTC｜discovery_index
 - [Sodi RSX2 S8 Race (rental kart) 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlbzNSTmw4YjMxa0pYSEZxQmhDejQwamxMQ1VuT0gzeG11cHdCYlVjZk10TVdGSWlTYzE3dy12RkVuSFJFZWNCdkszT0E1SFI2TWRabTJBOGRfakRzelkxMFRWLXdhb1dYc3pEWkZzQWZPTHp3Y0dTNTFR?oc=5) — OverTake｜要確認｜2026-11-27T20:27:19+00:00 UTC｜discovery_index
@@ -27,6 +28,7 @@
 - [performance meter - overtake.gg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OdEF1YzhGLTRMQmFpMF9fZEV3V3lNUTlyckltLTdlNERyd25TdEZnRlh5bURQRDctVVZxbEhqaWZ0dFdPczBRM243OHdaZE5GdFNEbUhNdFVKc1k?oc=5) — OverTake｜要確認｜2026-11-27T20:37:39+00:00 UTC｜discovery_index
 - [peugeot l46 - overtake.gg](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92b2NHRDhEc1JPbm1pSFZ5eXhJblBCX202SUlBRnhidTkwTWZJdHpRNDN0QWZjWjNkWm1HNWpDRm1aTWt3OElncERxQTVaLUJmWlNZ?oc=5) — OverTake｜要確認｜2026-11-27T20:37:40+00:00 UTC｜discovery_index
 - [please delete this 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SNWJhMENWUHI4SHhtNTlmazNTYmRxTmFTci00M0x4anM0dXJ0YnZGWXl3UWdGdDNiZV91M0pUTHpqLWREODBTZzdyNlpWVnEwY0Z0NlZITk9WVmlnbEU0eW52R3I3blIwNFJ3?oc=5) — OverTake｜要確認｜2026-11-27T21:26:49+00:00 UTC｜discovery_index
+- [please delete this 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE9HV0M2Mm04S1ZFUTUyVkpFWkdfZ0dIYXE2UU9ZcTdzZlAxYWRmYmliOEZYVjZVcERpRDhwTDVZOFU2cVAtMkoxOC1VT3BqdU1ZTVFvLTNhMFN0TkxkdmFYbGdlekdqNHAyOFFLMXk4ZTJsaWYy?oc=5) — OverTake｜要確認｜2026-11-27T21:28:34+00:00 UTC｜discovery_index
 - [race recreation - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PRU12SkotaTBWck5mVk8xX3NfQzU1ZTRxOF9EdkhvNXBSY1FLMnMyblBEaWlyQ2tkOTlwT0ZUdWZXdWdvcE9ybFlfM3JqcXZ0b09yTVBLd3Y?oc=5) — OverTake｜要確認｜2026-11-27T20:37:39+00:00 UTC｜discovery_index
 - [real races - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aLWUyQVNwVkYyREo1S2h4TDMyQ3RiVzN6T2FIN3JJc0QzU2NTRTRNamVtV0VYY0xoTnMzM0VIb2stUUNEY05mVjdOeFZIenUzN3c?oc=5) — OverTake｜要確認｜2026-11-27T20:38:02+00:00 UTC｜discovery_index
 - [real weather - overtake.gg](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vR0dqc2Y3SFZBbktNbmdEQWUtT3F1cFB2Z1UxVHE0SVZHamt6ZUFMRWRSLUtmdElWaGE0WDNmTVc5aVdBWjRsbTlXaUJ0VDRlSGZHRQ?oc=5) — OverTake｜要確認｜2026-11-27T20:37:39+00:00 UTC｜discovery_index

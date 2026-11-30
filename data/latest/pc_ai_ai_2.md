@@ -1,4 +1,4 @@
-# ai / 2026-11-29 / 候補 51–97
+# ai / 2026-11-29 / 候補 51–98
 
 - [ERNIE 5.5 Flash Preview vs. Kimi K3.1 Pro: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNEM2dVB6Q3lmR1RJUEFTSWVjclZ1dlR3NE94M054dnJ6SmFWYURTZkJkdWpicGs2cG5kdzVlbmlxOHRmUmdLLXBaZS1taHJfMTN1cVlMNWFFTXBXVkt0aVVmVDUwdll5ZklLUUlmSTg1NnBGWkZER3MyVVVvSTh0NnpvRDNaQjN0SWZXMw?oc=5) — Artificial Analysis｜要確認｜2026-11-29T14:54:03+00:00 UTC｜discovery_index
 - [ERNIE 5.5 Flash Preview vs. Ling 3.1 Flash 1019: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis](https://news.google.com/rss/articles/CBMijgFBVV95cUxNampJd3A5WWpDM1E4TWdzUkl6clRzeWQtQWZ4MTFXVjhKUnZXYURxNXFaX09qV0I4REdkUEo5Z2RyTURDN1JBc0k2bjFQUWJpYVVNQjY4SDNoZEY2TTBhcVBVckNFSi1WWXBrc21TR0J4TnpoYVpIMEpVa2NULXJSUEhOa2JBVnRvQXdqNkVB?oc=5) — Artificial Analysis｜要確認｜2026-11-29T14:53:34+00:00 UTC｜discovery_index
@@ -44,6 +44,7 @@
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [Gemini Apps limits & feature availability：ページ変更を観測（要差分確認）](https://support.google.com/gemini/answer/16275805?hl=en) — Google AI｜要確認｜日時不明 UTC｜observed_change
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

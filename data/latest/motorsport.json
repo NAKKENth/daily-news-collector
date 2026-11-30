@@ -1885,7 +1885,9 @@
           "published_utc": "2026-11-28T19:45:55+00:00",
           "title": "George Russell bet Kimi Antonelli $1million he couldn’t dunk in Qatar - then immediately regretted it"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/george-russell-bet-kimi-antonelli-1-million-he-couldnt-dunk-in-qatar-then-immediately-re"
     },
     {
       "id": "bffda136f1030c2b0c9d4528",
@@ -2057,21 +2059,23 @@
           "published_utc": "2026-11-28T16:34:43+00:00",
           "title": "Why Marquez was penalised for leaving the Valencia GP sprint grid - although he did nothing wrong"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "455a929b98e8ca8ace9d9ae1",
       "topic": "F1",
-      "title": "Hamilton d’accordo con Leclerc: “Fatichiamo sui circuiti lisci. Non penso di rimontare tanto”",
+      "title": "Hamilton d&#8217;accordo con Leclerc: &#8220;Fatichiamo sui circuiti lisci. Non penso di rimontare tanto&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/hamilton-accordo-con-leclerc-fatichiamo-sui-circuiti-lisci-non-penso-di-rimontare-tanto",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'analisi del britannico sulla qualifica disastrosa della Ferrari in Qatar, che paga un notevole ritardo dal poleman Russell",
+      "description": "Il commento del sette volte iridato sulle difficoltà riscontrate in Qatar, chiuse in nona posizione e con un gap di 1.4 secondi da Russell",
       "published_utc": "2026-11-28T20:39:48+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2079,25 +2083,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/hamilton-accordo-con-leclerc-fatichiamo-sui-circuiti-lisci-non-penso-di-rimontare-tanto",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T20:39:48+00:00",
-          "title": "Hamilton d’accordo con Leclerc: “Fatichiamo sui circuiti lisci. Non penso di rimontare tanto”"
+          "title": "Hamilton d&#8217;accordo con Leclerc: &#8220;Fatichiamo sui circuiti lisci. Non penso di rimontare tanto&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:39:48+00:00",
+      "article_modified_raw": "2026-11-28T20:39:52+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "12b4e0abb44c17bd699e2fcd",
       "topic": "F1",
-      "title": "Rabbia Antonelli: “Era la prima volta che facevo una richiesta al team. Mi è dispiaciuto non essere ascoltato”",
+      "title": "Rabbia Antonelli: &#8220;Era la prima volta che facevo una richiesta al team. Mi è dispiaciuto non essere ascoltato&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/rabbia-antonelli-era-la-prima-volta-che-facevo-una-richiesta-al-team-mi-e-dispiaciuto-non-essere-ascoltato",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "L'italiano ha avuto da recriminare con il team di Brackley in merito alla gestione della fase finale del Q3",
       "published_utc": "2026-11-28T20:39:22+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2105,25 +2113,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/rabbia-antonelli-era-la-prima-volta-che-facevo-una-richiesta-al-team-mi-e-dispiaciuto-non-essere-ascoltato",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T20:39:22+00:00",
-          "title": "Rabbia Antonelli: “Era la prima volta che facevo una richiesta al team. Mi è dispiaciuto non essere ascoltato”"
+          "title": "Rabbia Antonelli: &#8220;Era la prima volta che facevo una richiesta al team. Mi è dispiaciuto non essere ascoltato&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:39:22+00:00",
+      "article_modified_raw": "2026-11-28T20:49:26+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4f0b7928235a5b4119f786c8",
       "topic": "F1",
-      "title": "Wolff risponde ad Antonelli: “C’è un motivo per cui la sua richiesta non è stata esaudita. Ma si poteva trovare un compromesso”",
+      "title": "Wolff risponde ad Antonelli: &#8220;C&#8217;è un motivo per cui la sua richiesta non è stata esaudita. Ma si poteva trovare un compromesso&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/wolff-risponde-ad-antonelli-ce-un-motivo-per-cui-la-sua-richiesta-non-e-stata-esaudita-ma-si-poteva-trovare-un-compromesso",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il manager austriaco ha commentato lo sfogo post qualifica del giovane campione del mondo, che non ha gradito la gestione del team",
       "published_utc": "2026-11-28T20:15:19+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2131,25 +2143,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/wolff-risponde-ad-antonelli-ce-un-motivo-per-cui-la-sua-richiesta-non-e-stata-esaudita-ma-si-poteva-trovare-un-compromesso",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T20:15:19+00:00",
-          "title": "Wolff risponde ad Antonelli: “C’è un motivo per cui la sua richiesta non è stata esaudita. Ma si poteva trovare un compromesso”"
+          "title": "Wolff risponde ad Antonelli: &#8220;C&#8217;è un motivo per cui la sua richiesta non è stata esaudita. Ma si poteva trovare un compromesso&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:15:19+00:00",
+      "article_modified_raw": "2026-11-28T20:23:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1ef6aa26cb3a1fb126ed0a1a",
       "topic": "F1",
-      "title": "Flop Ferrari, Vasseur: “Siamo plafonati, non cerco scuse. Leclerc-Hamilton? Tutto chiarito, non rispondo a domande stupide”",
+      "title": "Flop Ferrari, Vasseur: &#8220;Siamo plafonati, non cerco scuse. Leclerc-Hamilton? Tutto chiarito, non rispondo a domande stupide&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/flop-ferrari-vasseur-siamo-plafonati-non-cerco-scuse-leclerc-hamilton-tutto-chiarito-non-rispondo-a-domande-stupide",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il team principal non crede che sia colpa del motore se la SF-26 è andata così male (e con distacchi così pesanti) nelle qualifiche di Lusail",
+      "description": "Le considerazioni del team principal della Ferrari, Frederic Vasseur, dopo la fine delle terribili qualifiche del GP del Qatar 2026 a Lusail",
       "published_utc": "2026-11-28T20:00:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2157,11 +2173,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/flop-ferrari-vasseur-siamo-plafonati-non-cerco-scuse-leclerc-hamilton-tutto-chiarito-non-rispondo-a-domande-stupide",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T20:00:00+00:00",
-          "title": "Flop Ferrari, Vasseur: “Siamo plafonati, non cerco scuse. Leclerc-Hamilton? Tutto chiarito, non rispondo a domande stupide”"
+          "title": "Flop Ferrari, Vasseur: &#8220;Siamo plafonati, non cerco scuse. Leclerc-Hamilton? Tutto chiarito, non rispondo a domande stupide&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:00:00+00:00",
+      "article_modified_raw": "2026-11-28T20:05:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "732dd8cf3f8ac3e1e7d694e1",
@@ -2260,12 +2280,12 @@
       "url": "https://www.formulapassion.it/f1/f1-risultati/qualifiche-gp-qatar-pole-position-antonelli-mercedes-russell-verstappen-red-bull-ferrari-leclerc-hamilton-norris",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "In Qatar è pole position di Russell davanti a Kimi, che si arrabbia con il team per averlo mandato in pista per primo nel Q3. Buio Ferrari: Leclerc 7°, Hamilton 9°",
+      "description": "F1, Qualifiche Qatar: pole Russell davanti a Kimi, che si arrabbia con il team per la gestione del Q3. Buio Ferrari: Leclerc 7°, Hamilton 9°",
       "published_utc": "2026-11-28T19:13:47+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2273,11 +2293,15 @@
           "url": "https://www.formulapassion.it/f1/f1-risultati/qualifiche-gp-qatar-pole-position-antonelli-mercedes-russell-verstappen-red-bull-ferrari-leclerc-hamilton-norris",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T19:13:47+00:00",
           "title": "GP Qatar 2026, griglia di partenza: Russell in pole, Antonelli (2°) una furia con il team. Ferrari come la Racing Bulls: Leclerc 7°, Hamilton 9°"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T19:13:47+00:00",
+      "article_modified_raw": "2026-11-28T21:33:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6efa298c58355a3b9f19e6d6",
@@ -2446,16 +2470,16 @@
     {
       "id": "8f38e9f84ee2edba268958a5",
       "topic": "F1",
-      "title": "GP Qatar 2026 – Classifica FP3: Mercedes domina, Kimi comanda. Ferrari sempre al buio: Leclerc 5° ma a 8 decimi",
+      "title": "GP Qatar 2026 &#8211; Classifica FP3: Mercedes domina, Kimi comanda. Ferrari sempre al buio: Leclerc 5° ma a 8 decimi",
       "url": "https://www.formulapassion.it/f1/f1-risultati/classifica-prove-libere-3-fp3-ferrari-hamilton-leclerc-verstappen-antonelli-mercedes-norris",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La classifica della terza sessione di prove libere in Qatar: Mercedes domina, Red Bull insegue. Ferrari sempre lontanissima: Leclerc 5°, Hamilton 9°",
+      "description": "F1, la classifica della terza sessione di prove libere in Qatar: Mercedes domina, Red Bull insegue. Ferrari 5ª con Leclerc e 9ª con Hamilton",
       "published_utc": "2026-11-28T15:38:07+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2463,11 +2487,15 @@
           "url": "https://www.formulapassion.it/f1/f1-risultati/classifica-prove-libere-3-fp3-ferrari-hamilton-leclerc-verstappen-antonelli-mercedes-norris",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T15:38:07+00:00",
-          "title": "GP Qatar 2026 – Classifica FP3: Mercedes domina, Kimi comanda. Ferrari sempre al buio: Leclerc 5° ma a 8 decimi"
+          "title": "GP Qatar 2026 &#8211; Classifica FP3: Mercedes domina, Kimi comanda. Ferrari sempre al buio: Leclerc 5° ma a 8 decimi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T15:38:07+00:00",
+      "article_modified_raw": "2026-11-28T16:08:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b136b76de24be8408329d43a",
@@ -2685,7 +2713,9 @@
           "published_utc": "2026-11-28T17:22:31+00:00",
           "title": "ステンショーンが逃げ切り10秒差。宮田はスピンもあり13位。驚異の新人ウゴチュクとスレイターは受難｜FIA F2ルサイル戦スプリントレース"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "60c3106b1298da305e258428",
@@ -2887,9 +2917,9 @@
       "description": "George Russell returned to pole position for the first time since the Azerbaijan Grand Prix with a dominant run at the Qatar GP.",
       "published_utc": "2026-11-28T19:18:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2897,11 +2927,15 @@
           "url": "https://racingnews365.com/george-russell-revels-in-being-able-to-showcase-mercedes-secret-with-qatar-pole",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T19:18:00+00:00",
           "title": "George Russell revels in being able to showcase Mercedes' secret with Qatar pole"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:18:00+01:00",
+      "article_modified_raw": "2026-11-28T22:35:49+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d26dd2aa1064454c95de5184",
@@ -2913,9 +2947,9 @@
       "description": "Another pole position for George Russell, who ended the session ahead of team-mate Kimi Antonelli.",
       "published_utc": "2026-11-28T19:07:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2923,11 +2957,15 @@
           "url": "https://racingnews365.com/george-russell-clinches-sensational-qatar-gp-pole-as-mercedes-run-riot",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T19:07:00+00:00",
           "title": "George Russell clinches sensational Qatar GP pole as Mercedes run riot"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:07:00+01:00",
+      "article_modified_raw": "2026-11-28T22:34:31+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3d9978e8c3351598ff4c5e8e",
@@ -3392,12 +3430,12 @@
       "url": "https://www.gpblog.com/en/news/mercedes-reveal-secret-behind-commanding-qatar-gp-performance",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Mercedes deputy team principal Bradley Lord is hoping Kimi Antonelli and George Russell can capitalise on what has been a dominant weekend for the Silver Arrows so far, with the pair once again comfortably clear of the competition in FP3 at the Qatar Grand Prix. Having dominated proceedings on Frida...",
+      "description": "Mercedes deputy team principal Bradley Lord is hoping Kimi Antonelli and George Russell can capitalise on what has been a dominant weekend for the Silver Arrows so far, with the pair once again comfor...",
       "published_utc": "2026-11-28T17:32:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3405,11 +3443,15 @@
           "url": "https://www.gpblog.com/en/news/mercedes-reveal-secret-behind-commanding-qatar-gp-performance",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T17:32:00+00:00",
           "title": "Mercedes reveal secret behind commanding Qatar GP performance"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T17:32:00.000Z",
+      "article_modified_raw": "2026-11-28T17:32:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3c4ffd1b42745fd80d59bc9c",
@@ -3448,12 +3490,12 @@
       "url": "https://www.gpblog.com/en/news/f1s-latest-feud-heats-up-following-another-tense-on-track-encounter",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Carlos Sainz has once again taken issue with Franco Colapinto's on-track behaviour following an incident during FP2 at the Qatar Grand Prix, just a week after a similar encounter in Las Vegas. While the feuds between Max Verstappen and George Russell and between the two Ferrari drivers have been amo...",
+      "description": "Carlos Sainz has once again taken issue with Franco Colapinto's on-track behaviour following an incident during FP2 at the Qatar Grand Prix, just a week after a similar encounter in Las Vegas. While t...",
       "published_utc": "2026-11-28T16:32:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3461,11 +3503,15 @@
           "url": "https://www.gpblog.com/en/news/f1s-latest-feud-heats-up-following-another-tense-on-track-encounter",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T16:32:00+00:00",
           "title": "'It’s been a couple of Fridays that Franco has been a bit difficult with me'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T16:32:00.000Z",
+      "article_modified_raw": "2026-11-28T16:32:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ed1aa0b07e021dca65865b70",
@@ -3680,6 +3726,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T19:48:44+00:00",
           "title": "Qatar Grand Prix: Kimi Antonelli explains post-qualifying angry radio message - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "86cbbff50cc68af1fd1461ab",
+      "topic": "F1",
+      "title": "Audi freut sich über geändertes Qualifying-Ergebnis in Katar - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1VmemNMOHV2dVZuOGJxUVpqZi1JdjF2WDF4a2h0cnBoRER4SHlzVnVHeE1mUFJfMkkyZHJRTUVMMVJRcklWdFBVQjIwOWY2bWdtWS1UY1JCRFY1WFVxWUpnQ25pNlFhaWk4TnhhZnFMYVBzOWhBMV8tX0RkbDhTTHp2eEVTRzJjclNQLQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Audi freut sich über geändertes Qualifying-Ergebnis in Katar Auto Motor und Sport",
+      "published_utc": "2026-11-28T20:27:53+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1VmemNMOHV2dVZuOGJxUVpqZi1JdjF2WDF4a2h0cnBoRER4SHlzVnVHeE1mUFJfMkkyZHJRTUVMMVJRcklWdFBVQjIwOWY2bWdtWS1UY1JCRFY1WFVxWUpnQ25pNlFhaWk4TnhhZnFMYVBzOWhBMV8tX0RkbDhTTHp2eEVTRzJjclNQLQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:27:53+00:00",
+          "title": "Audi freut sich über geändertes Qualifying-Ergebnis in Katar - Auto Motor und Sport"
         }
       ]
     },
@@ -6776,58 +6848,6 @@
       ]
     },
     {
-      "id": "f3427128d42d493daed4e3b4",
-      "topic": "F1",
-      "title": "Kampf um WM-Platz: Kann Audi Haas in Katar einholen? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMTZhYjEtT01zQ3p1Mndjc3doMEdacnFoOHE2V0U2aWthUU95MXAyZUNhbzNXeVhzVnZjN3dwTHNMNlk4MUhMU1dnd3gxTFlIS1M3ekRmWnFDWmRPUm82MlFjbjBIWmlsZy1iYVZzMU5fYWgyUVdTSlZ5RW83WHJlTw?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Kampf um WM-Platz: Kann Audi Haas in Katar einholen? Auto Motor und Sport",
-      "published_utc": "2026-11-29T13:11:58+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMTZhYjEtT01zQ3p1Mndjc3doMEdacnFoOHE2V0U2aWthUU95MXAyZUNhbzNXeVhzVnZjN3dwTHNMNlk4MUhMU1dnd3gxTFlIS1M3ekRmWnFDWmRPUm82MlFjbjBIWmlsZy1iYVZzMU5fYWgyUVdTSlZ5RW83WHJlTw?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T13:11:58+00:00",
-          "title": "Kampf um WM-Platz: Kann Audi Haas in Katar einholen? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "7a64bd9ea5920e0c85a09cd7",
-      "topic": "F1",
-      "title": "Elektro-\"Erlkönig\" ohne Karosserie: Was testet Mercedes denn da? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDlvWUladlV6c0JleWlja1JVUzlhNHdpajJEdHVjMTFONVNSTFBvQ2pNNVJzOF9vWHZ0MDZscnlaWHVlUFE0Wm05Y0hwaGM4SU9wbXlpclY2dTBjWjVYc2JPeDBESE5PdnprRThPMlVOLW15MGRRV3lqaXFzclEwRlFRYzVSRmRPd01NRkRycklKMVdVQ0lUd0lCNU9nVlZBOUx3Rkh4Y1hzUUhu?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Elektro-\"Erlkönig\" ohne Karosserie: Was testet Mercedes denn da? Auto Motor und Sport",
-      "published_utc": "2026-11-29T13:05:56+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDlvWUladlV6c0JleWlja1JVUzlhNHdpajJEdHVjMTFONVNSTFBvQ2pNNVJzOF9vWHZ0MDZscnlaWHVlUFE0Wm05Y0hwaGM4SU9wbXlpclY2dTBjWjVYc2JPeDBESE5PdnprRThPMlVOLW15MGRRV3lqaXFzclEwRlFRYzVSRmRPd01NRkRycklKMVdVQ0lUd0lCNU9nVlZBOUx3Rkh4Y1hzUUhu?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T13:05:56+00:00",
-          "title": "Elektro-\"Erlkönig\" ohne Karosserie: Was testet Mercedes denn da? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "0b819ff18ad34626eac60b23",
       "topic": "F1",
       "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
@@ -8779,7 +8799,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Wollen auch Sie Ihr Auto bis zum Auseinanderfallen behalten? Auto Motor und Sport",
-      "published_utc": "2026-11-29T08:20:50+00:00",
+      "published_utc": "2026-11-29T14:56:57+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8792,7 +8812,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T08:20:50+00:00",
+          "published_utc": "2026-11-29T14:56:57+00:00",
           "title": "Wollen auch Sie Ihr Auto bis zum Auseinanderfallen behalten? - Auto Motor und Sport"
         }
       ]
@@ -8954,6 +8974,32 @@
       ]
     },
     {
+      "id": "a38127cdda0edda3e5e792fa",
+      "topic": "F1",
+      "title": "Toyota Corolla Deck bekommt einen Flex-Hybrid – was heißt das beim Tanken? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdtVENPRkswRDFUOEtTWWFzOXFLbHU1RThNY2JJNzVyYkFXeUNMRFRrandWdXBiZ0ttM3FsTF9OS2g2X1EyMEZmQU92MW96ZzhqZEp0OGlTQmtReC12dHVtSGNYb3FTRGJUSEhtNGFQUVdxbndCRzlkc0FhSTFzUzA5WFI4TGstU0ZtMjNablNrd2hYTUs5QXZBdlU?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Toyota Corolla Deck bekommt einen Flex-Hybrid – was heißt das beim Tanken? Auto Motor und Sport",
+      "published_utc": "2026-11-29T06:30:02+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdtVENPRkswRDFUOEtTWWFzOXFLbHU1RThNY2JJNzVyYkFXeUNMRFRrandWdXBiZ0ttM3FsTF9OS2g2X1EyMEZmQU92MW96ZzhqZEp0OGlTQmtReC12dHVtSGNYb3FTRGJUSEhtNGFQUVdxbndCRzlkc0FhSTFzUzA5WFI4TGstU0ZtMjNablNrd2hYTUs5QXZBdlU?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:30:02+00:00",
+          "title": "Toyota Corolla Deck bekommt einen Flex-Hybrid – was heißt das beim Tanken? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
       "id": "d1b2839a81a7571c680ec800",
       "topic": "F1",
       "title": "Mehr als 30 neue Modelle aus China: Diese China-Autos kommen 2027 zu uns - Auto Motor und Sport",
@@ -8987,7 +9033,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Offroad-Tuning im Japan-Style für den Toyota Land Cruiser FJ Auto Motor und Sport",
-      "published_utc": "2026-11-29T12:10:01+00:00",
+      "published_utc": "2026-11-29T09:10:51+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9000,7 +9046,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T12:10:01+00:00",
+          "published_utc": "2026-11-29T09:10:51+00:00",
           "title": "Offroad-Tuning im Japan-Style für den Toyota Land Cruiser FJ - Auto Motor und Sport"
         }
       ]
@@ -9032,14 +9078,14 @@
       ]
     },
     {
-      "id": "5a74283a05a2cfc9e95dba4b",
+      "id": "c0e8fcc7d8b835f874ce3d70",
       "topic": "F1",
-      "title": "Antonelli profitiert von Styropor-Schaden am Auto von Russell - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVE1YZy1odFgtOVJnYlpuWkU5RUNIQ253U3RUSlptVFVpWnowSEx3NDcwZWx6enlDU0VibjFlUHZydkRyVnJXUG1zR0U2Q2NqaUlyY05kZzdvY3pBWVVYMldvMjN2NTk3REgxYVo0YV9QbnBrcmdVV0VLdHZfZFJYdzVmdjhBNlItcmo2bVdqc3RLQkVkdTJsUw?oc=5",
+      "title": "Irre Features am VW: Wie seriennah ist der ID. Polo GTI Clubsport? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1h6eWdqQjVfMzBYNTlhal9yYW9wNUlpMm1IY0NxWTVQVDRZU2hVQ0ZxS3NEZHVfbHRzNU1DbTluc2NURUlUNjJmNkFBdnkyMTBhMzRBdy1IaS1NUG9VY3Fla1pBUXBEb2s2aHJ0Z3V2bXZrMkNpckx6b001QktwMVBEZVlKNmpfM2VVUzRFMWFFRVNCeUZMQWE1OG9TamU4cG5JQlZSSWVoUjJDbFR5UlcyZw?oc=5",
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
-      "description": "Antonelli profitiert von Styropor-Schaden am Auto von Russell Auto Motor und Sport",
-      "published_utc": "2026-11-28T23:46:47+00:00",
+      "description": "Irre Features am VW: Wie seriennah ist der ID. Polo GTI Clubsport? Auto Motor und Sport",
+      "published_utc": "2026-11-29T06:07:18+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9048,12 +9094,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVE1YZy1odFgtOVJnYlpuWkU5RUNIQ253U3RUSlptVFVpWnowSEx3NDcwZWx6enlDU0VibjFlUHZydkRyVnJXUG1zR0U2Q2NqaUlyY05kZzdvY3pBWVVYMldvMjN2NTk3REgxYVo0YV9QbnBrcmdVV0VLdHZfZFJYdzVmdjhBNlItcmo2bVdqc3RLQkVkdTJsUw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1h6eWdqQjVfMzBYNTlhal9yYW9wNUlpMm1IY0NxWTVQVDRZU2hVQ0ZxS3NEZHVfbHRzNU1DbTluc2NURUlUNjJmNkFBdnkyMTBhMzRBdy1IaS1NUG9VY3Fla1pBUXBEb2s2aHJ0Z3V2bXZrMkNpckx6b001QktwMVBEZVlKNmpfM2VVUzRFMWFFRVNCeUZMQWE1OG9TamU4cG5JQlZSSWVoUjJDbFR5UlcyZw?oc=5",
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T23:46:47+00:00",
-          "title": "Antonelli profitiert von Styropor-Schaden am Auto von Russell - Auto Motor und Sport"
+          "published_utc": "2026-11-29T06:07:18+00:00",
+          "title": "Irre Features am VW: Wie seriennah ist der ID. Polo GTI Clubsport? - Auto Motor und Sport"
         }
       ]
     },
@@ -9185,7 +9231,9 @@
           "published_utc": "2026-11-29T12:20:30+00:00",
           "title": "Gonzalez beats Guevara to 2026 Moto2 title in tense Valencia finale"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/moto2/news/manu-gonzalez-beats-izan-guevara-to-2026-moto2-title-in-tense-valencia-finale/10879002"
     },
     {
       "id": "3c2f1b55841aeda2e3d18a73",
@@ -9211,7 +9259,9 @@
           "published_utc": "2026-11-29T07:39:22+00:00",
           "title": "Supercars Adelaide: Feeney seals title with victory in finale"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e2dd443cd43d88e7d486909d",
@@ -9350,12 +9400,12 @@
       "url": "https://www.gpblog.com/en/news/leclerc-flags-ferrari-weakness-that-could-derail-its-2027-f1-title-bid",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Charles Leclerc says Ferrari must improve on smooth tracks to fight for the Formula 1 title in 2027 after a frustrating qualifying session at the Qatar Grand Prix. Ferrari were well off the pace in a qualifying session dominated by Mercedes, with Leclerc setting a time which was more than 1.2 second...",
+      "description": "Charles Leclerc says Ferrari must improve on smooth tracks to fight for the Formula 1 title in 2027 after a frustrating qualifying session at the Qatar Grand Prix. Ferrari were well off the pace in a...",
       "published_utc": "2026-11-29T12:27:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9363,11 +9413,15 @@
           "url": "https://www.gpblog.com/en/news/leclerc-flags-ferrari-weakness-that-could-derail-its-2027-f1-title-bid",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T12:27:00+00:00",
           "title": "Leclerc flags Ferrari weakness that could derail its 2027 F1 title bid"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T12:27:00.000Z",
+      "article_modified_raw": "2026-11-29T12:27:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "71b152b0fe68bda575c1a96b",
@@ -9406,12 +9460,12 @@
       "url": "https://www.gpblog.com/en/news/george-russell-says-rebuilding-for-2027-stars-now-from-qatar-pole",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "George Russell is ready to kickstart his 2027 championship campaign from pole in today's Qatar Grand Prix after a miserable season.Russell, who took his first pole since September and the Azerbaijan GP, which he went on to win, now needs to convert his front sport to help him bansih memories of 2026...",
+      "description": "George Russell is ready to kickstart his 2027 championship campaign from pole in today's Qatar Grand Prix after a miserable season.Russell, who took his first pole since September and the Azerbaijan G...",
       "published_utc": "2026-11-29T11:41:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9419,11 +9473,15 @@
           "url": "https://www.gpblog.com/en/news/george-russell-says-rebuilding-for-2027-stars-now-from-qatar-pole",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T11:41:00+00:00",
           "title": "George Russell says rebuilding for 2027 stars now from Qatar pole"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T11:41:00.000Z",
+      "article_modified_raw": "2026-11-29T11:53:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7659db3619b77b1fb0f55c4e",
@@ -9462,12 +9520,12 @@
       "url": "https://www.gpblog.com/en/news/fia-president-faces-backlash-after-awkward-qatar-exchange-with-f1-drivers",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Mohammed Ben Sulayem has been criticised for asking George Russell and Lando Norris whether Qatar is more dangerous than Mexico or Brazil, after qualifying for today's race. It comes as security fears have dominated conversations over Formula 1’s Middle Eastern events during the 2026 season. The FIA...",
+      "description": "Mohammed Ben Sulayem has been criticised for asking George Russell and Lando Norris whether Qatar is more dangerous than Mexico or Brazil, after qualifying for today's race. It comes as security fears...",
       "published_utc": "2026-11-29T10:06:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9475,11 +9533,15 @@
           "url": "https://www.gpblog.com/en/news/fia-president-faces-backlash-after-awkward-qatar-exchange-with-f1-drivers",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T10:06:00+00:00",
           "title": "FIA president faces backlash after awkward Qatar exchange with F1 drivers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T10:06:00.000Z",
+      "article_modified_raw": "2026-11-29T10:22:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "abf65b51a026e5ef0401bf57",
@@ -9634,12 +9696,12 @@
       "url": "https://www.gpblog.com/en/news/liam-lawson-defended-over-leclercs-qatar-gp-spin-nothing-he-could-do",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Former F1 driver Anthony Davidson has defended Liam Lawson's involvement in Charles Leclerc's big spin in FP2 at the Qatar GP. The Sky F1 pundit conceded the Kiwi was a \"visual distraction\" for the Monegasque, but insisted there was not much Lawson could do. Replays showed Lawson getting out of Lecl...",
+      "description": "Former F1 driver Anthony Davidson has defended Liam Lawson's involvement in Charles Leclerc's big spin in FP2 at the Qatar GP. The Sky F1 pundit conceded the Kiwi was a \"visual distraction\" for the Mo...",
       "published_utc": "2026-11-28T23:00:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9647,11 +9709,15 @@
           "url": "https://www.gpblog.com/en/news/liam-lawson-defended-over-leclercs-qatar-gp-spin-nothing-he-could-do",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T23:00:00+00:00",
           "title": "Liam Lawson defended over Leclerc's Qatar GP spin: 'Nothing he could do'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T23:00:00.000Z",
+      "article_modified_raw": "2026-11-28T23:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "50694685eb5206de50c767e9",
@@ -9707,7 +9773,9 @@
           "published_utc": "2026-11-29T13:53:17+00:00",
           "title": "ダン優勝でランキング首位に浮上。宮田莉朋4位……新人スレイターとウゴチュク、展開に祟られ入賞逃す｜FIA F2ルサイル フィーチャーレース"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d584b40e525fb83fc731891c",
@@ -9759,7 +9827,9 @@
           "published_utc": "2026-11-29T12:31:44+00:00",
           "title": "Moto2バレンシア決勝｜最終戦までもつれ込んだタイトル争い、ゴンザレス制する！ レースはアジアスがポール・トゥ・ウィン"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0ef595477fc0d760798fa255",
@@ -9841,7 +9911,9 @@
           "published_utc": "2026-11-29T11:12:09+00:00",
           "title": "Moto3バレンシア決勝｜ラストラップまで続いた激戦をアルマンサ制し優勝！ 三谷然、ポイント獲得ならず"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e3dbc2eaf5e43d261a7113bb",
@@ -9867,7 +9939,9 @@
           "published_utc": "2026-11-29T10:08:25+00:00",
           "title": "隊列の後ろでアタックしたかったのに！ 予選でアントネッリの希望を通さなかったメルセデス、その理由を説明「時間切れは絶対に避けたかった」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f3a6f0b7aede28069e8938ca",
@@ -10027,7 +10101,9 @@
           "published_utc": "2026-11-29T03:48:26+00:00",
           "title": "F1デビュー3戦目のカマラ、予選Q2進出も他車の妨害でグリッド降格。18番手スタートに"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/1087"
     },
     {
       "id": "c5afc9dc3950776c22e232fa",
@@ -10206,9 +10282,9 @@
       "description": "Isack Hadjar is confident he and Max Verstappen will not go the way of Lewis Hamilton and Charles Leclerc of late.",
       "published_utc": "2026-11-29T14:40:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10216,11 +10292,15 @@
           "url": "https://racingnews365.com/isack-hadjar-makes-max-verstappen-vow-after-rare-red-bull-achievement",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T14:40:00+00:00",
           "title": "Isack Hadjar makes Max Verstappen vow after 'rare' Red Bull achievement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T15:40:00+01:00",
+      "article_modified_raw": "2026-11-29T17:01:48+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1c59c2c5b52a828b52243061",
@@ -10374,9 +10454,9 @@
       "description": "The Qatar Grand Prix poses a bit of a problem for the F1 teams, with Pirelli refusing to budge on the mandated maximum stint length of 27 laps at the Lusail International Circuit.",
       "published_utc": "2026-11-29T12:00:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10384,11 +10464,15 @@
           "url": "https://racingnews365.com/f1-teams-face-headache-juggling-performance-and-safety-concerns-in-qatar",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T12:00:00+00:00",
           "title": "F1 teams face headache juggling performance and safety concerns in Qatar"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T13:00:00+01:00",
+      "article_modified_raw": "2026-11-29T14:59:36+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ecb6499c4ad264fea5a5fd2f",
@@ -10460,9 +10544,9 @@
       "description": "George Russell and Max Verstappen both brought their recent verbal exchange to a pause in Qatar.",
       "published_utc": "2026-11-29T08:50:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10470,11 +10554,15 @@
           "url": "https://racingnews365.com/george-russell-urged-not-to-play-ping-pong-with-max-verstappen",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T08:50:00+00:00",
           "title": "George Russell urged not to play 'ping pong' with Max Verstappen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T09:50:00+01:00",
+      "article_modified_raw": "2026-11-29T14:58:26+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8381f34790d70e893dd15a51",
@@ -10516,9 +10604,9 @@
       "description": "Max Verstappen has shared his desire to compete in the 24 Hours of Daytona in the past, and that dream may be about to become a reality, according to a well-placed journalist.",
       "published_utc": "2026-11-29T07:10:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10526,11 +10614,15 @@
           "url": "https://racingnews365.com/huge-max-verstappen-news-teased-keep-your-eyes-and-ears-out",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T07:10:00+00:00",
           "title": "Huge Max Verstappen news teased: 'Keep your eyes and ears out'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T08:10:00+01:00",
+      "article_modified_raw": "2026-11-29T16:06:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8ad263fdbe0a6a5abce9c21f",
@@ -12736,9 +12828,10 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 12,
-    "deferred": 5,
-    "partial": 8,
+    "ok": 9,
+    "partial": 1,
+    "failed": 1,
+    "deferred": 14,
     "empty": 1,
     "skipped": 7
   }
