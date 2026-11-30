@@ -2454,6 +2454,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "91dc97cb14e6",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMmY0dFMwT1lJdUpzcG5RRm1WNGdnQmIwLTZPSFNJeVJlOWo1Q2o3dUdJMHNmajRjVUlaTm91Z2RpSmVIQkV0M1d6TjVmZTJuWF8xUFZzc2JLU1FSVkYyX19pTUJSMUx4VW85NFdkcUU1VEtpN0hpaG1iVUxaVHpLbjNrWUkycThiU0FZTHpwTHBDQ2xMb2tUTjJ4VUx3UWxjb1NZWXZwUzJ0T0hndTY1QnJETGtVdjFuMkRxVXFXVndiVVYwRWlITVdTT1VldXNjTGhhVXJnNEE3bzV0cElWczFOYw?oc=5",
@@ -2861,11 +2862,11 @@
     {
       "id": "adea17c0a9dafcd17d5add29",
       "topic": "IndyCar",
-      "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER.com",
+      "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXNLVWVvN1pBYnZkWXZ6NmIzX29kYWZWdUFpMThvU2V0VE1OdEdpNHM4RlNfRzloT1h0RS1HbThsQVRIMDN2RmNmVUFiZ18yMF8xU05HR2F3YVMzYTh2ZFRpcTNNWmE2WkoyZUNGQzhJRTRGYUFNLVo1dVJzajNJMThRMHRwTElIZ0VpZE54dHFuSjdIcDJoUFlRRGNQZlEy?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "America’s Ugochukwu stuns with pole for F2 debut at Qatar RACER.com",
+      "description": "America’s Ugochukwu stuns with pole for F2 debut at Qatar RACER - Racing News",
       "published_utc": "2026-11-27T17:22:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -2880,7 +2881,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T17:22:00+00:00",
-          "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER.com"
+          "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER - Racing News"
         }
       ]
     },
@@ -13722,6 +13723,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T08:00:00+00:00",
           "title": "F1 2026: Head-to-head qualifying statistics between teammates - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "a08d8316ee75960804bbd2f1",
+      "topic": "F1",
+      "title": "Lando Norris, McLaren, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc3lURlAxM0lCSVR1TFpDV0c3RDRFY1F3WWY0MUJ4MUhCLUtMR2IzZUNWTE1obXppbFVtSHNWcHYtb213aGVoVVRMNTFDeTJ1R0FvOUN5N1poSGVWWmVsRjVFZDB0Q1dzaERWNTR0RzZudzRCQ3F0Z3NyOVRqanFPT0NNRlF0elhTSFlEal85WEdZRFBob3g3SmJnX2EzZHlOakJFSmNJWUVMNUhWTXpVbXE3dHE5YXUwcXJtMURHeDJ6cEloT0k0dmZRemIwN2FwNE5VVGZGR19Nb1pWbHZTeTlqcw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Lando Norris, McLaren, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "91dc97cb14e6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc3lURlAxM0lCSVR1TFpDV0c3RDRFY1F3WWY0MUJ4MUhCLUtMR2IzZUNWTE1obXppbFVtSHNWcHYtb213aGVoVVRMNTFDeTJ1R0FvOUN5N1poSGVWWmVsRjVFZDB0Q1dzaERWNTR0RzZudzRCQ3F0Z3NyOVRqanFPT0NNRlF0elhTSFlEal85WEdZRFBob3g3SmJnX2EzZHlOakJFSmNJWUVMNUhWTXpVbXE3dHE5YXUwcXJtMURHeDJ6cEloT0k0dmZRemIwN2FwNE5VVGZGR19Nb1pWbHZTeTlqcw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:29+00:00",
+          "title": "Lando Norris, McLaren, Losail International Circuit, 2026 - RaceFans"
         }
       ]
     }

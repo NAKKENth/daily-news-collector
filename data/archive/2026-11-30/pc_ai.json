@@ -32,14 +32,14 @@
       ]
     },
     {
-      "id": "63edffaa0faf08706e91fde4",
+      "id": "037ba0049933df66f5330cf0",
       "topic": "pc",
-      "title": "Viking Portal - My Apps - Microsoft - Microsoft MyApps",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Viking Portal - My Apps - Microsoft Microsoft MyApps",
-      "published_utc": "2026-11-29T17:52:05+00:00",
+      "title": "Technical support contact - Micron Technology - Micron",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNGw4aFE2RFRLUUdUTE1ZY19uaC1pRE1tTzM3czF6SUVNb3FfXzNiaEVlLVd6QlNISmpULWlJWUVDQkhuS2NVY3Z4cG5DR2JhcWVjalJKeVFBSFZjMkk1NDMxQlhmNVBNb01pQXRB?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Technical support contact - Micron Technology Micron",
+      "published_utc": "2026-11-29T21:15:49+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -48,12 +48,38 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNGw4aFE2RFRLUUdUTE1ZY19uaC1pRE1tTzM3czF6SUVNb3FfXzNiaEVlLVd6QlNISmpULWlJWUVDQkhuS2NVY3Z4cG5DR2JhcWVjalJKeVFBSFZjMkk1NDMxQlhmNVBNb01pQXRB?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T17:52:05+00:00",
-          "title": "Viking Portal - My Apps - Microsoft - Microsoft MyApps"
+          "published_utc": "2026-11-29T21:15:49+00:00",
+          "title": "Technical support contact - Micron Technology - Micron"
+        }
+      ]
+    },
+    {
+      "id": "c6964aa4a06e01d27f42f602",
+      "topic": "pc",
+      "title": "TSMC Online - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
+      "source": "TSMC",
+      "publisher": "TSMC",
+      "description": "TSMC Online TSMC",
+      "published_utc": "2026-11-30T10:47:08+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
+          "source": "TSMC",
+          "publisher": "TSMC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:47:08+00:00",
+          "title": "TSMC Online - TSMC"
         }
       ]
     },
@@ -106,6 +132,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T00:08:04+00:00",
           "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "4e778748b9c43230852e9f0f",
+      "topic": "pc",
+      "title": "PC Processor and Graphics Community - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "PC Processor and Graphics Community AMD",
+      "published_utc": "2026-11-30T10:12:02+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:12:02+00:00",
+          "title": "PC Processor and Graphics Community - AMD"
+        }
+      ]
+    },
+    {
+      "id": "77ea168110302a36986e6971",
+      "topic": "pc",
+      "title": "export-compliance-review - AMD - AMD",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "export-compliance-review - AMD AMD",
+      "published_utc": "2026-11-29T22:17:06+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T22:17:06+00:00",
+          "title": "export-compliance-review - AMD - AMD"
+        }
+      ]
+    },
+    {
+      "id": "3c20943867b765933830d790",
+      "topic": "pc",
+      "title": "download the Global IME - Microsoft - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "download the Global IME - Microsoft Microsoft",
+      "published_utc": "2026-11-30T12:25:24+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:25:24+00:00",
+          "title": "download the Global IME - Microsoft - Microsoft"
         }
       ]
     },
@@ -370,6 +474,58 @@
       ]
     },
     {
+      "id": "010a6dd34611b61a95d04692",
+      "topic": "pc",
+      "title": "社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "社区论坛 AMD",
+      "published_utc": "2026-11-30T07:46:45+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T07:46:45+00:00",
+          "title": "社区论坛 - AMD"
+        }
+      ]
+    },
+    {
+      "id": "7c3420d7ee9330e44d4c1ebe",
+      "topic": "pc",
+      "title": "Moving from Microsoft To Do to Microsoft Planner - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZF9lOTFid3M0S19tNzFwemhXN3Q5WURpTXFzbEZmZmxWS080U3RLWUxCMjFmNG1oQ184YkFJdkZ0UUNVTkhBeTBRbk9yRHo5aEtIczVrRFE4NjdRUTV3NFhtVXFsdUQzSnJ3Xw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Moving from Microsoft To Do to Microsoft Planner Microsoft Support",
+      "published_utc": "2026-11-30T10:35:41+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZF9lOTFid3M0S19tNzFwemhXN3Q5WURpTXFzbEZmZmxWS080U3RLWUxCMjFmNG1oQ184YkFJdkZ0UUNVTkhBeTBRbk9yRHo5aEtIczVrRFE4NjdRUTV3NFhtVXFsdUQzSnJ3Xw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:35:41+00:00",
+          "title": "Moving from Microsoft To Do to Microsoft Planner - Microsoft Support"
+        }
+      ]
+    },
+    {
       "id": "b157f20e82feaa4e0ccccdac",
       "topic": "smartphones",
       "title": "What was the best phone of 2026? Vote for your favorites",
@@ -610,7 +766,7 @@
       "url": "https://www.techpowerup.com/355301/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-gpu",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Gigabyte has officially released the AMD Radeon RX 9060 Gaming OC 8 GB, a new factory-overclocked gaming graphics card featuring AMD's RX 9060 GPU in a triple-fan setup. Compared to the reference design, the 28-CU GPU in the Gigabyte Gaming OC is running 130 MHz faster (2990 MHz compared to 3120...",
+      "description": "Gigabyte has officially released the AMD Radeon RX 9060 Gaming OC 8 GB, a new factory-overclocked gaming graphics card featuring AMD's RX 9060 GPU in a triple-fan setup. Compared to the reference design, the 28-CU GPU in the Gigabyte Gaming OC is running 130 MHz faster (2990 MHz compared to 3120 MHz Boost Clock), and it has a 120 MHz faster base cl",
       "published_utc": "2026-11-29T19:34:51+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "source_feed_published",
@@ -640,7 +796,7 @@
       "url": "https://www.techpowerup.com/355300/lenovo-debuts-ideapad-vibe-laptops-14-inch-laptop-with-amd-zen-4-cpus-and-120-hz-display",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Lenovo previously launched the IdeaPad Vibe 14 laptops featuring AMD Kracken and Gorgon Point and Qualcomm Snapdragon X-series processors, but the PC maker has just announced another expansion to the laptop line-up, now featuring AMD Hawk Point Ryzen 200-series CPUs. The new IdeaPad Vibe 14...",
+      "description": "Lenovo previously launched the IdeaPad Vibe 14 laptops featuring AMD Kracken and Gorgon Point and Qualcomm Snapdragon X-series processors, but the PC maker has just announced another expansion to the laptop line-up, now featuring AMD Hawk Point Ryzen 200-series CPUs. The new IdeaPad Vibe 14 laptops will be available with either the AMD Ryzen 3 205,",
       "published_utc": "2026-11-29T19:12:17+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "source_feed_published",
@@ -835,9 +991,9 @@
       "description": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
       "published_utc": "2026-11-29T18:23:27+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -845,25 +1001,29 @@
           "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T18:23:27+00:00",
           "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T18:23:27+00:00",
+      "article_modified_raw": "2026-11-30T13:19:56+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0e97f9a1bf3e18c2132bd0e4",
       "topic": "pc",
-      "title": "Bitluni’s 20-Cent USB Graphics Card Puts PC Text on an Old CRT With a Single 13-Cent RISC-V Chip",
+      "title": "Bitluni&#8217;s 20-Cent USB Graphics Card Puts PC Text on an Old CRT With a Single 13-Cent RISC-V Chip",
       "url": "https://hwbusters.com/news/bitlunis-20-cent-usb-graphics-card-puts-pc-text-on-an-old-crt-with-a-single-13-cent-risc-v-chip",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Maker and YouTuber Bitluni has built a working USB graphics adapter from roughly 20 cents of parts. A single 13-cent WCH CH570 RISC-V microcontroller does The post Bitluni’s 20-Cent USB Graphics Card Puts PC Text on an Old CRT With a Single 13-Cent RISC-V Chip appeared first on Hardware Busters .",
+      "description": "Bitluni's 20-cent USB graphics card uses one 13-cent WCH CH570 RISC-V chip, a PWM trick in place of a DAC, and composite video to put text on an old CRT TV.",
       "published_utc": "2026-11-29T19:11:15+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -871,11 +1031,15 @@
           "url": "https://hwbusters.com/news/bitlunis-20-cent-usb-graphics-card-puts-pc-text-on-an-old-crt-with-a-single-13-cent-risc-v-chip",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T19:11:15+00:00",
-          "title": "Bitluni’s 20-Cent USB Graphics Card Puts PC Text on an Old CRT With a Single 13-Cent RISC-V Chip"
+          "title": "Bitluni&#8217;s 20-Cent USB Graphics Card Puts PC Text on an Old CRT With a Single 13-Cent RISC-V Chip"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T19:11:15+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6ee688c068e6c6b46a45d1ff",
@@ -884,38 +1048,42 @@
       "url": "https://hwbusters.com/quick-tips/quick-tips-46-bios-settings-reset-after-power-loss",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "As we all know, a PC is an ecosystem that relies on many different hardware combinations. That is also its main weakness: when an issue The post Quick Tips #46: BIOS Reverts to Defaults Even When the CMOS Battery Is OK appeared first on Hardware Busters .",
+      "description": "Do your BIOS settings reset to defaults after an AC power loss, even with a good CMOS battery? A Super I/O (eSIO) firmware update may fix it.",
       "published_utc": "2026-11-29T18:37:45+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://hwbusters.com/quick-tips/quick-tips-46-bios-settings-reset-after-power-loss",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T18:37:45+00:00",
           "title": "Quick Tips #46: BIOS Reverts to Defaults Even When the CMOS Battery Is OK"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T18:37:45+00:00",
+      "article_modified_raw": "2026-11-29T20:20:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b21cc2f3a6d56618d71b9a8d",
       "topic": "ai",
-      "title": "AMD’s GAIA 0.27 Squeezes Its Local AI Agent Into an 11 MB Native Binary",
+      "title": "AMD&#8217;s GAIA 0.27 Squeezes Its Local AI Agent Into an 11 MB Native Binary",
       "url": "https://hwbusters.com/news/amds-gaia-0-27-squeezes-its-local-ai-agent-into-an-11-mb-native-binary",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "AMD’s open-source GAIA agent now comes in a “Fast and light” flavor called gaiacpp, a single native binary of around 11 MB on Windows that The post AMD’s GAIA 0.27 Squeezes Its Local AI Agent Into an 11 MB Native Binary appeared first on Hardware Busters .",
+      "description": "GAIA 0.27 adds gaiacpp, an 11 MB native build of AMD's local AI agent, and gives PCs with 16 GB of RAM or less a smaller Qwen3.5 default model.",
       "published_utc": "2026-11-29T16:10:09+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -923,11 +1091,15 @@
           "url": "https://hwbusters.com/news/amds-gaia-0-27-squeezes-its-local-ai-agent-into-an-11-mb-native-binary",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T16:10:09+00:00",
-          "title": "AMD’s GAIA 0.27 Squeezes Its Local AI Agent Into an 11 MB Native Binary"
+          "title": "AMD&#8217;s GAIA 0.27 Squeezes Its Local AI Agent Into an 11 MB Native Binary"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T16:10:09+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8e27b5bc2ca2e7b74cc9d912",
@@ -936,7 +1108,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134417.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "ASUSは、グラボ制御・モニタリングアプリ『GPU Tweak III』に脆弱性があることを発表しました。 2026年11月24日付けでのASUSのアナウンスによると、GPU Tweak IIIには...",
+      "description": "ASUSは、グラボ制御・モニタリングアプリ『GPU Tweak III』に脆弱性があることを発表しました。 [shudoxxx] 2026年11月24日付けでのASUSのアナウンスによると、GPU Tweak IIIには […]",
       "published_utc": "2026-11-29T16:51:19+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "source_feed_published",
@@ -2506,7 +2678,7 @@
       "url": "https://www.techpowerup.com/355303/exodus-gets-minimum-pc-hardware-requirements-rtx-2060-entry-point-and-rtx-5080-top-end",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We previously reported on the April 7, 2027, release date of the upcoming sci-fi action RPG Exodus—which many are billing as a spiritual successor to Mass Effect. Wizards of the Coast and Archetype Entertainment, the game's publisher and developer, respectively, have just published the PC...",
+      "description": "We previously reported on the April 7, 2027, release date of the upcoming sci-fi action RPG Exodus—which many are billing as a spiritual successor to Mass Effect. Wizards of the Coast and Archetype Entertainment, the game's publisher and developer, respectively, have just published the PC hardware requirements for Exodus, revealing that the game wi",
       "published_utc": "2026-11-29T21:36:07+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "source_feed_published",
@@ -4881,7 +5053,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer Reuters",
-      "published_utc": "2026-11-30T04:05:54+00:00",
+      "published_utc": "2026-11-30T00:32:00+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4894,7 +5066,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T04:05:54+00:00",
+          "published_utc": "2026-11-30T00:32:00+00:00",
           "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters"
         }
       ]
@@ -4954,11 +5126,11 @@
     {
       "id": "2407006530c6e7eb29479401",
       "topic": "ai",
-      "title": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated - Reuters",
+      "title": "Europe loses its loudest left-wing leader as Spain's Sanchez quits - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJVMEE4TVBjODVWZGxxR2UtNnZwNFdVdWdCWUpSb1B5bzk0OFB0c2hBWnVIMnpBRnp4UFVhQW5OU05fUHQ2UVlEaF9MWHJ2elMwMTFvWFc5M3N1a0tyZW9JNGFHS1p1SzNmdDQteDRFRGRsekdzTFI2bWh0QXZfMk9ERTNUd1p4V3g3blpNUWJsR3JzVHc0YWVaRXNZM0pTR25NRk1pQWptRUZrdjBwSE5RQ1A?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated Reuters",
+      "description": "Europe loses its loudest left-wing leader as Spain's Sanchez quits Reuters",
       "published_utc": "2026-11-29T22:39:00+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
@@ -4973,7 +5145,7 @@
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T22:39:00+00:00",
-          "title": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated - Reuters"
+          "title": "Europe loses its loudest left-wing leader as Spain's Sanchez quits - Reuters"
         }
       ]
     },
@@ -5240,7 +5412,7 @@
     {
       "id": "a02afc4e0fd7b36af5e7f022",
       "topic": "pc",
-      "title": "GenAI im Mobilfunk: Der Datenverkehr wächst – und der Upload wird wichtiger",
+      "title": "Fünfmal mehr KI-Traffic: Was sich im Mobilfunknetz mit GenAI bereits verändert",
       "url": "https://www.computerbase.de/news/internet/genai-im-mobilfunk-der-datenverkehr-waechst-und-der-upload-wird-wichtiger.100589",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
@@ -5259,7 +5431,7 @@
           "publisher": "ComputerBase",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-30T10:16:00+00:00",
-          "title": "GenAI im Mobilfunk: Der Datenverkehr wächst – und der Upload wird wichtiger"
+          "title": "Fünfmal mehr KI-Traffic: Was sich im Mobilfunknetz mit GenAI bereits verändert"
         }
       ]
     },
@@ -5370,11 +5542,11 @@
     {
       "id": "b317d9e1aef9caebe4624b6a",
       "topic": "pc",
-      "title": "Corsair and NVIDIA Announce Collaboration to Deliver Enterprise XR and AI Infrastructure",
+      "title": "(PR) Corsair and NVIDIA Announce Collaboration to Deliver Enterprise XR and AI Infrastructure",
       "url": "https://www.techpowerup.com/355319/corsair-and-nvidia-announce-collaboration-to-deliver-enterprise-xr-and-ai-infrastructure",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Corsair today announced a collaboration with NVIDIA to bring validated accelerated computing hardware to enterprise extended reality (XR) and AI deployments. Enterprise Integration will support customers as the value-added reseller (VAR) and integration partner. The collaboration with NVIDIA...",
+      "description": "Corsair today announced a collaboration with NVIDIA to bring validated accelerated computing hardware to enterprise extended reality (XR) and AI deployments. Enterprise Integration will support customers as the value-added reseller (VAR) and integration partner. The collaboration with NVIDIA validates Corsair PRO's FlexGrid VisionStream server plat",
       "published_utc": "2026-11-30T12:55:26+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "source_feed_published",
@@ -5389,7 +5561,7 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-30T12:55:26+00:00",
-          "title": "Corsair and NVIDIA Announce Collaboration to Deliver Enterprise XR and AI Infrastructure"
+          "title": "(PR) Corsair and NVIDIA Announce Collaboration to Deliver Enterprise XR and AI Infrastructure"
         }
       ],
       "discovery_url": null,
@@ -7717,7 +7889,11 @@
           "published_utc": "2026-11-30T08:00:00+00:00",
           "title": "Netomi unlocks the agentic web for the enterprise"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "4cdbaebc0efc07c978976abe",
@@ -7743,7 +7919,11 @@
           "published_utc": "2026-11-30T00:00:00+00:00",
           "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "aa56e62f3febae0e3ee61d9e",
@@ -8912,6 +9092,2722 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T08:11:00+00:00",
           "title": "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "34ba391ce2cc284ae07af8a2",
+      "topic": "ai",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "published_utc": "2026-11-30T00:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "OpenAI",
+          "publisher": "OpenAI",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T00:00:00+00:00",
+          "title": "People must remain in control of the future"
+        }
+      ]
+    },
+    {
+      "id": "96685a3ca36cc8d09ce5fd1b",
+      "topic": "ai",
+      "title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+      "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "Apple announced today that it has struck deals with many news publishers to upgrade Siri AI with information from sources like Associated Press , The Atlantic , CNN , The Washington Post , and a lot more. Here are the details. more…",
+      "published_utc": "2026-11-30T14:13:02+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T14:13:02+00:00",
+          "title": "Apple announces Siri AI upgrade to integrate news from many publishers"
+        }
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
+    },
+    {
+      "id": "9c52f16d4481e97b773d03f4",
+      "topic": "ai",
+      "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
+      "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS. It follows two earlier reports , one of which had an accurate photo of the box for the new HomePod mini. The star of the show is that extremely vivid red HomePod mini 2 , with a color-matche",
+      "published_utc": "2026-11-30T13:19:06+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T13:19:06+00:00",
+          "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more"
+        }
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
+    },
+    {
+      "id": "0e4e392adecc2d283ce5ba36",
+      "topic": "smartphones",
+      "title": "Should revamped iPhone notifications allow us to block promos? [Poll]",
+      "url": "https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "Way back in 2020, I wrote a feature request asking for more finely grained control over notifications . While Apple does fulfill many of these, this one hasn’t yet happened. A new report says that the company is planning to revamp notifications as part of iOS 28, but it isn’t clear if it will go as far as I’d like it to … more…",
+      "published_utc": "2026-11-30T12:11:07+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T12:11:07+00:00",
+          "title": "Should revamped iPhone notifications allow us to block promos? [Poll]"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll"
+    },
+    {
+      "id": "e7b8d070e78d0241e344279c",
+      "topic": "pc",
+      "title": "Trigger Mallのスピード系ガラスマウスパッド「Penelope」",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160090.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "Trigger Mallのゲーミングマウスパッド「Penelope」の店頭販売がスタート。店頭価格は16,799円。",
+      "published_utc": "2026-11-30T08:05:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160090.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T08:05:00+00:00",
+          "title": "Trigger Mallのスピード系ガラスマウスパッド「Penelope」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T17:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "24767601274f0982a59ec6f2",
+      "topic": "pc",
+      "title": "内部にフィギュアなどを飾れるThermaltakeのPCケース「Stage 500 TG ARGB」が店頭入荷、実機展示もあり",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160207.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "フィギュアや小物を展示するためのステージを備えたThermaltake製PCケース「Stage 500 TG ARGB」がTSUKUMO eX.に入荷。",
+      "published_utc": "2026-11-30T06:05:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160207.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T06:05:00+00:00",
+          "title": "内部にフィギュアなどを飾れるThermaltakeのPCケース「Stage 500 TG ARGB」が店頭入荷、実機展示もあり"
+        }
+      ]
+    },
+    {
+      "id": "9010b0df729e165facc0e67c",
+      "topic": "pc",
+      "title": "USB Type-C充電器でノートPCや周辺機器に給電できる変換ケーブル、DCチップ×10種付き",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160128.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "USB Type-C充電器からノートPCや周辺機器に給電できる変換ケーブル + DCチップセット「CDC-MULTI-15」がアイネックスから発売された。",
+      "published_utc": "2026-11-30T05:30:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160128.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T05:30:00+00:00",
+          "title": "USB Type-C充電器でノートPCや周辺機器に給電できる変換ケーブル、DCチップ×10種付き"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T14:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "88180f7a0c4248ad24976d03",
+      "topic": "pc",
+      "title": "熱伝導率18W/m・Kの非導電性グリス「GS-13」がアイネックスから登場",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160125.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "熱伝導率18W/m・Kの非導電性グリス「GS-13」がアイネックスから発売された。店頭価格は680円。",
+      "published_utc": "2026-11-30T05:05:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160125.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T05:05:00+00:00",
+          "title": "熱伝導率18W/m・Kの非導電性グリス「GS-13」がアイネックスから登場"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T14:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "ad94d3e06c0ebfd8cdec82ef",
+      "topic": "pc",
+      "title": "ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160123.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "温度センサーとARGB LEDを搭載したビデオカードサポートステイ「Atlas Pillar（BA-VHD01AP-BK）」がBLUE AIAS（アイネックス）から登場。店頭価格は3,680円。",
+      "published_utc": "2026-11-30T04:30:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160123.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T04:30:00+00:00",
+          "title": "ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T13:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "913495117433ea1f3fa658f7",
+      "topic": "pc",
+      "title": "PCの電源操作を手元で行える有線リモコンがアイネックスから、カラーは2色",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160119.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "PCの電源操作を手元から行える有線リモコン「DTE-05-BK」「DTE-05-WH」がアイネックスから登場した。",
+      "published_utc": "2026-11-30T04:05:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160119.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T04:05:00+00:00",
+          "title": "PCの電源操作を手元で行える有線リモコンがアイネックスから、カラーは2色"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T13:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "056692087b6532cd3cbffc11",
+      "topic": "pc",
+      "title": "カラフルなHYTEの120mmケースファン「HYTE flow FA12 (4 Fan Pack)」が登場、計7色",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160228.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "HYTE製PCケースと色を揃えられる120mmケースファンの4個セットモデル「HYTE flow FA12 (4 Fan Pack)」の取り扱いが、オリオスペックで始まっている。",
+      "published_utc": "2026-11-30T03:30:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160228.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T03:30:00+00:00",
+          "title": "カラフルなHYTEの120mmケースファン「HYTE flow FA12 (4 Fan Pack)」が登場、計7色"
+        }
+      ]
+    },
+    {
+      "id": "14cd7410892ecd5ce7b45da9",
+      "topic": "pc",
+      "title": "Core Ultra X7 358H搭載の高性能AIミニPC「MINISFORUM M2 PRO」が発売",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160219.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "Intel Core Ultra X7 358Hを搭載したミニPC「MINISFORUM M2 PRO」（型番：M2 PRO-32/1T-W11Pro(358H)）が発売された。電源ユニットを内蔵し、USB PDによる動作にも対応する。",
+      "published_utc": "2026-11-30T02:30:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160219.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T02:30:00+00:00",
+          "title": "Core Ultra X7 358H搭載の高性能AIミニPC「MINISFORUM M2 PRO」が発売"
+        }
+      ]
+    },
+    {
+      "id": "9dee07726feb880e101cd224",
+      "topic": "pc",
+      "title": "【プロダクトレビュー・ショーケース】ミニスティックで操作性改善&振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "Thrustmasterから発売されたフライトスティックコントローラー「T.Flight HOTAS NEO ACE COMBAT 8: WINGS OF THEVE Edition」。10月発売の製品で、想定販売価格は30,800円。",
+      "published_utc": "2026-11-30T01:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T01:00:00+00:00",
+          "title": "【プロダクトレビュー・ショーケース】ミニスティックで操作性改善&振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す"
+        }
+      ]
+    },
+    {
+      "id": "c83387139f3a5f2e9f930903",
+      "topic": "pc",
+      "title": "アルミ削り出しケースやマイクロスイッチ採用の薄型分割キーボード「ClickBoard ErgoMini」が入荷",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160225.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "超薄型の40%分割キーボード「ClickBoard ErgoMini」が、遊舎工房に入荷した。",
+      "published_utc": "2026-11-30T00:05:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160225.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T00:05:00+00:00",
+          "title": "アルミ削り出しケースやマイクロスイッチ採用の薄型分割キーボード「ClickBoard ErgoMini」が入荷"
+        }
+      ]
+    },
+    {
+      "id": "28a1f0de6c1de21bb8630efe",
+      "topic": "pc",
+      "title": "【最新自作計画】お手頃価格でも冷却性能やイルミネーションに抜かりなし！2026年大型&スタンダードタワーケース15選【最新自作計画 特別編】今年もよいケースが出揃いました。 text by 竹内 亮介",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/parts_review/newpc_plan/2160254.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "中身は変わらなくてもPCケースを換装すれば見た目は大きく変わるので気分転換になるし、イルミネーション重視のPCケースに合わせて、キーボードやマウスなどの小物を新調するのも楽しいもの。そこで、2026年に発売されたPCケースを中心に、使い勝手、拡張性、あるいはコスパやデザインなど、見どころあり！なPCケースを前後編の2回にわたってピックアップして紹介する。",
+      "published_utc": "2026-11-30T00:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/parts_review/newpc_plan/2160254.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T00:00:00+00:00",
+          "title": "【最新自作計画】お手頃価格でも冷却性能やイルミネーションに抜かりなし！2026年大型&スタンダードタワーケース15選【最新自作計画 特別編】今年もよいケースが出揃いました。 text by 竹内 亮介"
+        }
+      ]
+    },
+    {
+      "id": "8bd2cd25f7b6e790bda907e4",
+      "topic": "pc",
+      "title": "AM4環境の新CPU「Ryzen 5 5500F」発売、MSI史上最高峰の33.98インチ湾曲モニター、10分で楽しめるMSX2用オープンワールド、「九州じゃんがら 秋葉原本店」が増床リニューアル ほか",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160201.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "先週の気になる記事をピックアップ。",
+      "published_utc": "2026-11-29T23:05:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2160201.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-29T23:05:00+00:00",
+          "title": "AM4環境の新CPU「Ryzen 5 5500F」発売、MSI史上最高峰の33.98インチ湾曲モニター、10分で楽しめるMSX2用オープンワールド、「九州じゃんがら 秋葉原本店」が増床リニューアル ほか"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T08:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "50a26be987ba98d65779bc53",
+      "topic": "ai",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "source": "Ars Technica",
+      "publisher": "Ars Technica",
+      "description": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "published_utc": "2026-11-30T14:40:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+          "source": "Ars Technica",
+          "publisher": "Ars Technica",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T14:40:03+00:00",
+          "title": "OpenAI says Apple is trying to crush its hardware ambitions"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T14:40:03+00:00",
+      "article_modified_raw": "2026-11-30T14:42:55+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "6d4910c237379dc06a625113",
+      "topic": "ai",
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android",
+      "source": "Ars Technica",
+      "publisher": "Ars Technica",
+      "description": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "published_utc": "2026-11-30T12:00:18+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android",
+          "source": "Ars Technica",
+          "publisher": "Ars Technica",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T12:00:18+00:00",
+          "title": "After 15 months with GrapheneOS, I won't go back to stock Android"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T12:00:18+00:00",
+      "article_modified_raw": "2026-11-24T21:30:09+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "85da8bf93d2e2fa098803f13",
+      "topic": "pc",
+      "title": "NVDRIVER Is an AI-Built Rust Driver for Nvidia GPUs, and Its Benchmark Wins Lean on a Memory Overclock",
+      "url": "https://hwbusters.com/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "NVDRIVER v0.1 is an AI-assisted, reverse-engineered Rust kernel driver for Nvidia GPUs. Its V100 gains come largely from an HBM2 memory overclock.",
+      "published_utc": "2026-11-30T13:10:51+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T13:10:51+00:00",
+          "title": "NVDRIVER Is an AI-Built Rust Driver for Nvidia GPUs, and Its Benchmark Wins Lean on a Memory Overclock"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T13:10:51+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "acbbf9c524292d5cfa32bd60",
+      "topic": "pc",
+      "title": "G-SYNC Tweaks Stops High-Refresh OLEDs From Flipping Between 60 and 120 Hz, Fixing VRR Flicker at 60 FPS",
+      "url": "https://hwbusters.com/news/g-sync-tweaks-stops-high-refresh-oleds-from-flipping-between-60-and-120-hz-fixing-vrr-flicker-at-60-fps",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "G-SYNC Tweaks, a free tool from the NVIDIA Profile Inspector developer, stops the driver doubling frames at 60 FPS, the main cause of OLED VRR flicker.",
+      "published_utc": "2026-11-30T10:10:30+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/g-sync-tweaks-stops-high-refresh-oleds-from-flipping-between-60-and-120-hz-fixing-vrr-flicker-at-60-fps",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T10:10:30+00:00",
+          "title": "G-SYNC Tweaks Stops High-Refresh OLEDs From Flipping Between 60 and 120 Hz, Fixing VRR Flicker at 60 FPS"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T10:10:30+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2f4702f284a7e0023d9be658",
+      "topic": "pc",
+      "title": "Jagex Wipes Every RuneScape Authenticator After a Breach Exposes Emails and Password Hashes",
+      "url": "https://hwbusters.com/news/jagex-wipes-every-runescape-authenticator-after-a-breach-exposes-emails-and-password-hashes",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "The RuneScape breach may have exposed emails, password hashes and authenticator data, so Jagex reset every 2FA token. Here is what players should do now.",
+      "published_utc": "2026-11-30T07:10:12+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/jagex-wipes-every-runescape-authenticator-after-a-breach-exposes-emails-and-password-hashes",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T07:10:12+00:00",
+          "title": "Jagex Wipes Every RuneScape Authenticator After a Breach Exposes Emails and Password Hashes"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T07:10:12+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "876f51b256cbc4573f17abd3",
+      "topic": "ai",
+      "title": "Google 電卓アプリ、ベータテスターの参加登録を開始。ベータ版の更新はまだ配信されず",
+      "url": "https://helentech.jp/news-google-calculator-android-beta-tester-program-94182",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "Google は Google 電卓アプリにおいて、ベータプログラムへの参加登録を開始したことが報告されました。 記事執筆時点で、筆者の Pixel 11 Pro で Play ストアの電卓アプリのページから、ベータ版テストに参加登録できる",
+      "published_utc": "2026-11-30T13:35:02+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-google-calculator-android-beta-tester-program-94182",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T13:35:02+00:00",
+          "title": "Google 電卓アプリ、ベータテスターの参加登録を開始。ベータ版の更新はまだ配信されず"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T22:35:02+0900",
+      "article_modified_raw": "2026-11-30T22:35:04+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "85930a308faebc087a95d0bc",
+      "topic": "ai",
+      "title": "Dell XPS Googlebook、メディア再生中にスピーカーから音割れノイズが出る問題が報告",
+      "url": "https://helentech.jp/news-issue-dell-xps-googlebook-speaker-crackling-reported-94178",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "Dell XPS Googlebook において、メディア再生中に内蔵スピーカーからパチパチとした音割れのようなノイズが発生する新たな問題が報告されました。 これは Reddit で複数のユーザーから報告されており、すでに報告されているスピ",
+      "published_utc": "2026-11-30T10:41:53+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-issue-dell-xps-googlebook-speaker-crackling-reported-94178",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T10:41:53+00:00",
+          "title": "Dell XPS Googlebook、メディア再生中にスピーカーから音割れノイズが出る問題が報告"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T19:41:53+0900",
+      "article_modified_raw": "2026-11-30T19:41:56+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "0236b7d84391809781db7ffb",
+      "topic": "ai",
+      "title": "Google、Play ストアで公開する開発者の情報を最小限にする方法を検討。住所の公開要件には触れず",
+      "url": "https://helentech.jp/news-google-exploring-play-developer-address-privacy-94166",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "Google は、Play ストアで公開する開発者の情報を最小限にする方法を検討。住所の公開要件には触れておらず、公開は 2027 年 3 月の予定です。",
+      "published_utc": "2026-11-30T07:09:05+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-google-exploring-play-developer-address-privacy-94166",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T07:09:05+00:00",
+          "title": "Google、Play ストアで公開する開発者の情報を最小限にする方法を検討。住所の公開要件には触れず"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T16:09:05+0900",
+      "article_modified_raw": "2026-11-30T16:09:07+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "0f0db331a7c30099c543dd21",
+      "topic": "ai",
+      "title": "Amazon で「Lenovo 300e Yoga Chromebook Gen 4」が 22,800 円に。過去最安値を更新",
+      "url": "https://helentech.jp/news-sale-lenovo-300e-yoga-chromebook-gen-4-lowest-price-94162",
+      "source": "HelenTech",
+      "publisher": "HelenTech",
+      "description": "Amazon で Kompanio 528 搭載の「Lenovo 300e Yoga Chromebook Gen 4」が、過去価格 49,800 円から 54% オフの 22,800 円で販売されています。過去最安値です。",
+      "published_utc": "2026-11-30T03:30:21+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://helentech.jp/news-sale-lenovo-300e-yoga-chromebook-gen-4-lowest-price-94162",
+          "source": "HelenTech",
+          "publisher": "HelenTech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T03:30:21+00:00",
+          "title": "Amazon で「Lenovo 300e Yoga Chromebook Gen 4」が 22,800 円に。過去最安値を更新"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T12:30:21+0900",
+      "article_modified_raw": "2026-11-30T12:30:24+0900",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "70610af19dda125c3ced098d",
+      "topic": "smartphones",
+      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
+      "published_utc": "2026-11-30T12:07:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T12:07:00+00:00",
+          "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」"
+        }
+      ]
+    },
+    {
+      "id": "d8f1b9d8e8865723862cb451",
+      "topic": "smartphones",
+      "title": "「iモード」の取材でケータイ業界にどっぷり 世界をリードした日本のモバイルビジネスをiPhoneが継承",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news078.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "ITmedia Mobile創刊25周年に合わせ、筆者が1998年から取材してきたモバイル業界の変遷を振り返る。日本のiモードが築いたビジネスモデルはiPhoneのApp Storeへと継承され、世界の先駆けとなった。今後はAIエージェントの台頭により、アプリ中心のスマホUIや配信プラットフォームが一新されるだろう。",
+      "published_utc": "2026-11-30T10:21:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news078.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T10:21:00+00:00",
+          "title": "「iモード」の取材でケータイ業界にどっぷり 世界をリードした日本のモバイルビジネスをiPhoneが継承"
+        }
+      ]
+    },
+    {
+      "id": "792bddd30b53a64ece7eb0af",
+      "topic": "smartphones",
+      "title": "最大8000Hz＆静電容量式スティック搭載！ Razerの新型ハイエンドパッド「Wolverine V4 Pro」を試す",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news055.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "Razerがゲームコントローラー「Razer Wolverine」の第4世代をリリースした。日本では12月の発売を予定しているが、発売に先駆けて上位モデル「Razer Wolverine V4 Pro」を試す機会を得たので、その所感をまとめる。",
+      "published_utc": "2026-11-30T05:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news055.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T05:00:00+00:00",
+          "title": "最大8000Hz＆静電容量式スティック搭載！ Razerの新型ハイエンドパッド「Wolverine V4 Pro」を試す"
+        }
+      ]
+    },
+    {
+      "id": "4b507d15f2514f03fd5363eb",
+      "topic": "smartphones",
+      "title": "Sakana AIが防衛子会社「Sakana Defense」設立 代表は伊藤錬氏",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "Sakana AIが防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立。代表取締役社長には共同創業者で社長の伊藤錬氏が就いた。",
+      "published_utc": "2026-11-30T04:02:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T04:02:00+00:00",
+          "title": "Sakana AIが防衛子会社「Sakana Defense」設立 代表は伊藤錬氏"
+        }
+      ]
+    },
+    {
+      "id": "9753156b3fb8a57a23a849d3",
+      "topic": "pc",
+      "title": "時代はやっぱりAM4!?――PCIe 4.0対応の新CPU「Ryzen 5 5500F」が約1.7万円で登場：古田雄介の「アキバPickUp！」（1/4 ページ）",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news042.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "先週は、AMDからSocket AM4対応のミドルレンジCPU「Ryzen 5 5500F」が登場して注目を集めた。その他、ASUS JAPANと「鬼武者」がコラボしたRadeon RX 9070 XTカードや、“お尻レス”のつまみ持ち特化マウスなども売り出されている。",
+      "published_utc": "2026-11-30T12:10:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news042.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T12:10:00+00:00",
+          "title": "時代はやっぱりAM4!?――PCIe 4.0対応の新CPU「Ryzen 5 5500F」が約1.7万円で登場：古田雄介の「アキバPickUp！」（1/4 ページ）"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T12:10:00Z",
+      "article_modified_raw": "2026-11-30T12:06:00Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "4f25d300361df843bf9c6f4e",
+      "topic": "smartphones",
+      "title": "楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news059.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "楽天証券はテスト環境から顧客の個人情報約441万件とID等約1198万口座分が漏えいしたと発表した。パスワードは漏えいしていないものの、氏名や口座情報などを悪用したフィッシング詐欺への警戒が欠かせない。本記事では事件の経緯と、パスキー設定や銀行口座の保護などスマホで今すぐできる4つの対策を解説する。",
+      "published_utc": "2026-11-30T03:02:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news059.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T03:02:00+00:00",
+          "title": "楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」"
+        }
+      ]
+    },
+    {
+      "id": "600af872479fda9931116f76",
+      "topic": "smartphones",
+      "title": "2027年度にBIM率100％で「二人羽織BIM」を脱却　その先に久米設計が目指すRevit×AI活用：Design & Make Summit Japan 2026（1/2 ページ）",
+      "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "久米設計は、建築確認申請でのBIM活用の本格化を見据え、「設計者全員をBIMに巻き込む」を掲げ、2027年度に社内BIMユーザー率100％を目指している。DX室の新設やスキルマップ、Autodesk Forma導入で「二人羽織BIM」から脱却し、RevitとAI連携による新たな設計手法の確立もにも取り組んでいる。",
+      "published_utc": "2026-11-30T10:23:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T10:23:00+00:00",
+          "title": "2027年度にBIM率100％で「二人羽織BIM」を脱却　その先に久米設計が目指すRevit×AI活用：Design & Make Summit Japan 2026（1/2 ページ）"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T10:23:00Z",
+      "article_modified_raw": "2026-11-30T11:33:00Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "d6ecbb9fd4d35ec03d6ad782",
+      "topic": "smartphones",
+      "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」：Autodesk Rail Summit 2026（1/2 ページ）",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "米Autodeskは、イタリア・ローマで開催した鉄道業界向けの年次カンファレンス「Autodesk Rail Summit 2026」で、現行製品を連携させた鉄道設計のライブデモや開発中の機能を披露した。「データ基盤」「インテリジェントモデリング」「AI」の3層からなる技術戦略を軸に、点群からの線路形状の抽出や設計変更に追従するモデルの構築、AIによる設計支援などの取り組みを紹介する。",
+      "published_utc": "2026-11-30T07:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T07:00:00+00:00",
+          "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」：Autodesk Rail Summit 2026（1/2 ページ）"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T07:00:00Z",
+      "article_modified_raw": "2026-11-30T07:00:00Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "1adec061fc8e0a3cef3d970f",
+      "topic": "smartphones",
+      "title": "“あの大規模障害”の教訓はどう生かされたか？ Microsoftが進めるWindowsのセキュリティ基準引き上げとOS保護の取り組み",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news041.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "Microsoftは年次イベント「Ignite」に合わせ、Windowsのセキュリティと安定性を高める施策を相次いで打ち出した。PCの“最低要件”を可視化する「Windows Baseline Protection」から、ドライバ品質の向上、Windows Serverにおける32bitアプリ対応の縮小まで、その狙いを読み解く。",
+      "published_utc": "2026-11-29T21:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news041.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-29T21:00:00+00:00",
+          "title": "“あの大規模障害”の教訓はどう生かされたか？ Microsoftが進めるWindowsのセキュリティ基準引き上げとOS保護の取り組み"
+        }
+      ]
+    },
+    {
+      "id": "8fe724635ea9b884a22ca5fc",
+      "topic": "ai",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "published_utc": "2026-11-30T14:23:06+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T14:23:06+00:00",
+          "title": "This startup uses AI to predict building and bridge collapses from space"
+        }
+      ]
+    },
+    {
+      "id": "04916eb4b7e53eda572a9d10",
+      "topic": "pc",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "published_utc": "2026-11-30T14:11:43+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T14:11:43+00:00",
+          "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation"
+        }
+      ]
+    },
+    {
+      "id": "95df5815b3c4f76fdf876222",
+      "topic": "ai",
+      "title": "Google to roll out SMS verification to resolve automated account locks",
+      "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
+      "published_utc": "2026-11-30T14:07:49+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T14:07:49+00:00",
+          "title": "Google to roll out SMS verification to resolve automated account locks"
+        }
+      ]
+    },
+    {
+      "id": "f016ff849aa348045fa52689",
+      "topic": "ai",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "published_utc": "2026-11-30T13:47:50+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T13:47:50+00:00",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
+        }
+      ]
+    },
+    {
+      "id": "49c7903655ce6e648ad8aa60",
+      "topic": "ai",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "published_utc": "2026-11-30T00:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T00:00:00+00:00",
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets"
+        }
+      ]
+    },
+    {
+      "id": "7698c1a7cd3a12ecf13fb4cd",
+      "topic": "ai",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "published_utc": "2026-11-29T21:54:57+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-29T21:54:57+00:00",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+        }
+      ]
+    },
+    {
+      "id": "462124a224f8b9fb84053893",
+      "topic": "ai",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "published_utc": "2026-11-29T21:29:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-29T21:29:31+00:00",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates"
+        }
+      ]
+    },
+    {
+      "id": "641fff54400e8d237d3eb53e",
+      "topic": "pc",
+      "title": "Lenovo Legion Pre-Built Spotted Pairing A Nova Lake-S CPU With A Z990 Motherboard And RTX 5070 Ti Ahead Of Intel’s Expected Early 2027 Debut",
+      "url": "https://wccftech.com/lenovo-z990-motherboard-makes-appearance-online",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "A Lenovo Z990 motherboard made an early appearance, and is running a Nova Lake-S chip underneath that Lenovo AIO. Lenovo Legion Pre-Built With Nova Lake-S and Z990 Motherboard Leaks Out Alongside I/O Connectivity Intel is making steady progress for the upcoming LGA 1954 platform and Nova Lake-S. The company is expected to make Nova Lake-S's debut i",
+      "published_utc": "2026-11-30T14:47:36+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/lenovo-z990-motherboard-makes-appearance-online",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T14:47:36+00:00",
+          "title": "Lenovo Legion Pre-Built Spotted Pairing A Nova Lake-S CPU With A Z990 Motherboard And RTX 5070 Ti Ahead Of Intel’s Expected Early 2027 Debut"
+        }
+      ]
+    },
+    {
+      "id": "da4c4f07a39d84d9a403bd86",
+      "topic": "pc",
+      "title": "AMD Zen 6 Medusa Point Naming Convention Leaked: Ryzen &#8220;AIR&#8221; 9 575 And Ryzen &#8220;AIR&#8221; 7 555 SKUs Surface Online",
+      "url": "https://wccftech.com/amd-zen-6-medusa-point-naming-convention-leaked",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "AMD's CPU naming convention keeps getting weirder, and now the company appears to be transitioning from AI to AIR. AMD Ryzen AIR 9 575 and Ryzen AIR 7 555 Chips Appear Online, Likely Suggesting the New Naming Convention for Zen 6-Based Medusa Point CPUs While there's no official confirmation that AMD will unveil its Zen 6-based consumer CPU lineup ",
+      "published_utc": "2026-11-30T13:31:19+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/amd-zen-6-medusa-point-naming-convention-leaked",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T13:31:19+00:00",
+          "title": "AMD Zen 6 Medusa Point Naming Convention Leaked: Ryzen &#8220;AIR&#8221; 9 575 And Ryzen &#8220;AIR&#8221; 7 555 SKUs Surface Online"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T13:31:19+00:00",
+      "article_modified_raw": "2026-11-30T14:24:58+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "5b5e0e137d065234a6b184df",
+      "topic": "pc",
+      "title": "Grand Theft Auto VI: The Album Is the First Game Soundtrack Ever to Hit No. 1 on the Billboard 200, With 165K First-Week Units",
+      "url": "https://wccftech.com/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Grand Theft Auto VI keeps breaking records, and the latest one isn't even in the gaming space. Grand Theft Auto VI: The Album debuts at No. 1 on the latest Billboard 200 albums chart, and it's the first video game soundtrack ever to top the chart, as well as the first to even reach the top 20. It's all very well deserved; in my review of the game, ",
+      "published_utc": "2026-11-30T12:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://wccftech.com/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T12:00:00+00:00",
+          "title": "Grand Theft Auto VI: The Album Is the First Game Soundtrack Ever to Hit No. 1 on the Billboard 200, With 165K First-Week Units"
+        }
+      ]
+    },
+    {
+      "id": "4c3f99a4d7033fd6d85d1ee4",
+      "topic": "pc",
+      "title": "Square Enix Stays Quiet on NieR&#8217;s Future, but Unofficial NieR Re[in]carnation PC Port With 4K, 120 FPS Gameplay and Action Combat Revives the Series&#8217; Third Entry",
+      "url": "https://wccftech.com/square-enix-nier-future-nier-reincarnation-pc-port-4k-120-fps",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "NieR Re[in]carnation gets an unofficial 4K 120 FPS PC port and an experimental action combat overhaul by a dedicated fan",
+      "published_utc": "2026-11-30T11:50:12+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/square-enix-nier-future-nier-reincarnation-pc-port-4k-120-fps",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T11:50:12+00:00",
+          "title": "Square Enix Stays Quiet on NieR&#8217;s Future, but Unofficial NieR Re[in]carnation PC Port With 4K, 120 FPS Gameplay and Action Combat Revives the Series&#8217; Third Entry"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T11:50:12+00:00",
+      "article_modified_raw": "2026-11-30T12:07:11+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c5e279b7823191bbf2cecb83",
+      "topic": "pc",
+      "title": "Grand Theft Auto VI Hits 120 FPS on PS5 Pro With Frame Generation, Yet It&#8217;s NVIDIA DLSS 5 That Makes the Game Feel Like Real Life",
+      "url": "https://wccftech.com/grand-theft-auto-vi-120-fps-ps5-pro-nvidia-dlss-5",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Grand Theft Auto VI hits 120 FPS on PS5 Pro via frame generation, while NVIDIA DLSS 5 and first-person look real",
+      "published_utc": "2026-11-30T10:36:40+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/grand-theft-auto-vi-120-fps-ps5-pro-nvidia-dlss-5",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T10:36:40+00:00",
+          "title": "Grand Theft Auto VI Hits 120 FPS on PS5 Pro With Frame Generation, Yet It&#8217;s NVIDIA DLSS 5 That Makes the Game Feel Like Real Life"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T10:36:40+00:00",
+      "article_modified_raw": "2026-11-30T12:02:10+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "1aa8ea5160b461c05a96487d",
+      "topic": "ai",
+      "title": "Ex-OpenAI Researcher Calls Prepping For An AI Crash “So Stupid,” Warns Superintelligence Will Even Reach Montana — And Reveals Half Of OpenAI And Anthropic Staff Are Dating Each Other",
+      "url": "https://wccftech.com/ex-openai-researcher-calls-prepping-for-an-ai-crash-so-stupid-warns-superintelligence-will-even-reach-montana-and-reveals-half-of-openai-and-anthropic-staff-are-dating-each-other",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "To all those buying a ranch in rustic Montana as a hedge against a possible AI-driven dystopia, just don't. At least that's the advice from Will DePue, a 23-year-old ex-OpenAI researcher, who thinks \"your threat model is totally off,\" and argues that you can still find coffee shops in the active war zone that is Kyiv these days. Former OpenAI resea",
+      "published_utc": "2026-11-30T10:36:25+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/ex-openai-researcher-calls-prepping-for-an-ai-crash-so-stupid-warns-superintelligence-will-even-reach-montana-and-reveals-half-of-openai-and-anthropic-staff-are-dating-each-other",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T10:36:25+00:00",
+          "title": "Ex-OpenAI Researcher Calls Prepping For An AI Crash “So Stupid,” Warns Superintelligence Will Even Reach Montana — And Reveals Half Of OpenAI And Anthropic Staff Are Dating Each Other"
+        }
+      ]
+    },
+    {
+      "id": "8837995fec48ad6a7f4fabc3",
+      "topic": "pc",
+      "title": "Tom Henderson Expects Assassin’s Creed Hexe in 2028 (“I Would Be Surprised If It’s Sooner”), Says Another Assassin’s Creed Remake Was Canned",
+      "url": "https://wccftech.com/assassins-creed-hexe-2028-another-remake-canceled-tom-henderson",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Insider Tom Henderson has confirmed that Assassin's Creed Hexe has indeed been delayed to 2028 and that Ubisoft has canceled a remake of an existing title. Answering a follower's question on X, he wrote: I think 2028 for Hexe, yeah; I would be surprised if it's sooner. The other AC remake was canned. Earlier this month, French leaker j0nathan, who ",
+      "published_utc": "2026-11-30T10:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://wccftech.com/assassins-creed-hexe-2028-another-remake-canceled-tom-henderson",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T10:00:00+00:00",
+          "title": "Tom Henderson Expects Assassin’s Creed Hexe in 2028 (“I Would Be Surprised If It’s Sooner”), Says Another Assassin’s Creed Remake Was Canned"
+        }
+      ]
+    },
+    {
+      "id": "1e78b83546e5c5dd0ca9d41a",
+      "topic": "pc",
+      "title": "Gigabyte Says Banned NVIDIA Blackwell Server Found In Shanghai Data Center Was Shipped To A Malaysian Customer In Late 2025",
+      "url": "https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Taiwanese computer equipment manufacturer Gigabyte has shared that NVIDIA's Blackwell AI chips, banned for sale to China and allegedly found inside a data center in Shanghai, were sold to a Malaysian company in 2025. The firm's spokesman shared the details in a press conference, and his remarks came after an earlier report from Bloombderg claimed t",
+      "published_utc": "2026-11-30T08:28:37+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T08:28:37+00:00",
+          "title": "Gigabyte Says Banned NVIDIA Blackwell Server Found In Shanghai Data Center Was Shipped To A Malaysian Customer In Late 2025"
+        }
+      ]
+    },
+    {
+      "id": "1956a4c95b242f49e19366ae",
+      "topic": "pc",
+      "title": "Jump Into Mixed Reality For $318.25 As Meta Quest 3S Bundles With A $25 Gift Card Drop 15 Percent On Amazon",
+      "url": "https://wccftech.com/meta-quest-3s-128gb-256gb-gift-card-bundle-cyber-monday-deal",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Obtaining a discount paired with a gift card is one of the rare but best things about a year-end sale because Amazon’s Cyber Monday 2026 deal on the Meta Quest 3S is an immediate winner thanks to the latest offer for first-time VR buyers. The online retailer is knocking 15 percent off two separate storage configurations paired with a $25 Meta Quest",
+      "published_utc": "2026-11-30T04:26:20+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://wccftech.com/meta-quest-3s-128gb-256gb-gift-card-bundle-cyber-monday-deal",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T04:26:20+00:00",
+          "title": "Jump Into Mixed Reality For $318.25 As Meta Quest 3S Bundles With A $25 Gift Card Drop 15 Percent On Amazon"
+        }
+      ]
+    },
+    {
+      "id": "de2558c3240f73d2dd623b14",
+      "topic": "pc",
+      "title": "Defending against ARTEX with Microsoft Perception - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2plQWFKcW44ZTJMSlhYaVJZYy1uOFdDdFRQa3FDY0FuWHlzSS1Fa1pUWmJaQ29tYzh0MUhYVEtPMG9uZG1vamhIdXJBNkJGNmtFdHRGcjdQZXBWRDNrUzFGNzdfVkE3YU5VWHZiSjgxRUU3a2ZlZlZDODlkWWVtUzllcFozMlFVaTNGMTZvN1RnRGFFU24wbFY2cU9DV2JHREhRd2VUYjM2UDA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Defending against ARTEX with Microsoft Perception Microsoft",
+      "published_utc": "2026-11-29T18:15:41+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2plQWFKcW44ZTJMSlhYaVJZYy1uOFdDdFRQa3FDY0FuWHlzSS1Fa1pUWmJaQ29tYzh0MUhYVEtPMG9uZG1vamhIdXJBNkJGNmtFdHRGcjdQZXBWRDNrUzFGNzdfVkE3YU5VWHZiSjgxRUU3a2ZlZlZDODlkWWVtUzllcFozMlFVaTNGMTZvN1RnRGFFU24wbFY2cU9DV2JHREhRd2VUYjM2UDA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T18:15:41+00:00",
+          "title": "Defending against ARTEX with Microsoft Perception - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "c9d6168a02b6fa6cd7cb3f21",
+      "topic": "pc",
+      "title": "Office issue on new pc - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDA0MFEzVU5DMDNWdTBQcHFaOUROTHZDbmRXTXZCRS1ZTFRxRk9lbmZSVVpJcFRCYUZUQTE5c0tKR0pwUGF0YTdsUFFaRlA1UmFKalBPTDBicnB3d2l2QndOU0FKMW5ZQVV0YWp0SDV1R1Z5S04zeldjZm1MUVR4WFBBM24teVcyR0E?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Office issue on new pc Microsoft Learn",
+      "published_utc": "2026-11-30T14:31:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDA0MFEzVU5DMDNWdTBQcHFaOUROTHZDbmRXTXZCRS1ZTFRxRk9lbmZSVVpJcFRCYUZUQTE5c0tKR0pwUGF0YTdsUFFaRlA1UmFKalBPTDBicnB3d2l2QndOU0FKMW5ZQVV0YWp0SDV1R1Z5S04zeldjZm1MUVR4WFBBM24teVcyR0E?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:31:03+00:00",
+          "title": "Office issue on new pc - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "1c3978e610b97dcfbaa7ecb9",
+      "topic": "pc",
+      "title": "Can third-party Teams meeting apps (meetingSidePanel) be opened on Microsoft Teams Rooms devices? - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWW8yLXdGX1pOdmZ6MTl0cXZvOURpbWZKOVhUSW9yZ0ZqQm1rNG1pMnJDYnJMV2R6RGNoLTZjYThpdTZzOXMzLXBiUmFvYWFfMF9Mbnd6VDlzOVFHaVQ3VnBGYTlpelNtdUJSM25pRWV1MnF1R1g3UWRJUEhjSXRzd2tmM2hlVENBVlU2OTg0Q012TWp4aFBsSzZzd1d4N0xnVkk1aUlNandFQkd0SEl3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Can third-party Teams meeting apps (meetingSidePanel) be opened on Microsoft Teams Rooms devices? Microsoft Learn",
+      "published_utc": "2026-11-30T12:02:33+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWW8yLXdGX1pOdmZ6MTl0cXZvOURpbWZKOVhUSW9yZ0ZqQm1rNG1pMnJDYnJMV2R6RGNoLTZjYThpdTZzOXMzLXBiUmFvYWFfMF9Mbnd6VDlzOVFHaVQ3VnBGYTlpelNtdUJSM25pRWV1MnF1R1g3UWRJUEhjSXRzd2tmM2hlVENBVlU2OTg0Q012TWp4aFBsSzZzd1d4N0xnVkk1aUlNandFQkd0SEl3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:02:33+00:00",
+          "title": "Can third-party Teams meeting apps (meetingSidePanel) be opened on Microsoft Teams Rooms devices? - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "b8ee214d4be81563a7e5d08b",
+      "topic": "pc",
+      "title": "Global Administrator locked out by MFA – Unable to contact Microsoft Support - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXBDM3NtdXdWZEZ5T2FUWjA5M21LeXFIUkhPSnZwRDFOSHJrbHhDbHZjSDJUU0JaN3M2WTB2RTlza2lfbGdnRl9wZXNoV25vdU5UN3A5Sl9YeTVsLUpTcGNzRUdpUlA5RXBzcExGX21YUGRlV1Bvbm41WUd6UEJ5YjlGTjhOLWRkZW1BdXYxQjQxay00N2hqRldwYi1SdDdFU0JaODlyeUNsSzJaelBZ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Global Administrator locked out by MFA – Unable to contact Microsoft Support Microsoft Learn",
+      "published_utc": "2026-11-30T12:30:13+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXBDM3NtdXdWZEZ5T2FUWjA5M21LeXFIUkhPSnZwRDFOSHJrbHhDbHZjSDJUU0JaN3M2WTB2RTlza2lfbGdnRl9wZXNoV25vdU5UN3A5Sl9YeTVsLUpTcGNzRUdpUlA5RXBzcExGX21YUGRlV1Bvbm41WUd6UEJ5YjlGTjhOLWRkZW1BdXYxQjQxay00N2hqRldwYi1SdDdFU0JaODlyeUNsSzJaelBZ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:30:13+00:00",
+          "title": "Global Administrator locked out by MFA – Unable to contact Microsoft Support - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "0648f31f57c5cd9fd045ab26",
+      "topic": "pc",
+      "title": "Changing Email password - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnJGX0d1TlhxNVprTVd2X2Z6YjFhWU9VUzY1aVdxMHNIbS01SFB6YW1zbTZRTVlONlhaWXpkdTl5NUVQbjdoQ2dMd0xiSjZid2xyZWVsTVZxSWhMWjBjV1p3bC1mZnFmUWhMc282Q1UtU0xMMHFhN0VxVVdNWUg2N29kTnp6N25kbFo0?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Changing Email password Microsoft Learn",
+      "published_utc": "2026-11-30T13:00:38+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnJGX0d1TlhxNVprTVd2X2Z6YjFhWU9VUzY1aVdxMHNIbS01SFB6YW1zbTZRTVlONlhaWXpkdTl5NUVQbjdoQ2dMd0xiSjZid2xyZWVsTVZxSWhMWjBjV1p3bC1mZnFmUWhMc282Q1UtU0xMMHFhN0VxVVdNWUg2N29kTnp6N25kbFo0?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T13:00:38+00:00",
+          "title": "Changing Email password - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "8ae52c878d0007aeda5127c4",
+      "topic": "pc",
+      "title": "How to convert Office365 Individual Plan to Family Plan - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnc3V1RrOS12VDE3eVZTMDFMU044NEFvTFVQc0JMdGpjS2Z4am91RG5jeWtQSTl6ejJQemw2cnBDY093dFZEbWNudHI1c2U4S3NReUhJdTR4RUZQY3N3M0ozTEJ4N1N0VFN0MXo5SmwxTWFoOHk1WWJtNXNUNmxCc3l3NDRZQjJsU0QwQ1pwUjZOOGRyZE5lZlNlTGRtakNhR0RkOFN6clZ0M3VlZkpN?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "How to convert Office365 Individual Plan to Family Plan Microsoft Learn",
+      "published_utc": "2026-11-30T13:57:26+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnc3V1RrOS12VDE3eVZTMDFMU044NEFvTFVQc0JMdGpjS2Z4am91RG5jeWtQSTl6ejJQemw2cnBDY093dFZEbWNudHI1c2U4S3NReUhJdTR4RUZQY3N3M0ozTEJ4N1N0VFN0MXo5SmwxTWFoOHk1WWJtNXNUNmxCc3l3NDRZQjJsU0QwQ1pwUjZOOGRyZE5lZlNlTGRtakNhR0RkOFN6clZ0M3VlZkpN?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T13:57:26+00:00",
+          "title": "How to convert Office365 Individual Plan to Family Plan - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "c9a8df788b3fbbccdfc90111",
+      "topic": "pc",
+      "title": "Not letting me sign in to my other account - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDl4aW05WG81WlNCVThDcWpfRDIwRGdWc1p4MXV6azl3NWR5Ynh4Z1h6ekxGam4zdGdBSTN3SFhGclRITUhUaU1XejQ0ZWFYRjgtWXFJMS01TmNsYWRXR29xek5QbnN3ZG52alFvLXNYRmVXSDlGY19zR2dzck55R1h5d21rT21JT1l3SW4tQlpwVVJ0Y2paQUM4YTJCTU1fYnN1cA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Not letting me sign in to my other account Microsoft Learn",
+      "published_utc": "2026-11-30T12:30:13+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDl4aW05WG81WlNCVThDcWpfRDIwRGdWc1p4MXV6azl3NWR5Ynh4Z1h6ekxGam4zdGdBSTN3SFhGclRITUhUaU1XejQ0ZWFYRjgtWXFJMS01TmNsYWRXR29xek5QbnN3ZG52alFvLXNYRmVXSDlGY19zR2dzck55R1h5d21rT21JT1l3SW4tQlpwVVJ0Y2paQUM4YTJCTU1fYnN1cA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:30:13+00:00",
+          "title": "Not letting me sign in to my other account - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "12406dec64a2af2f418dc7d8",
+      "topic": "pc",
+      "title": "Microphones spontaneously stop registering input, but still register as connected - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXdxOV91QnBhOUtpZzhmU1dJZDBTTDZKRGF1LUVWTGZQSFNDbmhSZEVWM1dOSGxNM3dxNVRDNzBZY1pSZHZGU3hKUkJuTlJSQlRMRldST05JU3dEV09VLWRibEczRGE5Ym1wUWRuSlo1ZTZmUVFsYnJDMEZ2VTFXeU5VbDgycVExdnlQYTJUMGdtNVBzY0ZCS0R5QjJVaUlHbWxNV0R2RU9KNUFxNUFN?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microphones spontaneously stop registering input, but still register as connected Microsoft Learn",
+      "published_utc": "2026-11-30T14:31:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXdxOV91QnBhOUtpZzhmU1dJZDBTTDZKRGF1LUVWTGZQSFNDbmhSZEVWM1dOSGxNM3dxNVRDNzBZY1pSZHZGU3hKUkJuTlJSQlRMRldST05JU3dEV09VLWRibEczRGE5Ym1wUWRuSlo1ZTZmUVFsYnJDMEZ2VTFXeU5VbDgycVExdnlQYTJUMGdtNVBzY0ZCS0R5QjJVaUlHbWxNV0R2RU9KNUFxNUFN?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:31:03+00:00",
+          "title": "Microphones spontaneously stop registering input, but still register as connected - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "a3e6abbcce8cc4b079bc1b5f",
+      "topic": "pc",
+      "title": "L Cancel subscription for refund - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkFRejhxdXdkckgwYnQteF9acTFiVDJYMEcwTTZCWDNaSy1takd0RHVFcFJiVldXQkxxR21jc09MWGR6emVVd0YyeU1ZbzhGWHVZSDZvbDVZRVNTNWxKQ0c4SkF1RWY5RDk3M2FvUnZkMlMwamR6VVNtY2V3TEJKT0w3S1NlR3RMYTM3MTQ1MnQtcnFXVkVR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "L Cancel subscription for refund Microsoft Learn",
+      "published_utc": "2026-11-30T12:30:13+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkFRejhxdXdkckgwYnQteF9acTFiVDJYMEcwTTZCWDNaSy1takd0RHVFcFJiVldXQkxxR21jc09MWGR6emVVd0YyeU1ZbzhGWHVZSDZvbDVZRVNTNWxKQ0c4SkF1RWY5RDk3M2FvUnZkMlMwamR6VVNtY2V3TEJKT0w3S1NlR3RMYTM3MTQ1MnQtcnFXVkVR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:30:13+00:00",
+          "title": "L Cancel subscription for refund - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "5595f1236b55f57bf4d77c66",
+      "topic": "pc",
+      "title": "Sole Global Administrator locked out – MFA recovery required - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT29DMG9BUEFQWXRSdlBaTi1PbzlkX2l4c05nZ2tCazEzb0FwbXNFeFRjaVZnNnd6OW5vRTAwOHE3d2hUcTk4RC11eW9VS1V2SHlOanNobTZpOFNDa2pqckJIMHBpZzRVTWpmWjZNUGVSQzYzVGNtdk9yYXNHZ05CVmlRaEhBOWhYZ0gxNDhGbUJFY3l6cW9UUm5iRTNJN3pxbDI0LXBxTFZrRlRUX0E?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Sole Global Administrator locked out – MFA recovery required Microsoft Learn",
+      "published_utc": "2026-11-30T14:31:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT29DMG9BUEFQWXRSdlBaTi1PbzlkX2l4c05nZ2tCazEzb0FwbXNFeFRjaVZnNnd6OW5vRTAwOHE3d2hUcTk4RC11eW9VS1V2SHlOanNobTZpOFNDa2pqckJIMHBpZzRVTWpmWjZNUGVSQzYzVGNtdk9yYXNHZ05CVmlRaEhBOWhYZ0gxNDhGbUJFY3l6cW9UUm5iRTNJN3pxbDI0LXBxTFZrRlRUX0E?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:31:03+00:00",
+          "title": "Sole Global Administrator locked out – MFA recovery required - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "03136d6b518d4db81402a06a",
+      "topic": "pc",
+      "title": "My Microsoft 365 Personal subscription (E-Delivery) is not working. - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFppaVhrREJHY0JucVpmN0N3c1JNSTJtRzVYZUl6MU4yMmhLWUZFdndnU09pRWFUeWxXMndCcVlhUkE1akJ1RGMyckNsQmhCZEJ5MGtBR3BBcm9iWFlvcVpBWDV4dWZRd0F3eDVfT2V1SVhXM0stOWcwd3kxRll2NGVQbU5yR2lTYXAzYWZXWFZGYVlyM18ybmpHanBvMEJPSTQ0TzI4YkhpN1lfemc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "My Microsoft 365 Personal subscription (E-Delivery) is not working. Microsoft Learn",
+      "published_utc": "2026-11-30T14:31:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFppaVhrREJHY0JucVpmN0N3c1JNSTJtRzVYZUl6MU4yMmhLWUZFdndnU09pRWFUeWxXMndCcVlhUkE1akJ1RGMyckNsQmhCZEJ5MGtBR3BBcm9iWFlvcVpBWDV4dWZRd0F3eDVfT2V1SVhXM0stOWcwd3kxRll2NGVQbU5yR2lTYXAzYWZXWFZGYVlyM18ybmpHanBvMEJPSTQ0TzI4YkhpN1lfemc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:31:03+00:00",
+          "title": "My Microsoft 365 Personal subscription (E-Delivery) is not working. - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "1ab25e0cd3092f86fc568577",
+      "topic": "pc",
+      "title": "Two emails in one account - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkxuVkFxckxQSUJyNWlNcFpkTjhabUhIdEdxeGJuSi04MzItLU82QXdKbkhwaFdvcWN3QkNfRFBrOUxjMkpGdWtvVmVnWHV2VGFtVG93MXFfM0hHUFlZNkRhcTRqdHlDMXlUYnExM1dhRjJHOXc5OFRnNzZPNkM5bUJkNENsMG1pOHRxLVJ3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Two emails in one account Microsoft Learn",
+      "published_utc": "2026-11-30T14:31:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkxuVkFxckxQSUJyNWlNcFpkTjhabUhIdEdxeGJuSi04MzItLU82QXdKbkhwaFdvcWN3QkNfRFBrOUxjMkpGdWtvVmVnWHV2VGFtVG93MXFfM0hHUFlZNkRhcTRqdHlDMXlUYnExM1dhRjJHOXc5OFRnNzZPNkM5bUJkNENsMG1pOHRxLVJ3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:31:03+00:00",
+          "title": "Two emails in one account - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "3a0817595fd760835876a621",
+      "topic": "pc",
+      "title": "Software Networking Engineer | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSmhxZ2FSZkhFV1ZCX3VSeWVhZjc5MGR0M3RNek1JV1lQNHQ4dmx1Z1RQLW5sSlR2SkZBZnBnN3FIUlp1cTN3TnVlSVB3U0NOMUlveERYNmFDWW9YQndIQTQ0cFhzUVl3VHI4WHlGYWhhSGw4czN2bFJFQl9EWG81NVE4b3MtbEhXVEpNVUk3eHhvR3ZyWE5tZUxuZE5hR1VFTTRvRkxnNHNibWdBODhRTDJ4U2dLREdGR3IyUXhlZ0hJMkh2d3dodkxrQWo2RDVTTFo4?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Software Networking Engineer | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-11-30T03:01:15+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSmhxZ2FSZkhFV1ZCX3VSeWVhZjc5MGR0M3RNek1JV1lQNHQ4dmx1Z1RQLW5sSlR2SkZBZnBnN3FIUlp1cTN3TnVlSVB3U0NOMUlveERYNmFDWW9YQndIQTQ0cFhzUVl3VHI4WHlGYWhhSGw4czN2bFJFQl9EWG81NVE4b3MtbEhXVEpNVUk3eHhvR3ZyWE5tZUxuZE5hR1VFTTRvRkxnNHNibWdBODhRTDJ4U2dLREdGR3IyUXhlZ0hJMkh2d3dodkxrQWo2RDVTTFo4?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T03:01:15+00:00",
+          "title": "Software Networking Engineer | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "bbbb04f497faa59c0c6424fa",
+      "topic": "pc",
+      "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Blog",
+      "description": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology NVIDIA Blog",
+      "published_utc": "2026-11-30T04:55:52+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T04:55:52+00:00",
+          "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog"
+        }
+      ]
+    },
+    {
+      "id": "cfb43c5f44372da2c73b5f02",
+      "topic": "pc",
+      "title": "Any Recommendations for NVIDIA Certification Exam Preparation Resources? - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEZnU0VJRnhXQ1psYkU3OHBpbTM0RXoyV29EUUFMY3pvT1pHeElnSFdvMjB6MXcwdzJNUUpFbGx2cWhabkl0WFI4eWt4ZDNWa1BBdEVzaU9uMlpjTFVsR2stcXdOZnZXZzZQOUFmWlZzWUwzX0xKa3FSZnU3emhFVno1cDB6ZmF3clBWdWF5TGVGOEJxUjVCVEF0cE9HUXg3Sl8yWVFmVFNsaGttYlVwOFVWWkY3OGs?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Any Recommendations for NVIDIA Certification Exam Preparation Resources? NVIDIA Developer Forums",
+      "published_utc": "2026-11-30T14:45:34+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEZnU0VJRnhXQ1psYkU3OHBpbTM0RXoyV29EUUFMY3pvT1pHeElnSFdvMjB6MXcwdzJNUUpFbGx2cWhabkl0WFI4eWt4ZDNWa1BBdEVzaU9uMlpjTFVsR2stcXdOZnZXZzZQOUFmWlZzWUwzX0xKa3FSZnU3emhFVno1cDB6ZmF3clBWdWF5TGVGOEJxUjVCVEF0cE9HUXg3Sl8yWVFmVFNsaGttYlVwOFVWWkY3OGs?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:45:34+00:00",
+          "title": "Any Recommendations for NVIDIA Certification Exam Preparation Resources? - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "8480d17c5e2783897f4853e1",
+      "topic": "pc",
+      "title": "Senior Product Engineer - Datacenter - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sXy10aWhOc2N1S1VSbjRLVGNTRnFvZi1EaU9tUXVlRTUzTDFUMUFpWDdEOVdxSFAxczRMdEt0YXBiOXZoTHlDUGROcm5iS3EzWFFFcjBodkN0dWph?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Product Engineer - Datacenter NVIDIA",
+      "published_utc": "2026-11-30T04:05:47+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sXy10aWhOc2N1S1VSbjRLVGNTRnFvZi1EaU9tUXVlRTUzTDFUMUFpWDdEOVdxSFAxczRMdEt0YXBiOXZoTHlDUGROcm5iS3EzWFFFcjBodkN0dWph?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T04:05:47+00:00",
+          "title": "Senior Product Engineer - Datacenter - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "9e5c7afdfbf42974b9612302",
+      "topic": "pc",
+      "title": "Strategic Financial Analyst - AI Compute - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqM0VzU3prN3ZkRlpLVnhJY3B2Q1I2NGVEUURsbFF4c3FmYVVuSDF0RTJyNmZIQktqVVFlVHJjd3RCZDk3X3JTb3RlM2dfY1dZUGN4b2JRQjlXb1llY015bFozSm4zYVI1eWg5Qg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Strategic Financial Analyst - AI Compute NVIDIA",
+      "published_utc": "2026-11-29T18:40:01+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqM0VzU3prN3ZkRlpLVnhJY3B2Q1I2NGVEUURsbFF4c3FmYVVuSDF0RTJyNmZIQktqVVFlVHJjd3RCZDk3X3JTb3RlM2dfY1dZUGN4b2JRQjlXb1llY015bFozSm4zYVI1eWg5Qg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T18:40:01+00:00",
+          "title": "Strategic Financial Analyst - AI Compute - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "8e62c1adfe7e667fb2faa975",
+      "topic": "pc",
+      "title": "ASIC Design Engineer, Clocks - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWVNdDVuVEd3djZidFFESmdKbjQ5eHhXWHU5a2ZUMFV0c20zUW8xamtwUVN3aFQ3ZjJ6RWNQbVdTRXdPTFVWdWdkV1VhMjY1RUN4TWlWNnFEa0FrZXVCQ05rSzdpZTdJNFEwZ0JZZ2FWOVZISWVVVXZHYnhfN3dxeG9OUm5SdThjTEtGY2RCeWt3LTBTemFPelBqdEdzOHV4UC1VR05BSWJiazcxYTVJ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "ASIC Design Engineer, Clocks NVIDIA",
+      "published_utc": "2026-11-30T03:28:01+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWVNdDVuVEd3djZidFFESmdKbjQ5eHhXWHU5a2ZUMFV0c20zUW8xamtwUVN3aFQ3ZjJ6RWNQbVdTRXdPTFVWdWdkV1VhMjY1RUN4TWlWNnFEa0FrZXVCQ05rSzdpZTdJNFEwZ0JZZ2FWOVZISWVVVXZHYnhfN3dxeG9OUm5SdThjTEtGY2RCeWt3LTBTemFPelBqdEdzOHV4UC1VR05BSWJiazcxYTVJ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T03:28:01+00:00",
+          "title": "ASIC Design Engineer, Clocks - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "4f0e11d21b155cb4673f793a",
+      "topic": "pc",
+      "title": "Bangladesh (+880) missing from phone verification on build.nvidia.com - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHpFUGVOYjdDazdxZlNVc09MX2piTE04YmJ4eXhEYm11ZF9IS3BCNHVJam51X2N0eVVzdEFqZGQzNDhuUzNBeU1hOV9IS25ybWlyNWRTZWZFblBuRFhISjlOZWpYM0pqWTJrbWh4bDNZeDI1cG5YWm1aSTJCY2NNQ21SSXo2dV9kTE1iX1VENzFUWnBCWks0bV96R2NvLXRZXzhWdnRwdzBCNkxtWnMxQg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Bangladesh (+880) missing from phone verification on build.nvidia.com NVIDIA Developer Forums",
+      "published_utc": "2026-11-30T11:11:20+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHpFUGVOYjdDazdxZlNVc09MX2piTE04YmJ4eXhEYm11ZF9IS3BCNHVJam51X2N0eVVzdEFqZGQzNDhuUzNBeU1hOV9IS25ybWlyNWRTZWZFblBuRFhISjlOZWpYM0pqWTJrbWh4bDNZeDI1cG5YWm1aSTJCY2NNQ21SSXo2dV9kTE1iX1VENzFUWnBCWks0bV96R2NvLXRZXzhWdnRwdzBCNkxtWnMxQg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T11:11:20+00:00",
+          "title": "Bangladesh (+880) missing from phone verification on build.nvidia.com - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "ff2c7987d12e522507235971",
+      "topic": "pc",
+      "title": "Account temporarily blocked during API verification on build.nvidia.com (no support reply after 1 week) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTXZyUGtYOVE4N0M2SVBXekRfWXVjdXVTbHZkSTRKaXlhbW1UaXhva3Buc2FPbWlLSzJlV0VZYk1KZGNnTXJwMVlVN2lQOUIyNjQtaHR2eEg0XzhmbXV3UkJ1b0lOby1scXU4eXRoUEFsdS1CcHVWWHZTVDItQmxwSTB5YnJPZUlWVHJrMHpZMThBbUs2QlFzaE1Wejg1UW1WRUJ4Z0hzSElSR1BQWFJNTE5ZZE5tX2RBYW1TalhFNmNEQzM2ZV91emsxZDZWR0V3ZW9UVUs1QTQwQWo2UERF?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Account temporarily blocked during API verification on build.nvidia.com (no support reply after 1 week) NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T20:45:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTXZyUGtYOVE4N0M2SVBXekRfWXVjdXVTbHZkSTRKaXlhbW1UaXhva3Buc2FPbWlLSzJlV0VZYk1KZGNnTXJwMVlVN2lQOUIyNjQtaHR2eEg0XzhmbXV3UkJ1b0lOby1scXU4eXRoUEFsdS1CcHVWWHZTVDItQmxwSTB5YnJPZUlWVHJrMHpZMThBbUs2QlFzaE1Wejg1UW1WRUJ4Z0hzSElSR1BQWFJNTE5ZZE5tX2RBYW1TalhFNmNEQzM2ZV91emsxZDZWR0V3ZW9UVUs1QTQwQWo2UERF?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:45:31+00:00",
+          "title": "Account temporarily blocked during API verification on build.nvidia.com (no support reply after 1 week) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "aec63423af4dbde2c1abb4ee",
+      "topic": "pc",
+      "title": "Request for NVIDIA NIM API Rate Limit Increase (40 RPM to 200 RPM) - Personal Coding Project - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkdEUE1ObXNfTGdXSVZ0d2VMU2o2eWJOZTBMY3NwM2dCR2UwLS1RVU55MkxQSTkxVy1HSmRyMnBnT3YwaF9wSGh0enFJZVRzbl9NSVlpcE5adEJHMWhaVll4RzI4WGRnZk9WZ0VjNW5BV0h4c2dpSllFMERDZkRWVTJUZVdLaHdUWUYwRkxUa3lfNGQ2QTVWSDVIMFVPTGl6ODdMZ0pCN2p6TjNsRFVwTDZzZE5yLUp0ZWdhVlFTZzB0REhyQ3B3TUsybGhodw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Request for NVIDIA NIM API Rate Limit Increase (40 RPM to 200 RPM) - Personal Coding Project NVIDIA Developer Forums",
+      "published_utc": "2026-11-29T16:28:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkdEUE1ObXNfTGdXSVZ0d2VMU2o2eWJOZTBMY3NwM2dCR2UwLS1RVU55MkxQSTkxVy1HSmRyMnBnT3YwaF9wSGh0enFJZVRzbl9NSVlpcE5adEJHMWhaVll4RzI4WGRnZk9WZ0VjNW5BV0h4c2dpSllFMERDZkRWVTJUZVdLaHdUWUYwRkxUa3lfNGQ2QTVWSDVIMFVPTGl6ODdMZ0pCN2p6TjNsRFVwTDZzZE5yLUp0ZWdhVlFTZzB0REhyQ3B3TUsybGhodw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T16:28:31+00:00",
+          "title": "Request for NVIDIA NIM API Rate Limit Increase (40 RPM to 200 RPM) - Personal Coding Project - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "676f3c8c981311525010b9d8",
+      "topic": "pc",
+      "title": "Senior Compiler Engineer – Rust GPU - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IUFkwTzdjQjhEcEhzSW1sTzFqV2xKXzREWWZzcEZoTjc5RS1QQ005cHh3dkoyOTNWb3l6WkVSRUpCcmo3bVZZQU54bGlBSG5UOXZUSTNoRVpWOEdr?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Compiler Engineer – Rust GPU NVIDIA",
+      "published_utc": "2026-11-30T09:55:18+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IUFkwTzdjQjhEcEhzSW1sTzFqV2xKXzREWWZzcEZoTjc5RS1QQ005cHh3dkoyOTNWb3l6WkVSRUpCcmo3bVZZQU54bGlBSG5UOXZUSTNoRVpWOEdr?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T09:55:18+00:00",
+          "title": "Senior Compiler Engineer – Rust GPU - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "68e8d5929e9058077c57939c",
+      "topic": "pc",
+      "title": "TSMC ESG - Driving positive change, making sustainable impacts - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBQVk0NTZEVGhkcWhudEotRkdobzAzY0FEV3NYa3AzM3VNMDZfZjMtaWJnSkxTcnBpSldPTm94NWJBX2swVWRsdFVJZ21OLVI3dmFr?oc=5",
+      "source": "TSMC",
+      "publisher": "TSMC",
+      "description": "TSMC ESG - Driving positive change, making sustainable impacts TSMC",
+      "published_utc": "2026-11-30T07:18:51+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBQVk0NTZEVGhkcWhudEotRkdobzAzY0FEV3NYa3AzM3VNMDZfZjMtaWJnSkxTcnBpSldPTm94NWJBX2swVWRsdFVJZ21OLVI3dmFr?oc=5",
+          "source": "TSMC",
+          "publisher": "TSMC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T07:18:51+00:00",
+          "title": "TSMC ESG - Driving positive change, making sustainable impacts - TSMC"
+        }
+      ]
+    },
+    {
+      "id": "d3b8ab6d363df68d4f93f756",
+      "topic": "pc",
+      "title": "Notification_of_Collecting_Perso... - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlU4R3J6SXNfWWRWV0VkYklhd0paSUlscnB3Uk1hTzJRRGRIeE9DZlhDb2J6WWFGc1g5VmdVNWNBRW9Rc0liUjdWbjZ4LWRFdzVmcXRnVGlCdy1xZUtEZl8wMENlb0FnbVFpT0xuaDFlbEk4bDhpUGFwNnBJMjVuWVd2RWxZck84ZGRDV0hpYk92WElNQzdLaQ?oc=5",
+      "source": "TSMC",
+      "publisher": "TSMC",
+      "description": "Notification_of_Collecting_Perso... TSMC",
+      "published_utc": "2026-11-30T10:35:05+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlU4R3J6SXNfWWRWV0VkYklhd0paSUlscnB3Uk1hTzJRRGRIeE9DZlhDb2J6WWFGc1g5VmdVNWNBRW9Rc0liUjdWbjZ4LWRFdzVmcXRnVGlCdy1xZUtEZl8wMENlb0FnbVFpT0xuaDFlbEk4bDhpUGFwNnBJMjVuWVd2RWxZck84ZGRDV0hpYk92WElNQzdLaQ?oc=5",
+          "source": "TSMC",
+          "publisher": "TSMC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:35:05+00:00",
+          "title": "Notification_of_Collecting_Perso... - TSMC"
+        }
+      ]
+    },
+    {
+      "id": "93b856d377ce6ecd9d1f5c61",
+      "topic": "pc",
+      "title": "Check Device Power Status in ADMP 4.0 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2JUblgtRElnaUxKd0N3a2NDdzVVbUNfUjFUWVVtQmp1d3JFWC00WlF6LUl0SlROLVZhY3BnWHBGeFFiZ3RjcHN0SnExa3B1VlN5cVJvdnN5bmRmbFcwQVZqZzFUaFBPekZNOEdvbVFqTk5SenhvSm1tb1pPVlR6SXJR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Check Device Power Status in ADMP 4.0 AMD",
+      "published_utc": "2026-11-30T09:32:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2JUblgtRElnaUxKd0N3a2NDdzVVbUNfUjFUWVVtQmp1d3JFWC00WlF6LUl0SlROLVZhY3BnWHBGeFFiZ3RjcHN0SnExa3B1VlN5cVJvdnN5bmRmbFcwQVZqZzFUaFBPekZNOEdvbVFqTk5SenhvSm1tb1pPVlR6SXJR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T09:32:00+00:00",
+          "title": "Check Device Power Status in ADMP 4.0 - AMD"
+        }
+      ]
+    },
+    {
+      "id": "b37a520ef13e98ab5c3dbf0c",
+      "topic": "pc",
+      "title": "Bug report / ifx 2026.2, windows - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyVHR0NDBaUEJHTmNZNTl4eXg0M0RBMG10X3pidGtQNm8xZ1gydjNCRmZMekdHTFNyZHBqbURpNFRzdENjMWFkZUFLcjBVeVcyMkhSMjFCenlxamtxamo4SDAtZWNCazJYUGNVRnUwRGU3dlJa?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Bug report / ifx 2026.2, windows Intel Community",
+      "published_utc": "2026-11-30T14:09:53+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyVHR0NDBaUEJHTmNZNTl4eXg0M0RBMG10X3pidGtQNm8xZ1gydjNCRmZMekdHTFNyZHBqbURpNFRzdENjMWFkZUFLcjBVeVcyMkhSMjFCenlxamtxamo4SDAtZWNCazJYUGNVRnUwRGU3dlJa?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:09:53+00:00",
+          "title": "Bug report / ifx 2026.2, windows - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "befdfef40df5d3945ea1647f",
+      "topic": "pc",
+      "title": "Junction temperature specifications for both the I210-AT and I210-IT - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTEyNDVTWkRieWpSeWFXTkJrV1Y4M0NvOGNBYUJpMWx6N1NJeW01bXEwelpyY1Y5Vm1vRzZIMkhFYTNNUXB5a2s1T0NuQ3hIb2k2RjJzSnJtdlpfRzAzSmxiSzdmLVJHQUE1RUNPcmE5MktILUltTXFTUmJLZWJFNk5CQ1h1UXZkYTBwVmFBc1JVeVhaN2FxcGp4MkprbDFCQUVoV3J6UTk?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Junction temperature specifications for both the I210-AT and I210-IT Intel Community",
+      "published_utc": "2026-11-30T02:29:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTEyNDVTWkRieWpSeWFXTkJrV1Y4M0NvOGNBYUJpMWx6N1NJeW01bXEwelpyY1Y5Vm1vRzZIMkhFYTNNUXB5a2s1T0NuQ3hIb2k2RjJzSnJtdlpfRzAzSmxiSzdmLVJHQUE1RUNPcmE5MktILUltTXFTUmJLZWJFNk5CQ1h1UXZkYTBwVmFBc1JVeVhaN2FxcGp4MkprbDFCQUVoV3J6UTk?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T02:29:31+00:00",
+          "title": "Junction temperature specifications for both the I210-AT and I210-IT - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "373f2020f47c211e300e449d",
+      "topic": "pc",
+      "title": "Intel PTT 403.1.0.0 (26411009.0) on Core i7-8750H (ASUS FX504GD) – Missing EK Certificate (0x80070490 / ekop.intel.com Certificate not found) - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX1ZiQ3dPczZEODhSaktGWXd5WFlwUVdKMXdsMGVFbVZPVzgyOHI2VW13RVNTOTRnY182WGRySDJEM2R6Z1RQUF84dHk0WDg4Q0ptZmZYUEtfdnNIZ1NSVHBfb2VEVWtENFA1U2FxZEtCTUhYcktJeFkwaHFfM3hFOGZxYXB1RVgwemhQRzl6b3U0Y0l4dGpBN1h1MFV6ZC1qYjgwVkFlNTYwbnhyQ0REc09ETU9ab2t2V0l3M1dNakdpN05KRU5hMmJHSEkwWHNHUk01SDd5WDdqaFhGZTBzOG56Ykd2OWNDMmhuTEtvQkJSV3dWQ2x1MWc1RGE?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Intel PTT 403.1.0.0 (26411009.0) on Core i7-8750H (ASUS FX504GD) – Missing EK Certificate (0x80070490 / ekop.intel.com Certificate not found) Intel Community",
+      "published_utc": "2026-11-30T06:17:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX1ZiQ3dPczZEODhSaktGWXd5WFlwUVdKMXdsMGVFbVZPVzgyOHI2VW13RVNTOTRnY182WGRySDJEM2R6Z1RQUF84dHk0WDg4Q0ptZmZYUEtfdnNIZ1NSVHBfb2VEVWtENFA1U2FxZEtCTUhYcktJeFkwaHFfM3hFOGZxYXB1RVgwemhQRzl6b3U0Y0l4dGpBN1h1MFV6ZC1qYjgwVkFlNTYwbnhyQ0REc09ETU9ab2t2V0l3M1dNakdpN05KRU5hMmJHSEkwWHNHUk01SDd5WDdqaFhGZTBzOG56Ykd2OWNDMmhuTEtvQkJSV3dWQ2x1MWc1RGE?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T06:17:03+00:00",
+          "title": "Intel PTT 403.1.0.0 (26411009.0) on Core i7-8750H (ASUS FX504GD) – Missing EK Certificate (0x80070490 / ekop.intel.com Certificate not found) - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "26a6f3e80ecbf5e59854dbcc",
+      "topic": "pc",
+      "title": "Latest Arc A750 Driver/software update problems - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd0lLRWVaM3l5VFlqbHBydTVNS2oxNXJYVXE4RWFFWkQwZmNvN3ZzaTJtSGdadFNDZUhhbkNDbGpIMkt1RDc3ODRQcXB3WkZTdzJ6OUFJUjJ2SGg5enNaYmFvQ0gzRkQtZVNsNWhiUXA2T2ZkV3NuZDVGOWR5cElvcEpEc0xsMFViTmx5RQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Latest Arc A750 Driver/software update problems Intel Community",
+      "published_utc": "2026-11-29T15:37:32+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd0lLRWVaM3l5VFlqbHBydTVNS2oxNXJYVXE4RWFFWkQwZmNvN3ZzaTJtSGdadFNDZUhhbkNDbGpIMkt1RDc3ODRQcXB3WkZTdzJ6OUFJUjJ2SGg5enNaYmFvQ0gzRkQtZVNsNWhiUXA2T2ZkV3NuZDVGOWR5cElvcEpEc0xsMFViTmx5RQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T15:37:32+00:00",
+          "title": "Latest Arc A750 Driver/software update problems - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "79e3ee046c5d3bbf753e3de6",
+      "topic": "pc",
+      "title": "Unable to submit RMA request – Intel Core i9-14900K instability - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzZ5VDNLQUJvcUhPSFpYang2emJNOXlNcHA2RkdfaFB3aHpEeEt4eTg4Z04tN011bE56eTNmazY0MFQtXzVvbW5ZUjJKNkdTRWNIVE9JNzhEeTZBVnVMaU0yZmNJLWI3dFRxSkZaRUhxOEgzSWQ5Q1REZV9xRWJSTldqdDlLal9EaVBPQ2cyUkJFSDVKQWpjclJqS3d4ZWs?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Unable to submit RMA request – Intel Core i9-14900K instability Intel Community",
+      "published_utc": "2026-11-30T06:22:42+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzZ5VDNLQUJvcUhPSFpYang2emJNOXlNcHA2RkdfaFB3aHpEeEt4eTg4Z04tN011bE56eTNmazY0MFQtXzVvbW5ZUjJKNkdTRWNIVE9JNzhEeTZBVnVMaU0yZmNJLWI3dFRxSkZaRUhxOEgzSWQ5Q1REZV9xRWJSTldqdDlLal9EaVBPQ2cyUkJFSDVKQWpjclJqS3d4ZWs?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T06:22:42+00:00",
+          "title": "Unable to submit RMA request – Intel Core i9-14900K instability - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "7802d835557fc454d7d71d90",
+      "topic": "pc",
+      "title": "E835-XXVAM2 2x25G SFP28 stripped NVM support - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnVlOGJaTGZ6RUE4cHJOUEtCamJFY2g4ajBPNVNuZjZKYzdMTlBpR0FOLTBEckh6NTZqOFNvUkxNem9lYXRWRVVtNDhTMHV6ZlBUSDV5YWNIVERkTFlDV21VYk9CZ2xXUzMtR0RvbUFlZFlCQmQyU3UtVXpHTHcyRTJtZnlvOFlV?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "E835-XXVAM2 2x25G SFP28 stripped NVM support Intel Community",
+      "published_utc": "2026-11-30T02:26:54+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnVlOGJaTGZ6RUE4cHJOUEtCamJFY2g4ajBPNVNuZjZKYzdMTlBpR0FOLTBEckh6NTZqOFNvUkxNem9lYXRWRVVtNDhTMHV6ZlBUSDV5YWNIVERkTFlDV21VYk9CZ2xXUzMtR0RvbUFlZFlCQmQyU3UtVXpHTHcyRTJtZnlvOFlV?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T02:26:54+00:00",
+          "title": "E835-XXVAM2 2x25G SFP28 stripped NVM support - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "05bd5009813adbd8a478355d",
+      "topic": "pc",
+      "title": "E835-XXVAM2 2x25G SFP28 stripped NVM - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54WFBhVmkwcy1tcWhVSUdsSEJzT25QTE9uSVRUVWpHcHptaDlobzNwR0JJY0gxRVV0ck1IM0tKMjhuWUcyeXlpa0hkUUQ4VUZoWlRRd1k2WVJad2o2UzNyczZEZGdPTlk4b0V1NzRJOUZIbEZZeURHU2JNM3NoQQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "E835-XXVAM2 2x25G SFP28 stripped NVM Intel Community",
+      "published_utc": "2026-11-30T02:23:18+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54WFBhVmkwcy1tcWhVSUdsSEJzT25QTE9uSVRUVWpHcHptaDlobzNwR0JJY0gxRVV0ck1IM0tKMjhuWUcyeXlpa0hkUUQ4VUZoWlRRd1k2WVJad2o2UzNyczZEZGdPTlk4b0V1NzRJOUZIbEZZeURHU2JNM3NoQQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T02:23:18+00:00",
+          "title": "E835-XXVAM2 2x25G SFP28 stripped NVM - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "61f4c99db0eb7036528e0c9f",
+      "topic": "pc",
+      "title": "WiFi AX210NGW (M2.2230) Report for India - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0x3N0xWSUUzZTk1Q2ZCZlpJSUdpbjhWamJWclFnMm5ueF9TRUdRdnZTSW12WG43aUxEMHBCZnNiTXVwTGZzMlpJZkN0M2xXUnFfVG1heUlnMW9tZWw3dG4wRFdRVkxGTFBlZEcyUl9UVlV1Nm9yVlY3ZVIxMnFYcg?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "WiFi AX210NGW (M2.2230) Report for India Intel Community",
+      "published_utc": "2026-11-30T12:05:26+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0x3N0xWSUUzZTk1Q2ZCZlpJSUdpbjhWamJWclFnMm5ueF9TRUdRdnZTSW12WG43aUxEMHBCZnNiTXVwTGZzMlpJZkN0M2xXUnFfVG1heUlnMW9tZWw3dG4wRFdRVkxGTFBlZEcyUl9UVlV1Nm9yVlY3ZVIxMnFYcg?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:05:26+00:00",
+          "title": "WiFi AX210NGW (M2.2230) Report for India - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "cfc13797ef4ee8ed07f4a974",
+      "topic": "pc",
+      "title": "EA SPORTS FC 27 – Intel Iris Xe Crashes/Freezes During Startup - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTZwN2hpampRRjdNcXp4OVNkY1VtWUVXQTJTSkpVbWs2eWhPVWdCQmV1Q05odlFObTdydlhMQmJFU3ZCYlFPLWd4czVsZWlyMVdabHVJZlFMb1Z4OFNsUXhoRXI5eHF5NUJkSUE1Qk1NNGFVcjAtMUNLQ1BzYVQzNmxpb3pVQmRFZ2FFTHYxWDFNR3FoSVV3LVNOZF8wUQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "EA SPORTS FC 27 – Intel Iris Xe Crashes/Freezes During Startup Intel Community",
+      "published_utc": "2026-11-30T06:38:55+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTZwN2hpampRRjdNcXp4OVNkY1VtWUVXQTJTSkpVbWs2eWhPVWdCQmV1Q05odlFObTdydlhMQmJFU3ZCYlFPLWd4czVsZWlyMVdabHVJZlFMb1Z4OFNsUXhoRXI5eHF5NUJkSUE1Qk1NNGFVcjAtMUNLQ1BzYVQzNmxpb3pVQmRFZ2FFTHYxWDFNR3FoSVV3LVNOZF8wUQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T06:38:55+00:00",
+          "title": "EA SPORTS FC 27 – Intel Iris Xe Crashes/Freezes During Startup - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "32b92dcda6e759575f971016",
+      "topic": "pc",
+      "title": "Intel Connectivity Performance Suite driver (IntcCo11X64.sys) pins one CPU core at 100% on Core Ultra 7 258V, causing input lag - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZXV0OGJ1SmdsZmJNc2FEVHRUZW5STFB6TzlEZVFrUk4wNms4TXNSa0MyZ0FYYWZiVk05WUFqYndwb25fOTEtRkpsQkFkeGkxeFpYeXBfbVpqWUZUTzNPY0pNRGdwTDQ1THFYTmdTaGp2NWdrVDFBUDFNX1FwS08tOVFpendxRVBYSERvRDd5VHNHZDZlVHFNNTVLYjRmbnl6Z3BzUkwzNXQzaDlrcG42VHF5LTNVNm9lNVdFOVVSNnBjNXRqUE81Q2lJYmc5dVUyT3RocUhYZjRyYWU1cXFVVkNNTnN3VTJrWmZJXzVvd3otZw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Intel Connectivity Performance Suite driver (IntcCo11X64.sys) pins one CPU core at 100% on Core Ultra 7 258V, causing input lag Intel Community",
+      "published_utc": "2026-11-30T06:37:46+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZXV0OGJ1SmdsZmJNc2FEVHRUZW5STFB6TzlEZVFrUk4wNms4TXNSa0MyZ0FYYWZiVk05WUFqYndwb25fOTEtRkpsQkFkeGkxeFpYeXBfbVpqWUZUTzNPY0pNRGdwTDQ1THFYTmdTaGp2NWdrVDFBUDFNX1FwS08tOVFpendxRVBYSERvRDd5VHNHZDZlVHFNNTVLYjRmbnl6Z3BzUkwzNXQzaDlrcG42VHF5LTNVNm9lNVdFOVVSNnBjNXRqUE81Q2lJYmc5dVUyT3RocUhYZjRyYWU1cXFVVkNNTnN3VTJrWmZJXzVvd3otZw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T06:37:46+00:00",
+          "title": "Intel Connectivity Performance Suite driver (IntcCo11X64.sys) pins one CPU core at 100% on Core Ultra 7 258V, causing input lag - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "079227b41101173ef79ad65b",
+      "topic": "ai",
+      "title": "Sterling steadies as investors weigh risk appetite, rate outlook - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXk0NGdxMXd4WWpNS2pRYmQzTnljLWl1c0ZpN242NjN3V2E5V0VDZlpPbjVEWnBTTlE3aHh6amRHb2RYTTBzLXNoeGE3aUNwdDN1OVJBMzVYVXF2SktXSHZRMFFRVkhiLWw4MGk3VVJIOVpKc0dzYkVrc0JmOERWZ1ZabW5iYlpla1BqU0RQTzN1bl9lRjYtRHVKMzBHb3VmbW4tdXduRF9tQ3dSemdMbg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Sterling steadies as investors weigh risk appetite, rate outlook Reuters",
+      "published_utc": "2026-11-30T10:17:44+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXk0NGdxMXd4WWpNS2pRYmQzTnljLWl1c0ZpN242NjN3V2E5V0VDZlpPbjVEWnBTTlE3aHh6amRHb2RYTTBzLXNoeGE3aUNwdDN1OVJBMzVYVXF2SktXSHZRMFFRVkhiLWw4MGk3VVJIOVpKc0dzYkVrc0JmOERWZ1ZabW5iYlpla1BqU0RQTzN1bl9lRjYtRHVKMzBHb3VmbW4tdXduRF9tQ3dSemdMbg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:17:44+00:00",
+          "title": "Sterling steadies as investors weigh risk appetite, rate outlook - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "395d6c7b80d590e5b049a08a",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1JkYVQzMmUyWUhrMTdjLXhyNVVoX2pSQmRvdy1BRXFQNEpJc0RzVDhuUVRlYTZCUnN3cmFzZzE4SXJkQURjbmp1Wmd3czV4V2FYUXpsQ1JtbU1tNGt0Vlp5UU5CbnhsekNGSzZQVTFzVi1WeFdwakV1cUNyVDk4ZHRCZk1UVFVkbnZN?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:38:44+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1JkYVQzMmUyWUhrMTdjLXhyNVVoX2pSQmRvdy1BRXFQNEpJc0RzVDhuUVRlYTZCUnN3cmFzZzE4SXJkQURjbmp1Wmd3czV4V2FYUXpsQ1JtbU1tNGt0Vlp5UU5CbnhsekNGSzZQVTFzVi1WeFdwakV1cUNyVDk4ZHRCZk1UVFVkbnZN?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:38:44+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "5f3453d8e230d9bd8be5aef0",
+      "topic": "ai",
+      "title": "Mi:dm K 3.0 Pro: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5laU5RQjRBNlFYeTAxZFBvNVhHNHN4emc2aEduMmJYMHR2RUpaTlJIYUNyNjN1V2hsZlhjTDNCZlZYZ19OR2hVX3hoc01LbTNBLUFpXzk0Qk55WGItbWhOOTdMdHRsNVRxQkRDdkZ3?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Mi:dm K 3.0 Pro: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-11-30T01:16:15+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5laU5RQjRBNlFYeTAxZFBvNVhHNHN4emc2aEduMmJYMHR2RUpaTlJIYUNyNjN1V2hsZlhjTDNCZlZYZ19OR2hVX3hoc01LbTNBLUFpXzk0Qk55WGItbWhOOTdMdHRsNVRxQkRDdkZ3?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T01:16:15+00:00",
+          "title": "Mi:dm K 3.0 Pro: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "cd346b03c1aaf3dde05e2dfd",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcU1oR3Z0V2R0Q3NDRkpUY1QxeUJ6M0N5dnl5UE4yZEtIaVpWUGhDRnAzbGZSTU1KaGE3MWR6b3Z4UmNaRXVlekJFRE1SRlhlMGFZUDZYcGFSc0E5TERQY0FVSEUwMDA5emF2YjBnbUdHcGpVM3U5eGkzOHNsZ0poQ09HZV9BUQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:43:20+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcU1oR3Z0V2R0Q3NDRkpUY1QxeUJ6M0N5dnl5UE4yZEtIaVpWUGhDRnAzbGZSTU1KaGE3MWR6b3Z4UmNaRXVlekJFRE1SRlhlMGFZUDZYcGFSc0E5TERQY0FVSEUwMDA5emF2YjBnbUdHcGpVM3U5eGkzOHNsZ0poQ09HZV9BUQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:43:20+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "faef03f9bb7338b2aa07bcd5",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFZyY3g4VHE2VkNxbFdSZGQyM2lOdjNRQXhycVJ2b211eU5jUHZpOVkyNlhlSlpjSlY0a1J6SG1BckNNc29TcEFfMXpMQTMtcmFWUkVLREhPRFlETW9VRGRrbE1PbjNrQVlzSUtHdGd2MU40YnVjSDd1SlJhV19rNlRFSENXMU0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-29T15:40:16+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFZyY3g4VHE2VkNxbFdSZGQyM2lOdjNRQXhycVJ2b211eU5jUHZpOVkyNlhlSlpjSlY0a1J6SG1BckNNc29TcEFfMXpMQTMtcmFWUkVLREhPRFlETW9VRGRrbE1PbjNrQVlzSUtHdGd2MU40YnVjSDd1SlJhV19rNlRFSENXMU0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T15:40:16+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "ba42f7ddcdaa4edaddd00eb2",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Beam 1.0 - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDloUWpHNEVWbXk4WDVHem9XVDJVYXRmNm1feUFXRzBfaGVQZkZQeklyVjlsTTZyT3ZNTHJuY2FFbTBZV0NtcmN4MEFNLW1YeHpQN09nS3pIb1k1SFdEX3llYWRTOTJRSG0tUTVjMDFONGl2YlNEYnlNRjd2dlh4VkRULVlhVGlyUjBB?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Beam 1.0 - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:44:25+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDloUWpHNEVWbXk4WDVHem9XVDJVYXRmNm1feUFXRzBfaGVQZkZQeklyVjlsTTZyT3ZNTHJuY2FFbTBZV0NtcmN4MEFNLW1YeHpQN09nS3pIb1k1SFdEX3llYWRTOTJRSG0tUTVjMDFONGl2YlNEYnlNRjd2dlh4VkRULVlhVGlyUjBB?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:44:25+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Beam 1.0 - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2845391e98b11693fc7a0322",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTA0ZGlaSE1XUVFVbDVFc09fbV9pN09CRThIcWlqemJMSEU1aWhyNzVUZGFkMVRld3RFeDM0OHAxUlpnb1dqZzNyaE5tU1F1QjdJYlBtb1pFd1pwakVTNE8zU0RUaHBzOTZjRDlFczNlSzZFOE5kVFpYdi1hckJBMnVzdUFhZ3ZFV0k0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:43:20+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTA0ZGlaSE1XUVFVbDVFc09fbV9pN09CRThIcWlqemJMSEU1aWhyNzVUZGFkMVRld3RFeDM0OHAxUlpnb1dqZzNyaE5tU1F1QjdJYlBtb1pFd1pwakVTNE8zU0RUaHBzOTZjRDlFczNlSzZFOE5kVFpYdi1hckJBMnVzdUFhZ3ZFV0k0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:43:20+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "1ce21028dd75491401c6ca67",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEw1SGp5VFE4VUZydVpTUWw3RnJFc0twcG9SeENEQ1NEYW5Ta29vV2h5eUZyMGFBTzFhVXBPZnZmTHNLdFlCSk5PSmJoLS0ycTd3czNtd1hGYkNfa003bDFSb19zUG9nbjRqV2FLZEJhZF9ROE14OGp0cVZ5M2VwU19IY0lHU2dIUERnZlUzYW8ta2s?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:44:25+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEw1SGp5VFE4VUZydVpTUWw3RnJFc0twcG9SeENEQ1NEYW5Ta29vV2h5eUZyMGFBTzFhVXBPZnZmTHNLdFlCSk5PSmJoLS0ycTd3czNtd1hGYkNfa003bDFSb19zUG9nbjRqV2FLZEJhZF9ROE14OGp0cVZ5M2VwU19IY0lHU2dIUERnZlUzYW8ta2s?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:44:25+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "4e90551ec52ee0c9369451c8",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOEV4a0VvbkE2TWthLUZRb1FYSTc2dVNCUERVaHpEVjBldllkaHNrZVF0b05zcXRkTV9xWEFLeDkwY216LXdNbGUtMHZqQkVpQWhfVnpkblVXQmdBQlp5My1IV3hYWDlCWE1KNGZDZF9YYjlFS2dQMDY3Q2FnQnVLeVg1em90UQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:44:25+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOEV4a0VvbkE2TWthLUZRb1FYSTc2dVNCUERVaHpEVjBldllkaHNrZVF0b05zcXRkTV9xWEFLeDkwY216LXdNbGUtMHZqQkVpQWhfVnpkblVXQmdBQlp5My1IV3hYWDlCWE1KNGZDZF9YYjlFS2dQMDY3Q2FnQnVLeVg1em90UQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:44:25+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "b3c7edbc36c57051cad852c4",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmZPWVVIaEVWNV9qeEZyaUFtX0Q3MGVVaEtDOUxxQ0FreFpNVWQyTE5uNVN6cDh3akthdWR1RmI0MHF2OWtWZnNRRl9LRkFidkNLSl80UGJqY084bTJHd2wzRENTNU9oN3BGNXBLaENxSW9vZjE2NXlUc2MzV3FlS05NWTQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-29T15:28:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmZPWVVIaEVWNV9qeEZyaUFtX0Q3MGVVaEtDOUxxQ0FreFpNVWQyTE5uNVN6cDh3akthdWR1RmI0MHF2OWtWZnNRRl9LRkFidkNLSl80UGJqY084bTJHd2wzRENTNU9oN3BGNXBLaENxSW9vZjE2NXlUc2MzV3FlS05NWTQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T15:28:31+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "398c74bc1ac9449d2b715a17",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd29IUXN4MTFQNlhEOE55dW1OOEpaMmplZS14dDFpb0cwRDVtXzhjNGg3Y2VabGM0UHUxVUdJdUFYeUExdkJHbWtZb084OE1sbTJiLWlRZmM0OGgzYTdqYVpPWmhZcDExRWdtWWZYMzBUNWItejdWYVd4X3RTOWdUd1hYQV92Rm5wdG1ybmJES29FZw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-29T15:25:10+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd29IUXN4MTFQNlhEOE55dW1OOEpaMmplZS14dDFpb0cwRDVtXzhjNGg3Y2VabGM0UHUxVUdJdUFYeUExdkJHbWtZb084OE1sbTJiLWlRZmM0OGgzYTdqYVpPWmhZcDExRWdtWWZYMzBUNWItejdWYVd4X3RTOWdUd1hYQV92Rm5wdG1ybmJES29FZw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T15:25:10+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "b7f1d19e271dcfeeb1532628",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEcyRENzSWpPWUhESG9ZdDBUTUduaUZZWU1paHl1STQzMlVZMVh1SjFsYmhjSFl0Q0QyOGFVVmFSMTZka01TalNPY2J2STQ1eVZRSF83ZkUxc2Yzd3B5TXJjdjJSU2REVmV6U2xDOW1CcVkxeTBGZ0hyTTNLYnR2UlV6UkJITC01?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-29T15:22:19+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEcyRENzSWpPWUhESG9ZdDBUTUduaUZZWU1paHl1STQzMlVZMVh1SjFsYmhjSFl0Q0QyOGFVVmFSMTZka01TalNPY2J2STQ1eVZRSF83ZkUxc2Yzd3B5TXJjdjJSU2REVmV6U2xDOW1CcVkxeTBGZ0hyTTNLYnR2UlV6UkJITC01?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T15:22:19+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "431edee654acef01ccbd8dc3",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Ling 3.1 Flash 1019 - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnFSS2NidDlWanBNRFFFZG93UjBfLTJQdnJRUUhLa2NQcW9abHpkZ1pGR1lNa21nWnV1d3F5T2d3NTVaWDFyMHQwYjlVOFVhT2t6dll1dEVoMkliaUtLa1VqU2tfVVNaSHZteTI1aU1JaW1TY0ZGaUxaVUlHRk5BNjVXSXplUG9jSEE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Ling 3.1 Flash 1019 - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:44:25+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnFSS2NidDlWanBNRFFFZG93UjBfLTJQdnJRUUhLa2NQcW9abHpkZ1pGR1lNa21nWnV1d3F5T2d3NTVaWDFyMHQwYjlVOFVhT2t6dll1dEVoMkliaUtLa1VqU2tfVVNaSHZteTI1aU1JaW1TY0ZGaUxaVUlHRk5BNjVXSXplUG9jSEE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:44:25+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Ling 3.1 Flash 1019 - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "c65f470fcd58341df900cc13",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs Qwen4 Max - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRmRlOGFUTU1KeFF1YThmYkxKcDBIX2NEazd0cGxhZFR2bzc0U0t2X05XZEVIRGZ6VkV3aTczT1U1YTV5NFZjSjh1OHBWRks3YzhWTmg4M0tlbmptbEctd1lsVmEwX3AzSE5Ld2FaTzZ4Mkh5TnQxb1dMaEVqRmFLZWNKRQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs Qwen4 Max - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:43:20+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRmRlOGFUTU1KeFF1YThmYkxKcDBIX2NEazd0cGxhZFR2bzc0U0t2X05XZEVIRGZ6VkV3aTczT1U1YTV5NFZjSjh1OHBWRks3YzhWTmg4M0tlbmptbEctd1lsVmEwX3AzSE5Ld2FaTzZ4Mkh5TnQxb1dMaEVqRmFLZWNKRQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:43:20+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs Qwen4 Max - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "194966bc082346f77b725bf7",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs MiMo-V2.6-Pro - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUlHWnRBcjNJazgyYjlvbHN0QVozblAtZU50WjJMREFSSjkwMWs1ekZMa2RHREhpM2c4LVB4Z1JlUzJJOTBuTkFUS2dVSWtYOEZBbHBNbXJmZkhIdTRWbTVRVTlMM3k2ckNpNEhPY2lVVHFjTXE3aHR1Q2M4TlVqU1pWbzl0YXct?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs MiMo-V2.6-Pro - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-11-30T12:40:10+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUlHWnRBcjNJazgyYjlvbHN0QVozblAtZU50WjJMREFSSjkwMWs1ekZMa2RHREhpM2c4LVB4Z1JlUzJJOTBuTkFUS2dVSWtYOEZBbHBNbXJmZkhIdTRWbTVRVTlMM3k2ckNpNEhPY2lVVHFjTXE3aHR1Q2M4TlVqU1pWbzl0YXct?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:40:10+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs MiMo-V2.6-Pro - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "7c387d07b745f3e08878d4e0",
+      "topic": "ai",
+      "title": "ERNIE 5.5 Flash Preview vs. gpt-oss-120b：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlhXdEZnb2VtUHBKZ0d0S0FaNVJybnd1UGxrWmZGTi1MOHJzNzczZEotR0NXV1pTMGtqV2NBQnFZckkxYzRNa0I3VU1leXp0Q1hOVkd1VjVCUl8wNUJDQ3Z6QldicVNoR1drRmptUlgtdnM2WktjSTBNLXRkcndRN202WHRDcTYwN0Ew?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "ERNIE 5.5 Flash Preview vs. gpt-oss-120b：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-11-30T14:07:58+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlhXdEZnb2VtUHBKZ0d0S0FaNVJybnd1UGxrWmZGTi1MOHJzNzczZEotR0NXV1pTMGtqV2NBQnFZckkxYzRNa0I3VU1leXp0Q1hOVkd1VjVCUl8wNUJDQ3Z6QldicVNoR1drRmptUlgtdnM2WktjSTBNLXRkcndRN202WHRDcTYwN0Ew?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:07:58+00:00",
+          "title": "ERNIE 5.5 Flash Preview vs. gpt-oss-120b：リリースの知能・性能・料金の比較 - Artificial Analysis"
         }
       ]
     }

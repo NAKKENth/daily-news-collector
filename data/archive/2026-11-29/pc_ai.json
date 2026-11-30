@@ -84,28 +84,28 @@
       ]
     },
     {
-      "id": "390fb27a851426eb2ae51133",
+      "id": "a936fbdd43edade9325c1145",
       "topic": "pc",
-      "title": "Outlook - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHhnWVpJQlJydWFWdkRxdk83TnpjcXM1LVE5UWttZlVBMHViYTdwTWVlbVVkVDB6VGJhcll4ZS1wTVM0NUhfa0hBczEtd092dHd4T1k4OTNvVUk3YTZrR2ktOHc1eVRRcmxpREhQNDhNOGFYSjd4QkYtelJTQ2xWMXFsc0dvLUI2VFlZaTZ1eU95UmZsaGhyRHJlMWJpQjItSEhPWkdrSE5LUQ?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Outlook - Microsoft Microsoft",
-      "published_utc": "2026-11-28T17:40:12+00:00",
+      "title": "Gears of War: E-Day - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXF1bDFjZmFKeDNTOGZTajE5eTlFQ1hTaGJOelRGVm4zT2lhMmpac1RVazlwX0llZUI1NHBLZXA2eGFOOGFNSF9BcS0xeE5qNVlwYWs5VlRzd1ZmY0ZWS2NXcG13b0xrN1g5T1lZMEJHZm1iaHJsTTh3RldFbVpaNWNPNzZLWTJQVjNsZWowQjd0X0JORi0yOTlMbGk5YkVCVk5zd2x4M2pOLXZNRlg1UC1KbEpaWjM2TzRsNg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Gears of War: E-Day - NVIDIA NVIDIA",
+      "published_utc": "2026-11-29T03:56:59+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHhnWVpJQlJydWFWdkRxdk83TnpjcXM1LVE5UWttZlVBMHViYTdwTWVlbVVkVDB6VGJhcll4ZS1wTVM0NUhfa0hBczEtd092dHd4T1k4OTNvVUk3YTZrR2ktOHc1eVRRcmxpREhQNDhNOGFYSjd4QkYtelJTQ2xWMXFsc0dvLUI2VFlZaTZ1eU95UmZsaGhyRHJlMWJpQjItSEhPWkdrSE5LUQ?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXF1bDFjZmFKeDNTOGZTajE5eTlFQ1hTaGJOelRGVm4zT2lhMmpac1RVazlwX0llZUI1NHBLZXA2eGFOOGFNSF9BcS0xeE5qNVlwYWs5VlRzd1ZmY0ZWS2NXcG13b0xrN1g5T1lZMEJHZm1iaHJsTTh3RldFbVpaNWNPNzZLWTJQVjNsZWowQjd0X0JORi0yOTlMbGk5YkVCVk5zd2x4M2pOLXZNRlg1UC1KbEpaWjM2TzRsNg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T17:40:12+00:00",
-          "title": "Outlook - Microsoft - Microsoft"
+          "published_utc": "2026-11-29T03:56:59+00:00",
+          "title": "Gears of War: E-Day - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -132,110 +132,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T06:53:49+00:00",
           "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel"
-        }
-      ]
-    },
-    {
-      "id": "4e778748b9c43230852e9f0f",
-      "topic": "pc",
-      "title": "PC Processor and Graphics Community - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "PC Processor and Graphics Community AMD",
-      "published_utc": "2026-11-29T05:22:50+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T05:22:50+00:00",
-          "title": "PC Processor and Graphics Community - AMD"
-        }
-      ]
-    },
-    {
-      "id": "efcbe4f0fc778b9a07afe8f2",
-      "topic": "pc",
-      "title": "Community Forums - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "Community Forums AMD",
-      "published_utc": "2026-11-29T12:22:50+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T12:22:50+00:00",
-          "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-11-29T05:25:37+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T05:25:37+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
-      "id": "3c20943867b765933830d790",
-      "topic": "pc",
-      "title": "download the Global IME - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "download the Global IME - Microsoft Microsoft",
-      "published_utc": "2026-11-28T18:10:03+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T18:10:03+00:00",
-          "title": "download the Global IME - Microsoft - Microsoft"
         }
       ]
     },
@@ -320,32 +216,6 @@
       "article_published_raw": "2026/11/24",
       "article_modified_raw": "2026/11/24",
       "enrichment": "url_only"
-    },
-    {
-      "id": "3bc47abb7978f3ebe0a4752d",
-      "topic": "pc",
-      "title": "Developer technologies - Microsoft Q&A - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Developer technologies - Microsoft Q&A Microsoft",
-      "published_utc": "2026-11-29T08:10:38+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T08:10:38+00:00",
-          "title": "Developer technologies - Microsoft Q&A - Microsoft"
-        }
-      ]
     },
     {
       "id": "f0922625b18e4ad45c32d50e",
@@ -604,58 +474,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T12:35:04+00:00",
           "title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee - NVIDIA Newsroom"
-        }
-      ]
-    },
-    {
-      "id": "010a6dd34611b61a95d04692",
-      "topic": "pc",
-      "title": "社区论坛 - AMD",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "社区论坛 AMD",
-      "published_utc": "2026-11-29T08:05:27+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T08:05:27+00:00",
-          "title": "社区论坛 - AMD"
-        }
-      ]
-    },
-    {
-      "id": "a8507349437e5bc8c937c238",
-      "topic": "ai",
-      "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform Reuters",
-      "published_utc": "2026-11-29T11:05:54+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T11:05:54+00:00",
-          "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters"
         }
       ]
     },
@@ -962,7 +780,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134352.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Gigabyte製のGeForce環境でPCゲームがカクつく不具合が発生しています。そしてその原因が判明しました。海外メディアのVideoCardzが報じました 中国bilibiliのコンテンツクリ...",
+      "description": "Gigabyte製のGeForce環境でPCゲームがカクつく不具合が発生しています。そしてその原因が判明しました。海外メディアのVideoCardzが報じました [shudoxxx] 中国bilibiliのコンテンツクリ […]",
       "published_utc": "2026-11-28T16:35:01+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -1254,32 +1072,6 @@
       "article_published_raw": "2026-11-28T15:30:00+00:00",
       "article_modified_raw": "2026-11-28T15:46:10+00:00",
       "enrichment": "article_metadata"
-    },
-    {
-      "id": "7c3420d7ee9330e44d4c1ebe",
-      "topic": "pc",
-      "title": "Moving from Microsoft To Do to Microsoft Planner - Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZF9lOTFid3M0S19tNzFwemhXN3Q5WURpTXFzbEZmZmxWS080U3RLWUxCMjFmNG1oQ184YkFJdkZ0UUNVTkhBeTBRbk9yRHo5aEtIczVrRFE4NjdRUTV3NFhtVXFsdUQzSnJ3Xw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Support",
-      "description": "Moving from Microsoft To Do to Microsoft Planner Microsoft Support",
-      "published_utc": "2026-11-29T13:16:53+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZF9lOTFid3M0S19tNzFwemhXN3Q5WURpTXFzbEZmZmxWS080U3RLWUxCMjFmNG1oQ184YkFJdkZ0UUNVTkhBeTBRbk9yRHo5aEtIczVrRFE4NjdRUTV3NFhtVXFsdUQzSnJ3Xw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Support",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T13:16:53+00:00",
-          "title": "Moving from Microsoft To Do to Microsoft Planner - Microsoft Support"
-        }
-      ]
     },
     {
       "id": "b9f4c2fcfdef373c8be2b87d",
@@ -2396,6 +2188,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T17:08:57+00:00",
           "title": "NCA-AIIO | NCA-ADS | NCA-AMAD | NCP-ARI – NVIDIA Certification Journey (Easiest to Most Difficult) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "28e5954cd753aafe4b04e99d",
+      "topic": "pc",
+      "title": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHh1NTJ0QVdnakQ4bENuSVBZNU5WTk85Qzhqdjh1SDdKV01YMEREVUtiNzU5NkVvYnVSbnFUZHRYUDNxdFp0RTY5OEhIaW9KcG1hdm9MQ1FzZ1VGMlpWalJFS0RsODBZZDVvMDd5OGJQQkVMS3dCaWFGeVhIMnhvd1EybWdtQWc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing NVIDIA",
+      "published_utc": "2026-11-29T03:00:52+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHh1NTJ0QVdnakQ4bENuSVBZNU5WTk85Qzhqdjh1SDdKV01YMEREVUtiNzU5NkVvYnVSbnFUZHRYUDNxdFp0RTY5OEhIaW9KcG1hdm9MQ1FzZ1VGMlpWalJFS0RsODBZZDVvMDd5OGJQQkVMS3dCaWFGeVhIMnhvd1EybWdtQWc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T03:00:52+00:00",
+          "title": "NVIDIA cuPhoton: GPU-Accelerated Scientific Data Processing - NVIDIA"
         }
       ]
     },
@@ -4963,7 +4781,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134401.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Micronは、DRAM (メモリ)の需給は2027年も2028年も厳しくなるとの見解を示しました。 米Micronの日本法人であるマイクロンメモリジャパン株式会社の野坂耕太代表取締役が、日本経済新...",
+      "description": "Micronは、DRAM (メモリ)の需給は2027年も2028年も厳しくなるとの見解を示しました。 [shudoxxx] 米Micronの日本法人であるマイクロンメモリジャパン株式会社の野坂耕太代表取締役が、日本経済新 […]",
       "published_utc": "2026-11-28T23:30:20+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "source_feed_published",
@@ -6567,6 +6385,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T19:33:26+00:00",
           "title": "Iran urges Iraq to reject US interference in cross-border trade - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "a04af162609e462068ebffd2",
+      "topic": "pc",
+      "title": "How to activate Office 2016 on my new Macbook Pro - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2NfbzdhNHl1NkhiZnh2OGJEeEJybF9SZHRIXzdmdXpjc2V3dkc1T0d1aHNUVmRVZEFjdVJMcF9fLVhmMXNuZzkyMWdPV2U0UzI3OUpiVy1Hbk9KNWFHcEJnTEY2YU5OT1l0UlRzcWZFdjVRUndXOHAtZWF4cVJhbTZlV3E3Qk8xYmhIWFJIWGFGSFpqN0tHczNickxUQUlDQzhtRjhkN1pzbDEzRUE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "How to activate Office 2016 on my new Macbook Pro Microsoft Learn",
+      "published_utc": "2026-11-29T08:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2NfbzdhNHl1NkhiZnh2OGJEeEJybF9SZHRIXzdmdXpjc2V3dkc1T0d1aHNUVmRVZEFjdVJMcF9fLVhmMXNuZzkyMWdPV2U0UzI3OUpiVy1Hbk9KNWFHcEJnTEY2YU5OT1l0UlRzcWZFdjVRUndXOHAtZWF4cVJhbTZlV3E3Qk8xYmhIWFJIWGFGSFpqN0tHczNickxUQUlDQzhtRjhkN1pzbDEzRUE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:00:00+00:00",
+          "title": "How to activate Office 2016 on my new Macbook Pro - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "ea72c4ad42905cdc0698430d",
+      "topic": "pc",
+      "title": "Senior Engineering Manager, Object Storage - DGX Cloud - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92SGZXWHhPZmY2ZFA4bk9TdVhyei1relBmdkdvTkxrbkEwSmNjQ2o1WHhMQ28xY3B3bS02dXBJSXFMV0ZmRkVmLXhLcG1EQ3B0Z3kzbjdSSXVTdWROdEM4OGZackx6T0dvZXVLeEVKd1pEU3pyZWRUWGV6TQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Engineering Manager, Object Storage - DGX Cloud NVIDIA",
+      "published_utc": "2026-11-28T22:36:41+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92SGZXWHhPZmY2ZFA4bk9TdVhyei1relBmdkdvTkxrbkEwSmNjQ2o1WHhMQ28xY3B3bS02dXBJSXFMV0ZmRkVmLXhLcG1EQ3B0Z3kzbjdSSXVTdWROdEM4OGZackx6T0dvZXVLeEVKd1pEU3pyZWRUWGV6TQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T22:36:41+00:00",
+          "title": "Senior Engineering Manager, Object Storage - DGX Cloud - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "566a14177b706b4214e65cee",
+      "topic": "pc",
+      "title": "Senior System Software Architect - Automotive Applications | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdFl1WnFQdTVQNVpGN2FVVlFBMzhQc0I5MGo5NjVLX0lSd1NkeGQ5RzVwUVJ3S3RQSUtKVkk3Qjk4cDFxUmtzZ09yZVpMc1AzSndxb2d3UHVTZzNzQWl6ZFFJcDI4STJGRC12VWwxQmFCTGNiZE9vQ1R0TjFzUUczU3QzLV9TVnNBS1J3RUZsME1GcTA0SXEtd0lTb2hTYVpoanYya2NzY1VJQk5obUxXeG9ucmJocjk4SzVJWERNUFpkOUNWSXdaanU1VkYwdU02THNvZW5Sdjc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior System Software Architect - Automotive Applications | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-11-29T01:19:05+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdFl1WnFQdTVQNVpGN2FVVlFBMzhQc0I5MGo5NjVLX0lSd1NkeGQ5RzVwUVJ3S3RQSUtKVkk3Qjk4cDFxUmtzZ09yZVpMc1AzSndxb2d3UHVTZzNzQWl6ZFFJcDI4STJGRC12VWwxQmFCTGNiZE9vQ1R0TjFzUUczU3QzLV9TVnNBS1J3RUZsME1GcTA0SXEtd0lTb2hTYVpoanYya2NzY1VJQk5obUxXeG9ucmJocjk4SzVJWERNUFpkOUNWSXdaanU1VkYwdU02THNvZW5Sdjc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:19:05+00:00",
+          "title": "Senior System Software Architect - Automotive Applications | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "d8d0ee2acb5a5c8b43663710",
+      "topic": "pc",
+      "title": "System Software Engineer - Autonomous Vehicles - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMHN2U0hPVFlQamI4ZFowNE9yWHNOWjU2Wl84d2NoSFVSY25Xem5yUk9WYVNoSEF3SExqUTJWcmNYVHFKb2huX0VlVkZGU0RGUXgtdDJna21NY2tFdzI1VzhqZFo1QXBtcWI1VEhmR18xM3lMenI4ZnY4VU9fTEFkWF9WQzU5NmxQYTZjeUh2YVVjMVRaMUFuZGVDWW9aaGNSamp4Y0t6N0tLQXY0SU9NV1RWMk1YTVVUekJjSVhBX2hlcHdldko4UXhMVlZRNnpNZ0h3TTVxVllOeWtzV0h5MHY5VnQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "System Software Engineer - Autonomous Vehicles NVIDIA",
+      "published_utc": "2026-11-29T06:33:58+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMHN2U0hPVFlQamI4ZFowNE9yWHNOWjU2Wl84d2NoSFVSY25Xem5yUk9WYVNoSEF3SExqUTJWcmNYVHFKb2huX0VlVkZGU0RGUXgtdDJna21NY2tFdzI1VzhqZFo1QXBtcWI1VEhmR18xM3lMenI4ZnY4VU9fTEFkWF9WQzU5NmxQYTZjeUh2YVVjMVRaMUFuZGVDWW9aaGNSamp4Y0t6N0tLQXY0SU9NV1RWMk1YTVVUekJjSVhBX2hlcHdldko4UXhMVlZRNnpNZ0h3TTVxVllOeWtzV0h5MHY5VnQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T06:33:58+00:00",
+          "title": "System Software Engineer - Autonomous Vehicles - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "f87dbd4f9e1b4eb11dc13dfa",
+      "topic": "pc",
+      "title": "Global Trade Compliance Analyst - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95R096Z0RfekJGNDMzWl9CMU01YjM0WG14Rjl5X18xRWdVdmpBTmd4eWIxTWNxRGt4a3dVeHp5VWkxaWJubThyNXE1Rl9zN0lVY2Y4dnpBYV9vVFN1dkNyUlk1c19kVktSWDEwMlRSdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Global Trade Compliance Analyst NVIDIA",
+      "published_utc": "2026-11-29T00:34:33+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95R096Z0RfekJGNDMzWl9CMU01YjM0WG14Rjl5X18xRWdVdmpBTmd4eWIxTWNxRGt4a3dVeHp5VWkxaWJubThyNXE1Rl9zN0lVY2Y4dnpBYV9vVFN1dkNyUlk1c19kVktSWDEwMlRSdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:34:33+00:00",
+          "title": "Global Trade Compliance Analyst - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "8bc2199d8fc3cbc4b348c345",
+      "topic": "pc",
+      "title": "Evaluate a Bundle - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMbzdGYjRDajY4NmYzYXRENDZJalVwOGRCdFdhbk91U2NuLTNiUGUxVTVvLWhFX3lxU3JqYVljNjNyakpvRHZhN2NmS2dsWDBWRkV2Y3BlWEdKRW9IRFlkbnlyNEdEMVZpc3dWeHptWVQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Evaluate a Bundle NVIDIA Docs",
+      "published_utc": "2026-11-29T14:55:29+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMbzdGYjRDajY4NmYzYXRENDZJalVwOGRCdFdhbk91U2NuLTNiUGUxVTVvLWhFX3lxU3JqYVljNjNyakpvRHZhN2NmS2dsWDBWRkV2Y3BlWEdKRW9IRFlkbnlyNEdEMVZpc3dWeHptWVQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T14:55:29+00:00",
+          "title": "Evaluate a Bundle - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "de183018e1f49ae25f84af05",
+      "topic": "pc",
+      "title": "Crashing on quake Champions - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcEdjR3JXYWFGV2lvb1ozYTZjcURROU5MVmVCcjNaVjk2MjVaMGxVRGxDMVdJRmFmbHVLdTRlUFZTZTlKZ0FGMFhqS2REWk1Lcm9yRXNLZUVGT1VSNWpmTmtFYnZxWjMxQ0d6TkJycV9tUQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Crashing on quake Champions Intel Community",
+      "published_utc": "2026-11-29T10:21:25+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcEdjR3JXYWFGV2lvb1ozYTZjcURROU5MVmVCcjNaVjk2MjVaMGxVRGxDMVdJRmFmbHVLdTRlUFZTZTlKZ0FGMFhqS2REWk1Lcm9yRXNLZUVGT1VSNWpmTmtFYnZxWjMxQ0d6TkJycV9tUQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:21:25+00:00",
+          "title": "Crashing on quake Champions - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "3916ca6fa068ee8aeb90a8cb",
+      "topic": "pc",
+      "title": "No water in game \"Scars Above\" - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JdHBWeDMxOGh4SUhKTkxWSlppM2xBX25SdEpHN2FRY0ZteGUxcWZzb0hXVlg2LWZ2dkdFVXdpaXRXdEp5OEhmZ18zSGtNRk16YWdlZU5vXzcwNlcxc1FRU2lyQVJFYm95T2prYlpteGJtV2M?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "No water in game \"Scars Above\" Intel Community",
+      "published_utc": "2026-11-29T09:03:10+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JdHBWeDMxOGh4SUhKTkxWSlppM2xBX25SdEpHN2FRY0ZteGUxcWZzb0hXVlg2LWZ2dkdFVXdpaXRXdEp5OEhmZ18zSGtNRk16YWdlZU5vXzcwNlcxc1FRU2lyQVJFYm95T2prYlpteGJtV2M?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T09:03:10+00:00",
+          "title": "No water in game \"Scars Above\" - Intel Community"
         }
       ]
     }

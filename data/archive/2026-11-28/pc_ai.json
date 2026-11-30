@@ -274,32 +274,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "16aa1bbdfc7944bc630ecfa1",
-      "topic": "pc",
-      "title": "Newsroom - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRUZZOVVSeWczUkhHSEhza3hYY296VktCQThUR0hBS1pkYV9XVkFQUVZ2YlR2TU9wclQ4dENFdmtUV2ZlOFB6QkVSSXoxZlpKSUwtZHNqS2luZEtqanFjdGpmZHlEcER5MFRDaUhHQUpic09ZRHc?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Newsroom - Intel Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRUZZOVVSeWczUkhHSEhza3hYY296VktCQThUR0hBS1pkYV9XVkFQUVZ2YlR2TU9wclQ4dENFdmtUV2ZlOFB6QkVSSXoxZlpKSUwtZHNqS2luZEtqanFjdGpmZHlEcER5MFRDaUhHQUpic09ZRHc?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Newsroom - Intel - Intel"
-        }
-      ]
-    },
-    {
       "id": "1be2512352553459a5845c29",
       "topic": "pc",
       "title": "Learn - Intel - Intel",
@@ -348,58 +322,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T17:35:28+00:00",
           "title": "Artificial Intelligence - Intel"
-        }
-      ]
-    },
-    {
-      "id": "884c057c5f7b20d28c8e4804",
-      "topic": "pc",
-      "title": "Client - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1dXemVmeDN5U01GZGYxNktZNnlYY3UtWjJ1VmtGTFRLOGY1cWhjRkxxRWJacWdMNWhJcUgxZUs4M1VPVXVBU3lEX0NzbnZBNzVWLWRQVlAxZDMxdG44Y3NtT0xIS1JvalljcEpKRVB0NDVVTVUwUVNuOHdwYmVOZzVWT29vR3NRRkRhaGtwRGlWX3ZBNHVSLVhFbEk?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Client - Intel Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1dXemVmeDN5U01GZGYxNktZNnlYY3UtWjJ1VmtGTFRLOGY1cWhjRkxxRWJacWdMNWhJcUgxZUs4M1VPVXVBU3lEX0NzbnZBNzVWLWRQVlAxZDMxdG44Y3NtT0xIS1JvalljcEpKRVB0NDVVTVUwUVNuOHdwYmVOZzVWT29vR3NRRkRhaGtwRGlWX3ZBNHVSLVhFbEk?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Client - Intel - Intel"
-        }
-      ]
-    },
-    {
-      "id": "a736a644a9f56748a48186d3",
-      "topic": "pc",
-      "title": "Cloud - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHRrWS1JZmZCRjFWbk9ZYngtc1BncDBuN0NMY2xGN3VjQzlIRDlkSXF2TWt4SThCRFFyeWVHMVBzelVMU2QyYWZqRU5WZGo0NERnQkxUamNnR1pqdUE5Wl9OeWhvT0VLS25BVlRUcmFYYWQ1NE5jSWh3TnVWem1FaFZqOFpBbWl1S09ZUGpHTkZKS2xlczlpLTlZTQ?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Cloud - Intel Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHRrWS1JZmZCRjFWbk9ZYngtc1BncDBuN0NMY2xGN3VjQzlIRDlkSXF2TWt4SThCRFFyeWVHMVBzelVMU2QyYWZqRU5WZGo0NERnQkxUamNnR1pqdUE5Wl9OeWhvT0VLS25BVlRUcmFYYWQ1NE5jSWh3TnVWem1FaFZqOFpBbWl1S09ZUGpHTkZKS2xlczlpLTlZTQ?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Cloud - Intel - Intel"
         }
       ]
     },
@@ -478,58 +400,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T20:46:37+00:00",
           "title": "Nvidia halts server shipments to four Southeast Asian countries, FT reports - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "92e0fdb91cffccc7d54048e4",
-      "topic": "pc",
-      "title": "NVIDIA GeForce - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcE4tR1pfNTVyakQtRHV0TlFwVVFRZVVPQXZ2Y21wQ3VUQUxodmE3WC1INmlxVVN1Z3RYOV81YjN1cW5IUGswYUZEUW5md0FKVlZON2VzS1JsbHpMZDBsV0hkd1pJaHMxV01KNDBSQ0tTZ0RVajN3VEhvM3U0bEpWYUNtRnNCSURuVEJjZWQ2SFRELVA0bmJuTjNDLWpUSUtGSURpcGstVzNLa1UxNE92amF1bDRldkRVQ0xLRk1RUW8?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA GeForce NVIDIA",
-      "published_utc": "2026-11-28T01:59:24+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcE4tR1pfNTVyakQtRHV0TlFwVVFRZVVPQXZ2Y21wQ3VUQUxodmE3WC1INmlxVVN1Z3RYOV81YjN1cW5IUGswYUZEUW5md0FKVlZON2VzS1JsbHpMZDBsV0hkd1pJaHMxV01KNDBSQ0tTZ0RVajN3VEhvM3U0bEpWYUNtRnNCSURuVEJjZWQ2SFRELVA0bmJuTjNDLWpUSUtGSURpcGstVzNLa1UxNE92amF1bDRldkRVQ0xLRk1RUW8?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T01:59:24+00:00",
-          "title": "NVIDIA GeForce - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "d5554a856aba510a3d4536ad",
-      "topic": "pc",
-      "title": "free preview models - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJVGxCWW9kTXJDaWRfa2Q4OHRmNHZzbnk5LVJENUdtRjIxS1dVbmpfRnZNb0Q5ZGg1aVJOckJ2Wll6Y0F5aXpySzhhQUFrakRSZzVONENDWjJkZUU4TVI0UHNhWGxXT0Q2Z05ZOUJSZWF2aVA3?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "free preview models - NVIDIA Build NVIDIA",
-      "published_utc": "2026-11-27T17:47:41+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJVGxCWW9kTXJDaWRfa2Q4OHRmNHZzbnk5LVJENUdtRjIxS1dVbmpfRnZNb0Q5ZGg1aVJOckJ2Wll6Y0F5aXpySzhhQUFrakRSZzVONENDWjJkZUU4TVI0UHNhWGxXT0Q2Z05ZOUJSZWF2aVA3?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:47:41+00:00",
-          "title": "free preview models - NVIDIA Build - NVIDIA"
         }
       ]
     },
@@ -8653,6 +8523,188 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T09:38:10+00:00",
           "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "9f306b59a3d9e35eac4ea105",
+      "topic": "pc",
+      "title": "Change contact information for an Azure billing account - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTFMVVhFX0tjbTRJb3BtVGVuV3pabGgxZ29SRXB4d1g3M2NEVS1jN04xX1hOQ2lpVzlqSzNQcGhlOVdfMTdQNjdFNFdZeldpUHJ0cV9NWkJDM2phRzc3SGZrTzRqNGJXWHlNS2tPUVVOUWlYNHF1S0JlZEpSOUU5RFdSdXA2VXVuTjQ4Yl95eTA4RG04YzB4RTlXXy1TWUlP?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Change contact information for an Azure billing account Microsoft Learn",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTFMVVhFX0tjbTRJb3BtVGVuV3pabGgxZ29SRXB4d1g3M2NEVS1jN04xX1hOQ2lpVzlqSzNQcGhlOVdfMTdQNjdFNFdZeldpUHJ0cV9NWkJDM2phRzc3SGZrTzRqNGJXWHlNS2tPUVVOUWlYNHF1S0JlZEpSOUU5RFdSdXA2VXVuTjQ4Yl95eTA4RG04YzB4RTlXXy1TWUlP?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "Change contact information for an Azure billing account - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "91117f98e7f0b3563aaffe24",
+      "topic": "pc",
+      "title": "libcudf documentation - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lSUtObjkyUjNUbERNamdRR2tCNUl0VlBhaEs5blJLMkFGNWJlZEJUUldYRDczZEo0dDA5b3M4cm1TSE04UkVxUnFMaDhlWmM1U0FTd0p3c3RYdm51dmFQeVp3b3UtRGY2OFJmaktqNA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "libcudf documentation NVIDIA Docs",
+      "published_utc": "2026-11-28T11:43:13+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lSUtObjkyUjNUbERNamdRR2tCNUl0VlBhaEs5blJLMkFGNWJlZEJUUldYRDczZEo0dDA5b3M4cm1TSE04UkVxUnFMaDhlWmM1U0FTd0p3c3RYdm51dmFQeVp3b3UtRGY2OFJmaktqNA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T11:43:13+00:00",
+          "title": "libcudf documentation - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "f2d1d2d01e05d6cd09544482",
+      "topic": "pc",
+      "title": "Senior System Software Engineer - AV Platform - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1V2emlzQ3dFMVhkOElsS2hYVVlaUXhjblR0RjVTWGtMVG8xb29QZ1cxRHB1VjhEUFFDcUZiTGhaZTRyVTRwNktLWjM4NlZ2T196V2N6MENRc2dwUHd6ejlfTUZoVXp6czJYSkpqNlE2ajdYd010S2hKYXpUWURGXw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior System Software Engineer - AV Platform NVIDIA",
+      "published_utc": "2026-11-27T23:37:49+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1V2emlzQ3dFMVhkOElsS2hYVVlaUXhjblR0RjVTWGtMVG8xb29QZ1cxRHB1VjhEUFFDcUZiTGhaZTRyVTRwNktLWjM4NlZ2T196V2N6MENRc2dwUHd6ejlfTUZoVXp6czJYSkpqNlE2ajdYd010S2hKYXpUWURGXw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T23:37:49+00:00",
+          "title": "Senior System Software Engineer - AV Platform - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "6138a3fad7c61491772c9ff8",
+      "topic": "pc",
+      "title": "NVIDIA DGX Spark HPC Developer Kit - NVIDIA Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVJnWDAtNVZZaHREdm5VOUpqSkRUVkgtZ1VIT1VWWlNtakVpR2tyelVqMkNucGM3NGhuSS01SmpUOVpPc0ZpckpNNHA0QVZVNUx0ZFhQV2JNZjVGbjY0aFlhdXpJSDBhMnFtVmJvek85S1lXOGhjOW0yeUdFY29VMS1IdVVheHhsZFA3eXpDRzNIdmRDU0ttYi1zMnBjZw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Marketplace",
+      "description": "NVIDIA DGX Spark HPC Developer Kit NVIDIA Marketplace",
+      "published_utc": "2026-11-28T04:14:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVJnWDAtNVZZaHREdm5VOUpqSkRUVkgtZ1VIT1VWWlNtakVpR2tyelVqMkNucGM3NGhuSS01SmpUOVpPc0ZpckpNNHA0QVZVNUx0ZFhQV2JNZjVGbjY0aFlhdXpJSDBhMnFtVmJvek85S1lXOGhjOW0yeUdFY29VMS1IdVVheHhsZFA3eXpDRzNIdmRDU0ttYi1zMnBjZw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T04:14:25+00:00",
+          "title": "NVIDIA DGX Spark HPC Developer Kit - NVIDIA Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "193b6e8cce500e8534c4c576",
+      "topic": "pc",
+      "title": "Senior DevOps & Software Engineer | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPME1DQnRCeVQxcnQ4aHRieHB2VEVVelhpMG5lM1ZlN1ZGei1qT1RiVVpLZ29HSG11X3c4bUp3anlESzVZbkJNMlNIaTNYRVFEQ0J6T1BNUWJfSUhTaTAzd09Sc1BReFFzYUxOVlVLTC1lMnlJQ09OSThsTkFnblZGWWphNi1SWm54RHNvbE9yNlY?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior DevOps & Software Engineer | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-11-27T23:02:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPME1DQnRCeVQxcnQ4aHRieHB2VEVVelhpMG5lM1ZlN1ZGei1qT1RiVVpLZ29HSG11X3c4bUp3anlESzVZbkJNMlNIaTNYRVFEQ0J6T1BNUWJfSUhTaTAzd09Sc1BReFFzYUxOVlVLTC1lMnlJQ09OSThsTkFnblZGWWphNi1SWm54RHNvbE9yNlY?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T23:02:29+00:00",
+          "title": "Senior DevOps & Software Engineer | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "75a0ff026a00094d28eda6a9",
+      "topic": "pc",
+      "title": "Networking SW QA Engineer | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hLW9KRWdSSmxtUUNUU3E0eWtBa2d2M0JHdFB6WDhZSVI3Z0JtdjBzT0ZqVy11MWdoX0lEYkItREkzbEJ4T29Ec0lXSXB2RlZ4Z2tJdlZFbElvZG9qMzEtUW4wMUxvNXByTHhvaUo3T1FzeFRI?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Networking SW QA Engineer | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-11-28T11:44:15+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hLW9KRWdSSmxtUUNUU3E0eWtBa2d2M0JHdFB6WDhZSVI3Z0JtdjBzT0ZqVy11MWdoX0lEYkItREkzbEJ4T29Ec0lXSXB2RlZ4Z2tJdlZFbElvZG9qMzEtUW4wMUxvNXByTHhvaUo3T1FzeFRI?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T11:44:15+00:00",
+          "title": "Networking SW QA Engineer | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "b20fcf491d3953b0aefb93fc",
+      "topic": "pc",
+      "title": "Memory Validation Lead – GPU/CPU in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvSzVwZ0VmSWJTUUdJb21EcXV3OWRkMkNOY1puTWFLWlJvMEFGTDk4SnVrQkdGZW5HVXRwNlU0RHFZZFBzZC1VeEVpOWNXNG5CVFR3QUJDa2xvQQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Memory Validation Lead – GPU/CPU in MARKHAM, Canada | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-11-28T00:36:18+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvSzVwZ0VmSWJTUUdJb21EcXV3OWRkMkNOY1puTWFLWlJvMEFGTDk4SnVrQkdGZW5HVXRwNlU0RHFZZFBzZC1VeEVpOWNXNG5CVFR3QUJDa2xvQQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T00:36:18+00:00",
+          "title": "Memory Validation Lead – GPU/CPU in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD"
         }
       ]
     }

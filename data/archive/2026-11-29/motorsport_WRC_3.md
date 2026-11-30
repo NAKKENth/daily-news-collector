@@ -1,5 +1,6 @@
-# WRC / 2026-11-29 / 候補 101–117
+# WRC / 2026-11-29 / 候補 101–118
 
+- [Stats Rally de San Vicente 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE9xRG5EcWJCYjJzOEJncHFoMHBOV1hUeW51ZUpXcTZkRWw1bEEyUDB5Rk9mWWFCaWEyM3NObTlHdW1GbVBVS010RDhNTXBaMWVDREs5S0I5X3Z0ODdVYk93TW1zUHNMV3VXR1NiNk9PXzNFRjFwSkJuMw?oc=5) — eWRC results｜要確認｜2026-11-29T10:31:42+00:00 UTC｜discovery_index
 - [Stavelot - Coo (15.08km) - 1 Spa Rally - Opel GSE Rally Cup 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU1CM1BqMmJEOWp1YkdGSXQwU0JsNnFULThGMnYzb1Nxai15bGJNaFhtZmI2UWRQYTVBQS1CdEU2SFB3RzU5VWptRl96MWxxMkMzR2JHMWNQTWNxTHhZMzVzWUIxTGRpU2tOWUZDZTdNN0JhZC1wRUxGUXk2VEk1bTVfWmdJWC1ZVy1ab01R?oc=5) — eWRC results｜要確認｜2026-11-28T16:18:43+00:00 UTC｜discovery_index
 - [Stavropoulos Dimitris / Panaritis Evangelos | 32 Rally Sprint Pirgou 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGdwZXVoOG5pME5GVlZDdGpQeS1hUVIzaGROTHEtWE9jMTFNNzdzcF9sWVRaMVNmaXlPbjhUcDZzUTNNR3RVdDRDRXNCLTBaRy1KWGVDdjZtUUd1U3hRR1lCSjlhenpydmk0cG52RkdaOFh1VGRIR0lKbkdma1hHcXhB?oc=5) — eWRC results｜要確認｜2026-11-29T10:51:47+00:00 UTC｜discovery_index
 - [Sterestein Cecilia - eWRC-results.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE4yVTR4bXlWSnc1MFZuVzFhalZrdjBwSnY5Q1ZOSEU2aGJ6LUdvd2dKXzZTOXc1b1Z1dWhLNUhLdWlDRWFveGtHdDB3NVU4aENMVUVlb0F0VzFUY1ExVHdldkttWVRTMDg2X21BTA?oc=5) — eWRC results｜要確認｜2026-11-29T14:00:31+00:00 UTC｜discovery_index

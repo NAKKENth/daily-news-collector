@@ -1,6 +1,5 @@
-# pc / 2026-11-26 / 候補 251–292
+# pc / 2026-11-26 / 候補 251–291
 
-- [S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1ZBby1iVDJnTmJwX3hDYWJpU2lxTUdLTHdlWHFqRHJUcmtTOWFuQkFRTlUyZTJBcGdNMWR3N3d1YlJIV05kWk1mU21JSDZmSVpZR1BlanpqRzFXSkg3NkxkeElWcHM0Q2Y4eFJKb3Fha29XakxYNFJ4cXExZHo4MFVDOHdDbENrQWs0d0lqQ3Z5cEVDRVBQR1hNNWZxSmhiUll4NFg1amZlU01oWm9fN2hkUFBBNkdKT21v?oc=5) — Reuters AI｜要確認｜2026-11-25T16:31:00+00:00 UTC｜discovery_index
 - [SR DATA SCIENTIST - Micron](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGxyZjlwSFlfZk9qSE13bnZVSTlKYnN5WDhIMmJScXIyVVEyX1h5Q080bWNFU0lGVEtUQ0Uwd09GOVFaQVFXamE3bGpwUUlEUVJpc2pvRFpORUhVVlhuLVVtZ01PWVlpS2wzUUJoeThJUk1mRGNXdGYzZmZIT3BPT3NzeG1yU0F5SXdyRUtReHFzQkxVQ0x1M3oxSWtncWkxUFlwYjJ3?oc=5) — Micron｜要確認｜2026-11-26T02:07:28+00:00 UTC｜discovery_index
 - [Search - NVIDIA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHNWUF8zRXpKUlhrdXNETjZXS2NGdTcwNGlCY0RMUkVkd1QzaXR2aW5qZ3JpNnY2Q2wyUHF3Um1UaklTUzhGMDNhc094NGtZcC0zSFJmRXFVa3FGbHAtLV9aWi03UTR1UHBBa2xVYVZpOUJyLWItNmxFUGZMZHBmcjdKcTVfWGc3ZDhF?oc=5) — NVIDIA｜要確認｜2026-11-25T16:37:13+00:00 UTC｜discovery_index
 - [Search - NVIDIA Docs](https://news.google.com/rss/articles/CBMiZkFVX3lxTE84dVNXdnNyX2FwamFmeW1iMk0xeUNKX05NdUJfVVRGMEJYbmlCdEhybEZmb1hDU3labmtpcWpsdkxjNHozRkxDa1otcUNHRmFjbEZGeXM3OUFIZXdQQ0xMMHJjWWM5dw?oc=5) — NVIDIA｜要確認｜2026-11-26T01:12:58+00:00 UTC｜discovery_index

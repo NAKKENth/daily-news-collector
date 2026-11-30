@@ -1,6 +1,5 @@
-# handhelds / 2026-11-26 / 候補 51–59
+# handhelds / 2026-11-26 / 候補 51–58
 
-- [Valheim - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zek1aUDdGVVQ5MkFJeFJ4eVdwMUY5SHF5WWgxUFRSd0gyUEU0NWV3cXdLUkRkUy03T1RmY3BNbVh1eTNvVXM3Q0VQZGtSenRJbXhkZG5scl9GX3JtdFFn?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T20:56:06+00:00 UTC｜discovery_index
 - [Valor Mortis on Steam - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VZndEOEZCems2SHpOSlJYbkZJNlMwT1ZTVGg2aHdta0x5VGZULTJMV1llZWVFdmVPMjZvOHFFcGg5Q1RhWmF6R1RZS3Zsd1Y2ZXJpUEZ5aXRaZnpTTTJTTnlYalVpWFE?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T19:51:27+00:00 UTC｜discovery_index
 - [Vampire: The Masquerade — Beyond Mortal Flesh - Steam](https://news.google.com/rss/articles/CBMijwFBVV95cUxPanh3V1NGNnBTdUR5UlpDbWVEMUVDUGtGanM0MVF5Uk5VQjQ4ajFEV3VlMTBkMEJxU0JsTjNlMkphZ0k1WUFPQTJNeXFmbXoxQ3YtbHBseGJaZHUxdjl5WUlNWkJpVmdTam9jMUg3eXVVRmp2VzAwajJYWTNpd2VtSF9kSzJYblh5ei1hWHU5bw?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T23:14:59+00:00 UTC｜discovery_index
 - [Village in the Shade - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTE1FNjdUemdnR010MU9aclkyY05qSWlKa0RPZWY1Y2Q1RjJSSlhZeXdJRVVPUEFfei1wYlpfYUY1Q082UUJ4UGQycDBEb3o5YWZEa3pXb1hjWnpxWHJLMWdqbi1la0tIdGp5djQ5V1JsNDVMZw?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T20:18:31+00:00 UTC｜discovery_index

@@ -18,20 +18,11 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "10ad9e4d58319a96f5c3d23b",
+    "id": "c1ad7655e6e14a2ec1ca2553",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhSSVByZXpJSVBJNXd5M3FINmtqemdubjltaE0wUWRnM3NTNkVoajMwb2lEcnJPTjdITVpuZWJOQU9yOXNabjBFUjRXeHRIcVI1eUlZZGpDLWdlWEt6RGk2NTNFTk5hUGFMenNVX3pPZXM5M1FZdDNRR3V1bHFjN3laQmxtOFNPRUU1bkpUWF9zVzNmZDdtamFiNC1Vd3pKd25BZQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -45,20 +36,20 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "c32e37f839958c96aedcde79",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SbEsxQ2JFM0pwYzBNUUEtWXhXUHdfN3IxWDFPTmNtOUlBWlNBVGwxXzFtSW9WOUZNaTlubndZSWFQVm5ZYmczZnZhTkhTSEVUN3hfNXlHZjFDbGpma3ZxNkpVX05kcjZpTThkSU1BVWQ0VDhWXzgyVQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "2a1baec841ccb14495a15b08",
     "group": "motorsport",
     "topic": "WRC",
     "title": "- WRC.com",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNWt4T3VMa2pfYWthT1Yxa19aTFozcUNuM1VIV3pYa2xIR0RtUWRpdlVKU3kxRFJWRWZIdTVQa1NILUc2bEVNWG50WExSb2l5UUFvYVhLZkFVZXMweTJkNHQtbXZ4OVV2SFFTSFo0aHBVNUp2c25lcmNEUHRuVXo1c0thT3NTeU8zTG9TcU9DaW1vdlVYWVJWMER3TEpLQTVBTzN1WGpHUGxELVpqNVpxN0doTEVqY3liaGl3RGpB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "e8cdbefddeb2390ce779953b",
-    "group": "motorsport",
-    "topic": "NASCAR",
-    "title": "- NASCAR.com",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fRThiZDk3eGVlQl8xYU5BRzBiTmFFTEFRRVZmdlNNTnRSNVF3QzJ0eHZkXy1wbDJ0UklkcXROWm5BS0FVd3NOVw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -79,6 +70,33 @@
     "url": "https://www.soundguys.com/best-black-friday-audio-deals-of-2026-166200",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "8a044f4de6a6baee9bec8c28",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7b171bee6d57bba4aca526e6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDNKLVpNamlYekR3WE1CRl91cndRcTdNamlfeWQ3cDV4YTZoZmY1SzJld0pRRkhiUlJxM2RVNHROWVRTbnB0RVowd0YxV0lI?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "56ceb8bdd844e31c717ebb2f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS0xXMWhvc2pwem1JbWIwTG9pVUIxalRaYV9sMjltVnFrRWNpcm45X200VTN5TGl6RW9pYXpwbUJSOEQ4Q1dMM1NvQllTeHEzY1RTWGpYSmQ1SUln?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "8eeec7ede98bc04134f0f71d",
@@ -311,24 +329,6 @@
     "topic": "ai",
     "title": "These are some of our favorite Cyber Monday deals under $100",
     "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "2d826541e95bf3b7868e8c54",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-    "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "d7a01e741e7759328a9cabdf",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-    "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
@@ -1159,5 +1159,158 @@
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GclBzSjE1U3M3WXNrVmtEbUFscVRrOUR1ZnR1Q2YzVjRjVzU3XzlQMFlsRWxvdThCdDZIWE9UdElOdGMxRFRDN2JiSEJmVVVTdjlmcVBoRG5iNUYyT3NHQ0dEQ3JLeVBFWDRHVHV6QkVSUXJRY0hR?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "33e14d4afd5f036024106b93",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Apple TV is $6.99/month (50% off) for today only, offer ends tonight",
+    "url": "https://9to5mac.com/2026/11/30/apple-tv-is-6-99-month-for-today-only-offer-ends-tonight",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "f99d0b40339d2be625fa5e04",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more",
+    "url": "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "3e46e6f12ade6a7c34c00888",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
+    "url": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "52eb76ba5c596bcf6d6a8ad1",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "Marquez and Bagnaia to take part in Valencia MotoGP test",
+    "url": "https://www.autosport.com/motogp/news/marquez-and-bagnaia-set-to-take-part-in-valencia-motogp-test/10879453",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "c7a45f338d269ed03f9383c2",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "The seismic repercussions of Marquez’s MotoGP retirement",
+    "url": "https://www.autosport.com/motogp/news/the-seismic-repercussions-of-marquezs-motogp-retirement/10879430",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "6303287ea93e4ba9b8359b56",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "Wales secures new multi-year deal to host European Rally Championship",
+    "url": "https://www.autosport.com/erc/news/wales-secures-new-multi-year-deal-to-host-european-rally-championship-/10879396",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "274496a6cab6a07f13ac7bf6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Core i5-8265U搭載の14型ノートPC「VAIO Pro PK」が35,640円、Qualitの中古訳あり品セール",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2159659.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "1e158efa26733aa50fd554a6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Core i5-10500/512GB SSD/DVDマルチドライブ搭載のDELL製デスクトップPCが64,980円、パソコン工房で中古品が販売中",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2160236.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "b0b8c8ab310bd78082ab470d",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Jabra Evolve3 85 が 10% オフの 58,320 円に、Speak2 75 / 40 もセール。Amazon ブラックフライデー",
+    "url": "https://helentech.jp/sale-jabra-amazon-black-friday-2026-94174",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "eb85a86b10d751a49c2bca14",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Logitech’s Flagship G PRO X2 SUPERSTRIKE Wireless Gaming Mouse Drops 17 Percent To $149.99 On Amazon Before Cyber Monday Ends Tomorrow",
+    "url": "https://wccftech.com/logitech-g-pro-x2-superstrike-gaming-mouse-cyber-monday-deal",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "66594f488065756f959cd0e7",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Clothing, Deals, Apparel On Sale - F1 Store",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWV9KdVJ1cjU0N1hJc0kyRnpxNF8ta2xvWlBjWWFDYzNQelpsS1lvVUJveWpUZkY0aG15cGpFLWVkSXdOSDJ5cFpHR24ybGRLNE1zQWY4NTZVekQ2bTBra0pxSVQ4OXl4UUNZUl9PSkw5Q1lSVko3NDJfWTA2YlNoeFFPNFQtZThZbWlpdFBSZWZFYmh0VXVyTEFxdlMzRXNwQnFhZ1FxNnBQZTdDNlVkLWZfTFdwWnhrb2c?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4dfe7635b7903ff3f3f2ed0c",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL PartyBox 330 | Portable party speaker with JBL legendary sound, futuristic lighting, a telescopic handle and wide wheels. - JBL",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaEFHQnBmem9jcXVKUWJZMVlLa0wxWlh3TGFueHM2NklkR0E3UkVkdGZaWWZOdUZKMmFrWWNxQXR0MWVTd1pPQzBXdW9OMU9pOWdUVWFZVGhLSlAwLXNBaDY1cmJOVnJKU1hZSTBGYkhWQlN3NElWbWpWelVZQllQVnNQYXVGQUs0bVM1bEhKNzhLekRra3MzYmJMYkRzUGdzVnBoRQ?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器"
+  },
+  {
+    "id": "9b2ca7e79eb8cc31fc031639",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL Pulse 6 | Portable speaker with JBL legendary sound and a customizable 360° lightshow - JBL UK",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95ckpWM25XdWY0NG9iQk1RNmJaLTNSM2k2cl9DWTVZZ2FTNGNfdnBpZE9WMHV4QjRiOUJKcjNXTlBOMWFvbEE?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "ea430313d2eebc3702cc6ee1",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yZXQ5b3I0MWdJSXZvYVNuWV9BWWZITlFSMmxlblVOQnZUdWJ0QmtiZFlCbVhJTm00dXlSand6aDRLZE1vX29Fbng2VWp6dmFrcFlCODRhZzd4QlRPX3JDZU5EUXJGM01vMS16R1NyQkJ3MnJyUWc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0c98bb68822f11aa463691f2",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHhsSDdraWR2MEdWY05PN29ac0xxMlA3N29SWmJBYjBFZUNoUl9Hd3hmUVF2Ymk4ODBHNjBuMjVUNW9TU0FDMExRVlpUQ3U2ak0tMlVhM3BHdVdfakR3TFJzTTZNc0c0QkNkU1BrVHVVQ2VtbnpSSDdPZnQxNnh5RUQ5RnlfaGhBTG1jWmdPRkJRNVR2OFFjVkU5ZFY2UWhUeGVJc0hIbDRWWGFzX3Vsanpja1VoYnlpYTJQVUcyeGduLXhJSjBMSG9TQ1lfRkZ2LVZRaEd5VQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "39accd023e762192e6385daf",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- TSMC",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wdjhUVzZxT0gtZS1yU3BnaWRlbHJHWU55Qld6S0RhckxjaGphZ25pREtLUmQyRVU1dW5HWnZTNnV2UkRucFlfalJRYmpsQ1l4Qm5QWWdOSU1idzRIZVBfSFMxZDZDRTM1MndCVw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f7a58a666d9c45647da5e236",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: Sennheiser HE 60 \"Baby Orpheus\" + extra NOS pads + Pro adapter - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS19CSlNkMlRlZHFULXdvYTFnMUpxd2xyZDVmcjYteFM0NV9VQUlNNGxaQ182VlF6ZkpoMXROa3ctUlBjbUtnSVIwVTNGdDlkdE1JQlNteGY5VlJUb2dRZmtJUk5tc0tkbFVhMTdHdDA2eGtNSVRLNHIzNkUtNjZDd0Y4MXBjSmlEdDY2NXl6Qnp0dGgxbTdqRU91OHk3TGRaOHc?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
   }
 ]

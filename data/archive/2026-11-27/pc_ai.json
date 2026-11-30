@@ -32,14 +32,14 @@
       ]
     },
     {
-      "id": "c6964aa4a06e01d27f42f602",
+      "id": "fe2325c316251a1d2914cf4f",
       "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-11-27T04:22:04+00:00",
+      "title": "Principal, Post-Merger Integration - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMV9QU2tBWHdvRjBVdzNsc0FXTFJXWUxYMUZxVFRrRVg3d3RMUnJGeDlxOWVOVGVXMkhwMDVJZzFwM0lpUVNkMTgxT3JHa20zbzl6YUR0ZER5cmZRNkI4MGRGRE85bVhPRzdkQ3JCSXI2cnd4VnAxQlktdDRvV0c2YnpfcVdqa3dOVFRwcnRXWkc2dGVCYjNCQ2YxWTdNdjUxWUxmM0hSMHU5QkxqMVB5XzM4ZldQbXpPUlNucU96VTQzdVM2S0g4VmRn?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Principal, Post-Merger Integration Micron",
+      "published_utc": "2026-11-27T03:08:06+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -48,12 +48,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMV9QU2tBWHdvRjBVdzNsc0FXTFJXWUxYMUZxVFRrRVg3d3RMUnJGeDlxOWVOVGVXMkhwMDVJZzFwM0lpUVNkMTgxT3JHa20zbzl6YUR0ZER5cmZRNkI4MGRGRE85bVhPRzdkQ3JCSXI2cnd4VnAxQlktdDRvV0c2YnpfcVdqa3dOVFRwcnRXWkc2dGVCYjNCQ2YxWTdNdjUxWUxmM0hSMHU5QkxqMVB5XzM4ZldQbXpPUlNucU96VTQzdVM2S0g4VmRn?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T04:22:04+00:00",
-          "title": "TSMC Online - TSMC"
+          "published_utc": "2026-11-27T03:08:06+00:00",
+          "title": "Principal, Post-Merger Integration - Micron"
         }
       ]
     },
@@ -4028,32 +4028,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T15:11:04+00:00",
           "title": "I can't open my one drive account on a computer while I can access it over the internet - Microsoft Learn"
-        }
-      ]
-    },
-    {
-      "id": "c3dbddd43bb16254af2372ed",
-      "topic": "pc",
-      "title": "NVIDIA GeForce - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUxkLTZhUkRGMGtLd29RYTVZYnZmczE2RUxrS1B5NGctTi1zb0dBUWdXZjNKSUx5V0hhOVJ0dlVKLVVzal9QY0dpdHZLaE9UaVpXQk5yMW1XcnZsQmphS0NvUFZkM1BjeGgxbmtucXZXZlQxOVlPNWRFanNPSE91Q0ZmRHM0emJLNVZ3RHNUWm51T3NMU004eEZ2Um8tclAwY3YyTUNnMk10SWg3Ykl4Y1NyVl9ybU5QSlB2S0x3?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA GeForce NVIDIA",
-      "published_utc": "2026-11-27T11:27:19+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUxkLTZhUkRGMGtLd29RYTVZYnZmczE2RUxrS1B5NGctTi1zb0dBUWdXZjNKSUx5V0hhOVJ0dlVKLVVzal9QY0dpdHZLaE9UaVpXQk5yMW1XcnZsQmphS0NvUFZkM1BjeGgxbmtucXZXZlQxOVlPNWRFanNPSE91Q0ZmRHM0emJLNVZ3RHNUWm51T3NMU004eEZ2Um8tclAwY3YyTUNnMk10SWg3Ykl4Y1NyVl9ybU5QSlB2S0x3?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T11:27:19+00:00",
-          "title": "NVIDIA GeForce - NVIDIA"
         }
       ]
     },
@@ -8979,6 +8953,32 @@
       ]
     },
     {
+      "id": "a8507349437e5bc8c937c238",
+      "topic": "ai",
+      "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform Reuters",
+      "published_utc": "2026-11-27T11:01:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T11:01:00+00:00",
+          "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters"
+        }
+      ]
+    },
+    {
       "id": "d980221b794864db1ba8ae7f",
       "topic": "ai",
       "title": "ChatGPT is eyeing Gemini’s job on Android, with ability to make calls, send texts, and more - Android Authority",
@@ -10265,7 +10265,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "PODCAST: China boost lifts tech Reuters",
-      "published_utc": "2026-11-27T12:41:50+00:00",
+      "published_utc": "2026-11-27T12:16:00+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10278,7 +10278,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T12:41:50+00:00",
+          "published_utc": "2026-11-27T12:16:00+00:00",
           "title": "PODCAST: China boost lifts tech - Reuters"
         }
       ]
@@ -10558,6 +10558,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "PC技術候補",
+      "possible_event_id": "de0485896900",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1XzRGa3pMckFGSVI3NXZOMzUwbmN0LVlVUFhpRXM1UTJwODh0TENPcEQ2VXR0N1lha0FFWGpsNGt6Sm9CUjREOWh3SHF3Y2xkakY1Nnc4WlpiS2s0SWk1TjhqSEFBdEU2TExJNkRuWXQ2aUdfcXU4cGszQ1dwQQ?oc=5",
@@ -11530,6 +11531,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T04:13:40+00:00",
           "title": "[News] Distillation Crackdown, U.S. Curbs Hit China’s AI Roadmaps; Z.AI, Moonshot Face Potential Model Delays - TrendForce"
+        }
+      ]
+    },
+    {
+      "id": "dd5eefde06f4f17f5d191a33",
+      "topic": "pc",
+      "title": "Spotify - Music and Podcasts - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbzREejlYQzFjek83OWZEX0RpVGRuS1dlcG9NdXdBTlVKSF9oandsdXk0MnlNVUZubzY5ZGd4LW1wdXBxVVI2Um9Ya2xVYU1MWXFOQzNFdENRUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Spotify - Music and Podcasts - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "de0485896900",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbzREejlYQzFjek83OWZEX0RpVGRuS1dlcG9NdXdBTlVKSF9oandsdXk0MnlNVUZubzY5ZGd4LW1wdXBxVVI2Um9Ya2xVYU1MWXFOQzNFdENRUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Spotify - Music and Podcasts - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "7c00275d872860e9eccddb99",
+      "topic": "pc",
+      "title": "NVIDIA Matmul Heuristics 0.2.0 Downloads - NVIDIA Developer",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjNvNjV4a3JRQ0lOa19OUlNhTktQQVM3VjRDbWs5RTV5Q0d4QmRxT1BWY3NKQ196dldSbnZpTWZOV1F5aVVxTGlQUnhObnhMTHhNemUwcm5Qd1FlYnY4bDl1TS1ycnZIeW1ub2VfSWRaXzVIMjAtT3RSenIyM3VrV1NR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer",
+      "description": "NVIDIA Matmul Heuristics 0.2.0 Downloads NVIDIA Developer",
+      "published_utc": "2026-11-26T21:57:21+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjNvNjV4a3JRQ0lOa19OUlNhTktQQVM3VjRDbWs5RTV5Q0d4QmRxT1BWY3NKQ196dldSbnZpTWZOV1F5aVVxTGlQUnhObnhMTHhNemUwcm5Qd1FlYnY4bDl1TS1ycnZIeW1ub2VfSWRaXzVIMjAtT3RSenIyM3VrV1NR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T21:57:21+00:00",
+          "title": "NVIDIA Matmul Heuristics 0.2.0 Downloads - NVIDIA Developer"
+        }
+      ]
+    },
+    {
+      "id": "597c608de649b73b8a1a3a5c",
+      "topic": "pc",
+      "title": "Keeping results on the GPU with engine.execute() — NVIDIA cuDF - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UTjVjVmFjQThHUUdWY1lqNHU1YTBnRjE0Wi0zSW84LWFtZTBmcmZSd2dyXzIwWnNJOG5QdDRfaHNDWG9nb0ZGUVVTWkJGdXVwNFVua0ZETlYzQ05WYkJwSFJOUkF4azZyNHVMS2xwU3lKaWM?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Keeping results on the GPU with engine.execute() — NVIDIA cuDF NVIDIA Docs",
+      "published_utc": "2026-11-27T06:25:36+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UTjVjVmFjQThHUUdWY1lqNHU1YTBnRjE0Wi0zSW84LWFtZTBmcmZSd2dyXzIwWnNJOG5QdDRfaHNDWG9nb0ZGUVVTWkJGdXVwNFVua0ZETlYzQ05WYkJwSFJOUkF4azZyNHVMS2xwU3lKaWM?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T06:25:36+00:00",
+          "title": "Keeping results on the GPU with engine.execute() — NVIDIA cuDF - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "5c8109bf5ac63016f2768871",
+      "topic": "pc",
+      "title": "Software Engineering Intern - 2027 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vTnNlc0dlQ1loeW1rajJ5RFAtTk8ybE1VVlRRaUhiNEhJRjh4OWdpb3V5NXZVLXBDa1d6MUswdHppMGVKakFvaWNKSjRJNlhybVdCYmw1emU3TE1m?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Software Engineering Intern - 2027 NVIDIA",
+      "published_utc": "2026-11-27T05:21:34+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vTnNlc0dlQ1loeW1rajJ5RFAtTk8ybE1VVlRRaUhiNEhJRjh4OWdpb3V5NXZVLXBDa1d6MUswdHppMGVKakFvaWNKSjRJNlhybVdCYmw1emU3TE1m?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T05:21:34+00:00",
+          "title": "Software Engineering Intern - 2027 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "5479bfd3e3f4636c60f33a2f",
+      "topic": "pc",
+      "title": "Developer Relations Manager - Higher Education and Research - France - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKdjgtTVBaUGhEcTNELTRwWGFLS3hfTlk4dGpxYUZDTEItNGpkMTNhTlYwMFZjcy00Y2RaTlhVXzdJa2tvYW5kWEVvRm85cXpXOVdDc19VekFTYjVSLTVKMFZJWXE0QlFWcHcwdks3WmlBbzhsNzhj?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Developer Relations Manager - Higher Education and Research - France NVIDIA",
+      "published_utc": "2026-11-27T11:32:08+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKdjgtTVBaUGhEcTNELTRwWGFLS3hfTlk4dGpxYUZDTEItNGpkMTNhTlYwMFZjcy00Y2RaTlhVXzdJa2tvYW5kWEVvRm85cXpXOVdDc19VekFTYjVSLTVKMFZJWXE0QlFWcHcwdks3WmlBbzhsNzhj?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T11:32:08+00:00",
+          "title": "Developer Relations Manager - Higher Education and Research - France - NVIDIA"
         }
       ]
     }

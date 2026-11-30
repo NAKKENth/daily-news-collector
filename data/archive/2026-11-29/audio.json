@@ -1121,6 +1121,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "69791fe72248",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGQ3QUlVNi16NkwzazFhRkVCUmNadkdyaVJhNHhkTElfRm1waUJOWUVJOENRS05lUW1NM2NWN1QzSnJnNGxqQzl2dGFUM2xhRjRFek9XSVJLa0VLMWhWZjd4bU5OLVpFa0JIYTVJREpySGpvRnFvSnpKaXN6VXlPelpIM2haa0xJblhuZEVtbWhZZ3NCbnJvUjRVQjU1NkVIa0ZvM0tYQmkzU1U?oc=5",
@@ -2208,6 +2209,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T16:06:20+00:00",
           "title": "Product Registration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "b81f50706b84340bd93eeccd",
+      "topic": "portable_dac",
+      "title": "Diy 8x8 USB/AES67/Ravenna Interface - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSk93bjlTTjhIM05jc0FTYWwza2RNQjg2alVnTFlrV19hSGlFUUUzWWFQeXZXN0dGZXM3M1RPMjFDQmlkbjIzR25iYVFndVZjUGJLUWlNdng2UWNiaDlaOVIyS3ZFRHZxRWY2aDhqS2Yza3U4OTVNXzl5SlRzRmNRSURNY1FJMkVRX0IzUmhCb2ExdlhWZm9zRkZnWDIwVTRfcmh3?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Diy 8x8 USB/AES67/Ravenna Interface Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-29T14:04:21+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "69791fe72248",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSk93bjlTTjhIM05jc0FTYWwza2RNQjg2alVnTFlrV19hSGlFUUUzWWFQeXZXN0dGZXM3M1RPMjFDQmlkbjIzR25iYVFndVZjUGJLUWlNdng2UWNiaDlaOVIyS3ZFRHZxRWY2aDhqS2Yza3U4OTVNXzl5SlRzRmNRSURNY1FJMkVRX0IzUmhCb2ExdlhWZm9zRkZnWDIwVTRfcmh3?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T14:04:21+00:00",
+          "title": "Diy 8x8 USB/AES67/Ravenna Interface - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "ea0c0a3b0028e5ff4bd79069",
+      "topic": "portable_dac",
+      "title": "dongle portable dac - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHo0dFA5TWZETnVXeGRFNEplRThJeUNPQlZKOURnQzh2Sk93S1lEX191bXZfSEZJYUFaSnVhUExLdVNyM0hoOFdPTzdVTlhyc3pEeDR2cWlpR2swU3NWd3p2ZzVmbXlnWUtkajdhZmxzdV9EUktiaGNiQ1lrUW1kZjJR?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "dongle portable dac Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-29T08:12:30+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHo0dFA5TWZETnVXeGRFNEplRThJeUNPQlZKOURnQzh2Sk93S1lEX191bXZfSEZJYUFaSnVhUExLdVNyM0hoOFdPTzdVTlhyc3pEeDR2cWlpR2swU3NWd3p2ZzVmbXlnWUtkajdhZmxzdV9EUktiaGNiQ1lrUW1kZjJR?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:12:30+00:00",
+          "title": "dongle portable dac - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "634d207c958971a66c551d01",
+      "topic": "portable_dac",
+      "title": "headroom - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNYl9TMmRsYjBBN3M1czhCZ3R2dnF1N1Y5VDR5a0c3SzZSTUZPWU9jSk1pWU51dUpkbFFDWW5LVTVidzdlWEU0OWNucUFBLUpUOXIzT3Nnam9kYmJIQ21VQ2EzYTdlTlFRdW12QUhRR1d2Q1k?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "headroom Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-29T08:12:30+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNYl9TMmRsYjBBN3M1czhCZ3R2dnF1N1Y5VDR5a0c3SzZSTUZPWU9jSk1pWU51dUpkbFFDWW5LVTVidzdlWEU0OWNucUFBLUpUOXIzT3Nnam9kYmJIQ21VQ2EzYTdlTlFRdW12QUhRR1d2Q1k?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:12:30+00:00",
+          "title": "headroom - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "92351e5d9299fae0cec20863",
+      "topic": "wired",
+      "title": "Abyss Diana MR + bass ported pads - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jelZYZ2g5OTQtZm9TSG1Wd1EyZ2tPQTRnZzViSXFuSWhnb1A5N0QtMWd5Vk9JM3pwRHkybmRTa1lYQXNvWjhndW9FajBhTmQ5WkR1NGZiY1RyemVkSlBVMHhWQWdqaU5Gc3lxTHllMFRwRG1vd1daOTM1TzZqc1U?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Abyss Diana MR + bass ported pads Head-Fi.org",
+      "published_utc": "2026-11-29T10:17:11+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jelZYZ2g5OTQtZm9TSG1Wd1EyZ2tPQTRnZzViSXFuSWhnb1A5N0QtMWd5Vk9JM3pwRHkybmRTa1lYQXNvWjhndW9FajBhTmQ5WkR1NGZiY1RyemVkSlBVMHhWQWdqaU5Gc3lxTHllMFRwRG1vd1daOTM1TzZqc1U?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:17:11+00:00",
+          "title": "Abyss Diana MR + bass ported pads - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ea2722cf4e236ccd0c3197f1",
+      "topic": "wired",
+      "title": "Radu Tarta Shiny Eyes 45 DHT SET — All-Hashimoto Iron, C3g Interstage-Coupled, 2W Headphone/Speaker Amp - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWmtxQjZYMGp5TTc3V1NLd0FpV1YwWUY3MG9QMWJzX1h5U0ZaejZCcWhiZ3NQVFdrYkwySk03WEg4YWFEN2w0d0pZbzlDVmlwWVA2U1E2MlBmQzFmZ0pYMTA4ejdxeHZ6cVJCYjhvdDZyTENCVVZxTjNYN3Jnd1V2bTJBSVFGcnd2ZmhNZ0huTU9DSUpUcF9VV0JGbFJqajR3ZUQ4TGJzZGxISnpuQmdRcnh2TlpTWW9hMmdrNUFSU0pUMXo1SVZvQjRBY2l4LXgyNGl1NEVUcVJ5N2pTTjd1RHphOE5mNGhu?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Radu Tarta Shiny Eyes 45 DHT SET — All-Hashimoto Iron, C3g Interstage-Coupled, 2W Headphone/Speaker Amp Head-Fi.org",
+      "published_utc": "2026-11-29T02:37:13+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWmtxQjZYMGp5TTc3V1NLd0FpV1YwWUY3MG9QMWJzX1h5U0ZaejZCcWhiZ3NQVFdrYkwySk03WEg4YWFEN2w0d0pZbzlDVmlwWVA2U1E2MlBmQzFmZ0pYMTA4ejdxeHZ6cVJCYjhvdDZyTENCVVZxTjNYN3Jnd1V2bTJBSVFGcnd2ZmhNZ0huTU9DSUpUcF9VV0JGbFJqajR3ZUQ4TGJzZGxISnpuQmdRcnh2TlpTWW9hMmdrNUFSU0pUMXo1SVZvQjRBY2l4LXgyNGl1NEVUcVJ5N2pTTjd1RHphOE5mNGhu?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T02:37:13+00:00",
+          "title": "Radu Tarta Shiny Eyes 45 DHT SET — All-Hashimoto Iron, C3g Interstage-Coupled, 2W Headphone/Speaker Amp - Head-Fi.org"
         }
       ]
     }

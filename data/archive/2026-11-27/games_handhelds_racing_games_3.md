@@ -1,5 +1,6 @@
-# racing_games / 2026-11-27 / 候補 101–105
+# racing_games / 2026-11-27 / 候補 101–106
 
+- [The FIRM 2026 (EKWSTORE.COM) 8.1 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE42a1ljTUh0V2RDZWpWWG5pUnVlZ091a1Q1MWRuOG1NRi1pX0xRb25WWWx6bUxVeVJRNVFqeFJTMzhvZXRsaENnVVpOOXFITTRUQlhFQnF5N0NMWkx5Wk42eVRhSmxHS2VnUFJ4YWdvVDBhSFRtLVE?oc=5) — OverTake｜要確認｜2026-11-26T21:09:31+00:00 UTC｜discovery_index
 - [The Old Flesh of Nuraga - Steam](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSFI2a0hYU1h2a0ZmNDg0Tm40WFBIMVZZR3FxVEpvR1l5S0hpRjlOb0Zlbk8tdGV1Mzc4WUN3enZPaUphMXo1MUNPVnZWcGw2WmlUWVJ3VGp0dTBVdl9PcU4yWS1QTXJmWTlfczlsRVVCWGNIVmc?oc=5) — Steam racing updates｜要確認｜2026-11-27T00:22:06+00:00 UTC｜discovery_index
 - [Tierra del Sol GP 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTE1rYXYxeEN2ZG5sXzVCdlJXaEtuSi13R011NnQxT2QxVEFwVUVlekU2MUpfdnA4bVVEQ2VHblBmNWhiRXdIMTl2c2FGU1c5STQ1Nm9FaFYzZE0xNDY4Rk45c2pnMVBMODJ3Rnc?oc=5) — OverTake｜要確認｜2026-11-26T23:04:51+00:00 UTC｜discovery_index
 - [Tiết kiệm đến 60% khi mua Forza Horizon 5 trên Steam - Steam](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVmJQSmtzWGlTWS1UWkI1a19jdFlzVFMtWnVqNmIwT1RENUlKODZQdmE0MFpPbV9sSjZ6aVpwMkhPUnhBT1RUR1FDWEQyU1FwUjlDSDJfbHE4VEtrWUJkTmZUNXlnYkNxTW5sWTViN1ZLNGhaN19WN2lEZGo?oc=5) — Steam racing updates｜要確認｜2026-11-27T08:00:00+00:00 UTC｜discovery_index
