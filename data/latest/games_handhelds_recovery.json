@@ -4,6 +4,72 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "dee03f72274e8191801f3a6d",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-steam-racing-updates",
+      "source": "Steam racing updates",
+      "source_role": "specialist",
+      "title": "Breakout Garage - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTMtZ2lOWnVNeXd3RVlKT2VhQS0wb18ySDdHVHhkbWU4N0Vpd2ZjYUVSOF9ZSXdoU2xMd0haa3JPQTktdFBrVVRmZUd1ZFE0SjczbXlSUTdnYUJZTVhyZDBIUU0zc3JWdmIteUZjeHR4MWk3NDdPdHlUeE9fTC1aemtiUV84MC1JNmc?oc=5",
+      "publisher": "Steam",
+      "description": "Breakout Garage Steam",
+      "published_utc": "2026-11-28T01:13:43+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-30T13:40:25+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTMtZ2lOWnVNeXd3RVlKT2VhQS0wb18ySDdHVHhkbWU4N0Vpd2ZjYUVSOF9ZSXdoU2xMd0haa3JPQTktdFBrVVRmZUd1ZFE0SjczbXlSUTdnYUJZTVhyZDBIUU0zc3JWdmIteUZjeHR4MWk3NDdPdHlUeE9fTC1aemtiUV84MC1JNmc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T01:13:43+00:00",
+          "title": "Breakout Garage - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-11-30T13:40:25+00:00"
+    },
+    {
+      "id": "c0f6b2f5e5144ee227256729",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-pcgamingwiki",
+      "source": "PCGamingWiki",
+      "source_role": "specialist",
+      "title": "List of unofficial ports - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBaUdLYVAtY0ViNlI2bnpyRGtnbzlMV19fa2xsTFM3dTlwc2JOMlpLYUhRMmhHaXNfNEVwQ1V0OFl0SW5sS2tkRktveTJtYjh3WDdzOGFBeVpWMzE1NURzUFdNdUpyZ1MtMkE?oc=5",
+      "publisher": "PCGamingWiki",
+      "description": "List of unofficial ports PCGamingWiki",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-30T13:40:25+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBaUdLYVAtY0ViNlI2bnpyRGtnbzlMV19fa2xsTFM3dTlwc2JOMlpLYUhRMmhHaXNfNEVwQ1V0OFl0SW5sS2tkRktveTJtYjh3WDdzOGFBeVpWMzE1NURzUFdNdUpyZ1MtMkE?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "List of unofficial ports - PCGamingWiki"
+        }
+      ],
+      "recovered_at_utc": "2026-11-30T13:40:25+00:00"
+    },
+    {
       "id": "791ec3567bec95bfb1f0627b",
       "group_name": "games_handhelds",
       "topic": "racing_games",
@@ -283,7 +349,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-29T21:58:32+00:00",
-      "last_seen_utc": "2026-11-29T21:58:32+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -349,7 +415,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-29T21:58:32+00:00",
-      "last_seen_utc": "2026-11-29T21:58:32+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -811,7 +877,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-29T19:13:35+00:00",
-      "last_seen_utc": "2026-11-30T07:55:15+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -992,6 +1058,72 @@
         }
       ],
       "recovered_at_utc": "2026-11-29T19:13:35+00:00"
+    },
+    {
+      "id": "d3da3bb6fffa063ccfc9f9cf",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-steam-racing-updates",
+      "source": "Steam racing updates",
+      "source_role": "specialist",
+      "title": "Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQmVnaDdzblVFSlA3NW5hbFFDUlVRZkZZbGphaEtvTElqa0FPSnNwZjA3SlBkXzlUQ295RS1xTkk0bjZwMlNjTzlFam1fNnlTdl9YajBSLXlWa3VJWkkxY1NuQjNRWl9aNFhOQ0piWXluZzN6MXpQU1d0UnFGUmV5a2dtWQ?oc=5",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5 Steam",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-30T13:40:25+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQmVnaDdzblVFSlA3NW5hbFFDUlVRZkZZbGphaEtvTElqa0FPSnNwZjA3SlBkXzlUQ295RS1xTkk0bjZwMlNjTzlFam1fNnlTdl9YajBSLXlWa3VJWkkxY1NuQjNRWl9aNFhOQ0piWXluZzN6MXpQU1d0UnFGUmV5a2dtWQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Forza Horizon 5 - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-11-30T13:40:25+00:00"
+    },
+    {
+      "id": "f16505c998926b76b65aa19c",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-steam-racing-updates",
+      "source": "Steam racing updates",
+      "source_role": "specialist",
+      "title": "CALX - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xWXMycEpQVE5aV2xBb1dqcEk4Z0tfYnFLbWlaZUhSeWN2TVJLbmVUQW9UTHBlcWYyMkV2NktMZDVaQ0p3SDYzWDd1UWREWlZpeHVrdmRZT2ZxSDM3?oc=5",
+      "publisher": "Steam",
+      "description": "CALX Steam",
+      "published_utc": "2026-11-26T15:10:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-30T13:40:25+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xWXMycEpQVE5aV2xBb1dqcEk4Z0tfYnFLbWlaZUhSeWN2TVJLbmVUQW9UTHBlcWYyMkV2NktMZDVaQ0p3SDYzWDd1UWREWlZpeHVrdmRZT2ZxSDM3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T15:10:00+00:00",
+          "title": "CALX - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-11-30T13:40:25+00:00"
     },
     {
       "id": "21cfd0e6c9ea42e397563e31",
@@ -1241,7 +1373,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-29T21:58:32+00:00",
-      "last_seen_utc": "2026-11-30T07:55:15+00:00",
+      "last_seen_utc": "2026-11-30T13:40:25+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -2446,39 +2578,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T16:00:46+00:00",
           "title": "Graphics & Lighting Tweaks v5.5 - overtake.gg"
-        }
-      ],
-      "recovered_at_utc": "2026-11-28T19:11:54+00:00"
-    },
-    {
-      "id": "6acb84e009f91143c14ccc42",
-      "group_name": "games_handhelds",
-      "topic": "racing_games",
-      "source_id": "games_handhelds-steam-racing-updates",
-      "source": "Steam racing updates",
-      "source_role": "specialist",
-      "title": "Life in Tudorofka - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zYmFYbGVhdE9qT0NmZ1Q3WmhrVGRMT1JSNDJ3ZXl2UHU3bF8xWGh3MDRlX2FNbF9icVRUQ2hRTFQ3dXBTYml6YjVUWGw0MlhSVjQ4SWo0QU1jSGZ2Z3RfaWM0ZVdnLUZFQXV5MFNB?oc=5",
-      "publisher": "Steam",
-      "description": "Life in Tudorofka Steam",
-      "published_utc": "2026-11-27T14:52:51+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-28T19:11:54+00:00",
-      "last_seen_utc": "2026-11-29T01:31:50+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zYmFYbGVhdE9qT0NmZ1Q3WmhrVGRMT1JSNDJ3ZXl2UHU3bF8xWGh3MDRlX2FNbF9icVRUQ2hRTFQ3dXBTYml6YjVUWGw0MlhSVjQ4SWo0QU1jSGZ2Z3RfaWM0ZVdnLUZFQXV5MFNB?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T14:52:51+00:00",
-          "title": "Life in Tudorofka - Steam"
         }
       ],
       "recovered_at_utc": "2026-11-28T19:11:54+00:00"

@@ -1,5 +1,6 @@
-# tws / 2026-11-27 / 候補 51–61
+# tws / 2026-11-27 / 候補 51–62
 
+- [TCL CSOT unveils APEX and IJP OLED breakthroughs for the AI era at DTC 2026 - Android Authority](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FRWVISWplTUpoZUxaTHFxX1RYazkzQUJhQmZlUlVKSmhyMWl1N2hLbnEtS1pqejNyQm9haThueFhMVTUxU2Jzc2haOUJwMFVWYU1uTG1rTHFOSFQxU29WSkhPUVlpa2RsR0pj?oc=5) — Android Authority TWS｜要確認｜2026-11-27T07:56:00+00:00 UTC｜discovery_index
 - [TCL TAB 10 Gen 4 hits a record low under $130 - Android Authority](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRVl4SXhoM2JGdUJ1YlNKbC1XaGw1ZnFzc3dLZWpVOW4zVzlmQjZ3MXhDTVNuLVAwT2NtOG93YXdYS25lbU9mWTBsVE9pazF0VGQ0a1VNdVJ4MHZkVkt2bWh0dTczeGlWZlZWbWZKTUQzOHJDOElvVWlKUnlLM3F4ajV3?oc=5) — Android Authority TWS｜要確認｜2026-11-26T15:10:00+00:00 UTC｜discovery_index
 - [The Roborock Saros 20 Flow is an expensive robot vacuum that's almost worth every penny - Android Authority](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qczg0ci04UU43NHY2ZURNVlFmVVlrOVhFNkhMSjc2MFJHdnQ1NUsxVTgwblFMR2NINEZzOGk5cEJXMWNEMkJSdEtuZ2xSdTRBLWtCclRJZ2VyZ0VXQzlYQ2dPdmRiOHV2bFZCaTF5V1k5WTB5X0MzNFRYbw?oc=5) — Android Authority TWS｜要確認｜2026-11-27T11:00:00+00:00 UTC｜discovery_index
 - [True Adaptive Noise Cancelling 2.0, real time calibration - JBL UK](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2NfZUFTNnhHVUMzc3FtZ1lpNTNURTJRYkU1Q3R3MXZIbUd6WXFLNG90bk1fWlk4TENIOVYxR3ctbjBqSWFtcDBQSENHaUFoeTNpSHhEN0JBX1I2NjVJN2djb3ZtT0FFa3A2MzRpVk5IcVlWRnVtamxuMGNaVDRLTjNnRQ?oc=5) — JBL｜要確認｜2026-11-27T14:04:54+00:00 UTC｜discovery_index

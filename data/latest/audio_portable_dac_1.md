@@ -1,4 +1,4 @@
-# portable_dac / 2026-11-29 / 候補 1–11
+# portable_dac / 2026-11-29 / 候補 1–12
 
 - [MUSE Hifi M3 Ultra Tube DAC & Amp - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMingFBVV95cUxPWU5fYVZJcnVIOGVhby1YMFlWX20wZjRvbExoYmhTSHhKcnF2c0pFYjNwb2FKcjBSejF0UlJHeDBTVUxuak4zQzFJeG9ROUU4dkp0S2NqRGt3ZHBGNkdfMnhyUjZ6dmt4VWxrVjZ0WjVvc1pxNV9HR05wT2FXWHoxTko3cVMyQU12eFZfMXdMZndSQnhmZjVsOEt2Y1FlUQ?oc=5) — Audio Science Review｜優先｜2026-11-29T07:28:39+00:00 UTC｜discovery_index
 - [Moondrop Authentic Review](https://www.headfonia.com/moondrop-authentic-review) — Headfonia｜要確認｜2026-11-29T09:13:23+00:00 UTC｜article_metadata
@@ -11,3 +11,4 @@
 - [PS Audio AC-12: Original vs. Chinese Clone – The X-Ray Reveals All! - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa0lYVzRfaUZIZVBTTEdmazZzcUlWSWczWHVyYmVaR1VuZWdzQ0NxVlBORmFlc3NLU1JrZGFpSXk3eXRXeUk1RkVqY1dLUnVhNG9IeGFPcS1YQTMzNmJ3bHhYei1YMmkwdl83S1ZyLXpma0RCVUp3cW5iVFZGZWZYOFRoSkRHVWJZSngzSk9temNBY1RGY3dETGRrWTJmR2FMUVZhTGFKZExNY2taTmhEdWRFQlRtSlh2TDRjeU83Vk9nemEya3JURzVsUFBzemF6UVp4Uw?oc=5) — Audio Science Review｜要確認｜2026-11-29T00:32:59+00:00 UTC｜discovery_index
 - [superzat - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMigAFBVV95cUxNalVfUXlSM1Y4UUtCc1dfeGlGdmJ2cWZuNHlfRUVvVlhmUE5kS2ZZSzVfLUpqZU5SdXo0ZERxNUh0cXdOQS1aZnFUN2lnRFJHTXF0RjQ5SERyN0MxZkhibGtuaXlfRElCT3UyY2hmdG5LaDBNZWUydGVsd0VJbVhjMQ?oc=5) — Audio Science Review｜要確認｜2026-11-28T23:49:09+00:00 UTC｜discovery_index
 - [Epitome - iBasso Audio](https://ibasso.com/product/epitome) — iBasso｜要確認｜日時不明 UTC｜unknown
+- [FIIO Music V3.3.6 Released – New Cloud Storage Support & More! 2026-11-30](https://www.fiio.com/newsinfo/1154604.html) — FiiO｜要確認｜日時不明 UTC｜unknown

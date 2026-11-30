@@ -1,7 +1,5 @@
-# racing_games / 2026-11-28 / 候補 101–136
+# racing_games / 2026-11-28 / 候補 101–134
 
-- [Screamer - Demo - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CeWJfMG1xRTMtd1NKd0ozVmRMMEJYXzNyd2tXUEE5WnBZalJPSnZRdE5QQWw1bmNMdTM0dW9uVjNfSUtDTFE0MWtlMzc2S2FPQ2lLTXNXREJFSVlUT1FBdkZyMFE3WURZWFE?oc=5) — Steam racing updates｜要確認｜2026-11-28T02:07:49+00:00 UTC｜discovery_index
-- [Sector Flow Overley - History - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE5md1NfTXVreXdVZ21NZjJHYlBFUjJmemxOX3BXVl9EN3h2YmI4YThveDdNRXpseFJhLWEzdTlGczFoV1BqN0cxM01SMnpiNnRTdm45NzhkRFpqYU4waUllZ0ttTmVHREdhYV9TcTRwaWpNbnk5Nnc?oc=5) — OverTake｜要確認｜2026-11-28T12:35:21+00:00 UTC｜discovery_index
 - [SimplePlanes 2 - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1nNUg3NFAzVkp6WGt3YXF1X3RQSDJDcVp6OFdyNUlxN0JQYnEzWkJEbV9xWWQ4LTMxdTV6WFNjeEd5aE9xR0VDTHlIbHVxMVFWZnVVZjdyWTF4V0JnNVhrLUsyWVdfOWRQN1E?oc=5) — Steam racing updates｜要確認｜2026-11-27T22:02:29+00:00 UTC｜discovery_index
 - [Sledders - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE50MjFoUnEyV3RuRS1nd2p5OWg0NWItWUhPUHRHcmlIT2RXOUtsNXVVSEduNkhvbzFnWGw2MnNpbnI2LXcxSE5tYWkyR0JuT1NOaTlwbkRDQWhkclpWSXE2MW9n?oc=5) — Steam racing updates｜要確認｜2026-11-27T18:32:59+00:00 UTC｜discovery_index
 - [Slow Roads - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5) — Steam racing updates｜要確認｜2026-11-27T23:01:20+00:00 UTC｜discovery_index

@@ -12822,6 +12822,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a05cff57987b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGN0alpRaVBhUE93THFjdFVIZDNXeUpoVks2X0VKWUFQZGVrSlROaFZYN3JUbTBPUGYwcXloUWttMm15UmgzWHJ2cjgyNDhUVXVhSm5Rcl9FSFcwY1p3YXBzTkd3aEFQa2ZsRG92cWV3NWVnVWNxT0xjaVlkWk0wQk9xMlgteGtvWTVsQ19WdHZoUEgwUUlaV2J3R0dxbGpGcFVSSw?oc=5",
@@ -13432,6 +13433,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T18:14:39+00:00",
           "title": "F1 Grand Prix of Qatar – Practice - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "27b6f8ee334067617678c330",
+      "topic": "F1",
+      "title": "F1 Funko Collectibles, Formula 1 Memorabilia - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUV6aGlKZGRlN3pDbWg1MDRybGs4dmFOem9ZQXF6MGZTemZPbzVVdE5YZGppRnBhS3RQNVZ1UC05SHBuM0NpRE83YmF6d2lSN1RqT29QUG9DVXh6bGdsbzluVDZFdW5Vd3d1dXB4OGNoUGlnQmFOd2d6QUlaNU1uYTZhVUNNcUJsUFMzQVNRWVE4M1hNUkZCMmVmNFZza2VhRHRreU9jUDNVNWRBT1pEajZNXzA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Funko Collectibles, Formula 1 Memorabilia F1 Store",
+      "published_utc": "2026-11-28T12:14:07+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a05cff57987b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUV6aGlKZGRlN3pDbWg1MDRybGs4dmFOem9ZQXF6MGZTemZPbzVVdE5YZGppRnBhS3RQNVZ1UC05SHBuM0NpRE83YmF6d2lSN1RqT29QUG9DVXh6bGdsbzluVDZFdW5Vd3d1dXB4OGNoUGlnQmFOd2d6QUlaNU1uYTZhVUNNcUJsUFMzQVNRWVE4M1hNUkZCMmVmNFZza2VhRHRreU9jUDNVNWRBT1pEajZNXzA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T12:14:07+00:00",
+          "title": "F1 Funko Collectibles, Formula 1 Memorabilia - F1 Store"
         }
       ]
     }

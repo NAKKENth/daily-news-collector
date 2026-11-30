@@ -288,15 +288,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "a608459bb0d35babc8e3156d",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Wifi Speakers - JBL",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yQVRoeWlMNVV0TWt6ZVVmNFpVR25raHQwbld6WlNzLTYyUkxSamEzeVFRR1hSOFJ3MXloNUUwRTZGY0VWUUJLWU13?oc=5",
-    "triage": "exclude",
-    "reason": "対象外機器・サービス"
-  },
-  {
     "id": "76b932a124464439fe096ff0",
     "group": "pc_ai",
     "topic": "smartphones",
@@ -1393,5 +1384,50 @@
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HVjhfRGZZZmpabmZuVkR6SkpfM051TERNZG5ObTNtMHlGT29rODVlaFk5bENKMXFyckFqS0VRM2pqZDNfSDJWb3ZPLUxGSFNHV0J2UHlmcGZjUmRHVkYyVXVOR25yMEFT?oc=5",
     "triage": "exclude",
     "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "b6027c1305b543748b40f5de",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL Charge 6 | Portable waterproof and drop-proof Bluetooth speaker - JBL",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFsdUttdVYwZ3BUSUt4SnVoUkRtd0FGVzFCVGZxb2c1LWNHRFk0anN1SXl1UjB4ZDBMbUt4TkF3Z1RZOHdXSVpjVGY0T09KVWhTVG5EWDdzdmRadFVIOXU0R1pOSmdLZkstUVBKSFlWYlVCQkZKcDJvOU1yTTFsTXlIU2ZTcF8tWVFIWVZR?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "16d632769e934e46054121b6",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZSUZFNEl2cVBocWIxSy1XSTBrLXpkSWJlSjVRRGJ4S1NDRmZjdGR4MFoycXZ0cllJNm91N2VJQVp5amVaaUFOcmg1YnhxN2FnWDBXYkJwSkVSdTlVT2VsLWl4QmpxLXN6NTFMdjVoWGxWenJqZDFz?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "cdcd2fc0798a9cee139f55ab",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3p0ZjV3UkJGUlZwUEtWbmtaelYySFdTNXhranVhQnZyVkJGM21kbjRnWWJWd1FpMHB6SXZkckw2cUF5ZWF3WEtKWDdmTnpTOHNhaTh1VEVXNGlZTU1TZF9sQ0hJWk9wRGhPdGJTTTZ3WTdfSlYzcjM5TGdlQzdNSGtvblBHMmhtRkllb0wwRW5zYzQ2ekpCWUg2dVh3Ym9UenptbGZwbWZ6WDlyRFhfOFdzQThsa2pFY1lEbnNSeExZejkxMmxKVUt2NV8?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0954821f8fbc5f6c6f79908f",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMVN3OE5uSzRFS2llVFpwR3puVGxmLTFjNExFSU1pVlZqR1NHMk1QMnlBVmw1X1c1NEhtYm9wZmtmdlhmUFJSNEU3djZWVHVYOTBqNjZhalJZR1gyd1FjY0hWYmU3Q1ZwNXM5ZDhmdy1KeDk1NlU1UUt6MnRoZV9JeDJ0VmRKRWhpNGZEWC1Wdy1ZMFdfWDdJMzlsWE1SUW1UekRUWTdnc2VSQzlwc1RTVmFIRnpsV1NxUnVTVTRzakZHSW95a3hDbFNNV0I?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "bd5b81233921074f6b87c386",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPRVZSWGlacWp6VFBRZENZYzYwcWpYczFJOWN0YnN4aWZqNWZrSHEzbkF3VE9xVjJ0YUFkdXgyVjhSVmdtVWZwOThWZklucTBMNHV1Q1JucWo4QmJvbWxtYS16emQ3Y3FSVnRsQnVCSEYtNm4zUXJ3dGI1ZXVVSWNJRko3TXJLQzNZMm1laE5aWElPUnFnZ3FpUTBDV1k3QUJDakhlbElkN3VYcG5OaWtoRjVKUUVTcFd2UWhadUdQemdLeml6VGQzdlVlMWJvUFIzQ3RZeUlHVEtTZ1VodjI4akluaDZ4Ukp1ai1EWmZzM3RvTS12TTBmMmF3TGtZamtUSHMzOS0wdnA2QTg1MXF0ZU05YWYyQUFBeXVmSGxjS3dkaTFILVltLXB2RS11Z25yX1pYWFNMdWNtWm01WVhzT08zWUV1NFN6SVlSZ0xtZWdsa3FWSFJJdTE4MmFyV0pYdi1XN203ZE1wSnNkVDVuYkhRUHQxX21VYnJWODFXNHhqOWw1VWphSVVoX2YyNXBINWNqQURpc3pDdms?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

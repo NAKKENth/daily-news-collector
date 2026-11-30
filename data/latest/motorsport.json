@@ -635,9 +635,9 @@
       "description": "Marc Marquez's bizarre race start penalty was the main talking point from MotoGP's Valencia sprint.",
       "published_utc": "2026-11-28T18:49:16+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -645,11 +645,15 @@
           "url": "https://www.the-race.com/motogp/all-you-need-to-know-about-marquezs-valencia-sprint-penalty",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T18:49:16+00:00",
           "title": "All you need to know about Marquez's Valencia sprint penalty"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T18:49:16.000Z",
+      "article_modified_raw": "2026-11-28T18:49:16.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "90997c844b7723cffe7892f6",
@@ -1677,7 +1681,9 @@
           "published_utc": "2026-11-28T20:26:35+00:00",
           "title": "Rafael Camara handed grid drop for impeding Gabriel Bortoleto in Qatar F1 qualifying"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/108"
     },
     {
       "id": "a23b11f68a58543ae799bb46",
@@ -1759,7 +1765,9 @@
           "published_utc": "2026-11-28T20:00:43+00:00",
           "title": "Red Bull's Isack Hadjar explains cockpit bouncing during Qatar F1 qualifying"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "602da904ec16f5e10f479733",
@@ -1785,7 +1793,9 @@
           "published_utc": "2026-11-28T19:55:46+00:00",
           "title": "Why Mercedes caused an unhappy Kimi Antonelli in Q3 at F1's Qatar GP"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7db6bc38b753c736c7a6b346",
@@ -1811,7 +1821,9 @@
           "published_utc": "2026-11-28T19:55:02+00:00",
           "title": "Toto Wolff stands firm after Kimi Antonelli’s furious Qatar qualifying radio"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "21c4f49c4c4723e2817d87d6",
@@ -2378,16 +2390,16 @@
     {
       "id": "6e472a41dbe2a3e812e0ad07",
       "topic": "F1",
-      "title": "Martin: “Bezzecchi ha fiducia incredibile, ma io domani darò tutto per provare a vincere”",
+      "title": "Martin: &#8220;Bezzecchi ha fiducia incredibile, ma io domani darò tutto per provare a vincere&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/martin-bezzecchi-ha-fiducia-incredibile-ma-io-domani-daro-tutto-per-provare-a-vincere",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Chiudere in bellezza Jorge Martin ha terminato al secondo posto la Sprint di Valencia, battuto solo dal compagno di squadra Marco Bezzecchi, e domani affronterà la sua ultima gara della carriera in sella a un’Aprilia: “Per me era molto importante finire bene – ha commentato il campione spagnolo ai microfoni di Sky Sport MotoGP –...",
+      "description": "Chiudere in bellezza Jorge Martin ha terminato al secondo posto la Sprint di Valencia, battuto solo dal compagno di squadra Marco Bezzecchi, e domani",
       "published_utc": "2026-11-28T16:03:24+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2395,11 +2407,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/martin-bezzecchi-ha-fiducia-incredibile-ma-io-domani-daro-tutto-per-provare-a-vincere",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T16:03:24+00:00",
-          "title": "Martin: “Bezzecchi ha fiducia incredibile, ma io domani darò tutto per provare a vincere”"
+          "title": "Martin: &#8220;Bezzecchi ha fiducia incredibile, ma io domani darò tutto per provare a vincere&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T16:03:24+00:00",
+      "article_modified_raw": "2026-11-28T16:18:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "877487a6cdf0016321856b5c",
@@ -2464,16 +2480,16 @@
     {
       "id": "b136b76de24be8408329d43a",
       "topic": "F1",
-      "title": "Tardozzi: “Penalità Marquez giusta da regolamento, ma non ha causato lui il problema. Aprilia? Noi di Costruttori ne abbiamo vinti sei di fila…”",
+      "title": "Tardozzi: &#8220;Penalità Marquez giusta da regolamento, ma non ha causato lui il problema. Aprilia? Noi di Costruttori ne abbiamo vinti sei di fila&#8230;&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/tardozzi-penalita-marquez-giusta-da-regolamento-ma-non-ha-causato-lui-il-problema-aprilia-noi-di-costruttori-ne-abbiamo-vinti-sei-di-fila",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il team manager della Ducati ha commentato l'esito della Sprint di Valencia, che ha indirizzato il titolo Costruttori verso l'Aprilia",
       "published_utc": "2026-11-28T15:37:19+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2481,11 +2497,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/tardozzi-penalita-marquez-giusta-da-regolamento-ma-non-ha-causato-lui-il-problema-aprilia-noi-di-costruttori-ne-abbiamo-vinti-sei-di-fila",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T15:37:19+00:00",
-          "title": "Tardozzi: “Penalità Marquez giusta da regolamento, ma non ha causato lui il problema. Aprilia? Noi di Costruttori ne abbiamo vinti sei di fila…”"
+          "title": "Tardozzi: &#8220;Penalità Marquez giusta da regolamento, ma non ha causato lui il problema. Aprilia? Noi di Costruttori ne abbiamo vinti sei di fila&#8230;&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T15:37:19+00:00",
+      "article_modified_raw": "2026-11-28T15:51:10+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "82d394c784156767e1a6d336",
@@ -2785,9 +2805,9 @@
       "description": "Max Verstappen ended qualfiying from Qatar in sixth place, behind team-mate Isack Hadjar.",
       "published_utc": "2026-11-28T20:30:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2795,11 +2815,15 @@
           "url": "https://racingnews365.com/max-verstappen-highlights-main-red-bull-concern-after-surprising-qualifying-loss",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T20:30:00+00:00",
           "title": "Max Verstappen highlights main Red Bull concern after surprising qualifying loss"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T21:30:00+01:00",
+      "article_modified_raw": "2026-11-29T08:07:26+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "73414df236cee13d95b8d3c8",
@@ -2841,9 +2865,9 @@
       "description": "Liam Lawson qualified 10th for the Qatar Grand Prix after a weekend of trials and tribulations at Lusail.",
       "published_utc": "2026-11-28T19:45:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2851,11 +2875,15 @@
           "url": "https://racingnews365.com/liam-lawson-thought-he-destroyed-racing-bulls-car-during-weird-f1-weekend",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T19:45:00+00:00",
           "title": "Liam Lawson thought he ‘destroyed’ Racing Bulls car during ‘weird’ F1 weekend"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:45:00+01:00",
+      "article_modified_raw": "2026-11-28T22:36:24+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a4f080aea19dcb8b0ef81c7a",
@@ -2957,9 +2985,9 @@
       "description": "Follow all the action live from Qualifying at the 2026 F1 Qatar Grand Prix, from the Lusail International Circuit.",
       "published_utc": "2026-11-28T19:04:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2967,11 +2995,15 @@
           "url": "https://racingnews365.com/live-2026-f1-qatar-grand-prix-qualifying",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T19:04:00+00:00",
           "title": "LIVE: Reaction as Russell roars to Qatar pole from angry Antonelli; Hamilton ninth"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T20:04:00+01:00",
+      "article_modified_raw": "2026-11-28T21:05:31+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "14192e94eacb36a2f101585a",
@@ -3129,9 +3161,9 @@
       "description": "Follow all the action live from Free Practice 3 at the 2026 F1 Qatar Grand Prix, from the Lusail International Circuit.",
       "published_utc": "2026-11-28T15:41:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3139,11 +3171,15 @@
           "url": "https://racingnews365.com/live-2026-f1-qatar-grand-prix-free-practice-3",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T15:41:00+00:00",
           "title": "LIVE: Reaction as Antonelli underlines Mercedes dominance heading into Qatar qualifying"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T16:41:00+01:00",
+      "article_modified_raw": "2026-11-28T17:55:37+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6e3cf3b1b41c02ce7acf6ccb",
@@ -3268,16 +3304,16 @@
     {
       "id": "a597cebf0c01e4c860719a6a",
       "topic": "F1",
-      "title": "Wolff explains Antonelli's frustration: 'There is a good reason why'",
+      "title": "Wolff addresses Antonelli's anger: 'There is a good reason why we did it'",
       "url": "https://www.gpblog.com/en/news/wolff-addresses-antonellis-anger-there-is-a-good-reason-why-we-did-it",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Toto Wolff has explained why Mercedes did not accommodate Kimi Antonelli's request to go out last for his final run in Q3 at the Qatar Grand Prix, a decision that left the newly crowned world champion frustrated over the team radio. Mercedes secured a front-row lockout in Qatar, with George Russell...",
+      "description": "Toto Wolff has explained why Mercedes did not accommodate Kimi Antonelli's request to go out last for his final run in Q3 at the Qatar Grand Prix, a decision that left the newly crowned world champion...",
       "published_utc": "2026-11-28T19:46:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3285,11 +3321,15 @@
           "url": "https://www.gpblog.com/en/news/wolff-addresses-antonellis-anger-there-is-a-good-reason-why-we-did-it",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-28T19:46:00+00:00",
-          "title": "Wolff explains Antonelli's frustration: 'There is a good reason why'"
+          "title": "Wolff addresses Antonelli's anger: 'There is a good reason why we did it'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-28T19:46:00.000Z",
+      "article_modified_raw": "2026-11-28T19:46:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "38ce7f5e76d7cea74acf6d22",
@@ -4234,8 +4274,8 @@
           "title": "F1 2026 qualifying head-to-head: Qatar GP"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "11ae4274442201744fd9c428",
@@ -6308,7 +6348,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Antonelli unhappy with Qualifying run plan after missing out on pole in Qatar Formula 1",
-      "published_utc": "2026-11-28T20:49:45+00:00",
+      "published_utc": "2026-11-29T14:49:45+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6321,7 +6361,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T20:49:45+00:00",
+          "published_utc": "2026-11-29T14:49:45+00:00",
           "title": "Antonelli unhappy with Qualifying run plan after missing out on pole in Qatar - Formula 1"
         }
       ]
@@ -6874,6 +6914,32 @@
       ]
     },
     {
+      "id": "7a64bd9ea5920e0c85a09cd7",
+      "topic": "F1",
+      "title": "Elektro-\"Erlkönig\" ohne Karosserie: Was testet Mercedes denn da? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDlvWUladlV6c0JleWlja1JVUzlhNHdpajJEdHVjMTFONVNSTFBvQ2pNNVJzOF9vWHZ0MDZscnlaWHVlUFE0Wm05Y0hwaGM4SU9wbXlpclY2dTBjWjVYc2JPeDBESE5PdnprRThPMlVOLW15MGRRV3lqaXFzclEwRlFRYzVSRmRPd01NRkRycklKMVdVQ0lUd0lCNU9nVlZBOUx3Rkh4Y1hzUUhu?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Elektro-\"Erlkönig\" ohne Karosserie: Was testet Mercedes denn da? Auto Motor und Sport",
+      "published_utc": "2026-11-29T07:05:50+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDlvWUladlV6c0JleWlja1JVUzlhNHdpajJEdHVjMTFONVNSTFBvQ2pNNVJzOF9vWHZ0MDZscnlaWHVlUFE0Wm05Y0hwaGM4SU9wbXlpclY2dTBjWjVYc2JPeDBESE5PdnprRThPMlVOLW15MGRRV3lqaXFzclEwRlFRYzVSRmRPd01NRkRycklKMVdVQ0lUd0lCNU9nVlZBOUx3Rkh4Y1hzUUhu?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T07:05:50+00:00",
+          "title": "Elektro-\"Erlkönig\" ohne Karosserie: Was testet Mercedes denn da? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
       "id": "0b819ff18ad34626eac60b23",
       "topic": "F1",
       "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
@@ -7073,7 +7139,9 @@
           "published_utc": "2026-11-29T12:33:35+00:00",
           "title": "Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a01286ade0894f32fe658d92",
@@ -8841,7 +8909,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Wollen auch Sie Ihr Auto bis zum Auseinanderfallen behalten? Auto Motor und Sport",
-      "published_utc": "2026-11-29T14:56:57+00:00",
+      "published_utc": "2026-11-29T08:20:50+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8854,7 +8922,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T14:56:57+00:00",
+          "published_utc": "2026-11-29T08:20:50+00:00",
           "title": "Wollen auch Sie Ihr Auto bis zum Auseinanderfallen behalten? - Auto Motor und Sport"
         }
       ]
@@ -9016,32 +9084,6 @@
       ]
     },
     {
-      "id": "a38127cdda0edda3e5e792fa",
-      "topic": "F1",
-      "title": "Toyota Corolla Deck bekommt einen Flex-Hybrid – was heißt das beim Tanken? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdtVENPRkswRDFUOEtTWWFzOXFLbHU1RThNY2JJNzVyYkFXeUNMRFRrandWdXBiZ0ttM3FsTF9OS2g2X1EyMEZmQU92MW96ZzhqZEp0OGlTQmtReC12dHVtSGNYb3FTRGJUSEhtNGFQUVdxbndCRzlkc0FhSTFzUzA5WFI4TGstU0ZtMjNablNrd2hYTUs5QXZBdlU?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Toyota Corolla Deck bekommt einen Flex-Hybrid – was heißt das beim Tanken? Auto Motor und Sport",
-      "published_utc": "2026-11-29T06:30:02+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdtVENPRkswRDFUOEtTWWFzOXFLbHU1RThNY2JJNzVyYkFXeUNMRFRrandWdXBiZ0ttM3FsTF9OS2g2X1EyMEZmQU92MW96ZzhqZEp0OGlTQmtReC12dHVtSGNYb3FTRGJUSEhtNGFQUVdxbndCRzlkc0FhSTFzUzA5WFI4TGstU0ZtMjNablNrd2hYTUs5QXZBdlU?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T06:30:02+00:00",
-          "title": "Toyota Corolla Deck bekommt einen Flex-Hybrid – was heißt das beim Tanken? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "d1b2839a81a7571c680ec800",
       "topic": "F1",
       "title": "Mehr als 30 neue Modelle aus China: Diese China-Autos kommen 2027 zu uns - Auto Motor und Sport",
@@ -9101,7 +9143,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Führerschein ab 70: Pflicht-Sehtest für Senioren Auto Motor und Sport",
-      "published_utc": "2026-11-29T09:55:51+00:00",
+      "published_utc": "2026-11-29T11:57:14+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9114,34 +9156,8 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T09:55:51+00:00",
+          "published_utc": "2026-11-29T11:57:14+00:00",
           "title": "Führerschein ab 70: Pflicht-Sehtest für Senioren - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "c0e8fcc7d8b835f874ce3d70",
-      "topic": "F1",
-      "title": "Irre Features am VW: Wie seriennah ist der ID. Polo GTI Clubsport? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1h6eWdqQjVfMzBYNTlhal9yYW9wNUlpMm1IY0NxWTVQVDRZU2hVQ0ZxS3NEZHVfbHRzNU1DbTluc2NURUlUNjJmNkFBdnkyMTBhMzRBdy1IaS1NUG9VY3Fla1pBUXBEb2s2aHJ0Z3V2bXZrMkNpckx6b001QktwMVBEZVlKNmpfM2VVUzRFMWFFRVNCeUZMQWE1OG9TamU4cG5JQlZSSWVoUjJDbFR5UlcyZw?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Irre Features am VW: Wie seriennah ist der ID. Polo GTI Clubsport? Auto Motor und Sport",
-      "published_utc": "2026-11-29T06:07:18+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1h6eWdqQjVfMzBYNTlhal9yYW9wNUlpMm1IY0NxWTVQVDRZU2hVQ0ZxS3NEZHVfbHRzNU1DbTluc2NURUlUNjJmNkFBdnkyMTBhMzRBdy1IaS1NUG9VY3Fla1pBUXBEb2s2aHJ0Z3V2bXZrMkNpckx6b001QktwMVBEZVlKNmpfM2VVUzRFMWFFRVNCeUZMQWE1OG9TamU4cG5JQlZSSWVoUjJDbFR5UlcyZw?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T06:07:18+00:00",
-          "title": "Irre Features am VW: Wie seriennah ist der ID. Polo GTI Clubsport? - Auto Motor und Sport"
         }
       ]
     },
@@ -10388,9 +10404,9 @@
       "description": "Oscar Piastri has suffered through a frustrating F1 season, but there may be light at the end of the tunnel for the McLaren driver.",
       "published_utc": "2026-11-29T14:10:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10398,11 +10414,15 @@
           "url": "https://racingnews365.com/oscar-piastri-shares-key-development-despite-mclaren-leaving-nothing-on-the-table",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T14:10:00+00:00",
           "title": "Oscar Piastri shares key development despite McLaren leaving nothing 'on the table'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T15:10:00+01:00",
+      "article_modified_raw": "2026-11-29T17:01:34+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3dd145a4666f57f4c0608da6",
@@ -10474,9 +10494,9 @@
       "description": "Max Verstappen does not have high hopes for the Qatar Grand Prix, sharing that he was unable to fix the issues with his \"disconnected\" Red Bull at the Lusail International Circuit.",
       "published_utc": "2026-11-29T13:10:00+00:00",
       "date_jst": "2026-11-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10484,11 +10504,15 @@
           "url": "https://racingnews365.com/max-verstappen-sounds-alarm-as-nothing-works-on-disconnected-red-bull",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T13:10:00+00:00",
           "title": "Max Verstappen sounds alarm as 'nothing works' on 'disconnected' Red Bull"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T14:10:00+01:00",
+      "article_modified_raw": "2026-11-29T17:01:10+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d92542667232f76496f06469",
@@ -13116,13 +13140,66 @@
           "title": "F1: Craig Slater looks at the latest driver squabbles - with the aid of a self-help book! - Sky Sports"
         }
       ]
+    },
+    {
+      "id": "ce879bb7e26e9f761857c308",
+      "topic": "F1",
+      "title": "FIA World Cup winner Q&A: Kean Nakamura-Berta - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kemlMTU9RbmlZbXliRjdGa2x1ZzBCZlZFSktqRFpTOEU1b3RzV3kwd1BNbXBGdGg2dzZnbnhGLXJnSHBWQjYyel94dkdHNEdIRklyUFlHeklQOHRBbGozUlNLRVVrcHhNSDhhandGQV9HMENXc29N?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FIA World Cup winner Q&A: Kean Nakamura-Berta Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-29T10:46:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kemlMTU9RbmlZbXliRjdGa2x1ZzBCZlZFSktqRFpTOEU1b3RzV3kwd1BNbXBGdGg2dzZnbnhGLXJnSHBWQjYyel94dkdHNEdIRklyUFlHeklQOHRBbGozUlNLRVVrcHhNSDhhandGQV9HMENXc29N?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T10:46:00+00:00",
+          "title": "FIA World Cup winner Q&A: Kean Nakamura-Berta - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "30ba248c55283ba2dc28e5f2",
+      "topic": "F1",
+      "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZWZ2VndZS0hxSVdsZXR4VjlXLVptckt1X2dJNXJ6UkxEY1hHd2pKdkh1OVRFc1RyaWpqWUVLNWwyYnVzVjEteVZjdGRxS0VMM1ZPMkVEcktacmVhSzJ4XzF2aTQ3Y1hRQ1FaaHo1N2JYdkludW5hOGhJSXFxUGZ5U1JuSXNTVGpuVHpSdG8zUW04RlVYNmNnak84aTdEdw?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 QATAR GRAND PRIX Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-29T12:49:28+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZWZ2VndZS0hxSVdsZXR4VjlXLVptckt1X2dJNXJ6UkxEY1hHd2pKdkh1OVRFc1RyaWpqWUVLNWwyYnVzVjEteVZjdGRxS0VMM1ZPMkVEcktacmVhSzJ4XzF2aTQ3Y1hRQ1FaaHo1N2JYdkludW5hOGhJSXFxUGZ5U1JuSXNTVGpuVHpSdG8zUW04RlVYNmNnak84aTdEdw?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T12:49:28+00:00",
+          "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 14,
-    "deferred": 3,
-    "partial": 9,
+    "ok": 12,
+    "partial": 1,
+    "deferred": 12,
+    "empty": 1,
     "skipped": 7
   }
 }
