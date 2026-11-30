@@ -1,8 +1,8 @@
-# 前日ニュース候補 2026-11-29 JST｜v0.3
+# 前日ニュース候補 2026-11-30 JST｜v0.3
 
-- [モータースポーツ](motorsport.md)：484件
-- [PC・AI・スマートフォン](pc_ai.md)：242件
-- [ゲーム・ハンドヘルド](games_handhelds.md)：182件
-- [オーディオ](audio.md)：83件
+- [モータースポーツ](motorsport.md)：456件
+- [PC・AI・スマートフォン](pc_ai.md)：341件
+- [ゲーム・ハンドヘルド](games_handhelds.md)：91件
+- [オーディオ](audio.md)：81件
 
 候補であり確認済みニュースではありません。manifest.jsonで収集状態を確認。

@@ -1,4 +1,4 @@
-# other_motorsport / 2026-11-27 / 候補 51–64
+# other_motorsport / 2026-11-27 / 候補 51–65
 
 - [キャデラックF1 CEO、チーム売却騒動の影響を否定「レースのパフォーマンスに集中している」噂の真偽にはノーコメント - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlSVdualpZd0hkWkF2elJXT05qYTJpd0hrcjBFMklzZUg1NUZ4amFZdmVEd3Zyd1J0WWVTRk1GUEdWUlZUeGdJ?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T02:47:00+00:00 UTC｜discovery_index
 - [ステンスホーンが最速。2カ月ぶりのフリー走行は赤旗で終了／FIA F2第13戦ルサイル - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JZXlIRDR6X1gyZDNvc2NRa3hacmxLR2hxWXotVE95QnlLUVpFczNWcy1pMElMLWFlNENMcHFLY2o2d2RtSmJFUnRTVExqZm8?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T12:03:00+00:00 UTC｜discovery_index
@@ -13,4 +13,5 @@
 - [東京オートサロン2027 ニュース - autosport web](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3dTWmhWMjdJSzg1dVNROThnS3FkY05JVVdCdjVROGNBaEFLeWZzTmNBQ09RWDRfZThBVlhwQzZPbTZEdFlCdUxlc25yelZOV1lLS3MyZzB0TGNkT2FtQnlIUW1rb3NNRkotbDd3dXVLTkt6RXAybzJsdDR5VGcxLTNNWk9GWjJfTWtYd0VJcERPZ05MYWNWZ3dIOVg0QzZDVHVxT1dJLW1lSEhlQ2c?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T08:14:35+00:00 UTC｜discovery_index
 - [東京オートサロン2027の最新ニュース - autosport web](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZW9DYzJHblNyak4yRVRCSF9ZZXE1T1ZOQkhuOHJLQS1UZ284N1QwbzV1QXRIT3VMMWZFYlVidFhBcW1GelROaG9uRWFldHNCcWRuLWRZdGMyYkhWdFFCcWRjSFFIR3lySWtEVlh6OTNSLXh2OVdTNkhzUVlfb3Y5ck9uU1ZRLXdkSXphaU83emdYc3RsWUxjVTlma3FVRTI3VlFyajY3NA?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T07:44:26+00:00 UTC｜discovery_index
 - [池永百合 - autosport web](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Dd1pWV2p5bndXekhPeXRUdVlOYkN2dUx4TklnRDFrRkFNN2pCSVM2SEgtQ0lXdHV0eEowRU9Lc0ZNb01HMXdzMEhlTHVHcnp1WkdxMTRob1ByNUc1Vk8yNk5rZElHV1NBQUlyN0ZtVWZXS3drREhENGFDMWp5dw?oc=5) — AUTOSPORT web｜要確認｜2026-11-26T15:03:39+00:00 UTC｜discovery_index
+- [涙のバニャイア、ドゥカティとの8年間に別れ「僕たちは偉大なことを成し遂げた。でも月曜日からは敵同士だ！」 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SSjNEWkhnLTdqa0NfMTNsT2lmXzJPaHVDaEtyODY3RDhndW91QnpkRUFYNEtKanpHalUycnNzTkFYNHlaYXdpR3hn?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T08:17:00+00:00 UTC｜discovery_index
 - [身売りの元プラト・レーシング、その負債状況が判明。事業継承で2027年BTCCに向け再スタートへ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwcEFoX3dwWHdadXFvajdZakp5QVB2RUdERE1vU0pEdXhMbnJqS1lCT3RiejF2MVdTYWlFeWp0TVBQUWZBUGowZzFhZXpuOEE?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T01:46:00+00:00 UTC｜discovery_index

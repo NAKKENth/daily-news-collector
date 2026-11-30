@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "1971c916172235e40d37341f",
+      "topic": "F1",
+      "title": "How are Indy cars and F1 cars different? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObF9HR1lULVpnMHN6WWM1RnFTNjR4cU95OXpOYWhTM1R1a0g5eHhfU1RlWC0zeFBzRXB6cmxva1pVS0FyanQ3RDZHZF9fNS1YYllQVzJJODhRcDhfWUQ4WFlNa0UzLUlkVUpqTmZPRDc4bS02UVlxZGhKNjBMU0ZYTWZvUmRRQmZOQ09SN2tYWWpHUXlG?oc=5",
+      "source": "RACER",
+      "publisher": "Racer",
+      "description": "How are Indy cars and F1 cars different? RACER - Racing News",
+      "published_utc": "2026-11-28T07:44:18+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObF9HR1lULVpnMHN6WWM1RnFTNjR4cU95OXpOYWhTM1R1a0g5eHhfU1RlWC0zeFBzRXB6cmxva1pVS0FyanQ3RDZHZF9fNS1YYllQVzJJODhRcDhfWUQ4WFlNa0UzLUlkVUpqTmZPRDc4bS02UVlxZGhKNjBMU0ZYTWZvUmRRQmZOQ09SN2tYWWpHUXlG?oc=5",
+          "source": "RACER",
+          "publisher": "Racer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T07:44:18+00:00",
+          "title": "How are Indy cars and F1 cars different? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "676ef5d1bb4e5fcdded099f2",
       "topic": "IndyCar",
       "title": "What is dirty air? - RACER - Racing News",
@@ -2481,6 +2507,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "2d22d93828a4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVnFRUkN2bjE0TE5fZ2s3RlhOcnVFaHJCX2Q2ckRHYjdYSXVQVkVUMjlqZ0YyakJmUldpc0t1ek5EWUdvYTZYRHdUdnlmV2NpdGsyZlNVZ1NvLTFoYnYxOEtkQWJwNmxRLUJ5SVFWR1Q2bVhId3NMNzFZQWlfSEkwQk9XelFoeTFNQzh3N2JWMGIyY0JCc08yYlVmWE40OXBrUWNtMVhDX1FlaUJOajZTemtJTEthRkI4bmIyVWt5QWttbnRiQXFjOHRabnJBdGZzbHVhNER1Mzd4TG1qODhNalFNWQ?oc=5",
@@ -2704,11 +2731,11 @@
     {
       "id": "5dfd3552a8750816dfcc9929",
       "topic": "IndyCar",
-      "title": "Lundqvist lands Phoenix oval test with RLL - RACER - Racing News",
+      "title": "Lundqvist lands Phoenix oval test with RLL - RACER.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhZnQyU2lWZ1VfYmhZZVVDSG1pY0FSZ2c2djQ1cXl1ZUdfUmdDQW1yNURPc2lfVFNEamdkazNBSlRrR0gyb1FoYkdPSUF5RzFLZHFIZ0xMRllwWVBiY29fR25zUlZ1ZXVXalZVUy1NaEZsTjZWTkdZZk83aw?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Lundqvist lands Phoenix oval test with RLL RACER - Racing News",
+      "description": "Lundqvist lands Phoenix oval test with RLL RACER.com",
       "published_utc": "2026-11-27T15:09:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -2723,7 +2750,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T15:09:00+00:00",
-          "title": "Lundqvist lands Phoenix oval test with RLL - RACER - Racing News"
+          "title": "Lundqvist lands Phoenix oval test with RLL - RACER.com"
         }
       ]
     },
@@ -2756,11 +2783,11 @@
     {
       "id": "2bb22943d992315b8b5117d4",
       "topic": "IndyCar",
-      "title": "Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice - RACER.com",
+      "title": "Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNk1VOGdzcjllVk9pSC1jWHBrNXhTVzdYWC1oYnV0c0ZpQWdfVkZnaTN3VVNTcHF6WHZoODc0bkt2Skp1VnpyTkRnZjdIYWhHa2ltNERJN0l0MWdLTFJMb0k5bXVydGdSYWE5czN1UFNIaHFuTzJJSGQ0dWVma2RVZjNRdmdtMlduRGRSVXQxSE5IZWMyU2VMWmczVGY2dw?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice RACER.com",
+      "description": "Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice RACER - Racing News",
       "published_utc": "2026-11-27T18:17:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -2775,7 +2802,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T18:17:00+00:00",
-          "title": "Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice - RACER.com"
+          "title": "Antonelli keeps Mercedes ahead in disrupted second Qatar GP practice - RACER - Racing News"
         }
       ]
     },
@@ -2834,11 +2861,11 @@
     {
       "id": "adea17c0a9dafcd17d5add29",
       "topic": "IndyCar",
-      "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER - Racing News",
+      "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXNLVWVvN1pBYnZkWXZ6NmIzX29kYWZWdUFpMThvU2V0VE1OdEdpNHM4RlNfRzloT1h0RS1HbThsQVRIMDN2RmNmVUFiZ18yMF8xU05HR2F3YVMzYTh2ZFRpcTNNWmE2WkoyZUNGQzhJRTRGYUFNLVo1dVJzajNJMThRMHRwTElIZ0VpZE54dHFuSjdIcDJoUFlRRGNQZlEy?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "America’s Ugochukwu stuns with pole for F2 debut at Qatar RACER - Racing News",
+      "description": "America’s Ugochukwu stuns with pole for F2 debut at Qatar RACER.com",
       "published_utc": "2026-11-27T17:22:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -2853,7 +2880,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T17:22:00+00:00",
-          "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER - Racing News"
+          "title": "America’s Ugochukwu stuns with pole for F2 debut at Qatar - RACER.com"
         }
       ]
     },
@@ -13460,6 +13487,241 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T12:14:07+00:00",
           "title": "F1 Funko Collectibles, Formula 1 Memorabilia - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "d5a3c0ed4b869044e178f398",
+      "topic": "NASCAR",
+      "title": "Chase Elliott through the years - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJNVVWRXFmNTBFMDQ2WlIwU2dzTmpGQUVpYjI2eDJ3TDdmVUlmZmF3eWFVTDlfQUdjTlQtRWs3VjM5ekRxUzdFNi0yQ2tQa1RmeFJoZWpRSHhDek5MSWtuNEJIck5lMlhhanhTNWRZUlQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Chase Elliott through the years NASCAR.com",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJNVVWRXFmNTBFMDQ2WlIwU2dzTmpGQUVpYjI2eDJ3TDdmVUlmZmF3eWFVTDlfQUdjTlQtRWs3VjM5ekRxUzdFNi0yQ2tQa1RmeFJoZWpRSHhDek5MSWtuNEJIck5lMlhhanhTNWRZUlQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "Chase Elliott through the years - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "76078180b72c5fdc26ebdc7c",
+      "topic": "F1",
+      "title": "Lance Stroll, Aston Martin, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMEpiUlgxUFBGVVBwLWhKbGZGY0Q3TmtwY2ZVa1J3a0dqY0Y5aTVHSTRWOEVHcVp4R2xsQkthX3ZPQmtURElQRzBNekhlbndMZlJSWU9xZXRLRjNjRHotRGlIS0lQSWNGcDZnUmZzVml4eUhnY0F2dlZSTmFnR21DbzVzX1RLd1B0eG9KVThFV0JMb2U2R19YSWF0ZFN3V3JCSjFfY2c4UEJVUHQ3Z0cwU3dIUUIyZk5ETHY4OVlIU28xMUFTMFBIYl9qZEdFMzc4V1dmWmVjbDY3VFFMRm9ZZExsVQ?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Lance Stroll, Aston Martin, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:20+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "2d22d93828a4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMEpiUlgxUFBGVVBwLWhKbGZGY0Q3TmtwY2ZVa1J3a0dqY0Y5aTVHSTRWOEVHcVp4R2xsQkthX3ZPQmtURElQRzBNekhlbndMZlJSWU9xZXRLRjNjRHotRGlIS0lQSWNGcDZnUmZzVml4eUhnY0F2dlZSTmFnR21DbzVzX1RLd1B0eG9KVThFV0JMb2U2R19YSWF0ZFN3V3JCSjFfY2c4UEJVUHQ3Z0cwU3dIUUIyZk5ETHY4OVlIU28xMUFTMFBIYl9qZEdFMzc4V1dmWmVjbDY3VFFMRm9ZZExsVQ?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:20+00:00",
+          "title": "Lance Stroll, Aston Martin, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "656f46aabe18a54847de90b2",
+      "topic": "F1",
+      "title": "Oscar Piastri, McLaren, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDNfQ0JYU0FLeG4tYXJ6ZzVxUzB4dVlsMjhSQmhDck9jODJkcll2UUJpcVA2S0JzeWJBa3pXZ1hXNS1tOWtmc1k0REloRWhITjZUcXphX2gyTE9BbW9EMWp0Mno5NW9sYVMtbVJIaUNvMnZ6S29mQTZhRHVqNDFMNWFsX0JKTHlZYWFFZGtkRkNVTUVCRnlCekxNMFpWUDdoZ1BYUXhQUW53aHNxOTY5c0JHN3NtWmhpVlh3dWxyUmdOU2ZEank1c2hOenR2NTlqSV9tZGRRVDRuOGZJNS1MYm8tdw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Oscar Piastri, McLaren, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDNfQ0JYU0FLeG4tYXJ6ZzVxUzB4dVlsMjhSQmhDck9jODJkcll2UUJpcVA2S0JzeWJBa3pXZ1hXNS1tOWtmc1k0REloRWhITjZUcXphX2gyTE9BbW9EMWp0Mno5NW9sYVMtbVJIaUNvMnZ6S29mQTZhRHVqNDFMNWFsX0JKTHlZYWFFZGtkRkNVTUVCRnlCekxNMFpWUDdoZ1BYUXhQUW53aHNxOTY5c0JHN3NtWmhpVlh3dWxyUmdOU2ZEank1c2hOenR2NTlqSV9tZGRRVDRuOGZJNS1MYm8tdw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:29+00:00",
+          "title": "Oscar Piastri, McLaren, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "86ed8e4ba1aa4e16c62f5840",
+      "topic": "F1",
+      "title": "Max Verstappen, Red Bull, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMmgtaV84b2w2bDVrZFp3QXZBcHhHNTNxanhpbkJ1TU51czFZY3pwdnByQ1VUSTNQc2pqclBPbXlXQ1V5MTVSMEk3R25IZWhBc2JNay1mNXNPUTFXY3NkUzN0NHhoNmdBMmdRUjRTYVdocGtoeWdHWEhtQ0tXUFFDNk5iU09SWVRqd1hneVJNTTZvVjlMRFlDQlp4b1JTRV81d0t2N1k4MU9tNTFBM0J0MzdqWjl6Ums5dFVsWWxYUkh4dnRoSlF0Z25RWnFselZDVThFRl9Ja2gwTkxtRTR5OEFqMA?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Max Verstappen, Red Bull, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:25+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMmgtaV84b2w2bDVrZFp3QXZBcHhHNTNxanhpbkJ1TU51czFZY3pwdnByQ1VUSTNQc2pqclBPbXlXQ1V5MTVSMEk3R25IZWhBc2JNay1mNXNPUTFXY3NkUzN0NHhoNmdBMmdRUjRTYVdocGtoeWdHWEhtQ0tXUFFDNk5iU09SWVRqd1hneVJNTTZvVjlMRFlDQlp4b1JTRV81d0t2N1k4MU9tNTFBM0J0MzdqWjl6Ums5dFVsWWxYUkh4dnRoSlF0Z25RWnFselZDVThFRl9Ja2gwTkxtRTR5OEFqMA?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:25+00:00",
+          "title": "Max Verstappen, Red Bull, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "7cc143deb8b27c841ea6d6e1",
+      "topic": "Super Formula",
+      "title": "スーパーフォーミュラ、年間来場者数27.3万人の観客動員を発表。3カテゴリーとも国内動員前年増 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWOXRzaE1GRzNUaGYxR25jSmhmREszc2pubUhwXzFGM09zLUFueEdnQlhuc1B3dDh4cVh5aGFTOC1OSVctam1EeHRzMk9TUQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "スーパーフォーミュラ、年間来場者数27.3万人の観客動員を発表。3カテゴリーとも国内動員前年増 autosport web",
+      "published_utc": "2026-11-28T13:08:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWOXRzaE1GRzNUaGYxR25jSmhmREszc2pubUhwXzFGM09zLUFueEdnQlhuc1B3dDh4cVh5aGFTOC1OSVctam1EeHRzMk9TUQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T13:08:00+00:00",
+          "title": "スーパーフォーミュラ、年間来場者数27.3万人の観客動員を発表。3カテゴリーとも国内動員前年増 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7ac087ce807090c13585509f",
+      "topic": "WRC",
+      "title": "Elo Juho - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KajFraFZTbk9uSS0zeTl0OTNyOXoyeUVVajlRZzVkaGIwc0dnSDduek9VdEtWOFdybzI1Mm1aZ0E4RkpRTHMtRnVkNnNDTEVld2dsRlB5UDNoY3Y5?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Elo Juho eWRC-results.com",
+      "published_utc": "2026-11-27T20:38:59+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KajFraFZTbk9uSS0zeTl0OTNyOXoyeUVVajlRZzVkaGIwc0dnSDduek9VdEtWOFdybzI1Mm1aZ0E4RkpRTHMtRnVkNnNDTEVld2dsRlB5UDNoY3Y5?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:38:59+00:00",
+          "title": "Elo Juho - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a33588e211d6ca6af7335858",
+      "topic": "WRC",
+      "title": "Congras Marc - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OXFxOVM4R0pLcXdPWTlNYzZSOHd2UXYtMkdscW00akdMV2lNUDdheG0tWGM1UGk2elBiT2RqeUFhd0JmREZiRDB4ZVJ6dkRXVFRSTTRmWWlIVkswYUU4TXdlUnA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Congras Marc eWRC-results.com",
+      "published_utc": "2026-11-28T00:41:57+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OXFxOVM4R0pLcXdPWTlNYzZSOHd2UXYtMkdscW00akdMV2lNUDdheG0tWGM1UGk2elBiT2RqeUFhd0JmREZiRDB4ZVJ6dkRXVFRSTTRmWWlIVkswYUU4TXdlUnA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T00:41:57+00:00",
+          "title": "Congras Marc - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8053bc73a52d306f21da549c",
+      "topic": "WRC",
+      "title": "López Gómez Juan - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm5kbzI5SHFPUUd3dUY2ZGplbFBuMGd2bk1WVHhudXRkOUxCbnozU2dvaW14SzV6am4wbk5oVHFGdFM5dExyNzJ2U3FjaWRQYm4ya2F5TDc4NW9Ub1UxUU0zZTFsd0k?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "López Gómez Juan eWRC-results.com",
+      "published_utc": "2026-11-28T01:12:51+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTm5kbzI5SHFPUUd3dUY2ZGplbFBuMGd2bk1WVHhudXRkOUxCbnozU2dvaW14SzV6am4wbk5oVHFGdFM5dExyNzJ2U3FjaWRQYm4ya2F5TDc4NW9Ub1UxUU0zZTFsd0k?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T01:12:51+00:00",
+          "title": "López Gómez Juan - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "07787ec1543ca6a122351edf",
+      "topic": "F1",
+      "title": "F1 2026: Head-to-head qualifying statistics between teammates - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0ZQajFRRkQ4ZHlYYnBNejJ4QVdETF9FS0g5U3lpdFhHVFctRXQ5NUxXUzJqaDNmazFKaHlnazZnV2l2SGVpbDhGLWJTME9Vc1lkdzgzdi1WbXJTVW9ER2RnUVIzdlNxWTFyQ2dlTjRKRXV6cTYwcjBpdjJiUnY3dEV5bDQ5Qklwd3c?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "F1 2026: Head-to-head qualifying statistics between teammates PlanetF1",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0ZQajFRRkQ4ZHlYYnBNejJ4QVdETF9FS0g5U3lpdFhHVFctRXQ5NUxXUzJqaDNmazFKaHlnazZnV2l2SGVpbDhGLWJTME9Vc1lkdzgzdi1WbXJTVW9ER2RnUVIzdlNxWTFyQ2dlTjRKRXV6cTYwcjBpdjJiUnY3dEV5bDQ5Qklwd3c?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "F1 2026: Head-to-head qualifying statistics between teammates - PlanetF1"
         }
       ]
     }

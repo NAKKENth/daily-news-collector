@@ -1,5 +1,6 @@
-# wired / 2026-11-27 / 候補 51–67
+# wired / 2026-11-27 / 候補 51–68
 
+- [NYC 2027 - CanJam Global](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5ZzdFb205VVpaN1k2UGJ6TWVTdDVFZXlIbFM0OVgyeVRhU094Xy1IQndPYWFFcTFjMW9ZaVNHUTdxUmRhUHl6dXJDcEw2Mjc3N2c?oc=5) — CanJam｜要確認｜2026-11-27T02:00:24+00:00 UTC｜discovery_index
 - [Nostalgia Audio Tesseract - Head-Fi.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMVpIUDhqckMwRkdveFhJRGhNUzVyaDJGZklVbWJHWTVSOW1IMExicmZnLVdrZ1VwdDc1cHc1N1pWRE9VMThYVm5QQi1mYWtJX2RhamY0RVI0eFVxdkxLbmhNczBnS3NieXd6Qzd4Y2Rhdi1rU3dGWg?oc=5) — Head-Fi｜要確認｜2026-11-27T00:48:52+00:00 UTC｜discovery_index
 - [Oriolus Traillii JP - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNXQ4Y08tTWtXenlZdkpWUW1JVTNXdWMyN2JhQ3BmY1FDdVZJc0ZlU1lpTEhNYzNzaXU0Q0pnNm1JeTZMeVVMbTJETzlsck9xTXBqWnlDTnJ5ZjJCajJDdkNXTHB6b2FxeGxUUWRnVjk?oc=5) — Head-Fi｜要確認｜2026-11-27T08:00:00+00:00 UTC｜discovery_index
 - [Rhapsodio Scarlet Beast IEM with RSD Giant cable in great condition - Head-Fi.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXJmTER6ZFJseXBLQllBNjRpanhxeWJWeThrWDB5NC1sdFdPMThOaDZteHBuejRPQTgxRXJpWDNGQXo3YWdldjNMZ01nYi1ITHh4Wm1iLXZwUUkzZzNHbGZ1aDhybTREQTlaSm0wVEU4Q19FOEZoSTFiTnI2T0ZHeDhtRXN0X3hRemJCZ1RoVndnZFVNR0dPajY1Wm5QVy1UdFQ1YkgxN0ZGdDlYZk40NQ?oc=5) — Head-Fi｜要確認｜2026-11-27T13:09:31+00:00 UTC｜discovery_index

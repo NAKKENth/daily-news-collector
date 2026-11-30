@@ -426,32 +426,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "b83683546e9d67d4a86bc5a4",
-      "topic": "racing_games",
-      "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUk4UnQ2bXRMdjE5TWNBRy1IRDMyMUNYRjgwV2FuSkxGVTA0VFZ3RG5fdlZTSjlyamFPYnFpMktpRzZKNWNkLXJjcnJKZmZJSG9INXp1M3VMYWpDS2NBOWFWbEJzZXdKQ05GYWljVDJ4TmRrRjBVRzg0QjlTS3doczRWTng?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Tom Clancy's Ghost Recon® Breakpoint Steam",
-      "published_utc": "2026-11-27T16:37:15+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUk4UnQ2bXRMdjE5TWNBRy1IRDMyMUNYRjgwV2FuSkxGVTA0VFZ3RG5fdlZTSjlyamFPYnFpMktpRzZKNWNkLXJjcnJKZmZJSG9INXp1M3VMYWpDS2NBOWFWbEJzZXdKQ05GYWljVDJ4TmRrRjBVRzg0QjlTS3doczRWTng?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T16:37:15+00:00",
-          "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam"
-        }
-      ]
-    },
-    {
       "id": "c9fb2cb7c5588b609df8bf3a",
       "topic": "racing_games",
       "title": "F1 2026 (2027) V10 No ERS Mod 1.8.1 - overtake.gg",
@@ -734,32 +708,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T22:28:49+00:00",
           "title": "PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.6.2 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "04597f8ec5fdc1323d637ca8",
-      "topic": "racing_games",
-      "title": "Game Over iRacing 2.0.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03cnJoZkM2RXFpSl9jTzlqUkRuOXhqb0NzOXNyUF82NmhKc1BsZm9aSTl2Y3pXODN6bWZzUlE2NlU3cmFLcW1Db1VtZ0loNVZrNVRpTTFlUFVMdy1BaVBTd01TRnowTWd3NkE?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Game Over iRacing 2.0.5 overtake.gg",
-      "published_utc": "2026-11-27T22:25:26+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03cnJoZkM2RXFpSl9jTzlqUkRuOXhqb0NzOXNyUF82NmhKc1BsZm9aSTl2Y3pXODN6bWZzUlE2NlU3cmFLcW1Db1VtZ0loNVZrNVRpTTFlUFVMdy1BaVBTd01TRnowTWd3NkE?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T22:25:26+00:00",
-          "title": "Game Over iRacing 2.0.5 - overtake.gg"
         }
       ]
     },
@@ -2904,6 +2852,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T05:54:29+00:00",
           "title": "F1 2025 Timing Tower 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f167b7f3ee0909264423f60f",
+      "topic": "racing_games",
+      "title": "Neural Rendering DLSS 5 for F1 25 [Swofty Addon] - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWFVT1dJN3FzYWc2cmhVOVEtYUFTMFBfMVYwSHlyVnFtZWVSRDJNN25mSkFWbXZwNjZTYldmLUtRbkptUDVwd1ZrQTBUVTlRM1N3WGpVbmx1LXh1WEI0WXl0c2NwYXBidWFxRXJpSFhOakRvSGlXZE00TW5PYWlVZUdEdnc2M19NYzRlUXFxcFBNeXdQeE12a1Fn?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Neural Rendering DLSS 5 for F1 25 [Swofty Addon] - Updates overtake.gg",
+      "published_utc": "2026-11-28T09:48:36+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWFVT1dJN3FzYWc2cmhVOVEtYUFTMFBfMVYwSHlyVnFtZWVSRDJNN25mSkFWbXZwNjZTYldmLUtRbkptUDVwd1ZrQTBUVTlRM1N3WGpVbmx1LXh1WEI0WXl0c2NwYXBidWFxRXJpSFhOakRvSGlXZE00TW5PYWlVZUdEdnc2M19NYzRlUXFxcFBNeXdQeE12a1Fn?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T09:48:36+00:00",
+          "title": "Neural Rendering DLSS 5 for F1 25 [Swofty Addon] - Updates - overtake.gg"
         }
       ]
     },
@@ -5405,32 +5379,6 @@
       ]
     },
     {
-      "id": "2d1742d2d668303a9f207536",
-      "topic": "racing_games",
-      "title": "AI and Qualifications Fix -3 Sek. - Updates - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVIyRHBQbURjQ2dTNksyRHlMVnRLN2dLbTh6UTBQZ01GeEZtS1ppRk9ZTEc0Z2tZdTBuWmJWYkdWLXRaSkZnZ3BkalhNSG8zM184cmFPazJvUlNNdGNVNVpLYUN5YzJPUk9IY3NkRWxxSVRPRHJYa0xIS3ZGelYtaXFCUVhvZw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "AI and Qualifications Fix -3 Sek. - Updates overtake.gg",
-      "published_utc": "2026-11-27T21:20:20+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVIyRHBQbURjQ2dTNksyRHlMVnRLN2dLbTh6UTBQZ01GeEZtS1ppRk9ZTEc0Z2tZdTBuWmJWYkdWLXRaSkZnZ3BkalhNSG8zM184cmFPazJvUlNNdGNVNVpLYUN5YzJPUk9IY3NkRWxxSVRPRHJYa0xIS3ZGelYtaXFCUVhvZw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T21:20:20+00:00",
-          "title": "AI and Qualifications Fix -3 Sek. - Updates - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "d48a95322d230a419dd49b85",
       "topic": "racing_games",
       "title": "EGO GameDatabases Editor - Reviews - overtake.gg",
@@ -5609,6 +5557,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T01:13:43+00:00",
           "title": "Breakout Garage - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f02fc7ec3736bfb9fb4f6613",
+      "topic": "racing_games",
+      "title": "Can be Deleted - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNmNtYTFSb25saXRsSzlsNEtsaHhvU2JUS3lJazRadWR1YUFxWHoyd3RiaW5JU2ZOOGhmY0RtZWR4aVVvczZBZ3RqVmVodFVWV0Z6RU1Uc1hscGNxdkhJakZvb0hKOGRyVzlRVDlZTQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Can be Deleted overtake.gg",
+      "published_utc": "2026-11-28T07:41:20+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNmNtYTFSb25saXRsSzlsNEtsaHhvU2JUS3lJazRadWR1YUFxWHoyd3RiaW5JU2ZOOGhmY0RtZWR4aVVvczZBZ3RqVmVodFVWV0Z6RU1Uc1hscGNxdkhJakZvb0hKOGRyVzlRVDlZTQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T07:41:20+00:00",
+          "title": "Can be Deleted - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d34b0f4efcb6d1d4ce54b7e1",
+      "topic": "racing_games",
+      "title": "please delete this - Extra info - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3NyOG5XYVpkTVVYY3hicExiNWJNbWtIbm1sYmJYMWNYci02SlBHbl9ibGJ3OWRTaTFqTEtPNkszRVN3MnlxLXpCZS1nUFR1YURLbWIxVTBjQkpJYlVQc2p3bVpHRHBBdWFRR1ZWb2t6ZFBGZkFyYTYwUDVIWHVFM0wxSlRKQmxz?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "please delete this - Extra info overtake.gg",
+      "published_utc": "2026-11-27T21:26:49+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3NyOG5XYVpkTVVYY3hicExiNWJNbWtIbm1sYmJYMWNYci02SlBHbl9ibGJ3OWRTaTFqTEtPNkszRVN3MnlxLXpCZS1nUFR1YURLbWIxVTBjQkpJYlVQc2p3bVpHRHBBdWFRR1ZWb2t6ZFBGZkFyYTYwUDVIWHVFM0wxSlRKQmxz?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T21:26:49+00:00",
+          "title": "please delete this - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "976b2c9781557562053fa12f",
+      "topic": "racing_games",
+      "title": "1979 Rallye Monte-Carlo - Lancia Stratos - Bacchelli/Scabini 1.00 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWNxUF9KWXB4TGE5ZlgyS1FMMk8yRk5QLVJ5VlVMb1hPQVMwWEJIN1M3U3hEdXFSVjd2TTJwdVdMQWFwajA5ejEwRzBoVURTVUk0Z0hYVHdoNzV1VWtzam5SVUF5eExhTXp4ejdyQkJqT2VOWDRfblVTVlM5eS1aUVBoVEdfeHQ3MnBYYnJuVVItbHNidzdPcU1pbmJNZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1979 Rallye Monte-Carlo - Lancia Stratos - Bacchelli/Scabini 1.00 overtake.gg",
+      "published_utc": "2026-11-28T03:22:37+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWNxUF9KWXB4TGE5ZlgyS1FMMk8yRk5QLVJ5VlVMb1hPQVMwWEJIN1M3U3hEdXFSVjd2TTJwdVdMQWFwajA5ejEwRzBoVURTVUk0Z0hYVHdoNzV1VWtzam5SVUF5eExhTXp4ejdyQkJqT2VOWDRfblVTVlM5eS1aUVBoVEdfeHQ3MnBYYnJuVVItbHNidzdPcU1pbmJNZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T03:22:37+00:00",
+          "title": "1979 Rallye Monte-Carlo - Lancia Stratos - Bacchelli/Scabini 1.00 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "644be2b9e1f027bfca104ba0",
+      "topic": "racing_games",
+      "title": "Apps - Game Over Assetto Corsa EVO - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3g0RnNDZkNQempDeXNIRVA1anZnVkNJWGpBdWVzeHplNHJ1X1pQX09ENng3ZzVvVmEwRzgyOWxjN2VYb19makJjY1VsX1dRbURmcXhacENBYzVhdWtvRGNBMHlFSEQ4YzVobVFUTl9mX1VhVkVoOGROdmdTdmlHZ0lQMWthUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Apps - Game Over Assetto Corsa EVO overtake.gg",
+      "published_utc": "2026-11-27T22:26:40+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3g0RnNDZkNQempDeXNIRVA1anZnVkNJWGpBdWVzeHplNHJ1X1pQX09ENng3ZzVvVmEwRzgyOWxjN2VYb19makJjY1VsX1dRbURmcXhacENBYzVhdWtvRGNBMHlFSEQ4YzVobVFUTl9mX1VhVkVoOGROdmdTdmlHZ0lQMWthUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T22:26:40+00:00",
+          "title": "Apps - Game Over Assetto Corsa EVO - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "3d85e32b8a630e53da7951f8",
+      "topic": "racing_games",
+      "title": "List of games that support high-fidelity upscaling - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVd6M3lyNGJSdXhuSVJ6S1NqQVBmblVOdVZjczZBUFZnZTJOcmJDVlJqYWhqN2NPYXd3Tnl4ZThlZ1dDaDc2NHlUZTd2N1NrUmo3N0JBUmU4a0ttS3hNQm55S05ydGEwWEZIdjI5eVE2RnY5aGJjbHBzcG5jNFlXcEM1cW5aUzVTaDB3Sw?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "List of games that support high-fidelity upscaling PCGamingWiki",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVd6M3lyNGJSdXhuSVJ6S1NqQVBmblVOdVZjczZBUFZnZTJOcmJDVlJqYWhqN2NPYXd3Tnl4ZThlZ1dDaDc2NHlUZTd2N1NrUmo3N0JBUmU4a0ttS3hNQm55S05ydGEwWEZIdjI5eVE2RnY5aGJjbHBzcG5jNFlXcEM1cW5aUzVTaDB3Sw?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "List of games that support high-fidelity upscaling - PCGamingWiki"
         }
       ]
     }

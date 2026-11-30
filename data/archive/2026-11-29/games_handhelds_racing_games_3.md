@@ -1,4 +1,5 @@
-# racing_games / 2026-11-29 / 候補 101–102
+# racing_games / 2026-11-29 / 候補 101–103
 
-- [art of rally - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2NWtCamZ0bUszOW95QnFDUmlaQjRLaTFPTWxjVDBBZEg5MnVDZ1BYeWg5THlNcFp3WVpGRldodUlabGdXYm5hek0xTU5CVUFHVnVDZEFLWU5Fd0Yxd3R0aERnejM2Zw?oc=5) — Steam racing updates｜要確認｜2026-11-29T07:13:44+00:00 UTC｜discovery_index
+- [With the Devilish Her… - Steam](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDVkelREOWVZX3dkMVFQM0VJbjFMTnZsYlJJZ09CVXVjSFk4N3RJLU5jWnVrazZfZWQyal9NT0xNLWRKRTU5bzBqN2tUdjhNSTFldHNxUUdBNjRRZFZoNWVBUEQ4SFVpMXo2b1Q4SDE5NUdVMDhsb0l2WnJNeDRMRkE0aTk2c2IwS3E5V01ENTl1Z0E?oc=5) — Steam racing updates｜要確認｜2026-11-28T22:23:19+00:00 UTC｜discovery_index
+- [YPRES Rally 🇧🇪 2 Stages 0.7 ready! 0.9.pak - overtake.gg](https://news.google.com/rss/articles/CBMinAFBVV95cUxNam9zR2RrLURzRGZSaFZDZVl1aW1Eb2RjTUJlSGRjbWV2NjB5eHBxRjItM2Uxd21hWmVOd2JCUExhNENJY0I4TUZNQVZ6bG5wTkVhNllkTXh3b3FfYmR3cjlwazAzdHFGeDNXNHJuLWhRZ3cxbkNLTjBRRU1TLXBZczlULXlyeG94NG1RSTBDTnZGSkJFWGdNN0xPcVQ?oc=5) — OverTake｜要確認｜2026-11-28T21:26:28+00:00 UTC｜discovery_index
 - [iRacing - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRWnRTaDZBYkJVLTNiY1Q5VE1jR29lajl2NEMwQVhrLVllVUVNeFY1UURhQ0pMTHNHNll2ZUltM3lqd2tLWUkyWFBPYS00TG5GZlVvTWZJVXdyZTItbm1Z?oc=5) — Steam racing updates｜要確認｜2026-11-29T10:30:14+00:00 UTC｜discovery_index
