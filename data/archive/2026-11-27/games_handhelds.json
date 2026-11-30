@@ -34,32 +34,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "738ea66c925af1574c2f66b1",
-      "topic": "racing_games",
-      "title": "Draftmaster 3 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nMi1YZkxYOTBCU0tpT0pZWFl4Rk8wRE9JUG14R2t1b3ZMRTFueUtqMzBhUlhkcjNRSjZkcmxoR3prcmJoYXpmcERaQXJFQkhZZTVXMWItRVBib2l2bXVaa2ZyNUJjay12?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Draftmaster 3 Steam",
-      "published_utc": "2026-11-27T14:08:15+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nMi1YZkxYOTBCU0tpT0pZWFl4Rk8wRE9JUG14R2t1b3ZMRTFueUtqMzBhUlhkcjNRSjZkcmxoR3prcmJoYXpmcERaQXJFQkhZZTVXMWItRVBib2l2bXVaa2ZyNUJjay12?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T14:08:15+00:00",
-          "title": "Draftmaster 3 - Steam"
-        }
-      ]
-    },
-    {
       "id": "6fcbea28f41797f4a93319e3",
       "topic": "handhelds",
       "title": "Geometry Dash - Steam",
@@ -1326,32 +1300,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T19:49:24+00:00",
           "title": "Storyteller - Steam"
-        }
-      ]
-    },
-    {
-      "id": "4e33542e179278efaaf9a6c2",
-      "topic": "racing_games",
-      "title": "Horsey Game - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Horsey Game Steam",
-      "published_utc": "2026-11-27T11:23:36+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T11:23:36+00:00",
-          "title": "Horsey Game - Steam"
         }
       ]
     },
@@ -4673,6 +4621,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T19:00:16+00:00",
           "title": "The FIRM 2026 (EKWSTORE.COM) - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cf6990c994b73ff44841f715",
+      "topic": "racing_games",
+      "title": "Tiết kiệm đến 60% khi mua Forza Horizon 5 trên Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVmJQSmtzWGlTWS1UWkI1a19jdFlzVFMtWnVqNmIwT1RENUlKODZQdmE0MFpPbV9sSjZ6aVpwMkhPUnhBT1RUR1FDWEQyU1FwUjlDSDJfbHE4VEtrWUJkTmZUNXlnYkNxTW5sWTViN1ZLNGhaN19WN2lEZGo?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Tiết kiệm đến 60% khi mua Forza Horizon 5 trên Steam Steam",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVmJQSmtzWGlTWS1UWkI1a19jdFlzVFMtWnVqNmIwT1RENUlKODZQdmE0MFpPbV9sSjZ6aVpwMkhPUnhBT1RUR1FDWEQyU1FwUjlDSDJfbHE4VEtrWUJkTmZUNXlnYkNxTW5sWTViN1ZLNGhaN19WN2lEZGo?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "Tiết kiệm đến 60% khi mua Forza Horizon 5 trên Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "21cfd0e6c9ea42e397563e31",
+      "topic": "racing_games",
+      "title": "GC Auto Replay – automatic TV director for your replays - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQk5GNDc3Q1EtdXRUbHZHSXF2aWZQWWpsTk1UU1luU3pRLXBFUzVxbmtGYnQzSlBnVmpXb3NmOWU0ZlhqQ2YxNVhfd2tfSWZ5QWRWWlFVQTZiUTU3aXdOODQxQi0tWU81dlhsNjQ5V0puS3JJRkI3SXRCM0hMT3hPekk3eG5LbzBITEsxNXdDOG5iVzlqUkFfNnIxSFV6cThwZXh2WEdhaFFoT0xVRzMzNQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GC Auto Replay – automatic TV director for your replays - Reviews overtake.gg",
+      "published_utc": "2026-11-26T19:27:59+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQk5GNDc3Q1EtdXRUbHZHSXF2aWZQWWpsTk1UU1luU3pRLXBFUzVxbmtGYnQzSlBnVmpXb3NmOWU0ZlhqQ2YxNVhfd2tfSWZ5QWRWWlFVQTZiUTU3aXdOODQxQi0tWU81dlhsNjQ5V0puS3JJRkI3SXRCM0hMT3hPekk3eG5LbzBITEsxNXdDOG5iVzlqUkFfNnIxSFV6cThwZXh2WEdhaFFoT0xVRzMzNQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T19:27:59+00:00",
+          "title": "GC Auto Replay – automatic TV director for your replays - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4d7690d976e57557fb208a3a",
+      "topic": "racing_games",
+      "title": "Bentley Speed Six \"Blue Train\" 1930 - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0ZJbHVOT3pQREpuSVFtMmdOdXdZTno4bmNPclYyRzdJMWVVUVFjQmZsd0xXSHpIcTFicnNlV2w3X0FUTDJycjhTa082YnJvLUc5LTV0T2h3NE5RejNMVTFUUFVXMnZpZ2xKcXZEaTBRRF9XSEVGMnV1UVV5VmRWQ2JQaEFPSE1l?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Bentley Speed Six \"Blue Train\" 1930 - Reviews overtake.gg",
+      "published_utc": "2026-11-27T10:09:51+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0ZJbHVOT3pQREpuSVFtMmdOdXdZTno4bmNPclYyRzdJMWVVUVFjQmZsd0xXSHpIcTFicnNlV2w3X0FUTDJycjhTa082YnJvLUc5LTV0T2h3NE5RejNMVTFUUFVXMnZpZ2xKcXZEaTBRRF9XSEVGMnV1UVV5VmRWQ2JQaEFPSE1l?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T10:09:51+00:00",
+          "title": "Bentley Speed Six \"Blue Train\" 1930 - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b60ceb726ae320885a0538dc",
+      "topic": "racing_games",
+      "title": "Okayama GP Race Day Layout 0.7 0.9 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9veTNOSHhkMWc0MDB1Q1RLQmFTRnJjb3lJR2xRT0h6OU5zY3ljbkJYNjlDcVlvTTBkNlZEUXpXS3c5dHI0c1kxcUprRk1PVG5mM2dkX0xETmJZSlJjYUQwTFNLMzdMaWQxZmRGd2JOTWtCTUhJOHdjZGJOUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Okayama GP Race Day Layout 0.7 0.9 overtake.gg",
+      "published_utc": "2026-11-27T11:51:25+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9veTNOSHhkMWc0MDB1Q1RLQmFTRnJjb3lJR2xRT0h6OU5zY3ljbkJYNjlDcVlvTTBkNlZEUXpXS3c5dHI0c1kxcUprRk1PVG5mM2dkX0xETmJZSlJjYUQwTFNLMzdMaWQxZmRGd2JOTWtCTUhJOHdjZGJOUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T11:51:25+00:00",
+          "title": "Okayama GP Race Day Layout 0.7 0.9 - overtake.gg"
         }
       ]
     }

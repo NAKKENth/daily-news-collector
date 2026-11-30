@@ -774,6 +774,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "ec3372ff5d38",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcGZYQkl1RjRwNWVmbDMydmJFX09nQmhIOWhhVTJ0Rm9mdG5uQ2JBQWpiME1zWFdELUgxYzUzaTlJallPYXJMQ0dyaXNkbjh5R3d3UldkQVVrd2J3TUpOcnU4UVU5b1gzY29pdTRvLU1yTEZYUkQ1ZGFzTk9NeDFVWHV2dFllRVlMeTVwaThWRVRvSzBMclhSaFplXzlvbUdtdE9tY1h1Z3FEaEZiN3hxY1Q2ZjVFc2VRU1p5YmxWSjJjRWhFZjlj?oc=5",
@@ -1935,6 +1936,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "68e904027603",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkpuNnAxdFNnLVN3ZEpFUEp3Vng2T3NfZ01CdXVZSU9CdTZrOV9iQlEwYURSNVJfN1V1MG5SMTJBdHF6bV93MzEtaFhMaEhZLUJueTk2ZUhTMnVrenpQekdsSF8ya3VwTkhLdlVKRVVuMndqQ3U3Ml95U2M0d3VHVXZpNGJIRnluVGhVeHR2SlJhRHN2?oc=5",
@@ -2022,6 +2024,86 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T05:13:17+00:00",
           "title": "Auracast Receiver - JBL"
+        }
+      ]
+    },
+    {
+      "id": "e928d99b1b49aa5cb1ddf9f2",
+      "topic": "wired",
+      "title": "MDR-ZX310 FOLDING HEADPHONES - Sony",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmx2a0l3bXN6M1B4RUFQcHBhYWVBNmEzZVdaanZ0OEkwMEhMYW5oeEQxM2FlWUljS0pVRkVKS1NiNWlUcC1ETGNYczRPeUY1UjZuQ1AwMFJNeGVTQXhqMDNGQWFDZXUxZnY4cFNxa2NxMjByVS1LcDFkQm5xM0tESDkzbXBHLXJLdWN0MlFMYWxTaTFPZmJidDh3?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "MDR-ZX310 FOLDING HEADPHONES Sony",
+      "published_utc": "2026-11-29T08:18:32+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "68e904027603",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmx2a0l3bXN6M1B4RUFQcHBhYWVBNmEzZVdaanZ0OEkwMEhMYW5oeEQxM2FlWUljS0pVRkVKS1NiNWlUcC1ETGNYczRPeUY1UjZuQ1AwMFJNeGVTQXhqMDNGQWFDZXUxZnY4cFNxa2NxMjByVS1LcDFkQm5xM0tESDkzbXBHLXJLdWN0MlFMYWxTaTFPZmJidDh3?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:18:32+00:00",
+          "title": "MDR-ZX310 FOLDING HEADPHONES - Sony"
+        }
+      ]
+    },
+    {
+      "id": "d28915141cd2cd80f9e6ad1d",
+      "topic": "wired",
+      "title": "After years in the hobby, this is how I approach building a wired portable headphone setup (Measurements, Headroom & DSP) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdEozVlozazFQclBLc0psSHhiMlcwNXhweEdYNTdYbUZIVnl4WV9WVG4xT2xFTjVheWptMWpIdl9JTlVENWZyV3ZYdHBpc2pwZ2pCczVqUVNyZ3RhaU53eEZkUnlyLVl4TzhKYUUzeXhrdkhQazh2NEpXdDZyLWZvRUZBRkVVd0lTNzF4c0s0enVqS19HSTg5U2lESUdTVUtlaEU2dllVV0ZJVlloVXpVWFlWMEt3VzVUeDUyUXRXLU1SQU5oeE1vNXdyZHdfSzZuN2hlUUtzODJxb3UzTDlHUi05cGJrZWMwcllpTklTUnV5WnlGNElHSDFKUWVpME1iZFJKQ1dLb1laNGREQWc?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "After years in the hobby, this is how I approach building a wired portable headphone setup (Measurements, Headroom & DSP) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-29T00:12:30+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdEozVlozazFQclBLc0psSHhiMlcwNXhweEdYNTdYbUZIVnl4WV9WVG4xT2xFTjVheWptMWpIdl9JTlVENWZyV3ZYdHBpc2pwZ2pCczVqUVNyZ3RhaU53eEZkUnlyLVl4TzhKYUUzeXhrdkhQazh2NEpXdDZyLWZvRUZBRkVVd0lTNzF4c0s0enVqS19HSTg5U2lESUdTVUtlaEU2dllVV0ZJVlloVXpVWFlWMEt3VzVUeDUyUXRXLU1SQU5oeE1vNXdyZHdfSzZuN2hlUUtzODJxb3UzTDlHUi05cGJrZWMwcllpTklTUnV5WnlGNElHSDFKUWVpME1iZFJKQ1dLb1laNGREQWc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:12:30+00:00",
+          "title": "After years in the hobby, this is how I approach building a wired portable headphone setup (Measurements, Headroom & DSP) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "cdba5ba4437f006f8aa27426",
+      "topic": "portable_dac",
+      "title": "Meze 105 Silva any good? or something different? need help - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3NFcDV5a09kMW8zdXl1Z0JQRkZxQTZwUDVPcXh2Z1VIMlBiUVV2Z0h0b3JBczMwRzZncm5lUkV5NGNSeF9HOGFEaEZ3Y1BiNkZ3VHFBSlRIaDRwZXQwcVBGRENJRnZieTFCbTIwMUhxVGRWYm5IWDVEMDh4Z3pFSkxDeGtBZHhjU2JpR1p3TTd0SlpEd0laNTMtLWpNNjhsdmRrcTljOFhQeWwxREs2LV9LOGI3ZTFKcm1DLVEtYw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Meze 105 Silva any good? or something different? need help Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-29T00:23:24+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "ec3372ff5d38",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3NFcDV5a09kMW8zdXl1Z0JQRkZxQTZwUDVPcXh2Z1VIMlBiUVV2Z0h0b3JBczMwRzZncm5lUkV5NGNSeF9HOGFEaEZ3Y1BiNkZ3VHFBSlRIaDRwZXQwcVBGRENJRnZieTFCbTIwMUhxVGRWYm5IWDVEMDh4Z3pFSkxDeGtBZHhjU2JpR1p3TTd0SlpEd0laNTMtLWpNNjhsdmRrcTljOFhQeWwxREs2LV9LOGI3ZTFKcm1DLVEtYw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:23:24+00:00",
+          "title": "Meze 105 Silva any good? or something different? need help - Audio Science Review (ASR) Forum"
         }
       ]
     }

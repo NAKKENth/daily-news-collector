@@ -5679,32 +5679,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "dbd91a229fa20c1db1c30950",
-      "topic": "F1",
-      "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XODlpdEJrZDNHVUVPMVVlaUlXcWFXdlJCVGUtV2kwczkyY3p2bjRmZWRaeDgyVHhyQ2Jxek1sWnM3TmJPUGRicW5JdGVMREo4N0phNFkzYw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lance Stroll News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-11-23T19:47:13+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XODlpdEJrZDNHVUVPMVVlaUlXcWFXdlJCVGUtV2kwczkyY3p2bjRmZWRaeDgyVHhyQ2Jxek1sWnM3TmJPUGRicW5JdGVMREo4N0phNFkzYw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-23T19:47:13+00:00",
-          "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "2731ba22084886c769430ac0",
       "topic": "F1",
       "title": "Pierre Gasly News, Results, Career, Biography & Standings - PlanetF1",
@@ -8009,32 +7983,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-23T17:21:30+00:00",
           "title": "What do the different colored flags mean? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "df44098665d861d0a50aa024",
-      "topic": "IndyCar",
-      "title": "What is ground effect? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vM0lYUEJOdEtNRkFuZWI5SThGdFhoMzRNeVpTN0hZeVVzX0ZybDJheGh4R3ZiWkRUaWpLN3NPM3kybUF6ZnV6RVBhOFg4YmdTcXM3VlZFeElTQlVaUmE1ejlWQ1ktZlRSek9XMzNWYUtJZENKUVpwMlhLSQ?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "What is ground effect? RACER - Racing News",
-      "published_utc": "2026-11-23T21:51:41+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vM0lYUEJOdEtNRkFuZWI5SThGdFhoMzRNeVpTN0hZeVVzX0ZybDJheGh4R3ZiWkRUaWpLN3NPM3kybUF6ZnV6RVBhOFg4YmdTcXM3VlZFeElTQlVaUmE1ejlWQ1ktZlRSek9XMzNWYUtJZENKUVpwMlhLSQ?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-23T21:51:41+00:00",
-          "title": "What is ground effect? - RACER - Racing News"
         }
       ]
     },

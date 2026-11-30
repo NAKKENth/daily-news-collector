@@ -1,5 +1,7 @@
-# WRC / 2026-11-29 / 候補 101–113
+# WRC / 2026-11-29 / 候補 101–115
 
+- [Sterestein Cecilia - eWRC-results.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE4yVTR4bXlWSnc1MFZuVzFhalZrdjBwSnY5Q1ZOSEU2aGJ6LUdvd2dKXzZTOXc1b1Z1dWhLNUhLdWlDRWFveGtHdDB3NVU4aENMVUVlb0F0VzFUY1ExVHdldkttWVRTMDg2X21BTA?oc=5) — eWRC results｜要確認｜2026-11-29T14:00:31+00:00 UTC｜discovery_index
+- [Sääv Pelle - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE53b3Axc3EwU3VER1JUcE1wRTROa2xlUC01QUlDY0tkVWwxdkp2ckhqUndwRk5tcTgtaXBaN0tZMUk0TTU4a0k4VEZxUHVLMWd0V0NGWUtMWC04bExVWkFDRm1n?oc=5) — eWRC results｜要確認｜2026-11-28T23:58:11+00:00 UTC｜discovery_index
 - [Theux 3 (9.35km) - 11 Spa Rally 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBsNWhhRGE5cjhILTN3R0NqQld6bDB5dEZlNWFIUjlsdm9UbWN1Z0NEb1dyUjJBNTlVbVozdHM4ekF3LUZHa2hmV2V1VmpvSDIxMWp4c3VhNzJ5UlYtQWZiUi1rZkMwV2ZfZkg5T2tnNWRSaFRz?oc=5) — eWRC results｜要確認｜2026-11-28T17:10:49+00:00 UTC｜discovery_index
 - [Tkaczyk Robert - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzaDBGd0t2SjY0cU9BNC02cGtseHdKdWNXWDRLdWg5NGtkbl9FWTNidERfSnI2Y1NJaHYzcnNjM2pVSkxOSVRab01YeWlQc1hnU0dNd3lsQXp0Qks4M25waUtZRQ?oc=5) — eWRC results｜要確認｜2026-11-29T06:49:16+00:00 UTC｜discovery_index
 - [Trois-Ponts Show (14.69km) - 1 Spa Rally - Opel GSE Rally Cup 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnVJOE1QMWtFakZOY1NCZGk3a0tiWTlUdnlEVGpjTU42bDZxMHNrS3dxMHhIS1BSaXRtY2pfdi1GVzBZNUtaOFNqeWZTLVpfakhaM0Fsa0k3ZUVwc3gtYWY1ZkVCY1lHNElzM0FqZHRUQUROT1RjQ1Awck5UZnlaLVNIWWtQWVQtOWJUSTNn?oc=5) — eWRC results｜要確認｜2026-11-28T21:29:47+00:00 UTC｜discovery_index

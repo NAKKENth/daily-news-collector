@@ -1,4 +1,4 @@
-# IndyCar / 2026-11-24 / 候補 1–20
+# IndyCar / 2026-11-24 / 候補 1–19
 
 - [Il GP Las Vegas accende il dibattito, Wolff: “Un mix fra Nascar e Indycar. Bisogna avere una mentalità aperta”](https://autoracer.it/il-gp-di-las-vegas-accende-il-dibattito-wolff-un-mix-fra-nascar-e-indycar-bisogna-avere-una-mentalita-aperta) — AutoRacer｜要確認｜2026-11-24T09:22:24+00:00 UTC｜article_metadata｜同一話題候補 1c584880d29a
 - [Toto Wolff: Las Vegas was “Indy 500, NASCAR and Formula 1 mixed”](https://www.motorsport.com/f1/news/toto-wolff-las-vegas-was-indy-500-and-nascar-and-formula-1-mixed/10877232) — Motorsport EN F1｜要確認｜2026-11-23T18:10:17+00:00 UTC｜feed_published
@@ -16,7 +16,6 @@
 - [Tsunami rt - RACER - Racing News](https://news.google.com/rss/articles/CBMiS0FVX3lxTE80eXJpZDRyT0FXeUJxdkRZWk93ZElfWFdySUN3MHI2Z1JLQkRUSGQxNk85dnlJckpKeFJvR3hpREM0UGd0OVl1YjVmcw?oc=5) — RACER｜要確認｜2026-11-23T18:24:42+00:00 UTC｜discovery_index
 - [Vegas podium not a sign of improved comfort with ’26 McLaren - Piastri - RACER - Racing News](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0R3N1pUY1I4aWZnVE44RGZrLUZPbjFvVGJNcUh6YmNYLS1JNE5nUEJ1OTNRZ1NERmZaUlktdXhTc2UtaGg0Qk0yQTZyREh2bVY1NnR2SWQ2SGFhRFJfMlZHZzFxQzgyT1RVTzNodHBEQjlmUXhYWjVWSGNlLWw1RGZRV1RQVXg3dUVjblFINkROQ19XSVdBZ0xCN25YT2c?oc=5) — RACER｜要確認｜2026-11-23T19:56:00+00:00 UTC｜discovery_index
 - [What do the different colored flags mean? - RACER - Racing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUG45YW5wdVhKQmdPaUswOVF4UzN6V3dwcnR5UzFWOHd1TnFUeHJNLTFzQVh4Ym50dVJUMExfLWtCcGFOTzdid205UV9lU1RRWGpiSDlvVjExRXJEaHVkNE5MRW53ZWRIcEROT2Zmakx6YW1SVTJVSWRjaGtQdE42YXpPVURIZVU?oc=5) — RACER｜要確認｜2026-11-23T17:21:30+00:00 UTC｜discovery_index
-- [What is ground effect? - RACER - Racing News](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vM0lYUEJOdEtNRkFuZWI5SThGdFhoMzRNeVpTN0hZeVVzX0ZybDJheGh4R3ZiWkRUaWpLN3NPM3kybUF6ZnV6RVBhOFg4YmdTcXM3VlZFeElTQlVaUmE1ejlWQ1ktZlRSek9XMzNWYUtJZENKUVpwMlhLSQ?oc=5) — RACER｜要確認｜2026-11-23T21:51:41+00:00 UTC｜discovery_index
 - [Why I Race: Scott Dixon - RACER - Racing News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tc1RKQnQxdWV4eV9jOU5DaVRQUFYwOTZURE12eFNOVWRvbjktQl96a013QWs5T1pvVW1RRGh0RDVKZFNwOXJ4NGhmckk5WFk2ME1xaVRyVng5b0xLTTJubw?oc=5) — RACER｜要確認｜2026-11-24T10:00:00+00:00 UTC｜discovery_index
 - [Wir - RACER - Racing News](https://news.google.com/rss/articles/CBMiPkFVX3lxTE8xRHBIaHlYbXBVcGxtb3RtblBpNWZ5eVFtLW4xcG9NSkhXYUxLcGxESWRKQXAzR3BYcDZRejRB?oc=5) — RACER｜要確認｜2026-11-24T11:13:55+00:00 UTC｜discovery_index
 - [Wir - RACER - Racing News](https://news.google.com/rss/articles/CBMiP0FVX3lxTE9YZFc2T2F1d0FvRE5nSlpTa2l2Z1RtVUViZFkyaFhIbVpwdXRoYVpHbG95Um01WlUzSWg2TVBBYw?oc=5) — RACER｜要確認｜2026-11-24T11:13:55+00:00 UTC｜discovery_index
