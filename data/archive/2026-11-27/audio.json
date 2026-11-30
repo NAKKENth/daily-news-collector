@@ -2664,32 +2664,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "bdb7276d5fe62d191e575b97",
-      "topic": "wired",
-      "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lWRUVCSW14ak55MXE1bnhicl9uOFpRNlNPNTFlUURBamltUDVfeGlCaGJvWnE1TmNKdDhleFE2YmtZYmhQQUp1UFg2dlBQWDNpQUUxVHZ2QkNyNGxjRzRZOXctYnV4Tm9JTFgzYWdJeVNsbUQ4WXpxd2pCa2M?oc=5",
-      "source": "SHENZHENAUDIO",
-      "publisher": "shenzhenaudio",
-      "description": "MOONDROP UP 2.0 Headphone Upgrade Cable shenzhenaudio",
-      "published_utc": "2026-11-27T10:38:48+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lWRUVCSW14ak55MXE1bnhicl9uOFpRNlNPNTFlUURBamltUDVfeGlCaGJvWnE1TmNKdDhleFE2YmtZYmhQQUp1UFg2dlBQWDNpQUUxVHZ2QkNyNGxjRzRZOXctYnV4Tm9JTFgzYWdJeVNsbUQ4WXpxd2pCa2M?oc=5",
-          "source": "SHENZHENAUDIO",
-          "publisher": "shenzhenaudio",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T10:38:48+00:00",
-          "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio"
-        }
-      ]
-    },
-    {
       "id": "a54ccf98a4a3cd8e32f5a9f3",
       "topic": "tws",
       "title": "First look: Google Play Store’s new ‘Today’ feed could pull content from your favorite apps - Android Authority",
@@ -3894,11 +3868,11 @@
     {
       "id": "9981a06ab27c4497fddb8c21",
       "topic": "tws",
-      "title": "Akshay Gangwar - Android Authority",
+      "title": "Contributor - Android Authority",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xS1JyYzIzOF9famxic1l0SmVGU004amZZa3Nuc2RPMm1JY2NRdzlsZ3pOOTg1TENOdUdkb3VfVmRvMU9zMG9DU001XzFsbFJxMnBrR01mNnlETmNuOUtmYzFIQ3k?oc=5",
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
-      "description": "Akshay Gangwar Android Authority",
+      "description": "Contributor Android Authority",
       "published_utc": "2026-11-27T08:00:00+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
@@ -3913,7 +3887,7 @@
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T08:00:00+00:00",
-          "title": "Akshay Gangwar - Android Authority"
+          "title": "Contributor - Android Authority"
         }
       ]
     },
@@ -3940,6 +3914,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T10:10:50+00:00",
           "title": "[WTB] STAX SR-009D / 009 non-D-S - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "920390cf6789ba45b46b86bc",
+      "topic": "tws",
+      "title": "How to charge your Samsung Galaxy Buds - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRjZjWWxFQmY1TFc0ZnU3am42eXJXcXJrSTIwZFF3Qk5NdG10TmJLcERGVG1iUld5bGVXWEFHSTJuRnBXT3NjaUhVakZrdGFENWM1RVYwbllrMEJFNlZfOWl5eUlfSWh3c2xRVlF0ajBWcDZJX0ZzbTZnUWg3Zzd5TnpNXzJtUQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "How to charge your Samsung Galaxy Buds samsung.com",
+      "published_utc": "2026-11-27T08:00:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRjZjWWxFQmY1TFc0ZnU3am42eXJXcXJrSTIwZFF3Qk5NdG10TmJLcERGVG1iUld5bGVXWEFHSTJuRnBXT3NjaUhVakZrdGFENWM1RVYwbllrMEJFNlZfOWl5eUlfSWh3c2xRVlF0ajBWcDZJX0ZzbTZnUWg3Zzd5TnpNXzJtUQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:00:00+00:00",
+          "title": "How to charge your Samsung Galaxy Buds - samsung.com"
         }
       ]
     }

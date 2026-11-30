@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "8c273ccddc02602ecfa078d5",
+      "topic": "racing_games",
+      "title": "Game Over Assetto Corsa 2.0.7 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Game Over Assetto Corsa 2.0.7 overtake.gg",
+      "published_utc": "2026-11-29T21:31:48+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T21:31:48+00:00",
+          "title": "Game Over Assetto Corsa 2.0.7 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "fad3cb21598956b9edf787a3",
       "topic": "racing_games",
       "title": "Police Simulator: Patrol Officers - Steam",
@@ -351,6 +377,32 @@
       ]
     },
     {
+      "id": "b83683546e9d67d4a86bc5a4",
+      "topic": "racing_games",
+      "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUk4UnQ2bXRMdjE5TWNBRy1IRDMyMUNYRjgwV2FuSkxGVTA0VFZ3RG5fdlZTSjlyamFPYnFpMktpRzZKNWNkLXJjcnJKZmZJSG9INXp1M3VMYWpDS2NBOWFWbEJzZXdKQ05GYWljVDJ4TmRrRjBVRzg0QjlTS3doczRWTng?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Tom Clancy's Ghost Recon® Breakpoint Steam",
+      "published_utc": "2026-11-29T20:45:21+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUk4UnQ2bXRMdjE5TWNBRy1IRDMyMUNYRjgwV2FuSkxGVTA0VFZ3RG5fdlZTSjlyamFPYnFpMktpRzZKNWNkLXJjcnJKZmZJSG9INXp1M3VMYWpDS2NBOWFWbEJzZXdKQ05GYWljVDJ4TmRrRjBVRzg0QjlTS3doczRWTng?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:45:21+00:00",
+          "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam"
+        }
+      ]
+    },
+    {
       "id": "72fbf00df6718e0521136db8",
       "topic": "racing_games",
       "title": "Sonic Racing: CrossWorlds - Steam",
@@ -555,6 +607,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T16:40:58+00:00",
           "title": "The Elder Scrolls® Online - Steam"
+        }
+      ]
+    },
+    {
+      "id": "283858ca2a079542643956e0",
+      "topic": "racing_games",
+      "title": "Bar After Bar - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRmFwX1pETHY2ZjJrblBsU0lKVXVzenZGRVEyZTlSVl81R191Y01yZVhILU9SLTFENWFBbmRNd2tvUi1odWhoQXlHSXhOTTZ6UGxNcU0xWDd3cS04M2J1bGhId2s5UHhq?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Bar After Bar Steam",
+      "published_utc": "2026-11-29T20:27:50+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CRmFwX1pETHY2ZjJrblBsU0lKVXVzenZGRVEyZTlSVl81R191Y01yZVhILU9SLTFENWFBbmRNd2tvUi1odWhoQXlHSXhOTTZ6UGxNcU0xWDd3cS04M2J1bGhId2s5UHhq?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:27:50+00:00",
+          "title": "Bar After Bar - Steam"
         }
       ]
     },
@@ -930,7 +1008,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-11-29T15:32:13+00:00",
+      "published_utc": "2026-11-29T22:09:42+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -943,7 +1021,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T15:32:13+00:00",
+          "published_utc": "2026-11-29T22:09:42+00:00",
           "title": "Assetto Corsa EVO - Steam"
         }
       ]
@@ -2020,7 +2098,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Save 20% on Grounded 2 on Steam Steam",
-      "published_utc": "2026-11-29T17:47:00+00:00",
+      "published_utc": "2026-11-29T20:52:10+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2033,7 +2111,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T17:47:00+00:00",
+          "published_utc": "2026-11-29T20:52:10+00:00",
           "title": "Save 20% on Grounded 2 on Steam - Steam"
         }
       ]
@@ -2594,7 +2672,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Train Sim World® 7 Steam",
-      "published_utc": "2026-11-29T18:42:10+00:00",
+      "published_utc": "2026-11-29T19:57:37+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2607,8 +2685,34 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T18:42:10+00:00",
+          "published_utc": "2026-11-29T19:57:37+00:00",
           "title": "Train Sim World® 7 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c136c081b5ee66ba992a9183",
+      "topic": "racing_games",
+      "title": "Forza Horizon 6 1990 Nissan #12 Skyline GT-R (BNR32 Gr.A) JTC - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaklwcnVUZno4VnhiYXFqZVJ2YVBUVVVRMTNQQWx1ZWtKeEU5ZlNyVjBZYXlHV2NjRlNEQjBrYWhZMzZHay1kQlZ2dE9Kd1ViOF8yMmJPbTR1Y3kxSkZOZWlnUjBHWkdVclFNX3FvM0tibmZHbUtWZ0tvU0FQNGFVeDhiTzROMWVPU0JuNFZkVGxSTDlRZS11YThhZVd2dnpHd1E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 6 1990 Nissan #12 Skyline GT-R (BNR32 Gr.A) JTC Steam",
+      "published_utc": "2026-11-29T20:31:58+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaklwcnVUZno4VnhiYXFqZVJ2YVBUVVVRMTNQQWx1ZWtKeEU5ZlNyVjBZYXlHV2NjRlNEQjBrYWhZMzZHay1kQlZ2dE9Kd1ViOF8yMmJPbTR1Y3kxSkZOZWlnUjBHWkdVclFNX3FvM0tibmZHbUtWZ0tvU0FQNGFVeDhiTzROMWVPU0JuNFZkVGxSTDlRZS11YThhZVd2dnpHd1E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:31:58+00:00",
+          "title": "Forza Horizon 6 1990 Nissan #12 Skyline GT-R (BNR32 Gr.A) JTC - Steam"
         }
       ]
     },
@@ -4572,6 +4676,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T07:06:52+00:00",
           "title": "Ollie Bearman Ferarri Helmet - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c4706a68a5e0346a0058b0df",
+      "topic": "racing_games",
+      "title": "Spot The Difference: McLaren Sues Gordon Murray Automotive Over New S1 Supercar Design - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTRyQW9nS29QeDZudEJKdDRxV2lySmRQa21SbmI4dTlEMUxrRVpRZEdRRHFYN0lUMGNBRVJLVTY1T2pHeHdOeTZ1cDJBZXNjaExHV2Y5TmNtd0l6NEt5RWJfNnNDRFlqNm5CZTlIS2kxc1JaRl9JeGthRHhYVFJUbnpoYjVEVU5ndk92NHdMSGdsVTNYZkp2bWNRR3BDWlIzVDB5UnRFOVd0Zk9uSDQ2MWRaYzMxbC1hYUtEbA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Spot The Difference: McLaren Sues Gordon Murray Automotive Over New S1 Supercar Design overtake.gg",
+      "published_utc": "2026-11-30T13:00:42+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTRyQW9nS29QeDZudEJKdDRxV2lySmRQa21SbmI4dTlEMUxrRVpRZEdRRHFYN0lUMGNBRVJLVTY1T2pHeHdOeTZ1cDJBZXNjaExHV2Y5TmNtd0l6NEt5RWJfNnNDRFlqNm5CZTlIS2kxc1JaRl9JeGthRHhYVFJUbnpoYjVEVU5ndk92NHdMSGdsVTNYZkp2bWNRR3BDWlIzVDB5UnRFOVd0Zk9uSDQ2MWRaYzMxbC1hYUtEbA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T13:00:42+00:00",
+          "title": "Spot The Difference: McLaren Sues Gordon Murray Automotive Over New S1 Supercar Design - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5beffdf39681d9a9cb5f6109",
+      "topic": "racing_games",
+      "title": "DiRT Legends 0.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xLWt6d0NyWlFyckxTa1EwMTNTR1ZBR0R4TVdiNWFYQnFIVTRpVEFmZGpyaWplQXVxUHRTdmV1WnpFNXNVRDFGajFQemlGRWx4TUc2OTFiSF8zMkJZWFQxdjl5dnhxRnA4eDR6YQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "DiRT Legends 0.2 overtake.gg",
+      "published_utc": "2026-11-29T18:17:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xLWt6d0NyWlFyckxTa1EwMTNTR1ZBR0R4TVdiNWFYQnFIVTRpVEFmZGpyaWplQXVxUHRTdmV1WnpFNXNVRDFGajFQemlGRWx4TUc2OTFiSF8zMkJZWFQxdjl5dnhxRnA4eDR6YQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T18:17:31+00:00",
+          "title": "DiRT Legends 0.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "52e41d883f7be306d932e373",
+      "topic": "racing_games",
+      "title": "AC Physics Swap by Rs_Snab 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10R3BNLS1adUdkV0Y4LTY0VDlOUktNRUh5emJxWnpHR0t1Z1l5NjA2X1ZBOXVyN0t3OVhTNVhXdWZBamU3ZUI1bGdNR083UzBzcjl5VHJXcGw3TThHUnlWZ2FYcnAtMnBZYlc4Uks1Qk5mNlp2Tmc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AC Physics Swap by Rs_Snab 1.0 overtake.gg",
+      "published_utc": "2026-11-29T20:20:36+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10R3BNLS1adUdkV0Y4LTY0VDlOUktNRUh5emJxWnpHR0t1Z1l5NjA2X1ZBOXVyN0t3OVhTNVhXdWZBamU3ZUI1bGdNR083UzBzcjl5VHJXcGw3TThHUnlWZ2FYcnAtMnBZYlc4Uks1Qk5mNlp2Tmc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:20:36+00:00",
+          "title": "AC Physics Swap by Rs_Snab 1.0 - overtake.gg"
         }
       ]
     }

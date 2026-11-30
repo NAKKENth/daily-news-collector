@@ -8,11 +8,11 @@
     {
       "id": "08347a2411935b9c81b16a10",
       "topic": "tws",
-      "title": "Chethan Rao - Android Authority",
+      "title": "Writer - Android Authority",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
-      "description": "Chethan Rao Android Authority",
+      "description": "Writer Android Authority",
       "published_utc": "2026-11-28T07:59:59+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -27,7 +27,7 @@
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T07:59:59+00:00",
-          "title": "Chethan Rao - Android Authority"
+          "title": "Writer - Android Authority"
         }
       ]
     },
@@ -654,6 +654,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:08:02+00:00",
           "title": "SAINT XIII - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "bdb7276d5fe62d191e575b97",
+      "topic": "wired",
+      "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lWRUVCSW14ak55MXE1bnhicl9uOFpRNlNPNTFlUURBamltUDVfeGlCaGJvWnE1TmNKdDhleFE2YmtZYmhQQUp1UFg2dlBQWDNpQUUxVHZ2QkNyNGxjRzRZOXctYnV4Tm9JTFgzYWdJeVNsbUQ4WXpxd2pCa2M?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "MOONDROP UP 2.0 Headphone Upgrade Cable shenzhenaudio",
+      "published_utc": "2026-11-27T15:48:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lWRUVCSW14ak55MXE1bnhicl9uOFpRNlNPNTFlUURBamltUDVfeGlCaGJvWnE1TmNKdDhleFE2YmtZYmhQQUp1UFg2dlBQWDNpQUUxVHZ2QkNyNGxjRzRZOXctYnV4Tm9JTFgzYWdJeVNsbUQ4WXpxd2pCa2M?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:48:35+00:00",
+          "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio"
         }
       ]
     },

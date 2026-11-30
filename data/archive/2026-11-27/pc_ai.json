@@ -11664,6 +11664,58 @@
           "title": "Developer Relations Manager - Higher Education and Research - France - NVIDIA"
         }
       ]
+    },
+    {
+      "id": "5029fb8e59290f1d31cbc968",
+      "topic": "ai",
+      "title": "A December to remember - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEYxTkU5TnZnVFo4aVg5R0hXNXROblFUYkhPZkJSVlN2cEp6U3NqT3FjeEZqWmhSR0hHOWpMVVZsZi1JUDZLTG5ULW5UNHVNSWUtVm1jUkVPQ0h5Uk9OdWtHRE9LeFlXSWtVLTFZSmtGdVpYZGo0VnVweDZ5M0xVNFE3bFpFakVEVlJMRmRQUGx1Z2dwUDNHNk1mNA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "A December to remember Reuters",
+      "published_utc": "2026-11-27T08:40:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEYxTkU5TnZnVFo4aVg5R0hXNXROblFUYkhPZkJSVlN2cEp6U3NqT3FjeEZqWmhSR0hHOWpMVVZsZi1JUDZLTG5ULW5UNHVNSWUtVm1jUkVPQ0h5Uk9OdWtHRE9LeFlXSWtVLTFZSmtGdVpYZGo0VnVweDZ5M0xVNFE3bFpFakVEVlJMRmRQUGx1Z2dwUDNHNk1mNA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T08:40:00+00:00",
+          "title": "A December to remember - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "c173967a1625fc2c530d8d03",
+      "topic": "smartphones",
+      "title": "Galaxy Z Fold 8 Ultra drops $450 to a record low - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGxULVB3NTFULWM1X2lHVnVVVHpMRlJSZ2stVjN0TXhzMEtFak5zMUFnSUY2YWNuQXBxdUFONS1lTUVXNUg3bUpQb3pmaTI4NkpQWUkxeFg0N1pKWGZEY2x0cXJQX1ZrcTlORFUtaHBkSlFEc01kT2dfcnc4VmN1YjJhRU9hdW9N?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Galaxy Z Fold 8 Ultra drops $450 to a record low Android Authority",
+      "published_utc": "2026-11-27T13:13:00+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGxULVB3NTFULWM1X2lHVnVVVHpMRlJSZ2stVjN0TXhzMEtFak5zMUFnSUY2YWNuQXBxdUFONS1lTUVXNUg3bUpQb3pmaTI4NkpQWUkxeFg0N1pKWGZEY2x0cXJQX1ZrcTlORFUtaHBkSlFEc01kT2dfcnc4VmN1YjJhRU9hdW9N?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T13:13:00+00:00",
+          "title": "Galaxy Z Fold 8 Ultra drops $450 to a record low - Android Authority"
+        }
+      ]
     }
   ],
   "date_unknown": [],

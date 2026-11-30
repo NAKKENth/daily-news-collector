@@ -10705,7 +10705,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ab 35.990 Euro netto: Elektro-Transporter Ford Transit City für den Betrieb Auto Motor und Sport",
-      "published_utc": "2026-11-27T13:50:41+00:00",
+      "published_utc": "2026-11-27T11:52:09+00:00",
       "date_jst": "2026-11-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10718,7 +10718,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T13:50:41+00:00",
+          "published_utc": "2026-11-27T11:52:09+00:00",
           "title": "Ab 35.990 Euro netto: Elektro-Transporter Ford Transit City für den Betrieb - Auto Motor und Sport"
         }
       ]
@@ -14132,6 +14132,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T08:17:00+00:00",
           "title": "涙のバニャイア、ドゥカティとの8年間に別れ「僕たちは偉大なことを成し遂げた。でも月曜日からは敵同士だ！」 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "cc196fac95e2732cc9a46c5d",
+      "topic": "F1",
+      "title": "Accessories, Gifts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3lJbThqcG1rMXduZXpVYVkwdFVIWWQ2TW5XMnJ3T0k0T3M1Tm9jN2NScXdaQTJ2WGp1NU9Kc3R6WXJFRlZmMEg3aDBhY3E2TVdjZGNELUNBRW1XYkg4Y0pQWXRKVFB2TmxhZ0pJWHhjLWdRYm81eU5DcnJKYnlGY2p6enRTZjNUM2M5SHFFcW81ZTVuSHowdXg1ZUpzSkVMUng5OXJCbVpfZnBvanRPOXZQRWdZanhZMmVYUW5YVG1EdzZZd1ZvMWxhSXZDYnZZTXFWaWJlX05yaUlHNTk4dk5DZTFqRkNvTEE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Accessories, Gifts F1 Store",
+      "published_utc": "2026-11-26T23:57:36+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3lJbThqcG1rMXduZXpVYVkwdFVIWWQ2TW5XMnJ3T0k0T3M1Tm9jN2NScXdaQTJ2WGp1NU9Kc3R6WXJFRlZmMEg3aDBhY3E2TVdjZGNELUNBRW1XYkg4Y0pQWXRKVFB2TmxhZ0pJWHhjLWdRYm81eU5DcnJKYnlGY2p6enRTZjNUM2M5SHFFcW81ZTVuSHowdXg1ZUpzSkVMUng5OXJCbVpfZnBvanRPOXZQRWdZanhZMmVYUW5YVG1EdzZZd1ZvMWxhSXZDYnZZTXFWaWJlX05yaUlHNTk4dk5DZTFqRkNvTEE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-26T23:57:36+00:00",
+          "title": "Accessories, Gifts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "6eb9e7f0950cf0426f01326b",
+      "topic": "WRC",
+      "title": "Dorange Mylène - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12X09DS0dSbEZYNTZpanJzcUpFSTlXaEx4dlM2ZjZ4NEtSMjNqN2VBRUFtVlZKU3l0bTJTSDNCalNHQXhkTEI5TkNEOGpYamtxOEh5RGRYWS1NOHViY0JPeXZRZUg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dorange Mylène eWRC-results.com",
+      "published_utc": "2026-11-27T06:30:31+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12X09DS0dSbEZYNTZpanJzcUpFSTlXaEx4dlM2ZjZ4NEtSMjNqN2VBRUFtVlZKU3l0bTJTSDNCalNHQXhkTEI5TkNEOGpYamtxOEh5RGRYWS1NOHViY0JPeXZRZUg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T06:30:31+00:00",
+          "title": "Dorange Mylène - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d6d37e1ca63b63313cd0ce45",
+      "topic": "Dakar",
+      "title": "48 Dakar - SSV 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sNWdzR0t4SU1zMU0wLTZaWjhCT2hxNGNVbkZReUs4VmhUMHpnR3lBaXQ5Tk1JQ0cxZDRWVjBHLVRUcXY0QWxNZ2h2TUQ3eFBMaHk4Y19NZzVNS0k4bm94NkNBQ3lVTG1SbGlROU50aGNCR3c?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "48 Dakar - SSV 2026 eWRC-results.com",
+      "published_utc": "2026-11-27T11:43:23+00:00",
+      "date_jst": "2026-11-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sNWdzR0t4SU1zMU0wLTZaWjhCT2hxNGNVbkZReUs4VmhUMHpnR3lBaXQ5Tk1JQ0cxZDRWVjBHLVRUcXY0QWxNZ2h2TUQ3eFBMaHk4Y19NZzVNS0k4bm94NkNBQ3lVTG1SbGlROU50aGNCR3c?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T11:43:23+00:00",
+          "title": "48 Dakar - SSV 2026 - eWRC-results.com"
         }
       ]
     }

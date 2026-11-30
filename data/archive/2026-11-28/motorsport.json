@@ -13585,6 +13585,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "4e68ed9dd3dd",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMmgtaV84b2w2bDVrZFp3QXZBcHhHNTNxanhpbkJ1TU51czFZY3pwdnByQ1VUSTNQc2pqclBPbXlXQ1V5MTVSMEk3R25IZWhBc2JNay1mNXNPUTFXY3NkUzN0NHhoNmdBMmdRUjRTYVdocGtoeWdHWEhtQ0tXUFFDNk5iU09SWVRqd1hneVJNTTZvVjlMRFlDQlp4b1JTRV81d0t2N1k4MU9tNTFBM0J0MzdqWjl6Ums5dFVsWWxYUkh4dnRoSlF0Z25RWnFselZDVThFRl9Ja2gwTkxtRTR5OEFqMA?oc=5",
@@ -13750,6 +13751,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:58:29+00:00",
           "title": "Lando Norris, McLaren, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "12c95ac49424e8e3e1a0784a",
+      "topic": "F1",
+      "title": "Qatar GP: Pierre Gasly's high-speed spin brings out the red flag during FP2 - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2FUSW1XUjhYRnhpcENGNHNCeElmeHozeXBfd0V2UWdYbnVUdkFmejF0LUhHVEFjRUp4SzRqal9MUHRKREZsWmUxZVF6N2NiUGM4d2RKUjVaRDdZaEF5MUU5bDBhdTFLQUNJbnJJWmx1R0tPby16a3NnamJLOWhZbEVfNk9XODNPQXUyamFRT2VLSjRUejRiRkNtUUNXSER0ZVJ6VVZ6enRRd1NzV2tGV2pUeElYcmxB?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Qatar GP: Pierre Gasly's high-speed spin brings out the red flag during FP2 Sky Sports",
+      "published_utc": "2026-11-27T17:50:11+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2FUSW1XUjhYRnhpcENGNHNCeElmeHozeXBfd0V2UWdYbnVUdkFmejF0LUhHVEFjRUp4SzRqal9MUHRKREZsWmUxZVF6N2NiUGM4d2RKUjVaRDdZaEF5MUU5bDBhdTFLQUNJbnJJWmx1R0tPby16a3NnamJLOWhZbEVfNk9XODNPQXUyamFRT2VLSjRUejRiRkNtUUNXSER0ZVJ6VVZ6enRRd1NzV2tGV2pUeElYcmxB?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:50:11+00:00",
+          "title": "Qatar GP: Pierre Gasly's high-speed spin brings out the red flag during FP2 - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "24f0c025c2ed40fa419b76a8",
+      "topic": "F1",
+      "title": "Max Verstappen, Red Bull, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOczU0bW5QTzNlelNJbjZGQjVPQnRGU09wX09nWndkZlBBdlAtSEFrd0dPWGx3VGxWTFBENEZObTZHS1NrQWc2WnhWSmhJSkJZOGREM1BmVnhPZ1VLQm82aTRudHFxM3dUaFNxMUttdmU2Y2dMdlh1QUVsM1lnSlp3LXNVS3F2X0xxdmtBOTh4ZkR6dWZuOEpCRDlQTWxod3hZUnpCX3dmdUlEZHpUM0tzc3FOUWE5S0dfYUNaTTExZnoxVFZ2aWxqeWIwakhxN0Y4WTF5ZzVUOVFFMkdwSnJ3WDVrZw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Max Verstappen, Red Bull, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:22+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "4e68ed9dd3dd",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOczU0bW5QTzNlelNJbjZGQjVPQnRGU09wX09nWndkZlBBdlAtSEFrd0dPWGx3VGxWTFBENEZObTZHS1NrQWc2WnhWSmhJSkJZOGREM1BmVnhPZ1VLQm82aTRudHFxM3dUaFNxMUttdmU2Y2dMdlh1QUVsM1lnSlp3LXNVS3F2X0xxdmtBOTh4ZkR6dWZuOEpCRDlQTWxod3hZUnpCX3dmdUlEZHpUM0tzc3FOUWE5S0dfYUNaTTExZnoxVFZ2aWxqeWIwakhxN0Y4WTF5ZzVUOVFFMkdwSnJ3WDVrZw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:22+00:00",
+          "title": "Max Verstappen, Red Bull, Losail International Circuit, 2026 - RaceFans"
         }
       ]
     }

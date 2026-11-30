@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "8c273ccddc02602ecfa078d5",
-      "topic": "racing_games",
-      "title": "Game Over Assetto Corsa 2.0.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Game Over Assetto Corsa 2.0.5 overtake.gg",
-      "published_utc": "2026-11-27T22:23:55+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T22:23:55+00:00",
-          "title": "Game Over Assetto Corsa 2.0.5 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "e69a86f8034b956cc99d82d8",
       "topic": "racing_games",
       "title": "Sledders - Steam",
@@ -346,32 +320,6 @@
       ],
       "enrichment": "failed",
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
-      "id": "c9fb2cb7c5588b609df8bf3a",
-      "topic": "racing_games",
-      "title": "F1 2026 (2027) V10 No ERS Mod 1.8.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZmhEci04UmRqWFlxVzFfMGhvbnA3dGdJd2NSYlJCV2NXWDlOV19jSXBnQXZxYUhqY2VQZXg4aUVTUHpqWkthWk1CNVItRHhSUEFYZ0R6b2M3N2FIQVItOGs0RGoxQlptYlJORGcwYk1WMDNabk0w?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2026 (2027) V10 No ERS Mod 1.8.1 overtake.gg",
-      "published_utc": "2026-11-27T18:19:52+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZmhEci04UmRqWFlxVzFfMGhvbnA3dGdJd2NSYlJCV2NXWDlOV19jSXBnQXZxYUhqY2VQZXg4aUVTUHpqWkthWk1CNVItRHhSUEFYZ0R6b2M3N2FIQVItOGs0RGoxQlptYlJORGcwYk1WMDNabk0w?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T18:19:52+00:00",
-          "title": "F1 2026 (2027) V10 No ERS Mod 1.8.1 - overtake.gg"
-        }
-      ]
     },
     {
       "id": "7069e69c308a25b629716673",
@@ -5556,6 +5504,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:57:54+00:00",
           "title": "Quali Fix Only F1 26 - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "39956555af0a237102f9c631",
+      "topic": "racing_games",
+      "title": "Ahorra un 20 % en «Everything is Crab: The Animal Evolution Roguelite - Steam",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZU5ST3ZpaGVkZWF0MG0tS0xMWGx3Mzdmc0hiYUNHZTFlM1B0LXZaOXo2ZXdUVWZZZnRDNk8xMVBMS2JzR0YzSnhqNVQ5VTgycEdyOWJGeVdkaFJFdnZ5QkM3UkNEdlloMWJiRk5PZlJab2ZpM0dJRTE1d19sSGNkT1dISFFSb0I5SV9FTm1PcHM5WnAzOXdER0tVUW0xd1ZtTTdGU1V3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Ahorra un 20 % en «Everything is Crab: The Animal Evolution Roguelite Steam",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZU5ST3ZpaGVkZWF0MG0tS0xMWGx3Mzdmc0hiYUNHZTFlM1B0LXZaOXo2ZXdUVWZZZnRDNk8xMVBMS2JzR0YzSnhqNVQ5VTgycEdyOWJGeVdkaFJFdnZ5QkM3UkNEdlloMWJiRk5PZlJab2ZpM0dJRTE1d19sSGNkT1dISFFSb0I5SV9FTm1PcHM5WnAzOXdER0tVUW0xd1ZtTTdGU1V3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "Ahorra un 20 % en «Everything is Crab: The Animal Evolution Roguelite - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e1793ebe2f9adcd3121c90bd",
+      "topic": "racing_games",
+      "title": "Update to the latest 24H Pack by Redline73 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTZqRmhKUFBkMlp4WVdUTDY5SUg5aXNWaDhyNGJJeFdQYU5WQVlEUURUcEVFQmhEX2JINW1Zak1hQUdvY0lSVHVCaWVVclQ1aEgzdWZCbnlwYVExenVEd0puWE8xdnNrdEIxWkQ1UnBhVUNSSklSczhiNTJvc2Z1ejVzNlBHbFBFWWFz?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Update to the latest 24H Pack by Redline73 1.0 overtake.gg",
+      "published_utc": "2026-11-27T17:06:44+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTZqRmhKUFBkMlp4WVdUTDY5SUg5aXNWaDhyNGJJeFdQYU5WQVlEUURUcEVFQmhEX2JINW1Zak1hQUdvY0lSVHVCaWVVclQ1aEgzdWZCbnlwYVExenVEd0puWE8xdnNrdEIxWkQ1UnBhVUNSSklSczhiNTJvc2Z1ejVzNlBHbFBFWWFz?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T17:06:44+00:00",
+          "title": "Update to the latest 24H Pack by Redline73 1.0 - overtake.gg"
         }
       ]
     }

@@ -8825,6 +8825,32 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "f0da147849b68183f47e7ecd",
+      "topic": "F1",
+      "title": "F1 Qatar GP LIVE: Race updates, results, stream and highlights from 22nd round of 2026 Formula 1 season in Doha - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2JfeUl1MTFJLUx0V0RoUGZzeDI0R1pkQnppVFpmdDN6ajh5d29pWTlIeGZIeHk5T1JOUjM4NllCWWdrbmxXWFNHdGl0a2ZpQmlORjhXUTQ5SEdBUFA5MVA4QUJhWWlOLUZFN2RnUEswMFhvVDA0ZlVsSnU0M084QWljM2xmblltbHBrVEhNbFVlTnU1YnNCWWFobFNnRDdnb0VmVlRGZWxUVDdraTFhSGxzbFU2VUJfaHZDb1pDSnpXakc0VzUzRWNVcXZvb3FObndHdEwzM2NRWkgyaUxiZUM3X2ZSdm5MNWxjXw?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 Qatar GP LIVE: Race updates, results, stream and highlights from 22nd round of 2026 Formula 1 season in Doha Sky Sports",
+      "published_utc": "2026-11-29T14:27:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2JfeUl1MTFJLUx0V0RoUGZzeDI0R1pkQnppVFpmdDN6ajh5d29pWTlIeGZIeHk5T1JOUjM4NllCWWdrbmxXWFNHdGl0a2ZpQmlORjhXUTQ5SEdBUFA5MVA4QUJhWWlOLUZFN2RnUEswMFhvVDA0ZlVsSnU0M084QWljM2xmblltbHBrVEhNbFVlTnU1YnNCWWFobFNnRDdnb0VmVlRGZWxUVDdraTFhSGxzbFU2VUJfaHZDb1pDSnpXakc0VzUzRWNVcXZvb3FObndHdEwzM2NRWkgyaUxiZUM3X2ZSdm5MNWxjXw?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T14:27:00+00:00",
+          "title": "F1 Qatar GP LIVE: Race updates, results, stream and highlights from 22nd round of 2026 Formula 1 season in Doha - Sky Sports"
+        }
+      ]
+    },
+    {
       "id": "329f9b50235cb238958c3b4e",
       "topic": "F1",
       "title": "Qatar GP: Kimi Antonelli tops FP3 timesheet as George Russell struggles to match pace - Sky Sports",
@@ -13530,6 +13556,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T13:57:43+00:00",
           "title": "Ponzo Enrico - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c9fad4d6f347cc06d0163d7f",
+      "topic": "WRC",
+      "title": "Event Group Rallye Beauce-Appalaches - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTmo2Ny1QejJtQ0VvMnVRdnNqOXRzSzVkLTBEUzZGQWRRMG5tbkdCd1ctaFdONlZNUzZvcnYwTDlnd1lXeWlsWkh5V0R2TkhiNFdkcHV1bFYxcE9aUUZOOWdORTUybmxqbXloZi1qaw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Event Group Rallye Beauce-Appalaches eWRC-results.com",
+      "published_utc": "2026-11-28T21:19:05+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTmo2Ny1QejJtQ0VvMnVRdnNqOXRzSzVkLTBEUzZGQWRRMG5tbkdCd1ctaFdONlZNUzZvcnYwTDlnd1lXeWlsWkh5V0R2TkhiNFdkcHV1bFYxcE9aUUZOOWdORTUybmxqbXloZi1qaw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T21:19:05+00:00",
+          "title": "Event Group Rallye Beauce-Appalaches - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f15d645d86a019a7c6aa5289",
+      "topic": "WRC",
+      "title": "Ländin Carl-Gunnar - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCWTNnWDRMVHQzaHFfZmM5X05oTFRfMFZJY2xkcmx4LVp2N3ZvczkyMjlURDVobUlMOG1PTHdaeXk0SkF0MlkzcHpJYlNIbk5qcHJyakFtUzBDeVNXQi13cGdtRGZfdldEbWc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ländin Carl-Gunnar eWRC-results.com",
+      "published_utc": "2026-11-29T05:09:01+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCWTNnWDRMVHQzaHFfZmM5X05oTFRfMFZJY2xkcmx4LVp2N3ZvczkyMjlURDVobUlMOG1PTHdaeXk0SkF0MlkzcHpJYlNIbk5qcHJyakFtUzBDeVNXQi13cGdtRGZfdldEbWc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:09:01+00:00",
+          "title": "Ländin Carl-Gunnar - eWRC-results.com"
         }
       ]
     }

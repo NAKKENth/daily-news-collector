@@ -1,6 +1,5 @@
-# wired / 2026-11-27 / 候補 51–69
+# wired / 2026-11-27 / 候補 51–68
 
-- [Meze Empyrean 2 Sunset Boulevard - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNZll5SDdqcmlBMXE3NmFFejVrRkFNRlNsaGRMbDFCZmVmbHdlMV9kdDVEVVI0YWdVa1d2VGwzbGthcnFOandlT2U3aGVrQkJVMUlGWWdJaVBKb1FPdUVYNEJQSE1yc01zcFhmVndSMy1nM3ZUdWFMSC1ZZjBXRUpCN19R?oc=5) — Head-Fi｜要確認｜2026-11-27T10:10:49+00:00 UTC｜discovery_index
 - [NYC 2027 - CanJam Global](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5ZzdFb205VVpaN1k2UGJ6TWVTdDVFZXlIbFM0OVgyeVRhU094Xy1IQndPYWFFcTFjMW9ZaVNHUTdxUmRhUHl6dXJDcEw2Mjc3N2c?oc=5) — CanJam｜要確認｜2026-11-27T02:00:24+00:00 UTC｜discovery_index
 - [Nostalgia Audio Tesseract - Head-Fi.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE5UMVpIUDhqckMwRkdveFhJRGhNUzVyaDJGZklVbWJHWTVSOW1IMExicmZnLVdrZ1VwdDc1cHc1N1pWRE9VMThYVm5QQi1mYWtJX2RhamY0RVI0eFVxdkxLbmhNczBnS3NieXd6Qzd4Y2Rhdi1rU3dGWg?oc=5) — Head-Fi｜要確認｜2026-11-27T00:48:52+00:00 UTC｜discovery_index
 - [Oriolus Traillii JP - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNXQ4Y08tTWtXenlZdkpWUW1JVTNXdWMyN2JhQ3BmY1FDdVZJc0ZlU1lpTEhNYzNzaXU0Q0pnNm1JeTZMeVVMbTJETzlsck9xTXBqWnlDTnJ5ZjJCajJDdkNXTHB6b2FxeGxUUWRnVjk?oc=5) — Head-Fi｜要確認｜2026-11-27T08:00:00+00:00 UTC｜discovery_index

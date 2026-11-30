@@ -1,9 +1,9 @@
 # pc / 2026-11-30 / 候補 101–150
 
-- [ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160123.html) — AKIBA PC Hotline｜要確認｜2026-11-30T04:30:00+00:00 UTC｜article_metadata
 - [メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) — PC Watch｜要確認｜2026-11-29T21:04:00+00:00 UTC｜feed_published
-- [内部にフィギュアなどを飾れるThermaltakeのPCケース「Stage 500 TG ARGB」が店頭入荷、実機展示もあり](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160207.html) — AKIBA PC Hotline｜要確認｜2026-11-30T06:05:00+00:00 UTC｜feed_published
-- [壁際配線に便利！プラグが左右180度回転する電源タップ、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2160393.html) — PC Watch｜要確認｜2026-11-30T03:37:43+00:00 UTC｜feed_published
+- [内部にフィギュアなどを飾れるThermaltakeのPCケース「Stage 500 TG ARGB」が店頭入荷、実機展示もあり](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160207.html) — AKIBA PC Hotline｜要確認｜2026-11-30T06:05:00+00:00 UTC｜article_metadata
+- [壁際配線に便利！プラグが左右180度回転する電源タップ、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2160393.html) — PC Watch｜要確認｜2026-11-30T03:37:43+00:00 UTC｜article_metadata
+- [新機能「生成リスタイル」で生成具合を調整しよう！](https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2160449.html) — PC Watch｜要確認｜2026-11-30T04:28:22+00:00 UTC｜article_metadata
 - [熱アシストHDDの弱点「再反転」にネオジムで挑む、NIMSとWDの材料研究](https://pc.watch.impress.co.jp/docs/news/2160555.html) — PC Watch｜要確認｜2026-11-30T07:55:35+00:00 UTC｜feed_published
 - [熱伝導率18W/m・Kの非導電性グリス「GS-13」がアイネックスから登場](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160125.html) — AKIBA PC Hotline｜要確認｜2026-11-30T05:05:00+00:00 UTC｜article_metadata
 - [365 Microsoft - Microsoft Learn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1EX3NhN2FqMzZrcjZLMGpJMmxmbU92Sk95ZEFMLTBJTjhPdHhpRUlBQWY2Q0M1Nm1GQU5GUk5jWjdGYU1LSHd3ai1faTM5WUpCNGJHbEt2MHRJbm93UWFrc1ZHR091YXFxT2Q0U3A1aFNNS3BpT2gtejBWUjJMUQ?oc=5) — Microsoft Windows｜要確認｜2026-11-29T17:16:10+00:00 UTC｜discovery_index
