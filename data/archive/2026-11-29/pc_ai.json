@@ -426,6 +426,32 @@
       ]
     },
     {
+      "id": "a8507349437e5bc8c937c238",
+      "topic": "ai",
+      "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform Reuters",
+      "published_utc": "2026-11-29T11:05:54+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T11:05:54+00:00",
+          "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters"
+        }
+      ]
+    },
+    {
       "id": "5c1f2f66eb86fba55be1099e",
       "topic": "smartphones",
       "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
@@ -6541,6 +6567,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T09:03:10+00:00",
           "title": "No water in game \"Scars Above\" - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "6644a6c0229cf4aae8e38a4f",
+      "topic": "ai",
+      "title": "Creating and collaborating on slides in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV21tNXkzaXhkbThUc0FROVJkVncwWHhSeG43QUg3Y2h5Zmc3M2tmR24zRGhWRVgyT2JQUi1tb2VwQnRMUlA0UjJtN2tqOWJIS25LMkJybzhCZ3lhOE1BR3l6UE9uNGx6Z05qamMyem1FcDdJZW0xNnhjQ0ZnQXBOX2xHZGQ0N1h6Qk1PdXNJRkpjdnh0Zlpz?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating and collaborating on slides in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-29T01:15:13+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV21tNXkzaXhkbThUc0FROVJkVncwWHhSeG43QUg3Y2h5Zmc3M2tmR24zRGhWRVgyT2JQUi1tb2VwQnRMUlA0UjJtN2tqOWJIS25LMkJybzhCZ3lhOE1BR3l6UE9uNGx6Z05qamMyem1FcDdJZW0xNnhjQ0ZnQXBOX2xHZGQ0N1h6Qk1PdXNJRkpjdnh0Zlpz?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:15:13+00:00",
+          "title": "Creating and collaborating on slides in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     }

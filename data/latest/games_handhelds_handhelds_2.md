@@ -1,5 +1,6 @@
-# handhelds / 2026-11-30 / 候補 51–78
+# handhelds / 2026-11-30 / 候補 51–79
 
+- [Save 50% on Garry's Mod on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RQUhndUQxdnFhOVBONmZrdVM3aWRlVEsyVHdVX2tpZDNOX0FLdnVSN0Rjd0NzV0lUNmFlTGV1NG5LT2thVzdlcXdaMlNYTmtuNXRaYXNuc3NJdmxGLVJOLQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T20:33:25+00:00 UTC｜discovery_index
 - [Save 60% on Gang Beasts on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hZFFIM2h1NGRxUjE3T2hoX0hPYlM3U0pWb3J2NkV1eGRZZEpVdDlaLS1HZXlkaXBUT1RZSGMwNjdUVE1vUFc0X1FoTmxWLTAxZnEzdXJlRnNwbE9ESTc1MjVab3E?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T16:52:10+00:00 UTC｜discovery_index
 - [Save 70% on Stellaris on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TMXI5WlZuSW5PV1ItUkNuLXFac2NxTGVaY2VWS3ZvY3FRbkVaWXJhbGktb3R3ZmV6aFF3TjNueG9YVzNDQl9MWDgzZ0E0NEJXb3VSblFYOTVad2t4ejlKSGZB?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T18:47:28+00:00 UTC｜discovery_index
 - [Save 75% on Gears 5 on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DOE16cUQwMEpHVl81YlB3cWVVZzl2UWwtdk5QbVpBcWhYNGRzMzRIX09UeUJTMWV1SjVTbmNxVGhqUGNXXzRMbVZRaWpPTm50S3VCWVZJNnpvcVR2RUFxbQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T20:05:34+00:00 UTC｜discovery_index

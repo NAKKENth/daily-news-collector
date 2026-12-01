@@ -1,6 +1,5 @@
-# handhelds / 2026-11-28 / 候補 51–61
+# handhelds / 2026-11-28 / 候補 51–60
 
-- [The Jackbox Party Pack 3 - Steam](https://news.google.com/rss/articles/CBMidkFVX3lxTE42a1pzRjBNN3dSaG1jaWxfUW5ESV9EdzluUHoxWWFMUTlGQVo0Y0xZVzdKT3VIWVhBZElaVEM1eHZXeEVvdHUtdXNOMDBtSDl2MkFIMGZwd1RUNkJ1NTctcUIyUHpUdlBBdF9TR29sSFVKNUlKMEE?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T15:09:20+00:00 UTC｜discovery_index
 - [The Jackbox Party Pack 7 - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yWTJ2MThZMHRxTi16cEZXV0VEb0xGeXA2U0R1WnNuUFZUWW1vRE1TVWJuZGpsUzM2OVZJT1VBMUsxTENDNzQzVXdRQWVMQmc2UkVGUGNHRk91STFQMFA2X2ZuWjBzQ1VMNWF1b1k4WllpN0gwdXdj?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T16:05:54+00:00 UTC｜discovery_index
 - [The Outer Worlds 2 - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSUdaME5vdDVyNENHamFMMGtzd0lOU3dycG9SMnAzbkpLUEJETVhzd3U2OWNXTlVSMk04OVdNYlE1QV9wN0tCb0lMaGxiQlhRa2Rxekh0QzE1QWZyLV8wN21TN2VPR09nalVIa3JFaw?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:56:52+00:00 UTC｜discovery_index
 - [Tomb Raider Game of the Year - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE5Hb25rb291Sy1SNkpDU0FQQ25kaVlncWFUUmF4V3dkZ0lsQUZhYzBpcUxIRG54ZW9MY2dfUTZVNXMxNGk2Slpfb0NBUEc4SjRfbzAzakVfcEhLV0dfOTdmdnI1al9icm1BSG9EaUlvbkh0dVdqOGtHVFNCdw?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:09:41+00:00 UTC｜discovery_index

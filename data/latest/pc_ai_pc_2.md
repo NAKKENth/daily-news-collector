@@ -1,5 +1,8 @@
 # pc / 2026-11-30 / 候補 51–100
 
+- [Jagex Confirms RuneScape Account Breach](https://www.techpowerup.com/355311/jagex-confirms-runescape-account-breach) — TechPowerUp｜要確認｜2026-11-29T23:54:55+00:00 UTC｜feed_published
+- [Jagex Wipes Every RuneScape Authenticator After a Breach Exposes Emails and Password Hashes](https://hwbusters.com/news/jagex-wipes-every-runescape-authenticator-after-a-breach-exposes-emails-and-password-hashes) — Hardware Busters｜要確認｜2026-11-30T07:10:12+00:00 UTC｜article_metadata
+- [Jump Into Mixed Reality For $318.25 As Meta Quest 3S Bundles With A $25 Gift Card Drop 15 Percent On Amazon](https://wccftech.com/meta-quest-3s-128gb-256gb-gift-card-bundle-cyber-monday-deal) — Wccftech｜要確認｜2026-11-30T04:26:20+00:00 UTC｜feed_published
 - [LED-embedded credit cards light up when you tap an NFC reader](https://www.tomshardware.com/tech-industry/led-embedded-credit-cards-light-up-when-you-tap-an-nfc-reader-samples-of-these-led-infused-bank-cards-will-be-shown-at-trustech-in-paris-this-week) — Tom’s Hardware｜要確認｜2026-11-29T15:35:44+00:00 UTC｜feed_published
 - [Lenovo Legion Gaming Desktop with Z990 "Nova Lake" Motherboard Spied](https://www.techpowerup.com/355317/lenovo-legion-gaming-desktop-with-z990-nova-lake-motherboard-spied) — TechPowerUp｜要確認｜2026-11-30T11:45:11+00:00 UTC｜feed_published
 - [Lenovo Legion Pre-Built Spotted Pairing A Nova Lake-S CPU With A Z990 Motherboard And RTX 5070 Ti Ahead Of Intel’s Expected Early 2027 Debut](https://wccftech.com/lenovo-z990-motherboard-makes-appearance-online) — Wccftech｜要確認｜2026-11-30T14:47:36+00:00 UTC｜feed_published
@@ -31,18 +34,13 @@
 - [While Most 4 TB M.2 SSDs Cost Over $500, Team Group Slashed Its T-Force G50 EVO 4 TB PCIe 4.0 SSD To Just $399](https://wccftech.com/team-group-slashed-its-g50-evo-4-tb-pcie-4-0-ssd-to-just-399) — Wccftech｜要確認｜2026-11-29T15:34:05+00:00 UTC｜feed_published
 - [Xbox Elite Series 3 Controller Leaks Again](https://www.techpowerup.com/355305/xbox-elite-series-3-controller-leaks-again) — TechPowerUp｜要確認｜2026-11-29T22:38:14+00:00 UTC｜feed_published
 - [「お客様」がいない大会、スマブラ「篝火」はなぜ円滑に回るのか](https://pc.watch.impress.co.jp/docs/column/esports_team/2156673.html) — PC Watch｜要確認｜2026-11-29T21:35:00+00:00 UTC｜article_metadata
-- [【プロダクトレビュー・ショーケース】ミニスティックで操作性改善&振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す](https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html) — AKIBA PC Hotline｜要確認｜2026-11-30T01:00:00+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】10万円オフ！32GBメモリ/RTX 5070搭載ゲーミングノートが大幅値引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160297.html) — PC Watch｜要確認｜2026-11-30T00:56:10+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】13万円オーバーの大幅値引き！レノボのRTX 5060搭載ゲーミングPCが超お買い得に](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160291.html) — PC Watch｜要確認｜2026-11-30T00:43:27+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】15.6型モバイルモニター「EX-YC165H」が15%オフの1万7,830円](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160520.html) — PC Watch｜要確認｜2026-11-30T07:29:19+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】200Hz対応ゲーミングモニターが1万1,480円、アイリスオーヤマの23.8型](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160545.html) — PC Watch｜要確認｜2026-11-30T07:35:22+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】3万円台で4K/144Hz！MSIの27型ゲーミングモニターが1万9千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160378.html) — PC Watch｜要確認｜2026-11-30T03:21:06+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】7万円オフはデカい！ASUSのRTX 5070搭載ゲーミングノートを買うなら今だ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160304.html) — PC Watch｜要確認｜2026-11-30T01:40:29+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】RTX 5060搭載のMSI「Cyborg 15」が17%オフの18万4,800円](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160514.html) — PC Watch｜要確認｜2026-11-30T06:35:54+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】XPS 13の16GBモデルが14万9,980円！8GBモデルより安い](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160338.html) — PC Watch｜要確認｜2026-11-30T02:14:12+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html) — PC Watch｜要確認｜2026-11-30T02:48:21+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】レノボのChromebookが2万2,800円！着脱式も5万円切り](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160322.html) — PC Watch｜要確認｜2026-11-30T01:56:07+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】紙のような書き心地+ChatGPT統合のTCL製11.5型タブレットが20%オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160317.html) — PC Watch｜要確認｜2026-11-30T01:48:02+00:00 UTC｜feed_published
 - [お手頃価格でも冷却性能やイルミネーションに抜かりなし！2026年大型&amp;スタンダードタワーケース15選](https://akiba-pc.watch.impress.co.jp/docs/parts_review/newpc_plan/2160254.html) — AKIBA PC Hotline｜要確認｜2026-11-30T00:00:00+00:00 UTC｜article_metadata
 - [ついに500層を超えた3D NANDフラッシュ、来年2月のISSCCで概要を公表へ](https://pc.watch.impress.co.jp/docs/column/semicon/2160305.html) — PC Watch｜要確認｜2026-11-30T01:15:15+00:00 UTC｜article_metadata
 - [アルミ削り出しケースやマイクロスイッチ採用の薄型分割キーボード「ClickBoard ErgoMini」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160225.html) — AKIBA PC Hotline｜要確認｜2026-11-30T00:05:00+00:00 UTC｜article_metadata
@@ -50,3 +48,5 @@
 - [カラフルなHYTEの120mmケースファン「HYTE flow FA12 (4 Fan Pack)」が登場、計7色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160228.html) — AKIBA PC Hotline｜要確認｜2026-11-30T03:30:00+00:00 UTC｜article_metadata
 - [ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160123.html) — AKIBA PC Hotline｜要確認｜2026-11-30T04:30:00+00:00 UTC｜article_metadata
 - [ゲーム用左手キーパッドにしかない良さって何？愛用者がTartarus V2 Proで語る](https://pc.watch.impress.co.jp/docs/column/gamingdevice/2158496.html) — PC Watch｜要確認｜2026-11-29T21:13:00+00:00 UTC｜article_metadata
+- [ミニスティックで操作性改善&amp;振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す](https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html) — AKIBA PC Hotline｜要確認｜2026-11-30T01:00:00+00:00 UTC｜article_metadata
+- [メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) — PC Watch｜要確認｜2026-11-29T21:04:00+00:00 UTC｜feed_published

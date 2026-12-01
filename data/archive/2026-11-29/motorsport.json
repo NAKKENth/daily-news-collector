@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "70480ccd9020f99179378468",
-      "topic": "F1",
-      "title": "George Russell News, Results, Career, Biography & Standings archives - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jZS1EUFJyZkMwN1QzN19vUW4yLWVJdDJlaU1vZGJPVWNEVlhraWlPNDRubDRwclRaOUpPemtuWlpDNnN2cERodEtwbEVwQVR2RGxjSFZaWC1XUQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell News, Results, Career, Biography & Standings archives PlanetF1",
-      "published_utc": "2026-11-29T06:03:38+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jZS1EUFJyZkMwN1QzN19vUW4yLWVJdDJlaU1vZGJPVWNEVlhraWlPNDRubDRwclRaOUpPemtuWlpDNnN2cERodEtwbEVwQVR2RGxjSFZaWC1XUQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T06:03:38+00:00",
-          "title": "George Russell News, Results, Career, Biography & Standings archives - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1aa098b937169650ba239d84",
       "topic": "F1",
       "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
@@ -160,34 +134,6 @@
           "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
-    },
-    {
-      "id": "9004383be61a562482fe7ce7",
-      "topic": "F1",
-      "title": "Max Verstappen News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News & Rumours PlanetF1",
-      "published_utc": "2026-11-29T01:40:40+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T01:40:40+00:00",
-          "title": "Max Verstappen News & Rumours - PlanetF1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
       "id": "ffa4d15a35ca55c842c8de93",
@@ -3639,7 +3585,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Kimi Antonelli reveals reason behind Mercedes qualifying frustration in Qatar PlanetF1",
-      "published_utc": "2026-11-29T13:57:11+00:00",
+      "published_utc": "2026-11-28T20:39:01+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3652,7 +3598,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T13:57:11+00:00",
+          "published_utc": "2026-11-28T20:39:01+00:00",
           "title": "Kimi Antonelli reveals reason behind Mercedes qualifying frustration in Qatar - PlanetF1"
         }
       ]
@@ -7765,11 +7711,11 @@
     {
       "id": "fe8b83fb9b834353116a5ae9",
       "topic": "IndyCar",
-      "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - RACER.com",
+      "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2SXI1T3hEeG5zT19LN1l3NVhYa0loVGd3eTJBWjluRTJaTXktVXRIajhYX2JaNkhhMFh3QW5zSmFidjQ3MXBOQm1JQTFLSGpqTlV2dWZvNmpDS0pY?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Watch Schedule & Streaming Guide: Week of Nov 23-29 RACER.com",
+      "description": "Watch Schedule & Streaming Guide: Week of Nov 23-29 RACER - Racing News",
       "published_utc": "2026-11-29T14:29:33+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
@@ -7784,7 +7730,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T14:29:33+00:00",
-          "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - RACER.com"
+          "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - RACER - Racing News"
         }
       ]
     },
@@ -13087,32 +13033,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T13:52:30+00:00",
           "title": "Demile Elyse - eWRC-results.com"
-        }
-      ]
-    },
-    {
-      "id": "15702bf2cb7b060df188239e",
-      "topic": "F1",
-      "title": "Red Bull News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull News & Rumours PlanetF1",
-      "published_utc": "2026-11-29T08:10:45+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T08:10:45+00:00",
-          "title": "Red Bull News & Rumours - PlanetF1"
         }
       ]
     },

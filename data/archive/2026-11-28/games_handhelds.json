@@ -2149,33 +2149,6 @@
       ]
     },
     {
-      "id": "f9d5f3f41d7b1fc5f4260953",
-      "topic": "racing_games",
-      "title": "Game Over Assetto Corsa EVO 2.0.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nRmt3UU5uOTBCUUdHcTFNTlVPY0xZanBwblJMczQ0WUpfbU5sREp0QTNTZkNsT2taQWRyOGZjdEpKbE9PX1d0N1hPZXhPeS1vSXI1QWdEYXZjdUs2Vk9LWHhYSG5KSktuTG5abmdhTzdhRHBHd2tB?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Game Over Assetto Corsa EVO 2.0.5 overtake.gg",
-      "published_utc": "2026-11-27T22:26:40+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "possible_event_id": "15961c21b8b2",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nRmt3UU5uOTBCUUdHcTFNTlVPY0xZanBwblJMczQ0WUpfbU5sREp0QTNTZkNsT2taQWRyOGZjdEpKbE9PX1d0N1hPZXhPeS1vSXI1QWdEYXZjdUs2Vk9LWHhYSG5KSktuTG5abmdhTzdhRHBHd2tB?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T22:26:40+00:00",
-          "title": "Game Over Assetto Corsa EVO 2.0.5 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "a1553b427cdc519b68073c4c",
       "topic": "racing_games",
       "title": "QATAR AIRWAYS | QATAR GRAND PRIX 2026 1.0 - overtake.gg",
@@ -3575,32 +3548,6 @@
       ]
     },
     {
-      "id": "bfa7d0b6e12f39bb09cf9766",
-      "topic": "handhelds",
-      "title": "Cities: Skylines II - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52RDJGaEpQZWlYd2pjTEdPQmZhMEJpTlliYzVXMmhtelY4ZklLS2Z5ck9GemxnS1JheEhHUDJ1cmt6cEJqazM4S2dUa19jdHp4VGFuRFpMNjJUTHl3S3NtZkIweGtUNGkweVZ0c0R3?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Cities: Skylines II Steam",
-      "published_utc": "2026-11-27T19:59:16+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52RDJGaEpQZWlYd2pjTEdPQmZhMEJpTlliYzVXMmhtelY4ZklLS2Z5ck9GemxnS1JheEhHUDJ1cmt6cEJqazM4S2dUa19jdHp4VGFuRFpMNjJUTHl3S3NtZkIweGtUNGkweVZ0c0R3?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T19:59:16+00:00",
-          "title": "Cities: Skylines II - Steam"
-        }
-      ]
-    },
-    {
       "id": "158b1a3bbaf72e55664d5b22",
       "topic": "handhelds",
       "title": "The Jackbox Party Pack 7 - Steam",
@@ -3733,19 +3680,18 @@
     {
       "id": "73b51fca1b9a9674c18185e1",
       "topic": "racing_games",
-      "title": "Game Over Assetto Corsa EVO 2.0.5 - overtake.gg",
+      "title": "Game Over Assetto Corsa EVO - Updates - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1NQalVqVFVpLUVSWjlUcXlxMUlVVHpVUzNSNmJzZU03RVVHYkQyUkhGSUlGQXNidEdEcFBsWlN0MWtSakV0V0VCOElsX1hZR3FvdVRXUzZsUDhtZWVCdW1Qckc5WnQyV2RUY0p6d0dkNGFvSlpiS0JtbF9DVVBmSw?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Game Over Assetto Corsa EVO 2.0.5 overtake.gg",
+      "description": "Game Over Assetto Corsa EVO - Updates overtake.gg",
       "published_utc": "2026-11-27T22:26:40+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "レースゲーム候補",
-      "possible_event_id": "15961c21b8b2",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1NQalVqVFVpLUVSWjlUcXlxMUlVVHpVUzNSNmJzZU03RVVHYkQyUkhGSUlGQXNidEdEcFBsWlN0MWtSakV0V0VCOElsX1hZR3FvdVRXUzZsUDhtZWVCdW1Qckc5WnQyV2RUY0p6d0dkNGFvSlpiS0JtbF9DVVBmSw?oc=5",
@@ -3753,7 +3699,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T22:26:40+00:00",
-          "title": "Game Over Assetto Corsa EVO 2.0.5 - overtake.gg"
+          "title": "Game Over Assetto Corsa EVO - Updates - overtake.gg"
         }
       ]
     },
@@ -3824,7 +3770,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4443105c7177",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV0VJSkRwTDN5WDVoRG02Z3doR0tBT01fcTYxUFh4XzdqblBTalRtMzdVTVBmcUV3NXVKX1lKNmZLd3pWR1VxVFZEa1hRSXRXaVRJbDg1dFpkMDVMa1lBZ195TUZwU1BBaXBuczRyY3hvay04NmhtbjFsUkVYc1dBRU1n?oc=5",
@@ -4361,32 +4306,6 @@
       ]
     },
     {
-      "id": "a193c6bd3fd839a4b0ae635f",
-      "topic": "racing_games",
-      "title": "The Thrill of the Fight 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGeXU4bWNBajh4aUR0Y1BZaDNWNU1WZlAtWmRyVmpwQTNLNURRZ2dlWHZSYUoybHFsNm9adVV2VmFyaXRCLVNQbWtva041LTdqNUR4eWxiWnZMM2NXYTFoeEdVVFdFckNJZTVOTXpVeVRPSEpmNnBseQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "The Thrill of the Fight 2 Steam",
-      "published_utc": "2026-11-28T01:21:44+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGeXU4bWNBajh4aUR0Y1BZaDNWNU1WZlAtWmRyVmpwQTNLNURRZ2dlWHZSYUoybHFsNm9adVV2VmFyaXRCLVNQbWtva041LTdqNUR4eWxiWnZMM2NXYTFoeEdVVFdFckNJZTVOTXpVeVRPSEpmNnBseQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T01:21:44+00:00",
-          "title": "The Thrill of the Fight 2 - Steam"
-        }
-      ]
-    },
-    {
       "id": "4bbfed7cb058065c757434f6",
       "topic": "racing_games",
       "title": "Totip Fiat Uno Toy Replica Livery (Updated) 1.2 - overtake.gg",
@@ -4514,33 +4433,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:11:37+00:00",
           "title": "AC FSR FG 0.2.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "73edee7a2a6390f9caf70346",
-      "topic": "racing_games",
-      "title": "Mar del Plata 2026 | Argentina 1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mSUphdzdDRzMtZmwtUDRnTVlyVnpTMHJOYjRYYU9RQnoydnJiUkRVOGtqMmVQYllGY2hrQWxxbTMtRlVONDlkc19LaUxiUE0taGFYU0pfMWVNYklXWWlseUV0MENqdlR6cy1odkNkODQ4VkhSRDRsdg?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Mar del Plata 2026 | Argentina 1.0 overtake.gg",
-      "published_utc": "2026-11-27T16:54:27+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4443105c7177",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mSUphdzdDRzMtZmwtUDRnTVlyVnpTMHJOYjRYYU9RQnoydnJiUkRVOGtqMmVQYllGY2hrQWxxbTMtRlVONDlkc19LaUxiUE0taGFYU0pfMWVNYklXWWlseUV0MENqdlR6cy1odkNkODQ4VkhSRDRsdg?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T16:54:27+00:00",
-          "title": "Mar del Plata 2026 | Argentina 1.0 - overtake.gg"
         }
       ]
     },
@@ -5556,6 +5448,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T17:06:44+00:00",
           "title": "Update to the latest 24H Pack by Redline73 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e46ca46e7347d65063715465",
+      "topic": "racing_games",
+      "title": "Racing Overlay - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQnZZVm5jMVdWWUlPZXZzc3NjaTFjY1AxRVJtajR0MWtONWFodDdoclNrQTFsYkNjOGlHeEotYmx4Rk5OMzZOVTBCMzF6VFN0Nkc2R05fMURkNzlIeVlVQzFiSGcxdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Racing Overlay overtake.gg",
+      "published_utc": "2026-11-28T14:31:15+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQnZZVm5jMVdWWUlPZXZzc3NjaTFjY1AxRVJtajR0MWtONWFodDdoclNrQTFsYkNjOGlHeEotYmx4Rk5OMzZOVTBCMzF6VFN0Nkc2R05fMURkNzlIeVlVQzFiSGcxdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:31:15+00:00",
+          "title": "Racing Overlay - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "16821ff0598db717b021b03a",
+      "topic": "racing_games",
+      "title": "YPRES Rally 🇧🇪 2 Stages 0.7 ready! - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTZXUU1nMDRxZU54a0tJNFdqT1pyVWxYR1ZGN0NfYVplbFZGa0VJb3ZrZk1LbzdZX1JyWGNnT2ZYNEpidEV2TXlrbjV3YkJxZ214QVNXUndGQWhNUUZZNVpXVDY2dlA3VzN5TEdhaGVib29DMkt2RGdBOWxVUkpHVm8ycE5OVWJ1MzBoeTJUUXNMTnRXQnpCSElJd1NCY0h6UkdoR0pwQkVOVmJMdzBj?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "YPRES Rally 🇧🇪 2 Stages 0.7 ready! - Reviews overtake.gg",
+      "published_utc": "2026-11-28T10:53:17+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTZXUU1nMDRxZU54a0tJNFdqT1pyVWxYR1ZGN0NfYVplbFZGa0VJb3ZrZk1LbzdZX1JyWGNnT2ZYNEpidEV2TXlrbjV3YkJxZ214QVNXUndGQWhNUUZZNVpXVDY2dlA3VzN5TEdhaGVib29DMkt2RGdBOWxVUkpHVm8ycE5OVWJ1MzBoeTJUUXNMTnRXQnpCSElJd1NCY0h6UkdoR0pwQkVOVmJMdzBj?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:53:17+00:00",
+          "title": "YPRES Rally 🇧🇪 2 Stages 0.7 ready! - Reviews - overtake.gg"
         }
       ]
     }

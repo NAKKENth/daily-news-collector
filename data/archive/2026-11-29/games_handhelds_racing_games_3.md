@@ -1,6 +1,5 @@
-# racing_games / 2026-11-29 / 候補 101–109
+# racing_games / 2026-11-29 / 候補 101–108
 
-- [Vairano Roadcourse 1.1 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE9odlkzZVlaUmUycERGYXUzWTdNLXF1TDlZNmdFWHFPSE54ZjhQa05WRnJoRHhINzZOVDJoZU1kMUJlX0ZfMWdTdFRSOW45dDkyZGJUVTQtQUVjbDZiN3dHa0RUUFZOWmtKZmxV?oc=5) — OverTake｜要確認｜2026-11-29T08:15:57+00:00 UTC｜discovery_index
 - [Vairano Roadcourse 2026-11-29 - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kZFpackc2enJadGRnQVdvdjFuOEtTSDJMU1VPLUF6VmVmTzBTZ2wzcmZXQ250Mlhkei1yc1lfTDBvWndCY3kxdlZYSFhaQkRsejlmMXV0MV9fMDBsV254VXl5SnpMZ2d2OHFJcVR6Wkg1a1JY?oc=5) — OverTake｜要確認｜2026-11-29T08:15:57+00:00 UTC｜discovery_index
 - [Verve Racing 0.16.9 - overtake.gg](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHRUc1NWtMdGdzUVNVTmRUcmNXSG56T2xsa0VvdUhybDJpREdBa0JxS045NFVieldLTklwVGpSRXVrdFlYOGNDY0RzU2Y4YzdVY0NETDFYOFBtU3lVc0dBZFo4UQ?oc=5) — OverTake｜要確認｜2026-11-29T00:10:30+00:00 UTC｜discovery_index
 - [WRC 7 FIA World Rally Championship - Steam](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRvcUJNOGN1ZkMwNERUTWdLbzY4WG4zQzVhV0x1MS11MkFzUGY2Z2RxckFlZFNLdWFrZDdTNENkc05wS0Vwb3VFSHdOMjNpdUZ0bXpWMGxmWmp1T3NCNWZSMlR3Uk0yTUdBRkxndjIzQkZVQjA5eXlYZ0ZqaUNOU2duQQ?oc=5) — Steam racing updates｜要確認｜2026-11-28T16:24:02+00:00 UTC｜discovery_index

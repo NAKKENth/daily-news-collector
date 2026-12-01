@@ -422,32 +422,6 @@
       ]
     },
     {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-11-28T14:42:17+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T14:42:17+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "2bd4573b3d2714f7fb01ae75",
       "topic": "F1",
       "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
@@ -2732,11 +2706,11 @@
     {
       "id": "5dfd3552a8750816dfcc9929",
       "topic": "IndyCar",
-      "title": "Lundqvist lands Phoenix oval test with RLL - RACER.com",
+      "title": "Lundqvist lands Phoenix oval test with RLL - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhZnQyU2lWZ1VfYmhZZVVDSG1pY0FSZ2c2djQ1cXl1ZUdfUmdDQW1yNURPc2lfVFNEamdkazNBSlRrR0gyb1FoYkdPSUF5RzFLZHFIZ0xMRllwWVBiY29fR25zUlZ1ZXVXalZVUy1NaEZsTjZWTkdZZk83aw?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Lundqvist lands Phoenix oval test with RLL RACER.com",
+      "description": "Lundqvist lands Phoenix oval test with RLL RACER - Racing News",
       "published_utc": "2026-11-27T15:09:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -2751,7 +2725,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T15:09:00+00:00",
-          "title": "Lundqvist lands Phoenix oval test with RLL - RACER.com"
+          "title": "Lundqvist lands Phoenix oval test with RLL - RACER - Racing News"
         }
       ]
     },
@@ -2888,11 +2862,11 @@
     {
       "id": "7dc00fec980fff121b96e0a2",
       "topic": "IndyCar",
-      "title": "Komatsu says Bearman is becoming the leader Haas has been looking for - Racer",
+      "title": "Komatsu says Bearman is becoming the leader Haas has been looking for - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUdXRUs5dko4ZFRqb0U4U2RCNWxwRWU2eDlyNEpSUmdDa1F4Mlc0TGdXeDdhTDhoRTJEbUl2NW9zd1JfaUxOSjlHb1ZObUZEeUFOeFo4aElfR0hoMjBJTVR2VjcwaE9OTDlBRmgzbmVsZEk1dXdGdXBHWjlMbWcwMS1iQS1MTmFxQmt0dWxkZ0FlNGFZNDdrSnp6YlZhaFk?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Komatsu says Bearman is becoming the leader Haas has been looking for Racer",
+      "description": "Komatsu says Bearman is becoming the leader Haas has been looking for RACER - Racing News",
       "published_utc": "2026-11-27T20:30:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -2907,7 +2881,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T20:30:00+00:00",
-          "title": "Komatsu says Bearman is becoming the leader Haas has been looking for - Racer"
+          "title": "Komatsu says Bearman is becoming the leader Haas has been looking for - RACER - Racing News"
         }
       ]
     },
@@ -13804,6 +13778,162 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:58:22+00:00",
           "title": "Max Verstappen, Red Bull, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "ef2743f823ff1f5d893d4f0a",
+      "topic": "F1",
+      "title": "Accessories, Gifts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0h0ZDdRY2RtSC0zZ0VpdVQtS0FGM1pjZHpCckV1VW55a253bFlHRzh5Y3E4MHhVXzhaWnM3OHR2V1ZjZzJ1UGVEOFVQUW5aRHZyUC1iWlU1RDZZZWJKdG44YWRYT2dOaFcxMDlKN1hleEU1dWJ3QzJUb0NmS1E0ZzNjSERJd2dmOVk3R3R4LXNfWFBkaVlwZ255NA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Accessories, Gifts F1 Store",
+      "published_utc": "2026-11-27T15:27:01+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0h0ZDdRY2RtSC0zZ0VpdVQtS0FGM1pjZHpCckV1VW55a253bFlHRzh5Y3E4MHhVXzhaWnM3OHR2V1ZjZzJ1UGVEOFVQUW5aRHZyUC1iWlU1RDZZZWJKdG44YWRYT2dOaFcxMDlKN1hleEU1dWJ3QzJUb0NmS1E0ZzNjSERJd2dmOVk3R3R4LXNfWFBkaVlwZ255NA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:27:01+00:00",
+          "title": "Accessories, Gifts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "58e86cfa53886b9a198711c3",
+      "topic": "F1",
+      "title": "F1 Funko Merchandise, Formula 1 Funko Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JQmRpeWZWN3dpc2V3RDZBRHJQemRHb0xKODlteVlFTGozdkhqU1FidWtVYWZlRWZUd3U5c0hMZmRSOWJIR1VUWlF4b1pFUVM0ckpVZVA3cw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Funko Merchandise, Formula 1 Funko Apparel, Clothing F1 Store",
+      "published_utc": "2026-11-27T20:38:32+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JQmRpeWZWN3dpc2V3RDZBRHJQemRHb0xKODlteVlFTGozdkhqU1FidWtVYWZlRWZUd3U5c0hMZmRSOWJIR1VUWlF4b1pFUVM0ckpVZVA3cw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T20:38:32+00:00",
+          "title": "F1 Funko Merchandise, Formula 1 Funko Apparel, Clothing - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "5ab7f847f27866c186034b67",
+      "topic": "F1",
+      "title": "Pierre Gasly, Alpine, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVZPeDlPdXFsa1lUV1k4NzdOVmdwVVJETENNVWdlbjBrM2J3VVBTWHlMcnRiOGQwYklrZkhnZ1pIb2RFeXhzYzBxVEJ3bmUxdWoyNlVkWXcwR3ZkNEViRVBQRWZ6Rmg0anJsbzU5cWd5cGM0NGhKUWduRW9JT1RSdVExeW5yanVjM3hONHVxbnFqSkFwYzFULXV6RFd4bDczN2I1RVl1anE3cTF5MEVyUzF1RDRGY1dFdUplNmNpZnNTZ194X19jcFhjT2sxeTJDMHVwSm4yQXRzUHdfcHBQbTJkZw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Pierre Gasly, Alpine, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:38+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVZPeDlPdXFsa1lUV1k4NzdOVmdwVVJETENNVWdlbjBrM2J3VVBTWHlMcnRiOGQwYklrZkhnZ1pIb2RFeXhzYzBxVEJ3bmUxdWoyNlVkWXcwR3ZkNEViRVBQRWZ6Rmg0anJsbzU5cWd5cGM0NGhKUWduRW9JT1RSdVExeW5yanVjM3hONHVxbnFqSkFwYzFULXV6RFd4bDczN2I1RVl1anE3cTF5MEVyUzF1RDRGY1dFdUplNmNpZnNTZ194X19jcFhjT2sxeTJDMHVwSm4yQXRzUHdfcHBQbTJkZw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:38+00:00",
+          "title": "Pierre Gasly, Alpine, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "aade8f53e2808c5e54fe5695",
+      "topic": "F1",
+      "title": "Oliver Bearman, Haas, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck9vQ2k5XzJTTnFjcVlzWW5SWlhSYnNnaHRaRjEyQzc5NDdoLURJQzRJNy1zWUc3WERGMkd5OTMyclZsUjl6aW00bkpnMHJGSmgxVVpBQmlNa2llYzBJVmYtdm5TYzZFeHBwamVnNzdRbEZ5Y0tZdWppSjBNZ04wd25uYy1wRVY3WG1yTkJlODlPYmFvbUdkamh0U0lvLVdJUEMxSHZMU0FRYTBuSnRmc3JEbWdzcXhmVGV0SnpzU0RsZHl3eFRSWDFRQlhxVzRJbnAxUTI5S1hCcHNTUDluS1llRQ?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Oliver Bearman, Haas, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:14+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck9vQ2k5XzJTTnFjcVlzWW5SWlhSYnNnaHRaRjEyQzc5NDdoLURJQzRJNy1zWUc3WERGMkd5OTMyclZsUjl6aW00bkpnMHJGSmgxVVpBQmlNa2llYzBJVmYtdm5TYzZFeHBwamVnNzdRbEZ5Y0tZdWppSjBNZ04wd25uYy1wRVY3WG1yTkJlODlPYmFvbUdkamh0U0lvLVdJUEMxSHZMU0FRYTBuSnRmc3JEbWdzcXhmVGV0SnpzU0RsZHl3eFRSWDFRQlhxVzRJbnAxUTI5S1hCcHNTUDluS1llRQ?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:14+00:00",
+          "title": "Oliver Bearman, Haas, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "a58a53c4e55913a2bc556056",
+      "topic": "F1",
+      "title": "Andrea Kimi Antonelli, Mercedes, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcERzbWxCMTh1NjRmT3NaMXNLSEZlWnpNalFFMy1fazVMUTNZd19UcFNyTkNpcUc1dklST3ZVZ2dwMjRLcnA0VmtkbTl6MndRWThvcXE3YVBtNUcwRFdoSHZuNTlWdzFlNk8ybHRVOXZNbVdSWkMyWHI1bmNuOVUwYnFrMkhaakZWMTdZVlVkY2dEakpQbFExRHV3aG9vUFZsTWF2TVlueXp1R0xmQ3lpblBlTGNxRUNrWTJrQVVHY0RfX0VmM2dQbUMwOFZWeFl1RHdyN0JSTXdZWUlnRFdqRTZMOA?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Andrea Kimi Antonelli, Mercedes, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T15:28:10+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcERzbWxCMTh1NjRmT3NaMXNLSEZlWnpNalFFMy1fazVMUTNZd19UcFNyTkNpcUc1dklST3ZVZ2dwMjRLcnA0VmtkbTl6MndRWThvcXE3YVBtNUcwRFdoSHZuNTlWdzFlNk8ybHRVOXZNbVdSWkMyWHI1bmNuOVUwYnFrMkhaakZWMTdZVlVkY2dEakpQbFExRHV3aG9vUFZsTWF2TVlueXp1R0xmQ3lpblBlTGNxRUNrWTJrQVVHY0RfX0VmM2dQbUMwOFZWeFl1RHdyN0JSTXdZWUlnRFdqRTZMOA?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T15:28:10+00:00",
+          "title": "Andrea Kimi Antonelli, Mercedes, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "82b038e17707501254a5cbae",
+      "topic": "F1",
+      "title": "Alexander Albon, Williams, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaDJJc0hUWW5MY0VHS0VwY1F5WENmTjN1TW5XRTJEMWY3aFk4UG5fQ1pXZkdCd0k2ZEJlRmtqYmFPd011aFVZOVdYR2xSTnJfemlLU0ExZFZLWGJrNjJXdTZXWXU2a0FOX21aYlJaMXZnOXdSZ0lGSVBPRGstOTViM1ByMi04YVRod21EQXlrSUdQczFieDd6bk1rMzMxbDFwNUt5eHFXRmJtdU1nckJrLXY3bTlnMFpMVWozRkc0cXFhTFZMc1BweHV6TEtfTWJqQmNrZS0tc2plLTJEWDkzUTN5NA?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Alexander Albon, Williams, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T16:58:35+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaDJJc0hUWW5MY0VHS0VwY1F5WENmTjN1TW5XRTJEMWY3aFk4UG5fQ1pXZkdCd0k2ZEJlRmtqYmFPd011aFVZOVdYR2xSTnJfemlLU0ExZFZLWGJrNjJXdTZXWXU2a0FOX21aYlJaMXZnOXdSZ0lGSVBPRGstOTViM1ByMi04YVRod21EQXlrSUdQczFieDd6bk1rMzMxbDFwNUt5eHFXRmJtdU1nckJrLXY3bTlnMFpMVWozRkc0cXFhTFZMc1BweHV6TEtfTWJqQmNrZS0tc2plLTJEWDkzUTN5NA?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T16:58:35+00:00",
+          "title": "Alexander Albon, Williams, Losail International Circuit, 2026 - RaceFans"
         }
       ]
     }

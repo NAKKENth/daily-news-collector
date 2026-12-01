@@ -1,6 +1,7 @@
 # wired / 2026-11-30 / 候補 1–50
 
 - [HiBy、「没入感のあるゲーム体験を支える」ヘッドフォンDACアンプ](https://av.watch.impress.co.jp/docs/news/2160115.html) — AV Watch Audio｜優先｜2026-11-30T00:00:00+00:00 UTC｜article_metadata
+- [SENDY AUDIO、88mm平面磁界型ドライバー搭載の新フラグシップヘッドホン「Peacock PRO」](http://www.phileweb.com/news/d-av/202612/01/66511.html) — PHILE WEB｜優先｜2026-11-30T12:25:45+00:00 UTC｜feed_published
 - [sloflo、ダイナミック＆平面磁界で“静と動のコントラスト”を描くイヤホン「Wickwar Edition W01W」](https://www.phileweb.com/news/d-av/202611/30/66492.html) — PHILE WEB｜優先｜2026-11-30T01:42:01+00:00 UTC｜article_metadata
 - [【11/30発売】Rossi & Wingから見た目も音も最高な有線イヤホン7製品が登場！](https://e-earphone.blog/?p=1562556) — e earphone｜優先｜2026-11-30T02:00:00+00:00 UTC｜feed_published
 - [【12/1発売】水月雨 (MOONDROP)からゲーム用のケーブルと有線イヤホン2種の E.S.Combo / 珪 – Silicon / 原点 – Authentic が登場！](https://e-earphone.blog/?p=1562610) — e earphone｜優先｜2026-11-30T02:00:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [New Member thread - Head-Fi.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE9wYXp1eGFvLTdmcVRGOFlaWmxncjNUWTVfZDJaR2dGR1Znd1RuZUU5QldkNUtNa2VQbTY1WUNUaHBrdVlGNGllcXQzTXhxRDktWUtUdWZZd2t0M0xZOUpXRV9HUVl4QU5PMERReUR5aHFuZWgxUlh6dU93?oc=5) — Head-Fi｜要確認｜2026-11-29T16:35:39+00:00 UTC｜discovery_index
 - [Noble audio blade - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE5TblI3cnpnZFRiNF91cmhuUVRJZWptRXdlbFVqeFFMZjBFUFJpRjZneFg5SnA3dVFmV3FQMk5UbER5MHoxM3kxckkwdHNZS05wOVJmb0xackJMZnBnQ3M2VnBZTXk5TmRwRTl2TDBn?oc=5) — Head-Fi｜要確認｜2026-11-30T02:44:02+00:00 UTC｜discovery_index
 - [PD - Noble Audio Van Gogh with CFA Relay - Head-Fi.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnphWXp3VW9lMGdHUGZWczlGV1dKMnNoWXRNTF9jSnEwcnJ2M3V6LUxVaWxheGU0M0d1SkRtWHBsVjdDTm1nb3dPV2pfTFZhS3BmUXJHR1hHUTlFdWVXbFlkMXpkNWN3eVJ1Tm00N0VBdlVmRjRnRjdnT0xfMEhQNlBVWXVEUjVEc1E?oc=5) — Head-Fi｜要確認｜2026-11-29T16:22:57+00:00 UTC｜discovery_index
-- [PlusSound Allegro II (priced to sell) - Head-Fi.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxORUU0ZzQ2NXdzNjdveUFzUzBBYWoxSVFXOXNGLVJicVdjRnRoamJ2OXJLVTdyemwzc0VudkVKazBsX1Vsb0VmVlROc19sTWlKelpZR0RPeUs1M0x2VWpvSUNSU1doZlpJU29OamJUdDdJYUZhRUVJRFBaeTRGOE92bVY1d2w1UQ?oc=5) — Head-Fi｜要確認｜2026-11-29T19:23:35+00:00 UTC｜discovery_index

@@ -1,5 +1,6 @@
-# wired / 2026-11-30 / 候補 51–63
+# wired / 2026-11-30 / 候補 51–64
 
+- [PlusSound Allegro II (priced to sell) - Head-Fi.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxORUU0ZzQ2NXdzNjdveUFzUzBBYWoxSVFXOXNGLVJicVdjRnRoamJ2OXJLVTdyemwzc0VudkVKazBsX1Vsb0VmVlROc19sTWlKelpZR0RPeUs1M0x2VWpvSUNSU1doZlpJU29OamJUdDdJYUZhRUVJRFBaeTRGOE92bVY1d2w1UQ?oc=5) — Head-Fi｜要確認｜2026-11-29T19:23:35+00:00 UTC｜discovery_index
 - [SONY DRC-R10 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTN3VRcER0Q1pHZzdyaF9Pd0VYRXBLQlI5cGpQVmwwWUFUTGtyTVdyak03bXZHMG5YNzBfTFRKVXFXNndNMEtuR1Uwckh1TWFfVVdoRzB0S1cxSml1eFFOaXJZazhYUUE?oc=5) — Head-Fi｜要確認｜2026-11-30T07:24:44+00:00 UTC｜discovery_index
 - [STAX SR-007 mk1 / early serial #70xxx / original packing - Head-Fi.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTFtSFFyNVFYdkU1QTdWYzNVekIxU0lCWC1DLWpqYmZkQVE4cldmdEgzVFJxeFRjNGZJMWN4RVYzTjg3aHNCdnJyUGpJckZtNWw2YjNpdElhVkNhSDVXb1RNVnZTLWt4ZElSN3Q2Skc0ZUg1ZG1KSmVQTGZ6OWlpZHFIMTRhZWZWdERvSEZQOUczMmdzOFIwUE5CSQ?oc=5) — Head-Fi｜要確認｜2026-11-29T22:33:48+00:00 UTC｜discovery_index
 - [STAX SR-X9000 - Head-Fi.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LVE5nRlNHLUEyYks1eG92ZDhIMUZhQnBuTzI3ZEhheGpyaW45NWx3TTZKYTJZcldqNGtNeUFpR0VzSnN6eGhPMmw5ZnRfbGNkLXBKOEtzcjZBZ0J3WlBMZzlNZlFvQW5k?oc=5) — Head-Fi｜要確認｜2026-11-29T22:33:48+00:00 UTC｜discovery_index

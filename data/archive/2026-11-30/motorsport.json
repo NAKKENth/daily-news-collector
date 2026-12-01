@@ -13,7 +13,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Austin Cindric Archives NASCAR.com",
-      "published_utc": "2026-11-30T10:18:31+00:00",
+      "published_utc": "2026-11-30T06:18:31+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -26,7 +26,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T10:18:31+00:00",
+          "published_utc": "2026-11-30T06:18:31+00:00",
           "title": "Austin Cindric Archives - NASCAR.com"
         }
       ]
@@ -39,7 +39,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Ryan Preece Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:45:46+00:00",
+      "published_utc": "2026-11-30T03:45:46+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +52,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:45:46+00:00",
+          "published_utc": "2026-11-30T03:45:46+00:00",
           "title": "Ryan Preece Archives - NASCAR.com"
         }
       ]
@@ -65,7 +65,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Noah Gragson Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:15:39+00:00",
+      "published_utc": "2026-11-30T02:15:39+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +78,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:15:39+00:00",
+          "published_utc": "2026-11-30T02:15:39+00:00",
           "title": "Noah Gragson Archives - NASCAR.com"
         }
       ]
@@ -117,7 +117,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Joey Logano Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:11:37+00:00",
+      "published_utc": "2026-11-30T03:11:37+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,7 +130,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:11:37+00:00",
+          "published_utc": "2026-11-30T03:11:37+00:00",
           "title": "Joey Logano Archives - NASCAR.com"
         }
       ]
@@ -143,7 +143,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Ross Chastain Archives NASCAR.com",
-      "published_utc": "2026-11-30T06:19:40+00:00",
+      "published_utc": "2026-11-30T03:19:40+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -156,7 +156,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T06:19:40+00:00",
+          "published_utc": "2026-11-30T03:19:40+00:00",
           "title": "Ross Chastain Archives - NASCAR.com"
         }
       ]
@@ -292,6 +292,34 @@
       ]
     },
     {
+      "id": "9004383be61a562482fe7ce7",
+      "topic": "F1",
+      "title": "Max Verstappen News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Max Verstappen News & Rumours PlanetF1",
+      "published_utc": "2026-11-30T02:30:11+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T02:30:11+00:00",
+          "title": "Max Verstappen News & Rumours - PlanetF1"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
+    },
+    {
       "id": "25f781dfbcbf6cee17987c7d",
       "topic": "NASCAR",
       "title": "William Byron Archives - NASCAR.com",
@@ -299,7 +327,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "William Byron Archives NASCAR.com",
-      "published_utc": "2026-11-30T11:38:32+00:00",
+      "published_utc": "2026-11-30T03:45:46+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -312,7 +340,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T11:38:32+00:00",
+          "published_utc": "2026-11-30T03:45:46+00:00",
           "title": "William Byron Archives - NASCAR.com"
         }
       ]
@@ -325,7 +353,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Chase Briscoe Archives NASCAR.com",
-      "published_utc": "2026-11-30T06:25:41+00:00",
+      "published_utc": "2026-11-30T02:25:41+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,7 +366,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T06:25:41+00:00",
+          "published_utc": "2026-11-30T02:25:41+00:00",
           "title": "Chase Briscoe Archives - NASCAR.com"
         }
       ]
@@ -377,7 +405,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Josh Berry Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:05:35+00:00",
+      "published_utc": "2026-11-30T03:05:35+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -390,7 +418,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:05:35+00:00",
+          "published_utc": "2026-11-30T03:05:35+00:00",
           "title": "Josh Berry Archives - NASCAR.com"
         }
       ]
@@ -403,7 +431,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Richard Childress Racing Archives NASCAR.com",
-      "published_utc": "2026-11-30T12:14:13+00:00",
+      "published_utc": "2026-11-30T09:14:13+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -416,7 +444,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T12:14:13+00:00",
+          "published_utc": "2026-11-30T09:14:13+00:00",
           "title": "Richard Childress Racing Archives - NASCAR.com"
         }
       ]
@@ -429,7 +457,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "NASCAR Cup Series Chase Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:59:51+00:00",
+      "published_utc": "2026-11-30T03:59:51+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -442,7 +470,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:59:51+00:00",
+          "published_utc": "2026-11-30T03:59:51+00:00",
           "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
@@ -474,6 +502,32 @@
       ]
     },
     {
+      "id": "664907c15e0801b80e1e5c1e",
+      "topic": "NASCAR",
+      "title": "Drivers Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wX1FKeUxoV1hFTE5PNVNPTGFHNUJwcWw0WmhtNkhSRm9lZGxoaW4teHkzaDlpV3lpQzNELXpQWHZYSTdmOUtrTV9HdjE3cVBSZlZ1RGRsUU43SlplNmE0TA?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Drivers Archives NASCAR.com",
+      "published_utc": "2026-11-30T10:02:27+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wX1FKeUxoV1hFTE5PNVNPTGFHNUJwcWw0WmhtNkhSRm9lZGxoaW4teHkzaDlpV3lpQzNELXpQWHZYSTdmOUtrTV9HdjE3cVBSZlZ1RGRsUU43SlplNmE0TA?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:02:27+00:00",
+          "title": "Drivers Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "95d1fedfd15512f88d35e801",
       "topic": "NASCAR",
       "title": "Zane Smith Archives - NASCAR.com",
@@ -481,7 +535,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Zane Smith Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:37:45+00:00",
+      "published_utc": "2026-11-30T03:37:45+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -494,7 +548,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:37:45+00:00",
+          "published_utc": "2026-11-30T03:37:45+00:00",
           "title": "Zane Smith Archives - NASCAR.com"
         }
       ]
@@ -507,7 +561,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Hyak Motorsports Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:15:39+00:00",
+      "published_utc": "2026-11-30T03:15:39+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -520,7 +574,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:15:39+00:00",
+          "published_utc": "2026-11-30T03:15:39+00:00",
           "title": "Hyak Motorsports Archives - NASCAR.com"
         }
       ]
@@ -559,7 +613,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Chris Buescher Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:29:53+00:00",
+      "published_utc": "2026-11-30T02:29:53+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -572,7 +626,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:29:53+00:00",
+          "published_utc": "2026-11-30T02:29:53+00:00",
           "title": "Chris Buescher Archives - NASCAR.com"
         }
       ]
@@ -585,7 +639,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Rick Ware Racing Archives NASCAR.com",
-      "published_utc": "2026-11-30T07:41:46+00:00",
+      "published_utc": "2026-11-30T03:41:46+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -598,8 +652,60 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:41:46+00:00",
+          "published_utc": "2026-11-30T03:41:46+00:00",
           "title": "Rick Ware Racing Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "0528051713f9f614a8f91698",
+      "topic": "F1",
+      "title": "Ferrari News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari News & Rumours PlanetF1",
+      "published_utc": "2026-11-29T19:56:30+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T19:56:30+00:00",
+          "title": "Ferrari News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "00482423e6c1c987d0a318aa",
+      "topic": "F1",
+      "title": "George Russell News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "George Russell News & Rumours PlanetF1",
+      "published_utc": "2026-11-30T08:58:52+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:58:52+00:00",
+          "title": "George Russell News & Rumours - PlanetF1"
         }
       ]
     },
@@ -611,7 +717,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Spire Motorsports Archives NASCAR.com",
-      "published_utc": "2026-11-30T08:31:43+00:00",
+      "published_utc": "2026-11-30T02:31:43+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -624,8 +730,34 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T08:31:43+00:00",
+          "published_utc": "2026-11-30T02:31:43+00:00",
           "title": "Spire Motorsports Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "4fd9be08ec41049cf7efb8d1",
+      "topic": "F1",
+      "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11NXhUZ2prajhfNUxSeFpNMnVFMjNoOUx0UmRRV1N4SW9MSy1uanZQeGdibXMyTlZWbzd3SjlmZlZTV3VtRjlnN3M5dkNhblRscE5xUHdjRQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Carlos Sainz News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-11-29T21:18:19+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11NXhUZ2prajhfNUxSeFpNMnVFMjNoOUx0UmRRV1N4SW9MSy1uanZQeGdibXMyTlZWbzd3SjlmZlZTV3VtRjlnN3M5dkNhblRscE5xUHdjRQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T21:18:19+00:00",
+          "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
     },
@@ -2332,7 +2464,9 @@
           "published_utc": "2026-11-29T19:56:07+00:00",
           "title": "Winners and losers from F1's lacklustre Qatar Grand Prix"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c417c3ee17cf65037d6a2e35",
@@ -3582,9 +3716,9 @@
       "description": "Kimi Antonelli offered to let George Russell back through for victory in the Qatar Grand Prix.",
       "published_utc": "2026-11-29T17:55:00+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3592,11 +3726,15 @@
           "url": "https://racingnews365.com/kimi-antonelli-explains-offer-to-hand-back-george-russell-qatar-win",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T17:55:00+00:00",
           "title": "Kimi Antonelli explains offer to hand back George Russell Qatar win"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T18:55:00+01:00",
+      "article_modified_raw": "2026-11-29T21:09:46+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cbb5dedc06432563d142bbf1",
@@ -3608,9 +3746,9 @@
       "description": "If a race could summarise George Russell's season, it was the Qatar GP.",
       "published_utc": "2026-11-29T17:50:00+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3618,11 +3756,15 @@
           "url": "https://racingnews365.com/george-russell-blasts-unacceptable-conditions-as-major-damage-costs-victory",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T17:50:00+00:00",
           "title": "George Russell blasts ‘unacceptable’ conditions as major damage costs victory"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T18:50:00+01:00",
+      "article_modified_raw": "2026-11-29T20:38:11+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "65b7b63983f40af390515369",
@@ -3690,9 +3832,9 @@
       "description": "Kimi Antonelli claimed a 10th grand prix win of the season - but only after team-mate George Russell was denied in a freak incident.",
       "published_utc": "2026-11-29T17:28:00+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3700,11 +3842,15 @@
           "url": "https://racingnews365.com/george-russell-denied-qatar-victory-after-freak-incident-as-kimi-antonell-wins",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T17:28:00+00:00",
           "title": "George Russell denied Qatar victory after freak incident as Kimi Antonell wins"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T18:28:00+01:00",
+      "article_modified_raw": "2026-11-29T20:37:55+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b94aa7d4fce3cf5a1153c53e",
@@ -3746,9 +3892,9 @@
       "description": "The Mercedes drivers look set to fight it out for victory at the Qatar Grand Prix today.",
       "published_utc": "2026-11-29T15:30:00+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3756,11 +3902,15 @@
           "url": "https://racingnews365.com/kimi-antonelli-backed-for-last-laugh-over-george-russell-at-qatar-gp",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-29T15:30:00+00:00",
           "title": "Kimi Antonelli backed for last laugh over George Russell at Qatar GP"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-29T16:30:00+01:00",
+      "article_modified_raw": "2026-11-29T15:45:56+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c5bdb6cd638d9ec4b1d52929",
@@ -4205,32 +4355,6 @@
       ]
     },
     {
-      "id": "4dbdb9ac3b47cde8ab1156ce",
-      "topic": "F1",
-      "title": "Formel 1: Enger Kampf gegen Haas – Audi hält die Hoffnung für Saisonfinale aufrecht - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOT01qNjBaZVhJdjJPZ1lxdGdGSTYtM0ZBRkdfVDgxZjNHYmVVeFd5Mk43R2VtNnRyQXNNNnRQV0JiU2VJQVhHcTlhbGE1N0x6ZGo5X1F3ZG5hUmd0eE9EaFlNb0JBYWRkQmVwN3FvakV4TGNMR3Q5OWZlSQ?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Formel 1: Enger Kampf gegen Haas – Audi hält die Hoffnung für Saisonfinale aufrecht Auto Motor und Sport",
-      "published_utc": "2026-11-29T21:01:51+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOT01qNjBaZVhJdjJPZ1lxdGdGSTYtM0ZBRkdfVDgxZjNHYmVVeFd5Mk43R2VtNnRyQXNNNnRQV0JiU2VJQVhHcTlhbGE1N0x6ZGo5X1F3ZG5hUmd0eE9EaFlNb0JBYWRkQmVwN3FvakV4TGNMR3Q5OWZlSQ?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T21:01:51+00:00",
-          "title": "Formel 1: Enger Kampf gegen Haas – Audi hält die Hoffnung für Saisonfinale aufrecht - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "a48a6e69bb6d70448291d8ee",
       "topic": "F1",
       "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile",
@@ -4447,7 +4571,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Race Highlights: 2026 Qatar Grand Prix Formula 1",
-      "published_utc": "2026-11-30T14:51:17+00:00",
+      "published_utc": "2026-11-29T18:38:00+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4460,7 +4584,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T14:51:17+00:00",
+          "published_utc": "2026-11-29T18:38:00+00:00",
           "title": "Race Highlights: 2026 Qatar Grand Prix - Formula 1"
         }
       ]
@@ -4558,6 +4682,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "55ede63f2cdb",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFg5UkNzUmNOY1JvNk5CbHFVaEUyMEhsRFFHOTZNOGt2dl9iZkRJcFVfSlI0d2xFTjZOdWx1eklmVVgzZk9MRzNueERPakRYb2htVnY3cHFxRGFKMXJHdEZmcnN0UUE3and0SmdkOE4xeUk5T0hTc3lKQzBmaWZORWg4VzlrMVlkZno2ZVA0U1VCWXl3c0tTYUFMTW9VUQ?oc=5",
@@ -5396,7 +5521,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Max Verstappen reveals huge Red Bull damage after Isack Hadjar incident PlanetF1",
-      "published_utc": "2026-11-30T11:24:30+00:00",
+      "published_utc": "2026-11-29T21:33:48+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5409,7 +5534,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T11:24:30+00:00",
+          "published_utc": "2026-11-29T21:33:48+00:00",
           "title": "Max Verstappen reveals huge Red Bull damage after Isack Hadjar incident - PlanetF1"
         }
       ]
@@ -5798,7 +5923,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Norris reveals issue that saw him drop places off the start line in Qatar Formula 1",
-      "published_utc": "2026-11-29T21:09:01+00:00",
+      "published_utc": "2026-11-30T08:25:17+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5811,7 +5936,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T21:09:01+00:00",
+          "published_utc": "2026-11-30T08:25:17+00:00",
           "title": "Norris reveals issue that saw him drop places off the start line in Qatar - Formula 1"
         }
       ]
@@ -7782,7 +7907,7 @@
       "url": "https://sportscar365.com/lemans/wec/asp-running-real-racing-car-lexus-was-great-experience",
       "source": "Sportscar365",
       "publisher": "Sportscar365",
-      "description": "Despite challenges posed by",
+      "description": "Despite challenges posed by \"love it or hate it\" Lexus RC F GT3, Policand believes his team improved from the experience...",
       "published_utc": "2026-11-30T09:00:55+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "source_feed_published",
@@ -7865,7 +7990,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Hyundai schickt den neuen Tucson auf die Insel – wir fahren mit Auto Motor und Sport",
-      "published_utc": "2026-11-30T05:46:27+00:00",
+      "published_utc": "2026-11-30T13:16:19+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7878,7 +8003,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T05:46:27+00:00",
+          "published_utc": "2026-11-30T13:16:19+00:00",
           "title": "Hyundai schickt den neuen Tucson auf die Insel – wir fahren mit - Auto Motor und Sport"
         }
       ]
@@ -7891,7 +8016,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Mercedes VLE mit optional 22 kW AC – worauf es an der eigenen Wallbox ankommt Auto Motor und Sport",
-      "published_utc": "2026-11-30T10:25:54+00:00",
+      "published_utc": "2026-11-30T13:27:35+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7904,20 +8029,20 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T10:25:54+00:00",
+          "published_utc": "2026-11-30T13:27:35+00:00",
           "title": "Mercedes VLE mit optional 22 kW AC – worauf es an der eigenen Wallbox ankommt - Auto Motor und Sport"
         }
       ]
     },
     {
-      "id": "e63a7720c2ad03032aba2353",
+      "id": "4b67f4155a4ef86e667ece7d",
       "topic": "F1",
-      "title": "Mitmachen und gewinnen: Das hässlichste Garagentor Deutschlands - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVZYZ1hHdUs3ZXN6STlKMzdaRjU3Rk90V0dWWWRjRjNLZzFIaW9MTnZMUHBONlJQbFp5VmVqa3NpOFZrbUNnRldlYXNyRndZbDJ1YVpZT3JJemduM1llYS1CTERPczlFbDlQbDRQRzdhXzBtRHVYOUxyMjdvX2ZTTkZmcHNlelhBQjlNeV9sNlY5RkoxZ1BrbWotdTJuVFdMLVQtX2FHZW40WTdu?oc=5",
+      "title": "Bei Aldi und Lidl: Schweizer Autobahn-Vignette zum halben Preis - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjJ6Q1ZRdkdpUGFWWW5WclJZX1RBZ2czSGt2Q0FTTnI2Yi1fMUZLNlJObmhEVnZpN3dyZWVtVVNzam1TekVYOG9kODMxclJIRW9yeXh1OHNyY19jWEVPYVJwcnllU3Nza2tzRUJTRy0tOWVtT0t4bWRjNlRraE5GSXNSZFBVdjJKd19ZWHF4dm4zWS1LTkUxZElnMnROa1lXdWdMaVJ5Qko?oc=5",
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
-      "description": "Mitmachen und gewinnen: Das hässlichste Garagentor Deutschlands Auto Motor und Sport",
-      "published_utc": "2026-11-30T11:37:37+00:00",
+      "description": "Bei Aldi und Lidl: Schweizer Autobahn-Vignette zum halben Preis Auto Motor und Sport",
+      "published_utc": "2026-11-30T09:30:54+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7926,12 +8051,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVZYZ1hHdUs3ZXN6STlKMzdaRjU3Rk90V0dWWWRjRjNLZzFIaW9MTnZMUHBONlJQbFp5VmVqa3NpOFZrbUNnRldlYXNyRndZbDJ1YVpZT3JJemduM1llYS1CTERPczlFbDlQbDRQRzdhXzBtRHVYOUxyMjdvX2ZTTkZmcHNlelhBQjlNeV9sNlY5RkoxZ1BrbWotdTJuVFdMLVQtX2FHZW40WTdu?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjJ6Q1ZRdkdpUGFWWW5WclJZX1RBZ2czSGt2Q0FTTnI2Yi1fMUZLNlJObmhEVnZpN3dyZWVtVVNzam1TekVYOG9kODMxclJIRW9yeXh1OHNyY19jWEVPYVJwcnllU3Nza2tzRUJTRy0tOWVtT0t4bWRjNlRraE5GSXNSZFBVdjJKd19ZWHF4dm4zWS1LTkUxZElnMnROa1lXdWdMaVJ5Qko?oc=5",
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T11:37:37+00:00",
-          "title": "Mitmachen und gewinnen: Das hässlichste Garagentor Deutschlands - Auto Motor und Sport"
+          "published_utc": "2026-11-30T09:30:54+00:00",
+          "title": "Bei Aldi und Lidl: Schweizer Autobahn-Vignette zum halben Preis - Auto Motor und Sport"
         }
       ]
     },
@@ -7943,7 +8068,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ford patentiert Dachträger, die E-Bikes während der Fahrt laden sollen Auto Motor und Sport",
-      "published_utc": "2026-11-30T05:01:54+00:00",
+      "published_utc": "2026-11-30T12:25:54+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7956,7 +8081,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T05:01:54+00:00",
+          "published_utc": "2026-11-30T12:25:54+00:00",
           "title": "Ford patentiert Dachträger, die E-Bikes während der Fahrt laden sollen - Auto Motor und Sport"
         }
       ]
@@ -7995,7 +8120,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Sondermodell Advantage: Kleiner Lexus LBX macht blau Auto Motor und Sport",
-      "published_utc": "2026-11-30T07:40:54+00:00",
+      "published_utc": "2026-11-30T09:44:01+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8008,7 +8133,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T07:40:54+00:00",
+          "published_utc": "2026-11-30T09:44:01+00:00",
           "title": "Sondermodell Advantage: Kleiner Lexus LBX macht blau - Auto Motor und Sport"
         }
       ]
@@ -8100,7 +8225,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Britische Armee sucht Land Rover-Nachfolger: Warum Ineos nicht mehr mitmachen darf Auto Motor und Sport",
-      "published_utc": "2026-11-30T05:37:38+00:00",
+      "published_utc": "2026-11-30T09:58:57+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8113,7 +8238,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T05:37:38+00:00",
+          "published_utc": "2026-11-30T09:58:57+00:00",
           "title": "Britische Armee sucht Land Rover-Nachfolger: Warum Ineos nicht mehr mitmachen darf - Auto Motor und Sport"
         }
       ]
@@ -8955,7 +9080,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Mysteriöses Kevlar-Trümmerteil: Wer setzte Russell schachmatt? Auto Motor und Sport",
-      "published_utc": "2026-11-30T10:33:19+00:00",
+      "published_utc": "2026-11-30T10:18:35+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8968,7 +9093,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T10:33:19+00:00",
+          "published_utc": "2026-11-30T10:18:35+00:00",
           "title": "Formel 1: Mysteriöses Kevlar-Trümmerteil: Wer setzte Russell schachmatt? - Auto Motor und Sport"
         }
       ]
@@ -9451,7 +9576,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "The true cost of Russell's race-losing damage in Qatar Formula 1",
-      "published_utc": "2026-11-30T08:35:22+00:00",
+      "published_utc": "2026-11-30T09:08:32+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9464,7 +9589,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T08:35:22+00:00",
+          "published_utc": "2026-11-30T09:08:32+00:00",
           "title": "The true cost of Russell's race-losing damage in Qatar - Formula 1"
         }
       ]
@@ -9739,7 +9864,9 @@
           "published_utc": "2026-11-30T14:21:05+00:00",
           "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\""
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-"
     },
     {
       "id": "a36d3480035ef08e10bbe8bb",
@@ -9883,7 +10010,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Staff Report NASCAR.com",
-      "published_utc": "2026-11-30T06:25:41+00:00",
+      "published_utc": "2026-11-30T02:25:41+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9896,7 +10023,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T06:25:41+00:00",
+          "published_utc": "2026-11-30T02:25:41+00:00",
           "title": "Staff Report - NASCAR.com"
         }
       ]
@@ -11801,32 +11928,6 @@
       ]
     },
     {
-      "id": "4bd8625208afc7564c6c2fed",
-      "topic": "F1",
-      "title": "Oscar Piastri makes Hamilton-Rosberg quip in Mercedes question - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOEUxUDlfa3lhQU00Sk96emRBcWxpZFhIeUVhaWdQREJQRnlIMThMTS1QTU9kVUVpUXR0T2g5MHR1UWN0cWlfLTlNcmdvTXhOanpDRHNHMU1HQzVFWTc4NUJudTZUNm9NLVc4T1Jvb2FVOVFBTUZpQWx3dFNodmdhLXRjQlNEYWxaTzlN?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Oscar Piastri makes Hamilton-Rosberg quip in Mercedes question PlanetF1",
-      "published_utc": "2026-11-30T14:38:04+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOEUxUDlfa3lhQU00Sk96emRBcWxpZFhIeUVhaWdQREJQRnlIMThMTS1QTU9kVUVpUXR0T2g5MHR1UWN0cWlfLTlNcmdvTXhOanpDRHNHMU1HQzVFWTc4NUJudTZUNm9NLVc4T1Jvb2FVOVFBTUZpQWx3dFNodmdhLXRjQlNEYWxaTzlN?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T14:38:04+00:00",
-          "title": "Oscar Piastri makes Hamilton-Rosberg quip in Mercedes question - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "c7dcd716d27ff7c375e0e407",
       "topic": "F1",
       "title": "F1: George Russell takes a look at the bizarre damage that cost his Qatar victory - Sky Sports",
@@ -11938,7 +12039,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Punktabzug für Katar-Sieger und Weltmeister Kimi Antonelli Auto Motor und Sport",
-      "published_utc": "2026-11-30T08:05:10+00:00",
+      "published_utc": "2026-11-30T13:40:54+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11951,8 +12052,34 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T08:05:10+00:00",
+          "published_utc": "2026-11-30T13:40:54+00:00",
           "title": "Formel 1: Punktabzug für Katar-Sieger und Weltmeister Kimi Antonelli - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "95655cf5cb5b50376163ca21",
+      "topic": "F1",
+      "title": "XPeng bringt Megawatt-Laden 2027 nach Deutschland - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUlTeTlXUW02ZDFMeVk5QjhFUDlzajlvaXZ6Y0U0eWY1a0ZUdzd1NlRIVXZpSTR5d1R2TUU0RFVqR2Z0cG02dUk3bXFiRUdBUjV3dU1zWU1PcW9LRzJLODJ6SkIzSlVoQkpId0gyS0lCQTJ3MXBKZkI5UkZ2cTVWNEQ2MVF2VS1QVEhnVlpMWGZLWlVmVDlNX3h5OXZmVzE2aWZTNTdkOWdBcFdhUy1aZllydWNUTUFzdk05dzNSWHdoZkZSS2NydHNOSWNrMHFRLUhDbnNIeHU?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "XPeng bringt Megawatt-Laden 2027 nach Deutschland Auto Motor und Sport",
+      "published_utc": "2026-11-30T00:27:33+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUlTeTlXUW02ZDFMeVk5QjhFUDlzajlvaXZ6Y0U0eWY1a0ZUdzd1NlRIVXZpSTR5d1R2TUU0RFVqR2Z0cG02dUk3bXFiRUdBUjV3dU1zWU1PcW9LRzJLODJ6SkIzSlVoQkpId0gyS0lCQTJ3MXBKZkI5UkZ2cTVWNEQ2MVF2VS1QVEhnVlpMWGZLWlVmVDlNX3h5OXZmVzE2aWZTNTdkOWdBcFdhUy1aZllydWNUTUFzdk05dzNSWHdoZkZSS2NydHNOSWNrMHFRLUhDbnNIeHU?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T00:27:33+00:00",
+          "title": "XPeng bringt Megawatt-Laden 2027 nach Deutschland - Auto Motor und Sport"
         }
       ]
     },
@@ -11990,7 +12117,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Verbräuche von Plug-in-Hybriden: Strengere CO₂-Regeln - aber nicht für alle PHEV Auto Motor und Sport",
-      "published_utc": "2026-11-29T23:42:04+00:00",
+      "published_utc": "2026-11-30T13:40:54+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12003,7 +12130,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T23:42:04+00:00",
+          "published_utc": "2026-11-30T13:40:54+00:00",
           "title": "Verbräuche von Plug-in-Hybriden: Strengere CO₂-Regeln - aber nicht für alle PHEV - Auto Motor und Sport"
         }
       ]
@@ -12016,7 +12143,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Was kann der Baby-RAM für Europa? RAM Rampage im Fahrtest Auto Motor und Sport",
-      "published_utc": "2026-11-30T00:27:33+00:00",
+      "published_utc": "2026-11-30T08:57:36+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12029,7 +12156,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T00:27:33+00:00",
+          "published_utc": "2026-11-30T08:57:36+00:00",
           "title": "Was kann der Baby-RAM für Europa? RAM Rampage im Fahrtest - Auto Motor und Sport"
         }
       ]
@@ -12438,7 +12565,9 @@
           "published_utc": "2026-11-30T10:53:53+00:00",
           "title": "あれはチェーンソーじゃないと取れんな……メルセデス代表、首位ラッセル車にデブリが挟まったハプニングを振り返る"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f7a0e32ded03a3e61a1fb972",
@@ -12492,7 +12621,9 @@
           "published_utc": "2026-11-30T09:28:29+00:00",
           "title": "角田裕毅がなんとダンクに成功！？ 来夏ワールドカップ出場のバスケ日本代表とカタールで交流"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "539e74809171bc580e2db407",
@@ -12518,7 +12649,9 @@
           "published_utc": "2026-11-30T09:27:39+00:00",
           "title": "【動画】角田裕毅がダンク！？ F1カタールGPのパドックに即席バスケコートが出現"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a254cd5cff2e29bef43f6b3c",
@@ -12730,7 +12863,9 @@
           "published_utc": "2026-11-30T03:16:37+00:00",
           "title": "アロンソ、カタールGPはトラブルでリタイア。新人カマラとのバトルも楽しめず「コーナーでは自分がすごいドライバーだと感じるけど……」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/por-que-alonso-se-siente-un-pilotazo-en-el-aston-pese-a-no-poder-adelantar-a-nadie/108792"
     },
     {
       "id": "5ad69427afd8cce69c7c91d4",
@@ -12782,7 +12917,9 @@
           "published_utc": "2026-11-30T02:38:53+00:00",
           "title": "メルセデス代表、デブリ拾ったラッセルに反撃の余地はなかったと説明。チーム内バトル容認も、序盤にはヒヤリ「近付きすぎだよ！」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7f4af8435386888ebb7519a8",
@@ -12836,7 +12973,9 @@
           "published_utc": "2026-11-29T22:13:17+00:00",
           "title": "まさに厄年。ラッセル、脱落した他車のパーツで大ダメージ、カタールGP勝利逃す「早く今年が終わらないかな……」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5fbd608c5d2b364c45ddfc52",
@@ -13060,9 +13199,9 @@
       "description": "Bad luck struck again for multiple F1 drivers. We dissect and bring you the winners and losers from the Qatar Grand Prix!",
       "published_utc": "2026-11-30T14:15:00+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -13070,11 +13209,15 @@
           "url": "https://racingnews365.com/kimi-antonelli-scary-pay-off-as-george-russell-suffering-extends-qatar-gp-winners-and-losers",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-30T14:15:00+00:00",
           "title": "Kimi Antonelli scary pay-off as George Russell suffering extends – Qatar GP Winners and Losers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T15:15:00+01:00",
+      "article_modified_raw": "2026-11-30T15:58:13+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "26746063f1ca60a1fa293f5c",
@@ -13296,9 +13439,9 @@
       "description": "George Russell was left fighting with an injured car after running over debris early on during the Qatar Grand Prix.",
       "published_utc": "2026-11-30T08:50:00+00:00",
       "date_jst": "2026-11-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -13306,11 +13449,15 @@
           "url": "https://racingnews365.com/george-russell-in-disbelief-as-criticism-aimed-at-lack-of-f1-intervention",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-30T08:50:00+00:00",
           "title": "George Russell 'in disbelief' as criticism aimed at lack of F1 intervention"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T09:50:00+01:00",
+      "article_modified_raw": "2026-11-30T15:32:34+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8e5db173bb96864d17ebb19c",
@@ -15241,6 +15388,271 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T13:05:43+00:00",
           "title": "Eriksson Leif - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "25229ae0d092612a30485a9f",
+      "topic": "F1",
+      "title": "Speedart Porsche Cayman (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2JQVnZpdGRORW5UMDR1TExOUlZ0aHpsTS1fVUJEYW03TkFpOVZ0SklkZW40aEJHRnB5RE1TaHlBSEgwQXk5N0U5LVdwbkg2WkY1ejhaSURyMHU3UkctZWJ2QlBHSk50aE1Gd1RxUk44ZW40MUQ5RV9KYXh2QmFuT05fRFZubEt3X2RGcXZfaw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Speedart Porsche Cayman (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-11-30T03:14:34+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2JQVnZpdGRORW5UMDR1TExOUlZ0aHpsTS1fVUJEYW03TkFpOVZ0SklkZW40aEJHRnB5RE1TaHlBSEgwQXk5N0U5LVdwbkg2WkY1ejhaSURyMHU3UkctZWJ2QlBHSk50aE1Gd1RxUk44ZW40MUQ5RV9KYXh2QmFuT05fRFZubEt3X2RGcXZfaw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T03:14:34+00:00",
+          "title": "Speedart Porsche Cayman (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "9b4a7794dc4509bacbbeafea",
+      "topic": "F1",
+      "title": "‘We did everything we could’ – Bortoleto hopeful for Audi in championship fight after Qatar point score - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd2lubE53WlZwSTVuS3UzSlBCV0JnVWY0RFFQNjN5cVVxUTZJbEFRZEVjVWU3djVjcDFiWW5SNGM4ajhLVmFtTnF5MGtIa0Y4a0ZYbGstalEzajhNUUE5dG9OQnhjYk55QnZwVWNLMTlSTnhMaUFXRDdKdHExQkNsdWZiaWMyOHRzWUtKOGxBVGZmaThBdmFkcjNDVm9xT1RyclhrU1VjdW4yMUg1WUhkR3ZuUFBvLU9wZ2NMNVVlbTJRVWdab29NSzZjRml0YWM5NjhoeHZRZlhIUDFrX1JFYjVua3ZtRUdqZ3kyalFYRTk2X2hBd2p0NQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "‘We did everything we could’ – Bortoleto hopeful for Audi in championship fight after Qatar point score Formula 1",
+      "published_utc": "2026-11-30T13:35:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd2lubE53WlZwSTVuS3UzSlBCV0JnVWY0RFFQNjN5cVVxUTZJbEFRZEVjVWU3djVjcDFiWW5SNGM4ajhLVmFtTnF5MGtIa0Y4a0ZYbGstalEzajhNUUE5dG9OQnhjYk55QnZwVWNLMTlSTnhMaUFXRDdKdHExQkNsdWZiaWMyOHRzWUtKOGxBVGZmaThBdmFkcjNDVm9xT1RyclhrU1VjdW4yMUg1WUhkR3ZuUFBvLU9wZ2NMNVVlbTJRVWdab29NSzZjRml0YWM5NjhoeHZRZlhIUDFrX1JFYjVua3ZtRUdqZ3kyalFYRTk2X2hBd2p0NQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T13:35:00+00:00",
+          "title": "‘We did everything we could’ – Bortoleto hopeful for Audi in championship fight after Qatar point score - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "fa9a03b2c83f823b03ec9e5d",
+      "topic": "F1",
+      "title": "Oscar Piastri, McLaren, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RVzQ1RkNraG1BaF90WlNETWQ5dVc3VUJVZ3NPd0EzTlZVQjJaX3AtLWxXRGZrcHYyd1hpWk9ucExaV3BVdXhjTkN4Mmd2YVQ0ZTQ2SEpFWjZXZw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Oscar Piastri, McLaren, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-29T17:04:34+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "2d1cb4855658",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RVzQ1RkNraG1BaF90WlNETWQ5dVc3VUJVZ3NPd0EzTlZVQjJaX3AtLWxXRGZrcHYyd1hpWk9ucExaV3BVdXhjTkN4Mmd2YVQ0ZTQ2SEpFWjZXZw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T17:04:34+00:00",
+          "title": "Oscar Piastri, McLaren, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "0e2da424c58becfa6de2e7bb",
+      "topic": "F1",
+      "title": "George Russell, Mercedes, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWlhTlMtQ21JZ3gteFBObkRZVG0zRUY4aG9RZmNaelFnVGdtZlBDV1dnUi1lWlBnVHlMdk1vdklmcjVHOWFXaVVHb01EUXB0YnVMSFhZLVNBeC10R1hVbWUzWEV1S0FtNzNqaVlTb1dUV19YeGhfOU9ZSEV0MUh0dFZyal84RFZ5VDZmYmVzekh0VmYwSzYyZ0Q0NnlRSlplMERpR2xMMzQ5UGtSYmhCRWl4YWpXVWg4VzFza19ScXRHa01nTkFQX21vcTJINkdsZWRpNg?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "George Russell, Mercedes, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-29T19:04:05+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "a2d7fe00b7d6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWlhTlMtQ21JZ3gteFBObkRZVG0zRUY4aG9RZmNaelFnVGdtZlBDV1dnUi1lWlBnVHlMdk1vdklmcjVHOWFXaVVHb01EUXB0YnVMSFhZLVNBeC10R1hVbWUzWEV1S0FtNzNqaVlTb1dUV19YeGhfOU9ZSEV0MUh0dFZyal84RFZ5VDZmYmVzekh0VmYwSzYyZ0Q0NnlRSlplMERpR2xMMzQ5UGtSYmhCRWl4YWpXVWg4VzFza19ScXRHa01nTkFQX21vcTJINkdsZWRpNg?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T19:04:05+00:00",
+          "title": "George Russell, Mercedes, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "d94f1be7cf49ddd27000e1bb",
+      "topic": "F1",
+      "title": "George Russell, Mercedes, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOE1rYk5obmphcGMtamtsWVZmeE05amlPMm1vMjlvZktZNllKaDN3Y2JwQm5uN0ZudlJMQ1hTcW5OWDhBUHNhRUtNTl95Vm83VE9KYjZ4QWVvU0tqcVBzdUM5M0hOUmswNkJHMEhhSFVEdHN5LXBNY3lhN3RGRUpDazlTNHM3UEFuX3pwb3BnTUpSb2JSWTFYODkyUkFKZw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "George Russell, Mercedes, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-29T20:31:49+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "a2d7fe00b7d6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOE1rYk5obmphcGMtamtsWVZmeE05amlPMm1vMjlvZktZNllKaDN3Y2JwQm5uN0ZudlJMQ1hTcW5OWDhBUHNhRUtNTl95Vm83VE9KYjZ4QWVvU0tqcVBzdUM5M0hOUmswNkJHMEhhSFVEdHN5LXBNY3lhN3RGRUpDazlTNHM3UEFuX3pwb3BnTUpSb2JSWTFYODkyUkFKZw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:31:49+00:00",
+          "title": "George Russell, Mercedes, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "51c7dc8f40e6d5219f09f9f5",
+      "topic": "F1",
+      "title": "Sergio Perez, Cadillac, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUjZTYXFneHplY1pOSzQtR19abHZBTWJLMm91T2MtZHY4N0lKeVUwVWpSU0JlQW92TEVyNGFQYnQyNmlNT2lQNTY3RmRseEhmU2VTWVlBWHFyd1lkMTBEZmpkX19sekFZOVJKUnBLazgtWmIyajYwUWdXNFJGTGN1WTRiQV8tNjFfRFFVU0hGZzVlb3hFWk5PczRyZWU1Z1VPQWQtYWtERDJzT3FhWExsczZ0VFpNU2xLWkkweGlYay1rZVJHOWtiQ2JYM3FLdEZKcS1zWmtLQmhmQThHbm9Fb19YUFUtUQ?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Sergio Perez, Cadillac, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-29T18:54:18+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "55ede63f2cdb",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUjZTYXFneHplY1pOSzQtR19abHZBTWJLMm91T2MtZHY4N0lKeVUwVWpSU0JlQW92TEVyNGFQYnQyNmlNT2lQNTY3RmRseEhmU2VTWVlBWHFyd1lkMTBEZmpkX19sekFZOVJKUnBLazgtWmIyajYwUWdXNFJGTGN1WTRiQV8tNjFfRFFVU0hGZzVlb3hFWk5PczRyZWU1Z1VPQWQtYWtERDJzT3FhWExsczZ0VFpNU2xLWkkweGlYay1rZVJHOWtiQ2JYM3FLdEZKcS1zWmtLQmhmQThHbm9Fb19YUFUtUQ?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T18:54:18+00:00",
+          "title": "Sergio Perez, Cadillac, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "f8857894e94fdd8bde2474e1",
+      "topic": "F1",
+      "title": "Oscar Piastri, McLaren, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlpRandOT3VKVTZVUGg5S1c1Q2NCTXM3d3NqNlhCazZIdGRtb19UZ2Npc1ZTbjM2bkxkRllHRFh6b29tX3RCMHBCUUU5M1Axc21ENUtkRkFpak9lQUUwZWlkNmhpUVROdVRfRF9icTV3QWtIWkU5UDhzU0hjZ2tuWlV6ekJYVE4ySUczN0xwR3NhcmMzYnBxdm5rU1hiUQ?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Oscar Piastri, McLaren, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-29T17:04:34+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "2d1cb4855658",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlpRandOT3VKVTZVUGg5S1c1Q2NCTXM3d3NqNlhCazZIdGRtb19UZ2Npc1ZTbjM2bkxkRllHRFh6b29tX3RCMHBCUUU5M1Axc21ENUtkRkFpak9lQUUwZWlkNmhpUVROdVRfRF9icTV3QWtIWkU5UDhzU0hjZ2tuWlV6ekJYVE4ySUczN0xwR3NhcmMzYnBxdm5rU1hiUQ?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T17:04:34+00:00",
+          "title": "Oscar Piastri, McLaren, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "d7a91f1ec1418161ee6d52aa",
+      "topic": "F1",
+      "title": "George Russell examinin part of Arvid Lindblad’s wing in his car - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON0J4ZlFybDNOSFJOcVVRT1JkdUw4ZW56cXQ2Y3lVODg0TUdfYXE1bDZseUZrOEZjemhuSUJCaU5wMjRjU2VPRnRjN05JOGZadWpnb3FwN0I5UmwwQ2lkRzhlVnhhY1Biai1yajZhRl9yZUFMS01pTWpraC1pdkFIb09sMHh1SUlXOGNsM2ZvRVk3ajFWcXpsSXdYamE5NnZBTm1Ba2xHOGRia0FfNFpqamdfaFF0d1pjZGNRTlRjaUEzdm5kOWhzeWp3?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "George Russell examinin part of Arvid Lindblad’s wing in his car RaceFans",
+      "published_utc": "2026-11-29T21:58:03+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON0J4ZlFybDNOSFJOcVVRT1JkdUw4ZW56cXQ2Y3lVODg0TUdfYXE1bDZseUZrOEZjemhuSUJCaU5wMjRjU2VPRnRjN05JOGZadWpnb3FwN0I5UmwwQ2lkRzhlVnhhY1Biai1yajZhRl9yZUFMS01pTWpraC1pdkFIb09sMHh1SUlXOGNsM2ZvRVk3ajFWcXpsSXdYamE5NnZBTm1Ba2xHOGRia0FfNFpqamdfaFF0d1pjZGNRTlRjaUEzdm5kOWhzeWp3?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T21:58:03+00:00",
+          "title": "George Russell examinin part of Arvid Lindblad’s wing in his car - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "90d0fbc0f75ace46f18ff17b",
+      "topic": "F1",
+      "title": "Lewis Hamilton, Ferrari, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnE0aDQtSFk0a3NKNmxkSEZITUozdmdlVFV2QzhiSnV3YXdpaURxbXNqZk9lS2dINms0ZlI5NnlkTEFvQWV4cEhNZGlJUFc1VTJ0U1BWbUlvNDBadEY1RVNsb21xbUJzVF9UdV96ZFJqYlZvU1hVQmtfUDd2bUxoYWx4RmRieDhNRTJKMHdRaVBQRU1pRF9rWTdpYw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Lewis Hamilton, Ferrari, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-29T20:26:36+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnE0aDQtSFk0a3NKNmxkSEZITUozdmdlVFV2QzhiSnV3YXdpaURxbXNqZk9lS2dINms0ZlI5NnlkTEFvQWV4cEhNZGlJUFc1VTJ0U1BWbUlvNDBadEY1RVNsb21xbUJzVF9UdV96ZFJqYlZvU1hVQmtfUDd2bUxoYWx4RmRieDhNRTJKMHdRaVBQRU1pRF9rWTdpYw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T20:26:36+00:00",
+          "title": "Lewis Hamilton, Ferrari, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "e990038a54cef3c541c27d38",
+      "topic": "F1",
+      "title": "racefansdotnet-24-11-24-13-00-41-1-Gordon Murray Automotive – Hero 01 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOEhxemNwd3Z1U0xxYXFtV3hWNVBhS3JsV2t6eHNqdW1pVVNaZFhkLTdtakphZE5NdlN6QmdBYmJDcEp5VGNhTkwwR2hPSFB6bnNHMndZUXJWV3hHNU1JLWxzYjJxYnVYNk9TaXF4VVRfNktVUlU5aXlwVjdyb3JtblBjcTBwZ2treTV6SXMxd1ltLXdTS0tYb0pEY2Z2N2VKc0ZpcFdsSTh0V0duV1dpaUpfYlJSUnh6LXVmTUFfTXhUOEhvUGhLY1lObjJyZzN1a0hoalpfU000UWpfTkpQWTNIUlBTN0twMVY3anhONG5HQmQ5ZHpPX1lJRHp5bGJndDFzWVFhSzdLQ0x0aVFz?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "racefansdotnet-24-11-24-13-00-41-1-Gordon Murray Automotive – Hero 01 RaceFans",
+      "published_utc": "2026-11-30T09:39:18+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOEhxemNwd3Z1U0xxYXFtV3hWNVBhS3JsV2t6eHNqdW1pVVNaZFhkLTdtakphZE5NdlN6QmdBYmJDcEp5VGNhTkwwR2hPSFB6bnNHMndZUXJWV3hHNU1JLWxzYjJxYnVYNk9TaXF4VVRfNktVUlU5aXlwVjdyb3JtblBjcTBwZ2treTV6SXMxd1ltLXdTS0tYb0pEY2Z2N2VKc0ZpcFdsSTh0V0duV1dpaUpfYlJSUnh6LXVmTUFfTXhUOEhvUGhLY1lObjJyZzN1a0hoalpfU000UWpfTkpQWTNIUlBTN0twMVY3anhONG5HQmQ5ZHpPX1lJRHp5bGJndDFzWVFhSzdLQ0x0aVFz?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T09:39:18+00:00",
+          "title": "racefansdotnet-24-11-24-13-00-41-1-Gordon Murray Automotive – Hero 01 - RaceFans"
         }
       ]
     }

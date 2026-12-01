@@ -2922,6 +2922,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "fb7ef783ba09",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
@@ -3318,6 +3319,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f046bfd904f7",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
@@ -3716,6 +3718,60 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T02:25:49+00:00",
           "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear-Kopfhörer mit aktiver Geräuschunterdrückung - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "5ae0b1ff349ca4d642fa8ff5",
+      "topic": "tws",
+      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0td3NUcmZoNUxFUU9GTG1XaEhhaDFCTUxpbW9aZWdsMGdWaDgxb3dPY2lsRS1fR3ROdDdwdXZpcTNnRjQ4dy1DX3dRN2dfaExa?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
+      "published_utc": "2026-11-27T19:43:29+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f046bfd904f7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0td3NUcmZoNUxFUU9GTG1XaEhhaDFCTUxpbW9aZWdsMGdWaDgxb3dPY2lsRS1fR3ROdDdwdXZpcTNnRjQ4dy1DX3dRN2dfaExa?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T19:43:29+00:00",
+          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "b37e3e1dc48102b94f7694ee",
+      "topic": "wired",
+      "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mU2FDYmtzY29YUUw5emdYSzM1eFBqZFNkM1JsWTZZb2tyN29pVTNVc2EwZ2g0ck5rNzRwbF9HTDNlU3NZbko3WmkzYnVWcnBJUGJkOHV6QXdRa1g0THY1YndPYU1IMnlydE90SFUwRTBhaEE?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones eu.sennheiser-hearing.com",
+      "published_utc": "2026-11-28T14:48:21+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "fb7ef783ba09",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mU2FDYmtzY29YUUw5emdYSzM1eFBqZFNkM1JsWTZZb2tyN29pVTNVc2EwZ2g0ck5rNzRwbF9HTDNlU3NZbko3WmkzYnVWcnBJUGJkOHV6QXdRa1g0THY1YndPYU1IMnlydE90SFUwRTBhaEE?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:48:21+00:00",
+          "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
         }
       ]
     }
