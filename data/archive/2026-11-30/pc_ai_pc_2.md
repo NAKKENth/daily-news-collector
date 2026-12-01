@@ -1,5 +1,6 @@
 # pc / 2026-11-30 / 候補 51–100
 
+- [Grand Theft Auto VI: The Album Is the First Game Soundtrack Ever to Hit No. 1 on the Billboard 200, With 165K First-Week Units](https://wccftech.com/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200) — Wccftech｜要確認｜2026-11-30T12:00:00+00:00 UTC｜article_metadata
 - [HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off](https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99) — Tom’s Hardware｜要確認｜2026-11-29T19:17:58+00:00 UTC｜feed_published
 - [Hackerangriff: Drogeriekette DM warnt Kunden nach Datenleck](https://www.computerbase.de/news/apps/hackerangriff-drogeriekette-dm-warnt-vor-phishing-nach-zugriff-auf-bestelldaten.100595) — ComputerBase｜要確認｜2026-11-30T13:09:00+00:00 UTC｜article_metadata
 - [Intel's flagship Core i9-14900K drops to all-time low price of $359.99](https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40) — Tom’s Hardware｜要確認｜2026-11-29T19:00:00+00:00 UTC｜feed_published
@@ -17,7 +18,7 @@
 - [NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services](https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services) — Wccftech｜要確認｜2026-11-29T17:30:43+00:00 UTC｜article_metadata
 - [Next-gen CPU startup Nuvacore hits $2.2B valuation](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation) — TechCrunch｜要確認｜2026-11-30T14:11:43+00:00 UTC｜article_metadata
 - [North Korea shows off 'Fountain of Wisdom' AI chatbot](https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences) — Tom’s Hardware｜要確認｜2026-11-29T16:22:19+00:00 UTC｜feed_published
-- [Orico MacData Vault DAS Review – Repurposing with ZFS over USB](https://www.igorslab.de/en/orico-macdata-vault-das-review) — Igor’sLAB｜要確認｜2026-11-30T04:30:07+00:00 UTC｜feed_published
+- [Orico MacData Vault DAS Review &#8211; Repurposing with ZFS over USB](https://www.igorslab.de/en/orico-macdata-vault-das-review) — Igor’sLAB｜要確認｜2026-11-30T04:30:07+00:00 UTC｜article_metadata
 - [PCの電源操作を手元で行える有線リモコンがアイネックスから、カラーは2色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160119.html) — AKIBA PC Hotline｜要確認｜2026-11-30T04:05:00+00:00 UTC｜article_metadata
 - [Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests](https://wccftech.com/patchy-is-a-free-open-source-photoshop-alternative-with-98-7-psd-rendering-accuracy-outperforming-gimp-krita-and-photopea-in-developer-tests) — Wccftech｜要確認｜2026-11-29T19:00:00+00:00 UTC｜article_metadata
 - [RTX 5060搭載のMSI「Cyborg 15」が17%オフの18万4,800円](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160514.html) — PC Watch｜要確認｜2026-11-30T06:35:54+00:00 UTC｜article_metadata
@@ -39,7 +40,6 @@
 - [XPS 13の16GBモデルが14万9,980円！8GBモデルより安い](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160338.html) — PC Watch｜要確認｜2026-11-30T02:14:12+00:00 UTC｜article_metadata
 - [Xbox Elite Series 3 Controller Leaks Again](https://www.techpowerup.com/355305/xbox-elite-series-3-controller-leaks-again) — TechPowerUp｜要確認｜2026-11-29T22:38:14+00:00 UTC｜feed_published
 - [「お客様」がいない大会、スマブラ「篝火」はなぜ円滑に回るのか](https://pc.watch.impress.co.jp/docs/column/esports_team/2156673.html) — PC Watch｜要確認｜2026-11-29T21:35:00+00:00 UTC｜article_metadata
-- [【本日みつけたお買い得品】200Hz対応ゲーミングモニターが1万1,480円、アイリスオーヤマの23.8型](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160545.html) — PC Watch｜要確認｜2026-11-30T07:35:22+00:00 UTC｜feed_published
 - [お手頃価格でも冷却性能やイルミネーションに抜かりなし！2026年大型&amp;スタンダードタワーケース15選](https://akiba-pc.watch.impress.co.jp/docs/parts_review/newpc_plan/2160254.html) — AKIBA PC Hotline｜要確認｜2026-11-30T00:00:00+00:00 UTC｜article_metadata
 - [ついに500層を超えた3D NANDフラッシュ、来年2月のISSCCで概要を公表へ](https://pc.watch.impress.co.jp/docs/column/semicon/2160305.html) — PC Watch｜要確認｜2026-11-30T01:15:15+00:00 UTC｜article_metadata
 - [アルミ削り出しケースやマイクロスイッチ採用の薄型分割キーボード「ClickBoard ErgoMini」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160225.html) — AKIBA PC Hotline｜要確認｜2026-11-30T00:05:00+00:00 UTC｜article_metadata
@@ -49,4 +49,4 @@
 - [ゲーム用左手キーパッドにしかない良さって何？愛用者がTartarus V2 Proで語る](https://pc.watch.impress.co.jp/docs/column/gamingdevice/2158496.html) — PC Watch｜要確認｜2026-11-29T21:13:00+00:00 UTC｜article_metadata
 - [プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html) — PC Watch｜要確認｜2026-11-30T02:48:21+00:00 UTC｜article_metadata
 - [ミニスティックで操作性改善&amp;振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す](https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html) — AKIBA PC Hotline｜要確認｜2026-11-30T01:00:00+00:00 UTC｜article_metadata
-- [メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) — PC Watch｜要確認｜2026-11-29T21:04:00+00:00 UTC｜feed_published
+- [メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) — PC Watch｜要確認｜2026-11-29T21:04:00+00:00 UTC｜article_metadata

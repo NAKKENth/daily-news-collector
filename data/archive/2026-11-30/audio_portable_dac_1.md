@@ -1,7 +1,8 @@
-# portable_dac / 2026-11-30 / 候補 1–7
+# portable_dac / 2026-11-30 / 候補 1–8
 
 - [DAC Advice Please - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjBsakowYW9VbEVvcXJ0YUhIb28xcHVGV1dsQk50UFk3bXNFZ2pobkp3N0NpZ2VqZHBXdGV5blFiMVBNd0dVQ3lraDB4cWVUTHRoVGZrRV8wbVdLSmpJQVpNZXZKYmliWXJGZEJGWGJJNDdoYV9jZU1YaE1JcndvdExVdkVMRDRmenFJ?oc=5) — Audio Science Review｜優先｜2026-11-30T10:41:53+00:00 UTC｜discovery_index
 - [FiiO QX11 Review](https://www.headfonia.com/fiio-qx11-review) — Headfonia｜要確認｜2026-11-29T22:30:33+00:00 UTC｜article_metadata
+- [iBasso DC07Ultra Firmware & Driver - iBasso Audio](https://ibasso.com/dc07ufw) — iBasso｜要確認｜2026-11-30T12:31:52+00:00 UTC｜article_metadata
 - [iBasso DC07Ultra Firmware&UAC APP - iBasso Audio](https://ibasso.com/dc07uapp) — iBasso｜要確認｜2026-11-30T12:31:52+00:00 UTC｜article_metadata
 - [Jean-Michel Jarre - 50th Anniversary Edition of Oxygène: A review of the CD, vinyl, and Dolby Atmos version, the best Dolby Atmos mix of 2026? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMirwJBVV95cUxOSTNrRmRqOU1UTXp6RmMyekJxWHFEWlJuVFc0Y2M0dHkxeTRqcDI0TVhyT2UybGF4ZWQxSm9NVk0xbFJHcTd2aFVzbHhkdlcwV3FsVzlVNDFXUUJfcDR0NnZqOVpDTlhiZFQySExzOUxEaFk4cHhwYzFPN2hDRVVQZFhZeGpmMFN3ZHNRc2ZzYzVLZ1FXbFk1WGJ2dG5ydVNwbEJYUjd1U2dHM0dKSDFCejI1U0RBcEdrdFN1elFKb2RQWFF0Mkk4aFRTdlFlZGdQa2dsZU5ud3d3NmNwc0xESVFpYUZnMnpsWW1fVFJwYmo3UGdSWndwdWU3M1Y1MG5qQUlhUm9Tb1ZDUU5DNlUtVUZ0TFpNMUQtakJXWWRoQnE5bGdvN2lMMU9aWVMxZTQ?oc=5) — Audio Science Review｜要確認｜2026-11-29T17:46:51+00:00 UTC｜discovery_index
 - [O-NOORUS D4 Pro review - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMic0FVX3lxTE1DSEJHaEhJVDF0RmJmNlVhdmswS2dMZUpRS1dGUzJGOGdxalpRQUFxT2tGTWp5a05TVlZfYW8yMWh0NHhycEhod3k5Mi1BODhxTkh0WllnTmtMbkNzcC1qMTJjOXp1Sk81WlkzRTdXZEZkZms?oc=5) — Audio Science Review｜要確認｜2026-11-30T02:57:16+00:00 UTC｜discovery_index

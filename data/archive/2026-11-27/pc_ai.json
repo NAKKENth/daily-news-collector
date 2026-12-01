@@ -6054,32 +6054,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "8dcebad9d4dd142ada2d1aca",
-      "topic": "ai",
-      "title": "Set up the Databricks app template in ChatGPT - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEZtQkVvZW1YQll4eHY1SHlOU2tTWE5IWWJ3XzhKbkZNdnh6Y01QTDhldXNNWjBFQUdkT3Z5UHoweEVMMmpNemwtRlZLWDh3cG5jcnZieHpVdWZyaFYxVzRzbDBJY0hpS0JfN1NOZGNpNTJaRVFEOE1oWEo3d19Ub0JkRHMzaXlna0tsQ3E1TkRCRlVh?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Set up the Databricks app template in ChatGPT OpenAI Help Center",
-      "published_utc": "2026-11-27T09:36:45+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEZtQkVvZW1YQll4eHY1SHlOU2tTWE5IWWJ3XzhKbkZNdnh6Y01QTDhldXNNWjBFQUdkT3Z5UHoweEVMMmpNemwtRlZLWDh3cG5jcnZieHpVdWZyaFYxVzRzbDBJY0hpS0JfN1NOZGNpNTJaRVFEOE1oWEo3d19Ub0JkRHMzaXlna0tsQ3E1TkRCRlVh?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T09:36:45+00:00",
-          "title": "Set up the Databricks app template in ChatGPT - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "2737dbcebe768761e7775538",
       "topic": "pc",
       "title": "Vodafone verliert vor OLG: Einseitige AGB-Änderungen für unwirksam erklärt",
@@ -7492,32 +7466,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T05:33:00+00:00",
           "title": "Morning Bid: Is this a dead turkey bounce? - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "ae3fa517f7e1c783c1f956ab",
-      "topic": "ai",
-      "title": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests Reuters",
-      "published_utc": "2026-11-27T11:02:00+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T11:02:00+00:00",
-          "title": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests - Reuters"
         }
       ]
     },

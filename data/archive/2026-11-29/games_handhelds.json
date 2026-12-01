@@ -2380,32 +2380,6 @@
       ]
     },
     {
-      "id": "74d999584eeebce5cc29d3a6",
-      "topic": "racing_games",
-      "title": "ACF Race Control – Advanced Race Management for Assetto Corsa 1.12.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVZkTEZaVXhSNVBMa0Q0UzNNSFl0MGZJM1BuYlVvckNON0lZNzVtUGlHa3BfcEZmUEh6akkyZWthYVB4ZmdKcWVSQXFIcnl0ZHRUOWRyS2w0NU9GZGhVSjJXT2xJQWxTRWNnNFpUcUJDRmZxSGxSVlpnUzVCcTY2SEdhSUluME9tZVU1VDllYnBnZkxPTjZhcFRVTkFFYmVUQ2RmeFZPVVBJcW82SHlB?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "ACF Race Control – Advanced Race Management for Assetto Corsa 1.12.1 overtake.gg",
-      "published_utc": "2026-11-28T21:45:53+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVZkTEZaVXhSNVBMa0Q0UzNNSFl0MGZJM1BuYlVvckNON0lZNzVtUGlHa3BfcEZmUEh6akkyZWthYVB4ZmdKcWVSQXFIcnl0ZHRUOWRyS2w0NU9GZGhVSjJXT2xJQWxTRWNnNFpUcUJDRmZxSGxSVlpnUzVCcTY2SEdhSUluME9tZVU1VDllYnBnZkxPTjZhcFRVTkFFYmVUQ2RmeFZPVVBJcW82SHlB?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T21:45:53+00:00",
-          "title": "ACF Race Control – Advanced Race Management for Assetto Corsa 1.12.1 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "5e70781b00fb6eb0de9e597c",
       "topic": "racing_games",
       "title": "Williams FW47 Cockpit Sound 1.0 - overtake.gg",
@@ -2750,11 +2724,11 @@
     {
       "id": "45a9485a2d3981167e2f5f3d",
       "topic": "racing_games",
-      "title": "Ollie Bearman Ferarri Helmet 1.00 - overtake.gg",
+      "title": "Ollie Bearman Ferarri Helmet - Reviews - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHZweFFSS3d4bUVHVnBER05GbzJpblZ1aVBINGxFbDRTMmxfQV9yaUJqTnA2YktTT082cENxUFpVY2ZjRGtoYURka0wtYmdKdTNVR3JpZ3hvTjZ4RWI2dnY5NUpUdmVReVV6bVAyWVZ4MXkyZk9oYzJWd2xmamtkQWNR?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Ollie Bearman Ferarri Helmet 1.00 overtake.gg",
+      "description": "Ollie Bearman Ferarri Helmet - Reviews overtake.gg",
       "published_utc": "2026-11-29T12:00:11+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
@@ -2762,7 +2736,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "45304ae39e18",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHZweFFSS3d4bUVHVnBER05GbzJpblZ1aVBINGxFbDRTMmxfQV9yaUJqTnA2YktTT082cENxUFpVY2ZjRGtoYURka0wtYmdKdTNVR3JpZ3hvTjZ4RWI2dnY5NUpUdmVReVV6bVAyWVZ4MXkyZk9oYzJWd2xmamtkQWNR?oc=5",
@@ -2770,7 +2743,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T12:00:11+00:00",
-          "title": "Ollie Bearman Ferarri Helmet 1.00 - overtake.gg"
+          "title": "Ollie Bearman Ferarri Helmet - Reviews - overtake.gg"
         }
       ]
     },
@@ -2875,7 +2848,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "45304ae39e18",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BaHMwMmlpM09vcXp3UjdVUkNnWDYtM0J4QTQ3QnNHQ1hkOWFveURWNmZaNi1HUGtLWHBqNlVtMTVULUhvcEozaVZUZHVLc2NnS0ZrekxhQVE5aF9lLU1EWGlSRmpkaUVJeXllWkZLbk1PbkwyMmw2bg?oc=5",
@@ -4634,32 +4606,6 @@
       ]
     },
     {
-      "id": "c7c91efd586b6d803705c64a",
-      "topic": "racing_games",
-      "title": "Vairano Roadcourse 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9odlkzZVlaUmUycERGYXUzWTdNLXF1TDlZNmdFWHFPSE54ZjhQa05WRnJoRHhINzZOVDJoZU1kMUJlX0ZfMWdTdFRSOW45dDkyZGJUVTQtQUVjbDZiN3dHa0RUUFZOWmtKZmxV?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Vairano Roadcourse 1.1 overtake.gg",
-      "published_utc": "2026-11-29T08:15:57+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9odlkzZVlaUmUycERGYXUzWTdNLXF1TDlZNmdFWHFPSE54ZjhQa05WRnJoRHhINzZOVDJoZU1kMUJlX0ZfMWdTdFRSOW45dDkyZGJUVTQtQUVjbDZiN3dHa0RUUFZOWmtKZmxV?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T08:15:57+00:00",
-          "title": "Vairano Roadcourse 1.1 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "92785952f721080951dee3d0",
       "topic": "racing_games",
       "title": "Alfa Romeo GTA 1300 KENT - overtake.gg",
@@ -4786,6 +4732,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T16:25:11+00:00",
           "title": "Rewind GP 3.3 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6ea961c09f71cca3c634b9a1",
+      "topic": "racing_games",
+      "title": "Williams FW47 Cockpit Sound - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOckloRnJESUFCejRjc2hNenhyOEZ1Rk5TTC1JejZ4VjVxLURRay1BWUlCMkgtd2FOby1ncDhLbDFHRVRaZGtFdkk3QVZlMlNXRkE1TXhROFdNelRBQlFERmRSSVd1VFVCZ09ycW5sZDBEN2kwbDVXVFBITWxFa2NwRA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Williams FW47 Cockpit Sound - Reviews overtake.gg",
+      "published_utc": "2026-11-29T09:04:16+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOckloRnJESUFCejRjc2hNenhyOEZ1Rk5TTC1JejZ4VjVxLURRay1BWUlCMkgtd2FOby1ncDhLbDFHRVRaZGtFdkk3QVZlMlNXRkE1TXhROFdNelRBQlFERmRSSVd1VFVCZ09ycW5sZDBEN2kwbDVXVFBITWxFa2NwRA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T09:04:16+00:00",
+          "title": "Williams FW47 Cockpit Sound - Reviews - overtake.gg"
         }
       ]
     }
