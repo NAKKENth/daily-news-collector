@@ -1,6 +1,5 @@
-# racing_games / 2026-11-25 / 候補 101–124
+# racing_games / 2026-11-25 / 候補 101–123
 
-- [Spots by Wachoo 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15azJKZG5mZUJzWW9EVjlOdUJOenRDZmJmUW44YnU2d0tTVzd3RlNTUDBqVlkyUG0ybFV0N0NDVHJQdG1tRjEyTHZRZGhZZlpIUnNmRmxnTjA4Tko3T09kSFpMcHlncG8?oc=5) — OverTake｜要確認｜2026-11-25T14:09:23+00:00 UTC｜discovery_index
 - [Startlight sound 1 - overtake.gg](https://news.google.com/rss/articles/CBMickFVX3lxTE11MXB0cnZlX05uMFJuYzhTejRuamNHUHVrZ2JxNlJjNm1rMnZDOXdBaDByU0pJLWtpLV9sUjROcnpSUEJYODF5Z1gtQTNsNzJLcWR2RmU3SzNmMjYyVW5vNFdySXI3S2lBUERocVE1R0p0dw?oc=5) — OverTake｜要確認｜2026-11-25T10:55:45+00:00 UTC｜discovery_index
 - [Startlight sound 1 - overtake.gg](https://news.google.com/rss/articles/CBMickFVX3lxTE9WYzExZV9SSTluWXhFekItR05IQ21hT1dadlBMaWNDWXI4UWFPLVZMWUprUWtRMkp6NUlzNE1YNjhTTDRvNkFaOWo2eElIQlBjenZEbE9DM1k0UXlyZ0JqOEFwVzItMmhDb21QdTlHWE5xQQ?oc=5) — OverTake｜要確認｜2026-11-25T10:55:45+00:00 UTC｜discovery_index
 - [Startlight sound 1 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0YldNUGNSQmVDVVpyN21zZVdhZ0Q4WFdwTDJfQ05PZk9JNjlfNnctTjRoTjlOLVgzVnIwemw1SHhaZENvUTJ3c2ppX28tcW9sTkFNa2dGTGpMczFtMWZyYWpjazNIVVpi?oc=5) — OverTake｜要確認｜2026-11-25T10:55:45+00:00 UTC｜discovery_index

@@ -9316,7 +9316,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "F1 Qatar GP: Qualifying and final practice updates, results, stream and highlights from Formula 1 race weekend in Doha Sky Sports",
-      "published_utc": "2026-11-28T14:28:00+00:00",
+      "published_utc": "2026-11-28T14:07:31+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9329,7 +9329,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T14:28:00+00:00",
+          "published_utc": "2026-11-28T14:07:31+00:00",
           "title": "F1 Qatar GP: Qualifying and final practice updates, results, stream and highlights from Formula 1 race weekend in Doha - Sky Sports"
         }
       ]
@@ -9368,7 +9368,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "E-Auto laden in Frankreich: Mit diesem Trick zahlen Sie 9 Cent pro kWh Auto Motor und Sport",
-      "published_utc": "2026-11-28T11:52:09+00:00",
+      "published_utc": "2026-11-28T08:50:49+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9381,7 +9381,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T11:52:09+00:00",
+          "published_utc": "2026-11-28T08:50:49+00:00",
           "title": "E-Auto laden in Frankreich: Mit diesem Trick zahlen Sie 9 Cent pro kWh - Auto Motor und Sport"
         }
       ]
@@ -13900,6 +13900,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "69464b77d9fd",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcERzbWxCMTh1NjRmT3NaMXNLSEZlWnpNalFFMy1fazVMUTNZd19UcFNyTkNpcUc1dklST3ZVZ2dwMjRLcnA0VmtkbTl6MndRWThvcXE3YVBtNUcwRFdoSHZuNTlWdzFlNk8ybHRVOXZNbVdSWkMyWHI1bmNuOVUwYnFrMkhaakZWMTdZVlVkY2dEakpQbFExRHV3aG9vUFZsTWF2TVlueXp1R0xmQ3lpblBlTGNxRUNrWTJrQVVHY0RfX0VmM2dQbUMwOFZWeFl1RHdyN0JSTXdZWUlnRFdqRTZMOA?oc=5",
@@ -13934,6 +13935,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T16:58:35+00:00",
           "title": "Alexander Albon, Williams, Losail International Circuit, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "77224176588ef7ccae960e1b",
+      "topic": "F1",
+      "title": "Andrea Kimi Antonelli, Mercedes, Losail International Circuit, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeHluZFNoRG1oRS1yWnREWWd6ajlrajZUNFppUXdoR3BtZlRXSFNieUdsRkR6blVBaE9FNk44ZkVnNFUyRlVFT08zelA5WUZDZWViazRyZ3JhUDAwUEFaeFJNbWNkeHFEc2JZOXd1N1psTkdyUl9ZcTFiWnVGcmU5QnYxSkd5eEJkV2pFQTdvcnZnbmpTWnhySlMtb0hfcGFsVkp0Q19YQ3lNWXRyWFV5UTFiZmdnSGlsazNGSzJGMHVtWTk5WWFfeGFrdlNsOWJuUWN5NTRTMk5vWjNSeF9WczM2OA?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Andrea Kimi Antonelli, Mercedes, Losail International Circuit, 2026 RaceFans",
+      "published_utc": "2026-11-27T18:14:44+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "69464b77d9fd",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeHluZFNoRG1oRS1yWnREWWd6ajlrajZUNFppUXdoR3BtZlRXSFNieUdsRkR6blVBaE9FNk44ZkVnNFUyRlVFT08zelA5WUZDZWViazRyZ3JhUDAwUEFaeFJNbWNkeHFEc2JZOXd1N1psTkdyUl9ZcTFiWnVGcmU5QnYxSkd5eEJkV2pFQTdvcnZnbmpTWnhySlMtb0hfcGFsVkp0Q19YQ3lNWXRyWFV5UTFiZmdnSGlsazNGSzJGMHVtWTk5WWFfeGFrdlNsOWJuUWN5NTRTMk5vWjNSeF9WczM2OA?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-27T18:14:44+00:00",
+          "title": "Andrea Kimi Antonelli, Mercedes, Losail International Circuit, 2026 - RaceFans"
         }
       ]
     }

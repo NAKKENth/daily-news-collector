@@ -1,4 +1,4 @@
-# IndyCar / 2026-11-27 / 候補 1–14
+# IndyCar / 2026-11-27 / 候補 1–13
 
 - [Why Max Verstappen has ruled out Indy 500 entry](https://www.motorsport.com/f1/news/why-max-verstappen-has-ruled-out-indy-500-entry/10878029) — Motorsport EN F1｜優先｜2026-11-26T19:05:20+00:00 UTC｜feed_published
 - [Verstappen spells out what truly puts him off racing in the Indy 500](https://www.gpblog.com/en/news/verstappen-spells-out-what-truly-puts-him-off-racing-in-the-indy-500) — GPblog｜要確認｜2026-11-27T02:30:00+00:00 UTC｜article_metadata
@@ -12,5 +12,4 @@
 - [What are oversteer and understeer? - RACER - Racing News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CVk5KaVloak1kQWR0c2poSTRmeU9sU2JFYlZkQk5uSzZOMEwwTmZaeGN6Qm96MEVSU0ZLWS1sZ1JBYlBZOEpVOGRUV2V5Y2syUjY4dXNHcUxsMUxGZGNLcjJCZDItM2RLUjJlX3FLcllCN3lqNHJuLVIxVExMdw?oc=5) — RACER｜要確認｜2026-11-27T02:38:29+00:00 UTC｜discovery_index
 - [What are sidepods for? - RACER - Racing News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5nbUlJZmlwNENqZXA2bkxRWUFncThVMC1kNFY5YThKZmQ2RllGMmZ6Q213WTgzVnR6Mjc5V2doUzFibG1oYjdMYkY0WEhDX0UtOTR0V1VZN3oyeks3d2pwQ3VFV0QxeDkwSjU5ckEzU3M2MzBQckQwNE9WOA?oc=5) — RACER｜要確認｜2026-11-27T02:40:00+00:00 UTC｜discovery_index
 - [What is a green-white-checker? - RACER - Racing News](https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5) — RACER｜要確認｜2026-11-26T17:13:35+00:00 UTC｜discovery_index
-- [What is downforce? - RACER - Racing News](https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUmFoWURMdzdTZm9KOENsbV9HWW9BVHJfbUM1amk1SDhfM1NtTTlVeFpyRkRkM3ZObGZ1VlZCc3VTUFY1THdfRjhfSWdEZmhJaEFpRTU2OEpFODFNRlZVMkFzTGFIV0V4M3BLYXpLR3ZMQ0RpcUE?oc=5) — RACER｜要確認｜2026-11-26T15:09:43+00:00 UTC｜discovery_index
 - [インディカー、17年ぶりにカンザス復帰へ。インディ500前に高速オーバル戦を追加、シーズンは全18戦に - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DVkZBTVk2ZjVCcWNIQXBrMEVsUkFMdVFMbml6M1JLNnN4ZjJQTTl3bGd2YUloUjM3X3l1bkFLbkt3azMxWW5ZTXZSMUdmbWM?oc=5) — AUTOSPORT web｜要確認｜2026-11-27T05:38:00+00:00 UTC｜discovery_index

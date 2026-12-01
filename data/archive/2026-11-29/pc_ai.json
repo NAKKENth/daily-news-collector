@@ -218,6 +218,32 @@
       "enrichment": "url_only"
     },
     {
+      "id": "048704cef30e565495385595",
+      "topic": "ai",
+      "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "Using locked chats in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-29T05:55:31+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:55:31+00:00",
+          "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "f0922625b18e4ad45c32d50e",
       "topic": "pc",
       "title": "Microsoft Perception - Microsoft",
@@ -322,14 +348,14 @@
       ]
     },
     {
-      "id": "ca9bd7d6cc3300668287cde2",
+      "id": "a97664f155d321690908c984",
       "topic": "ai",
-      "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
+      "title": "Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUW5ZX2RvTkR4cWpTLTR4UlR6SUs4dFRlQ3JQNzVzZ1pYYlpsS2x6OEh0NXB0bUNRejZaLWNNTWg3cXJlNGhNRHZvWGtWc0RhODByZWRBeDdiNWZhWDFKNllERUtabnItSDV6eUpyNjJpTUZjc2VrZ3F3ekt5TG8yY3BMRDI5V3pyNkJ0dlg5Tjh0cU9ENDQwb0ktUFI5UndX?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-29T02:14:57+00:00",
+      "description": "Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-29T05:55:29+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,12 +364,64 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUW5ZX2RvTkR4cWpTLTR4UlR6SUs4dFRlQ3JQNzVzZ1pYYlpsS2x6OEh0NXB0bUNRejZaLWNNTWg3cXJlNGhNRHZvWGtWc0RhODByZWRBeDdiNWZhWDFKNllERUtabnItSDV6eUpyNjJpTUZjc2VrZ3F3ekt5TG8yY3BMRDI5V3pyNkJ0dlg5Tjh0cU9ENDQwb0ktUFI5UndX?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T02:14:57+00:00",
-          "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-11-29T05:55:29+00:00",
+          "title": "Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "d91b2418ae600e9cf902811b",
+      "topic": "ai",
+      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-29T07:58:28+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T07:58:28+00:00",
+          "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "3feba7f904fcad8d1cb3f5d5",
+      "topic": "ai",
+      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-11-29T08:18:23+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:18:23+00:00",
+          "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -370,32 +448,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T10:32:48+00:00",
           "title": "ChatGPT Agents App in Slack | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "ce3e067eed6364d1769cd7c6",
-      "topic": "ai",
-      "title": "Privacy Center in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcTVlOTJ1UzFGUHY4WVREbXNGUlBBVXRISFE3M0laZXFYQWZDTHN3U2ZyWjlzbXI4am9IRGkyTVJRVjJZSnV6TnNGT2NvM0JuYXBlVFE1cjRnWmRVc2hsSlV3X2xUTzRQM3kxaWJlZU5aZVByVHJGb0R3?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Privacy Center in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-29T03:47:21+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcTVlOTJ1UzFGUHY4WVREbXNGUlBBVXRISFE3M0laZXFYQWZDTHN3U2ZyWjlzbXI4am9IRGkyTVJRVjJZSnV6TnNGT2NvM0JuYXBlVFE1cjRnWmRVc2hsSlV3X2xUTzRQM3kxaWJlZU5aZVByVHJGb0R3?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T03:47:21+00:00",
-          "title": "Privacy Center in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },

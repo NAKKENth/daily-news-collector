@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "fffe0a3bec60ba0ef12ff712",
-      "topic": "F1",
-      "title": "F1 Race News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 Race News PlanetF1",
-      "published_utc": "2026-11-29T06:20:43+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T06:20:43+00:00",
-          "title": "F1 Race News - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1aa098b937169650ba239d84",
       "topic": "F1",
       "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
@@ -8771,32 +8745,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "f0da147849b68183f47e7ecd",
-      "topic": "F1",
-      "title": "F1 Qatar GP LIVE: Race updates, results, stream and highlights from 22nd round of 2026 Formula 1 season in Doha - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2JfeUl1MTFJLUx0V0RoUGZzeDI0R1pkQnppVFpmdDN6ajh5d29pWTlIeGZIeHk5T1JOUjM4NllCWWdrbmxXWFNHdGl0a2ZpQmlORjhXUTQ5SEdBUFA5MVA4QUJhWWlOLUZFN2RnUEswMFhvVDA0ZlVsSnU0M084QWljM2xmblltbHBrVEhNbFVlTnU1YnNCWWFobFNnRDdnb0VmVlRGZWxUVDdraTFhSGxzbFU2VUJfaHZDb1pDSnpXakc0VzUzRWNVcXZvb3FObndHdEwzM2NRWkgyaUxiZUM3X2ZSdm5MNWxjXw?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "F1 Qatar GP LIVE: Race updates, results, stream and highlights from 22nd round of 2026 Formula 1 season in Doha Sky Sports",
-      "published_utc": "2026-11-29T14:27:00+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2JfeUl1MTFJLUx0V0RoUGZzeDI0R1pkQnppVFpmdDN6ajh5d29pWTlIeGZIeHk5T1JOUjM4NllCWWdrbmxXWFNHdGl0a2ZpQmlORjhXUTQ5SEdBUFA5MVA4QUJhWWlOLUZFN2RnUEswMFhvVDA0ZlVsSnU0M084QWljM2xmblltbHBrVEhNbFVlTnU1YnNCWWFobFNnRDdnb0VmVlRGZWxUVDdraTFhSGxzbFU2VUJfaHZDb1pDSnpXakc0VzUzRWNVcXZvb3FObndHdEwzM2NRWkgyaUxiZUM3X2ZSdm5MNWxjXw?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T14:27:00+00:00",
-          "title": "F1 Qatar GP LIVE: Race updates, results, stream and highlights from 22nd round of 2026 Formula 1 season in Doha - Sky Sports"
-        }
-      ]
-    },
-    {
       "id": "329f9b50235cb238958c3b4e",
       "topic": "F1",
       "title": "Qatar GP: Kimi Antonelli tops FP3 timesheet as George Russell struggles to match pace - Sky Sports",
@@ -13528,6 +13476,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T05:09:01+00:00",
           "title": "Ländin Carl-Gunnar - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "025d517bc193e9932ffbd988",
+      "topic": "other_motorsport",
+      "title": "【写真4】アレクサンダー・ダン（ロダン・モータースポーツ／アルピーヌ育成） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOVW5NZmtFOExNNllpc09qUWZiZTRJcnRNVFdSWkZVM0JFOUttSFRLc2M3SWlOTVRSQmswVTJQLU1Rb3NLdVZ3bG1YSWxEYmoyUG1KMG9fbWItcDQyb1lzOFVXNUU1ajZMWGFCU2lOQ1hBOWY4WUE?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真4】アレクサンダー・ダン（ロダン・モータースポーツ／アルピーヌ育成） autosport web",
+      "published_utc": "2026-11-29T12:50:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOVW5NZmtFOExNNllpc09qUWZiZTRJcnRNVFdSWkZVM0JFOUttSFRLc2M3SWlOTVRSQmswVTJQLU1Rb3NLdVZ3bG1YSWxEYmoyUG1KMG9fbWItcDQyb1lzOFVXNUU1ajZMWGFCU2lOQ1hBOWY4WUE?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T12:50:00+00:00",
+          "title": "【写真4】アレクサンダー・ダン（ロダン・モータースポーツ／アルピーヌ育成） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "ba9f94346fe1b343c248d9ac",
+      "topic": "other_motorsport",
+      "title": "【写真3】ルイス・ハミルトン（フェラーリ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10OGp6SHFkWmdUMDJLbGEzc0Zpa1NpQ090SlZTYTY2ZTJ2ejY1YlozQmM0dzNzMVBEUkQxdUVIM0gxVWktWnQxT2pqeEdJaWlLZXJ4Y1h4dTdBSHdHb0R0cFB3QV94aEV5ZHRLa3Bn?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】ルイス・ハミルトン（フェラーリ） autosport web",
+      "published_utc": "2026-11-29T09:41:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10OGp6SHFkWmdUMDJLbGEzc0Zpa1NpQ090SlZTYTY2ZTJ2ejY1YlozQmM0dzNzMVBEUkQxdUVIM0gxVWktWnQxT2pqeEdJaWlLZXJ4Y1h4dTdBSHdHb0R0cFB3QV94aEV5ZHRLa3Bn?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T09:41:00+00:00",
+          "title": "【写真3】ルイス・ハミルトン（フェラーリ） - autosport web"
         }
       ]
     }
