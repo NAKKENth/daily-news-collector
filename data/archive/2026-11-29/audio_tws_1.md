@@ -1,6 +1,7 @@
-# tws / 2026-11-29 / 候補 1–33
+# tws / 2026-11-29 / 候補 1–34
 
 - [Google、Pixel でヘッドホンの Bluetooth 音声が別のデバイスに自動で切り替わるのを防ぐ設定を開発中](https://helentech.jp/news-pixel-keep-audio-in-headphones-may-add-apk-94138) — HelenTech｜要確認｜2026-11-29T02:34:52+00:00 UTC｜article_metadata
+- [Adaptive Noise Cancelling with Smart Ambient - JBL](https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5) — JBL｜要確認｜2026-11-29T02:47:18+00:00 UTC｜discovery_index
 - [Amazon's Alexa Tablet 11 drops to a new low of $219.99 - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaHdpQTk5MTFzV1RteUE5bWU0TjJLaWpwc1gzX3ZsQUVEcTVpQUpzZ3FLQWJvdVRocFpLXzIxWGlEdnBDUVFMeDFqYmJpc3F0SndYcEJYYVJIQ0VZYzVhTmtLYzhncXY4dUVFcXMya3lzaGhKMVg3SDZ0ZVVjQm9YR1RRT0h6UHc?oc=5) — Android Authority TWS｜要確認｜2026-11-29T12:18:00+00:00 UTC｜discovery_index
 - [Auracast Receiver - JBL](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNkNPaV81MFEzdF9BVGNTX3B6V1phNWw4andzdTFUTUtuRWU1X0FocFB6bUlaSWtSdWFqSlhGMlNNUUpSdnl3N2oxVmVNQjBVR3N6d2dhRmU0LU51a3JqcVVRY0tiWktRR1hVbWR3N3B3cWFuZ0pHTlZKeU1SUHEtZHVCRXJMcEVUUGVr?oc=5) — JBL｜要確認｜2026-11-29T05:13:17+00:00 UTC｜discovery_index
 - [Automotive blueprint - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Oa2xuU00yVW8xdi1tYm9yVjdSaWQzZ3pwR0E4RHEyNmxTZHZORXJ4c2FJWnlBRUFnRUE3QVBOUWs5ZFk0WGxGN2dqYUhxWVVSOC1SNV9hYnRuYlBYaE1iTE11Mmw5Z1p0MUZUdw?oc=5) — Bluetooth SIG｜要確認｜2026-11-29T11:24:15+00:00 UTC｜discovery_index

@@ -1,4 +1,4 @@
-# tws / 2026-11-28 / 候補 1–41
+# tws / 2026-11-28 / 候補 1–40
 
 - [AirPods Pro 3 one year later: Still the best, and getting even better](https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later) — 9to5Mac AirPods｜優先｜2026-11-27T15:55:08+00:00 UTC｜feed_published
 - [Clip-On Comfort Meets Galaxy Ecosystem: 3 Smart Tricks for the New Galaxy Buds - samsung.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNkJJaWV2N1VPWEViRDJlS1JCYzB2SEtHQ1RsaWtlMkR2V1o0TkJSSnIzak54VEJCRVlNZGhlUlVzZWRPRWNxbzBMampSYl8xeTk0UTFENVRmYV9xQ3NNazczZW5Gd2xFTk1xakRJTmFMR1hZbi1nVGRCaG5yNmJIdjZaZ2JfY1J3UEVvaGVRYzlyTUdmRXdnNmd3aHNJTE9MVkIwV3Vkd1VMZEVaeEFScUxtbXhLMFhEbjBLeHk0djJ3bUp5S2MwS3RkbnI0NzB3M1hsdTlIOXZWMDg2UnZ6WDl5XzBraDdmeWxUanNGNA?oc=5) — Samsung Audio｜優先｜2026-11-28T12:31:49+00:00 UTC｜discovery_index
@@ -8,7 +8,6 @@
 - [The best gaming headsets of 2026: Top picks for every platform](https://www.soundguys.com/best-gaming-headsets-12877) — SoundGuys｜要確認｜2026-11-28T02:29:48+00:00 UTC｜article_metadata
 - [Vitamix VX3 Blender Review](https://www.rtings.com/blender/reviews/vitamix/vx3) — RTINGS Headphones｜要確認｜2026-11-27T17:57:50+00:00 UTC｜feed_published
 - [XTEP 2000km 5.0 Pro Running Shoe Review](https://www.rtings.com/running-shoes/reviews/xtep/2000km-5-0-pro) — RTINGS Headphones｜要確認｜2026-11-27T21:29:02+00:00 UTC｜feed_published
-- [Adaptive Noise Cancelling with Smart Ambient - JBL](https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5) — JBL｜要確認｜2026-11-28T10:58:08+00:00 UTC｜discovery_index｜同一話題候補 7c55d31d4905
 - [Adaptive Noise Cancelling with Smart Ambient - JBL](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yYWtObExQWXFmTHpJcGVfUGpIZm1XWDFOQzFPMDBGdDN2MHd3ZG1UYXdYMG1odFNsYlRNRWdmLWJLdTJQQTRJMWVnVVFZc1pk?oc=5) — JBL｜要確認｜2026-11-28T13:47:35+00:00 UTC｜discovery_index｜同一話題候補 7c55d31d4905
 - [Adaptive Noise Cancelling with Smart Ambient - JBL](https://news.google.com/rss/articles/CBMiggFBVV95cUxOREM3TzFhQkJWcU5DcG9yeXQ1UmUxbnhNbWFZWU9LRGdMbnFpdFFhNFNZZ3V6U1AteHFRNVdmcVFILThTYlZfSjctTjYwUUQyMktVUWhud0lKRFpXdDBLLUlJNWxmRm0xRUY5dFFGd0I3TmdCZlBmVTBlaFRQMXZtN3BB?oc=5) — JBL｜要確認｜2026-11-28T02:23:19+00:00 UTC｜discovery_index｜同一話題候補 7c55d31d4905
 - [Adaptive Noise Cancelling with Smart Ambient - JBL](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHRyT2x3QzYzTHg3eGhKTVRQOE9hSFJYMThIdDZsZWxCaWFUQTd0SkZWYWZGdHAyWFE4YXcxbzQwYkVLZERObnJ6YzFRQWNMaFAxWDMxRVZqTUozaUM1REh0N0kyOURNRnpSZmFWQVZ3TnBXRS11RDRUVFltOWNuMw?oc=5) — JBL｜要確認｜2026-11-28T01:30:02+00:00 UTC｜discovery_index｜同一話題候補 7c55d31d4905

@@ -1,0 +1,17 @@
+# handhelds / 2026-12-01 / 候補 1–15
+
+- [キーボードもスティックも備えた8型ゲーミングPC「GPD WIN Mini Ultra」が出資受付](https://pc.watch.impress.co.jp/docs/news/2160920.html) — PC Watch｜優先｜2026-12-01T08:16:54+00:00 UTC｜article_metadata
+- [1.1 kg lightweight, OLED display, quiet and incredibly good – Acer Swift Go 14 AI laptop review](https://www.notebookcheck.net/1-1-kg-lightweight-OLED-display-quiet-and-incredibly-good-Acer-Swift-Go-14-AI-laptop-review.1463256.0.html) — Notebookcheck Handheld｜要確認｜2026-12-01T11:49:00+00:00 UTC｜feed_published
+- [8 Games to Grow Your Backlog – December 2026](https://retrohandhelds.gg/8-games-to-grow-your-backlog-december-2026) — Retro Handhelds｜要確認｜2026-12-01T14:00:00+00:00 UTC｜feed_published
+- [A 4K SuperStation One FPGA Console Is In The Works](https://retrododo.com/a-4k-superstation-one-fpga-console-is-in-the-works) — Retro Dodo｜要確認｜2026-12-01T09:49:46+00:00 UTC｜article_metadata
+- [A Kit That Turns Your LEGO PS1 Into A Working Console Launches Today](https://retrododo.com/a-kit-that-turns-your-lego-ps1-into-a-working-console-launches-today) — Retro Dodo｜要確認｜2026-12-01T11:21:31+00:00 UTC｜article_metadata
+- [Chromatic OS Takes You And Your Handheld Back To 1984](https://retrododo.com/chromatic-os-takes-you-and-your-handheld-back-to-1984) — Retro Dodo｜要確認｜2026-12-01T12:22:46+00:00 UTC｜article_metadata
+- [Frontend 'slot.' Has Arrived On Android And Lets You Insert & Eject Virtual Cartridges](https://retrododo.com/frontend-slot-has-arrived-on-android-and-lets-you-insert-eject-virtual-cartridges) — Retro Dodo｜要確認｜2026-11-30T17:07:14+00:00 UTC｜article_metadata
+- [Lenovo ThinkBook Plus Auto Twist 14 review: Taking the 2-in-1 concept to a whole new level](https://www.notebookcheck.net/Lenovo-ThinkBook-Plus-Auto-Twist-14-review-Taking-the-2-in-1-concept-to-a-whole-new-level.1453640.0.html) — Notebookcheck Handheld｜要確認｜2026-11-30T17:59:00+00:00 UTC｜feed_published
+- [Play What? Two Screens, Mouse Aces and a Small World](https://retrohandhelds.gg/play-what-two-screens-mouse-aces-and-a-small-world) — Retro Handhelds｜要確認｜2026-11-30T16:00:00+00:00 UTC｜feed_published
+- [Pokémon Journey Is An Open-World ROM Hack With Day/Night, Rideable Pokémon, & More](https://retrododo.com/pokemon-journey-is-an-open-world-rom-hack-with-day-night-rideable-pokemon) — Retro Dodo｜要確認｜2026-12-01T14:50:18+00:00 UTC｜article_metadata
+- [Pokémon Meets Fortnite In New Free Browser Battle Royale Game](https://retrododo.com/pokemon-meets-fortnite-in-new-free-browser-battle-royale-game) — Retro Dodo｜要確認｜2026-11-30T18:00:35+00:00 UTC｜feed_published
+- [Step Into a World of Recomps With PORTAL](https://retrohandhelds.gg/step-into-a-world-of-recomps-with-portal) — Retro Handhelds｜要確認｜2026-11-30T17:16:50+00:00 UTC｜feed_published
+- [yasumuOS Gives Your Retro Handhelds a Bedtime](https://retrohandhelds.gg/yasumuos-gives-your-retro-handhelds-a-bedtime) — Retro Handhelds｜要確認｜2026-11-30T19:03:18+00:00 UTC｜feed_published
+- [Gaming - Android Authority](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwWlJnSkdoR191UUdWX2ZfTGpPeUNHRndHOHZWcGp3YWNMSE51Z3R4Y2pPWlpRdGRaRW9FS3ZKaGRGb1pVOUU1cXV1Nk1sMTJkY3c?oc=5) — Android Authority Handheld｜要確認｜2026-12-01T12:49:25+00:00 UTC｜discovery_index
+- [Save 40% on Super Battle Golf on Steam - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVzJDczlDUUwzYmJjYUpUdkFsakZSS215eUE1MkZYT19PYWtIb2x2VmJHaFMyQzl2UmtNV09xNlQ1VGxsRWwxcE83Y2lBNkhvdzRWS3c1d0ZZenhJSlB2YjZyOTZLSVEydGhqelZR?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T10:12:52+00:00 UTC｜discovery_index

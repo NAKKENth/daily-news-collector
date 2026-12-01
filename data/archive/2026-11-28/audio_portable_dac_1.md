@@ -1,7 +1,6 @@
-# portable_dac / 2026-11-28 / 候補 1–10
+# portable_dac / 2026-11-28 / 候補 1–9
 
 - [FiiO AIR AMP Review](https://www.headfonia.com/fiio-air-amp-review) — Headfonia｜要確認｜2026-11-28T08:00:25+00:00 UTC｜article_metadata
-- [APOS.audio GREMLIN + MERLIN – Amplifier & DAC - Head-Fi.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTFMWTctYkhrN3RyTlVqSzlIWDYzZzJ5VWpvREVuLUpmdTh2S2JwU09qUWtvM1Vhb2MwR29mSTZESXdqbmVRcWVNZE9WajNwVE1vSjRXOTRtbWswVGp1alBpUGltRUlaWWwwZTVWdnFaOHZRb1I2RFYxdmpMbXI1eHdVMWhWb3pEY2tOYmV4bmpUOTctZ2JTYQ?oc=5) — Head-Fi｜要確認｜2026-11-27T15:56:04+00:00 UTC｜discovery_index
 - [Are audio reviewers full of shyt? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVd6ZVlRemlwVEVFQk81R0VjbERmenozVGMtQnlPNUV1dENzdGE3MlRGWVUwaC1xRy00RU5wVGlDdXRTaWhsWTg1cmZtUWtxU2M4T05qMDJUSkNyY19vR1dILVBscE9SellaQW5INFpNM21Ud2FOaDQ5R0Z0cHYwU29Dcmdlc29MSHZUMWhvMzVjaF9kTEZEWWY5ek5nWGc?oc=5) — Audio Science Review｜要確認｜2026-11-27T17:19:18+00:00 UTC｜discovery_index
 - [Auris Euterpe Tube Headphone Amp / DAC - Head-Fi.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUpEVGdYcXVYMjlOVEQ2cDFLSGdmeWZpNkpZUnZqZ0cyeEJiZGQydzk0Tk10LWQ4UU51Ym5fa1dETDJFeWJXaG9KZHB4U3dyMkduMXd3aWkyU2dfZENmd0JNeVFySy1yYW1BLXJsVjlZOW1JaFRBSlNHaXJDdXQ0Y01tZkVIemM?oc=5) — Head-Fi｜要確認｜2026-11-27T18:53:04+00:00 UTC｜discovery_index
 - [Eversolo T8 LHY PSU upgrade: worth it? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUZ1VHdqTkZJZTRoUlJ1Sy1LMFFoLU92N1hLemJJU3JrMEM1VzZ4T2s2bEFuNm5Fd2t1eGlpSWxpNXFRM2lIZGRmY0w5MU5GUEs5UEF6Smg1OXIxRGx2QkNQVjIxZWxPbzN4LWMzMTVJZ0c5Z1RpVDM3TThvMFZnSmt6Wk9lSEgtekF6S0ZRVHZacUZpWFVKay02X1hkUFFiTmxVXw?oc=5) — Audio Science Review｜要確認｜2026-11-28T06:02:38+00:00 UTC｜discovery_index

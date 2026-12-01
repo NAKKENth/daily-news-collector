@@ -1,5 +1,7 @@
-# WRC / 2026-11-30 / 候補 151–169
+# WRC / 2026-11-30 / 候補 151–171
 
+- [Tommy Bäckman - Leif Öhman - Foxguardsprinten 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGUWlLSG1mU1U5dERmcVF4QU0wcTN6X2lacjVaLWNBM25LUFQwZi1YTVBJRC1qczZWdGJqVmtxOFk5bXNMT2t4NEJMTUhiMEt0TjRfak5HNXZzZHRfdzdqYXIzeEt0eVhUbHpFejQ5M2ZIUmFCd21oTGV6cm5YUQ?oc=5) — eWRC results｜要確認｜2026-11-29T17:45:25+00:00 UTC｜discovery_index
+- [Topolski Jerzy - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TDRwdnVDTzNKdDRjeVhsRlN3Y241MDNGM1BoMmp4WDNXbnFVazJFOEhqN3VkTzBUMEliSVRmZzhod0drNjBBRWJWVzNuejMyQXhKS2FVVXMtRXJ3RlExTEVlcXg?oc=5) — eWRC results｜要確認｜2026-11-30T13:05:41+00:00 UTC｜discovery_index
 - [Tyynelä Tapani / Christiansson Ingvar | Foxguardsprinten 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9aMFY0UVd4UC1SRHpia2x5a3FJOFk1QjBQaV9DSXktWXd6VmI5a0M1SHY1Vk1uVFAyd21RTVVDVWw0RUdUYlJ5TVV5Rm5ZZXVoZGdnOGtOMjAyVjIxX0hRWklkay0wTVJ1bDhDUm9pclBwb1czQ1hCcEkzQUNHUQ?oc=5) — eWRC results｜要確認｜2026-11-30T13:24:45+00:00 UTC｜discovery_index
 - [Ustariz Oskar - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HRHdOb0YtaFpWeHFiOGZHYkQ5UXRHelE0Mi1DUlRvVkVBNWZwWnRkT1hfNlJGaG4xa1N6YXRJMENOMTBUaVY0TW1iOUpaT1F4cHh4NnNralNjWE93ZFZKT1VLcmF1UQ?oc=5) — eWRC results｜要確認｜2026-11-29T17:35:10+00:00 UTC｜discovery_index
 - [Vicente Filipe - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9icDNxd19NZzJycWQxck0tN1NtQzZ6aEh5Y3VQZTlBeEZpVU5vMFJTTG9LRWR5OWdfbFZWNnVFdFFJaURjbDZKOUtvdWVuckx2UENyeHZxRDZGX3lSZWhlaU9FckI?oc=5) — eWRC results｜要確認｜2026-11-30T13:05:44+00:00 UTC｜discovery_index

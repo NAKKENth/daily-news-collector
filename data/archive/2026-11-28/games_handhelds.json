@@ -2313,7 +2313,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Sviestad Linkopings Motorstadion 2026-11-28 overtake.gg",
-      "published_utc": "2026-11-28T06:42:07+00:00",
+      "published_utc": "2026-11-28T06:16:41+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2326,7 +2326,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T06:42:07+00:00",
+          "published_utc": "2026-11-28T06:16:41+00:00",
           "title": "Sviestad Linkopings Motorstadion 2026-11-28 - overtake.gg"
         }
       ]
@@ -5257,6 +5257,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2707cbc23864",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGZGMDJNU0lLMTFsZHZRMVpYTHJieW03c01qQjVPTWtvS2Z0bnlyVHZsMzhVaHVra2tPOW4wSFFWSjNXdjA0R0tva3lPM2V6XzZMX1VHMXo5ZnlHSU5UTklJQmVDRF9zZ1NfMldscHRIYU05NFI1ZWpkYkxzZ3pnWloyakRIc3V1bklmUXFtOGN5Rk9DVEFlcGFHYWFyamxYZmZWV3VndEtzVzg?oc=5",
@@ -5298,11 +5299,11 @@
     {
       "id": "39956555af0a237102f9c631",
       "topic": "racing_games",
-      "title": "Ahorra un 20 % en «Everything is Crab: The Animal Evolution Roguelite - Steam",
+      "title": "Everything is Crab: The Animal Evolution Roguelite - Steam",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZU5ST3ZpaGVkZWF0MG0tS0xMWGx3Mzdmc0hiYUNHZTFlM1B0LXZaOXo2ZXdUVWZZZnRDNk8xMVBMS2JzR0YzSnhqNVQ5VTgycEdyOWJGeVdkaFJFdnZ5QkM3UkNEdlloMWJiRk5PZlJab2ZpM0dJRTE1d19sSGNkT1dISFFSb0I5SV9FTm1PcHM5WnAzOXdER0tVUW0xd1ZtTTdGU1V3?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Ahorra un 20 % en «Everything is Crab: The Animal Evolution Roguelite Steam",
+      "description": "Everything is Crab: The Animal Evolution Roguelite Steam",
       "published_utc": "2026-11-28T08:00:00+00:00",
       "date_jst": "2026-11-28",
       "timestamp_basis": "google_news_index",
@@ -5317,7 +5318,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T08:00:00+00:00",
-          "title": "Ahorra un 20 % en «Everything is Crab: The Animal Evolution Roguelite - Steam"
+          "title": "Everything is Crab: The Animal Evolution Roguelite - Steam"
         }
       ]
     },
@@ -5422,6 +5423,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T08:00:09+00:00",
           "title": "doX LMU Overlays Collection - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8722685eecf9d01bfaae9f65",
+      "topic": "racing_games",
+      "title": "Need for Speed: Most Wanted - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NU0JFakpUTDFLcnhwaUtZVURXM0I0ODBJRVI3V1ZsSlBIRWNCNFdYWEJkQk16R2NJRVA2ZDd1akFCb0NxbjlSQVBKelVQV09XNFk2eTdZVzFGOUN4NW1PYVZJTjh0UmVFd3BURlNB?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Need for Speed: Most Wanted PCGamingWiki",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NU0JFakpUTDFLcnhwaUtZVURXM0I0ODBJRVI3V1ZsSlBIRWNCNFdYWEJkQk16R2NJRVA2ZDd1akFCb0NxbjlSQVBKelVQV09XNFk2eTdZVzFGOUN4NW1PYVZJTjh0UmVFd3BURlNB?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "Need for Speed: Most Wanted - PCGamingWiki"
+        }
+      ]
+    },
+    {
+      "id": "e7bf41e6f9404a3ba5bdf555",
+      "topic": "racing_games",
+      "title": "Taxi Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HdjByOVF0a1p5aGNYRkZTWUF0aXNNWjlmbEdLY082YzdCZVNmZU1MYjVoTElwbE8wTW85ckVsZlAtZmdVM21MeE9KV2E4N1d2Zk9RSUVJUEtPd3RXd2gwS0ZmQWcyWkdSamc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Taxi Simulator Steam",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HdjByOVF0a1p5aGNYRkZTWUF0aXNNWjlmbEdLY082YzdCZVNmZU1MYjVoTElwbE8wTW85ckVsZlAtZmdVM21MeE9KV2E4N1d2Zk9RSUVJUEtPd3RXd2gwS0ZmQWcyWkdSamc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "Taxi Simulator - Steam"
+        }
+      ]
+    },
+    {
+      "id": "40ceee4e50bac76856711bb4",
+      "topic": "racing_games",
+      "title": "RRCA – Rob's Race Crew Advanced | Crew Chief 4.0 AI Extension - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkdmZmlTUmVYVkZkZnJsQjFpSmRoZWNWVXdNOEpJalJwYlViOTNDWC1JLVpnQ3pvb2E0dngxOWxkdTBWSnJFNDkzMms1MF9yRHU5aUd2ZkNTLWlhVFJ2bm1tWFB0MkdfR1h4akRhT2VKZy1iNjlUYl9VZXVGWkxybGNqUzlmcmxZMVRobjZKNnN6TWZHN3BKZlNza0g0eE85X004WHk4RWZhRXM?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RRCA – Rob's Race Crew Advanced | Crew Chief 4.0 AI Extension overtake.gg",
+      "published_utc": "2026-11-28T06:47:59+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2707cbc23864",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkdmZmlTUmVYVkZkZnJsQjFpSmRoZWNWVXdNOEpJalJwYlViOTNDWC1JLVpnQ3pvb2E0dngxOWxkdTBWSnJFNDkzMms1MF9yRHU5aUd2ZkNTLWlhVFJ2bm1tWFB0MkdfR1h4akRhT2VKZy1iNjlUYl9VZXVGWkxybGNqUzlmcmxZMVRobjZKNnN6TWZHN3BKZlNza0g0eE85X004WHk4RWZhRXM?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T06:47:59+00:00",
+          "title": "RRCA – Rob's Race Crew Advanced | Crew Chief 4.0 AI Extension - overtake.gg"
         }
       ]
     }

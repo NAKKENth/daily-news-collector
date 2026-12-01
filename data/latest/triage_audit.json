@@ -1,246 +1,237 @@
 [
   {
-    "id": "43be4dbea2f691772a62311e",
+    "id": "3e8974024a36ccfb50f07feb",
     "group": "motorsport",
     "topic": "WRC",
     "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOHAyWDgzb2tXOWVDRDVXdGRleTBfYnFxZjEySV84S1dzOGl2bVBzSUJGWHplUWxZb0dlLUl1R2VxXzFiUF9IaWNaMTl1SU5nMGNCbXk0Qjg3U2JCTXdZSU9way1uWjMwblBmWmtsakdpMGphUzZIbUkxN3I2OW1RcmxnaUh5VHZHZnFOLWJHdmJmaUVoX1JFZ01NUkdyeTV1aVdYVW95VWZKWGdkU1RRNXpnQjZKemlLOUJ0ZlNlRGxjaW9LdXFIRG1sSlpYdGNUdTdETWtzbEw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFBEMjRQQko3VUhVOFFMOFJpM1hSN2NSY1UycEViV1FKcXlodzBId1NRVGhqV0tmWklvc2dpSG84YndiRFVJeFNuelFSV0tiU2dxaE9oMElGTlpWNmZUeVNWVmdrdkhLcGk2aVVSSmh6MGZKdlpRS3czNjNQczVNXzZpbi03SUw3UHZvYWhVcWN6VWxTVlhFNXlNeVhTRFN6blBNZ1Bxb0lIaEJnMXpyMTF3?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c1ad7655e6e14a2ec1ca2553",
+    "id": "10ad9e4d58319a96f5c3d23b",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
+    "title": "- TSMC",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhSSVByZXpJSVBJNXd5M3FINmtqemdubjltaE0wUWRnM3NTNkVoajMwb2lEcnJPTjdITVpuZWJOQU9yOXNabjBFUjRXeHRIcVI1eUlZZGpDLWdlWEt6RGk2NTNFTk5hUGFMenNVX3pPZXM5M1FZdDNRR3V1bHFjN3laQmxtOFNPRUU1bkpUWF9zVzNmZDdtamFiNC1Vd3pKd25BZQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "2549d7cac0d5a4961c040755",
+    "id": "3429130d4dadb2b6b28de734",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Linsoul Audio",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYThLV21tS3E1a2hUUDV3N3BmNU1FX0xicXFrV2xiMGtQRTlqNG5SOTJnSy1HLV9sSUliZzNpTkdZWTdORVBUUzJRaDhUSmdTY0d4cy1Ua2tGUUF3VDNtUUlyX3NPM3hGeEdRaUJKdVZITGZGQndzd0NTTlhwdjF3eA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e8cdbefddeb2390ce779953b",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "- NASCAR.com",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fRThiZDk3eGVlQl8xYU5BRzBiTmFFTEFRRVZmdlNNTnRSNVF3QzJ0eHZkXy1wbDJ0UklkcXROWm5BS0FVd3NOVw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "4a3c18f6403c42a773f1c728",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "- NASCAR Shop",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mWG1meWtraV81SndhdEVaQ1N3ajBES1pmSW1iWVkxQUJvV3hKSXRxd080RlFLWnpsQkZndlIwZVBqQ2NMejZad3lENTdjSmJLWFhn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d55602f656d8ef2dc8078f2a",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "- NASCAR.com",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11WlFlNkZMTFBKZFBCU016U1NVWFRtRDR2WjVfMXJnQjlLNjVFUUp3ZnZ4T0hVdFVUbDVFZG1HNmh5OXkyLTVheU9qSGZmNU9ERWFUQVpTTQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a382c2f90d0e994f36499afc",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "- NASCAR Shop",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tbml4QWFIaWNVcjZIeXlfOXdzbWFkenFQcW5fUUt1OWkwTDZYV1hQMWEwRUo5OVpBSkVJMDJZeTBCczlQUXZScWFVUjRXTWlnbjFianpQbWZuTmI2dkx3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "cef457a0f86498958ca2a914",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS081T0tKWE5rU1R6TkNDejhaRVlBeUxWTm9kWW1xdkVYRHJYNDZoVndvUi1sZUVlYm9zR0F3S1FaNUNwWmlKSUtFT3lNMFBnUmtBOHdhSDR4dTNrRURtWWt3TVN0QUE1XzlrZV9kV0FseHctYkFiS1F5MUR3U3UxVGRsTHJXVlNRSjNKM0VuLWFuX25MU0NqZzgxUTVTN1ZjeWJTQktrSDI4d1Rm?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2566664a63f25e697d116a9f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVA0cEdzUUo2a0dMU0JXblNJYlhybjFSVHRtTlpVX0VIUUxwZGZBQWVVXzFiSjU3RWlERzJreUNHWTJXVkZXa29MeVpORW5Pd1FGOEhBc3R3aFdhSFpTdmZlZVZtX01MaWtsSVNIbTN2RHJqbUNWOWpZaVJEemVsRTJ4UXoxY2tv?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "481476c6a0abc3dbf4016661",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRU5reklLUlk1cmRMZEYtZ1NadEwyMWpMT0k4M0hiZmNpRVpkZnNxaHFaOW5EbVM2SndVRzhRdS00c1dRYkRIUHQ3QnVYS2NqS3Q0V2psX0lUd0QxOHVLT1pzZVlmNTM2NFBJdDFSQTZXOFhxeUloYzF6QlN2SldSMC1ydUZ4bmdLZHhQM3g5SUltakJMMk9rdkFEdkExWjFVc3lEUlA0OTlaQlcyTElES1VzZm9YYWc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "83e84a7229f2da0adf46dc16",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVgxV2xwYjliMTZGR21QSEI3ODVjcW5GeHJUQmI5aHBsSUtSWC04NVN1UTNOZDRibVYtVE5uUlg2OGxxRlhTS3NmZHJBVmdtc1BCcWdKZWV5SThnTGM4NkE4d3ZXZ041VDJPeTZnNEoxWnloRk5KcmtTWnAwN3BuMURjTC01dDdqclpsV1dLYTlOOWZIOXl3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "012da109c737ae5fb961856a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjSEJZYklCeENJV1NqcFNDeTNCWUFEQXdjbkhHSWZSdGN6bThuOWEwTG1mVHlpZnROWGt1X1dFR1FNdUVGajdnbE03bkRORDVwdFhoRmlxVnJjUDQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d1c1d0ab740c506e15ff9782",
     "group": "audio",
     "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjJuY2NwdlhsaFE1WnVMVldydE9qclVURkowR2drbTBRemxMQ0xpTFpfZmFVbUJwaC0xUndJenJmbjJ0TjhRWlNwTHd2aUVnR2xtUG9Rc2N0ajlNMVFudzlaM2hoWXhDUF9SU2h3YjBCODMzNWFyQzVydWF6dFNSeUlZX1BXYnZkdURyQ1ZVdF9tcWlNV1gxS2pIY3prN2EtdklBNUZR?oc=5",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmNKNF9tTjJuejZYSTFmVlJSQjdhcFdUbEFfeUtJRWRRQVRXd0tWTWFQR0V0REs5bHNBZWs3a25IWlNrMGRZeWV4Wm5FV2tqaTF5U3BfUnNVeEVhQ1I5UXBQSnlBYm1DMXNoeWd6V1kxV1RHTHR5SDJQSzdQZUg4YVFwYVFIM2xHazB0Uk9MbnljNlN1Tm1wMVZMS0hBWFFZNlhzTGJpemlndXBId1JvcWkyb0ktaHNjVEwyOGdKdw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c32e37f839958c96aedcde79",
+    "id": "25ce1efd2ba5747abd6fb6ca",
     "group": "audio",
-    "topic": "tws",
-    "title": "- Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SbEsxQ2JFM0pwYzBNUUEtWXhXUHdfN3IxWDFPTmNtOUlBWlNBVGwxXzFtSW9WOUZNaTlubndZSWFQVm5ZYmczZnZhTkhTSEVUN3hfNXlHZjFDbGpma3ZxNkpVX05kcjZpTThkSU1BVWQ0VDhWXzgyVQ?oc=5",
+    "topic": "wired",
+    "title": "- Linsoul Audio",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yUGJJLURjbjBkSE1BX05xcTRxSmI1ODFoN0tQVzU4aVl2b3ZBdDFDRU9BbHNxM1J6QVJNRlhtSGU5UWtmWmVKdkEzX05XLUVnM21FejV2bUR0SE5W?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "2a1baec841ccb14495a15b08",
+    "id": "23b97c58c54fb442b4ceab53",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Linsoul Audio",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuYTRrMHFKZXFucmtpYmNFRDI5NEVmNFpfYjRoNUxCU2FJcmN1SGtqS1o3ZzZEaDdXUlVtZHBjSlVvdmVBVFRubldZWVFGY3RBSXJLRHRkTFpHUkNSY0NnUzRwNDg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "99a3c66f9e98e1a80edc71c0",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "News - PlanetF1",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxLUx1cS1XR2dpNGFMZ0cxQ0k3OUFhYmhScHNMM1JjV21zUHpSTUhPUXdRajZHWDlHcTMyVHJ4Qm9zS3pNeFNTMDV6cGs?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d92ca05885214e711088bd03",
     "group": "motorsport",
     "topic": "WRC",
     "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNWt4T3VMa2pfYWthT1Yxa19aTFozcUNuM1VIV3pYa2xIR0RtUWRpdlVKU3kxRFJWRWZIdTVQa1NILUc2bEVNWG50WExSb2l5UUFvYVhLZkFVZXMweTJkNHQtbXZ4OVV2SFFTSFo0aHBVNUp2c25lcmNEUHRuVXo1c0thT3NTeU8zTG9TcU9DaW1vdlVYWVJWMER3TEpLQTVBTzN1WGpHUGxELVpqNVpxN0doTEVqY3liaGl3RGpB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYnNrNFl6WHBxMDhqeHhKcnA0Y3NNaWVrcWxhNE5VZmlqZFRQejZ3MHpsMVRJYk9RU1dZMWJmOE9tSEpZV1BCV3FFWGMyc05UX2FzN0lpelMtdkgwWGEyOHBPeUtoOW9KdFhOUlZmNW44RFhuS2xHa0ZfTURqcHJreEhkdnQtWEJwUDJrSXE4OTl1UU9SSjdxekEtakRNTnZlYm9WTlZxM2NaTUlxaHQtQ3pUOWJjSnZTcXMzblNEb3lVMUVsOS10dDc2RzNZV2VhREVmdFM2YWRyU090VlhGNnoxVlNWMmdLa1BXYjVUMEZZWWRwT0tGaXFnSkZZOEZ3LVZDSjNGTkJTYUlWYXc?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "0381298604e122874595b14e",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "- Claude Help Center",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tUUpKZ1hsNUtlTWQwU2xxZnptME9zMFB5VjM2RnlYeGhFekRPTHV0dU5kMi1GNGxyWWN0Vjc4S212bVpOOW05LVIxeDZCRzY2OHhLbWhvM3BvZmU1UXczLWJreG94UVZld0VlMG4tUC1KaHZa?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "d18b1598b49eca649fccc65f",
+    "id": "916e4e7bf5b429b3fc196677",
     "group": "audio",
     "topic": "tws",
-    "title": "The best Cyber Monday audio deals of 2026",
-    "url": "https://www.soundguys.com/best-black-friday-audio-deals-of-2026-166200",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "5127878dfc5b1fd11d56c2d8",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "The Best Black Friday Monitor Deals – 2026 Tracker",
-    "url": "https://tftcentral.co.uk/articles/the-best-black-friday-monitor-deals-2026-tracker",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "8a044f4de6a6baee9bec8c28",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "title": "Wireless over-ear Noise Cancelling headphones - JBL",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVdEZDdYZHR1NmU2NkVheXJ0bWR3dk1jNHR5cEZiMWppcW80SE9GaEJmYXdMdXM3Mms1Q0VYR2NHSU93SF9WSjZjUmlpSFBadklYZEd2cXh3S2ItcGFmUEdsbEcxUjk5aEtCRk80M2N1aW1DX3JUQkwwRV9memRQcERn?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "7b171bee6d57bba4aca526e6",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDNKLVpNamlYekR3WE1CRl91cndRcTdNamlfeWQ3cDV4YTZoZmY1SzJld0pRRkhiUlJxM2RVNHROWVRTbnB0RVowd0YxV0lI?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "56ceb8bdd844e31c717ebb2f",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS0xXMWhvc2pwem1JbWIwTG9pVUIxalRaYV9sMjltVnFrRWNpcm45X200VTN5TGl6RW9pYXpwbUJSOEQ4Q1dMM1NvQllTeHEzY1RTWGpYSmQ1SUln?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "8eeec7ede98bc04134f0f71d",
+    "id": "c323638e6be9c3a07a03d4ab",
     "group": "audio",
     "topic": "tws",
-    "title": "Best Black Friday and Cyber Monday deals: Last chance to save on phones, smartwatches, and more - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sNThtUTZXZG03b19RRTdfbEJkVGc4U19pdTVlWXlPSWRvWG9WOEpLaVlpWWVRU3VHd0RHUDhkZlI2Y08yOGJ1em1rNXY4amZvemZ4enBMU250cmE5dVhuV1JqMDA5eHFZdnRQNGcweWlFMzl1VVBDSGl3?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "52d7e5fc529c9f9ea8f58746",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBucWFEckZmSW14eDBXSm54UXFTUGRqX2N6QVZwNy1FbVlSWUp2cVRjSE1aaFFDeHlSN2VRMVMyMUdZRDRKYWtMRDA3bGdGQUdLUnZCRHlCTlRUYW9RTjNQVHBJRTRNUzQ2cW5nQjBBbXdlQ2JYb2UzTS13?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "31451806029c44afe4322547",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdlVLZTAwdkVWWEI3Qmo4Wmx3NVJXMEp4aV8tV0dMcEs1amxuSm15Q3dzZFRaVERsNFJjeklXSXRmRXc4TURrSlA0YnA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "8e18b21384f5cb960d503ae5",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "2026年MotoGP第22戦バレンシアGP TV放送＆タイムスケジュール - autosport web",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4OUF0bFFnNDZhQzh2TnNqN3RQSWpISVlYdFFUeFlkQlptWHItakY5a21QdzRpRkdlODJ2UXFranZOcGlGVkVhRXNn?oc=5",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "e96ea62012377ac815512086",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-    "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "3c05f3ef06284ce10881e688",
-    "group": "games_handhelds",
-    "topic": "handhelds",
-    "title": "Best Cyber Monday Deals on Handhelds and Gaming Gear in 2026",
-    "url": "https://retrohandhelds.gg/retro-handhelds-early-black-friday-and-cyber-monday-deals-roundup",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "ffc730d1d5b37fc29213e403",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-    "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "60ece72712832ab93f4b37c3",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaFVnYU9PMWFOME5ZOVpleFV4ZXp6QnNHZmk1Ul84ajMwWFd5Ynl6c3c5b1NWZF9POFY3enJSSktnMzNhdTZ6dVlkajFDamZNSFphVU1ocy02Zkh4Z01BM0EwSXVWRGstQm5tTXpReXk3cHBrWko1TW1FeUxmWHV6eEFwcldwTGVPTTFyUXZoMDc1U3hkZ1pHM2lxTmVvVWtjWkMwTExwLUphNDhDM3d0SjZsSXRQMkdqTWVla1hVR0FraDJpNENIUEwtdkJNM0k?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "25b8c638a9d80d7cd4d06a41",
-    "group": "audio",
-    "topic": "tws",
-    "title": "JBL PartyBox 330 | Portable party speaker with JBL legendary sound, futuristic lighting, a telescopic handle and wide wheels. - JBL",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnhNR0xjT1I2dGswU1FCcFdhUGdJdU9ST3EzdWtIaVBHVzlrM0lPOTFlNV9iM05zS3pvekhMbE1US1psNFZQSzBFendybWxTNHgwdTZrN3hQRFQtdGp3NXdEQzJfbFN5Y2xYbVRqcDBfdG9KNGRUM2ZFSXZYZ29JbUd4WjBqVWxoZ2pGag?oc=5",
-    "triage": "exclude",
-    "reason": "対象外機器"
-  },
-  {
-    "id": "a608459bb0d35babc8e3156d",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Wifi Speakers - JBL",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yQVRoeWlMNVV0TWt6ZVVmNFpVR25raHQwbld6WlNzLTYyUkxSamEzeVFRR1hSOFJ3MXloNUUwRTZGY0VWUUJLWU13?oc=5",
+    "title": "Car & Marine Speakers - JBL",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1NbU9DN1Rrd3NOTWlrY2F1MjZuZWtUR0RzT0RlTWFodlNnZGY3NTBGT2Ewa2FCWDJ5QW9XTnRTR2JCVWxtOFE?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
   },
   {
-    "id": "8425387cbca8c8f3d9646b3e",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "F1 drivers pay tribute after Marc Marquez announces MotoGP retirement",
-    "url": "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109",
+    "id": "f5bb7865fd966a04012481d3",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Micron",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yVG9zTkdVZTBSOGRRemhydThaQlZxR2x2ZW5BWlphNjFwRVQ0VWFsUVIyOE5RNzJPN3Z4VnEzdUhiYTh5QmpEMEswcEVWRXVqb2dNaG93TDIyWmZRdDRsSkRiMy1vUXJ5YUZHUE9FMUJGcjFI?oc=5",
     "triage": "exclude",
-    "reason": "対象外競技"
+    "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "cc6444531c5d31633936a36e",
+    "id": "8d47cde8c161f0376cc14152",
     "group": "pc_ai",
-    "topic": "smartphones",
-    "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
-    "url": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php",
+    "topic": "pc",
+    "title": "ACEMAGIC Mini PC Deals Start at $489.99 for Black Friday and Cyber Monday",
+    "url": "https://www.techpowerup.com/355231/acemagic-mini-pc-deals-start-at-usd-489-99-for-black-friday-and-cyber-monday",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "d5c3f459bd04b3c6434a9c1a",
+    "id": "88c139ccd4ae80b0039aaedf",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+    "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "f5cd52fe04eb05547cd0ed70",
     "group": "audio",
     "topic": "tws",
-    "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
-    "url": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMVNqZjFaSnhtcGQ5QnAxbTU3bFZuZHRqUTJiSlp5YmI5SllCN2tOTS05bTJRcXZpTFl0WHREYjlKZmJ6am03a3JrRm1HcGJfQmd0UWNGVVg1YXNhTnRMS0hPZjNxaGNUT1Q1Wm9BaXNfVDFUWUg0MjlWZHBzLTR2R0tWWnlTSDE3V0p0T1V6bGNydDVyQ2VVSUozOWRTQjVkeXAtcmZPNUVMQ1VwVFdBSnpRWVl2Ul9KWDdkcTZ1UGIxM1JOVzFCSF8wVFVxbWJyQ2tucHE0cjRNQnYyN0E4M1ZNTlFfb3JQemh0MENRYmhhRDB2ekgwMHF1cDlSS0RmTDJla25rS2F4eTlCVDJJaW9RdVVjVHUwMzJ1MDVFYw?oc=5",
     "triage": "exclude",
-    "reason": "通常セール・販促・中古"
+    "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "917d27cebc11a4701011b424",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Save $300 when you get the MSI Claw A8 for Cyber Monday",
-    "url": "https://www.tomshardware.com/pc-components/save-usd300-when-you-get-the-msi-claw-a8-for-cyber-monday-this-8-inch-ryzen-z2-handheld-is-currently-23-percent-off-putting-its-price-down-to-usd999",
+    "id": "7ccb414ef0518291b0d2e06b",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL Boombox 4 | Most powerful JBL portable waterproof speaker with massive JBL Pro Sound - JBL",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wdTMwM1VYb3RtMFZ4T0FuaWJzUDFPcmR1YnY4UktXcGwxMG8zeW91eXpsWEkyNXg0c0xmZzVDTUhEb3lfeE9oaUJ0REJ3aGFFdUY4?oc=5",
     "triage": "exclude",
-    "reason": "通常セール・販促・中古"
+    "reason": "対象外機器・サービス"
   },
   {
-    "id": "80d843ba334e0f215ba1ddd6",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Snag a quality prebuilt gaming PC with an RTX 5070, 32GB of RAM, and Ryzen 9 9700F for 24% off",
-    "url": "https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
+    "id": "87ce47d48b6b12bdb324ee8c",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS05WQ3VvTFFEQ3dONFNydmVlTmVhNVdFUTdfWm1kU1BrMHJFVFpmXzNQaXgxODE1SkRlcUd1WlQzX0tuQTU5c1JFNWh6RUhKUmN5SklBZ1lmbEtWc0tVUlZ0UGszYmlkTmVaUW1TdU84eW8wZmg1aVpJQUhmUFlKMk9RSnNlQWtKdFZ2WFhkWS12SEM2UFZVVlBsTzVrRm9TVHl5S0JsWHhJY004dkNEendDVWtNYjEyT0pzNE5jR2QwQUVPLTBxa1pQMTM?oc=5",
     "triage": "exclude",
-    "reason": "通常セール・販促・中古"
+    "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "1fa98368eaff83457b2067bd",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday gaming monitor deals 2026",
-    "url": "https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled-discount",
+    "id": "6a3f347da2d37749bbc90c60",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL Grip | Compact Bluetooth speaker with bold JBL Pro Sound and ambient light - JBL",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnVvdG1VczlvZnRmZGtXQ0ZDVUF5cEtzMHoxTTJKUmU2TlcxbHVscUhhdWJmdERFa1BFMV9ZR19iaS1CR2NfZkxQRk5ucU9UZ0lGcjNJbDRLR0ZjNl9FWHF0enE1TDA0SXlvMy1jWnNCc1VrS1l0eVJSaUJHMGV0Ql9kN1JqRmc?oc=5",
     "triage": "exclude",
-    "reason": "通常セール・販促・中古"
+    "reason": "対象外機器・サービス"
   },
   {
     "id": "d9096675bd044fa343c49c67",
@@ -261,1280 +252,1145 @@
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "af33dfdc29586b2805925be1",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "Retiring Marquez could return for Valencia MotoGP test on Tuesday",
-    "url": "https://www.autosport.com/motogp/news/retiring-marc-marquez-could-return-for-valencia-motogp-test-on-tuesday/10879141",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "02982353d3bc3d71f1ea144f",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "Marquez could still make one more MotoGP appearance amid retirement decision",
-    "url": "https://www.gpblog.com/en/motogp/marquez-could-still-make-one-more-motogp-appearance-amid-retirement-decision",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "8c5ef13295db5b431fe05f1b",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "PCパーツや周辺機器が超特価！Amazonブラックフライデー本セールにて。GeForce RTX 5060にマザボ、HDD、SSD、ゲーミングモニター・キーボード・マウスなど多数登場",
-    "url": "https://www.nichepcgamer.com/archives/post-134189.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "2620c471468b1f73f2c26655",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Amazonビッグセール、『ブラックフライデー2026』開催！",
-    "url": "https://www.nichepcgamer.com/archives/post-134181.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "a5fa5c6984c7c422eb91f3e9",
+    "id": "2d826541e95bf3b7868e8c54",
     "group": "pc_ai",
     "topic": "ai",
-    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-    "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
+    "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+    "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "3c3771ade368d6518dd8af6b",
+    "id": "d7a01e741e7759328a9cabdf",
     "group": "pc_ai",
     "topic": "ai",
-    "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-    "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+    "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+    "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "406b4c3fa8cd1a4d405f1d51",
+    "id": "f37c06c0efa096426dfdbbcd",
+    "group": "games_handhelds",
+    "topic": "handhelds",
+    "title": "The Best Retro Gaming Cyber Monday Deals [Our Favourite Picks]",
+    "url": "https://retrododo.com/the-best-retro-gaming-cyber-monday-deals-our-favourite-picks",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "f105e9f26d04c8dbad744305",
     "group": "pc_ai",
-    "topic": "ai",
-    "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-    "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+    "topic": "smartphones",
+    "title": "Deals: Amazon's Black Friday deals are ending, but you still have time to pick up a new phone",
+    "url": "https://www.gsmarena.com/deals_amazons_black_friday_deals_are_ending_but_you_still_have_time_to_pick_up_a_new_phone-news-75699.php",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "eb9578a460f55d4cac1c3f83",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "These are some of our favorite Cyber Monday deals under $100",
-    "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "221bd9bd3d7883dcadde6055",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "NETGEAR’s Nighthawk RS100 Dual-Band Wi-Fi 7 Router Brings 3.6Gbps Bandwidth And 2,000 Square-Feet Range For Only $127, Thanks To Amazon’s Cyber Monday Sale",
-    "url": "https://wccftech.com/netgear-nighthawk-rs100-wifi-7-router-cyber-monday-deal",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "5cb5b9c004af018602d8a764",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Sold: Schiit Bifrost 3 - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03RE5ySE44T21zS3lWaGhfYVI1VlA3aE1nT2RyRVdVLV9mdjUyOVEzV1ZhWDA2Z19nQWtNS3dXZVA2ckwyOGNtQjFETEszbWFhWGpDVUpGeVRNT2llOFdCQmtjd1FDSlRRTXQtTQ?oc=5",
-    "triage": "exclude",
-    "reason": "中古・施設一覧・一般資料"
-  },
-  {
-    "id": "74411510d7bb112285a5b630",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- NVIDIA",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2NOdDNUNWtoR04yejY0RWpSUDBDbDBjXzgtaW9iODRlU3FJT294QWp3SFhseHdNTk1fRWQ2LUtmSXM3eVBBaG5ldU1iSUFvNmViWU1Mc0duN0RSUE5xYmFtWk9Cc2RjMlVaNzlZME5sc3g2WXBWMHY2SWJ2S3BSTTcwSEtqNHZTd1dOWnlUa2pSQnlIU1VsRUw4NzBDRnVGMW02RjhR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "4843816cd661e762aae63f09",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQQjJ6c0Jic3JGZGpGeG5pOVA1Nml2TTFkdzV2bkVUeG9SQkJURzdRbWRpRnBqVXoyM0Q4cXNWUzExTHZkOUNJcUR2OEFtTlhsR2VXblVUbjdtTFJ1Zk1DUWlPYXZPZDBaTzVqUHlOZmJxWHFTYUFrTEFoc3JhU19LczJfTmxxWXlYQm1ybXp0UXVwcFpRNWVMQWZwR0t2Y1RTemFaNDc5dVBXYnJxalpqVGwxVkpUcmNoOVFXVHh6WXlkbWctYlZwa0wyQ08xVmtSdWRSdkNXRzRjY0hkdU12VU9xc1pQR0hyemZyZVFrWXNOODE3U21UTnhaOG9maEo4MGVHQWtENG9qYXROMTFDaV9Xa2NtVm1hdU1NdDBibUlNTy1LZUFYd1FKOHAxaERFNFEyWGhjLUtTcDhScnBXWVV2cjNHajd1LVcxMmUweTluUzRUT2phS2dKSTZvTmF3YjZONmln?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "0d908ff175a4b253ece169c9",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOV1V6Z1RoYlVERFp3YnRpRWc1by16eDZ1bWtzOVJQdTRYWVlzbmpKMjVibmd5NDE1Y1Q1dUNEdEFnd2pKVmExSFhZWHR2bWZpSzJKTXp2SnZxNXhzQkdiRUFFZmNjSGF5U09tMU1TM0JuT1EySjJOT2xTTkFhOThlRHZMX01QeWtRNzdRZ2ZGYmZuSWJ2cGktTWJ1dFNZSEZueS1mZDg4V3pFM2I0YUpDUlV1QUVHRHFkb050WTNLREJGTVZMRXhLZkc0YnB1ZFI0LWk1X1lIajMzVDhwcUE0bUMyMkE5akxWN1U2SUxoeUFid2dJNjAwVHdSU25CSnQyYXpwdGNIY1A1MnI4ckNUNEptYjRCN0FNcVVtRDh2bDFpbFhjTWtuWjVET1c2ZFNmMlZ6ZFRZLUZzLUNGSkMtdnhZMzNtMDItLUZ5bUlzc0VJdkRVWHUyYllZdnJSX1lyMjRHVzJB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "34861ea00d4ae2f67bc9f4f0",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPRF9EeURYUDRjQnpydXY2V3hrQUUzeWNMTmJhRjBlY3lEa3BNOXBseGxlVWNTMjJnWWh5eUx2aGVSZU9xa3lFRWY1Wkd2MXZ5enI1eTZhSFBUMHBXODJKbjdybUN0Sjg5MGZvQWlFSVAyTm4yNDV3eS1VSk5IcDVvbjJjbER3bmtCT0RFRE1EQVN5OGc3cnM5UFlCQWhYaGNvTWxXSkdoblkza0ZGbXdHM1ZzNGNyM0U3MmdwaUNfSmZlQVB3MU5kMHNkdDFzR2JKaGJNZnBQaFRwQnRKUjB1ZWI5QTNSMldOYlFxQWlXTk92QTZ3THJOTDVINmFESjZucnUwa0xCVlB1anFuc1ozWV95TGhOb0JLZTNpSTRIZG84Q3JDODZRTXRrZFg4WlNaekE2ZnRTV21DdEVfYVlRNUxFMDgxUllNcTh2ZXpYZUdRZ1lhRENya3RnR1BVNDF0MDVZamtR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "c78dff0c1db7b9866d45dbee",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPYzdoRmRrSWpOTGtuNmxJQ0VWenlsLXRZLUJTcVJQeFdYSjNGNFFTeTFIMlI2c1ZJbXBFMDdjdk5BalNSSXVxclNpNmNZWnhyckliU3VWeFNHbWwtWG83YW4wNWtnVDROUk9ZbzBWYlptdG1WeDN4c0d4cHBiaFA2cXBSWHhpUGF3amk3VENVZlEtUFJvVWFSQjVZTGc2WW9qUC1aS1dsQWlXaVU1cWNSbll5UnRMMHBJVkphRTFmZ29qLTk4bFQyM3BWRE42bFQ0Wk9SYTF3a3hRbFJTS0NTTGxNZlhFdFBKeWJTa2N2LU9JUjV3LVROWTJKM1lVSmVtVmlrY01aRlFCTWMzeTAzVThKZ0J4QVQyOTZ5Und4Skt4YjFvQ2FjempDeFRvUms1YzBOVTVxenk0T0NWYTM3YjJYYjVPeldrSjlBaml0RGlUbjNQWnhUWDh1RDNjcThETHZ1NXNR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "b211b7f0a12763f3e66f1711",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdGJ5NGZCZHlpSE5ISy0ycGs5X1VraHU3UDFWUS1ydWJCV3d1aHh3eUg4ZWU4aFVUeDV3MWhXSzQ2aGJFd0ZtaG83WEFTYTdHMm9jbGhKcHBkVGtOdm5CZWNXbGtIS0xmQVp2R1NDQ0Rodm1leVJPLUNCeTZFXzl0S05lUG1CRXhKN0FhRzAwcGo2NTFnNVlTelR6MDNSU0NXS2RkQjNQM2JWN2FmNXgxSDJ0djhlLURCSGhDV0xSWDhoSklDNzVDcDNPenYxRTBZLWk1LVBhUEl1QTBaQm1aUWZMSGxZRXBZUWhYTTZsVHMtVGxacUJQS1FiaUFCeldPSEYwUkJPbWsxT3RRejFwZUZ1WjVmZmgzSGNETERzWWIzeTdXLWNadV9TZWxtcThMTzkwcFVpVExnTGE3LWJxUWZ0eXdkaEFvTVNiYWdCdVN5MnpORWl0ZjNhNFFCc3Z4bTMyQg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "65fa42d26fecebf1580932f9",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
-    "url": "https://www.tomshardware.com/live/news/cyber-monday-tech-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "24dacab31a200ca5d296c4fb",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】ASUSの27型ゲーミングモニターが約7千円引き！Amazonブラックフライデー",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160308.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "ea9ab83d9bf2669703ad635a",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】3万5,000円引き！ASUSのスナドラ搭載ノートPCがAmazonブラックフライデーでオトク",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160293.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "345a44f0e1daeffccc0771a9",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Get the legendary Logitech G502 Hero this Cyber Monday at 57% off",
-    "url": "https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "a4df5b69f44c66399538efa8",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
-    "url": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "5ba73f14c5547a27b21a4a93",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday gaming GPU deals 2026",
-    "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "9904f875dff920d95162ffa3",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday gaming chair deals 2026",
-    "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "19ad9521f02e8e566ece8596",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Bowers & Wilkins「Pi8」が2.4万円オフの大幅割引！ Amazonブラックフライデーで買うべき理由を徹底解説【レビューあり】",
-    "url": "http://www.phileweb.com/review/column/202611/30/3248.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "9a61910d4279bb3b6cdefbe5",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Amazonブラックフライデー本番開幕。ボーズ、オーテクのイヤフォンなど低価格",
-    "url": "https://av.watch.impress.co.jp/docs/news/2160394.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "eea449ddd39909e2f989232f",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】約1万円引き！27型WQHD/200Hzのゲーミングモニターがブラックフライデーでオトク",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160425.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "181384ce6b1f714264a18622",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】ベンキューのQD-OLEDゲーミングモニターが約2万5千円引き！ブラックフライデーセール",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160384.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "3a4f7e4a1d90203452636afc",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】キヤノンのカラーレーザー複合機が5千円引き。インクジェットも特価",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160342.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "2200657893b77bc8b09e174a",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】アイオーの65型モニターがブラックフライデーで2万5千円引き",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160335.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "173747b592fc1b5f1faa87d3",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "【本日みつけたお買い得品】MSIの23.8型モニターが9,980円！Amazonブラックフライデー",
-    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160332.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "278f19a34424778c99b0d1ac",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday 2026 tech deals live",
-    "url": "https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "2d322083451cf07058421044",
-    "group": "audio",
-    "topic": "wired",
-    "title": "【レビューあり】“音がいいサウンドバー”デノン「DHT-S218」がブラックフライデーでお買い得！プロ4名も高評価、注目機の魅力とは？",
-    "url": "http://www.phileweb.com/review/column/202611/27/3249.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "85bb3baa73e4a39c6b8ddd30",
-    "group": "audio",
-    "topic": "wired",
-    "title": "「Amazonブラックフライデー」本番がスタート。先行セールになかった注目商品は？",
-    "url": "http://www.phileweb.com/news/hobby/202611/30/8752.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "4f8619813bf3818ab3310216",
-    "group": "audio",
-    "topic": "wired",
-    "title": "NUARLの有線／無線イヤホンがAmazonブラックフライデーに登場。「νClip」「NX1 Chapter 2」は過去最安値に",
-    "url": "http://www.phileweb.com/news/d-av/202611/30/66494.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "407f460d5e629f0797bdcd34",
-    "group": "audio",
-    "topic": "wired",
-    "title": "「iPhone 17 Pro Max」「iPohne 16 Plus」大幅値引き！Amazonブラックフライデー、現在の在庫は？",
-    "url": "http://www.phileweb.com/news/hobby/202611/30/8749.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "e574de8b9c85b5a28c67ddfc",
-    "group": "audio",
-    "topic": "wired",
-    "title": "iPhone Air、Amazonブラックフライデーで一部品切れ。512GBモデルはスカイブルーのみに",
-    "url": "http://www.phileweb.com/news/mobile_pc/202611/30/3807.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "18729fae9fc3810046466d77",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcjBJNFRZSVVEVC1iOUp3OHlNcnU4OFF3UlZpblFiUnJIQnRkcE1kT2RwZy02TmpxckhkVUUzVFpmWEo1YmNhUnQ3VFQtR0NFMndxMXZfREZrbzNHY3NXdE1KUTJNM2I4WU9EYjZJYXBtS25wRU9kOE1IcHlZLXJKclU0dUxBMVpiSnl3NXRjaWNQd0tfYUlvNHhFQ0tYTU9EN1AzcHRqMjVOODZRbVQ2OHRBenMzMWVQeE1hZ1pJdGhpN1NUVENLWGNOY3BSWFRpUnZIU3N0QkstVEs1OUpVa0YzekVuN1p4THJUY3ZPNlZRM2w3SXRNVWJHY1kyOEFReGlXc2paRURrcDVVajBwQmRNejdDaVBJWU1pM0RWWWRRQVZteWhleUl2RmpFSHpTMVZZc1VSemhZYW9uV0JUS3pKTDdkVzZHSEZNeVVfZ0RkTFJ4T0Z5OTRZN1lKSC1SUkQyaQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "ccff3345694840300a3a582f",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQdGowd1RXT0ZQY09RdlI1cTZMU3RUVk0xaWVlUUNya1BaMHVKd19Sakt4cEFvWElpcHJKMzIwZWFscUk0MUEtSy1tdXdxaGplSm1VRHdQSnZobGh0V0ZsTW9jZXdfMTRESzNLR3hpbllmeVVxUV9CVXdvcjlxMFhrMjlYT01YUUxnbkFldVZrYmlrUWFyVjY4YkxzNGkzNVVOSDhxbml5UkE3LU81dXJQLWNudkhBOFRoeGxidnU2TnN0ZkRrUEtOdmFseGNkSjVhc0hMeWVLei03ak41T2t2YkFuekdDdmhybXRib05hXzlnclRBanVsNUZOeUFMaWNPQzllZm9yNjRxZHgtNWZYYjI3SmhlQjZIbUVWcC1EcE54Q1hJNWNUSy1tMHpja0ZNRWtiTGxyZEl3U01jaGNCUF8zQkZ2ZXVudHN5aURJaHRBV290b1BhRXVZeEFSS3ZBWERPeWd3?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "b5f507b26dd06da7a6046844",
-    "group": "audio",
-    "topic": "tws",
-    "title": "News - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44YXJBcUxhUUFwTUFtWTFNMndESmwxUnc1ZmlZUUZtc1dCMlE1bXpCOThaYTJNREYxbWhlTXBzM1RFeGZEQ29JaXdvYWdHZVk?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "a517477d13166ac0b864a03b",
-    "group": "audio",
-    "topic": "portable_dac",
-    "title": "Class D \"Hypex Nilai\" amp for 4-2ohm nominal stand mount speakers - Audio Science Review (ASR) Forum",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUVMyaUxERDdGZGVZbFZoU0ZYeTZWNEVZYUUzV2dQaFNfemZSWnFad25GSnptSGRrSU9KTF9MemlUdmhnMmZ5ejRuQWdRLWRoSWJvbFJiMmZDRU9jbHJBdzF2OHFldmRad3JncFFDUDRJQTJWRkpWZGtaZVB0VWFESnMwYm5wcmhSNnZrQi1FRzBscVRrdHNoODNSaEpJUG9qaWhMRGpWVU81WXVwY3dnZUlPX0xDVTJmMUpVTGJhbl9YTnJreVJRRA?oc=5",
-    "triage": "exclude",
-    "reason": "対象外機器・サービス"
-  },
-  {
-    "id": "74cfd85adf1c7f62f498d026",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Marshallヘッドフォン「MAJOR V」26% OFFの16980円。Bluetoothスピーカーも低価格。Amazonブラックフライデー",
-    "url": "https://av.watch.impress.co.jp/docs/news/2160487.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "e93660a5b899999e00cb173a",
-    "group": "audio",
-    "topic": "wired",
-    "title": "【中古BLACK FIRDAYセール第4弾】新品＆中古スペシャルセール開催！【12/2 11:00まで】",
-    "url": "https://e-earphone.blog/?p=1562689",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "72587d6e4f34dff5cb38aa8d",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday gaming monitor deals live",
-    "url": "https://www.tomshardware.com/live/news/best-cyber-monday-2026-monitor-deals",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "354f012520cba3d635dcc51a",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday Tech and PC Hardware Deals 2026",
-    "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/best-deals-on-tech-pc-hardware",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "2066431eef384b1d213c6431",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Add some retro charm to your gaming setup with this great deal",
-    "url": "https://www.tomshardware.com/peripherals/mechanical-keyboards/add-some-retro-charm-to-your-gaming-setup-with-this-great-deal-8bitdos-retro-mechanical-keyboard-is-now-just-usd69",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "04745bf8f65d87a2dd7bc130",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday 2026 3D Printer deals live",
-    "url": "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "330f771cabc487d04d1b3c85",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday Gaming PC Deals live",
-    "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-pc-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "f9ee84f83d858520fa7247a4",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Best Cyber Monday Gaming laptop deals live",
-    "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "00a7586fa22c6f9c28471598",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "Valencia MotoGP rider rankings",
-    "url": "https://www.the-race.com/motogp/valencia-motogp-rider-rankings",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "6ca1f909f58d9c8e6f69dfff",
-    "group": "audio",
-    "topic": "wired",
-    "title": "『ヱヴァンゲリヲン新劇場版』全4作品がNetflixで12/18より世界配信へ",
-    "url": "http://www.phileweb.com/news/hobby/202611/30/8754.html",
-    "triage": "exclude",
-    "reason": "対象外オーディオ・イベント・販促"
-  },
-  {
-    "id": "4535cbbdd72a53254608ea81",
-    "group": "audio",
-    "topic": "wired",
-    "title": "MacBook Air最新モデルが3万円引き！ 全4色の各モデルがお得に＜Amazonブラックフライデー＞",
-    "url": "http://www.phileweb.com/news/mobile_pc/202611/30/3808.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "db036ab3f4cddf80593792be",
-    "group": "audio",
-    "topic": "wired",
-    "title": "半額以下！ 人気ブランドの完全ワイヤレスイヤホン注目3選＜Amazonブラックフライデー＞",
-    "url": "http://www.phileweb.com/news/d-av/202611/30/66510.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "e38624ffcac79d689cc7ddfe",
-    "group": "audio",
-    "topic": "wired",
-    "title": "M4チップ搭載のiPad Air最新モデルが13,000円引き！【Amazonブラックフライデーお買い得品情報】",
-    "url": "http://www.phileweb.com/news/hobby/202611/30/8753.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "11b78e36e309f88cf68e3b76",
-    "group": "audio",
-    "topic": "tws",
-    "title": "JBL Endurance Zone open-ear sport earbuds are 44% off on Amazon",
-    "url": "https://www.soundguys.com/jbl-endurance-zone-deal-167060",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "b3019ca0bdd8f7e7364d8deb",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Save $20 on the Soundcore Liberty Buds 2 for Cyber Monday",
-    "url": "https://www.soundguys.com/soundcore-liberty-buds-2-cyber-monday-deal-167032",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "b50051d6e63ee6c56ad07106",
+    "id": "5448abed5501a1010d07bcca",
     "group": "games_handhelds",
     "topic": "racing_games",
-    "title": "IMSA Esports Global Championship: Verstappen Sim Racing and Bleu Mercure secure 2026 crowns at Daytona",
-    "url": "https://traxion.gg/imsa-esports-global-championship-verstappen-sim-racing-and-bleu-mercure-secure-2026-crowns-at-daytona",
+    "title": "Gran Turismo 7 Daily Races: For Your Tires Only",
+    "url": "https://www.gtplanet.net/gran-turismo-7-daily-races-for-your-tires-only-20261130",
     "triage": "exclude",
     "reason": "競技・ランキング"
   },
   {
-    "id": "e447e719c0a26aac30d02022",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGNTN1pQbHNzN3VjQzd4SE5aakh3b2pHdmZyVGVZMWw4WjZXUXJ3U2RTalFhR1Q1cW1qd1k3Ry14V0NmUTZMMDRCUnN0eExvcmx4SHllQWhHY0dlLU5PcUxaZTF1Wng1WjJEeFRYaF9xTTZ5eGRiVDNkTnU1RnhYcXNaUkUzQ2xBYkV2QnZ0UGtCZ2w1Sm16a3hiTnF0ZFpITk9LMy1BaFlxdTJMZEVzcFlBRFNCdXlhRW5EdUdFanZJbVBsOGFJNmFHdw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "1f6f4ef1383fe49bf6389e78",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWt2MmRnSVZsT2NyUzRtamtFVjZLaG1CZ1RjZjVwcnl2cUtNX0liTFJ0cHdQWFdXNTJPYy1kUW03VTJZd25BZUt3b1FmUk9qVEI2bG13RER5VWRrZDQ5MTBDLUw2MXlZSWVQcTBlR0JrVEpGcU10NzVWOUprYWtRaFFkUVZUcGhXVlA1cHNVdGQ4S3c2UmZyeWhycTlseHpXbzRycVgwckJFblN3ZHBSVFZwYlAtVEV0UEE?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "ebc90124b6b921df2fbd0008",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTkhSRzRESG5TWXB1T0V3b2VEeUVRcWpoM0t5cVZEb1JQRWNUVFJHUFlmbHh5Z3RhRjE2R3BadmxkTnVVRW16dndJWFNpaXJpcG43cy1yLWN2T0RIQklLc0NmOHlMRU5mQXpKZmdCSG9KQzhYV0FXcDhTVndCOWdEVUVGZEJCemZJTkpBdXVOMTlDRkQzZjBEemVsbHJqazRmT1ZKR2tNX2pUR3lndFdXUVpvV2hGSG11NDhpenBKemNDNmFscDVwOXZyLW1MNjVVVXc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "9c50d58b1949e87a7da5f074",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3pWeU1MNndIblBmTkt1aVBueHhPVFo2RDVIajZnRWE4WFpNWjB2dnZKNDlpbkJGR2hDSTRyanNiVk44ajJKTm9NbXlMUjc2enM0N2RsdlhSSWRxMk42bmFrc2pycV9pVTFjUnl4T2l6QWlyeVBCQjdhOUQ0WDBUMHVJUnhxRHd0dkYzUTRCZVViaDZMa3pseVNGNGpoY0FhLVhnb0dZTEJDQmNwWF9RSjdwWlB1LXhBOGtKellCbXlmTWNlUk9reExfRQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "2c86704f404a2e6d0e702eef",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFdtYjAxbERaZTltcnA2VDV5UHM1WUt6RGlZVW11d19wUGFtNUQ5ZjFyaDVMcERGUzZfT01RaXdpTXFqXzlybDlKNWJJS2U3dG93RUFwSG1PYWd2TW9JZlJYMlY0Z19jbHl4T0JlajFDLXBfcGVpaS1UMHJ0dFVVUDN4TGxzUjJZdF9TdFA0a0F2QkVPbk9NZkZfZWhZLXFUdnpYU2hsUVhvVGpTMTMzNnVjWFAtSDlyLXRrOXZibGVxWUp3dlBv?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "b235a5396dc75cad2897e304",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNC1UQzZTdnBjR1FwMUtnVDAwRER1ZTFEN0ZSU0RFSmVpOEh6ZXNUb3lJM1FudUpLNXpNaGNxaVQ1bF9KUzk2Q3haWVg1aVprcGhYZHRnZEl1bjNUTDlEQzd0Y1VseWtxU3lEcmgxNkc0c01Nc3NzYS1rbjN6MzdaNXZuU3VMa0M3d3Q4clVOSnYybVZYMUI5OTE4R0ZDSnRnLUdIU1RfelhSYk12NHYwRUlFZ3RYU0ZzdV9PR0tvMmExZVdhV0ljSWo1R2V5ZW1NcXlhQ1NKSTh1alk?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "9d9d00531f83799b026eac68",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkVkcm96aENLTGstX1RmdUNSdng0dzUzQ09ZVlUyZWp0djJuRG5yQnNIQTNnUVN2X1puUlY4U21HTnlXcEoxb3RNS3NtYThHaXg4QlI1NjI3VjBoNlE4MjExd2dwTzFXOEhLNlQtWUtOTlVFZHpidFA2T1pfOXQtSElJRjJVWG4tODBnc243TmtrRzlJWmNVaWd3cjI4Zw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "675208585a57f3db02e49626",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEYwWXMyTVFGYldRU3VmYlVMRUszRnhyUnpGRXlHNEhjcm9KZVV0Y210bmMwUEkzZ281bVVucUVEc2VzbS1SSHBHVXBJaWdFVXA3UUVOOUthYjZXbEF3aWI2N1ZZSFF4aXV2ekxxZFo5SGNRWUlXcWoyMTIyWFNvZlVZMVJPWU9IMGpxbjEtWjlhSUtGajVaSm9NaXpYUlZwTWZqY2lLWTVVaU9Jc2tlbTJFM2NVZngxbEFWcEJhcnNKRmYzMzdPZg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "0c53e3f739b4d88af8ecf462",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRm9lR1NZT3VnMzZlVndMMjh2ZENTUjl3TzVUT0FjSHZOVzJvbEdIMnJLR0hKYVJKSi1tclVVT2dBdzh2QkJmdjRTSWd0R293czFvR1dBNklLV2hkWDN5bl90TXJRZ013bmVqN0J3NlFzVzR5WXJXZTJ1Q2laTzY3YUVXVThyc21BaHpqRzUzT3NibXVkdklpa2RTa0tIczA1NEZOSnE2LURYSjN4M3dYbjdNNzdicVd4VGc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "8f44856b01730fa0a350004d",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
-    "url": "https://www.macrumors.com/2026/11/30/best-cyber-week-apple-deals",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "52135eb15fe2e3c813e80981",
-    "group": "pc_ai",
-    "topic": "smartphones",
-    "title": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals",
-    "url": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "2609aab9379cbc88bc1f8a32",
+    "id": "05ecf8f9fb0c7fbe84229c61",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "Best Cyber Monday gaming laptop PC deals 2026",
-    "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+    "title": "AceMagic's Panther Lake mini PC gets $260 discount on Amazon",
+    "url": "https://www.tomshardware.com/desktops/mini-pcs/panther-lake-mini-pc-gets-usd260-discount-on-amazon-acemagic-desktop-packs-intels-arc-b390-igpu-in-x7-chip-32gb-ram-and-1tb-ssd-for-usd1-039-99",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "c7c6cd3d341559b6262c0009",
+    "id": "f62b9e2355ee62d654e9b8d2",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "The MacBook Neo is still $599 thanks to $100 discount, back to its pre-price-hike level",
-    "url": "https://www.tomshardware.com/laptops/macbooks/the-macbook-neo-is-still-usd599-thanks-to-usd100-discount-back-to-its-pre-price-hike-level-8gb-ram-and-256gb-ssd-available-in-all-colors",
+    "title": "The best Cyber Monday VPN deals 2026, save up to 88%",
+    "url": "https://www.tomshardware.com/software/vpn/the-best-vpn-deals-2026-online-privacy",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "31be2b175dc9fd314fb3d211",
+    "id": "e2714e3b176e6f169e33071b",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "Best Cyber Monday Gaming PC Deals 2026",
-    "url": "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+    "title": "Best Cyber Monday gaming chair deals 2026",
+    "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "703988df912a18b20e0ed68a",
+    "id": "7f6a003c8d39fd8ab9614e27",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Best Cyber Monday Wi-Fi router deals 2026",
+    "url": "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "bcfd8e975abc19dce5876f1c",
     "group": "motorsport",
     "topic": "F1",
-    "title": "Podcast: The full story of Marc Marquez's final MotoGP weekend",
-    "url": "https://www.the-race.com/motogp/podcast-the-full-story-of-marc-marquezs-final-motogp-weekend",
+    "title": "Pirelli's new MotoGP tyre range explained",
+    "url": "https://www.the-race.com/motogp/pirellis-new-motogp-tyre-range-explained",
     "triage": "exclude",
     "reason": "対象外競技"
   },
   {
-    "id": "401926963f71ecaa8b71d5f4",
-    "group": "audio",
-    "topic": "wired",
-    "title": "完実電気、PERFECTION製品の「年末年始大特価キャンペーン」を12/1より開催",
-    "url": "http://www.phileweb.com/news/audio/202612/01/28463.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "a8f953453868164901408ca3",
+    "id": "559e01b9b363eaa18ed397b5",
     "group": "audio",
     "topic": "tws",
-    "title": "Soundcore’s 80W Boom 2 speaker is 35% off on Amazon",
-    "url": "https://www.soundguys.com/soundcore-boom-2-speaker-deal-167033",
+    "title": "Cyber Monday cuts $120 off the Bowers & Wilkins Px8 S2",
+    "url": "https://www.soundguys.com/bowers-wilkins-px8-s2-deal-167112",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "d569c07dce6902e159e64685",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "【写真2】2026MotoGP第22戦バレンシアGP 決勝 オープニングラップ - autosport web",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQUFHNkhTREd1STlyOUxSSTdQcFRidFZRcXFzRkxoYmFOdzFVVkhzZFpqcWtpZVpEZ0FhcjJlSmZEd1E1MXk4UEdwUWt1VjQ4M0c2VWtCdXZjLXZXNmZKTl9JVGx3QUZsd0NhZnBUQ2xYckRlQk9Z?oc=5",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "40e8cc0a19e1f001ef404ddf",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNalNXSDNwVmUtNzk1aEx1NEp2N1Q3NC16YS1fSVZJUFRNQkNrSEFuMkxrbkpRSFZQT0wzREozTFNlREd0SHlfTzdGcUt2NEVzejdSRnpEMjdyRDVoVWdTUjdadjZNUmFEQlA2ekF3OW5zdmZIS1BYMkswNjNQTFBKS3dIcmt6c3ZJNThqWDR1Q3Q5dWltQUl4SFhiZFFLX0tmdlBkVi1GSzA3TDF4VnBzWnVOWElmb0xZb21SWV9Hd2xjQUIwSWZQVm1LWTkxd3l2Y0I0T25ocGljSVNCYUJfWlZlV0ZUUGJmMEJoVG9UY1gxR1g2VHF3OWRPUlpRTlNoXy1RNHJLVXVIUU1wTkRuTVdYNE0wYjdWUUtmcnFLTTVybWk0MEppYTUzVkx4eFdIWmk4V3dBbDJ2ZzRIOFZaX3VScHZucWNSRXdkS0dJRkQxWGswT2ZLSW5Xc1FIV2tGSXBmLUNn?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "f2174cfeb156904887452cad",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQQURUNzc1OC11enRXY1I4TkREUEpRTWpfUmtuZlB5MmlVOUNpVENQNnMtREt4R3pubnB5ZkkzQmRWQk5BNHdaZ2ZtQmRUd3FQUnJLSVMyUi1NOEdKWGxXbHlhZm9ra3Q2UVFhNkY0OTZaeDMwRlNkelR2anV4MkdBTkdHLWpEaHJxRVpLTGtDdFF0eEZpWGdVUUgta3NCa2lMcXhJVUxRZ19mVnhqYjl1Y0ZCZXRpUHVlU21Tb1ZwdElsRDNDY2R1bXpFa1hMMDFRejBDQjhCRWJaeWoxNjVUYXJCaTEwNHZOLUs2bk1Ib1pZQllVdWZ3TEd5OGdxTEU1RUxvV3VhbHdobUdXUTZ3dmtNM2MwN05aVzJ4RWplaGpxSmgteFVoWlRSZk1reXM1cG42TjBFQ0R3V011SFVXUW5uYnJyMEdTTDRXOXc4OWlCdEIybDh5d2VmUnVmQ0hOYlVVUF93?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "bdc4196e9bf387fbf8262b02",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZmp0cDVtMWtTLTJOMUNnQlZyd1o2WVdrLXV1UHRUNjhkUE1oRWlMTWJvRDJrWXMwcXktM3pCeVRkSnIwSW5oWmlTRVVqSnJiMXBuOFg1enRDWDJfMjU4WUdRUWlQdzZDUnNiWlFiWjhzcFZlSmg5TlVXRjR2N0RWdUNjUXR4QkU3VExIUmtiWU5kZmJoOUEyZE9qTGJ0cmhDSlhyMEFjWWVCOTAzMjR6dkg3N0s5Y2R6ZVFoYnQyRVhCQ2lKMndrR29YSWw5MG9RcHQyci1jM2FocFFIUUxFSXh0M0tpVUNUZzVZTXJ0eGRiUEZiUmJtTnM3dW43TmxxRmdabVpOdVptYkFIaERfTWxnSTduX1FJTkQtRXRZdUZlZ0h2YlF2T1U5azJqUmNNTUhadVFJSy1nMVhuR1JveXJxQzMzS08xM1ZUeHZzVy1yME80UGZIVlU4OUJZWUNEY1lyRXBR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "f9ff93a65f50231abd603770",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbkIyQzYzRHJzOTBCX09GWF9EeDRKVENPa0FTWndwTkY1alNuM1gwci1iWWFvbW1FbVlGRDZ0UGNXaFQwZ0J2N1FpOWcwV0hpVElScmxuR0J2VFhvWEtpblp6S3Y1MVJFUHJCZ05FcWFRc3RmVzVmVkVUZWREaVI2aVFIQUFPY1lkNV9FUUM4elR6NDc3emhBRzFmZllzSWhKbE9rQXRZaHFQUWNkODByNEhDVlBRNzB2cFNMY08xRGw0dDFTVklRS1BpOVY0WmhZTXhSd1dYOXF6VUNrV0tINlFFV1FoajF5MWVoYnowaGloUG1uQlZlVjJ5cnVyeW94NzBSVkJQUHg2ZEVzRWhWQWtpTk5Rb0pWZVJnMXF3TlQ0a3NFSW50bW5MZFZ3aURmVVhQSGthdDRkVWJiX1dnX1ZFWkQxZEFNUExidDEwQmFxZFlETF9IaG5sWFpVS3NUUklPTA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "168eda58950a9bc9b8393cf5",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQTEF6SWhkSEZ0am5SMTNrdTZkZWFuRjh3MHdXWGwzcUNXVHBPNERnNUVSeXlFU19GNzYzZ2ZxM2h4Mk1xVG54VmR6cjQ5dkx3RnRVNzJRbWxFOGZ1anRMdUdZamhkWDJOV2E5TzFVUUpST3FpOTU5S1NrVDVhNUktRF9FSXFwcGxUZXdkWGYzTWFJMlNVQWRwRjMzY0RKSUhrVTNwbjZOa2Q5cWF5azk4ODJINFBjel9OUXJ6Z3Q5dFJXbmxuWFJqU0RsSFRoVi1aQXBOWEM4UVYzeGQ4Nlg3azZOR2xjR0RSVGVaYmdFZFRTRHItR1pEYXBMNnNQa2MxNHpjUFB6cy1TSVFzWXk5MWxOWkdNNVdnSkptejdzOWgxQk1DUHpIaGJRcFk3TlVwc0FoS1oyNm5hbllXcTFxZXlGVk5CcFp1Zm5WamcyamE1Y29EUVlTYXVHdk9Db2MyS0JVLQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "0d44e0f122113514a303b685",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQZU1jZG42MGg3SVpRelBEbmx1N3dGSkZUT1hxM1hpYjNLUmstMC10aDU3UWxILV9yNS1lMkhyUjV3R3B0OEZka1BlTU9Jd1BDRjZrQmk3LWpFUEpENGRfUm50RXhLVEZ3NUlXRG4xckp0MzdWaGg0ckZzVXVHcWp3OFRqMjdscnlIaERVV29JT3ZuLTdVUFZ4V1NCUHUtZTVFNDZiVU1MYmlEd0l1SHhBdVBOaFZjb0VLOWdKR2QxUFZtQ3FzMXJBdlBkNG9IdnNWaWxVMVpHVGQ2c1NuaUREMkFJczZ1bDFIZ2N4aldYQjQ1cjRmQkJRbmtNUC00NHRjM3ZOQTZ1N0NPejVmdElHWXB3bWJ3NDBheThPeEY4TXR2cm5KVTBrbENuNERFLURCVnF6SVJGLUNjbTFaRURHMDFtVG80YXFLU2JJRjVEX2huMTg1OF80XzNyOVNWQ3dHM0FHMmxB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "be78c65eda86b3344d5f68ec",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQQUVWdFFKZWprRkVpMFl5bW5hczN3Tk5FNW9aY1kxUmE1NE01TzlDa202N1JwQW1KZXdBMy1HVU5LOUFxOGxvUjVCMUFCV1M5dTlIRmZ3ME1fX1E4WUJDdnVDTFNWaTF0cWdwaEk3MTFyX2gxbDlsYWM0dXRMazNiNXZ3S0Y2Zm9Pa1NlYjJPSWdsRGRTMTB0b0M2MmtSbV9fVXF3REdQUmxZZ3FiM2IyYjVVcmRScXdZLW1LWGV4WmNWY0NoUXo1cUVHMlZtYWNDbWw2ZTVIcE84SzYtWnVicUcyejFyRXUzamFhT2JzbWNxamFVRGdCa3E0MUtJdTAzWEhsWDU1Y2FBejlEY2tjZDhPRnVsQU9NQzNIdXlWNHBDODZ5N2FBSU1vNUZ2NmRTOXgyUUFSbWRTRXlXZDFfeEZJdGswSC12bkUxYUpNdk1TYk5OMHdZaEhfT29GVUtSNXFPR0FB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "efedb4a345d5b55eafc0948e",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOSjViOWlGdC1Yd1VtTVRMaUk3eWFFSHZvd3JmeFBqcnp2Q24wNkdTUTNIYk9hdUQ4SjFzWVhQYUM4TUxKZERvdko4bjN2TFpWSTFFbERjRktRR3dhcDdsXzU0Z05MRnczLTVtMDZXcmQ0LUd3dm5kLWtZTC1iN25nT1ZrNVllakFVeEJ3NmQxcDFSVG9WN3hmS01adEhPODQ5TGFRQVQ4UTVxclZPTFpLWXVjNVVOMDhaYnFKdzJTSUM0MXZmQWI0c3JjNU9tbjZGQ0UtVks0OWlDa0hOaUlYZk54NkZwQ0J1NzNqeERuZ2N1N0JQUHVleGpMNEt3a1RhOF9Id1A1YnVUaFg3S0RsaEltSmM2Tk9RVF9FNHZpaFpKdWIwaGo5Y2ZzeGJWcnlUUzZycGhheFJvMEdUOGdibnVTZ2pOaE5iell6b1Iwb2ktM2VhV2JXX3NfZTFMNHFDQnpNWA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "820e3750ad262f8069f27e40",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPYWNxRlBMNlQ5Um9JVHA2RURtVnpDRE9MLURCd3RRUUo5YmwxaTBPRG9KWXFPVjJTRTNiTHJQRFhxZlNlVzllWkxXSGE2Mk1sa0drMl9qd0RUQ1FJcXJ2VHY5ZnNEWkoyTTdGTHhpVVA3NjZEX1RaMml1a0xXcE5MbjZGTmw3Z0JsOHFyZXBfczl5cHhJMTlBTmFMU1cxX0pXVWhaMHZELVFfeUVIVndUTXNCR294dGN5ZEE4aUNpZkltUkJRUWtWSzFja3F6clRQX0dCVHZ1Z1JoN2t2cWhCVmJsLTBhNFpEYmZIdHdxSVc3Q3lZc0hvOUlWLUJlVEdOZjRkcHlfUGVycHZvNGZkVjlJZ3AzWkpCYU9DRWpXdXBEWVhmaE5SV3NVaGpCQTNGNWVuWjVPVGN3em0zZlN5ZnNiYTRsQTJIQTE5b2s3X3VhVUpITnJLZ2hDTm5HeXdzSzlOV0JB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "d21d306adb0fb3566cb83b5e",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQOHdTSFVSWFY3NWZVTWhhdURCcGRSdXhLWlNXX1pfWnpyLVQzMFFqX0lkREg3MFBVWkZNMmFTdTdkVjJNSUhmNGdJaWdLbjhENXNLc2xCQkViU3phb29Tb0t3WnNJeHhSWFNMVEVBa090T29QS3V0QkNjVV81dkREbDV2bFJHZnQ5bzNzN3FMYXl3YVcyUTdJMTJiNW5RU3J6Vnk0UVViOVpjMWp4ZXdvNklIRlVZSGloVGZWUDIzNFdhRGg4el9Ha3Y5czR0akpYNlF5S2VUVzljX1JpV0RESTdGTGIxa005NVdVU3pfcXNhRnU1cUFPZmhxUU11LXF4ZF9KOFVlTEVXQmRwUm9xdjZHb2QxZFpJbUlaamJZSXM3Y3hpaGhqMlhOR3A1VE9WQkZqTDVnS0FQSDk5OHBnYjB2OTlONUhfOHkzR0U2QW9MWDBwYzl2THNSOGh3QkI3T1k0eA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "3fc4180a2278285397168c50",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOVmJKNllfZ196bkJMcFNJaTBaYTVGdjZFT0Z2bFV3T0NvS1NrcVA5U3I0aWViaDJBVWVpc2RwOFRVelBoT3VqaDM1enFiM1VLUFpCRm5oc3BIcnNGWUoxYjhJU3JUZ0FHS3g0bjA0R3hBOUltZkotdmNhdzRtRlRBUWZGVDlodjF6dnRLMWxrdVRLYThhWEJ1SFZYcXhpREhLNWhlQnNwMzBpeHlnNEh4LUpMYWVvTjV1cGlqMVJQMkxNTGNqUlhnbGM5YUxsRGNmV0dwSGhHNndURENHY0pQOFVqc0QteU1nREZlUVo3a3hFdnhVdTJoMTZWSEE0UDhpcEUyZTMwMnFiaWtwUGF1aEY0S1JZckY5ZmhRQTF3VXVjM1JzRFlxRVJEaXdBdGZSdW00QUw2R25zcUVGcENGTlJkX1FNbTlScW5odTl5T0xnbmFQWmhOZ1N5S0lmbjU5SGJUVlJn?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "c2c37b8dfd9fb91ecdabf14a",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNN3NQOWhJblh0TVltUDJpTUMxOGNyTS1oSDZOay15LWJuazFtZFF4R1ZMWHJyaFExN2l0OXRSaUFPci04Z2RjS2RfSGpiQVlVVnRnQjVVMjNDcWpnRFpBaXlDTUlMZWpWTURmekczREhvdjRkX2ZzN294OFdqdnZsZ3FUQ3NCTHUwQk5lM21XLWlnRUlIelRodVpXQnBoM05wbUNGTHlubmxYQllDdXBzeEdhV21sSlYxRTVzZGRTcVN1dVd4aFotQlB6dUp3WTM2alJjS2liR1IwMGEzbURLbUIzNG1RTGtBeWZCNERtNVNpdDZLaFpPUl9UVnEtMzJ1Z2R1UmR6bm5sTFRPcHV1aHZKT253bjl5amdlUUtua2QyeTV5X3JVTU1VVVBLRFpibmF3cGloRnlwVnRCaGpUY3U5UDZna2pVRE1CR0tQTXZrdndhNE9TOHdyVkJXby13M1ZVVQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "fafe6dce552853e4a1d50111",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQeFQxdnQ3R1V6Qk1oVGhEbDdQbUR0VmxobDlCMWhCRTh4MWJLb0hCcDBQOEt0WUxOWGpieVpmZE0xd3lGRHlIZUhPVUo2bW52cHFvdW5GRkp1STFNbDBONV9UMnlObVVndlU2UDlsOS1FZVpWUE9ERlZtaWFTSWs1MVI4R1ZDdVhMZjB3ZnRGN09zMUs0N1praTZDWTBpMGJMVEd0b2tjdkZpZHJVQUUzeHczSGEzYUlGcExvVzZ5RFZ6Wkc1OFM0MjJBMEt1S09RZmhWQmFCZkdaN1JtZV9vT1RvQU0zRnB3dXh6S0hOZWpIcjliSU9INXVTUG1IUi0zNHJlRDBKSHBvWUlOMThNUk9ldjhWNWh2N3V1Q1EzS2prWEd1RVZ4Y1ZhNHNkbVdTdmxxa3JCdEVaUHh5X1oyenZ1YkQ0RXhNMVJPeWZ1ZW5ybHFob0FQY2kxTmFWYVBmN3dLWGlR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "154157ed7d0dff64c7aa2256",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmRvNFZEVFZpcHg1WUlUOFZVQkRuWm41cy1HcUY4bXlxM0tDUUtZNFgzbTBEckpwTndCckRWelZzTTRqbG8xWHFvandTTVMwaEdtN1ZtV0hJV1BHM1FIdVNMNkh1cFU1eE9XclJ2a1NlWG5BaTRrbEJIeUZNZW9WeUNLWEpkSUxjWUs3SmxudWxmckpISlNkSmpSYng3RThOb0dWWG5obVJXdk1rOVBtbS04R2Y0d2lYRUtSVk5OY1NMM1N3ekxOTWtLajQ3QkcxWWtXRXROd1FIVjBNVVVnSjZrQU14R0doUkZOSnBLeHF5eTlWNm5SSU5PVWVQNzBwRG9WNjZYMFBtakw1emkwUkNFNEh1S2FJNnRBb1gtbzZkV3htNWFkcXptVFcwUkV0eGpwcXJ0TGJIQ1ROY21VdW1FRXNLTWpZbUU1TDFISy12R2t4bXFDUWF3R2ctVHo4VEFxRg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "2dee1e022655e85b690f7653",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOR1RnMkxRX2tQTW5LZnJsU3YyRGFEdW44NWIxT3g5bDd3WDVocnJxQ2sxZFRISmdKSkd5Y3oyenpSVDhLM1dFQnhGTno4V3F1dVpCbF9tbGp0NEZYdlE2LTJkNVlWWDlUVTlzdzNGUzJRVjY4cWNESGZQc1VvZTJGRHIwMU1UdnBVUDhKMlh2SXljRDJfNUszMG9ybU9Gd3RNeUxIWjQ4XzVnWEU4cVpNdGZkRGhIN3EtZ2huQ05VblMxNEYyWXktd2hGZjVMNURhaGh1dUtSRmQwODh0aS1ZUE5JeEZLRlJvX0IweFpjN1N0NG05cWgtOU9wMWhOSUlQam54VlRMSDFXa3l0Vmx0ZUk4MFRuUzZUaE4zcUdoRjhwVjZVaFNNTVhXM2FCWjZ6RDBHb0oydEV3cTJaYzFoS2h1QlcxclkyWVVvV3NZYlJRd0o5dG1xaDMzNGN3Qy0wUGR6UA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "ad29c5c19ec4e9ab0048da2e",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPdjRfYVN4cjBBTjhiTlpBUWI4a3R3ZU92dVc2YUFvZER3dXc2U3JiNU84bDBVXy1sMkloVkptQ005b1oyWTdhWjZOZVdhTG1LR0hKWnlKTFJuTG03WHJjcElsTVFNRWROaEFOaGVqc0s0c3FHd3lHQm9MWnlvdkFweTE4Q3U1dXNOajZnVDJvZ1hxTF9HMDV3b3NaWDQ0TXRIOW94OThLQWZQLTRMSXhnZG1sYUFwdFBUY2kwM3RNQkVaM1lPY0FZeDJYOXc5NkJuTWZrbDM1ZlBkTkFVNU9lZk03TGdyNk1RY1FmbGZ0SDN3U2x4T1IxTl96U0xINUlUNGlQZEEtVldhS1hEZWI4bUF0a3dJNkpEd0FseUVRZmtvNjkyc01uSE5UYnVzUS1zcVgxR2NLbXdFRDdzYklWU0dvY0JxRTBubk4zbDVCYUhuMk1jQWdjMDlJd1dhOV9CaWFXTQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "a5cfba31299e86c4e2206292",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPNGJxSjJZLWtfcmFXdm5nYU9lMDJHUVhzTWZQQ1EzbEk5MEJMRzc0aHV5RjdSeC1Yd1BmdlBBWEJEY21NczVvZlJsZkNtdGNIUkpoeDFhU0kzTzNTNDZ3cHZ6RktKdklNaTJPYmdjaHZERk90OWFwYl9wRklDQ04wMzg1eFBudHl1VE1vVHV2SVFzUG13MExKMWlyWnZhem5TQnRXc1k0R1B0a1VxYlJIVDJvLWNIQnVSay01MlZ3YTBneVJac2xRbURUVktyTm9qd0ZVNzFnbUVQR2RaajYzRTZlbmdmR3lwWTcwZUw1VFlJeVBsNXU0NzRxOEJaLXR4cE9xTWRlc0pRdm1qYlFQdVJrTHdEeGM2eUJsck80Q3hxcTd3WUxKQWRmbndwVXR5R01XWkYxR1VCd2JlNE5iVDRkNjFGN3RXNDFCQzh6ZWlxTHJlTmhqR21oYktNUndCN1dfakFB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "4152623fe78f907ffc427dc2",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOa3J4NzJpQTNXd2syNHFEZzlSZ250REVhbGJMdXY1S3VpblJFWDB0MmVRQlhzYnBSVFR0aVRURzd1SnV6TXZYSG1xdzd5SE5iNGNRdkd4LTlRMVBIeVpRRmhVYmUxZkx6bzdhMGpTWmhpb0RhajRURkZXdFNHY01wNzhfR050M2hQeTFpSUFhclhjOXVwdy13ellReWktNGpNQWlsS2ZPa1Q1V0Vma0ZoVkY5ZFRjdldZdFF0UWF3WW45STlOTXpmSFJZaS04ZHdheUZtTHktcUpQeF9GVVpHRnRKVWtPXzVFNzhOb3hZMjNGdjFfYlYwS2doUXllbE1LY2VsUlpDanpQcmkxc3dOeVgtN3lsc2lxbDZtYnB6MFlmR054a2JCaTVRRHhlN3RYMGYxZXZ2ajNDWjREb05xQ3pjTm85ZjVZUEpXTkJ5UGNFT19sTE54SzhNQUdJUmZPMmJwWHdR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "309eebc934d9f07b7f8b0572",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQX3lRd3dIRERBR1BXOXN4bDZ1Tm5xV3d1N0JHMHZ5V1ZweVU2bTJRYVlhVDN2Z2U2WHltMTVsczlmMWpIM2lJYVlhN3IzTVhkeEZmalBKYmh3WkxTRVBmU1BUZnVoWFJMN2RRenIyRXQ5LXJWUnppUmtfaXFPSXF0b0tESUZpQzQwbWtfUDNBbXk4WVhqMlRBS0NIZGdqV3laekFoendsZXJaX0Y1WHduS1M3VlJnR3o4U240NjNWOHRickNxYXBsbk0zeEhKMmFqaDlTaUpuZ2tVZ0doajJmV2hHbWVHWGFNbEtxcF9UU0g4bERyaUVaM21UQnpNenlwUlBfdjRuNl84d3M3a0Jaa0xvYlk5V29Zd015YUUwMWVfVDM2dl9peldmMTl5cWJtcjQxRTVVNW1fU2RObXpLV2ZLY0xFdkNuNnhZNWhNZkFUQmp1Ym9qeFhtTnJWMy0yMXJadkR3?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "6714f303641c7deac4944b12",
+    "id": "dab9abda018da094e8ee5702",
     "group": "audio",
     "topic": "tws",
-    "title": "The best Black Friday and Cyber Monday tech deals still available - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xMGZ5X09yRzllTFlmQVMwX0ZCY3E3ZHFqR3ZlS3JaVTVxYXlvMHd2YTlNV0lhdVV1MDhudmpxZ2ljWmxHWDBHb2lvTHhlMjNMQ21WbWJkMi1rREQzQXpBMG1yOVA3VTVVbVJ6aUV5akdFY0VNeVVyY1ZHaXJkQQ?oc=5",
+    "title": "Score $150 off Sennheiser’s Momentum 4 Wireless this Cyber Monday",
+    "url": "https://www.soundguys.com/sennheiser-momentum-4-cyber-monday-deal-167103",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "1a899642d67a775d9c79c789",
+    "id": "4a3471415aee839dd60065bc",
     "group": "audio",
     "topic": "tws",
-    "title": "Soundcore Liberty Buds 2 get their first discount on Amazon - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RVTFpVDhWVTV0dUJxbXhDUFZ1QzVxbm9tVUdfNm1XMnQyXzk1M0w3V2VmNDQyT3cyajJySWFyajI1SHA0ZGJYRm5rZTA0NFpEd1JYTUlvemotcVRramlPNVFkeXJBcHdSMy1ua3FhUzhMNWhRMGFNQ3JPdw?oc=5",
+    "title": "Marshall Emberton III hits a record low at 50% off",
+    "url": "https://www.soundguys.com/marshall-emberton-iii-deal-167104",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "2981b3429c5b620babb87222",
+    "id": "2df8cd64a50b325ba70087aa",
     "group": "audio",
     "topic": "tws",
-    "title": "Cyber Monday cuts $150 off the Kindle Scribe with front light - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOenpDUDNmVjh5Q182Vkl6QVNCZXZkUVVXdXRkOE9nQVBvdjZEVEpPMW9VRy1VS1hoTFk0RW1yM2JXbUZoUExsdGZ0bGNQT1JEaDl2NEh2OHRyWnNHMnBTMTJ6Um5OWTNWajNMOGJBR1lQV1oxSHdXb2ZLMTQ2ZzB0M0VTT0otTUhFTlZYN2Zn?oc=5",
+    "title": "Cyber Monday knocks 20% off the Sennheiser Momentum True Wireless 5",
+    "url": "https://www.soundguys.com/sennheiser-momentum-true-wireless-5-deal-167101",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "a6be01eb9f1fd6c0fa8ba610",
+    "id": "4843726ea0c0873ccbac11e0",
+    "group": "games_handhelds",
+    "topic": "racing_games",
+    "title": "News - Project Motor Racing Update 2.4 Introduces New Hot Laps Mode And Visual Improvements - overtake.gg",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmNfblk2YXp3dlgwSGdhc1A1Q1poSENBME92OWMwcWVhMWlDQklWSUkzeEI3VWxsVU1GdkJTRV9zNi1rMjNObGNZRWxtNVNEd1lkQ3BzUXFQQVpkYVVEVW9WNkh2Q3hOdk9iaWZudS1iM183eEl0YW04Nld6bjhILUN4c0V3bVlMYnMyb2tWWDI5S01lM1NNVmZsaUNXYjFWRWxxN3RXV1ZxR2tDNW1OTzdyVGZfQVJOSHo0QkZRTlVCNzJUSFRtamRLS2FUMDR5MFE?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a94df5cdf732c22c343ed01a",
+    "group": "games_handhelds",
+    "topic": "racing_games",
+    "title": "News - Škoda Motorsport eRally Challenge Set to Join Assetto Corsa Rally - overtake.gg",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWXZGX1Q5TzBRbENqb1hVaWNia1k0LWJkOXFlX0c1Ml9FdXk1Szh1WjJEbnBIa1RaUHA1SUtVOXlzY1VaOG5ra18zM1I4ZXk5Wld2azFwMnJMSS1ldXlZOW1CeEpxNXAwYTJOMFlkbkRBUGN2WU9xZHpGLS1QRnlIdHlCZ2dqTnAyZGJzM3ZleG9DTUtiOHZtVXppdV9QbFNscEw1T0pUVlB4OVUyNVh4aG1mcy11UHBvUDAzYloxSQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "411257a5322ace8a0b4da416",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxONHdxMkRkc1RFbFM5bW5tYWJaeENnZVRIdktZR0FaSFpFQVRSUmw4QnY3UjgzUU1IRUlTR0h4aVo1aWktclByb0F6eDhjeDN4eHdhQmRyeWhYcVVhSkthdnlDWmtseVRGSV9LLU5iSUE0VzhNeGFsWmxNNndyTUpHN3dSeWprd3ViSW8zNXZaMDlWT2JERUpBSlZlem5nOXpRZkpuU29Od25QemkyekhieHdPMlRqQ25uZzRCMlVZeXl4Yzhrb3hQdFVLVzA1LTByRHFtZmVVWGN4RnhBNUxNOU5VMTVRS0liVDhSc2RBdW5BODdJOGJBNU5nTUtDbHpzNW5LU092aDZFRmZ4NUJyWGhCcGpYTUp1dWVrYThBVzl6eHN0RkdLZkhleVlmMGkxWWlaTDRBbUk4UU5LYmZLVjQzd2t2YXhfY1lxNWYtMmxlWFVvWHhUcEdSM2lLcDQ2UGxfMQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d8df502903506bfa5935f5c5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQTHJzRm1NUkJqbll4TlRoUjlaM0xZMGJ6ZlpNNm10RV8ybUQtMWVPRHFXR1FhS0NCT2M5bXYzaWdodW9wOTY0V2dGcTNodmFzazRoYmN2dlN4YjRianNsSlVYRFNLeGs1WnlIT2ZkS0I5MHdBcEg3NENHclAtSGs5NXZXRW05TmpuSjNDQTFVUkNtc3g1X0VIa0VPdm0wak0wd3hQRzUtWUptcUE4ZUxhZWE4NFFoZi1rTlF3YVAzc0pGSGJvTktpVFp0T3pWWk45UHpnbjZpWHkycmR6Q0VoeDdkZnZPbzZKSTlHQkRpNHNZMU9BeVBwc1EtaUlxQWxxTnJBU3dNajhBSkgzcGFTV2VvTkhNcGJzXzkzVUJ2Q1BQZU0wSkszeUp2OGRRTjhsa21HdVFOb0FoOUFBVzRmVTBYcXZ6Y3JvRFBEWEdxckZmc0RxTGE2dE5YTzI3cms0bnFOdlB3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b0733d2220953421fcecc1b8",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxORFR6UzJrUzh6Mkx2N1lmTzVKdmlPV0Q3OHF3aXQ2SFpnUFRzRjBJNXZPb0t1RURZUk5zOVBFSGJlaFZrTWc0Smkzc3RMcl9IUVUydHRNMHVjQW50a3FkRFhHVGlHT0J0QUdPelFaaDhMdDl6S3JRUHlNWDlSSkw4NUxfeEljZ3lPa0ZMOGJaZjdBcjAwcGpWQVpEVDlkU2RCNXhvSDJnS21ZRUJaS0xuX09JZFcyaDRONWFIVXNkZHNweXpEb1F0TXhfdkdvWGN3aklfRHlIOEduUVh2aFN6UjY3Znd1TTNJTHJ0cXNIQldSckw3eUtuR2FLNFZzR0xPbFRfM29DSTY5Wlh5WThuQWFOQmpGUjNZWm5nNHpQdlIxS3NiM2lxNjkwYjB4bmxiaWt3bWxqMFh3UE1telFiaGctaHRXYVByY0E4cjhldUN1WlU3SnFVOTZqZEZPRUpEeWktYnF3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2e45193dfe6efbedfdfc8bd3",
     "group": "audio",
     "topic": "tws",
-    "title": "Soundcore Boom 2 speaker drops to $84.99 for Cyber Monday - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYUR3ZzBBeDlGYUQ1YTUtRVZOa2Q1Tzl2LS1TMl9zYURCQkRnaWwwZzd6VGRVdUpUckhoRXFpLXdnRk5QNDdwbG5BYU9fZjZTWHpTQWxRN25oUExiX0tUdUxjUUZhY3owRXo3RHFOWDV1WEY0M2pkY3lILXpwRW5wWm9R?oc=5",
+    "title": "Sennheiser Momentum True Wireless 5 earbuds get their first discount - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTThYZy1maGNHNGo4bHA3UzNiY2JwbU93UlFDMXNWX0JRb1o5TnFEZHlGRVZVdldMTjI4SW1mTGZDX1M0ZkdvM010UHJ4TWUxNlJOZW9OemMwS3pfNDVmaC0xNTVPN3VkUmNGdE5PNmNJN25DdWJSVTZGV1ROcTFzMm05ejVTeUN4c3c?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "d89e42eaee9e5684b5959863",
+    "id": "48220d9b1724b16c3ac3cbdf",
     "group": "audio",
     "topic": "tws",
-    "title": "Razer's BlackWidow V4 X keyboard is $50 off for Cyber Monday - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GclBzSjE1U3M3WXNrVmtEbUFscVRrOUR1ZnR1Q2YzVjRjVzU3XzlQMFlsRWxvdThCdDZIWE9UdElOdGMxRFRDN2JiSEJmVVVTdjlmcVBoRG5iNUYyT3NHQ0dEQ3JLeVBFWDRHVHV6QkVSUXJRY0hR?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "33e14d4afd5f036024106b93",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Apple TV is $6.99/month (50% off) for today only, offer ends tonight",
-    "url": "https://9to5mac.com/2026/11/30/apple-tv-is-6-99-month-for-today-only-offer-ends-tonight",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "f99d0b40339d2be625fa5e04",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more",
-    "url": "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "3e46e6f12ade6a7c34c00888",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
-    "url": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "52eb76ba5c596bcf6d6a8ad1",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "Marquez and Bagnaia to take part in Valencia MotoGP test",
-    "url": "https://www.autosport.com/motogp/news/marquez-and-bagnaia-set-to-take-part-in-valencia-motogp-test/10879453",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "c7a45f338d269ed03f9383c2",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "The seismic repercussions of Marquez’s MotoGP retirement",
-    "url": "https://www.autosport.com/motogp/news/the-seismic-repercussions-of-marquezs-motogp-retirement/10879430",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "6303287ea93e4ba9b8359b56",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "Wales secures new multi-year deal to host European Rally Championship",
-    "url": "https://www.autosport.com/erc/news/wales-secures-new-multi-year-deal-to-host-european-rally-championship-/10879396",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "274496a6cab6a07f13ac7bf6",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Core i5-8265U搭載の14型ノートPC「VAIO Pro PK」が35,640円、Qualitの中古訳あり品セール",
-    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2159659.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "1e158efa26733aa50fd554a6",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Core i5-10500/512GB SSD/DVDマルチドライブ搭載のDELL製デスクトップPCが64,980円、パソコン工房で中古品が販売中",
-    "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2160236.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "b0b8c8ab310bd78082ab470d",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Jabra Evolve3 85 が 10% オフの 58,320 円に、Speak2 75 / 40 もセール。Amazon ブラックフライデー",
-    "url": "https://helentech.jp/sale-jabra-amazon-black-friday-2026-94174",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "eb85a86b10d751a49c2bca14",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Logitech’s Flagship G PRO X2 SUPERSTRIKE Wireless Gaming Mouse Drops 17 Percent To $149.99 On Amazon Before Cyber Monday Ends Tomorrow",
-    "url": "https://wccftech.com/logitech-g-pro-x2-superstrike-gaming-mouse-cyber-monday-deal",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "66594f488065756f959cd0e7",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "Clearance Clothing, Deals, Apparel On Sale - F1 Store",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWV9KdVJ1cjU0N1hJc0kyRnpxNF8ta2xvWlBjWWFDYzNQelpsS1lvVUJveWpUZkY0aG15cGpFLWVkSXdOSDJ5cFpHR24ybGRLNE1zQWY4NTZVekQ2bTBra0pxSVQ4OXl4UUNZUl9PSkw5Q1lSVko3NDJfWTA2YlNoeFFPNFQtZThZbWlpdFBSZWZFYmh0VXVyTEFxdlMzRXNwQnFhZ1FxNnBQZTdDNlVkLWZfTFdwWnhrb2c?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "4dfe7635b7903ff3f3f2ed0c",
-    "group": "audio",
-    "topic": "tws",
-    "title": "JBL PartyBox 330 | Portable party speaker with JBL legendary sound, futuristic lighting, a telescopic handle and wide wheels. - JBL",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaEFHQnBmem9jcXVKUWJZMVlLa0wxWlh3TGFueHM2NklkR0E3UkVkdGZaWWZOdUZKMmFrWWNxQXR0MWVTd1pPQzBXdW9OMU9pOWdUVWFZVGhLSlAwLXNBaDY1cmJOVnJKU1hZSTBGYkhWQlN3NElWbWpWelVZQllQVnNQYXVGQUs0bVM1bEhKNzhLekRra3MzYmJMYkRzUGdzVnBoRQ?oc=5",
-    "triage": "exclude",
-    "reason": "対象外機器"
-  },
-  {
-    "id": "9b2ca7e79eb8cc31fc031639",
-    "group": "audio",
-    "topic": "tws",
-    "title": "JBL Pulse 6 | Portable speaker with JBL legendary sound and a customizable 360° lightshow - JBL UK",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95ckpWM25XdWY0NG9iQk1RNmJaLTNSM2k2cl9DWTVZZ2FTNGNfdnBpZE9WMHV4QjRiOUJKcjNXTlBOMWFvbEE?oc=5",
+    "title": "Marshall's Emberton III speaker is half price, now under $90 - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15a3hwMFZqTWFIczB1RmRHenFkWjdvdE5XTC03SjRxdHNtdDEweURna1UwSU9zeUd6bHB4TlhQYzJmeUdHaEtlbEhWRnBpeVFJOS13bmVmTW9sdTlrblFMSEdEcm5PbEdNX1FMR0FMRnhQNWR2UjU0?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
   },
   {
-    "id": "ea430313d2eebc3702cc6ee1",
+    "id": "0ecb0745f73b9b936aaeb602",
     "group": "audio",
     "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yZXQ5b3I0MWdJSXZvYVNuWV9BWWZITlFSMmxlblVOQnZUdWJ0QmtiZFlCbVhJTm00dXlSand6aDRLZE1vX29Fbng2VWp6dmFrcFlCODRhZzd4QlRPX3JDZU5EUXJGM01vMS16R1NyQkJ3MnJyUWc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "0c98bb68822f11aa463691f2",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHhsSDdraWR2MEdWY05PN29ac0xxMlA3N29SWmJBYjBFZUNoUl9Hd3hmUVF2Ymk4ODBHNjBuMjVUNW9TU0FDMExRVlpUQ3U2ak0tMlVhM3BHdVdfakR3TFJzTTZNc0c0QkNkU1BrVHVVQ2VtbnpSSDdPZnQxNnh5RUQ5RnlfaGhBTG1jWmdPRkJRNVR2OFFjVkU5ZFY2UWhUeGVJc0hIbDRWWGFzX3Vsanpja1VoYnlpYTJQVUcyeGduLXhJSjBMSG9TQ1lfRkZ2LVZRaEd5VQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "39accd023e762192e6385daf",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wdjhUVzZxT0gtZS1yU3BnaWRlbHJHWU55Qld6S0RhckxjaGphZ25pREtLUmQyRVU1dW5HWnZTNnV2UkRucFlfalJRYmpsQ1l4Qm5QWWdOSU1idzRIZVBfSFMxZDZDRTM1MndCVw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "9b8cd407f383fd4fcf6856f2",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE?oc=5",
+    "title": "Save $350 on Apple's 13-inch M5 iPad Pro this Cyber Monday - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NelVLcy1GZGtXRmFnNURsek9pR3JtZkNaamlvTE5Pc255eWY0N1drTnNaY21LVmZZemFTTDN2RjdzZmRuNm4yMEN1aGo2NzNIS1Vhc2pZc1JhdnVUNFJXZHM0R2d1MldZLWYwQ1NpcnJyMTFB?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "f7a58a666d9c45647da5e236",
+    "id": "40708af1e86792ffd1ec5aeb",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Ring's Battery Doorbell and Indoor Cam Plus bundle is 63% off - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY1BTQkplU2tDXzQ1NE1yeHctSVV4Y0g2NkhPdVE2N0NiTkdfNURUOXZTVC1hZU5fN0toWHYyenl5X1VuQm5hejZCN3FQZU9kWlhham9YTVlIV19xYWlkM1hhdXNmYk1VVi1CVkpJTktPN0JuQkFBbkp6Umh6cllYclA4R1huaEExaTJFZF9MM2t3R2tsNmc?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "45b45fe859d727789e657260",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Spotify kicks off Wrapped 2026 hype with new teaser - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JSWI5UWNyZWdHMEowaFVQYkdwNjVCZEN3M1lCRXJQM1dCQjl5eW9XMVBRaDJPWDh5d01RVExqdzRPc0JuX2l2d3VkQ0pzM2lUcGN4anZrbFBGS2dfMTRoRVd4LXJycTdiYVZ6QWlFMjB6MDFJdHBFQQ?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "9a8bd0e0a3aed28b17678ce0",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "FIA to launch inaugural FIA Esports Cross Car Cup, with Finals set for Maastricht in January 2027 - Federation Internationale de l'Automobile",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlRjYVlkQVE5SEpsOGk1dmZvNlZpMmdneS1aZEsxeGVyVm1nc2RXcFdLb2E1cUNEX3JwemszUWpNWU9mbWdMOG1LYTQxcE1fR19xSjhLWDhSdEN0VC1reWl0UzY1WmEwVC1kTVI4Smk0c1hFYnFwTGVkclpZaWZLZUdVOXVVbHo2UU5CZUZtYkpsd1gwUEVFSW9TQ0RQNG02OU9CUEpHeUIzdw?oc=5",
+    "triage": "exclude",
+    "reason": "競技ゲーム"
+  },
+  {
+    "id": "c2a48e0b226dba88756fabba",
+    "group": "pc_ai",
+    "topic": "smartphones",
+    "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday",
+    "url": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "db5532ed0dbbd482d4e04a2f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage",
+    "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4aca1e431ebc0250ee15da6d",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more",
+    "url": "https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "d6730a7e2f83d93405b7db24",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more",
+    "url": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9b6682d86a5e032565a27c90",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more",
+    "url": "https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "f0a7a2d296493f12b72143e3",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "PSA: Apple’s Black Friday Shopping Event ends tonight",
+    "url": "https://9to5mac.com/2026/11/30/psa-apples-black-friday-shopping-event-ends-tonight",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "e66980818220d8f0ca517151",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Save $150 on the Status Pro X earbuds this Cyber Monday",
+    "url": "https://www.soundguys.com/status-pro-x-deal-167120",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "5b02b8d292fdd4a5733ff16b",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Apple’s AirPods Max 2 drop to $399 for Cyber Monday",
+    "url": "https://www.soundguys.com/airpods-max-2-cyber-monday-deal-167119",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "ac55cee1fb873e4da2262c71",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Jorge Martin fires warning to MotoGP rivals following Marc Marquez's retirement",
+    "url": "https://www.gpblog.com/en/motogp/jorge-martin-motogp-warning-marc-marquez-retirement-yamaha",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "04f7b6c1dfd812e91e045894",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "MotoGP dismisses Marc Marquez retirement fears with pointed Valentino Rossi reminder",
+    "url": "https://www.gpblog.com/en/motogp/motogp-marc-marquez-retirement-valentino-rossi-carlos-ezpeleta",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "5eb8e7e2ba414e7accf23732",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Marc Marquez returns for one final ride after retiring from MotoGP",
+    "url": "https://www.gpblog.com/en/motogp/marc-marquez-returns-for-one-final-ride-after-retiring-from-motgp",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "35a4b1585c143025bd95fe6f",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "648eb0c9a10f960349d59d66",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Get into vinyl for less with these Cyber Monday deals",
+    "url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "aa0f214f3bc063a97721ab7b",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+    "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "a0135d9d12cba2205a9a0119",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "The best Cyber Monday deals we’ve found so far",
+    "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "374d419c60f5b9be016bf622",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
+    "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "6daf7f9a57ee5112fc431f57",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Apple’s M5 Pro MacBook Pro Configurations With Up To 18-Core CPU, 20-Core GPU & 2TB SSD Are Up To $500 Off During Amazon’s Cyber Monday Sale",
+    "url": "https://wccftech.com/apple-2026-macbook-pro-m5-pro-deal",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "944aa73c13fc1bbdf7c5fcd2",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "MS Workplace discount program link is expired. - Microsoft Learn",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGdya0VBSC11WGwxVTh2cHlpUVRDVGRCWk1NSms5YVNPVUFlRUpJY2N4dm9ZWWtjVF9Md2RTT0VIVngybTc3RkVtX0huN3o3ekUwZG1ya0tCcGpMVEhuM3VLZ0F4N0c0eWtQMkMxVUV2M0gwZ0F3MGk4ZkQtTFlVMVBrNU94ZE85NnJHSEF5TDNYaS00d3dSeVE3cU9HZjE0WlJNLS1CZDA?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9094a35f74709ac2f633e153",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Best Cyber Monday hard drive deals 2026",
+    "url": "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "95694b0029dddd77cc1cc5dd",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Save $150 on the Galaxy Watch 8 Classic with LTE - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1NjUThmbmwtcERMeklGc2tJcExfcGsybkk5NWpLaWxEdXplU1FyLU1nSWcxeVJHRkwycmEwRkVHSnRFbDlyNXNwT3cyZGljR2loMm1CVXowUzJvQmcxdHZFQ1duNTdGRm5TMmNyM1NWZS0xQ05jVkhWZ0R2MTRNMWhJVzBVZUZSRC1CWnlDYw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "c6a1e38a865863aeea655a3b",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Save $30 on a Moto Tag 2 four-pack for Android users - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwY0w0S3lVZ1ZzYXhud0JRczRzaGlKM0NqcnlTajNmZVNiSVhLZWpmN09DeWdNOUlESXExd2xYc2tmZUNhT0pNMFljUW9SVEVfMFRUTWJ1R05VOUZzLTNyZ0pUMVlrNmYzaGtDMDdVeWhKclg1eXc?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "3bbf36010befe86697057ac4",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Amazon's new Kindle is $30 off before Cyber Monday ends - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wQkpyeXk4alJrOVJSb183VXVvWWhqcDE4bXlhTDRGMEppVEFnUUlkTWxXMXZRREVjMktJUjU0cDg2alJ1Z0Z0WkltTHFCbEFEVFpZS3BHYTVvRGRjNktvZWFDWjRXV21Gc1BkZ1RrSEdhWlU?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "2b2ad977bd4aeb86004035ee",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Some Kindle users can’t download books, and massive libraries may be to blame - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1heFRlN2NPZ1VEbUFpbW1VZVp4NllCMVFzTXoxT0VHN0JGb25SZ19CYjJjMnNobXJoQXhldU5uNnY1NFJuYkNEVzJaOEdoUFlQYUlsYk1PWFBwM3VEajNWa3JFT1dhc01kV1o2VFRWdzY?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "4dd53c61810f4febe30fdce0",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Soundcore Space A40 noise canceling earbuds are 35% off on Amazon - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZW5ubXhmbWEyTTE5SGFzaGV3bmpGb3ZwQ0ZwLVFIUm16X0trRTRVTDFWMGdkbm04OHVqX3I4N2NkQk1jU0tfSWk0RWx1NldudEUyclE4WlRqNXRYVGFpcHZnR0FhdW1HdjhUQ0tRZVVpWVlD?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "5fa4d19deb0647a916b050d6",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Garmin's Venu 3S smartwatch is $151 off for Cyber Monday - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZTTFGRmZCMUhUQlpIaEI1QTF2dGJkdU5ZYWZ1R2lUX1FSbmFxY0ZEc2RRWFJvNXVSNVNnWFRXY2hlZHpwZkhvZV9LUG9zOVFzTG1JaTBjOHk2RXBuOFcybzdSOGt2elh5aklPeHd0OTBMUGhyNVV5dzNudm9zTEU?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9fda2a4567cca18f5cc98ea2",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Samsung's Galaxy Tab S10 FE drops to $349.99, S Pen included - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3NBd3JINWpucHlwNzFac3hFM1hPR0ZSSWZHUXY0akJfV3VlT1puaEpFaWV1aTU0d091cWFMd2FCS2thWUp0dkRVOEJnRkkwczdqRzFqR3h5cTIxblQxMjB0bTRkRXlfcGZrMll3SlJKc2JBbUxOVjZxRUpiR3ZmVVN3OA?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9a9565593cdad410548038f9",
+    "group": "pc_ai",
+    "topic": "smartphones",
+    "title": "Apple signs deals with news publishers to improve Siri AI answers",
+    "url": "https://www.gsmarena.com/apple_signs_deals_with_news_publishers_to_improve_siri_ai_answers-news-75705.php",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "1022f505ff8a0a084a2e9457",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】Microsoft Officeサブスクが約4,500円オトク！ブラックフライデーセール",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160692.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "cb293a1ccacee51bde6a92b5",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】テレビのREGZAが手がける240Hzゲーミングモニター、セールで2万7,800円",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160708.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "975a483d6d5cb852aead7225",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】Photoshopが半額！Adobeソフトがブラックフライデーでオトク",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160670.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "6af12108ce1bc798981029fb",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Best USB charger and power bank deals 2026",
+    "url": "https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "313228b310fb7688d0a08529",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Best Cyber Monday RAM deals 2026",
+    "url": "https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "87dc999b49f7925255795da8",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Best Cyber Monday SSD deals 2026",
+    "url": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "01662019efee1300311b42c9",
     "group": "audio",
     "topic": "wired",
-    "title": "Sold: Sennheiser HE 60 \"Baby Orpheus\" + extra NOS pads + Pro adapter - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS19CSlNkMlRlZHFULXdvYTFnMUpxd2xyZDVmcjYteFM0NV9VQUlNNGxaQ182VlF6ZkpoMXROa3ctUlBjbUtnSVIwVTNGdDlkdE1JQlNteGY5VlJUb2dRZmtJUk5tc0tkbFVhMTdHdDA2eGtNSVRLNHIzNkUtNjZDd0Y4MXBjSmlEdDY2NXl6Qnp0dGgxbTdqRU91OHk3TGRaOHc?oc=5",
+    "title": "人気メーカー製お手頃サウンドバーがさらに安い。1万円台注目セール5選【Amazonブラックフライデー お買い得品情報】",
+    "url": "http://www.phileweb.com/news/hobby/202612/01/8755.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "67610256ddc379c0f880fb37",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa1dDbTMtNTNDT1lMY2hUOVQ4U2RvYTRrOVF3UXg3cWpzYTMyMFg0cTI0SXY1U2NaUlNZM29tMV9LWm9LSHZBTktCSzVrZ3lpZ21WM281Q2NmbjI2R2V6RWJIRFhoaElLSlJtS3pvUlE4c1Q4amJqNDJ4YkJJanAtUG9YeHVLRVhhLUVyQjRxYnZYLWpoNkRHeU5rTmtxTkRkVFFjSjZ5VHRqRmRwaVMwT2JHQmd6RHJNRUlCc2RNT1VibkhzN2duVXkxV3dZVkIzSnc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "35a9f115de83d1e6ab109685",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUWpNUm5JTHplYXFtbTc3RTJydWQ0a2Q5Wm1JQ1lGbXNobHFMcjhjVnN0TW9hSXhxdldwQl8tZnRxaU8xMlJNNVI4Y0l0dnctR05UVXBzZF8wNXVNTzMxYkZLczUxX3J3c3I1Wno5S1N1TUJoTks1S3lOWmdUZUFpNkd1aTIwRWFEUWhSNlNpenhUWmZpUVpiRGR0ZnhrelZZWVJtaDVfR0w2S0dmQWNUSUgxLUFFMXItMEIxVnFBcldNLVliSUo0aUUtTTVpcmtG?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "81486128990a61f4451b150b",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ0ZIbDlVcmxoZU5fX0htVTBYM00teXZXVmNaSXV5cVZWOTlXUlhWUzVuSTAtbXdvdTYtdkhkOUNOV0xTcjV1TzZPeVFva1hDcElOQ1BRNDlDUUxRdTJqNHRjVUlDZVUzemdVbVExc3QyNWx0Uzk1NVVPV0xGcHc2SmZDX2NmcC1FWGRKNDNLZktlSUlMTXBvX1M1Wm1nVG9qVXIwcE0xX0R4Y2V6OWc3U1FzbmhpRlZWRXlMREdoOXROYmZlSnpiUS1WakVDVWRf?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "6de1c6e26b44a53a1649717d",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzBNYkNPbTFsS1h4amptbVdpSWIxVFZUNG1PbWhxUVEyQVl3Ui10OW13SVdVMlVHeTFQdkR1UnNJamhwaGhvbE12OWFHWXBma1E2bWp3eFA5WkI1NFlpU2FEdmctZ2JDaDg1c1VDT2RlRFZOeV9ZRVEwODBtQTlEWmVmTmdmMy10R2w0R19WLXhzdEpqVzFLMkhVNzNKTUdZYy0zeVBlY0oyQTJ6ckJMd3hpanVobzhZSWRmVzFlTGhTZXFZZEZWa3p3MXVHZF9zbWc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e8f850c8b3349b36afb2f5c1",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL UK",
+    "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQQ1Y4eUkweGFNaGxNMDZ5ZWFuT2dVTUhyZ3AySmxHbUVPdDlmczBuWktHZjhMSThfNWpfYXgyYUdPTmYxVENaekREb3BXdk51RjZIeVZPWWxDWEttZzhmbEdxYXJkWXVlVFBmVmZKX3ZHb01tZUVrT2tpa3BzQWstaFZNcDJHWFFJbkxLYkRTbjVDVWFtUXFvMDhwMkhaZXVzWlhJaWhIbnk1VmtrcW5iVzV4QlM3anhFVzNEeXllZHJiWXBLbjhFblMyXzhaQjFPVldSbllPLW5nVEx1YVpYbWx2WFNRc0l3ckVIZ0F6T0NQcmlyNWpNb1BmZEo0Rll5VGk1NENhMzU4UGU4QlN0V1BveGV1Z25feV93QTJnT19oWVc0TjF4VENBSHc5c2tENkFyRnBkTzRTamVZTVU3WW5tQ1M5dEhkUi1CZE90bGFteHoxS2lLcXE0VVo?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b13c1d3a434d8d8b7505ee34",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFBzWmRkNDNqbmtoZGxCa1dPeFFweEMyTHotYXpmTDZMVGdEdG5lUWtYbnZwQUdOdEV6RUFLZ0Q2OFZ4UmFTTTBEWjFZb2Izb2xoQlN5b0V3S3NDSVdPSWFUWkxFSzVpU3RTdThhNFNMS1FlemxzWHpjVTctRWkzaHhLMmI2YlF4dkdIREprTWxQcjd6akRfQ3AxSjVUTWZReVlFQnBOcERBS0lDTC1lLVJIYUNnNlhhN1I2S3ZLOGxidmN4Y1VPS3psam45Zkh3TUUzYktlOFJvdWc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ed6e50ed54a8245ce26954af",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPZDZtUURwRUR0d295OFRWbW9ZNjVFaU1UYW1KOHNObXJRSEF2TkxaRVdNOHYxU18zblJfUWUzWTVhM1lyS3o3VEVkYjBSSG5VM1RSLTR1a3ZnX0pyQVBPR09pVE9SZEU0dEhSMGkzeFhRa1JjREdzb0JKZVJFTTdNVENMdTNFVVQtWlJocTZQWi1QRUNvd0Rpd0hvRkI2V1lPRFNSa3pRTWlycjJRT3lvQWxrNWRpRDZMemFXS0dfQWNrLVAxSUd6QTBlaUNlVWJwZTZ0QllycmM0QjNBZXR1WHJYV3AzeldtRWViMkkybjNMUkxzYmhYd2YxbTFiQnNySDMtUFY4anZMaC0zc2JaNE1TTHBEZkNySkd0SjVnU1F3YlBiVUdDRG9UNjVvTFNNNUd2NEVOOVZwQl9rdlcyaDNVVkhFczQxVW1BUHgyVFJMX1c5bm9fdE5ZdzFEVS1CeEpoNTJjZEJGaFJzZGRkenNpdXc0eFBNV0JQOEE2MGhVTUs3T0E0Ri1uRVU5MkJJNWJmTE1GMllVS1AtNkJHSUhtaE1hRXlVUjRpOUM0eFU?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "1a2b91ba631ef36374211223",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOa3lmYThhR0dNeGpIUEhGdXZLcXZ1T0tPSkVfLTU5SDh0SzJ3djJFeEluanpZWG55M2RIVDRMUy0zRnRFU1B2TmxzX1hnVDRiRGRiY0U2czdma3hvWUJsbTJ1SnAzQjlfc0ctMmFMRzJHUTVwRnNZTXpwZDgxZEQ0bzdNOGE5MkRnc21PT2tKTjJyUzN4a014dVprUE42bGtqaVZNdHpqSTJyVnRpM2dtdDJQdEFfWnZtNlo0SFhVRnRRQWpYUlB2cklmN19CaVdmNndtSlNFckNnQnVBd2hQT0JablpYV2lrLTllOE5aV1loeVFOVjRTNmtSRmpQWHhkWWVpbTQ5ZERtQ0t2a1Y1UHFleDRSdmdtMFVYWXJoQXFXWjJCWEQwaEpPdTVjRmdyRjUta0NoSmVHN0VRb3k2MHdGOUh0RkJNOUMzb25VU2lTRHpvWW5PUVhQM1E?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "1e1159c125aff42390584e6d",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbGFYRG1oNEsycnJJaWVaUTVVQWF2dERkTzVkZkV0a2IzTkdzaU05S3NwRFpFeWYySE1sTDN1YzNiUWVxV3dBckxVbEVpY2c5TF94QXA4eHU1ZndjUlpmQTZfZ05qYnk2TExhdGx0cHA1aFRfbElpT1VuMzFNa3k0YjI3d01oRnpSdmlSeG9meDdKMWJiRnhWVElTRkEtc2JpRFFXem9TdmFpN3oxLXdPZ3VJc3VmV09qek9JUzdqRUVqak5RWlhZU0Z0SjBwai11N3lxYU5nR20zbms?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "fa01e8ceed154a2892626c1a",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOEgxd0tqYmo3a2hKU3NlQTQ5djh3by03QXo4WXR5a1MxUHJONGc1U01pbG91NjkzUm5RLTFqcnc3R0pmSnNRbkNBcmxGckhGODhybWdvaEVMRHJ5ZVFaRGU3TTRfaU9maFI2VzBHdjJieklrR1VVZkx6QjdQbk5lZGd3SkFSM3U4VVpNODJFcC1pbkRJN0NfVVJKVmhHRVZMdXc4OXlnV1V3Z2JyY2hmQUtOXzJ3b1poVDVj?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e5aa44fb0bd270df1dbb981f",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0RPM0NpQ0xEQVZjSTgzT1VZYnAyckZYUlBkaFI4RFQ1aE1FM2l3cVd6YTZheTRFUXN3aUNPbUE4LUdGd3NndmlobnBvNnRpX0w4UjZPV0VNTEZNdkphUHhNR2pqUkdVYldlZEhuZDIxVTZ3alhfNE1ocHdmS1Z5UDFZQURCVm5zT3VrMTZGcWNGT1EzTDZjajgtaE1ZYVRKTllSLTZKaGFwVmR4RUNHaFhFc3ZwV0FOYmNIVlZmdXhhY285T1Y3aWFn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "3cfc2d69e32a9a4b494cc37b",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQdm5ZNGl4YzV4UEg5ZFMxM09JOVZsQTJlR3JOODJFZ0UwaURBRFVBV0hxQVcxMlZpX1NXNV95X1pRLTdkR2JDNjZ4OS1qN3hhMy1iYnJvNE45eVMtYjNOak8yTkE5alhaUHNjM0FGLWFObFVuZGRLM1NFWG5IMl9TZTkwUHpZcVNRbUZJck93dE5MVE9rRGxEcWFnekRkRWVycDhmQ3QyWUtHcnpZa0pzcDJpM3lsb0NlY3h4eVlYaDRVTU5CY05weXVBYzA1dkNVdjJmbEo2dU9GXzhQb00xTGhSdGdhMzJGS1dnN2luV2JsNnJpeEtaN2U1ZmFKbVlKTDA3NzJPUnNHbWVacktGN2R4UkplX0NNeWxOZDAtQVh2WWhndkFCbGw3cUJxZmRacXVjUTFvZXJucUJiUGU3ZGVGMVJaa1VwTmlGQjBSYmQ2ZXYwTzl2aHp4NXZrRmROX281X0szTVpKYVJKYzh1RFh6REpIMVVtLUJrMkVrMldNU2J4b2JYX0xvdFhjcGJkbDNfTnZTVnN1UkQ2OFVRUUUzMlduakR5Q2xya1VPMkxLaWJhTGNKYWpIYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8cc559ac9cf4792a71657fdf",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHJZTkg4N1A4WXpFUmpVNDlmODNSeGVPT2JGTzh5ZHd4UUtfOUF3MTJ5TG5QNDFwcXNyXzduM0N5VXpGdHE0eC1zMlFHM3h3UTFnTVRaOGFZMWlQaUFTa29HNUdxa2xFSmdaUzlSbjRhdVZzMml1TjBKSDNrNFliQzlLdmlMNWdVX1NCVnVaXzBYNkpMRm1JUWxWY0tWTXZUNXpiZnBVUE83MWRNanFPVWZtTEF1cFdaQ0k4eFVFN2lGVDNwV3AzMmUxN2xNaU9teGF6S0ZzSU1jQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "29482291901851e4a524a9e4",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRlNUV1RUd1NtdDlDQ2RtZzdncWFXRVFxUTREcGpmN1MwODVmQmNLVlFrNF9TcXFPN1k3X0tTYVNPdmk2c1dCOUJfb0sxaXdZNHp5WjJTWXpLaFZfV19CY1NBeGN6Z2ZUNEI4Mm9lZjJJMjZMTnQ5QU5IMVlpVXBNNmlOUE4xRFFhQWFQeWM0dzlLSlJvN1EyWWRMZ3dXekJ0bk9hVE95WnVXMmQxNGViTjE5ZlRiN3BnMkR6SWUtVTlSSU1kWmNHdnV5VFVFUkE?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d254f3b985e360d1a73d9856",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Oriolus Szalayi II Like New - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTb2F6TTBSdnQxcDVXQndMbWJDMktkYXY3R2dSZXIzMGhJM0RDSUFyTVVBN1pVWUxodkROelpBS1JIYy15TUVyeHZ2V3g1bHU2UHhpOUR1THBLdElYRFZOS094REpPbUVPSi1CUEpkZm9nYlBycm9keTNlVQ?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "8c7fb61b778284dc1828d380",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQcEpKMlRvUVJCeWhCd0Z5VGpOdTJIaFRZV1c2X1NKZ0ZSeTFRUnZjZGNnczRlOVlmcWsxTzJndWVqbGc0S3hpVFk1cHk0Z1NKMk9qY041TmpidkxKQVFNMkpYOUk0dGJKOVFYaXNDLWNzM1poM1FwRXIxbV9GaFdwSjVlUzlTXzRpNXA0d3ozUjFwS3lBLXNOdHZVQmVVYjl5UDZjdE9oZXQybVZWNXVWNW1qdnVNT2RaT0pFSDIxTWJmVUtfRlhkYlZFdkhXWFJkRVp3aTVPWjU1WHE4ZXNlZTY3UzNYc2V5S2xRWnhLS2p4dkFoLXJmeDVoanRlM2pKdHgyX21xRU95VU9GeVh1NW5pVEV5WTh1OWlidjdmX1lIQ0pnYlhmQlJjb3I1QjlLY3BvMUtxV0tGZzlJQ0xidTh1NHdLRDdRTDJzV2RpZXJ3OHlGN1ltZHJuUVAwLUcxOFExeA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0e516bac23f67650520ecb75",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbDRRdU00OWtNZXZTMUtlWE9vRWRoZTVIa1MwTUJOVlVlSWFyckdxQllmYTFnM3RrQ3JWREMwSEwzamdGWTF2akhEUUtrMFhPT3ZSR01HUzhxRUtXTVcwelFMYWlrMFNWUFM0b0x3R180U1R4ZDdkOHhfM0xZUDRUMDdJQUdOdVR0QUhkU0JxMmJ3YlNoR1R6eXZ4NV9QWFZYZ0g2Nk5wY01vQWFwbGFfQ3U5eDEtbWJyZ2lYV0FEMEVDNjJadU41YVZYWnpocFFJQmZWUV9mYkNVaWVOX0RrZlVySTRoQVdfNmxlYjE3OG5iTEdOdGhkTnI1NUFSNHpRUWVMaU5NYmZNZndoOTlHdF9MYzVYR3VUV0l4S0gtSFg2Q2VsQko5amFNNnZLUEhZeDB0U0dvRExpOURFLTFJV0h4ZWtZNWstMmVtTHVkRzBka20xalNrcFBYb1EtUEZFaEo1bw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "60f942fc1afec197fbc4970c",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNcHN5WUh5SUFwYkdiMVROejgtZEN6NnRmR3pMS1ZDRnk4eVlhU3hLY29IVGY2UXpES1Z3OUI0N3Y4c1pMRjR2VmZVVXNfTWdJaFMxLW9OcUUxN3Q3aGk0VmdTLXJ0Vy1lcDJvUFZqRmY4bzFYcks4TnFJU283d2szQ29hUjB0QjI2VXktanlVLTAyZWJTMTVramdKbUFQeHBEWjVjU25zcmJ2UjdzRWVJb25XREtZNzFJbTczUUNTemc3YURqVWpGTm44ckVMaGdDekJ6Nm4xbVp2RFNiNlhfa2lGVWhtOVFKMjYxbms0UWZQVTA5bTVFT1JHUUtQYW5iTlN1TFdzbFpCQ2JCT3JMTTd4M3Zvb1gwRjdPRnJtV3AxUlhfcHBBVDhma3Qwam1wTDh4bll6SWl1UG1ISjdzU3dKT2wwZzlobTg1bFVrcExyMUUxYXZhakRGY3BQaXJLSm9nNUxB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "3f1bdbeca13db17483efa4ce",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOMkV2c3FEeEdyUjRRTEFRNGZ2SUJqb2xCZW52ZnBmNk03S1dCZkNONmN3OHBVWDhJOGxjb2tQY0dMMWR0RnczeThCZmQxeXB6NmRXVlhFQ05EUXZqU0kyQzE4dTVlcWQzWG1TdzB5ZzlRbkdaLWFxczV0bm13SkE3S2w0VjdsV2J4VHBxb1dvb1V5OHRLdDdyTVpQRjNIazR2eDA5UkJacWtxR1Y4aGh4Z3IwdDhfUWY5MFZVdVpFdUdmWVc4Z1hhSnF3UndMYUxKZVlMdXZNallBMjB0ZUpOQnUwVkVVVFNLVFREMlJqX09PWDk3NnMzTVJ2dWVXM2JqT0NoR2U1VG43b0YwNkk5b0tmLXB6VVJBTFgtU1pyZUZ6WklaUlBVX0dzeWdPYmZWVmNpNGZFaFlFa3J2TGdfcU9hVVVpc0lVNFU1ZGpJNjJXTU5BRzFIZEFDWHZVdjFzOElwQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a9f47fad7f23c07e5bddef51",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTzVSU0pmWTM2TTBsWFJpSDhWcktxWTVpQ3BROW9zaXU4czRtd0U3bmw1TFRMZE5aWUdma2J1V3JUNVQ1bFVHTWl1TVdXTDhuV1ZjM0hDLXlwZnBjRFJnYktXaDZfeURiNENjWTZGeWJXRWhhdWlXcWdremNHdHU5RW52d0RWOWlGT05jTTZwajUwWmZiUW9WQTg3WEx2MTltMVZ4OC1TMUFzb0RTSTlMNE1Mc2NBLVVwSjNta2lnUHJIcl9CTmVCNDR4U0Yxb0I2SVhESTZsazVEbjhfNjFsRXJMVDNCbEt0Y2MxM3ZIQXJCdVhuRDd0U01lS3d1VzlqYzJZb1R3MkhsQXJhblRSQlM0djBaeldldGtEMTdIc2ZKOGFLYTdMaWcxd1VFT2l0R1djTHdiMl94VVowcC1QcEwyTXNoNHgwSldYMUhSeEFETnYwbDhod3g3OGtwdHc2b0NmbGl3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "dd4860be98acd9baec35cddf",
+    "group": "audio",
+    "topic": "wired",
+    "title": "物理ホイール搭載したクラシックなオーディオプレーヤー、Fosi Audio「DAP Neo」",
+    "url": "https://av.watch.impress.co.jp/docs/news/2160686.html",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "4344be35108aca0dd4d25045",
+    "group": "audio",
+    "topic": "wired",
+    "title": "【ポタフェス 2026冬 秋葉原】開催記念！オーダーメイドイヤホンセール",
+    "url": "https://e-earphone.blog/?p=1562590",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "78b92af81c56f7727758c93a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】左手デバイスのTourBox Eliteが1万1,290円引き！ブラックフライデーセール",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160872.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "2b00377f1798254006e8e0f0",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】ポッキー10箱が498円引き！各社チョコレート菓子がブラックフライデーでオトク",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160764.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "95f5163186a0787fd0bfdf5d",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】最新のEcho Timeが9,000円引き！Amazonデバイスがブラックフライデーでセール中",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160739.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "887686d3ec69c5d179bba2ff",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】5万円引き！マウスの15.3型ノートがブラックフライデーでオトク",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160721.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "8f3c4b96c1c458367befc9d9",
+    "group": "audio",
+    "topic": "wired",
+    "title": "iPhone、どの機種がどれくらい安い？ Amazonブラックフライデー在庫・割引状況まとめ",
+    "url": "http://www.phileweb.com/news/hobby/202612/01/8758.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "b779689d63be82094a2e6ff5",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Lexar's 256GB Play Pro microSD Express card is 46% off - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0U5NDBBaDNUbVdab1NYcEprOE1PclgxMVFOY1BWbE5JUVJzUGZIOUFVTHk4aTAtMnR4LWNSUG8zWlVyTVVtT2hadm5hNTZwYmhaS2hOZktsMFFCbWtnckpmU0I2LTViX1ZCN0lQRFlab2hlV2ZmaE1BVUplOGpIVmVmU3RySWZFcjNV?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "dd0fe333c585fcfbaba80303",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Apple's MacBook Neo drops to $599 for Cyber Monday - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FWFRnVlhqZ0t0Xy1LaHlqekVYMjJGLWs0SnlVTjQ4Qzdqa0VCdVlhbFpqZVZwdFVaS3RRYmlOSDBKdWJva1kydmNBMzZla1YwTUpaa0YwZENGQ1VqeWhkYnBLTmJsMUpCUUE?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9f96636c039107c715182b66",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Save $170 on the 256GB Samsung Galaxy A57 for Cyber Monday - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDBDcF9XMDY5UzBiS2RNdVVaYkxDMnhMM1dMdkZvczVxYjZqR1AxcXJaZTNfdjhzS3NfUzV4M01mMWNrN3JNcUF0QjRKekU4d2NLbUhNRlhTWFBnMUFqR1B6aEE5SUNzZmVYMmd1eXpuR3hHQXVydjBEQ3ZyUGRNQXh0UlQ?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "beb1ff21b1025ffdc459d4e8",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Auracast location profile - Crossview Evangelical Free Church - Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVltUFFoNzFTcnZ1bkJFbkNBMEpBNXBLNkdJalhpNjJZSHByUXRIcFFUdXI0bVM5bUlrRVE4Mlk0bjIxaklsNU1xUHhzRFM1SEI3Z1ZlaFlHYS0xQVdrcDJCTnluU3RZTkFzaE5yZlRPQXVqZkRXS1hsUmFESXFPdVlhd2dmNU9wUnFyUWJiT04tT3FQdkJZaEZ3RQ?oc=5",
     "triage": "exclude",
     "reason": "中古・施設一覧・一般資料"
   },
   {
-    "id": "be34ecf40a47dbbb051390f5",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Fire TV Stick 4Kが半額！HDモデルは60％オフの3980円【Amazonブラックフライデーお買い得情報】",
-    "url": "http://www.phileweb.com/news/d-av/202612/01/66512.html",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "18c1071a07e45018d4b5e83e",
+    "id": "9435ad29f74ee9dc80789ae9",
     "group": "audio",
     "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXVIVS1kTmc0TGo0ZDFEOVd1VjZtLXZYRnRjZXRTdFJTc1hhclZLMWtJUkM4dk45bDB6QXVsbWJ1bTQzNXhHRlJWSXVrVHNsNjJSNkZMVTQzUGtKUXZ3NXZOM2ZlN3JYMFdGLVYwQ0RGdTVjQUp4TDZfaFRWZFdzS3Mwdlk4RGxEbDMwbHEwZGJhajhLSDlUR0ZiQjdpZlc0UXh0VElEVTBURFEtdTg1TU14eTkzUGQ2cGc?oc=5",
+    "title": "Auracast location profile - Hear Again America - Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSU1kQktVbXphcVFNdy1Lc2Y5eEFkUGllNTJGNjJGUjl0cFVCa3dhaWg2WnpaMXVzYkgwZHlQa2FyamVvWTZsNHB2dTVPV253X1EwdlhjMU5ORk9Da2FmQ2tKcnJwbkdmSGNQWk5faF9fa1U0akJWajJKUzJjaHpNaXkzS2V6SWc?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "0e448db165a42934d5fd15bd",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTNaeXJrMm1JdkNfMm90ckJrc0tIZFhWNzFYZGZCS1R1RWNkZFhheU82U2plcDZFRmVmOTF5c0hzMFFzX1lEZ0Zxa2pTWEVzeDVZa0wtcTB4TjdvSzQyd2NjN2NHY2JLRTRPYk5YX19tdndkbWktdkNfbkRvc19oZnBIM255aGo0LTY4X0JPbDFJVlpwMnU1eGpid0hzbm5DN29RclQzaXdoTjJISmc?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "cd214197d6b4135b576fbcfd",
+    "id": "0ada04877edb4e27b28ccdce",
     "group": "audio",
     "topic": "tws",
     "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0c2RE1DbGpvdDdaVUJTaEdhZWZ6VWpud0lRdXE2dEhMRHNlb0xSQTFNYzd0TmxZZGFjcTlhakNwa0ZncTBMeHVnQVozR2tDZXNiTVE3R3Z4UllIM1VSbE1fR2JfSWx3RUlURkFIeHFIamFDTDBJbHpabUtJT3NiajRqUmJUbkZJa1JUdzEzZ2NQRHdxeXFReThnRnFiX05fclREckk0amhBWnhsazRuWXpOanlRc2MxdWpVN0tvREl2blRJSW1FalgzcjkyM0RM?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWdWb0NKQjRzaFEwX2RqbWUtakx5X1hUdnpHNmhYTmtQOXBSMmVEMkNzazFqcUk1ckRYa3VTZWJUMVMybFJHNVlQa0lGVnljNE9uczJ0dUxsbl9ockp5amg2QjA1WGhja3B3eWl3VVJUcmF3LVBiSTU1TEVnYk53cnctbnVWSWhKU2N4MEh0OWVqWlp5dTN3dmJoSmlyM0ZIbERBT3FGT256clcwVjZuV3FIcmdERlhqS0s1MHl3QldzVWwtb1dNVUwzMWEzX0RPcEdFQzl5QQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "2999b91e9c2f495a69282aa9",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0d6X2xqZk5nUFFqR2RORkZMQzdwQ0NELV9lOTMyM295YVp5Q2FpaEZqVW9qQ3Q1T2N0cTBVVHJ6SlZNLXpSWTdnbVc0YVNNSUo0YnhnQmVNekVZdkJheWI4Z1lQa0pWSXJ6RlRRdUc3Ym4xcnB0Q2tQeVhoTlAyX2NYYUpiMElDcy15Y0lETC11ZFBRQUxIU2swbW5qUWxjdjZ3OVJvR1lwMDlISHk4TEZLQkt4dzNNb0ZHYUJ3ZE5TQQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "260e870cdeaaf184e6d89d69",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQZ3BHTUhaQ2VSVWd0a0ZPMVRYOHBRTVc4S1B1VFhUd1BZbVVWVW8tMlI2TVlwRkt2SmgxR2J3R0Z2ME1UNWZFNEpaNHBNc3FqRXQ0d085clBJYXNlcWtBRTQzaW5zaU5sT2Z6UFhmUmxKakozY3RKRlUzblVoUk1LUmI0aHlUWlpoWUxURDNzVDRmUHVqZ0xnUU5IXzFDS2l6V2VKdnExcVQ0bzlpQXUtUEYwVGEzTW40a19LbFdtUmlYZjNfTWo0RWdINlMwXzRWWThqUUpqTFRJWkJRV2RHSjhxN0JLV2c2MUVSclptTUtlcFA4WmQxMGJkd21QVjFNMXNza05teFBQUU9sb3M5ZmRwUzRZU1Q3WjlHS3RnNlB1cVY1MFlXb01hLTQ3Sm1QRmR4NHlORmoxbW5l?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "630ed38e2b752c03a27ee535",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVBoSEplcmE4NnQ5bEROaHJ6WnowRlZoc3VseTNQMFBPbWZiMDFFRWJ4c09BWTluLWNMcklmdGxZM0NyQ3BIaGxub2tuNkxLMVBmVVlsaHZwRUx2N3N6bWJHMDFKdWxYRTBqa2ppWF9HY25QSVlVdDlEWGFBeXlqNEY3RDFRTnZGZGRUU1A2YW9xS3ItQ2t6d1NHLXhjSmhwLVVaeFRvMTllU3hQeGVrWVZkOVJsUQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "b2b60b9a56998c3eacd0ebe7",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmh1emhHTVFGNkhCMlBJVkFjNFZtQmxULTQyVDRxc2JUd1EyNTZBYi02UzZNREh0YTZXeWNKZU5lUHl5cnh5Tk5IVUdvaTFQMW50blBWLTFweWpfNFJpbnMtX1g4Y3c5d1hrLW4wclE0LUIzdVFyTE5ULW4xRFZxMmVoQlloaUV1TGpyem5PaHJfUVZ3VHpkVld4aFZEM3Ffak9QZXF3V3ZyQmI0bEZkU2s3ZFhhNnFrU2ZudjNMVmd5Q3F2c3RBc1psZ0pwY0k3?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "e29a169764ac73201d4d65ea",
+    "id": "f78da7f4a93ad333ac649535",
     "group": "motorsport",
     "topic": "IndyCar",
-    "title": "INDYCAR Black Friday & Cyber Monday - Indycar Store",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RZUZhTlpoWlI2dHJuSUxTeHFhM2VrOTcyY3htZnotc3MwbWJ3aFM0NVA3UWp0bWtDaTRxd0k5c1ZHaWZjMmxkcTBPNGt5SzlFWFYxOEhUY1hhTmR3UEZUcWttSk5xY0UwREhzeDEwbXl6bkNVNTZfX0Vn?oc=5",
+    "title": "- Indycar Store",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEpKMlpRQnMxN2RWb19IdlJ5MGZpZzdrQUFZN0paWVBoS0c0bnFfMUdvUHRFNC0xdmNKY1F2a0diZ2xaYWtkNlJUN1FNNnJjclMwRzdMRFRkN1NjZzZTM1hteDNKQTR5cEk5SXdBYU05cDFPcXR4Tlc3ZzJTbHR0NmdFV3E2UnZRbS1JVHBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f0006731786726f25ce3f1c6",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "Daniel Suarez Deals, Daniel Suarez Apparel on Sale, Discounted Gear | NASCAR Superstore - NASCAR Shop",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjRXQ0FmMG5ILWZYekt4cUd5aTlfTkdtcjVBWW5obmtJVFRMMC1TMlkwMFJNWnluR3pQNGNqYTFXUHFZbzU5NnhXLW9fWldpVnlRQmJfNmlmTUxpMWZNNElTRnRNak0ySl9HZHV6QXBPZWxRMmlFWVdMczJtTzlyODl3OVA4bjl2YjVtNjhEcmplbmIwVGxwSkxjSjJzcWdSVE1zOXk2MjFPbHdzR1czWmxrMUo5bVVpRFRVYUc2TjljVVJITTl5ajI2OA?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "8ab8ac10bfcfda0f8293f552",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPMEhER1BERlZrNUhDbUtHQlhkRm40X2RxcktBNGlQdkZKTGZVMUF2ZXc0NkhwYTB1ZDdrMHE1aWpEVE8zVWo1RjlubVlEbkZmM3VTUThac0UyTDRTVlp0WmpDN0hGMXQ0WXh3N1RkdDZ2cTdkTmxfTjY1WXFUMEdKYS1Bak5rcTBSY0owUWZPOHJVN3VkZVdLbmhXdjFxZnNiNzZZcEs5b1BrSzJTeTRqME5TQzdPR0VYVDNsREpkMkN5eUZFN3ozVkZBSjh5RGRhQnBUUnN1dHI3Z0FjX0V0aDVyQUZPSzJSckhoYUVLWlhjdWFQYXM1dlhOVmN3a1RiUWs5Zi1vc2U5MFpkamFSa090Ykx1YXhhQmlScmtPdzRveXRoUmZEWkdqbDRKSUlTWGJVdmhRUkJUdW5fS1FqdXlwVkZDZ0FTY1ZxMk83V1Y2VTNHb0RGeGlvTDF0d1VFdWVzaw?oc=5",
+    "id": "adb01a39ea23a32273f470e6",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "- NASCAR.com",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HOWo1YTdLWHQ2aTkydnV3U1RVZmtyc2RZdEtHWTZQRm1mZWVEdk80MHQwTFp1dmlTYW01c2wwT1Q2dUxDb0hhRmMzM3k3UHhMa0I4Njh1TQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "1cc19fbed5eec02c9e5a6a49",
+    "id": "8fa7970a16123804e6f83c27",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "【本日みつけたお買い得品】定番のロジクール製トラックボールマウスが5千円切り！Amazonブラックフライデー",
+    "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160967.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "90b153da62cfe312f10d49a0",
     "group": "audio",
     "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZzBibDUzRDFVNnoxdXg1dklQS08wRm9xbC1jc0ZDQmE2b0oyRkladW9RNDVaclo5d2JmVWdXSTBVX29VRTBMLWpOM1dWY21jSnpUZll5SnhOaVdieWJoQ3FlZThLWW5KWEM5YVBMQ1VHRnlQaXZDQmNnTEdObWduOXltZUp0OHJVNWtRMFR4R3pQMHdMVUFrZ3cxQjVPUzh6QnJEZUtBZjY3U012V0VRbmgyOWhuTU5JN0hIX2hRSEs2VW9kS3hoLW5TWHlNWWhFWkdVYmxkdy1YWENDaXdnOUpINDI3X2VuZjVpcy02ZDZScEFEeDliZmJZSzlRMzRtRk92VzI1QUNscGRSZzlZNy14UldDdlEyOGZ3eHZUeThCbnNHTmI0R3VIVUhMZzJZckxqWDRwVFJXenBqdjBrUjNvdE1CNjRQNkktdEpyQnplNkIySWdmU0VwX1AxVDlMLTNRelVR?oc=5",
+    "title": "Nintendo Switch 2対応のmicroSD Expressカードがお買い得！ 512GBモデルが最大16％オフ【Amazonブラックフライデー】",
+    "url": "http://www.phileweb.com/news/hobby/202612/01/8761.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "804d6fcce990c58774a9370e",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dieW40X0U4VVFDZFQ4TDRhc2VvcnU2OEhZZ1ZBWXR4eUZUV1ppUHFxc2k1YXhzc1Exdnl6ZWE2OXVXTDNTX2VGbGl4Nlk0S21uN0dmMmdCa2lON1diQjRiQjRuWTJwQ1R0NlVwREtaOGpNTG9PR3ducGdnblZjalYtMWg3M21VZ2tFMm1naWw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "9cff2f3b0fafb9d04b49f1dc",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSTZleGdsWWd6TXZJRkFzY3VHYkxsNkl2TWRReXB0Y0VwcE91YlQ1U1lzR2Y2X3FaLUNkNFo3bjhENUJJMHVrTFYtUGRMcWVaMDU1TzA1WWI5aHFkRk8tZl9XQzczVWVaakFOdVQ1QW9BNzJNZnhUUHdfZVZyQzdMd0tRS0FqREExbmxkQnMwcnNTUUhyODVwVnZlQ2dZeWxfbTljS3hMYjlSakRydWtNNGIzRXlJcVRWZmtuX09yd0JDeVVFMU55UE5mRWZHN3VERk9zU0JkOGVRMDZQdXZSWUptNHh2M1Q3MDcyNHp5Y1N4UW9ZemV4YU42VEk3VjdlTW42NVMtc2UwaUlsUEhqNGRUODRKZzhQckV2S0VIOEdtRWdCOWdjRDJ4cGwyZDd0ZzBRWjk4aEExT3BRMVpEem8xcXBENG5KMWhvZlZLcGVBTnJoOHhCQ3ZEYkFiVkY4UVFzRQ?oc=5",
+    "id": "9f5751793e56c5a217105f5b",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeFNoWUtza0F5dkFiUlRkOGd6cnJpZExzQWJyTGxGNFc3N3p1Ym9JeW9nSmNUVlkwZ2x2YzN0VkJTUWhwdjd4NTNvdjd6RnJKc1hXcEduX2hucUtZWHJZUFI0RHdpdndIWU1Ib3VrNmx2NmhtZHFQMUlFcDgtOTVqVEZjcDZjZGhJNERRb3RraEg0OFc2dUJ3dVV1MVBuOWZGU0UzWXFIa0sxeS1XNXZ2djJScG5FOGhlUUx3RWZ2UlJ2WDc4V2FPZkNHbDZmQ1dsTUFmdURHc01QTUozWlBaZkpXNmpEVlk3MGU1TA?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "60d3628457053f3fb60d9978",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNVTQzTDNqYjZXQlZ2U0ZPZW9qZVFpWHQ2RWNrWHVQcm5lSElRUndhRjVGa1dmUnBDSjZuTldtYmR0dUI4S3VBZmsyVllKX2wtZnNKanhkWTBfcUFRTndIVDB2d2JuWmRGaFhlaEl6cGFPdFJ3eHM4QVpiSGtmTlMtc2lWRU5pUGhnYk9sbWszX1FLR3NSMFVQbUpnektyMnllaWR4NzRhQTBBUVdQWGVOTHBhOTNwV09rV1VDSW5vVVhYdUV4NFJhQVpEMXAyVlJ1cG9DNUJacXlXWjA1QmRXWVlIb2RRTVZrVXQxZkNJRHRnaVM2dkV5Q2dyejZNdUxsV3k2WVBKZ2lWX0dsMmtNS2tpdzlDUXRjblJtcmtheXhKbVhQZER3cE4tTDloVzlhSEMyNmJ4Qi1lNnlwVXhGWGtrMmx3cElUMW1OZkFDRVIwOVd3Qlc3dU9HRFFzY1Mtazh6emVB?oc=5",
+    "id": "a1694a54b02131871bd5cdf9",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLWRBM0JaUjU0c2ktbXl6QVJBQUhXUVNkZ3o1NTMyOTRxbmpPUktEaC1rV3AzVUptNng4Tm5sNTBFcVZCbW40U0xkZ1hNUkhVS3hLX3JGclkxWHg4UWR2NHNwcVl0Q1JnTFJJRGU0a1l1Y090QmZyaUlfaEZQUzRud01iUlBKVGNvUGUtakdhWlBXckxoZ3BoWTJHMGx3Y1h6SmVKbWJrUm9Ub0hSVk4zYmFyeUVZZXp0QkZpUGpqYVd5dWx5Zlo2WExUX3lmbE9FdlZidk9id1ZWX2ZQSHdHR2ZvZlFONlBZM04xckJiZFFxZTJwY3lQYXBHRmZfX3hLbmFKWkVHaUpfNlBvS0h5NW85UEk3MHhpYy16blM2QW01ZTQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c92aa04d7319ae7b579f9306",
+    "id": "b4fda8af9f9c91a2224000ee",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "【タイム結果】MotoGPバレンシア公式テスト 走行1回目 - autosport web",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NdjBFd1ZzTlVqeHRlMkttQWsyU0hsS0FHV1pHejlwdDNJSm9NbWRjRkZraENLLWQ2d25jQlNUMk5kUDBIV1ktc21B?oc=5",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "85f729dfdc0511f676a1d106",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Megaspeed's $13 billion in AI computing deals: What internal records reveal - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3RFZTJVVG5XVG5POXlMQWxheUxhcjFxcXM2MjZUX2dRT0Q2dVNZU0dLMWsxdEdQRWhDdFpzMGp4eTB0LWlRaVQ4YU5uMVFYWHo1a1N6WU9RTExGdUJYUEktWGdwVUM1UUJhb3RsZE91RjVTTFRubTJFQ2F1ZDVhc21VeDVob1dyYmVMNS1ucURGOFp0Y3JsNTZub1Q4TzNpeV9EaXhZUi16NExRbjVCNkpvRnJ6Ukt1VFl4NHpQSUF0OFZzR2I3N29R?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "2de98c09d4610be7a5df2dec",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "ac14207207288159439e1ba8",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQd2lIVGtxcmhNaFhnT05yVGJqU1UzcjUyMzBPbDVqcjNfSEFwOXAtc19lYlVsMlJhWWl5SGFJUGlZTGRBekNqVTVoMXFXV0t3UjlYamlJX0QxTHNka1BXQ1Ria2RpYlJMc001TFM3ZjMxdlA2VU1VcktTQlpsYnoyc3dXcGd3Tk9VdWFWeElrVEI4RnBiNUdnRTl6SGdWcG96bUxTU2lpUU1Xa1BGbHo4Y3JSZVh1c1NYdG4tUThsVjlMUkU0MkF1SzFUYVk1ZmJMTHdnZThiMXp3MUZlcDFRdnMydW9xZE9yLUJVUkp1ejVpbnUzcGtlMWxaVXUta2NuVl9KaExydmJoSEJzZEtNVnpyM2FTZTBFS1p5bnVLT3dEMjAzR3dHczNnLTFERnV5dFdrVzRxWV92bUQ1VTdrRWFnbWUxYm1kRHBITHpEWlNvWHVTYjRNSkloME95YkEzbFVrOFFR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNLWJUOUN5WTVDcGZlbTljUVhhMFMxQmRxVXlwbTBFUjhCbS1OVmVVV2FEa0NwVWlvQ0FtcXVLMklRZG5ZOUlFYWU2eXVETm5BZUFPWWRPRkloeF91VHRzY1dRdmg0NHhuSGpxUXRuM1hxalB5em5TY3JDWDBIMUw0bGkwTUxmWktFR2RPeS1qUnFNN3FibEVsU2h5M0Q0djk4RjZRQjZKZ0Y2amU1c0g1aFBLajAtYXNFclBHSmk0c2tKX05tY3NweGV2MGVidkdpSGJ3QkR4a2Y3N2tRRXJhZGRQWUJUOW85djVqQnFJMmliaUk1bk01d3RtQWo0OWd4VjU0bmZJX3NBZC11NHpUOFI5RHROYVNMSkxBcXdhUWJtRW1XSlY4Q3VOdm1CTFNUaWR3Y3NPNWpmaVpKbnFOazY1SWlGSGlGX25DWEJLYk5nQ1UzZW1LdkJrNmNzVzBBZE9WNw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "844cbca78ddbb5b6a1d58103",
+    "id": "6170a7786bc66e381b64109d",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPbndaWlhjemo5Sll6TjNEQ2c1bEdRbjJhNlB5UmozMG10WFRsM0Y4ZjRLUklzN0U2cUZDR0FZQXZkeEVfUWwwc0dELUFJckVnZlhVdmZkYXctQWIyaGMtTW5EOE91WnZDcDl0ZVZDMm8zRmxRSnVnUVBwVnVYSnBlZHI2RE9GUnZYUW53b3pWRmtiOWhkNEJDMXF0SkduSG1BRFdDOEV0QlhqMVh4eDJia0lOSlZzNW1tNnYzZEcxNXlIQmNxLXFqZ1g3RlJwT21wQXI2bkNHdkRLOVgtNzhNMVNxV2h6eHJCWVhSWGFqNVMyc3N6VHlCV2hMZGNYVldvTk9QWUdzWms5cW1lSFNGbHhyMmR1dkVab1V6T1ZaaWRpSVF0R0JJSUd6bm9oelpNU01QcVdCZ1hOcG4zQW1hZk51bkFXSi1ySWNaeThNcm5UQWZ5NnJKNDNfRmpWNW5GdS03Xw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOMVpRVUZrX2Rhb0tPSGh2R1p2cHNGUm5ERkRuZUJJaVk4ODNWSWhlTDdvcWpnWkZoRzZ2WTZMdlBRUjAzOURwRnVwa0tmVFhRVFhYdmpJZnRiQ1lzS2tVczRURDYwOTFIRDJWLXY5Sk1zUDQ0c0tUQ3hsQ1cyRWF0eFU3UzRRVVRyb0J1VGJmVTFlSWZlYXVvLTFTTkJxQjZnY2FHUlhITGZ5UG1aaFkzMEdLQ0RqT3BpX3dfMkhiME1WVWY3U3VUMXUwbWdlRm82SW5sNGV5M2NGOHdocXlKcnU0ejV5Y0RRWFdrd2puWUxkSTI0RGVLZHNoZGd5RkVQcUVaWkNrbk9lTUotZUFIV3pBZFdoR0paNE5yQlh1NThVT3F2TUlnS3hHVVZweGljRjNScUFQOUcwZU9UZTZfMDNkSVNZdEtrcWNrcXQ0cWZPZ1lVdzQ4SV83cUUtaUt5dV8xaEJB?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "2fdbc79efa2b7caf6e254e0d",
+    "id": "25e6919a7ef366a0e4b4e2ad",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOXzRCeWZFNW0xOFVHTWZ2QmR0ZlRHSFFEZVlOd1Z4Q0MyTWtjczZMZ0tvWHhUcFZoUDdHc3NJNkhPcV9mUW5melJ3a2hRY2VjMkZ2bTVobWRrTkdaX09zUXh5XzhRMV9ROWRYWUNfd01VVkpMMTYwNzJfZVFHQWVRVnMxLXZOdk9BS3pwN0wtcWNOSlhfT1JtTmdUYjN4YjIxNENmdHdyOWNfTUZ3ZHNmbXhFNHVveExFbThWU2M2U2pjcVI4aTFWR0dQeUpKaU11dkVjS2UwR2JSeGs4ZXhJMGVCUWx6WDJZRVV0UC1QYUt1R25CbExTRm9CaGI0U0hEN2cwamY4Vl9OYmdfWmw0SHlHaGZpaHlVNHZxTVEtS0tlSWptZmJSUEdnWHFSN1NBaERRam5nTWhkcllNVG95NVRnYVplNFFNZDFKVHVETU41aENmQm5fTTk2ZV9XM3B6SUpYNVdn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7c8cb10a79211c0dbbd3658a",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQN3NXOWpaQXdjTFptMjlNUkNBYVphaWlyNU9hNVJjQnZ4WjJkVGpheEU0LWViYWYxU0xURlozOGdhNFA2RWRITldhTHBEMW9NMURZUFZHSkZqa3VETVhuejIzTHBMVzcxSk0yQXVQZzI1aEhnbmZGMnRRN1dBbzNIMEJxY3dqN0kzYnlGNERYUlpPRUVGQzlXbkotc0JaQUNTb1pqbUVHeXBxdTlqUHE3dEpJaXh4MXJVV2NReUNVZld3c3lPTjdFb1pSeDZOUkRCVDR0Sm42X2NOU3FoVXN5ajVveVQ2WmlLMXd6WVNUbF84LUZUX3F2c0l1cTJqcVlBemlmbndMYm1LM3NySUY0ajRDUXl3RUJiTXZkMDFhaEktYm5DdkkyQTlRVzFBZ2EwWGFFelJsWTNHTXozYUpDVWRwWjNBS3hIOS1zUHpfY09DaFU3STdyQjRlajN1aDJYY1hwSA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e26678f13f5b4190f3d537e3",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNQ01ENDBSclg0LUxFbTZMWXNGSFl0YklFUV9FQmF5cVN5RHNyaXNFSnpVcDZGNjJLdXVEd2FDeEpUUXh5TGM4QzM5YlFyM1V6RFdRcnM2NXpLTVBLaUFrTFJnUFJnMXdEOWtaaEJPZHIwc2NwSm9vTVMwNERGOXk3U2FwVmFZUkNIX1Jqd1NVQ2tIdmFNNDVQXzhacm9id0hBRmRweGNuaGY0ZW5HYVRhQjI0QVAzNWJpZUgwa2hObTNJTENOMVZYNG9FVTlKSjdpSnV6RTExMFFwTXg0a2hOYUZhUFlrUmZURW11eWsxVWVBOS1QZjV0ZlVtanFSOE5KUmFUa0dRVzBuWnloVkVTY1JIOHo5WEZPSlpHMzBFcGN4MFFIOHh6LWhVYTBNSzE1djJscVNuSTdXT0x0MG9MYllsYlpXTDI1ampZdVpyTGpIYnhsM0dNOHI0NkVtOHBBRkMwTFZ3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2ac7010b63a78be9003d6f5e",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOSmZ5ZXE1Y0ZpbV9wUnBoZTJvSmVadEpWREhuUm1mMGdEZ1lya2JVMExfalBFZ29uUllsUmpfYVlOWVZHeDByR1BVRFVJbllVNnlBcnRDMUd5cTkwejVSTTVVNE9pY0E1VnhfOHBNMnM0cWRBVTNaWi1WVTEzb3pISWlkb3l1Y2MtUGpCR182U1VOSVAwSFQtWVYzOVAxMHNESmxEWTlCMFhzWjRPd3pENHJ3WFdkWU93TFd1V2Qzblh0cjZPd1BVYXZGWUxtWHExQnBVSHpxZHlFVEtzUmxjTHQ1a1Nnb2pQQkVKcHdJSmhvX21USlJmLU1tMW5sYjdGNmE0b2FXa29yTE53a3ZvajJpMy1nY2xkclVZT2dXODNkbUVNV1BLZlNheW9qanRtN0w3dUN1MWwxb0NsLVY1Ny02UkQwSk9rWTBIQU9maXMxUHozSHNmTzR5WjV0dkIzOURqeFNn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ee5f292edc8c17ed4dfc44bc",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOQ2ZtLUJjR1ZNOVZHRlNqSTUtM0l4bzdZR0tjQThveGpmNnhHdGZQa1A1TEN0SGZJZDYxLVJ6OUtSRUNlcGo0NUZWQVg1cjJ1NEp5Y0l5aENqOEh6Q0ZJRUx4bGNTdUhGOGlWb2xYakc1VzI3VWk5NmFlRzRIcnIxaTAwQmNROTdFYjNqU0s2QVlEZW9fLVRLUXJrX09nSjEtQlJoeGxsaG02Um1VN09Va0pQQ0pPMDljVU1ZT3JvcDM5QXczeHJjdUhsWEFUR0RwVUZQaFhLaGItNnd5Mk1ldm9KTk9PcmZjRTk2WEV3cUNxQWFOSFpzUHNJRUdjblN1SmZoWXFkYVg1a3BHUUhNdVdNaGJMYU1CRjRoTVNhclo1Ukx6dG1YT1VSTHVtaXl6Zm5KVC1UaWVFaTdiMW13SFRCOVVCVWpGekUyekluV2cwZzBrRDJjMFN5dUl5Tlo5ZEtqeXJn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7569275657bbe6dd0465c088",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNb0FXSElQUHNUOTlScjFkcUR3c1FETmFkRU1QcTA2dHFxT2dKdkp5SXBfbEtaRm5RVnRyMU1jWXFHZkM0eDdEdnpCRnlkUTFCVm1OLUZ6TEVjWlhIbkhWZTd5eVA4MVFHZzBnR3FfZl9JdGg4ajFlM0R2dk9NSVRLeUZ4SDRmNU1KNHJmLVlnSkxxQlN2NzBtQWl5TXFNcWRpUklXaE1LeG5jeHBHQnUxcW83dkpWX2hqMUVyRDZFbVVHVFJzZ0x0aTEtM3NjX0xWcG1YUEVVWGlYQlo5c1FlZ25NZ3J5MWM0d1djRjN1eURTMkROS1JPUlEtQkc4QkJTTzBIMU5lUGFNYVh6NmZwZjVTTmNrTkFXU0FGNGE4RDhqT0szTFI5VF9vbWlYeUJFWFI2cllCRWwtMXc4M0VyVUl5Y0JyTjEydGp5VEdnS1dGSFhaZDVoaVpPcDdrWTRkTmJGNw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c852ba2031ae6ba948bab53c",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9ae312fe6de80cdd3f570c17",
     "group": "audio",
     "topic": "tws",
-    "title": "JBL PartyBox 330 | Portable party speaker with JBL legendary sound, futuristic lighting, a telescopic handle and wide wheels. - JBL",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckozQlBtS1BqNGpVM2VTbkI5cTJWQ09lYUtrTXNPY09ZUUVER2lEcXg4V3V3NGhiM0pfZEZTS0NmZHphYjIyR2xhRTNHZjZGX1FURWNoenFBSXNMVGs3dTJ5SDFJYXRDUkpoSUpDTnhqZWxkcExKRzdIYmJYTWJEVjdNMXpCVHRfRnRtck9sOWV5OGEwandn?oc=5",
+    "title": "Portable Waterproof Speaker with Powerbank - JBL",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDIwOTMyVkRRWndNc2o4dTJvcG9Yc3c5b2wtU1lJNmlEYlNLSFNpRHhOeHhYMVVLa01jQ3dYMVV5ZDVjRDdKOEVPSmhINFpQODZMM0NwNEltenZiajR6MVVxX0lOSGlkRHNXVEFtM2hXeTBPYXFiS0JvRzNzX2FaV0NBdlY1OUZJTkIzMl9oV09WX1FSWDg4VXRtTVdtMGsxdUlmM0F2dl9FVGg4YTdZMC1VUUdoczI3bTRFZEcxcjVrdVk?oc=5",
     "triage": "exclude",
-    "reason": "対象外機器"
+    "reason": "対象外機器・サービス"
   },
   {
-    "id": "cada10d8927b81a1e55a16ff",
+    "id": "fcdbb1c470a4dc76b0e0c9ce",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQQWZmYTQzdE1JVTlYNWRFQTJnQjRXb1hTeWN3TGZtd3F2S1lyeWIydE9wbXF1dGY0eEluTUlubHMtVTkyd1lwZUhSeGM5aGVxZlFNbldPWkZsZ0h0UTV4eVpFZHl2TW54Z2dCQ3NxMG1aR3hzUmVWc1B1Q3dFc1cxaHRRRG5aQllEblVWVnBkZVAtYV9wSHVIQUgxTXN0Q0ZrbV94V0xib3lvbnJGeTFXZkxEV0JRdFpFUTlBS09vU0huV2pOeURabnBXZm9zaUFQMEo4amNRMmZhQkJqTVJNa2JaVU1CaGNTQ1luY1h6TW83WlNQQ2NpNnQtMmNZSzlWMjFGaEZvRTlDbzk1akdEdjRYcVRRWVdxTnhlUTBCZkdFcFpkaXFtbFdLRUxMZ3hfOVBzd1ItWnctRzlPRkI4MGFhbkRrblV6Z2hvT3FKV0pmVGFMTjRBZ0U2aEhtcThRakh4Ng?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "8e3596c30e28fd4600bb0068",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQV0hEVUNncHAzZTktZmlQNEZob29YYlNZQXhuVTcycmJnWWxYdjVDanQ1ZURoQlJfSG5DcXhwbExFeFY4b1NRdmpvSGZTLVBMTUFhTTZhaExPOE5Ocmt5SjB6LXpoVklmdjFKMkpjbEI0V01saGtZYk80RFZnSnlrUTFjQ1J5ZlZCbXZRbm9kTmxUNjRoaUZoT0FrVHlGSlUxakpEcGN6YzRNaTdzd3JTMzdZdVc4OWtscGZ5bFZKSEZYSm8zSGlsRGJ0NDExbXFzNHJQak5TYmtjYm56UU9SRTVmeHhhZDJ4RVNfQ0l2eU1qWnFfUlBIQlRRU1dZVWliWHpOWGZKZm5nNVBseW0tZmhQb0g3QTFZZzdsNlJTeDkzU093a3NJREJEV0xPYVFyQjg5TUZvZkYtMUpOM0JqYnlHdnhKVmhyXzg5NFZHamN1TzRERUhNOS1pal80UTdjS2ZtTlV3?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ2lFaTk2R1hYQi1MOXhreFJEcHJpRUtCbzJzZkhNOHhySkNXQmdvVHo5QktnZGNWREFDbVB3R3pBamswbnBnb0NlTUJndWxfZ2hZcE9uMXo1TUV4LWlMWU5VbC1aeTlURlU2V3BieS11VlFrc19nOGZIOFJBLXBROTFJOHVzNTJYNDZlX1JMTGxhV3NMZVB2NGNDVnJvMTBudC1jd1U5bjFtRWVmMGlTY1hiMXUyQ08zemJHY1kwMTQwUQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "96d2f98252bfcef15b8896db",
+    "id": "8b1e6cfd57660c8a21c7a5da",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPU0tGV1RlZHJiTW9mNFdmVXI4S2RESWlIVVZLVmFGZk5vc0hLSjVqVi02ZVFIUWJqUUtUSURGUGdHX1FjWUNSNDVLT3oyYjlRRzM0ZUtFZllRNjVCUTV0U2t2SjRReExOMDBRY1Q4N2pmQmdISDgyczFJQUVJRHpvb1A4TkFObjBDajNCeUN2Q0JkaS1yVUtuQ3dhMFlsYWJoLUl3Z3VWY21CUXZNWllMajEta3hfWjU5bXZBaVNwWmp6UDdvUEFqc1g2Mm0tbHkxUHNfU29QcXFza0hhYW5CWXo0MkF2ZlUwMV80Y2lvX0Zkb2QyeHZ4SFpiOUY1dGhOQ1gxR1Y3dWlWUnJ6Wnc4T2V0OEFmcHNLLTQwYjdHOUtKQXBfRURzcnpzdTdmTlhBOWp0Mkk4QWtaeXFnX1lXdkUxcTNkaUhRX29YMjlWSlJDQVJQYUNuV1lLckk0ODRYVS1HbUZ3?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQV9pdGRKdVZYaWF6WEt6QzJvYzVBWmdKSzlGV1NybTY3UFJYTEdES3dFRDdUSmNIOWpVVWxJTzdwbmJxZjBMZWVZQzJFU05qZnJqWGZTVGkxd1o4cGFRcTJhNExrX1VET2ZycDQxM0dnZ3RmZDFuV25JVVp6WFN2LW0tWHZMcWdYM3BVRDUwQkd4bU9LQjZLak54NFlzTGZCRGlONE5hVFdhellfckZQOW9uX1prdEFMUWV0YQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "ad5ea565c21005d2bec8dd22",
+    "id": "81e2920ceb9974e0b0b6aa19",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNQWVnMV9nMjJCNnJNTnNaTHQ3U1oxUEk4WWRJM0ZNODNEdVJsTmk4TE5HOWl3bDhQYTRwVGZrYWZNbW5jUVAwNUdvUHhVOF9ZSDFVWUJTeENuRXBzUTU2Y0MtdG9pdjJEblhnUUcyR1c1dlgxS1ZwTXFyeHRCTWE1QXlZMlg1aWwxd3ZpUTRqZjhQcUpJWDM2VDlud2h2cDdBOGpXWUJ2V1pjZFpxMS0xcS1qVENuVzRFUkhhc25wa0FuazJ6WWwzc2paZTlyRzFUX1lEckFmOHVqOVpZTU5tR2JSdktOdDF1RUpwMUNHMGsyMUxveEdIcEVDazVCTmY2ZFAwTk5CU2VZb3dIQkFaMjhwWGc5YmdmUl9nMGlCeW5PUGhLOWJTVnFFNXpyU1BiTFAzOTcwTlRjU1k0QWU5akxmUE5ZNVNlTERPVVprSTBWdUVGRGpIWlpRQTh3VVNiei01Rw?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcU94X2JLMFRuN3A2Um5ONWNrRVJkOU9TWTZvRVM1SVpJQU5OY3pxT0FaWDZ5U1plSUF0SERXb2pIc0lmZVpabWlRb0xhM0RmU1lSSW5IZVJJOEdoRVZ0OW53SmxhTjlMZEVrMDVDRHlZdWVfcU05aGdYVDJvblhQMkM4M3Z5OXUwY2VGVmY1TS1nU2MzUldmTDVERW1BUlljamlGYWU2eFlRai1HSk13VXpfUEJjUGZRTHh3N1Q4Tlllenc?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "89688f958ad9afa0873d59b6",
+    "id": "196ee1d66af462cf4711ff47",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNUDdYd2VLdUJxTS1vX1B6Q1ZYU2I2cGF1MlNfUTlDV3NFU1YtRGVkdG9Yc3MyNF9wSDFGY3RPZ182akdjU25GWEd5bnVBU1JMWWQ1STdJV2VfVVl3ZF9PMGVDWHQwRFA0SFQ3bWY0S3RwMUw4c1hmNlVadnU5clRHTHpXMHJvZlJhNzVoUTlhcjV3aE5GUklCY1c3ZG9XMHJZdVoyd3NEeGNVcGdIT0Y4aDRNS3ZVNGs3eFMxTWQxRzNYYXBXOEgycUQyNFdtZW90QTh4OU10dGhMOVQyeDk2a05Ceng3akZRMUtXSC1zSG1kV2ZFWXJkcXlscFZSVWZWZzkzeVZfWmNlNzRyLUxPZXdOYjIwb3I2REVhWFZRSlpwUTNDdUtCNUlNNllsbFNRTFZuV3VYS0dSZVRJQ0N3LWdFWmJuLVdUZWxhYjF0U1RMaFRZTlV4anRxNVhGMGhaTmZtV3Nn?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQamVRbFNJSURwdExuYWpTX09nR0xzOGVpX3U5TkNsd1RVeTRuSTM1Z2R4R1h6dEIydGpvTGVTQ1JZbnNabzdIdXI2SkFjNTdlNHNLYUhLV2pPek5MYTVqbjJSU0xoV091RkltNjdrMWg4WlhWRHlFeE4zNWlmSUV2bVpFeXZVbGVLZHNaNVFFcTEzWTJuTlhGX0d3OG1JcHVmU3pqem04SE5OWFZ6Nk5yTnBuX2hORFBTNkFXcXlQZTR4MHdXLXZFelkxWFpYaUZMREo0NFltMC0zcEl4YWs2LWtEUjduWjUyMTlYcVNwck9qYzRvRDRvV1RBVk42S2E2ckVZUUhtNTlDV05xaXRrWUpKV3FwRjlfQlVTNXhWcUpxRlY1S2VmcHpHb1pYZw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "3417109ee71c5f589dc90ddd",
+    "id": "46f9f29b4c0c2ca6703a8c3c",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQWWhOeElkLVc3Q1JWalduU1o0RUxORHppZ0FTY0pQcHptRG93RlRsYU0xbFExZllROTdYbzJ3bm5UWFU4X0JTYV9RcmkxOUJWdTNfTjk3enREU2RiVkhRVEliSTJjU2VKNnRSdU94RUJ0MWNTUUk2NUx0WlRGQmpMSEF5eWlDU092NmdtOGlrcmI2a0lsZGxSeGVQNHd4TTNXX2NpcDREN2Jka21CaG82SWFSQ2Y1SHk3OHBlRXZzdFA3NTNNVXd6Vnh3S2dpdFdGTXZaWnN2QjAzUFdRaUZ6eGszWXJsWDByYUdjRjg2UnRsbTRDTWdJTno2d3Q3c21xbmltS2ZmZ3FWWndyX2dtaTJWNjlxUHJDbzV2TWtLdXFxS0NkcEFoeUhFZDlJYUJYX01XelpmcDFKT2JUR1dWOXhJX0VoREdLUTFsZ0ZVSGFTNmRqZ1lpd0xFVXRjUUFqdFpnUjhR?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX1hOb21ZMnB3YUtWRmlGbzJvNS1NVWdrQWdZNkdpR09DR3NvUG1kb2lWWUZwVTdkOGJINHh2b2JUcG82cFBsZXRNTU9KV3NDZEJSVWpYdzRyNlhfcDFqNFM1dVNnYXVzdFVGQXRvcm1LZnh2Szh5MkZlSUxGWmhtZVBiS2ZJM19LX3FIXzhvNUZXcWZyS2JocUlna3R5UlNoRXNQc0JWUDVYRlNZNHFTWTJxZHh0eE1NZDZjUXNVd1VFZWJla01SalloM1JsQnRxZ2ZPeDk3N0l3VTlwY1hicUdQZDlLSjlOellJ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "8d25376599b9834f3d11579f",
+    "id": "bbce034a2a03f353dd12bbd3",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQdm5DcVhtakdIRW0tS09WUWRHWkJJRVJxVEtMNkVHMzNjN2QwVDk4cVZXaE96a2NUa3lLSHRwbzYtNFh6ZGFRNkNERHYwZmpONm1pbHM4XzM1eEhFQ0RKbVJRRldJblA5UTZFbElScVVoZlozMXl3VmFOSDZ2OWdUUUUwbUxqWms4cFhjbkhWZ0VtWDhuUHN1ZUEtQTBHWlpNUEZwZXJCM3hpR1hrRU9JU1h1YUVFYWNUVUtpNDA4ZlEwTGd0bWlqTHA4NUJNcjNuYTBhTGVIVnJ3cnZCMlhVWmpKUzc0cGo1Rmhiay1CWU5yd0VWM1NMaVpxbV8ySTR3MnM0aTNNMjg3eEtfR25IQ3cyN0RDRUdTNDA3MU1aN2JhRlI4QnFkRFRzODhLZklJdEpHNEZZVUxQYXRxNWM0WWlqX0dIRS1aSU1wOUo2bXd3djZ0UU9RYkw4SGdSVElXNkhzWA?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSXg4YVVfcHR4aFhxTldPQkNGRGtFR1B3Y3VKTng5WUZHV2FkUS1kY3dmM2loNE9BaHNuNk14Y25BSWJEbXJGNGItZTZydDlTY1VqVVZUbEJLSXdEci1mUTZLRjlJRTBVaWZpa3lmLU9RbWFzcFMzMHBuOE1hZDlYdHY5TTVJOGdXZUZUbnJJM3BKTlJVLUNsV0xrN2FXcVhFZkZlLTJnRkZuNTRsaEtTazU0NE5TNXJtWlB5d1l6ajg1Y29GZXZtR04yLWI?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "ef476335bd61c864835b9455",
+    "id": "6e7d99ee449a8fcdfdf059ca",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPY3Vrc04tQ3lxNDFySGxLbXo3N2dUQ3FCTDFVV3Z1WFlNUXZ2WW1WWllZRGRQQ3JwZ2YybXduVUdBeTlLNDhDTE1Ib2xLUUU4WC15M2pjalhnbnNUOTBGeGp3NktVdklKZVdUQW40d3FxRllaNnhzaU1CZkFoWHJLZXNmZWVSMmlkTzkzUFdZc2N2U20ySGxYSHVUa3AzR0Ywa0FvRHYxai1fNnVKTlZRdlphOG5JVTVMaVJkT0dIUV9MR1dBTUtwUXZuUlBGWFpyN2NpR2gwTThnMjVjc0lqeFlROUMxdExiRkFKQ0VwYkhyT2xoa0NiV2pGT2l2UG5OM2M2YWFnTHZtQXJYUFE4UGFKRGdMLXpVUnpHbVViRjNjVHF1SFpEWDQzYW5wUUFXSTNNbGF0ck5DaWZqM1FHSVhoUUFxVURmd1dFQ1FIQUdRWU9yR3U1cW8wVE82czEwREZrdA?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXFKSzlKUFdLbE5xYWMtOFlzZlJpaE5RS0x2RkpmVFZVbVd3SVBGTDNpVnQ5bE5tRjZZLUstWU1lMUNHSHUtVThFUEttNVpzZkViYzNGUzE4NVB4d2pEYTZ0aTltZmoybk0xb2hqUkRvemZ4VnJOVkJROC1ZaXR5Wi1VOTk3WGc3QXNwX2phVmpEbVdoNXkxOGtqdHd1MUZxZUI3NWdodVQyT0pPbS1DYXQxWERSOEU?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "f9bb0614b0e1af439aea3e11",
+    "id": "f58fe6353854468cc77b6ea7",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaW5wcEgxYTZaRW5BREt4ME9tNnJ1amxqdW9QblpFd0oybUJWRF9UM05iTDQ5bGtRMnJ1MWlLVUo3czFpQUJYWHcxVm1vWEhuZ19JNUxfTkJGWjlPajE5ZjhyYWloclhzMW5YQmJvM3A0U3hmVlNaUEdQaE4yWG1pcjc4NXBBckpWZXBYQlo5bVNyRDJfM0ZRNEt2ejY4TG93Ny14cVRrNWdONndaWlFLOGlJYjNhODJSMXFvclJzVjF5dU1BS2xvU1dtQ2ZTOVA0QUZTNjRqbHFEZGF5VkliR09QdHdfSXhnempLTnRNZ04tbTIwTFQ0bjVYcFRQOEsyVWZDZkJfUEtiSWxBeVJXUGppNEs2TE9lRjBkbWVQTG04UmxZcHljWENGMlVpck85enhfZkRlWFZfSFp6MDR6cFJUV2M4VUpuTlJPTzZpalJCaGJMNFNzSHhaamdtVzdPNVV3Zk13?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWpRZHhzZHhKcy1VQmNGWTlzMUlUNE0yX1Q2YWZnY0JXcXlFUTJiQ2cwWUNKTDR5WHdWaE9iOEY2TmI4d3Q0Y3gzZWZHb2g1eG5ucnQySEFKYXFxcnI3QUs0VjlzcmFsQ0tsVkxVY0ZoWFczazRnbm1PUXRRSzJfYUZseGdnS2ljNllVVVZfc0pybkczaGdFSld2bERXUElodVE4T0JuYUlFVF9Va0RQWmxHVzVXMzhKenBKanhGaGVQa3U0WUpJaTJ3bw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "250c59c4c0a0d5f560c904fa",
+    "id": "10e5afff5434cd15dd213e9b",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPV3U5cWQ2MXI3REhVSXU4R2RsWHNvTFViWU1xNGJGaE1HZWFrVTUyNnR1LWI5R1RCN000YmtFWFdFcWVRVmpGYjNlaEY3V05aWWJMV1J1Ny1WUkJta2cyMEpTck9LU1ZvOFNJay1RYUMxQTNRaUg2MF9YZUpyRmpCUEhJcnVTMExiYnJqZnZHeENJUllIT0taUGdQSUNOWjRsN2VvNElsdllncEo0alRXVWtGTzNpdWM2ZUhmcXZqTUtwSmFkMzBFV0tPdTZ2Sk9JZ3JPUHQxSHVBd1NxM2dJWERob01CTkdQQ2JRU2tSSW5lVEpRZlEyUkZuWnFoaTg0UFlkS0NNWWw2X0loZ01XNXE3T1F5c2dvaVU5dlc1MVYwUWR5dkFWWDc2ZGNiYmp4d2pEMWlYWlU2bDF6ek8tUUFtazNYSHpxQTJWR1ZMQzY3VzlXSXhBU21ZdjJmWjR3NGNrSXNR?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPS21ROUxYTVF6V2RPY0lmdGpvOHJxbGdobHlDY05xYTh6VEMwYkF3U0E3RUJFVzdXTVBud25PemZoa1E2WFFGdkpxUm9RQVI3ak55UWRaWElmQko4bkxBYjY1NXY2cm9OQmRiLVpibW4yR1F4dHJHSFZUcEtYQ1ZUWk5xaGlYbXZoczlObFlKT1RfXy1pRVppc3ZCRnluWm9QbThVM29wZmxXdmVFZFhpdWNvbkI1TnJPQllzcm9IcXhBSmlPMTM4X3ZuUUhtcy10R0pkWU8yMFgyVHlVY2RuRTNEclV5dUx4ekxxN2JOYno4Z09LME1tR0JBNlBsZWRDWm81d1VYbHh6OEFjRGJuWTdTblU4dFFPTTA3OGM2RFlDT1BweWJ1Z1dyOU5EeGozMUVyWVhuUzlLazVWNk1ZWlpPd0ZpUmdPeFlRbmdWOXRDd2pUS3NWZG1vblpfZUVtYmwwNFdZMEp3YVNJeFU2MkxIYWZSS2JnbHNlOXVvOVlDYlZLNENWVThHNkNLTGlLWnhrNDJlckxpcVpES0JWMWcwak0zUTVJQWEzdUVic2pYZVdX?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "028769abe6e0720864ec8010",
+    "id": "eb9d3224cc92e14f68b14253",
     "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQVDViVHJiaHZBLXBPNkx0WXM1bUxkVDNhTm1TellZWml3LXZadk03M3Q1SUFYRVRHMHd4NTdEeVZZSG1vU3VzbUdBM1Y2eEI3eDFFUFBodjZzRlJHSXVfdlNUNUhmaG5iSEcyQzdOMEwwZ3E4T3p1SHZaQ3VfVlE1Q0s1cnZCZ0Z5bFdqQkZxTVhGbXozc0JoZWdfVWZ0bXR1Nkl4Q21kV2lUTkhPTFowRjl0WmdGUm9tMVFGaEpMUHY2TGk2UERYRl9INGRIN0NJZkk2bFMxbDFqb1JPdzJ0VmNTNm5XUkZRWVZUOTZWMzNsdXZoaTRsdE5pRHhkdkY5X1R3M0k5cWhlaVAzaDdSYTZiTmIxaXMzU05WMk16c1JuYTBkRmNxNm9URjVQYXZveVpTTDJzOXBRU25NSThQRXlsQ2tyNjlkMDJEbkh4bWZfNFRDNkk2MXRsLTYtbS05S1VOSQ?oc=5",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPd2JjempKVGJyenlYWmNfY2tGSTgyd3QzMmhzUS03MDMzM0JJQWc5NWVJV0NSbHl2MXE1UmpnbUtfOGdCRnp5ZHhfakZlbnNSdjVvdjlKLXpXTjRUMjlHaERjdkhSOFd1cWY2X09HbFF5Uk9YRGNMZHFTWHlLNE1oX2llX3JZSW9RQ1VrVTI0bUwwd3JCVktBMnhJZTlYSjZ2NkU3Tl81UHh1OXBzbUZOLUtNUnR1YmJlTG9rbXBEdWFXbXYteFk0QTlLMVBDM1dNVzZjb0gwUVFlMzUyT2Z5eWJPQVNrank5M2lVRVFNOV8wMmlaTXhmcnJOcC1JZWtGbnZWVjdmSDZyU1JETnQycko3bndCYkVKV1pPR3N3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7eb4106f0c307f43bc003df4",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQUnJKMmxlUUp0SnVaM1lEeGNTb3VaNFNFWXVrNE5zTWszQ3VYQ1F4NlNKZWFPZFY4RzZkamUwM2FfWFpteWlKejFZZTRuYmpBZ3NlT0NXZk9zdjRYWWtnOG5FamxURmU1TFBKRlgwRTJFWUhKTDh5LURJVS1BZlZKZVlYZmZOU1l5RTVla2Rzamx4Y1NudmNYMEN4dlZIekVmQ1MxcnZSb3JwdWxvVFhXNFktd3N0MlkwSWJsNmhYWGJrbk9FTWxWc3FfdDZfbnFOQmdFcTVKT0hIakc3aFV5TXR0ZFJOdmc1YkxVWTg2TW5MMUpaeVBrZlVnYlg5TjZzM2IxV3NEdGxBS2dMX1M2VGRWM0d3QVFZVWg3TlJsNkdUdFN2QmNyZVFqZ2JzaGRUOUJLandZNnFKN2ZFVUc2QXJsOTFfbUUySk1CTXNPMFJHS0QxZTlxYldmNjhBQlduQzRaeGFROVhwOVJiTTZ0U2tPcU9XMHVvREtKMktzZ201SUdRV3VTdERMNG5RUGxxZFVCZFRsQnhNMU4wWmRZN04xVmJzTFZwQ053b1VUUQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ed0ab68637e65afe06c021e4",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWXFFU0Q2MUZ2LVFGNmpEanhpbW40WTdmNkRwcWpNQXlSR0JJelNlNWR3akdjWWliSmd5QS0tbk56cEFWd1BCVXpsSEpveXBjWEt2bTdHbDJMSG9lY3oyS2lvdUMtZXAxVHZudFo4MFVqaEFtaVF5dFpXVVpmRWNYSnJ6clBJamJBUzVnU1RBSk9qUU8xQmJsRjJ2cEpFV0lTb1NCaG5Ud2VvbU1FYW12eHZJUmo?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c933437b084f5c79137f1037",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUJodGpZclB2M0libDB4STNIT1JrY0VyMDh1QjRqamRqZmJKWGRmeXo4RVU4UGhLbTNoQmFXX0NpXy1PWDFTNm1KQzg4cU1xbFZDZ1ZOaE1WYnZybGM0Y2FPTktvMUNCRlNYTksySkVlUFZuVWJxdE9UN0hIT3RvVFhLQ0NTOGJ5UDBkd0k2MzhDOTFhUk8tNHJOOGt6aENkX05tRDRNWlREdC1SOHdxUE44TQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   }

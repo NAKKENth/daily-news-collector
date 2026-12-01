@@ -4033,32 +4033,6 @@
       ]
     },
     {
-      "id": "334705fac6290aa2c2ba1c61",
-      "topic": "racing_games",
-      "title": "Hard Truck 2: King of the Road - Steam",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVTA3Tkl5aEhmVkF5bjhMMkZIZjVXVGp6VE83WG41bXI3bFRlRUdnUVliX3pMS1lGdUFSWFNpOENKMGtaN05CcVd1MElGRlhSWDJnVURwb3NIbzgxcGZkOW41dFhRTHkxWS1QLUJEYkZ6QTN3YW52Y1dwTFVvQQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Hard Truck 2: King of the Road Steam",
-      "published_utc": "2026-11-28T16:21:51+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oVTA3Tkl5aEhmVkF5bjhMMkZIZjVXVGp6VE83WG41bXI3bFRlRUdnUVliX3pMS1lGdUFSWFNpOENKMGtaN05CcVd1MElGRlhSWDJnVURwb3NIbzgxcGZkOW41dFhRTHkxWS1QLUJEYkZ6QTN3YW52Y1dwTFVvQQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T16:21:51+00:00",
-          "title": "Hard Truck 2: King of the Road - Steam"
-        }
-      ]
-    },
-    {
       "id": "05bbe484b7fc2c58db3fca0d",
       "topic": "racing_games",
       "title": "RSS GT-M CORTEX V8 / Team redline skin and verstappen.com - Reviews - overtake.gg",
@@ -4758,6 +4732,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T09:04:16+00:00",
           "title": "Williams FW47 Cockpit Sound - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "80e4ca4b8d86d1e315b61fc4",
+      "topic": "racing_games",
+      "title": "Mushy Shutoko GPS 0.10.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KaWs2YmtkTDVFczh1Ml9vNnotRDUtNXVGbU9QemR3NUE1aEREc0xQaHZpQWpKWDRhZW9uSUlqQUN5UHUyb3RGTkd1LWR2NWh3ZXpBTVk3RXNseDZWN3duenM3cVA1bDc1NkE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mushy Shutoko GPS 0.10.1 overtake.gg",
+      "published_utc": "2026-11-29T03:34:38+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KaWs2YmtkTDVFczh1Ml9vNnotRDUtNXVGbU9QemR3NUE1aEREc0xQaHZpQWpKWDRhZW9uSUlqQUN5UHUyb3RGTkd1LWR2NWh3ZXpBTVk3RXNseDZWN3duenM3cVA1bDc1NkE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T03:34:38+00:00",
+          "title": "Mushy Shutoko GPS 0.10.1 - overtake.gg"
         }
       ]
     }

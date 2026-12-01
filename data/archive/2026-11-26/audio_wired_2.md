@@ -1,6 +1,5 @@
-# wired / 2026-11-26 / 候補 51–87
+# wired / 2026-11-26 / 候補 51–86
 
-- [Feedback - Head-Fi.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTFdRUUI0M3BYZWNLX3Yza3MxVGFnWEgwbWxKdGx0SGVlamFYRk9CRUtHUmdnSHhBMXl2aWZWd1Z6LTduRmZMLW5OSldrXzkwWnFhS29qYlMzNzBpUXBMb1Jwd3RsbjUzV01nYnhRMGpiYVVhME4xRjcxeVlCT2RBWXdrdEZSS2szWnRZ?oc=5) — Head-Fi｜要確認｜2026-11-26T02:19:30+00:00 UTC｜discovery_index
 - [Fosi i5 + extras - Head-Fi.org](https://news.google.com/rss/articles/CBMiakFVX3lxTE1INUh4dE1SaXJpMUlSZHhzeHRKMG9qbGNod0c1RUV4MG9WYmdvaklQQVBQMXhTdWVzWHQzd0FZU0JKTk9tTzVUZzhfdE5wR3VGZzlmdTE1dnpVbjNKTkc0MXY2X29TQy1lR3c?oc=5) — Head-Fi｜要確認｜2026-11-26T01:32:58+00:00 UTC｜discovery_index
 - [HIFIMAN HE600 - Head-Fi.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VME45aEtGLW1zNE9uS0lyU0l4aTFmZjBCWlZQVjhGbE95Q1VPWnkyRTJsaHNEYThKN2ZnVDRlWlZiSUZsUkpjREFUdk5JYUNYNU5iZ3BoWWNjLTZJZkV6d2o5S0dGQTNH?oc=5) — Head-Fi｜要確認｜2026-11-25T17:12:20+00:00 UTC｜discovery_index
 - [Headphone Stands by Borykworkshop - Head-Fi.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0hQbWR3Mjh6TUItUHh4Ri15YTI3dWlYaUNudXZhdFViN3NUc1VvOXlqZUUxaUd2dF8wVHJ5VXRpZDNOZkdMUnBJeWhZcnhIdFRrWVVaOW91dUdGUExBUnpyWl94VzdxLVNnZ3I0VXJ3SVdZV0duSGpjbkQ4TjJWb1hCcw?oc=5) — Head-Fi｜要確認｜2026-11-25T21:35:51+00:00 UTC｜discovery_index

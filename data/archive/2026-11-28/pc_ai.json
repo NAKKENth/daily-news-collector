@@ -524,36 +524,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "e27296d3da91c2797cd12176",
-      "topic": "pc",
-      "title": "We Got GTA 6 Online Before GTA 6 Online",
-      "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "Progress on GTA 6 PC ports is being made at an astonishing pace, mainly thanks to AI models doing most of the grunt work. However, it can't be denied that, even though most of the GTA 6 PC ports currently are \"vibe-coded,\" they are doing something unprecedented in the gaming space. We covered yesterday that some GTA 6 PC recompilation efforts have ",
-      "published_utc": "2026-11-27T18:38:27+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-11-27T18:38:27+00:00",
-          "title": "We Got GTA 6 Online Before GTA 6 Online"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
       "id": "47f86a5140f94305df4c3584",
       "topic": "pc",
       "title": "Intel \"Razor Lake-AX\" Split Into MoP and MoB Lines, iGPU Tipped at RTX 5070 Ti Laptop Level",
@@ -8679,32 +8649,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T00:36:18+00:00",
           "title": "Memory Validation Lead – GPU/CPU in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD"
-        }
-      ]
-    },
-    {
-      "id": "e43fdce7a418a4461dc82b40",
-      "topic": "ai",
-      "title": "Using the ChatGPT Windows app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MdHJtZnlXMUtRSlZxek12bTZkcVo5WHk1bWlybFREdkRoMUNPbzY0ZURhdnNzVUNnY3NTWGRCYVJMZlRBYjlNTnY4U183ak5VckJHNWlhdHg5MkJmWEw4YXdiLWJEb3lXbHd3QkI0Q3ZnNjUzQjdHYTVhQ2RkZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using the ChatGPT Windows app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-28T06:46:47+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MdHJtZnlXMUtRSlZxek12bTZkcVo5WHk1bWlybFREdkRoMUNPbzY0ZURhdnNzVUNnY3NTWGRCYVJMZlRBYjlNTnY4U183ak5VckJHNWlhdHg5MkJmWEw4YXdiLWJEb3lXbHd3QkI0Q3ZnNjUzQjdHYTVhQ2RkZw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T06:46:47+00:00",
-          "title": "Using the ChatGPT Windows app | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },

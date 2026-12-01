@@ -1,6 +1,5 @@
-# pc / 2026-11-28 / 候補 201–241
+# pc / 2026-11-28 / 候補 201–240
 
-- [Senior Packaging Engineer (Flip Chip) in Penang, Malaysia | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xREh2M1ItVENYVEp6Z1F0b2U4TThxVDd6YXJELXU1dzFUaU9UZzBieklzNGdYVDRDNldQYmVqdk5OYjlDek9iZTVJXzctajM4WUVKd2hFekdzak5GcmN1WVc0ckVhN3lYQXpn?oc=5) — AMD｜要確認｜2026-11-27T17:12:55+00:00 UTC｜discovery_index
 - [Senior System Software Engineer - AV Platform - NVIDIA](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1V2emlzQ3dFMVhkOElsS2hYVVlaUXhjblR0RjVTWGtMVG8xb29QZ1cxRHB1VjhEUFFDcUZiTGhaZTRyVTRwNktLWjM4NlZ2T196V2N6MENRc2dwUHd6ejlfTUZoVXp6czJYSkpqNlE2ajdYd010S2hKYXpUWURGXw?oc=5) — NVIDIA｜要確認｜2026-11-27T23:37:49+00:00 UTC｜discovery_index
 - [Silicon Support Team Engineer for 3rd Party SERDES PHYs in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3UHNrMkRhTWYwNUl0R0ljUVY4aHFFUDd4dG9zTmJBektOV2Utb0lscUVzcmdtNmc1b29lNHNGQkFLNkNyaFE2YWN0ZjYtMW42Y1pPdUYwRC0?oc=5) — AMD｜要確認｜2026-11-28T00:36:17+00:00 UTC｜discovery_index
 - [Silver Palace (Elementa Games) - Day One Release - NVIDIA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRlZ4d0NpbmFaMlZxOGRhLUNoeWNBLTBTWFV4RW5RcXJ6OS11MGlhTEhCUmhCa0l3RXFqUGJiVk9nUkU1ZUEyWjJSb19hMTV4NW5jSkxDWnlhVDU0V3FZcEFhUlZRdC1aYU5wbzFDdFVLdUh5eHNxeTFRdGhYcFAxaG5STjI5SUgyWnRRZ0FFZ1hOdF9wRTZCazVweXVvNXhCbHFNMnVVWEhNN3FfMVpOZzZfc3hhNW9Q?oc=5) — NVIDIA｜要確認｜2026-11-28T09:38:38+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
 # F1 / 2026-11-30 / 候補 101–150
 
-- [Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed](https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339) — Motorsport EN F1｜要確認｜2026-11-30T10:23:24+00:00 UTC｜feed_published
 - [Lewis Hamilton explains bizarre Ferrari issue during Qatar GP](https://racingnews365.com/lewis-hamilton-explains-bizarre-ferrari-issue-during-qatar-gp) — RacingNews365｜要確認｜2026-11-30T08:00:00+00:00 UTC｜article_metadata
 - [Lewis Hamilton issues 'not my problem' response after Charles Leclerc request](https://racingnews365.com/lewis-hamilton-issues-not-my-problem-response-after-charles-leclerc-request) — RacingNews365｜要確認｜2026-11-29T19:30:00+00:00 UTC｜article_metadata
 - [Lewis Hamilton swipes away Charles Leclerc protest as Lance Stroll doubtful for next F1 race - RacingNews365 Review](https://racingnews365.com/lewis-hamilton-swipes-away-charles-leclerc-protest-as-lance-stroll-doubtful-for-next-f1-race-racingnews365-review) — RacingNews365｜要確認｜2026-11-29T21:00:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Wolff reveals extent of Russell's 'massive damage' after Qatar GP heartbreak](https://www.gpblog.com/en/news/wolff-reveals-just-how-costly-russells-massive-damage-was-in-qatar) — GPblog｜要確認｜2026-11-29T18:45:00+00:00 UTC｜feed_published
 - [Wolff spadroneggia in radio, blocca i duelli e avverte Kimi: “Quei 10 secondi non ci sono piaciuti”](https://www.formulapassion.it/f1/f1-news/wolff-spadroneggia-radio-blocca-duelli-avverte-kimi-10-secondi-non-sono-piaciuti) — FormulaPassion｜要確認｜2026-11-29T18:19:55+00:00 UTC｜feed_published
 - [「これ以上ない終わり方」3位アコスタ、KTMラストレースに満足。引退マルケスに対し「抜くつもり無かった」とも明かす](https://jp.motorsport.com/motogp/news/pedro-acosta-on-signing-off-life-at-ktm-with-podium-there-was-no-better-way-to-finish-our-story/10879283) — Motorsport JP｜要確認｜2026-11-30T07:00:39+00:00 UTC｜feed_published
+- [【動画】角田裕毅がダンク！？ F1カタールGPのパドックに即席バスケコートが出現](https://jp.motorsport.com/f1/news/qatar-basketball-court-in-the-paddock/10879287) — Motorsport JP｜要確認｜2026-11-30T09:27:39+00:00 UTC｜feed_published
