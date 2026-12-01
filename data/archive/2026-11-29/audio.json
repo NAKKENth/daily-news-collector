@@ -292,32 +292,6 @@
       ]
     },
     {
-      "id": "1cdcce45ad6967a9b404ecf0",
-      "topic": "tws",
-      "title": "Adaptive Noise Cancelling with Smart Ambient - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Adaptive Noise Cancelling with Smart Ambient JBL",
-      "published_utc": "2026-11-29T02:47:18+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T02:47:18+00:00",
-          "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
-        }
-      ]
-    },
-    {
       "id": "e04eee12ebdac06ab8acae69",
       "topic": "wired",
       "title": "EarAcoustic VSA-PM Crown - Head-Fi.org",
@@ -2756,6 +2730,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T08:00:00+00:00",
           "title": "PD! AIYIMA T20 Vacuum Tube Preamplifier - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "398510fdce51e90f1f23343a",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLS1zR3g5bWFKbGhrRlBkdWRDMjZ2ZmFXVU5wLUQ2a05Ya001M2xvbXpaX3hIRklYa0h1SVhSSW5sSnhQR09hemZFZGlrMUxJNktyZTByTVBXWEtPS0phYzVjWGQ1TlAwdGlvRVVlT1RjRlFnNFIwaGsyN250X1RibXZBaEFJWC01ZWMtNG5VNzhINHNXWVNvUlBoUlJqWVE?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-11-29T01:14:59+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLS1zR3g5bWFKbGhrRlBkdWRDMjZ2ZmFXVU5wLUQ2a05Ya001M2xvbXpaX3hIRklYa0h1SVhSSW5sSnhQR09hemZFZGlrMUxJNktyZTByTVBXWEtPS0phYzVjWGQ1TlAwdGlvRVVlT1RjRlFnNFIwaGsyN250X1RibXZBaEFJWC01ZWMtNG5VNzhINHNXWVNvUlBoUlJqWVE?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T01:14:59+00:00",
+          "title": "Product Registration - JBL"
         }
       ]
     }

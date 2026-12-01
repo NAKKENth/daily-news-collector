@@ -215,6 +215,32 @@
       ]
     },
     {
+      "id": "1cdcce45ad6967a9b404ecf0",
+      "topic": "tws",
+      "title": "Adaptive Noise Cancelling with Smart Ambient - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Adaptive Noise Cancelling with Smart Ambient JBL",
+      "published_utc": "2026-11-29T19:00:09+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T19:00:09+00:00",
+          "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
+        }
+      ]
+    },
+    {
       "id": "ef46b7f605a2164772b00948",
       "topic": "tws",
       "title": "Hillary Keverenge - Android Authority",
@@ -2981,6 +3007,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T10:14:31+00:00",
           "title": "**ConnectX-7 MCX713106AS-VEAT: 100G PAM4 Forced Mode over QSFP112 Passive DAC Without Auto-Negotiation and Link Training** - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "e1310e261b95d6c5692c109b",
+      "topic": "wired",
+      "title": "TeddyPardo, linear power supply with very low noise, DC 15V (AC 220 - 240V, EU version) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDNydnI2R1kxR0FNMklRQkY2a1YyOTZDMjRBbGVJamVEQU5wcGx6RUpMYl8xOFZxMnJ6QnVJdk9YTkFQVk56TzJDdTVlWUs1UUozVjZCQ1FIeHAtU2gwLTJmZFdyRnFrOE1kU2ZTeThDN0VSQThFZjRaMTRScUMzSExhand2d2N0emJCMkZhZFlMYV9yczB0OEI4UXlpcEpUbndtYjhkdG1MQmZ4MVg0aFloT0FqVnhiXzRjVDZ0YUJ1UQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "TeddyPardo, linear power supply with very low noise, DC 15V (AC 220 - 240V, EU version) Head-Fi.org",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDNydnI2R1kxR0FNMklRQkY2a1YyOTZDMjRBbGVJamVEQU5wcGx6RUpMYl8xOFZxMnJ6QnVJdk9YTkFQVk56TzJDdTVlWUs1UUozVjZCQ1FIeHAtU2gwLTJmZFdyRnFrOE1kU2ZTeThDN0VSQThFZjRaMTRScUMzSExhand2d2N0emJCMkZhZFlMYV9yczB0OEI4UXlpcEpUbndtYjhkdG1MQmZ4MVg0aFloT0FqVnhiXzRjVDZ0YUJ1UQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "title": "TeddyPardo, linear power supply with very low noise, DC 15V (AC 220 - 240V, EU version) - Head-Fi.org"
         }
       ]
     }

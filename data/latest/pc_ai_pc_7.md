@@ -1,6 +1,5 @@
-# pc / 2026-12-01 / 候補 301–350
+# pc / 2026-12-01 / 候補 301–349
 
-- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE83V0VLS2RzbURhWC14ZlJlWi1HZ3k5XzF5d0lsV3ZoVnFsUHRWcU5pYXZHcndacG5mNEdTV2RPVF85enFfaUpmTGpHYVQzdHBkS1hWazU5VjFKRzhqZ0E0MGlLMElXeGNZcXFfd0dlWVdTS2dUNVlRNDVSc3U?oc=5) — AMD｜要確認｜2026-12-01T00:04:14+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBrT3NsTnNPMFdaS1pZSDVkLVlab01HXzREVS1CQ05wQW9aaDJ3eXVTSlpGdGYtVHFHeHNiRGNGTEdybjFINVRrT1Rvd2FROWpBUWN0aUllOFI2elY4M19rbUQzclJjQ3liaEVDNUw1UDByNkhfUHp6U09EbGg?oc=5) — AMD｜要確認｜2026-12-01T06:18:22+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE00T2VCaW5xZWpwcmowd1hPMzYzeW1BdUFMZ0YxRDM3ZXAydWdwNTdTbjYxeGJER0twZXNSeHZzUm5aU1k1N2hrZGdDZ1RsVm9oaERoalpxakoxUkI2Zk5CTmRVUnBGRldUQW5CZ0NGZ3dHMHB3WFdpQVRudFo?oc=5) — AMD｜要確認｜2026-12-01T07:12:50+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBBY2VyclhYZTdMSkx6VnRnNTZqRVFFS216UnRWaHdBd3czQVNiYkh1SE8tdUkzaEFWQldUSTJzTTViZzRwT3lOY2hEVmxUbUZLMktwZWpjQ0hRWE1vWE94amhNTDd2UXNvRTEwcG1ndW1jTF82YXEzcWJ5YTU?oc=5) — AMD｜要確認｜2026-12-01T00:14:40+00:00 UTC｜discovery_index

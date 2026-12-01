@@ -1,10 +1,10 @@
-# smartphones / 2026-12-01 / 候補 1–45
+# smartphones / 2026-12-01 / 候補 1–44
 
 - [Apple releases iOS 27.3 beta 3 for iPhone](https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone) — 9to5Mac｜優先｜2026-11-30T21:33:48+00:00 UTC｜feed_published
 - [Apple reportedly moves away from unit replacements for cracked iPhone Duo displays](https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays) — 9to5Mac｜優先｜2026-11-30T19:58:44+00:00 UTC｜feed_published
 - [Leaker claims iPhone 18e will have a Dynamic Island, but reports differ](https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ) — 9to5Mac｜優先｜2026-12-01T12:24:06+00:00 UTC｜feed_published
 - [PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts - Android Authority](https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGViOWdzdEpBSjdJbk9vOThRNV94SXdhR2ZFRENCQS1LMk5FVmdITUVtT05BWEQ3Y3NYYTM5T2J2c3dIdFkyTzJQSGFEZkVLNHFRc09GNktmMTlEU2ZXSVhOS0k0Tm9NLVYxT3RjUk1KNHRMOEVzN2lmSUNWa3hsSQ?oc=5) — Android Authority TWS｜優先｜2026-12-01T04:47:00+00:00 UTC｜discovery_index
-- [AI投資がPoCで止まる本当の理由 建設／プラントの「情報断片化」を断つには？](https://built.itmedia.co.jp/bt/articles/2611/26/news013.html) — ITmedia Mobile｜要確認｜2026-12-01T01:00:00+00:00 UTC｜feed_published
+- [AI投資がPoCで止まる本当の理由　建設／プラントの「情報断片化」を断つには？：情報資産管理で実現するAI時代の建設／プラント運営（1/2 ページ）](https://built.itmedia.co.jp/bt/articles/2611/26/news013.html) — ITmedia Mobile｜要確認｜2026-12-01T10:00:00+00:00 UTC｜article_metadata
 - [AI時代に存在感を増すAMD 日本企業で広がるその採用事例](https://www.itmedia.co.jp/pcuser/articles/2612/01/news076.html) — ITmedia Mobile｜要確認｜2026-12-01T10:45:00+00:00 UTC｜feed_published
 - [Altera衰退の端緒となった14nmプロセスの混乱、そしてIntelによる買収へ](https://monoist.itmedia.co.jp/mn/articles/2612/01/news017.html) — ITmedia Mobile｜要確認｜2026-12-01T00:00:00+00:00 UTC｜feed_published
 - [AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で](https://www.itmedia.co.jp/news/article/2612/01/2000003577) — ITmedia Mobile｜要確認｜2026-11-30T21:45:00+00:00 UTC｜feed_published
@@ -36,11 +36,10 @@
 - [デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576) — ITmedia Mobile｜要確認｜2026-11-30T23:00:00+00:00 UTC｜feed_published
 - [ドコモが12月1日（きょう）から値上げ ahamoは3段階制に移行、既存プランも改定](https://www.itmedia.co.jp/mobile/articles/2612/01/news058.html) — ITmedia Mobile｜要確認｜2026-12-01T02:24:00+00:00 UTC｜feed_published
 - [出荷台数は3分の2でも金額は過去2位――値上がりが支える国内PC市場 VAIOとDynabookが過去最高売上を更新した理由](https://www.itmedia.co.jp/pcuser/articles/2612/01/news026.html) — ITmedia Mobile｜要確認｜2026-12-01T02:00:00+00:00 UTC｜feed_published
-- [奥村組が日本初の免震ビルを揺らして40年目の実証、新制服の奥村くみ＝森川葵さんが起動！【動画で検証】](https://built.itmedia.co.jp/bt/articles/2612/01/news056.html) — ITmedia Mobile｜要確認｜2026-12-01T03:52:00+00:00 UTC｜feed_published
+- [奥村組が日本初の免震ビルを揺らして40年目の実証、新制服の奥村くみ＝森川葵さんが起動！【動画で検証】：日本初の免震ビルが40年目の実証（1/3 ページ）](https://built.itmedia.co.jp/bt/articles/2612/01/news056.html) — ITmedia Mobile｜要確認｜2026-12-01T12:52:00+00:00 UTC｜article_metadata
 - [楽天モバイルの海外ローミング「10GB」は同日改定のahamoに対抗できる？ 名称から「最強」が消えた理由](https://www.itmedia.co.jp/mobile/articles/2612/01/news075.html) — ITmedia Mobile｜要確認｜2026-12-01T12:00:00+00:00 UTC｜feed_published
 - [機械設計とは何か？ 技術が進化しても変わらぬ“設計者の役割”](https://monoist.itmedia.co.jp/mn/articles/2612/01/news012.html) — ITmedia Mobile｜要確認｜2026-11-30T23:00:00+00:00 UTC｜feed_published
 - [解像度は2Kに進化も“削られた機能”あり？ Ringの屋外用カメラ「Spotlight Cam（第2世代）」を従来モデルと比べて分かったこと](https://www.itmedia.co.jp/pcuser/articles/2612/01/news057.html) — ITmedia Mobile｜要確認｜2026-12-01T03:00:00+00:00 UTC｜feed_published
-- [飯豊まりえと満島真之介がAI家づくりを体験 Nano Banana 2とSUUMOの知見を融合した「おうちメーカー」](https://built.itmedia.co.jp/bt/articles/2611/30/news082.html) — ITmedia Mobile｜要確認｜2026-12-01T08:06:00+00:00 UTC｜feed_published
 - [Galaxy S26 Ultra 512GB in White drops to a record-low $1,092 - Android Authority](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDlvT3MtQzBpR1hDd3B5bVFDV003Zjdzc0JXTDVldDJQajF1TTJYb21FckxPWFJqMGlWNkFxdHhEcUxwR3l1bXNBZWkxWmJDcTNRXzN5TEh3ZkViRU5PcUVJTEFDbERUS3JCZ2VweHhCekpuOVBtc3RDcVc0WXNudw?oc=5) — Android Authority TWS｜要確認｜2026-11-30T17:30:00+00:00 UTC｜discovery_index
 - [Galaxy S27 Ultra tipped to feature both raised and recessed rear cameras - Android Authority](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbDhvV01zNGZKOEFGb3VZS3JUNmVjSUtqd3BpWDRWMVNvbTQ2dmlnMUZ2cUxOd2JVY28wS0tnSFVCZmJnZzRfQXZpY3JpMU5YeXhzeF9qbFJRcHF3SEt3bkZ0WDBJbkhpczFoampaTVdsOTlyUTNtX3lvNXRGN3NjajJ5b29VYnpBbGg0?oc=5) — Android Authority TWS｜要確認｜2026-11-30T17:00:00+00:00 UTC｜discovery_index
 - [Motorola Razr Flex photos offer our first real look at the wide foldable - Android Authority](https://news.google.com/rss/articles/CBMif0FVX3lxTE90OUtUV3IyOGZPTTdJR2JPR1NLdFdXZVJIWkVYaXJ0Qlh1dDVpclJxQUtWQ19JOHVaNS1wNGd4el9WVkd4YkJnbFZoUE9uV1h1alRESGZPR19oZnlrc0MzSUYzRlRyTnlJcDVMRm11MFNmTy1wZElScmlKSERNcUU?oc=5) — Android Authority TWS｜要確認｜2026-11-30T17:39:00+00:00 UTC｜discovery_index

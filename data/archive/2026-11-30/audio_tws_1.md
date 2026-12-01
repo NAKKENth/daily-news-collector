@@ -1,9 +1,10 @@
-# tws / 2026-11-30 / 候補 1–31
+# tws / 2026-11-30 / 候補 1–32
 
 - [Apple Announces Five New (RED) Products](https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products) — MacRumors｜要確認｜2026-11-30T13:27:00+00:00 UTC｜article_metadata
 - [Apple's New (RED) Products Available for Pickup a Day Early](https://www.macrumors.com/2026/11/30/red-products-available-for-pickup-early) — MacRumors｜要確認｜2026-11-30T14:10:31+00:00 UTC｜article_metadata
 - [Sennheiser CX 80U wired earbuds hit a record low under $20](https://www.soundguys.com/sennheiser-cx-80u-earbuds-deal-167031) — SoundGuys｜要確認｜2026-11-30T10:34:25+00:00 UTC｜article_metadata
 - [A Google account ban just went viral and now the company is promising to make things right - Android Authority](https://news.google.com/rss/articles/CBMimgFBVV95cUxPelJjTVplY0Yxc3BQU1VxWUdkX3FoUUZsRDBlb1drUUdlc1BhYkZqMHIwVzZWLW9DdUpZRkF2aTMxdEJiUlMzTFlKdDNnTWxWU2pjNmNRVlVEZUdfeVliX0VFZ2RJdUJxekNRWmc1aEF1emNzc0NiR3g5c0JvdXV4SEVXLXQtTTFaVlBYazRnWDRUZUNaVzhhZjln?oc=5) — Android Authority TWS｜要確認｜2026-11-30T03:39:00+00:00 UTC｜discovery_index
+- [Adaptive Noise Cancelling with Smart Ambient - JBL](https://news.google.com/rss/articles/CBMiSEFVX3lxTE94TDJ0cllDYnZYSkRkRHplQ2JPSi0yNTh5ajdzdmVkMWhySzZENnU0a2paZGxNRlJobGxVMUg4NjQ0UzltMkUxSA?oc=5) — JBL｜要確認｜2026-11-29T19:00:09+00:00 UTC｜discovery_index
 - [Belkin's slim Qi2 magnetic power bank drops to a record-low $54.99 - Android Authority](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1hmMUFqTXVVSXhLUkM4OTZjSWx1Ukhjb0FEZVkwTGZBTkd3d0F4NmhtUE1vT211UjZGa3d4cXFkUEhBSE5ZQzhFZU5BTWJiSDdjazY4UHpnblQ5Z01Ed3dQYzlibi1fSHZUVEdJRGF6UFB2Uk11NkF6aTJnSGRHZWN5SVdMYUZ4S1E?oc=5) — Android Authority TWS｜要確認｜2026-11-30T12:45:00+00:00 UTC｜discovery_index
 - [Bellevue - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNmU4RlF3NjU2Q0o1SGtzZWx1OHhhRG43YmhJQ2YxN0swVU5TcHlvWmhSMWJWakY0VVplVkcwMWdBZDRJZmpETVFzdWN6Y01VaHVjWTFENjNkZ1ltWVo4VGhwU0hQT3d4cVMtNzRZYnRQZWRN?oc=5) — Bluetooth SIG｜要確認｜2026-11-30T08:43:17+00:00 UTC｜discovery_index
 - [Bluetooth issue - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ueHhFbFJYRm0yaER5NGV1SFBuTVFkLUFtLXF1MnNqWk1JbjdYdWowaUpnQ2JHUkFzOEV6WG56YUx5MTk1SEZFcjRjUkd3U3ZvV0xxelh1eEctOXVVTEdxNXVXV2R0cjA?oc=5) — OnePlus Audio｜要確認｜2026-11-29T19:45:16+00:00 UTC｜discovery_index

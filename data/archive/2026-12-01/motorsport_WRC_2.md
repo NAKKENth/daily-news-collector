@@ -1,4 +1,4 @@
-# WRC / 2026-12-01 / 候補 51–69
+# WRC / 2026-12-01 / 候補 51–70
 
 - [Mohaka Coach Road (17.31km) - Silver Fern Rally 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qZkpBTGpNQWV2bmZmUEtRZGZBSEYxdjFiRWlmX2VKYmFNdTBIclE0bDRfeVNjU1ctYlZPQ0g5M3A2OVgtZnYxVS1uakk4d1ViYkdzbDdvcmhMVmxLX2hROHYzWnRNR2c2TXhOVVd1TlVzYldXTTFDa2ZielQtX0E?oc=5) — eWRC results｜要確認｜2026-12-01T05:29:15+00:00 UTC｜discovery_index
 - [Monteilhet C. - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiR01TVkdZWjJocWZ3ZllXQzViQUdoLUpOSXp0V3cwZ1NWVzRNMURVMTMxNzNCNEFCMjVVb1RSSFBtdkNscWViaHJWdllweVJVMTM5VXotWVB3NHNGMTlGUkc2TFM?oc=5) — eWRC results｜要確認｜2026-11-30T18:27:02+00:00 UTC｜discovery_index
@@ -19,3 +19,4 @@
 - [de Jong Hans - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbkV0a0lYT1hmaU50RDFYUklWS295YUFxd2ZwZUpMR2NrVms0S3h4N0dQdDcwalQ5WmM5N1R0VDMwRXRWT2JUX2hxc25FcHZBTHBQZ1FrUVdleXJMd2FuNw?oc=5) — eWRC results｜要確認｜2026-12-01T05:32:45+00:00 UTC｜discovery_index
 - [lg_entries | Sigdalsrally 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBpNDZtcFBSYmtFbkFPNUktQl9rcTROalpiT19CUVBuQ2JmZk5oTllCOXIzSTI1SWRIMWplQnlhcElBMXVwenJidEJ6MEY0U3F0OGtIMVFnTFhxREdYVENMVEZIUG9Yb0VoU21sN1k4c00?oc=5) — eWRC results｜要確認｜2026-11-30T23:43:44+00:00 UTC｜discovery_index
 - [lg_entries | Smådølsprinten 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmbi1SNDNnWldFN0dNSDJSSF9Ld1FwR3ItUWdyaWJxQUVEeERHa0JySm9ldUdCcHNHVy1qQVh0T0hwOVRWSnY0cDFHQi0ycUFmRHhMM3c2b1I3VVI0cHI5VWVLTHRtc2NEVm50NENMdmtaNDg?oc=5) — eWRC results｜要確認｜2026-11-30T23:43:44+00:00 UTC｜discovery_index
+- [van Gruythuysen W. A. / Leenheer B. J. | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSW1Mak5lTnMzS3VVbmNXTHhGY1ZZS3luV05XdENGWXlIR203TjhhcE5Va1ZhWFZIbGJjZGVfaXBJTkFsREZ5Ykx5LTBTTXBIODR4VWozY2Y1S2ZhdDZZLUNTbEJZY1czd0pzLXVVbkdRV25rMG54OWpSbHUyZkVUU1p2ZXVENGZ1RUlRNmJR?oc=5) — eWRC results｜要確認｜2026-12-01T13:07:45+00:00 UTC｜discovery_index

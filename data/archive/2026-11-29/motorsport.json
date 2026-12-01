@@ -292,6 +292,32 @@
       ]
     },
     {
+      "id": "2b0c762fdf00c39f4aeff967",
+      "topic": "F1",
+      "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0E1VEpIZnJsaHJDVUJlYnhWTG5GMGVZczJxM1lYRnRPLVE0bUlNd0doaUM3alJHRnhUa0JfdGVwRFRTdjRYQ0dEMUNFVGVMeUFjYmFscklnV25semx5MFJCaUszeFB3YVI5QlFwZWJPQTdXYUJsOUZBMlFNMDZuZ0pHU1J3VlJXTTRFOUp5LWFocFdYUVFuOGF4a3c1NjAzc1E?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 QATAR GRAND PRIX Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-29T08:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0E1VEpIZnJsaHJDVUJlYnhWTG5GMGVZczJxM1lYRnRPLVE0bUlNd0doaUM3alJHRnhUa0JfdGVwRFRTdjRYQ0dEMUNFVGVMeUFjYmFscklnV25semx5MFJCaUszeFB3YVI5QlFwZWJPQTdXYUJsOUZBMlFNMDZuZ0pHU1J3VlJXTTRFOUp5LWFocFdYUVFuOGF4a3c1NjAzc1E?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:00:00+00:00",
+          "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
       "id": "f9d9d7c704e2807fb99e4721",
       "topic": "NASCAR",
       "title": "Series Archives - NASCAR.com",
@@ -13580,6 +13606,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T08:00:00+00:00",
           "title": "F1 points all-time rankings: Where do Hamilton, Verstappen and Alonso feature? - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "365367dffaabb3e4ea26ec94",
+      "topic": "F1",
+      "title": "Camara: ‘What happened with Gabi wasn’t ideal’ - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFZFVVhYdUU0ZDdNU05JREFfMUN3blhiUlBYNFMtc1ZsOXIzSTRJOUVvdk1qdi05VUNjTHZDTTd4WE9oWDhEN1huYXIybUo4UEpHMzU4cUdXR0xjM1ZaYVJ6YzdfaGJ3MnpaLW1XMVc2bEF4LWhIMzdlcmwzQ1JOdW1KZHhFV2ZRS0tGX2x6QkVGTDRXdlZZdzVPcGJOdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Camara: ‘What happened with Gabi wasn’t ideal’ Formula 1",
+      "published_utc": "2026-11-28T19:23:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFZFVVhYdUU0ZDdNU05JREFfMUN3blhiUlBYNFMtc1ZsOXIzSTRJOUVvdk1qdi05VUNjTHZDTTd4WE9oWDhEN1huYXIybUo4UEpHMzU4cUdXR0xjM1ZaYVJ6YzdfaGJ3MnpaLW1XMVc2bEF4LWhIMzdlcmwzQ1JOdW1KZHhFV2ZRS0tGX2x6QkVGTDRXdlZZdzVPcGJOdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T19:23:00+00:00",
+          "title": "Camara: ‘What happened with Gabi wasn’t ideal’ - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "e9d26a82fc8d8f78355c6f08",
+      "topic": "F1",
+      "title": "Piastri: ‘For us as a team third and fourth is the best we could do’ - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUg4X1dJZ2xKZUZhOFYxNW5UTmJUZDAzaXBpempKcU1kTFlCRkI0bVdrVFg4SUlXN25QZExqOVF2bmQ2OFJTeEFJaXdpRFlQZDZ1OGh1S1pZYjdXQzFRMmlRQTNxU0hhZ0FYS2dzZXlhRlBEUmxXTTJxd1Atd1RVSTBrQWE3NU01Vm8yNHc3NE9nSm5fbDFlV3ZrTTI5MkhSUHpWNVZZRy1hdVRCR1Q1bEhxNGlvNlFkYkh3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Piastri: ‘For us as a team third and fourth is the best we could do’ Formula 1",
+      "published_utc": "2026-11-28T19:30:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUg4X1dJZ2xKZUZhOFYxNW5UTmJUZDAzaXBpempKcU1kTFlCRkI0bVdrVFg4SUlXN25QZExqOVF2bmQ2OFJTeEFJaXdpRFlQZDZ1OGh1S1pZYjdXQzFRMmlRQTNxU0hhZ0FYS2dzZXlhRlBEUmxXTTJxd1Atd1RVSTBrQWE3NU01Vm8yNHc3NE9nSm5fbDFlV3ZrTTI5MkhSUHpWNVZZRy1hdVRCR1Q1bEhxNGlvNlFkYkh3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T19:30:00+00:00",
+          "title": "Piastri: ‘For us as a team third and fourth is the best we could do’ - Formula 1"
         }
       ]
     }

@@ -2950,32 +2950,6 @@
       ]
     },
     {
-      "id": "6918de02963aa1b5beb6c7be",
-      "topic": "racing_games",
-      "title": "Desk Top Racer - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1McU95X3o5aEtkSGtxTE1pbFFVSzRlcjRqZldDOGx6WHFYeDZaeElUY3dobXNRQk5OYjJQaTdoeHU4aF9DaV9LU3pMbmEzWElTZEZoTnl0U2hqdzlPYkdremFtMmV5VXpFeEE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Desk Top Racer Steam",
-      "published_utc": "2026-11-27T16:25:14+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1McU95X3o5aEtkSGtxTE1pbFFVSzRlcjRqZldDOGx6WHFYeDZaeElUY3dobXNRQk5OYjJQaTdoeHU4aF9DaV9LU3pMbmEzWElTZEZoTnl0U2hqdzlPYkdremFtMmV5VXpFeEE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T16:25:14+00:00",
-          "title": "Desk Top Racer - Steam"
-        }
-      ]
-    },
-    {
       "id": "088f4e50954c0b70c1c1c797",
       "topic": "emulators",
       "title": "Merged PR #20163: fs::rename: strip trailing delimiters on Windows",

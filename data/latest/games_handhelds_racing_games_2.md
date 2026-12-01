@@ -1,5 +1,6 @@
-# racing_games / 2026-12-01 / 候補 51–90
+# racing_games / 2026-12-01 / 候補 51–91
 
+- [Monster 3.0 - base 3 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wU0FSN1VqUDgwY2tUWWlObDYybHJXVXlsOXFvTTVXb3NxOGRQQUNMTjBSTUctTkhnNW1laTlPRkl2aHFYUWQtb01DRGtDMW4tcnBKWktmT21QVnFEcGlfUEtlNlZabm42?oc=5) — OverTake｜要確認｜2026-11-30T15:44:08+00:00 UTC｜discovery_index
 - [Moto3 Rider 2026 New Season For Motogp21 - overtake.gg](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEg0WWlCUUNkY09kU2c2VS1wRWN6WHRTc3dUV2V6Nld6S054cnFHa0N4Y2pxNUxoaG9pWW0zaTEwUFMwbmcxRHJSYVdWQWtLX0dmQW5YX3pIUUZfcGF5QWEzZ3NLZDI5QmhfWjF1SkJjellvNm4tYml0UW5EWkZ0dFVFMGR1Y3Fac2w4b2QzRXlGZw?oc=5) — OverTake｜要確認｜2026-12-01T05:50:22+00:00 UTC｜discovery_index｜同一話題候補 a0e90f2cd1cf
 - [Moto3 Rider 2026 New Season For Motogp21 - overtake.gg](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUFEVU9fQjdyd3YteUstczZkWDlaMzlOU3VVcVFXbE5pX181SEFkOWVFSnAzNmwwa3dFRjRYckROeDVpS3FQMEtYRjhqZTRBeFIxWno3b2dNQm5EcHY1Q2MwZmswbTlydXUySTA5M3dUYnJZZTBUaG1aMzFhUk9iRDJkWVVUeWtC?oc=5) — OverTake｜要確認｜2026-12-01T05:50:22+00:00 UTC｜discovery_index｜同一話題候補 a0e90f2cd1cf
 - [Motocross The Game - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5) — Steam racing updates｜要確認｜2026-11-30T15:18:29+00:00 UTC｜discovery_index
