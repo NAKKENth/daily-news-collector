@@ -1,4 +1,4 @@
-# tws / 2026-11-30 / 候補 1–32
+# tws / 2026-11-30 / 候補 1–31
 
 - [Apple Announces Five New (RED) Products](https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products) — MacRumors｜要確認｜2026-11-30T13:27:00+00:00 UTC｜article_metadata
 - [Apple's New (RED) Products Available for Pickup a Day Early](https://www.macrumors.com/2026/11/30/red-products-available-for-pickup-early) — MacRumors｜要確認｜2026-11-30T14:10:31+00:00 UTC｜article_metadata
@@ -18,7 +18,6 @@
 - [Green dot issue - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hRjhIbEZpOTVSenRKLTNEM1VWdFBQQmhBajNMNi02akdfWkw3VzlkR2xoOTc4Y1ZEdm1sM3JUVVdJdmFaT19OX21ZSVA2WnJ4Y3h4VmRmQ28zQ2pPa0ROdHVvMWZOWGs?oc=5) — OnePlus Audio｜要確認｜2026-11-29T17:03:55+00:00 UTC｜discovery_index
 - [Hillary Keverenge - Android Authority](https://news.google.com/rss/articles/CBMiaEFVX3lxTE53TTdMWVhjLUVwWWFYVVFZdmNSTWRRRzJranRlWkdGSTV3QzJMLW5ma0FwbFVQbVVEcldGTzRxOEJkTXpud2p6M1hKM0h4SXo2Y09IRkRfM0VvejM0U2RaTVE4MUVwMW5P?oc=5) — Android Authority TWS｜要確認｜2026-11-30T12:00:10+00:00 UTC｜discovery_index
 - [How to use Pixel VIPs to track someone's location and battery status - Android Authority](https://news.google.com/rss/articles/CBMif0FVX3lxTE83VkthNDR6Qk1xdW1BSmdTOTkwXzl4bmhNc2xqcFJDQnVkWkEtZVRNV0t1aVRVQ21RRmtCdndiTjhiNmp4cWhYRk5kajJQOTR1T1R2UW1yX0w4RmFfMXR3Sk92dEROS2V2TS1TUjFwUXpldzY2bVBrb2h4Q3B6RUk?oc=5) — Android Authority TWS｜要確認｜2026-11-30T11:00:00+00:00 UTC｜discovery_index
-- [Managing Editor - Android Authority](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DWHFmdmZFWTRHTDcycTJWcHNWZ2hQTTA2WHZKa2VHanJ3RWtuM0hDcTQ2Tl9KZ1cwWEF0TGZmR3h3TThZaW1URFE5Tk9tcnROTWt0azhJSTdBaVJkN1ZqMFpoSQ?oc=5) — Android Authority TWS｜要確認｜2026-11-30T04:38:11+00:00 UTC｜discovery_index
 - [Motorola confirms 21 phones that support Qira with Android 17 - Android Authority](https://news.google.com/rss/articles/CBMifEFVX3lxTFAtdzBMc0JKeWVDMVhjTVJmMVlEUVlUODdyRy1BaDdENEFkV2NRR1ZXWTRrVlhDdUZIN2hlMl90WlVvMnh4QmZqSjZTNHZhYzItMmpBWXRZcktEQ1hybzFXbUVlSWllQlV5Z3E2LUNOTjRySmJHX1VQeWkxUTI?oc=5) — Android Authority TWS｜要確認｜2026-11-30T09:14:00+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDBXU2tFOU9SVFZpOEVjZ2ktV29DNG42N3VlR3ZQczRGVWVqdFRTbExmR1VjTXBqdHFPa010NjB1NUpJLVh0cm53VXVrd3RVSGdGZXBYWFcyaTVPOVNZc2VmQnE3elR0cm5FRnFZMGg3OXdheVgtbC1hREc0TjU0MUZJc2VtLW44eElsQWFVZGRQRHM?oc=5) — Bose｜要確認｜2026-11-30T14:52:37+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXVYQm5FNWJlXzJ3Yy0wWU8wMlZhZHJBWGNxaGRtdk1CSzBKZjBPU1lneE5XRTZiSjJWVVA5cU1XemZGVnE0SE9DeVI4aHAtTURFT0tPOGVRay1RVXpnaW96bnNydVdob180SVZWT0dtcGxzZjFFNFRNckt6bFRPcmZMTFplUQ?oc=5) — Bose｜要確認｜2026-11-30T14:30:32+00:00 UTC｜discovery_index

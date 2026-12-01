@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "bb3fca7a0b5c0897c10bd7a1",
-      "topic": "tws",
-      "title": "Managing Editor - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DWHFmdmZFWTRHTDcycTJWcHNWZ2hQTTA2WHZKa2VHanJ3RWtuM0hDcTQ2Tl9KZ1cwWEF0TGZmR3h3TThZaW1URFE5Tk9tcnROTWt0azhJSTdBaVJkN1ZqMFpoSQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Managing Editor Android Authority",
-      "published_utc": "2026-11-30T04:38:11+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DWHFmdmZFWTRHTDcycTJWcHNWZ2hQTTA2WHZKa2VHanJ3RWtuM0hDcTQ2Tl9KZ1cwWEF0TGZmR3h3TThZaW1URFE5Tk9tcnROTWt0azhJSTdBaVJkN1ZqMFpoSQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T04:38:11+00:00",
-          "title": "Managing Editor - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "d0bf2e84d1e22e11d34d313d",
       "topic": "wired",
       "title": "【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】",
@@ -2981,6 +2955,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T03:35:42+00:00",
           "title": "Unique Melody Multiverse Mentor - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a0630775b87b575fab128874",
+      "topic": "portable_dac",
+      "title": "**ConnectX-7 MCX713106AS-VEAT: 100G PAM4 Forced Mode over QSFP112 Passive DAC Without Auto-Negotiation and Link Training** - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORFZGYXdTSmxLLXFZdEY2bWMydGM4cjlqclA5bU1mWkNrZEdkQWw3cXhIVi1pMVlkNUJXWHZHd0h2Q05FSUNDNzBJbUx0dHZsWm5tZU5FeXFBbGRyYVM0Zjk5Wmk0T1dNTnlzUS04a1JMRGx6cDlSd2ZoZjdINkRBU2pSNV83RTVWMUxoQ1ZMMl85NkRnMl9yc2RtTVdaa1k1bFhMN29aUUwzYmlqVkxNWkhBanZuNnRlQWhNbzdXMGVLLTNNTnY3RmJvUjlMWlVEWXhHTTFUOVhacW4yMG5RTVdwQkNfTWk5ZWdxYW5iV2RkZFhx?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "**ConnectX-7 MCX713106AS-VEAT: 100G PAM4 Forced Mode over QSFP112 Passive DAC Without Auto-Negotiation and Link Training** NVIDIA Developer Forums",
+      "published_utc": "2026-11-30T10:14:31+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORFZGYXdTSmxLLXFZdEY2bWMydGM4cjlqclA5bU1mWkNrZEdkQWw3cXhIVi1pMVlkNUJXWHZHd0h2Q05FSUNDNzBJbUx0dHZsWm5tZU5FeXFBbGRyYVM0Zjk5Wmk0T1dNTnlzUS04a1JMRGx6cDlSd2ZoZjdINkRBU2pSNV83RTVWMUxoQ1ZMMl85NkRnMl9yc2RtTVdaa1k1bFhMN29aUUwzYmlqVkxNWkhBanZuNnRlQWhNbzdXMGVLLTNNTnY3RmJvUjlMWlVEWXhHTTFUOVhacW4yMG5RTVdwQkNfTWk5ZWdxYW5iV2RkZFhx?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T10:14:31+00:00",
+          "title": "**ConnectX-7 MCX713106AS-VEAT: 100G PAM4 Forced Mode over QSFP112 Passive DAC Without Auto-Negotiation and Link Training** - NVIDIA Developer Forums"
         }
       ]
     }

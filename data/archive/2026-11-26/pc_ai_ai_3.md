@@ -1,6 +1,5 @@
-# ai / 2026-11-26 / 候補 101–146
+# ai / 2026-11-26 / 候補 101–145
 
-- [Gemini 4 Hydrogen: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis](https://news.google.com/rss/articles/CBMickFVX3lxTE5rZ2lTOTd4VHpSSnZQZkprdWtaQlhQMWdyZ1pSY2NMUkhlN19DSTZzdllUQU9DMnBycV93ZWVXNWRFUXRDUHBsYXd3cXMtLWJMX3U2Q1pDc0p6d1lyTEVvOC0wOFlxcWhzSTlhLUlETU45Zw?oc=5) — Artificial Analysis｜要確認｜2026-11-26T08:00:00+00:00 UTC｜discovery_index
 - [Gemini 4 Neon: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQTUhIWW8tUDRUVW5TdjVNdlR3NU9UaFVhNmtNMmlkLXpmY3hJazRjTVBvZDkybkFWc241a3JORGE0QmVyaWNYN0NkYTFvVkIzbGMxVDRMTUtPRHluYWxPdmNQd2hiQ1FoVXhORQ?oc=5) — Artificial Analysis｜要確認｜2026-11-26T08:00:00+00:00 UTC｜discovery_index
 - [Google Gemini Samba Trening - Artificial Analysis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjF1RjZ0VFF3RXo5d2FBR0Q5VmFNdWRxcjgtSkZCa0FwZ0pvbktMb1VUYXV5ajZoQkpDSTBTOEk3Z2lWV0ptQVhaZGVqRTFsd0Z0bWdfZmdGQVpaV3JuUGhhVjljNHJUd0U2YmZ6MDR4Z2hpNDFUTmFZcnh2dEFpWXJ3T0dSX1pIbEE?oc=5) — Artificial Analysis｜要確認｜2026-11-25T18:23:53+00:00 UTC｜discovery_index
 - [Google says Gemini’s Chrome RAM-hogging issue is finally resolved - Android Authority](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXFaMnBVQU9aQW9ka1FzVGVBdkdzazlFMmxRekRrYzJZVWhSalZ3d3FCWTNlc01ITEZDRWF1VDhSQzJzME16X0x5S0g1enFLRV9wU1NNUlIxdG1Sanl6dDJfOXVCN2Zic2lLelFOZkhsYjVUaURjYXhnRnh3eUh4TTJFUk1HUEY5THYtQ1Zrbw?oc=5) — Android Authority TWS｜要確認｜2026-11-26T07:41:00+00:00 UTC｜discovery_index

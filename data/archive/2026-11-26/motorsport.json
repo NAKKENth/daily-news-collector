@@ -86,32 +86,6 @@
       ]
     },
     {
-      "id": "a2a3c1f6b5e977d9ce519fdb",
-      "topic": "IndyCar",
-      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
-      "published_utc": "2026-11-26T06:01:08+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T06:01:08+00:00",
-          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
-        }
-      ]
-    },
-    {
       "id": "170cdbd1de9d36d324feecfe",
       "topic": "F1",
       "title": "F1 2027 grid: Who will be racing and where? The full line-up",
@@ -2934,32 +2908,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-25T20:13:45+00:00",
           "title": "FIA reveals F1 2025 cost cap breaches as statements issued - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "296c63d5eeb42df2a14a8a43",
-      "topic": "F1",
-      "title": "Aston Martin News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92UXFpeENGT0I1ekxUNlVFa0ZDZlVHd2x0WkZWSlUxVE5PaUNKQWIzSHFyUlhTS2daS2lyRmd2NjdxR1RadExDTnlmWW5nWHo4MUpvNA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Aston Martin News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-11-25T15:50:29+00:00",
-      "date_jst": "2026-11-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92UXFpeENGT0I1ekxUNlVFa0ZDZlVHd2x0WkZWSlUxVE5PaUNKQWIzSHFyUlhTS2daS2lyRmd2NjdxR1RadExDTnlmWW5nWHo4MUpvNA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-25T15:50:29+00:00",
-          "title": "Aston Martin News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
     },

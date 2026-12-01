@@ -9,11 +9,20 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "10ad9e4d58319a96f5c3d23b",
+    "id": "c1ad7655e6e14a2ec1ca2553",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9d366470a21467b31c3d92fb",
     "group": "pc_ai",
     "topic": "pc",
     "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhSSVByZXpJSVBJNXd5M3FINmtqemdubjltaE0wUWRnM3NTNkVoajMwb2lEcnJPTjdITVpuZWJOQU9yOXNabjBFUjRXeHRIcVI1eUlZZGpDLWdlWEt6RGk2NTNFTk5hUGFMenNVX3pPZXM5M1FZdDNRR3V1bHFjN3laQmxtOFNPRUU1bkpUWF9zVzNmZDdtamFiNC1Vd3pKd25BZQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTmljZmhTN2N2SWx5SEROVTU5V2hMS2RGbmNUY2N1NGhlR1dSTG5hQUhqeWRjbnhXc0liSzVQOFFXLVh0ZE94Z0I4aVZHLUYzOTVTei1LYm1Ob29qel8xbw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -23,15 +32,6 @@
     "topic": "wired",
     "title": "- Linsoul Audio",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYThLV21tS3E1a2hUUDV3N3BmNU1FX0xicXFrV2xiMGtQRTlqNG5SOTJnSy1HLV9sSUliZzNpTkdZWTdORVBUUzJRaDhUSmdTY0d4cy1Ua2tGUUF3VDNtUUlyX3NPM3hGeEdRaUJKdVZITGZGQndzd0NTTlhwdjF3eA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "e8cdbefddeb2390ce779953b",
-    "group": "motorsport",
-    "topic": "NASCAR",
-    "title": "- NASCAR.com",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fRThiZDk3eGVlQl8xYU5BRzBiTmFFTEFRRVZmdlNNTnRSNVF3QzJ0eHZkXy1wbDJ0UklkcXROWm5BS0FVd3NOVw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -63,6 +63,51 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "aef61b7428f46ca5e0345d46",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Oa0hoLW5Cb1NzYXJjMWlZLVNoZmx4OGRFZy1qSlFKZDR1X3VrWmJDUzh4OGR2di1jYm1NaC1xa0o2ZzdvVjhpMHZKQi1QVlE0Y0pVUXBjeElxWkp0M0YwNUwtaDRWb2M?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b9f51d181d4f1fea40156da3",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yOHJ5U1dYNk9NbnZPSEdGa2hiMGl3OGNhR3FCdThBS3hPWEh1aEVVMUs1ZmN1LWx4V2JYcGQyYzBxS2RUamJYdmVOZ1RUdFRz?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "be8f50c23a6f753df132f1b0",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- NVIDIA",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTTVsWHU2cy16VlRZdXQyTUJocjd4MzgteVRiRlpLdkJvbmVPWXc3WmRGSExueUNqc292eXo2MW5OSWl1aWgzYTE5WVJXeGpzNFFSb0x3WjNqMExyOF9zbjJKVER6NnYtX3U4?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "bc7ca19a291d4c69c58eb7ed",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90RTV1TUJYam1CQ0ZfdzZhTUFKYTZ2NUhmRjV3RDRoWUVjNHF3ajZIaWV4eGRWLWF5S2tzQllmajJqaVhfQ1BORnpSc1JkMUJEM0l4NXJfcTNDWXJKM0tEVTRUbURITGJubWh4amdpWGhfLU95eFFKZ25iYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f5de2729cc47d970c05406c8",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGQya2FtT0VCQ0dJRm8weVpUMjRwNjBpcHVBdjNDYjJHSm5kYWtuUWRId0I2QVY3NXJXa29DZmFWakhSY25xck5OTWdDcmwzQjBCNmJDbGQxaVhwTk5fN1JRQ3dIZkp0TzA3MXVQNHBSLW05RExZSUpQbVJyNjlRMFY3LU5qNG9tZ2c?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "cef457a0f86498958ca2a914",
     "group": "pc_ai",
     "topic": "pc",
@@ -81,6 +126,24 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "2d4b31a6d352eaa2ac591cbe",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXpuY0hvVUtaSlNXWnZQZTd1TklUYmhISHZLMHVGS1FMdVBseTV1NE5TdERndWlCc2RwX2J6bXEyRnZ2LWlBYWhLdGNEcDNvd2pSM0lHTzBtSVlueUxJY0pnLV9Tb1YzZ0szVk1FZ0swbGNHeVhLSXg2MFNEUW9acE8yRWFpZGR0bUhsNzNKcGV5TEU?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "107e8625568e534f1ffce512",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTlMY08wU1U3dFY0b3V6NlZJX21vbDR2TnlZdWJyT1NQd2d3Z1hDbE80X3JKQ1dBV3d3VWRDM2tGQVl2WU40S1F3VEFhMDVrVjN4ZTVVYW45S2VTdFlYUFZQQnpqbG83aHdNZl9RdElBSm9odm5sNGR2MC1HYjI0R1NSOTc3dkFGOU0zU2N2SEJDRUJDT0RpNl9OVjljQ3VWcjJJ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "481476c6a0abc3dbf4016661",
     "group": "pc_ai",
     "topic": "pc",
@@ -90,11 +153,47 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "3741b018bd3519e2b8768e29",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXcyUEJRTWJRRHliV0p1aklZakJQODYxbHdxQ09tUjVwY21mVVNXbm1hNk42LXQySGNGbDNOSTVJdzBLN2NSSXgwTFQxaDZRcGtTSlo0WERrMUpPZE9udmdnR21nMlpqTHgzTDdoT0lZUmIyMEdaUm01WjhLN1dNdndPZ25ab1R0ZGJKZ1Qzc2Fxelh4UXF5ZEhYQXVtSUQzNlRrV2t3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "3d7e8fc8ee48b8dce2ffa1cc",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdGl1cW9BdW54LTN6NGw3UnpyTldubUZvOWtIanBjZzJRTWRDT1p6N3MtYTVlT0ZfYTBqYzFhRE01eXFBekdYZlItWjl6VGtnVlVfUzRvSXpfY1kwYl94MUFyVXM4VkcxaXkwcmx6N0tIaUs2RnlEdEVHVDF1cWV5N3pFT2hfbGdYbmMzX2diak5uVkZVaVcwNg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "83e84a7229f2da0adf46dc16",
     "group": "pc_ai",
     "topic": "pc",
     "title": "- Intel",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVgxV2xwYjliMTZGR21QSEI3ODVjcW5GeHJUQmI5aHBsSUtSWC04NVN1UTNOZDRibVYtVE5uUlg2OGxxRlhTS3NmZHJBVmdtc1BCcWdKZWV5SThnTGM4NkE4d3ZXZ041VDJPeTZnNEoxWnloRk5KcmtTWnAwN3BuMURjTC01dDdqclpsV1dLYTlOOWZIOXl3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8a044f4de6a6baee9bec8c28",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7b171bee6d57bba4aca526e6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDNKLVpNamlYekR3WE1CRl91cndRcTdNamlfeWQ3cDV4YTZoZmY1SzJld0pRRkhiUlJxM2RVNHROWVRTbnB0RVowd0YxV0lI?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -180,15 +279,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "8d47cde8c161f0376cc14152",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "ACEMAGIC Mini PC Deals Start at $489.99 for Black Friday and Cyber Monday",
-    "url": "https://www.techpowerup.com/355231/acemagic-mini-pc-deals-start-at-usd-489-99-for-black-friday-and-cyber-monday",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
     "id": "88c139ccd4ae80b0039aaedf",
     "group": "pc_ai",
     "topic": "ai",
@@ -203,6 +293,15 @@
     "topic": "tws",
     "title": "- JBL",
     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMVNqZjFaSnhtcGQ5QnAxbTU3bFZuZHRqUTJiSlp5YmI5SllCN2tOTS05bTJRcXZpTFl0WHREYjlKZmJ6am03a3JrRm1HcGJfQmd0UWNGVVg1YXNhTnRMS0hPZjNxaGNUT1Q1Wm9BaXNfVDFUWUg0MjlWZHBzLTR2R0tWWnlTSDE3V0p0T1V6bGNydDVyQ2VVSUozOWRTQjVkeXAtcmZPNUVMQ1VwVFdBSnpRWVl2Ul9KWDdkcTZ1UGIxM1JOVzFCSF8wVFVxbWJyQ2tucHE0cjRNQnYyN0E4M1ZNTlFfb3JQemh0MENRYmhhRDB2ekgwMHF1cDlSS0RmTDJla25rS2F4eTlCVDJJaW9RdVVjVHUwMzJ1MDVFYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e9285cd25a61db27b48f1ab7",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsUGZ2Vmp1ZkZlVUpMdlNEUFhTRkQ4a2lMX1pPdmNSdG9TbUN2cDJWdzNJM0pOOEZicWc1SzEycGUwbWVoNlQ0Z3lROTZYbkx1aDRhWENRZWduUS1INDlQd0dB?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -252,6 +351,15 @@
     "reason": "通常セール・販促・中古"
   },
   {
+    "id": "8c5ef13295db5b431fe05f1b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "PCパーツや周辺機器が超特価！Amazonブラックフライデー本セールにて。GeForce RTX 5060にマザボ、HDD、SSD、ゲーミングモニター・キーボード・マウスなど多数登場",
+    "url": "https://www.nichepcgamer.com/archives/post-134189.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
     "id": "2d826541e95bf3b7868e8c54",
     "group": "pc_ai",
     "topic": "ai",
@@ -268,6 +376,15 @@
     "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "827a8f4baae9a434bc43098b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1hwU2N3VFhKNEhKb3M5aVFEMXBpNncxcm1KZXc5M3JEQjdPakxNZ3FkNUtUelZCdVNDMWU0LVRXNEVmT2NBOGYxOEk0dUVXeXVOTWdSNVp0X1RhWnpaQVUxRGh6NlhUN2dpRFNlU21md2RsTnlxYTVDMl9VWFMyOE01STNXMUNBZ0ppNGlDUmJZdTRu?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "f37c06c0efa096426dfdbbcd",
@@ -302,6 +419,15 @@
     "topic": "pc",
     "title": "AceMagic's Panther Lake mini PC gets $260 discount on Amazon",
     "url": "https://www.tomshardware.com/desktops/mini-pcs/panther-lake-mini-pc-gets-usd260-discount-on-amazon-acemagic-desktop-packs-intels-arc-b390-igpu-in-x7-chip-32gb-ram-and-1tb-ssd-for-usd1-039-99",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4533b34e0376582a663a54db",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Crucial’s 2TB PCIe 4.0 SSD is the least expensive 2TB Gen4 SSD available right now – expand/update your PC storage with the E100 for only $249 during Cyber Monday deals",
+    "url": "https://www.tomshardware.com/pc-components/crucials-2tb-pcie-4-0-ssd-is-the-least-expensive-2tb-gen4-ssd-available-right-now-expand-update-your-pc-storage-with-the-e100-for-only-usd249-during-cyber-monday-deals",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },
@@ -1391,6 +1517,267 @@
     "topic": "WRC",
     "title": "- WRC.com",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUJodGpZclB2M0libDB4STNIT1JrY0VyMDh1QjRqamRqZmJKWGRmeXo4RVU4UGhLbTNoQmFXX0NpXy1PWDFTNm1KQzg4cU1xbFZDZ1ZOaE1WYnZybGM0Y2FPTktvMUNCRlNYTksySkVlUFZuVWJxdE9UN0hIT3RvVFhLQ0NTOGJ5UDBkd0k2MzhDOTFhUk8tNHJOOGt6aENkX05tRDRNWlREdC1SOHdxUE44TQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c8fa1070c15712470806e7a3",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
+    "url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "7ad3321c770b3e2b117f8a0d",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "Our 10+ favorite Cyber Monday deals that might not be this low again",
+    "url": "https://9to5mac.com/2026/11/30/our-10-favorite-cyber-monday-deals-that-might-not-be-this-low-again",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "88f557ac846b0e92c307f278",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "Fernandez emerges as option to replace Marquez at Ducati for MotoGP 2027",
+    "url": "https://www.autosport.com/motogp/news/fernandez-emerges-as-option-to-replace-marquez-at-ducati-for-motogp-2027/10879680",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "b3ee029c3eac0d764c0e5682",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "Highly-anticipated Valencia test kickstarts MotoGP's 850cc era",
+    "url": "https://www.autosport.com/motogp/news/valencia-test-kickstarts-new-motogp-era/10879596",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "0104384a38be9baf2176c654",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "ラピトリ対応マウスやキーボードなどロジクールGのゲーミングデバイスがお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160634.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4a95eba1e9c0da249902b4c9",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "触覚ボタン搭載マウスやトラックボールなどロジクール製品がお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160635.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "e4e997763976bf7bafa17479",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "ローカルAI対応ミニPCなどMINISFORUM製品が最大約30%オフ！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160627.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "067a36a7cc300b9b7c20d243",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "MontechのPCケースや水冷CPUクーラーなどが最大44%オフ！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160907.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "f6b80d14a28802626a3605f5",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "画面付き簡易水冷クーラーなどTRYXのPCパーツが最大28%オフ！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160632.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "d9a5e713a967cc5826737081",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "定番モデルWD BlueなどWestern DigitalのHDDがお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160633.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "bd72f213616b720b13a5fba7",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "簡易水冷クーラーやATX電源など玄人志向の製品が最大47%オフ！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160628.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "a8099746b46bdb177a2a5a1b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "M5チップ搭載の「13インチMacBook Air」がお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160636.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "d9421ea9f0806f872344159f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "M5 Pro/M6搭載モデルの「Mac mini」がお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160638.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "c09d843dfc03811e8e85a1ed",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "「Apple Watch Series 12」と「Apple Watch SE 3」がお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160639.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4f95c7cf616f67c8a2cd1857",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "RyzenシリーズやDDR5メモリなどがお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160591.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "b0ce51a7d315e654a02b135f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "簡易浄水器やトイカメラなど、車載アイテム・推し活グッズがお得！Amazonブラックフライデー",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160560.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "47fd27c721c8d9f7fc1529a9",
+    "group": "audio",
+    "topic": "wired",
+    "title": "レコードプレーヤーもヘッドホン加水分解対策も！Amazonブラックフライデーは「セット買い」がお得",
+    "url": "http://www.phileweb.com/news/hobby/202612/02/8750.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "57c29f1a0108d1092162f971",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Internal Records Reveal $13.3 Billion In NVIDIA Blackwell AI GPU Deals Across 110 Approvals, Linking Alibaba Subsidiary To Blacklisted Firm Megaspeed",
+    "url": "https://wccftech.com/internal-records-13-3-billion-nvidia-ai-gpu-deals-megaspeed-alibaba",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "3bc7e1e464ceae94e1022f54",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOVDNJSUVhVDdadjBFR2ZTQklyUU5VYXhQbFNWZUdpclFMeGtjZXRXS3VObmdlbkZMSzJ1aEctLXZFSHJYNzFSVHBJMEktSElzNGRHSTIzLWFJSEw0TGh1WlhVMktTdWhJY2Z2WW9NTFRjMHdwS1NlZkRMSmRTdG9SRDR0LXFOeWhMcWRhbWJ5ZU5nZFNmaEIwNnphUW1sMndfcllBTTRxajVnY3J4VGJJWkcyZkFQb1dNVzRLVk5lX2NONEFDbHJpa2x6aVRiY2lYVlJFMkhPY0hIWFVYbldpeWh5enBvUFBwT05tel9tRjJBTEN6c29feFVmbk1iQ0kyWGtKV2hDUHgyM2FMbFR5QTdabW83WmE3bmZUUWtDRE9tcmlwTDYxcmtLNUpPTVlBOWZtZlBKLS0zMWIzMnJzU3NOai01b040cWxWQVFWdExRTDNObTZDbWYxSFF5Q0hQWXBmS1FR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "00ef95b2e5893a4dbdc744e5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQblVZSy1RTXYyZjZnXzhtRmRILUhjZFFiNTlrdkdUSE4yd08wWUpJTXhxWDZ5RjUxS1VzZ3ZHNEhnaGZjdEJoVlR6ZVlWMnZROXpRRWFVUDR4UnJTaXlZdnpkS1JqRlFod0lrUm1TXzJBNHh4elpYZklBck1YZVNDSXVqTi1DQkl5Y0hpSVhkTTNoNm1uN3pnY0x3cloxWHJMX1dXVzc4cDh6YmZtTmN4NzYwaWZhNzBoSjdhejk3UnBRd3dtVlpzVl81X25KMTlQWjByZVIybzdGaUJOa2FYZWc5VXY0ZklVaTZENHpwak5rM25idTlLYVBEV1BCSGg5RHlRdEtIMTRGQ2RQTmpWWUY0VU96cFJTOFJfbDcxMVdTMm9fVllEcEEteTlTNU9HcHlKcWVNMWs1YmRaRDFRRkplNllJUHRJcVRHQnpYcUd3QnItM0tyVm13MU9zUkFKMDVKdkx3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c2d651632c1ef0fa14e5662a",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPYm5BUS1jVEk0Y3F0UXdnNEFGdi05NVZqaGJoc01ydmQyN19xYWJvRGtickpiQ3ZGeG96S3Q2bWUyUU1PX3hoR3FZVG1fZDVnQnVKZ2pjTVNkYTFteHlGMWw0WHhnMEdPa2Q3M3p2bHFZbzRnTEVwY0k1ZGlhbWJDRVBfRHloYXYxMndqa0dST0JjaEJwLWQwZ3BFUWFEc1RSTEJWakg5eUZNRWJZclBYNjhzZG1Fd0xKM1Vkb3A0OU1OVk00NTlTOWFSVzdYdmw3cWpHS2Y0WTN5STZocVg3cmpPSDhuZjcxWjZhMl84TXc1cVpaenZEZGRkVUgxRG9fMUNDSkdrblFnN25BUnVVVmgtWGdvbUxxWk8xTFZOSm1HX3VNWWxaWU9HYTFlNTVEUjZQSVhMQ1gzYXpLd2hMOU9uR194NFc3eTFER0FRZ2F1al9lZXpvcE0xVk54RFNBVDFCMg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0a4be5d757138aa1a2104d88",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOZHJsVFc5N3gxdDlUNDFfQ1lYV2RjUFJiRGEwMm9KdUZXckxtTEo2NU9rUzRkTThHLWRMRFBSSTR4X3JaVzVZSHpNckpnMVM2S2FwQS0zR1o2TExfZFgtMllmaTl0LVVfd001aXRQYk11QnFlSVlMZnZwZHRDaEZFRWI4Z012c0s0UmQ4Z003eDVMNUdVV00zZ09SRlBHMThJaXFjZFg5Y0g4ZTVzUXBvYnJ5WEM4bHcyZmpkRmRKVmhMQ09FT1E2aE8tM3ZJTHVPZmdyTVBEX05PQ1AzU1ZkOHR5UVk3U3RXWnFmYkgyOHRyRTBQWUZ4U0I3Z0RCc3I4eUJOLXg2THhTWllJU01hODFpTFNxdFZmc1FCbTVXcTVpSkZnXzNxRnBJb2ZZUWhxV1U3S3o4YW93eXV0aTJ1T0s0aEVwUkMyUHFNUWNxck9wNEFhTE9qelNHakQtUTVWRWNkQg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ca807e3117162d04b5c489b4",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Micron",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5bS1jcXRUZ0xHcEdBRGJZWk9YaTBsTmxHUjJJRGFnT1N2UkxjQ1NGbmZNUUFSU08tdlhFamROc0t0dXZZdG45SGIwMlgxcEVwc0FhWElLQW0tOGJRdFNCVHkzc2lGMHNIYm9vaUZVZTFhMGotMThLTVJMTQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a2c0ca0d9d6ef8ec7bfd1eb6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Software Development Eng. in San Jose, California | Advanced Micro Devices, Inc - AMD",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ubW1IWjJLaWNuWm83aHRNSzJpeDJpdlZKYjdzUDJtdXpGLXd1Vi0wTzR4SUdZRllsekVkNGVJb0phTS1wWG4yTVlKc3NQcjBlSmk3RTEzVjM2N0dqVVM4SFNiQXdxa2FzUnc?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
+  },
+  {
+    "id": "5f6b28b8d06fe878f373360c",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUhrRDdqVTJmNERtXzJDTjl6SHp2OVkyeU5Tek1RakxpdnV5RHR1dU8ydy1MQWp5MDNNMVBDdW50TkVtT0gyLWJ5OG9PQ2lyazRNTlBRWjNpNWdqTkdxa3BRZzE2M3VUazh4Tk1yU1hpclhaSzRfQndxUlhyNVZMMFFmbF9pbjQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "dade86351487e7eb397b6d68",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdVc0S1JSaU9jYlRUWHNBeUt4ZkZnTW9FcmJnRGhvZGNOakJIZV9CMlhrOUY5WFZoUG1tWElEX29zNWNYNlRqOXd2Q0s4MXY2SVE0Q3BsZG05QzBKNERGcHlvVGZuMkRycFhCc3kzU2VKNEdWZVU3b2JvVTROVEVhSl9zWVlPS2M?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0254501bedd6820386c52a56",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGVFeDNhTDJDVWhvN1FjcWM4amFiUHE2SE5fTjRuUVFSWVVYY3FSclJsaWRJNUtGODBlYkpHZEJYM1V6cDRuZTRkNTV3alJUSnBmM0k1N1pqVVE2US1HR1czM2JWT05XTTVjc1MtMkFXR1JDWV9fellxREFaZGgwaVNVbXMxMUtUOTV1MjNDV2tGQkJLTlg2cjBiVUpSLUJuNW93OU5paDg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "5ecc265c9dde53b66bacb44b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNWQ5THdYeXJkOFJBbGRZVmxjYU1WbF9qYU8tN1BSRDdsSmt5Sy1YQTRQNUhkajZ3czRnbksyemFrNlEtbXNGUWVST0dteHMxT0x1TUdjSlhqTnNZdnpidjRmVlVtQWJiUHRlTGloYXk3Zjdzb1p4OUZaT09JUVNpMkp1bG15Y2FNUG1fbGNyR3BHNS0yRW8xbUVpSnUwczBTRXE1QXl1bm5fSVcteENPOUlFQTZDMHlUWFVXVWhYREM3VDVqeUJaSDNZQXZmbnpvcVo5NlpGWkQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a8a5316aab71a39fa3450435",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFEyLUhjSzhlU1RiaER4NW12aV9HMDZNdFRYTnladGNDSkotb1RNOUx6R1pyMUIxRkVDbUF5YjcwNGFiOWUwZF83eExZbXhnWW11X1Q4dzFkaFVsd3c3eElvaDNUSnhmZmFKQ1RGYmJza0VaVU5oSVhPN2Ytd2VoTG1FWmh0YXRGSVAwTHFHTzZ4SC1aamU1dXFNOW84NUpt?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   }

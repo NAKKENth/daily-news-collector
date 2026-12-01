@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "08347a2411935b9c81b16a10",
+      "topic": "tws",
+      "title": "Chethan Rao - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Chethan Rao Android Authority",
+      "published_utc": "2026-12-01T07:59:59+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T07:59:59+00:00",
+          "title": "Chethan Rao - Android Authority"
+        }
+      ]
+    },
+    {
       "id": "7e44c54201d76620b2234688",
       "topic": "tws",
       "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth - Bluetooth® Technology Website",
@@ -143,12 +169,12 @@
       "url": "https://www.computerbase.de/news/wearables/red-apple-bringt-roten-homepod-mini-apple-watch-und-airpods.100597",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Apple bringt nach längerer Auszeit anlässlich des Welt-AIDS-Tages wieder rote Geräte auf den Markt: HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 und AirPods Max 2. Ein Teil des Erlöses fließt in die Arbeit des Global Fund in Afrika südlich der Sahara, um Leben zu retten und Menschen mit HIV/AIDS zu unterstützen.",
+      "description": "Apple bringt nach längerer Auszeit anlässlich des Welt-AIDS-Tages wieder eine Reihe roter (RED)-Produkte auf den Markt.",
       "published_utc": "2026-11-30T15:19:00+00:00",
       "date_jst": "2026-12-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "オーディオへ再分類",
       "sources": [
@@ -156,16 +182,20 @@
           "url": "https://www.computerbase.de/news/wearables/red-apple-bringt-roten-homepod-mini-apple-watch-und-airpods.100597",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-30T15:19:00+00:00",
           "title": "(RED): Apple bringt roten HomePod mini, Apple Watch und AirPods"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T16:19:00+01:00",
+      "article_modified_raw": "2026-11-30T16:19:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ed8b1ec0cc3a003904fda41",
       "topic": "tws",
-      "title": "Canon EOS R8 Mark II Camera Review",
+      "title": "Canon EOS R8 Mark II Review",
       "url": "https://www.rtings.com/camera/reviews/canon/eos-r8-mark-ii",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -184,7 +214,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-30T16:31:17+00:00",
-          "title": "Canon EOS R8 Mark II Camera Review"
+          "title": "Canon EOS R8 Mark II Review"
         },
         {
           "url": "https://www.rtings.com/camera/reviews/canon/eos-r8-mark-ii",
@@ -194,16 +224,20 @@
           "published_utc": "2026-11-30T16:31:17+00:00",
           "title": "Canon EOS R8 Mark II Camera Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-30T11:31:17-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "66d76ce09d6e7acc9f674f0f",
       "topic": "tws",
-      "title": "Li-Ning Feidian 7 Elite Running Shoe Review",
+      "title": "Li-Ning Feidian 7 Elite Review",
       "url": "https://www.rtings.com/running-shoes/reviews/li-ning/feidian-7-elite",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
-      "description": "The Li-Ning Feidian 7 Elite is a lightweight, carbon-plated road racing shoe that's especially great for half marathons and marathons. It succeeds the Li-Ning Fe...",
+      "description": "The Li-Ning Feidian 7 Elite is a lightweight, carbon-plated road racing shoe that's especially great for half marathons and marathons. It succeeds the Feidian 6 ...",
       "published_utc": "2026-11-30T16:30:35+00:00",
       "date_jst": "2026-12-01",
       "timestamp_basis": "source_feed_published",
@@ -218,7 +252,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-30T16:30:35+00:00",
-          "title": "Li-Ning Feidian 7 Elite Running Shoe Review"
+          "title": "Li-Ning Feidian 7 Elite Review"
         },
         {
           "url": "https://www.rtings.com/running-shoes/reviews/li-ning/feidian-7-elite",
@@ -228,12 +262,16 @@
           "published_utc": "2026-11-30T16:30:35+00:00",
           "title": "Li-Ning Feidian 7 Elite Running Shoe Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-30T11:30:35-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "1cae19e6d412332b6b44d3e6",
       "topic": "tws",
-      "title": "SteelSeries Sensei Pro Mouse Review",
+      "title": "SteelSeries Sensei Pro Review",
       "url": "https://www.rtings.com/mouse/reviews/steelseries/sensei-pro",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -252,7 +290,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-30T15:43:27+00:00",
-          "title": "SteelSeries Sensei Pro Mouse Review"
+          "title": "SteelSeries Sensei Pro Review"
         },
         {
           "url": "https://www.rtings.com/mouse/reviews/steelseries/sensei-pro",
@@ -262,7 +300,11 @@
           "published_utc": "2026-11-30T15:43:27+00:00",
           "title": "SteelSeries Sensei Pro Mouse Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-11-30T10:43:27-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "bf700e1953e61f2c833794d6",
@@ -271,12 +313,12 @@
       "url": "https://www.soundguys.com/skullcandy-crusher-720-cyber-monday-deal-167102",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Skullcandy's Crusher 720 headphones drop to $119.99 in True Black, the lowest price they've ever had.",
+      "description": "Save $90 on the Skullcandy Crusher 720 headphones on Amazon. Get sensory bass, THX Spatial Audio, and 65-hour battery at a new low.",
       "published_utc": "2026-11-30T16:04:22+00:00",
       "date_jst": "2026-12-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -284,11 +326,15 @@
           "url": "https://www.soundguys.com/skullcandy-crusher-720-cyber-monday-deal-167102",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-30T16:04:22+00:00",
           "title": "Bass fans can save 43% on the Skullcandy Crusher 720"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T16:04:22+00:00",
+      "article_modified_raw": "2026-11-30T16:04:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0210126fa4bd5290385158d7",
@@ -658,16 +704,16 @@
     {
       "id": "cfc11797740f9224f8c7e204",
       "topic": "tws",
-      "title": "Grab Soundcore’s Space A40 ANC earbuds for under $52",
+      "title": "Grab Soundcore&#8217;s Space A40 ANC earbuds for under $52",
       "url": "https://www.soundguys.com/soundcore-space-a40-deal-167121",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Soundcore's adaptive ANC Space A40 earbuds are 35% off on Amazon, a $28 saving on a budget favorite.",
+      "description": "The Soundcore Space A40 earbuds drop to $51.99 on Amazon, 35% off. Get adaptive ANC, LDAC hi-res audio, and up to 50 hours with the case.",
       "published_utc": "2026-11-30T20:21:06+00:00",
       "date_jst": "2026-12-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -675,11 +721,15 @@
           "url": "https://www.soundguys.com/soundcore-space-a40-deal-167121",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-30T20:21:06+00:00",
-          "title": "Grab Soundcore’s Space A40 ANC earbuds for under $52"
+          "title": "Grab Soundcore&#8217;s Space A40 ANC earbuds for under $52"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T20:21:06+00:00",
+      "article_modified_raw": "2026-11-30T20:21:06+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "69a80d61146edb75d1545ad2",
@@ -740,12 +790,12 @@
       "url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3",
       "source": "MacRumors",
       "publisher": "MacRumors",
-      "description": "Alongside new betas of iOS 27.3 and iPadOS 27.3, Apple has released the third betas of watchOS 27.3, tvOS 27.3, and visionOS 27.3. The software comes two weeks after the second software betas were released. Registered developers can download the betas through the Settings app on each device. Two new Audio Intelligence features are coming to the App",
+      "description": "Alongside new betas of iOS 27.3 and iPadOS 27.3, Apple has released the third betas of watchOS 27.3, tvOS 27.3, and visionOS 27.3. The software comes...",
       "published_utc": "2026-11-30T21:35:00+00:00",
       "date_jst": "2026-12-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -753,11 +803,15 @@
           "url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3",
           "source": "MacRumors",
           "publisher": "MacRumors",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-11-30T21:35:00+00:00",
           "title": "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T21:35:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "702072f56e3fea038e4c34c4",
@@ -978,12 +1032,12 @@
       "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out",
       "source": "MacRumors",
       "publisher": "MacRumors",
-      "description": "Google today said users can leave Search Services History turned on while also opting out of having their search activity used to train generative AI models. Google says the change is rolling out to the Search Services History page globally \"over the coming months.\" Earlier this year, Google started including media like images, files, and audio and",
-      "published_utc": "2026-12-01T01:48:09+00:00",
+      "description": "Google today said users can leave Search Services History turned on while also opting out of having their search activity used to train generative AI...",
+      "published_utc": "2026-12-01T01:47:57+00:00",
       "date_jst": "2026-12-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -991,11 +1045,15 @@
           "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out",
           "source": "MacRumors",
           "publisher": "MacRumors",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T01:48:09+00:00",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-01T01:47:57+00:00",
           "title": "Google Adding AI Training Opt-Out for Search History"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T01:47:57+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eb1e6a2ee2ae07a55ee52e7e",
@@ -1376,9 +1434,9 @@
       "description": "ニトリは、同社のオーディオブランド「life+audio」より、ワイヤレスヘッドフォン3機種とネックピロースピーカー「SNP-11」を全国のニトリ店舗およびニトリネットにて順次販売開始する。",
       "published_utc": "2026-12-01T06:00:00+00:00",
       "date_jst": "2026-12-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1386,11 +1444,15 @@
           "url": "https://av.watch.impress.co.jp/docs/news/2160842.html",
           "source": "AV Watch Audio",
           "publisher": "AV Watch Audio",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T06:00:00+00:00",
           "title": "ニトリからANC＆空間オーディオ搭載ヘッドフォン。楽な姿勢で聴けるネックピロースピーカーも"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T15:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "98ab265bc32e002daac1637f",
@@ -3137,6 +3199,218 @@
           "title": "Letshuoer EJ07M Metal/Resin - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "c70eef745df14f2902d03cef",
+      "topic": "wired",
+      "title": "TCLの“紙みたいな”タブレットはエンタメ用途もイケる！「TCL TAB A1 NXTPAPER」徹底レビュー",
+      "url": "http://www.phileweb.com/review/article/202612/02/6734.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "日本市場でも存在感が日々高まっているブランド、TCLが展開しているAndroidタブレットの実力とは？ 液晶ディスプレイなのに紙のような書き心地を持つ「TCL TAB A1 NXTPAPER」と、そのベースモデルである「TCL TAB A1」の2製品を、評論家の野村ケンジ氏が徹底レビュー！",
+      "published_utc": "2026-12-01T02:16:20+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/02/6734.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T02:16:20+00:00",
+          "title": "TCLの“紙みたいな”タブレットはエンタメ用途もイケる！「TCL TAB A1 NXTPAPER」徹底レビュー"
+        }
+      ]
+    },
+    {
+      "id": "fd818702344070cab6d1a06e",
+      "topic": "wired",
+      "title": "JBL、B&W、LINN、Sonus Faberと最新鋭スピーカーが小倉に集結！マックスオーディオ主催イベントを徹底レポート",
+      "url": "http://www.phileweb.com/news/audio/202612/02/28460.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "マックスオーディオ主催による、九州地区最大級のオーディオの展示即売会「第40回オーディオビジュアルフェア」が、10月30日（金）から11月1日（日）まで開催された。中日となる土曜日に丸1日取材に回ることができたので、今年話題の新製品、九州初上陸の製品を中心に、その模様をお届けしよう。",
+      "published_utc": "2026-12-01T04:32:10+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/02/28460.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T04:32:10+00:00",
+          "title": "JBL、B&W、LINN、Sonus Faberと最新鋭スピーカーが小倉に集結！マックスオーディオ主催イベントを徹底レポート"
+        }
+      ]
+    },
+    {
+      "id": "d12fddfbb8ca662f3fa06b18",
+      "topic": "wired",
+      "title": "富山・クリアーサウンドイマイ100周年記念、ピアニスト善岡慧一×エンジニア古賀健一トークショー",
+      "url": "http://www.phileweb.com/news/audio/202612/02/28472.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "富山のオーディオ専門店・クリアーサウンドイマイは、2027年1月16日（土）に開催する創業100周年記念イベント「『Between Two Dawns』リリース記念 試聴会＆トークショー」のスペシャルゲストとして、ピアニストの善岡慧一氏が出演することを発表した。参加費は3,300円（税込）で、定員は各回15名となる。",
+      "published_utc": "2026-12-01T12:30:27+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/02/28472.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T12:30:27+00:00",
+          "title": "富山・クリアーサウンドイマイ100周年記念、ピアニスト善岡慧一×エンジニア古賀健一トークショー"
+        }
+      ]
+    },
+    {
+      "id": "0cd1adfeff3060967601db21",
+      "topic": "wired",
+      "title": "ZeroPoint Matrix、スピーカー用ノイズ対策アイテム「Matrix 1」",
+      "url": "http://www.phileweb.com/news/audio/202612/02/28471.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "アンダンテラルゴは、ZeroPoint Matrixによるスピーカー用ノイズ対策アイテム「Matrix 1」を正式発売した。",
+      "published_utc": "2026-12-01T12:08:21+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/02/28471.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T12:08:21+00:00",
+          "title": "ZeroPoint Matrix、スピーカー用ノイズ対策アイテム「Matrix 1」"
+        }
+      ]
+    },
+    {
+      "id": "a669917fc89b165787640e45",
+      "topic": "portable_dac",
+      "title": "iFi Audio iDSD GR 2 Review",
+      "url": "https://www.headfonia.com/ifi-audio-idsd-gr-2-review",
+      "source": "Headfonia",
+      "publisher": "Headfonia",
+      "description": "The $529 iFi iDSD GR 2 comes with improved resolution, powerful amplification, BT 5.4 and a new touchscreen interface. Now on Headfonia!",
+      "published_utc": "2026-11-30T22:30:09+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.headfonia.com/ifi-audio-idsd-gr-2-review",
+          "source": "Headfonia",
+          "publisher": "Headfonia",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-11-30T22:30:09+00:00",
+          "title": "iFi Audio iDSD GR 2 Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-11-30T22:30:09+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "33de2b3294ca663bac3bbec1",
+      "topic": "tws",
+      "title": "10% 37% 35% 40% 14% 20% - Qualcomm",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUWIzTFB0SUtVRjdYZzYyT3FkMW1NRHBhSEphSlpKWWJyc3E0X3daXzgtMnVPaGxxb3JVdkZpaVJZaHpJVWpxNGx4Y0JBTzU1MWd6Rm9EM0pMVl9UWVZTeFpmNHc3aTlJTE1xUkpqWmdLR1ZoT0w2THN2YUVRT0xEOHh4TXpzeDV2SVVyUW13bWdqRW80ZExHUHBWdllOYW92LTlwem1FbVQxX21tMndsM0tobWVYdmhiVE1uNy1wQW0zMkJ4TEFyVzhCb0lrTmNySVJGMmFOY2k0WjZDMUVXWVZ2cWZ3bmY0Z1hLQVkyNkdmbUVreUdGNVhyUzdhd0Iyakk0amFueWZHZ3F6VEx4eDV6N1VqOXh3RFlGelptREkxMVlEZXR1cXRZSzZBUW9CeG5pYg?oc=5",
+      "source": "Qualcomm Audio",
+      "publisher": "Qualcomm",
+      "description": "10% 37% 35% 40% 14% 20% Qualcomm",
+      "published_utc": "2026-12-01T12:44:56+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUWIzTFB0SUtVRjdYZzYyT3FkMW1NRHBhSEphSlpKWWJyc3E0X3daXzgtMnVPaGxxb3JVdkZpaVJZaHpJVWpxNGx4Y0JBTzU1MWd6Rm9EM0pMVl9UWVZTeFpmNHc3aTlJTE1xUkpqWmdLR1ZoT0w2THN2YUVRT0xEOHh4TXpzeDV2SVVyUW13bWdqRW80ZExHUHBWdllOYW92LTlwem1FbVQxX21tMndsM0tobWVYdmhiVE1uNy1wQW0zMkJ4TEFyVzhCb0lrTmNySVJGMmFOY2k0WjZDMUVXWVZ2cWZ3bmY0Z1hLQVkyNkdmbUVreUdGNVhyUzdhd0Iyakk0amFueWZHZ3F6VEx4eDV6N1VqOXh3RFlGelptREkxMVlEZXR1cXRZSzZBUW9CeG5pYg?oc=5",
+          "source": "Qualcomm Audio",
+          "publisher": "Qualcomm",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T12:44:56+00:00",
+          "title": "10% 37% 35% 40% 14% 20% - Qualcomm"
+        }
+      ]
+    },
+    {
+      "id": "a9ec5e6def8a2bfdebef111a",
+      "topic": "tws",
+      "title": "Feature Request: Bring Back Samsung Group Play with Auracast - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUJWSmNNdUpPZlB3cXI1b3BlS2J3dlVGMU53cWxRaS1XU3RTMmFVMWxQY0M0NXFLMmJnQ2ZpOTZNSURkaWZ1MjA3Q0llMkZwQ2dPTnBfUnBCaWJJc3JVZmlWMG9Mdnhnc3RnSXVKWlllY0paWlhrN3R0QktmaDFlMDVRNnhqVmxQZTRiX2EwY2RkaHdrVGZHcGIyMHVmV3dQdUl5VkI1a3dkWWF1MDluaFF2cnM5WU9RWjBxTWpQNmxnYUFfdFBjYS1MNVh5aE95R0U4ck1qOTIyX29ZM0E?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Feature Request: Bring Back Samsung Group Play with Auracast samsung.com",
+      "published_utc": "2026-12-01T14:44:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUJWSmNNdUpPZlB3cXI1b3BlS2J3dlVGMU53cWxRaS1XU3RTMmFVMWxQY0M0NXFLMmJnQ2ZpOTZNSURkaWZ1MjA3Q0llMkZwQ2dPTnBfUnBCaWJJc3JVZmlWMG9Mdnhnc3RnSXVKWlllY0paWlhrN3R0QktmaDFlMDVRNnhqVmxQZTRiX2EwY2RkaHdrVGZHcGIyMHVmV3dQdUl5VkI1a3dkWWF1MDluaFF2cnM5WU9RWjBxTWpQNmxnYUFfdFBjYS1MNVh5aE95R0U4ck1qOTIyX29ZM0E?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:44:00+00:00",
+          "title": "Feature Request: Bring Back Samsung Group Play with Auracast - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "19927f09e9aec0ef0f8ff5ec",
+      "topic": "tws",
+      "title": "Galaxy Buds4 | Buds4 Pro Clear with Sticker Transparent - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2JIOGN2S2RQOGRuak1jNFRMaUJqYkE3bkhLSVN2a1JTeFIwQmNIQVRqeE9tcDVaYU5HTy15MUxPeVMxWkd1akZnaE1fV0Rua1hDVGVMWE1tdW5rT19kRUdiR3F5ZXN4R1BDeHN4OU5IS2dZdVJIRjVtZFBneG5wdHcxTWxlZFpFaVdrOFJQT1VaZnAxOVhsVDRsekJfU0FpQlhTQmpabmo5UWVLU0QySG9rUEdFdw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Galaxy Buds4 | Buds4 Pro Clear with Sticker Transparent samsung.com",
+      "published_utc": "2026-12-01T13:42:15+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2JIOGN2S2RQOGRuak1jNFRMaUJqYkE3bkhLSVN2a1JTeFIwQmNIQVRqeE9tcDVaYU5HTy15MUxPeVMxWkd1akZnaE1fV0Rua1hDVGVMWE1tdW5rT19kRUdiR3F5ZXN4R1BDeHN4OU5IS2dZdVJIRjVtZFBneG5wdHcxTWxlZFpFaVdrOFJQT1VaZnAxOVhsVDRsekJfU0FpQlhTQmpabmo5UWVLU0QySG9rUEdFdw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T13:42:15+00:00",
+          "title": "Galaxy Buds4 | Buds4 Pro Clear with Sticker Transparent - samsung.com"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3281,18 +3555,18 @@
     {
       "id": "33c592b644c3e085eb286d77",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "TRN Cove | Open-Back Over-Ear Headphone",
       "url": "https://www.linsoul.com/products/trn-cove",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "TRN Cove open-back over-ear headphones with 50mm dynamic drivers, imported CCAW voice coils, PEK + PU composite diaphragms, N52 magnets, removable ear pads and gaming-ready low-latency team chat tuning.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.linsoul.com/products/trn-cove",
@@ -3300,22 +3574,26 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "TRN Cove | Open-Back Over-Ear Headphone"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "9c25c49c13dd5203988c3894",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors",
       "url": "https://www.linsoul.com/products/trn-baiji",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "TRN Baiji Hi-Fi in-ear monitors with a 10mm wood-dome composite diaphragm, dual-magnetic dynamic driver, zinc alloy housing and detachable hybrid cable with swappable 3.5mm, 4.4mm or USB-C plugs, plus TRN Audio App DSP tuning.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -3326,25 +3604,29 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "6ad4f3129841a753464052f7",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design",
       "url": "https://www.linsoul.com/products/dynamelody-blossom",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "Discover DynaMelody Blossom, an 8-driver tribrid IEM with dual dynamic drivers, five balanced armatures, and an annular planar driver per side. Features aerospace-grade aluminum, an interchangeable-plug OFC cable, and dual acoustic eartips.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.linsoul.com/products/dynamelody-blossom",
@@ -3352,17 +3634,20 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 21,
-    "ok": 11,
-    "deferred": 4,
-    "empty": 1,
-    "skipped": 5,
+    "partial": 20,
+    "ok": 12,
+    "deferred": 8,
+    "empty": 2,
     "manual": 2
   }
 }

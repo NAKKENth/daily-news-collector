@@ -1,7 +1,6 @@
-# emulators / 2026-11-30 / 候補 1–13
+# emulators / 2026-11-30 / 候補 1–12
 
 - [Azahar 2127.1](https://github.com/azahar-emu/azahar/releases/tag/2127.1) — Azahar｜優先｜2026-11-29T21:38:39+00:00 UTC｜github_event
-- [Latest Development Build](https://github.com/xemu-project/xemu/releases/tag/pre-release) — xemu｜優先｜2026-11-29T17:07:52+00:00 UTC｜github_event
 - [Merged PR #15054: DolReader: Fix booting Game Boy Interface](https://github.com/dolphin-emu/dolphin/pull/15054) — Dolphin merged PR｜優先｜2026-11-29T19:53:13+00:00 UTC｜github_event
 - [Merged PR #20046: cellGame: Match the console on the status block of the game data checks](https://github.com/RPCS3/rpcs3/pull/20046) — RPCS3 merged PR｜優先｜2026-11-30T10:35:33+00:00 UTC｜github_event
 - [Merged PR #20058: np: implement sceNpCommerce2 "In-Game Commerce"](https://github.com/RPCS3/rpcs3/pull/20058) — RPCS3 merged PR｜優先｜2026-11-30T09:07:52+00:00 UTC｜github_event

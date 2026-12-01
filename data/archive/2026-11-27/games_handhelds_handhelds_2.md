@@ -1,9 +1,5 @@
-# handhelds / 2026-11-27 / 候補 51–62
+# handhelds / 2026-11-27 / 候補 51–58
 
-- [Save 20% on Trash Day on Steam - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSWhWbS10eGEtbXctSVk3WExVbldzVTIwWkVkUEg0RzVhVHRWcWVrMHhyVWZXRk5Ya3dWNUxVenpFcU4zTF9vN1gwZEgyY0x1VDJWYXRPQm5oZHFobGxTMWdBNA?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T21:22:41+00:00 UTC｜discovery_index
-- [Save 67% on Fallout 76 on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ISlczaXRtUzZ1ek5CcVFvT0Z2Nk9yOFJIRHRfYS00VkpSYVRzNFVaa3B1d3B5cnVDdE02d0l3cU1VY0hOd1gwQ1Z6SE9qVnlIcXhLbHhKV1RHN180VU0yT1hsXzI?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T21:51:54+00:00 UTC｜discovery_index
-- [Save 70% on Cataclismo on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ETGNIZWxkQlJqaGplZTlIWkYtNXM4eWFwVVNxRDRXdERFbGhmTVF0S2lIQ1pCYUtzblg4QjQxSTZHMXBOLVNrQks4NkJzbzBzRW9aR1hUN1UxUGtneENranZMSXM?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T15:38:04+00:00 UTC｜discovery_index
-- [Sid Meier's Civilization VII - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE1adWZxWW04VXZ6Nzdmb3RKUjR3TTFVSEZGeDVpanNzdk81WWtZd2Z3R3J0TzJwT052UV9mVVhkdVVnR1cwel84dFlqMVI1TkhPMURqNk1nbjVBZHRrMkw1Q3pJaUp6bFBVUVBxVnc1aEF4ZnpfV1owLXJpZw?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T20:24:33+00:00 UTC｜discovery_index
 - [Sinful States of America - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjT2pKel81ZUZSY09JN05Ib2lHeHNYZUdtbnpUWm95aXd3clp0QkRHa1gxQWxNaHljOEl0dEpTcTVXbEZfUEVVNV9GSDVZMURtX0hqTUR0azVEX0l1Wmc0SUN3TVV4Sk5EaHRvc2JuenJiMDdCdzdr?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T08:00:00+00:00 UTC｜discovery_index
 - [Slimetopia Demo - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FVk5aMHo5ZGJUM0c0bzJWV1ZVUDVlTDNrdHcyN1VBdmZXclgwb1R4ZVhwMThIaEpVanRZQno5eF9pZmI5Wnl2VGRBT1VjYnV5LTczZ3UwV0dBc1Z2MTZpMG05QTR4c05rOHlj?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T15:12:38+00:00 UTC｜discovery_index
 - [Soulframe - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3RHBvQjRjNy1vSEhIVTQ5cW5kejBoMmpMSm5YOHl5NkdXM2tMM3kxQ1pqcnBPMXJpX0NRd0N4MG9fZkNxQ3dGdU5FOHoweFg5ZDVfcWlKWHlBU3IycDVUdVBWRQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T08:00:00+00:00 UTC｜discovery_index

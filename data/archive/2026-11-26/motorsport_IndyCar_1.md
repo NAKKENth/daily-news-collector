@@ -1,6 +1,5 @@
-# IndyCar / 2026-11-26 / 候補 1–29
+# IndyCar / 2026-11-26 / 候補 1–28
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-11-26T06:01:08+00:00 UTC｜discovery_index
 - [AF Corse confirms full-time IMSA GTD program - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNU11azg2UGF6ZmxMcVdGSG1TMDcyeXhvRkoyaFNJb1JfU2RtbkllOGJKbGR4WmZUNDdlZzJTb2gwbl9lMm1CMkRzVlpRUmJwWk1YcHI4RGVJV3dJSzdCbnhHYU5xVElkMkVzX3VWS2JRRm8xWmhGcmdRZVN3dWppWWNMNA?oc=5) — RACER｜要確認｜2026-11-25T16:45:00+00:00 UTC｜discovery_index
 - [Aerodynamic testing regulations - RACER - Racing News](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmYjRXM0xFNTk1ZEkxdWtMMnpoQV9OODQ2WXI5NkJ4TGc2djh4TWFYeUJac2U4OFVWVDA4YWliWTl0U0s0UWRtMUpHVktycjdrT1NGME1NSlZ6bXlTbE9iUUtVTTgwT2swMVE?oc=5) — RACER｜要確認｜2026-11-25T18:33:43+00:00 UTC｜discovery_index
 - [Best/Worst: Sebastien Bourdais - RACER - Racing News](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XVGM0U1U3OGhrNHc5YWkyZFgxNFI3TkJfeHNnc1VOeTVoSXNQeFdqOWJrTWptRE8zWUcyWFpnT19iWXE5YkRFTDQ2ajA4QndPREMxNHBGUU0zSjNPQ0ltVG9fdzczZXNib1E?oc=5) — RACER｜要確認｜2026-11-26T10:00:00+00:00 UTC｜discovery_index

@@ -1,8 +1,6 @@
-# NASCAR / 2026-11-28 / 候補 1–9
+# NASCAR / 2026-11-28 / 候補 1–7
 
 - [Alex Bowman Archives - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQ3NYMHdwbjRNVFdCZkw1dFFCY1RvdWtVRG1Xc243ekVBWmFtSjRoRFM5Mm90NlhwRlBCOVVpVVZuVUlDTXRkbkZXa3VJaDFCelV4VVFMUDFEcy1PbmRFVVhOOTZySnBQNzd6TUQ5RTc?oc=5) — NASCAR Official｜要確認｜2026-11-28T06:54:23+00:00 UTC｜discovery_index
-- [Bubba Wallace Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5) — NASCAR Official｜要確認｜2026-11-27T20:19:56+00:00 UTC｜discovery_index
-- [Carson Hocevar Archives - NASCAR.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SS1PRFRYTEpLc003eWVZeWtjYVJNRXNndUxUcmxzZVFBY1NBbmpROUhBT3VsMWZfU2NSanJFZ1ZyTXdzY2NDWlN4d21QMkVBNE9DaXNSaW5wbXlMWUk4LTRqV0JoNE5VTnMwSHB5bThvWWpPQ1FYcmItMThqVmc?oc=5) — NASCAR Official｜要確認｜2026-11-27T18:34:28+00:00 UTC｜discovery_index
 - [Chase Elliott through the years - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBJNVVWRXFmNTBFMDQ2WlIwU2dzTmpGQUVpYjI2eDJ3TDdmVUlmZmF3eWFVTDlfQUdjTlQtRWs3VjM5ekRxUzdFNi0yQ2tQa1RmeFJoZWpRSHhDek5MSWtuNEJIck5lMlhhanhTNWRZUlQ?oc=5) — NASCAR Official｜要確認｜2026-11-28T08:00:00+00:00 UTC｜discovery_index
 - [Corey Heim Archives - NASCAR.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE9wZktPVy1yQW51dkx1Zzd2akxxVmdxekNPODJKM3p6SEU2eWtObi15U3pNR3lCUmZ6Wm9VTnVMTkU0S3JwUzVkNm5maU5oWHBzdEIyTDEtNGNBUFhRWEJWY3haVXllOG8tSkQtUXYtQ3pvOXlRSHJVX3B3?oc=5) — NASCAR Official｜要確認｜2026-11-28T06:04:16+00:00 UTC｜discovery_index
 - [Daniel Suárez - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yX3AwOXJLYVBPdTYwdkI1N1RSWGJQQkdsQXpIZ1pUMEFHdVRHUTAzSVd1c2lmNHJuU0ZILV9jQ2xCS0N6Zk92dzNUZk50WVN5YUg4VHlKWWU?oc=5) — NASCAR Official｜要確認｜2026-11-27T20:08:59+00:00 UTC｜discovery_index

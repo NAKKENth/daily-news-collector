@@ -1,6 +1,5 @@
-# pc / 2026-11-26 / 候補 251–291
+# pc / 2026-11-26 / 候補 251–290
 
-- [SR DATA SCIENTIST - Micron](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGxyZjlwSFlfZk9qSE13bnZVSTlKYnN5WDhIMmJScXIyVVEyX1h5Q080bWNFU0lGVEtUQ0Uwd09GOVFaQVFXamE3bGpwUUlEUVJpc2pvRFpORUhVVlhuLVVtZ01PWVlpS2wzUUJoeThJUk1mRGNXdGYzZmZIT3BPT3NzeG1yU0F5SXdyRUtReHFzQkxVQ0x1M3oxSWtncWkxUFlwYjJ3?oc=5) — Micron｜要確認｜2026-11-26T02:07:28+00:00 UTC｜discovery_index
 - [Search - NVIDIA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHNWUF8zRXpKUlhrdXNETjZXS2NGdTcwNGlCY0RMUkVkd1QzaXR2aW5qZ3JpNnY2Q2wyUHF3Um1UaklTUzhGMDNhc094NGtZcC0zSFJmRXFVa3FGbHAtLV9aWi03UTR1UHBBa2xVYVZpOUJyLWItNmxFUGZMZHBmcjdKcTVfWGc3ZDhF?oc=5) — NVIDIA｜要確認｜2026-11-25T16:37:13+00:00 UTC｜discovery_index
 - [Search - NVIDIA Docs](https://news.google.com/rss/articles/CBMiZkFVX3lxTE84dVNXdnNyX2FwamFmeW1iMk0xeUNKX05NdUJfVVRGMEJYbmlCdEhybEZmb1hDU3labmtpcWpsdkxjNHozRkxDa1otcUNHRmFjbEZGeXM3OUFIZXdQQ0xMMHJjWWM5dw?oc=5) — NVIDIA｜要確認｜2026-11-26T01:12:58+00:00 UTC｜discovery_index
 - [Senior Cosmos Research Scientist, Agentic AI for 3D and Robotics - NVIDIA](https://news.google.com/rss/articles/CBMifEFVX3lxTE5KeXNpZzZZWGYtMFJBZnNoTFFsYm1DVjRUZHl3QmZ5Z2dEVlBwOFlEVGh1RmNDM2N5Z1RaeEZxT0hDa3lCaXk3anNTSllDWDhzUjEwNm1EX2VIY1ExX190UGhncUZuT01OVWcyYVVDMFB4TUZlVnZZX2xpRlQ?oc=5) — NVIDIA｜要確認｜2026-11-26T13:04:17+00:00 UTC｜discovery_index

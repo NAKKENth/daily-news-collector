@@ -84,136 +84,6 @@
       ]
     },
     {
-      "id": "be67ea9fc3f668a6515000be",
-      "topic": "pc",
-      "title": "T - http ://go.microsoft.com - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "T - http ://go.microsoft.com Microsoft",
-      "published_utc": "2026-11-27T19:19:25+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T19:19:25+00:00",
-          "title": "T - http ://go.microsoft.com - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "f36f282efd579fb00eaebca6",
-      "topic": "pc",
-      "title": "Intel® Developer Catalog - Intel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUFRSzFLZ0ZFZi0wUGZBZE9zV0J4QjUxNV9pSVBfd29VTWVJbVpJZzI1eERtZlBJZjlDQk8wY1RKci1OVk5tejdFdWExUHB0aUdreHc2MUVYbVhtWjNxOTdLWWpsOUEzV012UTJhektiZm1pazNhRzE0NWdOemdZdkNiRDlZdHpid3BTVXRQaVU3eUpkQ0stMFVnUQ?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Intel® Developer Catalog Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUFRSzFLZ0ZFZi0wUGZBZE9zV0J4QjUxNV9pSVBfd29VTWVJbVpJZzI1eERtZlBJZjlDQk8wY1RKci1OVk5tejdFdWExUHB0aUdreHc2MUVYbVhtWjNxOTdLWWpsOUEzV012UTJhektiZm1pazNhRzE0NWdOemdZdkNiRDlZdHpid3BTVXRQaVU3eUpkQ0stMFVnUQ?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Intel® Developer Catalog - Intel"
-        }
-      ]
-    },
-    {
-      "id": "be4e64dba2d81cdb7e351e68",
-      "topic": "pc",
-      "title": "Security - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwSERnUmw5dFV6QTlvYlZRZFRaNnhkeXIxT2U3VjJGdjlaX0ZITV9feEdfSS1yblQ2WTQ2VnI1NEVvallpVDZPYXU2MnhqRW55Z1B0bmh2U0hEdkdZUFhmZ2VCVkhIOWRGNkU4TUxiTEFnRjhQcGpOUHAyTQ?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Security - Intel Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwSERnUmw5dFV6QTlvYlZRZFRaNnhkeXIxT2U3VjJGdjlaX0ZITV9feEdfSS1yblQ2WTQ2VnI1NEVvallpVDZPYXU2MnhqRW55Z1B0bmh2U0hEdkdZUFhmZ2VCVkhIOWRGNkU4TUxiTEFnRjhQcGpOUHAyTQ?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Security - Intel - Intel"
-        }
-      ]
-    },
-    {
-      "id": "99f5abd2ea5ff0e7fcb1a62d",
-      "topic": "pc",
-      "title": "Intel Partner Alliance - Intel",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUVnU2x0MTIwblpJUk0xR29ITUdpeGJxVkgzR3NnNzRPREItZEFBSTVsWjY4YmJLV0FnMUtuSGtSeHJnREE1NFR0X01hTGJlZWQ3eEI4TGxFcVhiN1d4OElRRXpYa2NXallZNFRqMEpCRWVCSGhlQjkzZFVDSHBUMUo0QWxra3NRSjZETFJWcw?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Intel Partner Alliance Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUVnU2x0MTIwblpJUk0xR29ITUdpeGJxVkgzR3NnNzRPREItZEFBSTVsWjY4YmJLV0FnMUtuSGtSeHJnREE1NFR0X01hTGJlZWQ3eEI4TGxFcVhiN1d4OElRRXpYa2NXallZNFRqMEpCRWVCSGhlQjkzZFVDSHBUMUo0QWxra3NRSjZETFJWcw?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Intel Partner Alliance - Intel"
-        }
-      ]
-    },
-    {
-      "id": "2ea5dcbc07b82d7503060594",
-      "topic": "ai",
-      "title": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWm96THVxRG9rTGtUbFBtN2lpUDJ0RWd3WmI5dHZfeUQ5MWFZdXd0NHQ4YTlMb2otYUxwTUpTMXp4NnRlMmljYmZZSHZydTl3dEl0ZmJMUURVSEl0UXhndFZSWUwwZ0JXRWNiQ3M1OHByWm1yX0FwOTJkNFhRdlFIUVotZDlqT3otXy0xQ0FTeE4yNFdkZW9KazlKbmwyYUpuWmZSeHlLaw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-27T23:28:38+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWm96THVxRG9rTGtUbFBtN2lpUDJ0RWd3WmI5dHZfeUQ5MWFZdXd0NHQ4YTlMb2otYUxwTUpTMXp4NnRlMmljYmZZSHZydTl3dEl0ZmJMUURVSEl0UXhndFZSWUwwZ0JXRWNiQ3M1OHByWm1yX0FwOTJkNFhRdlFIUVotZDlqT3otXy0xQ0FTeE4yNFdkZW9KazlKbmwyYUpuWmZSeHlLaw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T23:28:38+00:00",
-          "title": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "be5319ac27fa963840c3ad0e",
       "topic": "pc",
       "title": "GIGABYTE and Newegg Bring \"AORUS VS40\" to Southern California in November 2026",
@@ -272,84 +142,6 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
-    },
-    {
-      "id": "1be2512352553459a5845c29",
-      "topic": "pc",
-      "title": "Learn - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd213bHI3OHRpZkpleHJ2dllJSnRCWkZ4UWZPNjQ4b09TczcteHg0LUN2Q052d05PN0lYNFhhcnpyN2t6YlZkQjRId2ZtMWs3NnZRRzE3T2QtUHhnaDI4bDNfREo4UjI1d0J6ZWxvNXNXTl9SNlZkRXdXejJpTTlwX2tWSUc?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Learn - Intel Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd213bHI3OHRpZkpleHJ2dllJSnRCWkZ4UWZPNjQ4b09TczcteHg0LUN2Q052d05PN0lYNFhhcnpyN2t6YlZkQjRId2ZtMWs3NnZRRzE3T2QtUHhnaDI4bDNfREo4UjI1d0J6ZWxvNXNXTl9SNlZkRXdXejJpTTlwX2tWSUc?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Learn - Intel - Intel"
-        }
-      ]
-    },
-    {
-      "id": "e32f691f4d4eb593c23712ac",
-      "topic": "pc",
-      "title": "Artificial Intelligence - Intel",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1hFZkhpZW9heWNTcmJzME55V1dYRS1PR3RJYmV2emlBWVBKLVpGUXR4dzEyM3hRQzlSa05ZSWxna29YN0dnMnFoY3R5Nkw0N3NnM2pma1c3UlJkSUVFTEhUaGduUEZnVVl0ZnFBM2FNV2dKeV81QTExVzhCN21jemdCQXpveEY2NDdiSnZYSmphMnlxMl91ei1XNGx0N05kaXlkVWF6YnhVMVlFWFFVR3Z2aw?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Artificial Intelligence Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1hFZkhpZW9heWNTcmJzME55V1dYRS1PR3RJYmV2emlBWVBKLVpGUXR4dzEyM3hRQzlSa05ZSWxna29YN0dnMnFoY3R5Nkw0N3NnM2pma1c3UlJkSUVFTEhUaGduUEZnVVl0ZnFBM2FNV2dKeV81QTExVzhCN21jemdCQXpveEY2NDdiSnZYSmphMnlxMl91ei1XNGx0N05kaXlkVWF6YnhVMVlFWFFVR3Z2aw?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Artificial Intelligence - Intel"
-        }
-      ]
-    },
-    {
-      "id": "f2e102e097e248fae80069e0",
-      "topic": "pc",
-      "title": "Retail Partner Solutions - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHlTVVdlWnBsSkctdzBEYVNQTlNNVHFhQVdkSVJZbXZNVzE5Wm1iMjRvNl9tWXd1eUVoME5FVDVSNUJBWjZ3WlVTY1Exa2dxTmtXVTBGLUZqU2JUWWZuUTMxbjFXdzdySlNaTEJ4U0lRRl91Z1J5Yy1WYTljZC1JZmxEQ1hjNGJPa0tfdVhtU2xJMTFrRmt4eGNB?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Retail Partner Solutions - Intel Intel",
-      "published_utc": "2026-11-27T17:35:28+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHlTVVdlWnBsSkctdzBEYVNQTlNNVHFhQVdkSVJZbXZNVzE5Wm1iMjRvNl9tWXd1eUVoME5FVDVSNUJBWjZ3WlVTY1Exa2dxTmtXVTBGLUZqU2JUWWZuUTMxbjFXdzdySlNaTEJ4U0lRRl91Z1J5Yy1WYTljZC1JZmxEQ1hjNGJPa0tfdVhtU2xJMTFrRmt4eGNB?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-27T17:35:28+00:00",
-          "title": "Retail Partner Solutions - Intel - Intel"
-        }
-      ]
     },
     {
       "id": "d32abd4a2acdbc5ac889edcb",
@@ -8675,6 +8467,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:20:08+00:00",
           "title": "TSX posts weekly gain of nearly 5% as gold miners rally - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "e099800cd74a7bb66fb3fe75",
+      "topic": "pc",
+      "title": "Senior Security Lead, DOCA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5talVlQXV3eWYwNlFpS05vS1BieWQ1OTZ2ZUR2REtYQWhhNndfQ2tFRFNwdVVmLVh2eW10Q1NleF9ISG5wUng5b3dmTGRicG1pVnBQcm5zdVZFb0VB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Security Lead, DOCA NVIDIA",
+      "published_utc": "2026-11-28T10:04:26+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5talVlQXV3eWYwNlFpS05vS1BieWQ1OTZ2ZUR2REtYQWhhNndfQ2tFRFNwdVVmLVh2eW10Q1NleF9ISG5wUng5b3dmTGRicG1pVnBQcm5zdVZFb0VB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T10:04:26+00:00",
+          "title": "Senior Security Lead, DOCA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e5f3ad749c8b084429a1e153",
+      "topic": "pc",
+      "title": "Supplier Operations Program Manager - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MVDhtZWVBZkZvNkM5M2VRcGNHS0RGMkZPM0VBWXlDdmVoSTA1d3hOenRtTFB1YzFZOU83NkpzeW1tbGcwclhsN0hGSFgyVDdDSmIwVExtdnFhNVphUk51S1J4ZnBCTnRIY3hnd1E5N0Rqa3BQY0xyRzhaMA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Supplier Operations Program Manager NVIDIA",
+      "published_utc": "2026-11-28T02:33:26+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MVDhtZWVBZkZvNkM5M2VRcGNHS0RGMkZPM0VBWXlDdmVoSTA1d3hOenRtTFB1YzFZOU83NkpzeW1tbGcwclhsN0hGSFgyVDdDSmIwVExtdnFhNVphUk51S1J4ZnBCTnRIY3hnd1E5N0Rqa3BQY0xyRzhaMA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T02:33:26+00:00",
+          "title": "Supplier Operations Program Manager - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "a1d3e25e66472aa4dab13476",
+      "topic": "pc",
+      "title": "NO matter which version of Vivado i open,there is no download botton. - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2Rpc0J2UXlrNTRWMTBrSlFrVThRRFd5TEJtSFZyWWJjNHk1TEQ5NjhLT2lrTnZpdjBnUEplb0VzWDk4WTl6R05HWkhkeTdfTkY4S0lNZVBFaEQzanpkdlJ1V2dSbHpvSjBEcDh3VTR3aEdkWWp3MEFXZGxramJqY2diX1JaSEg5eE5neFotNXZKQWE3Y3RlWjN4MXNxZEJwdUV2Nkxvei1idE04bWJER0ZMTkVuczhObHh4cVBCbkxHMmY5Q19RSjVJODV3QWRoZExzTGZaQldEV1Nn?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "NO matter which version of Vivado i open,there is no download botton. AMD",
+      "published_utc": "2026-11-28T08:00:00+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2Rpc0J2UXlrNTRWMTBrSlFrVThRRFd5TEJtSFZyWWJjNHk1TEQ5NjhLT2lrTnZpdjBnUEplb0VzWDk4WTl6R05HWkhkeTdfTkY4S0lNZVBFaEQzanpkdlJ1V2dSbHpvSjBEcDh3VTR3aEdkWWp3MEFXZGxramJqY2diX1JaSEg5eE5neFotNXZKQWE3Y3RlWjN4MXNxZEJwdUV2Nkxvei1idE04bWJER0ZMTkVuczhObHh4cVBCbkxHMmY5Q19RSjVJODV3QWRoZExzTGZaQldEV1Nn?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T08:00:00+00:00",
+          "title": "NO matter which version of Vivado i open,there is no download botton. - AMD"
         }
       ]
     }

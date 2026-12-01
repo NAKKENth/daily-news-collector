@@ -1,7 +1,5 @@
-# handhelds / 2026-11-26 / 候補 51–58
+# handhelds / 2026-11-26 / 候補 51–56
 
-- [Valor Mortis on Steam - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VZndEOEZCems2SHpOSlJYbkZJNlMwT1ZTVGg2aHdta0x5VGZULTJMV1llZWVFdmVPMjZvOHFFcGg5Q1RhWmF6R1RZS3Zsd1Y2ZXJpUEZ5aXRaZnpTTTJTTnlYalVpWFE?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T19:51:27+00:00 UTC｜discovery_index
-- [Vampire: The Masquerade — Beyond Mortal Flesh - Steam](https://news.google.com/rss/articles/CBMijwFBVV95cUxPanh3V1NGNnBTdUR5UlpDbWVEMUVDUGtGanM0MVF5Uk5VQjQ4ajFEV3VlMTBkMEJxU0JsTjNlMkphZ0k1WUFPQTJNeXFmbXoxQ3YtbHBseGJaZHUxdjl5WUlNWkJpVmdTam9jMUg3eXVVRmp2VzAwajJYWTNpd2VtSF9kSzJYblh5ei1hWHU5bw?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T23:14:59+00:00 UTC｜discovery_index
 - [Village in the Shade - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTE1FNjdUemdnR010MU9aclkyY05qSWlKa0RPZWY1Y2Q1RjJSSlhZeXdJRVVPUEFfei1wYlpfYUY1Q082UUJ4UGQycDBEb3o5YWZEa3pXb1hjWnpxWHJLMWdqbi1la0tIdGp5djQ5V1JsNDVMZw?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T20:18:31+00:00 UTC｜discovery_index
 - [Warhammer 40,000: Dawn of War IV - Steam](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wVzROV24tMGJReTBHcEVhLXNHN1RtcFRjblZ1RHVFWncyWmVBUDR6akJtWGxMMEZId214akluZ1ByaEZUSTlHS3IzanozaE1PVmFmdE1BOVlGSE9ERDZSQlgzMFB1S0p0dy1kZEQyczAyMkNJeXpGd0R0U29DVlU?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T08:00:00+00:00 UTC｜discovery_index
 - [Warhammer Survivors on Steam - Steam](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kZndDcDlCLWMza0ZVWVhQTTlFYjhVSkhiVlVpdi1DbVZpNFhpSXdBMG9OdGhCTzR5MXdrbGdHb0FVZDF0QjNKeFpoUEhqaWV0eFU5Uzk4VXdzTVAxY0E0LWdDNWJNNERjNG9TSm1RZ1U?oc=5) — Valve Steam Deck｜要確認｜2026-11-25T21:44:06+00:00 UTC｜discovery_index

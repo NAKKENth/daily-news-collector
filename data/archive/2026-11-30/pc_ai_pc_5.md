@@ -1,0 +1,5 @@
+# pc / 2026-11-30 / 候補 201–203
+
+- [nemo_automodel.components.models.ernie5_5.mtp_state_dict_adapter - NVIDIA Docs](https://news.google.com/rss/articles/CBMiugFBVV95cUxPc2F4aU1XdGFJUnh1RXV4NDdTV2lwa3dBU1BtUjM2U1NpZFZ4cDJpUnRCQ3RTc0xtWnBlNkZWYkNlQnp2SWtXT2hwMXV6dmJpcnpMZmNLY0Jkc2NBak43VXpKVThQOXVYWF9Lak1jdE5nVlN1cmVVY0dWWktDV1BwNWFjVmhMdERENnVXTm1HMk12T1k1UHg0bUxjdndueFlibXBJNDg4M2tpNmc0Yk1YYXY0UU4zdHdqWEE?oc=5) — NVIDIA｜要確認｜2026-11-30T03:51:20+00:00 UTC｜discovery_index
+- [v32.0.16.2140 Update - NVIDIA](https://news.google.com/rss/articles/CBMimgFBVV95cUxNS25mT0xPS2V2RVV3T2JUUUMxSDE1bjNCVGdZdG9PVElUSE9kakZlWUZBcW16bGRXbkZ3QTFzVm9fSUhGQmJsdUhyWFNIOWpoZk5Ibm9jM0lyZ25RcUt1djRQc2RPOThXa3VfZlRqUFRQM3RJam9RaDlfWV9Ub2wwbFhkejVQd1l5cVlZNjk0VFBZYVpSUUhvRzFn?oc=5) — NVIDIA｜要確認｜2026-11-30T09:30:50+00:00 UTC｜discovery_index
+- [word do not work - Microsoft Learn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNblRZRDdYZkp0UmxkUHlMYVFfTUtCNV84R0JKQml5WElVM0xkRzExQTlncDQ4UVpiYWQ2UHpOUk1xVjhkYVRfa1B0cFVyalJaR0FTZEppSENlYmdkRExqZ2VJY2pUX0V4UkxkREtKQ09fTjNSZVZqTi15ZjhPbU5iX05B?oc=5) — Microsoft Windows｜要確認｜2026-11-29T19:17:00+00:00 UTC｜discovery_index

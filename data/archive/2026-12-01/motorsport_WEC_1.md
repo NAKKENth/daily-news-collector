@@ -1,14 +1,18 @@
-# WEC / 2026-12-01 / 候補 1–15
+# WEC / 2026-12-01 / 候補 1–19
 
+- [4H Le Castellet To Finish At Night In 2027](https://www.dailysportscar.com/2026/12/01/4h-le-castellet-to-finish-at-night-in-2027.html) — DailySportscar｜要確認｜2026-12-01T14:04:49+00:00 UTC｜feed_published
 - [AO By TF Confirms Unchanged ELMS Crew For 2027](https://www.dailysportscar.com/2026/11/30/ao-by-tf-confirms-unchanged-elms-crew-for-2027.html) — DailySportscar｜要確認｜2026-11-30T15:51:27+00:00 UTC｜feed_published
+- [BMW Selects 2027 M Racing Academy Roster](https://www.dailysportscar.com/2026/12/01/bmw-selects-2027-m-racing-academy-roster.html) — DailySportscar｜要確認｜2026-12-01T13:46:04+00:00 UTC｜feed_published
 - [BMW Selects Next Crop of Academy Members](https://sportscar365.com/industry/bmw-selects-next-crop-of-academy-members) — Sportscar365｜要確認｜2026-12-01T13:39:47+00:00 UTC｜feed_published
 - [Deletraz, Cameron, Hyett Continue With AO by TF](https://sportscar365.com/lemans/elms/deletraz-cameron-hyett-continue-with-ao-by-tf) — Sportscar365｜要確認｜2026-11-30T15:30:43+00:00 UTC｜feed_published
 - [Drudi, Pauwels in All-New No. 27 Heart of Racing Vantage Lineup](https://sportscar365.com/imsa/impc/drudi-pauwels-in-all-new-lineup-for-no-27-heart-of-racing-vantage) — Sportscar365｜要確認｜2026-11-30T16:09:30+00:00 UTC｜feed_published
 - [Dusk Contest at Paul Ricard as Race Moves to Saturday](https://sportscar365.com/lemans/elms/dusk-contest-at-paul-ricard-as-race-moves-to-saturday) — Sportscar365｜要確認｜2026-12-01T14:04:50+00:00 UTC｜feed_published
-- [First Four Drivers Revealed For TF Sport’s Title Defence](https://www.dailysportscar.com/2026/11/30/first-four-drivers-revealed-for-tf-sports-title-defence.html) — DailySportscar｜要確認｜2026-11-30T17:15:42+00:00 UTC｜feed_published
+- [First Four Drivers Revealed For TF Sport’s Title Defence](https://www.dailysportscar.com/2026/11/30/first-four-drivers-revealed-for-tf-sports-title-defence.html) — DailySportscar｜要確認｜2026-11-30T17:15:42+00:00 UTC｜feed_published｜同一話題候補 86ec198fdf51
+- [First Four Drivers Revealed For TF Sport’s Title Defence](https://www.dailysportscar.com/2026/11/30/first-four-drivers-revealed-for-tf-sport-title-defence.html) — DailySportscar｜要確認｜2026-11-30T17:15:42+00:00 UTC｜feed_published｜同一話題候補 86ec198fdf51
 - [Genesis Intends “To Do More” Under 2030 Regulations](https://sportscar365.com/lemans/wec/genesis-intends-to-do-more-under-2030-regulations) — Sportscar365｜要確認｜2026-12-01T10:48:54+00:00 UTC｜feed_published
 - [Gibot: Porsche 911 GT4 R a “Game Changer” for Asia-Pacific](https://sportscar365.com/other-series/pmap/pmap-porsche-911-gt4-r-a-game-changer-for-region) — Sportscar365｜要確認｜2026-12-01T08:00:30+00:00 UTC｜feed_published
 - [Heart Of Racing Team Announces 2027 IMSA Drivers](https://www.dailysportscar.com/2026/11/30/heart-of-racing-team-announces-2027-imsa-drivers.html) — DailySportscar｜要確認｜2026-11-30T16:34:18+00:00 UTC｜feed_published
+- [Inside The Ford GT41 Launch, Part 1: The Field Trip](https://www.dailysportscar.com/2026/12/01/inside-the-ford-gt41-launch-part-1-the-field-trip.html) — DailySportscar｜要確認｜2026-12-01T14:30:41+00:00 UTC｜feed_published
 - [McDonald, Cottingham Join Eastwood, Edgar at TF Sport](https://sportscar365.com/lemans/wec/mcdonald-cottingham-join-eastwood-edgar-at-tf) — Sportscar365｜要確認｜2026-11-30T17:11:55+00:00 UTC｜feed_published
 - [Watch: The Team Penske Story: 60th Edition](https://sportscar365.com/lemans/wec/watch-the-team-penske-story-60th-edition) — Sportscar365｜要確認｜2026-12-01T05:01:38+00:00 UTC｜feed_published
 - [Wurz Satisfied With Speed on LMP2 Debut](https://sportscar365.com/lemans/asian-lms/wurz-satisfied-with-speed-on-lmp2-debut) — Sportscar365｜要確認｜2026-12-01T09:00:52+00:00 UTC｜feed_published

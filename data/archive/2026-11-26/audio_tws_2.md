@@ -1,6 +1,5 @@
-# tws / 2026-11-26 / 候補 51–75
+# tws / 2026-11-26 / 候補 51–74
 
-- [Poll: Is text selection still too finicky on Android phones? - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTE5FWGpHTWxUVlhlUTNlcFRTUkZHS0lUaWxUaC1tZVFSclhpY1ZlaWdjRlhlM1BxMlh4NG1GdlhYSXNwMktoSjZSWFFQNnBTY2Zaei1YcV9zYUFpRnREeU10Ym93WTNzRTNXM0FaS09IRE1ncHVsODgwWQ?oc=5) — Android Authority TWS｜要確認｜2026-11-26T07:57:00+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWEdiYzh4Q0RnZjB6Z0VNMmFxdTZCR1JCWW5TZ1JSeVFvTGhNZnhRR2c4U3Y5QkxlZmxqa044TkU0ZlEyTW5UZU5OZmpOZi1obXhjMDlOY2dzbjBXS0ZxNDNwUFNBLXZwSl9KWm1GbUZwZ1N6Qk9XYjNqbTFFMFgyaGRnVmRvTmpOOTF2dW5KSnVrb2NNaWYw?oc=5) — JBL｜要確認｜2026-11-25T18:21:51+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm9RM1RjeFB1cXJRSHdaYjdzTDNfMVNuLVBRNFhJdGcyY0dfMW1YbjNxbktZbUZmSkUwTm1kU2tNaVlQMEVKcnhIV0k2dFBKTEExOGJOQjRmRzdldkNfTTVKc2U5VDZCdlNjeGVQME1jWEJ5T2NLcmxVdzk2WHpiaHBGTHh1WHplTERTZVN4bHJkSnhlMmx3?oc=5) — JBL｜要確認｜2026-11-25T18:26:01+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMimAFBVV95cUxONE02X2hNMUx4NDk2b0E0ZzhCVU8yN3ZoT1BhWmotdFpVV0xYQ0p4WkVmYlVvSVVDR3lPLTdKUmdzOHJDalhzMUxsQ3lYQ09CSXc0REhQdTlXazFmSXFZN0ZYRUJkUmVsdm1YbnZpSXE0WHZyLUFQQ3pkcFFhYkFTRHN4OHNZMWxIV2pGVHFpRFJhMUpHdHZSXw?oc=5) — JBL｜要確認｜2026-11-25T20:23:33+00:00 UTC｜discovery_index

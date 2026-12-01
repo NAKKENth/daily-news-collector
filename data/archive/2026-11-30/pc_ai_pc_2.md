@@ -1,5 +1,6 @@
 # pc / 2026-11-30 / 候補 51–100
 
+- [Grand Theft Auto VI Hits 120 FPS on PS5 Pro With Frame Generation, Yet It&#8217;s NVIDIA DLSS 5 That Makes the Game Feel Like Real Life](https://wccftech.com/grand-theft-auto-vi-120-fps-ps5-pro-nvidia-dlss-5) — Wccftech｜要確認｜2026-11-30T10:36:40+00:00 UTC｜article_metadata
 - [Grand Theft Auto VI: The Album Is the First Game Soundtrack Ever to Hit No. 1 on the Billboard 200, With 165K First-Week Units](https://wccftech.com/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200) — Wccftech｜要確認｜2026-11-30T12:00:00+00:00 UTC｜article_metadata
 - [HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off](https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99) — Tom’s Hardware｜要確認｜2026-11-29T19:17:58+00:00 UTC｜feed_published
 - [Hackerangriff: Drogeriekette DM warnt Kunden nach Datenleck](https://www.computerbase.de/news/apps/hackerangriff-drogeriekette-dm-warnt-vor-phishing-nach-zugriff-auf-bestelldaten.100595) — ComputerBase｜要確認｜2026-11-30T13:09:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [ゲーム用左手キーパッドにしかない良さって何？愛用者がTartarus V2 Proで語る](https://pc.watch.impress.co.jp/docs/column/gamingdevice/2158496.html) — PC Watch｜要確認｜2026-11-29T21:13:00+00:00 UTC｜article_metadata
 - [プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html) — PC Watch｜要確認｜2026-11-30T02:48:21+00:00 UTC｜article_metadata
 - [ミニスティックで操作性改善&amp;振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す](https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html) — AKIBA PC Hotline｜要確認｜2026-11-30T01:00:00+00:00 UTC｜article_metadata
-- [メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) — PC Watch｜要確認｜2026-11-29T21:04:00+00:00 UTC｜article_metadata

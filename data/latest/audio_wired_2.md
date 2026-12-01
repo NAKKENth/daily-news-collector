@@ -1,5 +1,9 @@
-# wired / 2026-12-01 / 候補 51–70
+# wired / 2026-12-01 / 候補 51–74
 
+- [Plunge Audio Unity Stage - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lTGl0SDJZOGhwRnNhZ1RSOC1wQ1dYci02a3RVSlF5dlRJaU9SSWVrejhpTzlUV2NXejJBVGFoYjhiZXI3RU5BeEZTNmR5SlVXY05RdGkyVzZuWEhXYk1ua19Ha2JPT01zVWRxTGU0R0ZERkZsMHY0?oc=5) — Head-Fi｜要確認｜2026-12-01T00:56:20+00:00 UTC｜discovery_index
+- [Quloos MUB5 Rose Gold + iFi iPower X - pristine condition - Head-Fi.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNSXB3MVpOazNnQWtpczcyYmFXSXJnRlFlWGkxemprQ3lTMW1fV0FndFhFbW5VU3VTSzJwNENCU3Z1N3ljUnY1VG9pbFdlMlFCTGk1bGZGUkRIRExXT2o0MU8weG5rMmJteVVZQW9XVEVCR0pOT1hwVTBkQjlOTTZtOEdJcldDZkEwbnRUZTE3U0k0cklhanVyV05DazFNZw?oc=5) — Head-Fi｜要確認｜2026-12-01T14:31:55+00:00 UTC｜discovery_index
+- [Refurbished Headphones - JBL](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5) — JBL｜要確認｜2026-11-30T17:33:56+00:00 UTC｜discovery_index
+- [Sennheiser IE600 - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pWXZBeFNGdUJIR0poanNTRzJHMkpJV1Z4TDlBTXdXNHJQRmtuZVR6YjJaX2tkR0xkSnN6S0dOS1FUd1AyZ1FSWllJWUNVXzhlRHVEZ1dwdHI2ckNmSWoxOXJUdW9iLWktak9xWA?oc=5) — Head-Fi｜要確認｜2026-11-30T16:45:42+00:00 UTC｜discovery_index
 - [Sennheiser IE900 - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hN2RBZkxzeS1VX09jODFCM0ZvejZUZmFGODYyZUZFQ1ZCQmFHTXZMSy1BRlJLX0xjMGV3d0ZaejMzMmtxbkZoY3lLbS1ybFlKQUs3cFJ1a2ZGWDdXYVRBakRrWEUxSmtfN2xPeA?oc=5) — Head-Fi｜要確認｜2026-11-30T16:45:42+00:00 UTC｜discovery_index
 - [Shanling M3X with case - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE1YT1NjNjhiRUhvS1lsYUlLQzVwZmFjZGpNaGV3UFVxckNwcjFITjNDdE54WEhKbWZOdUtrVVhSTWl6ZElwajhXMUpJYjkyUms4UkFQZF9oTjNncHYtZ2ZfeXNNc003TEJMTUtFS0R2S29SVFdu?oc=5) — Head-Fi｜要確認｜2026-12-01T04:01:03+00:00 UTC｜discovery_index
 - [Skullcandy Crusher 720 headphones hit a record low with $90 off - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkJJRVE2MERHSmlZN2IydzVENmRmbU5fZk1RVG5mMWQ4VW1ucGxlUHRzYmFxaUlVYW9meHFabVZxY1ZwbjkyejAtNFdRX05LakJqTzJZcXRZS3hFTXRDcG45cnZnY0Nla1pXOWE0SnhNNUZDY1BFZkdSQ3lDVE1QTlFUeTFBbkE?oc=5) — Android Authority TWS｜要確認｜2026-11-30T16:02:00+00:00 UTC｜discovery_index
@@ -14,9 +18,9 @@
 - [\[PD\] Bluesound Node Nano - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kOFVtYVBZQ0NZTHVEaVlkQldVR3U3clNjVTAzNE5NcHVKWGJDSEQwNXh2TGNOMGFGa0dDU3htYllFVGtwaVdLaG1XNExvQ3BzazJuRklhMWExb1FoVzZZdm5HYU9VODdUbTRwN05lRTdKc1E3?oc=5) — Head-Fi｜要確認｜2026-11-30T18:40:57+00:00 UTC｜discovery_index
 - [\[PD\] DDHiFi BC44 Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE9FUW1OTGhNNjF4cS1CX0R1SVdnSm9iZDFyVkpVaGJHdnI1YzktNDdFRGdXSHpycWtEdGxnOFlkczVZZEdCbXNMTEtwRlUycWdMMmtFZWlfVXlyenpVeEMzek5MbjFXLTNEZkM1OUpsbw?oc=5) — Head-Fi｜要確認｜2026-11-30T18:40:57+00:00 UTC｜discovery_index
 - [\[PD\] UM Pentara - Head-Fi.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuZTAxNzFmSWViZ3M4cTUtR0NVaURQT0Z6T0RQaHFjUV9ZTy1DRHdsQVJfY0ZwQUl2ZTdyU0Zfa1g1X2NhWWRYbGtJZVpWUkJtaDlGT2xNQVl4U05kUkNvME9MQU1OSTFN?oc=5) — Head-Fi｜要確認｜2026-11-30T19:50:56+00:00 UTC｜discovery_index
-- [Be the First to Review](https://www.linsoul.com/products/trn-cove) — Linsoul｜要確認｜日時不明 UTC｜unknown
-- [Be the First to Review](https://www.linsoul.com/products/trn-baiji) — Linsoul｜要確認｜日時不明 UTC｜unknown
-- [Be the First to Review](https://www.linsoul.com/products/dynamelody-blossom) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [Black + Gold](https://shop.musicteck.com/collections/new-arrivals/products/artpical-raphael-like-new?variant=52365418955042) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design](https://www.linsoul.com/products/dynamelody-blossom) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [Pink + Silver](https://shop.musicteck.com/collections/new-arrivals/products/artpical-raphael-like-new?variant=52365418987810) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors](https://www.linsoul.com/products/trn-baiji) — Linsoul｜要確認｜日時不明 UTC｜unknown
+- [TRN Cove | Open-Back Over-Ear Headphone](https://www.linsoul.com/products/trn-cove) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [White + Red](https://shop.musicteck.com/collections/new-arrivals/products/artpical-raphael-like-new?variant=52365419020578) — MusicTeck｜要確認｜日時不明 UTC｜unknown

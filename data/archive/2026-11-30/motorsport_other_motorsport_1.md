@@ -1,6 +1,7 @@
-# other_motorsport / 2026-11-30 / 候補 1–46
+# other_motorsport / 2026-11-30 / 候補 1–47
 
 - [2026年F1第22戦カタールGP TV放送＆タイムスケジュール - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DRG9QTFljS2pDNnBxbTZNcmV4dTMydEF4NzgwTmk1OGFvUzRiM0R6TXI3d1JZcDJvQm9DOUR3WFBkV2lZZU9V?oc=5) — AUTOSPORT web｜要確認｜2026-11-29T16:53:02+00:00 UTC｜discovery_index
+- [RACING MODELS ロニー・クインタレッリGT500ラストラン 1/64スケール限定発売のお知らせ - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tWkRZazIweERZWHBncmI0VmtKWFNDSE14QWlXSlNkQmVSS05ral90cTduZmV0akoxRWplZGNjUlNSaHI2MVUxYTRNWmhFQQ?oc=5) — AUTOSPORT web｜要確認｜2026-11-30T14:48:00+00:00 UTC｜discovery_index
 - [【F1第22戦決勝の要点】今季未勝利のピアストリに復調の兆し。2戦連続の3位表彰台掴む - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1udncyZVZ4QXhmblhEVEM4bXowN1BWVEtvenc4WXJSMmhLWDJaTnJzdnFQMkhxS3RDQmFKZHo3bmdsSlA0MEJ3?oc=5) — AUTOSPORT web｜要確認｜2026-11-29T19:15:00+00:00 UTC｜discovery_index
 - [【写真16】リアム・ローソンとアービッド・リンドブラッド（レーシングブルズ）の接触 - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTFAxN0NYVmtHZ3pscDlLa2llU0prSmhPN2c1YmlFOFB0MG1sVk45OHJlekRYal9OMzl2WTFaeDFmS0h0R3VIa3d2Z2dkNmFacDctSWNIVWNYaEgtNFZGbTItU1lnbmpEZmMtVVVxTGhB?oc=5) — AUTOSPORT web｜要確認｜2026-11-29T17:07:00+00:00 UTC｜discovery_index
 - [【写真1】アレックス・リンス - autosport web](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yWDUxYmV3UDZhSklNTmstTWVWb1hXWkdyVnlRQVA4cGY5LWxsaU41cUhrU1h4UG1uVE01SGtZMzRuc3g4WDNYMERlcERrZ0FOVUU5a1NiNTRjTWZvbE9tZXVSdnZ3ZEx6WGRF?oc=5) — AUTOSPORT web｜要確認｜2026-11-30T03:14:00+00:00 UTC｜discovery_index
