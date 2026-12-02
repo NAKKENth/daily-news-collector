@@ -1,12 +1,12 @@
 # games_handhelds preflight v0.4 | 2026-12-02 JST
-生成: 2026-12-02T22:15:50+00:00
-候補 167行 / 見出しグループ 163 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-02T22:58:31+00:00
+候補 168行 / 見出しグループ 164 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:deferred, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-yostar-jp:deferred
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped
 
-## priority (16)
+## priority (17)
 ### racing_games
 C0088 Assetto Corsa Mods & Downloads | Page 1871 | overtake.gg | 12/02 09:28 discovery_index | 見出し検索
 C0114 F1 22 - Improved for 2025 - Reviews | overtake.gg | 12/02 04:37 discovery_index | 見出し検索
@@ -15,6 +15,7 @@ C0071 Finland - KymiRing F1 25 (Update) 3.00 | overtake.gg | 12/02 04:55 discove
 C0018 Forza Horizon 5 | Steam | 12/02 05:55 discovery_index | 見出し検索
 C0001 Game Over Assetto Corsa 2.0.9 | overtake.gg | 12/02 02:26 discovery_index | 見出し検索
 C0051 Gran Turismo World Series Finals Week: Everything You Need to Know | GTPlanet | 12/02 04:14 article_metadata | https://www.gtplanet.net/gran-turismo-world-series-finals-week-everything-you-need-to-know-20261201
+C0168 iRacing® Studios NASCAR 26 | Steam | 12/02 06:03 discovery_index | 見出し検索
 C0121 Peugeot Pavement Power: Join Us For Some Assetto Corsa Rally This Evening! | overtake.gg | 12/02 23:53 discovery_index | 見出し検索
 C0128 QualiTimes – Qualifying Times HUD for Assetto Corsa - Extra info | overtake.gg | 12/02 15:12 discovery_index | 見出し検索
 C0129 QualiTimes – Qualifying Times HUD for Assetto Corsa - History | overtake.gg | 12/02 15:12 discovery_index | 見出し検索
@@ -68,7 +69,7 @@ C0108 Custom Wheel Display 1.0.0 | overtake.gg | 12/02 20:49 discovery_index | �
 C0083 Dallara Sprint | overtake.gg | 12/02 07:16 discovery_index | 見出し検索
 C0127 Drag & Drop HUD [Swofty Addon] - Mouse Controls for HUD Customisation v1.0.0 | overtake.gg | 12/02 14:26 discovery_index | 見出し検索
 C0029 Driving Rogue | Steam | 12/02 17:15 discovery_index | 見出し検索
-C0017 Easy Delivery Co. | Steam | 12/02 04:02 discovery_index | 見出し検索
+C0017 Easy Delivery Co. | Steam | 12/02 07:16 discovery_index | 見出し検索
 C0109 F1 2026 Real FIA Weather For Pure Planner 1.0 | overtake.gg | 12/02 15:55 discovery_index | 見出し検索
 C0124 F1 SoundBridge 2.0 | A New Era of Racing Audio - Extra info | overtake.gg | 12/02 15:12 discovery_index | 見出し検索
 C0125 F1 SoundBridge 2.0 | A New Era of Racing Audio - History | overtake.gg | 12/02 15:12 discovery_index | 見出し検索
@@ -129,7 +130,7 @@ C0007 Geometry Dash | Steam | 12/02 05:55 discovery_index | 見出し検索
 C0136 God of War | Steam | 12/02 04:46 discovery_index | 見出し検索
 C0040 gogh: Focus with Your Avatar | Steam | 12/02 01:22 discovery_index | 見出し検索
 C0135 Hades | Steam | 12/02 06:34 discovery_index | 見出し検索
-C0120 Hadlee Simons | Android Authority | 12/02 21:22 discovery_index | 見出し検索
+C0120 Hadlee Simons | Android Authority | 12/02 22:21 discovery_index | 見出し検索
 C0009 Heartopia | Steam | 12/02 06:06 discovery_index | 見出し検索
 C0005 Hollow Knight: Silksong | Steam | 12/02 05:59 discovery_index | 見出し検索
 C0039 Invincible VS | Steam | 12/02 00:54 discovery_index | 見出し検索

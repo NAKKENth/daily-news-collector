@@ -110,6 +110,32 @@
       ]
     },
     {
+      "id": "4bc20b587e7fcf302ba6eb1d",
+      "topic": "pc",
+      "title": "Developer Programs - Intel - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUh6WjZzdjItSThNRENwVFN3M2lKZWtMSWExNS1GUjFjN0pOT3VIcXFoWkxyZy02M1RJZ3ptOWIybENaUGpoWFgyQW5NX1JlNG1IRndSUFVLb1lnR0FtMFpzVEt6T3hLY2J2UTByRGh1aUxCT2dpVUdLaWZ1ZDJmdXVnV09LelFT?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Developer Programs - Intel Intel",
+      "published_utc": "2026-11-30T04:37:38+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUh6WjZzdjItSThNRENwVFN3M2lKZWtMSWExNS1GUjFjN0pOT3VIcXFoWkxyZy02M1RJZ3ptOWIybENaUGpoWFgyQW5NX1JlNG1IRndSUFVLb1lnR0FtMFpzVEt6T3hLY2J2UTByRGh1aUxCT2dpVUdLaWZ1ZDJmdXVnV09LelFT?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T04:37:38+00:00",
+          "title": "Developer Programs - Intel - Intel"
+        }
+      ]
+    },
+    {
       "id": "812a6846222f5c1cc7b405be",
       "topic": "ai",
       "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -13392,6 +13418,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T14:41:14+00:00",
           "title": "Manual Phone Verification Request - Russia - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "e18b54ef060ddfb0b17d2ffd",
+      "topic": "pc",
+      "title": "Benchmarking and Optimizing Inference on SWE-bench Pro with Qwen3.8-27B on AMD Instinct™ MI350X - ROCm™ Blogs",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHc5VHpNcEVtdGJsOFRWVzNvZEhDWXBDazltcEp3clBwTVBac09hazVIaF84Q04tMkZ3LWlqZVlSbVIyU3YySG95U19IelBSVDBZMTlFdmZNUTBaSjllSnVvV3JkOHNIYWFwM0RTNXpob0xXN1A1OFEtTWstNnpYYi1ad21PeW9NMlh3RWN3?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm™ Blogs",
+      "description": "Benchmarking and Optimizing Inference on SWE-bench Pro with Qwen3.8-27B on AMD Instinct™ MI350X ROCm™ Blogs",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHc5VHpNcEVtdGJsOFRWVzNvZEhDWXBDazltcEp3clBwTVBac09hazVIaF84Q04tMkZ3LWlqZVlSbVIyU3YySG95U19IelBSVDBZMTlFdmZNUTBaSjllSnVvV3JkOHNIYWFwM0RTNXpob0xXN1A1OFEtTWstNnpYYi1ad21PeW9NMlh3RWN3?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm™ Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "title": "Benchmarking and Optimizing Inference on SWE-bench Pro with Qwen3.8-27B on AMD Instinct™ MI350X - ROCm™ Blogs"
+        }
+      ]
+    },
+    {
+      "id": "515e0e7bc9b39e070ab162dc",
+      "topic": "pc",
+      "title": "Posts by Sree Rohith Pulipaka - ROCm™ Blogs",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RclA5R2RudjB5MjV5VE9MVEE5OURoRUlNR1ZKMGdjTUgyX25feExsamh2dmtZZXc0dUd3VWVjdUgwLVVIUGticnVlUzNTWUpmNzAzVTlGSEJSOXdHUExPMDc0TjVyOHRhbVBFTnJHVzA5UQ?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm™ Blogs",
+      "description": "Posts by Sree Rohith Pulipaka ROCm™ Blogs",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RclA5R2RudjB5MjV5VE9MVEE5OURoRUlNR1ZKMGdjTUgyX25feExsamh2dmtZZXc0dUd3VWVjdUgwLVVIUGticnVlUzNTWUpmNzAzVTlGSEJSOXdHUExPMDc0TjVyOHRhbVBFTnJHVzA5UQ?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm™ Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "title": "Posts by Sree Rohith Pulipaka - ROCm™ Blogs"
+        }
+      ]
+    },
+    {
+      "id": "1d638706c0b5d024a9a25d05",
+      "topic": "pc",
+      "title": "RVS Documentation - ROCm Docs",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kQ1RmMks4aGlDZzE5TGZ6ZlNsQW1VRlhWN1RyUUpCU1BPSlRkbjNKWHhsV2pKQ0YxeXFxQjh3NDJPTEdSWkc5UUpiVWhLQVNpNURabG9lLVM3VGtXRUt4UHEyVUJiSy1sMk1Qd3ZESmdGQlpmWUpmUEpHTmw?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm Docs",
+      "description": "RVS Documentation ROCm Docs",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kQ1RmMks4aGlDZzE5TGZ6ZlNsQW1VRlhWN1RyUUpCU1BPSlRkbjNKWHhsV2pKQ0YxeXFxQjh3NDJPTEdSWkc5UUpiVWhLQVNpNURabG9lLVM3VGtXRUt4UHEyVUJiSy1sMk1Qd3ZESmdGQlpmWUpmUEpHTmw?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "title": "RVS Documentation - ROCm Docs"
+        }
+      ]
+    },
+    {
+      "id": "edc63e6927446521fc29157b",
+      "topic": "pc",
+      "title": "Finding Additional Documentation - Finding Additional Documentation - 3.1 English - PG223 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkx2Q0ozNXJSeW9YQnFZVnJvQVg0anJ5QWVIOVFJWUJpZTd1azhVa1pxLVlZNWVBbnRRRVNnTWY4Z0s3OGxXXzBnQUdvOEZXVGFUZFJ4LVA2VmpwdnU1Y3dQdFhVSHpWeUU5dTd0MzJBenF6OGtTZ3VvZ0pBdEIzU09RY1ZOUFI5UGRwWkh4R29YeFBWaDJnamc1OUNSWUVUZngzRmVqWFl5UQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Finding Additional Documentation - Finding Additional Documentation - 3.1 English - PG223 AMD Technical Information Portal",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkx2Q0ozNXJSeW9YQnFZVnJvQVg0anJ5QWVIOVFJWUJpZTd1azhVa1pxLVlZNWVBbnRRRVNnTWY4Z0s3OGxXXzBnQUdvOEZXVGFUZFJ4LVA2VmpwdnU1Y3dQdFhVSHpWeUU5dTd0MzJBenF6OGtTZ3VvZ0pBdEIzU09RY1ZOUFI5UGRwWkh4R29YeFBWaDJnamc1OUNSWUVUZngzRmVqWFl5UQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "title": "Finding Additional Documentation - Finding Additional Documentation - 3.1 English - PG223 - AMD Technical Information Portal"
         }
       ]
     }

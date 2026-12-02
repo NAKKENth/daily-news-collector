@@ -430,6 +430,44 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "6ec02eee2fd4a97ca5f0b983",
+      "topic": "tws",
+      "title": "ASUS TUF Gaming VG259QMR5A Monitor Review",
+      "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The ASUS TUF Gaming VG259QMR5A is an entry-level 25-inch, 1080p gaming monitor. It has an IPS panel with a 310Hz refresh rate, and it competes against other low-...",
+      "published_utc": "2026-12-01T19:08:40+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:08:40+00:00",
+          "title": "ASUS TUF Gaming VG259QMR5A Monitor Review"
+        },
+        {
+          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:08:40+00:00",
+          "title": "ASUS TUF Gaming VG259QMR5A Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-01T14:08:40-05:00",
+      "enrichment": "url_only"
+    },
+    {
       "id": "60df99127c9df6ed486f3bac",
       "topic": "tws",
       "title": "Gift idea: the Bose SoundLink Flex (2nd Gen) is $50 off",
@@ -678,7 +716,7 @@
     {
       "id": "5d4507b122f17f884dac9c31",
       "topic": "tws",
-      "title": "Miele Triflex HX3 Review",
+      "title": "Miele Triflex HX3 Vacuum Review",
       "url": "https://www.rtings.com/vacuum/reviews/miele/triflex-hx3",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -697,7 +735,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-01T20:31:33+00:00",
-          "title": "Miele Triflex HX3 Review"
+          "title": "Miele Triflex HX3 Vacuum Review"
         },
         {
           "url": "https://www.rtings.com/vacuum/reviews/miele/triflex-hx3",
@@ -1823,7 +1861,7 @@
     {
       "id": "e28b462d92c0cf969ec3eb9b",
       "topic": "tws",
-      "title": "Saucony Echelon 11 Review",
+      "title": "Saucony Echelon 11 Running Shoe Review",
       "url": "https://www.rtings.com/running-shoes/reviews/saucony/echelon-11",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1842,7 +1880,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-02T14:02:59+00:00",
-          "title": "Saucony Echelon 11 Review"
+          "title": "Saucony Echelon 11 Running Shoe Review"
         },
         {
           "url": "https://www.rtings.com/running-shoes/reviews/saucony/echelon-11",
@@ -2293,6 +2331,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "b0fa49b2a7fa",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pckczN09JM3gxd21uQ3dKQmxNSDlQWm9VbmRCUkZiSWNlRzNqaWJFZUhldzJZNUwzWE9BLTBWY0dHbmRJX2pkU0EyLWRrZHFnVUFxcWp2cHlDWG5acmlnNWlLR0ZXN21TSmFXaXluNFY5WVdH?oc=5",
@@ -2649,12 +2688,12 @@
       "url": "https://xmems.com/blog/the-ai-wearables-industry-has-moved-from-prototypes-to-production",
       "source": "xMEMS",
       "publisher": "xMEMS",
-      "description": "By Joseph Jiang, CEO, xMEMS Labs Editor’s Note: The xMEMS Labs team will be at CES 2027 and hosting private technology demonstrations throughout the event. To schedule a meeting, click here. CES attendees should look beyond the product launches. The strongest signals about the future of AI wearables will come from the companies quietly preparing",
+      "description": "Editor’s Note: The xMEMS Labs team will be at CES 2027 and hosting private technology demonstrations throughout the event. To schedule a meeting, click here.",
       "published_utc": "2026-12-01T20:08:02+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "possible_event_id": "f381c5c12bca",
@@ -2663,11 +2702,15 @@
           "url": "https://xmems.com/blog/the-ai-wearables-industry-has-moved-from-prototypes-to-production",
           "source": "xMEMS",
           "publisher": "xMEMS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T20:08:02+00:00",
           "title": "The AI Wearables Industry Has Moved From Prototypes to Production"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T20:08:02+00:00",
+      "article_modified_raw": "2026-12-02T15:10:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1040777fbe72631ac49ba633",
@@ -2875,6 +2918,553 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T12:51:21+00:00",
           "title": "XMOS XUF216 USB to 3x CS8406 S/PDIF: rare sub-second dropouts on all channels - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "9a29036e62edddbe608cea15",
+      "topic": "tws",
+      "title": "Shop the Bose QuietComfort Headphones (2nd Gen), Ultra Open Earbuds (2nd Gen) & Silicone Case Cover Set - Bose",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzhEX1ZuOW9RM1oyX29vbDVqa0RUUzNwVF9yUk9ZVlN0SXlNSWs1N0FzckxIUW1SRWlqWENoSW1iY1FKbnBadHEtbUZPaUc4eXRkVkNycmxOTnQ4Tmo0NVRURl9HNjhDczFrd24wWXF2ZGc3UkltZmVaVE1Ud05ETXBWWmlyM3hkNDFGSGxpTmV3SUNuQmVnNmZUel81R2RPanNBS1BEdFViMGNMZkQ0UE5mLWtzSkhpVTQ5dl94YW9UbnRHVy1DWWU0cDJEeVhhNHFSZzhlNA?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Shop the Bose QuietComfort Headphones (2nd Gen), Ultra Open Earbuds (2nd Gen) & Silicone Case Cover Set Bose",
+      "published_utc": "2026-12-02T13:05:04+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "b0fa49b2a7fa",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzhEX1ZuOW9RM1oyX29vbDVqa0RUUzNwVF9yUk9ZVlN0SXlNSWs1N0FzckxIUW1SRWlqWENoSW1iY1FKbnBadHEtbUZPaUc4eXRkVkNycmxOTnQ4Tmo0NVRURl9HNjhDczFrd24wWXF2ZGc3UkltZmVaVE1Ud05ETXBWWmlyM3hkNDFGSGxpTmV3SUNuQmVnNmZUel81R2RPanNBS1BEdFViMGNMZkQ0UE5mLWtzSkhpVTQ5dl94YW9UbnRHVy1DWWU0cDJEeVhhNHFSZzhlNA?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:05:04+00:00",
+          "title": "Shop the Bose QuietComfort Headphones (2nd Gen), Ultra Open Earbuds (2nd Gen) & Silicone Case Cover Set - Bose"
+        }
+      ]
+    },
+    {
+      "id": "405c6dbf48607614c7800d27",
+      "topic": "tws",
+      "title": "Complete your JBL PartyBox Ultimate! - JBL",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0xabkNvVXMtcER2Y2hVSk1sTk5INWNxeWp0YS1Ib1VkQk9fWHFwT0NMVUE1VkJsN0JUMTJ5eHEtaVJEUERZSHZ1b0VxUGZJd2JJN2hKclpUbi1GcGNTdzBpd29UV1RLcU9qcUxPXzIwR2FSOTNpNlcycUpFei1Kc0s4T2Y?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Complete your JBL PartyBox Ultimate! JBL",
+      "published_utc": "2026-12-02T14:54:28+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0xabkNvVXMtcER2Y2hVSk1sTk5INWNxeWp0YS1Ib1VkQk9fWHFwT0NMVUE1VkJsN0JUMTJ5eHEtaVJEUERZSHZ1b0VxUGZJd2JJN2hKclpUbi1GcGNTdzBpd29UV1RLcU9qcUxPXzIwR2FSOTNpNlcycUpFei1Kc0s4T2Y?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:54:28+00:00",
+          "title": "Complete your JBL PartyBox Ultimate! - JBL"
+        }
+      ]
+    },
+    {
+      "id": "46d74fe373451fd5815949c3",
+      "topic": "tws",
+      "title": "Powerful JBL Pro Sound - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGo5eU5PRTZNdDRoVWZ1VENmMGRtanBrMk1zbDYxWkZ3bnk3bm9lZXJ4VmJMVnM2N0tuZWFVWlhxdEIyYUJtMGhWWmVMbE9JcEtmVFVudlBIcE1RSVBwbFJhWXJJZk9fS2Z4LXhqQ0FyVjkwcjBTUEp5d2EyVk9uaTFJQl9rQzJxTUlYblFqVWpqQTFTSjloQVBqRDVsUHlpckMtVjYyOVR5bEp0RDdQYVA5R1pfZ3ZNcEhPcTRoRjc?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Powerful JBL Pro Sound JBL",
+      "published_utc": "2026-12-02T14:54:28+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGo5eU5PRTZNdDRoVWZ1VENmMGRtanBrMk1zbDYxWkZ3bnk3bm9lZXJ4VmJMVnM2N0tuZWFVWlhxdEIyYUJtMGhWWmVMbE9JcEtmVFVudlBIcE1RSVBwbFJhWXJJZk9fS2Z4LXhqQ0FyVjkwcjBTUEp5d2EyVk9uaTFJQl9rQzJxTUlYblFqVWpqQTFTSjloQVBqRDVsUHlpckMtVjYyOVR5bEp0RDdQYVA5R1pfZ3ZNcEhPcTRoRjc?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:54:28+00:00",
+          "title": "Powerful JBL Pro Sound - JBL"
+        }
+      ]
+    },
+    {
+      "id": "b4db6709a62df45c78f19b44",
+      "topic": "tws",
+      "title": "JBL PartyLight Stick - JBL",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3BIVEZQUGNzR0lfeVFPUDNoX0ZhVGlxR3VjYjhpMnRKaUlkT0ZsWjRjemZYUWp6LV81Q2tCLVoyZDhhZ094SXQ0R0tHaTNKRkpycUltQVB3cnBTZENGeVY1OGlnN3puc2JWbDBfQ2dIaWdIaUYwLTJzYUdqb0hBS0NmSTN6d041YWhnU21wYkpESzA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL PartyLight Stick JBL",
+      "published_utc": "2026-12-02T14:54:28+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3BIVEZQUGNzR0lfeVFPUDNoX0ZhVGlxR3VjYjhpMnRKaUlkT0ZsWjRjemZYUWp6LV81Q2tCLVoyZDhhZ094SXQ0R0tHaTNKRkpycUltQVB3cnBTZENGeVY1OGlnN3puc2JWbDBfQ2dIaWdIaUYwLTJzYUdqb0hBS0NmSTN6d041YWhnU21wYkpESzA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:54:28+00:00",
+          "title": "JBL PartyLight Stick - JBL"
+        }
+      ]
+    },
+    {
+      "id": "4d446ce5f3c8a5cf0ee2c31e",
+      "topic": "tws",
+      "title": "Portable Bluetooth PartyBox Accessories - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSVXhvanlqaFB1THdWUE5SVUp1Vk1NSlA1R01aMlg5VzBidlE3QUgyYmh1TVBtWlFQM0pLZVRzUUZBb1hKSFpkaTFDQnBOUjJTZGQ2NHM0RlpRSG9ySnlr?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Portable Bluetooth PartyBox Accessories JBL",
+      "published_utc": "2026-12-02T14:54:28+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSVXhvanlqaFB1THdWUE5SVUp1Vk1NSlA1R01aMlg5VzBidlE3QUgyYmh1TVBtWlFQM0pLZVRzUUZBb1hKSFpkaTFDQnBOUjJTZGQ2NHM0RlpRSG9ySnlr?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:54:28+00:00",
+          "title": "Portable Bluetooth PartyBox Accessories - JBL"
+        }
+      ]
+    },
+    {
+      "id": "3b83ef3b990dbb3d0afab113",
+      "topic": "wired",
+      "title": "[EU-IT] HiFiMAN Shangri-La Headphone Stand (Silver) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWduU0s4NVpiR0lSMU00STBHSlRUenhXUGI4ZHFQMFVEMHFndjNSeTFlMzZPSk9sYURub19HTmJFZ3A0T2JDTUJ6OXZIbTlEdWFESS1sdFlEeEdWMi1uN0ZCY19sNXVFS2FIVTZwLVhRWUdKSTBaazdIRUYyOFFXeUxDSVM5cGlzTUM4ZVg2V1JRZEpDeHc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[EU-IT] HiFiMAN Shangri-La Headphone Stand (Silver) Head-Fi.org",
+      "published_utc": "2026-12-02T13:52:55+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWduU0s4NVpiR0lSMU00STBHSlRUenhXUGI4ZHFQMFVEMHFndjNSeTFlMzZPSk9sYURub19HTmJFZ3A0T2JDTUJ6OXZIbTlEdWFESS1sdFlEeEdWMi1uN0ZCY19sNXVFS2FIVTZwLVhRWUdKSTBaazdIRUYyOFFXeUxDSVM5cGlzTUM4ZVg2V1JRZEpDeHc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:52:55+00:00",
+          "title": "[EU-IT] HiFiMAN Shangri-La Headphone Stand (Silver) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2e9dd6925ca68ab4097ca1ab",
+      "topic": "wired",
+      "title": "JM Audio XTC Legend Beryllium 64 ohm - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk04d2ZVWEpILUtVMExQcFY3WVRNOEJQS2dxb3RhOHRxdDBEa19pX0VKMXYtQkZaUl9JRXY5aHZUZDAzV3UwSzhpUTJYVHVvUS1tVE5uaV9nb2d2NGFnaVVTX2Y2VjIwX3oyX1NvYWVuVXp2VEt3WmtWX0NURlZLNllHNU9WcDQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "JM Audio XTC Legend Beryllium 64 ohm Head-Fi.org",
+      "published_utc": "2026-12-01T22:50:43+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk04d2ZVWEpILUtVMExQcFY3WVRNOEJQS2dxb3RhOHRxdDBEa19pX0VKMXYtQkZaUl9JRXY5aHZUZDAzV3UwSzhpUTJYVHVvUS1tVE5uaV9nb2d2NGFnaVVTX2Y2VjIwX3oyX1NvYWVuVXp2VEt3WmtWX0NURlZLNllHNU9WcDQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:50:43+00:00",
+          "title": "JM Audio XTC Legend Beryllium 64 ohm - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6fbe84226e230a4fe5fa7e37",
+      "topic": "portable_dac",
+      "title": "[EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B & CB19C Cables - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3RLd0F4YXV2R0Fja3RyVHh3aGRLTU1Cd2JYaWIwV0pib290VGVuQm5QYnQ5Ri1DY2ZYVmJZaFRIR2lKREJEVXpxaU1UTVJSckZmenRPNkRJRXVGT0QyeUh2MHBFNVA2Rm1Sa3dnYjRjcTBNcjI1UElLZ2hYbFc1MkVQQVRxQWljTHMyN3kzVFFmVFVBMENyNVFBS1h5SHlEbHJ5RkNXc1pONnJ0ckM1OGJkZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B & CB19C Cables Head-Fi.org",
+      "published_utc": "2026-12-02T13:52:56+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ3RLd0F4YXV2R0Fja3RyVHh3aGRLTU1Cd2JYaWIwV0pib290VGVuQm5QYnQ5Ri1DY2ZYVmJZaFRIR2lKREJEVXpxaU1UTVJSckZmenRPNkRJRXVGT0QyeUh2MHBFNVA2Rm1Sa3dnYjRjcTBNcjI1UElLZ2hYbFc1MkVQQVRxQWljTHMyN3kzVFFmVFVBMENyNVFBS1h5SHlEbHJ5RkNXc1pONnJ0ckM1OGJkZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:52:56+00:00",
+          "title": "[EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B & CB19C Cables - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1a7696a0353e0c1413eee316",
+      "topic": "wired",
+      "title": "Raal RCD Standard Ribbon Current Drive Interface / Stand 32Ohm - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWtSUllVYTZvNUxFd2ZjaVV2VVRqOWJqR2c2ZGVaN2NCUVpGYkd2YVllRkhRY0dENGRIdWQ1RGRDSjFrZENIaVRlS1p6STRUcWs3NkFzVVN6c2Vjc2dhV2hQV2x2QkVUQzJrTnFaWDFyeTBVT01sMGx0dloxcWM2NDNuMTBkNnQ4WFNMdm05aFk4bllsS0NrRkQ5ZF9Fa0M1b01oakctYw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Raal RCD Standard Ribbon Current Drive Interface / Stand 32Ohm Head-Fi.org",
+      "published_utc": "2026-12-02T10:36:17+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWtSUllVYTZvNUxFd2ZjaVV2VVRqOWJqR2c2ZGVaN2NCUVpGYkd2YVllRkhRY0dENGRIdWQ1RGRDSjFrZENIaVRlS1p6STRUcWs3NkFzVVN6c2Vjc2dhV2hQV2x2QkVUQzJrTnFaWDFyeTBVT01sMGx0dloxcWM2NDNuMTBkNnQ4WFNMdm05aFk4bllsS0NrRkQ5ZF9Fa0M1b01oakctYw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T10:36:17+00:00",
+          "title": "Raal RCD Standard Ribbon Current Drive Interface / Stand 32Ohm - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4c5bd2f7cd8298d94ef988dd",
+      "topic": "wired",
+      "title": "iFi iDSD GR 2 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hSzJReHJPbTMzVGlaSXN5LS1GWWJiXy1pLUVHWkx6T3VyNWZZSHRHZmR1M3AzMlgzMWZqU0Z4LVRCY1lRRVVMYUIxTEhVLWZ5QmJVbEZGS3JtOU52ckk5bFl6amt1UllY?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iFi iDSD GR 2 Head-Fi.org",
+      "published_utc": "2026-12-01T22:50:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hSzJReHJPbTMzVGlaSXN5LS1GWWJiXy1pLUVHWkx6T3VyNWZZSHRHZmR1M3AzMlgzMWZqU0Z4LVRCY1lRRVVMYUIxTEhVLWZ5QmJVbEZGS3JtOU52ckk5bFl6amt1UllY?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:50:44+00:00",
+          "title": "iFi iDSD GR 2 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d95e4ef18a1f70dbe94df99c",
+      "topic": "portable_dac",
+      "title": "Holo Audio May Dac - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QVUdSbjNUcmRJNjIwWUhpbGRlQTlDTlNrYkkzQWVJMEdya0RuTE5OTE1sTk1fUEF0SmRBdlBoMzlDYld5bkIyNC1Qd09DTTNsNXJPbTQ4amFPTjZLUGRENFVzRDB6Xy0wUHQ2YzVSWQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Holo Audio May Dac Head-Fi.org",
+      "published_utc": "2026-12-01T22:50:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QVUdSbjNUcmRJNjIwWUhpbGRlQTlDTlNrYkkzQWVJMEdya0RuTE5OTE1sTk1fUEF0SmRBdlBoMzlDYld5bkIyNC1Qd09DTTNsNXJPbTQ4amFPTjZLUGRENFVzRDB6Xy0wUHQ2YzVSWQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:50:44+00:00",
+          "title": "Holo Audio May Dac - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2befdeb7c32df1c58a8e02a9",
+      "topic": "wired",
+      "title": "Eidolic/Norne Audio Mini XLR to Fostex 2-Pin Headphone Short Adapters (MINT) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0o3SkdaeXNLMEpLZGRpc1V2ZUpGeWpmRTlaVG44Zkc2bGh0enNkUms3M3V1dXpiUk11YUR5NlFCbkVFTVhmYjN6RXpHUzJaMXprT09qbUZKTHJnaGZfLWhNdTZTVXFYYVVUQjI4R05uVWx5UmM2aFY1TFNHWG5UUDBpaUsxZzktWklTWk1ZS0s4U1BzelE3LXgzZ1NiaF9QSHd2c3FBbGJwVTk3cmxuNmxsWm5oRXpYOWc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Eidolic/Norne Audio Mini XLR to Fostex 2-Pin Headphone Short Adapters (MINT) Head-Fi.org",
+      "published_utc": "2026-12-02T01:49:35+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0o3SkdaeXNLMEpLZGRpc1V2ZUpGeWpmRTlaVG44Zkc2bGh0enNkUms3M3V1dXpiUk11YUR5NlFCbkVFTVhmYjN6RXpHUzJaMXprT09qbUZKTHJnaGZfLWhNdTZTVXFYYVVUQjI4R05uVWx5UmM2aFY1TFNHWG5UUDBpaUsxZzktWklTWk1ZS0s4U1BzelE3LXgzZ1NiaF9QSHd2c3FBbGJwVTk3cmxuNmxsWm5oRXpYOWc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:35+00:00",
+          "title": "Eidolic/Norne Audio Mini XLR to Fostex 2-Pin Headphone Short Adapters (MINT) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "316291387faee6f000f22f09",
+      "topic": "wired",
+      "title": "Meze Copper PCUHD Premium Cable 3.5mm to 6.3mm - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFFEVHpNaHpXbkQzbExXY0ZQbnk3TFhyNl9UVXdlVVUyNHVPRVRuQUpKQU1lcThHQkk2MmlhLWRka2duZkxTZExKaW54aWp2WVRtOFI0cVNobnhDejBqWjZzb2NOLXplOUVfejh6S1BKUzZiMEwzcE9QZWlEWEtpNDJUNFRrdXBKYVE4d1hRNkNzUWN6?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Meze Copper PCUHD Premium Cable 3.5mm to 6.3mm Head-Fi.org",
+      "published_utc": "2026-12-02T02:36:10+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFFEVHpNaHpXbkQzbExXY0ZQbnk3TFhyNl9UVXdlVVUyNHVPRVRuQUpKQU1lcThHQkk2MmlhLWRka2duZkxTZExKaW54aWp2WVRtOFI0cVNobnhDejBqWjZzb2NOLXplOUVfejh6S1BKUzZiMEwzcE9QZWlEWEtpNDJUNFRrdXBKYVE4d1hRNkNzUWN6?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T02:36:10+00:00",
+          "title": "Meze Copper PCUHD Premium Cable 3.5mm to 6.3mm - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "70bfd10b43ce724ebde6147e",
+      "topic": "wired",
+      "title": "C3 (Charleston Cable Company) 4 Pin (XLR) terminated cable for Sennheiser 800 S headphones - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3loMUtuUWJXMlZEaGVPdjVHclZnLWNCdjc1THU5U3lrY0VEWEJNdGlSTnl2dmo2Yzl5dFc0c0FJSE0xLVVsUmJYS2xuZnhLMnl1RTZiVzJLODAyVkJiZFQxelFmZ0xnMnRhZ0pMenFtbGcwY1FPRWdxdnNxazBPRE5oZGtwdGhHeC1HcDlIYTlRaWFWTkJ0aHVVZVpidDdXVEpOQkMyMlA4YXRSd01sOFNJWmkxVmpwZ3ctcGY4Rkp6Mm1yZ0xzdDlR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "C3 (Charleston Cable Company) 4 Pin (XLR) terminated cable for Sennheiser 800 S headphones Head-Fi.org",
+      "published_utc": "2026-12-01T22:50:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3loMUtuUWJXMlZEaGVPdjVHclZnLWNCdjc1THU5U3lrY0VEWEJNdGlSTnl2dmo2Yzl5dFc0c0FJSE0xLVVsUmJYS2xuZnhLMnl1RTZiVzJLODAyVkJiZFQxelFmZ0xnMnRhZ0pMenFtbGcwY1FPRWdxdnNxazBPRE5oZGtwdGhHeC1HcDlIYTlRaWFWTkJ0aHVVZVpidDdXVEpOQkMyMlA4YXRSd01sOFNJWmkxVmpwZ3ctcGY4Rkp6Mm1yZ0xzdDlR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:50:44+00:00",
+          "title": "C3 (Charleston Cable Company) 4 Pin (XLR) terminated cable for Sennheiser 800 S headphones - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d6618ab2d1be1ac85415ef61",
+      "topic": "wired",
+      "title": "7th Acoustics Supernova (Blue) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tT0d3bUM2OTZiU0Y0VGVBa2JuLVJRQmRaNTVrMkhPNjg2dHJnMmFEaEpJUDZ0eTctNFducEpnZkdISFRCWTRJbXhUUVJLNGFhVEZ3M0tZbnAtNmc2Y0N5Nzh0U3hCamtlcFNmc2JSVWNUbEJrY3ZOdF9GNUs?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "7th Acoustics Supernova (Blue) Head-Fi.org",
+      "published_utc": "2026-12-01T19:47:48+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tT0d3bUM2OTZiU0Y0VGVBa2JuLVJRQmRaNTVrMkhPNjg2dHJnMmFEaEpJUDZ0eTctNFducEpnZkdISFRCWTRJbXhUUVJLNGFhVEZ3M0tZbnAtNmc2Y0N5Nzh0U3hCamtlcFNmc2JSVWNUbEJrY3ZOdF9GNUs?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T19:47:48+00:00",
+          "title": "7th Acoustics Supernova (Blue) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "65de412260cc5e694c3cedb6",
+      "topic": "wired",
+      "title": "My first time - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTQ3I1Qm5JN0J2XzRudUFpSWlLNjdrUFJlWHk1U2d3ZGxJcGVEZjFDUWpnVXViTmNqYm9mUEZsdDNKSDNqblhKaE1TalhwS2NqazZLU2EtNG5pNHRBZkp2R2p3ZnljLXhhLVFxOG9TclpIMTR1?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "My first time Head-Fi.org",
+      "published_utc": "2026-12-01T21:45:29+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTQ3I1Qm5JN0J2XzRudUFpSWlLNjdrUFJlWHk1U2d3ZGxJcGVEZjFDUWpnVXViTmNqYm9mUEZsdDNKSDNqblhKaE1TalhwS2NqazZLU2EtNG5pNHRBZkp2R2p3ZnljLXhhLVFxOG9TclpIMTR1?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T21:45:29+00:00",
+          "title": "My first time - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6fb66afb797acad57eb7efe1",
+      "topic": "portable_dac",
+      "title": "New DAC. New cable or add converters… - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYVlPV2ZqbWdNMlNlUG5JbDRiRVRub2cwYXQ1dERCZGU5SzUwaktVYUwyT3g1ZFNfWUdCdEN4cU5aVkJWTk44S00yNmRjNk85aURTZklzQXNrNW0wbmZCTkhwdmtEUlVNMXpqeGNxN3I0Sks1eVRzUDZ1ejRzZXdnWDJ0ckJSNDRkaXZobVhCSUlaeGxOeUxFVVVzQXU2Zw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "New DAC. New cable or add converters… Head-Fi.org",
+      "published_utc": "2026-12-01T19:32:54+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYVlPV2ZqbWdNMlNlUG5JbDRiRVRub2cwYXQ1dERCZGU5SzUwaktVYUwyT3g1ZFNfWUdCdEN4cU5aVkJWTk44S00yNmRjNk85aURTZklzQXNrNW0wbmZCTkhwdmtEUlVNMXpqeGNxN3I0Sks1eVRzUDZ1ejRzZXdnWDJ0ckJSNDRkaXZobVhCSUlaeGxOeUxFVVVzQXU2Zw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T19:32:54+00:00",
+          "title": "New DAC. New cable or add converters… - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8b496a0054702869a7a4a968",
+      "topic": "wired",
+      "title": "Mass Kobo 465 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yelh1Vm92aEJKNUdoQkNYOVhXbEVpUmhuQ25pSDI1ODhoRTFQcnRiTktTN2xRajA3aGlUVlZJb2pWNlo2VWlRR1czdE9MZlU0VE5Mc2V5WXUySGFSdEdxM3BvV0ZGSThs?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Mass Kobo 465 Head-Fi.org",
+      "published_utc": "2026-12-01T22:14:33+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yelh1Vm92aEJKNUdoQkNYOVhXbEVpUmhuQ25pSDI1ODhoRTFQcnRiTktTN2xRajA3aGlUVlZJb2pWNlo2VWlRR1czdE9MZlU0VE5Mc2V5WXUySGFSdEdxM3BvV0ZGSThs?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:14:33+00:00",
+          "title": "Mass Kobo 465 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e5b9284190e074c0818cf730",
+      "topic": "wired",
+      "title": "Furman Elite-15 PF i 13-Outlet Linear Filtering AC Power Source - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTZaZU9TQnF6Z0NSOEdMbHZEMTY5Nm9OZ2x1eU94VGhoR0t1WmhBc1YyU0gtMjBTOVo0NWppblc3UVJtY1EtMWhCMTJTejdTYS04TVNBNkFheUFfUng4VmlkcHFSSkZvWW5hLWVMMk5tdmpnZm8tdkxmdmhSaTJHQ2djWDFOdHFxSHBOOS0zaEZsVDlzdUk4QmNHTFkwcTd3dE5SREczRTdNTFE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Furman Elite-15 PF i 13-Outlet Linear Filtering AC Power Source Head-Fi.org",
+      "published_utc": "2026-12-01T22:50:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTZaZU9TQnF6Z0NSOEdMbHZEMTY5Nm9OZ2x1eU94VGhoR0t1WmhBc1YyU0gtMjBTOVo0NWppblc3UVJtY1EtMWhCMTJTejdTYS04TVNBNkFheUFfUng4VmlkcHFSSkZvWW5hLWVMMk5tdmpnZm8tdkxmdmhSaTJHQ2djWDFOdHFxSHBOOS0zaEZsVDlzdUk4QmNHTFkwcTd3dE5SREczRTdNTFE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:50:44+00:00",
+          "title": "Furman Elite-15 PF i 13-Outlet Linear Filtering AC Power Source - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "655d0eb03909667be8b6dbc4",
+      "topic": "wired",
+      "title": "Dunu Arashi (without any driver imbalance issue) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRV9ycm82aExjOGpZTEZtaWZ3UW81dWV4X3lHVDlJTFl0RWcwT1g4RGhTV09Oem05NkUxUGJkdmJOb1BvZFN5RktvVXlpQUw3aHluWHNETVlLTnphRUxHTnB6bkJDdmtaNUFaSkZhUGRvMGpVdXBGYTBMNjRJdUZsWVpLbnppb2NjdnluYVlNS2VWVmlD?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Dunu Arashi (without any driver imbalance issue) Head-Fi.org",
+      "published_utc": "2026-12-01T22:50:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRV9ycm82aExjOGpZTEZtaWZ3UW81dWV4X3lHVDlJTFl0RWcwT1g4RGhTV09Oem05NkUxUGJkdmJOb1BvZFN5RktvVXlpQUw3aHluWHNETVlLTnphRUxHTnB6bkJDdmtaNUFaSkZhUGRvMGpVdXBGYTBMNjRJdUZsWVpLbnppb2NjdnluYVlNS2VWVmlD?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:50:44+00:00",
+          "title": "Dunu Arashi (without any driver imbalance issue) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "eeef9cd0d2ff61bfa076f2df",
+      "topic": "wired",
+      "title": "Focal Utopia OG - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41M3NFZzVVVlhsVmJnZmhDbm0zaHZiY3pDR3NsWmhVQ052ZzhVdWhKN3d6N3BlVjRpTE94ZEZDZFdhUmNwUUFFVGg1bXYwY1Yza3BVaWlCZElkeHZjamxNNWNUdndkSjkwRVJr?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Focal Utopia OG Head-Fi.org",
+      "published_utc": "2026-12-01T22:14:33+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41M3NFZzVVVlhsVmJnZmhDbm0zaHZiY3pDR3NsWmhVQ052ZzhVdWhKN3d6N3BlVjRpTE94ZEZDZFdhUmNwUUFFVGg1bXYwY1Yza3BVaWlCZElkeHZjamxNNWNUdndkSjkwRVJr?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:14:33+00:00",
+          "title": "Focal Utopia OG - Head-Fi.org"
         }
       ]
     }
@@ -3150,10 +3740,11 @@
     }
   ],
   "health": {
-    "partial": 18,
-    "ok": 13,
-    "deferred": 9,
-    "empty": 2,
+    "partial": 22,
+    "ok": 9,
+    "deferred": 6,
+    "empty": 1,
+    "skipped": 4,
     "manual": 2
   }
 }

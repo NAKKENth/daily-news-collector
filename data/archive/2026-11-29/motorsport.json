@@ -7711,11 +7711,11 @@
     {
       "id": "fe8b83fb9b834353116a5ae9",
       "topic": "IndyCar",
-      "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - RACER - Racing News",
+      "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - Racer",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2SXI1T3hEeG5zT19LN1l3NVhYa0loVGd3eTJBWjluRTJaTXktVXRIajhYX2JaNkhhMFh3QW5zSmFidjQ3MXBOQm1JQTFLSGpqTlV2dWZvNmpDS0pY?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Watch Schedule & Streaming Guide: Week of Nov 23-29 RACER - Racing News",
+      "description": "Watch Schedule & Streaming Guide: Week of Nov 23-29 Racer",
       "published_utc": "2026-11-29T14:29:33+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
@@ -7730,7 +7730,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T14:29:33+00:00",
-          "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - RACER - Racing News"
+          "title": "Watch Schedule & Streaming Guide: Week of Nov 23-29 - Racer"
         }
       ]
     },
@@ -13788,6 +13788,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T12:47:00+00:00",
           "title": "2026年F1第22戦カタールGP決勝：22人のドライバーの『持ちタイヤ』 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "f0bd3a56b1b30f946e988f49",
+      "topic": "other_motorsport",
+      "title": "アストンマーティンのアロンソは予選19番手「最大限の仕事をしたからラップには満足。決勝はより一層厳しくなるだろう」 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iQzcxR3l3V0NGcEZibF80TGhsY1BkQ2hyVkdfal9ENWlVdzY2ejJJVmlkWGYyQkhDbW96a0g0WEdiTHVIUzJj?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "アストンマーティンのアロンソは予選19番手「最大限の仕事をしたからラップには満足。決勝はより一層厳しくなるだろう」 autosport web",
+      "published_utc": "2026-11-29T00:27:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iQzcxR3l3V0NGcEZibF80TGhsY1BkQ2hyVkdfal9ENWlVdzY2ejJJVmlkWGYyQkhDbW96a0g0WEdiTHVIUzJj?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:27:00+00:00",
+          "title": "アストンマーティンのアロンソは予選19番手「最大限の仕事をしたからラップには満足。決勝はより一層厳しくなるだろう」 - autosport web"
         }
       ]
     }

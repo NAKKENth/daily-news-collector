@@ -1,6 +1,7 @@
 # ai / 2026-12-02 / 候補 51–100
 
-- [Best Buy confirms Blu-ray discs are returning to most of its stores](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest) — Ars Technica｜要確認｜2026-12-01T18:30:04+00:00 UTC｜feed_published
+- [Behold, the trailer for Amazon MGM's live-action Voltron](https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron) — Ars Technica｜要確認｜2026-12-01T18:07:21+00:00 UTC｜article_metadata
+- [Best Buy confirms Blu-ray discs are returning to most of its stores](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest) — Ars Technica｜要確認｜2026-12-01T18:30:04+00:00 UTC｜article_metadata
 - [Best Buy is selling physical movies in stores again](https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores) — The Verge｜要確認｜2026-12-01T21:33:49+00:00 UTC｜feed_published
 - [Bolt moves in as Bird pulls scooters from dozens of cities](https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities) — TechCrunch｜要確認｜2026-12-01T21:34:28+00:00 UTC｜feed_published
 - [Canada may take some public services offline following AI-powered hacks on government departments](https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments) — TechCrunch｜要確認｜2026-12-01T15:18:24+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden) — TechCrunch｜要確認｜2026-12-01T20:50:04+00:00 UTC｜feed_published
 - [Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out \[U\]](https://9to5mac.com/2026/12/01/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out) — 9to5Mac｜要確認｜2026-12-01T18:08:43+00:00 UTC｜feed_published
 - [Threads now lets users propose and vote on new communities, adds recommendations](https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations) — TechCrunch｜要確認｜2026-12-01T15:00:00+00:00 UTC｜feed_published
-- [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court) — TechCrunch｜要確認｜2026-12-01T17:15:52+00:00 UTC｜feed_published

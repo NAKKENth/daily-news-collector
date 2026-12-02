@@ -430,7 +430,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Easy Delivery Co. Steam",
-      "published_utc": "2026-12-01T19:02:59+00:00",
+      "published_utc": "2026-12-01T22:16:23+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -443,7 +443,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:02:59+00:00",
+          "published_utc": "2026-12-01T22:16:23+00:00",
           "title": "Easy Delivery Co. - Steam"
         }
       ]
@@ -2213,7 +2213,7 @@
       "url": "https://www.techpowerup.com/355399/the-need-for-speed-se-now-runs-natively-on-windows-macos-and-linux",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We have been seeing more and more recompilations and ports of older games for Windows lately. This time, a developer going by Bytes & Rust has rebuilt the 1996 Special Edition of The Need for Speed for modern PCs. The project is called \"Spirited Drive,\" and it is a free, open-source...",
+      "description": "We have been seeing more and more recompilations and ports of older games for Windows lately. This time, a developer going by Bytes & Rust has rebuilt the 1996 Special Edition of The Need for Speed for modern PCs. The project is called \"Spirited Drive,\" and it is a free, open-source reimplementation of the original engine. It runs natively instead ",
       "published_utc": "2026-12-02T01:38:10+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "source_feed_published",
@@ -3189,7 +3189,7 @@
       "source": "Android Authority Handheld",
       "publisher": "Android Authority",
       "description": "Hadlee Simons Android Authority",
-      "published_utc": "2026-12-02T12:22:53+00:00",
+      "published_utc": "2026-12-02T13:21:08+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3202,7 +3202,7 @@
           "source": "Android Authority Handheld",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T12:22:53+00:00",
+          "published_utc": "2026-12-02T13:21:08+00:00",
           "title": "Hadlee Simons - Android Authority"
         }
       ]
@@ -4428,14 +4428,41 @@
           "title": "Windrose - Steam"
         }
       ]
+    },
+    {
+      "id": "70f8f3f90a5beed53f9dedb1",
+      "topic": "racing_games",
+      "title": "iRacing® Studios NASCAR 26 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "iRacing® Studios NASCAR 26 Steam",
+      "published_utc": "2026-12-01T21:03:37+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T21:03:37+00:00",
+          "title": "iRacing® Studios NASCAR 26 - Steam"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "partial": 9,
-    "ok": 19,
-    "empty": 11,
-    "deferred": 2,
+    "partial": 8,
+    "ok": 16,
+    "empty": 9,
+    "deferred": 1,
+    "skipped": 7,
     "manual": 4
   }
 }

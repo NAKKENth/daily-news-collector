@@ -1,5 +1,6 @@
-# other_motorsport / 2026-11-29 / 候補 51–56
+# other_motorsport / 2026-11-29 / 候補 51–57
 
+- [メルセデスが最前列を占める。選手権2位を争うマクラーレンとレッドブルは2、3列目／2026年F1第22戦グリッド - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBudVVhckFwQmR6bTRGam92R2RCVDZqM1Iya0RiU08yci1HQlFidWxWRkFhX0FYV3Vkc1JOTUpKZTA0TkhzUXNv?oc=5) — AUTOSPORT web｜要確認｜2026-11-29T10:19:00+00:00 UTC｜discovery_index
 - [ラッセルが7戦ぶりのPP獲得。アントネッリは不満隠さず【予選レポート／F1カタールGP】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE15Z2s0YU1LNnQ3cmtISEthRkZNcVctYXViQ0l5Z0dXdkVKckQ0cEZ0M3V5LW9JNmE1OWl6T2NFS2tJMjVHR3RN?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T19:21:00+00:00 UTC｜discovery_index
 - [予選Q1突破のミル、速さと体調面の懸念を払拭「ホンダとともに良い結果で決勝を締めくくりたい」／第22戦バレンシアGP - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE91WHh3ZF95T0NDemQ4V1VqNk9sREN5YkJldS1jc0lNODVyWkNxbmphME9RRjk1NDFvWTBCcjVKUWpZdXc5cTZoWm9n?oc=5) — AUTOSPORT web｜要確認｜2026-11-29T02:43:00+00:00 UTC｜discovery_index
 - [予選／2026 F1第22戦カタールGP - autosport web](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDk0WV9fd25nSHQ5RERycnVnczc1NlpwSFU5a0JXcmdUUHdoWXFXWWRkamJFc1luRmpfU05zaG03VWZ2cjZGbW5BekkxemZNaFZ0YV9ERE9QN3NTVkdjaHdleHg0cEpPZE5pWENMV012MC1OQ3VzdXZDZUlBNVZPQ244SXBtYkdSY3RnTDVkbm5YZHVlb05iV1dHZWhjLXIta1pLc3FCQ2V5YmZORTFjbkV2WmhZRGJfZDE4X3NDV0RFQy1G?oc=5) — AUTOSPORT web｜要確認｜2026-11-28T19:09:00+00:00 UTC｜discovery_index
