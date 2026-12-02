@@ -1,0 +1,17 @@
+# handhelds / 2026-12-02 / 候補 1–15
+
+- [20261202](https://github.com/ROCKNIX/distribution/releases/tag/20261202) — ROCKNIX｜優先｜2026-12-02T02:32:28+00:00 UTC｜github_event
+- [Steam Deck: LaunchBox bringt seine Spie­le­bibliothek nativ auf Linux](https://www.computerbase.de/news/gaming/steam-deck-launchbox-bringt-seine-spielebibliothek-nativ-auf-linux.100629) — ComputerBase｜優先｜2026-12-02T10:00:00+00:00 UTC｜article_metadata
+- [Discover Hardware Captures Of Sonic Adventure 2 Co-Op Mode On Dreamcast](https://retrododo.com/discover-hardware-captures-of-sonic-adventure-2-co-op-mode-on-dreamcast) — Retro Dodo｜要確認｜2026-12-02T12:16:13+00:00 UTC｜article_metadata
+- [FireScape Mixes FireEmblem & Runescape To Create A Fun New GBA ROM Hack](https://retrododo.com/firescape-mixes-fireemblem-runescape-to-create-a-fun-new-gba-rom-hack) — Retro Dodo｜要確認｜2026-12-02T09:52:16+00:00 UTC｜article_metadata
+- [Game of the Month: Everything You Wished For (and More!)](https://retrohandhelds.gg/game-of-the-month-december-2026) — Retro Handhelds｜要確認｜2026-12-01T15:28:57+00:00 UTC｜article_metadata
+- [Gopher64 V1.2.4 Brings New Improvements To The Multi-platform Emulator](https://retrododo.com/gopher64-v1-2-4-brings-new-improvements-to-the-multi-platform-emulator) — Retro Dodo｜要確認｜2026-12-02T11:46:12+00:00 UTC｜article_metadata
+- [Grant Sinclair's GAMERCARD Gets New Buttons & Upgraded Internals](https://retrododo.com/grant-sinclairs-gamercard-gets-new-buttons-upgraded-internals) — Retro Dodo｜要確認｜2026-12-01T15:54:53+00:00 UTC｜article_metadata
+- [Kamrui H2 Review: Shiny CPU Power](https://retrohandhelds.gg/kamrui-h2-review) — Retro Handhelds｜要確認｜2026-12-02T14:00:00+00:00 UTC｜article_metadata
+- [New Game Boy Color Game 'How To Pet A Kaiju' Gets A Free Browser Demo](https://retrododo.com/new-game-boy-color-game-how-to-pet-a-kaiju-gets-a-free-browser-demo) — Retro Dodo｜要確認｜2026-12-01T16:31:43+00:00 UTC｜article_metadata
+- [Nintendo Have Reportedly Made A Bid To Microsoft For Banjo-Kazooie](https://retrododo.com/nintendo-have-reportedly-made-a-bid-to-microsoft-for-banjo-kazooie) — Retro Dodo｜要確認｜2026-12-02T12:45:51+00:00 UTC｜article_metadata
+- [PortMaster Roundup: November 2026](https://retrohandhelds.gg/portmaster-roundup-november-2026) — Retro Handhelds｜要確認｜2026-12-01T16:00:00+00:00 UTC｜article_metadata
+- [The GameCube Is The Latest Console To Get Bricked Up Over On LEGO Ideas](https://retrododo.com/the-gamecube-is-the-latest-console-to-get-bricked-up-over-on-lego-ideas) — Retro Dodo｜要確認｜2026-12-01T15:18:52+00:00 UTC｜feed_published
+- [Valve Cancels Steam Next Fest, and Yes, It’s Probably Because of AI](https://retrohandhelds.gg/valve-cancels-steam-next-fest-and-yes-its-probably-because-of-ai) — Retro Handhelds｜要確認｜2026-12-01T17:45:36+00:00 UTC｜feed_published
+- [Winhanced 1.0 Turns Windows 11 PCs Into Gaming Consoles With a Free All-In-One Gaming Hub, Handheld Controls, and Xbox 360-Inspired UI](https://wccftech.com/winhanced-1-0-turns-windows-11-pcs-into-gaming-consoles-with-a-free-all-in-one-gaming-hub-handheld-controls-and-xbox-360-inspired-ui) — Wccftech｜要確認｜2026-12-01T19:00:00+00:00 UTC｜feed_published
+- [Willow's Trail - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRTVjY2t4aHVWSlpyWDdsbjUyREJDU2FTUDVXU3FvSnpZSVo5dTlxYkxqZlkyaF9Pc000aWkwU3NtcG56bU8xbXlHcnlScU16aEFuei03b2Zrcm1SU2xGRXpBaVphYWQ5?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T16:09:42+00:00 UTC｜discovery_index
