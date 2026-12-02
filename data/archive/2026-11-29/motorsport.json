@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "b3b492f3d268a75bbafda9f3",
-      "topic": "F1",
-      "title": "Qualifying - F1 - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ocnNrTkdCeHc5VlNhY2ttc1AzRWRkdExWXzdQQ3Y5UE5BdHcxV2N5QVByU2JiWWlwaHFfNExhN09CMGdKN2F0YXhCZ3loMmc4bGl6YTdTcTBTX1NXREdqWGFLSUFjSWxvU1VnV2NNX2xaRzJwVFdIMUtZY1pEdw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Qualifying - F1 Formula 1",
-      "published_utc": "2026-11-28T20:09:17+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ocnNrTkdCeHc5VlNhY2ttc1AzRWRkdExWXzdQQ3Y5UE5BdHcxV2N5QVByU2JiWWlwaHFfNExhN09CMGdKN2F0YXhCZ3loMmc4bGl6YTdTcTBTX1NXREdqWGFLSUFjSWxvU1VnV2NNX2xaRzJwVFdIMUtZY1pEdw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T20:09:17+00:00",
-          "title": "Qualifying - F1 - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "3a47792c584e3af288390202",
       "topic": "F1",
       "title": "F1 schedule: The next race on a packed calendar - PlanetF1",
@@ -5920,7 +5894,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "Kimi Antonelli explains Qatar GP qualifying unhappiness as George Russell targets race victory from pole position Sky Sports",
-      "published_utc": "2026-11-28T22:59:18+00:00",
+      "published_utc": "2026-11-28T22:08:59+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5933,7 +5907,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T22:59:18+00:00",
+          "published_utc": "2026-11-28T22:08:59+00:00",
           "title": "Kimi Antonelli explains Qatar GP qualifying unhappiness as George Russell targets race victory from pole position - Sky Sports"
         }
       ]
@@ -13710,6 +13684,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T19:30:00+00:00",
           "title": "Piastri: ‘For us as a team third and fourth is the best we could do’ - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "3bede121dd824915df99eccc",
+      "topic": "WRC",
+      "title": "Final Results Utrikesrundan 2007 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nXzlrc3RwSHRzR2hsanpneTNZekQwZXpMQXVYeFRYcmdKbkc2Vy1ubmxYV056cldBTlpXaEQ2VFktX2FGNHpaMllDTFRpdU8tYmo3eWNrak43MjBqWm42bWppSFhLeWRkbjgyN01veFJrU1h3QnJIOVFn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final Results Utrikesrundan 2007 eWRC-results.com",
+      "published_utc": "2026-11-28T18:21:06+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nXzlrc3RwSHRzR2hsanpneTNZekQwZXpMQXVYeFRYcmdKbkc2Vy1ubmxYV056cldBTlpXaEQ2VFktX2FGNHpaMllDTFRpdU8tYmo3eWNrak43MjBqWm42bWppSFhLeWRkbjgyN01veFJrU1h3QnJIOVFn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T18:21:06+00:00",
+          "title": "Final Results Utrikesrundan 2007 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ffa1179b3f6baf06da8406de",
+      "topic": "F1",
+      "title": "F1 Live Lap-By-Lap Race Coverage, Live Timing & Race Commentary 2024 I PlanetF1 - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUVm5aUzd6UUpMMFFhVFZNTTVtVHYtVlVRckRGcGNTVFc2aEI4dTV6TWJlLVQ4bFcxcU83RTVoVkthR2ktRlNHQmpB?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "F1 Live Lap-By-Lap Race Coverage, Live Timing & Race Commentary 2024 I PlanetF1 PlanetF1",
+      "published_utc": "2026-11-29T08:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUVm5aUzd6UUpMMFFhVFZNTTVtVHYtVlVRckRGcGNTVFc2aEI4dTV6TWJlLVQ4bFcxcU83RTVoVkthR2ktRlNHQmpB?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:00:00+00:00",
+          "title": "F1 Live Lap-By-Lap Race Coverage, Live Timing & Race Commentary 2024 I PlanetF1 - PlanetF1"
         }
       ]
     }

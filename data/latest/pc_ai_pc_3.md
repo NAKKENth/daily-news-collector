@@ -5,13 +5,13 @@
 - [XPG Core Reactor III Gold 1000W ATX v3.1 PSU Review](https://hwbusters.com/psus/xpg-core-reactor-iii-gold-1000w-atx-v3-1-psu-review) — Hardware Busters｜要確認｜2026-12-01T10:47:37+00:00 UTC｜article_metadata
 - [Zu viel AI Slop: Steam Next Fest für Februar 2027 ist abgesagt](https://www.computerbase.de/news/gaming/zu-viel-ai-slop-steam-next-fest-fuer-februar-2027-ist-abgesagt.100608) — ComputerBase｜要確認｜2026-12-01T11:30:00+00:00 UTC｜feed_published
 - [„RTX 6000“: Für GeForce mit Rubin sollen „einige Zeitpläne“ existieren](https://www.computerbase.de/news/grafikkarten/rtx-6000-fuer-geforce-mit-rubin-sollen-einige-zeitplaene-existieren.100602) — ComputerBase｜要確認｜2026-12-01T08:28:00+00:00 UTC｜feed_published
-- [ガチくんに! 第442回切り抜き「ガチくん&ぷげらの団結力向上委員会」](https://pc.watch.impress.co.jp/docs/news/2160749.html) — PC Watch｜要確認｜2026-12-01T03:00:00+00:00 UTC｜feed_published
+- [ガチくんに! 第442回切り抜き「ガチくん&amp;ぷげらの団結力向上委員会」](https://pc.watch.impress.co.jp/docs/news/2160749.html) — PC Watch｜要確認｜2026-12-01T03:00:00+00:00 UTC｜article_metadata
 - [ゲーミングリュックだと思わないで。外見も使い勝手もオールマイティな「Razer Rogue 16 Backpack V4」](https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2160402.html) — PC Watch｜要確認｜2026-11-30T21:08:00+00:00 UTC｜article_metadata
-- [サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル](https://pc.watch.impress.co.jp/docs/news/2160939.html) — PC Watch｜要確認｜2026-12-01T08:26:25+00:00 UTC｜feed_published
+- [サンワサプライ、マグネットで机に固定できるUSB Type-Cケーブル](https://pc.watch.impress.co.jp/docs/news/2160939.html) — PC Watch｜要確認｜2026-12-01T08:26:25+00:00 UTC｜article_metadata
 - [スピード重視のガラスマウスパッド「AZURE FEATHER YK-02」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160110.html) — AKIBA PC Hotline｜要確認｜2026-12-01T08:05:00+00:00 UTC｜article_metadata
-- [マウス、デュアルGPUでVRAM 64GBのローカルAI向けPC。価格は約180万円](https://pc.watch.impress.co.jp/docs/news/2160856.html) — PC Watch｜要確認｜2026-12-01T06:32:59+00:00 UTC｜feed_published
+- [マウス、デュアルGPUでVRAM 64GBのローカルAI向けPC。価格は約180万円](https://pc.watch.impress.co.jp/docs/news/2160856.html) — PC Watch｜要確認｜2026-12-01T06:32:59+00:00 UTC｜article_metadata
 - [分割キーボード沼に1年、頭のてっぺんまで沈んだ話](https://pc.watch.impress.co.jp/docs/column/kaimono/2160455.html) — PC Watch｜要確認｜2026-11-30T21:11:00+00:00 UTC｜article_metadata
-- [差込口ごとにオン/オフタイマーを設定できる電源タップ、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2160809.html) — PC Watch｜要確認｜2026-12-01T05:15:34+00:00 UTC｜feed_published
+- [差込口ごとにオン/オフタイマーを設定できる電源タップ、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2160809.html) — PC Watch｜要確認｜2026-12-01T05:15:34+00:00 UTC｜article_metadata
 - [慧榮加入 NVIDIA MGX AI 工廠生態系，為 AI 基礎設施提供高可靠度開機儲存](https://benchlife.info/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem-providing-highly-reliable-boot-storage-for-next-generation-ai-infrastructure) — BenchLife｜要確認｜2026-12-01T09:31:43+00:00 UTC｜article_metadata
 - [整合 AMD Radeon 900M 系列 iGPU，Medusa Point 會有 Ryzen AI 500 與 Ryzen AIR 500 系列產品線](https://benchlife.info/medusa-point-include-ryzen-ai-500-and-ryzen-air-500-with-radeon-900m) — BenchLife｜要確認｜2026-11-30T23:14:53+00:00 UTC｜article_metadata
 - [新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった](https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html) — PC Watch｜要確認｜2026-12-01T01:32:59+00:00 UTC｜article_metadata

@@ -1,6 +1,7 @@
-# portable_dac / 2026-12-01 / 候補 1–10
+# portable_dac / 2026-12-01 / 候補 1–12
 
 - [Balanced setup for a living room using Musician Aquarius DAC - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV1RwQUJoZkk2Y2dhVUFGS05EUEVMRHZiSGFvdnlwQUJsQ2t6WllaMVdiZl9yRXFYOFR6Q1Rxa2g4TE1vbkdrVHVXR2xKbS0zbFljX3FPMDM4SlNLRWNuWFNKcl9SeEh6dkpQUjB6S0ZXeUc0WVNjalJHQ3V5bEdVTW04XzJTOUVPSEUyVzlHUllCN09vN1VPbmFUcERnLVBZZzFtb1JGOUNfX1N6d2phR3dzQVFXd3RtUk94Y2RPX0pOdmRE?oc=5) — Audio Science Review｜優先｜2026-12-01T12:38:20+00:00 UTC｜discovery_index
+- [02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer](https://en.shanling.com/article/101513) — Shanling｜優先｜日時不明 UTC｜unknown
 - [iFi Audio iDSD GR 2 Review](https://www.headfonia.com/ifi-audio-idsd-gr-2-review) — Headfonia｜要確認｜2026-11-30T22:30:09+00:00 UTC｜article_metadata
 - [Hello from Shenzhen — I design measurement boxes, here to learn - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RQlFNdzlQMmpRN0l6WW9KbExKeUtBU3JkRXZ2TW1ESWNQOWsxSWVReUdkbE01OVZNWnhTYjhkaTJod0QwbTZRbzB4VnA1a0I2ZnpBdWhIay1EQVgxeXpoTHNtaFpsRGdkcUcwaS04TXVHbDg?oc=5) — Audio Science Review｜要確認｜2026-12-01T11:29:01+00:00 UTC｜discovery_index
 - [Hiby W4: Has anyone put it on the test bench yet? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjNLSnE3YnhCMFRrYzhIdzZPNThkZ1kzbWpMcTYtUWVWSk84T2dyRjFSd3JSbGpOQi1iZUotc2xULXM4Z0hJcjA5V0FjSGhRLXA3NWdRTkxjN2VqdTBOdW1zOUVyY1ZnT05hdUlTQnVKbjR6dm52WGQ5MF8yTFdIMjdZV0lYQ3FRSVFkU2MySmdvSHhLR1BuLWVJWEhqVW5zc3A2MXNGNG1CSW5PVTI4S2ZKVFFTWU81Q2U4?oc=5) — Audio Science Review｜要確認｜2026-11-30T18:39:29+00:00 UTC｜discovery_index｜同一話題候補 ac1538be26f1
@@ -10,3 +11,4 @@
 - [failax - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMifkFVX3lxTFA0Wnc3ZUd0YTJQaDh0dkdDY29kVDM5ZVpPVS1XSi1qd3AzdERBLW1PSjlvMDBvdTF2bVZ2LUtfVDZibjdxLUs5bENPbkVTSmQ5SmJtUWJfd3c1cnM0TGk4YkptODhHRFZUTERuVVhqcTlHbzd0Q1NjRWdycXFnZw?oc=5) — Audio Science Review｜要確認｜2026-12-01T01:35:03+00:00 UTC｜discovery_index
 - [01 2026-12 Notice of Price Increase on 14 Shanling models Effective to 1st of January 2027](https://en.shanling.com/article/101512) — Shanling｜要確認｜日時不明 UTC｜unknown
 - [FIIO Music V3.3.6 Released – New Cloud Storage Support & More! 2026-11-30](https://www.fiio.com/newsinfo/1154604.html) — FiiO｜要確認｜日時不明 UTC｜unknown
+- [FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02](https://www.fiio.com/newsinfo/1154752.html) — FiiO｜要確認｜日時不明 UTC｜unknown

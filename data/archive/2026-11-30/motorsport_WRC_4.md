@@ -1,5 +1,6 @@
-# WRC / 2026-11-30 / 候補 151–172
+# WRC / 2026-11-30 / 候補 151–173
 
+- [Timetable V Prueba de Velocidad en Tierra ADEA - Trofeo Ramón Rodríguez Hernández 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFdsZE52Uk92ZUthWWhuX21MLTlQUk5ScklhZVpBZ2xmdEFDOUxIaGpDQWNZNlEwMHBGODJIZHFTcERZZlB5U2pXUTg4WjdvT2RtOFd4M2ZVTWs5NnI3d2REZzE2RWltN21Nb2d4NGZ1TUNpZlJ3WVpyOUhnZUExWUxsMGl0ZjdndWdXNXRka2MwRWJNQkxuZ1ZDYlh2eUpXdEpNcEQ1Sy1mMmNtY1FFMzEyZFlzVm5DZ2M3Q1R4RQ?oc=5) — eWRC results｜要確認｜2026-11-30T11:29:15+00:00 UTC｜discovery_index
 - [Tolvanen Kari - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wWUwtZ0xJYVRWUzdselV6OF9fRXNjdFhfRl9HbjJ1bFQtSkVlb2RiOVJpS0w2dktGQ3NiRUlVNEh5b3VGQ3RtTldUd2N4OFB3aHI1enFZa1otVF9yMFZ1WHdKSQ?oc=5) — eWRC results｜要確認｜2026-11-30T13:05:40+00:00 UTC｜discovery_index
 - [Tommy Bäckman - Leif Öhman - Foxguardsprinten 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGUWlLSG1mU1U5dERmcVF4QU0wcTN6X2lacjVaLWNBM25LUFQwZi1YTVBJRC1qczZWdGJqVmtxOFk5bXNMT2t4NEJMTUhiMEt0TjRfak5HNXZzZHRfdzdqYXIzeEt0eVhUbHpFejQ5M2ZIUmFCd21oTGV6cm5YUQ?oc=5) — eWRC results｜要確認｜2026-11-29T17:45:25+00:00 UTC｜discovery_index
 - [Topolski Jerzy - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TDRwdnVDTzNKdDRjeVhsRlN3Y241MDNGM1BoMmp4WDNXbnFVazJFOEhqN3VkTzBUMEliSVRmZzhod0drNjBBRWJWVzNuejMyQXhKS2FVVXMtRXJ3RlExTEVlcXg?oc=5) — eWRC results｜要確認｜2026-11-30T13:05:41+00:00 UTC｜discovery_index

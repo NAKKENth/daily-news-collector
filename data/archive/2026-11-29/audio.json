@@ -396,6 +396,32 @@
       ]
     },
     {
+      "id": "2fc1cc74f0b628c26dfd7b6c",
+      "topic": "tws",
+      "title": "MOMENTUM 4 Wireless - ch.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMFB0Y3pwTWxicnNuNnhRenZia25HamdXOFdLNHJ3OW82MjNVSEM2V3ZUZUpTcG9aRDRYV3RjQXJVM2R4MW05cDZvdDhUZ05VSlRYZjBCTnlKVmhVQ2ZIN0gwT3FrSG5IbEc4Q09vcw?oc=5",
+      "source": "Sennheiser",
+      "publisher": "ch.sennheiser-hearing.com",
+      "description": "MOMENTUM 4 Wireless ch.sennheiser-hearing.com",
+      "published_utc": "2026-11-28T23:11:29+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMFB0Y3pwTWxicnNuNnhRenZia25HamdXOFdLNHJ3OW82MjNVSEM2V3ZUZUpTcG9aRDRYV3RjQXJVM2R4MW05cDZvdDhUZ05VSlRYZjBCTnlKVmhVQ2ZIN0gwT3FrSG5IbEc4Q09vcw?oc=5",
+          "source": "Sennheiser",
+          "publisher": "ch.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T23:11:29+00:00",
+          "title": "MOMENTUM 4 Wireless - ch.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
       "id": "9f0eb620935f1f7d61345cf5",
       "topic": "wired",
       "title": "Solaris SE [Near Mint] - Head-Fi.org",
@@ -2470,32 +2496,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T21:39:44+00:00",
           "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
-      "id": "df338dfc6778fbcaa314041b",
-      "topic": "tws",
-      "title": "Sennheiser HDB 630 – Kabelloser Audiophile-Kopfhörer, 60 Stunden - eu.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jd19mVlY3YzRuNThrQ0ZVSnNfQzlGdm05Nk55WURpem9pT3R4a2JnOXNtcDc0R3F2V2lBYzdaalZyMUtkTnFvMXpxTkxjanlTWEdkZ09SVVhiUGZhQzlUR1Q1bC0xT0k?oc=5",
-      "source": "Sennheiser",
-      "publisher": "eu.sennheiser-hearing.com",
-      "description": "Sennheiser HDB 630 – Kabelloser Audiophile-Kopfhörer, 60 Stunden eu.sennheiser-hearing.com",
-      "published_utc": "2026-11-29T06:50:18+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jd19mVlY3YzRuNThrQ0ZVSnNfQzlGdm05Nk55WURpem9pT3R4a2JnOXNtcDc0R3F2V2lBYzdaalZyMUtkTnFvMXpxTkxjanlTWEdkZ09SVVhiUGZhQzlUR1Q1bC0xT0k?oc=5",
-          "source": "Sennheiser",
-          "publisher": "eu.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T06:50:18+00:00",
-          "title": "Sennheiser HDB 630 – Kabelloser Audiophile-Kopfhörer, 60 Stunden - eu.sennheiser-hearing.com"
         }
       ]
     },

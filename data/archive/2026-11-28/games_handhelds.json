@@ -32,6 +32,34 @@
       ]
     },
     {
+      "id": "b8ac2f6ce45958076a0167ab",
+      "topic": "racing_games",
+      "title": "Paddock Wire 0.6.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wb0hPU3NJYl9uNktVRUl6eTdyN2N2WnQweFdMYWR3aHdLV2dnSmN2T25pU3J0Yzhjam1Pa2lNUV83SEZXVFpuX1doS1pOemFYbHN1c2FGMFppazl6Y2NVSW5fUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Paddock Wire 0.6.0 overtake.gg",
+      "published_utc": "2026-11-28T14:15:18+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wb0hPU3NJYl9uNktVRUl6eTdyN2N2WnQweFdMYWR3aHdLV2dnSmN2T25pU3J0Yzhjam1Pa2lNUV83SEZXVFpuX1doS1pOemFYbHN1c2FGMFppazl6Y2NVSW5fUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T14:15:18+00:00",
+          "title": "Paddock Wire 0.6.0 - overtake.gg"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
+    },
+    {
       "id": "e69a86f8034b956cc99d82d8",
       "topic": "racing_games",
       "title": "Sledders - Steam",
@@ -2739,32 +2767,6 @@
       "prerelease": false
     },
     {
-      "id": "77c55676291c8acd5f085faa",
-      "topic": "racing_games",
-      "title": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWVrT0V5dlNpQXpBVl9KdXloLUZjRnRrT0ItTHp4RkxzdVUtUUZ1X0FOdVVRY25oN254eE84eEZrTlZ6N0RCZmpHeVNLZDBXTjZrQnozQmNKcVR3alVJZW5BLXFobUh4LWM5N21aMTI3cVBYSUljeFVIZHhaYTVtenZQcER1TDhCXzB0LURibFgzREk?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Reviews overtake.gg",
-      "published_utc": "2026-11-28T08:00:09+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWVrT0V5dlNpQXpBVl9KdXloLUZjRnRrT0ItTHp4RkxzdVUtUUZ1X0FOdVVRY25oN254eE84eEZrTlZ6N0RCZmpHeVNLZDBXTjZrQnozQmNKcVR3alVJZW5BLXFobUh4LWM5N21aMTI3cVBYSUljeFVIZHhaYTVtenZQcER1TDhCXzB0LURibFgzREk?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T08:00:09+00:00",
-          "title": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Reviews - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "cd4bd5cdcdd30ef51e9ff271",
       "topic": "racing_games",
       "title": "Battery and Qualification Fix 2.0 - overtake.gg",
@@ -3674,32 +3676,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T21:50:18+00:00",
           "title": "Battery and Qualification Fix - Extra info - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "cbd057b83224bd7e36753914",
-      "topic": "racing_games",
-      "title": "F1 2026 Track Sponsor REWORK - MONACO GP - Updates - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVrQVRuakpRNnJMSWNoeHd0RE5nYy1ULWEyWG1SRkFaclVuMXY5azN5X19ydmphM3pYOVBYWXRnOXJFRGJGenVvZXkxRm5laXBPU1Q0WmZQaWFyR0czOHladDk4c2RleUMzYmktNC0tdFFZb1VDU0UwTXVSM2U0d0dYWEJpd0tnRUQxUEtGbw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2026 Track Sponsor REWORK - MONACO GP - Updates overtake.gg",
-      "published_utc": "2026-11-28T08:00:09+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVrQVRuakpRNnJMSWNoeHd0RE5nYy1ULWEyWG1SRkFaclVuMXY5azN5X19ydmphM3pYOVBYWXRnOXJFRGJGenVvZXkxRm5laXBPU1Q0WmZQaWFyR0czOHladDk4c2RleUMzYmktNC0tdFFZb1VDU0UwTXVSM2U0d0dYWEJpd0tnRUQxUEtGbw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T08:00:09+00:00",
-          "title": "F1 2026 Track Sponsor REWORK - MONACO GP - Updates - overtake.gg"
         }
       ]
     },

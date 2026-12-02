@@ -814,32 +814,6 @@
       ]
     },
     {
-      "id": "ac4371023a19c5c73fd11537",
-      "topic": "racing_games",
-      "title": "Driving Rogue - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ob2pCU0pxdExGT1FDTGpJZVl5VmlBUHoyUURWT1VYNzVoWTJpcXJ3SVVOYmVmX1F6UUZidllwNmJOaWRCZWpNQWZSUnI2cElOTlUtbmthUVhtOVpickJ5cldNR2RIN2Zm?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Driving Rogue Steam",
-      "published_utc": "2026-11-28T16:02:05+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ob2pCU0pxdExGT1FDTGpJZVl5VmlBUHoyUURWT1VYNzVoWTJpcXJ3SVVOYmVmX1F6UUZidllwNmJOaWRCZWpNQWZSUnI2cElOTlUtbmthUVhtOVpickJ5cldNR2RIN2Zm?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T16:02:05+00:00",
-          "title": "Driving Rogue - Steam"
-        }
-      ]
-    },
-    {
       "id": "09bf19f3342dd06ca2ed5e3f",
       "topic": "racing_games",
       "title": "MX vs ATV Legends - Steam",
@@ -974,6 +948,32 @@
         }
       ],
       "prerelease": false
+    },
+    {
+      "id": "77c55676291c8acd5f085faa",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWVrT0V5dlNpQXpBVl9KdXloLUZjRnRrT0ItTHp4RkxzdVUtUUZ1X0FOdVVRY25oN254eE84eEZrTlZ6N0RCZmpHeVNLZDBXTjZrQnozQmNKcVR3alVJZW5BLXFobUh4LWM5N21aMTI3cVBYSUljeFVIZHhaYTVtenZQcER1TDhCXzB0LURibFgzREk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Reviews overtake.gg",
+      "published_utc": "2026-11-29T05:50:36+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWVrT0V5dlNpQXpBVl9KdXloLUZjRnRrT0ItTHp4RkxzdVUtUUZ1X0FOdVVRY25oN254eE84eEZrTlZ6N0RCZmpHeVNLZDBXTjZrQnozQmNKcVR3alVJZW5BLXFobUh4LWM5N21aMTI3cVBYSUljeFVIZHhaYTVtenZQcER1TDhCXzB0LURibFgzREk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:50:36+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Reviews - overtake.gg"
+        }
+      ]
     },
     {
       "id": "211aa229b5e1907a056571be",
@@ -1471,6 +1471,32 @@
       ]
     },
     {
+      "id": "cbd057b83224bd7e36753914",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - MONACO GP - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVrQVRuakpRNnJMSWNoeHd0RE5nYy1ULWEyWG1SRkFaclVuMXY5azN5X19ydmphM3pYOVBYWXRnOXJFRGJGenVvZXkxRm5laXBPU1Q0WmZQaWFyR0czOHladDk4c2RleUMzYmktNC0tdFFZb1VDU0UwTXVSM2U0d0dYWEJpd0tnRUQxUEtGbw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - MONACO GP - Updates overtake.gg",
+      "published_utc": "2026-11-28T16:24:34+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVrQVRuakpRNnJMSWNoeHd0RE5nYy1ULWEyWG1SRkFaclVuMXY5azN5X19ydmphM3pYOVBYWXRnOXJFRGJGenVvZXkxRm5laXBPU1Q0WmZQaWFyR0czOHladDk4c2RleUMzYmktNC0tdFFZb1VDU0UwTXVSM2U0d0dYWEJpd0tnRUQxUEtGbw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T16:24:34+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - MONACO GP - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "59873977d2bbbaa5a7677634",
       "topic": "racing_games",
       "title": "Skins - Gravel Co. Blue 808 for Subaru Impreza S3 - overtake.gg",
@@ -1807,32 +1833,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T18:20:08+00:00",
           "title": "Granny - Steam"
-        }
-      ]
-    },
-    {
-      "id": "bf6392009db19f2c6a3590a5",
-      "topic": "racing_games",
-      "title": "Rising Storm 2: Vietnam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTlppR1dKN3JtRXY5MW13ZVE2UFNMTUhNcnR5Z0ZsZGpZbFF1QlRTNnpXMnpka1RTRmUtNUNSaXBHTjN2NmNHVnBMamR1akxvSGNQMHFsZDBrOTZzc3psdU1EZGxucUNDSXFvOGQwUEd0b00?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Rising Storm 2: Vietnam Steam",
-      "published_utc": "2026-11-28T15:02:27+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zTlppR1dKN3JtRXY5MW13ZVE2UFNMTUhNcnR5Z0ZsZGpZbFF1QlRTNnpXMnpka1RTRmUtNUNSaXBHTjN2NmNHVnBMamR1akxvSGNQMHFsZDBrOTZzc3psdU1EZGxucUNDSXFvOGQwUEd0b00?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T15:02:27+00:00",
-          "title": "Rising Storm 2: Vietnam - Steam"
         }
       ]
     },
@@ -2448,6 +2448,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b0f3bee5250e",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmZZVmY3SkNsLTdac2RmRXU2VllfSDFEYVJ0UTZKQm9RcEUwM3p6WGdPVnNQa0tvZ2ptTDVmZW5wQjVsRnh0SnNsWU1qY3h4aUJfT0NubGxtZ05yWFRxUk1wZ3l4dlA2UElBalZTRnVyX2JtcjVyeFhWNWtFZmJqUnRyVmJIcXJxT1NSVUlaRkJpSVo1ZTV3aA?oc=5",
@@ -4888,6 +4889,163 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T19:17:55+00:00",
           "title": "Castellar del Vallès - St. Llorenç Savall - Calders 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6c7dad2a52a0e071b7b728a0",
+      "topic": "racing_games",
+      "title": "Carretera del Rat Penat (Garraf) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xYk1RWTVjZVFYd1hEN09PbmV4aXRTVUl0M214RHRvWHBpY2c0ak9VcjI3NkJsRm5lQTA0T0NNRV9iNzl2ZWtiWXVyVFVwX0IxUGx6RFBaUk55VXhIMmpXTll0bWFvWXBSYXNYOEZOZlduQ2UwM1V0TnlITQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Carretera del Rat Penat (Garraf) 1.0 overtake.gg",
+      "published_utc": "2026-11-28T20:24:11+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xYk1RWTVjZVFYd1hEN09PbmV4aXRTVUl0M214RHRvWHBpY2c0ak9VcjI3NkJsRm5lQTA0T0NNRV9iNzl2ZWtiWXVyVFVwX0IxUGx6RFBaUk55VXhIMmpXTll0bWFvWXBSYXNYOEZOZlduQ2UwM1V0TnlITQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T20:24:11+00:00",
+          "title": "Carretera del Rat Penat (Garraf) 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b234a8f68c2fd6a40c6a5ca3",
+      "topic": "racing_games",
+      "title": "Umamusume Manhattan Cafe McLaren 720S GT3 evo 1.00 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1ZyQ2JSM3FFNENWczlIY0xERE1yVWtiZlhWeDZwcENXeGRYVUh3bU5KbFhzaW5DLTRwd2VmZkU4ai1pQmpDU19fMWRISmZSaGRDWUdvR1NIVHpYSFBZcE9OVW9iMlBLSEd4bmFNNC1iZWVuUE9ZcG5EZGZvV292Y193Z2lmaUtEZ0ZUMmJmZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Umamusume Manhattan Cafe McLaren 720S GT3 evo 1.00 overtake.gg",
+      "published_utc": "2026-11-29T05:46:43+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b0f3bee5250e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1ZyQ2JSM3FFNENWczlIY0xERE1yVWtiZlhWeDZwcENXeGRYVUh3bU5KbFhzaW5DLTRwd2VmZkU4ai1pQmpDU19fMWRISmZSaGRDWUdvR1NIVHpYSFBZcE9OVW9iMlBLSEd4bmFNNC1iZWVuUE9ZcG5EZGZvV292Y193Z2lmaUtEZ0ZUMmJmZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:46:43+00:00",
+          "title": "Umamusume Manhattan Cafe McLaren 720S GT3 evo 1.00 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ac3c34a7a2b904fcc6653be8",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - MONACO GP - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGJPTU5YRnJVV3VJV2ZISDl6a2Z5bFVZQXd4N0V1S2pqVFF5M2Fhd3didU8wZjFURGZxVG93bzZtT0FFbGRfV3NGRUQ3RmhydUR0em5FYWc3bzA5UWM2X3Z1SjA1a0M2TkVXb25MR1pPMTNlR0FZSkZIa3ZlVUVFcF9Qd3QxSkZnYWw0dFFXdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - MONACO GP - Reviews overtake.gg",
+      "published_utc": "2026-11-29T05:49:02+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGJPTU5YRnJVV3VJV2ZISDl6a2Z5bFVZQXd4N0V1S2pqVFF5M2Fhd3didU8wZjFURGZxVG93bzZtT0FFbGRfV3NGRUQ3RmhydUR0em5FYWc3bzA5UWM2X3Z1SjA1a0M2TkVXb25MR1pPMTNlR0FZSkZIa3ZlVUVFcF9Qd3QxSkZnYWw0dFFXdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T05:49:02+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - MONACO GP - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "994df45716df63b48add7644",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - AUSTRIAN GP - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZTVjUmFNRFFzRkJwTEV5RWdDd2ZyYk5hZHlDZlZYRnNBNWV4YzBBOHFOSnZLYWNBV0RoY0F0V1RyQmQ5amZOaDZwZ3g1ajRXNUtBcXQ1TWs2RklhTE9yYlV3dFNlT0NFRFhqMXdmX0NOSFBCMmNZbnFmYXZWdktDd0lxSEp2RFhvS3RGZ3B5MENfZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - AUSTRIAN GP - Updates overtake.gg",
+      "published_utc": "2026-11-28T17:15:39+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZTVjUmFNRFFzRkJwTEV5RWdDd2ZyYk5hZHlDZlZYRnNBNWV4YzBBOHFOSnZLYWNBV0RoY0F0V1RyQmQ5amZOaDZwZ3g1ajRXNUtBcXQ1TWs2RklhTE9yYlV3dFNlT0NFRFhqMXdmX0NOSFBCMmNZbnFmYXZWdktDd0lxSEp2RFhvS3RGZ3B5MENfZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T17:15:39+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - AUSTRIAN GP - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a14afd1d4dc6e97b0240aff6",
+      "topic": "racing_games",
+      "title": "Telemetry Tester for SimHub 1.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwNTVkaU5RWXVON1pha0daTl95aE4zU1VTa09kZF9fQzRqTW9sckNFWVozU3h0c1I2UkRlREdDbm91WmpUc0huY1h0d1F3bTBYVHhSaGI5aDEwdTRTNF83SzNCcmFyUHIySFFFRWdtMm1Sa3JvaFZv?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Telemetry Tester for SimHub 1.3 overtake.gg",
+      "published_utc": "2026-11-28T23:41:18+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwNTVkaU5RWXVON1pha0daTl95aE4zU1VTa09kZF9fQzRqTW9sckNFWVozU3h0c1I2UkRlREdDbm91WmpUc0huY1h0d1F3bTBYVHhSaGI5aDEwdTRTNF83SzNCcmFyUHIySFFFRWdtMm1Sa3JvaFZv?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T23:41:18+00:00",
+          "title": "Telemetry Tester for SimHub 1.3 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b05da98c3be93f7965fd0d53",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1Ftei12cU9YZFFrNk9XTmMzUHV1OVFfMjdQT0lvVkFPQ2hoQWdvaUE1c3AwQ252T1FlZkxNZ3FWR2NWNEZXVVBpY1JTMldSRXlsb0NmNTVLYXlFUzc3c2ptT1VoczhyOXJiQ0E0cUxqTVAxWG5ZbU80c284TjdIaUN2SS15eDdrS1J6b1RQcjVnTGs?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Updates overtake.gg",
+      "published_utc": "2026-11-28T16:38:07+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1Ftei12cU9YZFFrNk9XTmMzUHV1OVFfMjdQT0lvVkFPQ2hoQWdvaUE1c3AwQ252T1FlZkxNZ3FWR2NWNEZXVVBpY1JTMldSRXlsb0NmNTVLYXlFUzc3c2ptT1VoczhyOXJiQ0E0cUxqTVAxWG5ZbU80c284TjdIaUN2SS15eDdrS1J6b1RQcjVnTGs?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T16:38:07+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - BARCELONA GP - Updates - overtake.gg"
         }
       ]
     }

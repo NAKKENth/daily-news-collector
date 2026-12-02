@@ -3437,6 +3437,32 @@
           "title": "The big ARMSX3 interview: From non-Snapdragon support to ARMSX4 and beyond - Android Authority"
         }
       ]
+    },
+    {
+      "id": "fbbdf915ebd49b87d669db9e",
+      "topic": "wired",
+      "title": "Snowsky Disc custom firmware - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnRCOERvRWJLTUdkUWJYSEZudzJYOVpnVVVkQ2xPY3FjMmxKVWpQa041cGRwV21MR20yaFBMOGVTbGp3SGtDUVNpZ25Gbk1rdWlEMlhYdWhvTE5yN2Jad00tR3RiNEs2dkRmLWloZ2taclZhZWtZ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Snowsky Disc custom firmware Head-Fi.org",
+      "published_utc": "2026-12-01T14:54:37+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnRCOERvRWJLTUdkUWJYSEZudzJYOVpnVVVkQ2xPY3FjMmxKVWpQa041cGRwV21MR20yaFBMOGVTbGp3SGtDUVNpZ25Gbk1rdWlEMlhYdWhvTE5yN2Jad00tR3RiNEs2dkRmLWloZ2taclZhZWtZ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:54:37+00:00",
+          "title": "Snowsky Disc custom firmware - Head-Fi.org"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3667,13 +3693,73 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "d8bebc2bb1cf1374903677f9",
+      "topic": "portable_dac",
+      "title": "FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02",
+      "url": "https://www.fiio.com/newsinfo/1154752.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1154752.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "64e3701785b8ff86703a1190",
+      "topic": "portable_dac",
+      "title": "02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer",
+      "url": "https://en.shanling.com/article/101513",
+      "source": "Shanling",
+      "publisher": "Shanling",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://en.shanling.com/article/101513",
+          "source": "Shanling",
+          "publisher": "Shanling",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 24,
-    "ok": 9,
-    "deferred": 4,
+    "partial": 16,
+    "ok": 12,
     "empty": 1,
+    "deferred": 9,
     "skipped": 4,
     "manual": 2
   }

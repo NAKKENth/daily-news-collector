@@ -402,6 +402,32 @@
       ]
     },
     {
+      "id": "8e0cca1bdf28926d341fc0e4",
+      "topic": "racing_games",
+      "title": "ReplayCamSuite 6.13 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1MnM1MGZDUE4zUlNrUlZtZ0ZvX2dpVUxKdm9VNGpJOGFyUDJOb0JXQ1E3TE5NUXV4TVlNWG1KYUFzdWFlQ3FmQ3lOdW5iY0VFdFQ2WHlEY1hZMVBPUE82dkFDS1h4UQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ReplayCamSuite 6.13 overtake.gg",
+      "published_utc": "2026-11-29T16:44:45+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1MnM1MGZDUE4zUlNrUlZtZ0ZvX2dpVUxKdm9VNGpJOGFyUDJOb0JXQ1E3TE5NUXV4TVlNWG1KYUFzdWFlQ3FmQ3lOdW5iY0VFdFQ2WHlEY1hZMVBPUE82dkFDS1h4UQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T16:44:45+00:00",
+          "title": "ReplayCamSuite 6.13 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "72fbf00df6718e0521136db8",
       "topic": "racing_games",
       "title": "Sonic Racing: CrossWorlds - Steam",
@@ -632,32 +658,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T13:41:51+00:00",
           "title": "Assetto Corsa Rally - Steam"
-        }
-      ]
-    },
-    {
-      "id": "519e19b8c113b789656a352e",
-      "topic": "racing_games",
-      "title": "STAR WARS: Galactic Racer™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuSmYtVHR1WnZZR0I4MzhUVmNSa09nWDJmUjl2V1p2MzgwVkc2TkduSmtRREpRXzFaWmRnWDBOaGhxUV9rcW9Zb1I2RFFGZFJ5WTJJdFh6elhEcWF4TjI2ZXM3TXZwejhtMXB6SHZZQkwxdkZFaWNz?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "STAR WARS: Galactic Racer™ Steam",
-      "published_utc": "2026-11-30T13:11:11+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuSmYtVHR1WnZZR0I4MzhUVmNSa09nWDJmUjl2V1p2MzgwVkc2TkduSmtRREpRXzFaWmRnWDBOaGhxUV9rcW9Zb1I2RFFGZFJ5WTJJdFh6elhEcWF4TjI2ZXM3TXZwejhtMXB6SHZZQkwxdkZFaWNz?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T13:11:11+00:00",
-          "title": "STAR WARS: Galactic Racer™ - Steam"
         }
       ]
     },
@@ -2355,32 +2355,6 @@
         }
       ],
       "prerelease": false
-    },
-    {
-      "id": "bc7e5f6f19af785c7e6fffae",
-      "topic": "racing_games",
-      "title": "raceroom multiclass dashboard V.1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04dmltNU5tVXIyZlhoNF9tWTJhUFFDNDVCdWE1WFVWYWsxRzNsTjdIWGV1X050d2ZndG82Vi1oWm14bTZsMmI5QlVpYTVaZlRhOUpXaDVkLVdwcUsxUTM0QV9xXzJ6VzNCZk9pbzlJTUoyS2pMNndlazNB?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "raceroom multiclass dashboard V.1.1 overtake.gg",
-      "published_utc": "2026-11-29T15:33:12+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04dmltNU5tVXIyZlhoNF9tWTJhUFFDNDVCdWE1WFVWYWsxRzNsTjdIWGV1X050d2ZndG82Vi1oWm14bTZsMmI5QlVpYTVaZlRhOUpXaDVkLVdwcUsxUTM0QV9xXzJ6VzNCZk9pbzlJTUoyS2pMNndlazNB?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T15:33:12+00:00",
-          "title": "raceroom multiclass dashboard V.1.1 - overtake.gg"
-        }
-      ]
     },
     {
       "id": "e1c4c6799b215df8f0eca1f3",
@@ -4781,32 +4755,6 @@
       ]
     },
     {
-      "id": "fced234824a6a885acdbd4d3",
-      "topic": "racing_games",
-      "title": "Forza Horizon 6 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBic3F6T3VhMlJtOEtlVDlJXzE5amJzOW9md1pXeTJiOUJtMlVOYXB2ZW9POXQ1Q2hCa0VyZWtDN21SLVpWd056ZjE1Z1phTjZ2eU5oZ3JJWkxfNG1pTGlTUFRRSlZWdkFYajJr?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Forza Horizon 6 Steam",
-      "published_utc": "2026-11-30T13:48:13+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBic3F6T3VhMlJtOEtlVDlJXzE5amJzOW9md1pXeTJiOUJtMlVOYXB2ZW9POXQ1Q2hCa0VyZWtDN21SLVpWd056ZjE1Z1phTjZ2eU5oZ3JJWkxfNG1pTGlTUFRRSlZWdkFYajJr?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T13:48:13+00:00",
-          "title": "Forza Horizon 6 - Steam"
-        }
-      ]
-    },
-    {
       "id": "da3d8cc5838f61333eff81ed",
       "topic": "racing_games",
       "title": "Ahorra un 60 % en «Crash Bandicoot™ N. Sane Trilogy - Steam",
@@ -5168,6 +5116,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T22:13:11+00:00",
           "title": "Maximo Quiles GOLD CFMOTO - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "218bf8e2536250ab293e43aa",
+      "topic": "racing_games",
+      "title": "GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmswVkV2Rl9pcXdvcW1aYUdhNVRxVHVYbGM0MVNtek5OZk5icVJLZ2NtSHhvLS0wTWdndXY3UmZoMlM1WlpfTVZVX2tnal9wMTk5ZEtidU1jNEVJLVBUWGNrMTZVNWFnN081UmhDc1NWQVRvWGI3RlphZFFoT0lrT0NmdFAtTkZHWXdZZXpoTEtVeHJGM2s2dFRZREdmelNtSklBNGlpb0ZzdUw4dWZKSWJ6VndJc3FoR1o1ZEhpWFQ2cy1BXzY3VmdmOTR2UQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode - Updates overtake.gg",
+      "published_utc": "2026-11-30T12:40:24+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmswVkV2Rl9pcXdvcW1aYUdhNVRxVHVYbGM0MVNtek5OZk5icVJLZ2NtSHhvLS0wTWdndXY3UmZoMlM1WlpfTVZVX2tnal9wMTk5ZEtidU1jNEVJLVBUWGNrMTZVNWFnN081UmhDc1NWQVRvWGI3RlphZFFoT0lrT0NmdFAtTkZHWXdZZXpoTEtVeHJGM2s2dFRZREdmelNtSklBNGlpb0ZzdUw4dWZKSWJ6VndJc3FoR1o1ZEhpWFQ2cy1BXzY3VmdmOTR2UQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:40:24+00:00",
+          "title": "GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "33b11474a182981b8e8825ef",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - AUSTRIAN GP - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWJwUjVSdjVGZ194WkkyN3h0ZXZoSkprRDRUUVN3MzJtREdRWGVxMDBaSWVWZ0h3MV94ODJBMHBVMUkyOExOMGNTYTRxQXFRMVBZbDdNZWQzdmFyQVVpcm9SMUlLRUQ2bEN1eHdpZW1Ga05DSFBKeEp2Qi1JNjhMZGVZb0doaklLYU1HZnhQMWpZUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - AUSTRIAN GP - Reviews overtake.gg",
+      "published_utc": "2026-11-29T18:26:46+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWJwUjVSdjVGZ194WkkyN3h0ZXZoSkprRDRUUVN3MzJtREdRWGVxMDBaSWVWZ0h3MV94ODJBMHBVMUkyOExOMGNTYTRxQXFRMVBZbDdNZWQzdmFyQVVpcm9SMUlLRUQ2bEN1eHdpZW1Ga05DSFBKeEp2Qi1JNjhMZGVZb0doaklLYU1HZnhQMWpZUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T18:26:46+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - AUSTRIAN GP - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a4a90c6a2138c8196ee1c790",
+      "topic": "racing_games",
+      "title": "RALLY - [Kit Car @ Rally Alsace] Peugeot Pavement Power - Wed, 02 Dec 2026 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVNvVjhDV2JTeERlLWk4anItT0NTVlc2OWYzM25LTmR2Wno2RzVOYW5mcWpsanBQeUY1S2k0ZkxuTVFFQmZyYUZoc1VpSklCVHdiUnY2bEtibm5WdHBPenpMRlZXYkZkaFZFdmZxNVZrcjVOODNkdUZrOHlOZ3VWUGxueDRGeFNveDQ2ZjFkbU1BNkdaQTEtS2t1UkQ1S3Rl?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RALLY - [Kit Car @ Rally Alsace] Peugeot Pavement Power - Wed, 02 Dec 2026 overtake.gg",
+      "published_utc": "2026-11-30T13:40:08+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVNvVjhDV2JTeERlLWk4anItT0NTVlc2OWYzM25LTmR2Wno2RzVOYW5mcWpsanBQeUY1S2k0ZkxuTVFFQmZyYUZoc1VpSklCVHdiUnY2bEtibm5WdHBPenpMRlZXYkZkaFZFdmZxNVZrcjVOODNkdUZrOHlOZ3VWUGxueDRGeFNveDQ2ZjFkbU1BNkdaQTEtS2t1UkQ1S3Rl?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T13:40:08+00:00",
+          "title": "RALLY - [Kit Car @ Rally Alsace] Peugeot Pavement Power - Wed, 02 Dec 2026 - overtake.gg"
         }
       ]
     }

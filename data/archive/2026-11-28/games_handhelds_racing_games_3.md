@@ -1,6 +1,5 @@
-# racing_games / 2026-11-28 / 候補 101–136
+# racing_games / 2026-11-28 / 候補 101–135
 
-- [Sledders - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE50MjFoUnEyV3RuRS1nd2p5OWg0NWItWUhPUHRHcmlIT2RXOUtsNXVVSEduNkhvbzFnWGw2MnNpbnI2LXcxSE5tYWkyR0JuT1NOaTlwbkRDQWhkclpWSXE2MW9n?oc=5) — Steam racing updates｜要確認｜2026-11-27T18:32:59+00:00 UTC｜discovery_index
 - [Slow Roads - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5) — Steam racing updates｜要確認｜2026-11-27T23:01:20+00:00 UTC｜discovery_index
 - [Sodi RSX2 S8 Race (rental kart) 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlbzNSTmw4YjMxa0pYSEZxQmhDejQwamxMQ1VuT0gzeG11cHdCYlVjZk10TVdGSWlTYzE3dy12RkVuSFJFZWNCdkszT0E1SFI2TWRabTJBOGRfakRzelkxMFRWLXdhb1dYc3pEWkZzQWZPTHp3Y0dTNTFR?oc=5) — OverTake｜要確認｜2026-11-27T20:27:19+00:00 UTC｜discovery_index
 - [Sviestad Linkopings Motorstadion 2026-11-28 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTE1ET0FZaEtERFM4ZmNNYU8xMmd1Y1JHN1E4VVdOY0U2cm5YOFZETmF0WFR2cTc2LTJTajJXWjRUM2syN0Q0NlozSzh1MTRtb2wzN0RDcXQ4em8wRmN0bFhlRUtKeDlpZHhpV2pJRm8xdUFIcjhuZFl1MzFPaktxZw?oc=5) — OverTake｜要確認｜2026-11-28T06:16:41+00:00 UTC｜discovery_index
