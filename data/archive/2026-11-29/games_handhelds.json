@@ -4613,7 +4613,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Williams FW47 Cockpit Sound - Reviews overtake.gg",
-      "published_utc": "2026-11-29T09:04:16+00:00",
+      "published_utc": "2026-11-29T08:55:43+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4626,7 +4626,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T09:04:16+00:00",
+          "published_utc": "2026-11-29T08:55:43+00:00",
           "title": "Williams FW47 Cockpit Sound - Reviews - overtake.gg"
         }
       ]
@@ -4836,6 +4836,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T10:13:08+00:00",
           "title": "mansion - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "3294e4a01de617f1b6f4a85f",
+      "topic": "racing_games",
+      "title": "El Pas Nou (Vilanova de Meià) - Pantà de Terradets 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3Z0RXlTdXFZT2xFQ29fQXZ6bUpGU1BEaXhfT2JYSHY3aUNMVXFGWTVTbTRIcXNqdXE1UzRheURyNHFFenhGOU5YbEJ4d3dmTzFXQjZtQ0xMbWZfbHo0VS1NcFlDblJpMk1SRE4xYXlsSVdyd0I2TS1QZzNpb2Zmek9BdUxYX0VlSTdKUDVrOEl3NUdBYjVlc2JpUEtfUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "El Pas Nou (Vilanova de Meià) - Pantà de Terradets 1.0 overtake.gg",
+      "published_utc": "2026-11-29T00:19:33+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3Z0RXlTdXFZT2xFQ29fQXZ6bUpGU1BEaXhfT2JYSHY3aUNMVXFGWTVTbTRIcXNqdXE1UzRheURyNHFFenhGOU5YbEJ4d3dmTzFXQjZtQ0xMbWZfbHo0VS1NcFlDblJpMk1SRE4xYXlsSVdyd0I2TS1QZzNpb2Zmek9BdUxYX0VlSTdKUDVrOEl3NUdBYjVlc2JpUEtfUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T00:19:33+00:00",
+          "title": "El Pas Nou (Vilanova de Meià) - Pantà de Terradets 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "315af3f80d3c829ced004701",
+      "topic": "racing_games",
+      "title": "Castellar del Vallès - St. Llorenç Savall - Calders 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnhRQzlxX0s2N2tLY1ZBM2hjYlN6dDNKdzZ2RDQ2emM0Z3Z0anJ5eUlGMWk1ZHhSemVLd0FUbXZpZnl3VFoyTXNOR1JhNG1IakVrQjdBeENrTnVwZVh4RGEwVklJdklQT1dNam9UR3hlbXZzX0JVZ1JyYlI4X2VJQ3JtWDl4NVFQWHpqbkZDMVZkSDFFSUJNOXNSOHpRdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Castellar del Vallès - St. Llorenç Savall - Calders 1.0 overtake.gg",
+      "published_utc": "2026-11-28T19:17:55+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnhRQzlxX0s2N2tLY1ZBM2hjYlN6dDNKdzZ2RDQ2emM0Z3Z0anJ5eUlGMWk1ZHhSemVLd0FUbXZpZnl3VFoyTXNOR1JhNG1IakVrQjdBeENrTnVwZVh4RGEwVklJdklQT1dNam9UR3hlbXZzX0JVZ1JyYlI4X2VJQ3JtWDl4NVFQWHpqbkZDMVZkSDFFSUJNOXNSOHpRdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-28T19:17:55+00:00",
+          "title": "Castellar del Vallès - St. Llorenç Savall - Calders 1.0 - overtake.gg"
         }
       ]
     }

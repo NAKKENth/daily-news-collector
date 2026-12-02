@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "7e44c54201d76620b2234688",
-      "topic": "tws",
-      "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNG9TUnZHdnNtb2syWFZCeVExYTJ3dmx0dGx2WG4yRTI2ZWI1RnhhaWFpNjY2TUtCblhYZGRiOGlNSHh4YVVoR2J6b1h0b3Q4WXozOGFoVmx0dlAwb0lXVHEweW5ac3FDLW9xUzhzd0l0RF8xS3phSi11Y3Zldw?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-01T13:46:21+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNG9TUnZHdnNtb2syWFZCeVExYTJ3dmx0dGx2WG4yRTI2ZWI1RnhhaWFpNjY2TUtCblhYZGRiOGlNSHh4YVVoR2J6b1h0b3Q4WXozOGFoVmx0dlAwb0lXVHEweW5ac3FDLW9xUzhzd0l0RF8xS3phSi11Y3Zldw?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T13:46:21+00:00",
-          "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "f87378393004ea4aaf39c3ba",
       "topic": "tws",
       "title": "Open Earbuds - JBL",
@@ -3437,6 +3411,32 @@
           "title": "Is JBL Trip waterproof? - JBL"
         }
       ]
+    },
+    {
+      "id": "9430727a6076db3ba163fb42",
+      "topic": "tws",
+      "title": "The big ARMSX3 interview: From non-Snapdragon support to ARMSX4 and beyond - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVA0VHM3UXFNNmM2Nm9QZHpxSDVVRy1ES083ejRKSllDS3JYWHd6VTBZWGp1Zy1nMS03N3h5UVhIYS1xMEphSGRSWW5lSjhKR0lOeEdfVWlvcmRtZzFYYjVlZzlQN0VtYl9NWHhOdnpjcmY0SVdfQUNHY2hLUkNlekZPLXZVdw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "The big ARMSX3 interview: From non-Snapdragon support to ARMSX4 and beyond Android Authority",
+      "published_utc": "2026-12-01T12:37:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVA0VHM3UXFNNmM2Nm9QZHpxSDVVRy1ES083ejRKSllDS3JYWHd6VTBZWGp1Zy1nMS03N3h5UVhIYS1xMEphSGRSWW5lSjhKR0lOeEdfVWlvcmRtZzFYYjVlZzlQN0VtYl9NWHhOdnpjcmY0SVdfQUNHY2hLUkNlekZPLXZVdw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T12:37:00+00:00",
+          "title": "The big ARMSX3 interview: From non-Snapdragon support to ARMSX4 and beyond - Android Authority"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3670,9 +3670,9 @@
     }
   ],
   "health": {
-    "partial": 20,
-    "ok": 11,
-    "deferred": 6,
+    "partial": 24,
+    "ok": 9,
+    "deferred": 4,
     "empty": 1,
     "skipped": 4,
     "manual": 2

@@ -1,5 +1,6 @@
-# WRC / 2026-12-01 / 候補 51–70
+# WRC / 2026-12-01 / 候補 51–71
 
+- [Llinás Jaume - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE11OWV0Q0pBNEVBVlc4SVJ0TzJyLVpTTG05cF82WjhtWF9NXzdqN2N5VGhjODl1azJ6NUhCeWNxUW45emVyZFN0ckg4ajhyaDJ4eE1rNUNJTF9jSFpQU0luSUozdw?oc=5) — eWRC results｜要確認｜2026-11-30T17:41:23+00:00 UTC｜discovery_index
 - [Mohaka Coach Road (17.31km) - Silver Fern Rally 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qZkpBTGpNQWV2bmZmUEtRZGZBSEYxdjFiRWlmX2VKYmFNdTBIclE0bDRfeVNjU1ctYlZPQ0g5M3A2OVgtZnYxVS1uakk4d1ViYkdzbDdvcmhMVmxLX2hROHYzWnRNR2c2TXhOVVd1TlVzYldXTTFDa2ZielQtX0E?oc=5) — eWRC results｜要確認｜2026-12-01T05:29:15+00:00 UTC｜discovery_index
 - [Monteilhet C. - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiR01TVkdZWjJocWZ3ZllXQzViQUdoLUpOSXp0V3cwZ1NWVzRNMURVMTMxNzNCNEFCMjVVb1RSSFBtdkNscWViaHJWdllweVJVMTM5VXotWVB3NHNGMTlGUkc2TFM?oc=5) — eWRC results｜要確認｜2026-11-30T18:27:02+00:00 UTC｜discovery_index
 - [More than Machine Season 3: Your guide to all five episodes - WRC.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGlEQmFZb1ZaUmNaTWRDbVJqYTRhdFR2RFI5S3Axd3dVOVFramJvY1laS1pud1NIRldobmxLc0w0QmJvQ21yUUt0Mlcya3IwSm1XckxDTXZnSFExNzZvamdVN2F5U2FjUVhub2NocHBLVkxwbmhZYVgzSlBGTmNaV0pzMHlxbGhtR2RvcmJ2QQ?oc=5) — WRC Official｜要確認｜2026-12-01T14:53:15+00:00 UTC｜discovery_index

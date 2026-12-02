@@ -247,7 +247,7 @@
       "source": "FIA",
       "publisher": "Federation Internationale de l'Automobile",
       "description": "2026 QATAR GRAND PRIX Federation Internationale de l'Automobile",
-      "published_utc": "2026-11-29T11:56:02+00:00",
+      "published_utc": "2026-11-29T08:00:00+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -260,7 +260,7 @@
           "source": "FIA",
           "publisher": "Federation Internationale de l'Automobile",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T11:56:02+00:00",
+          "published_utc": "2026-11-29T08:00:00+00:00",
           "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile"
         }
       ]
@@ -340,6 +340,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T23:59:33+00:00",
           "title": "Series Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "82dda39231e320d76ad2004c",
+      "topic": "F1",
+      "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTY0SEhwcWpDamZ5YzkwdTRLQndQT3IxNzJXMkFwbFBRNUszYXZlRFN3YjJJWGRJdHkxa0NNcXFSdzBMVFJ4NWF6eW94OHZETjUyZDgyRkk2MWFqTXJYM1dtU2RGdmVHeTVodXNybDFPVC00WW9DVXZTS0l6Szhack5PWHBlU0ZhVHZVTl9Qb2Z2c3pseVlMVkprakdHVzUtYlMzLXE2UlI0MnFKT25nV09UOXU?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 QATAR GRAND PRIX Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-29T08:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTY0SEhwcWpDamZ5YzkwdTRLQndQT3IxNzJXMkFwbFBRNUszYXZlRFN3YjJJWGRJdHkxa0NNcXFSdzBMVFJ4NWF6eW94OHZETjUyZDgyRkk2MWFqTXJYM1dtU2RGdmVHeTVodXNybDFPVC00WW9DVXZTS0l6Szhack5PWHBlU0ZhVHZVTl9Qb2Z2c3pseVlMVkprakdHVzUtYlMzLXE2UlI0MnFKT25nV09UOXU?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:00:00+00:00",
+          "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "95def40dc2658e0cc694deff",
+      "topic": "F1",
+      "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2NuTXFnTEdrV181MDA5TFc5WFEtMl9fWE83b21sNVZnaWgzMTJscWxwYnhRZVVia0JjbFVJWHVhcnZfdDFRaWpPY1BVSDlNSmgwZjF4el81U3VJNFo4ZHVFTDNraWZhRmljRVN6U3JEclRYZGpqUGo5Z3pTRmdmZEx1Y2N1SHB5eEZONWlfbGprMmM?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 QATAR GRAND PRIX Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-29T08:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2NuTXFnTEdrV181MDA5TFc5WFEtMl9fWE83b21sNVZnaWgzMTJscWxwYnhRZVVia0JjbFVJWHVhcnZfdDFRaWpPY1BVSDlNSmgwZjF4el81U3VJNFo4ZHVFTDNraWZhRmljRVN6U3JEclRYZGpqUGo5Z3pTRmdmZEx1Y2N1SHB5eEZONWlfbGprMmM?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:00:00+00:00",
+          "title": "2026 QATAR GRAND PRIX - Federation Internationale de l'Automobile"
         }
       ]
     },
@@ -3533,7 +3585,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Qatar Grand Prix: George Russell beats irritated Antonelli to pole PlanetF1",
-      "published_utc": "2026-11-29T09:50:13+00:00",
+      "published_utc": "2026-11-28T19:19:01+00:00",
       "date_jst": "2026-11-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3546,7 +3598,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T09:50:13+00:00",
+          "published_utc": "2026-11-28T19:19:01+00:00",
           "title": "Qatar Grand Prix: George Russell beats irritated Antonelli to pole - PlanetF1"
         }
       ]

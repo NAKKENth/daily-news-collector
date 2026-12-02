@@ -12,7 +12,7 @@
 - [Genesis Intends “To Do More” Under 2030 Regulations](https://sportscar365.com/lemans/wec/genesis-intends-to-do-more-under-2030-regulations) — Sportscar365｜要確認｜2026-12-01T10:48:54+00:00 UTC｜feed_published
 - [Gibot: Porsche 911 GT4 R a “Game Changer” for Asia-Pacific](https://sportscar365.com/other-series/pmap/pmap-porsche-911-gt4-r-a-game-changer-for-region) — Sportscar365｜要確認｜2026-12-01T08:00:30+00:00 UTC｜feed_published
 - [Heart Of Racing Team Announces 2027 IMSA Drivers](https://www.dailysportscar.com/2026/11/30/heart-of-racing-team-announces-2027-imsa-drivers.html) — DailySportscar｜要確認｜2026-11-30T16:34:18+00:00 UTC｜article_metadata
-- [Inside The Ford GT41 Launch, Part 1: The Field Trip](https://www.dailysportscar.com/2026/12/01/inside-the-ford-gt41-launch-part-1-the-field-trip.html) — DailySportscar｜要確認｜2026-12-01T14:30:41+00:00 UTC｜feed_published
+- [Inside The Ford GT41 Launch, Part 1: The Field Trip](https://www.dailysportscar.com/2026/12/01/inside-the-ford-gt41-launch-part-1-the-field-trip.html) — DailySportscar｜要確認｜2026-12-01T14:30:41+00:00 UTC｜article_metadata
 - [McDonald, Cottingham Join Eastwood, Edgar at TF Sport](https://sportscar365.com/lemans/wec/mcdonald-cottingham-join-eastwood-edgar-at-tf) — Sportscar365｜要確認｜2026-11-30T17:11:55+00:00 UTC｜feed_published
 - [Watch: The Team Penske Story: 60th Edition](https://sportscar365.com/lemans/wec/watch-the-team-penske-story-60th-edition) — Sportscar365｜要確認｜2026-12-01T05:01:38+00:00 UTC｜feed_published
 - [Wurz Satisfied With Speed on LMP2 Debut](https://sportscar365.com/lemans/asian-lms/wurz-satisfied-with-speed-on-lmp2-debut) — Sportscar365｜要確認｜2026-12-01T09:00:52+00:00 UTC｜feed_published

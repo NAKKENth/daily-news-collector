@@ -1490,7 +1490,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
-      "possible_event_id": "a29ea7785083",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUThNN1E4WWxHZWtZRHFCcHBncFJRcEpzeGpCTWR6bUxoRmtIRUVvczBDdjc5anVLblZhVXdSbVhaNEJ5MnpGdUxOTThJT3UtUkVVeW1BLWpkNDRQU3FhTEtCb3FVNXM0NW9aSDZRZEFvX1A4VGVodlR1aU5IbExfU3VqYw?oc=5",
@@ -2360,11 +2359,11 @@
     {
       "id": "bc7e5f6f19af785c7e6fffae",
       "topic": "racing_games",
-      "title": "raceroom multiclass dashboard v1.0 - overtake.gg",
+      "title": "raceroom multiclass dashboard V.1.1 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04dmltNU5tVXIyZlhoNF9tWTJhUFFDNDVCdWE1WFVWYWsxRzNsTjdIWGV1X050d2ZndG82Vi1oWm14bTZsMmI5QlVpYTVaZlRhOUpXaDVkLVdwcUsxUTM0QV9xXzJ6VzNCZk9pbzlJTUoyS2pMNndlazNB?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "raceroom multiclass dashboard v1.0 overtake.gg",
+      "description": "raceroom multiclass dashboard V.1.1 overtake.gg",
       "published_utc": "2026-11-29T15:33:12+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
@@ -2372,7 +2371,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
-      "possible_event_id": "a29ea7785083",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04dmltNU5tVXIyZlhoNF9tWTJhUFFDNDVCdWE1WFVWYWsxRzNsTjdIWGV1X050d2ZndG82Vi1oWm14bTZsMmI5QlVpYTVaZlRhOUpXaDVkLVdwcUsxUTM0QV9xXzJ6VzNCZk9pbzlJTUoyS2pMNndlazNB?oc=5",
@@ -2380,7 +2378,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T15:33:12+00:00",
-          "title": "raceroom multiclass dashboard v1.0 - overtake.gg"
+          "title": "raceroom multiclass dashboard V.1.1 - overtake.gg"
         }
       ]
     },
@@ -4757,32 +4755,6 @@
       ]
     },
     {
-      "id": "3fd082673f367167ad545572",
-      "topic": "racing_games",
-      "title": "JDM: Japanese Drift Master - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuYTZUMTdNZS1GMHc3S0RqUUNxZlBISjJCR1BuVHpONTFMeTlZcXdTLW1FaEx5aTlUT0lhWDRjRXRsNC0zX1RFeGhTQWc3cTl3QjZobGhFNEFGRUFFUHVIaWJSQnROZFBmb2w2S2hpd3Z0cFNGcjR4cg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "JDM: Japanese Drift Master Steam",
-      "published_utc": "2026-11-30T05:49:57+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuYTZUMTdNZS1GMHc3S0RqUUNxZlBISjJCR1BuVHpONTFMeTlZcXdTLW1FaEx5aTlUT0lhWDRjRXRsNC0zX1RFeGhTQWc3cTl3QjZobGhFNEFGRUFFUHVIaWJSQnROZFBmb2w2S2hpd3Z0cFNGcjR4cg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T05:49:57+00:00",
-          "title": "JDM: Japanese Drift Master - Steam"
-        }
-      ]
-    },
-    {
       "id": "b66c212a67cf074b28487dd0",
       "topic": "racing_games",
       "title": "Camtool - Daytona 2026 - TV Cams 1 & 2 - Updates - overtake.gg",
@@ -5144,6 +5116,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T04:29:07+00:00",
           "title": "2026 F4 Brazilian Championship skins for Formula RSS 4 2024 0.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8a0f9fb3fe527463c57bb315",
+      "topic": "racing_games",
+      "title": "Racing Suite 1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YVkFUNXcwOWhodC00ZHNzNlpxa1d5TExJaTZrZkJBN1psZUJvZEVEOXFqbDBqRFpDNTN4U0d6RmF6ajlaSERCa2dHSVpoQTRfaGtVcUs0ekJvUTdjc3hGeEtjNy1ldk5PS3lqaQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Racing Suite 1.1 overtake.gg",
+      "published_utc": "2026-11-29T16:26:22+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YVkFUNXcwOWhodC00ZHNzNlpxa1d5TExJaTZrZkJBN1psZUJvZEVEOXFqbDBqRFpDNTN4U0d6RmF6ajlaSERCa2dHSVpoQTRfaGtVcUs0ekJvUTdjc3hGeEtjNy1ldk5PS3lqaQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T16:26:22+00:00",
+          "title": "Racing Suite 1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6cef941c537640d1c6efa29f",
+      "topic": "racing_games",
+      "title": "Maximo Quiles GOLD CFMOTO - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1U2xKZ0FSTno0ck56cThEbFJpZkJCQWliSEV3ZDFrdWwtTjlDQmhaUVlGVl8wNHdUcTBMaGNjQXAtbTg3RS1RUk9KdEFwWnoxUWN0clNuVEd2dkkyT1FWaWhJZndNbmM1QUV4YzlsNDVtRVVxQkZIVi1IYVBoQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Maximo Quiles GOLD CFMOTO - Updates overtake.gg",
+      "published_utc": "2026-11-29T22:13:11+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1U2xKZ0FSTno0ck56cThEbFJpZkJCQWliSEV3ZDFrdWwtTjlDQmhaUVlGVl8wNHdUcTBMaGNjQXAtbTg3RS1RUk9KdEFwWnoxUWN0clNuVEd2dkkyT1FWaWhJZndNbmM1QUV4YzlsNDVtRVVxQkZIVi1IYVBoQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T22:13:11+00:00",
+          "title": "Maximo Quiles GOLD CFMOTO - Updates - overtake.gg"
         }
       ]
     }
