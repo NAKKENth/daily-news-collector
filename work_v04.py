@@ -154,17 +154,20 @@ def build_pack(payload, state):
                 links.setdefault(canonical(x['url']), x['url'])
         # Preserve every original row and variant URL in a separate audit mapping.
         detail[cid] = {'lane':lane,'topic':topic(best, group),'rows':[
-            {'row':j,'id':x.get('id'),'title':title(x),'url':x.get('url'),
+            {'row':j,'id':x.get('id'),'title':title(x),'original_title':x.get('title'),'url':x.get('url'),
              'source':x.get('source'),'publisher':x.get('publisher'),'published_utc':x.get('published_utc'),
-             'date_quality':x.get('date_quality'),'triage':x.get('triage'),'possible_event_id':x.get('possible_event_id')}
+             'date_quality':x.get('date_quality'),'date_jst':x.get('date_jst'),'timestamp_basis':x.get('timestamp_basis'),
+             'link_role':x.get('link_role'),'triage':x.get('triage'),'possible_event_id':x.get('possible_event_id')}
             for j,x in members]}
         sources = ', '.join(dict.fromkeys(clean(x.get('publisher') or x.get('source')) for _,x in members))
         suffix = f' | {len(members)}候補・直接URL {len(links)}本' if len(members)>1 else ''
         # Avoid opaque Google News redirect strings in the Work input. Search title/source instead.
         link = ' | '+next(iter(links.values())) if links else ' | 見出し検索'
         line = f'{cid} {title(best)} | {sources} | {stamp(best)}{suffix}{link}'
-        if links and len(links)>1:
-            line += ' | 別原典はaudit参照'
+        if len(members)>1:
+            line += ' | 別候補はaudit参照'
+            if len({(x.get('published_utc'),x.get('date_quality')) for _,x in members})>1:
+                line += ' | 日時根拠差あり'
         hint = research_hint(best, group)
         if hint:
             line += ' | 調査束 '+hint
@@ -182,6 +185,10 @@ def build_pack(payload, state):
         if h.get('group')==group and (h.get('status') not in ('ok','empty') or h.get('hit_cap') or h.get('status')=='empty'):
             gaps.append(str(h.get('source_id'))+':'+str(h.get('status'))+(' cap' if h.get('hit_cap') else ''))
     headers+=['収集補完対象（最新回）: '+(', '.join(gaps) or '記録なし。公式検索は省略しない。')]
+    if group == 'pc_ai':
+        for m in state.get('monitor_health',[]):
+            if str(m.get('source_id','')).startswith('pc_ai-') and m.get('status') in ('changed','failed'):
+                headers += ['ページ監視の補完候補: '+clean(m.get('status'))+' '+clean(m.get('url'))+'（観測は発表日時の証明ではない）']
     for lane in lanes:
         headers += ['',f'## {lane} ({counts[lane]})']
         for tp in dict.fromkeys(GROUP_TOPICS[group]+tuple(sorted({t for _,t in buckets}))):
@@ -195,6 +202,34 @@ def build_pack(payload, state):
           'group_count':len(detail),'lane_counts':dict(counts),'direct_candidates':sum(direct(x) for x in rows),
           'markdown':f'{group}.md','audit':f'{group}_audit.json','markdown_sha256':digest(md),'markdown_chars':len(md)}
     return info,md,audit
+
+
+def write_parts(out, info, md, limit=40000):
+    # The full compact file stays available; listed chunks are the preferred input.
+    if len(md) <= limit:
+        return [{'path':info['markdown'],'chars':len(md),'sha256':digest(md)}]
+    parts=[]
+    prefix=f"# {info['group']} | {info['date_jst']} JST | {info['generated_at_utc']} | 候補のみ\n"
+    block=''
+    lane=topic_header=''
+    for line in md.splitlines(keepends=True):
+        if block and len(block)+len(line)>limit:
+            parts.append(block)
+            block=prefix+lane+topic_header
+        block+=line
+        if line.startswith('## '):
+            lane=line
+            topic_header=''
+        elif line.startswith('### '):
+            topic_header=line
+    if block:
+        parts.append(block)
+    entries=[]
+    for n,part in enumerate(parts,1):
+        name=f"{info['group']}_part{n}.md"
+        atomic(out/name,part)
+        entries.append({'path':name,'chars':len(part),'sha256':digest(part)})
+    return entries
 
 
 def publish_pack(report, state):
@@ -213,6 +248,7 @@ def publish_pack(report, state):
                 raise ValueError('group mismatch')
             info,md,audit=build_pack(payload,state)
             atomic(out/info['markdown'],md)
+            info['parts']=write_parts(out,info,md)
             atomic(out/info['audit'],json.dumps(audit,ensure_ascii=False,separators=(',',':'))+'\n')
             result['groups'][group]=info
         except Exception as exc:
