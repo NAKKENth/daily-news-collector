@@ -34,32 +34,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "6fcbea28f41797f4a93319e3",
-      "topic": "handhelds",
-      "title": "Geometry Dash - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbkxYbFozTTQ3MGQyNFRrX055UTZCcXpaNlNlSXhxNE1hTU5GQlQ4S1kyMExXWjZVVHFqcW4xOG40MkhJX2tNMk0zLURQbUlvRTI1N0ZQQ1c5UkhoRkFrdk11YmFaTjQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Geometry Dash Steam",
-      "published_utc": "2026-11-26T21:39:22+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbkxYbFozTTQ3MGQyNFRrX055UTZCcXpaNlNlSXhxNE1hTU5GQlQ4S1kyMExXWjZVVHFqcW4xOG40MkhJX2tNMk0zLURQbUlvRTI1N0ZQQ1c5UkhoRkFrdk11YmFaTjQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T21:39:22+00:00",
-          "title": "Geometry Dash - Steam"
-        }
-      ]
-    },
-    {
       "id": "6d315f88c62d67f06445ae59",
       "topic": "handhelds",
       "title": "MECCHA CHAMELEON - Steam",
@@ -160,32 +134,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T21:12:40+00:00",
           "title": "Lies of P - Steam"
-        }
-      ]
-    },
-    {
-      "id": "81f20814eb239328bc78f270",
-      "topic": "handhelds",
-      "title": "No, I'm not a Human - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhd21PSlZXOHFvc0tVd3JreFQ0Z0RIRDRLbkRERk5tYlJtbDk0OXlSSlozX1BKdHExenQ0c2U5eDBfdDZiREx4Q3ZMSmYxTUFTRGkxc3dKYkNsZ3k0MHlsMF9vSHRxLUFXRllsQWhR?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "No, I'm not a Human Steam",
-      "published_utc": "2026-11-26T21:19:55+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhd21PSlZXOHFvc0tVd3JreFQ0Z0RIRDRLbkRERk5tYlJtbDk0OXlSSlozX1BKdHExenQ0c2U5eDBfdDZiREx4Q3ZMSmYxTUFTRGkxc3dKYkNsZ3k0MHlsMF9vSHRxLUFXRllsQWhR?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T21:19:55+00:00",
-          "title": "No, I'm not a Human - Steam"
         }
       ]
     },
@@ -960,32 +908,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-27T13:12:00+00:00",
           "title": "GeForce 8800 GTX - 20 Years of a Legend - Steam"
-        }
-      ]
-    },
-    {
-      "id": "52e10179329aaed73c49c816",
-      "topic": "handhelds",
-      "title": "SILENT HILL 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aMmRGVTZlT2VIdHJaR1RmWXROTk1FMUswWHhRSnZWeTRudFNmV21FQ2RRbGFJeGQ3OHMzRW81c0NkS3NOaWJSNWczdFF0Q0VoZVB0M1V5emRTTko0VUxUSElWLThicmY4?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "SILENT HILL 2 Steam",
-      "published_utc": "2026-11-26T21:43:00+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aMmRGVTZlT2VIdHJaR1RmWXROTk1FMUswWHhRSnZWeTRudFNmV21FQ2RRbGFJeGQ3OHMzRW81c0NkS3NOaWJSNWczdFF0Q0VoZVB0M1V5emRTTko0VUxUSElWLThicmY4?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T21:43:00+00:00",
-          "title": "SILENT HILL 2 - Steam"
         }
       ]
     },
@@ -2248,32 +2170,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-26T15:38:04+00:00",
           "title": "Save 70% on Cataclismo on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "2f991ff57480433e60cdb720",
-      "topic": "handhelds",
-      "title": "Wicked Island - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDTS1lb0xqZ2gyVWZ5a1lFcmhkMjdrZ09sc0NWd0FXd2pCM3ZsdXpKUTZoYml3UHg0eE5LU1ZZZ2tMWF95V2pYaDFqSmo2andWY2dVOGRTQTlYU2FER0ZIcjN6ZDY3TWNB?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Wicked Island Steam",
-      "published_utc": "2026-11-26T21:40:45+00:00",
-      "date_jst": "2026-11-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDTS1lb0xqZ2gyVWZ5a1lFcmhkMjdrZ09sc0NWd0FXd2pCM3ZsdXpKUTZoYml3UHg0eE5LU1ZZZ2tMWF95V2pYaDFqSmo2andWY2dVOGRTQTlYU2FER0ZIcjN6ZDY3TWNB?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-26T21:40:45+00:00",
-          "title": "Wicked Island - Steam"
         }
       ]
     },

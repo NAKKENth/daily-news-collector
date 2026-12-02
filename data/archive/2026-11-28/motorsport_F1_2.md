@@ -1,6 +1,5 @@
 # F1 / 2026-11-28 / 候補 51–100
 
-- [Brundle offers George Russell surprising advice amid Max Verstappen feud](https://www.gpblog.com/en/news/brundle-offers-george-russell-surprising-advice-amid-max-verstappen-feud) — GPblog｜要確認｜2026-11-27T15:07:00+00:00 UTC｜feed_published
 - [Charles Leclerc explains Qatar GP practice spin after painfully "slow" day for Ferrari](https://www.motorsport.com/f1/news/charles-leclerc-explains-qatar-spin-after-painfully-slow-day-for-ferrari/10878445) — Motorsport EN F1｜要確認｜2026-11-27T20:52:17+00:00 UTC｜feed_published
 - [Charles Leclerc expresses key worry over baffling Ferrari problems](https://racingnews365.com/charles-leclerc-expresses-key-worry-over-baffling-ferrari-problems) — RacingNews365｜要確認｜2026-11-28T13:00:00+00:00 UTC｜article_metadata
 - [Crisi Ferrari, Hamilton è solo 8°: &#8220;Eppure in FP1 la vettura andava bene&#8221;](https://www.formulapassion.it/f1/f1-news/crisi-ferrari-hamilton-e-solo-8-eppure-in-fp1-la-vettura-andava-bene-gp-qatar-prove) — FormulaPassion｜要確認｜2026-11-27T20:51:28+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Marquez's would-be teammate Acosta gives verdict on retirement call](https://www.gpblog.com/en/motogp/marquezs-would-be-teammate-acosta-understands-retirement-decision) — GPblog｜要確認｜2026-11-27T17:21:00+00:00 UTC｜article_metadata
 - [Marquez: &#8220;Dall&#8217;incidente di Alex ho pensato di smettere. Vincevo ma non mi divertivo più, era un incubo&#8221;](https://www.formulapassion.it/motogp/motogp-news/marquez-dallincidente-di-alex-ho-pensato-di-smettere-vincevo-ma-non-mi-divertivo-piu-era-un-incubo) — FormulaPassion｜要確認｜2026-11-27T17:53:03+00:00 UTC｜article_metadata
 - [Max Verstappen feels a “disconnect” as Red Bull looks to solve “massive limitation” in Qatar GP practice](https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436) — Motorsport EN F1｜要確認｜2026-11-27T20:13:38+00:00 UTC｜feed_published
+- [Max Verstappen pinpoints specific area Red Bull must fix in Mercedes pursuit](https://racingnews365.com/max-verstappen-pinpoints-specific-area-red-bull-must-fix-in-mercedes-pursuit) — RacingNews365｜要確認｜2026-11-27T19:15:00+00:00 UTC｜article_metadata

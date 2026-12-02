@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "05fa10f3c9a2101c70b655d4",
-      "topic": "pc",
-      "title": "RTX Remix for Minecraft - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblpXRVpvajVUMy1ZSVRKaVhjSVI3VXhzYW9HWlE4WXRuRVZ0T1lHenMwWUVpYUN3aXJFNlV6ZnRTQUlhVkx3RkRraGduTUtkSEJCaXluRFZYbUFfbHptTFVfc29Rb3lEQm9meGlUY3ZpM09QV043S0xxcnI0Tnh0NE96eXNkRW5hSzFnMC1GYUVrRDVYWmx2dzhEaU1kb2tFc2s5VzYzWFV0NmJIUUs0?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "RTX Remix for Minecraft - NVIDIA NVIDIA",
-      "published_utc": "2026-11-29T02:56:43+00:00",
-      "date_jst": "2026-11-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblpXRVpvajVUMy1ZSVRKaVhjSVI3VXhzYW9HWlE4WXRuRVZ0T1lHenMwWUVpYUN3aXJFNlV6ZnRTQUlhVkx3RkRraGduTUtkSEJCaXluRFZYbUFfbHptTFVfc29Rb3lEQm9meGlUY3ZpM09QV043S0xxcnI0Tnh0NE96eXNkRW5hSzFnMC1GYUVrRDVYWmx2dzhEaU1kb2tFc2s5VzYzWFV0NmJIUUs0?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T02:56:43+00:00",
-          "title": "RTX Remix for Minecraft - NVIDIA - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "a06ebaa12079cfad3869933a",
       "topic": "pc",
       "title": "621.40-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA",
@@ -6645,6 +6619,32 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-29T04:30:24+00:00",
           "title": "Wenn man es selbst machen muss: igor’sLAB Spark Sensor Lab, native Leistungstelemetrie für NVIDIA RTX Spark unter Windows on ARM (Teil 2)"
+        }
+      ]
+    },
+    {
+      "id": "a154fa1161a4b6741e2a7988",
+      "topic": "pc",
+      "title": "Wintoys - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPa25mWjNZcmR3MWg0VWRHTGlTS1BSREpfRS1HOEU2SmtNSDE4LW5fUG42emgxV1JDUjY5bmE5T0t1VENCOWhOMktwQmZlbl9OendkSzViREY0QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Wintoys - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-11-29T08:00:00+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPa25mWjNZcmR3MWg0VWRHTGlTS1BSREpfRS1HOEU2SmtNSDE4LW5fUG42emgxV1JDUjY5bmE5T0t1VENCOWhOMktwQmZlbl9OendkSzViREY0QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-29T08:00:00+00:00",
+          "title": "Wintoys - Free download and install on Windows - Microsoft Store"
         }
       ]
     }

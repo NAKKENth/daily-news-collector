@@ -1,4 +1,4 @@
-# portable_dac / 2026-11-30 / 候補 1–10
+# portable_dac / 2026-11-30 / 候補 1–11
 
 - [DAC Advice Please - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjBsakowYW9VbEVvcXJ0YUhIb28xcHVGV1dsQk50UFk3bXNFZ2pobkp3N0NpZ2VqZHBXdGV5blFiMVBNd0dVQ3lraDB4cWVUTHRoVGZrRV8wbVdLSmpJQVpNZXZKYmliWXJGZEJGWGJJNDdoYV9jZU1YaE1JcndvdExVdkVMRDRmenFJ?oc=5) — Audio Science Review｜優先｜2026-11-30T10:41:53+00:00 UTC｜discovery_index
 - [FiiO QX11 Review](https://www.headfonia.com/fiio-qx11-review) — Headfonia｜要確認｜2026-11-29T22:30:33+00:00 UTC｜article_metadata
@@ -10,3 +10,4 @@
 - [O-NOORUS D4 Pro review - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMic0FVX3lxTE1DSEJHaEhJVDF0RmJmNlVhdmswS2dMZUpRS1dGUzJGOGdxalpRQUFxT2tGTWp5a05TVlZfYW8yMWh0NHhycEhod3k5Mi1BODhxTkh0WllnTmtMbkNzcC1qMTJjOXp1Sk81WlkzRTdXZEZkZms?oc=5) — Audio Science Review｜要確認｜2026-11-30T02:57:16+00:00 UTC｜discovery_index
 - [O-NOORUS D4 Pro review | Page 2 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV2ZxWDdDYjFkWkNpQnZJQzh5Ynp2VnFVV09QRGRuRWxxTE5vRzd1LU5iSFRpZWNrcVN2Q3lmdGF4VUZFMkJmMWZqdU1JSXZicjQzU1BwN0JzT2EzQzhyWWE0cnh5VDFNRU1fTjRDZXF6dmtMNDMxT3hNUmNQMFBUN0lDVXdYdDljZnpCTU4wRktra2pjdURaRThB?oc=5) — Audio Science Review｜要確認｜2026-11-30T02:57:16+00:00 UTC｜discovery_index
 - [RME ADI-2 DAC FS AKM - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTFAyWUtZdWIxdUNtc0JmSUhMbHIzWmFCbUJPdExidUQ4dWw3WGg0WUwxQzZWRlpuSzJBS1FIOXFZalM3eXluRWV4eEc5eWxyLUVBZnFjUW1QbjA2dGxISDFCZ3VHSG1uRlh1TTFaeDkyVFkxUQ?oc=5) — Head-Fi｜要確認｜2026-11-30T07:24:44+00:00 UTC｜discovery_index
+- [class d amplifier - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZSndVNEdDYV9lOXVEaGw2TFQwSGkwRlh2b185UUNQcERlTThHRUJxbnQxM0NZZFJGWmRUNUlBZG1FR1RhVXM2emlsMVI1WnQzeXlqWFpXQWpWQWYtQXVKc19Hd0tnTlY0cnpIUUI1XzFYdzBrXzkzazVwbzZ2Nk0?oc=5) — Audio Science Review｜要確認｜2026-11-30T05:19:31+00:00 UTC｜discovery_index

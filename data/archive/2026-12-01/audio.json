@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "08347a2411935b9c81b16a10",
-      "topic": "tws",
-      "title": "Chethan Rao - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Chethan Rao Android Authority",
-      "published_utc": "2026-12-01T07:59:59+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T07:59:59+00:00",
-          "title": "Chethan Rao - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "f87378393004ea4aaf39c3ba",
       "topic": "tws",
       "title": "Open Earbuds - JBL",
@@ -3671,6 +3645,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T14:24:29+00:00",
           "title": "Direct Drive Turntable System SL-1200GME - Technics"
+        }
+      ]
+    },
+    {
+      "id": "28e824c2359d7d48d08a19c1",
+      "topic": "tws",
+      "title": "One of the best PS2 emulators on Android just copied the PS2's UI - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91U1RVTnpwdzBSOThQNjRvcGs0TGhmX1dsYWttdk5TUTFpV3JxVklTZHNSMGdISVJoOW5vXzVPUmpObGNLejI5XzduTDNNZGN3b2J1cmE1NnEteFNQeGdEX3o0bVJ5SkNvSmpQcFo4am5oTzNo?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "One of the best PS2 emulators on Android just copied the PS2's UI Android Authority",
+      "published_utc": "2026-12-01T06:46:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91U1RVTnpwdzBSOThQNjRvcGs0TGhmX1dsYWttdk5TUTFpV3JxVklTZHNSMGdISVJoOW5vXzVPUmpObGNLejI5XzduTDNNZGN3b2J1cmE1NnEteFNQeGdEX3o0bVJ5SkNvSmpQcFo4am5oTzNo?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T06:46:00+00:00",
+          "title": "One of the best PS2 emulators on Android just copied the PS2's UI - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "78da29347d29c4185ce89d2b",
+      "topic": "portable_dac",
+      "title": "dac-amp - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWHNNeUttZldUTEtFWUR3SWRIQUpQcDVJOEtSOUpEa2RLUnBpYXNhWmJzUW1ZQWtBNjRHQ2FTQXNWTThvWG9haUNEUHQyVXBXT3RQaTdPcW9ReTk0OGxBTmNZcUxNZ0MyVGNwcWpjYS1yWDBj?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "dac-amp Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-30T18:39:29+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWHNNeUttZldUTEtFWUR3SWRIQUpQcDVJOEtSOUpEa2RLUnBpYXNhWmJzUW1ZQWtBNjRHQ2FTQXNWTThvWG9haUNEUHQyVXBXT3RQaTdPcW9ReTk0OGxBTmNZcUxNZ0MyVGNwcWpjYS1yWDBj?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T18:39:29+00:00",
+          "title": "dac-amp - Audio Science Review (ASR) Forum"
         }
       ]
     }

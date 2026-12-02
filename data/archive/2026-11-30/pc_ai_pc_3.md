@@ -1,6 +1,5 @@
 # pc / 2026-11-30 / 候補 101–150
 
-- [ミニスティックで操作性改善&amp;振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す](https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html) — AKIBA PC Hotline｜要確認｜2026-11-30T01:00:00+00:00 UTC｜article_metadata
 - [メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) — PC Watch｜要確認｜2026-11-29T21:04:00+00:00 UTC｜article_metadata
 - [レノボのChromebookが2万2,800円！着脱式も5万円切り](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160322.html) — PC Watch｜要確認｜2026-11-30T01:56:07+00:00 UTC｜article_metadata
 - [内部にフィギュアなどを飾れるThermaltakeのPCケース「Stage 500 TG ARGB」が店頭入荷、実機展示もあり](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160207.html) — AKIBA PC Hotline｜要確認｜2026-11-30T06:05:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Jetson Thor T5000 pcie C1 and C2 - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcW9uUE5Uc0lsQzhjZmFZVkJ0OGEwaTUyNmNqdEZ0MXhqR3JRck5FMlNwVW5RUk1ZcUN2U2FDQk5aakl0RGhIT3hqV2ZKSVVWVFlGUS1RWmpOaVlEZXBrR0tldUs1cVJEVklxZWJwekdCTVpUV3ByU1dLT2JLMkJYNFdZQQ?oc=5) — NVIDIA｜要確認｜2026-11-30T11:45:58+00:00 UTC｜discovery_index
 - [Junction temperature specifications for both the I210-AT and I210-IT - Intel Community](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTEyNDVTWkRieWpSeWFXTkJrV1Y4M0NvOGNBYUJpMWx6N1NJeW01bXEwelpyY1Y5Vm1vRzZIMkhFYTNNUXB5a2s1T0NuQ3hIb2k2RjJzSnJtdlpfRzAzSmxiSzdmLVJHQUE1RUNPcmE5MktILUltTXFTUmJLZWJFNk5CQ1h1UXZkYTBwVmFBc1JVeVhaN2FxcGp4MkprbDFCQUVoV3J6UTk?oc=5) — Intel｜要確認｜2026-11-30T02:29:31+00:00 UTC｜discovery_index
 - [L Cancel subscription for refund - Microsoft Learn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkFRejhxdXdkckgwYnQteF9acTFiVDJYMEcwTTZCWDNaSy1takd0RHVFcFJiVldXQkxxR21jc09MWGR6emVVd0YyeU1ZbzhGWHVZSDZvbDVZRVNTNWxKQ0c4SkF1RWY5RDk3M2FvUnZkMlMwamR6VVNtY2V3TEJKT0w3S1NlR3RMYTM3MTQ1MnQtcnFXVkVR?oc=5) — Microsoft Windows｜要確認｜2026-11-30T12:30:13+00:00 UTC｜discovery_index
+- [MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGamxBRkxaUDFRelcwaVBmRmZFblFCOFE0LWwwc2RhelotUGh5ZC1CQ2M2a3BnUWpuaTN2dGI5NlNrMk1WMTNOZVBHcU9KTnFueDVkVm9rZFRnR2x3U1NfYVlfaHNfZHZhM3VCdXBpU1o?oc=5) — TrendForce｜要確認｜2026-11-30T06:45:33+00:00 UTC｜discovery_index

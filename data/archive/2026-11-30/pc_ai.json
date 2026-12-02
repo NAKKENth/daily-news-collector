@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "6be2c763c268fafc862d4d28",
-      "topic": "pc",
-      "title": "Release Notes - Nvidia Download - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1piU2VFLUlDbVNIUk1TZHJmQlFvZW9xeHdJR1UwdVlCLUFWNUFaY3plSTRLZV81aXBwMGk1QVZ2ZkdDaGpJMnRtRHg2dXJXLUpmZzRGVjVDRVAySjBCbWlQSzg4SUFJcFN5eHBaaWdkcjBRVzhxOWtPLU4teE9NbDgwRE1fVVc2VXNneXJVZkl1QQ?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "Release Notes - Nvidia Download NVIDIA",
-      "published_utc": "2026-11-29T15:13:51+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1piU2VFLUlDbVNIUk1TZHJmQlFvZW9xeHdJR1UwdVlCLUFWNUFaY3plSTRLZV81aXBwMGk1QVZ2ZkdDaGpJMnRtRHg2dXJXLUpmZzRGVjVDRVAySjBCbWlQSzg4SUFJcFN5eHBaaWdkcjBRVzhxOWtPLU4teE9NbDgwRE1fVVc2VXNneXJVZkl1QQ?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-29T15:13:51+00:00",
-          "title": "Release Notes - Nvidia Download - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "037ba0049933df66f5330cf0",
       "topic": "pc",
       "title": "Technical support contact - Micron Technology - Micron",
@@ -184,6 +158,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T05:54:42+00:00",
           "title": "Privacy Center in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "d828ac25492c2b6b9c488126",
+      "topic": "pc",
+      "title": "Sales support contact - Micron Technology - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ENFJTSklKaVVnQkpDczVIbVpFaDN2R3Q0UERtNXNRa013T1A1cFJkQ05mRmU1UTlkS0l0N1JESGJweC1yQWhkWUpLR1ZPZ3NoWWw4alh1Q1d4WUZuQkxjYkRSNUNzS0k0?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Sales support contact - Micron Technology Micron",
+      "published_utc": "2026-11-30T11:47:47+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ENFJTSklKaVVnQkpDczVIbVpFaDN2R3Q0UERtNXNRa013T1A1cFJkQ05mRmU1UTlkS0l0N1JESGJweC1yQWhkWUpLR1ZPZ3NoWWw4alh1Q1d4WUZuQkxjYkRSNUNzS0k0?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T11:47:47+00:00",
+          "title": "Sales support contact - Micron Technology - Micron"
         }
       ]
     },
@@ -10690,6 +10690,32 @@
       ]
     },
     {
+      "id": "bbbb04f497faa59c0c6424fa",
+      "topic": "pc",
+      "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Blog",
+      "description": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology NVIDIA Blog",
+      "published_utc": "2026-11-30T04:55:52+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T04:55:52+00:00",
+          "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog"
+        }
+      ]
+    },
+    {
       "id": "cfb43c5f44372da2c73b5f02",
       "topic": "pc",
       "title": "Any Recommendations for NVIDIA Certification Exam Preparation Resources? - NVIDIA Developer Forums",
@@ -13044,6 +13070,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "cbbd03caf788",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWRCa00zdHJYZFcxN0p4WjQzOEVFMUVROXJVNHRCYW95TTRDZnpZOVUzbkJBUWlHbXExWWFJY19sSExWZGZ4TVRjeDRaa2tlZFQwbktJem81MFN2XzRqNEFFalRiX21OMkZjSXRLWmxFNnhwNUNYVXhybkxONEpqYmdXUVlwZmRreU5ia2tR?oc=5",
@@ -13338,6 +13365,33 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-11-30T04:30:07+00:00",
           "title": "Orico MacData Vault DAS im Test – Zweckentfremdung mit ZFS über USB"
+        }
+      ]
+    },
+    {
+      "id": "a63d066be35ce19d8bd9e468",
+      "topic": "pc",
+      "title": "Manual Phone Verification Request - Russia - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUZVNUhNZWYtRUU0VW9xWFVXbkd3bHhneDlteXY1eHNXUEVjTGRoaHZhdDdkYWdIS3JXVWxoUVpxc0NONEk2bkpKYlhNYzR3MV9XbnpCNTZIVEowODdQNG1jVGQ3M0t2SnZCeTVaSzM2SFdPN0wwdFJRcmg1SXJyMkRlbnM0bGtha052WHZR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Phone Verification Request - Russia NVIDIA Developer Forums",
+      "published_utc": "2026-11-30T14:41:14+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "cbbd03caf788",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUZVNUhNZWYtRUU0VW9xWFVXbkd3bHhneDlteXY1eHNXUEVjTGRoaHZhdDdkYWdIS3JXVWxoUVpxc0NONEk2bkpKYlhNYzR3MV9XbnpCNTZIVEowODdQNG1jVGQ3M0t2SnZCeTVaSzM2SFdPN0wwdFJRcmg1SXJyMkRlbnM0bGtha052WHZR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T14:41:14+00:00",
+          "title": "Manual Phone Verification Request - Russia - NVIDIA Developer Forums"
         }
       ]
     }

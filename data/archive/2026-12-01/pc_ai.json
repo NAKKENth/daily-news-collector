@@ -136,6 +136,32 @@
       ]
     },
     {
+      "id": "f4937c4878d0b538ee79b321",
+      "topic": "ai",
+      "title": "Release notes | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRlZwOW9YUnZUWTA0ak9DdGZNbURzZDg2aGFHNHhLbjNCWXV1QmxMUUZwdEx2bUhidFhxMEV0RVpKTk5LSHhkVUQyWmNnQnAxYkVYSDBKZGxsdXNGZXo3RXdxSDA3UTgtTEdhc1ln?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Release notes | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRlZwOW9YUnZUWTA0ak9DdGZNbURzZDg2aGFHNHhLbjNCWXV1QmxMUUZwdEx2bUhidFhxMEV0RVpKTk5LSHhkVUQyWmNnQnAxYkVYSDBKZGxsdXNGZXo3RXdxSDA3UTgtTEdhc1ln?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Release notes | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "7cf2686ff2e74519191dd3da",
       "topic": "ai",
       "title": "Use Claude Cowork on web, desktop, and mobile | Claude Help Center - Claude Help Center",
@@ -184,32 +210,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T22:10:12+00:00",
           "title": "Manage custom roles on Enterprise plans | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "b1f41ae56acb13507870b867",
-      "topic": "ai",
-      "title": "Connect to Microsoft 365 | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRkdKTWJuTzhyeDVxQjF3YXNnWG5odlh4ZzBqU3Q5bXNOb2ZtMUFjNXkwOUdnYnkxa1R5aFNwN3FDYUtHeXZCVmJrcENDejlBOEo2bm5WUm5UN1ZpNWVSdVBSX0NsRVZWTXpfbW9WazNheDcwSTc5YlJMeHY?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Connect to Microsoft 365 | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-01T00:45:30+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rRkdKTWJuTzhyeDVxQjF3YXNnWG5odlh4ZzBqU3Q5bXNOb2ZtMUFjNXkwOUdnYnkxa1R5aFNwN3FDYUtHeXZCVmJrcENDejlBOEo2bm5WUm5UN1ZpNWVSdVBSX0NsRVZWTXpfbW9WazNheDcwSTc5YlJMeHY?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T00:45:30+00:00",
-          "title": "Connect to Microsoft 365 | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -314,32 +314,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T01:00:32+00:00",
           "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
-      "id": "3c20943867b765933830d790",
-      "topic": "pc",
-      "title": "download the Global IME - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "download the Global IME - Microsoft Microsoft",
-      "published_utc": "2026-12-01T14:36:32+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeFRlSzZ3Y0ZqSjJ6MDhJQ2tMUndpb1ZONDhRUW5VcXpKVm5QTTlJYmhrdGpZMlFKSWw2S3h4N2dfYTN0MW44dkt0amthVmdiQUtCN2ZIbXVyWDl3enNHU0ZfUXU3d08wN0Y2ZEpjVkowMTU5dXdEVTFxZ3didw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T14:36:32+00:00",
-          "title": "download the Global IME - Microsoft - Microsoft"
         }
       ]
     },
@@ -608,6 +582,32 @@
       ]
     },
     {
+      "id": "7a33ca7bc062721f95fd2b4a",
+      "topic": "ai",
+      "title": "View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVE0alFlY1RPamFSR0FvZnlFd1lzN1AyRmE5MjczQk9sa1Q1eU4xYy1zRTJadGVOMmx4ZkRFTWNKRlFjOUprY00tZlUxN0tESHRHUkF6V1p4Y21ILUIzVGlqNzBka3VnRDhiWnpNeVpiSFB6X0cwZFh0UzNmUk02U1dfeEZma05BdkxubnczTERXeW1WYVl2TnRjUTdBRE0?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "View usage analytics for Team and Enterprise plans | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:10:33+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVE0alFlY1RPamFSR0FvZnlFd1lzN1AyRmE5MjczQk9sa1Q1eU4xYy1zRTJadGVOMmx4ZkRFTWNKRlFjOUprY00tZlUxN0tESHRHUkF6V1p4Y21ILUIzVGlqNzBka3VnRDhiWnpNeVpiSFB6X0cwZFh0UzNmUk02U1dfeEZma05BdkxubnczTERXeW1WYVl2TnRjUTdBRE0?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:10:33+00:00",
+          "title": "View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "2752ee65208179a93ddcc3d5",
       "topic": "ai",
       "title": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center - OpenAI Help Center",
@@ -656,6 +656,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T19:02:38+00:00",
           "title": "Use Claude’s chat search and memory to build on previous context | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "c11d245204591bc8b3181514",
+      "topic": "ai",
+      "title": "Roles and permissions | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BTVZNZnpzOTBnZ3hzSElrTzl2MEZBRmNhZC1IR2RhN0MwUWJHVzhBeGJmY085bEZoQTd1c1paQnRtUDAzbFBkSnBtYVFMYzJhN1RtbXBSN3RKd00yYXJQQ0U1RnkzckF4b0NlU0RzeExSUGFQeXVZ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Roles and permissions | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:10:26+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BTVZNZnpzOTBnZ3hzSElrTzl2MEZBRmNhZC1IR2RhN0MwUWJHVzhBeGJmY085bEZoQTd1c1paQnRtUDAzbFBkSnBtYVFMYzJhN1RtbXBSN3RKd00yYXJQQ0U1RnkzckF4b0NlU0RzeExSUGFQeXVZ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:10:26+00:00",
+          "title": "Roles and permissions | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -842,32 +868,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T06:27:40+00:00",
           "title": "社区论坛 - AMD"
-        }
-      ]
-    },
-    {
-      "id": "fa3bf34c47b664a583f21e49",
-      "topic": "ai",
-      "title": "Managing app permissions in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN21jTWNRSzB4WFF1eHZjaEs1Z1Z5MmFQc2hrMUdwcmZTVkVRUTUyaWF1Tkx0SGFGTGN6RjNscFZYU0xUUVZxMXNCTkNTTTQySmptU2g5Z0xLTDlCQmZNa1VueUhjSW8zX1VQclhsYlB0cVhaNS1QaExCWGs2U0JuQUVGUzFEcEU?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing app permissions in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T02:52:31+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN21jTWNRSzB4WFF1eHZjaEs1Z1Z5MmFQc2hrMUdwcmZTVkVRUTUyaWF1Tkx0SGFGTGN6RjNscFZYU0xUUVZxMXNCTkNTTTQySmptU2g5Z0xLTDlCQmZNa1VueUhjSW8zX1VQclhsYlB0cVhaNS1QaExCWGs2U0JuQUVGUzFEcEU?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T02:52:31+00:00",
-          "title": "Managing app permissions in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5320,7 +5320,7 @@
       "source": "NVIDIA",
       "publisher": "NVIDIA Newsroom",
       "description": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout NVIDIA Newsroom",
-      "published_utc": "2026-12-01T10:15:21+00:00",
+      "published_utc": "2026-11-30T17:04:59+00:00",
       "date_jst": "2026-12-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5333,7 +5333,7 @@
           "source": "NVIDIA",
           "publisher": "NVIDIA Newsroom",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T10:15:21+00:00",
+          "published_utc": "2026-11-30T17:04:59+00:00",
           "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout - NVIDIA Newsroom"
         }
       ]
@@ -5387,32 +5387,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T16:04:17+00:00",
           "title": "Does NVIDIA Build return an internal model ID for Nemotron 3.5 Super VL? - NVIDIA Developer Forums"
-        }
-      ]
-    },
-    {
-      "id": "bbbb04f497faa59c0c6424fa",
-      "topic": "pc",
-      "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Blog",
-      "description": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology NVIDIA Blog",
-      "published_utc": "2026-12-01T10:00:52+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Blog",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T10:00:52+00:00",
-          "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog"
         }
       ]
     },
@@ -10550,13 +10524,13 @@
       "url": "https://www.storagereview.com/news/hpe-ai-factory-nvidia-vera-cpu-tier-model-routing-x10000-context-graph",
       "source": "StorageReview",
       "publisher": "StorageReview",
-      "description": "HPE AI Factory with NVIDIA adds a Vera CPU tier for agents, hybrid model routing, and nearly 100PB of X10000 storage in two racks.",
+      "description": "HPE has updated HPE AI Factory with NVIDIA with a CPU tier that runs agent tool calls on NVIDIA Vera processors, model routing that checks cost and policy before a request reaches a model, and a larger HPE Alletra Storage MP X10000 configuration that HPE says holds nearly 100PB in two racks. The X10000 also The post HPE AI Factory Adds a Vera CPU T",
       "published_utc": "2026-12-01T10:00:00+00:00",
       "date_jst": "2026-12-01",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -11365,32 +11339,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T10:07:45+00:00",
           "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device - NVIDIA Blog"
-        }
-      ]
-    },
-    {
-      "id": "e1f529fef860d4eaa12862dc",
-      "topic": "pc",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit - NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zQ01MMkdJd3JHcjdDNjNqemdMUWgteHN2YjdjcHdjRFdERVBKYktCRGhoeDhLOUlWR3lQVDY5ZWt2bVoteHJQbE9Xa1FENEVMY1BjU1pWZWZRcHg4aHgyZQ?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Blog",
-      "description": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit NVIDIA Blog",
-      "published_utc": "2026-12-01T10:05:00+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zQ01MMkdJd3JHcjdDNjNqemdMUWgteHN2YjdjcHdjRFdERVBKYktCRGhoeDhLOUlWR3lQVDY5ZWt2bVoteHJQbE9Xa1FENEVMY1BjU1pWZWZRcHg4aHgyZQ?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Blog",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T10:05:00+00:00",
-          "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit - NVIDIA Blog"
         }
       ]
     },
@@ -14048,32 +13996,6 @@
       ]
     },
     {
-      "id": "76de39f686693bdaf74a859a",
-      "topic": "ai",
-      "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T00:22:56+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T00:22:56+00:00",
-          "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "4e2021a10a9e1e460d0cef27",
       "topic": "ai",
       "title": "Ex-VW chief Diess says robots key to reviving German industry - Reuters",
@@ -14540,6 +14462,266 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T22:46:30+00:00",
           "title": "Creating a new account after deletion - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "3e7dd956af0e1552c903cb7b",
+      "topic": "pc",
+      "title": "Step 5 vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlRYkV5ZjRROU9tWXNqbmlJUTFLUXlBWklBcVBkWUZfWWhDc3NQb0k0azNYeEJEeHZtR1hVRHRPQVFEVFpBc1hKZ0Exb2hlUlRYOHhFdUUzTHpQemVCNDFmMmkxZE9qNl9UYzFxdDBQQ1hHV1AxMVI1dVA1SEtROWxCT0RmeVNENS1nUHo3akFzZk0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Step 5 vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-01T13:22:28+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlRYkV5ZjRROU9tWXNqbmlJUTFLUXlBWklBcVBkWUZfWWhDc3NQb0k0azNYeEJEeHZtR1hVRHRPQVFEVFpBc1hKZ0Exb2hlUlRYOHhFdUUzTHpQemVCNDFmMmkxZE9qNl9UYzFxdDBQQ1hHV1AxMVI1dVA1SEtROWxCT0RmeVNENS1nUHo3akFzZk0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T13:22:28+00:00",
+          "title": "Step 5 vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "847aeac729d1bbe1b2555848",
+      "topic": "ai",
+      "title": "Organize your tasks with projects in Claude Cowork | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeE9OaEdRd2JocE5sRHhJXzZ1Z3B1WnRVWmtyTnM0TUVHSHVnd293cEZ0QzZxNDR3SUJaX04taDFibThmdDRmeGhuZDVoMy1fTXpsNW9DNnlaSGR2NkxFaUU0blhXLW5fdEJSdUhiX0ZBcm9FWEJUdmZPM25rd3Z5c29EcEh2UkZDeXJqUzhCX3NWZEhPTll0cmo1eUsxcDg?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Organize your tasks with projects in Claude Cowork | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:11:24+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeE9OaEdRd2JocE5sRHhJXzZ1Z3B1WnRVWmtyTnM0TUVHSHVnd293cEZ0QzZxNDR3SUJaX04taDFibThmdDRmeGhuZDVoMy1fTXpsNW9DNnlaSGR2NkxFaUU0blhXLW5fdEJSdUhiX0ZBcm9FWEJUdmZPM25rd3Z5c29EcEh2UkZDeXJqUzhCX3NWZEhPTll0cmo1eUsxcDg?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:11:24+00:00",
+          "title": "Organize your tasks with projects in Claude Cowork | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "3ade356338db4d1dbb313376",
+      "topic": "ai",
+      "title": "Enterprise configuration for Claude Desktop | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDFXeTJYd1lfcllMSGQxNDMzUXVkbFp3UmhBRGNHVHFMQ1l3VS1YNjNwV1hUWFFtVU8xT3pyN3Y3Z2NmT1RGbDVBOEphdHdPTU5nVW5BeUFfYzZ5M1dfTF9XZXZ1emQycmcwSUNjclZRcnFnM01wYk5WalY5WVZkc3V2VjJwQ0k1TlI4eVZ6SENZdEhtOGc?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Enterprise configuration for Claude Desktop | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T18:29:55+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDFXeTJYd1lfcllMSGQxNDMzUXVkbFp3UmhBRGNHVHFMQ1l3VS1YNjNwV1hUWFFtVU8xT3pyN3Y3Z2NmT1RGbDVBOEphdHdPTU5nVW5BeUFfYzZ5M1dfTF9XZXZ1emQycmcwSUNjclZRcnFnM01wYk5WalY5WVZkc3V2VjJwQ0k1TlI4eVZ6SENZdEhtOGc?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T18:29:55+00:00",
+          "title": "Enterprise configuration for Claude Desktop | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "44c5b6dd3b346ec6e6378aa9",
+      "topic": "ai",
+      "title": "Manage project visibility and sharing | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0plZE5qQkxnc3BIWHFfSVZHZ3A2UkZmRFQ0TDRqS1pqVHZRVXhjanh1bmJmdjk3a1NrWHpXVnUybmhRTHhOWDBMTEdZMERZM19YbE4wcUtvSnVpWGJWLXB0a1EyTVk5c2xua1VFZjByNXF2aUhHMjdseFhDdFVjck8taEtZdjZVNEJzNA?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Manage project visibility and sharing | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:11:09+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0plZE5qQkxnc3BIWHFfSVZHZ3A2UkZmRFQ0TDRqS1pqVHZRVXhjanh1bmJmdjk3a1NrWHpXVnUybmhRTHhOWDBMTEdZMERZM19YbE4wcUtvSnVpWGJWLXB0a1EyTVk5c2xua1VFZjByNXF2aUhHMjdseFhDdFVjck8taEtZdjZVNEJzNA?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:11:09+00:00",
+          "title": "Manage project visibility and sharing | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f7c05a926713ebc1203aab3d",
+      "topic": "ai",
+      "title": "Why am I being asked to verify my payment method? | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUF92ZWIweWZyelpaZ0pVaVBJcXBjdFRzR1NHVjEwS2UxM2hseTdsTDBzMHNNTHpPQ1lCU0tGZXdVS0xpLXpQdzBzRGRiMXFUNnlMaW5MZUtpNExuMDNMM19sZFJuN1lET2dxS3h4NEhKNFY2RWhyT1c3cFB4RGJZODZCMWF4LUFPTFMzX1N4YU0tb2ZIdHFYTDlBejM?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Why am I being asked to verify my payment method? | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:45:15+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUF92ZWIweWZyelpaZ0pVaVBJcXBjdFRzR1NHVjEwS2UxM2hseTdsTDBzMHNNTHpPQ1lCU0tGZXdVS0xpLXpQdzBzRGRiMXFUNnlMaW5MZUtpNExuMDNMM19sZFJuN1lET2dxS3h4NEhKNFY2RWhyT1c3cFB4RGJZODZCMWF4LUFPTFMzX1N4YU0tb2ZIdHFYTDlBejM?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:45:15+00:00",
+          "title": "Why am I being asked to verify my payment method? | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "4b81335b016bebfdaff1caa0",
+      "topic": "ai",
+      "title": "How to change your Pro plan from monthly to annual billing - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUFrZkcybC1MTXdTYnFNWEd1bUtUNk5oeWJXOFdlX0huWlFHcEx6UzBSR0RiR1kydDlsblp3SEJGTUZCUEhqVGhwYXRuQTJObk5tLTg0alZtNnBKTUpDWEVmeHV6SFhYLXpNUTNfY1NfSExzaUlhQWlQczBvQlZyNWxVaVpGRUxtRmN2MXhCdk9ibTQ5ZEljWHVZWWpoeTFGNjVaZVRCM3hLQQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "How to change your Pro plan from monthly to annual billing Claude Help Center",
+      "published_utc": "2026-11-30T22:40:38+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUFrZkcybC1MTXdTYnFNWEd1bUtUNk5oeWJXOFdlX0huWlFHcEx6UzBSR0RiR1kydDlsblp3SEJGTUZCUEhqVGhwYXRuQTJObk5tLTg0alZtNnBKTUpDWEVmeHV6SFhYLXpNUTNfY1NfSExzaUlhQWlQczBvQlZyNWxVaVpGRUxtRmN2MXhCdk9ibTQ5ZEljWHVZWWpoeTFGNjVaZVRCM3hLQQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:40:38+00:00",
+          "title": "How to change your Pro plan from monthly to annual billing - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "c57c75e6b84dd162d469cda5",
+      "topic": "ai",
+      "title": "Assign tasks from anywhere in Claude Cowork | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ2hSS0Jwb3J1SWd4M2l4cHd5Nm5wSDM3QjdPRktzd0x6b3pfQVRabEpRQ3kzUGVaMENQMmNTS0ZiR0tndEFJVGNycUg5U2oyTjFCcFZhOHN4eGlNYWg1Y3VvZjJ5bkJqdVZ4akcwdGg5NkpETGd3WGhUek9WbThBQmJKVHVzSERCT1B4X2RLQWZEemcwelE?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Assign tasks from anywhere in Claude Cowork | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T18:57:31+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ2hSS0Jwb3J1SWd4M2l4cHd5Nm5wSDM3QjdPRktzd0x6b3pfQVRabEpRQ3kzUGVaMENQMmNTS0ZiR0tndEFJVGNycUg5U2oyTjFCcFZhOHN4eGlNYWg1Y3VvZjJ5bkJqdVZ4akcwdGg5NkpETGd3WGhUek9WbThBQmJKVHVzSERCT1B4X2RLQWZEemcwelE?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T18:57:31+00:00",
+          "title": "Assign tasks from anywhere in Claude Cowork | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "240ea3651c6fe175c27a2e43",
+      "topic": "ai",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot - Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzc1VlNYQ1RYZGJ4V2FvOEQzemd3b2VjYlBWYWlXRmpVZEloTUgtLWZLNl83UXc5ejc4c0YxTGVnWVhjZUJPMWFUWkQ0RDU2T21manJtSE9FbWFDcEdDeDhFWUxKaHhnMWhTajFra01aMElBTjNPSkdweGJGMDRLS09xOER4QmRpWVlGMW5LZDFXZmVNS2haRnl2YURVYlRNLWtNY0ZxUmpmSEVXbW9DWHNubW9tcThuVHJMQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Source",
+      "description": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot Microsoft Source",
+      "published_utc": "2026-12-01T09:59:12+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzc1VlNYQ1RYZGJ4V2FvOEQzemd3b2VjYlBWYWlXRmpVZEloTUgtLWZLNl83UXc5ejc4c0YxTGVnWVhjZUJPMWFUWkQ0RDU2T21manJtSE9FbWFDcEdDeDhFWUxKaHhnMWhTajFra01aMElBTjNPSkdweGJGMDRLS09xOER4QmRpWVlGMW5LZDFXZmVNS2haRnl2YURVYlRNLWtNY0ZxUmpmSEVXbW9DWHNubW9tcThuVHJMQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Source",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T09:59:12+00:00",
+          "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot - Microsoft Source"
+        }
+      ]
+    },
+    {
+      "id": "457ca0a3f0931c65c098cea7",
+      "topic": "pc",
+      "title": "Scaling Mixture-of-Experts Image Generators with Better Representations - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OVDdrMzdGWFF1aWgyalQ4eVJZcVQwUUlRczB6c19RMVlqN2REZXZuMWNzZU9EMzZjUW1UUngyeWdvUVVBNElvUUktTDRhazhkNWhrVGFKWjNFQ3lHZjE2TXJiX2hzSVE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Scaling Mixture-of-Experts Image Generators with Better Representations NVIDIA",
+      "published_utc": "2026-12-01T10:22:47+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OVDdrMzdGWFF1aWgyalQ4eVJZcVQwUUlRczB6c19RMVlqN2REZXZuMWNzZU9EMzZjUW1UUngyeWdvUVVBNElvUUktTDRhazhkNWhrVGFKWjNFQ3lHZjE2TXJiX2hzSVE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T10:22:47+00:00",
+          "title": "Scaling Mixture-of-Experts Image Generators with Better Representations - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "fc27f0b3161ac878ec4770d3",
+      "topic": "pc",
+      "title": "Data Center Design - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEFheUIyYXNxZDE5LUNnM29xMGxaN28za1hkdlZnRW54UVNwOXdWZHJpbmEzLVk2REd6U3VVa3c5TU5rTGpWbU1La3BkUU9VaHFtaV9BUmxZd2xuWG8wZElzMlIyZjdrWnp4SHVXV1MzcDE5NzlyREN0OHlSbnh5UndSeml2S2pSYUVsZjdfcnZocUN1YTY4OTNn?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Data Center Design NVIDIA Docs",
+      "published_utc": "2026-12-01T00:30:10+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEFheUIyYXNxZDE5LUNnM29xMGxaN28za1hkdlZnRW54UVNwOXdWZHJpbmEzLVk2REd6U3VVa3c5TU5rTGpWbU1La3BkUU9VaHFtaV9BUmxZd2xuWG8wZElzMlIyZjdrWnp4SHVXV1MzcDE5NzlyREN0OHlSbnh5UndSeml2S2pSYUVsZjdfcnZocUN1YTY4OTNn?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T00:30:10+00:00",
+          "title": "Data Center Design - NVIDIA Docs"
         }
       ]
     }
