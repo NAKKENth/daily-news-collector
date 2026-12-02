@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "2396e680a24882f63d7fc827",
-      "topic": "tws",
-      "title": "Bellevue - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNmU4RlF3NjU2Q0o1SGtzZWx1OHhhRG43YmhJQ2YxN0swVU5TcHlvWmhSMWJWakY0VVplVkcwMWdBZDRJZmpETVFzdWN6Y01VaHVjWTFENjNkZ1ltWVo4VGhwU0hQT3d4cVMtNzRZYnRQZWRN?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Bellevue - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-11-30T08:43:17+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNmU4RlF3NjU2Q0o1SGtzZWx1OHhhRG43YmhJQ2YxN0swVU5TcHlvWmhSMWJWakY0VVplVkcwMWdBZDRJZmpETVFzdWN6Y01VaHVjWTFENjNkZ1ltWVo4VGhwU0hQT3d4cVMtNzRZYnRQZWRN?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T08:43:17+00:00",
-          "title": "Bellevue - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "d0bf2e84d1e22e11d34d313d",
       "topic": "wired",
       "title": "【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】",
@@ -109,6 +83,32 @@
         }
       ],
       "enrichment": "not_article"
+    },
+    {
+      "id": "0c9f260f2df63662cc529baf",
+      "topic": "tws",
+      "title": "New Play Store requirements force app developers to publish their addresses online (Update) - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnI4UmVrd3NIcnNnNHRzdWZMQjdjM0d0ZjQ3dXVvQmJnQTJsTVRlcWp3dnlNQnlYNVFtOHd4bUhzVmFJcTJqSmhPTzJ3ZlFURU9BUFFfZHF3VHFuMU9sWWkzc0lVMjYtZ1p2LU5xLWgxTEQwMm1MNWhPbklqZ1NaWkxKVnVvSm5fZ2lkZDB2NWdDX1dmRW5r?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "New Play Store requirements force app developers to publish their addresses online (Update) Android Authority",
+      "published_utc": "2026-11-30T06:04:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnI4UmVrd3NIcnNnNHRzdWZMQjdjM0d0ZjQ3dXVvQmJnQTJsTVRlcWp3dnlNQnlYNVFtOHd4bUhzVmFJcTJqSmhPTzJ3ZlFURU9BUFFfZHF3VHFuMU9sWWkzc0lVMjYtZ1p2LU5xLWgxTEQwMm1MNWhPbklqZ1NaWkxKVnVvSm5fZ2lkZDB2NWdDX1dmRW5r?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T06:04:00+00:00",
+          "title": "New Play Store requirements force app developers to publish their addresses online (Update) - Android Authority"
+        }
+      ]
     },
     {
       "id": "f301e16cc2ba9c809eb075ca",
@@ -2593,11 +2593,11 @@
     {
       "id": "9215101a4d811f14e5aed430",
       "topic": "tws",
-      "title": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16 - Android Authority",
+      "title": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16 (Update) - Android Authority",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlFpdlIxYy1hN1dKZWo0WmFybk1lMTg3Vm55SGZSY3NhN0Q1M0FJZGMycTVYUFN3ZGxNN1ppYTZmM1Q3c01OX19DVFZ2ZWo4YVhSUlJkdWRXRkNpcUItRzVHLVZOTzloWkR4b1BnWlBUSDlPUkJ6OVRmWnZTNWhmN2lRZVM?oc=5",
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
-      "description": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16 Android Authority",
+      "description": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16 (Update) Android Authority",
       "published_utc": "2026-11-30T13:24:00+00:00",
       "date_jst": "2026-11-30",
       "timestamp_basis": "google_news_index",
@@ -2612,7 +2612,7 @@
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T13:24:00+00:00",
-          "title": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16 - Android Authority"
+          "title": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16 (Update) - Android Authority"
         }
       ]
     },

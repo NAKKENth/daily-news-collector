@@ -3429,7 +3429,6 @@
       "date_quality": "feed_published",
       "triage": "priority",
       "triage_reason": "PC技術候補",
-      "possible_event_id": "d35012f56b28",
       "sources": [
         {
           "url": "https://tftcentral.co.uk/videos/all-the-latest-monitor-news-round-up-nov-2026",
@@ -4152,37 +4151,6 @@
           "title": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro - Android Authority"
         }
       ]
-    },
-    {
-      "id": "4da4962e5bff9468820d600e",
-      "topic": "pc",
-      "title": "All the Latest Monitor News [Round-up Nov 2026]",
-      "url": "https://www.youtube.com/undefined",
-      "source": "TFTCentral",
-      "publisher": "TFTCentral",
-      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "published_utc": "2026-11-27T16:46:07+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "possible_event_id": "d35012f56b28",
-      "sources": [
-        {
-          "url": "https://www.youtube.com/undefined",
-          "source": "TFTCentral",
-          "publisher": "TFTCentral",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-11-27T16:46:07+00:00",
-          "title": "All the Latest Monitor News [Round-up Nov 2026]"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
     },
     {
       "id": "ee8e2688d5cfd0eb2f1dcb49",
@@ -8467,6 +8435,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T08:00:00+00:00",
           "title": "NO matter which version of Vivado i open,there is no download botton. - AMD"
+        }
+      ]
+    },
+    {
+      "id": "0f974d68c4b87e45a12dc55b",
+      "topic": "pc",
+      "title": "NVIDIA RTX Spark unter Windows on ARM vorm Praxistest: Warum NVIDIAs Leistungstelemetrie noch nach Beta-Status aussieht (Teil 1)",
+      "url": "https://www.igorslab.de/nvidia-rtx-spark-unter-windows-on-arm-im-praxistest-warum-nvidias-leistungstelemetrie-noch-nach-beta-status-aussieht",
+      "source": "Igor’sLAB",
+      "publisher": "Igor’sLAB",
+      "description": "Der Praxistest des ASUS ProArt GR1X mit NVIDIA RTX Spark N1X zeigt eine interessante Plattform für lokale KI-Aufgaben, aber keine belastbare Grundlage für eine vollständige Bewertung der CPU-Energieeffizienz: Im eigenen U4-Benchmark waren die CPU-Leistungsdaten nur über einen kleinen Teil der Laufzeit hinweg zeitlich ausreichend abgedeckt. Die GPU-",
+      "published_utc": "2026-11-28T04:30:30+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.igorslab.de/nvidia-rtx-spark-unter-windows-on-arm-im-praxistest-warum-nvidias-leistungstelemetrie-noch-nach-beta-status-aussieht",
+          "source": "Igor’sLAB",
+          "publisher": "Igor’sLAB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-28T04:30:30+00:00",
+          "title": "NVIDIA RTX Spark unter Windows on ARM vorm Praxistest: Warum NVIDIAs Leistungstelemetrie noch nach Beta-Status aussieht (Teil 1)"
         }
       ]
     }

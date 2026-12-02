@@ -18,6 +18,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [AWS unveils Quick Docs, Sheets and Slides for AI agents](https://www.testingcatalog.com/aws-unveils-quick-docs-sheets-and-slides-built-for-ai-agents) — TestingCatalog｜要確認｜2026-11-30T22:36:22+00:00 UTC｜feed_published
@@ -38,7 +39,7 @@
 - [Earth just spent a full week above 2° C of warming for the first time](https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time) — Ars Technica｜要確認｜2026-12-01T14:15:12+00:00 UTC｜article_metadata
 - [F1 in Qatar: You can tell this track was made for motorbikes](https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes) — Ars Technica｜要確認｜2026-11-30T16:31:39+00:00 UTC｜article_metadata
 - [February's Steam Next Fest is canceled as Valve is swamped by AI slop](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos) — Ars Technica｜要確認｜2026-11-30T22:19:21+00:00 UTC｜article_metadata
-- [FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome) — TechCrunch｜要確認｜2026-12-01T14:00:00+00:00 UTC｜feed_published
+- [FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome) — TechCrunch｜要確認｜2026-12-01T14:00:00+00:00 UTC｜article_metadata
 - [Google announces expansion of SMS verification to unlock suspended accounts](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts) — Ars Technica｜要確認｜2026-11-30T17:39:34+00:00 UTC｜article_metadata
 - [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy) — TechCrunch｜要確認｜2026-11-30T16:44:41+00:00 UTC｜article_metadata
 - [Google introduces ‘Favorites’ to follow websites across Search, AI Mode, and Discover](https://9to5google.com/2026/12/01/google-search-ai-favorites) — 9to5Google｜要確認｜2026-12-01T13:30:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Google、検索の優先するソースと Discover のフォローを統合した「お気に入り」機能を発表](https://helentech.jp/news-google-introduces-favorites-search-discover-94277) — HelenTech｜要確認｜2026-12-01T14:05:44+00:00 UTC｜article_metadata
 - [I love my Kindle. I hate Amazon. Can I switch to Kobo?](https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo) — TechCrunch｜要確認｜2026-11-30T16:05:58+00:00 UTC｜article_metadata
 - [KAIST MemLLM Runs LLM Attention Inside the SSD, Averaging a 4.06x Speedup for On-Device RAG](https://www.storagereview.com/news/kaist-memllm-in-storage-attention-ssd-on-device-rag) — StorageReview｜要確認｜2026-11-30T16:55:18+00:00 UTC｜feed_published
-- [Khosla Ventures files to raise more than $6B across three new funds](https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds) — TechCrunch｜要確認｜2026-12-01T14:20:50+00:00 UTC｜feed_published

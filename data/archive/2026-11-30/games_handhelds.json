@@ -428,32 +428,6 @@
       ]
     },
     {
-      "id": "72fbf00df6718e0521136db8",
-      "topic": "racing_games",
-      "title": "Sonic Racing: CrossWorlds - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Sonic Racing: CrossWorlds Steam",
-      "published_utc": "2026-11-30T13:27:40+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T13:27:40+00:00",
-          "title": "Sonic Racing: CrossWorlds - Steam"
-        }
-      ]
-    },
-    {
       "id": "b52e137d88501af1bbc0794e",
       "topic": "handhelds",
       "title": "The Last of Us™ Part I - Steam",
@@ -1100,32 +1074,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-29T17:58:14+00:00",
           "title": "Buy Finals Week - Steam"
-        }
-      ]
-    },
-    {
-      "id": "8166b50068b45428b741d9b4",
-      "topic": "racing_games",
-      "title": "RaceRoom Racing Experience - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "RaceRoom Racing Experience Steam",
-      "published_utc": "2026-11-30T13:27:40+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T13:27:40+00:00",
-          "title": "RaceRoom Racing Experience - Steam"
         }
       ]
     },
@@ -4821,6 +4769,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "193ebed9b9a7",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcmhvNjRka1hzUnd4cTVWUnNVa0FYMjJoeWNBYWtlX2Uxa3pTTWJOd3Z1d2NzVTlndHVobjhJZUlpOGxjYXhoeEJEdzF5a3o3M3ZwbVV1SlVUWUcyc2lKUGVFZjB2Y0c3eDZ0WDkzLW1iUDE0WHdySHY0QTFnNW5FWW1xT3dZaTNYS0FHUUpB?oc=5",
@@ -5194,6 +5143,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T13:40:08+00:00",
           "title": "RALLY - [Kit Car @ Rally Alsace] Peugeot Pavement Power - Wed, 02 Dec 2026 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f323619996cfc8237185eb71",
+      "topic": "racing_games",
+      "title": "RaceRoom Racing Experience - Steam",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm1sMjBzR21rdmpVWUNZT3FESHdPUDFld0hCT0l2S2FELVBTcjNDbXdvTVpqRzlKQm5nVmFrOC1DYmtzVmxaMzNLVkNwNDNrdDBaRmJIbHk5cHB6ejRuUkFWczdMUDE0UDRaUnpQXzFOOUgwWDJTbTJLRlRua3ZmN2dOV3kyZHJQT3FMWXk2NndTam9CaG11UU90aUE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "RaceRoom Racing Experience Steam",
+      "published_utc": "2026-11-30T01:44:43+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm1sMjBzR21rdmpVWUNZT3FESHdPUDFld0hCT0l2S2FELVBTcjNDbXdvTVpqRzlKQm5nVmFrOC1DYmtzVmxaMzNLVkNwNDNrdDBaRmJIbHk5cHB6ejRuUkFWczdMUDE0UDRaUnpQXzFOOUgwWDJTbTJLRlRua3ZmN2dOV3kyZHJQT3FMWXk2NndTam9CaG11UU90aUE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T01:44:43+00:00",
+          "title": "RaceRoom Racing Experience - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c8e133fb1df730f833030e16",
+      "topic": "racing_games",
+      "title": "CarX Rally - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oNU1rdElPZktrdEo4TGhGS2l5UHdPMUdBa1RKQVZjT25KcFlvNXNObm9MVks5N2pQOF84YXBxSHZIaWZHM3Y2eUxib3BuZVNkZ1ZDYkVrWE5reVZfS203S2YySXM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Rally Steam",
+      "published_utc": "2026-11-30T08:00:00+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oNU1rdElPZktrdEo4TGhGS2l5UHdPMUdBa1RKQVZjT25KcFlvNXNObm9MVks5N2pQOF84YXBxSHZIaWZHM3Y2eUxib3BuZVNkZ1ZDYkVrWE5reVZfS203S2YySXM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "title": "CarX Rally - Steam"
+        }
+      ]
+    },
+    {
+      "id": "de834dc6aca886dab9e2c661",
+      "topic": "racing_games",
+      "title": "New Paradox strategy game Afterworld challenges you to stay motivated in the post-apocalyptic wasteland - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWjBnV05ub3Fqd0psVnRaT0lOYXhRNVdxaWs4Y1Zra19CUUFsQVZ3MHpITUZyYUhDQmFHZEdFQ2VhS3lSNTBzV3p5X2w1emVSeXN6WDBqcTgyZ3JlUndrdHd6UlBRY3pLbFFSdkx6WUlFWG1RdUlUSHl1cWo5ZjZib0ZYY2Ezc21FS3Vv?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "New Paradox strategy game Afterworld challenges you to stay motivated in the post-apocalyptic wasteland Steam",
+      "published_utc": "2026-11-30T12:24:09+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "193ebed9b9a7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWjBnV05ub3Fqd0psVnRaT0lOYXhRNVdxaWs4Y1Zra19CUUFsQVZ3MHpITUZyYUhDQmFHZEdFQ2VhS3lSNTBzV3p5X2w1emVSeXN6WDBqcTgyZ3JlUndrdHd6UlBRY3pLbFFSdkx6WUlFWG1RdUlUSHl1cWo5ZjZib0ZYY2Ezc21FS3Vv?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T12:24:09+00:00",
+          "title": "New Paradox strategy game Afterworld challenges you to stay motivated in the post-apocalyptic wasteland - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e42b5584b7796b77eec4e1df",
+      "topic": "racing_games",
+      "title": "Ferrari AF Corse 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BTmhneUNPTXlBUmgxQjJNYktONm05d25pcjhCZ0ZYZ1VoRGhhTnBLUzVZVHJlT2ZySzBoWmVRN0UzY1JabVFtUEJkNmVoMHJvSDVna0pmZU5qN0d5NVp1VnM5RlJvTnlQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Ferrari AF Corse 1.0 overtake.gg",
+      "published_utc": "2026-11-30T03:24:06+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BTmhneUNPTXlBUmgxQjJNYktONm05d25pcjhCZ0ZYZ1VoRGhhTnBLUzVZVHJlT2ZySzBoWmVRN0UzY1JabVFtUEJkNmVoMHJvSDVna0pmZU5qN0d5NVp1VnM5RlJvTnlQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T03:24:06+00:00",
+          "title": "Ferrari AF Corse 1.0 - overtake.gg"
         }
       ]
     }

@@ -4,6 +4,39 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "08613fbace3e213cf54c5dbe",
+      "group_name": "pc_ai",
+      "topic": "pc",
+      "source_id": "pc_ai-igor’slab",
+      "source": "Igor’sLAB",
+      "source_role": "specialist",
+      "title": "Orico MacData Vault DAS im Test – Zweckentfremdung mit ZFS über USB",
+      "url": "https://www.igorslab.de/orico-macdata-vault-das-im-test",
+      "publisher": "Igor’sLAB",
+      "description": "Das Orico MacData Vault funktionierte im Test als USB-DAS mit ZFS und RAID-Z1 über mehrere Tage ohne Hash-Abweichungen. Der Versuch zeigt, dass dieser Aufbau grundsätzlich laufen kann, ist aber keine Garantie für dauerhafte Fehlerfreiheit. Der wichtigste praktische Nachteil: Wird ein einzelnes Laufwerk im Betrieb entfernt, setzt der Controller den ",
+      "published_utc": "2026-11-30T04:30:07+00:00",
+      "date_jst": "2026-11-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-02T14:33:23+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
+      "group": "pc_ai",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.igorslab.de/orico-macdata-vault-das-im-test",
+          "source": "Igor’sLAB",
+          "publisher": "Igor’sLAB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-30T04:30:07+00:00",
+          "title": "Orico MacData Vault DAS im Test – Zweckentfremdung mit ZFS über USB"
+        }
+      ],
+      "recovered_at_utc": "2026-12-02T14:33:23+00:00"
+    },
+    {
       "id": "f52b86e741fbdf394c6a39cd",
       "group_name": "pc_ai",
       "topic": "ai",
@@ -52,7 +85,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-02T02:33:29+00:00",
-      "last_seen_utc": "2026-12-02T08:47:37+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
       "group": "pc_ai",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -85,7 +118,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-01T08:45:46+00:00",
-      "last_seen_utc": "2026-12-02T08:47:37+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
       "group": "pc_ai",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -598,6 +631,39 @@
       "recovered_at_utc": "2026-12-01T22:11:11+00:00"
     },
     {
+      "id": "d0f6685b705f494eb0ae8d3a",
+      "group_name": "pc_ai",
+      "topic": "pc",
+      "source_id": "pc_ai-igor’slab",
+      "source": "Igor’sLAB",
+      "source_role": "specialist",
+      "title": "Wenn man es selbst machen muss: igor’sLAB Spark Sensor Lab, native Leistungstelemetrie für NVIDIA RTX Spark unter Windows on ARM (Teil 2)",
+      "url": "https://www.igorslab.de/wenn-man-es-selbst-machen-muss-igorslab-spark-sensor-lab-native-leistungstelemetrie-fuer-nvidia-rtx-spark-unter-windows-on-arm-teil-2",
+      "publisher": "Igor’sLAB",
+      "description": "Das Spark Sensor Lab erschließt auf dem untersuchten RTX Spark unter Windows on ARM deutlich zuverlässiger verfügbare CPU-Leistungsdaten, indem es einen MediaTek-Treiberpfad direkt abfragt. Die Daten stammen dabei aus einer Treiberstruktur und sind nicht als unabhängig bestätigte elektrische Messung zu verstehen. Das Werkzeug kombiniert diese Quell",
+      "published_utc": "2026-11-29T04:30:24+00:00",
+      "date_jst": "2026-11-29",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-02T14:33:23+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
+      "group": "pc_ai",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.igorslab.de/wenn-man-es-selbst-machen-muss-igorslab-spark-sensor-lab-native-leistungstelemetrie-fuer-nvidia-rtx-spark-unter-windows-on-arm-teil-2",
+          "source": "Igor’sLAB",
+          "publisher": "Igor’sLAB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-29T04:30:24+00:00",
+          "title": "Wenn man es selbst machen muss: igor’sLAB Spark Sensor Lab, native Leistungstelemetrie für NVIDIA RTX Spark unter Windows on ARM (Teil 2)"
+        }
+      ],
+      "recovered_at_utc": "2026-12-02T14:33:23+00:00"
+    },
+    {
       "id": "ff4bd78f194f49fbce047473",
       "group_name": "pc_ai",
       "topic": "ai",
@@ -613,7 +679,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-29T13:19:36+00:00",
-      "last_seen_utc": "2026-12-02T08:47:37+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
       "group": "pc_ai",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -712,7 +778,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-27T13:34:47+00:00",
-      "last_seen_utc": "2026-12-01T22:53:03+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
       "group": "pc_ai",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -811,7 +877,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-01T14:24:33+00:00",
-      "last_seen_utc": "2026-12-02T08:47:37+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
       "group": "pc_ai",
       "date_quality": "discovery_index",
       "triage": "priority",
@@ -1355,6 +1421,39 @@
         }
       ],
       "recovered_at_utc": "2026-11-30T19:24:31+00:00"
+    },
+    {
+      "id": "0f974d68c4b87e45a12dc55b",
+      "group_name": "pc_ai",
+      "topic": "pc",
+      "source_id": "pc_ai-igor’slab",
+      "source": "Igor’sLAB",
+      "source_role": "specialist",
+      "title": "NVIDIA RTX Spark unter Windows on ARM vorm Praxistest: Warum NVIDIAs Leistungstelemetrie noch nach Beta-Status aussieht (Teil 1)",
+      "url": "https://www.igorslab.de/nvidia-rtx-spark-unter-windows-on-arm-im-praxistest-warum-nvidias-leistungstelemetrie-noch-nach-beta-status-aussieht",
+      "publisher": "Igor’sLAB",
+      "description": "Der Praxistest des ASUS ProArt GR1X mit NVIDIA RTX Spark N1X zeigt eine interessante Plattform für lokale KI-Aufgaben, aber keine belastbare Grundlage für eine vollständige Bewertung der CPU-Energieeffizienz: Im eigenen U4-Benchmark waren die CPU-Leistungsdaten nur über einen kleinen Teil der Laufzeit hinweg zeitlich ausreichend abgedeckt. Die GPU-",
+      "published_utc": "2026-11-28T04:30:30+00:00",
+      "date_jst": "2026-11-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-02T14:33:23+00:00",
+      "last_seen_utc": "2026-12-02T14:33:23+00:00",
+      "group": "pc_ai",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.igorslab.de/nvidia-rtx-spark-unter-windows-on-arm-im-praxistest-warum-nvidias-leistungstelemetrie-noch-nach-beta-status-aussieht",
+          "source": "Igor’sLAB",
+          "publisher": "Igor’sLAB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-11-28T04:30:30+00:00",
+          "title": "NVIDIA RTX Spark unter Windows on ARM vorm Praxistest: Warum NVIDIAs Leistungstelemetrie noch nach Beta-Status aussieht (Teil 1)"
+        }
+      ],
+      "recovered_at_utc": "2026-12-02T14:33:23+00:00"
     },
     {
       "id": "e5f3ad749c8b084429a1e153",
@@ -12131,39 +12230,6 @@
       "recovered_at_utc": "2026-11-26T22:05:41+00:00"
     },
     {
-      "id": "f4da8725924facc147824e98",
-      "group_name": "pc_ai",
-      "topic": "ai",
-      "source_id": "pc_ai-claude-help",
-      "source": "Claude Help",
-      "source_role": "official",
-      "title": "Use Claude’s chat search and memory to build on previous context | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWE2UGJMa0E3cDRER1BacjhCcXotbURDd0NZc3JtSEVrN0JyWkNrdWJLUnJsd1hyUWg2MV9pVnYwVlI3VWUzZFNzeHozQlh0blZIeThMVE5XVGFsME53c2RBSTV2ZkNkRmctN3NxQUx6VFM1UG1hdFFNT2ViWmZ0QThFZ0RJamlYQVRId08zMXV3WDA0Wi1IUzI2U3RTdzhTZllERklfbE5NZ01DSXpYMEhR?oc=5",
-      "publisher": "Claude Help Center",
-      "description": "Use Claude’s chat search and memory to build on previous context | Claude Help Center Claude Help Center",
-      "published_utc": "2026-11-24T17:49:39+00:00",
-      "date_jst": "2026-11-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-26T19:18:36+00:00",
-      "last_seen_utc": "2026-11-28T13:19:11+00:00",
-      "group": "pc_ai",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWE2UGJMa0E3cDRER1BacjhCcXotbURDd0NZc3JtSEVrN0JyWkNrdWJLUnJsd1hyUWg2MV9pVnYwVlI3VWUzZFNzeHozQlh0blZIeThMVE5XVGFsME53c2RBSTV2ZkNkRmctN3NxQUx6VFM1UG1hdFFNT2ViWmZ0QThFZ0RJamlYQVRId08zMXV3WDA0Wi1IUzI2U3RTdzhTZllERklfbE5NZ01DSXpYMEhR?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-24T17:49:39+00:00",
-          "title": "Use Claude’s chat search and memory to build on previous context | Claude Help Center - Claude Help Center"
-        }
-      ],
-      "recovered_at_utc": "2026-11-26T19:18:36+00:00"
-    },
-    {
       "id": "ffe9be854de12471daeeba23",
       "group_name": "pc_ai",
       "topic": "ai",
@@ -14007,39 +14073,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-23T18:27:16+00:00",
           "title": "Enterprise-Grade Inference Software Stack - NVIDIA Docs"
-        }
-      ],
-      "recovered_at_utc": "2026-11-26T22:05:41+00:00"
-    },
-    {
-      "id": "9eb23d7602ef2b16a35686ec",
-      "group_name": "pc_ai",
-      "topic": "ai",
-      "source_id": "pc_ai-openai-help",
-      "source": "OpenAI Help",
-      "source_role": "official",
-      "title": "Claiming ad credits with ChatGPT Business | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUlTSnl3VktJS01PU0R5RVhoWXJkajhVWmdiTlpoUS1vTWRvamhQWElsOTcxTFBJN3FQelVPMzNPTm95NkJhOExUQnhPTV84UTBhdUg3M1c5V0pPWkRDU3hKZEhWWHFnSTlGX1VhOVc2SElDaGtUeUx4bFlMcjQ4Rlp1V1FpRE12N1JEYzhNMA?oc=5",
-      "publisher": "OpenAI Help Center",
-      "description": "Claiming ad credits with ChatGPT Business | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-11-23T18:55:02+00:00",
-      "date_jst": "2026-11-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-25T12:01:27+00:00",
-      "last_seen_utc": "2026-11-27T01:38:59+00:00",
-      "group": "pc_ai",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUlTSnl3VktJS01PU0R5RVhoWXJkajhVWmdiTlpoUS1vTWRvamhQWElsOTcxTFBJN3FQelVPMzNPTm95NkJhOExUQnhPTV84UTBhdUg3M1c5V0pPWkRDU3hKZEhWWHFnSTlGX1VhOVc2SElDaGtUeUx4bFlMcjQ4Rlp1V1FpRE12N1JEYzhNMA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-23T18:55:02+00:00",
-          "title": "Claiming ad credits with ChatGPT Business | OpenAI Help Center - OpenAI Help Center"
         }
       ],
       "recovered_at_utc": "2026-11-26T22:05:41+00:00"

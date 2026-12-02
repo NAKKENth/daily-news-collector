@@ -1,5 +1,6 @@
-# wired / 2026-12-01 / 候補 51–75
+# wired / 2026-12-01 / 候補 51–76
 
+- [Paul McGowan’s Maestro: Is UPnP becoming a serious alternative to Roon? - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGROd0pzakdLX3hJMWdoME1aNnAtWlZBMXZGRVNSMlhZSXpnX1Q0eHZlWXVtSWNxMXFGQTVVSV82V2NEU2VEbmx6Q3hIY3daR1AwRHAxRWk0QTE0NU83dml2LWVBdHNELW9pdjk0eUZnbWtCRGxmN0tDWmswYkxyS0FfV25rT1diYmt1c0JEbkpVbzFaNzR1MDNZazRQYzctWVNWUWc0T1d1R19QalBSUEJmOHlkRXhh?oc=5) — Head-Fi｜要確認｜2026-12-01T07:54:29+00:00 UTC｜discovery_index
 - [Plunge Audio Unity Stage - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lTGl0SDJZOGhwRnNhZ1RSOC1wQ1dYci02a3RVSlF5dlRJaU9SSWVrejhpTzlUV2NXejJBVGFoYjhiZXI3RU5BeEZTNmR5SlVXY05RdGkyVzZuWEhXYk1ua19Ha2JPT01zVWRxTGU0R0ZERkZsMHY0?oc=5) — Head-Fi｜要確認｜2026-12-01T00:56:20+00:00 UTC｜discovery_index
 - [Quloos MUB5 Rose Gold + iFi iPower X - pristine condition - Head-Fi.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNSXB3MVpOazNnQWtpczcyYmFXSXJnRlFlWGkxemprQ3lTMW1fV0FndFhFbW5VU3VTSzJwNENCU3Z1N3ljUnY1VG9pbFdlMlFCTGk1bGZGUkRIRExXT2o0MU8weG5rMmJteVVZQW9XVEVCR0pOT1hwVTBkQjlOTTZtOEdJcldDZkEwbnRUZTE3U0k0cklhanVyV05DazFNZw?oc=5) — Head-Fi｜要確認｜2026-12-01T14:31:55+00:00 UTC｜discovery_index
 - [Refurbished Headphones - JBL](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5) — JBL｜要確認｜2026-11-30T17:33:56+00:00 UTC｜discovery_index

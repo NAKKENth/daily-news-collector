@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f139943ba66bc0dc4388b18d",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-11-30T15:21:02+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T15:21:02+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "08347a2411935b9c81b16a10",
       "topic": "tws",
       "title": "Chethan Rao - Android Authority",
@@ -133,6 +107,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T19:00:31+00:00",
           "title": "JBL Vibe Buds 2 | True Wireless Noise Cancelling Earbuds - JBL"
+        }
+      ]
+    },
+    {
+      "id": "c7e4e83c364b289000ed484a",
+      "topic": "portable_dac",
+      "title": "O-NOORUS D4 Pro review - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkhxT0xhYnI1SDl5VE9PUk94dzhkRzN6ZDNSbTlRaEZQUDdTQVZLTE9wdk4zRWlPZFZnTFF3YWFYbTQ4c0ZpSlNtVjdKd3NxVnNXQzN0X2hFdHduSVc4UmFtUjhkdEtNdlhXanJQUzBvdnhoMzFET1NQZDdYMGw1NDI1TTl2TzJPUzlfS2xPUzd5UQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "O-NOORUS D4 Pro review Audio Science Review (ASR) Forum",
+      "published_utc": "2026-11-30T21:54:42+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkhxT0xhYnI1SDl5VE9PUk94dzhkRzN6ZDNSbTlRaEZQUDdTQVZLTE9wdk4zRWlPZFZnTFF3YWFYbTQ4c0ZpSlNtVjdKd3NxVnNXQzN0X2hFdHduSVc4UmFtUjhkdEtNdlhXanJQUzBvdnhoMzFET1NQZDdYMGw1NDI1TTl2TzJPUzlfS2xPUzd5UQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T21:54:42+00:00",
+          "title": "O-NOORUS D4 Pro review - Audio Science Review (ASR) Forum"
         }
       ]
     },
@@ -2695,6 +2695,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "502b9517a939",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RQlFNdzlQMmpRN0l6WW9KbExKeUtBU3JkRXZ2TW1ESWNQOWsxSWVReUdkbE01OVZNWnhTYjhkaTJod0QwbTZRbzB4VnA1a0I2ZnpBdWhIay1EQVgxeXpoTHNtaFpsRGdkcUcwaS04TXVHbDg?oc=5",
@@ -3461,6 +3462,215 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T14:54:37+00:00",
           "title": "Snowsky Disc custom firmware - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c13e98314507ab27a156554b",
+      "topic": "tws",
+      "title": "Pocket Native lets you port 3DS games to Android, cheap Linux handhelds - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXJleU80Wmg4emMyUmRnYTY1Q1o0bFdEeEUzQm1kOVY4czRlWF8yTmJpQ2J4cEFfTl9Bcnc2UERtQlJRVzdKTHk5QTVvSkJ6YXF1ZW9INTdHRGM2Q05EdGVTQlMteGpYWWFHOUlKZVpYdDNVdl9DdmtMYnR3MTVHYkktZHRNZHNtQlFLMU10MA?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Pocket Native lets you port 3DS games to Android, cheap Linux handhelds Android Authority",
+      "published_utc": "2026-12-01T13:07:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXJleU80Wmg4emMyUmRnYTY1Q1o0bFdEeEUzQm1kOVY4czRlWF8yTmJpQ2J4cEFfTl9Bcnc2UERtQlJRVzdKTHk5QTVvSkJ6YXF1ZW9INTdHRGM2Q05EdGVTQlMteGpYWWFHOUlKZVpYdDNVdl9DdmtMYnR3MTVHYkktZHRNZHNtQlFLMU10MA?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T13:07:00+00:00",
+          "title": "Pocket Native lets you port 3DS games to Android, cheap Linux handhelds - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8b6c738c08e50669f30f86ed",
+      "topic": "portable_dac",
+      "title": "My AI inflation-era NAS project - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUlDY0tWY1ZwSHY4c3RNeFpqcGhBanVFYXRBQXVXT0Z5ak5oblplUUpuR3ZwaTBISDNka0hza082ajFPMS1CTTdUZ3Q3X2I4NHdIcWdDUmc4QjRoQnl1ZzlxWFd5azFuRXV3TWpiVHpfdlRZczZyVEdDOTFGYlBUZ0ozVXYxenJmUXpSQXhTUTlNYmJ6VzljdHhScUN6Zw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "My AI inflation-era NAS project Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-01T03:25:26+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUlDY0tWY1ZwSHY4c3RNeFpqcGhBanVFYXRBQXVXT0Z5ak5oblplUUpuR3ZwaTBISDNka0hza082ajFPMS1CTTdUZ3Q3X2I4NHdIcWdDUmc4QjRoQnl1ZzlxWFd5azFuRXV3TWpiVHpfdlRZczZyVEdDOTFGYlBUZ0ozVXYxenJmUXpSQXhTUTlNYmJ6VzljdHhScUN6Zw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T03:25:26+00:00",
+          "title": "My AI inflation-era NAS project - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "3beacfa9e7afc58b9d632a25",
+      "topic": "portable_dac",
+      "title": "Hello from Shenzhen — I design measurement boxes, here to learn - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2pqOXctaFNpSElrei1Gdm1nNE53TUVWaWRHbnRLa1JRN1pscDk3c0VHWDZwWi1xcFVSYkx3R2RXbTJheHpWU2dYZ0xZQVhab1NaejdNeEJ3V3FrVmh5Z244ZWkwM1JKQjR5a08yZTNTZjVpaFZaZEloN3VmSnBOTG04UE4wcU9OektqaUR1QzlSNWxId0FrWmpWMG9hVXp2cjgyWGp2OHM3THlObnJQM1l1Ul9Sb0IxTXBGVkVSMmF5TmJrd3hQN1oxV05OX0ItTEE?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Hello from Shenzhen — I design measurement boxes, here to learn Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-01T11:29:01+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "502b9517a939",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2pqOXctaFNpSElrei1Gdm1nNE53TUVWaWRHbnRLa1JRN1pscDk3c0VHWDZwWi1xcFVSYkx3R2RXbTJheHpWU2dYZ0xZQVhab1NaejdNeEJ3V3FrVmh5Z244ZWkwM1JKQjR5a08yZTNTZjVpaFZaZEloN3VmSnBOTG04UE4wcU9OektqaUR1QzlSNWxId0FrWmpWMG9hVXp2cjgyWGp2OHM3THlObnJQM1l1Ul9Sb0IxTXBGVkVSMmF5TmJrd3hQN1oxV05OX0ItTEE?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T11:29:01+00:00",
+          "title": "Hello from Shenzhen — I design measurement boxes, here to learn - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "5ea01162cecd77071b1e01e6",
+      "topic": "portable_dac",
+      "title": "I make a pocket acoustic tester (192kHz, built-in 100W amp) — what would you measure first? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUVNLMDFCNklYZk9KVFJQYUVScnVWRUpFVVk2LThxWEdGVXhYZmVSYmxxSkZTSEZoOEhoaHFhWW9tWkZsSmo2Q24xM2I4QlpVSlp3M1pVU0FVQmFKRWVVUms4bnFLUEJBTVF4R3NGT3BZMU00MV9UZFEyaWdLa0xXUUJUU0JIM0lNMEFINlJlZmxGSzI5ajVTNVlpNV8zemUxbXB1LWhNWTVPQVVJeF9oUU9Ob3NWc0lpSVJ2NzFiRnU3U19xYkNkVzhsWGg2bkJpMHNEMkxSaC1nYTBGLUJCRk40cXF6ZXdUTkljbFFDQXBIa1pzSXcxdlF1Zw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "I make a pocket acoustic tester (192kHz, built-in 100W amp) — what would you measure first? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-01T14:21:49+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUVNLMDFCNklYZk9KVFJQYUVScnVWRUpFVVk2LThxWEdGVXhYZmVSYmxxSkZTSEZoOEhoaHFhWW9tWkZsSmo2Q24xM2I4QlpVSlp3M1pVU0FVQmFKRWVVUms4bnFLUEJBTVF4R3NGT3BZMU00MV9UZFEyaWdLa0xXUUJUU0JIM0lNMEFINlJlZmxGSzI5ajVTNVlpNV8zemUxbXB1LWhNWTVPQVVJeF9oUU9Ob3NWc0lpSVJ2NzFiRnU3U19xYkNkVzhsWGg2bkJpMHNEMkxSaC1nYTBGLUJCRk40cXF6ZXdUTkljbFFDQXBIa1pzSXcxdlF1Zw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:21:49+00:00",
+          "title": "I make a pocket acoustic tester (192kHz, built-in 100W amp) — what would you measure first? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "79ff953cd89c882cadbc4f82",
+      "topic": "tws",
+      "title": "Crossview Evangelical Free Church - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0JVS05yLW14X2pjbEpfZEhnLWtzcFdkdW5aT29HTnZybGlUZjJsZV9SV0lzTXB2Q1VHb2E4Uk51aDh4dFZTNTNtV3NiNVE1MVFnWmdMMlB0U050Nnd4ZVZTM2FmX2pYdEhlbDJtSndwdVNDNnhsYlUtcGdHWWRNVTZ1STRSdW44bXhaTXVKaWdmR21lX0pSTnRYVEpQUmdVbkdj?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Crossview Evangelical Free Church Bluetooth® Technology Website",
+      "published_utc": "2026-12-01T01:13:01+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0JVS05yLW14X2pjbEpfZEhnLWtzcFdkdW5aT29HTnZybGlUZjJsZV9SV0lzTXB2Q1VHb2E4Uk51aDh4dFZTNTNtV3NiNVE1MVFnWmdMMlB0U050Nnd4ZVZTM2FmX2pYdEhlbDJtSndwdVNDNnhsYlUtcGdHWWRNVTZ1STRSdW44bXhaTXVKaWdmR21lX0pSTnRYVEpQUmdVbkdj?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T01:13:01+00:00",
+          "title": "Crossview Evangelical Free Church - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "6668bba5dddcd0ed8186cea9",
+      "topic": "wired",
+      "title": "Halloween night, one building, and one very empty earbud slot 🎧 Three suspects were home that night, and one of them di... - JBL",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOWlhfV2RNb3M0S2VieDhXdW1Ia294Sy1UWXdZUXVwc0swdlJqYWtjcW5ncXNWeGNmd3BVdWNscHdqNFBBWF84eXBqdHk0RTZWdUF2RV94Q3hfdlJxSTYwYkhDdHFmcWN1aWhTeFdhZ3hTZHc4RllNM1d4SlUwZ0R5WTdSWFF4aWlOZVlpbERWMjlIMTM4emY4RDJOa0dXZTJ0b295MmNaWWhTcGJCeW9ZTkZaSThFRHdOQmRRMS1vUzhZSHBwdVo2ZEVkeS0tMWRBZHdOTTVwVElJSkRpU21CSVh1MkdYLThIbkFNRmtya2c1bUJBRlNMcXRxWGZzQkxoQVM5MnlObDRuWWFqZ3FlanVIR0UzWnE2b2dDc2UzdU5JN3pudU92eG9qcnNCUjQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Halloween night, one building, and one very empty earbud slot 🎧 Three suspects were home that night, and one of them di... JBL",
+      "published_utc": "2026-12-01T12:19:09+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOWlhfV2RNb3M0S2VieDhXdW1Ia294Sy1UWXdZUXVwc0swdlJqYWtjcW5ncXNWeGNmd3BVdWNscHdqNFBBWF84eXBqdHk0RTZWdUF2RV94Q3hfdlJxSTYwYkhDdHFmcWN1aWhTeFdhZ3hTZHc4RllNM1d4SlUwZ0R5WTdSWFF4aWlOZVlpbERWMjlIMTM4emY4RDJOa0dXZTJ0b295MmNaWWhTcGJCeW9ZTkZaSThFRHdOQmRRMS1vUzhZSHBwdVo2ZEVkeS0tMWRBZHdOTTVwVElJSkRpU21CSVh1MkdYLThIbkFNRmtya2c1bUJBRlNMcXRxWGZzQkxoQVM5MnlObDRuWWFqZ3FlanVIR0UzWnE2b2dDc2UzdU5JN3pudU92eG9qcnNCUjQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T12:19:09+00:00",
+          "title": "Halloween night, one building, and one very empty earbud slot 🎧 Three suspects were home that night, and one of them di... - JBL"
+        }
+      ]
+    },
+    {
+      "id": "bd0af0053c0d5170c853a39b",
+      "topic": "tws",
+      "title": "Media Kits - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12emZaaEVuYTBFeDRDWWtGWWRFcHgwSnlvdHBpX1JjbTVxYy15Vi1uNzNXV1FkZ3FEeml4UDNrZXd4UUx3Q1EyUnV4ZUp4a3VxM1FN?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Media Kits JBL",
+      "published_utc": "2026-12-01T10:03:12+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12emZaaEVuYTBFeDRDWWtGWWRFcHgwSnlvdHBpX1JjbTVxYy15Vi1uNzNXV1FkZ3FEeml4UDNrZXd4UUx3Q1EyUnV4ZUp4a3VxM1FN?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T10:03:12+00:00",
+          "title": "Media Kits - JBL"
+        }
+      ]
+    },
+    {
+      "id": "141fd113e0420c10798f53db",
+      "topic": "tws",
+      "title": "Direct Drive Turntable System SL-1200GME - Technics",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3N4aEhhVlhibk90YXRlaXBTeHRwOVpIZmx1T04zMTNYZE9hRTd5eVNWZTlEOVl1ZWNmT2ZSODN3eDVIWFhYY0pPOWlzZW1DUno0ODZ5Umx2eHc0eXdDUW55V3pBWm11eFk0MFYtNnNmQ091bFVLZWZJVE1TVUEzTzhxai1ud1k1VFBV?oc=5",
+      "source": "Technics",
+      "publisher": "Technics",
+      "description": "Direct Drive Turntable System SL-1200GME Technics",
+      "published_utc": "2026-12-01T14:24:29+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3N4aEhhVlhibk90YXRlaXBTeHRwOVpIZmx1T04zMTNYZE9hRTd5eVNWZTlEOVl1ZWNmT2ZSODN3eDVIWFhYY0pPOWlzZW1DUno0ODZ5Umx2eHc0eXdDUW55V3pBWm11eFk0MFYtNnNmQ091bFVLZWZJVE1TVUEzTzhxai1ud1k1VFBV?oc=5",
+          "source": "Technics",
+          "publisher": "Technics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:24:29+00:00",
+          "title": "Direct Drive Turntable System SL-1200GME - Technics"
         }
       ]
     }

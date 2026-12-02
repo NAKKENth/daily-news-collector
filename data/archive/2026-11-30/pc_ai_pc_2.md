@@ -20,6 +20,7 @@
 - [Next-gen CPU startup Nuvacore hits $2.2B valuation](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation) — TechCrunch｜要確認｜2026-11-30T14:11:43+00:00 UTC｜article_metadata
 - [North Korea shows off 'Fountain of Wisdom' AI chatbot](https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences) — Tom’s Hardware｜要確認｜2026-11-29T16:22:19+00:00 UTC｜feed_published
 - [Orico MacData Vault DAS Review &#8211; Repurposing with ZFS over USB](https://www.igorslab.de/en/orico-macdata-vault-das-review) — Igor’sLAB｜要確認｜2026-11-30T04:30:07+00:00 UTC｜article_metadata
+- [Orico MacData Vault DAS im Test – Zweckentfremdung mit ZFS über USB](https://www.igorslab.de/orico-macdata-vault-das-im-test) — Igor’sLAB｜要確認｜2026-11-30T04:30:07+00:00 UTC｜feed_published
 - [PCの電源操作を手元で行える有線リモコンがアイネックスから、カラーは2色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160119.html) — AKIBA PC Hotline｜要確認｜2026-11-30T04:05:00+00:00 UTC｜article_metadata
 - [Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests](https://wccftech.com/patchy-is-a-free-open-source-photoshop-alternative-with-98-7-psd-rendering-accuracy-outperforming-gimp-krita-and-photopea-in-developer-tests) — Wccftech｜要確認｜2026-11-29T19:00:00+00:00 UTC｜article_metadata
 - [RTX 5060搭載のMSI「Cyborg 15」が17%オフの18万4,800円](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160514.html) — PC Watch｜要確認｜2026-11-30T06:35:54+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160123.html) — AKIBA PC Hotline｜要確認｜2026-11-30T04:30:00+00:00 UTC｜article_metadata
 - [ゲーム用左手キーパッドにしかない良さって何？愛用者がTartarus V2 Proで語る](https://pc.watch.impress.co.jp/docs/column/gamingdevice/2158496.html) — PC Watch｜要確認｜2026-11-29T21:13:00+00:00 UTC｜article_metadata
 - [プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html) — PC Watch｜要確認｜2026-11-30T02:48:21+00:00 UTC｜article_metadata
-- [ミニスティックで操作性改善&amp;振動にも対応、Thrustmasterのフライトスティック「T.Flight HOTAS NEO」を試す](https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2158912.html) — AKIBA PC Hotline｜要確認｜2026-11-30T01:00:00+00:00 UTC｜article_metadata

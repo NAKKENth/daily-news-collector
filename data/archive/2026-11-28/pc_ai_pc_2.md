@@ -1,6 +1,5 @@
 # pc / 2026-11-28 / 候補 51–100
 
-- [Intel Puts Raptor Lake-S NEXT on the Record for the First Time, Tucked Inside a VM Display Driver](https://hwbusters.com/news/intel-puts-raptor-lake-s-next-on-the-record-for-the-first-time-tucked-inside-a-vm-display-driver) — Hardware Busters｜要確認｜2026-11-28T10:10:48+00:00 UTC｜article_metadata
 - [Intel Razor Lake-AXは2つのメモリ構成がある？MoP構成とMoB構成](https://www.nichepcgamer.com/archives/post-134323.html) — NichePCGamer｜要確認｜2026-11-27T15:57:26+00:00 UTC｜feed_published
 - [Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation](https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation) — TechPowerUp｜要確認｜2026-11-27T23:34:15+00:00 UTC｜feed_published
 - [M5 Pro搭載の14.2型MacBook Proが約3万3千円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160185.html) — PC Watch｜要確認｜2026-11-28T00:00:26+00:00 UTC｜article_metadata
@@ -8,6 +7,7 @@
 - [MSI's RTX 50-Series Supply in China Reportedly Shrinks Further](https://www.techpowerup.com/355278/msis-rtx-50-series-supply-in-china-reportedly-shrinks-further) — TechPowerUp｜要確認｜2026-11-27T20:19:53+00:00 UTC｜feed_published
 - [Microsoft Ignite 2026: Azure Agents Can Now Change Resources Under Azure Policy, With 11,000 SRE Agents Running Inside Microsoft](https://www.storagereview.com/news/microsoft-ignite-2026-azure-agentic-operations-arm-mcp-server-sre-agent) — StorageReview｜要確認｜2026-11-27T19:40:40+00:00 UTC｜feed_published
 - [NVIDIA RTX Spark Tested on Windows on ARM: Why NVIDIA’s Performance Telemetry Still Feels Like a Beta (Part 1)](https://www.igorslab.de/en/nvidia-rtx-spark-windows-arm-performance-telemetry-beta) — Igor’sLAB｜要確認｜2026-11-28T04:30:30+00:00 UTC｜article_metadata
+- [NVIDIA RTX Spark unter Windows on ARM vorm Praxistest: Warum NVIDIAs Leistungstelemetrie noch nach Beta-Status aussieht (Teil 1)](https://www.igorslab.de/nvidia-rtx-spark-unter-windows-on-arm-im-praxistest-warum-nvidias-leistungstelemetrie-noch-nach-beta-status-aussieht) — Igor’sLAB｜要確認｜2026-11-28T04:30:30+00:00 UTC｜feed_published
 - [Not Just NVIDIA’s Drivers, But Razer’s Audio Utility Is Also Wearing Down SSDs; One User Shows 3.2GB Of I/O Write Bytes Recorded In Less Than Two Hours](https://wccftech.com/razer-audio-utility-wearing-down-ssds-3-2gb-io-write-bytes) — Wccftech｜要確認｜2026-11-27T19:05:15+00:00 UTC｜article_metadata
 - [Nvidia Crypto Mining Settlement Ends Eight-Year Investor Suit for $290 Million, With No Admission](https://hwbusters.com/news/nvidia-crypto-mining-settlement-ends-eight-year-investor-suit-for-290-million-with-no-admission) — Hardware Busters｜要確認｜2026-11-27T16:11:09+00:00 UTC｜article_metadata
 - [OLEDのプロ向けモニターが2万3千円引き！ASUS ProArt、11万円台に](https://pc.watch.impress.co.jp/docs/news/todays_sales/2160189.html) — PC Watch｜要確認｜2026-11-28T00:56:43+00:00 UTC｜article_metadata
