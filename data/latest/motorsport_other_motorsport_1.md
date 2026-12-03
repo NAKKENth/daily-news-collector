@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-03 / 候補 1–42
+# other_motorsport / 2026-12-03 / 候補 1–43
 
 - [Top five roles on Motorsport Jobs this week](https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10880020/10880020) — Autosport all｜要確認｜2026-12-02T18:05:00+00:00 UTC｜feed_published
 - [3度目のGT500タイトルを記念した山本尚貴『NY 3-TIME CHAMPION』グッズが送料無料で先行予約中 - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FWTVrQXpMSzFBbkw0aG1waFBoa2Zwc1pVSWhYNkdCT0J4Tm83NU9TcVBtZVhkNDMwRnN4N0RBczNqbmEyUDVvcFhXTEY3Zw?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T05:15:00+00:00 UTC｜discovery_index
@@ -33,6 +33,7 @@
 - [オーバーテイクできないカタールのコースをドライバーたちが批判「改修するか、開催をやめるかだ」とハミルトン - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZY3ZZaFowLU4wY2NsVjhRbDhhU1NUWkF1N2dDS0xxbVRuTkhUWVR5SHFnZEdEOTdack1UQ0JPTEplUl9sYnpn?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T03:36:00+00:00 UTC｜discovery_index
 - [グランプリのうわさ話：パドックの人気者“スマッジ”が迎えた700戦目のグランプリ - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pNUJBVUtFVzVRSm9tQzc0OHgxbTdpTHYweFVBRnA2UGpTWmRhT2Y0NFJVV25FbURiQ2RHamtqRnlQNnVPS1lj?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T10:30:00+00:00 UTC｜discovery_index
 - [チェッカーは日没22分後。ELMSが4年ぶりとなるサンセットレースを開催へ - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tZjNPVVJBMEJlZUhCLWdRTGVzRWFOSmZRcnFkcXhMNFd3bllGWXZOOXpwR1dXRXNiSjBkdmRjVnNabkIwVTdyZEVDN2UxU3Y5WXc?oc=5) — AUTOSPORT web｜要確認｜2026-12-02T23:40:00+00:00 UTC｜discovery_index
+- [ニッサン・エルグランドが2026-27日本カー・オブ・ザ・イヤー受賞。部門賞はBMWが史上初の3冠達成 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySjdISXlfc0thYm5WVFZGd29LRTRxTDI5dlB3YkYySmJlX3dWalVZNUszLTdzeURJQkl4a1lqaHlla1NHa3FfZQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T10:07:00+00:00 UTC｜discovery_index
 - [フェラーリ296にふたつの新たな“チャレンジ”が登場。競技用と公道走行も可能な『ストラダーレ』 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TM3pJbnkzTVM2dWw5WHBuRXN0cFRVSVMtQ19zMEdQU3RCWU1ka2gtMC1NYkRlcklWc185TXB4a2hQZlBXVEdnYQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T02:50:00+00:00 UTC｜discovery_index
 - [フェルスタッペン、今度はデイトナ24時間に初参戦へ。メルセデスAMGで激戦区GTDプロクラスに挑む - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OVGt1QVhDV2gzcTl1eU1zVVpfZk0xRmhzTWJ0VHJuX0YwSnBGVVhGUXdsNjZjSVdFNDRycWNlMlkwVEpiZVJV?oc=5) — AUTOSPORT web｜要確認｜2026-12-02T17:18:00+00:00 UTC｜discovery_index
 - [マセラティ、新型『グレカーレ』導入記念の“トロフェオV6ローンチエディション”を12台限定で発売 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE95cWtNU3FyZE1XQlBxZ1FoYXJISGkzTGRmQ2lJNkQ3dkk2S0w0TWZNS3dXSFFNYlQzNkxoY193RG4xVVRmYTRvdA?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T05:03:00+00:00 UTC｜discovery_index

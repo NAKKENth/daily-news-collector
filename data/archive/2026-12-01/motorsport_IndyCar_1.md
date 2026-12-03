@@ -1,6 +1,7 @@
-# IndyCar / 2026-12-01 / 候補 1–12
+# IndyCar / 2026-12-01 / 候補 1–13
 
 - [2026 nhra championship - RACER - Racing News](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNzJZOW5NN1NMVk5QdjhMbWllQ2YzbnEyVkJ2U1k4TFBiWXZrU0kyYU5ZME1oUFdzZVUwdW9rQUFpS0hwZUpMVmtPdExLaHBjQ01uV3RDWFFEZko1?oc=5) — RACER｜要確認｜2026-11-30T23:52:06+00:00 UTC｜discovery_index
+- [2026 nhra championship - RACER - Racing News](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwWURNeG52bWFaNTZueHE3eFhDQzdNYTFfMG0xclZCMzhkSzhTOTdkWDJPYkNUdXpCMnZJSmRPOHl3UzhDdkl3SVl0QUUyN1JTeE42SndLYU9MbVdETGc?oc=5) — RACER｜要確認｜2026-11-30T23:52:06+00:00 UTC｜discovery_index
 - [Dennis Hauger Eager To Embrace Team Leader Role at Foyt in 2027 - INDYCAR.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DeFdLNmtURkV4cDVNZ3gyNkFUclZCSXN5ZTZIZGdlVXNHMzQ0cGdhVkJKcVhiLS1IdjZPa2NSSjlKb2laMDBZeThONVBOUFhCVzAyV2wxdjhVYWxZaUVyejg5b2RvZ1Ru?oc=5) — IndyCar Official｜要確認｜2026-11-30T22:58:21+00:00 UTC｜discovery_index
 - [Dennis Hauger News - INDYCAR.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qdm1wcUZzVjJCZFB1anVOTmhkWU1qdlJIbUdFWXpzMWIwQVdBMkMyczAxTmQxblFjeWtBcHBlaFRLVkRocWYzbEtqc05Oc3FvS192UHRvTkxaTFh2VXZDTA?oc=5) — IndyCar Official｜要確認｜2026-11-30T18:37:58+00:00 UTC｜discovery_index
 - [Ever wanted to ask Zak Brown a question? Here's your chance - RACER - Racing News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMURDYVpjbGJvcEUyQUxnVlZnS2hDQ004R0xRcEJtLW41WWJOQWhmUVdZZ0w3NzMwdEk5aGtBNFg3QTBaWEQyMlFSbGxVZjItRUNoT29NMVNxdUlHZGwtMUlFTFNZWUZJNWN2RXhOaGUtOVRNdklCTGZIUGVxVE9DekJ1NFpSYnlDcnFhMFlSNTE?oc=5) — RACER｜要確認｜2026-12-01T14:04:00+00:00 UTC｜discovery_index

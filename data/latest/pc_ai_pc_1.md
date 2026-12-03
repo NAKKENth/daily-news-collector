@@ -32,11 +32,11 @@
 - [(PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity](https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity) — TechPowerUp｜要確認｜2026-12-03T06:01:00+00:00 UTC｜feed_published
 - [(PR) iMP Announces DLX+LED Multi-Function Charge, Cool and Store Stand for Steam Machine](https://www.techpowerup.com/355422/imp-announces-dlx-led-multi-function-charge-cool-and-store-stand-for-steam-machine) — TechPowerUp｜要確認｜2026-12-02T18:56:22+00:00 UTC｜feed_published
 - [1.65インチ液晶搭載のゲーミングキーボード「GravaStar Mercury K98 PRO」が入荷、8Kポーリングレート対応](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161402.html) — AKIBA PC Hotline｜要確認｜2026-12-03T05:05:00+00:00 UTC｜feed_published
-- [2026 年 11 月 Steam 遊戲平台統計，NVIDIA GeForce RTX 5070 擠下 GeForce RTX 3060 獨佔首位](https://benchlife.info/steam-nov-2026) — BenchLife｜要確認｜2026-12-02T23:36:46+00:00 UTC｜feed_published
+- [2026 年 11 月 Steam 遊戲平台統計，NVIDIA GeForce RTX 5070 擠下 GeForce RTX 3060 獨佔首位](https://benchlife.info/steam-nov-2026) — BenchLife｜要確認｜2026-12-02T23:36:46+00:00 UTC｜article_metadata
 - [2026年11月のWindowsシェア率公開](https://www.nichepcgamer.com/archives/post-134432.html) — NichePCGamer｜要確認｜2026-12-02T15:03:45+00:00 UTC｜feed_published
-- [288MB Cache 與 175W TDP，Intel Core Ultra Series 4 將增添 4990X 和 4980X](https://benchlife.info/intel-core-ultra-series-4-will-add-52-cores-4990x-and-44-cores-4980x) — BenchLife｜要確認｜2026-12-02T23:48:24+00:00 UTC｜feed_published
-- [2層式ラジエーターや5インチLCD搭載の水冷クーラー「iCUE LINK TITAN II 360 ULTRA LX LCD」がCORSAIRから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161037.html) — AKIBA PC Hotline｜要確認｜2026-12-02T22:05:00+00:00 UTC｜feed_published
-- [30%サイズの小型キーボード「BeThirty QAZベアボーンキット」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160878.html) — AKIBA PC Hotline｜要確認｜2026-12-02T23:30:00+00:00 UTC｜feed_published
+- [288MB Cache 與 175W TDP，Intel Core Ultra Series 4 將增添 4990X 和 4980X](https://benchlife.info/intel-core-ultra-series-4-will-add-52-cores-4990x-and-44-cores-4980x) — BenchLife｜要確認｜2026-12-02T23:48:24+00:00 UTC｜article_metadata
+- [2層式ラジエーターや5インチLCD搭載の水冷クーラー「iCUE LINK TITAN II 360 ULTRA LX LCD」がCORSAIRから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161037.html) — AKIBA PC Hotline｜要確認｜2026-12-02T22:05:00+00:00 UTC｜article_metadata
+- [30%サイズの小型キーボード「BeThirty QAZベアボーンキット」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160878.html) — AKIBA PC Hotline｜要確認｜2026-12-02T23:30:00+00:00 UTC｜article_metadata
 - [32GBメモリ搭載のビデオカード「Intel Arc Pro B65 Creator 32GB」がASRockから、価格は約29万円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html) — AKIBA PC Hotline｜要確認｜2026-12-03T02:30:00+00:00 UTC｜feed_published
 - [4990X BFCと4980X BFCがリーク！Nova Lake 52コアと44コアのハイエンドモデル](https://www.nichepcgamer.com/archives/post-134484.html) — NichePCGamer｜要確認｜2026-12-02T20:56:05+00:00 UTC｜feed_published
 - [AMD Adds Seven Ryzen 8000 Desktop Processors for AM5, Each 100MHz Below an Existing Model](https://www.storagereview.com/news/amd-ryzen-8000-desktop-processors-8695g-8595g-am5) — StorageReview｜要確認｜2026-12-02T20:32:45+00:00 UTC｜feed_published

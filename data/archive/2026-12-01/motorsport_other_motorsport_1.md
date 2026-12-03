@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-01 / 候補 1–46
+# other_motorsport / 2026-12-01 / 候補 1–47
 
 - [Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’](https://www.autosport.com/motogp/news/jorge-martin-on-aprilia-exit-i-will-miss-the-people-i-wanted-to-kill-last-year/10879503) — Autosport all｜要確認｜2026-11-30T17:07:54+00:00 UTC｜feed_published
 - [WSR makes expansion for 2027 BTCC season](https://www.autosport.com/btcc/news/wsr-makes-expansion-for-2027-btcc-season/10879659) — Autosport all｜要確認｜2026-12-01T14:00:02+00:00 UTC｜feed_published
@@ -33,6 +33,7 @@
 - [【動画】「音がすごく良い！」インテグラ・タイプSを野尻智紀＆佐藤蓮が試乗。シビック・タイプRとの比較も - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE15NmpLMzhBVG1mSEdBOGpLLVlrRTVNZ2lIR1E3T2kzanZncmliN2hEeUdUV2dQT3ZIMjJZaUF1LUl4Z1c5U3FINg?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T08:42:00+00:00 UTC｜discovery_index
 - [アルピーヌはダウンフォース不足に苦しむ。ガスリー「何が起きたのかよく分からない」コラピント「早く忘れたい週末」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE52WF91YTBYVkQ3WHdaV3FlWDFWYUtBQ3JFLWY4Y1JuczdpWXlBN3dmaXAtMUQ5LVA2YnQ2YWFyaklvQ1JSOUgw?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:30:00+00:00 UTC｜discovery_index
 - [サインツ、カマラとの攻防を制すも15位「これがマシンの現実」アルボンはフロントウイングの問題が再発 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CcWQ4Wk9SXzM4aDhEbktCNk4zSDh4TU1WcllMbkZqd0ZBckVOUTVCV1VxZkZ4M1h4NzNMREpud0F5LU5zRExv?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:40:00+00:00 UTC｜discovery_index
+- [トムスオリジナルグッズがファミリーマートで買える。台場フロンティア店で初の常設販売がスタート - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcGZiMVcyRDdTOTNDYzIybVM1UnRiQWVRbnBIQkloR0g0NnRVejdwcTZEbU9LVy1aRk1OM2tnd2hwd0xOTURkQ2pvekhLdw?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:24:00+00:00 UTC｜discovery_index
 - [トライアンフが世界限定1000台の『ストリート・トリプル798 Moto2エディション』を発表 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE83aUQ0Y2RrWHIxXzlVb2YyMVROSmJWLXFKX0RfU1l0RzI3bWViM2hPdzd1UWhIWHhSdkVTc0JzVDZqeV9lTkxhc1dR?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T06:58:00+00:00 UTC｜discovery_index
 - [ニッサン、新型EV『プリメーラ』と『アリゾン』を2027年からラテンアメリカに投入。電動車ラインアップを拡充へ - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ISTFiTFl4eDdzSVVXWk1YQU9kb3FSdGR4Um91NlpyT1dxY3dhOHRCdVVqd2pWelFXUmxmbkxRY0lfRXEzU2V2SQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T03:07:00+00:00 UTC｜discovery_index
 - [バレンシア公式テスト ニュース - autosport web](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQUQwalVlSlMwMVVZS0Y3WnUxREM0Q2Ytejh2dGx6b1NnaVpueTJnR0lEbmx5WnNYUW1JS1BMd19kSWlEUWFrcnFpLS1RTEstN3hDcnpaY3JxeFp4SGZzRGZHZlFvaGZCSWNrSEllUUoxVWZ5eC01bURlTGRzLUhJVW1PcUtZeUVGLTJzUkJadzJtblFieF9fUkx1dVNrUGxDQmJmZ1RjVngwQndzdWh1Z3Bkc1FsdVk?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T13:43:20+00:00 UTC｜discovery_index

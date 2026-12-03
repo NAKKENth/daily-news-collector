@@ -1,3 +1,5 @@
-# tws / 2026-12-03 / 候補 51–51
+# tws / 2026-12-03 / 候補 51–53
 
+- [Writer - Android Authority](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5) — Android Authority TWS｜要確認｜2026-12-03T07:59:59+00:00 UTC｜discovery_index
+- [You may soon be able to unpair your Pixel Watch without a factory reset - Android Authority](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWdJSEVQcHA1X2RseEl2ZnI0OGwzblJZMXljaXlTZ1EzVTJhSjNGUU9WOGdwNlZGamlxdnVvNGhPcHZiUGEzMmZOYXMwdlp3RE1Ha1BPR0pxalVSY19yNGhjenFJRGdpZVhjeUlUaG9xREl3Rk9kOE1JckFZWV9mV2R0eWM4ZWJ1ejItSUtSWlg2TXFOOUZNTmNKbw?oc=5) — Android Authority TWS｜要確認｜2026-12-02T21:38:00+00:00 UTC｜discovery_index
 - [Zebra Technologies TC73/78 - Qualcomm](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEFhYzl1V1d6MTZwUm1vMmcxRmNrMlk0LWJtcElRTEVpSENXQjhTTDBVVmE2UFd3NlFMMnIyUjJWVXRXeFVZSFQ0ZDJieHBvU3l6UVhMbEFzR19sRE9ZRFhyR281dzVlX0gzNDJDUGNOUUM2SXVDS2plbHFoZnl1YlRYcF9QbC1YWHk5eQ?oc=5) — Qualcomm Audio｜要確認｜2026-12-02T19:44:13+00:00 UTC｜discovery_index

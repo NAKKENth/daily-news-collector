@@ -1,4 +1,9 @@
-# ai | 2026-12-03 JST | 2026-12-03T22:10:45+00:00 | 候補のみ
+# ai | 2026-12-03 JST | 2026-12-03T22:53:09+00:00 | 候補のみ
+## direct (58)
+### agents
+C0176 Google、Colab ノートブック内で動作する Antigravity CLI を提供開始。/swarm やスキルにも対応 | HelenTech | 12/03 16:51 article_metadata | https://helentech.jp/news-google-colab-adds-antigravity-cli-94383
+C0168 You can now build apps with AI coding agents in FileMaker Pro | 9to5Mac | 12/03 07:27 feed_published | https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro
+
 ## discovery (42)
 ### services
 C0190 'Don't panic': Cryptography experts urge action, not alarm, over AI warnings | Reuters | 12/03 21:38 discovery_index | 見出し検索・詳細JSON参照

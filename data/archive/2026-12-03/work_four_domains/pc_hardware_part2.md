@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-03 JST | 2026-12-03T22:10:45+00:00 | 候補のみ
+# pc_hardware | 2026-12-03 JST | 2026-12-03T22:53:09+00:00 | 候補のみ
 ## discovery (197)
 ### pc_technology
 C0278 Jetson Xavier NX PCIe Root Complex and Zynq XCZU15EG Endpoint – Startup Timing and PERST# Synchronization Issue | NVIDIA Developer Forums | 12/03 22:45 discovery_index | 見出し検索・詳細JSON参照

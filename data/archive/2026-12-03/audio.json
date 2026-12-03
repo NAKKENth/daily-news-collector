@@ -58,28 +58,28 @@
       ]
     },
     {
-      "id": "344cfbb9203b18829db4c472",
+      "id": "999194b93c9d0527d01f0821",
       "topic": "tws",
-      "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Working Group events calendar - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-03T14:01:51+00:00",
+      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
+      "published_utc": "2026-12-03T10:55:05+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T14:01:51+00:00",
-          "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website"
+          "published_utc": "2026-12-03T10:55:05+00:00",
+          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
         }
       ]
     },
@@ -91,7 +91,7 @@
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
       "description": "Features & Opinions Android Authority",
-      "published_utc": "2026-12-03T12:18:09+00:00",
+      "published_utc": "2026-12-03T12:14:40+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +104,7 @@
           "source": "Android Authority TWS",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T12:18:09+00:00",
+          "published_utc": "2026-12-03T12:14:40+00:00",
           "title": "Features & Opinions - Android Authority"
         }
       ]
@@ -399,11 +399,11 @@
     {
       "id": "6379d227c2792e7ea7fca9a4",
       "topic": "portable_dac",
-      "title": "(PR) Sony Introduces the UAB-C200 USB DAC",
+      "title": "Sony Introduces the UAB-C200 USB DAC",
       "url": "https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Sony today announced the UAB-C200, a compact USB DAC that brings high-quality sound to music played on a smartphone or PC using wired headphones, leveraging audio technology inherited from Walkman. The cable separates the signal lines and power ground, while a gold-plated USB plug helps reduce contact resistance for clear, high-quality sound. It al",
+      "description": "Sony today announced the UAB-C200, a compact USB DAC that brings high-quality sound to music played on a smartphone or PC using wired headphones, leveraging audio technology inherited from Walkman. The cable separates the signal lines and power ground, while a gold-plated USB plug helps reduce...",
       "published_utc": "2026-12-02T21:19:49+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "source_feed_published",
@@ -418,9 +418,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-02T21:19:49+00:00",
-          "title": "(PR) Sony Introduces the UAB-C200 USB DAC"
+          "title": "Sony Introduces the UAB-C200 USB DAC"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "bb7d332f3b83ba87b36022c1",
@@ -461,7 +465,7 @@
     {
       "id": "1b895965f619f04e2ce8b82f",
       "topic": "tws",
-      "title": "Cuisinart 2-Slice Motorized CPT-525 Toaster Review",
+      "title": "Cuisinart 2-Slice Motorized CPT-525 Review",
       "url": "https://www.rtings.com/toaster/reviews/cuisinart/2-slice-motorized-cpt-525",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -480,7 +484,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-02T21:12:46+00:00",
-          "title": "Cuisinart 2-Slice Motorized CPT-525 Toaster Review"
+          "title": "Cuisinart 2-Slice Motorized CPT-525 Review"
         },
         {
           "url": "https://www.rtings.com/toaster/reviews/cuisinart/2-slice-motorized-cpt-525",
@@ -490,7 +494,11 @@
           "published_utc": "2026-12-02T21:12:46+00:00",
           "title": "Cuisinart 2-Slice Motorized CPT-525 Toaster Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-02T16:12:46-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "5921e0e85fa2069794421d8b",
@@ -1785,12 +1793,12 @@
       "url": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles",
       "source": "MacRumors",
       "publisher": "MacRumors",
-      "description": "Apple Music can now be downloaded as a dedicated native app in around two million compatible BMW and Mini vehicles, the carmaker announced today. BMW says the app is available to download from the company's in-car ConnectedDrive or MINI Connected stores. Existing subscribers can sign in with their Apple Account and can stream audio directly through",
+      "description": "Apple Music can now be downloaded as a dedicated native app in around two million compatible BMW and Mini vehicles, the carmaker announced today. ...",
       "published_utc": "2026-12-03T13:28:52+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1798,11 +1806,15 @@
           "url": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles",
           "source": "MacRumors",
           "publisher": "MacRumors",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T13:28:52+00:00",
           "title": "Apple Music Launches as a Native App in BMW and Mini Vehicles"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T13:28:52+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fa083686d6a56776cce3ba4f",
@@ -1811,12 +1823,12 @@
       "url": "https://www.soundguys.com/shokz-opendots-one-deal-167134",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Shokz's original clip-on earbuds are 45% off in red, now well below the price of the newer OpenDots 2.",
+      "description": "Save $90 on the Shokz OpenDots ONE open-ear earbuds on Amazon, with Dolby Audio, multipoint, and up to 40 hours of battery.",
       "published_utc": "2026-12-03T14:29:37+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1824,11 +1836,15 @@
           "url": "https://www.soundguys.com/shokz-opendots-one-deal-167134",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T14:29:37+00:00",
           "title": "Shokz OpenDots ONE clip-on earbuds fall to $109.99, saving you $90"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T14:29:37+00:00",
+      "article_modified_raw": "2026-12-03T14:29:37+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2c192fe62ccf81288cd1950a",
@@ -1837,12 +1853,12 @@
       "url": "https://www.soundguys.com/jbl-clip-4-deal-167251",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Save $40 on the JBL Clip 4, a waterproof clip-on speaker that's now cheaper than ever on Amazon.",
+      "description": "The JBL Clip 4 is 50% off on Amazon, its lowest price yet. The waterproof speaker clips on anywhere and lasts 10 hours per charge.",
       "published_utc": "2026-12-03T14:28:45+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1850,11 +1866,15 @@
           "url": "https://www.soundguys.com/jbl-clip-4-deal-167251",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T14:28:45+00:00",
           "title": "JBL Clip 4 drops to a record low of $39.95"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T14:28:45+00:00",
+      "article_modified_raw": "2026-12-03T14:28:45+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6b1a3120e39ae8b80f1f6a25",
@@ -1923,7 +1943,7 @@
     {
       "id": "69b481b5cd2c2f287d26d4ff",
       "topic": "tws",
-      "title": "XGIMI HORIZON 30 Pro Projector Review",
+      "title": "XGIMI HORIZON 30 Pro Review",
       "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-pro",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1942,7 +1962,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T14:45:45+00:00",
-          "title": "XGIMI HORIZON 30 Pro Projector Review"
+          "title": "XGIMI HORIZON 30 Pro Review"
         },
         {
           "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-pro",
@@ -1952,12 +1972,16 @@
           "published_utc": "2026-12-03T14:45:45+00:00",
           "title": "XGIMI HORIZON 30 Pro Projector Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-03T09:45:45-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "97e32e7d10ea39035535b5b2",
       "topic": "tws",
-      "title": "Microsoft Surface Laptop Ultra 15 (2026) Laptop Review",
+      "title": "Microsoft Surface Laptop Ultra 15 (2026) Review",
       "url": "https://www.rtings.com/laptop/reviews/microsoft/surface-laptop-ultra-15-2026",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1976,7 +2000,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T14:41:30+00:00",
-          "title": "Microsoft Surface Laptop Ultra 15 (2026) Laptop Review"
+          "title": "Microsoft Surface Laptop Ultra 15 (2026) Review"
         },
         {
           "url": "https://www.rtings.com/laptop/reviews/microsoft/surface-laptop-ultra-15-2026",
@@ -1986,7 +2010,11 @@
           "published_utc": "2026-12-03T14:41:30+00:00",
           "title": "Microsoft Surface Laptop Ultra 15 (2026) Laptop Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-03T09:41:30-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "2d11ff427dd779b9a0f6a749",
@@ -2025,12 +2053,12 @@
       "url": "https://www.soundguys.com/deal-beats-studio-pro-167252",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Beats Studio Pro noise canceling headphones are down to $149.95 on Amazon, close to their lowest price.",
+      "description": "Save $150 on Beats Studio Pro on Amazon. Noise canceling, up to 40 hours of battery, and a 3.5mm input make them great for travel.",
       "published_utc": "2026-12-03T14:41:34+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2038,11 +2066,15 @@
           "url": "https://www.soundguys.com/deal-beats-studio-pro-167252",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T14:41:34+00:00",
           "title": "Holiday travel is easier with Beats Studio Pro at half price"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T14:41:34+00:00",
+      "article_modified_raw": "2026-12-03T14:41:34+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "19964fd7964cdeed359987af",
@@ -2155,12 +2187,12 @@
       "url": "https://www.headfonia.com/questyle-mex-review",
       "source": "Headfonia",
       "publisher": "Headfonia",
-      "description": "Today we’re taking a look at the Questyle MEX, a portable USB DAC and headphone amplifier that retails for $199 USD. Disclaimer: The... The post Questyle MEX Review appeared first on https://www.headfonia.com/",
+      "description": "Discover the Questyle MEX: a $199 USB DAC and headphone amplifier that delivers impressive sound quality on the go. Now on Headfonia!",
       "published_utc": "2026-12-02T22:30:11+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2168,11 +2200,15 @@
           "url": "https://www.headfonia.com/questyle-mex-review",
           "source": "Headfonia",
           "publisher": "Headfonia",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T22:30:11+00:00",
           "title": "Questyle MEX Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T22:30:11+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b76ff55b1b1b0f1c34b6e885",
@@ -2874,6 +2910,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T22:59:08+00:00",
           "title": "ZMF ATRIUM CLOSED - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "83316a46b84668f014a27e53",
+      "topic": "portable_dac",
+      "title": "3. M25/M25 R2R buttons, multifunction buttons, and ports - FiiO",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12bmdtWUVMdlo0RVhOd1hfSi1wWGkybGZkbEYyb0VHUUFscHREVG4tTlY5Z0JySkJXS1EwSnR5OWxLOUFFdWpJUWFiUV95UTE0cEdfeg?oc=5",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "3. M25/M25 R2R buttons, multifunction buttons, and ports FiiO",
+      "published_utc": "2026-12-03T14:21:37+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12bmdtWUVMdlo0RVhOd1hfSi1wWGkybGZkbEYyb0VHUUFscHREVG4tTlY5Z0JySkJXS1EwSnR5OWxLOUFFdWpJUWFiUV95UTE0cEdfeg?oc=5",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T14:21:37+00:00",
+          "title": "3. M25/M25 R2R buttons, multifunction buttons, and ports - FiiO"
+        }
+      ]
+    },
+    {
+      "id": "0ba53de5f22fedcc6649cd22",
+      "topic": "tws",
+      "title": "Google Meet combines recording, transcript, and note alerts into one badge - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkNNalN2Q2JFWVNjUlNJeE5kQTFkOURCY1lPamdmMW9IWnQzRWdLZmtPWHU1N19fcDBVeEFicndiajdOUDBHdlNIT293bmhUbXdLMFV3eWdTOEtJT08xWlVSa19DbjVfZVhpWjJGX2tZeFBMajI5ZnoyMXhKNWVZc3Zn?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Meet combines recording, transcript, and note alerts into one badge Android Authority",
+      "published_utc": "2026-12-03T05:48:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkNNalN2Q2JFWVNjUlNJeE5kQTFkOURCY1lPamdmMW9IWnQzRWdLZmtPWHU1N19fcDBVeEFicndiajdOUDBHdlNIT293bmhUbXdLMFV3eWdTOEtJT08xWlVSa19DbjVfZVhpWjJGX2tZeFBMajI5ZnoyMXhKNWVZc3Zn?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:48:00+00:00",
+          "title": "Google Meet combines recording, transcript, and note alerts into one badge - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "27e8d9bff4d88f70c9b4b734",
+      "topic": "tws",
+      "title": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlN0UzBjMUNab1NkVzU2cVlzVFdwZE5VUGtiWGhkYTFzZjNUYllVdjdCbXRzSFpRZnN4eUJWdW1FRmhaUEJaMFVtUGQyS3c4SWRKQWdMM0lNeGhpTkZwbUpsdjNvSlkzRHBaanFYNHBxcmF3bnRkcVZVWEpZVGhDeUlBT2xvcFNxOFNyNGg3Rm41ZzZSQ3Zn?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages Android Authority",
+      "published_utc": "2026-12-03T10:40:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlN0UzBjMUNab1NkVzU2cVlzVFdwZE5VUGtiWGhkYTFzZjNUYllVdjdCbXRzSFpRZnN4eUJWdW1FRmhaUEJaMFVtUGQyS3c4SWRKQWdMM0lNeGhpTkZwbUpsdjNvSlkzRHBaanFYNHBxcmF3bnRkcVZVWEpZVGhDeUlBT2xvcFNxOFNyNGg3Rm41ZzZSQ3Zn?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:40:00+00:00",
+          "title": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages - Android Authority"
         }
       ]
     }

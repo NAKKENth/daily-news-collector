@@ -1,5 +1,6 @@
-# NASCAR / 2026-11-30 / 候補 1–5
+# NASCAR / 2026-11-30 / 候補 1–6
 
+- [NASCARが2027年の競技＆技術規則を発表。オールスター戦では最高出力を800PSにまで引き上げ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iRWxUa0xmVXEtWHpQMm9ObWNVREVLM2FuU0RQUzhiRENVN1BmMzZlcU5feEFwYlQwMlUtU3dockZFNGJ5UUpKSjV2czVKSE0?oc=5) — AUTOSPORT web｜優先｜2026-11-30T06:36:00+00:00 UTC｜discovery_index
 - [AJ Allmendinger Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5) — NASCAR Official｜要確認｜2026-11-30T02:04:49+00:00 UTC｜discovery_index
 - [Austin Dillon Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9MSFV3b2J0Z2txdVFEMnpSbEtWcVhvMHpUa3ZkVTRnOXdteDlrNFZMT2pnUkdnNlVGbFVkV3JxWV8yNFFia2l2TENZcWlNM0F5a2k2Z2hzMnpMTV9jZFdZaGdiOVFDRTBURTJPYjJOM2FUOWc?oc=5) — NASCAR Official｜要確認｜2026-11-30T10:28:20+00:00 UTC｜discovery_index
 - [By the numbers: 2026 NASCAR Cup Series season - NASCAR.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVNBb0ZBZGJxQjZPa1IxZE42UWVsMF82WEVBT0x0aExtLVRlRnZwMTlWX3ExVFVOMzBad0x0LWNkeGI1U1NyTHdoN1R5V3hCZDBQLVY0NklvNGVrQ0hBYmN2UmtGb1pabDk4UDUwaG5iLTlLemJQbEw1RXFOaGZscVpR?oc=5) — NASCAR Official｜要確認｜2026-11-29T15:49:56+00:00 UTC｜discovery_index

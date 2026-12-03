@@ -1,14 +1,14 @@
 # pc_hardware | 2026-12-03 JST | 対象日と日時不明
-生成 2026-12-03T22:10:45+00:00 / 候補 309件
+生成 2026-12-03T22:53:09+00:00 / 候補 309件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:empty, pc_ai-sk-hynix:empty, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 
 ## priority (32)
 ### processors
 C0019 (PR) AMD Appoints Jeff Wittich to Lead Data Center GPU Business | TechPowerUp | 12/03 03:45 feed_published | https://www.techpowerup.com/355420/amd-appoints-jeff-wittich-to-lead-data-center-gpu-business
-C0184 2026 年 11 月 Steam 遊戲平台統計，NVIDIA GeForce RTX 5070 擠下 GeForce RTX 3060 獨佔首位 | BenchLife | 12/03 08:36 feed_published | https://benchlife.info/steam-nov-2026
+C0184 2026 年 11 月 Steam 遊戲平台統計，NVIDIA GeForce RTX 5070 擠下 GeForce RTX 3060 獨佔首位 | BenchLife | 12/03 08:36 article_metadata | https://benchlife.info/steam-nov-2026
 C0038 AMD Adds Seven Ryzen 8000 Desktop Processors for AM5, Each 100MHz Below an Existing Model | StorageReview | 12/03 05:32 feed_published | https://www.storagereview.com/news/amd-ryzen-8000-desktop-processors-8695g-8595g-am5
 C0181 AMD gives Ryzen 8000 lineup a second run with 7 new variants | Ars Technica | 12/03 21:15 article_metadata | https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants
 C0305 AMD Ryzen™ 3 8295GE Desktop Processors | AMD | 12/03 11:34 discovery_index | 見出し検索・詳細JSON参照
@@ -24,7 +24,7 @@ C0145 PowerColor Rolls Out Security Firmware for Radeon RX 7000 Cards | TechPowe
 C0024 (PR) Micron Unveils Industry's First 1-Gamma 64 GB DDR5 CSODIMM and CUDIMM Modules | TechPowerUp | 12/03 00:12 feed_published | https://www.techpowerup.com/355411/micron-unveils-industrys-first-1-gamma-64-gb-ddr5-csodimm-and-cudimm-modules
 C0191 AMD Extends Its Fix For Idle SSD Writes That Hit 5 MB/s To Older Radeon RX 400 And 500 GPUs With Adrenalin 26.12.1 | Wccftech | 12/03 23:27 article_metadata | https://wccftech.com/amd-extends-its-fix-for-idle-ssd-writes-that-hit-5-mb-s-to-older-radeon-rx-400-and-500-gpus-with-adrenalin-26-12-1
 C0135 HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID | Tom’s Hardware | 12/03 07:27 article_metadata | https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review
-C0187 NAND Flash Revenue Hits a Record $86 Billion, Just as the Price Cycle Starts to Turn | Hardware Busters | 12/03 16:09 feed_published | https://hwbusters.com/news/nand-flash-revenue-hits-a-record-86-billion-just-as-the-price-cycle-starts-to-turn
+C0187 NAND Flash Revenue Hits a Record $86 Billion, Just as the Price Cycle Starts to Turn | Hardware Busters | 12/03 16:09 article_metadata | https://hwbusters.com/news/nand-flash-revenue-hits-a-record-86-billion-just-as-the-price-cycle-starts-to-turn
 C0146 NAND Suppliers Post Record Quarter as Consumer Prices Start to Slip | TechPowerUp | 12/03 08:40 feed_published | https://www.techpowerup.com/355429/nand-suppliers-post-record-quarter-as-consumer-prices-start-to-slip
 ### ai_hardware
 C0153 ASUS、4枚刺し対応のArc Pro B70搭載AIアクセラレータ。ECCメモリ採用 | PC Watch | 12/03 14:51 article_metadata | https://pc.watch.impress.co.jp/docs/news/2161595.html
@@ -47,7 +47,7 @@ C0126 Release Notes - Nvidia Download | NVIDIA | 12/03 00:52 discovery_index | �
 
 ## direct (77)
 ### processors
-C0183 288MB Cache 與 175W TDP，Intel Core Ultra Series 4 將增添 4990X 和 4980X | BenchLife | 12/03 08:48 feed_published | https://benchlife.info/intel-core-ultra-series-4-will-add-52-cores-4990x-and-44-cores-4980x
+C0183 288MB Cache 與 175W TDP，Intel Core Ultra Series 4 將增添 4990X 和 4980X | BenchLife | 12/03 08:48 article_metadata | https://benchlife.info/intel-core-ultra-series-4-will-add-52-cores-4990x-and-44-cores-4980x
 C0016 AMD Zen 6 "Olympic Ridge" CPUs Could Clear 6 GHz | TechPowerUp | 12/03 04:28 feed_published | https://www.techpowerup.com/355421/amd-zen-6-olympic-ridge-cpus-could-clear-6-ghz
 C0052 AMD Zen 6 Reportedly Brings A Separate Voltage Curve For Each Chiplet, And A Dedicated PBO Limit For The NPU | Wccftech | 12/03 00:07 feed_published | https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet
 C0011 Nvdriver: KI hilft, Nvidias GPU-Beschränkungen auszuhebeln | ComputerBase | 12/03 03:18 feed_published | https://www.computerbase.de/news/grafikkarten/nvdriver-ki-hilft-nvidias-gpu-beschraenkungen-auszuhebeln.100637
@@ -55,13 +55,13 @@ C0039 Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L
 ### memory_storage
 C0149 Biwin Mini SSD CL100 1 TB im Test: Diese SSD ist kleiner als ein 5-Cent-Stück | ComputerBase | 12/03 17:00 feed_published | https://www.computerbase.de/artikel/storage/biwin-mini-ssd-cl100-1-tb-test.100162
 C0049 NVIDIA’s SSD-Wearing Drivers Force Discoveries From Different Apps; Lenovo’s Legion Space Software Caused 17.5GB Of I/O Writes In 3 Hours On $5,000 Gaming Laptop | Wccftech | 12/03 01:21 feed_published | https://wccftech.com/lenovo-legion-space-software-excessive-ssd-writes-bug
-C0175 最大リード1,000MB/sのポータブルSSD「SANDISK Portable SSD（V3）」が入荷、500GBと1TB | AKIBA PC Hotline | 12/03 15:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160223.html
+C0175 最大リード1,000MB/sのポータブルSSD「SANDISK Portable SSD（V3）」が入荷、500GBと1TB | AKIBA PC Hotline | 12/03 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160223.html
 ### semiconductors
 C0050 Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby | Wccftech | 12/03 00:56 feed_published | https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby
 ### windows
 C0193 Microsoft Finally Explains Why Windows 11’s File Explorer Was So Slow, Says It Has Eliminated 80% Of Hang-Causing Issues | Wccftech | 12/03 23:00 feed_published | https://wccftech.com/microsoft-finally-explains-why-windows-11s-file-explorer-was-so-slow-says-it-has-eliminated-80-of-hang-causing-issues
 ### pc_peripherals
-C0180 30%サイズの小型キーボード「BeThirty QAZベアボーンキット」が入荷 | AKIBA PC Hotline | 12/03 08:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160878.html
+C0180 30%サイズの小型キーボード「BeThirty QAZベアボーンキット」が入荷 | AKIBA PC Hotline | 12/03 08:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160878.html
 C0009 OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App | TechPowerUp | 12/03 13:53 feed_published | https://www.techpowerup.com/355346/openmouse-open-source-mouse-and-keyboard-utility-gets-standalone-desktop-app
 ### pc_technology
 C0022 (PR) GameSir Announces Nova Lite 2 Controllers Lineup in New Colorways | TechPowerUp | 12/03 00:49 feed_published | https://www.techpowerup.com/355415/gamesir-announces-nova-lite-2-controllers-lineup-in-new-colorways
@@ -71,7 +71,7 @@ C0165 (PR) OWC Announces OWC ThunderBay Dual, Two-Bay Thunderbolt 5 RAID Storage
 C0164 (PR) Schenker Launches SLIM 14 Compact and Lightweight 14-inch Laptop with an Anti-Glare Touchscreen | TechPowerUp | 12/03 23:00 feed_published | https://www.techpowerup.com/355428/schenker-launches-slim-14-compact-and-lightweight-14-inch-laptop-with-an-anti-glare-touchscreen
 C0157 (PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity | TechPowerUp | 12/03 15:01 feed_published | https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity
 C0037 2026年11月のWindowsシェア率公開 | NichePCGamer | 12/03 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134432.html
-C0032 2層式ラジエーターや5インチLCD搭載の水冷クーラー「iCUE LINK TITAN II 360 ULTRA LX LCD」がCORSAIRから | AKIBA PC Hotline | 12/03 07:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161037.html
+C0032 2層式ラジエーターや5インチLCD搭載の水冷クーラー「iCUE LINK TITAN II 360 ULTRA LX LCD」がCORSAIRから | AKIBA PC Hotline | 12/03 07:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161037.html
 C0176 32GBメモリ搭載のビデオカード「Intel Arc Pro B65 Creator 32GB」がASRockから、価格は約29万円 | AKIBA PC Hotline | 12/03 11:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html
 C0035 4990X BFCと4980X BFCがリーク！Nova Lake 52コアと44コアのハイエンドモデル | NichePCGamer | 12/03 05:56 feed_published | https://www.nichepcgamer.com/archives/post-134484.html
 C0030 AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines | Tom’s Hardware | 12/03 06:00 feed_published | https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage
@@ -82,10 +82,10 @@ C0047 At Long Last, Marvel’s Iron Man Teaser Sets Its Full Reveal for December
 C0169 Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm | Tom’s Hardware | 12/03 22:52 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income
 C0014 CB-Funk-Podcast #195: Ihr wolltet mehr Gaming? Hier ist mehr Gaming! | ComputerBase | 12/03 02:00 feed_published | https://www.computerbase.de/news/gaming/cb-funk-podcast-195-ihr-wolltet-mehr-gaming-hier-ist-mehr-gaming.100638
 C0170 China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims | Tom’s Hardware | 12/03 21:00 feed_published | https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month
-C0178 Core i3-1315U搭載で3画面出力に対応したミニPC「LN1315W」がリンクスから登場 | AKIBA PC Hotline | 12/03 10:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161384.html
+C0178 Core i3-1315U搭載で3画面出力に対応したミニPC「LN1315W」がリンクスから登場 | AKIBA PC Hotline | 12/03 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161384.html
 C0194 Cronos: Lazarus Review – A Short But Sharp Expansion Elevated By Excellent Combat | Wccftech | 12/03 23:00 feed_published | https://wccftech.com/review/cronos-lazarus-review-a-short-but-sharp-expansion-elevated-by-excellent-combat
 C0172 DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games | Tom’s Hardware | 12/03 19:00 feed_published | https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression
-C0186 DirectStorage 1.4 Leaves Preview With Zstd, and GACL Can Cut Texture Size by Up to Half | Hardware Busters | 12/03 19:09 feed_published | https://hwbusters.com/news/directstorage-1-4-leaves-preview-with-zstd-and-gacl-can-cut-texture-size-by-up-to-half
+C0186 DirectStorage 1.4 Leaves Preview With Zstd, and GACL Can Cut Texture Size by Up to Half | Hardware Busters | 12/03 19:09 article_metadata | https://hwbusters.com/news/directstorage-1-4-leaves-preview-with-zstd-and-gacl-can-cut-texture-size-by-up-to-half
 C0051 Elon Musk Fears Losing Kids And His Mind The Most, Warning That Anyone Convinced They Aren’t Insane “Might Be A Goner” | Wccftech | 12/03 00:32 feed_published | https://wccftech.com/elon-musk-fears-losing-kids-and-his-mind-the-most-warning-that-anyone-convinced-they-arent-insane-might-be-a-goner
 C0195 Elon Musk Warns Older Encryption Is “No Longer Secure,” Then Jokes To Bitcoin Holders That “Ur BTC Is Safe (For Now)” | Wccftech | 12/03 22:50 feed_published | https://wccftech.com/elon-musk-warns-older-encryption-is-no-longer-secure-then-jokes-to-bitcoin-holders-that-ur-btc-is-safe-for-now
 C0017 Epomaker Reveals HIT Arcade Controller With Silent HE Switches | TechPowerUp | 12/03 04:15 feed_published | https://www.techpowerup.com/355412/epomaker-reveals-hit-arcade-controller-with-silent-he-switches
@@ -101,12 +101,12 @@ C0046 Intel’s Flagship Nova Lake-S “4990X BFC” And “4980X BFC” To Carr
 C0025 Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target | Tom’s Hardware | 12/03 02:38 feed_published | https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana
 C0034 KB5132061とKB5132057に新たな不具合。Autodesk Desktop Connectorでのファイル同期に問題。読み取れなくなる | NichePCGamer | 12/03 06:33 feed_published | https://www.nichepcgamer.com/archives/post-134489.html
 C0031 Keychron Launches F6 Ultra Wireless Gaming Macro Pad in Collaboration With KAZ Roguelite Indie Game | TechPowerUp | 12/03 05:44 feed_published | https://www.techpowerup.com/355423/keychron-launches-f6-ultra-wireless-gaming-macro-pad-in-collaboration-with-kaz-roguelite-indie-game
-C0174 KOOLANCEのQD3シリーズシャットオフバルブ用オスコネクタに新色のブラック | AKIBA PC Hotline | 12/03 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161038.html
+C0174 KOOLANCEのQD3シリーズシャットオフバルブ用オスコネクタに新色のブラック | AKIBA PC Hotline | 12/03 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161038.html
 C0029 Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits | Tom’s Hardware | 12/03 06:30 feed_published | https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits
 C0020 Leaker Names Intel's Dual-Tile Nova Lake-S Chips: 4990X BFC and 4980X BFC | TechPowerUp | 12/03 03:43 feed_published | https://www.techpowerup.com/355419/leaker-names-intels-dual-tile-nova-lake-s-chips-4990x-bfc-and-4980x-bfc
 C0041 Lemonade Server Hands-On: Running Local LLMs on Windows | StorageReview | 12/03 00:32 feed_published | https://www.storagereview.com/review/lemonade-server-hands-on-running-local-llms-on-windows
 C0045 Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve | Wccftech | 12/03 05:25 feed_published | https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve
-C0185 Microsoft Puts Mesa’s ACO Shader Compiler on Xbox Series X|S, and Early Tests Show 2-16% Gains | Hardware Busters | 12/03 22:09 feed_published | https://hwbusters.com/news/microsoft-puts-mesas-aco-shader-compiler-on-xbox-series-xs-and-early-tests-show-2-16-gains
+C0185 Microsoft Puts Mesa’s ACO Shader Compiler on Xbox Series X|S, and Early Tests Show 2-16% Gains | Hardware Busters | 12/03 22:09 article_metadata | https://hwbusters.com/news/microsoft-puts-mesas-aco-shader-compiler-on-xbox-series-xs-and-early-tests-show-2-16-gains
 C0152 Minisforum S5 NAS Review – All-Flash and Miniscloud OS Raise Questions | Igor’sLAB | 12/03 13:30 feed_published | https://www.igorslab.de/en/minisforum-s5-nas-review
 C0148 NSA warnt: KI-Funde bedrohen einige derzeit genutzte Verschlüsselungen | ComputerBase | 12/03 17:29 feed_published | https://www.computerbase.de/news/wirtschaft/nsa-warnt-ki-funde-bedrohen-einige-derzeit-genutzte-verschluesselung.100644
 C0043 Nvidia CEO Jensen Huang’s hearing in a word: Yikes | TechCrunch | 12/03 01:55 feed_published | https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes
@@ -115,7 +115,7 @@ C0026 Nvidia VP who had affair with Jensen Huang on leave, report claims | Tom�
 C0161 Nvidia-Affäre: Chefjurist Teter nährt Zweifel an Nvidias und Huangs Handeln | ComputerBase | 12/03 17:59 feed_published | https://www.computerbase.de/news/wirtschaft/nvidia-affaere-chefjurist-teter-naehrt-zweifel-an-nvidias-und-huangs-handeln.100649
 C0040 Proxmox Datacenter Manager 1.2 Adds Guest Consoles, Bulk Guest Actions, and Ceph OSD Controls Across Clusters | StorageReview | 12/03 01:14 feed_published | https://www.storagereview.com/news/proxmox-datacenter-manager-1-2-guest-consoles-bulk-actions-remote-folders
 C0133 Raijintek Introduces ENYO WT20, WT10, and WT5 E-ATX Server and Workstation Chassis | TechPowerUp | 12/03 07:24 feed_published | https://www.techpowerup.com/355426/raijintek-introduces-enyo-wt20-wt10-and-wt5-e-atx-server-and-workstation-chassis
-C0033 Stanford’s Niobium Phosphide Ribbons Conduct Better as They Shrink, the Opposite of Copper | Hardware Busters | 12/03 04:09 feed_published | https://hwbusters.com/news/stanfords-niobium-phosphide-ribbons-conduct-better-as-they-shrink-the-opposite-of-copper
+C0033 Stanford’s Niobium Phosphide Ribbons Conduct Better as They Shrink, the Opposite of Copper | Hardware Busters | 12/03 04:09 article_metadata | https://hwbusters.com/news/stanfords-niobium-phosphide-ribbons-conduct-better-as-they-shrink-the-opposite-of-copper
 C0159 SteamVR 2.19 und SteamOS 0.5: Valve macht VR-Streaming sichtbar schärfer | ComputerBase | 12/03 20:00 feed_published | https://www.computerbase.de/news/gaming/steamvr-2-19-und-steamos-0-5-valve-macht-vr-streaming-sichtbar-schaerfer.100654
 C0158 Tekken 8: 103-Jährige fordert andere Senioren im Kampfsport heraus | ComputerBase | 12/03 21:30 feed_published | https://www.computerbase.de/news/gaming/tekken-8-103-jaehrige-fordert-andere-senioren-im-kampfsport-heraus.100646
 C0192 Tom Henderson Says The Game Awards 2026 Might Have Many Big Announcements, and FromSoftware’s Rumored New GHOSTLIGHTS Game Could Be Among Them | Wccftech | 12/03 23:15 feed_published | https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor
@@ -126,9 +126,9 @@ C0141 【Hothotレビュー】Air派も本気で乗り換え検討か!? 300g超�
 C0154 【やじうまPC Watch】カセットが「かわいい平成レトロ」に、「ちゃお」付録は声を吹き込む録音機 | PC Watch | 12/03 14:26 feed_published | https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html
 C0028 【やじうまミニレビュー】Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待 | PC Watch | 12/03 06:13 feed_published | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html
 C0163 バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ | PC Watch | 12/03 18:16 feed_published | https://pc.watch.impress.co.jp/docs/news/2161718.html
-C0179 地球全土を『マインクラフト』に再現する「WorldCraft」で秋葉原の街を歩いてみた【石田賀津男の『酒の肴にPCゲーム』】 | AKIBA PC Hotline | 12/03 09:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/column/sspcgame/2161386.html
+C0179 地球全土を『マインクラフト』に再現する「WorldCraft」で秋葉原の街を歩いてみた | AKIBA PC Hotline | 12/03 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/sspcgame/2161386.html
 C0155 強誘電体で軽量/低電力な次世代HDD実現へ。WDと東京科学大学が研究拠点設立 | PC Watch | 12/03 12:23 feed_published | https://pc.watch.impress.co.jp/docs/news/2161540.html
-C0182 部分產品將採用 3 組 EPS 8 PIN 供電設計，ASUS 釋出 Intel 900 系列主機板宣傳短片 | BenchLife | 12/03 12:01 feed_published | https://benchlife.info/asus-teases-intel-z990-motherboad-with-3-eps-8-pin-and-2l-ilm
+C0182 部分產品將採用 3 組 EPS 8 PIN 供電設計，ASUS 釋出 Intel 900 系列主機板宣傳短片 | BenchLife | 12/03 12:01 article_metadata | https://benchlife.info/asus-teases-intel-z990-motherboad-with-3-eps-8-pin-and-2l-ilm
 
 ## discovery (197)
 ### processors

@@ -3480,6 +3480,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "54784249ba9a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUVNLMDFCNklYZk9KVFJQYUVScnVWRUpFVVk2LThxWEdGVXhYZmVSYmxxSkZTSEZoOEhoaHFhWW9tWkZsSmo2Q24xM2I4QlpVSlp3M1pVU0FVQmFKRWVVUms4bnFLUEJBTVF4R3NGT3BZMU00MV9UZFEyaWdLa0xXUUJUU0JIM0lNMEFINlJlZmxGSzI5ajVTNVlpNV8zemUxbXB1LWhNWTVPQVVJeF9oUU9Ob3NWc0lpSVJ2NzFiRnU3U19xYkNkVzhsWGg2bkJpMHNEMkxSaC1nYTBGLUJCRk40cXF6ZXdUTkljbFFDQXBIa1pzSXcxdlF1Zw?oc=5",
@@ -4087,6 +4088,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T08:00:00+00:00",
           "title": "Kinera Loki - China Tuning - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "daaa057690459a0bd9bfa7f2",
+      "topic": "portable_dac",
+      "title": "I make a pocket acoustic tester (192kHz, built-in 100W amp) — what would you measure first? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWjJEUDRXTGdNUUZXTGVPaVpYazdSWlVmU1NTQzd4cmI1Vy1fYWhXanBaRUFXX2FOWGNIZ2dsd0xSX3BZc1NqeE1NdUh6VGN2M3ZRbWFHSWhJRmJMOVo0ckRrT0NpZzdPVF9nVEFzSnVSbUpNVnRVdGVkbW1wX2k3MkhkMXlYZ3VfZmFMWjJITk9raXFnQ3ZHTzlGcmRzYWI0OGJDb0R6VlU0RU92VGtoaHVYdm1SRVBMVDVTVXItVXRfb010S1JGZVk1cHhRZExZMHpNNFM0Q0FoOTBfUW1xMXNNSDVlcDhfcF9vTzR5TlRlRms?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "I make a pocket acoustic tester (192kHz, built-in 100W amp) — what would you measure first? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-01T14:21:49+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "54784249ba9a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWjJEUDRXTGdNUUZXTGVPaVpYazdSWlVmU1NTQzd4cmI1Vy1fYWhXanBaRUFXX2FOWGNIZ2dsd0xSX3BZc1NqeE1NdUh6VGN2M3ZRbWFHSWhJRmJMOVo0ckRrT0NpZzdPVF9nVEFzSnVSbUpNVnRVdGVkbW1wX2k3MkhkMXlYZ3VfZmFMWjJITk9raXFnQ3ZHTzlGcmRzYWI0OGJDb0R6VlU0RU92VGtoaHVYdm1SRVBMVDVTVXItVXRfb010S1JGZVk1cHhRZExZMHpNNFM0Q0FoOTBfUW1xMXNNSDVlcDhfcF9vTzR5TlRlRms?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:21:49+00:00",
+          "title": "I make a pocket acoustic tester (192kHz, built-in 100W amp) — what would you measure first? - Audio Science Review (ASR) Forum"
         }
       ]
     }

@@ -1,6 +1,5 @@
-# wired / 2026-11-30 / 候補 51–79
+# wired / 2026-11-30 / 候補 51–78
 
-- [INM Audio INM5 Reference - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9OY2hLZWZSMTFpemFfc282X0dSSktLQWw3YWdvUzBRQjQ2bVNRYTJSOVoxM1drdU1uWG5nbmt6VmlxUXNVT2ttdDVlSVR5ODd3dGFZWF9SVTlkSGY4RWRWckZjMVNsN1gwUkk1NFNMcm5Wdw?oc=5) — Head-Fi｜要確認｜2026-11-30T13:53:44+00:00 UTC｜discovery_index
 - [Intro post - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZRVdfR2lEeUdxQThNbVBrU1NuRjFzYmFWOTA2WU1yMEJKVDZUM3dnTGQtczdmVFJ3aEFpOXRwNzAxcEcwWlBlcmVjNzN1Tm1QSk5kUHV6eEV2WTJ2YzZFYUpSOG1pMVp5YTgwbG5WTm8?oc=5) — Head-Fi｜要確認｜2026-11-30T06:59:48+00:00 UTC｜discovery_index
 - [Intro post - Head-Fi.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ib3BxZVRpamM4ZDdLTFlsU2xXbEhyei14TDdmWDdlWlcxaDUyZ0dXT0VzY28yWXdDX0F3bmltTWZpM0t4VnBjZDZUUUhTSy1rNWpKU2VSZ1NrRWMzSVBB?oc=5) — Head-Fi｜要確認｜2026-11-30T06:59:48+00:00 UTC｜discovery_index
 - [Introduction - First Post - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxOWGZGS2dmQWlkUHltVm9COTlmV1hwMnM0c2d4bnlxenU1ZzdTRzJ4RGtaZERveUZKOHBrT2N1eEFwemVuUUZNVHg2N2Uzckg0eFotMTRXU2NRRzV4QWg4RVNxR2JRa3hkRFdBR2NPdk9laThZNkpGN2lLYW93T1R6M3J3?oc=5) — Head-Fi｜要確認｜2026-11-29T23:46:37+00:00 UTC｜discovery_index

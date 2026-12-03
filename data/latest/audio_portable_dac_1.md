@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-03 / 候補 1–14
+# portable_dac / 2026-12-03 / 候補 1–15
 
 - [Kiwi Ears、デュアル4.4mmバランス端子を搭載したポータブルDAC／アンプ「Allegro BAL」](http://www.phileweb.com/news/d-av/202612/04/66542.html) — PHILE WEB｜優先｜2026-12-03T12:30:47+00:00 UTC｜feed_published
 - [米ソニー、“Powered by Walkman”のUSB DAC](https://av.watch.impress.co.jp/docs/news/2161555.html) — AV Watch Audio｜優先｜2026-12-03T05:00:00+00:00 UTC｜article_metadata
@@ -7,8 +7,9 @@
 - [02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer](https://en.shanling.com/article/101513) — Shanling｜優先｜日時不明 UTC｜unknown
 - [Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included)](https://shop.musicteck.com/collections/new-arrivals/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 ae9e4de55511
 - [Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included)](https://shop.musicteck.com/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 ae9e4de55511
-- [(PR) Sony Introduces the UAB-C200 USB DAC](https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac) — TechPowerUp｜要確認｜2026-12-02T21:19:49+00:00 UTC｜feed_published
-- [Questyle MEX Review](https://www.headfonia.com/questyle-mex-review) — Headfonia｜要確認｜2026-12-02T22:30:11+00:00 UTC｜feed_published
+- [Questyle MEX Review](https://www.headfonia.com/questyle-mex-review) — Headfonia｜要確認｜2026-12-02T22:30:11+00:00 UTC｜article_metadata
+- [Sony Introduces the UAB-C200 USB DAC](https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac) — TechPowerUp｜要確認｜2026-12-02T21:19:49+00:00 UTC｜feed_published
+- [3. M25/M25 R2R buttons, multifunction buttons, and ports - FiiO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12bmdtWUVMdlo0RVhOd1hfSi1wWGkybGZkbEYyb0VHUUFscHREVG4tTlY5Z0JySkJXS1EwSnR5OWxLOUFFdWpJUWFiUV95UTE0cEdfeg?oc=5) — FiiO｜要確認｜2026-12-03T14:21:37+00:00 UTC｜discovery_index
 - [Re-Hi! Thanks for the help in the past and some new questions. - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSEVBMmlhYnhBMk9aVy1PQ2kwYkR0UDVIeUZ5LWFRVUFYNDJXS2VTMmo5aWs4RGVBdlp2RHB2MXRxd283Z3JBRzhoWEdxWUFZQnIyMF9qVWwwRURjRE9odHBBZzgxVDF5dzVDX1VmUWNyYTlaNWFJaFFNMW1hR0gycWxqNGNlWFBDRE9QVFYtbHVwOUUxcktoUGxMRXVuNDh5aFR2VDRlSkM1QVZ4NUNNa0hLMWZyZGhvaWV6aTQ4a1ZwTFRn?oc=5) — Audio Science Review｜要確認｜2026-12-02T22:16:08+00:00 UTC｜discovery_index
 - [Sennheiser Accentum Wireless headphones with a PC dongle drop under $100 - Android Authority](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0pFQUZXMGtIdVR5YksyT2FsZU1hYlROUVBWYWJMc3VBdFJPQ244a1BodTZLMm51YkN1RFJkLVFGYTdqR3I4LU0zclh3T3RyeGs2dFA0bW5tZkhqRFVva19IVXlDalgwWUxpSGxlSUd2X2U5d2hQRS15b3g2WkM3MjhkdkI5eU12M01aTnNTYXNCQV9VT0E?oc=5) — Android Authority TWS｜要確認｜2026-12-02T15:12:00+00:00 UTC｜discovery_index
 - [iVilius - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WGJIR1p3S0hWRW9FWklaSnBHTTQxV2F1ZVh6REdQMklGSnBhaTIwTGNPYWhLV1psc01wTkN6RDBZMEMxRDJHVkNQRGZaRzh6ZzhzcjhDc3oyQ2VqTk9OaVE3a1p1ZTRGdlV5TnNGSFlqVGl6YzRtckFCRUdhWEU?oc=5) — Audio Science Review｜要確認｜2026-12-02T15:24:04+00:00 UTC｜discovery_index
