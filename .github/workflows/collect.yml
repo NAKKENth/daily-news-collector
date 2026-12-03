@@ -9,15 +9,18 @@ on:
         type: choice
         options: [all, core, retry]
   schedule:
-    # UTC; JST 05:27 and 06:18 are full and core-plus-retry passes, respectively.
-    - cron: '17 0,6,12,18 * * *'
+    # UTC; JST 03:17 all, 05:27 core, 06:18 core-plus-retry.
+    - cron: '17 0,6,12 * * *'
+    - cron: '17 18 * * *'
     - cron: '27 20 * * *'
     - cron: '18 21 * * *'
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: news-collector-main
   cancel-in-progress: false
+  queue: max
 jobs:
   gather:
     runs-on: ubuntu-latest
@@ -40,12 +43,17 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python collector.py --scope "${REQUESTED_SCOPE:-all}" --search-budget 48
-          elif [ "$SCHEDULE" = '27 20 * * *' ]; then
-            python collector.py --scope all --search-budget 48
-          elif [ "$SCHEDULE" = '18 21 * * *' ]; then
-            python collector.py --scope core --search-budget 48
           else
-            python collector.py --scope core --enrich-limit 40 --search-budget 48
+            # Freeze the target from the UTC cron slot, before runner queuing.
+            target=$(python -c 'import os; from work_pickup import dispatch_time, scheduled_target; print(scheduled_target(dispatch_time(os.environ["GITHUB_RUN_ID"]), os.environ["SCHEDULE"]))')
+            echo "Scheduled UTC: $SCHEDULE; target JST: $target"
+            if [ "$SCHEDULE" = '17 18 * * *' ]; then
+              python collector.py --date "$target" --scope all --search-budget 48
+            elif [ "$SCHEDULE" = '18 21 * * *' ]; then
+              python collector.py --date "$target" --scope core --search-budget 48
+            else
+              python collector.py --date "$target" --scope core --enrich-limit 40 --search-budget 48
+            fi
           fi
       - name: Commit updated public candidate index
         run: |
@@ -53,7 +61,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data
           if ! git diff --cached --quiet; then
-            git commit -m "Collect news candidates $(date -u +'%Y-%m-%dT%H:%MZ')"
+            git commit -m "Collect news candidates $(date -u +'%Y-%m-%dT%H:%MZ')" \
+              -m "Collection-Run: ${GITHUB_RUN_ID}/${GITHUB_RUN_ATTEMPT}"
             git push
           else
             echo 'No changes'
