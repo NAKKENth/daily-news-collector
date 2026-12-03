@@ -1635,12 +1635,12 @@
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "source": "Google DeepMind",
       "publisher": "Google DeepMind",
-      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "published_utc": "2026-12-01T16:58:29+00:00",
+      "description": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+      "published_utc": "2026-12-01T17:00:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1648,11 +1648,15 @@
           "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
           "source": "Google DeepMind",
           "publisher": "Google DeepMind",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T16:58:29+00:00",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-01T17:00:00+00:00",
           "title": "Accurate scientific data curation and citation verification with Google Antigravity"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T17:00:00+00:00",
+      "article_modified_raw": "2026-12-01T20:50:51.044370+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "43cbaea4352ebd454e196835",
@@ -3517,28 +3521,32 @@
     {
       "id": "e3191ba8c100b62e71eec8e8",
       "topic": "pc",
-      "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser",
+      "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official &#8220;Arriving Soon&#8221; Teaser",
       "url": "https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Intel has finally said something about Nova Lake in its own marketing voice. A post on the company’s official X account brands the next desktop The post Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser appeared first on Hardware Busters .",
+      "description": "Intel confirms its Nova Lake desktop CPUs will launch as Core Ultra Series 4, teasing the chips as arriving soon ahead of an expected CES 2027 reveal.",
       "published_utc": "2026-12-01T19:12:50+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T19:12:50+00:00",
-          "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser"
+          "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official &#8220;Arriving Soon&#8221; Teaser"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T19:12:50+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cf96b34b8f389f890e2b9c08",
@@ -3547,12 +3555,12 @@
       "url": "https://hwbusters.com/news/linux-7-5-is-getting-a-native-in-kernel-quic-stack-after-19-revisions",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "After more than two and a half years and nineteen revisions, a native QUIC implementation has been accepted into the networking tree and is lined The post Linux 7.5 Is Getting a Native In-Kernel QUIC Stack After 19 Revisions appeared first on Hardware Busters .",
+      "description": "In-kernel QUIC is headed for Linux 7.5: the v19 patch series landed in net-next, giving SMB, NFS and HTTP/3 a native kernel QUIC socket.",
       "published_utc": "2026-12-01T16:10:22+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3560,11 +3568,15 @@
           "url": "https://hwbusters.com/news/linux-7-5-is-getting-a-native-in-kernel-quic-stack-after-19-revisions",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T16:10:22+00:00",
           "title": "Linux 7.5 Is Getting a Native In-Kernel QUIC Stack After 19 Revisions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T16:10:22+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6c406baa15ca0a7f32c706c7",
@@ -3573,12 +3585,12 @@
       "url": "https://helentech.jp/news-googlebook-chrome-158-release-notes-94297",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Googlebook 向けの Chrome 158 アップデートに関するリリースノートを公開しました。 デスクトップ版および Android 版の Chro […]",
+      "description": "Googlebook 向け Chrome 158 のリリースノートが公開。EyeDropper API 対応など 3 件の新機能と 12 件の改善を含む。",
       "published_utc": "2026-12-01T17:44:54+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3586,11 +3598,15 @@
           "url": "https://helentech.jp/news-googlebook-chrome-158-release-notes-94297",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T17:44:54+00:00",
           "title": "Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T02:44:54+0900",
+      "article_modified_raw": "2026-12-02T03:02:16+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "547336138277c163bdd26eba",
@@ -12570,16 +12586,16 @@
     {
       "id": "d6e906cf5f862039b6dc7f9c",
       "topic": "pc",
-      "title": "Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD",
+      "title": "Tohoku and Aisin&#8217;s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD",
       "url": "https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A 16nm research chip from Tohoku University and automotive supplier Aisin keeps both its operating system and its neural-network weights in 32 MB of on-die The post Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD appeared first on Hardware Busters .",
+      "description": "Tohoku University and Aisin's STT-MRAM AI chip keeps its OS and model weights on-die, cutting kernel startup from 2.5 s to 65.7 ms with no DRAM or SSD.",
       "published_utc": "2026-12-02T13:10:13+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12587,11 +12603,15 @@
           "url": "https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T13:10:13+00:00",
-          "title": "Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD"
+          "title": "Tohoku and Aisin&#8217;s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T13:10:13+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c12739157f38cd198b3dd9b5",
@@ -12600,12 +12620,12 @@
       "url": "https://hwbusters.com/psus/xpg-core-reactor-iii-gold-850w-atx-v3-1-psu-review",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "The XPG Core Reactor III Gold 850W is very quiet, regulates its minor rails tightly, and earns Cybenetics Platinum efficiency at both voltages. However, its The post XPG Core Reactor III Gold 850W ATX v3.1 PSU Review appeared first on Hardware Busters .",
+      "description": "XPG Core Reactor III Gold 850W review: a quiet ATX 3.1 PSU with Power Guard and Cybenetics Platinum efficiency, tested against 18 other 850W units.",
       "published_utc": "2026-12-02T12:06:17+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12613,11 +12633,15 @@
           "url": "https://hwbusters.com/psus/xpg-core-reactor-iii-gold-850w-atx-v3-1-psu-review",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T12:06:17+00:00",
           "title": "XPG Core Reactor III Gold 850W ATX v3.1 PSU Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:06:17+00:00",
+      "article_modified_raw": "2026-12-03T12:53:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "35d2a77b2e1563127cae1a9a",
@@ -12626,12 +12650,12 @@
       "url": "https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Valve’s November Steam Hardware Survey puts Linux back at 4.18%, and SteamOS has jumped past CachyOS to become the biggest single Linux platform on Steam. The post Steam Hardware Survey: SteamOS Jumps Past CachyOS as Linux Climbs Back Above 4% appeared first on Hardware Busters .",
+      "description": "November’s Steam Hardware Survey puts Linux at 4.18%, with SteamOS jumping to 0.91% past CachyOS while Windows 11 climbs to 73.17%.",
       "published_utc": "2026-12-02T10:08:45+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12639,11 +12663,15 @@
           "url": "https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T10:08:45+00:00",
           "title": "Steam Hardware Survey: SteamOS Jumps Past CachyOS as Linux Climbs Back Above 4%"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:08:45+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bf630330aa12723d6dc942a4",
@@ -12682,12 +12710,12 @@
       "url": "https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Security firm Stealthium has published how a flaw NVIDIA has already patched can take an ordinary GPU container to root on its Linux host. The The post Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root appeared first on Hardware Busters .",
+      "description": "A patched NVIDIA driver flaw, CVE-2026-47597, now has a published path from a GPU container to root on the Linux host. Check your driver version.",
       "published_utc": "2026-12-02T08:29:58+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12695,11 +12723,15 @@
           "url": "https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T08:29:58+00:00",
           "title": "Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T08:29:58+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b0b54442a0dbee48b3bbb6db",
@@ -12738,12 +12770,12 @@
       "url": "https://helentech.jp/news-google-announces-android-security-scam-updates-94336",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Android のセキュリティとプライバシーに関するアップデートを発表しました。 Android 17 QPR2 (四半期プラットフォームリリース) および […]",
+      "description": "Google が Android のセキュリティ更新を発表。高度な保護機能の拡張や一時停止、クイック設定のロック、メッセージと電話の詐欺検出が日本へ展開されます。",
       "published_utc": "2026-12-02T07:05:55+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12751,11 +12783,15 @@
           "url": "https://helentech.jp/news-google-announces-android-security-scam-updates-94336",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T07:05:55+00:00",
           "title": "Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T16:05:55+0900",
+      "article_modified_raw": "2026-12-02T16:05:58+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a62d6fbbc8112db9fa405348",
@@ -12764,12 +12800,12 @@
       "url": "https://helentech.jp/news-google-glasses-companion-app-released-94331",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 12 月 10 日の Android XR デバイスの発売に先立ち、スマートグラス向けのコンパニオンアプリ「Google のグラスアプリ (Glasses app from Google)」を Goog […]",
+      "description": "Google は Android XR 向けコンパニオンアプリ「Google のグラスアプリ」を Android と iOS で公開しました。米国と韓国向けに提供され、日本の Play ストアでも日本語の説明ページが公開されています。",
       "published_utc": "2026-12-02T05:12:20+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12777,11 +12813,15 @@
           "url": "https://helentech.jp/news-google-glasses-companion-app-released-94331",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T05:12:20+00:00",
           "title": "Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T14:12:20+0900",
+      "article_modified_raw": "2026-12-02T14:12:23+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2dc8a141958ad071688034fa",
@@ -12790,12 +12830,12 @@
       "url": "https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Windows、Mac、Linux のデスクトップ版および Android 版の Chrome ブラウザに向けて、深刻度「Critical」の 21 件を含 […]",
+      "description": "Google がデスクトップおよび Android 版 Chrome 158 のマイナーアップデートをリリース。Critical 21 件を含む計 229 件の脆弱性を修正します。",
       "published_utc": "2026-12-02T04:02:46+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12803,11 +12843,15 @@
           "url": "https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T04:02:46+00:00",
           "title": "Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108)"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T13:02:46+0900",
+      "article_modified_raw": "2026-12-02T13:02:48+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "76bbabaeb2cfd83eafad201f",
@@ -12816,12 +12860,12 @@
       "url": "https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Android ベータプログラムに登録している Pixel デバイス向けに Android 17 QPR3 Beta 5 の配信を開始しました。 前回の A […]",
+      "description": "Google が Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。Android Auto や充電、企業・学校の Wi-Fi に接続できない問題など 10 件の不具合修正を含みます。",
       "published_utc": "2026-12-02T03:42:03+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12829,11 +12873,15 @@
           "url": "https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T03:42:03+00:00",
           "title": "Google、Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。AOD や Wi-Fi 接続を含む 10 件の問題を修正"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:42:03+0900",
+      "article_modified_raw": "2026-12-02T12:42:05+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1f4c237aa3badb40eaad82d3",
@@ -12842,12 +12890,12 @@
       "url": "https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Pixel Watch 3、Pixel Watch 4、Pixel Watch 5 向けに Wear OS 7.1 を含む 2026 年 12 月のソフトウ […]",
+      "description": "Google は Pixel Watch 3、4、5 向けに Wear OS 7.1 を含む 2026 年 12 月のアップデートを配信開始しました。スマートフォンでのロック解除や Create My Widget などが追加されます。",
       "published_utc": "2026-12-02T03:07:36+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -12855,11 +12903,15 @@
           "url": "https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T03:07:36+00:00",
           "title": "Google、Pixel Watch 3 以降に 2026 年 12 月のアップデートを配信。スマートフォンでのロック解除などを追加"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:07:36+0900",
+      "article_modified_raw": "2026-12-02T12:07:38+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "57ab056d2b9b4782028b891b",

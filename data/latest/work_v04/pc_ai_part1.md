@@ -1,17 +1,17 @@
 # pc_ai preflight v0.4 | 2026-12-02 JST
-生成: 2026-12-03T08:55:18+00:00
-候補 683行 / 見出しグループ 681 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-03T14:36:06+00:00
+候補 684行 / 見出しグループ 682 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: failed https://chatgpt.com/pricing/（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/9624314-model-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus（観測は発表日時の証明ではない）
 
-## priority (233)
+## priority (235)
 ### pc
 C0170 Micron’s 1γ DDR5 Modules Now Sampling, Enable 64 GB CUDIMM & CSODIMM Memory With Up To 9200 MT/s Speeds & 20% Less Power | Wccftech | 12/02 03:21 feed_published | 2候補・直接URL 2本 | https://wccftech.com/microns-1%ce%b3-ddr5-modules-sampling-64-gb-cudimm-csodimm-memory-9200-mtps | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:02e5067fb1d4
 C0073 (PR) ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X at NVIDIA GTC 2026 | TechPowerUp | 12/02 02:38 feed_published | https://www.techpowerup.com/355382/asus-unveils-nvidia-vera-rtx-pro-server-with-new-xa-p8n-e2x-at-nvidia-gtc-2026
@@ -34,6 +34,7 @@ C0060 Beste Zeit für RAM-Vorstellungen?: Biwin und Adata kündigen neue DDR5-Ki
 C0449 China’s BOE starts making OLED iPad Air displays without waiting for Apple’s approval | 9to5Mac | 12/02 21:52 feed_published | https://9to5mac.com/2026/12/02/chinas-boe-starts-making-oled-ipad-air-displays-without-waiting-for-apples-approval
 C0137 GeForce Game Readyドライバ 621.47 WHQL公開 | NichePCGamer | 12/02 00:07 feed_published | https://www.nichepcgamer.com/archives/post-134454.html
 C0418 Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce | TrendForce | 12/02 16:37 discovery_index | 見出し検索
+C0131 Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser | Hardware Busters | 12/02 04:12 article_metadata | https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser
 C0176 Intel Is Reportedly Refreshing Its Boxed Coolers For Nova Lake-S With Two Taller Designs As Spotted In The Leaked Image | Wccftech | 12/02 00:49 article_metadata | https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus
 C0171 Intel Posts Its First Official Core Ultra Series 4 Teaser On X, Saying The Nova Lake-S Chips Are Arriving Soon | Wccftech | 12/02 03:15 article_metadata | https://wccftech.com/intel-posts-its-first-official-core-ultra-series-4-teaser-on-x
 C0074 Intel Updates Laminar CPU Coolers for 14th Generation Core Processors | TechPowerUp | 12/02 02:10 feed_published | https://www.techpowerup.com/355379/intel-updates-laminar-cpu-coolers-for-14th-generation-core-processors
@@ -54,7 +55,7 @@ C0490 NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表 S
 C0514 NZXT Registers Four Intel 900-Series Motherboards On EEC, Including N9 Z990, N7 Z990, N9 Z970 And N7 Z970 For Nova Lake-S | Wccftech | 12/02 22:32 feed_published | https://wccftech.com/nzxt-registers-four-intel-900-series-motherboards
 C0258 Path of Exile 2 GeForce and RTX Spark Game Ready Driver Released | NVIDIA | 12/02 01:23 discovery_index | 見出し検索
 C0393 The OLED Panel Database, Roadmap and Infographics | TFTCentral | 12/02 01:53 feed_published | https://tftcentral.co.uk/articles/the-oled-panel-database-roadmap-and-infographics
-C0472 Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD | Hardware Busters | 12/02 22:10 feed_published | https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd
+C0472 Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD | Hardware Busters | 12/02 22:10 article_metadata | https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd
 C0305 【本日みつけたお買い得品】32GBメモリのRyzen搭載ミニPCが約4万7千円オフで8万6,449円に！ | PC Watch | 12/02 09:44 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161052.html
 C0489 世界半導体市場は27年に400兆円超へ わずか2年で3倍超：WSTS2026年秋季予測（1/2 ページ） | ITmedia Mobile | 12/02 20:15 article_metadata | https://eetimes.itmedia.co.jp/ee/articles/2612/02/news049.html
 C0471 代號 Nova Lake，Intel Core Ultra Series 4 處理器即將登場 | BenchLife | 12/02 08:14 article_metadata | https://benchlife.info/intel-teasing-intel-core-ultra-series-4-arriving-soon
@@ -77,6 +78,7 @@ C0668 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0672 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0676 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0681 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0684 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0667 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0671 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0675 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -142,7 +144,7 @@ C0008 ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center | 
 C0428 ChatGPT with Slack and Microsoft Teams | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索
 C0039 ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center | OpenAI Help Center | 12/02 23:42 discovery_index | 見出し検索
 C0118 ChatGPT’s College Planner completes its rollout to US teens | 9to5Mac | 12/02 03:00 feed_published | https://9to5mac.com/2026/12/01/chatgpts-college-planner-completes-its-rollout-to-us-teens
-C0480 Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108) | HelenTech | 12/02 13:02 feed_published | https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329
+C0480 Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108) | HelenTech | 12/02 13:02 article_metadata | https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329
 C0010 Claiming ad credits with ChatGPT Business | OpenAI Help Center | OpenAI Help Center | 12/02 04:16 discovery_index | 見出し検索
 C0537 Codex Distribution Comparison | Microsoft Marketplace | 12/02 23:15 discovery_index | 見出し検索
 C0327 Complying with data protection laws for ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/02 05:51 discovery_index | 見出し検索
@@ -174,7 +176,7 @@ C0041 Getting started with Space in ChatGPT | OpenAI Help Center | OpenAI Help C
 C0316 Gifting credits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 19:21 discovery_index | 見出し検索
 C0053 Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave | 9to5Google | 12/02 01:20 feed_published | https://9to5google.com/2026/12/01/google-antigravity-argon-flash
 C0104 Google DeepMind releases CellGemma to predict cell responses | TestingCatalog | 12/02 05:36 article_metadata | https://www.testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses
-C0481 Google、Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。AOD や Wi-Fi 接続を含む 10 件の問題を修正 | HelenTech | 12/02 12:42 feed_published | https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312
+C0481 Google、Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。AOD や Wi-Fi 接続を含む 10 件の問題を修正 | HelenTech | 12/02 12:42 article_metadata | https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312
 C0280 GPT-Rosalind for life sciences research | OpenAI Help Center | OpenAI Help Center | 12/02 06:56 discovery_index | 見出し検索
 C0032 Healthcare model configurations in the OpenAI API | OpenAI Help Center | OpenAI Help Center | 12/02 11:06 discovery_index | 見出し検索
 C0619 How GoDaddy brings OpenAI Daybreak into everyday security work | OpenAI | 12/02 09:00 feed_published | https://openai.com/business/customer-stories/godaddy
@@ -241,5 +243,3 @@ C0136 飯豊まりえと満島真之介がAI家づくりを体験 Nano Banana 2�
 C0336 Fairphone 5 will get Android updates through Android 19 | GSMArena | 12/02 13:04 feed_published | https://www.gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php
 C0274 Google brings new multitasking tools to foldables with Android 17's December update | Android Authority | 12/02 04:00 discovery_index | 見出し検索
 C0154 Google fixes Authenticator bug that locked iPhone users out of their accounts | TechCrunch | 12/02 01:15 article_metadata | https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts
-C0300 iPhone 18 and iPhone 18e RAM details surface in new leak | GSMArena | 12/02 08:31 article_metadata | https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php
-C0066 iPhone 18e dummy unit shows updated front design | GSMArena | 12/02 02:48 article_metadata | https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php

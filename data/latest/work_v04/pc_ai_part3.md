@@ -1,5 +1,5 @@
-# pc_ai | 2026-12-02 JST | 2026-12-03T08:55:18+00:00 | 候補のみ
-## direct (188)
+# pc_ai | 2026-12-02 JST | 2026-12-03T14:36:06+00:00 | 候補のみ
+## direct (187)
 ### smartphones
 C0492 Sakana AIがモバイルアプリを配信 現行機能は無料 有料プランの提供も予定 | ITmedia Mobile | 12/02 10:00 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610
 C0333 Samsung Galaxy Fit4 to be lighter than the Fit3, feature a bigger screen | GSMArena | 12/02 16:25 feed_published | https://www.gsmarena.com/samsung_galaxy_fit4_screen_size-news-75730.php

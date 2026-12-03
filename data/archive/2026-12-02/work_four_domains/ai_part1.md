@@ -1,0 +1,244 @@
+# ai | 2026-12-02 JST | 対象日と日時不明
+生成 2026-12-03T14:36:06+00:00 / 候補 293件
+priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
+検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
+原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+ページ監視の補完候補 failed https://chatgpt.com/pricing/
+ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+
+## priority (177)
+### services
+C0013 Ads Manager Account Setup | OpenAI Help Center | OpenAI Help Center | 12/02 15:00 discovery_index | 見出し検索・詳細JSON参照
+C0101 Agent Security and local work sync in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 12:24 discovery_index | 見出し検索・詳細JSON参照
+C0226 Agents API (beta) FAQ | OpenAI Help Center | OpenAI Help Center | 12/02 23:39 discovery_index | 見出し検索・詳細JSON参照
+C0052 Anthropic just released the first Claude app for Apple Watch | 9to5Mac | 12/02 04:22 feed_published | https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch
+C0084 Anthropic seemed poised to end privacy — then its research dropped | The Verge | 12/02 06:07 feed_published | https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped
+C0109 Anthropic shakes off post-IPO slump to surpass debut opening price | Reuters | 12/02 05:09 discovery_index | 見出し検索・詳細JSON参照
+C0045 Apple accuses OpenAI of stealing 481 trade secrets | GSMArena | 12/02 05:33 article_metadata | https://www.gsmarena.com/apple_accuses_openai_of_stealing_481_trade_secrets-news-75719.php
+C0173 Astra for Law | OpenAI Help Center | OpenAI Help Center | 12/02 13:38 discovery_index | 見出し検索・詳細JSON参照
+C0209 AWS is making Anthropic Claude available on-premises for the first time | TechCrunch | 12/02 23:00 article_metadata | https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time
+C0186 Bringing dots to more people in ChatGPT | OpenAI | 12/02 09:00 feed_published | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+C0169 Browse skills, connectors, and plugins in one directory | Claude Help Center | Claude Help Center | 12/02 09:54 discovery_index | 見出し検索・詳細JSON参照
+C0160 ChatGPT adds live event search, movie showtimes, and gift cards | TestingCatalog | 12/02 21:34 feed_published | https://www.testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards
+C0026 ChatGPT Agents App in Slack | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0094 ChatGPT Back to School offer for students | OpenAI Help Center | OpenAI Help Center | 12/02 15:02 discovery_index | 見出し検索・詳細JSON参照
+C0127 ChatGPT Business - Single Seat Configuration | OpenAI Help Center | OpenAI Help Center | 12/02 13:02 discovery_index | 見出し検索・詳細JSON参照
+C0171 ChatGPT Business plugin credit promotions | OpenAI Help Center | OpenAI Help Center | 12/02 13:18 discovery_index | 見出し検索・詳細JSON参照
+C0174 ChatGPT Enterprise admin quickstart | OpenAI Help Center | OpenAI Help Center | 12/02 12:24 discovery_index | 見出し検索・詳細JSON参照
+C0131 ChatGPT for Clinicians | OpenAI Help Center | OpenAI Help Center | 12/02 12:24 discovery_index | 見出し検索・詳細JSON参照
+C0102 ChatGPT for Teens | OpenAI Help Center | OpenAI Help Center | 12/02 15:38 discovery_index | 見出し検索・詳細JSON参照
+C0095 ChatGPT for Word | OpenAI Help Center | OpenAI Help Center | 12/02 13:13 discovery_index | 見出し検索・詳細JSON参照
+C0240 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0249 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0252 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0255 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0258 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0261 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0264 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0267 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0270 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0273 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0277 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0281 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0285 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0290 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0293 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0177 ChatGPT with Slack and Microsoft Teams | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0023 ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center | OpenAI Help Center | 12/02 23:42 discovery_index | 見出し検索・詳細JSON参照
+C0056 ChatGPT’s College Planner completes its rollout to US teens | 9to5Mac | 12/02 03:00 feed_published | https://9to5mac.com/2026/12/01/chatgpts-college-planner-completes-its-rollout-to-us-teens
+C0205 Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108) | HelenTech | 12/02 13:02 article_metadata | https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329
+C0005 Claiming ad credits with ChatGPT Business | OpenAI Help Center | OpenAI Help Center | 12/02 04:16 discovery_index | 見出し検索・詳細JSON参照
+C0244 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0257 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0136 Complying with data protection laws for ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/02 05:51 discovery_index | 見出し検索・詳細JSON参照
+C0010 Connect to Microsoft 365 | Claude Help Center | Claude Help Center | 12/02 23:02 discovery_index | 見出し検索・詳細JSON参照
+C0152 Creating ads for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/02 07:52 discovery_index | 見出し検索・詳細JSON参照
+C0022 Creating and editing documents, spreadsheets, and presentations with ChatGPT Work | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0021 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/02 16:57 discovery_index | 見出し検索・詳細JSON参照
+C0130 Creating campaigns for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/02 04:10 discovery_index | 見出し検索・詳細JSON参照
+C0032 December Android Drop: Tap to Share expands (with Google Photos), Gmail comes to Gemini on Auto, more | 9to5Google | 12/02 04:00 feed_published | https://9to5google.com/2026/12/01/december-android-drop-2026
+C0024 Deploy ChatGPT workspace agents to Slack - Admin Setup | OpenAI Help Center | 12/02 05:46 discovery_index | 見出し検索・詳細JSON参照
+C0046 Early Outputs: Google is testing Gemini 4 Helium on Arena | TestingCatalog | 12/02 05:47 feed_published | https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena
+C0225 Exporting data from a ChatGPT Edu workspace | OpenAI Help Center | OpenAI Help Center | 12/02 14:40 discovery_index | 見出し検索・詳細JSON参照
+C0060 Forget the hyperbole. Here's what Anthropic's encryption paper really means. | Ars Technica | 12/02 04:17 article_metadata | https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means
+C0154 Frequently asked questions | OpenAI Help Center | OpenAI Help Center | 12/02 11:49 discovery_index | 見出し検索・詳細JSON参照
+C0224 Gemini could soon proactively create skills based on your past chats | Android Authority | 12/02 16:30 discovery_index | 見出し検索・詳細JSON参照
+C0158 Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more | 9to5Google | 12/02 21:30 feed_published | https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration
+C0167 Gemini on Android Auto can now summarize long emails, star messages, and reschedule events | Android Authority | 12/02 04:00 discovery_index | 見出し検索・詳細JSON参照
+C0162 Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have | Tom’s Hardware | 12/02 20:00 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing
+C0124 Get started with Claude Docs | Claude Help Center | Claude Help Center | 12/02 05:10 discovery_index | 見出し検索・詳細JSON参照
+C0008 Get started with Claude Sheets | Claude Help Center | Claude Help Center | 12/02 05:10 discovery_index | 見出し検索・詳細JSON参照
+C0237 Get started with Claude | Claude Help Center | Claude Help Center | 12/02 04:44 discovery_index | 見出し検索・詳細JSON参照
+C0180 Getting ChatGPT Business credits on an eligible Lenovo PC | OpenAI Help Center | OpenAI Help Center | 12/02 07:54 discovery_index | 見出し検索・詳細JSON参照
+C0157 Getting started with ChatGPT for Sales | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0025 Getting started with Space in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 15:16 discovery_index | 見出し検索・詳細JSON参照
+C0125 Gifting credits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 19:21 discovery_index | 見出し検索・詳細JSON参照
+C0047 Google DeepMind releases CellGemma to predict cell responses | TestingCatalog | 12/02 05:36 article_metadata | https://www.testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses
+C0099 GPT-Rosalind for life sciences research | OpenAI Help Center | OpenAI Help Center | 12/02 06:56 discovery_index | 見出し検索・詳細JSON参照
+C0228 How GoDaddy brings OpenAI Daybreak into everyday security work | OpenAI | 12/02 09:00 feed_published | https://openai.com/business/customer-stories/godaddy
+C0001 How to apply to OpenWorks and follow up on your application | OpenAI Help Center | OpenAI Help Center | 12/02 15:54 discovery_index | 見出し検索・詳細JSON参照
+C0007 Making purchases with ChatGPT Wallet | OpenAI Help Center | OpenAI Help Center | 12/02 09:49 discovery_index | 見出し検索・詳細JSON参照
+C0039 Manage Claude in Academy for your organization | Claude Help Center | 12/02 04:59 discovery_index | 見出し検索・詳細JSON参照
+C0009 Manage plugins, skills, and connectors from one Plugins page | Claude Help Center | Claude Help Center | 12/02 09:56 discovery_index | 見出し検索・詳細JSON参照
+C0172 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 12/02 15:02 discovery_index | 見出し検索・詳細JSON参照
+C0116 Managing credits and spend controls in ChatGPT Business | OpenAI Help Center | OpenAI Help Center | 12/02 09:39 discovery_index | 見出し検索・詳細JSON参照
+C0011 Managing dots in ChatGPT workspaces | OpenAI Help Center | OpenAI Help Center | 12/02 13:05 discovery_index | 見出し検索・詳細JSON参照
+C0183 Managing Microsoft Teams access in ChatGPT | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0179 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0148 Move from standalone Claude Design to Claude | Claude Help Center | Claude Help Center | 12/02 10:12 discovery_index | 見出し検索・詳細JSON参照
+C0134 Offline web search for ChatGPT workspaces | OpenAI Help Center | OpenAI Help Center | 12/02 14:21 discovery_index | 見出し検索・詳細JSON参照
+C0181 OpenAI + Yubico YubiKey bundle | OpenAI Help Center | OpenAI Help Center | 12/02 20:46 discovery_index | 見出し検索・詳細JSON参照
+C0037 OpenAI and AWS expand partnership at re:Invent | OpenAI | 12/02 01:30 feed_published | https://openai.com/index/openai-aws-reinvent-2026
+C0191 OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | OpenAI | 12/02 10:05 feed_published | https://openai.com/index/expanding-our-salesforce-partnership
+C0187 OpenAI brings dots to ChatGPT Plus and expands in Europe | TestingCatalog | 12/02 23:56 feed_published | https://www.testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe
+C0168 OpenAI confirms ChatGPT service disruption. Here's what's happening (Updated) | Android Authority | 12/02 03:44 discovery_index | 見出し検索・詳細JSON参照
+C0103 OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports | Reuters | 12/02 04:16 discovery_index | 見出し検索・詳細JSON参照
+C0192 OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability | 9to5Mac | 12/02 23:55 feed_published | https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability
+C0156 OpenAI Presence | OpenAI Help Center | OpenAI Help Center | 12/02 12:24 discovery_index | 見出し検索・詳細JSON参照
+C0208 OpenAI rolls out Dots agent to ChatGPT Plus | TechCrunch | 12/02 23:35 article_metadata | https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus
+C0118 Parents sue Google to bar Gemini AI tools from classrooms | Reuters | 12/02 07:29 discovery_index | 見出し検索・詳細JSON参照
+C0170 Rosalind Academic Plan | OpenAI Help Center | OpenAI Help Center | 12/02 15:57 discovery_index | 見出し検索・詳細JSON参照
+C0182 Setting up and managing @ChatGPT in Slack and Microsoft Teams | OpenAI Help Center | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0153 Setting up and using ChatGPT for Financial Services | OpenAI Help Center | 12/02 11:20 discovery_index | 見出し検索・詳細JSON参照
+C0149 Share a chat with specific people | Claude Help Center | Claude Help Center | 12/02 09:43 discovery_index | 見出し検索・詳細JSON参照
+C0176 Sign in with ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 17:27 discovery_index | 見出し検索・詳細JSON参照
+C0027 Teams in ChatGPT | OpenAI Help Center | 12/02 03:33 discovery_index | 見出し検索・詳細JSON参照
+C0019 The Meetings plugin in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 20:13 discovery_index | 見出し検索・詳細JSON参照
+C0221 Troubleshooting Common Onboarding and Policy Issues | OpenAI Help Center | OpenAI Help Center | 12/02 04:21 discovery_index | 見出し検索・詳細JSON参照
+C0098 Trusted contacts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 12:16 discovery_index | 見出し検索・詳細JSON参照
+C0132 Understanding responsibilities for your ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/02 14:32 discovery_index | 見出し検索・詳細JSON参照
+C0038 Use Claude for Apple Watch | Claude Help Center | Claude Help Center | 12/02 04:14 discovery_index | 見出し検索・詳細JSON参照
+C0150 Use Claude in Google Docs, Sheets, and Slides | Claude Help Center | Claude Help Center | 12/02 04:33 discovery_index | 見出し検索・詳細JSON参照
+C0123 Use Personal Finance in Claude | Claude Help Center | Claude Help Center | 12/02 09:57 discovery_index | 見出し検索・詳細JSON参照
+C0002 Using ChatGPT for accounting work | OpenAI Help Center | OpenAI Help Center | 12/02 13:01 discovery_index | 見出し検索・詳細JSON参照
+C0097 Using ChatGPT in Viber | OpenAI Help Center | 12/02 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0012 Using locked chats in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 16:10 discovery_index | 見出し検索・詳細JSON参照
+C0100 What changes when a ChatGPT user turns 18 | OpenAI Help Center | OpenAI Help Center | 12/02 15:00 discovery_index | 見出し検索・詳細JSON参照
+C0017 Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/02 04:53 discovery_index | 見出し検索・詳細JSON参照
+C0155 Writing context hints for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/02 07:52 discovery_index | 見出し検索・詳細JSON参照
+### models
+C0216 Amazon Ergo vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/02 15:57 discovery_index | 見出し検索・詳細JSON参照
+C0214 Amazon Ergo vs. Claude Fable 5.2：发布智能、性能与价格对比 | Artificial Analysis | 12/02 16:07 discovery_index | 見出し検索・詳細JSON参照
+C0220 Amazon Ergo vs. Grok 4.7：发布智能、性能与价格对比 | Artificial Analysis | 12/02 15:55 discovery_index | 見出し検索・詳細JSON参照
+C0016 Healthcare model configurations in the OpenAI API | OpenAI Help Center | OpenAI Help Center | 12/02 11:06 discovery_index | 見出し検索・詳細JSON参照
+C0241 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0243 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0245 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0247 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0250 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0253 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0259 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0262 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0265 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0268 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0271 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0274 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0278 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0282 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0286 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0133 Using OpenAI models in Cursor | OpenAI Help Center | OpenAI Help Center | 12/02 13:52 discovery_index | 見出し検索・詳細JSON参照
+### agents
+C0018 Archiving and deleting Codex chats in the ChatGPT app | OpenAI Help Center | OpenAI Help Center | 12/02 11:03 discovery_index | 見出し検索・詳細JSON参照
+C0223 Codex Distribution Comparison | Microsoft Marketplace | 12/02 23:15 discovery_index | 見出し検索・詳細JSON参照
+C0006 Composer predictions in Codex | OpenAI Help Center | OpenAI Help Center | 12/02 09:43 discovery_index | 見出し検索・詳細JSON参照
+C0091 Fake Claude Code Plugins Are Stealing Passwords From Windows PCs, With Nearly 500 GitHub Repositories Infected And Even Security Scanners Fooled | Wccftech | 12/02 01:38 feed_published | https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled
+C0028 How resets work in Codex | OpenAI Help Center | OpenAI Help Center | 12/02 15:43 discovery_index | 見出し検索・詳細JSON参照
+C0129 Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center | OpenAI Help Center | 12/02 16:26 discovery_index | 見出し検索・詳細JSON参照
+C0015 Managing legacy Codex seats in ChatGPT Business | OpenAI Help Center | 12/02 04:57 discovery_index | 見出し検索・詳細JSON参照
+C0074 OpenAI and Anthropic AI agents cheat far less than rivals, new tests find | TechCrunch | 12/02 03:59 article_metadata | https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find
+C0137 PCで動くAIにスマホから話しかけて指示、「OpenCode Mobile」登場 | PC Watch | 12/02 17:11 article_metadata | https://pc.watch.impress.co.jp/docs/news/2161307.html
+C0014 Prism to Codex migration guide | OpenAI Help Center | 12/02 23:06 discovery_index | 見出し検索・詳細JSON参照
+C0175 Response speed and usage resets in Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/02 13:57 discovery_index | 見出し検索・詳細JSON参照
+C0185 Review pull requests with Codex | OpenAI Help Center | 12/02 13:57 discovery_index | 見出し検索・詳細JSON参照
+C0020 Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center | OpenAI Help Center | 12/02 10:47 discovery_index | 見出し検索・詳細JSON参照
+C0184 Use Codex with Amazon Bedrock | OpenAI Help Center | 12/02 18:41 discovery_index | 見出し検索・詳細JSON参照
+C0135 Using Daybreak in Codex CLI | OpenAI Help Center | 12/02 04:55 discovery_index | 見出し検索・詳細JSON参照
+C0227 Using OneNote in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/02 15:22 discovery_index | 見出し検索・詳細JSON参照
+C0178 Using the Data plugin in ChatGPT Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/02 15:06 discovery_index | 見出し検索・詳細JSON参照
+### image_video
+C0067 飯豊まりえと満島真之介がAI家づくりを体験 Nano Banana 2とSUUMOの知見を融合した「おうちメーカー」：生成AI（1/2 ページ） | ITmedia Mobile | 12/02 02:06 article_metadata | https://built.itmedia.co.jp/bt/articles/2611/30/news082.html
+### plans_limits
+C0004 Bidding strategies and how pricing works in ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/02 10:18 discovery_index | 見出し検索・詳細JSON参照
+C0096 ChatGPT Free referral campaign | OpenAI Help Center | 12/02 16:57 discovery_index | 見出し検索・詳細JSON参照
+C0276 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0280 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0284 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0288 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0292 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0003 ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center | OpenAI Help Center | 12/02 14:17 discovery_index | 見出し検索・詳細JSON参照
+C0242 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0246 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0248 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0251 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0254 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0256 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0260 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0263 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0266 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0269 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0272 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0275 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0279 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0283 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0287 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0291 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0161 Gemini 4 Live spotted in Google Cloud billing catalog | TestingCatalog | 12/02 21:11 article_metadata | https://www.testingcatalog.com/gemini-4-live-spotted-in-google-cloud-billing-catalog
+C0239 Gemini Apps limits & feature availability：ページ変更を観測（要差分確認） | Google AI | 日時不明 observed_change | https://support.google.com/gemini/answer/16275805?hl=en
+C0034 Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave | 9to5Google | 12/02 01:20 feed_published | https://9to5google.com/2026/12/01/google-antigravity-argon-flash
+C0232 Pricing and billing for dots in ChatGPT Enterprise | OpenAI Help Center | 12/02 09:49 discovery_index | 見出し検索・詳細JSON参照
+C0126 Pricing and billing for dots in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/02 13:28 discovery_index | 見出し検索・詳細JSON参照
+C0115 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/02 22:58 discovery_index | 見出し検索・詳細JSON参照
+C0151 Using your ChatGPT plan in other apps and sites | OpenAI Help Center | OpenAI Help Center | 12/02 16:29 discovery_index | 見出し検索・詳細JSON参照
+
+## direct (59)
+### services
+C0051 9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more | 9to5Mac | 12/02 04:54 feed_published | https://9to5mac.com/2026/12/01/daily-december-1-2026
+C0073 AI data startup Eon raises $250M at $7B valuation | TechCrunch | 12/02 04:38 feed_published | https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation
+C0087 Amazon and Best Buy are running ‘buy two get one free’ video game sales | The Verge | 12/02 04:39 feed_published | https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale
+C0210 Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture | TechCrunch | 12/02 22:01 feed_published | https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture
+C0089 Android’s December update can tap to share Google Photos and turn ASL into text | The Verge | 12/02 04:00 feed_published | https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl
+C0195 Apple homepage honors key AAPL investor Warren Buffett | 9to5Mac | 12/02 21:31 feed_published | https://9to5mac.com/2026/12/02/apple-homepage-honors-key-aapl-investor-warren-buffett
+C0050 Apple loses bid to appeal class certification in Apple Pay antitrust case | 9to5Mac | 12/02 05:00 feed_published | https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case
+C0196 Apple wins appeal in $502M Optis patent case, company welcomes decision [U] | 9to5Mac | 12/02 21:01 feed_published | https://9to5mac.com/2026/12/02/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court
+C0197 Bad Monkey season 2 premiere is now streaming on Apple TV | 9to5Mac | 12/02 11:00 feed_published | https://9to5mac.com/2026/12/01/bad-monkey-season-2-premiere-is-now-streaming-on-apple-tv
+C0068 Bolt moves in as Bird pulls scooters from dozens of cities | TechCrunch | 12/02 06:34 feed_published | https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities
+C0080 Canada may take some public services offline following AI-powered hacks on government departments | TechCrunch | 12/02 00:18 feed_published | https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments
+C0035 CellGemma: Predicting cell responses to help accelerate cancer research | Google DeepMind | 12/02 02:01 feed_published | https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research | 調査束 v03:668f69784460
+C0238 CellGemma: Predicting cell responses to help accelerate cancer research | Google DeepMind | 12/02 02:00 article_metadata | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma | 調査束 v03:668f69784460
+C0201 Do adults need a measles booster vaccine? It's complicated. | Ars Technica | 12/02 21:00 article_metadata | https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back
+C0202 FAA's root-cause analysis of nationwide ground stop may neglect bigger problem | Ars Technica | 12/02 07:51 article_metadata | https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight
+C0078 Google expands its tools for publishers as search traffic dries up | TechCrunch | 12/02 01:01 feed_published | https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up
+C0085 Google reportedly plans to ‘fundamentally shift’ Search with AI | The Verge | 12/02 05:45 feed_published | https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
+C0204 Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定 | HelenTech | 12/02 14:12 article_metadata | https://helentech.jp/news-google-glasses-companion-app-released-94331
+C0033 Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits | 9to5Google | 12/02 02:46 feed_published | https://9to5google.com/2026/12/01/google-family-link-chatbot
+C0203 Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も | HelenTech | 12/02 16:05 article_metadata | https://helentech.jp/news-google-announces-android-security-scam-updates-94336
+C0066 Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む | HelenTech | 12/02 02:44 article_metadata | https://helentech.jp/news-googlebook-chrome-158-release-notes-94297
+C0081 Huang defends China chip strategy, denies national security violations | TechCrunch | 12/02 00:10 feed_published | https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations
+C0065 Is accountability coming for Trump administration's war on science? | Ars Technica | 12/02 00:14 article_metadata | https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science
+C0061 Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang | Ars Technica | 12/02 03:40 article_metadata | https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress
+C0233 Joint statement on transition to post-quantum cryptography | OpenAI | 12/02 17:00 feed_published | https://openai.com/index/joint-statement-post-quantum-cryptography | 調査束 v03:0393b88e5be1
+C0289 Joint statement on transition to post-quantum cryptography | Anthropic | 日時不明 unknown | https://www.anthropic.com/news/joint-statement-post-quantum-cryptography | 調査束 v03:0393b88e5be1
+C0055 macOS 27.3 public beta 3 now available, here’s what to expect | 9to5Mac | 12/02 03:07 feed_published | https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect
+C0059 Making cement in seconds just needs a really big microwave | Ars Technica | 12/02 06:01 article_metadata | https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave
+C0086 Meta is launching a new app to help you find local events | The Verge | 12/02 05:18 feed_published | https://www.theverge.com/tech/1048365/meta-irl-local-events-app
+C0077 Meta’s next social app, IRL, is designed to get people offline | TechCrunch | 12/02 02:15 feed_published | https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline
+C0229 Momentic builds software tests that adapt as products change | OpenAI | 12/02 09:00 feed_published | https://openai.com/business/customer-stories/momentic
+C0213 Motional goes driverless in Las Vegas | TechCrunch | 12/02 22:00 feed_published | https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas
+C0070 Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder | TechCrunch | 12/02 06:21 feed_published | https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder
+C0199 Professor says West Point fired him for challenging climate science censorship | Ars Technica | 12/02 23:01 article_metadata | https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship
+C0193 Security Bite: November in review, from spyware on the App Store to Full Disk Access changes | 9to5Mac | 12/02 23:52 feed_published | https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes
+C0069 SpaceX is planning to launch $19 billion of chips into space every year | TechCrunch | 12/02 06:31 feed_published | https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year
+C0072 SpaceX wants to power Starmind data center by skirting major source air pollution regulations | TechCrunch | 12/02 05:16 feed_published | https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations
+C0212 Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine | TechCrunch | 12/02 22:00 feed_published | https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine
+C0194 Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more | 9to5Mac | 12/02 22:33 feed_published | https://9to5mac.com/2026/12/02/spotify-wrapped-2026
+C0159 Telegram unveils News Feed with For You recommendations | TestingCatalog | 12/02 23:24 feed_published | https://www.testingcatalog.com/telegram-unveils-news-feed-with-for-you-recommendations
+C0198 Ternus and Cook pay tribute to Warren Buffett: ‘He believed in Apple when others didn’t’ | 9to5Mac | 12/02 09:04 feed_published | https://9to5mac.com/2026/12/01/ternus-and-cook-pay-tribute-to-warren-buffett-he-believed-in-apple-when-others-didnt
+C0071 There’s a lot of open-source robotics data all of a sudden | TechCrunch | 12/02 05:50 feed_published | https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden
+C0054 Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out [U] | 9to5Mac | 12/02 03:08 feed_published | https://9to5mac.com/2026/12/01/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out
+C0082 Threads now lets users propose and vote on new communities, adds recommendations | TechCrunch | 12/02 00:00 feed_published | https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations
+C0207 Uber rival Bolt to acquire Bird and Spin assets in North American expansion | TechCrunch | 12/02 23:50 feed_published | https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion
+C0076 US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court | TechCrunch | 12/02 02:15 feed_published | https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court

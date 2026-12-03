@@ -1,5 +1,6 @@
 # ai / 2026-12-02 / 候補 51–100
 
+- [Apple releases iOS 27.3 public beta 3, here’s what’s new](https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new) — 9to5Mac｜要確認｜2026-12-01T18:05:03+00:00 UTC｜feed_published
 - [Apple wins appeal in $502M Optis patent case, company welcomes decision \[U\]](https://9to5mac.com/2026/12/02/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court) — 9to5Mac｜要確認｜2026-12-02T12:01:59+00:00 UTC｜feed_published
 - [Bad Monkey season 2 premiere is now streaming on Apple TV](https://9to5mac.com/2026/12/01/bad-monkey-season-2-premiere-is-now-streaming-on-apple-tv) — 9to5Mac｜要確認｜2026-12-02T02:00:37+00:00 UTC｜feed_published
 - [Behold, the trailer for Amazon MGM's live-action Voltron](https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron) — Ars Technica｜要確認｜2026-12-01T18:07:21+00:00 UTC｜article_metadata
@@ -10,7 +11,7 @@
 - [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research) — Google DeepMind｜要確認｜2026-12-01T17:01:46+00:00 UTC｜feed_published｜同一話題候補 668f69784460
 - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) — Google DeepMind｜要確認｜2026-12-01T17:00:00+00:00 UTC｜article_metadata｜同一話題候補 668f69784460
 - [ChatGPT adds live event search, movie showtimes, and gift cards](https://www.testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards) — TestingCatalog｜要確認｜2026-12-02T12:34:56+00:00 UTC｜feed_published
-- [Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108)](https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329) — HelenTech｜要確認｜2026-12-02T04:02:46+00:00 UTC｜feed_published
+- [Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108)](https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329) — HelenTech｜要確認｜2026-12-02T04:02:46+00:00 UTC｜article_metadata
 - [Disney+ and Hulu officially merge into one streaming app](https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app) — TechCrunch｜要確認｜2026-12-01T16:00:00+00:00 UTC｜feed_published
 - [Do adults need a measles booster vaccine? It's complicated.](https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back) — Ars Technica｜要確認｜2026-12-02T12:00:02+00:00 UTC｜article_metadata
 - [Early Outputs: Google is testing Gemini 4 Helium on Arena](https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena) — TestingCatalog｜要確認｜2026-12-01T20:47:08+00:00 UTC｜feed_published
@@ -21,11 +22,11 @@
 - [Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave](https://9to5google.com/2026/12/01/google-antigravity-argon-flash) — 9to5Google｜要確認｜2026-12-01T16:20:36+00:00 UTC｜feed_published
 - [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up) — TechCrunch｜要確認｜2026-12-01T16:01:24+00:00 UTC｜feed_published
 - [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report) — The Verge｜要確認｜2026-12-01T20:45:10+00:00 UTC｜feed_published
-- [Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定](https://helentech.jp/news-google-glasses-companion-app-released-94331) — HelenTech｜要確認｜2026-12-02T05:12:20+00:00 UTC｜feed_published
+- [Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定](https://helentech.jp/news-google-glasses-companion-app-released-94331) — HelenTech｜要確認｜2026-12-02T05:12:20+00:00 UTC｜article_metadata
 - [Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits](https://9to5google.com/2026/12/01/google-family-link-chatbot) — 9to5Google｜要確認｜2026-12-01T17:46:41+00:00 UTC｜feed_published
-- [Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も](https://helentech.jp/news-google-announces-android-security-scam-updates-94336) — HelenTech｜要確認｜2026-12-02T07:05:55+00:00 UTC｜feed_published
-- [Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む](https://helentech.jp/news-googlebook-chrome-158-release-notes-94297) — HelenTech｜要確認｜2026-12-01T17:44:54+00:00 UTC｜feed_published
-- [Google、Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。AOD や Wi-Fi 接続を含む 10 件の問題を修正](https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312) — HelenTech｜要確認｜2026-12-02T03:42:03+00:00 UTC｜feed_published
+- [Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も](https://helentech.jp/news-google-announces-android-security-scam-updates-94336) — HelenTech｜要確認｜2026-12-02T07:05:55+00:00 UTC｜article_metadata
+- [Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む](https://helentech.jp/news-googlebook-chrome-158-release-notes-94297) — HelenTech｜要確認｜2026-12-01T17:44:54+00:00 UTC｜article_metadata
+- [Google、Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。AOD や Wi-Fi 接続を含む 10 件の問題を修正](https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312) — HelenTech｜要確認｜2026-12-02T03:42:03+00:00 UTC｜article_metadata
 - [Huang defends China chip strategy, denies national security violations](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations) — TechCrunch｜要確認｜2026-12-01T15:10:22+00:00 UTC｜feed_published
 - [Is accountability coming for Trump administration's war on science?](https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science) — Ars Technica｜要確認｜2026-12-01T15:14:44+00:00 UTC｜article_metadata
 - [Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress) — Ars Technica｜要確認｜2026-12-01T18:40:54+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [SpaceX is planning to launch $19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year) — TechCrunch｜要確認｜2026-12-01T21:31:12+00:00 UTC｜feed_published
 - [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations) — TechCrunch｜要確認｜2026-12-01T20:16:23+00:00 UTC｜feed_published
 - [Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine](https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine) — TechCrunch｜要確認｜2026-12-02T13:00:00+00:00 UTC｜feed_published
-- [Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more](https://9to5mac.com/2026/12/02/spotify-wrapped-2026) — 9to5Mac｜要確認｜2026-12-02T13:33:58+00:00 UTC｜feed_published

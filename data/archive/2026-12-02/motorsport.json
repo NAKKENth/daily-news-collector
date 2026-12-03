@@ -993,7 +993,9 @@
           "published_utc": "2026-12-01T18:08:27+00:00",
           "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\""
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761"
     },
     {
       "id": "efcf75d00a7f49c0b1f505a9",
@@ -1045,7 +1047,9 @@
           "published_utc": "2026-12-01T16:48:04+00:00",
           "title": "Lewis Hamilton suggests Qatar F1 track changes: \"Either that or we don't race here\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "1960e9d0fb963ea4de34811c",
@@ -1071,7 +1075,9 @@
           "published_utc": "2026-12-01T16:10:25+00:00",
           "title": "F1 Abu Dhabi GP 2026: start time, schedule and how to watch"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7e49443508b3db290e826d22",
@@ -1097,7 +1103,9 @@
           "published_utc": "2026-12-01T16:04:56+00:00",
           "title": "F1 Abu Dhabi GP 2026: UK times, schedule and how to watch"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "62ebee2b944ce8d50b569f19",
@@ -1244,12 +1252,12 @@
       "url": "https://www.rallit.fi/lewis-hamilton-vaatii-toimia-tai-emme-aja-taalla",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Ferrari-tähti edellyttää muutoksia Qatarin rataan. Artikkeli Lewis Hamilton vaatii toimia – ”Tai emme aja täällä” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Ferrari-tähti edellyttää muutoksia Qatarin rataan.",
       "published_utc": "2026-12-01T16:00:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1257,11 +1265,15 @@
           "url": "https://www.rallit.fi/lewis-hamilton-vaatii-toimia-tai-emme-aja-taalla",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T16:00:00+00:00",
           "title": "Lewis Hamilton vaatii toimia – ”Tai emme aja täällä”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T16:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ab95383d2d365fde4ea0151",
@@ -2242,12 +2254,12 @@
       "url": "https://www.formulapassion.it/motogp/motogp-risultati/test-valencia-classifica-quartararo-honda-comanda-acosta-ducati-marquez-bezzecchi-bagnaia-aprilia",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La classifica dei test MotoGP di Valencia, i primi sulle 850 cc: Quartararo risorge con la Honda, poi le Ducati",
+      "description": "La classifica dei test MotoGP di Valencia, i primi sulle 850 cc: comanda Quartararo sulla Honda, poi Aldeguer e Acosta. Aprilia non spinge",
       "published_utc": "2026-12-01T16:09:14+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2255,11 +2267,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-risultati/test-valencia-classifica-quartararo-honda-comanda-acosta-ducati-marquez-bezzecchi-bagnaia-aprilia",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T16:09:14+00:00",
           "title": "Test Valencia 2026, classifica: mamma mia il Diablo! Quartararo comanda sulla Honda, poi Aldeguer e Acosta. Aprilia non spinge: Bez 9°, Pecco 12°"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T16:09:14+00:00",
+      "article_modified_raw": "2026-12-01T17:25:05+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ea979a8390d325174f35e15",
@@ -2328,12 +2344,12 @@
       "url": "https://www.gpblog.com/en/news/why-wolff-seems-powerless-to-stop-a-possible-sale-of-cadillac",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Toto Wolff may be seeing his greatest fear become reality, as reports of a sale of the majority stake in the Cadillac Formula 1 team grow increasingly persistent. Mercedes and the other F1 teams appear to have very limited options for blocking such a sale. Although Cadillac has neither confirmed no...",
+      "description": "Toto Wolff fears that TWG Motorsports will sell its majority stake in Cadillac F1. Other teams appear to have few options for blocking the sale.",
       "published_utc": "2026-12-01T22:00:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2341,11 +2357,15 @@
           "url": "https://www.gpblog.com/en/news/why-wolff-seems-powerless-to-stop-a-possible-sale-of-cadillac",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T22:00:00+00:00",
           "title": "Why Wolff seems powerless to stop a possible sale of Cadillac"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T22:00:00.000Z",
+      "article_modified_raw": "2026-12-01T22:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cfb1bfd072d9dcb5a6a40f0d",
@@ -2384,12 +2404,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-to-sit-out-final-day-of-f1-action-as-abu-dhabi-line-ups-emerge-f1-today",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "From Max Verstappen sitting out the final F1 test of the year to the first teams confirming their driver line-ups for the post-season running in Abu Dhabi, here are the biggest F1 stories from Tuesday, 1 December. While there is still one day of on-track action scheduled after this weekend's Abu Dha...",
+      "description": "From Max Verstappen sitting out the final F1 test of the year to the first teams confirming their driver line-ups for the post-season running in Abu Dhabi, here are the biggest F1 stories from Tuesday...",
       "published_utc": "2026-12-01T20:15:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2397,11 +2417,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-to-sit-out-final-day-of-f1-action-as-abu-dhabi-line-ups-emerge-f1-today",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T20:15:00+00:00",
           "title": "Verstappen to miss final F1 test as Abu Dhabi line-ups emerge - F1 Today"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T20:15:00.000Z",
+      "article_modified_raw": "2026-12-01T20:15:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "505bd2c0bd857c0eccc0a3c0",
@@ -2500,12 +2524,12 @@
       "url": "https://www.gpblog.com/en/news/russell-to-miss-opening-practice-session-at-abu-dhabi-grand-prix",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Frederik Vesti will be back in the Mercedes on Friday in Abu Dhabi. The Dane will drive George Russell's car in FP1, his fourth outing of the year for the German team. Vesti drove Kimi Antonelli's W17 in Spain and Hungary, while his most recent appearance came at the expense of Russell in Mexico. He...",
+      "description": "Frederik Vesti will be back in the Mercedes on Friday in Abu Dhabi. The Dane will drive George Russell's car in FP1, his fourth outing of the year for the German team. Vesti drove Kimi Antonelli's W17...",
       "published_utc": "2026-12-01T16:07:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2513,11 +2537,15 @@
           "url": "https://www.gpblog.com/en/news/russell-to-miss-opening-practice-session-at-abu-dhabi-grand-prix",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T16:07:00+00:00",
           "title": "Mercedes confirms driver switch ahead of 2026 F1 season finale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T16:07:00.000Z",
+      "article_modified_raw": "2026-12-01T16:07:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dd438d7712daafedd6deb043",
@@ -3223,7 +3251,9 @@
           "published_utc": "2026-12-01T23:24:11+00:00",
           "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d8d9f6e6cb91fcd4b98af393",
@@ -3525,12 +3555,12 @@
       "url": "https://www.rallit.fi/rajua-kritiikkia-cadillacille-kaikki-on-pelkkaa-naytosta",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Mercedeksen tallipäällikkö Toto Wolff esitti rajua kritiikkiä Cadillacin F1-tallin enemmistöomistajaa TWG Globalia kohtaan. Artikkeli Rajua kritiikkiä Cadillacille – ”Kaikki on pelkkää näytöstä” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Mercedeksen tallipäällikkö Toto Wolff esitti rajua kritiikkiä Cadillacin F1-tallin enemmistöomistajaa TWG Globalia kohtaan.",
       "published_utc": "2026-12-02T07:30:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3538,11 +3568,15 @@
           "url": "https://www.rallit.fi/rajua-kritiikkia-cadillacille-kaikki-on-pelkkaa-naytosta",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T07:30:00+00:00",
           "title": "Rajua kritiikkiä Cadillacille – ”Kaikki on pelkkää näytöstä”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T07:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ed8bc2e4d3b2397531c616f8",
@@ -4719,7 +4753,9 @@
           "published_utc": "2026-12-02T10:49:59+00:00",
           "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c7c077c9581e07c4a93b4ebf",
@@ -4728,12 +4764,12 @@
       "url": "https://www.rallit.fi/legenda-tiukkana-kuskilleen-hanen-on-osoitettava-minulle-etta-on-kypsynyt",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Alpinen F1-tallin johtava neuvonantaja Flavio Briatore odottaa Franco Colapintolta parannusta otteisiinsa. Artikkeli Legenda tiukkana kuskilleen – ”Hänen on osoitettava minulle, että on kypsynyt” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Alpinen F1-tallin johtava neuvonantaja Flavio Briatore odottaa Franco Colapintolta parannusta otteisiinsa.",
       "published_utc": "2026-12-02T12:40:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4741,11 +4777,15 @@
           "url": "https://www.rallit.fi/legenda-tiukkana-kuskilleen-hanen-on-osoitettava-minulle-etta-on-kypsynyt",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T12:40:00+00:00",
           "title": "Legenda tiukkana kuskilleen – ”Hänen on osoitettava minulle, että on kypsynyt”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:40:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e9c21aec6fcf82e6299adb92",
@@ -4780,12 +4820,12 @@
       "url": "https://www.rallit.fi/maailmanmestari-surullinen-f1n-ruanda-suunnitelmista-se-on-hulluutta",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "F1-legenda Jody Scheckter kaipaa sarjan paluuta Etelä-Afrikkaan. Artikkeli Maailmanmestari surullinen F1:n Ruanda-suunnitelmista – ”Se on hulluutta” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "F1-legenda Jody Scheckter kaipaa sarjan paluuta Etelä-Afrikkaan.",
       "published_utc": "2026-12-02T10:05:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4793,11 +4833,15 @@
           "url": "https://www.rallit.fi/maailmanmestari-surullinen-f1n-ruanda-suunnitelmista-se-on-hulluutta",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T10:05:00+00:00",
           "title": "Maailmanmestari surullinen F1:n Ruanda-suunnitelmista – ”Se on hulluutta”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:05:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "592ef44e9d4cbb083115f182",
@@ -6832,12 +6876,12 @@
       "url": "https://www.gpblog.com/en/news/red-bull-names-temporary-replacement-for-hadjar-in-abu-dhabi",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Isack Hadjar will have to sit out the first free practice session for the Abu Dhabi Grand Prix. Red Bull Racing still needs to meet the FIA’s rookie requirement during the final race weekend of the Formula 1 season and a replacement has now been named. Since 2025, Formula 1 teams have been required...",
+      "description": "Isack Hadjar will have to sit out the first free practice session for the Abu Dhabi Grand Prix. Red Bull Racing still needs to meet the FIA’s rookie requirement during the final race weekend of the Fo...",
       "published_utc": "2026-12-02T14:09:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6845,11 +6889,15 @@
           "url": "https://www.gpblog.com/en/news/red-bull-names-temporary-replacement-for-hadjar-in-abu-dhabi",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T14:09:00+00:00",
           "title": "Red Bull names temporary replacement for Hadjar in Abu Dhabi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T14:09:00.000Z",
+      "article_modified_raw": "2026-12-02T14:09:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1e9bc631aea910037ac31ea3",

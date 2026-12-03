@@ -3924,9 +3924,9 @@
     }
   ],
   "health": {
-    "partial": 20,
-    "ok": 11,
-    "deferred": 6,
+    "partial": 14,
+    "ok": 8,
+    "deferred": 15,
     "empty": 1,
     "skipped": 4,
     "manual": 2

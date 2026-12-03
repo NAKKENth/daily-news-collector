@@ -1,5 +1,6 @@
 # ai / 2026-12-02 / 候補 101–150
 
+- [Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more](https://9to5mac.com/2026/12/02/spotify-wrapped-2026) — 9to5Mac｜要確認｜2026-12-02T13:33:58+00:00 UTC｜feed_published
 - [Telegram unveils News Feed with For You recommendations](https://www.testingcatalog.com/telegram-unveils-news-feed-with-for-you-recommendations) — TestingCatalog｜要確認｜2026-12-02T14:24:06+00:00 UTC｜feed_published
 - [Ternus and Cook pay tribute to Warren Buffett: ‘He believed in Apple when others didn’t’](https://9to5mac.com/2026/12/01/ternus-and-cook-pay-tribute-to-warren-buffett-he-believed-in-apple-when-others-didnt) — 9to5Mac｜要確認｜2026-12-02T00:04:54+00:00 UTC｜feed_published
 - [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden) — TechCrunch｜要確認｜2026-12-01T20:50:04+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVdTb2Rpb0JjSUowMzhZbFN0cHUwZm41bzVvMVJFNks1M1N2MlBFRU51d0pSX0tmOWRPR0NVdWVZT3RYT2xMTUFkMEJXVzJJTGM3eUFzUF9ma2VSWnFIUFRsdmZpcGN3N21jYVZMRUowNEp0VVFYTFJ3NEVnaC1pUVdDWS1aLXlsWS1OU2dHNkpUZUVSbDRiaWhEeE5SUQ?oc=5) — OpenAI Help｜要確認｜2026-12-02T14:42:41+00:00 UTC｜discovery_index
 - [ChatGPT for Clinicians | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMidkFVX3lxTFB0N3JnWktlajdpNTN1bWE5SG5LejQ5cERZMjVsdTRQbGlvS00yTksyOFJPRHppYXhVNWdzSFh5UUhtM3NIbGpYNkZBVUtUSmpvOUVCZ1htS21BWUFNcnNTazBJSVRQOUtCZ2hiRWhzS2tNQ0x2dkE?oc=5) — OpenAI Help｜要確認｜2026-12-02T03:24:18+00:00 UTC｜discovery_index
 - [ChatGPT for Teens | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5cnl6TFhQZWJTNThGaHdycHFMWWVHUUNhV1JVQXl1OEItRUtxalZXNDM1aEpNeFpLeTRTNE9RRmdnbFhUZkhCWW9aVm02bWs2QjFDUFpVOHl2Q2UwXzJDTlFINTNaT2tHX2NmMk1ZMA?oc=5) — OpenAI Help｜要確認｜2026-12-02T06:38:20+00:00 UTC｜discovery_index
-- [ChatGPT for Word | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMibkFVX3lxTE91dlRRUEozVWpYOXRSamdoSXZkZWF2am10VkZUemN0Y0lLYUQ0VGhFZVB1QXJ3VE9XT3kwVG1rSHZfSDN4YkdxMUZZc0JqMzlKSDRuN29lV0ZfS2pUWlFwUEY3RE9UUFByU1NEbnp3?oc=5) — OpenAI Help｜要確認｜2026-12-02T04:13:34+00:00 UTC｜discovery_index

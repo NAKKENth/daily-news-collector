@@ -1,5 +1,6 @@
-# ai / 2026-12-02 / 候補 251–295
+# ai / 2026-12-02 / 候補 251–296
 
+- [Using OneNote in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUVMbm9LNVZBd3ZWZEpGU2l6c1FTRFJwZDNPNTZ6b2dNU1JmdlA3NDBpWEdPWHhVSHJlNlJiYS1tWXpFajdNSTRfY2l5Yl95b2lpbW5hSjVEajBwNzdORndVeC1ybzhWdnpMMnJ4czhUa1ZoVmdCb0E5Ynh0SnhKRkQzeElGZw?oc=5) — OpenAI Help｜要確認｜2026-12-02T06:22:46+00:00 UTC｜discovery_index
 - [Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5) — OpenAI Help｜要確認｜2026-12-02T04:52:19+00:00 UTC｜discovery_index
 - [Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5) — OpenAI｜要確認｜2026-12-02T07:10:21+00:00 UTC｜discovery_index
 - [Using the Data plugin in ChatGPT Work and Codex | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTRWVVEzMHFxNTFXWXlQeWRva3cwWnNydGtrVVFrU0M4RTRPTTNnUEg2SFlRUWRVcUpOVHp6V3ZmWUc3Wk8xMGt3T0IzanJ2NWtXaG5RTERUMkJ0MnZ5M3c3S3N6VlRaemlWSl9CNTVCTGtCX09mek44SE94ZzFhdF9LXzVqVlRFYXFzOFhJWHZtcnFsQU9R?oc=5) — OpenAI Help｜要確認｜2026-12-02T06:06:37+00:00 UTC｜discovery_index

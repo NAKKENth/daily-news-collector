@@ -1,6 +1,8 @@
-# motorsport | 2026-12-02 JST | 2026-12-03T08:55:18+00:00 | 候補のみ
+# motorsport | 2026-12-02 JST | 2026-12-03T14:36:06+00:00 | 候補のみ
 ## discovery (181)
 ### F1
+C0217 Vier Antriebskonzepte auf einer Plattform: Das könnte BMW planen | Auto Motor und Sport | 12/02 15:25 discovery_index | 見出し検索
+C0216 VW Golf R-Motorupgrade: Im scharfen Golf kommt ein milder Hybrid | Auto Motor und Sport | 12/02 21:41 discovery_index | 見出し検索
 C0214 Warren Buffett gestorben: Aktien-Papst hatte stets Schwierigkeiten mit der Autobranche | Auto Motor und Sport | 12/02 18:36 discovery_index | 見出し検索
 C0072 Was Antonelli’s offer to give up Qatar win for Russell genuine? | Formula 1 | 12/02 02:00 discovery_index | 見出し検索
 C0143 Wetterauer BMW 3er-Reihe (1. Generation) Bewertungen | Auto Motor und Sport | 12/02 08:37 discovery_index | 見出し検索

@@ -1,10 +1,10 @@
 # WRC / 2026-12-02 / 候補 1–30
 
 - [Elfyn Evans draws a crowd as he unleashes Toyota&#8217;s new rally weapon](https://rallyjournal.com/elfyn-evans-draws-a-crowd-as-he-unleashes-toyotas-new-rally-weapon) — RallyJournal｜要確認｜2026-12-02T11:38:00+00:00 UTC｜article_metadata
-- [Legenda tiukkana kuskilleen – ”Hänen on osoitettava minulle, että on kypsynyt”](https://www.rallit.fi/legenda-tiukkana-kuskilleen-hanen-on-osoitettava-minulle-etta-on-kypsynyt) — Rallit｜要確認｜2026-12-02T12:40:00+00:00 UTC｜feed_published
+- [Legenda tiukkana kuskilleen – ”Hänen on osoitettava minulle, että on kypsynyt”](https://www.rallit.fi/legenda-tiukkana-kuskilleen-hanen-on-osoitettava-minulle-etta-on-kypsynyt) — Rallit｜要確認｜2026-12-02T12:40:00+00:00 UTC｜article_metadata
 - [Major WRC comeback on the cards – team boss: &#8220;We&#8217;ve come a long way&#8221;](https://rallyjournal.com/major-wrc-comeback-on-the-cards-team-boss-weve-come-a-long-way) — RallyJournal｜要確認｜2026-12-02T06:28:00+00:00 UTC｜article_metadata
 - [Promising signs for Project Rally One – Léo Rossel delivers verdict on new car](https://rallyjournal.com/promising-signs-for-project-rally-one-leo-rossel-delivers-verdict-on-new-car) — RallyJournal｜要確認｜2026-12-02T09:11:00+00:00 UTC｜article_metadata
-- [Rajua kritiikkiä Cadillacille – ”Kaikki on pelkkää näytöstä”](https://www.rallit.fi/rajua-kritiikkia-cadillacille-kaikki-on-pelkkaa-naytosta) — Rallit｜要確認｜2026-12-02T07:30:00+00:00 UTC｜feed_published
+- [Rajua kritiikkiä Cadillacille – ”Kaikki on pelkkää näytöstä”](https://www.rallit.fi/rajua-kritiikkia-cadillacille-kaikki-on-pelkkaa-naytosta) — Rallit｜要確認｜2026-12-02T07:30:00+00:00 UTC｜article_metadata
 - [Rallimestari loikkasi Toyotan uuteen tykkiin – pätkän varrella useita uteliaita](https://www.rallit.fi/rallimestari-loikkasi-toyotan-uuteen-tykkiin-patkan-varrella-useita-uteliaita) — Rallit｜要確認｜2026-12-02T11:38:00+00:00 UTC｜feed_published
 - [Rallin MM-sarjassa muhii merkittävä paluu – tallipomo: ”Olemme edenneet pitkälle”](https://www.rallit.fi/rallin-mm-sarjassa-muhii-merkittava-paluu-tallipomo-olemme-edenneet-pitkalle) — Rallit｜要確認｜2026-12-02T06:28:00+00:00 UTC｜feed_published
 - [Uuden WRC-tallin kilpuri pääsi tositoimiin – ranskalaistähdeltä suora arvio auton vauhdista](https://www.rallit.fi/uuden-wrc-tallin-kilpuri-paasi-tositoimiin-ranskalaistahdelta-suora-arvio-auton-vauhdista) — Rallit｜要確認｜2026-12-02T09:11:00+00:00 UTC｜feed_published

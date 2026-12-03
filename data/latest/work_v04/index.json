@@ -2,14 +2,14 @@
   "schema_version": 2,
   "preflight_version": "0.4",
   "date_jst": "2026-12-02",
-  "generated_at_utc": "2026-12-03T08:55:18+00:00",
+  "generated_at_utc": "2026-12-03T14:36:06+00:00",
   "status": "candidate_routing_only",
   "groups": {
     "motorsport": {
       "schema_version": 1,
       "preflight_version": "0.4",
       "date_jst": "2026-12-02",
-      "generated_at_utc": "2026-12-03T08:55:18+00:00",
+      "generated_at_utc": "2026-12-03T14:36:06+00:00",
       "status": "candidate_routing_only",
       "group": "motorsport",
       "candidate_count": 342,
@@ -24,18 +24,18 @@
       "direct_candidates": 119,
       "markdown": "motorsport.md",
       "audit": "motorsport_audit.json",
-      "markdown_sha256": "685e6e288caa239f03bdea025c5d7b2ecd550af856d76c2a6cde11b22271ea1d",
-      "markdown_chars": 52249,
+      "markdown_sha256": "b590d6d5cc952398c093e9964685c9bfb5a56952e95ff756a80c66f125fe637a",
+      "markdown_chars": 52565,
       "parts": [
         {
           "path": "motorsport_part1.md",
-          "chars": 39913,
-          "sha256": "568542be052071efa0e3b8590015562674b6cad4df6cfc0c915ef92d9ae8f4e0"
+          "chars": 39965,
+          "sha256": "530fd7c68775eaac1fdd8d75214c7223b1050a1e5fa1bff7909585c9bdacb610"
         },
         {
           "path": "motorsport_part2.md",
-          "chars": 12427,
-          "sha256": "1abdc263ad098e4dcbb75ab6463b68af919ac53bf274eff0c93c7c9d8f79e28e"
+          "chars": 12691,
+          "sha256": "95cdd2c931f23f8a6fd83a1f5cc329a236f75ddd5640e41ef6d0cd9f60165d13"
         }
       ]
     },
@@ -43,37 +43,37 @@
       "schema_version": 1,
       "preflight_version": "0.4",
       "date_jst": "2026-12-02",
-      "generated_at_utc": "2026-12-03T08:55:18+00:00",
+      "generated_at_utc": "2026-12-03T14:36:06+00:00",
       "status": "candidate_routing_only",
       "group": "pc_ai",
-      "candidate_count": 683,
+      "candidate_count": 684,
       "dated_count": 629,
-      "group_count": 681,
+      "group_count": 682,
       "lane_counts": {
-        "priority": 233,
+        "priority": 235,
         "discovery": 260,
-        "direct": 188
+        "direct": 187
       },
-      "direct_candidates": 313,
+      "direct_candidates": 314,
       "markdown": "pc_ai.md",
       "audit": "pc_ai_audit.json",
-      "markdown_sha256": "3b6ff944394866523657d2d824df560d96f1aad18d4025176f240ea309d63e6c",
-      "markdown_chars": 112128,
+      "markdown_sha256": "38d81a665757fcb82c8d21445fa0084335444226646f986609e4c56b65520444",
+      "markdown_chars": 112386,
       "parts": [
         {
           "path": "pc_ai_part1.md",
-          "chars": 39830,
-          "sha256": "a9f850e674ba698cea3c1274b1ab11abd0811e963a779492f5e6d6ba5ba50898"
+          "chars": 39937,
+          "sha256": "dee26cb1b6532f28070983672a2ce3207f589c3933bdeb87b087707539ecd601"
         },
         {
           "path": "pc_ai_part2.md",
-          "chars": 39847,
-          "sha256": "7003f7b53476b95e2006d5d9266a2c88c22645edc464d728b6e7f7446eff65f9"
+          "chars": 39998,
+          "sha256": "fe8b1e14dcd9dd1bce96fb639b83a85868a925c4d5bd51e981c93f62261759fc"
         },
         {
           "path": "pc_ai_part3.md",
           "chars": 32637,
-          "sha256": "2b3e14df977d004211a183da4e82b771e5013f5e2e48732aea671e7041749636"
+          "sha256": "2eb35a66265f1c1d4ddd22802c0ee283917d89128cd26dd5a7e94532e8e9197f"
         }
       ]
     },
@@ -81,7 +81,7 @@
       "schema_version": 1,
       "preflight_version": "0.4",
       "date_jst": "2026-12-02",
-      "generated_at_utc": "2026-12-03T08:55:18+00:00",
+      "generated_at_utc": "2026-12-03T14:36:06+00:00",
       "status": "candidate_routing_only",
       "group": "games_handhelds",
       "candidate_count": 190,
@@ -95,13 +95,13 @@
       "direct_candidates": 21,
       "markdown": "games_handhelds.md",
       "audit": "games_handhelds_audit.json",
-      "markdown_sha256": "cff956e08bad000761c7679f75056a7b40af33f98f35727aa990d86c37485f5d",
-      "markdown_chars": 19653,
+      "markdown_sha256": "de372a27b95d0d899b706779b95b233cedaf581d5ce3b14b6b5ea80be77eb2d1",
+      "markdown_chars": 19794,
       "parts": [
         {
           "path": "games_handhelds.md",
-          "chars": 19653,
-          "sha256": "cff956e08bad000761c7679f75056a7b40af33f98f35727aa990d86c37485f5d"
+          "chars": 19794,
+          "sha256": "de372a27b95d0d899b706779b95b233cedaf581d5ce3b14b6b5ea80be77eb2d1"
         }
       ]
     },
@@ -109,7 +109,7 @@
       "schema_version": 1,
       "preflight_version": "0.4",
       "date_jst": "2026-12-02",
-      "generated_at_utc": "2026-12-03T08:55:18+00:00",
+      "generated_at_utc": "2026-12-03T14:36:06+00:00",
       "status": "candidate_routing_only",
       "group": "audio",
       "candidate_count": 143,
@@ -123,13 +123,13 @@
       "direct_candidates": 39,
       "markdown": "audio.md",
       "audit": "audio_audit.json",
-      "markdown_sha256": "d64cf99c28fdecd77f0a607021f2dcab68efb5b1b8710d5f508285ff0ec355de",
-      "markdown_chars": 18334,
+      "markdown_sha256": "8c5cecde77137066ad9e01d135b0ee44f5c7c4eea167dd30c3e5749d293608e1",
+      "markdown_chars": 18392,
       "parts": [
         {
           "path": "audio.md",
-          "chars": 18334,
-          "sha256": "d64cf99c28fdecd77f0a607021f2dcab68efb5b1b8710d5f508285ff0ec355de"
+          "chars": 18392,
+          "sha256": "8c5cecde77137066ad9e01d135b0ee44f5c7c4eea167dd30c3e5749d293608e1"
         }
       ]
     }

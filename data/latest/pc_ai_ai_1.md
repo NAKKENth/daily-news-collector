@@ -34,11 +34,12 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more](https://9to5mac.com/2026/12/01/daily-december-1-2026) — 9to5Mac｜要確認｜2026-12-01T19:54:03+00:00 UTC｜feed_published
 - [AI data startup Eon raises $250M at $7B valuation](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation) — TechCrunch｜要確認｜2026-12-01T19:38:52+00:00 UTC｜feed_published
-- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) — Google DeepMind｜要確認｜2026-12-01T16:58:29+00:00 UTC｜feed_published
+- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) — Google DeepMind｜要確認｜2026-12-01T17:00:00+00:00 UTC｜article_metadata
 - [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale) — The Verge｜要確認｜2026-12-01T19:39:34+00:00 UTC｜feed_published
 - [Amazon releases Ergo open-weights model for coding agents](https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents) — TestingCatalog｜要確認｜2026-12-01T20:33:30+00:00 UTC｜feed_published
 - [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust) — TechCrunch｜要確認｜2026-12-01T17:45:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Apple homepage honors key AAPL investor Warren Buffett](https://9to5mac.com/2026/12/02/apple-homepage-honors-key-aapl-investor-warren-buffett) — 9to5Mac｜要確認｜2026-12-02T12:31:31+00:00 UTC｜feed_published
 - [Apple loses bid to appeal class certification in Apple Pay antitrust case](https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case) — 9to5Mac｜要確認｜2026-12-01T20:00:18+00:00 UTC｜feed_published
 - [Apple prepares to expand App Store subscriptions to groups and organizations](https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations) — 9to5Mac｜要確認｜2026-12-01T20:39:45+00:00 UTC｜feed_published
-- [Apple releases iOS 27.3 public beta 3, here’s what’s new](https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new) — 9to5Mac｜要確認｜2026-12-01T18:05:03+00:00 UTC｜feed_published

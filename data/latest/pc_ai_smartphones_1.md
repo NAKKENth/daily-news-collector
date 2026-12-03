@@ -17,7 +17,7 @@
 - [GMOの情報漏えいに見る、組織が注意すべき“3つのリスク” サイバー攻撃は「災害」と同じ視点で備えよ](https://www.itmedia.co.jp/business/articles/2612/02/news017.html) — ITmedia Mobile｜要確認｜2026-12-01T20:30:00+00:00 UTC｜feed_published
 - [Global Oppo Reno17 and OnePlus Pad Go 2r appear on Geekbench](https://www.gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php) — GSMArena｜要確認｜2026-12-02T08:43:02+00:00 UTC｜feed_published
 - [Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に](https://www.itmedia.co.jp/news/article/2612/02/2000003635) — ITmedia Mobile｜要確認｜2026-12-02T05:32:00+00:00 UTC｜feed_published
-- [Google、Pixel Watch 3 以降に 2026 年 12 月のアップデートを配信。スマートフォンでのロック解除などを追加](https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307) — HelenTech｜要確認｜2026-12-02T03:07:36+00:00 UTC｜feed_published
+- [Google、Pixel Watch 3 以降に 2026 年 12 月のアップデートを配信。スマートフォンでのロック解除などを追加](https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307) — HelenTech｜要確認｜2026-12-02T03:07:36+00:00 UTC｜article_metadata
 - [Honor Power3 will take the battery capacity game to the next level](https://www.gsmarena.com/honor_power3_will_take_the_battery_capacity_game_to_the_next_level-news-75721.php) — GSMArena｜要確認｜2026-12-02T01:02:02+00:00 UTC｜feed_published
 - [Hulu + Live TV and premium add-ons are coming to Disney+](https://www.gsmarena.com/hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727.php) — GSMArena｜要確認｜2026-12-02T05:15:02+00:00 UTC｜feed_published
 - [Insta360 Ace Pro 3 arrives with a bigger sensor and swappable lenses](https://www.gsmarena.com/insta360_ace_pro_3_arrives_with_a_bigger_sensor_and_swappable_lenses-news-75726.php) — GSMArena｜要確認｜2026-12-01T19:11:02+00:00 UTC｜feed_published

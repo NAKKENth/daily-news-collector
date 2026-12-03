@@ -1,13 +1,15 @@
-# pc_ai | 2026-12-02 JST | 2026-12-03T08:55:18+00:00 | 候補のみ
-## priority (233)
+# pc_ai | 2026-12-02 JST | 2026-12-03T14:36:06+00:00 | 候補のみ
+## priority (235)
 ### smartphones
+C0300 iPhone 18 and iPhone 18e RAM details surface in new leak | GSMArena | 12/02 08:31 article_metadata | https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php
+C0066 iPhone 18e dummy unit shows updated front design | GSMArena | 12/02 02:48 article_metadata | https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php
 C0334 iPhone Duo outsells Galaxy Z Fold8 series by 37% in third week, says report | GSMArena | 12/02 15:20 article_metadata | https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php
 C0339 PCで動くAIにスマホから話しかけて指示、「OpenCode Mobile」登場 | PC Watch | 12/02 17:11 article_metadata | https://pc.watch.impress.co.jp/docs/news/2161307.html
 C0409 Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta | Android Authority | 12/02 15:58 discovery_index | 見出し検索
 C0383 Samsung Galaxy S26 series receives second One UI 9.5 beta update | GSMArena | 12/02 23:03 article_metadata | https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php
 C0094 Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update | GSMArena | 12/02 06:59 article_metadata | https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php
 
-## direct (188)
+## direct (187)
 ### pc
 C0100 (PR) Amazon Announces Ergo, a 1.1 Trillion Parameter Open Model | TechPowerUp | 12/02 06:43 feed_published | https://www.techpowerup.com/355395/amazon-announces-ergo-a-1-1-trillion-parameter-open-model
 C0388 (PR) Club3D Launches Certified Ultra96 HDMI 2.2 Cables | TechPowerUp | 12/02 22:54 feed_published | https://www.techpowerup.com/355409/club3d-launches-certified-ultra96-hdmi-2-2-cables
@@ -49,7 +51,6 @@ C0504 HPE ProLiant Gen13 Goes Mainstream With Four AMD EPYC 9006 SP8 Servers, as
 C0503 HPE Sovereign Cloud Adds Air-Gapped Private Cloud PC3000 in January, On-Prem OpsRamp, and a StoreOnce Cyber Vault | StorageReview | 12/02 18:00 feed_published | https://www.storagereview.com/news/hpe-sovereign-cloud-air-gapped-private-cloud-pc3000-opsramp-storeonce-cyber-vault
 C0400 ID-COOLING FROZN A410 V2 Black & Silver im Test – kompakte Tower-Kühler mit vier Heatpipes im Doppelpack | Igor’sLAB | 12/02 13:30 feed_published | https://www.igorslab.de/id-cooling-frozn-a410-v2-black-silver-im-test-kompakte-tower-kuehler-mit-vier-heatpipes-im-doppelpack
 C0332 ID-COOLING FROZN A410 V2 Black & Silver Review – Compact Tower Coolers with Four Heatpipes in a Twin Pack | Igor’sLAB | 12/02 13:30 feed_published | https://www.igorslab.de/en/id-cooling-frozn-a410-v2-black-silver-review-compact-tower-coolers-four-heatpipes-twin-pack
-C0131 Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser | Hardware Busters | 12/02 04:12 feed_published | https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser
 C0376 Intel Iron Rapids: Der erste Xeon unter Lip-Bu Tan entsteht mit neuem CPU-Team | ComputerBase | 12/02 22:33 feed_published | https://www.computerbase.de/news/prozessoren/intel-iron-rapids-der-erste-xeon-unter-lip-bu-tan-entsteht-mit-neuem-cpu-team.100631
 C0071 Intel Posts First Teaser Video of Core Ultra Series 4 Processors | TechPowerUp | 12/02 03:26 feed_published | https://www.techpowerup.com/355383/intel-posts-first-teaser-video-of-core-ultra-series-4-processors
 C0078 Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4 | Tom’s Hardware | 12/02 03:38 feed_published | https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january
@@ -59,7 +60,7 @@ C0082 Jensen Huang says he didn’t know Alice Huang was a spy, denies involveme
 C0395 Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race | Tom’s Hardware | 12/02 20:30 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant
 C0381 Kickstarter-Kampagne gestartet: BrickStation macht die Play­Station 1 von Lego spielbar | ComputerBase | 12/02 18:35 feed_published | https://www.computerbase.de/news/gaming/kickstarter-kampagne-gestartet-brickstation-macht-die-playstation-1-von-lego-spielbar.100626
 C0382 Kyber Galaxy: Nvidia und SpaceX schießen Vera Rubin ins Weltall | ComputerBase | 12/02 18:09 feed_published | https://www.computerbase.de/news/pc-systeme/kyber-galaxy-nvidia-und-spacex-schiessen-vera-rubin-ins-weltall.100630
-C0132 Linux 7.5 Is Getting a Native In-Kernel QUIC Stack After 19 Revisions | Hardware Busters | 12/02 01:10 feed_published | https://hwbusters.com/news/linux-7-5-is-getting-a-native-in-kernel-quic-stack-after-19-revisions
+C0132 Linux 7.5 Is Getting a Native In-Kernel QUIC Stack After 19 Revisions | Hardware Busters | 12/02 01:10 article_metadata | https://hwbusters.com/news/linux-7-5-is-getting-a-native-in-kernel-quic-stack-after-19-revisions
 C0172 Marvel’s Blade Reportedly Moves to 2028 and Is Well Over Budget, but Xbox Might Have Found a Buyer for Arkane Studios | Wccftech | 12/02 02:45 feed_published | https://wccftech.com/marvels-blade-2028-over-budget-xbox-buyer-arkane-studios
 C0344 Meta、AIエージェント「Muse」専用の手のひらデバイス「Muse Charm」 | PC Watch | 12/02 12:43 feed_published | https://pc.watch.impress.co.jp/docs/news/2161149.html
 C0377 Motorola: Signature 27 mit 256 GB und 5.500 mAh kostet 1.699 Euro | ComputerBase | 12/02 20:44 feed_published | https://www.computerbase.de/news/smartphones/signature-27-motorola-bringt-kleinere-konfiguration-fuer-200-euro-weniger.100634
@@ -70,7 +71,7 @@ C0070 NVIDIA RTX Spark Desktops Don't Have to be NUC-sized, Can be Larger | Tech
 C0469 NVIDIA 本地 AI 系統讓美國使用者能在裝置端執行開放原始碼模型、代理與作業系統，兼顧隱私與安全 | BenchLife | 12/02 13:37 article_metadata | https://benchlife.info/nvidia-gtc-dc-update
 C0298 OTA-Update: Mini bekommt Google Maps Places und Amazon Prime Video | ComputerBase | 12/02 08:01 feed_published | https://www.computerbase.de/news/mobilitaet/ota-update-mini-bekommt-google-maps-places-und-amazon-prime-video.100588
 C0513 Palantir CEO Calls Europe’s Tech Decision-Makers “Half-Idiots,” Claims The Continent Has No Viable Alternative To Its AI Technology | Wccftech | 12/02 23:00 feed_published | https://wccftech.com/palantir-ceo-calls-europes-tech-decision-makers-half-idiots-claims-the-continent-has-no-viable-alternative-to-its-ai-technology
-C0476 Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root | Hardware Busters | 12/02 17:29 feed_published | https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root
+C0476 Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root | Hardware Busters | 12/02 17:29 article_metadata | https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root
 C0399 Play Counter-Strike 1.6 inside AutoCAD with a 24MB plug-in | Tom’s Hardware | 12/02 19:00 feed_published | https://www.tomshardware.com/video-games/pc-gaming/developer-recreates-counter-strike-1-6-in-autocad-24mb-plug-in-lets-gamers-enjoy-dust-2-in-its-full-vector-glory
 C0398 QR code stickers on some Xerox UK printers reroute to adult website | Tom’s Hardware | 12/02 19:30 feed_published | https://www.tomshardware.com/peripherals/printers/qr-code-stickers-on-some-xerox-uk-printers-reroute-to-adult-website-firm-allegedly-let-domain-registry-expire-new-owner-buys-url-to-siphon-to-nsfw-site
 C0379 Rayman Legends Retold im Test: Tolle Grafik kommt mit 60-FPS-Limit | ComputerBase | 12/02 20:00 feed_published | https://www.computerbase.de/artikel/gaming/rayman-legends-retold-benchmark-test.100557
@@ -79,12 +80,12 @@ C0378 Robotaxis: Waymo setzt künftig auch auf AMD-x86-Prozessoren | ComputerBas
 C0519 Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its 3,400-Fork Network | Wccftech | 12/02 20:14 article_metadata | https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports
 C0338 RTX SparkがLinuxに対応。UbuntuとOmarchyで | PC Watch | 12/02 17:12 feed_published | https://pc.watch.impress.co.jp/docs/news/2161306.html
 C0303 Sandisk、最大14,900MB/秒のNAS向け高耐久SSD | PC Watch | 12/02 10:43 feed_published | https://pc.watch.impress.co.jp/docs/news/2160955.html
-C0474 Steam Hardware Survey: SteamOS Jumps Past CachyOS as Linux Climbs Back Above 4% | Hardware Busters | 12/02 19:08 feed_published | https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4
+C0474 Steam Hardware Survey: SteamOS Jumps Past CachyOS as Linux Climbs Back Above 4% | Hardware Busters | 12/02 19:08 article_metadata | https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4
 C0463 Stream Deck内蔵キーボード「GALLEON 100 SD」にホワイトモデル | AKIBA PC Hotline | 12/02 07:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160646.html
 C0079 This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display | Tom’s Hardware | 12/02 02:50 feed_published | https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy
 C0142 Veeam Data Platform v13.2 Adds VCF Automation and OpenStack Protection, Plus Clean Room Recovery Testing | StorageReview | 12/02 01:50 feed_published | https://www.storagereview.com/news/veeam-data-platform-v13-2-vcf-automation-openstack-clean-room-recovery-testing
 C0440 Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control | Tom’s Hardware | 12/02 23:43 feed_published | https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management
-C0473 XPG Core Reactor III Gold 850W ATX v3.1 PSU Review | Hardware Busters | 12/02 21:06 feed_published | https://hwbusters.com/psus/xpg-core-reactor-iii-gold-850w-atx-v3-1-psu-review
+C0473 XPG Core Reactor III Gold 850W ATX v3.1 PSU Review | Hardware Busters | 12/02 21:06 article_metadata | https://hwbusters.com/psus/xpg-core-reactor-iii-gold-850w-atx-v3-1-psu-review
 C0096 【実録! 重役飯】部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観 | PC Watch | 12/02 06:18 feed_published | https://pc.watch.impress.co.jp/docs/column/executive_dinner/2159201.html
 C0346 【本日みつけたお買い得品】12GBメモリ/スナドラ搭載の高性能Androidタブレットが約2万9千円引き | PC Watch | 12/02 11:32 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161127.html
 C0304 【本日みつけたお買い得品】約6万8千円オフ！32GBメモリ/1TB SSDのCore Ultraノートがお買い得 | PC Watch | 12/02 09:44 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161058.html
@@ -102,7 +103,7 @@ C0680 Joint statement on transition to post-quantum cryptography | Anthropic | �
 C0624 Joint statement on transition to post-quantum cryptography | OpenAI | 12/02 17:00 feed_published | https://openai.com/index/joint-statement-post-quantum-cryptography | 調査束 v03:0393b88e5be1
 C0629 CellGemma: Predicting cell responses to help accelerate cancer research | Google DeepMind | 12/02 02:00 article_metadata | 2候補・直接URL 2本 | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:668f69784460
 C0111 9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more | 9to5Mac | 12/02 04:54 feed_published | https://9to5mac.com/2026/12/01/daily-december-1-2026
-C0063 Accurate scientific data curation and citation verification with Google Antigravity | Google DeepMind | 12/02 01:58 feed_published | https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity
+C0063 Accurate scientific data curation and citation verification with Google Antigravity | Google DeepMind | 12/02 02:00 article_metadata | https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity
 C0149 AI data startup Eon raises $250M at $7B valuation | TechCrunch | 12/02 04:38 feed_published | https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation
 C0164 Amazon and Best Buy are running ‘buy two get one free’ video game sales | The Verge | 12/02 04:39 feed_published | https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale
 C0105 Amazon releases Ergo open-weights model for coding agents | TestingCatalog | 12/02 05:33 feed_published | https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents
@@ -127,10 +128,10 @@ C0467 FAA's root-cause analysis of nationwide ground stop may neglect bigger pro
 C0121 German company sets its sights on super heavy rocket after historic launch | Ars Technica | 12/02 06:21 article_metadata | https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket
 C0155 Google expands its tools for publishers as search traffic dries up | TechCrunch | 12/02 01:01 feed_published | https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up
 C0162 Google reportedly plans to ‘fundamentally shift’ Search with AI | The Verge | 12/02 05:45 feed_published | https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
-C0479 Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定 | HelenTech | 12/02 14:12 feed_published | https://helentech.jp/news-google-glasses-companion-app-released-94331
+C0479 Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定 | HelenTech | 12/02 14:12 article_metadata | https://helentech.jp/news-google-glasses-companion-app-released-94331
 C0052 Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits | 9to5Google | 12/02 02:46 feed_published | https://9to5google.com/2026/12/01/google-family-link-chatbot
-C0478 Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も | HelenTech | 12/02 16:05 feed_published | https://helentech.jp/news-google-announces-android-security-scam-updates-94336
-C0133 Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む | HelenTech | 12/02 02:44 feed_published | https://helentech.jp/news-googlebook-chrome-158-release-notes-94297
+C0478 Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も | HelenTech | 12/02 16:05 article_metadata | https://helentech.jp/news-google-announces-android-security-scam-updates-94336
+C0133 Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む | HelenTech | 12/02 02:44 article_metadata | https://helentech.jp/news-googlebook-chrome-158-release-notes-94297
 C0158 Huang defends China chip strategy, denies national security violations | TechCrunch | 12/02 00:10 feed_published | https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations
 C0119 iOS 27.3: Three new changes just arrived in beta 3 | 9to5Mac | 12/02 00:28 feed_published | https://9to5mac.com/2026/12/01/ios-27-3-three-new-changes-just-arrived-in-beta-3
 C0116 iPadOS 27.3, watchOS 27.3, and more available in public beta 3 | 9to5Mac | 12/02 03:05 feed_published | https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3
@@ -175,7 +176,7 @@ C0495 AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS
 C0387 Global Oppo Reno17 and OnePlus Pad Go 2r appear on Geekbench | GSMArena | 12/02 17:43 feed_published | https://www.gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php
 C0135 GMOの情報漏えいに見る、組織が注意すべき“3つのリスク” サイバー攻撃は「災害」と同じ視点で備えよ | ITmedia Mobile | 12/02 05:30 feed_published | https://www.itmedia.co.jp/business/articles/2612/02/news017.html
 C0486 Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に | ITmedia Mobile | 12/02 14:32 feed_published | https://www.itmedia.co.jp/news/article/2612/02/2000003635
-C0482 Google、Pixel Watch 3 以降に 2026 年 12 月のアップデートを配信。スマートフォンでのロック解除などを追加 | HelenTech | 12/02 12:07 feed_published | https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307
+C0482 Google、Pixel Watch 3 以降に 2026 年 12 月のアップデートを配信。スマートフォンでのロック解除などを追加 | HelenTech | 12/02 12:07 article_metadata | https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307
 C0299 Honor Power3 will take the battery capacity game to the next level | GSMArena | 12/02 10:02 feed_published | https://www.gsmarena.com/honor_power3_will_take_the_battery_capacity_game_to_the_next_level-news-75721.php
 C0335 Hulu + Live TV and premium add-ons are coming to Disney+ | GSMArena | 12/02 14:15 feed_published | https://www.gsmarena.com/hulu__live_tv_and_premium_addons_are_coming_to_disney-news-75727.php
 C0065 Insta360 Ace Pro 3 arrives with a bigger sensor and swappable lenses | GSMArena | 12/02 04:11 feed_published | https://www.gsmarena.com/insta360_ace_pro_3_arrives_with_a_bigger_sensor_and_swappable_lenses-news-75726.php
