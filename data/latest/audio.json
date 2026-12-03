@@ -430,44 +430,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "6ec02eee2fd4a97ca5f0b983",
-      "topic": "tws",
-      "title": "ASUS TUF Gaming VG259QMR5A Monitor Review",
-      "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The ASUS TUF Gaming VG259QMR5A is an entry-level 25-inch, 1080p gaming monitor. It has an IPS panel with a 310Hz refresh rate, and it competes against other low-...",
-      "published_utc": "2026-12-01T19:08:40+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T19:08:40+00:00",
-          "title": "ASUS TUF Gaming VG259QMR5A Monitor Review"
-        },
-        {
-          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T19:08:40+00:00",
-          "title": "ASUS TUF Gaming VG259QMR5A Review"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "2026-12-01T14:08:40-05:00",
-      "enrichment": "url_only"
-    },
-    {
       "id": "60df99127c9df6ed486f3bac",
       "topic": "tws",
       "title": "Gift idea: the Bose SoundLink Flex (2nd Gen) is $50 off",
@@ -550,32 +512,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T15:03:59+00:00",
           "title": "FOSI V3 mono blocks. - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "8f8f380df6d995bad751141f",
-      "topic": "tws",
-      "title": "SDO collaboration - Bluetooth SIG - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "SDO collaboration - Bluetooth SIG Bluetooth® Technology Website",
-      "published_utc": "2026-12-02T12:43:03+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T12:43:03+00:00",
-          "title": "SDO collaboration - Bluetooth SIG - Bluetooth® Technology Website"
         }
       ]
     },
@@ -835,58 +771,6 @@
       ]
     },
     {
-      "id": "ead86310556c5176d9e254cf",
-      "topic": "tws",
-      "title": "Nothing Ear (3a) noise canceling earbuds are still under $70 - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xclpFTlNyQ252SFZfNnNyaFlyRFFwdm9GNTRrNlRteklGbjMyV0U4MGhBS3lGdzRJZXpVeXNMZmpINHpXSFU4ZkVGcElMckhQbk9SMUlld08tMk15Y1h2UlR4ckVMNVJkR2RfNnU4SkNFTmt6Y2dj?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Nothing Ear (3a) noise canceling earbuds are still under $70 Android Authority",
-      "published_utc": "2026-12-01T16:36:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xclpFTlNyQ252SFZfNnNyaFlyRFFwdm9GNTRrNlRteklGbjMyV0U4MGhBS3lGdzRJZXpVeXNMZmpINHpXSFU4ZkVGcElMckhQbk9SMUlld08tMk15Y1h2UlR4ckVMNVJkR2RfNnU4SkNFTmt6Y2dj?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T16:36:00+00:00",
-          "title": "Nothing Ear (3a) noise canceling earbuds are still under $70 - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "01e99cc2e8ada88505636ac3",
-      "topic": "tws",
-      "title": "Voice broadcast in Android 17 lets you stream your audio to Auracast devices - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWw2QVhTWjlpSUxobUJXWmxVR014V1F4YkdsQk9mVmRNZmdMcTdCNjZteFVRT0hxcEREcDFQQkVBRW5kQ19ScWlCZTByMktSbHo4cHJfeTVFdVloOXhYOWFSRlUwTE4tdjllY2JDVmo0ZnhScWZxUkE5Wl81YTR1Y0xnUE5PUmJtdjZXdFFoYWxYLWxCVFRfRmF6ZWE?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Voice broadcast in Android 17 lets you stream your audio to Auracast devices Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWw2QVhTWjlpSUxobUJXWmxVR014V1F4YkdsQk9mVmRNZmdMcTdCNjZteFVRT0hxcEREcDFQQkVBRW5kQ19ScWlCZTByMktSbHo4cHJfeTVFdVloOXhYOWFSRlUwTE4tdjllY2JDVmo0ZnhScWZxUkE5Wl81YTR1Y0xnUE5PUmJtdjZXdFFoYWxYLWxCVFRfRmF6ZWE?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "Voice broadcast in Android 17 lets you stream your audio to Auracast devices - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "710ee67490f2986849a56896",
       "topic": "wired",
       "title": "LetShuoer EJ10 / Sonata - Head-Fi.org",
@@ -968,58 +852,6 @@
         }
       ],
       "enrichment": "not_article"
-    },
-    {
-      "id": "f3e34adc274e14e995e0f918",
-      "topic": "tws",
-      "title": "Google expands tap to share with Photos support and new phone compatibility - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HX2M1SjJZRkVLMjBhOVprNXJTUjR0QS1qaXUycFpyRDI0eFU1MmdWTW9hakVrdW4xNk5tWGk1V1lrdmFjLXBJMjNBLU44LXRVY0FXWHJQS2pBN095S3huODJYN3otTXlCSUpUYVB0QnZCQQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google expands tap to share with Photos support and new phone compatibility Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HX2M1SjJZRkVLMjBhOVprNXJTUjR0QS1qaXUycFpyRDI0eFU1MmdWTW9hakVrdW4xNk5tWGk1V1lrdmFjLXBJMjNBLU44LXRVY0FXWHJQS2pBN095S3huODJYN3otTXlCSUpUYVB0QnZCQQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "Google expands tap to share with Photos support and new phone compatibility - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "4fd772f461f2c285d60c37df",
-      "topic": "tws",
-      "title": "Android 17 makes hearing aid adjustments faster with new lock screen controls - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjd0X1U5Y0RfLTRXbmEzMlNSeVA0dUx3TXNmanlmTk42aG5rNU8zRGgxWWpnYUtPTUFMNndmVm9YdU8tV2dmOEtPUmp4VUVLcm9LODI0ZlYtSmFmRklZSXNiajRraGhtX2c1UWhyUVBISWl5T0NLMkhHb0dNTUExYm0wcURvNDFqRGJPZmhR?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Android 17 makes hearing aid adjustments faster with new lock screen controls Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjd0X1U5Y0RfLTRXbmEzMlNSeVA0dUx3TXNmanlmTk42aG5rNU8zRGgxWWpnYUtPTUFMNndmVm9YdU8tV2dmOEtPUmp4VUVLcm9LODI0ZlYtSmFmRklZSXNiajRraGhtX2c1UWhyUVBISWl5T0NLMkhHb0dNTUExYm0wcURvNDFqRGJPZmhR?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "Android 17 makes hearing aid adjustments faster with new lock screen controls - Android Authority"
-        }
-      ]
     },
     {
       "id": "87c169a689d2e5baed90e9af",
@@ -1979,344 +1811,6 @@
       ]
     },
     {
-      "id": "63c196431bba457bb6593fd0",
-      "topic": "tws",
-      "title": "Android now lets you lock sensitive Quick Settings tiles behind your lock screen - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGhFOE82SlNUcnZ2U3FvYndxYkxzamZEY3lwTGVIQnVGYVdnNWtSdzY2Y1VsZTF5WE1sSkxTVEZzaDdudlQ3elpIYmhaZHljOUo1LXRCam5FV0ZDWURtZEV6NnFVX05kRDgtWGgwOFZrZzBDc1c2R3h0SzdFMGhXOHdhRWY3bW9QVmxPTDdB?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Android now lets you lock sensitive Quick Settings tiles behind your lock screen Android Authority",
-      "published_utc": "2026-12-02T03:15:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGhFOE82SlNUcnZ2U3FvYndxYkxzamZEY3lwTGVIQnVGYVdnNWtSdzY2Y1VsZTF5WE1sSkxTVEZzaDdudlQ3elpIYmhaZHljOUo1LXRCam5FV0ZDWURtZEV6NnFVX05kRDgtWGgwOFZrZzBDc1c2R3h0SzdFMGhXOHdhRWY3bW9QVmxPTDdB?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T03:15:00+00:00",
-          "title": "Android now lets you lock sensitive Quick Settings tiles behind your lock screen - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "641af4eb69ab147450184ee3",
-      "topic": "tws",
-      "title": "Google releases Android 17 QPR3 Beta 5 with all the latest bug fixes - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmZHdXTG1yMllFa2N3emxPbmR4RDZ4T0JkWWYxYy0wRGY2M0VQQmRGY1VpWUNQdldWQ2g4bzRjeVN1YVVTeWs3aGVlYUpqaEdjMW1YTFV5SlNVbTlpeFhEWEZLWUlETTVwaXJscThBVnRUUQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google releases Android 17 QPR3 Beta 5 with all the latest bug fixes Android Authority",
-      "published_utc": "2026-12-01T21:53:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmZHdXTG1yMllFa2N3emxPbmR4RDZ4T0JkWWYxYy0wRGY2M0VQQmRGY1VpWUNQdldWQ2g4bzRjeVN1YVVTeWs3aGVlYUpqaEdjMW1YTFV5SlNVbTlpeFhEWEZLWUlETTVwaXJscThBVnRUUQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T21:53:00+00:00",
-          "title": "Google releases Android 17 QPR3 Beta 5 with all the latest bug fixes - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "8d9d9b38754f62f2585ef4dc",
-      "topic": "tws",
-      "title": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LMG9vdVVQX3paSGZQV1NGTHBzTFFUR2xCWm1BYVZzYk5aNDgtVjl2b00yU2ZlTkNxQUo4OWFMNUZLaFBDU3g3WUtlY0tnc1E5elVMNWx6eGxsRlFFeTh0SUFEVWxiNHdMejhfOTVwVDh3a0FlSVFV?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LMG9vdVVQX3paSGZQV1NGTHBzTFFUR2xCWm1BYVZzYk5aNDgtVjl2b00yU2ZlTkNxQUo4OWFMNUZLaFBDU3g3WUtlY0tnc1E5elVMNWx6eGxsRlFFeTh0SUFEVWxiNHdMejhfOTVwVDh3a0FlSVFV?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "88da18020d6ff7ef8b5b87d2",
-      "topic": "tws",
-      "title": "7 new features coming to your phones in Google's December Android Drop - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWJ3ZW9IUzdidDh5ZGFsM2FYeUk4R1Q0VjBIdTRjcFpvcWM1TFNmZXlUZmdGdTdMOFdZcXI5eDdhOERXQWMyR3RkdWxNbkJ2S2NxN1ZzV3liSjgyMU05N0EteW1zQWItZ1lhU1lOa0xqYTJscFV0RTNKX1lOazVGal9ucEZZTm13Y2ZVemdkclU?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "7 new features coming to your phones in Google's December Android Drop Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWJ3ZW9IUzdidDh5ZGFsM2FYeUk4R1Q0VjBIdTRjcFpvcWM1TFNmZXlUZmdGdTdMOFdZcXI5eDdhOERXQWMyR3RkdWxNbkJ2S2NxN1ZzV3liSjgyMU05N0EteW1zQWItZ1lhU1lOa0xqYTJscFV0RTNKX1lOazVGal9ucEZZTm13Y2ZVemdkclU?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "7 new features coming to your phones in Google's December Android Drop - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "8c530766dcbbba15c2d68d8e",
-      "topic": "tws",
-      "title": "HUAWEI is finally bringing the first Wide Fold of 2026 to global markets - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Canh3d2NOaG5iSEhvRXhFNE1pYVUtRTN1c2d5Umg2VUE0NF9nVVE2SFc0aG9rX2V3b2EwcHdqZ0xoLXJBTTJFUWtPV0FGZEhHT2hfR1RwR0t0MU45bjJ3aVN5Nng0TlhCRjEzLVFqZFdFR0Q0b1o0ak1TZkNWdw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "HUAWEI is finally bringing the first Wide Fold of 2026 to global markets Android Authority",
-      "published_utc": "2026-12-02T08:04:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Canh3d2NOaG5iSEhvRXhFNE1pYVUtRTN1c2d5Umg2VUE0NF9nVVE2SFc0aG9rX2V3b2EwcHdqZ0xoLXJBTTJFUWtPV0FGZEhHT2hfR1RwR0t0MU45bjJ3aVN5Nng0TlhCRjEzLVFqZFdFR0Q0b1o0ak1TZkNWdw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T08:04:00+00:00",
-          "title": "HUAWEI is finally bringing the first Wide Fold of 2026 to global markets - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "c007db91d3015e666828dd76",
-      "topic": "tws",
-      "title": "That LineageOS 24 PC port is already getting a ton of fixes, and Linux app support is taking off - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBicExLMmNUNF9PNDI5aGs0SHBoUUhmQ1VVVU04MVk0eVdoYmd3Vkp2eFZhaVQ4UVdYQWNoQ0FPd2hCSll6NnBST2YzLVFoMkNKRnVaWHRraGJidHlmdVlRN2FDd3lGYlFDTkl0Y1J4TFhvdVFuV1E?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "That LineageOS 24 PC port is already getting a ton of fixes, and Linux app support is taking off Android Authority",
-      "published_utc": "2026-12-01T23:01:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBicExLMmNUNF9PNDI5aGs0SHBoUUhmQ1VVVU04MVk0eVdoYmd3Vkp2eFZhaVQ4UVdYQWNoQ0FPd2hCSll6NnBST2YzLVFoMkNKRnVaWHRraGJidHlmdVlRN2FDd3lGYlFDTkl0Y1J4TFhvdVFuV1E?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T23:01:00+00:00",
-          "title": "That LineageOS 24 PC port is already getting a ton of fixes, and Linux app support is taking off - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "2cec501e08abcdec301346f1",
-      "topic": "tws",
-      "title": "I went beyond Google Play and found these 5 Galaxy Store gems - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWFuSHdkUG40SGNQVEwxTXZNSTBVd1J2TlJiYUUwQVlDS0kxMmtPWmlWcFg1TlJZY2dzcUxDQXExenZJdVN4VXhZM0ZhQUJDaEl1UklkaVJCZjBaR1BUbWtRdG1IMmhsMU5WenZGR3FPSEZfMHVOZkhMSTdVU19TZTJpc2hJWlQ5bW1CeA?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "I went beyond Google Play and found these 5 Galaxy Store gems Android Authority",
-      "published_utc": "2026-12-02T12:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQWFuSHdkUG40SGNQVEwxTXZNSTBVd1J2TlJiYUUwQVlDS0kxMmtPWmlWcFg1TlJZY2dzcUxDQXExenZJdVN4VXhZM0ZhQUJDaEl1UklkaVJCZjBaR1BUbWtRdG1IMmhsMU5WenZGR3FPSEZfMHVOZkhMSTdVU19TZTJpc2hJWlQ5bW1CeA?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T12:00:00+00:00",
-          "title": "I went beyond Google Play and found these 5 Galaxy Store gems - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "0e7db9fa61fbdcd067023289",
-      "topic": "tws",
-      "title": "Home Assistant just made a big integration change, and it could mean faster fixes - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUUxN0RNSXdWQUlHT3dmUmwtS09NbFFGN1pyYklvblF1NEt1Z2xLOGZZSnJRWDRodXg3LXQwZk95WXZKSXJBLWdoTjNtVnByR2pfOWdnRFllQ3QzLVNnel94aHNGRzRZamY5cXFCSkZWU0hJS29Lc3FWb3VpemxfQ25UcGNGSjdS?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Home Assistant just made a big integration change, and it could mean faster fixes Android Authority",
-      "published_utc": "2026-12-02T09:51:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUUxN0RNSXdWQUlHT3dmUmwtS09NbFFGN1pyYklvblF1NEt1Z2xLOGZZSnJRWDRodXg3LXQwZk95WXZKSXJBLWdoTjNtVnByR2pfOWdnRFllQ3QzLVNnel94aHNGRzRZamY5cXFCSkZWU0hJS29Lc3FWb3VpemxfQ25UcGNGSjdS?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:51:00+00:00",
-          "title": "Home Assistant just made a big integration change, and it could mean faster fixes - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "e6badd37f0f72e1791fd59e2",
-      "topic": "tws",
-      "title": "WHOOP MotionTrace brings automatic exercise, rep, and set detection to your workouts - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW1Nc05RbVRHZTFvUDdOeFFyOWU1QndFcEx5aWo3UEM3RzJKaUpnaUdkQjZtcXBHcWlMc2tGeTFLVThxWUsweGNrdEV3NFhJWkhYaFVOWmVnTUdWM1pPVjM5RGpxVE1QMlhZRUd0cTJjS1VHQUZpcEF3dWlNQlZreXh1TlpyOFJPNFh1WUpibUNic0N6eVNvRnVCQlo?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "WHOOP MotionTrace brings automatic exercise, rep, and set detection to your workouts Android Authority",
-      "published_utc": "2026-12-01T16:43:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW1Nc05RbVRHZTFvUDdOeFFyOWU1QndFcEx5aWo3UEM3RzJKaUpnaUdkQjZtcXBHcWlMc2tGeTFLVThxWUsweGNrdEV3NFhJWkhYaFVOWmVnTUdWM1pPVjM5RGpxVE1QMlhZRUd0cTJjS1VHQUZpcEF3dWlNQlZreXh1TlpyOFJPNFh1WUpibUNic0N6eVNvRnVCQlo?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T16:43:00+00:00",
-          "title": "WHOOP MotionTrace brings automatic exercise, rep, and set detection to your workouts - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "a13bf1a04d330a6fa61554c6",
-      "topic": "tws",
-      "title": "Google keeps pushing more ads on Pixel phones, and it's making me question everything - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tWXVZOVd4R0dEUl8zaTJ1ZC1SVFdFa2tVUnlXZjBNVnBxQlJzM3hnOWt6WW9RbUNYLVRYNklmZnVqQW0xQ0pHZEtYR21TOGltU0JHN3ZoeUN6Q3hvZDgxWC03RzVtYnlDYWFiaGZ6dUhUMWhj?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google keeps pushing more ads on Pixel phones, and it's making me question everything Android Authority",
-      "published_utc": "2026-12-02T09:30:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tWXVZOVd4R0dEUl8zaTJ1ZC1SVFdFa2tVUnlXZjBNVnBxQlJzM3hnOWt6WW9RbUNYLVRYNklmZnVqQW0xQ0pHZEtYR21TOGltU0JHN3ZoeUN6Q3hvZDgxWC03RzVtYnlDYWFiaGZ6dUhUMWhj?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:30:00+00:00",
-          "title": "Google keeps pushing more ads on Pixel phones, and it's making me question everything - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "1605ae65410f41cfcf0fabf8",
-      "topic": "tws",
-      "title": "Over 60 more Switch games can now run natively on Android, thanks to Peanut Native - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWZNbHhETEp4ZHNTaTdNdGZERUNEc3pLYXlPSmFEVG1CcW4xMnl5bmhudm81dzVHLVpWQV9vY3pUd0t2S01xV2xyVjN1RElQandkWEVseTdGc2d3SUR6dGFXQjFZZFBUQ3NGOXY2MGZDbjlFRGF6NjNWQXFUUlZpRTlwLWlOUll1NDA2VA?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Over 60 more Switch games can now run natively on Android, thanks to Peanut Native Android Authority",
-      "published_utc": "2026-12-02T12:36:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWZNbHhETEp4ZHNTaTdNdGZERUNEc3pLYXlPSmFEVG1CcW4xMnl5bmhudm81dzVHLVpWQV9vY3pUd0t2S01xV2xyVjN1RElQandkWEVseTdGc2d3SUR6dGFXQjFZZFBUQ3NGOXY2MGZDbjlFRGF6NjNWQXFUUlZpRTlwLWlOUll1NDA2VA?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T12:36:00+00:00",
-          "title": "Over 60 more Switch games can now run natively on Android, thanks to Peanut Native - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "5c2d930693866df428470b0b",
-      "topic": "tws",
-      "title": "AT&T launches a 12-day holiday giveaway with nearly $7 million in prizes - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnZ3MwTnNhN0QzNjZ0TXNYS3NUdWNRUjdHZHl3RnVJckhiVGo0aEQ0ZF8xeDZJRWVJWC1jaEVIVTdMWDRVYW5LcWl3VmFaaXZ6MXk3eG9sektZYkhzSWNLSGVGd0pzbEk3OW0tTWdvTQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "AT&T launches a 12-day holiday giveaway with nearly $7 million in prizes Android Authority",
-      "published_utc": "2026-12-02T06:35:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnZ3MwTnNhN0QzNjZ0TXNYS3NUdWNRUjdHZHl3RnVJckhiVGo0aEQ0ZF8xeDZJRWVJWC1jaEVIVTdMWDRVYW5LcWl3VmFaaXZ6MXk3eG9sektZYkhzSWNLSGVGd0pzbEk3OW0tTWdvTQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:35:00+00:00",
-          "title": "AT&T launches a 12-day holiday giveaway with nearly $7 million in prizes - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "5e89fed259deff86a95afe2c",
-      "topic": "tws",
-      "title": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnhqT1A2d01fM2YxQ1Vtcm8xanBzcGRpcUhwUUZxRXhabG9nWnZWSGxKZkFFSHhQa1BvMTExQXFvOGlnWDdESl9sc0tDSUpmRHMxcE1ZY1h1MVRJaGFkS3VONmZOdkpldmxzcy1qSEdHVmFEeFIyOTZERmR0R2FQbFpIVWg4UlBGVmRqcG1fMVQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit Android Authority",
-      "published_utc": "2026-12-01T20:11:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnhqT1A2d01fM2YxQ1Vtcm8xanBzcGRpcUhwUUZxRXhabG9nWnZWSGxKZkFFSHhQa1BvMTExQXFvOGlnWDdESl9sc0tDSUpmRHMxcE1ZY1h1MVRJaGFkS3VONmZOdkpldmxzcy1qSEdHVmFEeFIyOTZERmR0R2FQbFpIVWg4UlBGVmRqcG1fMVQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T20:11:00+00:00",
-          "title": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "ab3e868c73b8ea1506c66956",
       "topic": "tws",
       "title": "Shop the Bose QuietComfort Headphones (2nd Gen), Ultra Open Earbuds (2nd Gen) & Silicone Case Cover Set - Bose",
@@ -2358,6 +1852,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4b78113e8643",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4aUlEQnQ1NkNNemJ3VVdEX3FLX3FQLWo3Ti1xX2hWNmwwbEpJWFNrLVltNWp4cm9PckEzeTJZd3luV2RzNXp3?oc=5",
@@ -2736,58 +2231,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T14:19:35+00:00",
           "title": "Shenzhen Shanling Digital Techno - Shanling"
-        }
-      ]
-    },
-    {
-      "id": "004d666ae4fd1e9f789ab80a",
-      "topic": "tws",
-      "title": "Android 17 QPR3 Beta 5 gives the Pixel Launcher a new way to move app icons - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXJJSFFQTjgzOW9MNWpzamh3b0hNbDVwYTZFNE4wLWNQLVJTdTJrNVRXTHkyNnNUWmZraHRhU2xKQkdIb0FjMUFKdktzUzI0Z0RKdDJnNE9CWVJhZTZMVFY1V1FWemhtN3RzNHEzRmxqVm5KVlhWa0NoSGpIUWRQSldhMzVWRUlDN2dwc1huWmV4RkNtMHc?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Android 17 QPR3 Beta 5 gives the Pixel Launcher a new way to move app icons Android Authority",
-      "published_utc": "2026-12-02T06:19:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXJJSFFQTjgzOW9MNWpzamh3b0hNbDVwYTZFNE4wLWNQLVJTdTJrNVRXTHkyNnNUWmZraHRhU2xKQkdIb0FjMUFKdktzUzI0Z0RKdDJnNE9CWVJhZTZMVFY1V1FWemhtN3RzNHEzRmxqVm5KVlhWa0NoSGpIUWRQSldhMzVWRUlDN2dwc1huWmV4RkNtMHc?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:19:00+00:00",
-          "title": "Android 17 QPR3 Beta 5 gives the Pixel Launcher a new way to move app icons - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "f3022841c1e4c4dfe94f0949",
-      "topic": "tws",
-      "title": "Disney Plus and Hulu have officially merged into a single app - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHZDMjBWSlkzb1F2LVlibE1DN1Z0YVBpQk93OEtILXRnTGFaNVhwSUhsMkl3TTcwZXpnMm4xYmptZUVXZWpQQTl6akp4WEUwZEs3S1IwRGVUQmZvQWNFeVVmZUFpQS1iLUxBZUUzNDFoRURGSEk4S2FfNDVpeWRLZXd4NS11QQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Disney Plus and Hulu have officially merged into a single app Android Authority",
-      "published_utc": "2026-12-01T19:39:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHZDMjBWSlkzb1F2LVlibE1DN1Z0YVBpQk93OEtILXRnTGFaNVhwSUhsMkl3TTcwZXpnMm4xYmptZUVXZWpQQTl6akp4WEUwZEs3S1IwRGVUQmZvQWNFeVVmZUFpQS1iLUxBZUUzNDFoRURGSEk4S2FfNDVpeWRLZXd4NS11QQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:39:00+00:00",
-          "title": "Disney Plus and Hulu have officially merged into a single app - Android Authority"
         }
       ]
     },
@@ -3471,58 +2914,6 @@
       ]
     },
     {
-      "id": "7c50bccccb9b32a341a8529f",
-      "topic": "tws",
-      "title": "Google is making Android safer during calls with these latest updates - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3pxNTdJcDlRYjNZV1FlM3UweDRESVRlNEdBb2VVSDd6ZUZuNGs2aXlxU19LVGQ0RmJGM1puUW85RHpYa0dHMnFFV1hSXzVhVXJ5RnRsSDhCY0ZXMU5XRUp4OVYyem1HYnNfYjBVSkFpNnh6UW1RcGJQSGxTNGFISFhZOG9US2NZVU1PcVV5Qk8?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google is making Android safer during calls with these latest updates Android Authority",
-      "published_utc": "2026-12-02T02:51:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3pxNTdJcDlRYjNZV1FlM3UweDRESVRlNEdBb2VVSDd6ZUZuNGs2aXlxU19LVGQ0RmJGM1puUW85RHpYa0dHMnFFV1hSXzVhVXJ5RnRsSDhCY0ZXMU5XRUp4OVYyem1HYnNfYjBVSkFpNnh6UW1RcGJQSGxTNGFISFhZOG9US2NZVU1PcVV5Qk8?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T02:51:00+00:00",
-          "title": "Google is making Android safer during calls with these latest updates - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "c2430db5f88ca57057a97c09",
-      "topic": "tws",
-      "title": "I pushed Qualcomm's new Snapdragon to its limits with PS2 and PS3 emulation - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWJZb2FUTi1zWXR3VjVMMEZ5QWxIb3NkYnV2Z3BjNmozbGRHOWJ4RDZnTkI2MDh4WE5NY1BmWU9OWE1ianJKN2ZHcmVabWZpQ3ZVRFlmNW43THZRRTFaRTdIMUpLN25VUHNiclRKT2NDLVpFZFY2VmxCbFh3Sl92eXdBRXduR1ZfQmdDS1l1bENydw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "I pushed Qualcomm's new Snapdragon to its limits with PS2 and PS3 emulation Android Authority",
-      "published_utc": "2026-12-02T11:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWJZb2FUTi1zWXR3VjVMMEZ5QWxIb3NkYnV2Z3BjNmozbGRHOWJ4RDZnTkI2MDh4WE5NY1BmWU9OWE1ianJKN2ZHcmVabWZpQ3ZVRFlmNW43THZRRTFaRTdIMUpLN25VUHNiclRKT2NDLVpFZFY2VmxCbFh3Sl92eXdBRXduR1ZfQmdDS1l1bENydw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T11:00:00+00:00",
-          "title": "I pushed Qualcomm's new Snapdragon to its limits with PS2 and PS3 emulation - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "5a413b90bca1f3bc203f2f44",
       "topic": "tws",
       "title": "Can it be connected to a wall power outlet? - JBL",
@@ -3649,6 +3040,101 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T09:14:32+00:00",
           "title": "(Pre-Order) EFFECT AUDIO Introduces \"ACED\" | Christmas 2026 Limited Edition - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "637ffefdfbac92870dc0854b",
+      "topic": "wired",
+      "title": "Voice broadcast in Android 17 lets you stream your audio to Auracast devices",
+      "url": "https://www.androidauthority.com/december-android-drop-auracast-voice-broadcast-preview-3741724",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "However, the feature is still in preview.",
+      "published_utc": "2026-12-01T19:00:16+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/december-android-drop-auracast-voice-broadcast-preview-3741724",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:00:16+00:00",
+          "title": "Voice broadcast in Android 17 lets you stream your audio to Auracast devices"
+        },
+        {
+          "url": "https://www.androidauthority.com/december-android-drop-auracast-voice-broadcast-preview-3741724",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:00:16+00:00",
+          "title": "Voice broadcast in Android 17 lets you stream your audio to Auracast devices"
+        }
+      ]
+    },
+    {
+      "id": "5c3165f8e74a23a0e44b0ee1",
+      "topic": "tws",
+      "title": "Nothing Ear (3a) noise canceling earbuds are still under $70",
+      "url": "https://www.androidauthority.com/nothing-ear-3a-amazon-deal-3741851",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "Save $30 on Nothing's transparent earbuds with 45dB hybrid ANC and six mics for clearer calls.",
+      "published_utc": "2026-12-01T16:36:12+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/nothing-ear-3a-amazon-deal-3741851",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T16:36:12+00:00",
+          "title": "Nothing Ear (3a) noise canceling earbuds are still under $70"
+        },
+        {
+          "url": "https://www.androidauthority.com/nothing-ear-3a-amazon-deal-3741851",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T16:36:12+00:00",
+          "title": "Nothing Ear (3a) noise canceling earbuds are still under $70"
+        }
+      ]
+    },
+    {
+      "id": "07111ce8c5b063e4276a8e62",
+      "topic": "tws",
+      "title": "Build your perfect sound for every room - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MMGZadld3bnhuT0JDSHRMRWJQd1pXbHByQnZiN19TaHNlMmRUTElEUE1LS0N1WkcyYnJfSUZNbEN6Y0lUZmpHZWs0VlpZZUNm?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Build your perfect sound for every room JBL",
+      "published_utc": "2026-12-02T10:34:54+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4b78113e8643",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MMGZadld3bnhuT0JDSHRMRWJQd1pXbHByQnZiN19TaHNlMmRUTElEUE1LS0N1WkcyYnJfSUZNbEN6Y0lUZmpHZWs0VlpZZUNm?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T10:34:54+00:00",
+          "title": "Build your perfect sound for every room - JBL"
         }
       ]
     }
@@ -3924,11 +3410,10 @@
     }
   ],
   "health": {
-    "partial": 20,
-    "ok": 11,
-    "deferred": 6,
-    "empty": 1,
-    "skipped": 4,
+    "ok": 12,
+    "partial": 21,
+    "deferred": 5,
+    "empty": 4,
     "manual": 2
   }
 }

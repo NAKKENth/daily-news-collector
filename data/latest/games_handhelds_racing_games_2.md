@@ -1,5 +1,6 @@
-# racing_games / 2026-12-02 / 候補 51–95
+# racing_games / 2026-12-02 / 候補 51–96
 
+- [MX vs ATV Legends - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BR2pRS3N3SjEtbHNncWEyeDR5MXJkYjFpWGt1S3VHbGdub2RIcTM0Mms3blY4NkVuMFhUM2RHUDVScE9JdDVkQUxvVW5sb3NGcndtWVdNWG1mV2VvU1hqWUtlQTZWN2VQeFZKbXFB?oc=5) — Steam racing updates｜要確認｜2026-12-02T06:45:01+00:00 UTC｜discovery_index
 - [MXGP 26 - The Official Game - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTFBxYUpfclFqV0hqdGl4R054NGM1Q3RDQ0xDazMwbUplMWQ3eHd0dWEtQVo0V3ozaGUycHcxR1JxbE9FRl9oM19yVTdoeVdKaEkyWklvaVZ5QTNzQzNpbk02RHJrYzlIUU5vVVc0WHRPRWpMQ01GQVJjUg?oc=5) — Steam racing updates｜要確認｜2026-12-01T17:47:52+00:00 UTC｜discovery_index
 - [Max Verstappen 2023 Triple Champion Helmet\[SERP\] 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVY4ZnNJZkNuWDhPVkRUa2hDdnFscEZWLWxxVUVvckJkU2swRExFeENqSk50OFpYT2pKQVJQazdIelZoSWhqQnoybV9GdUJ4bmlBWkdYTDZxZ3ZzWXp4RGg0M2ZHMjYwNXVJZkJ1WGswekZRMmZrQXlhRmZ2ZjJZRDV3RFRvLTM2aFU0X3VxOF94QQ?oc=5) — OverTake｜要確認｜2026-12-02T10:00:27+00:00 UTC｜discovery_index
 - [Misc - F1 2026 Real FIA Weather For Pure Planner - overtake.gg](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVl85c0tpXzJLSHh3MU9XYW1sYmg1d0xRd1lkYkVXQXVYbW9WYzhVQ19vTE9BcWdydlJQNFVzdndHamFPNHF0WW9tMW01anlvMmEtSWh0TjZOZ3hNMkFiNWJ3ODh6M1dUSTlmZS1vc0t0N3l0dWd5ZHA3SEh2ZkFRTmVhTHhPQ2tU?oc=5) — OverTake｜要確認｜2026-12-02T06:55:09+00:00 UTC｜discovery_index

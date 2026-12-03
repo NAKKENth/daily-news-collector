@@ -1,5 +1,6 @@
-# wired / 2026-12-02 / 候補 51–69
+# wired / 2026-12-02 / 候補 51–70
 
+- [Moondrop Edge 2 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xV3IzYmRiWXlFS1JVZFFtRmJtenpza05YVmlYMkk4TTN2b3g5bHFIUjJXQUQzNFNVVG41QVBkTU92RWtVVVJuZUgzZE4zSmZlWUhncW14ZS1yVk56RldKcl9IZjBtZw?oc=5) — Head-Fi｜要確認｜2026-12-02T05:30:25+00:00 UTC｜discovery_index
 - [Moondrop Edge 2 - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGeExwRmtKUFZ5SUxjazRWZVpqZUI0WXV0cUdWVTY0OGZYbG92VEpZMGp4RUM3QkEtQW1BLTFoWEJfTmRKVWNiaENzOXYyekZKamRPZ2ZPT1JyX3JWMDV4Q2FpRkNFQV8xUksySXo2OA?oc=5) — Head-Fi｜要確認｜2026-12-02T05:30:25+00:00 UTC｜discovery_index
 - [My first time - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kV2JFYWNtWWNFbG1YOUx4S0hrLVJMck10MXZWNXhfMnppQmk5bXVjRVBFcjJCZDhWM0ZKSEM3bC10bHF2Q09RdGlGcGRVOWRQNkJ3WWUtMG83Q2cyU2FaUkhwQXRIVlN3dm9LZU8yaHFYdUVh?oc=5) — Head-Fi｜要確認｜2026-12-01T21:45:29+00:00 UTC｜discovery_index
 - [My first time - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTFBTQ3I1Qm5JN0J2XzRudUFpSWlLNjdrUFJlWHk1U2d3ZGxJcGVEZjFDUWpnVXViTmNqYm9mUEZsdDNKSDNqblhKaE1TalhwS2NqazZLU2EtNG5pNHRBZkp2R2p3ZnljLXhhLVFxOG9TclpIMTR1?oc=5) — Head-Fi｜要確認｜2026-12-01T21:45:29+00:00 UTC｜discovery_index

@@ -58,58 +58,6 @@
       ]
     },
     {
-      "id": "63edffaa0faf08706e91fde4",
-      "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft",
-      "published_utc": "2026-12-01T19:07:15+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:07:15+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-02T13:10:03+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T13:10:03+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
       "id": "252b5abe2c9613a724ec12f4",
       "topic": "pc",
       "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel",
@@ -392,32 +340,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T14:02:55+00:00",
           "title": "Connect to Microsoft 365 | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "4e778748b9c43230852e9f0f",
-      "topic": "pc",
-      "title": "PC Processor and Graphics Community - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "PC Processor and Graphics Community AMD",
-      "published_utc": "2026-12-02T09:44:50+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:44:50+00:00",
-          "title": "PC Processor and Graphics Community - AMD"
         }
       ]
     },
@@ -1635,12 +1557,12 @@
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "source": "Google DeepMind",
       "publisher": "Google DeepMind",
-      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "published_utc": "2026-12-01T16:58:29+00:00",
+      "description": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+      "published_utc": "2026-12-01T17:00:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1648,11 +1570,15 @@
           "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
           "source": "Google DeepMind",
           "publisher": "Google DeepMind",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T16:58:29+00:00",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-01T17:00:00+00:00",
           "title": "Accurate scientific data curation and citation verification with Google Antigravity"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T17:00:00+00:00",
+      "article_modified_raw": "2026-12-01T20:50:51.044370+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "43cbaea4352ebd454e196835",
@@ -1678,7 +1604,11 @@
           "published_utc": "2026-12-01T16:30:00+00:00",
           "title": "OpenAI and AWS expand partnership at re:Invent"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "97f693e8121337530c5cef2e",
@@ -2173,6 +2103,44 @@
       ]
     },
     {
+      "id": "23c2b2503d7b3b27f4cab6f0",
+      "topic": "pc",
+      "title": "ASUS TUF Gaming VG259QMR5A Monitor Review",
+      "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
+      "source": "RTINGS Monitor",
+      "publisher": "RTINGS Monitor",
+      "description": "The ASUS TUF Gaming VG259QMR5A is an entry-level 25-inch, 1080p gaming monitor. It has an IPS panel with a 310Hz refresh rate, and it competes against other low-...",
+      "published_utc": "2026-12-01T19:08:40+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:08:40+00:00",
+          "title": "ASUS TUF Gaming VG259QMR5A Monitor Review"
+        },
+        {
+          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:08:40+00:00",
+          "title": "ASUS TUF Gaming VG259QMR5A Monitor Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-01T14:08:40-05:00",
+      "enrichment": "url_only"
+    },
+    {
       "id": "6932a3704184259755da1c1e",
       "topic": "ai",
       "title": "Use Claude for Apple Watch | Claude Help Center - Claude Help Center",
@@ -2521,16 +2489,16 @@
     {
       "id": "171bb6376ed0ba748445631a",
       "topic": "pc",
-      "title": "【実録! 重役飯】部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観",
+      "title": "部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観",
       "url": "https://pc.watch.impress.co.jp/docs/column/executive_dinner/2159201.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "30周年記念の重役飯、第7回のお相手は、マウスコンピューター代表取締役社長の軣 秀樹氏(以下、敬称略)。会食の場として選ばれたのは、銀座の中華料理店「天空飲茶酒家」です。",
       "published_utc": "2026-12-01T21:18:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2538,11 +2506,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/column/executive_dinner/2159201.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T21:18:00+00:00",
-          "title": "【実録! 重役飯】部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観"
+          "title": "部下にも上司にも辞めてもらった日を越えて、マウス軣社長が語る「何くそ」の仕事観"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T06:18:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f3bc3bd2e550ee4532b78d9f",
@@ -2554,9 +2526,9 @@
       "description": "日本AMDは12月1日、都内で報道関係者向けにAI戦略の説明会を開催した。クライアントPC、フィジカルAI、データセンターの3分野について、米AMDの各事業責任者と日本AMDの担当者が取り組みを紹介した。",
       "published_utc": "2026-12-01T21:07:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2564,11 +2536,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2160999.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T21:07:00+00:00",
           "title": "AMD、「AIエージェント時代、CPUが再び主役」に"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T06:07:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "998ffcff889008c606cbb900",
@@ -3517,28 +3493,32 @@
     {
       "id": "e3191ba8c100b62e71eec8e8",
       "topic": "pc",
-      "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser",
+      "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official &#8220;Arriving Soon&#8221; Teaser",
       "url": "https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Intel has finally said something about Nova Lake in its own marketing voice. A post on the company’s official X account brands the next desktop The post Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser appeared first on Hardware Busters .",
+      "description": "Intel confirms its Nova Lake desktop CPUs will launch as Core Ultra Series 4, teasing the chips as arriving soon ahead of an expected CES 2027 reveal.",
       "published_utc": "2026-12-01T19:12:50+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T19:12:50+00:00",
-          "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official “Arriving Soon” Teaser"
+          "title": "Intel Confirms Nova Lake as Core Ultra Series 4 in First Official &#8220;Arriving Soon&#8221; Teaser"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T19:12:50+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cf96b34b8f389f890e2b9c08",
@@ -3547,12 +3527,12 @@
       "url": "https://hwbusters.com/news/linux-7-5-is-getting-a-native-in-kernel-quic-stack-after-19-revisions",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "After more than two and a half years and nineteen revisions, a native QUIC implementation has been accepted into the networking tree and is lined The post Linux 7.5 Is Getting a Native In-Kernel QUIC Stack After 19 Revisions appeared first on Hardware Busters .",
+      "description": "In-kernel QUIC is headed for Linux 7.5: the v19 patch series landed in net-next, giving SMB, NFS and HTTP/3 a native kernel QUIC socket.",
       "published_utc": "2026-12-01T16:10:22+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3560,11 +3540,15 @@
           "url": "https://hwbusters.com/news/linux-7-5-is-getting-a-native-in-kernel-quic-stack-after-19-revisions",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T16:10:22+00:00",
           "title": "Linux 7.5 Is Getting a Native In-Kernel QUIC Stack After 19 Revisions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T16:10:22+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6c406baa15ca0a7f32c706c7",
@@ -3573,12 +3557,12 @@
       "url": "https://helentech.jp/news-googlebook-chrome-158-release-notes-94297",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Googlebook 向けの Chrome 158 アップデートに関するリリースノートを公開しました。 デスクトップ版および Android 版の Chro […]",
+      "description": "Googlebook 向け Chrome 158 のリリースノートが公開。EyeDropper API 対応など 3 件の新機能と 12 件の改善を含む。",
       "published_utc": "2026-12-01T17:44:54+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3586,11 +3570,15 @@
           "url": "https://helentech.jp/news-googlebook-chrome-158-release-notes-94297",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T17:44:54+00:00",
           "title": "Google、Googlebook 向け Chrome 158 のリリースノートを公開。3 つの新機能と 12 の改善を含む"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T02:44:54+0900",
+      "article_modified_raw": "2026-12-02T03:02:16+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "547336138277c163bdd26eba",
@@ -3733,13 +3721,13 @@
       "url": "https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell",
       "source": "StorageReview",
       "publisher": "StorageReview",
-      "description": "NVIDIA GTC DC brings Vera RTX PRO Servers for agents, a Cerebras prefill and decode design, and Kyber Galaxy, a 72-GPU rack for orbit.",
+      "description": "NVIDIA used GTC DC in Washington to introduce the Vera RTX PRO Server, an air-cooled MGX system for agent workloads that is due from Cisco, Dell Technologies, HPE, and Lenovo starting in the first half of 2027. The company also detailed a reference design with Cerebras that splits inference across two kinds of hardware, and The post NVIDIA GTC DC: ",
       "published_utc": "2026-12-01T21:14:53+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -3763,13 +3751,13 @@
       "url": "https://www.storagereview.com/news/micron-64gb-ddr5-cudimm-csodimm-8000-mts-1-gamma-9200-mts-planned",
       "source": "StorageReview",
       "publisher": "StorageReview",
-      "description": "Micron 64GB DDR5 CUDIMM and CSODIMM modules on 1-gamma DRAM sample at 8,000 MT/s, with 9,200 MT/s planned and a claimed 20% power cut.",
+      "description": "Micron announced today that it is sampling 64GB DDR5 CUDIMM and CSODIMM modules built on its 1γ (1-gamma) DRAM node, which the company calls the industry’s first 64GB modules of either type on 1γ. The modules run at 8,000 MT/s and are aimed at AI PCs and workstations. Micron says they draw more than 20% The post Micron 64GB DDR5 CUDIMM and CSODIMM ",
       "published_utc": "2026-12-01T18:58:50+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -4004,9 +3992,9 @@
       "description": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
       "published_utc": "2026-12-01T19:38:52+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4014,11 +4002,15 @@
           "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T19:38:52+00:00",
           "title": "AI data startup Eon raises $250M at $7B valuation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T19:38:52+00:00",
+      "article_modified_raw": "2026-12-01T19:38:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b9484afaeb37260be81ede84",
@@ -4053,16 +4045,16 @@
     {
       "id": "7bf60ece6727e192d7eff978",
       "topic": "ai",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;exhaust&#8217;",
       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
       "published_utc": "2026-12-01T17:45:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4070,11 +4062,15 @@
           "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-01T17:45:00+00:00",
-          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;exhaust&#8217;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T17:45:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "297cbd6c0284cc5d79e8b0cf",
@@ -7274,32 +7270,6 @@
       ]
     },
     {
-      "id": "9f53b8a0525712f40b0d6ee0",
-      "topic": "smartphones",
-      "title": "Google brings new multitasking tools to foldables with Android 17's December update - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWJOWU9FWDZJZWVib2dfdUcxNEdOVlVaQ0J3eXM5RkhQZzU3bnFjVllIbVZHZVFFVmRfQ2JadzV0dXVkMk9DUUFXMDFBTWx3REZfeklHVGNWVjRIcU1JM3Y5UlQ5Y2NoeFNyZXdncGFQZ0RMQ3l3aGEwR3RIWlhoQ1Npa0x2RHFsZzhUSzgwNmJBazNu?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google brings new multitasking tools to foldables with Android 17's December update Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWJOWU9FWDZJZWVib2dfdUcxNEdOVlVaQ0J3eXM5RkhQZzU3bnFjVllIbVZHZVFFVmRfQ2JadzV0dXVkMk9DUUFXMDFBTWx3REZfeklHVGNWVjRIcU1JM3Y5UlQ5Y2NoeFNyZXdncGFQZ0RMQ3l3aGEwR3RIWlhoQ1Npa0x2RHFsZzhUSzgwNmJBazNu?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "Google brings new multitasking tools to foldables with Android 17's December update - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "9b3c82864fe5e94bf59f2229",
       "topic": "ai",
       "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center",
@@ -7989,9 +7959,9 @@
       "description": "Amazonも、いよいよフロンティア級のLLMのオープンウェイト(モデルの重み)公開で勝負に出た。同社は12月1日(現地時間)、ソフトウェア開発やAIエージェント用途に向けたオープンウェイトモデル「Amazon Ergo」を発表した。米ラスベガスで開催中のイベント「AWS re:Invent 2026」で明らかにしたもの。同日よりモデルの重みをHugging Faceで公開している。Amazon Bedrockでも提供開始しており、利用料金は100万トークンあたり入力が1ドル(約161円、1ドル=約161円換算)、出力が3ドル(約483円)、キャッシュ済み入力が0.03ドル(約5円)。",
       "published_utc": "2026-12-02T01:45:45+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7999,11 +7969,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2161064.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T01:45:45+00:00",
           "title": "Amazon、1.1TのDeepSWE全米最強オープンウェイト「Ergo」無償公開"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:45:45+09:00",
+      "article_modified_raw": "2026-12-02T11:11:56+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "32ae426adca32407719448ba",
@@ -8015,9 +7989,9 @@
       "description": "Intelは12月1日(米国時間)、公式X(旧Twitter)上で次期プロセッサ「Core Ultraシリーズ4」のティザービデオを公開した。",
       "published_utc": "2026-12-02T01:45:37+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8025,11 +7999,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2161100.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T01:45:37+00:00",
           "title": "Core Ultraシリーズ4まもなく登場、Intelがカウントダウン動画"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:45:37+09:00",
+      "article_modified_raw": "2026-12-02T10:45:39+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d3ac50e7cdc1d64267b636af",
@@ -8041,9 +8019,9 @@
       "description": "サンディスクは12月1日、NAS向けSSD「SANDISK NAS 800 NVMe SSD」および「SANDISK NAS 600 SATA SSD」を発表した。同日より順次販売を開始する。価格はオープンプライス。直販価格はNAS 800が5万5,440円から、NAS 600が3万1,900円から。",
       "published_utc": "2026-12-02T01:43:36+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8051,11 +8029,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2160955.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T01:43:36+00:00",
           "title": "Sandisk、最大14,900MB/秒のNAS向け高耐久SSD"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:43:36+09:00",
+      "article_modified_raw": "2026-12-02T10:43:37+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6206f9e40ecba55a270b4f0a",
@@ -9145,9 +9127,9 @@
       "description": "検索履歴は残しておきたいけれど、AIの学習に使われたくない人に朗報だ。Googleは11月30日(現地時間)、「検索サービス履歴」に、生成AIモデルの学習への利用を管理するための新しい設定を追加すると発表した。今後数カ月かけて、全世界で順次提供するとしているが、筆者の環境では既に追加されていることが確認できた。設定は、Googleアカウントの「マイアクティビティ」内にある検索サービス履歴の設定ページから行なえる。",
       "published_utc": "2026-12-02T02:45:32+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9155,11 +9137,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2161132.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T02:45:32+00:00",
           "title": "Google、検索履歴を残したままAIの学習に使わせない設定を追加"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T11:45:32+09:00",
+      "article_modified_raw": "2026-12-02T11:45:33+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4e88dc85cff46a7ffabd1dfe",
@@ -10782,84 +10768,6 @@
       ]
     },
     {
-      "id": "16b67edaf1c20c0b25bab2f1",
-      "topic": "smartphones",
-      "title": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 series - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmQ1ajhpUHRKYi1SYmdqd1JMUE9zZnptMlQyRDlIc3hxSjd1NGljMzk2ajVGUDdKa1JUbFdONFVSdXcxME4zeUhFaUtaMncybmt3R2dYVTFKNkZPWVI0UFBFcTVKcEhBc2tiRUlxeEprNzRENmdETmhVdEd5MDFQTmJkU24?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 series Android Authority",
-      "published_utc": "2026-12-02T09:24:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmQ1ajhpUHRKYi1SYmdqd1JMUE9zZnptMlQyRDlIc3hxSjd1NGljMzk2ajVGUDdKa1JUbFdONFVSdXcxME4zeUhFaUtaMncybmt3R2dYVTFKNkZPWVI0UFBFcTVKcEhBc2tiRUlxeEprNzRENmdETmhVdEd5MDFQTmJkU24?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:24:00+00:00",
-          "title": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 series - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "fca070391691597e850e9eb3",
-      "topic": "ai",
-      "title": "Gemini on Android Auto can now summarize long emails, star messages, and reschedule events - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHptRW1NcUhFYjZTbGsta1NqN1ZLQS0wV2RFR3VlYTc0NFZib0JjZ3N6WnJCSVdpbUQ5Q1NaRXlvX3NORUR6bnFfcEpGRWt6QTBPODVCSUNQeWZmRUk5NGRrRXZxbUtqTmxBZnRYd3p2X2JHOTMyQkM4dnp4X0NqMWJyOWczdTFMZTdDckV3?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Gemini on Android Auto can now summarize long emails, star messages, and reschedule events Android Authority",
-      "published_utc": "2026-12-01T19:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHptRW1NcUhFYjZTbGsta1NqN1ZLQS0wV2RFR3VlYTc0NFZib0JjZ3N6WnJCSVdpbUQ5Q1NaRXlvX3NORUR6bnFfcEpGRWt6QTBPODVCSUNQeWZmRUk5NGRrRXZxbUtqTmxBZnRYd3p2X2JHOTMyQkM4dnp4X0NqMWJyOWczdTFMZTdDckV3?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:00:00+00:00",
-          "title": "Gemini on Android Auto can now summarize long emails, star messages, and reschedule events - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "37f66e07f5428713babba32a",
-      "topic": "smartphones",
-      "title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYy1fVGZKd19lV1VfQjA3NVBQMXpKRlJFeGRNQTliWjJDRmlxRi15akY1Mk9uUEFKSVdyck41cHlhc3ZkaTBoQk9HS3BDeTl6SHk5alZ1b0ltQ2Q5d0tnN1lCY1NTUWZmNXE1dFVvMEgxRFJKaUNidmdLdVV0MWlDRmRLYVRMOUZoLTBQVUdR?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta Android Authority",
-      "published_utc": "2026-12-02T06:58:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYy1fVGZKd19lV1VfQjA3NVBQMXpKRlJFeGRNQTliWjJDRmlxRi15akY1Mk9uUEFKSVdyck41cHlhc3ZkaTBoQk9HS3BDeTl6SHk5alZ1b0ltQ2Q5d0tnN1lCY1NTUWZmNXE1dFVvMEgxRFJKaUNidmdLdVV0MWlDRmRLYVRMOUZoLTBQVUdR?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:58:00+00:00",
-          "title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "964f365585bff4ce1660c2e6",
       "topic": "smartphones",
       "title": "Samsung Galaxy S25 Ultra: Price, Pros & Cons, and Is It Worth It? - Android Authority",
@@ -11012,32 +10920,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T03:38:23+00:00",
           "title": "Samsung Galaxy Z Flip 7 news and reviews, page 2 of 15 - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "0420aa8f859318baa76e2236",
-      "topic": "ai",
-      "title": "OpenAI confirms ChatGPT service disruption. Here's what's happening (Updated) - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZlNtN0ZfSjBUMFREOFZPQ2h2UmNlMG1VVGhvdUw4aF9BOF9sV1hLMU5wVWpiQ1dGdksyWGxkbC1nWElTQjZzNk1IQ2c5ZTVYU3lCbVR6VFU1OW5WZnYtNXpMcXdqdWJiTGNaZmVfczE?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "OpenAI confirms ChatGPT service disruption. Here's what's happening (Updated) Android Authority",
-      "published_utc": "2026-12-01T18:44:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZlNtN0ZfSjBUMFREOFZPQ2h2UmNlMG1VVGhvdUw4aF9BOF9sV1hLMU5wVWpiQ1dGdksyWGxkbC1nWElTQjZzNk1IQ2c5ZTVYU3lCbVR6VFU1OW5WZnYtNXpMcXdqdWJiTGNaZmVfczE?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T18:44:00+00:00",
-          "title": "OpenAI confirms ChatGPT service disruption. Here's what's happening (Updated) - Android Authority"
         }
       ]
     },
@@ -12570,16 +12452,16 @@
     {
       "id": "d6e906cf5f862039b6dc7f9c",
       "topic": "pc",
-      "title": "Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD",
+      "title": "Tohoku and Aisin&#8217;s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD",
       "url": "https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A 16nm research chip from Tohoku University and automotive supplier Aisin keeps both its operating system and its neural-network weights in 32 MB of on-die The post Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD appeared first on Hardware Busters .",
+      "description": "Tohoku University and Aisin's STT-MRAM AI chip keeps its OS and model weights on-die, cutting kernel startup from 2.5 s to 65.7 ms with no DRAM or SSD.",
       "published_utc": "2026-12-02T13:10:13+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12587,11 +12469,15 @@
           "url": "https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T13:10:13+00:00",
-          "title": "Tohoku and Aisin’s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD"
+          "title": "Tohoku and Aisin&#8217;s STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T13:10:13+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c12739157f38cd198b3dd9b5",
@@ -12600,12 +12486,12 @@
       "url": "https://hwbusters.com/psus/xpg-core-reactor-iii-gold-850w-atx-v3-1-psu-review",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "The XPG Core Reactor III Gold 850W is very quiet, regulates its minor rails tightly, and earns Cybenetics Platinum efficiency at both voltages. However, its The post XPG Core Reactor III Gold 850W ATX v3.1 PSU Review appeared first on Hardware Busters .",
+      "description": "XPG Core Reactor III Gold 850W review: a quiet ATX 3.1 PSU with Power Guard and Cybenetics Platinum efficiency, tested against 18 other 850W units.",
       "published_utc": "2026-12-02T12:06:17+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12613,11 +12499,15 @@
           "url": "https://hwbusters.com/psus/xpg-core-reactor-iii-gold-850w-atx-v3-1-psu-review",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T12:06:17+00:00",
           "title": "XPG Core Reactor III Gold 850W ATX v3.1 PSU Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:06:17+00:00",
+      "article_modified_raw": "2026-12-02T13:40:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "35d2a77b2e1563127cae1a9a",
@@ -12626,12 +12516,12 @@
       "url": "https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Valve’s November Steam Hardware Survey puts Linux back at 4.18%, and SteamOS has jumped past CachyOS to become the biggest single Linux platform on Steam. The post Steam Hardware Survey: SteamOS Jumps Past CachyOS as Linux Climbs Back Above 4% appeared first on Hardware Busters .",
+      "description": "November’s Steam Hardware Survey puts Linux at 4.18%, with SteamOS jumping to 0.91% past CachyOS while Windows 11 climbs to 73.17%.",
       "published_utc": "2026-12-02T10:08:45+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12639,11 +12529,15 @@
           "url": "https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T10:08:45+00:00",
           "title": "Steam Hardware Survey: SteamOS Jumps Past CachyOS as Linux Climbs Back Above 4%"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:08:45+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bf630330aa12723d6dc942a4",
@@ -12682,12 +12576,12 @@
       "url": "https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Security firm Stealthium has published how a flaw NVIDIA has already patched can take an ordinary GPU container to root on its Linux host. The The post Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root appeared first on Hardware Busters .",
+      "description": "A patched NVIDIA driver flaw, CVE-2026-47597, now has a published path from a GPU container to root on the Linux host. Check your driver version.",
       "published_utc": "2026-12-02T08:29:58+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12695,11 +12589,15 @@
           "url": "https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T08:29:58+00:00",
           "title": "Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T08:29:58+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b0b54442a0dbee48b3bbb6db",
@@ -12738,12 +12636,12 @@
       "url": "https://helentech.jp/news-google-announces-android-security-scam-updates-94336",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Android のセキュリティとプライバシーに関するアップデートを発表しました。 Android 17 QPR2 (四半期プラットフォームリリース) および […]",
+      "description": "Google が Android のセキュリティ更新を発表。高度な保護機能の拡張や一時停止、クイック設定のロック、メッセージと電話の詐欺検出が日本へ展開されます。",
       "published_utc": "2026-12-02T07:05:55+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12751,11 +12649,15 @@
           "url": "https://helentech.jp/news-google-announces-android-security-scam-updates-94336",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T07:05:55+00:00",
           "title": "Google、Android の「高度な保護機能」にエキスパート機能を追加。クイック設定のロックや日本向け詐欺検出も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T16:05:55+0900",
+      "article_modified_raw": "2026-12-02T16:05:58+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a62d6fbbc8112db9fa405348",
@@ -12764,12 +12666,12 @@
       "url": "https://helentech.jp/news-google-glasses-companion-app-released-94331",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 12 月 10 日の Android XR デバイスの発売に先立ち、スマートグラス向けのコンパニオンアプリ「Google のグラスアプリ (Glasses app from Google)」を Goog […]",
+      "description": "Google は Android XR 向けコンパニオンアプリ「Google のグラスアプリ」を Android と iOS で公開しました。米国と韓国向けに提供され、日本の Play ストアでも日本語の説明ページが公開されています。",
       "published_utc": "2026-12-02T05:12:20+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12777,11 +12679,15 @@
           "url": "https://helentech.jp/news-google-glasses-companion-app-released-94331",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T05:12:20+00:00",
           "title": "Google のスマートグラス向け「Google のグラスアプリ」が Play ストアで公開。現時点では米国と韓国限定"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T14:12:20+0900",
+      "article_modified_raw": "2026-12-02T14:12:23+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2dc8a141958ad071688034fa",
@@ -12790,12 +12696,12 @@
       "url": "https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Windows、Mac、Linux のデスクトップ版および Android 版の Chrome ブラウザに向けて、深刻度「Critical」の 21 件を含 […]",
+      "description": "Google がデスクトップおよび Android 版 Chrome 158 のマイナーアップデートをリリース。Critical 21 件を含む計 229 件の脆弱性を修正します。",
       "published_utc": "2026-12-02T04:02:46+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12803,11 +12709,15 @@
           "url": "https://helentech.jp/news-chrome-158-minor-update-229-security-fixes-94329",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T04:02:46+00:00",
           "title": "Chrome 158、Critical 21 件を含む 229 件の脆弱性を修正するアップデートが配信 (158.0.8127.107 / .108)"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T13:02:46+0900",
+      "article_modified_raw": "2026-12-02T13:02:48+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "76bbabaeb2cfd83eafad201f",
@@ -12816,12 +12726,12 @@
       "url": "https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Android ベータプログラムに登録している Pixel デバイス向けに Android 17 QPR3 Beta 5 の配信を開始しました。 前回の A […]",
+      "description": "Google が Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。Android Auto や充電、企業・学校の Wi-Fi に接続できない問題など 10 件の不具合修正を含みます。",
       "published_utc": "2026-12-02T03:42:03+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12829,11 +12739,15 @@
           "url": "https://helentech.jp/news-pixel-android-17-qpr3-beta-5-94312",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T03:42:03+00:00",
           "title": "Google、Pixel 向けに Android 17 QPR3 Beta 5 を配信開始。AOD や Wi-Fi 接続を含む 10 件の問題を修正"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:42:03+0900",
+      "article_modified_raw": "2026-12-02T12:42:05+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1f4c237aa3badb40eaad82d3",
@@ -12842,12 +12756,12 @@
       "url": "https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は 2026 年 12 月 1 日 (現地時間)、Pixel Watch 3、Pixel Watch 4、Pixel Watch 5 向けに Wear OS 7.1 を含む 2026 年 12 月のソフトウ […]",
+      "description": "Google は Pixel Watch 3、4、5 向けに Wear OS 7.1 を含む 2026 年 12 月のアップデートを配信開始しました。スマートフォンでのロック解除や Create My Widget などが追加されます。",
       "published_utc": "2026-12-02T03:07:36+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -12855,11 +12769,15 @@
           "url": "https://helentech.jp/news-pixel-watch-wear-os-7-1-december-2026-update-94307",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T03:07:36+00:00",
           "title": "Google、Pixel Watch 3 以降に 2026 年 12 月のアップデートを配信。スマートフォンでのロック解除などを追加"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T12:07:36+0900",
+      "article_modified_raw": "2026-12-02T12:07:38+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "57ab056d2b9b4782028b891b",
@@ -13162,16 +13080,16 @@
     {
       "id": "46931e2be13510c046c91883",
       "topic": "smartphones",
-      "title": "【レベル18】オリジナルのスマホスタンドを実体化せよ！",
+      "title": "【レベル18】オリジナルのスマホスタンドを実体化せよ！：テルえもんクエストII（18）（1/3 ページ）",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news008.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "設計スキルのレベルアップを目指す設計者の皆さんを“冒険者”に見立て、さまざまな“問（モン）スター”に挑む「テルえもんクエストII」の世界へようこそ。【レベル18】では、前回企画／設計したスマホスタンドを3Dプリンタで試作し、実物を確認して改善につなげる進め方を紹介する。",
-      "published_utc": "2026-12-02T00:00:00+00:00",
+      "published_utc": "2026-12-02T09:00:00+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -13179,11 +13097,15 @@
           "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news008.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-02T00:00:00+00:00",
-          "title": "【レベル18】オリジナルのスマホスタンドを実体化せよ！"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T09:00:00+00:00",
+          "title": "【レベル18】オリジナルのスマホスタンドを実体化せよ！：テルえもんクエストII（18）（1/3 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T09:00:00Z",
+      "article_modified_raw": "2026-12-02T09:00:00Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4695eca17fb427826b859fba",
@@ -13378,13 +13300,13 @@
       "url": "https://www.storagereview.com/news/hpe-cxl-memory-expansion-ddr4-proliant-gen12-gen13-hpe-recertified",
       "source": "StorageReview",
       "publisher": "StorageReview",
-      "description": "HPE CXL memory expansion lets select ProLiant Gen12 and Gen13 servers reuse DDR4, alongside HPE Recertified hardware and 0% financing.",
+      "description": "HPE announced a Compute Express Link (CXL) memory expansion option today that lets select ProLiant Gen12 and Gen13 servers use refurbished or already-owned DDR4 memory, a response to high DDR5 costs. It arrives from HPE Financial Services (HPEFS) at HPE Discover Barcelona alongside HPE Recertified, a single portfolio of pre-owned HPE and Juniper ha",
       "published_utc": "2026-12-02T09:00:00+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -13463,9 +13385,9 @@
       "description": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
       "published_utc": "2026-12-02T14:50:26+00:00",
       "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -13473,11 +13395,15 @@
           "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T14:50:26+00:00",
           "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T14:50:26+00:00",
+      "article_modified_raw": "2026-12-02T19:55:42+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4e6ed63859385dc8d9fa89f8",
@@ -14622,11 +14548,11 @@
     {
       "id": "671a96f34c57620c34cbc0d3",
       "topic": "pc",
-      "title": "Developer Technology Intern - Video - NVIDIA",
+      "title": "Developer Technology Intern - NVIDIA",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04MGQwRzcxaVFLc192RVBCT2JEVDctYTZQY1NlOVVlXzVHRVhDTzhjTWQza0laeU96TUJ1dHV1dW1DeUV1M3RPM2VvR3k5bDdoX3VJMXBkRmxsLVpx?oc=5",
       "source": "NVIDIA",
       "publisher": "NVIDIA",
-      "description": "Developer Technology Intern - Video NVIDIA",
+      "description": "Developer Technology Intern NVIDIA",
       "published_utc": "2026-12-02T11:52:20+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
@@ -14641,7 +14567,7 @@
           "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T11:52:20+00:00",
-          "title": "Developer Technology Intern - Video - NVIDIA"
+          "title": "Developer Technology Intern - NVIDIA"
         }
       ]
     },
@@ -14920,6 +14846,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "PC技術候補",
+      "possible_event_id": "6a2a287f5107",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTERlUUJXczRfZnpMX3k5SkxxZjlTZ3FuVkJ3QjVNa2tOSllNZ1dGb0NsaVNFcUpsS1lWYlNfdjExZGpVdU43dV9Vay14Qnh0Y1VobDUxaXNnME1abEZqcjN3TVUyRkJ3ckEzMA?oc=5",
@@ -15478,58 +15405,6 @@
       ]
     },
     {
-      "id": "3c789ca1086cda47b813246a",
-      "topic": "ai",
-      "title": "Gemini could soon proactively create skills based on your past chats - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXI2Z3hhbWlET2V5SzRBUlczYUNoVW0temZNZ00yZzBHUHYzQVQtS3hzTWtJMm0tampOZnN1RWpfeGJ0Z1VFMUJrdWtXY3ZiNGNjVkNuTk11UkNZejFSa2J5RjN2cjlDakFsenR0MjNEMHhuY0NWdFVMX0xsZElRTzV1b0REWWowaHN5bDBraw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Gemini could soon proactively create skills based on your past chats Android Authority",
-      "published_utc": "2026-12-02T07:30:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXI2Z3hhbWlET2V5SzRBUlczYUNoVW0temZNZ00yZzBHUHYzQVQtS3hzTWtJMm0tampOZnN1RWpfeGJ0Z1VFMUJrdWtXY3ZiNGNjVkNuTk11UkNZejFSa2J5RjN2cjlDakFsenR0MjNEMHhuY0NWdFVMX0xsZElRTzV1b0REWWowaHN5bDBraw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T07:30:00+00:00",
-          "title": "Gemini could soon proactively create skills based on your past chats - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "6d482b25dcf904f3a8523403",
-      "topic": "smartphones",
-      "title": "Someone just brought the iPhone version of No Man’s Sky to Android - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3ExQTBDbGJodGVGTkhkVG1QcFg5OVRnN0JJMG9kN3VPZUMxaFlCSW5PRTRnM255VDlLdlA5eTFFV1dhcXNUc2VBQnRDWHNsR0FFOW92NkNjS1BaRkhUa1hPUnNLbVdXbkt2eVBVRGdWcUE1NlVwRm4tanMyamwwdTJsem9BWXYw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Someone just brought the iPhone version of No Man’s Sky to Android Android Authority",
-      "published_utc": "2026-12-02T09:41:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3ExQTBDbGJodGVGTkhkVG1QcFg5OVRnN0JJMG9kN3VPZUMxaFlCSW5PRTRnM255VDlLdlA5eTFFV1dhcXNUc2VBQnRDWHNsR0FFOW92NkNjS1BaRkhUa1hPUnNLbVdXbkt2eVBVRGdWcUE1NlVwRm4tanMyamwwdTJsem9BWXYw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:41:00+00:00",
-          "title": "Someone just brought the iPhone version of No Man’s Sky to Android - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "fac68ab58bce70656608043a",
       "topic": "pc",
       "title": "Micron&#8217;s 1γ DDR5 Modules Now Sampling, Enable 64 GB CUDIMM &amp; CSODIMM Memory With Up To 9200 MT/s Speeds &amp; 20% Less Power",
@@ -16010,7 +15885,7 @@
       "source": "AMD",
       "publisher": "AMD",
       "description": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business AMD",
-      "published_utc": "2026-12-02T14:29:58+00:00",
+      "published_utc": "2026-12-02T14:05:00+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -16023,7 +15898,7 @@
           "source": "AMD",
           "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T14:29:58+00:00",
+          "published_utc": "2026-12-02T14:05:00+00:00",
           "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business - AMD"
         }
       ]
@@ -16498,7 +16373,11 @@
           "published_utc": "2026-12-02T00:00:00+00:00",
           "title": "Momentic builds software tests that adapt as products change"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0a05e40d78d8790c9a5fa78d",
@@ -16603,7 +16482,11 @@
           "published_utc": "2026-12-02T08:00:00+00:00",
           "title": "Joint statement on transition to post-quantum cryptography"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "afd2a10a1522b4c17b4540d6",
@@ -16739,6 +16622,1019 @@
       "article_published_raw": "2026-12-01T17:00:00+00:00",
       "article_modified_raw": "2026-12-01T17:45:45.124606+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "4ba412bfc41e79179f0f6710",
+      "topic": "ai",
+      "title": "Claude is now on Apple Watch, but it’s still missing from Wear OS",
+      "url": "https://www.androidauthority.com/claude-apple-watch-3742134",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "The app works over Wi-Fi or cellular after setup.",
+      "published_utc": "2026-12-02T11:00:11+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/claude-apple-watch-3742134",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T11:00:11+00:00",
+          "title": "Claude is now on Apple Watch, but it’s still missing from Wear OS"
+        },
+        {
+          "url": "https://www.androidauthority.com/claude-apple-watch-3742134",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T11:00:11+00:00",
+          "title": "Claude is now on Apple Watch, but it’s still missing from Wear OS"
+        }
+      ]
+    },
+    {
+      "id": "8e4f0cad9553d5c74ea99b37",
+      "topic": "smartphones",
+      "title": "Someone just brought the iPhone version of No Man’s Sky to Android",
+      "url": "https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "Why wait for an Android version that might never come when you can play the iOS version on Android?",
+      "published_utc": "2026-12-02T09:41:21+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:41:21+00:00",
+          "title": "Someone just brought the iPhone version of No Man’s Sky to Android"
+        },
+        {
+          "url": "https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:41:21+00:00",
+          "title": "Someone just brought the iPhone version of No Man’s Sky to Android"
+        }
+      ]
+    },
+    {
+      "id": "48a781b517ffcbefd10550f0",
+      "topic": "ai",
+      "title": "Google is working on offline chat access and queued voice prompts for Gemini",
+      "url": "https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "No internet? No problem.",
+      "published_utc": "2026-12-02T09:30:29+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:30:29+00:00",
+          "title": "Google is working on offline chat access and queued voice prompts for Gemini"
+        },
+        {
+          "url": "https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:30:29+00:00",
+          "title": "Google is working on offline chat access and queued voice prompts for Gemini"
+        }
+      ]
+    },
+    {
+      "id": "ab0a0b3fe66a93e7bc567fb8",
+      "topic": "smartphones",
+      "title": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 series",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-2-3742096",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "The second beta tackles bugs from the lock screen to Android Auto.",
+      "published_utc": "2026-12-02T09:24:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-2-3742096",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:24:00+00:00",
+          "title": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 series"
+        },
+        {
+          "url": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-2-3742096",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:24:00+00:00",
+          "title": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 series"
+        }
+      ]
+    },
+    {
+      "id": "c6150084f0485bc9debb2168",
+      "topic": "smartphones",
+      "title": "Survey reveals how readers really want to shoot photos on a smartphone",
+      "url": "https://www.androidauthority.com/smartphone-camera-manual-vs-auto-mode-poll-results-3742087",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "Most readers let their phones pick camera settings for them. How do you feel about this?",
+      "published_utc": "2026-12-02T09:15:51+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/smartphone-camera-manual-vs-auto-mode-poll-results-3742087",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:15:51+00:00",
+          "title": "Survey reveals how readers really want to shoot photos on a smartphone"
+        },
+        {
+          "url": "https://www.androidauthority.com/smartphone-camera-manual-vs-auto-mode-poll-results-3742087",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T09:15:51+00:00",
+          "title": "Survey reveals how readers really want to shoot photos on a smartphone"
+        }
+      ]
+    },
+    {
+      "id": "5411d669a57d0b58c1caf6b1",
+      "topic": "ai",
+      "title": "Gemini could soon proactively create skills based on your past chats",
+      "url": "https://www.androidauthority.com/gemini-proactive-skill-creation-apk-teardown-3742039",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "Google is also continuing its work on redesigning the Gemini Live controls UI.",
+      "published_utc": "2026-12-02T07:30:13+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/gemini-proactive-skill-creation-apk-teardown-3742039",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T07:30:13+00:00",
+          "title": "Gemini could soon proactively create skills based on your past chats"
+        },
+        {
+          "url": "https://www.androidauthority.com/gemini-proactive-skill-creation-apk-teardown-3742039",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T07:30:13+00:00",
+          "title": "Gemini could soon proactively create skills based on your past chats"
+        }
+      ]
+    },
+    {
+      "id": "99cb7e716660a24ba7c4c836",
+      "topic": "smartphones",
+      "title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta",
+      "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "HiLight is getting more useful on the Pixel 11 Pro series, thanks to the latest QPR3 beta release.",
+      "published_utc": "2026-12-02T06:58:53+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T06:58:53+00:00",
+          "title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta"
+        },
+        {
+          "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T06:58:53+00:00",
+          "title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta"
+        }
+      ]
+    },
+    {
+      "id": "9582752e22833077e0e24bee",
+      "topic": "ai",
+      "title": "Gemini could soon deliver responses through floating chat bubbles on Android",
+      "url": "https://www.androidauthority.com/gemini-responses-floating-chat-bubbles-apk-teardown-3741987",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "Google is making Gemini easier to access and use with Android's bubbles.",
+      "published_utc": "2026-12-02T03:53:22+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/gemini-responses-floating-chat-bubbles-apk-teardown-3741987",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T03:53:22+00:00",
+          "title": "Gemini could soon deliver responses through floating chat bubbles on Android"
+        },
+        {
+          "url": "https://www.androidauthority.com/gemini-responses-floating-chat-bubbles-apk-teardown-3741987",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-02T03:53:22+00:00",
+          "title": "Gemini could soon deliver responses through floating chat bubbles on Android"
+        }
+      ]
+    },
+    {
+      "id": "eb95ff3383a2e66a650325d0",
+      "topic": "ai",
+      "title": "Gemini on Android Auto can now summarize long emails, star messages, and reschedule events",
+      "url": "https://www.androidauthority.com/gemini-android-auto-gmail-calendar-controls-3741734",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority TWS",
+      "description": "The new email and calendar controls require Android 11 or newer.",
+      "published_utc": "2026-12-01T19:00:23+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/gemini-android-auto-gmail-calendar-controls-3741734",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-01T19:00:23+00:00",
+          "title": "Gemini on Android Auto can now summarize long emails, star messages, and reschedule events"
+        },
+        {
+          "url": "https://www.androidauthority.com/gemini-android-auto-gmail-calendar-controls-3741734",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:00:23+00:00",
+          "title": "Gemini on Android Auto can now summarize long emails, star messages, and reschedule events"
+        }
+      ]
+    },
+    {
+      "id": "d073938d46390f2ee1b01123",
+      "topic": "ai",
+      "title": "Google is making Android’s parental controls easier to use with Gemini-powered ‘Ask Family Link’",
+      "url": "https://www.androidauthority.com/google-december-android-drop-ask-family-link-parental-controls-3741626",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "It's also rolling out Family Hub in Android settings.",
+      "published_utc": "2026-12-01T19:00:14+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/google-december-android-drop-ask-family-link-parental-controls-3741626",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:00:14+00:00",
+          "title": "Google is making Android’s parental controls easier to use with Gemini-powered ‘Ask Family Link’"
+        },
+        {
+          "url": "https://www.androidauthority.com/google-december-android-drop-ask-family-link-parental-controls-3741626",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T19:00:14+00:00",
+          "title": "Google is making Android’s parental controls easier to use with Gemini-powered ‘Ask Family Link’"
+        }
+      ]
+    },
+    {
+      "id": "4a0f82dc4761a43beba73122",
+      "topic": "smartphones",
+      "title": "Google brings new multitasking tools to foldables with Android 17&#8217;s December update",
+      "url": "https://www.androidauthority.com/android-17-december-update-foldable-multitasking-3741888",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "Android 17's December update simplifies multitasking on foldables with app window handles and improved app bubble controls.",
+      "published_utc": "2026-12-01T19:00:04+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/android-17-december-update-foldable-multitasking-3741888",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-01T19:00:04+00:00",
+          "title": "Google brings new multitasking tools to foldables with Android 17&#8217;s December update"
+        },
+        {
+          "url": "https://www.androidauthority.com/android-17-december-update-foldable-multitasking-3741888",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-01T19:00:04+00:00",
+          "title": "Google brings new multitasking tools to foldables with Android 17&#8217;s December update"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-01T19:00:04+00:00",
+      "article_modified_raw": "2026-12-01T18:26:12+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "236615ded333fd7c9ee876cf",
+      "topic": "ai",
+      "title": "OpenAI confirms ChatGPT service disruption. Here’s what’s happening (Updated)",
+      "url": "https://www.androidauthority.com/openai-chatgpt-outage-3741913",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority Handheld",
+      "description": "The company has already attempted a possible fix.",
+      "published_utc": "2026-12-01T18:44:24+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://www.androidauthority.com/openai-chatgpt-outage-3741913",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority Handheld",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T18:44:24+00:00",
+          "title": "OpenAI confirms ChatGPT service disruption. Here’s what’s happening (Updated)"
+        },
+        {
+          "url": "https://www.androidauthority.com/openai-chatgpt-outage-3741913",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority TWS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-01T18:44:24+00:00",
+          "title": "OpenAI confirms ChatGPT service disruption. Here’s what’s happening (Updated)"
+        }
+      ]
+    },
+    {
+      "id": "d440ad2f32831126e2739468",
+      "topic": "ai",
+      "title": "Spotify Wrapped 2026 now available with these new features - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxT0F5Z09xM1RWUlpoQlZJUkM4RXhxX1hhM3JVSjZ4elRIbGFhTEdYVjVBRGxHaGNPaWdnNWJJS1MtLTNTUzFpNDY3Q1ExLTh3dG1lV1hHa1V6bDYteWxzenBn?oc=5",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "Spotify Wrapped 2026 now available with these new features 9to5Mac",
+      "published_utc": "2026-12-02T13:33:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxT0F5Z09xM1RWUlpoQlZJUkM4RXhxX1hhM3JVSjZ4elRIbGFhTEdYVjVBRGxHaGNPaWdnNWJJS1MtLTNTUzFpNDY3Q1ExLTh3dG1lV1hHa1V6bDYteWxzenBn?oc=5",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:33:00+00:00",
+          "title": "Spotify Wrapped 2026 now available with these new features - 9to5Mac"
+        }
+      ]
+    },
+    {
+      "id": "28d3992c48072d54bfc42dff",
+      "topic": "pc",
+      "title": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available - Microsoft Dev Blogs",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjhlUUE1OW9TVTlFMUJGZjFnTDJ5ZDRSLWhwYWV2WEd2QWJ6YWp0M2VXci1JTUNuVnRVemxEaUxWd2x0SDh3dXRPWXd0THd5MU1IcVVicGV6VXA4azJzbHRTMFJTUnFndXZOZVlZX3AxbnM3dzdzVTNfb3Ezb0czT05QYlY1b1c3M0pNOFFTZ184Tk54ci05WEwyaWlpVHMzZk9hRmNhbUV6eW5ZYlBSdGdpZ3VwQUtrTmVZ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Dev Blogs",
+      "description": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available Microsoft Dev Blogs",
+      "published_utc": "2026-12-01T17:34:46+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjhlUUE1OW9TVTlFMUJGZjFnTDJ5ZDRSLWhwYWV2WEd2QWJ6YWp0M2VXci1JTUNuVnRVemxEaUxWd2x0SDh3dXRPWXd0THd5MU1IcVVicGV6VXA4azJzbHRTMFJTUnFndXZOZVlZX3AxbnM3dzdzVTNfb3Ezb0czT05QYlY1b1c3M0pNOFFTZ184Tk54ci05WEwyaWlpVHMzZk9hRmNhbUV6eW5ZYlBSdGdpZ3VwQUtrTmVZ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Dev Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T17:34:46+00:00",
+          "title": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available - Microsoft Dev Blogs"
+        }
+      ]
+    },
+    {
+      "id": "8851c6ede965f5d47f4984c4",
+      "topic": "pc",
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc2VxTlNhZHlVa2dEc1RVTkJxLXRGNHFFY24xSmFyZm5lcERWZFFXOURtUEVPYjVxYzlzbW5MUXBWcUFxbXQ2U0hfTno3MUpvSDktTWNBLVoyanJYdUNuWU5uVEdjQ3F4clhYWHZhVmVtOWU3WkptUlJfNmVsZFBsdllwZUM0S3lYbEE4V2k5WmFFTi1rel9MbF9ubUo1ZnlwcEI3X1lPVS1uV2V1VlAwckNoS3NIUmRoNnY5UVVsV0Jvcmc3LWFFZlNwVEZfc3FaVGcxUXRZV2VvNDlYN2R2NlE5YUdFODUzMkVXZXdxRHY3djdBYVE5aUdFV1dkRkJkMzJJ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems Microsoft",
+      "published_utc": "2026-12-01T17:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc2VxTlNhZHlVa2dEc1RVTkJxLXRGNHFFY24xSmFyZm5lcERWZFFXOURtUEVPYjVxYzlzbW5MUXBWcUFxbXQ2U0hfTno3MUpvSDktTWNBLVoyanJYdUNuWU5uVEdjQ3F4clhYWHZhVmVtOWU3WkptUlJfNmVsZFBsdllwZUM0S3lYbEE4V2k5WmFFTi1rel9MbF9ubUo1ZnlwcEI3X1lPVS1uV2V1VlAwckNoS3NIUmRoNnY5UVVsV0Jvcmc3LWFFZlNwVEZfc3FaVGcxUXRZV2VvNDlYN2R2NlE5YUdFODUzMkVXZXdxRHY3djdBYVE5aUdFV1dkRkJkMzJJ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T17:00:00+00:00",
+          "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "1f49777fd66d17f8f4f2ee7a",
+      "topic": "pc",
+      "title": "December 2026 announcements - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "December 2026 announcements Microsoft Learn",
+      "published_utc": "2026-12-01T21:11:23+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T21:11:23+00:00",
+          "title": "December 2026 announcements - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "af2fa1c47b450006b2ba1143",
+      "topic": "pc",
+      "title": "View photos with Photo Viewer in Windows - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjBma2N1SUZNLXlIbDF4MExTREo1TnlEVVh4TlBHVzF2MjhYZ0oxTmJlaHN6bkFuOEM5U3VZdHdHcVJseVNlc0N6WkVxVWtKQkdWNXMtZXVkdU9PYnVHLTNQUnRSZ1dQMW9TeGdONGRCYlVWeTNRRnAwTW9XdmdkQ1ZJNDhRcXhvNldUa25B?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "View photos with Photo Viewer in Windows Microsoft Support",
+      "published_utc": "2026-12-01T19:00:28+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjBma2N1SUZNLXlIbDF4MExTREo1TnlEVVh4TlBHVzF2MjhYZ0oxTmJlaHN6bkFuOEM5U3VZdHdHcVJseVNlc0N6WkVxVWtKQkdWNXMtZXVkdU9PYnVHLTNQUnRSZ1dQMW9TeGdONGRCYlVWeTNRRnAwTW9XdmdkQ1ZJNDhRcXhvNldUa25B?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T19:00:28+00:00",
+          "title": "View photos with Photo Viewer in Windows - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "899cb100f21837fbbf44a7f2",
+      "topic": "pc",
+      "title": "How to fix my Microsoft Word? It is refusing to open the app. - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS05ISG4yZE5iREJ3LVRZT0lTa2tTTHNkZElRVTYyTS1MVm5NTDZXaUEyaGtEamplVDVsVVB0VTNqS0kxMnNDVzhNQWk0RE9nX2tDSnE1ak5XZ1RTN0VfUURIWm5OdGVlbFZNUDRBVlpVSFBjUGhRZVVNTnNPUkVrUUU2SUVPMTZFN3haa2h1b20tOThGYkV1a1ZOdjRoVlppbmcxNDJ2bElYMzhaSTlv?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "How to fix my Microsoft Word? It is refusing to open the app. Microsoft Learn",
+      "published_utc": "2026-12-02T13:53:57+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS05ISG4yZE5iREJ3LVRZT0lTa2tTTHNkZElRVTYyTS1MVm5NTDZXaUEyaGtEamplVDVsVVB0VTNqS0kxMnNDVzhNQWk0RE9nX2tDSnE1ak5XZ1RTN0VfUURIWm5OdGVlbFZNUDRBVlpVSFBjUGhRZVVNTnNPUkVrUUU2SUVPMTZFN3haa2h1b20tOThGYkV1a1ZOdjRoVlppbmcxNDJ2bElYMzhaSTlv?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:53:57+00:00",
+          "title": "How to fix my Microsoft Word? It is refusing to open the app. - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "2c211c1e0a2709f4342d5127",
+      "topic": "pc",
+      "title": "IFS Time Capture - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51d1d1NEZCbDhQMzZjUHdmcXRrYVBpSURCUmNiS0hoUDBIQ2NIVVhNWVdyendVOUh6X0loYTUzVDZLenQ1ZFV0SlNGQlpKVkZ1UF9fa1RKa3pHRzVQRHdsUzJoejRRQnlQRXktQVhKSDM0a2JsY2dn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "IFS Time Capture Microsoft Marketplace",
+      "published_utc": "2026-12-02T06:53:54+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51d1d1NEZCbDhQMzZjUHdmcXRrYVBpSURCUmNiS0hoUDBIQ2NIVVhNWVdyendVOUh6X0loYTUzVDZLenQ1ZFV0SlNGQlpKVkZ1UF9fa1RKa3pHRzVQRHdsUzJoejRRQnlQRXktQVhKSDM0a2JsY2dn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:53:54+00:00",
+          "title": "IFS Time Capture - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "71ee2626e77a26f391d39671",
+      "topic": "pc",
+      "title": "Gophish - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2x2RDZzOFRWYVpWblpOZ01CUC1MSjh5OVo1eGJmMGdUZExFdHpGMHNNWUV0b3FQbjZpeFNrNHFjcTdHbWVTY1VaNDluSzdxUTB1bmp5RGNzdm9LT3A1b3hUZnZZZHk1eHhwV1J1R1dlajZWSGxWRXF3T09wX0oyVDBIUDdLa0It?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Gophish Microsoft Marketplace",
+      "published_utc": "2026-12-01T20:48:58+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2x2RDZzOFRWYVpWblpOZ01CUC1MSjh5OVo1eGJmMGdUZExFdHpGMHNNWUV0b3FQbjZpeFNrNHFjcTdHbWVTY1VaNDluSzdxUTB1bmp5RGNzdm9LT3A1b3hUZnZZZHk1eHhwV1J1R1dlajZWSGxWRXF3T09wX0oyVDBIUDdLa0It?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T20:48:58+00:00",
+          "title": "Gophish - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "49627d91ec2b54c5399c60f7",
+      "topic": "pc",
+      "title": "New games - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hVDVOVkhKZXk1SFpmTWFxbzIxTHpaY2t4Z3o3c0xNOGRvSkFrcUpCNjJraEpPTDc4T2Zxd2N4eEktRWx4OWFwd1BmcmNIU2VUX0wteVJSaGd4TkN2cmlvV0NETnd5N3Y3ZUdRYVNLdDFfMjE4cVBrYTFhMmhHdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "New games Microsoft",
+      "published_utc": "2026-12-01T22:01:27+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hVDVOVkhKZXk1SFpmTWFxbzIxTHpaY2t4Z3o3c0xNOGRvSkFrcUpCNjJraEpPTDc4T2Zxd2N4eEktRWx4OWFwd1BmcmNIU2VUX0wteVJSaGd4TkN2cmlvV0NETnd5N3Y3ZUdRYVNLdDFfMjE4cVBrYTFhMmhHdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:01:27+00:00",
+          "title": "New games - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "a7ffc35239a4595d847ef910",
+      "topic": "pc",
+      "title": "Make multiple calls at the same time in Microsoft Teams - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm9nTmxWckVtZ085Z2gzVGhOZldkZERaVWtybEZYZWNzSkdQemd0eHl5VC02U1JVY2FUZW1ud0k5dzB6dDdIalBqekNjb2JIOHozSGc2aHFYXzlTenpKWnNRMFRKWDQzUUlsMXBDNWY1VXhtQUQ5cXBrTEF0Nm1DWGFPVXpBSzdHYUtKNXA5d0g1MWJkT0VXT25xVVVqdjBVWEd1MDZYRXktMndJb0dJVlZVQnlDcVZ2MHlkaVBn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Make multiple calls at the same time in Microsoft Teams Microsoft Support",
+      "published_utc": "2026-12-02T01:29:08+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm9nTmxWckVtZ085Z2gzVGhOZldkZERaVWtybEZYZWNzSkdQemd0eHl5VC02U1JVY2FUZW1ud0k5dzB6dDdIalBqekNjb2JIOHozSGc2aHFYXzlTenpKWnNRMFRKWDQzUUlsMXBDNWY1VXhtQUQ5cXBrTEF0Nm1DWGFPVXpBSzdHYUtKNXA5d0g1MWJkT0VXT25xVVVqdjBVWEd1MDZYRXktMndJb0dJVlZVQnlDcVZ2MHlkaVBn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:29:08+00:00",
+          "title": "Make multiple calls at the same time in Microsoft Teams - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "d0d41b14bc6843122f5fc0d5",
+      "topic": "pc",
+      "title": "OneDrive Office Hours | December 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXRKcVB5Z21MT3cxYnlNWUJBNFdXcWpaUnR1NzQ0ZE52NmYyUGoyXzlrMnR6SWpDaWRUYWNMLVRiWld4TDZJbWRxM19JYTNBYi1ya1o3bWpyQ1ZKODJQdXRfdk9CaW1aSHE4RGFMNEFhelJrRUxUNnBxMkJmZjVjS1J6dUpMTnp1Um9nM1RqUlFyZWNsQ1paVU9tQU5LZWM?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "OneDrive Office Hours | December 2026 Microsoft Community Hub",
+      "published_utc": "2026-12-01T18:48:48+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXRKcVB5Z21MT3cxYnlNWUJBNFdXcWpaUnR1NzQ0ZE52NmYyUGoyXzlrMnR6SWpDaWRUYWNMLVRiWld4TDZJbWRxM19JYTNBYi1ya1o3bWpyQ1ZKODJQdXRfdk9CaW1aSHE4RGFMNEFhelJrRUxUNnBxMkJmZjVjS1J6dUpMTnp1Um9nM1RqUlFyZWNsQ1paVU9tQU5LZWM?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T18:48:48+00:00",
+          "title": "OneDrive Office Hours | December 2026 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "253d553e3698cf00c49b291d",
+      "topic": "pc",
+      "title": "Established import procedure is failing... why? - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0R1QTRUQTRjV2ctc2NHNE9zcE5xODhsRmVMQ2ZUOFVxeFQ4QnZtOVQ1c3JFZWxMcnJ4cFJ0dTZ1RlZYelMyYUtnZnJSVW1zczBpcndBODNfdG5ldkNpQW9ZRkRubnNYUklYQVZ4VXNOU1hNWjBqS29zc2xvcVdZUkI0a1hMaHZlTk5GcnpkZ1F5TTJYOXM0dVg3aUc0bVJuT3BURERvV3pPSk8yS2xB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Established import procedure is failing... why? Microsoft Community Hub",
+      "published_utc": "2026-12-02T02:51:19+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0R1QTRUQTRjV2ctc2NHNE9zcE5xODhsRmVMQ2ZUOFVxeFQ4QnZtOVQ1c3JFZWxMcnJ4cFJ0dTZ1RlZYelMyYUtnZnJSVW1zczBpcndBODNfdG5ldkNpQW9ZRkRubnNYUklYQVZ4VXNOU1hNWjBqS29zc2xvcVdZUkI0a1hMaHZlTk5GcnpkZ1F5TTJYOXM0dVg3aUc0bVJuT3BURERvV3pPSk8yS2xB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T02:51:19+00:00",
+          "title": "Established import procedure is failing... why? - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "beb158251c9d970969cc20ab",
+      "topic": "pc",
+      "title": "SetIcon function - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yRHl5eXEzM0ZnVnN2VURDWDNNY3lzaGp3WTJGdm9mSHlCZWZaRlo0WVFWQjdzcklwY01EeWZuSXotYk5iY2EzSTVFUDRjTHo3Rm5xUm1qbHB1ckhQNlZ0aGhjcmtoSmpIUGJnM29HMEZaY29sNVk4?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "SetIcon function Microsoft Support",
+      "published_utc": "2026-12-01T18:28:16+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yRHl5eXEzM0ZnVnN2VURDWDNNY3lzaGp3WTJGdm9mSHlCZWZaRlo0WVFWQjdzcklwY01EeWZuSXotYk5iY2EzSTVFUDRjTHo3Rm5xUm1qbHB1ckhQNlZ0aGhjcmtoSmpIUGJnM29HMEZaY29sNVk4?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T18:28:16+00:00",
+          "title": "SetIcon function - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "18a5ed6e775dfe2544a8133c",
+      "topic": "ai",
+      "title": "Microsoft Copilot: More AI Features, Less Model Transparency and User Control? - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWhhUlVYaHRnMjBDN2ItREJMazFISVJ0eXVhTUlmZHBWY2lXSVlBNVNlVFZIanF6eEN4UE15MUdaX1BhaTlLLXYwNFBRM0tFWlpHRGRGa2xaa2N4aUJUdmNLcnBmY19WaWtlWl9tbmlEMlVqeThWYVVHNDA0ZmNVS25QdVRLX3hEWVZrTW9VVTlNT1BjbFJsTFRBaXFzWkFRd3lNT25vM25jZUwwc0k3SWtqNFFZZzI3WG9FVEphZWdfaHVHQnVkWmRVNDJLNHVTS0tvaWFvTGNZamR4ZlpOS3ZuQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Microsoft Copilot: More AI Features, Less Model Transparency and User Control? Microsoft Community Hub",
+      "published_utc": "2026-12-01T16:18:32+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWhhUlVYaHRnMjBDN2ItREJMazFISVJ0eXVhTUlmZHBWY2lXSVlBNVNlVFZIanF6eEN4UE15MUdaX1BhaTlLLXYwNFBRM0tFWlpHRGRGa2xaa2N4aUJUdmNLcnBmY19WaWtlWl9tbmlEMlVqeThWYVVHNDA0ZmNVS25QdVRLX3hEWVZrTW9VVTlNT1BjbFJsTFRBaXFzWkFRd3lNT25vM25jZUwwc0k3SWtqNFFZZzI3WG9FVEphZWdfaHVHQnVkWmRVNDJLNHVTS0tvaWFvTGNZamR4ZlpOS3ZuQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T16:18:32+00:00",
+          "title": "Microsoft Copilot: More AI Features, Less Model Transparency and User Control? - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "e20bcdc59b024b069939f17d",
+      "topic": "pc",
+      "title": "Narrowest cell supported by an MS Word tabler - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVJCZkZFcHpJNG1lRVg0bzBwMk42TDhINmRYR184RWE4SEpoWG5CVENRc2ZpMDBCSElYa25rWmRuRk9UUjZQVTBpOGhUdzNaQXE3R0ZLU2tpelROX2hQb3owZWZBNjBQQjRnZURQVUphODdZVUNKajRzd1kzbnhUYV9TMnMwTGlqbGQ3WWctQ3h6dW9mdTA5SzJ4cDNBQUpWcWVUaHRXY1FWUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Narrowest cell supported by an MS Word tabler Microsoft Community Hub",
+      "published_utc": "2026-12-02T02:00:31+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVJCZkZFcHpJNG1lRVg0bzBwMk42TDhINmRYR184RWE4SEpoWG5CVENRc2ZpMDBCSElYa25rWmRuRk9UUjZQVTBpOGhUdzNaQXE3R0ZLU2tpelROX2hQb3owZWZBNjBQQjRnZURQVUphODdZVUNKajRzd1kzbnhUYV9TMnMwTGlqbGQ3WWctQ3h6dW9mdTA5SzJ4cDNBQUpWcWVUaHRXY1FWUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T02:00:31+00:00",
+          "title": "Narrowest cell supported by an MS Word tabler - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "c629c9fc1192e1eadd10532d",
+      "topic": "pc",
+      "title": "Agentic AI Accelerator - Discovery to Production - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRqLWVwbXduQVhqM01pV1RPanVXVGdZajZla0JFVVRKeURuZENwUlcwb2hRV0NxNjAyU293c3FJWWQzZ3JtenZQRDRhMnBGYWprOWd1SFpRWnlSRGQ0SmRrMUl1cWpleWdSVjFLdHF6dTZSbkZkbU83OEVUdzNsN2t2RlhCQ05yVThZaWRQMi12SjM4NnBuT3o2d3ZCWE0?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Agentic AI Accelerator - Discovery to Production Microsoft Marketplace",
+      "published_utc": "2026-12-02T13:33:20+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRqLWVwbXduQVhqM01pV1RPanVXVGdZajZla0JFVVRKeURuZENwUlcwb2hRV0NxNjAyU293c3FJWWQzZ3JtenZQRDRhMnBGYWprOWd1SFpRWnlSRGQ0SmRrMUl1cWpleWdSVjFLdHF6dTZSbkZkbU83OEVUdzNsN2t2RlhCQ05yVThZaWRQMi12SjM4NnBuT3o2d3ZCWE0?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:33:20+00:00",
+          "title": "Agentic AI Accelerator - Discovery to Production - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "c75bca15cd2cf5bce7deff85",
+      "topic": "pc",
+      "title": "GeForce Game Ready Driver 621.47 | Windows 11 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54X01YcnROZlRMa2RGTXFGbHhFVVplTWJLcDVaRjNlcGhfbUg4c0IxWjFnRDdOSW1wSWFWeDZzWTVOdjlfckZRWHpMa1NtbnhWZmRYMFc1OXQyWEtTckxhRU5n?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Game Ready Driver 621.47 | Windows 11 NVIDIA",
+      "published_utc": "2026-12-01T18:55:07+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "f7fa24fda375",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54X01YcnROZlRMa2RGTXFGbHhFVVplTWJLcDVaRjNlcGhfbUg4c0IxWjFnRDdOSW1wSWFWeDZzWTVOdjlfckZRWHpMa1NtbnhWZmRYMFc1OXQyWEtTckxhRU5n?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T18:55:07+00:00",
+          "title": "GeForce Game Ready Driver 621.47 | Windows 11 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "14ef46f871d076dea6690a45",
+      "topic": "pc",
+      "title": "NVIDIA Studio Driver 621.47 | Windows 11 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNTl9xYzVIaVEya3RCX0ZBRTZUNFpwQTNBaFZIQ1NkT2drWmMya3drcFlnRkNhNkg3LU1WMDRXUDBIOUVaZWZ3d19zMUs2aTRGSE9PMGRaOXFUNU9xMFQ0UkdR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA Studio Driver 621.47 | Windows 11 NVIDIA",
+      "published_utc": "2026-12-01T22:26:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "6a2a287f5107",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNTl9xYzVIaVEya3RCX0ZBRTZUNFpwQTNBaFZIQ1NkT2drWmMya3drcFlnRkNhNkg3LU1WMDRXUDBIOUVaZWZ3d19zMUs2aTRGSE9PMGRaOXFUNU9xMFQ0UkdR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:26:44+00:00",
+          "title": "NVIDIA Studio Driver 621.47 | Windows 11 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "2fe0374fe9c92a0b0a608d0a",
+      "topic": "pc",
+      "title": "GeForce Game Ready Driver 621.47 | Windows 11 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtbWdFYk9QSXFOdHBwWXp2YmdKbUU0dWMxSHQyRGp3VGhjNUxrMjZvNnd5SFVPbVlVTUtNUVBRSkY3OXBVMDhDLWdtLXJabkVPUjF5cXBCY19WR1RVdUU3TWdmS0pfYUZRTzYybQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Game Ready Driver 621.47 | Windows 11 NVIDIA",
+      "published_utc": "2026-12-01T21:34:26+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "f7fa24fda375",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtbWdFYk9QSXFOdHBwWXp2YmdKbUU0dWMxSHQyRGp3VGhjNUxrMjZvNnd5SFVPbVlVTUtNUVBRSkY3OXBVMDhDLWdtLXJabkVPUjF5cXBCY19WR1RVdUU3TWdmS0pfYUZRTzYybQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T21:34:26+00:00",
+          "title": "GeForce Game Ready Driver 621.47 | Windows 11 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "80f9a5e813a8086d52f1b68d",
+      "topic": "pc",
+      "title": "World Leader in Artificial Intelligence Computing | NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9yWEhCeWU5WUU5R1VSYlFGaERIb1BFOFJtc3lhT3JTeXBwU3NuejBUeXdpWmw5WlN2bnBoelF1OUxkRkE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "World Leader in Artificial Intelligence Computing | NVIDIA NVIDIA",
+      "published_utc": "2026-12-02T03:15:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9yWEhCeWU5WUU5R1VSYlFGaERIb1BFOFJtc3lhT3JTeXBwU3NuejBUeXdpWmw5WlN2bnBoelF1OUxkRkE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T03:15:00+00:00",
+          "title": "World Leader in Artificial Intelligence Computing | NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "48edeb781c955e847d1aae3f",
+      "topic": "pc",
+      "title": "Manager Packaging Engineering ( Substrate ) in Hsinchu, Taiwan | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Uazc4amppMzBXVi1fTTNhYVJ1bEZqcGk5aWtYekp6ZUxjQkZLbHkxTVlzR1dDNzhGR1V0LTB1NDJtSGE4Sy1LUXI2ZWZFS2xBQTgwUGZQLXdwNlNoSVZ4STV0U3BhR3BXd3c?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Manager Packaging Engineering ( Substrate ) in Hsinchu, Taiwan | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-01T20:23:27+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Uazc4amppMzBXVi1fTTNhYVJ1bEZqcGk5aWtYekp6ZUxjQkZLbHkxTVlzR1dDNzhGR1V0LTB1NDJtSGE4Sy1LUXI2ZWZFS2xBQTgwUGZQLXdwNlNoSVZ4STV0U3BhR3BXd3c?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T20:23:27+00:00",
+          "title": "Manager Packaging Engineering ( Substrate ) in Hsinchu, Taiwan | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "671cc1e56c9a6de3b9a96c29",
+      "topic": "pc",
+      "title": "Run AI on AMD - AMD Developer Portal",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PajV6T3JCRjRwN0xOeDBPVVVMcFozVkpwSFVPRFp3QTc1YkZWQ3J6M3VkSGhuYXJ6XzdTbkJfWk1CcWNjU1lFQlotdlRqdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Developer Portal",
+      "description": "Run AI on AMD AMD Developer Portal",
+      "published_utc": "2026-12-01T18:13:15+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PajV6T3JCRjRwN0xOeDBPVVVMcFozVkpwSFVPRFp3QTc1YkZWQ3J6M3VkSGhuYXJ6XzdTbkJfWk1CcWNjU1lFQlotdlRqdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Developer Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T18:13:15+00:00",
+          "title": "Run AI on AMD - AMD Developer Portal"
+        }
+      ]
+    },
+    {
+      "id": "74f62b0d8921fb052153214b",
+      "topic": "pc",
+      "title": "Select Intel® Wi-Fi 6E AX210 (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, vPro®, Intel® Wi-Fi 6E AX210 (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, Embedded, No vPro®, and Intel® Killer™ Wi-Fi 6E AX1675 x (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, No vPro®, Regulatory La - Inte",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNZjlvUVNyTmt3MW5mXy1SdnNnNFk4WGFJY2ZZVmFVc19RaWZlSXBCWEtaRzNWNlF1MG5YaWZGemcwRWM2Y01YaG50MVV6TFFNUmNqUXhwQzJ1Y2x3dnktUFNhNmdVWmdpbS1IWThzbGdlZFE1SS1tOTc5YWxYSkxMQXlvSGcxYkNPOVJSdDRFWGRYZ3h0SVZXdXZLUFZLOFdVSTRmUzg3b3h4clNiODNrUlJzUktXS3p3RTROY3NfQTQxdG41MjMzbEFKdE9OZ1dtLWVGUnhYX1JhdW5xRVFWSmFjRExlMldxeTdINnpBVUlHMjRQZzZwM1ZpdWtuTVEza1NPYnFCbzdRRjRJdjdzS0pWZDM5SXFPUjAzSFcwSUoxTTBjc2tqSU5kdVFSenJqdjY1WGNiQXF3cmJWRlQ3SUhYVEQ1SHJlTFRaWjJnN1NmQVpFNEExQUdNRHFzYkY1dzhsZXhBTFZmUGd5VjQxRjFGWWF1dzhLT2Q4YTlscXd6MHdJdVAzZnVvd24zNVppRGxTUVQ1cTllZw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Select Intel® Wi-Fi 6E AX210 (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, vPro®, Intel® Wi-Fi 6E AX210 (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, Embedded, No vPro®, and Intel® Killer™ Wi-Fi 6E AX1675 x (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, No vPro®, Regulatory La Intel",
+      "published_utc": "2026-12-02T04:28:23+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNZjlvUVNyTmt3MW5mXy1SdnNnNFk4WGFJY2ZZVmFVc19RaWZlSXBCWEtaRzNWNlF1MG5YaWZGemcwRWM2Y01YaG50MVV6TFFNUmNqUXhwQzJ1Y2x3dnktUFNhNmdVWmdpbS1IWThzbGdlZFE1SS1tOTc5YWxYSkxMQXlvSGcxYkNPOVJSdDRFWGRYZ3h0SVZXdXZLUFZLOFdVSTRmUzg3b3h4clNiODNrUlJzUktXS3p3RTROY3NfQTQxdG41MjMzbEFKdE9OZ1dtLWVGUnhYX1JhdW5xRVFWSmFjRExlMldxeTdINnpBVUlHMjRQZzZwM1ZpdWtuTVEza1NPYnFCbzdRRjRJdjdzS0pWZDM5SXFPUjAzSFcwSUoxTTBjc2tqSU5kdVFSenJqdjY1WGNiQXF3cmJWRlQ3SUhYVEQ1SHJlTFRaWjJnN1NmQVpFNEExQUdNRHFzYkY1dzhsZXhBTFZmUGd5VjQxRjFGWWF1dzhLT2Q4YTlscXd6MHdJdVAzZnVvd24zNVppRGxTUVQ1cTllZw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T04:28:23+00:00",
+          "title": "Select Intel® Wi-Fi 6E AX210 (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, vPro®, Intel® Wi-Fi 6E AX210 (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, Embedded, No vPro®, and Intel® Killer™ Wi-Fi 6E AX1675 x (Gig+), 2230, 2x2 AX R2 (6GHz)+BT, No vPro®, Regulatory La - Inte"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -17369,7 +18265,7 @@
       "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-01T22:11:11+00:00 → 今回観測 2026-12-01T22:53:03+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-03T08:55:18+00:00 → 今回観測 2026-12-03T10:46:27+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",
@@ -17396,7 +18292,7 @@
       "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-01T22:11:11+00:00 → 今回観測 2026-12-01T22:53:03+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-03T08:55:18+00:00 → 今回観測 2026-12-03T10:46:27+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",
@@ -18198,13 +19094,67 @@
           "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "c0f0c85cd06a3d1278702a3c",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-03T08:55:18+00:00 → 今回観測 2026-12-03T10:46:27+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "bbfca62008b8ba3073fc029e",
+      "topic": "ai",
+      "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-03T08:55:18+00:00 → 今回観測 2026-12-03T10:46:27+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b0982c6aa970",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 12,
-    "partial": 6,
-    "empty": 1,
-    "skipped": 24,
+    "ok": 29,
+    "partial": 5,
+    "deferred": 5,
+    "empty": 4,
     "manual": 3
   }
 }
