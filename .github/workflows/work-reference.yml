@@ -1,0 +1,60 @@
+name: Work news reference
+on:
+  workflow_dispatch:  # Read-only smoke check. Only scheduled runs can create a pin.
+  schedule:
+    # JST 05:45
+    - cron: '45 20 * * *'
+  workflow_run:
+    workflows: ['News candidate collection']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: news-work-reference
+  cancel-in-progress: false
+  queue: max
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Check reference implementation
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          git ls-remote --exit-code origin refs/heads/work-reference
+          python -m unittest discover -s tests -v
+      - name: Publish Work reference
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git fetch origin main work-reference
+          state=$(mktemp -d)
+          git worktree add --detach "$state" origin/work-reference
+          if [ "$GITHUB_EVENT_NAME" = 'schedule' ]; then
+            mode=pin
+          else
+            mode=delta
+          fi
+          python work_pickup.py "$mode" --state "$state" \
+            --run "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT"
+          if [ -d "$state/data" ]; then
+            git -C "$state" add -A -- data
+          fi
+          if ! git -C "$state" diff --cached --quiet; then
+            git -C "$state" -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Update Work reference ($mode)"
+            git -C "$state" push origin HEAD:refs/heads/work-reference
+          fi

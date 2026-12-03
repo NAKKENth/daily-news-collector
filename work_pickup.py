@@ -1,0 +1,441 @@
+"""Select a verified daily Work generation and retain subsequent candidate changes."""
+import argparse
+from collections import defaultdict
+from datetime import date, datetime, time, timedelta, timezone
+from functools import lru_cache
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+from urllib.error import URLError
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+from work_four_domains import (
+    DOMAINS, READY, archive_path, build_section, file_info, json_text, read_json, write_atomic, write_file,
+)
+from work_v04 import canonical, clean, digest
+
+JST = ZoneInfo('Asia/Tokyo')
+UTC = timezone.utc
+REPO = 'NAKKENth/daily-news-collector'
+RAW = f'https://raw.githubusercontent.com/{REPO}'
+PIN_BRANCH = 'work-reference'
+HISTORY_DAYS = 7
+HEALTH_STATES = {'partial', 'sources_fetched_not_fact_checked'}
+
+
+def utc(value):
+    stamp = datetime.fromisoformat(value)
+    if stamp.tzinfo is None:
+        raise ValueError('Timezone required')
+    return stamp.astimezone(UTC)
+
+
+def git(*args):
+    return subprocess.check_output(['git', *args], stderr=subprocess.PIPE)
+
+
+def commit_file(sha, path):
+    return git('show', f'{sha}:{path}')
+
+
+def api(path):
+    headers = {'Accept': 'application/vnd.github+json'}
+    if token := os.getenv('GITHUB_TOKEN'):
+        headers['Authorization'] = f'Bearer {token}'
+    with urlopen(Request(f'https://api.github.com/repos/{REPO}/{path}', headers=headers), timeout=15) as response:
+        return json.load(response)
+
+
+def dispatch_time(run):
+    try:
+        return utc(api(f'actions/runs/{int(run)}')['created_at'])
+    except (URLError, TimeoutError):
+        print('GitHub run metadata is unavailable; using runner time', flush=True)
+        return datetime.now(UTC)
+
+
+@lru_cache(maxsize=128)
+def completed_step(run, attempt, step_name):
+    jobs = api(f'actions/runs/{int(run)}/attempts/{int(attempt)}/jobs')['jobs']
+    return next((
+        utc(step['completed_at']) for job in jobs for step in job.get('steps', [])
+        if step['name'] == step_name and step['conclusion'] == 'success'
+        and step.get('completed_at')
+    ), None)
+
+
+def utc_clock(day, hour, minute):
+    return datetime.combine(day + timedelta(days=1), time(hour, minute), JST).astimezone(UTC)
+
+
+def scheduled_target(dispatched, cron):
+    """Use the latest matching UTC slot before dispatch, even across JST midnight."""
+    minute, hours, *_ = cron.split()
+    slots = [
+        datetime.combine(dispatched.date() - timedelta(days=offset), time(int(hour), int(minute)), UTC)
+        for offset in (0, 1) for hour in hours.split(',')
+    ]
+    slot = max(slot for slot in slots if slot <= dispatched)
+    return slot.astimezone(JST).date() - timedelta(days=1)
+
+
+def verified_text(load, path, metadata):
+    raw = load(path)
+    decoded = raw.decode('utf-8')
+    info = file_info(path, decoded)
+    if any(info[key] != metadata[key] for key in ('sha256', 'bytes', 'chars')):
+        raise ValueError(f'Package integrity mismatch: {path}')
+    return decoded
+
+
+def verify_snapshot(load, day, published):
+    """Validate the complete package and separate collection health from publication health."""
+    manifest_text = load('data/latest/manifest.json').decode('utf-8')
+    manifest = json.loads(manifest_text)
+    entry = manifest['work_four_domains']
+    generated = utc(manifest['generated_at_utc'])
+    day_string = day.isoformat()
+    if (
+        manifest['target_date_jst'] != day_string
+        or manifest['scope'] not in ('all', 'core', 'retry')
+        or manifest['overall_status'] not in HEALTH_STATES
+        or generated.astimezone(JST).date() < day + timedelta(days=1)
+        or generated > published
+        or entry['status'] != READY
+        or entry['date_jst'] != day_string
+        or entry['generated_at_utc'] != manifest['generated_at_utc']
+    ):
+        raise ValueError('Target day, creation time or manifest status mismatch')
+    folder = archive_path(day_string)
+    index_meta = entry['index']
+    if index_meta['path'] != f'{folder}/index.json':
+        raise ValueError('Unexpected index location')
+    contents = {}
+
+    def checked(meta, path):
+        if path not in contents:
+            contents[path] = verified_text(load, path, meta)
+        elif any(file_info(path, contents[path])[key] != meta[key] for key in ('sha256', 'bytes', 'chars')):
+            raise ValueError(f'Conflicting metadata for {path}')
+        return contents[path]
+
+    def file(meta):
+        name = meta['path']
+        if not re.fullmatch(r'[a-z0-9_]+\.(?:md|json)', name):
+            raise ValueError('Invalid package filename')
+        return checked(meta, f'{folder}/{name}')
+
+    def same_generation(document):
+        return (
+            document['format'] == 'work_four_domains'
+            and document['schema_version'] == 1
+            and document['date_jst'] == day_string
+            and document['generated_at_utc'] == entry['generated_at_utc']
+        )
+
+    index = json.loads(checked(index_meta, index_meta['path']))
+    if not same_generation(index) or index['status'] != READY or set(index['groups']) != set(DOMAINS):
+        raise ValueError('Index generation or groups mismatch')
+    coverage = json.loads(file(index['coverage']))
+    if (
+        not same_generation(coverage)
+        or len(coverage['catalog']) != manifest['catalog_sources']
+        or coverage['scope'] != manifest['scope']
+        or coverage['overall_status'] != manifest['overall_status']
+        or coverage['source_health'] != manifest['source_health']
+    ):
+        raise ValueError('Coverage and manifest disagree')
+
+    current, recovery = {}, {}
+    seen = set()
+    for group, sections in index['groups'].items():
+        for kind, target in (('current', current), ('recovery', recovery)):
+            section = sections[kind]
+            details = json.loads(file(section['audit']))
+            rows = details['candidates']
+            if not same_generation(details) or details['group'] != group or details['kind'] != kind:
+                raise ValueError('Candidate file generation mismatch')
+            pattern = r'^[CR]\d+ .*$'
+            full = re.findall(pattern, file(section['markdown']), re.M)
+            parts = [file(part) for part in section['parts']]
+            ids = [r['candidate_id'] for r in rows]
+            if (
+                not parts
+                or full != re.findall(pattern, ''.join(parts), re.M)
+                or len(full) != section['candidate_count']
+                or len(ids) != len(set(ids))
+                or sorted(ids) != sorted(line.split(' ', 1)[0] for line in full)
+            ):
+                raise ValueError('Split candidate files disagree')
+            for member in rows:
+                row = member['candidate']
+                day_value = date.fromisoformat(row['date_jst']) if row.get('date_jst') else None
+                if (kind == 'current' and day_value not in (day, None)) or (
+                    kind == 'recovery' and not day - timedelta(days=HISTORY_DAYS) <= (day_value or day) < day
+                ) or row['id'] in seen:
+                    raise ValueError('Duplicate candidate or invalid candidate date')
+                seen.add(row['id'])
+            target[group] = rows
+    return {
+        'scope': manifest['scope'], 'collection_status': manifest['overall_status'],
+        'generated_at_utc': entry['generated_at_utc'],
+        'manifest_sha256': digest(manifest_text), 'index': index_meta,
+        'current': current, 'recovery': recovery,
+    }
+
+
+def select(snapshots, cutoff):
+    eligible = [x for x in snapshots if x['published'] <= cutoff and x['scope'] in ('all', 'core')]
+    return max(eligible, key=lambda x: (x['scope'] == 'all', x['published'], x['sha']), default=None)
+
+
+def pickup_record(day, snapshots, now, run=None):
+    cutoff = utc_clock(day, 5, 45)
+    if now < cutoff:
+        raise ValueError('Pickup cannot be fixed before 05:45 JST')
+    # A job that starts after 06:00 can only publish the common web fallback.
+    selected = select(snapshots, cutoff) if now < utc_clock(day, 6, 0) else None
+    result = dict.fromkeys((
+        'sha', 'generated_at_utc', 'published_at_utc', 'manifest_url', 'manifest_sha256',
+        'index_url', 'index_sha256', 'collection_status',
+    ))
+    result.update(
+        schema_version=1, target_date_jst=day.isoformat(), cutoff_at_utc=cutoff.isoformat(),
+        fixed_at_utc=now.isoformat(), scope='none', validation_status='web_only', fallback='web',
+        publication_run=run,
+    )
+    if selected:
+        sha, index = selected['sha'], selected['index']
+        result.update(
+            sha=sha, scope=selected['scope'], collection_status=selected['collection_status'],
+            generated_at_utc=selected['generated_at_utc'], published_at_utc=selected['published'].isoformat(),
+            manifest_url=f'{RAW}/{sha}/data/latest/manifest.json',
+            manifest_sha256=selected['manifest_sha256'],
+            index_url=f'{RAW}/{sha}/{index["path"]}', index_sha256=index['sha256'],
+            validation_status='verified', fallback='core' if selected['scope'] == 'core' else None,
+        )
+    return result
+
+
+def usable_record(record, day, completed_at):
+    """Match the common consumer decision even if the reference branch advances midday."""
+    return (
+        record['target_date_jst'] == day.isoformat()
+        and record['validation_status'] == 'verified'
+        and completed_at is not None
+        and completed_at < utc_clock(day, 6, 0)
+    )
+
+
+def generations(ref):
+    rows = git('log', '--first-parent', '-100', '--format=%H%x09%(trailers:key=Collection-Run,valueonly,separator=%x2C)',
+               ref, '--', 'data/latest/manifest.json').decode().splitlines()
+    by_day = defaultdict(list)
+    for line in rows:
+        sha, _, receipt = line.partition('\t')
+        if not re.fullmatch(r'\d+/\d+', receipt.strip()):
+            continue
+        day = date.fromisoformat(json.loads(commit_file(sha, 'data/latest/manifest.json'))['target_date_jst'])
+        by_day[day].append((sha, receipt.strip().split('/')))
+    return by_day
+
+
+def history(lines, earliest=None, latest=None, excluded=()):
+    for sha, run in lines:
+        if sha in excluded:
+            continue
+        try:
+            published = completed_step(*run, 'Commit updated public candidate index')
+            if not published or (earliest and published <= earliest) or (latest and published > latest):
+                continue
+            package = verify_snapshot(lambda path: commit_file(sha, path), day_from_commit(sha), published)
+        except (KeyError, ValueError, TypeError, URLError, TimeoutError, subprocess.CalledProcessError) as error:
+            print(f'Ignoring invalid generation {sha}: {error}', flush=True)
+            continue
+        yield dict(package, published=published, sha=sha)
+
+
+@lru_cache(maxsize=100)
+def day_from_commit(sha):
+    return date.fromisoformat(json.loads(commit_file(sha, 'data/latest/manifest.json'))['target_date_jst'])
+
+
+def article_keys(row):
+    keys = {('id', row['id'])}
+    if row.get('timestamp_basis') != 'page_change_observed':
+        for url in (row.get('url'), row.get('discovery_url')):
+            if url:
+                keys.add(('url', canonical(url).removeprefix('http:').removeprefix('https:')))
+    return keys
+
+
+def facts(row):
+    headline = clean(row.get('title'))
+    suffix = ' - ' + clean(row.get('publisher'))
+    if row.get('publisher') and headline.casefold().endswith(suffix.casefold()):
+        headline = headline[:-len(suffix)]
+    brief = clean(row.get('description'))
+    if row.get('link_role') == 'discovery_link' and brief.casefold() in (
+        headline.casefold(), f'{headline} {clean(row.get("publisher"))}'.casefold(),
+    ):
+        brief = ''
+    return headline.casefold(), brief.casefold()
+
+
+def make_deltas(baseline, later, known_events, previous_events=()):
+    """Keep article changes as review candidates. Delivery is decided by Work."""
+    rows_by_key = {}
+    for entries in baseline.values():
+        for entry in entries:
+            row = entry['candidate']
+            for key in article_keys(row):
+                rows_by_key[key] = row
+    for event in previous_events:
+        row = event['candidate']
+        for key in article_keys(row):
+            rows_by_key[key] = row
+
+    for owner, entries in later['current'].items():
+        for entry in entries:
+            row = entry['candidate']
+            keys = article_keys(row)
+            previous = next((rows_by_key[key] for key in sorted(keys) if key in rows_by_key), None)
+            headline, brief = facts(row)
+            if previous:
+                old_headline, old_brief = facts(previous)
+                if headline == old_headline and (not brief or brief == old_brief):
+                    continue
+
+            # Different URLs for a resolved discovery row share the baseline identity.
+            identity = previous['id'] if previous else row['id']
+            fingerprint = digest(json_text([headline, brief]))
+            if any((key, fingerprint) in known_events for key in keys):
+                continue
+            for key in keys:
+                known_events.add((key, fingerprint))
+            yield {
+                'event_id': digest(json_text([identity, fingerprint])),
+                'owner': owner, 'change_kind': 'possible_new_fact' if previous else 'new_candidate',
+                'candidate': row, 'previous_candidate': previous, 'entry': entry,
+                'generation_sha': later['sha'], 'published_at_utc': later['published'].isoformat(),
+                'delivery_status': 'unverified',
+            }
+
+
+def refresh_deltas(root, day, lines, pin):
+    path = root / 'data/work/late' / f'{day}.json'
+    ledger = read_json(path) if path.exists() else {'date_jst': day.isoformat(), 'processed': [], 'events': []}
+    if pin['sha']:
+        baseline = verify_snapshot(lambda f: commit_file(pin['sha'], f), day, utc(pin['published_at_utc']))['current']
+        earliest = utc(pin['published_at_utc'])
+    else:
+        baseline, earliest = {}, utc(pin['cutoff_at_utc'])
+    latest = sorted(history(lines, earliest=earliest, excluded=set(ledger['processed'])), key=lambda x: x['published'])
+    if not latest:
+        return
+    known = {(key, digest(json_text(facts(event['candidate']))))
+             for event in ledger['events'] for key in article_keys(event['candidate'])}
+    known.update((key, digest(json_text(facts(entry['candidate']))))
+                 for entries in baseline.values() for entry in entries for key in article_keys(entry['candidate']))
+    seen = {event['event_id'] for event in ledger['events']}
+    for snapshot in latest:
+        for event in make_deltas(baseline, snapshot, known, ledger['events']):
+            if event['event_id'] not in seen:
+                ledger['events'].append(event)
+                seen.add(event['event_id'])
+        ledger['processed'].append(snapshot['sha'])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_atomic(path, json_text(ledger))
+
+
+def freeze_delta_input(root, day, selected, now):
+    folder = root / 'data/work/inputs' / str(day)
+    folder.mkdir(parents=True, exist_ok=True)
+    # Include ordinary recovery first. Only add independently new or updated rows.
+    recovery = [entry['candidate'] for rows in (selected or {}).get('recovery', {}).values() for entry in rows]
+    existing = {(key, facts(row)) for row in recovery for key in article_keys(row)}
+    entries = defaultdict(list)
+    cutoff = utc_clock(day, 5, 45)
+    for offset in range(1, HISTORY_DAYS + 1):
+        ledger = root / 'data/work/late' / f'{day - timedelta(days=offset)}.json'
+        if not ledger.exists():
+            continue
+        for event in read_json(ledger)['events']:
+            row = event['candidate']
+            if utc(event['published_at_utc']) > cutoff:
+                continue
+            if any((key, facts(row)) in existing for key in article_keys(row)):
+                continue
+            existing.update((key, facts(row)) for key in article_keys(row))
+            label = '同記事の差分・追加事実は原典で確認' if event['previous_candidate'] else '新規候補・既報照合'
+            candidate = dict(row, title=f'【{label}】{row["title"]}')
+            entry = dict(event['entry'], candidate=candidate, kind='recovery', change=event)
+            entries[event['owner']].append(entry)
+    state = {'target_date_jst': day.isoformat(), 'generated_at_utc': now.isoformat()}
+    groups = {group: build_section(folder, group, entries[group], state, {}, recovery=True) for group in DOMAINS}
+    payload = {'date_jst': day.isoformat(), 'generated_at_utc': now.isoformat(), 'groups': groups}
+    meta = write_file(folder, 'index.json', json_text(payload))
+    meta['path'] = (folder / 'index.json').relative_to(root).as_posix()
+    return meta
+
+
+def publish(root, day, by_day, mode, now, run=None, clock=None):
+    pin_path = root / 'data/work/pickup' / f'{day}.json'
+    if mode == 'pin':
+        if pin_path.exists():
+            print(f'Pickup already fixed for {day}')
+            return
+        cutoff = utc_clock(day, 5, 45)
+        snapshots = list(history(by_day[day], latest=cutoff)) if now < utc_clock(day, 6, 0) else []
+        picked = pickup_record(day, snapshots, clock() if clock else now, run)
+        selected = next((x for x in snapshots if x['sha'] == picked['sha']), None)
+        picked['late_index'] = freeze_delta_input(root, day, selected, now)
+        pin_path.parent.mkdir(parents=True, exist_ok=True)
+        write_atomic(pin_path, json_text(picked))
+        print(json.dumps(picked, ensure_ascii=False))
+        return
+
+    if not pin_path.exists():
+        if now < utc_clock(day, 6, 0):
+            return
+        pin_path.parent.mkdir(parents=True, exist_ok=True)
+        write_atomic(pin_path, json_text(pickup_record(day, [], now, run)))
+    pin = read_json(pin_path)
+    if pin['sha'] and (receipt := pin['publication_run']):
+        confirmed = completed_step(receipt['id'], receipt['attempt'], 'Publish Work reference')
+        if not usable_record(pin, day, confirmed):
+            pin = dict(pin, sha=None)
+    refresh_deltas(root, day, by_day[day], pin)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('mode', choices=['pin', 'delta'])
+    parser.add_argument('--ref', default='origin/main')
+    parser.add_argument('--state', type=Path, required=True)
+    parser.add_argument('--run', type=int, required=True)
+    parser.add_argument('--attempt', type=int, required=True)
+    parser.add_argument('--date', type=date.fromisoformat)
+    args = parser.parse_args()
+    dispatched = dispatch_time(args.run)
+    day = args.date or (
+        scheduled_target(dispatched, '45 20 * * *') if args.mode == 'pin'
+        else dispatched.astimezone(JST).date() - timedelta(days=1)
+    )
+    grouped = generations(args.ref)
+    now = datetime.now(UTC)
+    receipt = {'id': args.run, 'attempt': args.attempt}
+    if args.mode == 'pin':
+        publish(args.state, day, grouped, 'pin', now, receipt, clock=lambda: datetime.now(UTC))
+    else:
+        # Match the actual data publication, even when a collection ran after midnight.
+        for target, lines in grouped.items():
+            if day - timedelta(days=HISTORY_DAYS) <= target <= day and lines:
+                publish(args.state, target, grouped, 'delta', now, receipt)
+
+
+if __name__ == '__main__':
+    main()
