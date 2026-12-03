@@ -1,5 +1,6 @@
-# wired / 2026-12-01 / 候補 51–73
+# wired / 2026-12-01 / 候補 51–74
 
+- [Lotoo GT2 w/ LTTP WT2 - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE1rRDAyZGRxemRLMGZra3NEbEVYeW5jOUtFQmMwTTVXRXh1WnlDVFlYd3FaTlVQc1kyaXhXM1ZFMjJFcGt6M2ZJNjlLazgyaU05OVEtdVN5ci1oQUd4dmxPU3ZXUDJ6b3lPdzZtTTdHNUkwZw?oc=5) — Head-Fi｜要確認｜2026-11-30T23:39:23+00:00 UTC｜discovery_index
 - [Meze Strada - Head-Fi.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fc29Bc1JOanFmeVYyQWE2dWRQVVFtUGlLYUppTlRsRF9hRDVXNEFTR3RSdDlBTHBXazhVdnVKN3BiOU40dzlhVGxIcktBRmhRMXFCVG41NTlGMERnM08xMlRtS2tfQQ?oc=5) — Head-Fi｜要確認｜2026-12-01T04:47:21+00:00 UTC｜discovery_index
 - [Moon Audio Black Dragon USB Cable – USB-A to Micro-B (28") – Tested - Head-Fi.org](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkRxckRZeEs2V0paQTF1bzcwLWtlM1N6bEhHQ1l2UHpNdnc2aDUyOGIxQ1VWSlB5Z2tKNThDdzhidDVPRm4xRWJBb0VOY3F4dGVyZE9GaVZjRW5RSGYwZk8wSTR0WVE2V0k0UFZmUE9PZkROZGZsWnM0TGtsdXQ4WmlTWk9Fc0RHdVczVVZHQlctOXVVenVRbHVKQV9UNElPWEQ0ZHJoVG5vOFljRTV5UFVCS0ZhVldPOEZlOVVvWlNxUQ?oc=5) — Head-Fi｜要確認｜2026-11-30T22:41:42+00:00 UTC｜discovery_index
 - [Paul McGowan’s Maestro: Is UPnP becoming a serious alternative to Roon? - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGROd0pzakdLX3hJMWdoME1aNnAtWlZBMXZGRVNSMlhZSXpnX1Q0eHZlWXVtSWNxMXFGQTVVSV82V2NEU2VEbmx6Q3hIY3daR1AwRHAxRWk0QTE0NU83dml2LWVBdHNELW9pdjk0eUZnbWtCRGxmN0tDWmswYkxyS0FfV25rT1diYmt1c0JEbkpVbzFaNzR1MDNZazRQYzctWVNWUWc0T1d1R19QalBSUEJmOHlkRXhh?oc=5) — Head-Fi｜要確認｜2026-12-01T07:54:29+00:00 UTC｜discovery_index

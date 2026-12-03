@@ -162,32 +162,6 @@
       ]
     },
     {
-      "id": "fffe0a3bec60ba0ef12ff712",
-      "topic": "F1",
-      "title": "F1 Race News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 Race News PlanetF1",
-      "published_utc": "2026-12-01T01:47:45+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T01:47:45+00:00",
-          "title": "F1 Race News - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1aa098b937169650ba239d84",
       "topic": "F1",
       "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
@@ -496,32 +470,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T05:26:03+00:00",
           "title": "Red Bull: News, Results, Standings, Schedule - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-12-01T13:01:01+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T13:01:01+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
         }
       ]
     },
@@ -10938,6 +10886,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T08:24:00+00:00",
           "title": "「僕の1年を象徴するような出来事だ」「メルセデス以外での最速チームだった」／F1第22戦決勝トップ10コメント（2） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7978853ae2fc1e4b51bf6bf2",
+      "topic": "F1",
+      "title": "Aston Martin News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xaEk3STIzN0Z4TlBmM3RWT3VnMmpURjVkb0VOU29Xbkw3MXZRV2FEOTVSanl3aU84YkUwOHR4OE5fY2VGMGlhdFpXeF8yUzllVE0wbnRBTGRzcDN2RW94VUpMSGsyQQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Aston Martin News & Rumours PlanetF1",
+      "published_utc": "2026-12-01T03:41:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xaEk3STIzN0Z4TlBmM3RWT3VnMmpURjVkb0VOU29Xbkw3MXZRV2FEOTVSanl3aU84YkUwOHR4OE5fY2VGMGlhdFpXeF8yUzllVE0wbnRBTGRzcDN2RW94VUpMSGsyQQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T03:41:00+00:00",
+          "title": "Aston Martin News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "a9243e13e4931a84bd593628",
+      "topic": "F1",
+      "title": "FONDATION PIERRE GIANADDA - MUSÉE DE L’AUTOMOBILE - SWITZERLAND - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbmV6NTlNQS10a2x5NUhyQ1Y1YlFrT19XbDBOMXpoakhwM1JuWlZyNl9TbmNnWWlpSXJxT3c3RU5GNXhzTjNocExBTEI3NkF3QXFXS0NyaVZ3bHFYOWVlREZtdUVwdTR3enRwb0JIUXNCaFZMQVNReVA4VDhGWEJNLUp5dXJwVTFZbFk0Qlp3cHVLRlNEMXJXV2x5SjRTS1hUNHJEX2N3?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FONDATION PIERRE GIANADDA - MUSÉE DE L’AUTOMOBILE - SWITZERLAND Federation Internationale de l'Automobile",
+      "published_utc": "2026-11-30T17:07:21+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbmV6NTlNQS10a2x5NUhyQ1Y1YlFrT19XbDBOMXpoakhwM1JuWlZyNl9TbmNnWWlpSXJxT3c3RU5GNXhzTjNocExBTEI3NkF3QXFXS0NyaVZ3bHFYOWVlREZtdUVwdTR3enRwb0JIUXNCaFZMQVNReVA4VDhGWEJNLUp5dXJwVTFZbFk0Qlp3cHVLRlNEMXJXV2x5SjRTS1hUNHJEX2N3?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T17:07:21+00:00",
+          "title": "FONDATION PIERRE GIANADDA - MUSÉE DE L’AUTOMOBILE - SWITZERLAND - Federation Internationale de l'Automobile"
         }
       ]
     }

@@ -138,32 +138,6 @@
       ]
     },
     {
-      "id": "344cfbb9203b18829db4c472",
-      "topic": "tws",
-      "title": "Working Group events calendar - Bluetooth SIG - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Working Group events calendar - Bluetooth SIG Bluetooth® Technology Website",
-      "published_utc": "2026-12-02T07:53:47+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T07:53:47+00:00",
-          "title": "Working Group events calendar - Bluetooth SIG - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "29062b528c2303cbcf58f7c6",
       "topic": "tws",
       "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -213,32 +187,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T19:00:04+00:00",
           "title": "Adamya Sharma - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "08347a2411935b9c81b16a10",
-      "topic": "tws",
-      "title": "Writer - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Writer Android Authority",
-      "published_utc": "2026-12-02T07:59:59+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T07:59:59+00:00",
-          "title": "Writer - Android Authority"
         }
       ]
     },
@@ -430,44 +378,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "6ec02eee2fd4a97ca5f0b983",
-      "topic": "tws",
-      "title": "ASUS TUF Gaming VG259QMR5A Monitor Review",
-      "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The ASUS TUF Gaming VG259QMR5A is an entry-level 25-inch, 1080p gaming monitor. It has an IPS panel with a 310Hz refresh rate, and it competes against other low-...",
-      "published_utc": "2026-12-01T19:08:40+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T19:08:40+00:00",
-          "title": "ASUS TUF Gaming VG259QMR5A Monitor Review"
-        },
-        {
-          "url": "https://www.rtings.com/monitor/reviews/asus/tuf-gaming-vg259qmr5a",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-01T19:08:40+00:00",
-          "title": "ASUS TUF Gaming VG259QMR5A Review"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "2026-12-01T14:08:40-05:00",
-      "enrichment": "url_only"
-    },
-    {
       "id": "60df99127c9df6ed486f3bac",
       "topic": "tws",
       "title": "Gift idea: the Bose SoundLink Flex (2nd Gen) is $50 off",
@@ -550,32 +460,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T15:03:59+00:00",
           "title": "FOSI V3 mono blocks. - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "8f8f380df6d995bad751141f",
-      "topic": "tws",
-      "title": "SDO collaboration - Bluetooth SIG - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "SDO collaboration - Bluetooth SIG Bluetooth® Technology Website",
-      "published_utc": "2026-12-02T12:43:03+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T12:43:03+00:00",
-          "title": "SDO collaboration - Bluetooth SIG - Bluetooth® Technology Website"
         }
       ]
     },

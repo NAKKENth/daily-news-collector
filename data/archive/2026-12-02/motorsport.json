@@ -1616,11 +1616,11 @@
     {
       "id": "787bb4a6d79b96b958f0d491",
       "topic": "F1",
-      "title": "Toto Wolff blasts potential Cadillac F1 sale; Colton Herta receives apology – roundup - PlanetF1",
+      "title": "Toto Wolff blasts potential Cadillac F1 sale as Colton Herta receives apology - PlanetF1",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFdyTGFYbDZnYzJ2Vm91MFY4ME12OFlocFN4dERvWFVwRnFmVjByeXNzaHBpQmhaX1hnaEpVU1pCVmc4elNEclZoWmo3dURQdjRlQ21GaUFadTBQQ2RYSFNCMlJMY2pHY0w3RV9vWU5xbjRSVklXbExyODRJZXFDTVZLWlExeF9ON2RDbUdRT0hySnFW?oc=5",
       "source": "PlanetF1",
       "publisher": "PlanetF1",
-      "description": "Toto Wolff blasts potential Cadillac F1 sale; Colton Herta receives apology – roundup PlanetF1",
+      "description": "Toto Wolff blasts potential Cadillac F1 sale as Colton Herta receives apology PlanetF1",
       "published_utc": "2026-12-01T17:04:02+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
@@ -1635,7 +1635,7 @@
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T17:04:02+00:00",
-          "title": "Toto Wolff blasts potential Cadillac F1 sale; Colton Herta receives apology – roundup - PlanetF1"
+          "title": "Toto Wolff blasts potential Cadillac F1 sale as Colton Herta receives apology - PlanetF1"
         }
       ]
     },
@@ -3771,32 +3771,6 @@
       ]
     },
     {
-      "id": "939b02bc4991375ce4b75354",
-      "topic": "F1",
-      "title": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnp1VVJpdmpnRHhxQkphZTBrejN1NkpBS1p5bUtFY3NPY0xUSUJ1TXlTZW13bkpzLWdvTjlEX3ExMjQ0OTY3eDRZUFNIeGlmbnhSR0FqNlp5bGluRGFSNjUtajMtUTVXUG84NlBNVmtyYkdMWlZfVjBJTUxScHlER3UwbHQ3cEFtYmVOYWs4UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ PlanetF1",
-      "published_utc": "2026-12-02T06:50:37+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnp1VVJpdmpnRHhxQkphZTBrejN1NkpBS1p5bUtFY3NPY0xUSUJ1TXlTZW13bkpzLWdvTjlEX3ExMjQ0OTY3eDRZUFNIeGlmbnhSR0FqNlp5bGluRGFSNjUtajMtUTVXUG84NlBNVmtyYkdMWlZfVjBJTUxScHlER3UwbHQ3cEFtYmVOYWs4UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:50:37+00:00",
-          "title": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "8550ebaf69ff9a27d4fed383",
       "topic": "F1",
       "title": "Honda fast tracks F1 2027 updates in new announcement - PlanetF1",
@@ -3941,6 +3915,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "16cf21961ed9",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYkVzYk9MU1ZLUGNOc1FFTUdQYUw1dVc3MFFJcGFZR0daa0dfLWlYMHktZzlKQzlTRU9ORFg2TV9LQURwejlSaE4wSXViaVV2VEpJNXFiUFNPeGRzeHh3Z1Y5VWhpMTV4Wk0tUGxSTWxlbTNWNlR3VlVweG8xdUNHcmg1RGhKNUk?oc=5",
@@ -3967,6 +3942,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "c237511fbdc5",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGtzV2JRblpaLTBDRzlKcC1iemJwWVd0d19VOUM5M3pPUHNQRUpDdGVXM0FUX1gyWnN4eWl2UFl3ejBZNEdpU1cwaVBGVmlqZ1ZNRUxQVDE1RFNVNzFRN3huczU2MWJRcTJlUTVkOVhXSlNYSEJvakhkajl0SlhRVVZUZnQ?oc=5",
@@ -3993,6 +3969,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e3917236381b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdWZIVGhMUENHT190UGtwa1lpV2g5N1JLcXFhcjdVR1g5TGpsRXlRcXlLU3NOZ1JhR01YS1lJN01oTTljR25BZFU1VmFhZ1FmdHYzSTJDRDlzM1JaNTlsaThlNU5hSmR1NWIzTkFKcHFSdWdla0REVjl6R3pCUE5DR2VXRlJZT0U?oc=5",
@@ -4019,6 +3996,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "02b74389fec7",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzdYb0FjR3ZvMHhScFkteTh6OUJSTkdfTnd6d2s0aW5VUHB0cFJ4ZFBmWHlfVThMd3lDYndXUGVFTE1XNHB4aWJoeEM3dUFDckVnTVpGWFBJTlZlRzRpazZfdUQwS0ItYzFLNTZWWl9qelE0VFF4VzhJS3RNLS13N2FVYmEwZms?oc=5",
@@ -4071,6 +4049,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "6709672883cc",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUktXTDZmc0Z2QUNtRkk4S29XXy1YdXBraG93eFdBNEZSU1EtSktxOTdabEJkX1RURWRmcEtlX25hWl9yckJLQ1JfYlVBd3d1SzY0b1dyTWYyNG5XSWMzV2VUcU5iX3BQMFBZbldSRHdoSWRlSU1vZE1Zd3hfeVpMOVN0OFhYbldC?oc=5",
@@ -4097,6 +4076,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "d4afe1851355",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejJldzRXMGNiZk5lS1BPNF9GY2hvQ3hxelJQLVBaN0RfMXRTZGVoNnVKOHpLZWZNbXdNSmZ1emJZdkR4UnhVaHpMMl9aMWZiTUVnSnlDcjBiandQMHY2czFjYjdxbFZERmFwNFI0U3dpamJoQU5UVDVkM1Y3VVhLUGVhajB0RXFT?oc=5",
@@ -4149,6 +4129,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "32f7426f88d2",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2h6WUpadmJ4OGU5cUhQeHczbmZzdHh1RHBVbkl4YlJRZ2hmcGNPb1dqdnNFMlhLZk5DSXF2LVU2TnBZRlFJYzRUcEpxdU9PS1lVZUZqdlU1SnNaaUo0X0FwOU5GeEdXX1BheDFpWTZoa1JKMWl1azNyT3hGSzZ5RVJlM1I?oc=5",
@@ -4175,6 +4156,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "ba14c820ed52",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdXhYTXFfYzFRaG5MZjdTWHpQeHc2V1BPMXJnMF90NmRONmJmNHc1QmRmUUx6YmlYeTdoTm40c3Y5bXg5N2pYNWswSWFEN08zalVCOHU1RkZMc2dGbzNZQUp4YXpuYVJvWnVDdWhzc2prWXpWYndaajg2ZnE0YmR3SFFwUQ?oc=5",
@@ -4201,6 +4183,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e57f52034382",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGp0Y2hlSDhJT1BLQTFHdnJPUUE2czBGWm9yWkE4enkzRy04S2pfbXBRNmYwWEpnYUNZMy16VzhLT3lmUUsxNXlWX19waUZSbG5yX1NhSV93LXZRS3pQQTR1ZUNsNXdVUFJEcTZHNlQyNWFkRW1Xc0JWcHhQRDdzeHdOTQ?oc=5",
@@ -4253,6 +4236,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "5c111d0d6a60",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXhTTGlEbDEzMDFtcWRqQ3dSZVlEWlUyV2kyaE5PMUZJV0VPMWxYNjhScHNuZmhGM2RKVXoxSDVmVWJGTldCWi1iQWdvTlpZSDRiamh3MWV4ck1jUHU0QWdCNWNFdDQtSHUxeUpRa1RpNl9uOVBGRzFLckY1N2RjaE1PaUl1Y0VJb3c?oc=5",
@@ -5433,6 +5417,32 @@
       ]
     },
     {
+      "id": "ad3442376230157bcda5519b",
+      "topic": "F1",
+      "title": "Aston Martin issues Fernando Alonso statement ahead of Abu Dhabi GP - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3VmYjJNeHZfSEVQWmhpMTVkTTRXbllpcnNONlFFTlB0dDhxQzF0YnVva1FKM3QtVEtVV3RvR3JodDNBd2szQXRyckZ3THo4UEplU2ZzUXFLLWI4eVZ5SUFWaVl5a29BRDFiQnRkT3VNcDFtVmxWZDB0ajNBVGl2X1JtZGRGWkh1SEhZMXM2aFVNdWs?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Aston Martin issues Fernando Alonso statement ahead of Abu Dhabi GP PlanetF1",
+      "published_utc": "2026-12-02T11:40:34+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3VmYjJNeHZfSEVQWmhpMTVkTTRXbllpcnNONlFFTlB0dDhxQzF0YnVva1FKM3QtVEtVV3RvR3JodDNBd2szQXRyckZ3THo4UEplU2ZzUXFLLWI4eVZ5SUFWaVl5a29BRDFiQnRkT3VNcDFtVmxWZDB0ajNBVGl2X1JtZGRGWkh1SEhZMXM2aFVNdWs?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T11:40:34+00:00",
+          "title": "Aston Martin issues Fernando Alonso statement ahead of Abu Dhabi GP - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "e2091bbdef392158627c8aed",
       "topic": "F1",
       "title": "Charles Leclerc warned against 'poking the bear' as Lewis Hamilton plays Ferrari 'victim' card - PlanetF1",
@@ -5830,7 +5840,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Vier Antriebskonzepte auf einer Plattform: Das könnte BMW planen Auto Motor und Sport",
-      "published_utc": "2026-12-02T06:25:37+00:00",
+      "published_utc": "2026-12-02T10:31:14+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5843,7 +5853,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:25:37+00:00",
+          "published_utc": "2026-12-02T10:31:14+00:00",
           "title": "Vier Antriebskonzepte auf einer Plattform: Das könnte BMW planen - Auto Motor und Sport"
         }
       ]
@@ -9291,6 +9301,380 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T13:30:29+00:00",
           "title": "Page 16 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "9c9890097d7e7461f0858e15",
+      "topic": "F1",
+      "title": "Wimmer BMW 6-er Reihe (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1ExMjBQWlZHMkQ1U2oyNWlodGdTNXM5TlItS05DdEhoTWVCSE44MGE0U1FYSFlwQXdvb2xzLUE0bi1va3I1a09XSS1lRDQ2b1ViYVQtMm01czM0NV90RnBjMGdkanIyVngyZXFPZ0Q2T1JoQzhWaUE5VkRIN2JPeXhCVXFmejh4YklZVw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Wimmer BMW 6-er Reihe (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-02T14:35:07+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1ExMjBQWlZHMkQ1U2oyNWlodGdTNXM5TlItS05DdEhoTWVCSE44MGE0U1FYSFlwQXdvb2xzLUE0bi1va3I1a09XSS1lRDQ2b1ViYVQtMm01czM0NV90RnBjMGdkanIyVngyZXFPZ0Q2T1JoQzhWaUE5VkRIN2JPeXhCVXFmejh4YklZVw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:35:07+00:00",
+          "title": "Wimmer BMW 6-er Reihe (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "727eb4c211fd271d288ad36d",
+      "topic": "F1",
+      "title": "VW ID. Tiguan (1. Generation) Artikel und Tests - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MU05Qkd2cWk3ZmQzOVpwQXZQbURMQ3NPbEdfbHBvcW9CNnlTWnU3cEZQT05pTXp0ME5XaEVpdzV5M2NrYXpYeHBzSXJBSzBRVXpYZGQxWV9KNWt2VUZ2aWcybm1YUmZjMW1lSkxvTTBscWlxU1d0Qw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "VW ID. Tiguan (1. Generation) Artikel und Tests Auto Motor und Sport",
+      "published_utc": "2026-12-02T08:01:09+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MU05Qkd2cWk3ZmQzOVpwQXZQbURMQ3NPbEdfbHBvcW9CNnlTWnU3cEZQT05pTXp0ME5XaEVpdzV5M2NrYXpYeHBzSXJBSzBRVXpYZGQxWV9KNWt2VUZ2aWcybm1YUmZjMW1lSkxvTTBscWlxU1d0Qw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:01:09+00:00",
+          "title": "VW ID. Tiguan (1. Generation) Artikel und Tests - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "bd6ee13c465fee302fff1e6e",
+      "topic": "F1",
+      "title": "Abt Seat Leon (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNXB5bnFkemRCVE5NWGd5LVp3dGN5RmpmTEZGN2NmUmxYckRncEVjUEJpMFpLa3NNdE9hcEFFYXluU0JsdERUVHhyZ0h3dGFNM2E0OFFlOU9HalVNU2xVMi1oWkJWZjFxTUUtYXo3dnY2ZDI0T2ZKR0YxN0NDNGhVTmV3?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Abt Seat Leon (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-01T22:32:54+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNXB5bnFkemRCVE5NWGd5LVp3dGN5RmpmTEZGN2NmUmxYckRncEVjUEJpMFpLa3NNdE9hcEFFYXluU0JsdERUVHhyZ0h3dGFNM2E0OFFlOU9HalVNU2xVMi1oWkJWZjFxTUUtYXo3dnY2ZDI0T2ZKR0YxN0NDNGhVTmV3?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:32:54+00:00",
+          "title": "Abt Seat Leon (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "b094babfa6bc911156d0abaa",
+      "topic": "F1",
+      "title": "Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlJwbVJCSldvOXZXQnF2OHB1MTFFMXJqNXNIdTVsTm1BVzVMeTAyWk01bkFOZ0xKU2RMYm1TV2tlQVcwdTlmV1J4bjdxOEt1cUJnRUVXWlpYOFZOTmFqTTFZd3Y5dTlWVHhwY0xOU2w1NzdqNUw0Mm9RU1Y2TzdGOTNQSkRPUQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "6709672883cc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlJwbVJCSldvOXZXQnF2OHB1MTFFMXJqNXNIdTVsTm1BVzVMeTAyWk01bkFOZ0xKU2RMYm1TV2tlQVcwdTlmV1J4bjdxOEt1cUJnRUVXWlpYOFZOTmFqTTFZd3Y5dTlWVHhwY0xOU2w1NzdqNUw0Mm9RU1Y2TzdGOTNQSkRPUQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "d5e523703997486f690932b0",
+      "topic": "F1",
+      "title": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSzRoUUhkQm1jMU85Um4tSEFwNkdnbzdTYW5vX3VKYUpSc1h6NDcwaFVfbi1IVUNTOEY1eURxWnFFUVJOVE1PNWhTazBwdXFiRF9meDdkdjVWUDVBd2RiQ1daYXl2d3I1VElIbnJsdXBIQnhDeEdERXRieXNlQ2dkMklTWlI?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "02b74389fec7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSzRoUUhkQm1jMU85Um4tSEFwNkdnbzdTYW5vX3VKYUpSc1h6NDcwaFVfbi1IVUNTOEY1eURxWnFFUVJOVE1PNWhTazBwdXFiRF9meDdkdjVWUDVBd2RiQ1daYXl2d3I1VElIbnJsdXBIQnhDeEdERXRieXNlQ2dkMklTWlI?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "1fc8da075140ef6f2f4bc9d8",
+      "topic": "F1",
+      "title": "Sternzeichen Steinbock: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFpnMlBydk5vRXV4NkdiX1p6aVpnb2VpWnJBS1dfaWV0M3FaV29seWdLNjE3M05BWlNpRHBkQlFLYVU5cXVzUGY1eDh2UTJwd1U5M0JqcjU5a3lOVFp0R21qaE9kQ0F3bmhVYzFOWVpWRWVRVWZmbngzeHFoNlhJbUJrdDlhUQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Steinbock: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "d4afe1851355",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFpnMlBydk5vRXV4NkdiX1p6aVpnb2VpWnJBS1dfaWV0M3FaV29seWdLNjE3M05BWlNpRHBkQlFLYVU5cXVzUGY1eDh2UTJwd1U5M0JqcjU5a3lOVFp0R21qaE9kQ0F3bmhVYzFOWVpWRWVRVWZmbngzeHFoNlhJbUJrdDlhUQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Steinbock: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "8bd6d4ac7c4ccb3802638ce9",
+      "topic": "F1",
+      "title": "Sternzeichen Skorpion: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmZLdy1STk5FZUtCS0Vtci04ZG5ybUdCcGJMQV9EakE5Vmk4TmQ0U29EUzhPME1LOWZ4Y182UmZVSEF2Ul9xci1qdjRKSDVGSXBtN1JTc2tNRjdOV2Q4akZ1d0tmV21XN3RyN1VZQmpXUnlmamF2blRkOUdnMS1ISG92cDM?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Skorpion: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e3917236381b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmZLdy1STk5FZUtCS0Vtci04ZG5ybUdCcGJMQV9EakE5Vmk4TmQ0U29EUzhPME1LOWZ4Y182UmZVSEF2Ul9xci1qdjRKSDVGSXBtN1JTc2tNRjdOV2Q4akZ1d0tmV21XN3RyN1VZQmpXUnlmamF2blRkOUdnMS1ISG92cDM?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Skorpion: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "87c697ad54ea58807fdf190c",
+      "topic": "F1",
+      "title": "Sternzeichen Stier: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQU40TWo4bXFoTVZzNkF6ajBndFNpMkI4c0xFcDhlb0JhTGFKcnFQWldFeTRXT0RULXBLQkZVLTVtY2pEWGRUdTdZdkUxNEY0UnY1M2NNbkRjRnd5UzJyaTJlaWFKUU56dE9ENVdrR3YxZTFzMkVSWkFBUk5xTXBuNg?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Stier: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "ba14c820ed52",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQU40TWo4bXFoTVZzNkF6ajBndFNpMkI4c0xFcDhlb0JhTGFKcnFQWldFeTRXT0RULXBLQkZVLTVtY2pEWGRUdTdZdkUxNEY0UnY1M2NNbkRjRnd5UzJyaTJlaWFKUU56dE9ENVdrR3YxZTFzMkVSWkFBUk5xTXBuNg?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Stier: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "2d3a38d893f74102017337cf",
+      "topic": "F1",
+      "title": "Sternzeichen Widder: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTBKcUM1TlJyVE93bmNRVmJmTlA0dlJQOFFTMkd4VjRyVl9RWUlKWTVoc0NYNFlKRzU3TUdpU2hZN2NUVXZKaFNndFdzdlFZOTNfTDFTTTFlUWhMM2xXUEwyTUgzazVHUzdEQzBHX29jUXlRUkF5UHNMc0FkUnp5TXZn?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Widder: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "32f7426f88d2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTBKcUM1TlJyVE93bmNRVmJmTlA0dlJQOFFTMkd4VjRyVl9RWUlKWTVoc0NYNFlKRzU3TUdpU2hZN2NUVXZKaFNndFdzdlFZOTNfTDFTTTFlUWhMM2xXUEwyTUgzazVHUzdEQzBHX29jUXlRUkF5UHNMc0FkUnp5TXZn?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Widder: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "a3467f2ed78c50d840d82625",
+      "topic": "F1",
+      "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2RXblFvTU4wLU9wV2RIbzBkc3RoWktVSHFwanQwN3NIOTFFTEFfMXJmQmRRU2lOT1hVelkxX3RQWkVIbWpvY1RkSkFLOWVmblNHdGVNSmZidEFTcWtWLWpwQUdaMEVmS0dBcWQ2MjZZMjN1YUdkLUQ5Z2x5eDExWA?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e57f52034382",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2RXblFvTU4wLU9wV2RIbzBkc3RoWktVSHFwanQwN3NIOTFFTEFfMXJmQmRRU2lOT1hVelkxX3RQWkVIbWpvY1RkSkFLOWVmblNHdGVNSmZidEFTcWtWLWpwQUdaMEVmS0dBcWQ2MjZZMjN1YUdkLUQ5Z2x5eDExWA?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "34035408ecfd6d481016607c",
+      "topic": "F1",
+      "title": "Sternzeichen Fische: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUlKa0lMNkJ0YnVKWWc0ZzcwN3pRdXVLWERxemtkWFh4Sy0yb3JhTWNyLUFFTFRTX3BYcWxSekFjNHBENmhyUE1TUElVX05VckV6S0xQMUlzTl9rOW9rak94ZVRlVDk4TWlwaXpIbXZXWGRIRGNfbGdBeDZ3bHkzcVN3?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Fische: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "c237511fbdc5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUlKa0lMNkJ0YnVKWWc0ZzcwN3pRdXVLWERxemtkWFh4Sy0yb3JhTWNyLUFFTFRTX3BYcWxSekFjNHBENmhyUE1TUElVX05VckV6S0xQMUlzTl9rOW9rak94ZVRlVDk4TWlwaXpIbXZXWGRIRGNfbGdBeDZ3bHkzcVN3?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Fische: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "33fba0560eb5bf704229d975",
+      "topic": "F1",
+      "title": "Sternzeichen Wassermann: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFp3SmZSSWFac3hsbFZaYlNuckFLTkdad1ZwSjZ2ZWVFRG9pSDZ3REJNZ0UyQS1KZlRtSUs3ZDFZanQ4SkxBenlDZllVbWdIQkViNnFrb0RQOTV5TThmMm9ER1B6VEVaRUZWaUhKWUdINFNzMFowbzltRnd4cnpWWnMycFhyNU0?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Wassermann: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "5c111d0d6a60",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFp3SmZSSWFac3hsbFZaYlNuckFLTkdad1ZwSjZ2ZWVFRG9pSDZ3REJNZ0UyQS1KZlRtSUs3ZDFZanQ4SkxBenlDZllVbWdIQkViNnFrb0RQOTV5TThmMm9ER1B6VEVaRUZWaUhKWUdINFNzMFowbzltRnd4cnpWWnMycFhyNU0?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Wassermann: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "2b91d9ebd96b2e2f0b52aef7",
+      "topic": "F1",
+      "title": "Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQblZ5ODA1bkwzOVQ2QUpBWkk3bTBkSUFSMHhCd0ZFTWs4cl9UNXlVN0k1Rk1XYXdIWXQxTzJwaGd5UF9TOFpHRXY3WENMZDkwNm8xamJvTzBuY2J4WlUwVWduekFLN1VManVzQ1l2UTQwUmJORVF2ejhiek9nYzliZ3hXVDM?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-02T01:49:52+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "16cf21961ed9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQblZ5ODA1bkwzOVQ2QUpBWkk3bTBkSUFSMHhCd0ZFTWs4cl9UNXlVN0k1Rk1XYXdIWXQxTzJwaGd5UF9TOFpHRXY3WENMZDkwNm8xamJvTzBuY2J4WlUwVWduekFLN1VManVzQ1l2UTQwUmJORVF2ejhiek9nYzliZ3hXVDM?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:49:52+00:00",
+          "title": "Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "91ebac25f81db071da3e8a83",
+      "topic": "F1",
+      "title": "Formula 3 Max Verstappen Toys & Games - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGhQOVRUQzFFMTRYYVZZMTFySXZ0WDhlb2VoMHZQeURWcEppVmtOYlBDallyRmlXZUVmMXFUeDYxTGctVDJ5ZWR5TWFsTjZOOVM4RGNJSUdxaVFlN2czYmV6MWgtTTduS3dyOGV6Zll2czIxVmFPWEFHM3FTUHFTcEhaaEVzZHZfak1LTkozRWxCcXJsdkRoR1pJUFQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Formula 3 Max Verstappen Toys & Games F1 Store",
+      "published_utc": "2026-12-02T09:47:42+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGhQOVRUQzFFMTRYYVZZMTFySXZ0WDhlb2VoMHZQeURWcEppVmtOYlBDallyRmlXZUVmMXFUeDYxTGctVDJ5ZWR5TWFsTjZOOVM4RGNJSUdxaVFlN2czYmV6MWgtTTduS3dyOGV6Zll2czIxVmFPWEFHM3FTUHFTcEhaaEVzZHZfak1LTkozRWxCcXJsdkRoR1pJUFQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T09:47:42+00:00",
+          "title": "Formula 3 Max Verstappen Toys & Games - F1 Store"
         }
       ]
     }

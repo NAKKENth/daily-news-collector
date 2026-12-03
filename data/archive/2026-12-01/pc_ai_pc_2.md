@@ -1,5 +1,6 @@
 # pc / 2026-12-01 / 候補 51–100
 
+- [Android 17: Fairphone 6 & 6+ erhalten Update, Fairphone 5 folgt 2027](https://www.computerbase.de/news/smartphones/fairphone-android-17-kommt-auf-fairphone-6-und-6-plus-fairphone-5-folgt-2027.100607) — ComputerBase｜要確認｜2026-12-01T09:57:00+00:00 UTC｜feed_published
 - [Apple Silicon: Wine startet Windows-Spiele jetzt nativ ohne Rosetta 2](https://www.computerbase.de/news/gaming/windows-spiele-auf-mac-wine-11-23-laeuft-auf-apple-silicon-ohne-rosetta-2.100612) — ComputerBase｜要確認｜2026-12-01T14:54:00+00:00 UTC｜feed_published
 - [Arc Raiders Gets Permanent PvE Mode in December Update After Overwhelming Community Demand](https://www.techpowerup.com/355331/arc-raiders-gets-permanent-pve-mode-in-december-update-after-overwhelming-community-demand) — TechPowerUp｜要確認｜2026-11-30T19:12:09+00:00 UTC｜feed_published
 - [Asus' ROG G700 prebuilt gaming PC with an RTX 5080 is $500 off](https://www.tomshardware.com/desktops/gaming-pcs/asus-rog-g700-prebuilt-gaming-pc-with-an-rtx-5080-is-usd500-off-4k-powerhouse-includes-core-7-270k-2tb-of-storage-and-32-gb-of-ram-for-usd3-299-99) — Tom’s Hardware｜要確認｜2026-11-30T20:47:53+00:00 UTC｜feed_published｜同一話題候補 b241510df303
@@ -49,4 +50,3 @@
 - [Snapdragon 8 Elite Extreme Gen 7 To Witness Clock Speed Bump But 25% Memory Bandwidth Downgrade As Qualcomm Fails To Combat Rising DRAM Costs](https://wccftech.com/snapdragon-8-elite-extreme-gen-7-clock-speed-bump-memory-bandwidth-downgrade-dram-costs) — Wccftech｜要確認｜2026-11-30T16:00:45+00:00 UTC｜article_metadata
 - [Square Enix&#8217;s Final Fantasy III 3D Has Been Locked to 30 FPS For 12 Years, But a PC Recompilation Delivers Higher Framerates and FFX-Style Turn-Based Battles](https://wccftech.com/square-enix-final-fantasy-iii-3d-30-fps-pc-recompilation-higher-framerates-ffx-style-turn-based-battles) — Wccftech｜要確認｜2026-12-01T12:02:41+00:00 UTC｜article_metadata
 - [Steam Next Fest February 2027 Canceled To Address Influx of Games](https://www.techpowerup.com/355348/steam-next-fest-february-2027-canceled-to-address-influx-of-games) — TechPowerUp｜要確認｜2026-11-30T23:39:11+00:00 UTC｜feed_published
-- [TSMC、GPUウェハー・受託価格を値上げか。GeForce RTX 5000シリーズやRadeon RX 9000シリーズへの影響は](https://www.nichepcgamer.com/archives/post-134437.html) — NichePCGamer｜要確認｜2026-12-01T08:26:48+00:00 UTC｜feed_published

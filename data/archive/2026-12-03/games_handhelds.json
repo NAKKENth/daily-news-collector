@@ -1,0 +1,2308 @@
+{
+  "schema_version": 2,
+  "date_jst": "2026-12-03",
+  "group": "games_handhelds",
+  "title": "ゲーム・ハンドヘルド",
+  "status": "candidate_collection_only",
+  "items": [
+    {
+      "id": "c86793dedf0a6eda9f2515e9",
+      "topic": "emulators",
+      "title": "Latest Development Build",
+      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
+      "source": "xemu",
+      "publisher": "xemu-project/xemu",
+      "description": "## Pull Requests * #3207 - nv2a: Reclaim framebuffer before parking CPU for renderer switch (@mborgerson) * #3189 - nv2a/gl: Download dirty surfaces before vertex fetch (@abaire) * #3192 - nv2a: Clear sync_pending on early return (@abaire) * #3201 - docs: Extend notes on testing (@abaire) * #3204 - nv2a: Implement two-sided lighting (@abaire) * #31",
+      "published_utc": "2026-12-02T23:06:01+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
+          "source": "xemu",
+          "publisher": "xemu-project/xemu",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-02T23:06:01+00:00",
+          "title": "Latest Development Build"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "b5243d2f0420c4cff645a5e9",
+      "topic": "racing_games",
+      "title": "Slow Roads on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Slow Roads on Steam Steam",
+      "published_utc": "2026-12-02T17:03:10+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:03:10+00:00",
+          "title": "Slow Roads on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b83683546e9d67d4a86bc5a4",
+      "topic": "racing_games",
+      "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUk4UnQ2bXRMdjE5TWNBRy1IRDMyMUNYRjgwV2FuSkxGVTA0VFZ3RG5fdlZTSjlyamFPYnFpMktpRzZKNWNkLXJjcnJKZmZJSG9INXp1M3VMYWpDS2NBOWFWbEJzZXdKQ05GYWljVDJ4TmRrRjBVRzg0QjlTS3doczRWTng?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Tom Clancy's Ghost Recon® Breakpoint Steam",
+      "published_utc": "2026-12-02T17:33:33+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUk4UnQ2bXRMdjE5TWNBRy1IRDMyMUNYRjgwV2FuSkxGVTA0VFZ3RG5fdlZTSjlyamFPYnFpMktpRzZKNWNkLXJjcnJKZmZJSG9INXp1M3VMYWpDS2NBOWFWbEJzZXdKQ05GYWljVDJ4TmRrRjBVRzg0QjlTS3doczRWTng?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:33:33+00:00",
+          "title": "Tom Clancy's Ghost Recon® Breakpoint - Steam"
+        }
+      ]
+    },
+    {
+      "id": "12ce6230d955ee4f65519c66",
+      "topic": "racing_games",
+      "title": "Ahorra un 75 % en «Resident Evil 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdXVyOWJrLVBJdDNYcDhraS1rMEFYcXpBWmlMVHc4S21EbXoyRGx5ZjNubHBVbEh6eExPeWl0VlJlVTM2cFVVWXpPSWM2RUNSLTBBSHViZGFYX2U4bkI1SnhFMVBvLWRnYlNRaVVtY2lycWFQYlE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Ahorra un 75 % en «Resident Evil 5 Steam",
+      "published_utc": "2026-12-02T19:25:31+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdXVyOWJrLVBJdDNYcDhraS1rMEFYcXpBWmlMVHc4S21EbXoyRGx5ZjNubHBVbEh6eExPeWl0VlJlVTM2cFVVWXpPSWM2RUNSLTBBSHViZGFYX2U4bkI1SnhFMVBvLWRnYlNRaVVtY2lycWFQYlE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T19:25:31+00:00",
+          "title": "Ahorra un 75 % en «Resident Evil 5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4e33542e179278efaaf9a6c2",
+      "topic": "racing_games",
+      "title": "Horsey Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Horsey Game Steam",
+      "published_utc": "2026-12-02T16:25:28+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:25:28+00:00",
+          "title": "Horsey Game - Steam"
+        }
+      ]
+    },
+    {
+      "id": "08998f12a43fccd32e4a2500",
+      "topic": "racing_games",
+      "title": "Blue Archive - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNQ3NDNXRsSWhabk5DaUczcVp3UG1YOXZEUWo4MWJFRmI1X09haUlwRnNBdWdBUVRKVUZWZFp2N1VkZXNoZ3VNeDdUZURCWXB0WmdsbEdGOGoyRDh1bU5UR2oyNUR1aVU?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Blue Archive Steam",
+      "published_utc": "2026-12-02T17:36:20+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNQ3NDNXRsSWhabk5DaUczcVp3UG1YOXZEUWo4MWJFRmI1X09haUlwRnNBdWdBUVRKVUZWZFp2N1VkZXNoZ3VNeDdUZURCWXB0WmdsbEdGOGoyRDh1bU5UR2oyNUR1aVU?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:36:20+00:00",
+          "title": "Blue Archive - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1a75b7a2b931bb0d54c036fe",
+      "topic": "racing_games",
+      "title": "Motocross The Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Motocross The Game Steam",
+      "published_utc": "2026-12-02T16:42:26+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:42:26+00:00",
+          "title": "Motocross The Game - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f050c8fd9b1dc6866dae00a2",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Assetto Corsa EVO Steam",
+      "published_utc": "2026-12-02T15:20:10+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T15:20:10+00:00",
+          "title": "Assetto Corsa EVO - Steam"
+        }
+      ]
+    },
+    {
+      "id": "388c1d8f06024810f9d7b956",
+      "topic": "racing_games",
+      "title": "WRC 7 FIA World Rally Championship - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRvcUJNOGN1ZkMwNERUTWdLbzY4WG4zQzVhV0x1MS11MkFzUGY2Z2RxckFlZFNLdWFrZDdTNENkc05wS0Vwb3VFSHdOMjNpdUZ0bXpWMGxmWmp1T3NCNWZSMlR3Uk0yTUdBRkxndjIzQkZVQjA5eXlYZ0ZqaUNOU2duQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "WRC 7 FIA World Rally Championship Steam",
+      "published_utc": "2026-12-02T17:05:08+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRvcUJNOGN1ZkMwNERUTWdLbzY4WG4zQzVhV0x1MS11MkFzUGY2Z2RxckFlZFNLdWFrZDdTNENkc05wS0Vwb3VFSHdOMjNpdUZ0bXpWMGxmWmp1T3NCNWZSMlR3Uk0yTUdBRkxndjIzQkZVQjA5eXlYZ0ZqaUNOU2duQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:05:08+00:00",
+          "title": "WRC 7 FIA World Rally Championship - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0b1f3e44b767d0bc1795c546",
+      "topic": "racing_games",
+      "title": "The Crew™ 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Crew™ 2 Steam",
+      "published_utc": "2026-12-02T19:04:08+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T19:04:08+00:00",
+          "title": "The Crew™ 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3be2531774a2b3c3ae854cbc",
+      "topic": "racing_games",
+      "title": "Train Sim World® 7 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LXzdzOE9GZ2k1NThjbUw2ZVh1SExHSjdVdXZnZm1zRGphbmxaUjJRVUtMWmxTdWhfN3NlQ2hNWXNpSVY1d0QwUE1LT25lNDhsckZnelhJLXQ5cjZMbjFVTWNjSmJXMldZMTJTNWV3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Train Sim World® 7 Steam",
+      "published_utc": "2026-12-02T18:27:32+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LXzdzOE9GZ2k1NThjbUw2ZVh1SExHSjdVdXZnZm1zRGphbmxaUjJRVUtMWmxTdWhfN3NlQ2hNWXNpSVY1d0QwUE1LT25lNDhsckZnelhJLXQ5cjZMbjFVTWNjSmJXMldZMTJTNWV3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:27:32+00:00",
+          "title": "Train Sim World® 7 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fe72eef3f9a15168ecf81707",
+      "topic": "racing_games",
+      "title": "FPV SkyDive : FPV Drone Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEdSTFpyZnNGT0Z4Vm5vZDFQWnZNWG1tLVRwTHJtSW9Ma1lPS0FxX0ZVNzZIbWR6dU9jZXgwM2NyZzVwaDY0ZjBZWHozOTFVNXBvdTRSNnYxZTRKbHAyVXd3a2dJaEJ3dmRUUVl0TnpRSENZUHM3V28yYmxINnptYg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FPV SkyDive : FPV Drone Simulator Steam",
+      "published_utc": "2026-12-02T18:04:09+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEdSTFpyZnNGT0Z4Vm5vZDFQWnZNWG1tLVRwTHJtSW9Ma1lPS0FxX0ZVNzZIbWR6dU9jZXgwM2NyZzVwaDY0ZjBZWHozOTFVNXBvdTRSNnYxZTRKbHAyVXd3a2dJaEJ3dmRUUVl0TnpRSENZUHM3V28yYmxINnptYg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:04:09+00:00",
+          "title": "FPV SkyDive : FPV Drone Simulator - Steam"
+        }
+      ]
+    },
+    {
+      "id": "207800656ca858fc2de83360",
+      "topic": "handhelds",
+      "title": "Save 80% on Mafia: Definitive Edition on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Save 80% on Mafia: Definitive Edition on Steam Steam",
+      "published_utc": "2026-12-02T16:57:01+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:57:01+00:00",
+          "title": "Save 80% on Mafia: Definitive Edition on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bf17effda94fed32c2f0261a",
+      "topic": "racing_games",
+      "title": "The Gran Turismo Movie&#8217;s 1,000 HP Ford GT Heads to Auction",
+      "url": "https://www.gtplanet.net/the-gran-turismo-movies-1000-hp-ford-gt-heads-to-auction-20261202",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "The 2005 Ford GT driven by Kazunori Yamauchi's character in the Gran Turismo movie is up for auction, with a 1,000 hp Heffner twin-turbo conversion...",
+      "published_utc": "2026-12-02T15:53:55+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://www.gtplanet.net/the-gran-turismo-movies-1000-hp-ford-gt-heads-to-auction-20261202",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T15:53:55+00:00",
+          "title": "The Gran Turismo Movie&#8217;s 1,000 HP Ford GT Heads to Auction"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:53:55-05:00",
+      "article_modified_raw": "2026-12-02T10:53:57-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8d095137cbc89afd69fb59f8",
+      "topic": "handhelds",
+      "title": "Evercade Announces A New Quarterly Physical Magazine Available To Buy Now",
+      "url": "https://retrododo.com/evercade-announces-a-new-quarterly-physical-magazine-available-to-buy-now",
+      "source": "Retro Dodo",
+      "publisher": "Retro Dodo",
+      "description": "🤝Don't want to see ads? Become a premium member for $3 a month and support an independent publication today! Blaze Entertainment have taken the handheld world by storm with the Evercade. The Nexus, the Evercade EXP-R, and the Super Pocket all play the same carts, carts that are brimming with nostalgic, retro titles from Banjo-Kazooie & Doom to Atar",
+      "published_utc": "2026-12-02T15:58:25+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrododo.com/evercade-announces-a-new-quarterly-physical-magazine-available-to-buy-now",
+          "source": "Retro Dodo",
+          "publisher": "Retro Dodo",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T15:58:25+00:00",
+          "title": "Evercade Announces A New Quarterly Physical Magazine Available To Buy Now"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T15:58:25.000Z",
+      "article_modified_raw": "2026-12-02T15:58:25.000Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "873d07b3cae9821483e4fd55",
+      "topic": "handhelds",
+      "title": "Anbernic RG DDS Gets Its First Unboxing Ahead of Launch",
+      "url": "https://retrohandhelds.gg/anbernic-rg-dds-gets-its-first-unboxing-ahead-of-launch",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Anbernic gives us one of our best looks yet at the RG DDS, detailing its hinge, cooling system, controls, display modes, and remappable AI button.",
+      "published_utc": "2026-12-02T15:25:43+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/anbernic-rg-dds-gets-its-first-unboxing-ahead-of-launch",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T15:25:43+00:00",
+          "title": "Anbernic RG DDS Gets Its First Unboxing Ahead of Launch"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T10:25:43-05:00",
+      "article_modified_raw": "2026-12-02T10:25:47-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "a86e69a0f0bdd484b90d1587",
+      "topic": "racing_games",
+      "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission",
+      "url": "https://traxion.gg/gta-6-how-to-complete-the-find-cars-for-wyman-mission",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Struggling to locate all of Wyman's cars in Grand Theft Auto VI? Here's where to find them all.",
+      "published_utc": "2026-12-02T17:43:52+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/gta-6-how-to-complete-the-find-cars-for-wyman-mission",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T17:43:52+00:00",
+          "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T17:43:52+00:00",
+      "article_modified_raw": "2026-12-02T17:44:12+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "81a775674f53ff40ba21bb89",
+      "topic": "racing_games",
+      "title": "Ranked: The best Sonic racing games of all time",
+      "url": "https://traxion.gg/ranked-the-best-sonic-racing-games-of-all-time",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Justin Towell takes the hog back to the track to see which Sonic racing title was best.",
+      "published_utc": "2026-12-02T17:00:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/ranked-the-best-sonic-racing-games-of-all-time",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T17:00:00+00:00",
+          "title": "Ranked: The best Sonic racing games of all time"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T17:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8c47e539932a1d502a9705b8",
+      "topic": "racing_games",
+      "title": "Rennsport set to add McLaren Artura racecar",
+      "url": "https://traxion.gg/rennsport-set-to-add-mclaren-artura-racecar",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Rennsport has teased a new GT4 Expansion Pack, with the McLaren Artura appearing to be the first reveal.",
+      "published_utc": "2026-12-02T15:33:50+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/rennsport-set-to-add-mclaren-artura-racecar",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T15:33:50+00:00",
+          "title": "Rennsport set to add McLaren Artura racecar"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T15:33:50+00:00",
+      "article_modified_raw": "2026-12-02T15:33:54+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c78cb2b1bd2af8c17192d98c",
+      "topic": "emulators",
+      "title": "db77f54_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/db77f54",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [UI] Show the platform in crash reports (`db77f54`) - [UI] Refactor the crash dialog class into its header (`717a603`) - [UI] Keep copied text on the GTK clipboard after Xenia closes (`83a35aa`) - [Base] Format StringBuffer appends into a stack buffer (`2098fc1`) - [Base] Drain all published log lines before flushing (`0471a57`) **Ful",
+      "published_utc": "2026-12-02T18:53:29+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/db77f54",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-02T18:53:29+00:00",
+          "title": "db77f54_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "38c18751c55fdfecfdc04fcf",
+      "topic": "emulators",
+      "title": "60622f4_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/60622f4",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [Base] Signal a POSIX thread's handle before it unwinds on exit (`60622f4`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/db77f54...60622f4",
+      "published_utc": "2026-12-02T19:28:35+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/60622f4",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-02T19:28:35+00:00",
+          "title": "60622f4_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "b00b8eecacc3bd0ee1d6e59e",
+      "topic": "emulators",
+      "title": "3d302f8_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/3d302f8",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [UI] Initialize crash dialog members in the init list (`3d302f8`) - [Kernel] Build unwind switch keys with a helper (`923cdff`) - [App] Apply storage_root set in the config file (`5e97c9a`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/8db8b2e...3d302f8",
+      "published_utc": "2026-12-02T17:34:16+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/3d302f8",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-02T17:34:16+00:00",
+          "title": "3d302f8_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "c2d7a6c1269719038311e2f8",
+      "topic": "emulators",
+      "title": "0568de8_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/0568de8",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [Kernel] Implement NtWriteFileGather (`0568de8`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/3d302f8...0568de8",
+      "published_utc": "2026-12-02T18:17:32+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/0568de8",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-02T18:17:32+00:00",
+          "title": "0568de8_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "dabada91ee39933bbe76e804",
+      "topic": "handhelds",
+      "title": "Fortnite on Linux Is Now in Beta, and Epic Says the Steam Deck Is Valve&#8217;s Problem",
+      "url": "https://hwbusters.com/news/fortnite-on-linux-is-now-in-beta-and-epic-says-the-steam-deck-is-valves-problem",
+      "source": "Hardware Busters",
+      "publisher": "Hardware Busters",
+      "description": "Fortnite on Linux is now in beta through Proton and Easy Anti-Cheat v2, but Secure Boot is required, so Steam Deck and Steam Machine are left out.",
+      "published_utc": "2026-12-02T16:09:35+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://hwbusters.com/news/fortnite-on-linux-is-now-in-beta-and-epic-says-the-steam-deck-is-valves-problem",
+          "source": "Hardware Busters",
+          "publisher": "Hardware Busters",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T16:09:35+00:00",
+          "title": "Fortnite on Linux Is Now in Beta, and Epic Says the Steam Deck Is Valve&#8217;s Problem"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T16:09:35+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "feb56918162cad29ad8a5c37",
+      "topic": "emulators",
+      "title": "Merged PR #15071: Android: Allow custom drivers regardless of GPU vendor",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15071",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "We originally only supported loading custom GPU drivers on Adreno devices, but PR #14958 made us also show the custom GPU driver option on Mali devices. Now I have found out from a user that custom GPU drivers are also available for Xclipse. I think we should just remove the check for what GPU the device has.",
+      "published_utc": "2026-12-02T21:13:08+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15071",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-02T21:13:08+00:00",
+          "title": "Merged PR #15071: Android: Allow custom drivers regardless of GPU vendor"
+        }
+      ]
+    },
+    {
+      "id": "a18b0e162b0955cefcd89c41",
+      "topic": "racing_games",
+      "title": "over the hill - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YelV1V2JDd1F5bXRMY0RCcWdTa1VpOEQyZ1ppcDVwREhYY2hlRVlZRmlXcVNhVkxVNDlaR0hJRXhzeWJJb3pxM2RUN0NRQ2FLQWZNUk44RFdHcDhhejRsNHYtRkNXQm1vM05meVlxcEZOWmhBeTc0N1kybw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "over the hill Steam",
+      "published_utc": "2026-12-02T16:23:01+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YelV1V2JDd1F5bXRMY0RCcWdTa1VpOEQyZ1ppcDVwREhYY2hlRVlZRmlXcVNhVkxVNDlaR0hJRXhzeWJJb3pxM2RUN0NRQ2FLQWZNUk44RFdHcDhhejRsNHYtRkNXQm1vM05meVlxcEZOWmhBeTc0N1kybw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:23:01+00:00",
+          "title": "over the hill - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e8f716bf2b32a951f5093ed7",
+      "topic": "handhelds",
+      "title": "UGREEN's 200W power bank can charge two laptops, now $45 off - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0ZXOVRpQzA3QTdkZDRlbHhxRnJ1eUtvd3lxOEUzdUJLbGlLX2IxWGYxN2M0UkpjVm5PbHlURlRnd1NhNDVfaVVCeU96UDgzbDFhSzQ1c3hJLUo3SGc1R0k3VTZ3YlVIbERJMlZRYnQxdUZncFN2Z0lMa1o4eTlpeTdR?oc=5",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority",
+      "description": "UGREEN's 200W power bank can charge two laptops, now $45 off Android Authority",
+      "published_utc": "2026-12-02T16:36:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0ZXOVRpQzA3QTdkZDRlbHhxRnJ1eUtvd3lxOEUzdUJLbGlLX2IxWGYxN2M0UkpjVm5PbHlURlRnd1NhNDVfaVVCeU96UDgzbDFhSzQ1c3hJLUo3SGc1R0k3VTZ3YlVIbERJMlZRYnQxdUZncFN2Z0lMa1o4eTlpeTdR?oc=5",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:36:00+00:00",
+          "title": "UGREEN's 200W power bank can charge two laptops, now $45 off - Android Authority"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0ZXOVRpQzA3QTdkZDRlbHhxRnJ1eUtvd3lxOEUzdUJLbGlLX2IxWGYxN2M0UkpjVm5PbHlURlRnd1NhNDVfaVVCeU96UDgzbDFhSzQ1c3hJLUo3SGc1R0k3VTZ3YlVIbERJMlZRYnQxdUZncFN2Z0lMa1o4eTlpeTdR?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:36:00+00:00",
+          "title": "UGREEN's 200W power bank can charge two laptops, now $45 off - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "39642c9b95675b1c4cb71506",
+      "topic": "racing_games",
+      "title": "WEC 2026 FIA Real Weather full season pack for Pure Planner 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlFoeV9NZVpmRTdrdXhDN3JMdnU1bU93MzJTdk9JRktXcnZwdEhDZkprc3ZoeG41U0twMmpITDdWT1FMLVBEbTJjMXBYajhvZHhNVVpSSlBuY2hhUmFYSy1XTWVpdnk2dko1MFF1c1R4TE1NdzZLU3dPVGlJY0lWcEVDY3UxTm9VdURzWHZyUXBpSGhzSnlaMGlXR0x6dkloOFE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "WEC 2026 FIA Real Weather full season pack for Pure Planner 1.0 overtake.gg",
+      "published_utc": "2026-12-02T20:31:52+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0cb5688f69d2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlFoeV9NZVpmRTdrdXhDN3JMdnU1bU93MzJTdk9JRktXcnZwdEhDZkprc3ZoeG41U0twMmpITDdWT1FMLVBEbTJjMXBYajhvZHhNVVpSSlBuY2hhUmFYSy1XTWVpdnk2dko1MFF1c1R4TE1NdzZLU3dPVGlJY0lWcEVDY3UxTm9VdURzWHZyUXBpSGhzSnlaMGlXR0x6dkloOFE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:31:52+00:00",
+          "title": "WEC 2026 FIA Real Weather full season pack for Pure Planner 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "bbb2b7d06efd6a5a01f4c744",
+      "topic": "racing_games",
+      "title": "F1 26 - Sound Engine Mod RB22 (Exhaust Mic Version) v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1otRGZ3RjJFZl9pdGt4N2I5VGlCWEtGR2lQT0llYnNlUER4WkZYWGdSUnU5N1pvMmNvQWNGMmtGZzlnS1ZJcElFV1gyX1k1dlpabE5KSW5BalJ6UjU3aFpzcVF3NnRyZG9IdzgwWHM3dXVYYTRFR3p4bEpCbmR3M1dNWG1rVUNnY3BOSk9iY0JtZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 26 - Sound Engine Mod RB22 (Exhaust Mic Version) v1.0 overtake.gg",
+      "published_utc": "2026-12-02T16:25:43+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1otRGZ3RjJFZl9pdGt4N2I5VGlCWEtGR2lQT0llYnNlUER4WkZYWGdSUnU5N1pvMmNvQWNGMmtGZzlnS1ZJcElFV1gyX1k1dlpabE5KSW5BalJ6UjU3aFpzcVF3NnRyZG9IdzgwWHM3dXVYYTRFR3p4bEpCbmR3M1dNWG1rVUNnY3BOSk9iY0JtZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:25:43+00:00",
+          "title": "F1 26 - Sound Engine Mod RB22 (Exhaust Mic Version) v1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "25bf8d82c1ef19300403bfdc",
+      "topic": "racing_games",
+      "title": "Retro UI - complete retro HUD suite for Assetto Corsa - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzk4b2N2Snc1TUZ4N0ZuZV9aX1VtWkhqMy1PRldYTk9ER1h0OVduNVhkMVFLa3F6aVdHckxhRGRKd0JyeDJvUTlFZXhXSm9MMzVrWjJjMG1wcWQwS25aaElTbVhOQlJLRWtmLWE2M0ZEV2V6R1lYeklxWFNTempGclZ2a1hnRDFWY3pUdnpUR093SDZBYjNBTkFLS1MybU43?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Retro UI - complete retro HUD suite for Assetto Corsa - Reviews overtake.gg",
+      "published_utc": "2026-12-02T18:44:24+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzk4b2N2Snc1TUZ4N0ZuZV9aX1VtWkhqMy1PRldYTk9ER1h0OVduNVhkMVFLa3F6aVdHckxhRGRKd0JyeDJvUTlFZXhXSm9MMzVrWjJjMG1wcWQwS25aaElTbVhOQlJLRWtmLWE2M0ZEV2V6R1lYeklxWFNTempGclZ2a1hnRDFWY3pUdnpUR093SDZBYjNBTkFLS1MybU43?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:44:24+00:00",
+          "title": "Retro UI - complete retro HUD suite for Assetto Corsa - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "099063f429ef40439bd7d27a",
+      "topic": "racing_games",
+      "title": "Retro UI - complete retro HUD suite for Assetto Corsa 2.9.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWE1QR0draVZQSlR0YmhQbXMzN1VBMDZYbnNTRVo0T1podlg2dngwUXM1aG1Fc2pBX1ozTm15eTdhWWZvV1RaU2w2dXRKbW0zRXBvSnpab0ZLNnJMQVg2S3ZxQjRPcl8xWVBvX29oQ3d0MmxwbVRieEswSC0zU0JEa1VEUlhIcnJ0cmVPQU4tR1c3aTVEQkFR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Retro UI - complete retro HUD suite for Assetto Corsa 2.9.0 overtake.gg",
+      "published_utc": "2026-12-02T18:31:02+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWE1QR0draVZQSlR0YmhQbXMzN1VBMDZYbnNTRVo0T1podlg2dngwUXM1aG1Fc2pBX1ozTm15eTdhWWZvV1RaU2w2dXRKbW0zRXBvSnpab0ZLNnJMQVg2S3ZxQjRPcl8xWVBvX29oQ3d0MmxwbVRieEswSC0zU0JEa1VEUlhIcnJ0cmVPQU4tR1c3aTVEQkFR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:31:02+00:00",
+          "title": "Retro UI - complete retro HUD suite for Assetto Corsa 2.9.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a0d8e7b02c1e2e2b5e4bdcef",
+      "topic": "racing_games",
+      "title": "WEC 2026 FIA Real Weather full season pack for Pure Planner 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0I5VnQyd3ZFaHEwT0VPYkItTElpSjRHLXctQWpfU3NDTnFLSXlCNkJ2UzlvN2Y0RmkyWmJxU1pubE9DMlpNUTBDNDYyWEdSTHB0WUxoNkJmNkU3aG5sOHhsVE4tVEdESDRMZ2FLOUc0NVdoMzZUQ3ltLW55SENsYkZ1b194RUlFMXZCRHNDWHpWNkdBYXl1WjRTR0RJZURvV2c3N0QyTk5OZlE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "WEC 2026 FIA Real Weather full season pack for Pure Planner 1.0 overtake.gg",
+      "published_utc": "2026-12-02T20:31:52+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0cb5688f69d2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0I5VnQyd3ZFaHEwT0VPYkItTElpSjRHLXctQWpfU3NDTnFLSXlCNkJ2UzlvN2Y0RmkyWmJxU1pubE9DMlpNUTBDNDYyWEdSTHB0WUxoNkJmNkU3aG5sOHhsVE4tVEdESDRMZ2FLOUc0NVdoMzZUQ3ltLW55SENsYkZ1b194RUlFMXZCRHNDWHpWNkdBYXl1WjRTR0RJZURvV2c3N0QyTk5OZlE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:31:52+00:00",
+          "title": "WEC 2026 FIA Real Weather full season pack for Pure Planner 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "832659fc87c37c1f68300c82",
+      "topic": "racing_games",
+      "title": "Retro UI - complete retro HUD suite for Assetto Corsa - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW85RzltYi1ueXYyaWFmNlRBUGc1blRIanNmX2ZQTkZMR3NodXdCOTRpMGY1VkVCUHduV0g0clB5LWxYYUktTEgxNWZ1TDBIQmllMnhkZ1FPcjNNaW5wQm1SRDh0RzhSQVZDMjk4OGlfbjc1b2cwTVNYSTBvRUFvb3lLUXhDckN5bnpTRVY3TVUwcC04eEZOa21GaGxMSTVy?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Retro UI - complete retro HUD suite for Assetto Corsa - Updates overtake.gg",
+      "published_utc": "2026-12-02T18:44:23+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW85RzltYi1ueXYyaWFmNlRBUGc1blRIanNmX2ZQTkZMR3NodXdCOTRpMGY1VkVCUHduV0g0clB5LWxYYUktTEgxNWZ1TDBIQmllMnhkZ1FPcjNNaW5wQm1SRDh0RzhSQVZDMjk4OGlfbjc1b2cwTVNYSTBvRUFvb3lLUXhDckN5bnpTRVY3TVUwcC04eEZOa21GaGxMSTVy?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:44:23+00:00",
+          "title": "Retro UI - complete retro HUD suite for Assetto Corsa - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f5403e808592b2fc05458fd7",
+      "topic": "racing_games",
+      "title": "DiRT Legends 2026-12-02 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUElwNlhhTXhXWkJyS1ZkU0dzT0RYREVCUkFiN2FuWG9pUm9Zb004UHRQYlliTFAybFUzZEtBVEFtanJ5dTRrVTdaU1c3LVJyOG5oUlNrN08zeGhVbVhrSmR4RktsN0c3SnlhVg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "DiRT Legends 2026-12-02 overtake.gg",
+      "published_utc": "2026-12-02T18:24:54+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUElwNlhhTXhXWkJyS1ZkU0dzT0RYREVCUkFiN2FuWG9pUm9Zb004UHRQYlliTFAybFUzZEtBVEFtanJ5dTRrVTdaU1c3LVJyOG5oUlNrN08zeGhVbVhrSmR4RktsN0c3SnlhVg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:24:54+00:00",
+          "title": "DiRT Legends 2026-12-02 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0e69c41f0655af01e55c41b0",
+      "topic": "racing_games",
+      "title": "R8 GT2 BARDAHL by SKOON 2026-12-02 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85M24xbWt4YTNnOUk5Ymk2SXEwbmVuRjc0eHdtd0xyZG1fZFFuOGw2SHZOaF95WFVOZUdPa3Y3N2o2QUhlcEJHcXRNOTc1WXlFWWtXRHl6OTROZlQ4QXE0eVdNQ3lCaGYwdWRTcndqZmhlUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "R8 GT2 BARDAHL by SKOON 2026-12-02 overtake.gg",
+      "published_utc": "2026-12-02T17:03:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9858030c6314",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85M24xbWt4YTNnOUk5Ymk2SXEwbmVuRjc0eHdtd0xyZG1fZFFuOGw2SHZOaF95WFVOZUdPa3Y3N2o2QUhlcEJHcXRNOTc1WXlFWWtXRHl6OTROZlQ4QXE0eVdNQ3lCaGYwdWRTcndqZmhlUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:03:03+00:00",
+          "title": "R8 GT2 BARDAHL by SKOON 2026-12-02 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f12f99f1094b454c6cde5f8a",
+      "topic": "racing_games",
+      "title": "Sim Racing Accessibility: Hardware For People With Disabilities To Take Off? - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWTRWNWRpQWpUbnZwUDF6WkU0cXQtSEQ4WmJudjZGUEpHTFRRUWl5U3dfRG1taTRnR0FtejdsSTdXLURONzFUQ0QtNTRLNUFoQXJwRzZvMHpzc2kyQnhWYTBwNjhBcE5DZG5iZkJhaFY4OEFQZi1rcE9yTEFnOW5ma3ZwVmE3NHdYLUl0dUJiTTJzaWtYcnpyMUtGR1d6NFNJbUdSSjBjSjVqdEY3cGFXYTN2dE5nbENwbm9lZlZfNlcxa243dmxxVGxLczdoT0hsd1A0?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Sim Racing Accessibility: Hardware For People With Disabilities To Take Off? overtake.gg",
+      "published_utc": "2026-12-02T18:00:30+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWTRWNWRpQWpUbnZwUDF6WkU0cXQtSEQ4WmJudjZGUEpHTFRRUWl5U3dfRG1taTRnR0FtejdsSTdXLURONzFUQ0QtNTRLNUFoQXJwRzZvMHpzc2kyQnhWYTBwNjhBcE5DZG5iZkJhaFY4OEFQZi1rcE9yTEFnOW5ma3ZwVmE3NHdYLUl0dUJiTTJzaWtYcnpyMUtGR1d6NFNJbUdSSjBjSjVqdEY3cGFXYTN2dE5nbENwbm9lZlZfNlcxa243dmxxVGxLczdoT0hsd1A0?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:00:30+00:00",
+          "title": "Sim Racing Accessibility: Hardware For People With Disabilities To Take Off? - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "63993153fb485f40d85f8792",
+      "topic": "racing_games",
+      "title": "R8 GT2 BARDAHL by SKOON 2026-12-02 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9laWVOZlR3MXJoRzJoUXV1Qjd0ZDdITlVVaGhhZkVJbzc0ZWhHNVZ5WDlrX1lGSmRScVdjRXFLOUlsYVU0RmNaV01DN19naDNFUGRQU0pJdlhxZ3pyRDhBOEpfNXYzMFp2cm9CbVJoZlRhbnFyWkxLbWZROA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "R8 GT2 BARDAHL by SKOON 2026-12-02 overtake.gg",
+      "published_utc": "2026-12-02T17:03:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9858030c6314",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9laWVOZlR3MXJoRzJoUXV1Qjd0ZDdITlVVaGhhZkVJbzc0ZWhHNVZ5WDlrX1lGSmRScVdjRXFLOUlsYVU0RmNaV01DN19naDNFUGRQU0pJdlhxZ3pyRDhBOEpfNXYzMFp2cm9CbVJoZlRhbnFyWkxLbWZROA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:03:03+00:00",
+          "title": "R8 GT2 BARDAHL by SKOON 2026-12-02 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "90cc109797ec0ec3b2b3bc82",
+      "topic": "handhelds",
+      "title": "Harem in Another World 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uWWt6b2E3MGZVVThsUm53SW12aGtnQlVBZXA1RURFbFduMlFBazFOSTJFOGd5b003eWdOcmd3bjNqNi1mNWwxUnlSNXpqLW5RT3htaUswOEwwVzZFcDVYSkFXUjFFVnYxdmFUSGtzNzc1S05FZzN3?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Harem in Another World 2 Steam",
+      "published_utc": "2026-12-02T17:48:46+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uWWt6b2E3MGZVVThsUm53SW12aGtnQlVBZXA1RURFbFduMlFBazFOSTJFOGd5b003eWdOcmd3bjNqNi1mNWwxUnlSNXpqLW5RT3htaUswOEwwVzZFcDVYSkFXUjFFVnYxdmFUSGtzNzc1S05FZzN3?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:48:46+00:00",
+          "title": "Harem in Another World 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "18e2a243d5979132651d7789",
+      "topic": "handhelds",
+      "title": "Never Leave - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMN1R3ejJDbUhCcHFqZ1lhNVp4RVlTS1g3X1p1T2RMaS1WSnBjdG5DSE9vMHk1TXl6QkxLS2R3M3g4REg2ZzZMODF1azQ4eFk3NF9ubjVDbi1EM2dXWktPQnV6aE9Ndw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Never Leave Steam",
+      "published_utc": "2026-12-02T18:53:41+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMN1R3ejJDbUhCcHFqZ1lhNVp4RVlTS1g3X1p1T2RMaS1WSnBjdG5DSE9vMHk1TXl6QkxLS2R3M3g4REg2ZzZMODF1azQ4eFk3NF9ubjVDbi1EM2dXWktPQnV6aE9Ndw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:53:41+00:00",
+          "title": "Never Leave - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e2aee0e33d59d933210f213e",
+      "topic": "handhelds",
+      "title": "Pixel Life - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40NHkwdV9QMW1kOXRvOFVfWjFLVDBVMlZyV3hTdTFJcENMZ2hvUmxVeFNUZEtLSGEza2xEWjlpY0JPZTdDQThLblVFYWdCRDc4Zm1mQnNZbVg5UThzZGRWVDg1b04?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pixel Life Steam",
+      "published_utc": "2026-12-02T20:59:11+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40NHkwdV9QMW1kOXRvOFVfWjFLVDBVMlZyV3hTdTFJcENMZ2hvUmxVeFNUZEtLSGEza2xEWjlpY0JPZTdDQThLblVFYWdCRDc4Zm1mQnNZbVg5UThzZGRWVDg1b04?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:59:11+00:00",
+          "title": "Pixel Life - Steam"
+        }
+      ]
+    },
+    {
+      "id": "70f8f3f90a5beed53f9dedb1",
+      "topic": "racing_games",
+      "title": "iRacing® Studios NASCAR 26 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "iRacing® Studios NASCAR 26 Steam",
+      "published_utc": "2026-12-02T17:54:52+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:54:52+00:00",
+          "title": "iRacing® Studios NASCAR 26 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "594bd564840ce77a084a7985",
+      "topic": "racing_games",
+      "title": "AMG T-Mobile Mercedes Formla 1 Team 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXc4eGE1TFBKcDdpVTExVnNWTkpWZFdzRzQ5OUhmT2JSVHJZNE9YMWZJb3Rqd0FqOTJpUmtrRldwLTJaLVE0RVFNenNnY25FdjNqLU1KV1UydU55LVRoQUZvLTlvQmxMTXBQZ25yNkRXTHQyUDRYcF85eUxIVlZ0a1RR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AMG T-Mobile Mercedes Formla 1 Team 1 overtake.gg",
+      "published_utc": "2026-12-02T23:53:28+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b9d6b0477b68",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXc4eGE1TFBKcDdpVTExVnNWTkpWZFdzRzQ5OUhmT2JSVHJZNE9YMWZJb3Rqd0FqOTJpUmtrRldwLTJaLVE0RVFNenNnY25FdjNqLU1KV1UydU55LVRoQUZvLTlvQmxMTXBQZ25yNkRXTHQyUDRYcF85eUxIVlZ0a1RR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T23:53:28+00:00",
+          "title": "AMG T-Mobile Mercedes Formla 1 Team 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5b7a73a17ab1821310a458c4",
+      "topic": "racing_games",
+      "title": "HAAS 2026 BLUE EDITION (concept and test) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUFrQzRyVjE3c1g5NkJjLTUwaE42dm5STDNDZTFIQUlJblh2RkI2UHhOdHk3eTZ2UlZ4MmhMNTMwc05hTGlDR2xYYTVISENFMEZ2clFzeVVfV0Y3akViQUZpT3l3TU1PS3FLbW8xd1NZYVZpbDBxRWt5TWdxck9KMk9GOHROQlU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "HAAS 2026 BLUE EDITION (concept and test) 1.0 overtake.gg",
+      "published_utc": "2026-12-02T17:09:49+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUFrQzRyVjE3c1g5NkJjLTUwaE42dm5STDNDZTFIQUlJblh2RkI2UHhOdHk3eTZ2UlZ4MmhMNTMwc05hTGlDR2xYYTVISENFMEZ2clFzeVVfV0Y3akViQUZpT3l3TU1PS3FLbW8xd1NZYVZpbDBxRWt5TWdxck9KMk9GOHROQlU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:09:49+00:00",
+          "title": "HAAS 2026 BLUE EDITION (concept and test) 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "838716ee2dfe6f55ab286bf7",
+      "topic": "racing_games",
+      "title": "GT World Challenge Europe 2026 Real Weather Full Season Pack For Pure Planner 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHZHWnNmWFdRNVdLZmVSenk2T3oyQXBjRWNwOXRGQzBxLS1WejE1S0ctNWV6bUlsVGx6MkgzaE9oc2kyaUdlQkNxOFB4MHJPTmJBNDdTb3ZPeVNwclJnNHB1czRKcjlyT1RSZDg4cXl4Vmszc0ZDWGpfYldKTVVBMHN6MFdfb1JrdlQ4WmN5WlBfMWNza0R2aVhtVU5LYy1leGNoX2VTYjY1Q0xONU1LeUZsenVLejhmUUE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GT World Challenge Europe 2026 Real Weather Full Season Pack For Pure Planner 1.0 overtake.gg",
+      "published_utc": "2026-12-03T00:24:09+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4a64bd2406e0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHZHWnNmWFdRNVdLZmVSenk2T3oyQXBjRWNwOXRGQzBxLS1WejE1S0ctNWV6bUlsVGx6MkgzaE9oc2kyaUdlQkNxOFB4MHJPTmJBNDdTb3ZPeVNwclJnNHB1czRKcjlyT1RSZDg4cXl4Vmszc0ZDWGpfYldKTVVBMHN6MFdfb1JrdlQ4WmN5WlBfMWNza0R2aVhtVU5LYy1leGNoX2VTYjY1Q0xONU1LeUZsenVLejhmUUE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:24:09+00:00",
+          "title": "GT World Challenge Europe 2026 Real Weather Full Season Pack For Pure Planner 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1dd433922f9f9ac34d7ecb8a",
+      "topic": "racing_games",
+      "title": "Rallye du Var – Capelude ES1 V1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNenRQbHAtdnM1T2VLZ25tN0lKa2JWWGxOeWlpcUdnRmdQUTBjaEVWdXhsUnNtdGpBQW13bFh4NmZ1c21yRHBEZGgwNFJ1TjRGbXpEMXpMcEp3VjJiYnVubkh1djVuLUtGbGhxanlrUUhHdGxZNzJFMm1wdWU5WEVJc0RJNA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Rallye du Var – Capelude ES1 V1.0.0 overtake.gg",
+      "published_utc": "2026-12-02T22:09:20+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNenRQbHAtdnM1T2VLZ25tN0lKa2JWWGxOeWlpcUdnRmdQUTBjaEVWdXhsUnNtdGpBQW13bFh4NmZ1c21yRHBEZGgwNFJ1TjRGbXpEMXpMcEp3VjJiYnVubkh1djVuLUtGbGhxanlrUUhHdGxZNzJFMm1wdWU5WEVJc0RJNA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:09:20+00:00",
+          "title": "Rallye du Var – Capelude ES1 V1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "83757e7bd2e480e84a4647fe",
+      "topic": "racing_games",
+      "title": "IMSA 2026 Real Weather Full Season Pack for Pure Planner 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMEt6OWwzcmZGWVZRajRIc3FhQ3dGMTdnQ1I2OGJ0S0thREFGY19KZkZTblpkeTNQTWgtQkpIV044YXFBUEJNN0xuZmduS0Q1eGR3RVJqNThMNEVfLUg2VzFGTlVkMk4tLXZCcjdOUHBCSzYzbWtFd1F4dTlLajJISUpRWDFPRlc0N0RuSVlxeW5PYTZJbGpiN05xUE1rY09GWkpIZlRXSQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "IMSA 2026 Real Weather Full Season Pack for Pure Planner 1.0 overtake.gg",
+      "published_utc": "2026-12-02T22:33:35+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "73cdbb46d158",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMEt6OWwzcmZGWVZRajRIc3FhQ3dGMTdnQ1I2OGJ0S0thREFGY19KZkZTblpkeTNQTWgtQkpIV044YXFBUEJNN0xuZmduS0Q1eGR3RVJqNThMNEVfLUg2VzFGTlVkMk4tLXZCcjdOUHBCSzYzbWtFd1F4dTlLajJISUpRWDFPRlc0N0RuSVlxeW5PYTZJbGpiN05xUE1rY09GWkpIZlRXSQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:33:35+00:00",
+          "title": "IMSA 2026 Real Weather Full Season Pack for Pure Planner 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5952d69c28bad613553ac0fd",
+      "topic": "racing_games",
+      "title": "Assetto Corsa Series Mods & Downloads | Page 2155 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjZ0VTJ1TUxTaGJ3M0ExLVBwcEdtMHY4THlyNFdOQ2ViLVBOanh1eWg0d2VNcW5xM2FwZlhxR1ZWWk05enJSbnFXVEt5MVdySndqUVEwUTJHajBvaTNnODFnbFJYNDlWQlhCaTNhNnYzd3B2WTViZ2VpMFh0MUFha3NYLWlUbFE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa Series Mods & Downloads | Page 2155 overtake.gg",
+      "published_utc": "2026-12-03T00:35:34+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjZ0VTJ1TUxTaGJ3M0ExLVBwcEdtMHY4THlyNFdOQ2ViLVBOanh1eWg0d2VNcW5xM2FwZlhxR1ZWWk05enJSbnFXVEt5MVdySndqUVEwUTJHajBvaTNnODFnbFJYNDlWQlhCaTNhNnYzd3B2WTViZ2VpMFh0MUFha3NYLWlUbFE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:35:34+00:00",
+          "title": "Assetto Corsa Series Mods & Downloads | Page 2155 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6e0e83f22b8af29b769a39e5",
+      "topic": "racing_games",
+      "title": "Tracks - Kartodromo Laguna Viva - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lXzNyN0RJbU5ZOVhhQ2FjVVctMGowUWpKd3ZRSUZoZzhLdmdXd0pFemdpaFNjaW84OXk2S3kyY3g0eno1ZGdhcjFOcEdNT1VwbG96XzRmOUJxdzYxTnRNQkhpeEtJMi1GcE5IV3JiS0lpNm9BRHZ2WWhIZ0FKYzg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Tracks - Kartodromo Laguna Viva overtake.gg",
+      "published_utc": "2026-12-02T22:05:18+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lXzNyN0RJbU5ZOVhhQ2FjVVctMGowUWpKd3ZRSUZoZzhLdmdXd0pFemdpaFNjaW84OXk2S3kyY3g0eno1ZGdhcjFOcEdNT1VwbG96XzRmOUJxdzYxTnRNQkhpeEtJMi1GcE5IV3JiS0lpNm9BRHZ2WWhIZ0FKYzg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:05:18+00:00",
+          "title": "Tracks - Kartodromo Laguna Viva - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "872c2a48ce2775d9d39dac84",
+      "topic": "racing_games",
+      "title": "Interesting comparison - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aSW01elFuSDlZVlF1M2d0QXl5ajlHWDZvQUxPX0IxTzBacGc4akh3U2JHWXdQTm5QOENRVEpIWnU3QkhRbllpb0IzV1hVam1nNW9ESzRlcU04cWQ5R3d0WkU4THIteVJPYWZMRmlIWQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Interesting comparison overtake.gg",
+      "published_utc": "2026-12-02T20:39:36+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aSW01elFuSDlZVlF1M2d0QXl5ajlHWDZvQUxPX0IxTzBacGc4akh3U2JHWXdQTm5QOENRVEpIWnU3QkhRbllpb0IzV1hVam1nNW9ESzRlcU04cWQ5R3d0WkU4THIteVJPYWZMRmlIWQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:39:36+00:00",
+          "title": "Interesting comparison - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4dd00c8297c7f2a9b5966be7",
+      "topic": "handhelds",
+      "title": "nightly-20261203",
+      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261203",
+      "source": "ROCKNIX nightly",
+      "publisher": "ROCKNIX/distribution-nightly",
+      "description": "Changelog since last nightly: ### 📱 Device Support - SM8550/SM8650: drop unused fan trip points (@sunshineinabox) ([caef20a](https://github.com/ROCKNIX/distribution/commit/caef20a647a3d0d8d3b4fc5b6507a0fa9820858a)) ### 🔩 Other - SM6125: add venus hardware video decode (@beebono) ([5f0d763](https://github.com/ROCKNIX/distribution/commit/5f0d763b312d",
+      "published_utc": "2026-12-03T03:50:29+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261203",
+          "source": "ROCKNIX nightly",
+          "publisher": "ROCKNIX/distribution-nightly",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-03T03:50:29+00:00",
+          "title": "nightly-20261203"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "eb9f9f18c523d1d15d14e668",
+      "topic": "racing_games",
+      "title": "Adelaide Street Circuit for F1 25 1.0.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GNUxFbGZiYWdJeEoyX0FfQnhvWThKOXo5YXdRYTAweEljdmtpWjJuX3FpbGFjaUJBdjhGNVhBVS1kVlBkd2pHRFJUb2Fvb191b1lkR1ZNR2VxMUE5MnNQNVJkRDRVeG8yOUxZUVpFY1pyZ2R0cUl5Nm1WVGNKRWs?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Adelaide Street Circuit for F1 25 1.0.2 overtake.gg",
+      "published_utc": "2026-12-02T21:01:23+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GNUxFbGZiYWdJeEoyX0FfQnhvWThKOXo5YXdRYTAweEljdmtpWjJuX3FpbGFjaUJBdjhGNVhBVS1kVlBkd2pHRFJUb2Fvb191b1lkR1ZNR2VxMUE5MnNQNVJkRDRVeG8yOUxZUVpFY1pyZ2R0cUl5Nm1WVGNKRWs?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T21:01:23+00:00",
+          "title": "Adelaide Street Circuit for F1 25 1.0.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9515682feef9dca5032deea6",
+      "topic": "racing_games",
+      "title": "Skoda Fabia Rally2 - Ricardo Sousa / Luís Marques - Prolama v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmdLc1BBWG9VTFBqcjVhQ3RfWEVKSEo0aFhzUWJrVGNLSUVPR1hwSlFwSDBPNEFZdFluTm5sdnVlSElDck9POEZtenhZTVRudUxUNmZjUHd5THZUT21ZV3Q4d1NIMFZsRExfVGVFSnFsdnowaWFOR2NhQzZrMkc1bUg2bjFWdExNWWd4TjFEN0FJZnRRQlhaQzZtaEYteVNOX0tXU1BSWFFVdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Skoda Fabia Rally2 - Ricardo Sousa / Luís Marques - Prolama v1.0 overtake.gg",
+      "published_utc": "2026-12-03T08:30:23+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmdLc1BBWG9VTFBqcjVhQ3RfWEVKSEo0aFhzUWJrVGNLSUVPR1hwSlFwSDBPNEFZdFluTm5sdnVlSElDck9POEZtenhZTVRudUxUNmZjUHd5THZUT21ZV3Q4d1NIMFZsRExfVGVFSnFsdnowaWFOR2NhQzZrMkc1bUg2bjFWdExNWWd4TjFEN0FJZnRRQlhaQzZtaEYteVNOX0tXU1BSWFFVdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:30:23+00:00",
+          "title": "Skoda Fabia Rally2 - Ricardo Sousa / Luís Marques - Prolama v1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8916238fb3db32d241c9aeac",
+      "topic": "racing_games",
+      "title": "Fiat Abarth 124 - F1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1RkRUWjRvYUM5SUhheElGYmRiLXFPTTJIdmdSbzlPV0JjQzBhOWQxV18zSHVkTXU5YjkzRnRNX3R0NktZRkdwZjllOGtPREhoLXI1RGt1QzZYd21FTW1kb0loZUt5elRnU3I4?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Fiat Abarth 124 - F1 overtake.gg",
+      "published_utc": "2026-12-02T15:05:46+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1RkRUWjRvYUM5SUhheElGYmRiLXFPTTJIdmdSbzlPV0JjQzBhOWQxV18zSHVkTXU5YjkzRnRNX3R0NktZRkdwZjllOGtPREhoLXI1RGt1QzZYd21FTW1kb0loZUt5elRnU3I4?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T15:05:46+00:00",
+          "title": "Fiat Abarth 124 - F1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "20ec0aa8204d34bcfdac837f",
+      "topic": "racing_games",
+      "title": "AMG T-Mobile Mercedes Formla 1 Team 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGZtSGxSenRwa3oyRE04SmdOdjBvd1p3b2I3Q0hpbk94LWY2ZndxcExtbmg2STctcU1wdWV4Rld4bUEzZDVFenRIRjNaSXIyN2M3ZkFvVkhvRmZ1N2hjc0hvZVpSTjNaZ0txQ3UzZG5CVHBYVlRHVC1LQTFvbzU0cXVNMldwRTNTSzAw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AMG T-Mobile Mercedes Formla 1 Team 1 overtake.gg",
+      "published_utc": "2026-12-02T23:53:29+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b9d6b0477b68",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGZtSGxSenRwa3oyRE04SmdOdjBvd1p3b2I3Q0hpbk94LWY2ZndxcExtbmg2STctcU1wdWV4Rld4bUEzZDVFenRIRjNaSXIyN2M3ZkFvVkhvRmZ1N2hjc0hvZVpSTjNaZ0txQ3UzZG5CVHBYVlRHVC1LQTFvbzU0cXVNMldwRTNTSzAw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T23:53:29+00:00",
+          "title": "AMG T-Mobile Mercedes Formla 1 Team 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b31f26748378745d099b4e25",
+      "topic": "racing_games",
+      "title": "Persistent Drive - Extra info - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUwxalF6UG9sVUxsS2g4UjZhZ0M2R0V4Y2RVYjQzZFJXZDdOSFpObFVYdEJfSDk0WVM3MC1tcDFQak9nLWNKbFpLQ0p1Snh0SHNvNl95dEhMVG0zNGdHTXdpTS02TzdtSTFHeHRTTU9WdzdoQUdDMDhqTTBwckQ5c1luU01MZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Persistent Drive - Extra info overtake.gg",
+      "published_utc": "2026-12-03T01:25:44+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUwxalF6UG9sVUxsS2g4UjZhZ0M2R0V4Y2RVYjQzZFJXZDdOSFpObFVYdEJfSDk0WVM3MC1tcDFQak9nLWNKbFpLQ0p1Snh0SHNvNl95dEhMVG0zNGdHTXdpTS02TzdtSTFHeHRTTU9WdzdoQUdDMDhqTTBwckQ5c1luU01MZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T01:25:44+00:00",
+          "title": "Persistent Drive - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1cf71ad43786cc7547cf163a",
+      "topic": "racing_games",
+      "title": "GT World Challenge Europe 2026 Real Weather Full Season Pack For Pure Planner 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdnNhSVBoVHBNaUw4ZkxfU2pveDlqbWpQcjNZeS1nbmQ5cnlUVVNSaEJ1VHFPX2JUN3dSS2hVSmF5Nm5sQUl0Z1pCcEdaekwtVmE4ZzZwOVBiUmZRMTdHb1ZOYWs1SS0tbkJVa0NXTFhwUFhPYUhkMnRxZWpwNG9oWUJBWWJ2OXJZQm1XdUNuaE9GeVpwTHhZY1NBTmZsdkdjRC1kT1NqX0VhTkFDRG9pelo5eXk3Q2c3dGpfTnc2WVFjMjQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GT World Challenge Europe 2026 Real Weather Full Season Pack For Pure Planner 1.0 overtake.gg",
+      "published_utc": "2026-12-03T00:24:09+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4a64bd2406e0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdnNhSVBoVHBNaUw4ZkxfU2pveDlqbWpQcjNZeS1nbmQ5cnlUVVNSaEJ1VHFPX2JUN3dSS2hVSmF5Nm5sQUl0Z1pCcEdaekwtVmE4ZzZwOVBiUmZRMTdHb1ZOYWs1SS0tbkJVa0NXTFhwUFhPYUhkMnRxZWpwNG9oWUJBWWJ2OXJZQm1XdUNuaE9GeVpwTHhZY1NBTmZsdkdjRC1kT1NqX0VhTkFDRG9pelo5eXk3Q2c3dGpfTnc2WVFjMjQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:24:09+00:00",
+          "title": "GT World Challenge Europe 2026 Real Weather Full Season Pack For Pure Planner 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ba03806cab42893eed6710fb",
+      "topic": "racing_games",
+      "title": "Melville Sportscar Course - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ1UzT0JDckR1Z0xaZjJodkRuMHFKX0NQRGtYcnZvczJkanl1TlBDamp1SEdYOEZQeENvUHdfWHRhQlM2cmtUSFg3RUlBVm41d3E5YXdrVXNwczFWLXF0OHlkMmdpR1VfMDUtU295MVJXeWJ2WG9WaGFFWTR6dw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Melville Sportscar Course overtake.gg",
+      "published_utc": "2026-12-03T07:45:58+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "93b22f7a8771",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WZ1UzT0JDckR1Z0xaZjJodkRuMHFKX0NQRGtYcnZvczJkanl1TlBDamp1SEdYOEZQeENvUHdfWHRhQlM2cmtUSFg3RUlBVm41d3E5YXdrVXNwczFWLXF0OHlkMmdpR1VfMDUtU295MVJXeWJ2WG9WaGFFWTR6dw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T07:45:58+00:00",
+          "title": "Melville Sportscar Course - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "388653880b02ac1302a695ee",
+      "topic": "racing_games",
+      "title": "Melville Sportscar Course - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PLW0wSTRQQS1CWXhNLWhhNm83cUp0Q0xYa25HSnhPWGtabW53RnJ2aE90akNOS2g5RlhuQjF2dF9MbERxeUVLS05hT0RNaWxWZXBfWmVNSm1HVzc3OGw5eVVQYmQ4cW45UEhqMndILVBIdFJrWktrN3J6MjJRZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Melville Sportscar Course overtake.gg",
+      "published_utc": "2026-12-03T07:45:56+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "93b22f7a8771",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PLW0wSTRQQS1CWXhNLWhhNm83cUp0Q0xYa25HSnhPWGtabW53RnJ2aE90akNOS2g5RlhuQjF2dF9MbERxeUVLS05hT0RNaWxWZXBfWmVNSm1HVzc3OGw5eVVQYmQ4cW45UEhqMndILVBIdFJrWktrN3J6MjJRZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T07:45:56+00:00",
+          "title": "Melville Sportscar Course - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9defc38c48b34b6d0a98bf11",
+      "topic": "racing_games",
+      "title": "Kartodromo Laguna Viva 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FdFExVmlxaW9sSGxnM1NfZElmSWxPLWFVYnRsdHBhR1kxRTg5QUhTb2YzNGNSRGtMd0E4YWE0T05RNmI2WmNWVlN1MElOQm1yRzNyWW92TnBSSU1US1VnLVhpcDlvbHo3QUJyMjJQZmp2ZVZNTk1ySnpB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Kartodromo Laguna Viva 1 overtake.gg",
+      "published_utc": "2026-12-02T22:05:18+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FdFExVmlxaW9sSGxnM1NfZElmSWxPLWFVYnRsdHBhR1kxRTg5QUhTb2YzNGNSRGtMd0E4YWE0T05RNmI2WmNWVlN1MElOQm1yRzNyWW92TnBSSU1US1VnLVhpcDlvbHo3QUJyMjJQZmp2ZVZNTk1ySnpB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:05:18+00:00",
+          "title": "Kartodromo Laguna Viva 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "149a0115d904912ac83e9f03",
+      "topic": "racing_games",
+      "title": "Mods | Page 3916 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xWnFwdDlPdlM4ajFwMzVLa3IwLXBwY0RWUVhtRXlJOVNQQy1oUDJ1NER4aXprYjlGb1J0WlFLRmtqd2RZLUMxZnN3UHc2QkpEMHFqd1FMOA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mods | Page 3916 overtake.gg",
+      "published_utc": "2026-12-03T08:44:13+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xWnFwdDlPdlM4ajFwMzVLa3IwLXBwY0RWUVhtRXlJOVNQQy1oUDJ1NER4aXprYjlGb1J0WlFLRmtqd2RZLUMxZnN3UHc2QkpEMHFqd1FMOA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:44:13+00:00",
+          "title": "Mods | Page 3916 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a2af99bc79477a2fc674a2f5",
+      "topic": "racing_games",
+      "title": "Custom Wheel Display - Extra info - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUTJobVlmYzJ5SmFTMHRaRkw0ZXhVVnVvU0hxcVlVM2JlaVB2ajN6R1dsdmFFRHBqd0kzcEJFU2xYdndiRjY3M0pVcENSdnZjaTk3MTFzdlowMWRNUHJocVRKWEhBZ19qZ3Myd09ZdHVGNWxzME5iT2UzYmx4VGlROUlmSzNaaGlOYy1r?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Custom Wheel Display - Extra info overtake.gg",
+      "published_utc": "2026-12-03T01:25:44+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUTJobVlmYzJ5SmFTMHRaRkw0ZXhVVnVvU0hxcVlVM2JlaVB2ajN6R1dsdmFFRHBqd0kzcEJFU2xYdndiRjY3M0pVcENSdnZjaTk3MTFzdlowMWRNUHJocVRKWEhBZ19qZ3Myd09ZdHVGNWxzME5iT2UzYmx4VGlROUlmSzNaaGlOYy1r?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T01:25:44+00:00",
+          "title": "Custom Wheel Display - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "512003d161168be907ab35f1",
+      "topic": "racing_games",
+      "title": "Custom Wheel Display - History - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91NTdRU25IZ09CeTdDNDZWSlVtblZINDhKNERzWWJ5T0FMTW42UDhjbHdNVG1PaUkxQWFOTnFYN2ViVWpISmtTUGJSUGplUTFZYXVpSVNYaDJDTGVOQnMyX2Nla3lxSndHSG53UzZkUWtfVTZwenkw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Custom Wheel Display - History overtake.gg",
+      "published_utc": "2026-12-03T01:25:43+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91NTdRU25IZ09CeTdDNDZWSlVtblZINDhKNERzWWJ5T0FMTW42UDhjbHdNVG1PaUkxQWFOTnFYN2ViVWpISmtTUGJSUGplUTFZYXVpSVNYaDJDTGVOQnMyX2Nla3lxSndHSG53UzZkUWtfVTZwenkw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T01:25:43+00:00",
+          "title": "Custom Wheel Display - History - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e84cd390731987d135975776",
+      "topic": "handhelds",
+      "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out — 'the ball is in Valve's court'",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "source": "Tom’s Hardware",
+      "publisher": "Tom’s Hardware",
+      "description": "You still can't play it on Steam Deck or the Steam Machine, though.",
+      "published_utc": "2026-12-03T11:30:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+          "source": "Tom’s Hardware",
+          "publisher": "Tom’s Hardware",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-03T11:30:00+00:00",
+          "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out — 'the ball is in Valve's court'"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T11:30:00+00:00",
+      "article_modified_raw": "2026-12-03T11:30:00+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "7ca9a9ea53beebd0f4bf057c",
+      "topic": "handhelds",
+      "title": "Top features meet unnecessary weakness: Samsung Galaxy Tab S12+ in review",
+      "url": "https://www.notebookcheck.net/Top-features-meet-unnecessary-weakness-Samsung-Galaxy-Tab-S12-in-review.1462168.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "Review | The new Samsung Galaxy Tab S12 Plus features a large 12.6-inch Dynamic AMOLED 2X display (2,800 × 1,752 pixels, 120 Hz, 1,600 nits) and a 3 nm MediaTek Dimensity 9500 processor with 12 GB of LPDDR5X RAM. It also offers up to 512 GB of UFS storage (expandable by up to 2 TB via microSD), a 10,600 mAh battery with 45 W charging, IP68 protecti",
+      "published_utc": "2026-12-03T12:21:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Top-features-meet-unnecessary-weakness-Samsung-Galaxy-Tab-S12-in-review.1462168.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-03T12:21:00+00:00",
+          "title": "Top features meet unnecessary weakness: Samsung Galaxy Tab S12+ in review"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Top-features-meet-unnecessary-weakness-Samsung-Galaxy-Tab-S12-in-review.1462168.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-03T12:21:00+00:00",
+          "title": "Top features meet unnecessary weakness: Samsung Galaxy Tab S12+ in review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T13:21:00+01:00",
+      "article_modified_raw": "2026-12-03T13:21:51+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "b2a09281bd18b74d51ec985f",
+      "topic": "racing_games",
+      "title": "Le Mans Ultimate: Watkins Glen headlines final US Track Pack DLC",
+      "url": "https://traxion.gg/le-mans-ultimate-watkins-glen-headlines-final-us-track-pack-dlc",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Watkins Glen and Indianapolis are set to complete Le Mans Ultimate's US Track Pass this month, with further network updates also coming in a new update.",
+      "published_utc": "2026-12-03T14:00:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://traxion.gg/le-mans-ultimate-watkins-glen-headlines-final-us-track-pack-dlc",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-03T14:00:00+00:00",
+          "title": "Le Mans Ultimate: Watkins Glen headlines final US Track Pack DLC"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T14:00:00+00:00",
+      "article_modified_raw": "2026-12-03T14:03:44+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "e8f253656408b0bc6b85ebc3",
+      "topic": "racing_games",
+      "title": "Toyota GR Supra set to join Rennsport’s GT4 Expansion Pack",
+      "url": "https://traxion.gg/toyota-gr-supra-set-to-join-rennsports-gt4-expansion-pack",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "The Toyota GR Supra EVO2 looks like it will be joining the McLaren Artura in Rennsport's upcoming GT4 Expansion Pack.",
+      "published_utc": "2026-12-03T11:31:50+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/toyota-gr-supra-set-to-join-rennsports-gt4-expansion-pack",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-03T11:31:50+00:00",
+          "title": "Toyota GR Supra set to join Rennsport’s GT4 Expansion Pack"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T11:31:50+00:00",
+      "article_modified_raw": "2026-12-03T11:31:56+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2e36299e359fe8c1f01736a1",
+      "topic": "handhelds",
+      "title": "Backbone Neo Impressions: Perfect for PlayStation",
+      "url": "https://retrohandhelds.gg/backbone-neo-first-impressions",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Backbone is back with their latest Playstation controller; the Neo. With a symmetrical layout, and improved TMR sticks, is it worth the $100 asking price?",
+      "published_utc": "2026-12-03T14:30:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/backbone-neo-first-impressions",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-03T14:30:00+00:00",
+          "title": "Backbone Neo Impressions: Perfect for PlayStation"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T09:30:00-05:00",
+      "article_modified_raw": "2026-12-03T09:30:53-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c17f1cf444a5d0b1ce5f87da",
+      "topic": "racing_games",
+      "title": "How to complete the Series 8 Week 1 ‘Shimanoyama Region’ Treasure Hunt in Forza Horizon 6  ",
+      "url": "https://traxion.gg/how-to-complete-the-series-8-week-1-shimanoyama-region-treasure-hunt-in-forza-horizon-6",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Here's how to complete the ‘Shimanoyama Region’ Treasure Hunt in Forza Horizon 6, featured within the Series 8 Week 1 Festival Playlist",
+      "published_utc": "2026-12-03T14:42:26+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://traxion.gg/how-to-complete-the-series-8-week-1-shimanoyama-region-treasure-hunt-in-forza-horizon-6",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-03T14:42:26+00:00",
+          "title": "How to complete the Series 8 Week 1 ‘Shimanoyama Region’ Treasure Hunt in Forza Horizon 6  "
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T14:42:26+00:00",
+      "article_modified_raw": "2026-12-03T14:42:32+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "ba7084e452da75db24ac51cd",
+      "topic": "emulators",
+      "title": "Merged PR #15081: WFSSRV: Fix Memset parameters being swapped",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15081",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Apparently, the arguments were swapped and on startup Dragon Quest X was writing garbage at `0x00` / `0x80000000`.",
+      "published_utc": "2026-12-02T23:31:44+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15081",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-02T23:31:44+00:00",
+          "title": "Merged PR #15081: WFSSRV: Fix Memset parameters being swapped"
+        }
+      ]
+    },
+    {
+      "id": "b80d54ca68b4eee8857a4f2e",
+      "topic": "emulators",
+      "title": "Merged PR #20189: patch_engine: Fix alloc protection decoding and report skipped patch …",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20189",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "Fixes #20177 - `alloc`: decode the protection flags with `offset & 3` instead of `offset % 3`, so `rw` can be selected and the protection no longer depends on the page address. **Note:** The flag was properly used with `&` in the rest of the code. - Log a warning for each skipped patch entry (address not translatable) and report the skipped count i",
+      "published_utc": "2026-12-03T13:56:51+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20189",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-03T13:56:51+00:00",
+          "title": "Merged PR #20189: patch_engine: Fix alloc protection decoding and report skipped patch …"
+        }
+      ]
+    },
+    {
+      "id": "13b2089ebabef3df05f7f1d2",
+      "topic": "handhelds",
+      "title": "Merged PR #3712: hakux-lr: v0.39.1",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3712",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? hakux-lr: v0.39.1 --- ## Testing & Verification Tested on my OGU (S922X) --- ## Additional Context & Reviewer Notes N/A --- ## AI Assistance Disclosure Did you use AI tools (e.g., ChatGPT, Copilot, Claude) to assist with this pull request? No",
+      "published_utc": "2026-12-03T13:01:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3712",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-03T13:01:03+00:00",
+          "title": "Merged PR #3712: hakux-lr: v0.39.1"
+        }
+      ]
+    },
+    {
+      "id": "00b5d2d1a3161aaddb20889a",
+      "topic": "handhelds",
+      "title": "Merged PR #3701: azahar-sa: v2127.1",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3701",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? azahar-sa: v2127.1 --- ## Testing & Verification Tested on my OGU (S922X) and Odin 2 (SM8550) Checked config files generated for RK3588 ACE / CM5 --- ## Additional Context & Reviewer Notes ffmpeg requirement is pinned to v7, whereas we now use v9. It's only used for dumping video, so disabling in the build. Adde",
+      "published_utc": "2026-12-03T00:06:52+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3701",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-03T00:06:52+00:00",
+          "title": "Merged PR #3701: azahar-sa: v2127.1"
+        }
+      ]
+    },
+    {
+      "id": "f5ab81034735e961412a7fea",
+      "topic": "racing_games",
+      "title": "Le Mans Ultimate v1.5 Details Revealed: Watkins Glen & Indy Road Course, RaceControl Revamp To Drop December 8 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYVlGZDloWGZwcEd2c3dHMHlfLW53bGFpREc0b2xpdGlUbU1PQ3ZlOUNnLWtlamU4VnpXaXpDZUdnZ3d6VTdiUEdjWk5kZkdPTDVCQ0E5cC1ySlJvTFpGZm53SnZ2cFNrVGZKcXhpR1R2YkxkelBFRWRNT3lpSGJkTkZCWHhHY3Ewd3FTc20wOUJNU1htWE5UWGprdjhrVGpjYkdjUlo1cnA3YVlLQXAxV2NiNGVvXzAtdXVKRnhDUzRWblJwcE5zYkhUaFFPQjVod0hVT2lOY3M?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Le Mans Ultimate v1.5 Details Revealed: Watkins Glen & Indy Road Course, RaceControl Revamp To Drop December 8 overtake.gg",
+      "published_utc": "2026-12-03T14:00:07+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYVlGZDloWGZwcEd2c3dHMHlfLW53bGFpREc0b2xpdGlUbU1PQ3ZlOUNnLWtlamU4VnpXaXpDZUdnZ3d6VTdiUEdjWk5kZkdPTDVCQ0E5cC1ySlJvTFpGZm53SnZ2cFNrVGZKcXhpR1R2YkxkelBFRWRNT3lpSGJkTkZCWHhHY3Ewd3FTc20wOUJNU1htWE5UWGprdjhrVGpjYkdjUlo1cnA3YVlLQXAxV2NiNGVvXzAtdXVKRnhDUzRWblJwcE5zYkhUaFFPQjVod0hVT2lOY3M?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T14:00:07+00:00",
+          "title": "Le Mans Ultimate v1.5 Details Revealed: Watkins Glen & Indy Road Course, RaceControl Revamp To Drop December 8 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f1d1b78e9425faa4bb974879",
+      "topic": "racing_games",
+      "title": "IMSA 2026 Real Weather Full Season Pack for Pure Planner 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPblNZZ0R2TTh5czQ0ZUhhOEhzOU9ETUVBSHpvdmcxMGVacklId2YxdnF1d3Y1c3VYMVBrUlh4XzdfQk1YWjlfOXFDSUV6UEFrZHR3dUc0YVpwNXpPc1lIcmF2c3lYUVdobFFBamdkT3hiQlZ0RkVlSGc0RGtTdEQ5aFltMFdIYmtXVzUwdGQ0UkZTZzBNWXVYSUNSdVVmQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "IMSA 2026 Real Weather Full Season Pack for Pure Planner 1.0 overtake.gg",
+      "published_utc": "2026-12-02T22:33:35+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "73cdbb46d158",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPblNZZ0R2TTh5czQ0ZUhhOEhzOU9ETUVBSHpvdmcxMGVacklId2YxdnF1d3Y1c3VYMVBrUlh4XzdfQk1YWjlfOXFDSUV6UEFrZHR3dUc0YVpwNXpPc1lIcmF2c3lYUVdobFFBamdkT3hiQlZ0RkVlSGc0RGtTdEQ5aFltMFdIYmtXVzUwdGQ0UkZTZzBNWXVYSUNSdVVmQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:33:35+00:00",
+          "title": "IMSA 2026 Real Weather Full Season Pack for Pure Planner 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "abffb903596b3172793e86ac",
+      "topic": "racing_games",
+      "title": "F1 Elite - Gods of Motorsports 1.3.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EajNYdkg4cGh1VWt2ZzNLUF9mdTctbnI0cmhObW5uR3dmVUlhdk9kOWNlRVU4NUVMSkMzTnY5TUdZZlFac0pIamxTRXpUa3dyd2dGdTNSWUE2ME95SFAxUkw2a25BN1dkdHQ4Vm1tSUh6eXdGVjZFUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 Elite - Gods of Motorsports 1.3.0 overtake.gg",
+      "published_utc": "2026-12-02T15:10:07+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EajNYdkg4cGh1VWt2ZzNLUF9mdTctbnI0cmhObW5uR3dmVUlhdk9kOWNlRVU4NUVMSkMzTnY5TUdZZlFac0pIamxTRXpUa3dyd2dGdTNSWUE2ME95SFAxUkw2a25BN1dkdHQ4Vm1tSUh6eXdGVjZFUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T15:10:07+00:00",
+          "title": "F1 Elite - Gods of Motorsports 1.3.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a89af518b93d4a60d1b82751",
+      "topic": "racing_games",
+      "title": "3x BOAC 6h 1967 skins 1.00 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hLTBHaUlPemFtZDBSNms1WkpuVWc5bE5tbEt4bjZaZFg1QlNZdDU0U1J3OTUyWFEtNmZ2WWd2QTh4VWk1T1R2bTRwOHN0UTVNVmVmY2pHeWhzUy1YLW1pa1R6VnZkOWtNRWVUaHZ5dw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "3x BOAC 6h 1967 skins 1.00 overtake.gg",
+      "published_utc": "2026-12-03T05:28:49+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hLTBHaUlPemFtZDBSNms1WkpuVWc5bE5tbEt4bjZaZFg1QlNZdDU0U1J3OTUyWFEtNmZ2WWd2QTh4VWk1T1R2bTRwOHN0UTVNVmVmY2pHeWhzUy1YLW1pa1R6VnZkOWtNRWVUaHZ5dw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:28:49+00:00",
+          "title": "3x BOAC 6h 1967 skins 1.00 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6042a6c1dd7d65d8ff850ebc",
+      "topic": "racing_games",
+      "title": "Tigani Motorsports 7eleven livery (Macau 2026) - AMG Mercedes GT3 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFFmUjkwSXlNTjhyS01PdXBYLXhiUmhPd1Z3cWNVRTBhVlAwdzlnN3ZPSDV1Z09MakN0RDZPa0MxaFl1X21XWEpUQlBRTjNJUFBEaEtmb2oxajlnczlYVXphSVJnZDJ0RWVERE5hM3NBRG1OZE81VERYbUxQUlFHTFZpODNOLUNNYk1jVE5vcjdCX2ZCS2U1UEVNN253aXhOazBSTk55NDdpelFfMVE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Tigani Motorsports 7eleven livery (Macau 2026) - AMG Mercedes GT3 1.0 overtake.gg",
+      "published_utc": "2026-12-03T11:01:36+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFFmUjkwSXlNTjhyS01PdXBYLXhiUmhPd1Z3cWNVRTBhVlAwdzlnN3ZPSDV1Z09MakN0RDZPa0MxaFl1X21XWEpUQlBRTjNJUFBEaEtmb2oxajlnczlYVXphSVJnZDJ0RWVERE5hM3NBRG1OZE81VERYbUxQUlFHTFZpODNOLUNNYk1jVE5vcjdCX2ZCS2U1UEVNN253aXhOazBSTk55NDdpelFfMVE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:01:36+00:00",
+          "title": "Tigani Motorsports 7eleven livery (Macau 2026) - AMG Mercedes GT3 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "35a71ce71e4c91f24258a8e9",
+      "topic": "racing_games",
+      "title": "DiRT Legends 2026-12-03 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUzk3cmJJeUR0U2Zjcl9CTnd6WlZHZTdLb1hYZUFZTTdNNXlqUE90WF9uc1IwTGl3TDJKa0doSTZpZjdRM2pDTl82aFVqYVlZM0VYOWZvMjlGbDVLS2Q3Y2xkZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "DiRT Legends 2026-12-03 overtake.gg",
+      "published_utc": "2026-12-03T10:49:19+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUzk3cmJJeUR0U2Zjcl9CTnd6WlZHZTdLb1hYZUFZTTdNNXlqUE90WF9uc1IwTGl3TDJKa0doSTZpZjdRM2pDTl82aFVqYVlZM0VYOWZvMjlGbDVLS2Q3Y2xkZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:49:19+00:00",
+          "title": "DiRT Legends 2026-12-03 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "255c52a2efb77268624198ed",
+      "topic": "racing_games",
+      "title": "moistHUD v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41M05KUEVreWVWNnRpV0pKS2lIYngzYVk1aEtpUXRFVUM0WWNFM3N2ZnlGTy1EbGFCOWlBZVZ2MUJKTmtJYWwtMUlNLUx1VDVIU2FPTUdLU1l6R01ITmc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "moistHUD v1.0 overtake.gg",
+      "published_utc": "2026-12-03T12:27:33+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41M05KUEVreWVWNnRpV0pKS2lIYngzYVk1aEtpUXRFVUM0WWNFM3N2ZnlGTy1EbGFCOWlBZVZ2MUJKTmtJYWwtMUlNLUx1VDVIU2FPTUdLU1l6R01ITmc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:27:33+00:00",
+          "title": "moistHUD v1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8d4153df9b8f68ac84feaf94",
+      "topic": "racing_games",
+      "title": "Melville Sportscar Course - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdWZkal91eUJyT0UwcnZzQjJodjc4RTVaZDZQaFpYWjFGUHZUZ2s5WUdVWGFieGZHYnduVHZ4R0pab3pQTEM4S1lMckZ1YWlqeTNyTnRwbjc5aS1JQ25neWJRODNMcHJLcldKSmMtVzVwdFBZ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Melville Sportscar Course overtake.gg",
+      "published_utc": "2026-12-03T07:45:56+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "93b22f7a8771",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdWZkal91eUJyT0UwcnZzQjJodjc4RTVaZDZQaFpYWjFGUHZUZ2s5WUdVWGFieGZHYnduVHZ4R0pab3pQTEM4S1lMckZ1YWlqeTNyTnRwbjc5aS1JQ25neWJRODNMcHJLcldKSmMtVzVwdFBZ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T07:45:56+00:00",
+          "title": "Melville Sportscar Course - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1d2e2164c7fafc4f886d8785",
+      "topic": "racing_games",
+      "title": "F1 2003 Onboard Mix | All Teams Onboard | #assettocorsa - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTUZCUzNrdVYtUEd6Nk91TTlILXpjOTk4ZlhoNVdwcDNGaTkzYXh5NjZOeXJrNmdiSmprM2dPaXNITi0zQnIyR2V2aVo3cTFCcXV4NzlWN0hnck80c2tkOEZYLW9EZHo1TU8zTVZRelVxQjVnVmQxRkMxeWFRd0d2WWlCaVgta3NLSFVSdFhhSQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2003 Onboard Mix | All Teams Onboard | #assettocorsa overtake.gg",
+      "published_utc": "2026-12-03T11:25:19+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTUZCUzNrdVYtUEd6Nk91TTlILXpjOTk4ZlhoNVdwcDNGaTkzYXh5NjZOeXJrNmdiSmprM2dPaXNITi0zQnIyR2V2aVo3cTFCcXV4NzlWN0hnck80c2tkOEZYLW9EZHo1TU8zTVZRelVxQjVnVmQxRkMxeWFRd0d2WWlCaVgta3NLSFVSdFhhSQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:25:19+00:00",
+          "title": "F1 2003 Onboard Mix | All Teams Onboard | #assettocorsa - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f8498f1085c1e537ab30bfb0",
+      "topic": "racing_games",
+      "title": "Forza Motorsport - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ER0xXSzd5MlRZU3lma3JmNGg2SVczeENtV1ZhYW5wYV94RDBVdkU1bUJqdXBTdkREdXhaWDBnOFlxX1JVZVFqWVA3R2JEYnVvWGRVN1BFOXFoYVpvM1NFdWZZY29mQ21RNE1wdA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Motorsport Steam",
+      "published_utc": "2026-12-02T18:48:21+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ER0xXSzd5MlRZU3lma3JmNGg2SVczeENtV1ZhYW5wYV94RDBVdkU1bUJqdXBTdkREdXhaWDBnOFlxX1JVZVFqWVA3R2JEYnVvWGRVN1BFOXFoYVpvM1NFdWZZY29mQ21RNE1wdA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:48:21+00:00",
+          "title": "Forza Motorsport - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f52d1be5902363554b6e879e",
+      "topic": "racing_games",
+      "title": "Screamer - Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GR1Jhd1k5N1RWR2tVWjI0bDhQY0VNZ1NNc3p3RDI3S2lMWW5jSk44aERPT2xwdHlpRjVaNTN6a0Nrck1ZdG9zWnU5dzlUcllkcEh3UTNWNk4tbzlaU0dUbm1hMHJNaFF5?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Screamer - Demo Steam",
+      "published_utc": "2026-12-03T11:05:55+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GR1Jhd1k5N1RWR2tVWjI0bDhQY0VNZ1NNc3p3RDI3S2lMWW5jSk44aERPT2xwdHlpRjVaNTN6a0Nrck1ZdG9zWnU5dzlUcllkcEh3UTNWNk4tbzlaU0dUbm1hMHJNaFF5?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:05:55+00:00",
+          "title": "Screamer - Demo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f9d734325ef2ee09da674163",
+      "topic": "racing_games",
+      "title": "Atmospheric - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbTR1Tjh0eGxHTlhOOG44OURkbzdELUVrRVNRd3dEclpKellPTjAybW1WcE9rOHNSRnFJa2M1YlVZTVdXWXl5SDZHNTV2QXBNWWVlcko2VW01MGNtbXFNcWM5dUhMVVNGOUdqTy1TTzZINEtrd3FzcnFlaTNWc292OVdWWkhtbUZ5emNiYVdHQ3ZTSkRKOGtiNGQweEtNOENXU29MT1J3QVRoQUo5Qk5lN0RkTFUyOUZPVWQ2VzhnTkV1S1BsSGE0RFpWUEwzUUxDUUpzcWU3Zw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Atmospheric Steam",
+      "published_utc": "2026-12-03T05:20:24+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbTR1Tjh0eGxHTlhOOG44OURkbzdELUVrRVNRd3dEclpKellPTjAybW1WcE9rOHNSRnFJa2M1YlVZTVdXWXl5SDZHNTV2QXBNWWVlcko2VW01MGNtbXFNcWM5dUhMVVNGOUdqTy1TTzZINEtrd3FzcnFlaTNWc292OVdWWkhtbUZ5emNiYVdHQ3ZTSkRKOGtiNGQweEtNOENXU29MT1J3QVRoQUo5Qk5lN0RkTFUyOUZPVWQ2VzhnTkV1S1BsSGE0RFpWUEwzUUxDUUpzcWU3Zw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:20:24+00:00",
+          "title": "Atmospheric - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4e07ed67be674ac57727724e",
+      "topic": "racing_games",
+      "title": "Arctic Drive - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnFzNURDNVdwdFlhYUJkRmNrdVJ6OFdxdWJhUHRqUWZ4VFdSNEtrOG5nM2xvVUI2MUcyeFktamhhVFNrenpuVTNVYkJUWUFOWTBvXzlGdUdNUFgtdFl5QVIyMmFlQVJSYTVha3VSMFVrRHIxcFhWMEN6bHRKV3drV19GTDZoTkd3dmlCeTVDNGFyZ1FQUFM5WnBWT2lUdmh4RkFpUmZnd25mS3FBRWN2QVJwN1g2aURyTWNWVDcwdnl2bWRUbFZIbjdkcmVudHBH?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Arctic Drive Steam",
+      "published_utc": "2026-12-03T05:04:47+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnFzNURDNVdwdFlhYUJkRmNrdVJ6OFdxdWJhUHRqUWZ4VFdSNEtrOG5nM2xvVUI2MUcyeFktamhhVFNrenpuVTNVYkJUWUFOWTBvXzlGdUdNUFgtdFl5QVIyMmFlQVJSYTVha3VSMFVrRHIxcFhWMEN6bHRKV3drV19GTDZoTkd3dmlCeTVDNGFyZ1FQUFM5WnBWT2lUdmh4RkFpUmZnd25mS3FBRWN2QVJwN1g2aURyTWNWVDcwdnl2bWRUbFZIbjdkcmVudHBH?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:04:47+00:00",
+          "title": "Arctic Drive - Steam"
+        }
+      ]
+    }
+  ],
+  "date_unknown": [],
+  "health": {}
+}

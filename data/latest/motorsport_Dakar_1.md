@@ -1,5 +1,5 @@
-# Dakar / 2026-12-02 / 候補 1–3
+# Dakar / 2026-12-03 / 候補 1–3
 
-- [Dakar Rally legend Al-Attiyah joins Ford in expanded 2027 line-up](https://www.autosport.com/dakar/news/dakar-legend-al-attiyah-joins-ford/10879848) — Autosport all｜優先｜2026-12-02T12:04:07+00:00 UTC｜feed_published
-- [Ford signs Al-Attiyah for 2027 W2RC and Dakar](https://dirtfish.com/off-road/dakar/ford-signs-al-attiyah-for-2027-w2rc-and-dakar) — DirtFish｜優先｜2026-12-02T12:01:15+00:00 UTC｜article_metadata
-- [Ford signs another motorsport legend in pursuit of first Dakar title](https://racingnews365.com/ford-signs-another-motorsport-legend-in-pursuit-of-first-dakar-title) — RacingNews365｜優先｜2026-12-02T12:00:00+00:00 UTC｜article_metadata
+- [Dakar king switches to Ford in pursuit of historic victory](https://rallyjournal.com/dakar-king-switches-to-ford-in-pursuit-of-historic-victory) — RallyJournal｜優先｜2026-12-03T13:50:00+00:00 UTC｜article_metadata
+- [Dakar-kuningas vaihtaa Fordille – tähtäimessä historiallinen voitto](https://www.rallit.fi/dakar-kuningas-vaihtaa-fordille-tahtaimessa-historiallinen-voitto) — Rallit｜要確認｜2026-12-03T13:50:00+00:00 UTC｜feed_published
+- [Defender Rally returns - Dakar official website](https://news.google.com/rss/articles/CBMickFVX3lxTE1TQW8wczd1RzhvR19YMDFZQnVFNldiLVV1dnpIZFBHU3FzdjNObGpFSWFlYVNTRHo3YVZNNlR0OWgxS1p2dnZjdVJDU3o5VUdUOVZwZzNuSldqTG9GeXJ4YkN6UEdoYnYwcExaNURrdkVEQQ?oc=5) — Dakar Official｜要確認｜2026-12-02T15:53:19+00:00 UTC｜discovery_index

@@ -1,3 +1,4 @@
-# smartphones / 2026-12-02 / 候補 51–51
+# smartphones / 2026-12-02 / 候補 51–52
 
 - [Someone just brought the iPhone version of No Man’s Sky to Android - Android Authority](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3ExQTBDbGJodGVGTkhkVG1QcFg5OVRnN0JJMG9kN3VPZUMxaFlCSW5PRTRnM255VDlLdlA5eTFFV1dhcXNUc2VBQnRDWHNsR0FFOW92NkNjS1BaRkhUa1hPUnNLbVdXbkt2eVBVRGdWcUE1NlVwRm4tanMyamwwdTJsem9BWXYw?oc=5) — Android Authority TWS｜要確認｜2026-12-02T09:41:00+00:00 UTC｜discovery_index
+- [Survey reveals how readers really want to shoot photos on a smartphone - Android Authority](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXJvN0tJcjlJb2phZXlxS2FhdmhRU09sbF9nUm5UazBoQThheTRzM0tBN3BXdDFzYXJibl9NVFc0SERpUUJQNHhlc1BCenAwVmJVX0QzNnhCR2dudnZQMXpOSDlRYjVqRjNLOUhJanNiM0RNOWNUbWRRMEZvcjdiZjEtUmNieGVkYTUxWTRPeGJ6SHpfZzNz?oc=5) — Android Authority TWS｜要確認｜2026-12-02T09:15:00+00:00 UTC｜discovery_index
