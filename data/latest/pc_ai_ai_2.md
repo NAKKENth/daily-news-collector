@@ -1,5 +1,7 @@
 # ai / 2026-12-03 / 候補 51–100
 
+- [Apple shares new ad highlighting accessibility features for parents](https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents) — 9to5Mac｜要確認｜2026-12-02T19:55:12+00:00 UTC｜feed_published
+- [Apple’s HomeView just got a new software update to version 27.2.2](https://9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2) — 9to5Mac｜要確認｜2026-12-02T18:44:42+00:00 UTC｜feed_published
 - [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity) — TechCrunch｜要確認｜2026-12-02T20:46:53+00:00 UTC｜feed_published
 - [Cheaper, better, more efficient? Ford’s next hands-free assist.](https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist) — Ars Technica｜要確認｜2026-12-03T14:00:19+00:00 UTC｜feed_published
 - [Court forces Kalshi to stop offering underage sports gambling in New York](https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york) — Ars Technica｜要確認｜2026-12-02T20:35:19+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [Tiger Global in talks to back India’s BharatPe at a steep valuation cut](https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut) — TechCrunch｜要確認｜2026-12-03T05:00:00+00:00 UTC｜feed_published
 - [Twitch CEO Dan Clancy is stepping down after nearly four years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm) — TechCrunch｜要確認｜2026-12-02T18:35:45+00:00 UTC｜feed_published
 - [Twitch’s CEO is stepping down](https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down) — The Verge｜要確認｜2026-12-02T17:47:21+00:00 UTC｜feed_published
-- [Want to do your own peptide research? There’s a data problem](https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap) — The Verge｜要確認｜2026-12-02T18:00:00+00:00 UTC｜feed_published
-- [Waymo is opening its robotaxi services to teens in six more cities](https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities) — TechCrunch｜要確認｜2026-12-02T21:41:32+00:00 UTC｜feed_published

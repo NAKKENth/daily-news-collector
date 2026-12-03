@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-01 / 候補 1–45
+# other_motorsport / 2026-12-01 / 候補 1–46
 
 - [Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’](https://www.autosport.com/motogp/news/jorge-martin-on-aprilia-exit-i-will-miss-the-people-i-wanted-to-kill-last-year/10879503) — Autosport all｜要確認｜2026-11-30T17:07:54+00:00 UTC｜feed_published
 - [WSR makes expansion for 2027 BTCC season](https://www.autosport.com/btcc/news/wsr-makes-expansion-for-2027-btcc-season/10879659) — Autosport all｜要確認｜2026-12-01T14:00:02+00:00 UTC｜feed_published
@@ -40,6 +40,7 @@
 - [ベアマン「あってはならないが、アンダーカットされてしまった」第2スティントでアウディに逆転を許す。選手権争いは2点差 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fb3NJQ1RoTElGZzMzRmMtdlRtZHpBVW1ELTRMaExzcWdxZlhkOG1ITXVXTzAtSldiOERURE5GYXRqMXBVcmhn?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:20:00+00:00 UTC｜discovery_index
 - [ボルトレートが10位入賞、アンダーカットで選手権争いのライバルを押さえ込む「チームは素晴らしい戦略でいい仕事をした」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BMjVyLVYybzVkSFF6MWM0VFdGUHJQLUQ2NWpqenYxdjlqN0VHQ2VUTlNESjFvb1JZbVN5S2xLeVZxNDkyQWM0?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:10:00+00:00 UTC｜discovery_index
 - [マクラーレン、3位レッドブルに追いつき同点に。ピアストリは4年連続の表彰台、ノリスは「クラッチの問題さえなければ…」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kanh1MlZVeFExa0t5MUJjQkoycGIzdENOMWJHNW94cEZBMVpxM2xxaENDV2JlZmlWWjhZVkttMkphOGtRYVFn?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T00:50:00+00:00 UTC｜discovery_index
+- [ルッツ・ライフ・リンデン ニュース - autosport web](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTGpVb1ZMNHNPTnpCdnhaZFJlWUlGRjN3eG9DT1FXbk1mOUVVMkJEQzRqbUJLVENJRDduSnBvZDNoU0ZVdDFPTERqbDhCWHJUbEozSDBxbngyM3lzTHFqeVpLRHpKMkZTNEc3d212UWgzMjYySV90S3dyY1R3ZTVrX0ZpWHhONTF5SFVmVUdxaHZkQzZYYjZ0X3hJU0o1dkxFbl9OdUFldzkxekRsTzZHc3NGemw1VVpHVnRQQmtNdFJtYTNYV0NoRXE4RjdmejQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T08:47:40+00:00 UTC｜discovery_index
 - [レーシングブルズふたりが接触。リタイアのリンドブラッド「敬意が欠けている」ローソンは「意図的ではないが申し訳なく思う」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE53VzA5Y0YzanQ1bGlad3l1UTVMdHFVUHZuSnJ0R0czYWl4YU01Vnh6YWw4dTNSOVNqNXBqTE02aTdsOVVRUXRF?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T03:48:00+00:00 UTC｜discovery_index
 - [山越陽悠、2027年FIA F2参戦決定。ダムス・ルーカスオイルに加入 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE15bTBIemJReU9tU0ZWems2SzQ2VHI5RXNLWEJEOUM0YXRncHZjUW5melhVenNaX0tzRWM0NkpGQ0lCeF9kc1RMQ1ktQ0hIbzA?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T09:50:00+00:00 UTC｜discovery_index
 - [王者のGRスープラは無念の接触に散る。強豪T8のフィーニーが悲願の逆転タイトル獲得／RSC最終戦 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DTDRGa214b0h2OWJHY0xmQ1F4Tlhqa1E2bFlOczlOd2U1TVZBejFPeWZQUFlFal91Y1o4ZFVwZ1gzMHA3WnowSk9uckxzU1U?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:59:00+00:00 UTC｜discovery_index

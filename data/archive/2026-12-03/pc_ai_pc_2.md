@@ -1,5 +1,6 @@
 # pc / 2026-12-03 / 候補 51–100
 
+- [Biwin Mini SSD CL100 1 TB im Test: Diese SSD ist kleiner als ein 5-Cent-Stück](https://www.computerbase.de/artikel/storage/biwin-mini-ssd-cl100-1-tb-test.100162) — ComputerBase｜要確認｜2026-12-03T08:00:00+00:00 UTC｜feed_published
 - [CB-Funk-Podcast #195: Ihr wolltet mehr Gaming? Hier ist mehr Gaming!](https://www.computerbase.de/news/gaming/cb-funk-podcast-195-ihr-wolltet-mehr-gaming-hier-ist-mehr-gaming.100638) — ComputerBase｜要確認｜2026-12-02T17:00:00+00:00 UTC｜feed_published
 - [Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm](https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income) — Tom’s Hardware｜要確認｜2026-12-03T13:52:34+00:00 UTC｜feed_published
 - [China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims](https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month) — Tom’s Hardware｜要確認｜2026-12-03T12:00:00+00:00 UTC｜feed_published
@@ -14,7 +15,6 @@
 - [Fortnite unter Linux: Jetzt schiebt Epic Valve den Schwarzen Peter zu](https://www.computerbase.de/news/gaming/fortnite-epic-gibt-linux-frei-steam-deck-bleibt-aussen-vor.100643) — ComputerBase｜要確認｜2026-12-03T06:00:00+00:00 UTC｜feed_published
 - [Fritz!Box: Tausende potenzielle Lücken und Preiserhöhung zum Januar](https://www.computerbase.de/news/smart-home/fritz-box-tausende-potenzielle-luecken-und-preiserhoehung-zum-januar.100641) — ComputerBase｜要確認｜2026-12-02T17:45:00+00:00 UTC｜feed_published
 - [Frontier AI Lab Rumored to Have Cracked Advanced Cryptography](https://www.techpowerup.com/355439/frontier-ai-lab-rumored-to-have-cracked-advanced-cryptography) — TechPowerUp｜要確認｜2026-12-03T07:06:23+00:00 UTC｜feed_published
-- [GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026](https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026) — TechPowerUp｜要確認｜2026-12-03T13:48:26+00:00 UTC｜feed_published
 - [GIGABYTE Teases AORUS Z990 Master Duo X Motherboard](https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard) — TechPowerUp｜要確認｜2026-12-03T12:29:40+00:00 UTC｜feed_published
 - [GeForce Game Readyドライバ 621.47 不具合情報](https://www.nichepcgamer.com/archives/post-134457.html) — NichePCGamer｜要確認｜2026-12-03T03:20:27+00:00 UTC｜feed_published
 - [Gopher64 1.2.4: N64-Emulator verbessert In­ter­rupt-Timing und Touch-Steu­erung](https://www.computerbase.de/news/gaming/gopher64-1-2-4-n64-emulator-verbessert-interrupt-timing-und-touch-steuerung.100645) — ComputerBase｜要確認｜2026-12-03T11:55:00+00:00 UTC｜feed_published

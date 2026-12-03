@@ -2951,7 +2951,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "7c55d31d4905",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREM3TzFhQkJWcU5DcG9yeXQ1UmUxbnhNbWFZWU9LRGdMbnFpdFFhNFNZZ3V6U1AteHFRNVdmcVFILThTYlZfSjctTjYwUUQyMktVUWhud0lKRFpXdDBLLUlJNWxmRm0xRUY5dFFGd0I3TmdCZlBmVTBlaFRQMXZtN3BB?oc=5",
@@ -2959,33 +2958,6 @@
           "publisher": "JBL",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-28T02:23:19+00:00",
-          "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
-        }
-      ]
-    },
-    {
-      "id": "f88c0d83e63c7d28fff6d12a",
-      "topic": "tws",
-      "title": "Adaptive Noise Cancelling with Smart Ambient - JBL",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHRyT2x3QzYzTHg3eGhKTVRQOE9hSFJYMThIdDZsZWxCaWFUQTd0SkZWYWZGdHAyWFE4YXcxbzQwYkVLZERObnJ6YzFRQWNMaFAxWDMxRVZqTUozaUM1REh0N0kyOURNRnpSZmFWQVZ3TnBXRS11RDRUVFltOWNuMw?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Adaptive Noise Cancelling with Smart Ambient JBL",
-      "published_utc": "2026-11-28T01:30:02+00:00",
-      "date_jst": "2026-11-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "7c55d31d4905",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHRyT2x3QzYzTHg3eGhKTVRQOE9hSFJYMThIdDZsZWxCaWFUQTd0SkZWYWZGdHAyWFE4YXcxbzQwYkVLZERObnJ6YzFRQWNMaFAxWDMxRVZqTUozaUM1REh0N0kyOURNRnpSZmFWQVZ3TnBXRS11RDRUVFltOWNuMw?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-28T01:30:02+00:00",
           "title": "Adaptive Noise Cancelling with Smart Ambient - JBL"
         }
       ]

@@ -1,29 +1,30 @@
 # audio preflight v0.4 | 2026-12-03 JST
-生成: 2026-12-03T20:19:12+00:00
-候補 97行 / 見出しグループ 95 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-03T22:10:45+00:00
+候補 115行 / 見出しグループ 113 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:deferred, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:empty, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (30)
+## priority (31)
 ### wired
 C0009 DJ Headphones - Technics | Technics | 12/03 08:44 discovery_index | 見出し検索
 C0015 DUNU PRS 6 / PRS6 1DD+4BA+1 MEMS Tribrid IEMs | HiFiGo | 12/03 03:18 discovery_index | 見出し検索
-C0093 DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dynamelody-blossom
+C0111 DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dynamelody-blossom
 C0007 Headphone Cable - shenzhenaudio | shenzhenaudio | 12/03 19:34 discovery_index | 見出し検索
+C0104 Iems with a fuller note weight at upper mid range for electric guitar up to $3.5 K | Head-Fi.org | 12/03 20:37 discovery_index | 見出し検索
 C0011 In-ear Headphone - shenzhenaudio | shenzhenaudio | 12/03 19:23 discovery_index | 見出し検索
 C0076 Kiwi Ears、ダイナミック＋BA＋平面磁界のトライブリッドイヤホン「KE4 II」。偏りのないバランスの取れたサウンドを追求 | PHILE WEB | 12/03 20:43 feed_published | http://www.phileweb.com/news/d-av/202612/04/66540.html
 C0071 QED「Performance Audio 40i」が生産完了。後継機種は未定 | PHILE WEB | 12/03 19:12 feed_published | http://www.phileweb.com/news/audio/202612/03/28487.html
 C0041 Shop ear cushions for QuietComfort Headphones (2nd Gen). Restore comfort and fit with this replacement kit. Order now and get free shipping. | Bose | 12/03 07:42 discovery_index | 見出し検索
 C0064 The BEST Portable DACs and Amps! TOP 6 Audiophile Picks of 2026 | Head-Fi.org | 12/03 05:37 discovery_index | 見出し検索
-C0091 TRN Cove | Open-Back Over-Ear Headphone | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/trn-cove
+C0109 TRN Cove | Open-Back Over-Ear Headphone | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/trn-cove
 C0048 【限定100セット】オーディオアクセサリー創刊50周年記念！光城精工コラボ「KOJO TECHNOLOGY ジョンがる入門セット」予約開始 | PHILE WEB | 12/03 15:56 feed_published | http://www.phileweb.com/news/audio/202612/03/28484.html
 C0070 子供向けヘッドホンやAIお絵かきプリンターなど試せる「myFirst store 二子玉川 蔦屋家電」12月4日オープン | PHILE WEB | 12/03 19:25 article_metadata | https://www.phileweb.com/news/d-av/202612/03/66536.html
 ### portable_dac
-C0097 Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included) | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1 | 別候補はaudit参照 | 調査束 v03:ae9e4de55511
+C0115 Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included) | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1 | 別候補はaudit参照 | 調査束 v03:ae9e4de55511
 C0016 (PR) Sony Introduces the UAB-C200 USB DAC | TechPowerUp | 12/03 06:19 feed_published | https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac
-C0095 02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer | Shanling | 日時不明 unknown | https://en.shanling.com/article/101513
+C0113 02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer | Shanling | 日時不明 unknown | https://en.shanling.com/article/101513
 C0008 dac | Audio Science Review (ASR) Forum | 12/03 01:12 discovery_index | 見出し検索
 C0077 Kiwi Ears、デュアル4.4mmバランス端子を搭載したポータブルDAC／アンプ「Allegro BAL」 | PHILE WEB | 12/03 21:30 feed_published | http://www.phileweb.com/news/d-av/202612/04/66542.html
 C0023 Sennheiser Accentum Wireless headphones with a PC dongle drop under $100 | Android Authority | 12/03 00:12 discovery_index | 見出し検索
@@ -41,14 +42,14 @@ C0068 Shokz OpenDots ONE clip-on earbuds fall to $109.99, saving you $90 | Sound
 C0056 Sudio、“Sound by Bose”のBluetoothヘッドホン「SoundBase」。最大70時間のロングバッテリー | PHILE WEB | 12/03 15:27 article_metadata | https://www.phileweb.com/news/d-av/202612/03/66532.html
 C0033 【12/11発売】PHILIPSから、レトロ感あるワイヤレスイヤホン 『Moving Sound The Buds』 & ワイヤレスヘッドホン 『Moving Sound The Ringo Duo』 登場！ | e earphone | 12/03 11:00 feed_published | https://e-earphone.blog/?p=1562870
 
-## direct (27)
+## direct (29)
 ### wired
 C0079 ELAC、“Debut Reference 3.0”のフロア型スピーカー「DFR 53」 | PHILE WEB | 12/03 20:16 feed_published | http://www.phileweb.com/news/audio/202612/04/28481.html
 C0078 ELAC、すぐに使い始められる“優しくて高性能”なアナログプレーヤー「MIRACORD 40」 | PHILE WEB | 12/03 19:31 feed_published | http://www.phileweb.com/news/audio/202612/04/28480.html
 C0074 Epomaker GX1 Gaming Headset Review | Hardware Busters | 12/03 18:33 article_metadata | https://hwbusters.com/audio/epomaker-gx1-review
 C0046 NHK、アニメ『エスパー魔美』を2027年秋より放送。藤子・F・不二雄原作、制作はマッドハウス | PHILE WEB | 12/03 17:06 feed_published | http://www.phileweb.com/news/hobby/202612/03/8769.html
 C0057 SOULNOTE、2027年3月から一部製品を価格改定 | PHILE WEB | 12/03 14:06 feed_published | http://www.phileweb.com/news/audio/202612/03/28482.html
-C0092 TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/trn-baiji
+C0110 TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/trn-baiji
 C0019 “燃えないモバイルバッテリー”実現？ 期待の「2つの新素材」とは | PHILE WEB | 12/03 09:06 feed_published | http://www.phileweb.com/review/column/202612/03/3258.html
 C0031 「レコードって面白い。針を変えたらもっと面白い」。“はじめてのアナログプレーヤー” 発刊記念イベント | PHILE WEB | 12/03 06:30 article_metadata | https://www.phileweb.com/news/audio/202612/03/28461.html
 C0049 『サンベア・コンサート キース・ジャレット イン ジャパン 1976』出版記念LP鑑賞会が12/5に開催 | PHILE WEB | 12/03 14:18 feed_published | http://www.phileweb.com/news/audio/202612/03/28478.html
@@ -59,12 +60,14 @@ C0051 【新入荷】寺島レコードのアナログ盤3タイトルがPHILEWE
 C0050 【楽天スーパーSALE】フィリップスの65V型4Kテレビが12/10の1時間限定で半額に！ | PHILE WEB | 12/03 17:28 feed_published | http://www.phileweb.com/news/d-av/202612/03/66533.html
 C0058 アニメ『ゲゲゲの鬼太郎』第5期続編、『帰ってきたゲゲゲの鬼太郎 百壱物語』2027年秋に公開。高山みなみ続投、当時のスタッフも再集結 | PHILE WEB | 12/03 15:48 feed_published | http://www.phileweb.com/news/hobby/202612/03/8768.html
 C0045 クアルコムが日本にロボット開発拠点をオープン。スマートホームとの関わりとは？ | PHILE WEB | 12/03 12:50 feed_published | http://www.phileweb.com/review/column/202612/03/3260.html
+C0091 コスパと音質で要注目の中華ブランド。Fosi Audioの実力をオリオスペックにて体験！ | PHILE WEB | 12/03 11:06 feed_published | http://www.phileweb.com/news/audio/202612/04/28464.html
 C0047 コール徳島店、「新型ウォークマン『NW-WM1ZM3』『NW-ZX900』エージング機vs未エージング機比較試聴イベント」を今週末12/5・6開催 | PHILE WEB | 12/03 14:16 feed_published | http://www.phileweb.com/news/d-av/202612/03/66526.html
 C0034 ダイナミックオーディオ「マラソン試聴会アンコール2026」を12/19、20に開催。国産ブランドを中心に全6プログラム | PHILE WEB | 12/03 10:54 feed_published | http://www.phileweb.com/news/audio/202612/03/28479.html
+C0090 劇場公開時は口コミでブームに。“正しい答え”を考え続けるヒューマンサスペンス | PHILE WEB | 12/03 19:24 feed_published | http://www.phileweb.com/review/column/202612/04/3259.html
 C0052 日本レコード協会、2026年1月 - 9月の音楽ソフト／配信売上推計を公表。累計約3043億円で前年同期比103％ | PHILE WEB | 12/03 16:21 feed_published | http://www.phileweb.com/news/audio/202612/03/28485.html
 ### portable_dac
-C0090 01 2026-12 Notice of Price Increase on 14 Shanling models Effective to 1st of January 2027 | Shanling | 日時不明 unknown | https://en.shanling.com/article/101512
-C0094 FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154752.html
+C0108 01 2026-12 Notice of Price Increase on 14 Shanling models Effective to 1st of January 2027 | Shanling | 日時不明 unknown | https://en.shanling.com/article/101512
+C0112 FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154752.html
 C0080 Questyle MEX Review | Headfonia | 12/03 07:30 feed_published | https://www.headfonia.com/questyle-mex-review
 ### tws
 C0018 Cuisinart 2-Slice Motorized CPT-525 Toaster Review | RTINGS Headphones | 12/03 06:12 feed_published | https://www.rtings.com/toaster/reviews/cuisinart/2-slice-motorized-cpt-525
@@ -73,14 +76,23 @@ C0069 JBL Clip 4 drops to a record low of $39.95 | SoundGuys | 12/03 23:28 feed_
 C0073 Microsoft Surface Laptop Ultra 15 (2026) Laptop Review | RTINGS Headphones | 12/03 23:41 feed_published | https://www.rtings.com/laptop/reviews/microsoft/surface-laptop-ultra-15-2026
 C0072 XGIMI HORIZON 30 Pro Projector Review | RTINGS Headphones | 12/03 23:45 feed_published | https://www.rtings.com/projector/reviews/xgimi/horizon-30-pro
 
-## discovery (38)
+## discovery (53)
 ### wired
+C0103 *PD* Evenir Ascension 895 EUR / 990 USD | Head-Fi.org | 12/03 07:59 discovery_index | 見出し検索
 C0063 Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Real Step Up (Blind Buy) | Head-Fi.org | 12/03 04:55 discovery_index | 見出し検索
 C0006 Cable adapters - Linsoul Audio | Linsoul Audio | 12/03 03:31 discovery_index | 見出し検索
 C0059 Celest x CVJ IRIS | Head-Fi.org | 12/03 14:44 discovery_index | 見出し検索
+C0106 DCA Expanse | Head-Fi.org | 12/03 11:12 discovery_index | 見出し検索
+C0098 Effect Audio FUSION 1 (2023) cable, with Pentaconn OFC 4.4mm termination and ConX® Basic Set (2-Pin 0.78mm and MMCX) | Head-Fi.org | 12/03 23:25 discovery_index | 見出し検索
+C0102 Grado G-pads | Head-Fi.org | 12/03 17:43 discovery_index | 見出し検索
 C0001 GUSTARD C26 C26 Ultra 10MHz Audio Clock | shenzhenaudio | 12/03 04:26 discovery_index | 見出し検索
 C0061 Hello and question | Head-Fi.org | 12/03 06:08 discovery_index | 見出し検索
+C0099 Holo Spring 3 KTE | Head-Fi.org | 12/03 05:00 discovery_index | 見出し検索
+C0105 Symphonium Helios | Head-Fi.org | 12/03 23:13 discovery_index | 見出し検索
+C0101 TTVJ Grado Deluxe Flat Pads | Head-Fi.org | 12/03 17:27 discovery_index | 見出し検索
+C0100 Venture Electronics Monk GT-I | Head-Fi.org | 12/03 22:56 discovery_index | 見出し検索
 C0062 Vintage or New Turntable | Head-Fi.org | 12/03 07:58 discovery_index | 見出し検索
+C0107 ZMF ATRIUM CLOSED | Head-Fi.org | 12/03 07:59 discovery_index | 見出し検索
 C0060 ZMF Atrium Closed “Accelerate” Resin | Head-Fi.org | 12/03 07:59 discovery_index | 見出し検索
 ### portable_dac
 C0030 iVilius | Audio Science Review (ASR) Forum | 12/03 00:24 discovery_index | 見出し検索
@@ -105,7 +117,13 @@ C0088 Member Summit + UPF Testing: Milan 2026 - Bluetooth SIG | Bluetooth® Tech
 C0035 Member | Qualcomm | 12/03 08:46 discovery_index | 見出し検索
 C0065 Member | Qualcomm | 12/03 10:44 discovery_index | 見出し検索
 C0038 Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel | Android Authority | 12/03 02:11 discovery_index | 見出し検索
+C0097 Portable Bluetooth Party Microphones | JBL | 12/03 23:58 discovery_index | 見出し検索
 C0042 Product Detail | Bose | 12/03 11:19 discovery_index | 見出し検索
+C0093 Product Detail | Bose | 12/03 11:19 discovery_index | 見出し検索
+C0096 Product Detail | Bose | 12/03 11:21 discovery_index | 見出し検索
+C0092 Product Detail | Bose | 12/03 11:43 discovery_index | 見出し検索
+C0095 Product Detail | Bose | 12/03 11:45 discovery_index | 見出し検索
+C0094 Product Detail | Bose | 12/03 12:03 discovery_index | 見出し検索
 C0021 Properly synch airpods to computer not PC not reading via bluetooth. It used to read my old airpods. | Microsoft Learn | 12/03 05:57 discovery_index | 見出し検索
 C0024 Samsung's HW-B400F soundbar is half price on Amazon | Android Authority | 12/03 01:08 discovery_index | 見出し検索
 C0014 SDO collaboration - Bluetooth | Bluetooth® Technology Website | 12/03 16:54 discovery_index | 見出し検索

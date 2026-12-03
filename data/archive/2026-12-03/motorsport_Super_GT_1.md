@@ -1,3 +1,4 @@
-# Super GT / 2026-12-03 / 候補 1–1
+# Super GT / 2026-12-03 / 候補 1–2
 
 - [2027年シーズンも3月に公式テストを2回開催 - Super GT](https://news.google.com/rss/articles/CBMiogJBVV95cUxOZ2lzcXBSNG0tRGcxSFczdldxejAtV1cwQTNnbzBvVG1lQVIyMy1oSUFVU0lIdy1DYnlac2duN1RFNl9nLUhxZTEyTUdNOERaeDlSVG9ST1ZGM2tiWFpnbDJPYVdVdzFxT3FyVHdzQ3hPZk1sa1kwQTJBQ0k4cHBBcTBPVTNPblBBWUhKUWI3ZTFUZjYtcmhxREpybDJJa0FfLTR5LWF6LU5zeC1QUmJUc1lhRUJJeTY5SmpLdWRyMzNCdTUzU2ZtTWh1cjNTMHhOUUowMFVKdS1vX0dubEZOXzl2NnVpSXFxbVJhMlg2dWVvdW1SSUR4Qm5teDNfeV83aTFrdHk0UFBkeXhfUm1VeldNbHBvR2dsUEtnczloWTBhUQ?oc=5) — Super GT Official｜要確認｜2026-12-03T07:07:19+00:00 UTC｜discovery_index
+- [Two Official Test sessions to be held in March for the SUPER GT 2027｜SUPER GT オフィシャルサイト - Super GT](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlM3cjJLdmVsb180RVVNakZhZzVqR3oyT0dtdVhLUmZfLS1VTE44ZXZnTGhqLTBUVGJQNGJ1ZzhsLWh5SWplb2poUzZKOXM0eXBLYU1HbDhSMHB5bTV3dl96dTk4SE9SbzBDcmRpc3pGeG5Neml3QkVWeUhkZGxKd0wtQjBsQVdOVXFsY0xDd2dRejVkM18yVHZ6ajhqanh4S3ZPN0FTdlZJVHZm?oc=5) — Super GT Official｜要確認｜2026-12-03T09:24:22+00:00 UTC｜discovery_index
