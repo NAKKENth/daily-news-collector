@@ -225,15 +225,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "41fc8d421ef6b45e2ccc30df",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- HiFiGo",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEZKc1ppdXJnb3VQNHZYdDMyNjAzUlVpRnJUQkhKa1BSNDFMOHhfSWoyMzRZcm1WUFV6T2dUM0l5TDhCcEphbF9oTVp3dVY1WkpCWnJseGhOVnh5bk1KaWZsaWc1ek1MQWRIRzFTSloyUm1tMWhvck5xMmFWbkQ2RXpaWmdidw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "960a14a9569574119b72fad3",
     "group": "motorsport",
     "topic": "NASCAR",
@@ -1492,5 +1483,14 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajdIX2pIUVV4SEpXNnZzWUxPZmtGZEJQWWpVRklHZGZQUDV1cFE5UWJfS3NMZkVOQTNycDViZEZ5M3pMRnl3WjZyVFJBRWVqZGpBWURNdjJRdjBIOVNWci00Zm1YamdzZWx0TDJOcF9mT0VnU0VvTzVFTUJGRk1xYV9RZVRqYVZlb1cxMk5ZQWtMblhNVzU4YnhJamtxY0F0M0lJU3FxTzMxaGhqWnRzX1llODR1WGh2RTRLS2xEaTFNZnlCX3c?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "01cb8cc73b56b1d9a00f7c85",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: 7 IEM Cables - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tbjdldW93aUZPcDRPc3JmYVhTRWdvNEppbjZDVG9JZmlJM3pJZ1M3TW5WTlRTQ0ROcWJzQmQ5b3lJTk56RjAyY2NzVmlRRkQ3SVJWekI5ckF4Y2ZDd2pJbDBUSkpVeHM?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
   }
 ]

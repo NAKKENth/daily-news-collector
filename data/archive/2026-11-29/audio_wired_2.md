@@ -1,6 +1,5 @@
-# wired / 2026-11-29 / 候補 51–54
+# wired / 2026-11-29 / 候補 51–53
 
-- [Zikman Cables - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE9FZGJPdVA1OXN5THcxSzY0QmZrSXJ3YVZCNWFqTWZYV1FCWm1zOXZWeDVSZk8tXzVNVTBxX0JoM09Kd0xnWDdjS29jUW8tcWdZdWc0aVVhNTlkcU84RmJOZVFqRU5LX1hNTzdkYllaX3Ezdmxi?oc=5) — Head-Fi｜要確認｜2026-11-28T16:17:55+00:00 UTC｜discovery_index
 - [\[H\] DCA E3 \[W\] ZMF Bokeh, Atrium, Verite Closed, Ori 3.0 & Others - Head-Fi.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOamg0N0JGTTQ0c1BrcVJBejZVZWZBd3F2aTUyWE81TWZiUzAtaFFlWXZmd180b0xCZUtMcTZKNkVscVBaZXdld0JMeUZCc0hOSkJSdU5UWTgzTlZWODFvVm45d1U2T3hXZzYxRzRhWEl6dGdjNXJvdzFJZVU0RUxYOWNZclhwckpvYTRncTZlbGdvdmpEd2txRDFPUmlDc2dXb0E?oc=5) — Head-Fi｜要確認｜2026-11-28T18:49:18+00:00 UTC｜discovery_index
 - [\[PD x4\] Fir E12 Single DD - Head-Fi.org](https://news.google.com/rss/articles/CBMidkFVX3lxTFB1eXo1X1FTMmhBcGFyc2RiUkxqLWlwUXBRQjNmTWg0cjFQdXlTek50bHhLbWpETmc3MDh4NTFpUi1pVXhSa1lJMGlyc0tQX2hBV0hCWEdVUTNIdk0yQzZzSlVOQVJ1cUMxX3dvQjdfS3BNUC1EcWc?oc=5) — Head-Fi｜要確認｜2026-11-28T20:18:53+00:00 UTC｜discovery_index
 - [iBasso DC-Tonfa - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1taXVwQ09WbF9rUE1vWWtzem91TmNUYWktYldnOWEwdWxtUnlXUDZKdUVjcUpHaDFZcmt3VHBQNFFCb3VjWUtTWl9kNHp1Q0poeHVodUFBOWZxRWluRDZLdnVIVjdOUUZnUWVB?oc=5) — Head-Fi｜要確認｜2026-11-29T01:12:46+00:00 UTC｜discovery_index

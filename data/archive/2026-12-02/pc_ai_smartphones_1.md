@@ -33,7 +33,7 @@
 - [vivo V80 FE goes official with 50+50MP cameras and 7,000mAh battery](https://www.gsmarena.com/vivo_v80_fe_goes_official_with_5050mp_cameras_and_7000mah_battery-news-75732.php) — GSMArena｜要確認｜2026-12-02T11:05:02+00:00 UTC｜feed_published
 - [「目」になり「耳」になるiPhone 国際障害者デーにAppleが公開した新作ビデオ「All Day Long」で見えた、3つの進化とプライバシーの重み](https://www.itmedia.co.jp/pcuser/articles/2612/02/news086.html) — ITmedia Mobile｜要確認｜2026-12-02T14:00:00+00:00 UTC｜feed_published
 - [「秋葉原の会社に就職できる！」半数以上が女性――サードウェーブのインド内定式で見えた日本IT就職の最前線](https://www.itmedia.co.jp/pcuser/articles/2612/02/news046.html) — ITmedia Mobile｜要確認｜2026-12-01T21:00:00+00:00 UTC｜feed_published
-- [「給与増でも3.6万人の流出超過、他産業へ人材が奪われ続ける建設業」2025年建設業の転職動向](https://built.itmedia.co.jp/bt/articles/2612/02/news011.html) — ITmedia Mobile｜要確認｜2026-12-02T01:00:00+00:00 UTC｜feed_published
+- [「給与増でも3.6万人の流出超過、他産業へ人材が奪われ続ける建設業」2025年建設業の転職動向：建設業の人材動向レポート（65）（1/2 ページ）](https://built.itmedia.co.jp/bt/articles/2612/02/news011.html) — ITmedia Mobile｜要確認｜2026-12-02T10:00:00+00:00 UTC｜article_metadata
 - [【レベル18】オリジナルのスマホスタンドを実体化せよ！](https://monoist.itmedia.co.jp/mn/articles/2612/02/news008.html) — ITmedia Mobile｜要確認｜2026-12-02T00:00:00+00:00 UTC｜feed_published
 - [メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動 第1弾はトレカの価値を調べるツールなど](https://www.itmedia.co.jp/news/article/2612/02/2000003654) — ITmedia Mobile｜要確認｜2026-12-02T14:59:00+00:00 UTC｜feed_published
 - [万博で入れなかった人も必見！ 落合陽一氏の「null2n」が横浜ランドマークプラザに常設オープン 2つの巨大LEDシアターや無響室で五感を揺さぶる](https://www.itmedia.co.jp/pcuser/articles/2612/02/news067.html) — ITmedia Mobile｜要確認｜2026-12-02T03:00:00+00:00 UTC｜feed_published

@@ -1,6 +1,5 @@
 # F1 / 2026-11-29 / 候補 51–100
 
-- [Aprilia, titolo Costruttori a un passo: domani basterà un sesto posto](https://www.formulapassion.it/motogp/motogp-news/aprilia-titolo-costruttori-a-un-passo-domani-bastera-un-sesto-posto) — FormulaPassion｜要確認｜2026-11-28T15:07:13+00:00 UTC｜article_metadata
 - [Bastianini: &#8220;Marquez, penalità bizzarra ma avrei fatto di tutto per questo podio&#8221;](https://www.formulapassion.it/motogp/motogp-news/bastianini-marquez-penalita-bizzarra-ma-avrei-fatto-di-tutto-per-questo-podio) — FormulaPassion｜要確認｜2026-11-28T15:28:53+00:00 UTC｜article_metadata
 - [Bezzecchi domina la Sprint: &#8220;La partenza è stata un po&#8217; una bega&#8230;&#8221;](https://www.formulapassion.it/motogp/motogp-news/bezzecchi-domina-la-sprint-la-partenza-e-stata-un-po-una-bega) — FormulaPassion｜要確認｜2026-11-28T15:41:54+00:00 UTC｜article_metadata
 - [Calls to shorten Qatar GP stint-length limits resisted](https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate) — The Race｜要確認｜2026-11-29T11:09:47+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [LIVE: Reaction as Russell roars to Qatar pole from angry Antonelli; Hamilton ninth](https://racingnews365.com/live-2026-f1-qatar-grand-prix-qualifying) — RacingNews365｜要確認｜2026-11-28T19:04:00+00:00 UTC｜article_metadata
 - [Lance Stroll issues health update after Qatar Grand Prix injury concern](https://racingnews365.com/lance-stroll-issues-health-update-after-qatar-grand-prix-injury-concern) — RacingNews365｜要確認｜2026-11-28T18:44:00+00:00 UTC｜article_metadata
 - [Leclerc flags Ferrari weakness that could derail its 2027 F1 title bid](https://www.gpblog.com/en/news/leclerc-flags-ferrari-weakness-that-could-derail-its-2027-f1-title-bid) — GPblog｜要確認｜2026-11-29T12:27:00+00:00 UTC｜article_metadata
+- [Leclerc's 2027 warning for Ferrari amid dire Qatar GP pace struggle](https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle) — The Race｜要確認｜2026-11-28T21:14:30+00:00 UTC｜article_metadata

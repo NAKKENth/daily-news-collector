@@ -1,5 +1,6 @@
 # F1 / 2026-11-30 / 候補 51–100
 
+- [2026 F1 Abu Dhabi Grand Prix - Yas Marina Time Schedule](https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-time-schedule) — RacingNews365｜要確認｜2026-11-30T05:00:00+00:00 UTC｜article_metadata
 - [2026 F1 Qatar Grand Prix Driver Ratings](https://racingnews365.com/2026-f1-qatar-grand-prix-driver-ratings) — RacingNews365｜要確認｜2026-11-30T12:00:00+00:00 UTC｜article_metadata
 - [Acosta: “Chiudere sul podio con KTM è bellissimo, il 2027 con le 850 sarà una lotteria”](https://www.formulapassion.it/motogp/motogp-news/acosta-2027-850-sara-lotteria-vedremo-da-martedi-podio-ktm-gp-valencia) — FormulaPassion｜要確認｜2026-11-29T15:00:00+00:00 UTC｜feed_published
 - [Albo d&#8217;Oro GP Qatar](https://www.formulapassion.it/f1/f1-albo-doro/f1-albo-oro-gp-qatar-losail) — FormulaPassion｜要確認｜2026-11-29T17:28:02+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Leclerc hints Hamilton broke secretive new Ferrari racing rules](https://www.the-race.com/formula-1/leclerc-hints-hamilton-broke-secretive-new-ferrari-racing-rules) — The Race｜要確認｜2026-11-30T07:07:09+00:00 UTC｜feed_published
 - [Leclerc: “Il team order non mi ha sorpreso. La prima parte di gara invece sì…”. Hamilton non ha rispettato i patti?](https://www.formulapassion.it/f1/f1-news/leclerc-team-order-non-mi-ha-sorpreso-prima-parte-gara-invece-si-hamilton-non-ha-rispettato-i-patti) — FormulaPassion｜要確認｜2026-11-29T19:37:53+00:00 UTC｜feed_published
 - [Leclerc: “Non posso dare i dettagli delle soluzioni trovate per i duelli con Hamilton, io sono contento di averle rispettate”](https://www.formulapassion.it/f1/f1-news/hamilton-sorpassa-leclerc-tradimento-non-posso-entrare-dettagli-ferrari-gp-qatar) — FormulaPassion｜要確認｜2026-11-29T17:55:00+00:00 UTC｜feed_published
-- [Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed](https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339) — Motorsport EN F1｜要確認｜2026-11-30T10:23:24+00:00 UTC｜feed_published

@@ -1,6 +1,5 @@
 # F1 / 2026-11-29 / 候補 101–150
 
-- [Leclerc's 2027 warning for Ferrari amid dire Qatar GP pace struggle](https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle) — The Race｜要確認｜2026-11-28T21:14:30+00:00 UTC｜article_metadata
 - [Lewis Hamilton claims Ferrari 'a year behind' as fresh F1 priority named](https://racingnews365.com/lewis-hamilton-claims-ferrari-a-year-behind-as-fresh-f1-priority-named) — RacingNews365｜要確認｜2026-11-29T05:30:00+00:00 UTC｜article_metadata
 - [Lewis Hamilton issues shock over scale of Ferrari Qatar F1 deficit](https://racingnews365.com/lewis-hamilton-issues-shock-over-scale-of-ferrari-qatar-f1-deficit) — RacingNews365｜要確認｜2026-11-28T21:00:00+00:00 UTC｜article_metadata
 - [Lewis Hamilton left shocked as Max Verstappen outlines Red Bull weakness – RacingNews365 Review](https://racingnews365.com/lewis-hamilton-left-shocked-as-max-verstappen-outlines-red-bull-weakness-racingnews365-review) — RacingNews365｜要確認｜2026-11-28T22:00:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull](https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994) — Motorsport EN F1｜要確認｜2026-11-29T12:33:35+00:00 UTC｜feed_published
 - [Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP](https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769) — Autosport F1｜要確認｜2026-11-28T19:59:06+00:00 UTC｜feed_published
 - [Why Mercedes caused an unhappy Kimi Antonelli in Q3 at F1's Qatar GP](https://www.motorsport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878755) — Motorsport EN F1｜要確認｜2026-11-28T19:55:46+00:00 UTC｜feed_published
+- [Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull](https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009) — Autosport F1｜要確認｜2026-11-29T12:35:32+00:00 UTC｜feed_published

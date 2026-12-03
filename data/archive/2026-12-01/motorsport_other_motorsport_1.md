@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-01 / 候補 1–44
+# other_motorsport / 2026-12-01 / 候補 1–45
 
 - [Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’](https://www.autosport.com/motogp/news/jorge-martin-on-aprilia-exit-i-will-miss-the-people-i-wanted-to-kill-last-year/10879503) — Autosport all｜要確認｜2026-11-30T17:07:54+00:00 UTC｜feed_published
 - [WSR makes expansion for 2027 BTCC season](https://www.autosport.com/btcc/news/wsr-makes-expansion-for-2027-btcc-season/10879659) — Autosport all｜要確認｜2026-12-01T14:00:02+00:00 UTC｜feed_published
@@ -6,6 +6,7 @@
 - [BMW、新型『X5』や国内3台限定『M2』を東京オートサロン2027で日本初公開へ。ウマ娘BMWも登場 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oSjZpMHo3U3ZkUW9hTS0zZ2NRb3hKWHpwelVZMFBibUwwVHdDZVJ6ZVBhaDFqbWJiYUxXYXM3UHFBa1ZyZnhEeDBR?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T03:10:00+00:00 UTC｜discovery_index
 - [BMWの『M3』に専用カラー採用の40周年記念モデル“Edition 40 Jahre”登場。ツーリングと各20台限定 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54QTVZSERqa0JHNkc3dUtHYVpETEFpMWg4dndIeFpXZXlOY0FIUmh5U3Jpa29HVFA5dHQzelQxRnNlS0NWLVJtVg?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T04:59:00+00:00 UTC｜discovery_index
 - [LMGT3王者TFスポーツがラインアップを刷新。改良型コルベットのカーナンバーも変更に - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hQkxMNHQyZlV5Q1VUSF9uSVlYNlFOaTlPemY1a0FrX3lPcXVqMHpQQ0NkdDVtUGJiUk5LT0p2cndXZ25RQUpSOEszRGQzS2JBMEE?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T08:20:00+00:00 UTC｜discovery_index
+- [「僕の1年を象徴するような出来事だ」「メルセデス以外での最速チームだった」／F1第22戦決勝トップ10コメント（2） - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yTmRrb3h3ZlJXVV9tbkpMdVB0LTZJa1ZwUzBQVGRyQlFONEdROUdENVVISjJ2blRjYnNjSEtaLTVHSWQyV080?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T08:24:00+00:00 UTC｜discovery_index
 - [「最初の2周でダメージを負った」「選手権2位は全員の献身と努力の賜物」／F1第22戦決勝トップ10コメント（1） - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9paDdKdkpQUzdjd3hhTWdhOXJyQ1paUDhXOHVZR0lLZFNNXy1JdDlJXzMwZjZoNUZhNFFGLVUtcVQ3MVN0bko0?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T08:23:00+00:00 UTC｜discovery_index
 - [【写真13】アレクサンダー・ダン（ロダン・モータースポーツ／アルピーヌ育成） - autosport web](https://news.google.com/rss/articles/CBMidkFVX3lxTE50ZmdEaE9fXzEyTkRRdVVQTnQ5WWpoTlF4MlhDTGNVZk1LamFGZnc2YWFaQ2VKV3RKUWpMOUFTOTNtdTBDbTd4Nk1lOWxvbm1nYzdoSF9waFJIMEY4OFBiSVdFZ2k3ZnM1LTFzOXRlc2RGNVlLU0E?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T12:13:00+00:00 UTC｜discovery_index
 - [【写真1】ラファエル・カマラ（ハース） - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yd1Z0dk5jX052RFhzbjJMYnpWMU41TGNJVE9xWmN2YWxJVnU5Mlp1NWprR1pvTHQyaW5oUElJdmhXb2lQZlVNN0drazJDcXpkM2xycGszU0RlSFFWYTJkRTNFbUtKdU15OVlXaXB3?oc=5) — AUTOSPORT web｜要確認｜2026-12-01T08:21:00+00:00 UTC｜discovery_index

@@ -637,7 +637,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Blue Archive Steam",
-      "published_utc": "2026-12-01T20:00:20+00:00",
+      "published_utc": "2026-12-02T05:12:23+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -650,7 +650,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T20:00:20+00:00",
+          "published_utc": "2026-12-02T05:12:23+00:00",
           "title": "Blue Archive - Steam"
         }
       ]
@@ -793,7 +793,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "MX vs ATV Legends Steam",
-      "published_utc": "2026-12-01T22:45:49+00:00",
+      "published_utc": "2026-12-02T06:45:01+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -806,7 +806,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T22:45:49+00:00",
+          "published_utc": "2026-12-02T06:45:01+00:00",
           "title": "MX vs ATV Legends - Steam"
         }
       ]
@@ -838,32 +838,6 @@
       ]
     },
     {
-      "id": "f050c8fd9b1dc6866dae00a2",
-      "topic": "racing_games",
-      "title": "Assetto Corsa EVO - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-12-02T02:38:17+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T02:38:17+00:00",
-          "title": "Assetto Corsa EVO - Steam"
-        }
-      ]
-    },
-    {
       "id": "c26c8aeb77736e77958b2ec0",
       "topic": "racing_games",
       "title": "ASUKA x Redline Reverie Demo - Steam",
@@ -886,6 +860,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T21:06:29+00:00",
           "title": "ASUKA x Redline Reverie Demo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0058fe7970420b3c940244a0",
+      "topic": "racing_games",
+      "title": "Uncrashed : FPV Drone Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb3kySEloSmxEVXlhdHAtdkowUFAwTFd4VUo4ZzE3R0Zrb1pMLV9ja0lkN1FueGRNd0l1OWhDNDFZeEQ1WWQ3b3dGRW5vRGNSOXJ0T01qRERORGg5M1dfbkpDa2FfU0FNczZkTkUwbUN3R1JDR1d0bUJHTE0yUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Uncrashed : FPV Drone Simulator Steam",
+      "published_utc": "2026-12-02T04:56:32+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb3kySEloSmxEVXlhdHAtdkowUFAwTFd4VUo4ZzE3R0Zrb1pMLV9ja0lkN1FueGRNd0l1OWhDNDFZeEQ1WWQ3b3dGRW5vRGNSOXJ0T01qRERORGg5M1dfbkpDa2FfU0FNczZkTkUwbUN3R1JDR1d0bUJHTE0yUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T04:56:32+00:00",
+          "title": "Uncrashed : FPV Drone Simulator - Steam"
         }
       ]
     },
@@ -1016,6 +1016,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T19:22:03+00:00",
           "title": "The Crew Motorfest - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fdedb3278933c712eb2124d0",
+      "topic": "racing_games",
+      "title": "Road Rash™: 30th Anniversary Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN29XR1VGU2tzX3lnQmFQeTFEckdFRUM3WnhhZVY4M3dJbVF0WmMwazJtZDV1M3pmT3dKcENxR2NscjBXRF9IYmJMaHY5SVVfVF9xbjc1MC01WEFNWUhDWUZ1bENJRHpDZ283MENxUUpaMFFOUnU1MlduajNoTFMtSDYxWFc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Road Rash™: 30th Anniversary Edition Steam",
+      "published_utc": "2026-12-02T05:42:15+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN29XR1VGU2tzX3lnQmFQeTFEckdFRUM3WnhhZVY4M3dJbVF0WmMwazJtZDV1M3pmT3dKcENxR2NscjBXRF9IYmJMaHY5SVVfVF9xbjc1MC01WEFNWUhDWUZ1bENJRHpDZ283MENxUUpaMFFOUnU1MlduajNoTFMtSDYxWFc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T05:42:15+00:00",
+          "title": "Road Rash™: 30th Anniversary Edition - Steam"
         }
       ]
     },
@@ -1198,6 +1224,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T11:12:48+00:00",
           "title": "Train Sim World® 7 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fe72eef3f9a15168ecf81707",
+      "topic": "racing_games",
+      "title": "FPV SkyDive : FPV Drone Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEdSTFpyZnNGT0Z4Vm5vZDFQWnZNWG1tLVRwTHJtSW9Ma1lPS0FxX0ZVNzZIbWR6dU9jZXgwM2NyZzVwaDY0ZjBZWHozOTFVNXBvdTRSNnYxZTRKbHAyVXd3a2dJaEJ3dmRUUVl0TnpRSENZUHM3V28yYmxINnptYg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FPV SkyDive : FPV Drone Simulator Steam",
+      "published_utc": "2026-12-02T03:08:27+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEdSTFpyZnNGT0Z4Vm5vZDFQWnZNWG1tLVRwTHJtSW9Ma1lPS0FxX0ZVNzZIbWR6dU9jZXgwM2NyZzVwaDY0ZjBZWHozOTFVNXBvdTRSNnYxZTRKbHAyVXd3a2dJaEJ3dmRUUVl0TnpRSENZUHM3V28yYmxINnptYg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T03:08:27+00:00",
+          "title": "FPV SkyDive : FPV Drone Simulator - Steam"
         }
       ]
     },
@@ -1704,6 +1756,32 @@
       "article_published_raw": "2026-12-01T16:28:11+00:00",
       "article_modified_raw": "2026-12-01T16:28:20+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "95d6a74faaffff707d019395",
+      "topic": "racing_games",
+      "title": "STAR WARS: Galactic Racer™ - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNlg0ZC1nZ2JjZmI0Z3NsVW5vR0JCVkZzWmNTb1hzU2FCSFhSR0J3bXM3VlRNQVZ2eDk1aXllRU9mR0NIOUttaUlmTG9sOGZ1c0tHQ3JR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "STAR WARS: Galactic Racer™ Steam",
+      "published_utc": "2026-12-01T22:51:09+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNlg0ZC1nZ2JjZmI0Z3NsVW5vR0JCVkZzWmNTb1hzU2FCSFhSR0J3bXM3VlRNQVZ2eDk1aXllRU9mR0NIOUttaUlmTG9sOGZ1c0tHQ3JR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:51:09+00:00",
+          "title": "STAR WARS: Galactic Racer™ - Steam"
+        }
+      ]
     },
     {
       "id": "14af3eb164c5dd397aad338e",
@@ -2426,7 +2504,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Camtool Monza TV Cameras 1 overtake.gg",
-      "published_utc": "2026-12-02T02:24:48+00:00",
+      "published_utc": "2026-12-02T02:22:48+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2439,7 +2517,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T02:24:48+00:00",
+          "published_utc": "2026-12-02T02:22:48+00:00",
           "title": "Camtool Monza TV Cameras 1 - overtake.gg"
         }
       ]
@@ -3318,7 +3396,7 @@
       "source": "Android Authority Handheld",
       "publisher": "Android Authority",
       "description": "Hadlee Simons Android Authority",
-      "published_utc": "2026-12-02T14:16:07+00:00",
+      "published_utc": "2026-12-02T14:04:20+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3331,7 +3409,7 @@
           "source": "Android Authority Handheld",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T14:16:07+00:00",
+          "published_utc": "2026-12-02T14:04:20+00:00",
           "title": "Hadlee Simons - Android Authority"
         }
       ]
@@ -4566,7 +4644,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "iRacing® Studios NASCAR 26 Steam",
-      "published_utc": "2026-12-01T21:03:37+00:00",
+      "published_utc": "2026-12-02T01:46:59+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4579,7 +4657,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T21:03:37+00:00",
+          "published_utc": "2026-12-02T01:46:59+00:00",
           "title": "iRacing® Studios NASCAR 26 - Steam"
         }
       ]
@@ -4722,7 +4800,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Ahorra un 60 % en «Forza Horizon 5 Steam",
-      "published_utc": "2026-12-02T00:49:44+00:00",
+      "published_utc": "2026-12-02T03:12:47+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4735,8 +4813,216 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T00:49:44+00:00",
+          "published_utc": "2026-12-02T03:12:47+00:00",
           "title": "Ahorra un 60 % en «Forza Horizon 5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "55577fa75d967900a413721b",
+      "topic": "racing_games",
+      "title": "Legacy Era Manager 1.1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1INExvRkN3Q1RXSkx5c0dMbW54aDhQY24xNjBINXRMcDlqS2NaX1NnQ2RjNmJWSkpaelNHajVWSVp1UWlKdUVGUVQyQ0dRdndPUzEyLUk1YUNLaUhRZFc1NHpBSEVXZ0ZobHNN?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Legacy Era Manager 1.1.1 overtake.gg",
+      "published_utc": "2026-12-01T15:11:16+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1INExvRkN3Q1RXSkx5c0dMbW54aDhQY24xNjBINXRMcDlqS2NaX1NnQ2RjNmJWSkpaelNHajVWSVp1UWlKdUVGUVQyQ0dRdndPUzEyLUk1YUNLaUhRZFc1NHpBSEVXZ0ZobHNN?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T15:11:16+00:00",
+          "title": "Legacy Era Manager 1.1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9c887eaf6360447a6bc15dc1",
+      "topic": "racing_games",
+      "title": "Persistent Drive 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMW8yX1F6TVV2b2k4cGVlUVdIR29wSllYbV9ZbHR0RzVMcGNXdW10ZnhEd09UM3ExbE9KTHVudkRqOGpYQ0poOXc0OFlxLWF0S3IxUTVjclBIVENJdXp1dV82ck9ST3lw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Persistent Drive 1.0 overtake.gg",
+      "published_utc": "2026-12-02T11:52:24+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMW8yX1F6TVV2b2k4cGVlUVdIR29wSllYbV9ZbHR0RzVMcGNXdW10ZnhEd09UM3ExbE9KTHVudkRqOGpYQ0poOXc0OFlxLWF0S3IxUTVjclBIVENJdXp1dV82ck9ST3lw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T11:52:24+00:00",
+          "title": "Persistent Drive 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "001bd04daaf87fb220cba806",
+      "topic": "racing_games",
+      "title": "Techspeed Tarumã - Extra info - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcENxSldUVWljNFZtbjFsVUdMN3VnTC0taDJ0LVVET05GRnVXd2tmQlNuQTc0dnJLVmdaMEV0SHpiaUtlRXhJaTQxUjZPX3AyS1BfcWNrT2h6WThlY0NzdlZxUHdNcHpDZW1WLTljd0lUNGtjOE9pN2FCcjdUNEwtbmZ3YXR5dERUWjBMbg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Techspeed Tarumã - Extra info overtake.gg",
+      "published_utc": "2026-12-02T06:12:33+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcENxSldUVWljNFZtbjFsVUdMN3VnTC0taDJ0LVVET05GRnVXd2tmQlNuQTc0dnJLVmdaMEV0SHpiaUtlRXhJaTQxUjZPX3AyS1BfcWNrT2h6WThlY0NzdlZxUHdNcHpDZW1WLTljd0lUNGtjOE9pN2FCcjdUNEwtbmZ3YXR5dERUWjBMbg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:12:33+00:00",
+          "title": "Techspeed Tarumã - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e55d74129762faa5b2027835",
+      "topic": "racing_games",
+      "title": "Pikes Peak Highway (5 km climb), Colorado - Extra info - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGJxWjlLTnBLTXZjTmh0aUsyN3N1WkRXZ2dPajFLLTFwRXVTVWhiTXJjZklKbjhMOEJzUTAxYU54X2F5dHo2ZGhDRHEtV3k2Vk9ONWlsX3BSYTNjNHYyOXU4eXEzOWtqaGpabHE3MEE4czVJa0xEejNsSjVVelNvQWVTWkVkdE5UNFNwNzVQREVoMEZydGJpbXVTeFNjN3pNRVA0?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Pikes Peak Highway (5 km climb), Colorado - Extra info overtake.gg",
+      "published_utc": "2026-12-02T02:49:48+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGJxWjlLTnBLTXZjTmh0aUsyN3N1WkRXZ2dPajFLLTFwRXVTVWhiTXJjZklKbjhMOEJzUTAxYU54X2F5dHo2ZGhDRHEtV3k2Vk9ONWlsX3BSYTNjNHYyOXU4eXEzOWtqaGpabHE3MEE4czVJa0xEejNsSjVVelNvQWVTWkVkdE5UNFNwNzVQREVoMEZydGJpbXVTeFNjN3pNRVA0?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T02:49:48+00:00",
+          "title": "Pikes Peak Highway (5 km climb), Colorado - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a0e721636e438184b15961ec",
+      "topic": "racing_games",
+      "title": "Techspeed Tarumã - History - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04MTQ3bUJlMC1mbm5IXzZ5RUZkdl9CZHJvM0k3alRIUGp1a3FJVDY3MHJ2T3ZDZlpFR2FkNnYtci11ZmFfNnhzc3NtcmlMLWFMTVRkdkFfeHRNckt6bkVqWTFsT1pkcnplekNUT0x0aG5LYVFfY01FRg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Techspeed Tarumã - History overtake.gg",
+      "published_utc": "2026-12-02T06:12:34+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04MTQ3bUJlMC1mbm5IXzZ5RUZkdl9CZHJvM0k3alRIUGp1a3FJVDY3MHJ2T3ZDZlpFR2FkNnYtci11ZmFfNnhzc3NtcmlMLWFMTVRkdkFfeHRNckt6bkVqWTFsT1pkcnplekNUT0x0aG5LYVFfY01FRg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:12:34+00:00",
+          "title": "Techspeed Tarumã - History - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1722cd6740a0df6ec6c7d28b",
+      "topic": "racing_games",
+      "title": "Wreckfest - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Wreckfest Steam",
+      "published_utc": "2026-12-02T07:47:19+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T07:47:19+00:00",
+          "title": "Wreckfest - Steam"
+        }
+      ]
+    },
+    {
+      "id": "22eaead8efe7250929dc86ab",
+      "topic": "racing_games",
+      "title": "iRacing Arcade - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdTEtY3RXTkZyWXFyRjctOGtYTDFLMmVlVVRKcGhmZm9wUGdqSlM4OTJaYV84N3BoMkx4ZThBXzlvZTAzZzF3RjNwSDVtcDNVQlViRTNnZFQ2YmJfd2VGcnFTa3BtQ1lfUXc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "iRacing Arcade Steam",
+      "published_utc": "2026-12-01T18:54:41+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdTEtY3RXTkZyWXFyRjctOGtYTDFLMmVlVVRKcGhmZm9wUGdqSlM4OTJaYV84N3BoMkx4ZThBXzlvZTAzZzF3RjNwSDVtcDNVQlViRTNnZFQ2YmJfd2VGcnFTa3BtQ1lfUXc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T18:54:41+00:00",
+          "title": "iRacing Arcade - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ce9ded7ad2d20314416e755c",
+      "topic": "racing_games",
+      "title": "Keikaku Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nR3F5UldWRUg3bXZMbXFicW5qT2lFeGc0YkpRZzg2QThia1BJZUFqTlNvRkdoc29pbmpWNG5BZHhqZGlnd2hMZFc4TWprbWg5RndacjZ1TXpiQVI4dVpUZjZWdms4ZmM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Keikaku Demo Steam",
+      "published_utc": "2026-12-02T07:07:29+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nR3F5UldWRUg3bXZMbXFicW5qT2lFeGc0YkpRZzg2QThia1BJZUFqTlNvRkdoc29pbmpWNG5BZHhqZGlnd2hMZFc4TWprbWg5RndacjZ1TXpiQVI4dVpUZjZWdms4ZmM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T07:07:29+00:00",
+          "title": "Keikaku Demo - Steam"
         }
       ]
     }

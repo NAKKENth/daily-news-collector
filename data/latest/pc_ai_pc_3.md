@@ -1,6 +1,6 @@
 # pc / 2026-12-02 / 候補 101–150
 
-- [NVIDIA 本地 AI 系統讓美國使用者能在裝置端執行開放原始碼模型、代理與作業系統，兼顧隱私與安全](https://benchlife.info/nvidia-gtc-dc-update) — BenchLife｜要確認｜2026-12-02T04:37:19+00:00 UTC｜feed_published
+- [NVIDIA 本地 AI 系統讓美國使用者能在裝置端執行開放原始碼模型、代理與作業系統，兼顧隱私與安全](https://benchlife.info/nvidia-gtc-dc-update) — BenchLife｜要確認｜2026-12-02T04:37:19+00:00 UTC｜article_metadata
 - [OTA-Update: Mini bekommt Google Maps Places und Amazon Prime Video](https://www.computerbase.de/news/mobilitaet/ota-update-mini-bekommt-google-maps-places-und-amazon-prime-video.100588) — ComputerBase｜要確認｜2026-12-01T23:01:00+00:00 UTC｜feed_published
 - [Palantir CEO Calls Europe’s Tech Decision-Makers “Half-Idiots,” Claims The Continent Has No Viable Alternative To Its AI Technology](https://wccftech.com/palantir-ceo-calls-europes-tech-decision-makers-half-idiots-claims-the-continent-has-no-viable-alternative-to-its-ai-technology) — Wccftech｜要確認｜2026-12-02T14:00:00+00:00 UTC｜feed_published
 - [Patched NVIDIA Driver Flaw Gets a Published Path from GPU Container to Host Root](https://hwbusters.com/news/nvidia-driver-flaw-cve-2026-47597-gpu-container-host-root) — Hardware Busters｜要確認｜2026-12-02T08:29:58+00:00 UTC｜feed_published
@@ -27,9 +27,9 @@
 - [コンテキストが伸びても速いまま、NVIDIAの「Nemotron 4 Super」](https://pc.watch.impress.co.jp/docs/news/2161291.html) — PC Watch｜要確認｜2026-12-02T07:41:55+00:00 UTC｜feed_published
 - [スケルトンフレーム採用のゲーミングマウス「GravaStar Mercury X Air」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160941.html) — AKIBA PC Hotline｜要確認｜2026-12-02T04:05:00+00:00 UTC｜article_metadata
 - [ヨドバシ・ドット・コム「2027年 夢のお年玉箱」の告知ニュースが2週連続で注目を集める](https://akiba-pc.watch.impress.co.jp/docs/rank/access/2160864.html) — AKIBA PC Hotline｜要確認｜2026-12-02T08:05:00+00:00 UTC｜article_metadata
-- [亞馬遜網路服務（AWS）擴展基於 Arm 架構的 Graviton5 產品組合，推出全新高頻版本](https://benchlife.info/aws-arm-based-graviton5) — BenchLife｜要確認｜2026-12-02T04:59:39+00:00 UTC｜feed_published
+- [亞馬遜網路服務（AWS）擴展基於 Arm 架構的 Graviton5 產品組合，推出全新高頻版本](https://benchlife.info/aws-arm-based-graviton5) — BenchLife｜要確認｜2026-12-02T04:59:39+00:00 UTC｜article_metadata
 - [壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ](https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html) — PC Watch｜要確認｜2026-12-01T21:04:00+00:00 UTC｜feed_published
-- [更多 AIC 合作夥伴加入，Colorful、Palit 與 PC Partner 將推出 NVIDIA RTX Spark 迷你電腦](https://benchlife.info/colorful-palit-pc-partner-aic-will-launch-rtx-spark-mini-pc-at-2027) — BenchLife｜要確認｜2026-12-02T01:17:53+00:00 UTC｜feed_published
+- [更多 AIC 合作夥伴加入，Colorful、Palit 與 PC Partner 將推出 NVIDIA RTX Spark 迷你電腦](https://benchlife.info/colorful-palit-pc-partner-aic-will-launch-rtx-spark-mini-pc-at-2027) — BenchLife｜要確認｜2026-12-02T01:17:53+00:00 UTC｜article_metadata
 - [有線/無線両対応の75%ゲーミングキーボード「Mercury K1 LITE」がGravaStarから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160963.html) — AKIBA PC Hotline｜要確認｜2026-12-02T04:30:00+00:00 UTC｜article_metadata
 - [画像を編集可能なSVGへ変換。Baidu、AI「Unlimited-SVG」公開](https://pc.watch.impress.co.jp/docs/news/2161304.html) — PC Watch｜要確認｜2026-12-02T07:59:54+00:00 UTC｜feed_published
 - [約990gの14型「Acer Swift Lite 14」、9万9,800円から](https://pc.watch.impress.co.jp/docs/news/2161277.html) — PC Watch｜要確認｜2026-12-02T07:38:24+00:00 UTC｜feed_published
