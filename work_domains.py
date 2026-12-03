@@ -1,5 +1,6 @@
 """Primary ownership for the four Work digests, applied after legacy triage."""
 import re
+from urllib.parse import urlsplit
 
 from quality import HAND, PHONE, RACING
 from work_v04 import clean, direct, route, title, topic
@@ -36,6 +37,7 @@ MOBILE_DEVICE = PHONE + (
 )
 MOBILE_CHIP = r'\b(?:Snapdragon|Dimensity|Exynos|Tensor G\d+|Apple A\d+)\b'
 AUDIO_CODEC = r'\b(?:LE Audio|USB Audio|UAC[12]|Auracast|aptX(?: Lossless)?|LDAC|LC3|LHDC|Bluetooth Codec)\b'
+SPEAKER_MONITOR = r'\b(?:studio monitors?|iLoud (?:Micro Monitor|MTM))\b|スタジオモニター'
 BT_DAC = r'\b(?:Bluetooth (?:(?:USB|portable) )?(?:DAC|(?:audio )?receiver)|BTR\s?\d+)\b|Bluetooth.*レシーバー'
 PORTABLE_DAC = r'\b(?:(?:USB|portable|dongle) (?:audio )?DAC|DAC dongle)\b|ポータブルDAC'
 WIRED = r'\b(?:wired (?:headphones?|earphones?|earbuds?)|IEMs?|in-ear monitors?|headphones?|earphones?)\b|有線イヤホン|有線ヘッドホン'
@@ -92,7 +94,7 @@ SOFTWARE_FACT = (
     r'|利用制限|画像生成|動画生成|オープンウェイト|ローカルAI'
 )
 AI_TOPICS = {
-    'plans_limits': r'\b(?:pricing|rate cards?|token-based pricing|quotas?|usage limits?|rate limits?|subscriptions?|billing|API credits|plan comparison|(?:Gemini|Claude|ChatGPT) .{0,25}(?:limits|plan))\b|料金|利用(?:上限|制限|枠)|価格改定',
+    'plans_limits': r'\b(?:pricing|rate cards?|token-based pricing|quotas?|usage limits?|rate limits?|subscriptions?|billing|API credits|plan comparison|(?:Gemini|Claude|ChatGPT) .{0,25}(?:limits|plan|referral))\b|料金|利用(?:上限|制限|枠)|価格改定',
     'image_video': r'\b(?:Nano Banana|Sora|Veo|Midjourney|Unlimited-SVG|diffusion|(?:image|video) generat\w*|text.to.(?:image|video))\b|画像生成|動画生成',
     'local_ai': r'\b(?:local (?:AI|LLMs?|inference|models?)|runs? locally|on-device (?:AI|inference|LLM)|Ollama|llama\.cpp|LM Studio|quantiz\w*)\b|ローカルAI',
     'agents': r'\b(?:AI agents?|agentic|coding agents?|Codex|Claude Code|OpenCode|Antigravity)\b|AIエージェント',
@@ -126,12 +128,13 @@ UNRELATED = (
 PROMOTION = (
     r'^(?:Gift .+ for less than half price|(?:\S+ )?save \$[\d,.]+ on .+|'
     r'\S+ .{0,65}\d+% off (?:at|on) .+)|\b(?:are running .buy two get one free.|'
-    r'desktop referral promotions|free referral campaign)\b|^【本日みつけたお買い得品】'
+    r'\d+(?:\.\d+)?-inch .{0,65}monitor drops? to a record low)\b|^【本日みつけたお買い得品】'
 )
 NEWS_FACT = (
     r'\b(?:new model|new product|security advisory|recall|CVE-\d|'
     r'firmware|launch date|release notes|patch notes|first (?:benchmark|review)|'
-    r'pricing change|price increase|subscription change|usage limits?|pre[- ]?orders?)\b'
+    r'pricing change|price increase|subscription change|usage (?:limits?|credits)|'
+    r'rate[- ]limit resets?|pre[- ]?orders?)\b'
     r'|発売日|価格改定|供給|予約開始|脆弱性|リコール|新機能'
 )
 SUPPORT_TITLE = (
@@ -149,6 +152,7 @@ WINDOWS_FACT = (
     r'\bWindows (?:Insider|Server|Update|\d+|driver|security|kernel)\b|'
     r'\b(?:releases?|updates?|fix(?:es)?|patch(?:es)?)\b.{0,24}\bWindows\b'
 )
+STEAM_PRODUCT_TITLE = r'\b(?:build your own (?:CPU|GPU)|\d+ years of a legend)\b'
 
 
 def matches(pattern, text):
@@ -157,6 +161,16 @@ def matches(pattern, text):
 
 def ai_topic(text):
     return next((key for key, pattern in AI_TOPICS.items() if matches(pattern, text)), 'services')
+
+
+def steam_product(row, headline):
+    if clean(row.get('publisher')).casefold() != 'steam':
+        return False
+    url = urlsplit(row.get('url') or '')
+    return (
+        url.hostname == 'store.steampowered.com' and bool(re.match(r'/app/\d+(?:/|$)', url.path))
+        or matches(STEAM_PRODUCT_TITLE, headline)
+    )
 
 
 def classify(row, old_group):
@@ -172,6 +186,10 @@ def classify(row, old_group):
         return (*(fallback or (GAMES, old_topic or 'other')), 'legacy_page_monitor')
     if old_group == 'games_handhelds' and row.get('timestamp_basis', '').startswith('github_'):
         return GAMES, old_topic or 'other', 'game_project_release'
+    if old_group == 'games_handhelds' and steam_product(row, headline):
+        return GAMES, old_topic or 'other', 'steam_product_subject'
+    if old_group == 'audio' and matches(SPEAKER_MONITOR, headline):
+        return GAMES, old_topic or 'other', 'audio_speaker_subject'
     if matches(r'\bazur lane\b|アズールレーン', headline):
         return GAMES, 'azur_lane', 'game_title'
     if matches(EMU, headline) and (old_topic == 'emulators' or not matches(SOFTWARE_FACT, headline)):
@@ -263,18 +281,23 @@ def investigation_lane(row, old_group, owner, assigned_topic):
         return lane, 'legacy_motorsport_index' if lane == 'audit' else None
 
     headline = title(row)
-    if matches(INDEX_TITLE, headline) and row.get('timestamp_basis') != 'page_change_observed':
-        return 'audit', 'index_or_navigation'
     evidence = headline + ' ' + clean(row.get('description'))
-    if matches(PROMOTION, headline) and not matches(NEWS_FACT, evidence):
-        return 'audit', 'retail_or_referral_promotion'
+    if not matches(NEWS_FACT, evidence):
+        if matches(INDEX_TITLE, headline) and row.get('timestamp_basis') != 'page_change_observed':
+            return 'audit', 'index_or_navigation'
+        if matches(PROMOTION, headline):
+            return 'audit', 'retail_or_referral_promotion'
+    if old_group == 'audio' and matches(SPEAKER_MONITOR, headline) and not matches(
+        '|'.join((AUDIO_CODEC, BT_DAC, PORTABLE_DAC, WIRED, TWS)), evidence,
+    ):
+        return 'audit', 'out_of_scope_studio_speaker'
     has_topic = matches(
         '|'.join((SOFTWARE, AI_DEVICE, CHIPS, MEMORY, PROCESSOR, MOBILE_DEVICE, AUDIO_CODEC,
                   BT_DAC, PORTABLE_DAC, WIRED, TWS, EMU, RACING, HAND, GAME_ACCESSORY, PC_ACCESSORY,
                   DISPLAY, WINDOWS_FACT, AI_PRODUCT)),
         headline,
     )
-    if not (has_topic or matches(NEWS_FACT, evidence) or matches(SOFTWARE_FACT, evidence)):
+    if not (has_topic or matches(NEWS_FACT, evidence) or matches(SOFTWARE + '|' + SOFTWARE_FACT, evidence)):
         if matches(ENTERTAINMENT, headline):
             return 'audit', 'unrelated_entertainment'
         if matches(UNRELATED, headline):

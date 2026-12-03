@@ -50,9 +50,14 @@ class OwnershipTests(unittest.TestCase):
             ('ROG Ally handheld launches with the new Ryzen chip', 'pc_ai', 'pc', ('games_mobile_audio', 'handhelds')),
             ('FiiO BTR25 brings LDAC to its Bluetooth DAC', 'audio', 'portable_dac', ('games_mobile_audio', 'bluetooth_dac')),
             ('USB Audio compatibility update comes to portable DACs', 'audio', 'portable_dac', ('games_mobile_audio', 'portable_dac')),
+            ('iLoud Micro Monitor 2 Review', 'audio', 'portable_dac', ('games_mobile_audio', 'portable_dac')),
         ):
             with self.subTest(headline=headline):
                 self.assertEqual(placement(headline, group, topic), expected)
+        for headline in ('GeForce 8800 GTX - 20 Years of a Legend', 'IT THINKS! - Build Your Own GPU'):
+            with self.subTest(headline=headline):
+                listing = candidate(headline, 'handhelds', publisher='Steam', link_role='discovery_link')
+                self.assertEqual(classify(listing, 'games_handhelds')[:2], ('games_mobile_audio', 'handhelds'))
 
     def test_audit_requires_clear_evidence(self):
         for headline, description, expected in (
@@ -61,8 +66,13 @@ class OwnershipTests(unittest.TestCase):
             ('Gift a gaming controller for less than half price', '', 'retail_or_referral_promotion'),
             ('Gift a controller for less than half price', 'The new firmware adds USB Audio support', None),
             ('Apple TV adds movies and a low-latency USB Audio mode', '', None),
+            ('Hulu + Live TV is coming to Disney+', 'Claude now lets viewers search TV episodes', None),
             ('Game controller roadmap still uncertain', '', None),
             ('Television service changes discussed at an event', '', None),
+            ('ChatGPT Desktop Referral Promotions', '', None),
+            ('ChatGPT Free referral campaign', '', None),
+            ('Samsung 27-inch Essential monitor drops to a record low', '', 'retail_or_referral_promotion'),
+            ('DDR5 market prices drop to a record low', '', None),
         ):
             with self.subTest(headline=headline):
                 item = candidate(headline, 'ai', description=description)
@@ -70,6 +80,10 @@ class OwnershipTests(unittest.TestCase):
                 lane, reason = investigation_lane(item, 'pc_ai', group, topic)
                 self.assertEqual(reason, expected)
                 self.assertEqual(lane == 'audit', bool(expected))
+        for description, expected in (('', 'out_of_scope_studio_speaker'), ('Adds USB Audio mode', None)):
+            item = candidate('iLoud Micro Monitor 2 Review', 'portable_dac', description=description)
+            group, topic, _ = classify(item, 'audio')
+            self.assertEqual(investigation_lane(item, 'audio', group, topic)[1], expected)
 
 
 class PublicationTests(unittest.TestCase):
