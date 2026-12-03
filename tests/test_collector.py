@@ -58,6 +58,14 @@ class TestCollector(unittest.TestCase):
    self.assertEqual(result['overall_status'],'sources_fetched_not_fact_checked')
    self.assertTrue((root/'data'/'latest'/'manifest.json').exists())
    self.assertTrue((root/'data'/'news.sqlite').exists())
+   self.assertEqual(result['work_four_domains']['status'],'candidate_routing_only')
+   index=root/result['work_four_domains']['index']['path']
+   self.assertEqual(json.loads(index.read_text(encoding='utf-8'))['groups']['games_mobile_audio']['current']['candidate_count'],1)
+   with patch('collector.collect_one',return_value=fake), patch('collector.fetch',return_value=(b'<html></html>','https://example.org/news/1')), patch('work_four_domains.publish_pack',side_effect=OSError('cannot publish')):
+    result=build('all','2026-11-25',root,workers=1)
+   self.assertEqual(result['work_four_domains']['status'],'failed')
+   self.assertEqual(result['work_preflight']['status'],'candidate_routing_only')
+   self.assertEqual(result['candidates_per_group']['audio'],1)
  def test_db_and_reports(self):
   items=parse_rss(MOCK_RSS,SOURCE,T)
   with tempfile.TemporaryDirectory() as tmp:

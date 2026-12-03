@@ -1,0 +1,242 @@
+"""Publish a Work-only snapshot from the same inputs as the legacy digests."""
+import argparse
+from collections import Counter, defaultdict
+from datetime import date
+import json
+from pathlib import Path
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+
+from work_domains import AI, DOMAINS, GAMES, PC, classify, investigation_lane
+from work_v04 import (
+    GROUP_TOPICS, clean, digest, direct, research_hint, stamp, title, write_parts,
+)
+
+FORMAT = 'work_four_domains'
+READY = 'candidate_routing_only'
+LANES = ('priority', 'direct', 'discovery', 'audit')
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def json_text(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')) + '\n'
+
+
+def file_info(path, text):
+    return {
+        'path': path, 'chars': len(text), 'bytes': len(text.encode('utf-8')),
+        'sha256': digest(text),
+    }
+
+
+def write_atomic(path, content):
+    with NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+        temporary = Path(tmp.name)
+        try:
+            tmp.write(content.encode('utf-8'))
+            tmp.close()
+            temporary.replace(path)
+        finally:
+            tmp.close()
+            temporary.unlink(missing_ok=True)
+
+
+def write_file(out, path, content):
+    write_atomic(out / path, content)
+    return file_info(path, content)
+
+
+def archive_path(day):
+    return f'data/archive/{date.fromisoformat(day).isoformat()}/{FORMAT}'
+
+
+def partition(report, day):
+    current, recovery = defaultdict(list), defaultdict(list)
+    for legacy_group in GROUP_TOPICS:
+        candidates = read_json(report / f'{legacy_group}.json')
+        recovered = read_json(report / f'{legacy_group}_recovery.json')
+        if (candidates['group'], candidates['date_jst'],
+                recovered['group'], recovered['target_date_jst']) != (legacy_group, day, legacy_group, day):
+            raise ValueError(f'Candidate or recovery snapshot mismatch: {legacy_group}')
+        for destination, lists in (
+            (current, (('dated', candidates['items']), ('date_unknown', candidates['date_unknown']))),
+            (recovery, (('recovery', recovered['items']),)),
+        ):
+            for kind, rows in lists:
+                for row in rows:
+                    owner, topic, reason = classify(row, legacy_group)
+                    lane, audit_reason = investigation_lane(row, legacy_group, owner, topic)
+                    destination[owner].append({
+                        'legacy_group': legacy_group, 'kind': kind, 'topic': topic,
+                        'lane': lane, 'ownership_reason': reason, 'audit_reason': audit_reason,
+                        'candidate': row,
+                    })
+    return current, recovery
+
+
+def source_context(report, state, sources):
+    coverage = read_json(report / 'coverage.json')
+    if coverage['generated_at_utc'] != state['generated_at_utc']:
+        raise ValueError('Coverage snapshot mismatch')
+    catalog = {
+        source['id']: {k: source[k] for k in ('id', 'label', 'group', 'topic', 'kind', 'homepage', 'domain') if k in source}
+        for source in sources
+    }
+    # Most PC/AI feeds can contain mobile, AI hardware or AI software news.
+    # Show their acquisition gaps in all three potentially affected digests.
+    ids_by_domain = {group: [] for group in DOMAINS}
+    for source in catalog.values():
+        owners = {
+            'motorsport': ('motorsport',),
+            'pc_ai': (PC, AI, GAMES),
+            'games_handhelds': (GAMES,),
+            'audio': (GAMES,),
+        }[source['group']]
+        for owner in owners:
+            ids_by_domain[owner].append(source['id'])
+    return {
+        'format': FORMAT, 'schema_version': 1,
+        'date_jst': state['target_date_jst'], 'generated_at_utc': state['generated_at_utc'],
+        'catalog': catalog, 'source_ids_by_group': ids_by_domain,
+        **{key: state[key] for key in (
+            'scope', 'overall_status', 'status_counts', 'search_deferred', 'pending_search_total',
+            'google_retry_after_utc', 'source_health', 'monitor_health', 'enrichment_errors',
+        ) if key in state},
+        'coverage': coverage,
+    }
+
+
+def candidate_line(cid, entry):
+    row = entry['candidate']
+    headline = title(row)
+    publisher = clean(row.get('publisher') or row.get('source'))
+    url = clean(row.get('url'))
+    link = url if len(url) <= 1500 and direct(row) else '見出し検索・詳細JSON参照'
+    hint = research_hint(row, entry['legacy_group'])
+    # Bound display strings so an unusually long feed field cannot defeat splitting.
+    fields = [f'{cid} {headline[:450]}', publisher[:150], stamp(row), link]
+    if entry['kind'] == 'recovery':
+        fields.append('元の日付 ' + str(row.get('date_jst') or '不明'))
+    if entry['audit_reason']:
+        fields.append(entry['audit_reason'])
+    if hint:
+        fields.append('調査束 ' + hint[:150])
+    return ' | '.join(fields)
+
+
+def build_section(out, group, entries, state, context, recovery=False):
+    day = state['target_date_jst']
+    generated = state['generated_at_utc']
+    stem = f'{group}_recovery' if recovery else group
+    label = '見逃し回収' if recovery else '対象日と日時不明'
+    topics = GROUP_TOPICS['motorsport'] if group == 'motorsport' else DOMAINS[group]
+    groups = defaultdict(list)
+    for number, entry in enumerate(entries, start=1):
+        cid = ('R' if recovery else 'C') + str(number).zfill(4)
+        entry['candidate_id'] = cid
+        groups[entry['lane'], entry['topic']].append((entry, candidate_line(cid, entry)))
+
+    lane_counts = Counter(entry['lane'] for entry in entries)
+    topic_counts = Counter(entry['topic'] for entry in entries)
+    markdown_name = stem + '.md'
+    details_name = stem + '_audit.json'
+    lines = [
+        f'# {group} | {day} JST | {label}',
+        f'生成 {generated} / 候補 {len(entries)}件',
+        'priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。',
+        '検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。',
+        f'原候補・出典・監査理由は {details_name}。取得状況と検索補完は coverage.json を確認。',
+    ]
+    if recovery:
+        lines.append('元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。')
+    else:
+        allowed = set(context['source_ids_by_group'][group])
+        gaps = [
+            h['source_id'] + ':' + h['status'] + (' cap' if h.get('hit_cap') else '')
+            for h in context.get('source_health', [])
+            if h['source_id'] in allowed and (h['status'] != 'ok' or h.get('hit_cap'))
+        ]
+        lines.append('収集補完対象（最新回） ' + (', '.join(gaps) or '記録なし。公式検索も継続。'))
+        if group == AI:
+            lines.extend(
+                'ページ監視の補完候補 ' + m['status'] + ' ' + clean(m.get('url'))
+                for m in context.get('monitor_health', [])
+                if m['status'] in ('changed', 'failed')
+                and context['catalog'].get(m['source_id'], {}).get('topic') == 'ai'
+            )
+    for lane in LANES:
+        lines.extend(('', f'## {lane} ({lane_counts[lane]})'))
+        for tp in dict.fromkeys(topics + tuple(sorted(topic_counts))):
+            bucket = groups[lane, tp]
+            if bucket:
+                lines.append(f'### {tp}')
+                lines.extend(line for _, line in sorted(
+                    bucket, key=lambda pair: (
+                        (pair[0]['candidate'].get('date_jst') or '') if recovery else '',
+                        title(pair[0]['candidate']).casefold(),
+                    ),
+                ))
+
+    markdown = '\n'.join(lines) + '\n'
+    markdown_info = write_file(out, markdown_name, markdown)
+    parts = write_parts(out, {
+        'group': stem, 'date_jst': day, 'generated_at_utc': generated, 'markdown': markdown_name,
+    }, markdown, write=write_atomic)
+    for part in parts:
+        part['bytes'] = (out / part['path']).stat().st_size
+    details = write_file(out, details_name, json_text({
+        'format': FORMAT, 'schema_version': 1, 'group': group, 'date_jst': day,
+        'generated_at_utc': generated, 'kind': 'recovery' if recovery else 'current',
+        'candidates': entries,
+    }))
+    return {
+        'candidate_count': len(entries),
+        'kind_counts': dict(Counter(entry['kind'] for entry in entries)),
+        'topic_counts': {tp: topic_counts[tp] for tp in dict.fromkeys(topics + tuple(sorted(topic_counts)))},
+        'lane_counts': {lane: lane_counts[lane] for lane in LANES},
+        'legacy_group_counts': dict(Counter(entry['legacy_group'] for entry in entries)),
+        'audit_reasons': dict(Counter(entry['audit_reason'] for entry in entries if entry['audit_reason'])),
+        'markdown': markdown_info, 'parts': parts, 'audit': details,
+    }
+
+
+def publish_pack(report, state, sources, out):
+    """Commit a dated Work snapshot with its index as the completion marker."""
+    day = state['target_date_jst']
+    generated = state['generated_at_utc']
+    identity = {'format': FORMAT, 'schema_version': 1, 'date_jst': day, 'generated_at_utc': generated}
+    out.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=out.parent) as staging:
+        folder = Path(staging)
+        current, recovery = partition(report, day)
+        context = source_context(report, state, sources)
+        groups = {
+            group: {
+                'current': build_section(folder, group, current[group], state, context),
+                'recovery': build_section(folder, group, recovery[group], state, context, recovery=True),
+            } for group in DOMAINS
+        }
+        coverage = write_file(folder, 'coverage.json', json_text(context))
+        index = json_text(dict(identity, status=READY, groups=groups, coverage=coverage))
+        write_atomic(out / 'index.json', json_text(dict(identity, status='building')))
+        for path in folder.iterdir():
+            path.replace(out / path.name)
+        write_atomic(out / 'index.json', index)
+    return dict(identity, status=READY, index=file_info(archive_path(day) + '/index.json', index))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--report', type=Path, default=Path('data/latest'))
+    parser.add_argument('--sources', type=Path, default=Path('sources.json'))
+    parser.add_argument('--output', type=Path, required=True)
+    args = parser.parse_args()
+    state = read_json(args.report / 'manifest.json')
+    result = publish_pack(args.report, state, read_json(args.sources)['sources'], args.output)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
+    main()

@@ -204,7 +204,7 @@ def build_pack(payload, state):
     return info,md,audit
 
 
-def write_parts(out, info, md, limit=40000):
+def write_parts(out, info, md, limit=40000, *, write=atomic):
     # The full compact file stays available; listed chunks are the preferred input.
     if len(md) <= limit:
         return [{'path':info['markdown'],'chars':len(md),'sha256':digest(md)}]
@@ -227,7 +227,7 @@ def write_parts(out, info, md, limit=40000):
     entries=[]
     for n,part in enumerate(parts,1):
         name=f"{info['group']}_part{n}.md"
-        atomic(out/name,part)
+        write(out/name,part)
         entries.append({'path':name,'chars':len(part),'sha256':digest(part)})
     return entries
 
