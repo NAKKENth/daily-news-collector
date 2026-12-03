@@ -702,6 +702,14 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         except OSError:
             pass
         print('Work preflight failed:', type(exc).__name__, file=sys.stderr)
+    # The new Work consumer has its own dated snapshot and manifest entry.
+    try:
+        from work_four_domains import archive_path, publish_pack as publish_four_domains
+        state['work_four_domains'] = publish_four_domains(report, state, all_sources, root / archive_path(target_date))
+    except Exception as exc:
+        state['work_four_domains'] = {'status': 'failed', 'date_jst': target_date,
+                                      'generated_at_utc': retrieved_at, 'error': type(exc).__name__}
+        print('Work four-domain pack failed:', type(exc).__name__, str(exc), file=sys.stderr)
     (report/'manifest.json').write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (report/'README.md').write_text('# 前日ニュース候補 '+target_date+' JST｜v0.4\n\n'+'\n'.join(f'- [{GROUP_TITLES[g]}]({g}.md)：{c}件' for g,c in counts.items())+'\n\n候補であり確認済みニュースではありません。manifest.jsonで収集状態を確認。\n',encoding='utf-8')
     db.close();print(json.dumps({k:v for k,v in state.items() if k!='source_health'},ensure_ascii=False,indent=2));return state
