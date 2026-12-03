@@ -1,6 +1,7 @@
-# portable_dac / 2026-11-30 / 候補 1–11
+# portable_dac / 2026-11-30 / 候補 1–12
 
 - [DAC Advice Please - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjBsakowYW9VbEVvcXJ0YUhIb28xcHVGV1dsQk50UFk3bXNFZ2pobkp3N0NpZ2VqZHBXdGV5blFiMVBNd0dVQ3lraDB4cWVUTHRoVGZrRV8wbVdLSmpJQVpNZXZKYmliWXJGZEJGWGJJNDdoYV9jZU1YaE1JcndvdExVdkVMRDRmenFJ?oc=5) — Audio Science Review｜優先｜2026-11-30T10:41:53+00:00 UTC｜discovery_index
+- [DAC Advice Please - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMic0FVX3lxTFByWUNtWC1hYVN5Qk1VMlpxWGVYX3NaQWM3OXRGVmFjRmNSSmU3UURzUmZteko1MTlsMHlyWWM5VkxfMThRWEFHSEtTYmxMUmx3Q3RVVHZoNGFtUFNDcmlLRTljT0ZXTFlyajM0N09VckowYjg?oc=5) — Audio Science Review｜優先｜2026-11-30T10:41:53+00:00 UTC｜discovery_index
 - [FiiO QX11 Review](https://www.headfonia.com/fiio-qx11-review) — Headfonia｜要確認｜2026-11-29T22:30:33+00:00 UTC｜article_metadata
 - [iBasso DC07Ultra Firmware & Driver - iBasso Audio](https://ibasso.com/dc07ufw) — iBasso｜要確認｜2026-11-30T12:31:52+00:00 UTC｜article_metadata
 - [iBasso DC07Ultra Firmware&UAC APP - iBasso Audio](https://ibasso.com/dc07uapp) — iBasso｜要確認｜2026-11-30T12:31:52+00:00 UTC｜article_metadata

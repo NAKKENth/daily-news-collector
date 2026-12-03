@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "4bb09f4e438ada7b39e1ceb6",
-      "topic": "tws",
-      "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Bluetooth® High Data Throughput communications guide Bluetooth® Technology Website",
-      "published_utc": "2026-12-02T09:48:38+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:48:38+00:00",
-          "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "5db7f7e63c8a769351e8470d",
       "topic": "tws",
       "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -2552,32 +2526,6 @@
       ]
     },
     {
-      "id": "5921e0e85fa2069794421d8b",
-      "topic": "wired",
-      "title": "モバイルバッテリーの発火が心配？ リスクを抑える「2つの新素材」とは",
-      "url": "http://www.phileweb.com/review/column/202612/03/3258.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "「モバ充」や「モバブ」といった略称でお馴染みの「モバイルバッテリー」。英語圏では「パワーバンク」と呼ばれる、一般消費者にも広く利用されている蓄電池です。最近注目されているのが「半固体（セミソリッド）バッテリー」。",
-      "published_utc": "2026-12-02T08:59:23+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "http://www.phileweb.com/review/column/202612/03/3258.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-02T08:59:23+00:00",
-          "title": "モバイルバッテリーの発火が心配？ リスクを抑える「2つの新素材」とは"
-        }
-      ]
-    },
-    {
       "id": "f57499387b60f52c5b12a4b9",
       "topic": "wired",
       "title": "深セン発の気鋭オーディオブランド「AIYIMA」、その実力は？VGPアワード受賞DAC「D20」レビュー！",
@@ -2727,6 +2675,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b6c863ca4988",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWJYVWNEaVNYV3ZKRjR5bUl4cE1uR2ZobWRMSGstT1hDa1hkSS1Kby1ZcklTX1RQdXVCdjJscFNLbmZuVWEyY1hVRHJfU0d1cXQzS1NiR1RQbVlIVkR1OEkzeXcteW53RVJXVWVnd0tPaXNfTEdZX1VRcVIxOHlldlA3MXl4enpaSHJZZUpnanIyUnptR1N4V0gzT1BCQXRI?oc=5",
@@ -3467,6 +3416,85 @@
           "title": "Focal Utopia OG - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "9f8be5e5a7a9fa91efa3151f",
+      "topic": "tws",
+      "title": "How to use, maintain, and safely charge your Galaxy Buds4 series - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemVMZ3JseTFRaUhfck9lTEYzMlo2VzEzVkxQanJmR3dIbGc2TVBPdFpFN1ZIOUdQM2VnWHl5N1o1RXRqMHBvaEJEaVhlOEN1QnRmbHR4eE5oOVNHSlYtR1JsU1gyMGt3YnlPZk5NdV9qXy1zVmtHemFWTW91aVdLb3VZa2ZUVHNjZzJOY0NEWXZZSHI1RGl2Sw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "How to use, maintain, and safely charge your Galaxy Buds4 series samsung.com",
+      "published_utc": "2026-12-01T19:17:50+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b6c863ca4988",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemVMZ3JseTFRaUhfck9lTEYzMlo2VzEzVkxQanJmR3dIbGc2TVBPdFpFN1ZIOUdQM2VnWHl5N1o1RXRqMHBvaEJEaVhlOEN1QnRmbHR4eE5oOVNHSlYtR1JsU1gyMGt3YnlPZk5NdV9qXy1zVmtHemFWTW91aVdLb3VZa2ZUVHNjZzJOY0NEWXZZSHI1RGl2Sw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T19:17:50+00:00",
+          "title": "How to use, maintain, and safely charge your Galaxy Buds4 series - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "7c50bccccb9b32a341a8529f",
+      "topic": "tws",
+      "title": "Google is making Android safer during calls with these latest updates - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3pxNTdJcDlRYjNZV1FlM3UweDRESVRlNEdBb2VVSDd6ZUZuNGs2aXlxU19LVGQ0RmJGM1puUW85RHpYa0dHMnFFV1hSXzVhVXJ5RnRsSDhCY0ZXMU5XRUp4OVYyem1HYnNfYjBVSkFpNnh6UW1RcGJQSGxTNGFISFhZOG9US2NZVU1PcVV5Qk8?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google is making Android safer during calls with these latest updates Android Authority",
+      "published_utc": "2026-12-02T02:51:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3pxNTdJcDlRYjNZV1FlM3UweDRESVRlNEdBb2VVSDd6ZUZuNGs2aXlxU19LVGQ0RmJGM1puUW85RHpYa0dHMnFFV1hSXzVhVXJ5RnRsSDhCY0ZXMU5XRUp4OVYyem1HYnNfYjBVSkFpNnh6UW1RcGJQSGxTNGFISFhZOG9US2NZVU1PcVV5Qk8?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T02:51:00+00:00",
+          "title": "Google is making Android safer during calls with these latest updates - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "c2430db5f88ca57057a97c09",
+      "topic": "tws",
+      "title": "I pushed Qualcomm's new Snapdragon to its limits with PS2 and PS3 emulation - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWJZb2FUTi1zWXR3VjVMMEZ5QWxIb3NkYnV2Z3BjNmozbGRHOWJ4RDZnTkI2MDh4WE5NY1BmWU9OWE1ianJKN2ZHcmVabWZpQ3ZVRFlmNW43THZRRTFaRTdIMUpLN25VUHNiclRKT2NDLVpFZFY2VmxCbFh3Sl92eXdBRXduR1ZfQmdDS1l1bENydw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "I pushed Qualcomm's new Snapdragon to its limits with PS2 and PS3 emulation Android Authority",
+      "published_utc": "2026-12-02T11:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWJZb2FUTi1zWXR3VjVMMEZ5QWxIb3NkYnV2Z3BjNmozbGRHOWJ4RDZnTkI2MDh4WE5NY1BmWU9OWE1ianJKN2ZHcmVabWZpQ3ZVRFlmNW43THZRRTFaRTdIMUpLN25VUHNiclRKT2NDLVpFZFY2VmxCbFh3Sl92eXdBRXduR1ZfQmdDS1l1bENydw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T11:00:00+00:00",
+          "title": "I pushed Qualcomm's new Snapdragon to its limits with PS2 and PS3 emulation - Android Authority"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3740,9 +3768,9 @@
     }
   ],
   "health": {
-    "partial": 22,
-    "ok": 9,
-    "deferred": 6,
+    "partial": 19,
+    "ok": 11,
+    "deferred": 7,
     "empty": 1,
     "skipped": 4,
     "manual": 2

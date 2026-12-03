@@ -1,6 +1,5 @@
-# handhelds / 2026-11-30 / 候補 51–71
+# handhelds / 2026-11-30 / 候補 51–70
 
-- [Save 90% on Dead Island 2 on Steam - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWThXeEhzUHdYRnk2cEhYaWxZMjRkRldsbHEyU3p2UllhWGdGMGY5M0pVUjYzMy1XLURpOTF0LXpkSUVPMjJNcXhnZEMzd2M5V3gzRkh2M3lLMVVEVWxzLThfd2tXWlk?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T18:47:29+00:00 UTC｜discovery_index
 - [Sea of Thieves: 2026 Edition - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZS1maHk0dTFyLU5aOHpuWi16SFZYTkREOF9mSy1SVUxlM0tsUThQbXRkeEstR0VGU3FBWk92Vi1vd0prMXVIcThnbUxTZEszLVhOeFl4enFBWmt6Z2NRaFJGRENJdEZYOU5BeVpiaWg1bFQ4TVFObHRWNA?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T16:11:47+00:00 UTC｜discovery_index
 - [Shadow Fight Arena - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE9HVmtYRmpQbmtob2NKeHdMZkduZXVVUXF2TFRReEROaW9SdlVTYjY3Tm52NVR4MjM2M2F0M1lQLWJkT1VlV0YxbklKN0hpbkVIUGFHdTl0X0RsVjZRR19SZVp6dGFrcWNrR1p3eTF2VQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T18:46:06+00:00 UTC｜discovery_index
 - [Slotbound - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qbFJOY0l3Y2lOWG9EcnlVSUh3ZVR1cG10S2lTNUs0R1B4Ny1UZzV5X1F6WjFzazNKUm96cnY5dkZ1NERsOGNrZkVONmdJQkl3OU91RzRqUTJmbDNfQWdiUWpTaw?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T18:03:36+00:00 UTC｜discovery_index

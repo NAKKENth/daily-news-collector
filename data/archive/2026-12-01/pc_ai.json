@@ -530,6 +530,32 @@
       ]
     },
     {
+      "id": "53059cd6aedc38718d726a1c",
+      "topic": "ai",
+      "title": "Access audit logs | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1VG45UW5yX2stY3NEbnpwTTdsVHBNQ2pMZ3lyUE9pMTlsS3I1eWx5NTRjR1d3amVhVV9uQ2d2TXkzbHJYY0ZsVmhxZG5YTHVQS29LeFh5UnlrWnVNdzZSNVZtejRmRHZyendwRzRXb0hVZw?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Access audit logs | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:08:53+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1VG45UW5yX2stY3NEbnpwTTdsVHBNQ2pMZ3lyUE9pMTlsS3I1eWx5NTRjR1d3amVhVV9uQ2d2TXkzbHJYY0ZsVmhxZG5YTHVQS29LeFh5UnlrWnVNdzZSNVZtejRmRHZyendwRzRXb0hVZw?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:08:53+00:00",
+          "title": "Access audit logs | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "8dcebad9d4dd142ada2d1aca",
       "topic": "ai",
       "title": "Set up the Databricks app template in ChatGPT - OpenAI Help Center",
@@ -6883,7 +6909,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports Reuters",
-      "published_utc": "2026-12-01T05:12:00+00:00",
+      "published_utc": "2026-12-01T08:15:52+00:00",
       "date_jst": "2026-12-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6896,7 +6922,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T05:12:00+00:00",
+          "published_utc": "2026-12-01T08:15:52+00:00",
           "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports - Reuters"
         }
       ]
@@ -6950,6 +6976,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T22:32:13+00:00",
           "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "83b2fd70f1b87bd49e0909e2",
+      "topic": "ai",
+      "title": "US judge balks at lawyer using AI to answer questions in court - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US judge balks at lawyer using AI to answer questions in court Reuters",
+      "published_utc": "2026-12-01T00:04:51+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T00:04:51+00:00",
+          "title": "US judge balks at lawyer using AI to answer questions in court - Reuters"
         }
       ]
     },
@@ -8262,32 +8314,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T14:36:00+00:00",
           "title": "PODCAST: Valuing OpenAI - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "5a23a4e887a9892b0fa87694",
-      "topic": "ai",
-      "title": "SocGen prepares for slowdown in AI-driven data centre financing - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzFzcFhnNzM4UHFaTUVUWmJpbmxPME4zM2hKVFBWb1hSM1JsbWY0dTJQeDRzZ2t0eXB2bEhsYTl4UDRwTnREQm1ZeU5iaFJZMmZUSVVtYmtsU0lxODJ4QjU3ZnFtWnJ5R3lBdHRUTGZHaXdYOVljSVNQbWZ2cFVUVFV6QXRTWndPUm1wc2phRlN4WFBVT05xV19GVjVMVm9sbmdZYnVIYVMyazRiTFE?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "SocGen prepares for slowdown in AI-driven data centre financing Reuters",
-      "published_utc": "2026-12-01T06:08:00+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzFzcFhnNzM4UHFaTUVUWmJpbmxPME4zM2hKVFBWb1hSM1JsbWY0dTJQeDRzZ2t0eXB2bEhsYTl4UDRwTnREQm1ZeU5iaFJZMmZUSVVtYmtsU0lxODJ4QjU3ZnFtWnJ5R3lBdHRUTGZHaXdYOVljSVNQbWZ2cFVUVFV6QXRTWndPUm1wc2phRlN4WFBVT05xV19GVjVMVm9sbmdZYnVIYVMyazRiTFE?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T06:08:00+00:00",
-          "title": "SocGen prepares for slowdown in AI-driven data centre financing - Reuters"
         }
       ]
     },
@@ -15008,6 +15034,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T06:43:49+00:00",
           "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "56681e6d3435b12ebb3fbdaa",
+      "topic": "ai",
+      "title": "MAI Code 2: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zaHJ4SDZUdjJtcWJYUS1Gd25nazBCSzZCQzlBSkxGNm5IRE95dDVWTWpuSU82c3A1eVA3NjhrYVVSWUNoRkNGZC1BamlHeHRTaC0zWEsxU193RGNDUUh0VWtmM2xmTHM5?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MAI Code 2: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-11-30T17:53:32+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zaHJ4SDZUdjJtcWJYUS1Gd25nazBCSzZCQzlBSkxGNm5IRE95dDVWTWpuSU82c3A1eVA3NjhrYVVSWUNoRkNGZC1BamlHeHRTaC0zWEsxU193RGNDUUh0VWtmM2xmTHM5?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T17:53:32+00:00",
+          "title": "MAI Code 2: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "1dd66e40105410a038b0224b",
+      "topic": "ai",
+      "title": "What happens to a user's data when they are removed from a Team or Enterprise organization? - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ245RXdfZ2pBV2t6OXpOQmhxUnR3R0l4SmlmZDVoYmxtdkV1Smx1VzBpeFNjeHZtclV2V2ZSemxSbnhGTkZVRWRiSy05QkJLY1dFUVlGZXk5aWZDdTY1MlR1TFRqd1ZaVUluN1F2MGREMGtudE5xd1hnc1pUUkF3SkdyUzdsaFNOZkdKcXNpazN4QUtZOTl6VzZYZ3hhenF6c2c1VUhaTkhqeFJWRXR6Zklfb1g3R3lJdVY4cHJ4TGdzbEJDRXZtZ3BLSlprbGN5cGs0VA?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "What happens to a user's data when they are removed from a Team or Enterprise organization? Claude Help Center",
+      "published_utc": "2026-11-30T22:11:30+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ245RXdfZ2pBV2t6OXpOQmhxUnR3R0l4SmlmZDVoYmxtdkV1Smx1VzBpeFNjeHZtclV2V2ZSemxSbnhGTkZVRWRiSy05QkJLY1dFUVlGZXk5aWZDdTY1MlR1TFRqd1ZaVUluN1F2MGREMGtudE5xd1hnc1pUUkF3SkdyUzdsaFNOZkdKcXNpazN4QUtZOTl6VzZYZ3hhenF6c2c1VUhaTkhqeFJWRXR6Zklfb1g3R3lJdVY4cHJ4TGdzbEJDRXZtZ3BLSlprbGN5cGs0VA?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:11:30+00:00",
+          "title": "What happens to a user's data when they are removed from a Team or Enterprise organization? - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "541006e1dd4ae248e3aaff7f",
+      "topic": "ai",
+      "title": "Set up the Claude LTI in Canvas by Instructure | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM1ZWYXJwWVNzT2MteEZTSTY4SmoyT09kckQ5aHhxWlZFMnQ0Sl9rWlhYMjdiRlJ4SzJfZ1NBa0ZXRmNEUE0yWGlLcTRERVlWbm9RUHR0ckY5TUVtMERmVFJqejI3czgzWEVKUm1xUjRJWjU1LXpNM1hHdHY2Snd5cVZ1U2tqOWRka2dtNXB3WHJLXzFyWmFVeEFB?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Set up the Claude LTI in Canvas by Instructure | Claude Help Center Claude Help Center",
+      "published_utc": "2026-11-30T22:44:06+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM1ZWYXJwWVNzT2MteEZTSTY4SmoyT09kckQ5aHhxWlZFMnQ0Sl9rWlhYMjdiRlJ4SzJfZ1NBa0ZXRmNEUE0yWGlLcTRERVlWbm9RUHR0ckY5TUVtMERmVFJqejI3czgzWEVKUm1xUjRJWjU1LXpNM1hHdHY2Snd5cVZ1U2tqOWRka2dtNXB3WHJLXzFyWmFVeEFB?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:44:06+00:00",
+          "title": "Set up the Claude LTI in Canvas by Instructure | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "9d28b20616341200cff35434",
+      "topic": "ai",
+      "title": "Why am I receiving an 'Output blocked by content filtering policy' error? - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVRRTluZVAzSUxkbFp2UTRoTUNhb1VQUk5KaXFRUnB3RndWLVFCT3M0NjlUbkFFdTh0bHJIdXptZnRjWnVFOEg1aXVRZHVPODlFQ3lHT1BQb20xNVpPenA5ZGVkTUFTV01kYlh0b3lqWWNDTW1yYzdiYmxuY25HZ1J1SkhvSEF4b2pQRzd6M3pyYUNqQVhvNWEtakNuc2wzME1yZVR6S2prY1EwajY5Z0tLTUJiWktL?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Why am I receiving an 'Output blocked by content filtering policy' error? Claude Help Center",
+      "published_utc": "2026-11-30T22:37:16+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTVRRTluZVAzSUxkbFp2UTRoTUNhb1VQUk5KaXFRUnB3RndWLVFCT3M0NjlUbkFFdTh0bHJIdXptZnRjWnVFOEg1aXVRZHVPODlFQ3lHT1BQb20xNVpPenA5ZGVkTUFTV01kYlh0b3lqWWNDTW1yYzdiYmxuY25HZ1J1SkhvSEF4b2pQRzd6M3pyYUNqQVhvNWEtakNuc2wzME1yZVR6S2prY1EwajY5Z0tLTUJiWktL?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:37:16+00:00",
+          "title": "Why am I receiving an 'Output blocked by content filtering policy' error? - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "9465df1426d08aa7d22073c3",
+      "topic": "ai",
+      "title": "Enabling and using the desktop extension allowlist - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNExKRk9UWHBZWHVrTjNCUWVpN1ZnbTNIMlhCMkZNU1BGekctaktxQklkQW51SG02X3JxUldzbWljU0FsZ2VSVzEyS3BOemhFUmFmMmtYZ0gyeV9PcUxjay04bHVsUlBLU25uT3hkeFVHci1KZVpzVVBJLXEzenpqUHhSZG9KRVNLQkVTRVY2blNaUGRwNVFxLWhwUl9nZ2c?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Enabling and using the desktop extension allowlist Claude Help Center",
+      "published_utc": "2026-11-30T22:47:07+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNExKRk9UWHBZWHVrTjNCUWVpN1ZnbTNIMlhCMkZNU1BGekctaktxQklkQW51SG02X3JxUldzbWljU0FsZ2VSVzEyS3BOemhFUmFmMmtYZ0gyeV9PcUxjay04bHVsUlBLU25uT3hkeFVHci1KZVpzVVBJLXEzenpqUHhSZG9KRVNLQkVTRVY2blNaUGRwNVFxLWhwUl9nZ2c?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:47:07+00:00",
+          "title": "Enabling and using the desktop extension allowlist - Claude Help Center"
         }
       ]
     }

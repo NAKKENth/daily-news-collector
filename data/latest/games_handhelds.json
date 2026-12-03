@@ -32,33 +32,6 @@
       ]
     },
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3189 - nv2a/gl: Download dirty surfaces before vertex fetch (@abaire) * #3192 - nv2a: Clear sync_pending on early return (@abaire) * #3201 - docs: Extend notes on testing (@abaire) * #3204 - nv2a: Implement two-sided lighting (@abaire) * #3199 - nv2a: Ignore SET_POINT_SIZE inside BEGIN/END (@sanketpatel32) * #3196 - tests/xbox: ",
-      "published_utc": "2026-12-01T21:33:17+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-01T21:33:17+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "172b0abeaceb7041ff432b60",
       "topic": "handhelds",
       "title": "Slay the Spire 2 - Steam",
@@ -456,7 +429,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Forza Horizon 5 Steam",
-      "published_utc": "2026-12-01T20:55:28+00:00",
+      "published_utc": "2026-12-01T23:43:39+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -469,7 +442,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T20:55:28+00:00",
+          "published_utc": "2026-12-01T23:43:39+00:00",
           "title": "Forza Horizon 5 - Steam"
         }
       ]
@@ -605,6 +578,32 @@
       ]
     },
     {
+      "id": "4e33542e179278efaaf9a6c2",
+      "topic": "racing_games",
+      "title": "Horsey Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Horsey Game Steam",
+      "published_utc": "2026-12-02T00:02:56+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T00:02:56+00:00",
+          "title": "Horsey Game - Steam"
+        }
+      ]
+    },
+    {
       "id": "5ef61db74c48686792931134",
       "topic": "racing_games",
       "title": "Le Mans Ultimate - Steam",
@@ -612,7 +611,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Le Mans Ultimate Steam",
-      "published_utc": "2026-12-01T18:32:36+00:00",
+      "published_utc": "2026-12-02T00:31:45+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -625,7 +624,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T18:32:36+00:00",
+          "published_utc": "2026-12-02T00:31:45+00:00",
           "title": "Le Mans Ultimate - Steam"
         }
       ]
@@ -735,6 +734,32 @@
       ]
     },
     {
+      "id": "bafb56bf781d2952599e3a65",
+      "topic": "racing_games",
+      "title": "Happy Wheels on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Happy Wheels on Steam Steam",
+      "published_utc": "2026-12-02T00:31:45+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T00:31:45+00:00",
+          "title": "Happy Wheels on Steam - Steam"
+        }
+      ]
+    },
+    {
       "id": "ac4371023a19c5c73fd11537",
       "topic": "racing_games",
       "title": "Driving Rogue - Steam",
@@ -757,6 +782,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T08:15:57+00:00",
           "title": "Driving Rogue - Steam"
+        }
+      ]
+    },
+    {
+      "id": "09bf19f3342dd06ca2ed5e3f",
+      "topic": "racing_games",
+      "title": "MX vs ATV Legends - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BR2pRS3N3SjEtbHNncWEyeDR5MXJkYjFpWGt1S3VHbGdub2RIcTM0Mms3blY4NkVuMFhUM2RHUDVScE9JdDVkQUxvVW5sb3NGcndtWVdNWG1mV2VvU1hqWUtlQTZWN2VQeFZKbXFB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "MX vs ATV Legends Steam",
+      "published_utc": "2026-12-01T22:45:49+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BR2pRS3N3SjEtbHNncWEyeDR5MXJkYjFpWGt1S3VHbGdub2RIcTM0Mms3blY4NkVuMFhUM2RHUDVScE9JdDVkQUxvVW5sb3NGcndtWVdNWG1mV2VvU1hqWUtlQTZWN2VQeFZKbXFB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T22:45:49+00:00",
+          "title": "MX vs ATV Legends - Steam"
         }
       ]
     },
@@ -787,6 +838,58 @@
       ]
     },
     {
+      "id": "f050c8fd9b1dc6866dae00a2",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Assetto Corsa EVO Steam",
+      "published_utc": "2026-12-02T02:38:17+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T02:38:17+00:00",
+          "title": "Assetto Corsa EVO - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c26c8aeb77736e77958b2ec0",
+      "topic": "racing_games",
+      "title": "ASUKA x Redline Reverie Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRjRDTU9YZlEzdmdaVDVTWno2OW95Y0ZycFZYVEhZdFR0SjhfcWxXTWJudFowdE0zNWdFTThXRjFhSEVIc21IZ091dF9LVERBbzVUUWx3STdXbWllSk9ZX0FMdTRrZWUwQmNoeHdJdnRoUHAzbl9oa3Y0Uzg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "ASUKA x Redline Reverie Demo Steam",
+      "published_utc": "2026-12-01T21:06:29+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRjRDTU9YZlEzdmdaVDVTWno2OW95Y0ZycFZYVEhZdFR0SjhfcWxXTWJudFowdE0zNWdFTThXRjFhSEVIc21IZ091dF9LVERBbzVUUWx3STdXbWllSk9ZX0FMdTRrZWUwQmNoeHdJdnRoUHAzbl9oa3Y0Uzg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T21:06:29+00:00",
+          "title": "ASUKA x Redline Reverie Demo - Steam"
+        }
+      ]
+    },
+    {
       "id": "8166b50068b45428b741d9b4",
       "topic": "racing_games",
       "title": "RaceRoom Racing Experience - Steam",
@@ -794,7 +897,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "RaceRoom Racing Experience Steam",
-      "published_utc": "2026-12-01T20:19:08+00:00",
+      "published_utc": "2026-12-01T23:22:32+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -807,7 +910,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T20:19:08+00:00",
+          "published_utc": "2026-12-01T23:22:32+00:00",
           "title": "RaceRoom Racing Experience - Steam"
         }
       ]
@@ -1255,6 +1358,32 @@
       ]
     },
     {
+      "id": "207800656ca858fc2de83360",
+      "topic": "handhelds",
+      "title": "Mafia: Definitive Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Mafia: Definitive Edition Steam",
+      "published_utc": "2026-12-02T01:27:13+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T01:27:13+00:00",
+          "title": "Mafia: Definitive Edition - Steam"
+        }
+      ]
+    },
+    {
       "id": "87292223b0d386e2bc13ea2e",
       "topic": "handhelds",
       "title": "YOU and ME and HER: A Love Story - Steam",
@@ -1288,7 +1417,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "MAVRIX by Matt Jones Steam",
-      "published_utc": "2026-12-02T09:59:42+00:00",
+      "published_utc": "2026-12-01T23:39:55+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1301,7 +1430,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:59:42+00:00",
+          "published_utc": "2026-12-01T23:39:55+00:00",
           "title": "MAVRIX by Matt Jones - Steam"
         }
       ]
@@ -2892,12 +3021,12 @@
     {
       "id": "76000747cc84c34f243c0eb3",
       "topic": "racing_games",
-      "title": "F1 2026 Real FIA Weather For Pure Planner 1.0 - overtake.gg",
+      "title": "F1 2026 Real FIA Weather For Pure Planner 1.1 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFl6b1ZMcHlFcmtzX3d6ZHFGNHVnYTI3Q09HMzJVU2JnYm42QTUxSTBvb2p5bjRfTlRfSGszVW1jb191SnZEUWdPMU1IWWJrRC1ra1RfWVJDaV9aSU9nbDQ1RjBPMmtYTTZpbnNIdHBBMkN2bTloZU41bUtZSzFIOU9vOFlzV3dZM2c?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "F1 2026 Real FIA Weather For Pure Planner 1.0 overtake.gg",
-      "published_utc": "2026-12-02T06:55:09+00:00",
+      "description": "F1 2026 Real FIA Weather For Pure Planner 1.1 overtake.gg",
+      "published_utc": "2026-12-02T09:36:13+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2910,8 +3039,8 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:55:09+00:00",
-          "title": "F1 2026 Real FIA Weather For Pure Planner 1.0 - overtake.gg"
+          "published_utc": "2026-12-02T09:36:13+00:00",
+          "title": "F1 2026 Real FIA Weather For Pure Planner 1.1 - overtake.gg"
         }
       ]
     },
@@ -3189,7 +3318,7 @@
       "source": "Android Authority Handheld",
       "publisher": "Android Authority",
       "description": "Hadlee Simons Android Authority",
-      "published_utc": "2026-12-02T13:21:08+00:00",
+      "published_utc": "2026-12-02T14:16:07+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3202,7 +3331,7 @@
           "source": "Android Authority Handheld",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T13:21:08+00:00",
+          "published_utc": "2026-12-02T14:16:07+00:00",
           "title": "Hadlee Simons - Android Authority"
         }
       ]
@@ -4454,15 +4583,170 @@
           "title": "iRacing® Studios NASCAR 26 - Steam"
         }
       ]
+    },
+    {
+      "id": "49f8c24e68c98e47068334e0",
+      "topic": "racing_games",
+      "title": "R8 GT2 by SKOON 2026-12-02 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qTV9sV3NoeUM4OXN0eEExQzVuRndCS1c5Uk96MTFUeWFuYk95bVBicjFLYnV5WVB1VVBrdGlnejJ5c1doaHllUVFqa05OVUl2OWU2WHdKd0JxaDdqNk5nSHktSHlNZlk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "R8 GT2 by SKOON 2026-12-02 overtake.gg",
+      "published_utc": "2026-12-02T14:48:55+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qTV9sV3NoeUM4OXN0eEExQzVuRndCS1c5Uk96MTFUeWFuYk95bVBicjFLYnV5WVB1VVBrdGlnejJ5c1doaHllUVFqa05OVUl2OWU2WHdKd0JxaDdqNk5nSHktSHlNZlk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:48:55+00:00",
+          "title": "R8 GT2 by SKOON 2026-12-02 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4dd4e9f54e114e71a9169fda",
+      "topic": "racing_games",
+      "title": "Tracks - Albert Park - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55QVV6SXpDWVBaQ1VNZHBOX0xTTkh2dDA3OVJLRnc0TWs5b25EblhJRThtbXVYaVN5RzZ3ZFRhNkp0Q0Q1czZPR3NVMWt5TmppUS1NR0JhY202dlVXSnVxdg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Tracks - Albert Park overtake.gg",
+      "published_utc": "2026-12-02T06:15:40+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55QVV6SXpDWVBaQ1VNZHBOX0xTTkh2dDA3OVJLRnc0TWs5b25EblhJRThtbXVYaVN5RzZ3ZFRhNkp0Q0Q1czZPR3NVMWt5TmppUS1NR0JhY202dlVXSnVxdg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:15:40+00:00",
+          "title": "Tracks - Albert Park - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "379d95899185751a59adcc58",
+      "topic": "racing_games",
+      "title": "F1M24 - Formula E - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQR2RTNHZtelZ4VVZfX2ZNdGEwVmNpV0YxMW1QejNFMWQ2WW5IMmEtNlNDRGx4QzktQjA2SkNtb20tVkU0Qy1PWnA3Ym40Vi1QclhDdHY4eHZoMGVJd2c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1M24 - Formula E overtake.gg",
+      "published_utc": "2026-12-02T08:59:26+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQR2RTNHZtelZ4VVZfX2ZNdGEwVmNpV0YxMW1QejNFMWQ2WW5IMmEtNlNDRGx4QzktQjA2SkNtb20tVkU0Qy1PWnA3Ym40Vi1QclhDdHY4eHZoMGVJd2c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:59:26+00:00",
+          "title": "F1M24 - Formula E - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "02aa377b21fc345d07873c4b",
+      "topic": "racing_games",
+      "title": "Apps - Persistent Drive - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQWpDaFF3WGZuQ0pwZ3BGemZxdFh3cFVselcxb2dFaGpVSGdJc0h6UWM1S09kT05DWlAzTGhRQ205Tm9zcGFtNnBVQzFyT3BoemwycjV5MkxPaEdaSm1SQjc4TzhOWU0?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Apps - Persistent Drive overtake.gg",
+      "published_utc": "2026-12-02T11:52:24+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQWpDaFF3WGZuQ0pwZ3BGemZxdFh3cFVselcxb2dFaGpVSGdJc0h6UWM1S09kT05DWlAzTGhRQ205Tm9zcGFtNnBVQzFyT3BoemwycjV5MkxPaEdaSm1SQjc4TzhOWU0?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T11:52:24+00:00",
+          "title": "Apps - Persistent Drive - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a0222f63a07af373e4665d53",
+      "topic": "racing_games",
+      "title": "Misc - F1 2026 Real FIA Weather For Pure Planner - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVl85c0tpXzJLSHh3MU9XYW1sYmg1d0xRd1lkYkVXQXVYbW9WYzhVQ19vTE9BcWdydlJQNFVzdndHamFPNHF0WW9tMW01anlvMmEtSWh0TjZOZ3hNMkFiNWJ3ODh6M1dUSTlmZS1vc0t0N3l0dWd5ZHA3SEh2ZkFRTmVhTHhPQ2tU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Misc - F1 2026 Real FIA Weather For Pure Planner overtake.gg",
+      "published_utc": "2026-12-02T06:55:09+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVl85c0tpXzJLSHh3MU9XYW1sYmg1d0xRd1lkYkVXQXVYbW9WYzhVQ19vTE9BcWdydlJQNFVzdndHamFPNHF0WW9tMW01anlvMmEtSWh0TjZOZ3hNMkFiNWJ3ODh6M1dUSTlmZS1vc0t0N3l0dWd5ZHA3SEh2ZkFRTmVhTHhPQ2tU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:55:09+00:00",
+          "title": "Misc - F1 2026 Real FIA Weather For Pure Planner - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f93b00855769257bf1b799b9",
+      "topic": "racing_games",
+      "title": "Ahorra un 60 % en «Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WWWpyNDJmb0lxTFpESVVyZHhiYWxYdzhadW1XbzVYU1BYOGVla1hySzRYVWNkeWVYaVQ3REdRVEFHdG1TRTYwT1Rjb3QxbTViMmJTVXBpYW9vY2NUOWxKSXRCTkQ1V0h6TWh4el9OazljNS1HTFBtQw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Ahorra un 60 % en «Forza Horizon 5 Steam",
+      "published_utc": "2026-12-02T00:49:44+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WWWpyNDJmb0lxTFpESVVyZHhiYWxYdzhadW1XbzVYU1BYOGVla1hySzRYVWNkeWVYaVQ3REdRVEFHdG1TRTYwT1Rjb3QxbTViMmJTVXBpYW9vY2NUOWxKSXRCTkQ1V0h6TWh4el9OazljNS1HTFBtQw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T00:49:44+00:00",
+          "title": "Ahorra un 60 % en «Forza Horizon 5 - Steam"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
     "partial": 8,
     "ok": 16,
-    "empty": 9,
-    "deferred": 1,
-    "skipped": 7,
+    "empty": 8,
+    "skipped": 9,
     "manual": 4
   }
 }

@@ -1,5 +1,6 @@
-# pc / 2026-12-02 / 候補 301–336
+# pc / 2026-12-02 / 候補 301–337
 
+- [excel is not working - Microsoft Learn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGFXTUxUMmtGUFNpbUxTa3UwSm9wWkJaVnNHME5yLURnWl8xUDhYWGJ6am5lclpxS2lmTmZibzJiM0c4WHhTR1lnZWNoNkt5WWREUndjSHZPZjJDZjJsWl9IeUt3YTN0eEpkelpYT3BzR1htY3hBVFA3YVdvLXpLWE54UlNHRjQ?oc=5) — Microsoft Windows｜要確認｜2026-12-01T15:59:41+00:00 UTC｜discovery_index
 - [excel spreadsheet vwont open in excel on my laptop - Microsoft Learn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLV81eEpXUDM5ZmdKX3FPVm13V3BzcXVZVEpfYmhHamdQYV9fZzhwX25XRVBYSUYxZk8tUjNwR3V3dzdtemJ0aENaeU12MHlxOHVsQmxScFZjSFI1Zmg3WlNSMTJJUllFdTNtazhNQjllMUVCRGpwWThiSGxTamJtMnRLSlM1NVpIbTJ3TUZLbnc5dUNWTUF3TERLd2J4OVJURWhJTzktNWEwWFpydUR3?oc=5) — Microsoft Windows｜要確認｜2026-12-01T19:00:44+00:00 UTC｜discovery_index
 - [export-compliance-review - AMD - AMD](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5) — AMD｜要確認｜2026-12-02T03:34:10+00:00 UTC｜discovery_index
 - [hotmail congestion - Microsoft Learn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPc1VrTmR0elhnRUhjcG02aFZCT2R3Wk83M19EeXJsTjZWY0ZrdllYRENfQ3ZiT0ZQQTEwUkNIUEJINnk3bnlpc1hTQS1KbXFxQ0MxMlFoZGZnbGgxLXZRdXZJcVBreDlSWnV3SUozcjNFcHQ1U1pjMGN4X2I5ekItdml2Zmw?oc=5) — Microsoft Windows｜要確認｜2026-12-01T18:34:05+00:00 UTC｜discovery_index

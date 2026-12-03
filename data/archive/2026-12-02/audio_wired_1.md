@@ -19,7 +19,6 @@
 - [ニトリ、2台に分離する「パーソナルシネマスピーカー」。1台ずつ単独使用も可能／マグネットで壁設置も](http://www.phileweb.com/news/d-av/202612/02/66524.html) — PHILE WEB｜要確認｜2026-12-02T09:16:00+00:00 UTC｜feed_published
 - [ブライトーン、オーディオユニオンお茶の水店でRS Audio「MF-1」「CF-1」試聴会を12/5開催](https://www.phileweb.com/news/audio/202612/02/28473.html) — PHILE WEB｜要確認｜2026-12-02T02:33:40+00:00 UTC｜article_metadata
 - [マッキントッシュ、ブランド初のストリーミングプリアンプ「CS7500」。Qobuz Connect対応／Roon Ready認証も取得](https://www.phileweb.com/news/audio/202612/02/28475.html) — PHILE WEB｜要確認｜2026-12-02T03:45:27+00:00 UTC｜article_metadata
-- [モバイルバッテリーの発火が心配？ リスクを抑える「2つの新素材」とは](http://www.phileweb.com/review/column/202612/03/3258.html) — PHILE WEB｜要確認｜2026-12-02T08:59:23+00:00 UTC｜feed_published
 - [伝統的なディスク再生に、豊富な機能性とR2R DACで新たな風を吹き込んだ。SHANLING「SCD1.3 R」レビュー](http://www.phileweb.com/review/article/202612/03/6757.html) — PHILE WEB｜要確認｜2026-12-02T09:55:06+00:00 UTC｜feed_published
 - [実家に本格オーディオをセッティングしたが使われなかったので、マランツ「MODEL M1」を買ってみた](https://av.watch.impress.co.jp/docs/review/review/2157565.html) — AV Watch Audio｜要確認｜2026-12-01T23:00:00+00:00 UTC｜article_metadata
 - [深セン発の気鋭オーディオブランド「AIYIMA」、その実力は？VGPアワード受賞DAC「D20」レビュー！](http://www.phileweb.com/review/article/202612/03/6749.html) — PHILE WEB｜要確認｜2026-12-02T08:41:36+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Meze Copper PCUHD Premium Cable 3.5mm to 6.3mm - Head-Fi.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxORFFEVHpNaHpXbkQzbExXY0ZQbnk3TFhyNl9UVXdlVVUyNHVPRVRuQUpKQU1lcThHQkk2MmlhLWRka2duZkxTZExKaW54aWp2WVRtOFI0cVNobnhDejBqWjZzb2NOLXplOUVfejh6S1BKUzZiMEwzcE9QZWlEWEtpNDJUNFRrdXBKYVE4d1hRNkNzUWN6?oc=5) — Head-Fi｜要確認｜2026-12-02T02:36:10+00:00 UTC｜discovery_index
 - [Moondrop Edge 2 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xV3IzYmRiWXlFS1JVZFFtRmJtenpza05YVmlYMkk4TTN2b3g5bHFIUjJXQUQzNFNVVG41QVBkTU92RWtVVVJuZUgzZE4zSmZlWUhncW14ZS1yVk56RldKcl9IZjBtZw?oc=5) — Head-Fi｜要確認｜2026-12-02T05:30:25+00:00 UTC｜discovery_index
 - [Moondrop Edge 2 - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGeExwRmtKUFZ5SUxjazRWZVpqZUI0WXV0cUdWVTY0OGZYbG92VEpZMGp4RUM3QkEtQW1BLTFoWEJfTmRKVWNiaENzOXYyekZKamRPZ2ZPT1JyX3JWMDV4Q2FpRkNFQV8xUksySXo2OA?oc=5) — Head-Fi｜要確認｜2026-12-02T05:30:25+00:00 UTC｜discovery_index
+- [My first time - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kV2JFYWNtWWNFbG1YOUx4S0hrLVJMck10MXZWNXhfMnppQmk5bXVjRVBFcjJCZDhWM0ZKSEM3bC10bHF2Q09RdGlGcGRVOWRQNkJ3WWUtMG83Q2cyU2FaUkhwQXRIVlN3dm9LZU8yaHFYdUVh?oc=5) — Head-Fi｜要確認｜2026-12-01T21:45:29+00:00 UTC｜discovery_index

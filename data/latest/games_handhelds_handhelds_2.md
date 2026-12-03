@@ -1,5 +1,6 @@
-# handhelds / 2026-12-02 / 候補 51–94
+# handhelds / 2026-12-02 / 候補 51–95
 
+- [Manor Lords - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hUVM4LUNBa21ReTdkaHRGWENqZk5sUTdMTUllRHpYSGpON292R004c3Z0NHcwcFNka1lGMUFnWVU1bk5LdXVuam1DOE5CNllSWVN4WmNRN3ItalRmSjBHWEJXaDFGUQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T21:08:41+00:00 UTC｜discovery_index
 - [MapleStory - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T18:32:39+00:00 UTC｜discovery_index
 - [Moomintroll: Winter's Warmth - Steam](https://news.google.com/rss/articles/CBMiekFVX3lxTFBsQ2NMVVpxNUpHeTVlblNlNVFlZk9IbUpZMnJKWHNhc2lXT21pWWd6bEs0cG16Nkl1X29SNXJUdGFkUnJUM1JiWTh4R2JCMGRHNzdrNFhaMDVmUkdFOFVHOVBVUW1LUTJ5Y1FzNnVxMi1NWEdONUltSWZ3?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T20:59:11+00:00 UTC｜discovery_index
 - [Mount & Blade II: Bannerlord - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE01Tl9tek9PY2xJd1RsUXZwUmJ0LXRhY1JENFd5VzdkbkE1clhHRTFxOHljODg3UzQxc2tZWkQtM0tfMEFkZF9WR0VWdk9vVlU3dHY1RWxBUzd4c0RNZzZ0dmhsTy1mMmFyYVVtYXhGeVV0Uk5WN2E0?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T20:07:12+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
-# wired / 2026-12-02 / 候補 51–67
+# wired / 2026-12-02 / 候補 51–66
 
-- [My first time - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kV2JFYWNtWWNFbG1YOUx4S0hrLVJMck10MXZWNXhfMnppQmk5bXVjRVBFcjJCZDhWM0ZKSEM3bC10bHF2Q09RdGlGcGRVOWRQNkJ3WWUtMG83Q2cyU2FaUkhwQXRIVlN3dm9LZU8yaHFYdUVh?oc=5) — Head-Fi｜要確認｜2026-12-01T21:45:29+00:00 UTC｜discovery_index
 - [My first time - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTFBTQ3I1Qm5JN0J2XzRudUFpSWlLNjdrUFJlWHk1U2d3ZGxJcGVEZjFDUWpnVXViTmNqYm9mUEZsdDNKSDNqblhKaE1TalhwS2NqazZLU2EtNG5pNHRBZkp2R2p3ZnljLXhhLVFxOG9TclpIMTR1?oc=5) — Head-Fi｜要確認｜2026-12-01T21:45:29+00:00 UTC｜discovery_index
 - [Night Oblivion Hermes - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE5udWJWY1VjRmFMS0ZId21CdnlhaG9OZUpQRVlIVDdoZHlveE1FcUNabzNPd1BRd3BZOFU3T0tWUWtEaDNrYmJucF82d1k5OGVMTmpIZVVFczJMdXhNMTNfR3pLMkRwdld3SUZKTDNR?oc=5) — Head-Fi｜要確認｜2026-12-02T01:22:20+00:00 UTC｜discovery_index
 - [Night Oblivion Hermes - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE8xeFFjcHN0cU5NZHpVZDYzbVRFTDF0OEswUmhYaHphelZuZ1VwT0huWFo3WlFqbTVXTEU5dndaRExnNlpMTFpKM0hrcTJsQ05xRzFHLUxDUDhMWFRaZnk3eU85Z0ljekRUSXNtOW82QXdhQUk3QTRV?oc=5) — Head-Fi｜要確認｜2026-12-02T01:22:20+00:00 UTC｜discovery_index

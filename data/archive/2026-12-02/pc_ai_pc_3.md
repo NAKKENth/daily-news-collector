@@ -26,7 +26,7 @@
 - [【本日みつけたお買い得品】約6万8千円オフ！32GBメモリ/1TB SSDのCore Ultraノートがお買い得](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161058.html) — PC Watch｜要確認｜2026-12-02T00:44:07+00:00 UTC｜feed_published
 - [コンテキストが伸びても速いまま、NVIDIAの「Nemotron 4 Super」](https://pc.watch.impress.co.jp/docs/news/2161291.html) — PC Watch｜要確認｜2026-12-02T07:41:55+00:00 UTC｜feed_published
 - [スケルトンフレーム採用のゲーミングマウス「GravaStar Mercury X Air」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160941.html) — AKIBA PC Hotline｜要確認｜2026-12-02T04:05:00+00:00 UTC｜article_metadata
-- [ヨドバシ・ドット・コム「2027年 夢のお年玉箱」の告知ニュースが2週連続で注目を集める AKIBA PC Hotline! 先週のアクセスランキング 26年11月23日～26年11月30日](https://akiba-pc.watch.impress.co.jp/docs/rank/access/2160864.html) — AKIBA PC Hotline｜要確認｜2026-12-02T08:05:00+00:00 UTC｜feed_published
+- [ヨドバシ・ドット・コム「2027年 夢のお年玉箱」の告知ニュースが2週連続で注目を集める](https://akiba-pc.watch.impress.co.jp/docs/rank/access/2160864.html) — AKIBA PC Hotline｜要確認｜2026-12-02T08:05:00+00:00 UTC｜article_metadata
 - [亞馬遜網路服務（AWS）擴展基於 Arm 架構的 Graviton5 產品組合，推出全新高頻版本](https://benchlife.info/aws-arm-based-graviton5) — BenchLife｜要確認｜2026-12-02T04:59:39+00:00 UTC｜feed_published
 - [壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ](https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html) — PC Watch｜要確認｜2026-12-01T21:04:00+00:00 UTC｜feed_published
 - [更多 AIC 合作夥伴加入，Colorful、Palit 與 PC Partner 將推出 NVIDIA RTX Spark 迷你電腦](https://benchlife.info/colorful-palit-pc-partner-aic-will-launch-rtx-spark-mini-pc-at-2027) — BenchLife｜要確認｜2026-12-02T01:17:53+00:00 UTC｜feed_published
