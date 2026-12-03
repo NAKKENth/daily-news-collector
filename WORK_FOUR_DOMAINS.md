@@ -1,5 +1,7 @@
 # Work向け4分野 v0.4 改修・検証
 
+この資料は初回の検証を記録しています。再判定した分類と最新の取得手順・運用案は [追加検証](WORK_FOUR_DOMAINS_FINAL.md) を参照。
+
 ## 引き継ぎと実装
 
 - 改修起点は GitHub の既定ブランチ `main` の `1e7fdb88711aaf27658d87df227454bf2534fc83`（2026-12-03 17:58:39 JST）。チェックアウト直後の作業ツリーはクリーン。もう一つのリモートブランチは `v0.4-motorsport-preflight`（`cfc5fd6`）。作業は `codex/work-four-domains`。
