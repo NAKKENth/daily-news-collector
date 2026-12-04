@@ -1261,7 +1261,7 @@
       "url": "https://www.techpowerup.com/355449/fornite-on-linux-now-in-beta-steam-deck-still-not-supported-but-ball-is-in-valves-court",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "After revealing plans to bring Fortnite to Linux and later releasing the EAC for Linux v2 requirements and compatibility, Epic Games has officially announced in a blog post that Fortnite is playable on Linux using the Proton compatibility layer, albeit in beta. Officially, only Bazzite, CachyOS,...",
+      "description": "After revealing plans to bring Fortnite to Linux and later releasing the EAC for Linux v2 requirements and compatibility, Epic Games has officially announced in a blog post that Fortnite is playable on Linux using the Proton compatibility layer, albeit in beta. Officially, only Bazzite, CachyOS , Fedora, Nobara, Omarchy, and Ubuntu have been tested",
       "published_utc": "2026-12-03T17:59:14+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "source_feed_published",
@@ -1648,7 +1648,7 @@
       "url": "https://www.techpowerup.com/355458/amds-new-ryzen-5-7525u-brings-handheld-z2-a-silicon-to-laptops",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "AMD has listed the Ryzen 5 7525U on its website without an announcement. It is built on Zen 2, which is interesting since that architecture is 7 years old at this point. The chip has 4 cores and 8 threads, with a 2.8 GHz base clock and 3.8 GHz boost clock. There's an RDNA 2 iGPU with 8 compute...",
+      "description": "AMD has listed the Ryzen 5 7525U on its website without an announcement. It is built on Zen 2, which is interesting since that architecture is 7 years old at this point. The chip has 4 cores and 8 threads, with a 2.8 GHz base clock and 3.8 GHz boost clock. There's an RDNA 2 iGPU with 8 compute units running up to 1.8 GHz. The default TDP is 15 W, w",
       "published_utc": "2026-12-03T20:39:34+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "source_feed_published",
@@ -2814,12 +2814,12 @@
       "url": "https://traxion.gg/watkins-glen-is-coming-to-rennsport",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "Watkins Glen is set to appear in Rennsport's upcoming GT4 Expansion Pack DLC. The post Watkins Glen is coming to Rennsport appeared first on Traxion.GG .",
+      "description": "Watkins Glen is set to appear in Rennsport's upcoming GT4 Expansion Pack DLC.",
       "published_utc": "2026-12-04T11:35:27+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2827,11 +2827,15 @@
           "url": "https://traxion.gg/watkins-glen-is-coming-to-rennsport",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T11:35:27+00:00",
           "title": "Watkins Glen is coming to Rennsport"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T11:35:27+00:00",
+      "article_modified_raw": "2026-12-04T11:35:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a28f3c21457ea633b0d6173a",
@@ -3602,52 +3606,18 @@
       ]
     },
     {
-      "id": "c92bd6cc580c3a0b9811916f",
-      "topic": "handhelds",
-      "title": "A compact power station with surprisingly useful extras: Nitigo P1800 hands-on review",
-      "url": "https://www.notebookcheck.net/A-compact-power-station-with-surprisingly-useful-extras-Nitigo-P1800-hands-on-review.1466955.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "A side compartment with a few surprises. | There are plenty of compact power stations with 1,024 Wh of capacity, 1,800 W of output, and UPS functionality. In our testing, the Nitigo P1800 surprised us with hidden extras—something we haven’t often seen in other solar generators.",
-      "published_utc": "2026-12-04T14:00:00+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/A-compact-power-station-with-surprisingly-useful-extras-Nitigo-P1800-hands-on-review.1466955.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T14:00:00+00:00",
-          "title": "A compact power station with surprisingly useful extras: Nitigo P1800 hands-on review"
-        },
-        {
-          "url": "https://www.notebookcheck.net/A-compact-power-station-with-surprisingly-useful-extras-Nitigo-P1800-hands-on-review.1466955.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T14:00:00+00:00",
-          "title": "A compact power station with surprisingly useful extras: Nitigo P1800 hands-on review"
-        }
-      ]
-    },
-    {
       "id": "7df82fb763cbe7e944b6723e",
       "topic": "handhelds",
-      "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+      "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops — processor resurfaces as Ryzen 5 7525U CPU for the budget market",
       "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
+      "description": "With the Steam Deck massively out of stock, AMD appears to have rebadged and rereleased the processor as the Ryzen 5 7525U",
       "published_utc": "2026-12-04T14:45:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "ハンドヘルド候補",
       "sources": [
@@ -3655,11 +3625,15 @@
           "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T14:45:00+00:00",
-          "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops"
+          "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops — processor resurfaces as Ryzen 5 7525U CPU for the budget market"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T14:45:00+00:00",
+      "article_modified_raw": "2026-12-04T14:45:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e02da57e1e0a6c1f2eb58d86",
@@ -3742,16 +3716,16 @@
     {
       "id": "a8393f9c835cf6e6ad5780b0",
       "topic": "handhelds",
-      "title": "Enthusiast Builds Fully Modular Intel-Powered Handheld PC With Swappable Controls, Windows & Linux Support; Kickstarter Goal Smashed",
+      "title": "Enthusiast Builds Fully Modular Intel-Powered Handheld PC With Swappable Controls, Windows &#038; Linux Support; Kickstarter Goal Smashed",
       "url": "https://wccftech.com/enthusiast-builds-fully-modular-intel-powered-handheld-pc-with-swappable-controls-windows-kickstarter-goal-smashed",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "While the handheld gaming PC market is becoming increasingly crowded, one enthusiast has taken matters into his own hands. Following nearly 12 months of development and prototyping, Mogozen's CG Deck, a retro-futuristic modular x86 handheld PC designed around customization, repairability, and hardware expandability, has successfully surpassed its K",
+      "description": "The CG Deck modular handheld PC surpasses its Kickstarter goal, featuring an Intel N150 CPU, swappable controls, and native Windows and Linux support.",
       "published_utc": "2026-12-04T13:57:17+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "ハンドヘルド候補",
       "sources": [
@@ -3759,11 +3733,15 @@
           "url": "https://wccftech.com/enthusiast-builds-fully-modular-intel-powered-handheld-pc-with-swappable-controls-windows-kickstarter-goal-smashed",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T13:57:17+00:00",
-          "title": "Enthusiast Builds Fully Modular Intel-Powered Handheld PC With Swappable Controls, Windows & Linux Support; Kickstarter Goal Smashed"
+          "title": "Enthusiast Builds Fully Modular Intel-Powered Handheld PC With Swappable Controls, Windows &#038; Linux Support; Kickstarter Goal Smashed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T13:57:17+00:00",
+      "article_modified_raw": "2026-12-04T14:12:07+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5f76cb3f0df1bf6545d4aa53",

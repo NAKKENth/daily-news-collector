@@ -1,11 +1,11 @@
 # games_mobile_audio | 2026-12-04 JST | 見逃し回収
-生成 2026-12-04T19:28:42+00:00 / 候補 454件
+生成 2026-12-04T21:14:29+00:00 / 候補 454件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (76)
+## priority (75)
 ### racing_games
 R0235 Eestikeelne kaardilugeja – Assetto Corsa Rally 1.1 fix | overtake.gg | 11/27 23:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-27
 R0242 Forza Horizon 5 | Steam | 11/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-27
@@ -57,11 +57,11 @@ R0343 Grado HP100 SE Headphones w/ Extra cushions! | Head-Fi.org | 11/30 17:00 d
 R0354 HiFi & Headphone Audio Meetup of Silicon Valley, Jan 22, 2027 | Head-Fi.org | 11/30 01:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
 R0365 iBasso AMP18 Balanced Amp Card for DX340(DX300,DX320) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
 R0342 Lampizator Golden Atlantic TRP Balanced E11P | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0323 Crinear Nightfall IEM | Head-Fi.org | 12/01 03:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0324 Crinear Nightfall IEM | Head-Fi.org | 12/01 03:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
 R0335 How useful are IEM graphs if you have not tried the fit? | Head-Fi.org | 12/01 08:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0327 Putting a pair of speakers inside your headphones with EffectDeck, IR Reverb and BRIR! | Audio Science Review (ASR) Forum | 12/01 20:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01 | 調査束 v03:55fe9f1be235
-R0328 The BEST Sound of Your LIFE! 6 TOTAL Audiophile Headphones to Buy NOW in 2026 | Head-Fi.org | 12/01 05:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0302 Cayin iHA-8 - Class A Discrete Headphone Amplifier | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0328 Putting a pair of speakers inside your headphones with EffectDeck, IR Reverb and BRIR! | Audio Science Review (ASR) Forum | 12/01 20:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01 | 調査束 v03:55fe9f1be235
+R0329 The BEST Sound of Your LIFE! 6 TOTAL Audiophile Headphones to Buy NOW in 2026 | Head-Fi.org | 12/01 05:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0303 Cayin iHA-8 - Class A Discrete Headphone Amplifier | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
 ### portable_dac
 R0400 Auris Euterpe Tube Headphone Amp / DAC | Head-Fi.org | 11/28 03:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-28
 R0393 dongle portable dac | Audio Science Review (ASR) Forum | 11/29 17:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-29
@@ -84,18 +84,17 @@ R0388 Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones | eu.sennheiser
 R0345 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 08:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
 R0352 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
 R0361 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
-R0329 JBL Live 780NC | Wireless over-ear Noise Cancelling headphones | JBL | 12/01 10:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
 R0334 Noble Audio Noble 4 Universal IEMs (Acrylic Classic) – Complete Full Set | Head-Fi.org | 12/01 07:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0321 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/01 18:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0305 Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones | uk.sennheiser-hearing.com | 12/02 04:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0301 Sennheiser MOMENTUM 4 Wireless – Pride Edition Headphones | eu.sennheiser-hearing.com | 12/02 02:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0295 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/02 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0322 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/01 18:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0306 Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones | uk.sennheiser-hearing.com | 12/02 04:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0302 Sennheiser MOMENTUM 4 Wireless – Pride Edition Headphones | eu.sennheiser-hearing.com | 12/02 02:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0296 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/02 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
 
 ## direct (1)
 ### wired
 R0432 4K UHD BD『インタビュー・ウィズ・ヴァンパイア』、4Kで再誕した闇と血の祝祭。明暗対比に酔いしれる | PHILE WEB | 11/27 19:48 feed_published | http://www.phileweb.com/review/column/202611/30/3240.html | 元の日付 2026-11-27
 
-## discovery (377)
+## discovery (378)
 ### racing_games
 R0238 #55 Ferrari 250 LM - BOAC 500 1967 - Updates | overtake.gg | 11/27 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-27
 R0230 [AMS2] F1 2020 Season 1.07 | overtake.gg | 11/27 19:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-27
@@ -338,3 +337,5 @@ R0090 OceanBait | Steam | 12/01 02:22 discovery_index | 見出し検索・詳細
 R0060 Save 20% on SCRAPSCRAP on Steam | Steam | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
 R0052 Treeworld: Sky Haven | Steam | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
 R0032 Across the Obelisk: Tales from the Obelisk | Steam | 12/02 22:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0020 Climbing Gym Manager | Steam | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0025 Colonials | Steam | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02

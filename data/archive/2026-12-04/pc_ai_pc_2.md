@@ -1,6 +1,5 @@
 # pc / 2026-12-04 / 候補 51–100
 
-- [DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃](https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html) — PC Watch｜要確認｜2026-12-03T21:24:00+00:00 UTC｜feed_published
 - [DirectStorage 1.4: Microsoft sagt XXL-Spiele­installationen den Kampf an](https://www.computerbase.de/news/storage/directstorage-1-4-microsoft-will-spieleinstallationen-schrumpfen-lassen.100659) — ComputerBase｜要確認｜2026-12-04T05:30:00+00:00 UTC｜feed_published
 - [Dispatch Season 2 Is Confirmed by AdHoc Studio, Brings Back Aaron Paul as Robert Robertson III and Carries Over Player Decisions From Season 1](https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul) — Wccftech｜要確認｜2026-12-04T08:15:00+00:00 UTC｜feed_published
 - [Ein Jahr nach dem Crucial-Aus: Micron stellt DDR5-9200 vor, Gamer dürfen nur zuschauen](https://www.computerbase.de/news/arbeitsspeicher/ein-jahr-nach-dem-crucial-aus-micron-stellt-ddr5-9200-vor-aber-gamer-duerfen-nur-zuschauen.100674) — ComputerBase｜要確認｜2026-12-04T14:37:00+00:00 UTC｜feed_published
@@ -39,6 +38,7 @@
 - [Ryzen 5 7525U: AMD betreibt Reste­verwertung mit dem Chip des Steam Decks](https://www.computerbase.de/news/prozessoren/ryzen-5-7525u-amd-betreibt-resteverwertung-mit-dem-chip-des-steam-decks.100665) — ComputerBase｜要確認｜2026-12-04T09:17:00+00:00 UTC｜feed_published
 - [Spielverkäufe: GTA 6 lässt Steam-Umsätze erstmals sinken](https://www.computerbase.de/news/gaming/spielverkaeufe-gta-6-laesst-steam-umsaetze-erstmals-sinken.100657) — ComputerBase｜要確認｜2026-12-03T15:37:00+00:00 UTC｜feed_published
 - [Steam Hardware Survey: RTX 5070 Retakes Top Spot as Linux Keeps Climbing](https://www.techpowerup.com/355460/steam-hardware-survey-rtx-5070-retakes-top-spot-as-linux-keeps-climbing) — TechPowerUp｜要確認｜2026-12-03T23:35:52+00:00 UTC｜feed_published
+- [Steam Records A Big Jump In 8 GB And 12 GB GPU Share As RTX 5070 Climbs Near 4.0% While 8 GB Cards Gain Ground](https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share) — Wccftech｜要確認｜2026-12-03T15:38:50+00:00 UTC｜article_metadata
 - [TSUKUMO通販サイト利用者の個人情報が流出した可能性、業務委託先への不正アクセスで](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162204.html) — AKIBA PC Hotline｜要確認｜2026-12-04T11:14:00+00:00 UTC｜feed_published
 - [Tesla CEO Elon Musk Revealed That A “Hardware Bug” Inside A Third-Party Chip’s IP Reduced The AI3’s Effective Memory Bandwidth To One-Eighth Of The AI4](https://wccftech.com/tesla-ai3-hardware-bug-third-party-ip-memory-bandwidth) — Wccftech｜要確認｜2026-12-04T11:23:23+00:00 UTC｜feed_published
 - [The Game Awards 2026: Where To Watch, All Nominees, What to Expect](https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect) — Wccftech｜要確認｜2026-12-04T12:28:37+00:00 UTC｜feed_published

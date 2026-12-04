@@ -1,21 +1,19 @@
 # pc_hardware | 2026-12-04 JST | 対象日と日時不明
-生成 2026-12-04T19:28:42+00:00 / 候補 213件
+生成 2026-12-04T21:14:29+00:00 / 候補 213件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:empty, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-sk-hynix:empty, pc_ai-techpowerup:ok cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-videocardz:empty
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:failed, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 
-## priority (38)
+## priority (35)
 ### processors
 C0110 (PR) ESGAMING Introduces FLOAT M360: A Floating-Chassis PC Case with Direct GPU Airflow | TechPowerUp | 12/04 19:36 feed_published | https://www.techpowerup.com/355477/esgaming-introduces-float-m360-a-floating-chassis-pc-case-with-direct-gpu-airflow
 C0205 AMD Ryzen™ Chipset Driver Release Notes 8.11.26.148 | AMD | 12/04 06:04 discovery_index | 見出し検索・詳細JSON参照
 C0147 ASRock Teases Z990 Nova WiFi While Maxsun Readies Terminator Z990 Motherboard For Core Ultra Series 4 | Wccftech | 12/04 21:05 article_metadata | https://wccftech.com/asrock-teases-z990-nova-wifi-while-maxsun-readies-terminator-z990-motherboard
-C0047 Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks | Tom’s Hardware | 12/04 06:00 feed_published | https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks
 C0011 CPU-Gerüchte: Chiplet-Overclocking und 6 GHz bei AMD Ryzen mit Zen 6 | ComputerBase | 12/04 03:49 feed_published | https://www.computerbase.de/news/prozessoren/cpu-geruechte-chiplet-overclocking-und-6-ghz-bei-amd-ryzen-mit-zen-6.100660
 C0212 GameNative now puts your Snapdragon device’s NPU to good use for upscaling graphics | Android Authority | 12/04 19:49 discovery_index | 見出し検索・詳細JSON参照
 C0148 NVIDIA GeForce RTX 20 & 30 GPUs Get A New Lease On Life With INT8 DLSS Mod, Delivering Up To 15% More FPS & Smoother Ray Tracing | Wccftech | 12/04 20:30 article_metadata | https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing
 C0104 Ryzen 5 7525U: AMD betreibt Reste­verwertung mit dem Chip des Steam Decks | ComputerBase | 12/04 18:17 feed_published | https://www.computerbase.de/news/prozessoren/ryzen-5-7525u-amd-betreibt-resteverwertung-mit-dem-chip-des-steam-decks.100665
-C0041 Steam Records A Big Jump In 8 GB And 12 GB GPU Share As RTX 5070 Climbs Near 4.0% While 8 GB Cards Gain Ground | Wccftech | 12/04 00:38 feed_published | https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share
 ### memory_storage
 C0109 (PR) V-Color Launches Exclusive GBS Lighting Control with Single-Module Up to 128GB DDR5-8000 OC RDIMM for Workstation | TechPowerUp | 12/04 20:27 feed_published | https://www.techpowerup.com/355478/v-color-launches-exclusive-gbs-lighting-control-with-single-module-up-to-128gb-ddr5-8000-oc-rdimm-for-workstation
 C0013 Adrenalin 26.12.1: AMD fixt SSD-Schreibbug jetzt auch auf alten Grafikkarten | ComputerBase | 12/04 01:00 article_metadata | https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656
@@ -32,12 +30,11 @@ C0119 Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Un
 C0049 Lost live chat in getting help with windows update. | Microsoft Learn | 12/04 02:45 discovery_index | 見出し検索・詳細JSON参照
 C0080 Microsoft Traces Windows 11 Boot Failures to an Outdated Disc-Burning Driver | TechPowerUp | 12/04 10:30 feed_published | https://www.techpowerup.com/355470/microsoft-traces-windows-11-boot-failures-to-an-outdated-disc-burning-driver
 C0056 RTX PRO 6000 Max-Q (Windows 11): login-screen crash and 120 Hz lockup on 597.30/621.xx, fixed with R580 582.99 and ASPEED driver | NVIDIA Developer Forums | 12/04 02:21 discovery_index | 見出し検索・詳細JSON参照
-C0037 This Tiny, Free Windows 11 Repair Tool Can Fix Dozens of Annoying OS Issues With a Single Click | Wccftech | 12/04 02:40 feed_published | https://wccftech.com/this-tiny-free-windows-11-repair-tool-can-fix-dozens-of-annoying-os-issues-with-a-single-click
+C0037 This Tiny, Free Windows 11 Repair Tool Can Fix Dozens of Annoying OS Issues With a Single Click | Wccftech | 12/04 02:40 article_metadata | https://wccftech.com/this-tiny-free-windows-11-repair-tool-can-fix-dozens-of-annoying-os-issues-with-a-single-click
 C0022 Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft | Tom’s Hardware | 12/04 00:00 feed_published | https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software
 C0101 Windows 11: Ein Relikt aus der CD/DVD-Ära legt aktuelle PCs lahm | ComputerBase | 12/04 21:55 article_metadata | https://www.computerbase.de/news/apps/windows-11-alte-cd-dvd-brennertreiber-legen-aktuelle-pcs-lahm.100671
 ### pc_technology
 C0108 (PR) ASRock All-in-One Liquid Coolers Fully Support the Upcoming Intel LGA1954 Socket | TechPowerUp | 12/04 21:16 feed_published | https://www.techpowerup.com/355479/asrock-all-in-one-liquid-coolers-fully-support-the-upcoming-intel-lga1954-socket
-C0017 AMD CTO Calls Weaker PC Demand Good News for Server Memory Supply | TechPowerUp | 12/04 05:10 feed_published | https://www.techpowerup.com/355457/amd-cto-calls-weaker-pc-demand-good-news-for-server-memory-supply
 C0151 ASUS ProArt GR1X Review - RTX Spark Mini PC With Strong Cooling and All-Rounder Performance | Wccftech | 12/04 19:20 feed_published | https://wccftech.com/review/asus-proart-gr1x-review-rtx-spark-mini-pc
 C0030 Backbone expands into PC gaming and debuts its new PlayStation-style controller | TechCrunch | 12/04 02:25 article_metadata | https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller
 C0082 darkFlash Prepares the DK2000 Mesh "Neo Normal" Mid-Tower PC Case | TechPowerUp | 12/04 09:27 feed_published | https://www.techpowerup.com/355467/darkflash-prepares-the-dk2000-mesh-neo-normal-mid-tower-pc-case
@@ -50,11 +47,13 @@ C0203 Release Notes | NVIDIA Docs | 12/04 16:06 discovery_index | 見出し検�
 C0125 Take-Two Sends New DMCA Wave Against GTA 6 PC Ports | TechPowerUp | 12/04 08:58 feed_published | https://www.techpowerup.com/355468/take-two-sends-new-dmca-wave-against-gta-6-pc-ports
 C0028 Windows11が起動しない不具合。Windows Update後に発生。KB5127936、KB5132061、KB5132057等に起因 | NichePCGamer | 12/04 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134518.html
 
-## direct (78)
+## direct (81)
 ### processors
 C0141 AMD Reaffirms Its Neural Rendering Ambitions, Promises To Bring FSR To More Older & Next-Gen GPUs: “We Did It For Love” | Wccftech | 12/04 23:49 feed_published | https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love
 C0118 Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran | Tom’s Hardware | 12/04 19:30 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan
+C0047 Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks | Tom’s Hardware | 12/04 06:00 article_metadata | https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks
 C0038 Elizabeth Warren Says It’s Time To Break Up NVIDIA If It Thinks It Has Become “Too Big,” As Jensen Huang Says He Believes Megaspeed Did Not Divert GPUs To China | Wccftech | 12/04 01:46 feed_published | https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china
+C0041 Steam Records A Big Jump In 8 GB And 12 GB GPU Share As RTX 5070 Climbs Near 4.0% While 8 GB Cards Gain Ground | Wccftech | 12/04 00:38 article_metadata | https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share
 ### memory_storage
 C0143 Best Buy Accused Of Stealing 4TB SSD Worth $1,100 During Gaming Laptop Service; Owner Says High-Capacity Drive Was Replaced With 1TB OEM One | Wccftech | 12/04 23:04 article_metadata | https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service
 C0044 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃 | PC Watch | 12/04 06:24 feed_published | https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
@@ -75,6 +74,7 @@ C0095 15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開 | PC Wa
 C0112 300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売 | PC Watch | 12/04 17:02 feed_published | https://pc.watch.impress.co.jp/docs/news/2162103.html
 C0024 4枚刺しで120Bモデルも動くIntel Arc Pro B70搭載ビデオカードがASUSから | AKIBA PC Hotline | 12/04 00:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161665.html
 C0026 Amazon Orders 120 More New Glenn Launches for Leo, and Becomes the First Customer for the Giant 9×4 | Hardware Busters | 12/04 04:10 feed_published | https://hwbusters.com/news/amazon-orders-120-more-new-glenn-launches-for-leo-and-becomes-the-first-customer-for-the-giant-9x4
+C0017 AMD CTO Calls Weaker PC Demand Good News for Server Memory Supply | TechPowerUp | 12/04 05:10 feed_published | https://www.techpowerup.com/355457/amd-cto-calls-weaker-pc-demand-good-news-for-server-memory-supply
 C0111 ASRock Phantom Gaming Z990 NOVA Motherboard Teased | TechPowerUp | 12/04 19:18 feed_published | https://www.techpowerup.com/355476/asrock-phantom-gaming-z990-nova-motherboard-teased
 C0036 China’s DeepSeek Doubles Down On Domestic AI Hardware With Massive 160,000 Huawei Ascend Chip Cluster For Gigawatt Computing Center, Leaving NVIDIA In The Dust | Wccftech | 12/04 03:02 feed_published | https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center
 C0020 Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027 | Tom’s Hardware | 12/04 04:19 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027
@@ -230,8 +230,3 @@ C0164 Staff/Senior Emission Analyst | Micron | 12/04 07:48 discovery_index | 見
 C0177 Terminox | Microsoft Store | 12/04 06:00 discovery_index | 見出し検索・詳細JSON参照
 C0167 The quantum entanglement story hidden in AI’s recent breakthroughs in complexity theory | Microsoft Quantum | 12/04 05:23 discovery_index | 見出し検索・詳細JSON参照
 C0069 Unable to Receive OTP in UAE (+971) – NVIDIA Build API Key Verification | NVIDIA Developer Forums | 12/04 00:57 discovery_index | 見出し検索・詳細JSON参照
-C0187 virus thrreat in my systum | Microsoft Learn | 12/04 19:49 discovery_index | 見出し検索・詳細JSON参照
-C0065 Waveform Dumping | NVIDIA Docs | 12/04 01:17 discovery_index | 見出し検索・詳細JSON参照
-C0173 What does Windows “posix-style delete” mean, and how do I get it? | Microsoft Dev Blogs | 12/04 06:28 discovery_index | 見出し検索・詳細JSON参照
-C0042 What is ECC memory? | Micron | 12/04 01:13 discovery_index | 見出し検索・詳細JSON参照
-C0171 What's new in Microsoft Entra: December 2026 | Microsoft Community Hub | 12/04 01:12 discovery_index | 見出し検索・詳細JSON参照

@@ -1,6 +1,5 @@
-# handhelds / 2026-12-04 / 候補 51–81
+# handhelds / 2026-12-04 / 候補 51–80
 
-- [MapleStory - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T19:00:18+00:00 UTC｜discovery_index
 - [No Card Feelings - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE4za2F6YlVPeWZLZ3U2V3dabkFXblV6bHpoQ3p6QzhFcG9rTXJxeWdpMS1WZXBNNW1jQXl4YVJ2akFJUzljZGhJNmM1NmJENGZLaW5PcGsxSDJuekZyNUo4S3ZrU0EzZ1REYzJaXw?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T17:16:23+00:00 UTC｜discovery_index
 - [Outer Wilds - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04d0p0YmVpRkFvRVBRcTFlc1MwbXBfQUUzWXNhcW5nX05tNTA0a2V3eTdia0wyVTNjZWR5VHd3VHdtVjZPRWdhb0FRbkhMYlNzeDlVZVRXZDFkb3BOYVZWbTlYTjA?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:31:09+00:00 UTC｜discovery_index
 - [Path of Exile 2 - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE82NjNYSUpyWU9uQjJLdHZySHRlNVM4U0c2aTgza1c2RVZld3dfQWN3bGpraHpmZGtTSHFfcVhiVC1fLWk4QmZhNWRoak1ibXJOZ2Y2d2VWaGxYLV9xWjVidlhBZGZwQnBNekJ3?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:35:00+00:00 UTC｜discovery_index

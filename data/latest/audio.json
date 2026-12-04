@@ -215,6 +215,32 @@
       "enrichment": "not_article"
     },
     {
+      "id": "f87378393004ea4aaf39c3ba",
+      "topic": "tws",
+      "title": "Open Earbuds - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Open Earbuds JBL",
+      "published_utc": "2026-12-04T13:22:48+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:22:48+00:00",
+          "title": "Open Earbuds - JBL"
+        }
+      ]
+    },
+    {
       "id": "884a7b1cd46b34f15ca6aec3",
       "topic": "wired",
       "title": "Refurbished Headphones - JBL",
@@ -237,6 +263,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T10:32:01+00:00",
           "title": "Refurbished Headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "52a1f6e361482e77166d5394",
+      "topic": "tws",
+      "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones JBL",
+      "published_utc": "2026-12-04T10:38:38+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:38:38+00:00",
+          "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
         }
       ]
     },
@@ -2544,11 +2596,11 @@
     {
       "id": "58554b6c5c153c4f9a82d7fa",
       "topic": "tws",
-      "title": "News Archive - JBL",
+      "title": "News Archive - JBL Newsroom",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tUllRU2paUjdSUF91MGNxa1U2Q182S25TRGx0VU5rNW1kZWNjTjAtVWhkUXhnWE4wNHlIREs1NVVfM2dDUjhHc2lSS1RsQQ?oc=5",
       "source": "JBL",
       "publisher": "JBL",
-      "description": "News Archive JBL",
+      "description": "News Archive JBL Newsroom",
       "published_utc": "2026-12-04T09:07:46+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
@@ -2563,7 +2615,7 @@
           "publisher": "JBL",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T09:07:46+00:00",
-          "title": "News Archive - JBL"
+          "title": "News Archive - JBL Newsroom"
         }
       ]
     },
@@ -3261,6 +3313,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T06:11:26+00:00",
           "title": "Shop Refurbished Bose Lifestyle Ultra Soundbar for Immersive Home Theater Sound - Bose"
+        }
+      ]
+    },
+    {
+      "id": "14a74f1802a791a143191899",
+      "topic": "tws",
+      "title": "Galaxy Buds 4 Pro buyers can get a $34.99 Magnetic Case for free right now - SamMobile",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczdsNGh5S1VsMTJUU1hSUmVPLUNKNTFPNGJiMUtkVURSNUlJbEczcUZsVVltX0xfMXozRkg5aUZWZDFZcm1ZY2FDbFNzRlNiUmhMTmdzajdNdzU0NmNodnlfdXUwajFhSDdsbnM2UzBtaWhIc1hjQkF2UmhTSjVFemUxT1RzeDBqU2pNTFZhS2s2SFB2cnN5VzdaSS1abGtUMW1YdGkxRWw?oc=5",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "Galaxy Buds 4 Pro buyers can get a $34.99 Magnetic Case for free right now SamMobile",
+      "published_utc": "2026-12-03T17:26:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczdsNGh5S1VsMTJUU1hSUmVPLUNKNTFPNGJiMUtkVURSNUlJbEczcUZsVVltX0xfMXozRkg5aUZWZDFZcm1ZY2FDbFNzRlNiUmhMTmdzajdNdzU0NmNodnlfdXUwajFhSDdsbnM2UzBtaWhIc1hjQkF2UmhTSjVFemUxT1RzeDBqU2pNTFZhS2s2SFB2cnN5VzdaSS1abGtUMW1YdGkxRWw?oc=5",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:26:00+00:00",
+          "title": "Galaxy Buds 4 Pro buyers can get a $34.99 Magnetic Case for free right now - SamMobile"
+        }
+      ]
+    },
+    {
+      "id": "fec75dccc5a4221f229cc3da",
+      "topic": "tws",
+      "title": "TUNE BEAM 3 - JBL",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMjJsRG8wZV9uUHNKUGNQRUdIRzR2X1dYRUk5aDVkSE90U0l4c2xMdDJEMUhNVmxWc1VKOG82NW9BWk9jUmVlRXViclhBN29zSXJ4N1AtUjdaOEVULUlYSnppRGdYUi1yWDNEblM1THl4N1VVYkM4UnhodUUxRURjTFVkejNVNmNMZ3hqY2FHdjJENWdpOTlZTUxoRlFnZndWbnMwUXp1TEhSLXlHcmpZb0ZEWTlRQQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "TUNE BEAM 3 JBL",
+      "published_utc": "2026-12-03T21:53:53+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMjJsRG8wZV9uUHNKUGNQRUdIRzR2X1dYRUk5aDVkSE90U0l4c2xMdDJEMUhNVmxWc1VKOG82NW9BWk9jUmVlRXViclhBN29zSXJ4N1AtUjdaOEVULUlYSnppRGdYUi1yWDNEblM1THl4N1VVYkM4UnhodUUxRURjTFVkejNVNmNMZ3hqY2FHdjJENWdpOTlZTUxoRlFnZndWbnMwUXp1TEhSLXlHcmpZb0ZEWTlRQQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T21:53:53+00:00",
+          "title": "TUNE BEAM 3 - JBL"
+        }
+      ]
+    },
+    {
+      "id": "990cdfa3d129abb3dc54ba92",
+      "topic": "tws",
+      "title": "News Archive - JBL Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMUxRT0xTaGNHRFV2T3lJbWtXa1RlVkRhaEd1X2JrUVhQdFVsZTZyZnRRa3Z4NVVkenlWZkRXS3JPaDJGS18wUFkxOEQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL Newsroom",
+      "description": "News Archive JBL Newsroom",
+      "published_utc": "2026-12-04T12:11:31+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMUxRT0xTaGNHRFV2T3lJbWtXa1RlVkRhaEd1X2JrUVhQdFVsZTZyZnRRa3Z4NVVkenlWZkRXS3JPaDJGS18wUFkxOEQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:11:31+00:00",
+          "title": "News Archive - JBL Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "5c9643262dfcd0bdbbd7eabf",
+      "topic": "tws",
+      "title": "Press Contact - JBL Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWemRVcVRIRnVqTUxwUW9IRlBEa2VpNHVZMEREZFI3MlMwLVpsUUxOd0JNZUlXYTJOeU0xM2tFNlpWUDl1Y0lzZkhwYw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL Newsroom",
+      "description": "Press Contact JBL Newsroom",
+      "published_utc": "2026-12-04T14:06:20+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWemRVcVRIRnVqTUxwUW9IRlBEa2VpNHVZMEREZFI3MlMwLVpsUUxOd0JNZUlXYTJOeU0xM2tFNlpWUDl1Y0lzZkhwYw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:06:20+00:00",
+          "title": "Press Contact - JBL Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "98ab90a9dd22b0bbbb98a9e3",
+      "topic": "tws",
+      "title": "BAR 500MK2 - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUYyTThxWllIY0dMLWZldEY3RlR0OTlHUnk0MGNaaDlCcV8zSk1XR1phLU13YnpTcHU3Tzk1LU90WEVKRDIwQzc4RmdHYndxSlFYbmVURXNYRTBGQzEwYzUwaEY4aF9KbWpUR1k4OTB3RXVKbWdoajNfNmpEeTVsSzR4NEFfckd2bkxNb1lYMHc1eGx2ZTJqcTNIM1dCX3lHWDgxT0xBXzNpeVU5d3hVc01oSzhZWl9HdFRqS05xLTJBZ1F3cHRZbjBn?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "BAR 500MK2 JBL",
+      "published_utc": "2026-12-04T03:27:05+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUYyTThxWllIY0dMLWZldEY3RlR0OTlHUnk0MGNaaDlCcV8zSk1XR1phLU13YnpTcHU3Tzk1LU90WEVKRDIwQzc4RmdHYndxSlFYbmVURXNYRTBGQzEwYzUwaEY4aF9KbWpUR1k4OTB3RXVKbWdoajNfNmpEeTVsSzR4NEFfckd2bkxNb1lYMHc1eGx2ZTJqcTNIM1dCX3lHWDgxT0xBXzNpeVU5d3hVc01oSzhZWl9HdFRqS05xLTJBZ1F3cHRZbjBn?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:27:05+00:00",
+          "title": "BAR 500MK2 - JBL"
         }
       ]
     }
@@ -5062,13 +5244,40 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "d79fbea349caed17131901ed",
+      "topic": "wired",
+      "title": "Ice Lab Spectrumica",
+      "url": "https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Ice Lab Spectrumica"
+        }
+      ]
     }
   ],
   "health": {
-    "partial": 20,
-    "ok": 11,
-    "deferred": 9,
-    "empty": 2,
+    "partial": 18,
+    "ok": 7,
+    "deferred": 12,
+    "empty": 1,
+    "skipped": 4,
     "manual": 2
   }
 }

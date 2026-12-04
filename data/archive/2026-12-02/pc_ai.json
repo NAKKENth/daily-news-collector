@@ -169,7 +169,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Retiring Advanced and Standard Voice in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T16:58:30+00:00",
+      "published_utc": "2026-12-01T20:02:03+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,7 +182,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T16:58:30+00:00",
+          "published_utc": "2026-12-01T20:02:03+00:00",
           "title": "Retiring Advanced and Standard Voice in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -429,7 +429,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T17:35:03+00:00",
+      "published_utc": "2026-12-01T20:36:05+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -442,7 +442,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T17:35:03+00:00",
+          "published_utc": "2026-12-01T20:36:05+00:00",
           "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -630,6 +630,32 @@
       ]
     },
     {
+      "id": "7f4848ee2310132ab0e15ac4",
+      "topic": "ai",
+      "title": "Share and unshare chats | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIR2dQRnNSOFE5a0d4STluamdDLXQ3WnN5bVVDcHhKSmtmRUJ5bXhiVmd0Y1Atbl9rbjVDN1RpVEtpZ3JPbWlOVDd3TWtCLWhBS3RfNjJuY2NtT2toT0VYSjlmWGJtZlVheWhKMmhXdl85dURrMTBQbnpxbw?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Share and unshare chats | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-02T00:41:54+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIR2dQRnNSOFE5a0d4STluamdDLXQ3WnN5bVVDcHhKSmtmRUJ5bXhiVmd0Y1Atbl9rbjVDN1RpVEtpZ3JPbWlOVDd3TWtCLWhBS3RfNjJuY2NtT2toT0VYSjlmWGJtZlVheWhKMmhXdl85dURrMTBQbnpxbw?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T00:41:54+00:00",
+          "title": "Share and unshare chats | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "a97664f155d321690908c984",
       "topic": "ai",
       "title": "Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -637,7 +663,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T01:33:02+00:00",
+      "published_utc": "2026-12-02T14:15:36+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -650,7 +676,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T01:33:02+00:00",
+          "published_utc": "2026-12-02T14:15:36+00:00",
           "title": "Working with writing blocks and code blocks in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -715,7 +741,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T07:17:48+00:00",
+      "published_utc": "2026-12-02T14:11:23+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -728,34 +754,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T07:17:48+00:00",
+          "published_utc": "2026-12-02T14:11:23+00:00",
           "title": "ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "db37a49851a5c31bd10515d5",
-      "topic": "ai",
-      "title": "Deploy ChatGPT workspace agents to Slack - Admin Setup - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHhCMGxfQ2p3QjNFLXAtS0otX0g3bmpnVnlrckZsMk00eGY5WmtQZWhmMndVVDRlaW4xNTlaR01rbHc0ank4ZUwzMlNSNkZBblZlSGpSUzgxSFdjanE3dUVLTU9xbWlTVVQ1UlRZSXRvRjExbkhNWkxrOXllLW5NOUtXZWw0aXdBQWY5SVFXc1RIcG9pQ1k3Vk5YVFFRQQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Deploy ChatGPT workspace agents to Slack - Admin Setup OpenAI Help Center",
-      "published_utc": "2026-12-02T06:37:54+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHhCMGxfQ2p3QjNFLXAtS0otX0g3bmpnVnlrckZsMk00eGY5WmtQZWhmMndVVDRlaW4xNTlaR01rbHc0ank4ZUwzMlNSNkZBblZlSGpSUzgxSFdjanE3dUVLTU9xbWlTVVQ1UlRZSXRvRjExbkhNWkxrOXllLW5NOUtXZWw0aXdBQWY5SVFXc1RIcG9pQ1k3Vk5YVFFRQQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:37:54+00:00",
-          "title": "Deploy ChatGPT workspace agents to Slack - Admin Setup - OpenAI Help Center"
         }
       ]
     },
@@ -1951,32 +1951,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T19:59:50+00:00",
           "title": "Manage Claude in Academy for your organization - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "de3c4141c810e4f0a6c2123f",
-      "topic": "ai",
-      "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMDNlUURtOHBPVFFEeEM4M3dkNjdGZTFuZE5FSFdRWi1XeFRianJnQXQ0dlAwX0JYZXFWMUJSdTBfY0JISDI3eksxSUhYQUdDb3JGOFMyYm8zbnhZOTZYQU9XY1FmQktwSnNSbg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Billing & Payment | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T05:45:05+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMDNlUURtOHBPVFFEeEM4M3dkNjdGZTFuZE5FSFdRWi1XeFRianJnQXQ0dlAwX0JYZXFWMUJSdTBfY0JISDI3eksxSUhYQUdDb3JGOFMyYm8zbnhZOTZYQU9XY1FmQktwSnNSbg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T05:45:05+00:00",
-          "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -7120,32 +7094,6 @@
       ]
     },
     {
-      "id": "604b1b09a7f11739e0913355",
-      "topic": "ai",
-      "title": "What changes when a ChatGPT user turns 18 | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVENkeXB5WUFMaEw1YjR6MTZ1TFROZXFENnNzM1dKd29DYW5US040UGlkRnJlRVVyY0hFOU5JR3RlM0N0dWtPSjM2Ulk5XzNOUFkwdXYyN0FkR25YMFBGNjRoQVRsYUdFT3VaclIzVnptd0hUdmk2WE9JU0FpbXREQzNCa0xRWmJtZGRJdnVRUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "What changes when a ChatGPT user turns 18 | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T09:19:20+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVENkeXB5WUFMaEw1YjR6MTZ1TFROZXFENnNzM1dKd29DYW5US040UGlkRnJlRVVyY0hFOU5JR3RlM0N0dWtPSjM2Ulk5XzNOUFkwdXYyN0FkR25YMFBGNjRoQVRsYUdFT3VaclIzVnptd0hUdmk2WE9JU0FpbXREQzNCa0xRWmJtZGRJdnVRUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:19:20+00:00",
-          "title": "What changes when a ChatGPT user turns 18 | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "dfc5639e3728f22e394d15d8",
       "topic": "ai",
       "title": "Agent Security and local work sync in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -9110,32 +9058,6 @@
       ]
     },
     {
-      "id": "b36e0d1cc67c6f8ff7e024a3",
-      "topic": "ai",
-      "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T06:41:35+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:41:35+00:00",
-          "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "46bcda23605f4dfa4b3b71d4",
       "topic": "ai",
       "title": "Setting up and using ChatGPT for Financial Services - OpenAI Help Center",
@@ -10472,32 +10394,6 @@
       ]
     },
     {
-      "id": "448685747aae3757426adc99",
-      "topic": "ai",
-      "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Rosalind Academic Plan | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T09:09:24+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T09:09:24+00:00",
-          "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "662da95a8140ee9e81006a06",
       "topic": "ai",
       "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
@@ -10572,58 +10468,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T14:41:03+00:00",
           "title": "Response speed and usage resets in Work and Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "4c4d770645fe2b8c67e89cfb",
-      "topic": "ai",
-      "title": "Manage browser and computer use in your Enterprise workspace | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9CMkxFOFlFMmRibVpnY1BuOEJkbDk3N0dpallOcm0wTk1LSmkxTVdPVFg5MEoyclZlRnZGWkpPM0JjSHdLb2REdFFHMVNqWUZka1FIM2J0UDBidkFmaU8zTW1pUERmSjNpSjZta2NqSDNyeUIwVUdBWi01T2NxMUdGU0JoV3NGdTZyOVVGNGNFblBQTzd4ckcyY2ticGxVLWFtQk9pd2k?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Manage browser and computer use in your Enterprise workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T07:58:49+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9CMkxFOFlFMmRibVpnY1BuOEJkbDk3N0dpallOcm0wTk1LSmkxTVdPVFg5MEoyclZlRnZGWkpPM0JjSHdLb2REdFFHMVNqWUZka1FIM2J0UDBidkFmaU8zTW1pUERmSjNpSjZta2NqSDNyeUIwVUdBWi01T2NxMUdGU0JoV3NGdTZyOVVGNGNFblBQTzd4ckcyY2ticGxVLWFtQk9pd2k?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T07:58:49+00:00",
-          "title": "Manage browser and computer use in your Enterprise workspace | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "b1b7ca349c817869c80cc8c8",
-      "topic": "ai",
-      "title": "Sign in with ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iV0Q5SENnMElsX3BvbjJIbVVCVzhyM0owcy02YmdYNWlDQkVCMU5DOFZndkN6WDVCcEU2NVA0N0RRc0k4U0c4NEVYTjI2UEh6V2trNUF3WWNVOXJ6cG9fTlByWDBGU0V1WDh5VG9GeHlDNFk?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Sign in with ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T03:46:10+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iV0Q5SENnMElsX3BvbjJIbVVCVzhyM0owcy02YmdYNWlDQkVCMU5DOFZndkN6WDVCcEU2NVA0N0RRc0k4U0c4NEVYTjI2UEh6V2trNUF3WWNVOXJ6cG9fTlByWDBGU0V1WDh5VG9GeHlDNFk?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T03:46:10+00:00",
-          "title": "Sign in with ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -18863,6 +18707,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T18:59:11+00:00",
           "title": "What is ChatGPT Go? | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "2c7a7e8526b60a2b9ddda25b",
+      "topic": "ai",
+      "title": "GLM-5.4の知能、性能、料金の分析 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rVzMydGItYWNYbmhra0tlQ2l4ZFg5XzJpN2hFM092czk1akZsMVQwMEJheFg3czhGT0dzdXU5eXIxSDQ3dVZNT3Y2dXhQZURpaElEMFk0a1BteXc?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4の知能、性能、料金の分析 Artificial Analysis",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rVzMydGItYWNYbmhra0tlQ2l4ZFg5XzJpN2hFM092czk1akZsMVQwMEJheFg3czhGT0dzdXU5eXIxSDQ3dVZNT3Y2dXhQZURpaElEMFk0a1BteXc?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "GLM-5.4の知能、性能、料金の分析 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "52e4b94ff0380c5003ffa8fd",
+      "topic": "ai",
+      "title": "GLM-5.4 – Analyse von Intelligenz, Leistung und Preis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhVjlod0RNcFJvTUpyUkRKaUg5QnpSU3ptcEFYSkhBZTlDbzJrN1ZTZ1J2aWJKZ2xzdEhvUDMzOFVQRmFwTHh3UFN6U1IwV29HN0xtTENrRkV1b00?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 – Analyse von Intelligenz, Leistung und Preis Artificial Analysis",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhVjlod0RNcFJvTUpyUkRKaUg5QnpSU3ptcEFYSkhBZTlDbzJrN1ZTZ1J2aWJKZ2xzdEhvUDMzOFVQRmFwTHh3UFN6U1IwV29HN0xtTENrRkV1b00?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "GLM-5.4 – Analyse von Intelligenz, Leistung und Preis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "1061beef564e7d1f4b82b28d",
+      "topic": "ai",
+      "title": "How do I get access to Claude in Amazon Bedrock? - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDlpYWxRcWtST0dfNmc3T05Gb1BiQ0lfVU9PakgtMkRELWR5WmFxM3BnUkE1dGdqQ3lzZTh6SEFMOHEwMEhQNTB6Rm9uZW5sWDJDWkJJWWpSN2tjVjJvUUN1S0l4N1dsYTM1aThHcTZTdEplSEt5dHVyamxnZTlGeVdzbnUzTTVNRWpJVWh5dTRILWxtZ3pBblBR?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "How do I get access to Claude in Amazon Bedrock? Claude Help Center",
+      "published_utc": "2026-12-02T14:14:46+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDlpYWxRcWtST0dfNmc3T05Gb1BiQ0lfVU9PakgtMkRELWR5WmFxM3BnUkE1dGdqQ3lzZTh6SEFMOHEwMEhQNTB6Rm9uZW5sWDJDWkJJWWpSN2tjVjJvUUN1S0l4N1dsYTM1aThHcTZTdEplSEt5dHVyamxnZTlGeVdzbnUzTTVNRWpJVWh5dTRILWxtZ3pBblBR?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:14:46+00:00",
+          "title": "How do I get access to Claude in Amazon Bedrock? - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "eadfd471e275b9182430f370",
+      "topic": "ai",
+      "title": "How do I sign up for Claude Pro on the Claude app for iOS? - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjlqQzlETUR4OGNFRkptd1ZUNXFtdUdvclcwc3VBNm9ObHFIbmZFSHQwQ0c4RV9FejFFWC1PR3RwWHNuMEpsczFieklpZ0lkT3AzbTVOejl0bDBfay1lWnVWaWtlejh1RGlEVHBqeDJ3MzRWWEU3d00xX2tsUHpoaG80UGhsTThhV3J3YjFCZGh2alpLd3hNR3F4RFpDUlh0c09JWEgyZw?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "How do I sign up for Claude Pro on the Claude app for iOS? Claude Help Center",
+      "published_utc": "2026-12-01T19:43:59+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjlqQzlETUR4OGNFRkptd1ZUNXFtdUdvclcwc3VBNm9ObHFIbmZFSHQwQ0c4RV9FejFFWC1PR3RwWHNuMEpsczFieklpZ0lkT3AzbTVOejl0bDBfay1lWnVWaWtlejh1RGlEVHBqeDJ3MzRWWEU3d00xX2tsUHpoaG80UGhsTThhV3J3YjFCZGh2alpLd3hNR3F4RFpDUlh0c09JWEgyZw?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T19:43:59+00:00",
+          "title": "How do I sign up for Claude Pro on the Claude app for iOS? - Claude Help Center"
         }
       ]
     }

@@ -1,4 +1,4 @@
-# Super GT / 2026-12-04 / 候補 1–6
+# Super GT / 2026-12-04 / 候補 1–7
 
 - [スーパーGTの2027年公式テスト日程が発表。3月の土日に岡山国際サーキットと富士スピードウェイで開催へ - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yVHl1cUk3dVdxWjR0RUF6akd4VVpPano1dGowV3UzbHVVNEdveUJ3RmN6eXBpcVpYZzJCRTI4UWduODA3LVdqVjJqNUp2QQ?oc=5) — AUTOSPORT web｜優先｜2026-12-04T07:09:00+00:00 UTC｜discovery_index
 - [スーパーGT、100戦突破者＆引退ドライバーなど様々な“ヒーロー”を称える。2035年に向けた中長期ビジョンも打ち上げ……「3つの大義」示す](https://jp.motorsport.com/supergt/news/super-gt-heroes-2026/10880292) — Motorsport JP｜要確認｜2026-12-04T13:11:03+00:00 UTC｜feed_published
@@ -6,3 +6,4 @@
 - [2027スーパーGT岡山公式テスト ニュース - autosport web](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYUFNLVNWUURqZHJ5VmNvVkdwUkRCbFJacWhFSlppcENMUW5PdEs1ZDRvc3hHY3l6Q2NMaHczSzAzeXQtZnBfRWVub1J4RURUR2JlMDJDbE1wV1BkLUdfalJqeEJ0WWdCYzBNdE1uRXFaREp6SURlRC1oTmFocVl2Q0o4WDdZRlo5SUl1RDk1MnNrWGVJbzhxZGkzekEyVVUxX0lEa1MzWHdIWWhlTGRGbVJFX1V6aWdzOFhSbUlSQm5HcEp3UGphdjNDRQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T07:09:56+00:00 UTC｜discovery_index
 - [Untitled - Super GT](https://news.google.com/rss/articles/CBMigAJBVV95cUxQSFJLZmQwLUVabHNMU012UDkxdW1aaUdsb1oxWkZhNTJYblFERUNSeHRDV2lDcUIwSW9qd2h3ckZjem1DUDJyNHEtUHItcUpob3QweDBXeW50Y1lMMDVFODVvX00wNk1nOW5jN3RXdmJOYjVEU0ExajJ6R1drY05SZi14MG8tUUIybFBJaExRNloyRWF4bnhTMUtqUUR4YkdOeHJ5V1BXNzN6cnhPZjRPY2lJaXZ4cmV3U3hneWRaQk05SUhlMlVfS0RvQWt1M1NPUWMxZVZRVlh4XzBFWW1IREU3LW5naFFtQ2JsRUtyM0NqMGpmTHJxeXJVcGE4U0JH?oc=5) — Super GT Official｜要確認｜2026-12-04T01:18:08+00:00 UTC｜discovery_index
 - [名取くるみ ZENTsweeties 2026年/スーパーGT - autosport web](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEZ2Tk1ibGNJOXZ2cGpRT1RSclo1a1MxNUY0R0dyeXhEYlJURUZFajNZc1pjRUxDN3lrdGJ5OVhyYmtqdEdQRUlUTDlTRWE0MG5RRzRETlR1SXdzcUNWSE5Wd1J5M3U0Tk9jV256andSMzIxSVlFdHZ6OVV2MVlXVXNiUUxkdGo2?oc=5) — AUTOSPORT web｜要確認｜2026-12-03T15:01:01+00:00 UTC｜discovery_index
+- [年間表彰式『SUPER GT HEROES』が開催。「ホンダのドライバーが築いてきたブランドと価値を継承していきたい」と山本 - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HUGRoVkFIc05UeGg1MFY0R1owUXJobWkweG8wNUpPMlluQXAzcnVZVUVqZDRzeXRmSFM0ZXBOMG52MWN6VnpiYWxHRnFJZw?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T14:30:00+00:00 UTC｜discovery_index

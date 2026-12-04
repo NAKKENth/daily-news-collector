@@ -6,58 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f87378393004ea4aaf39c3ba",
-      "topic": "tws",
-      "title": "Open Earbuds - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Open Earbuds JBL",
-      "published_utc": "2026-11-30T17:33:48+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T17:33:48+00:00",
-          "title": "Open Earbuds - JBL"
-        }
-      ]
-    },
-    {
-      "id": "52a1f6e361482e77166d5394",
-      "topic": "tws",
-      "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones JBL",
-      "published_utc": "2026-12-01T01:20:27+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T01:20:27+00:00",
-          "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
-        }
-      ]
-    },
-    {
       "id": "32a59af5d7b256afe33342ad",
       "topic": "tws",
       "title": "JBL Vibe Buds 2 | True Wireless Noise Cancelling Earbuds - JBL",

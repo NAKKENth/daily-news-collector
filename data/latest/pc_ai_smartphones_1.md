@@ -1,10 +1,11 @@
-# smartphones / 2026-12-04 / 候補 1–40
+# smartphones / 2026-12-04 / 候補 1–41
 
 - [9to5Mac Daily: December 3, 2026 – App Store Award winners, iPhone Duo](https://9to5mac.com/2026/12/03/daily-december-3-2026) — 9to5Mac｜優先｜2026-12-03T17:43:34+00:00 UTC｜feed_published
 - [Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display](https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php) — GSMArena｜優先｜2026-12-03T21:03:02+00:00 UTC｜article_metadata
 - [Motorola&#039;s wide foldable appears in new official-looking renders](https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php) — GSMArena｜優先｜2026-12-03T21:02:02+00:00 UTC｜article_metadata
 - [Samsung Galaxy S27 series prices for Europe leak](https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php) — GSMArena｜優先｜2026-12-04T05:02:02+00:00 UTC｜article_metadata
 - [New Samsung leak suggests Galaxy S27 and more could launch in January - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSzlzQV9IT0J6UmdQVFRlZksyX21RbDU5T1NjaGg0UnJkSVR5TmVoM2JUOWc0NlRSZ1VHbjlDS085M0VqYUxEdWhtM0tJbUlwelFaNjZDWWVpU2pET25qVGx6RjBRRkFSNjUtbllUemtSZktuRWF0NjJsTGY0b1RjME5EYU1OM0U?oc=5) — Android Authority TWS｜優先｜2026-12-04T06:51:00+00:00 UTC｜discovery_index
+- [A compact power station with surprisingly useful extras: Nitigo P1800 hands-on review](https://www.notebookcheck.net/A-compact-power-station-with-surprisingly-useful-extras-Nitigo-P1800-hands-on-review.1466955.0.html) — Notebookcheck mobile｜要確認｜2026-12-04T14:00:00+00:00 UTC｜feed_published
 - [AEON Payがイオングループ以外でも1.5％還元に 月2万円の上限や優先計算の仕組みを解説](https://www.itmedia.co.jp/mobile/articles/2612/04/news102.html) — ITmedia Mobile｜要確認｜2026-12-04T09:14:00+00:00 UTC｜feed_published
 - [AWSとOpenAIが協力してFDEを展開へ](https://www.itmedia.co.jp/news/article/2612/04/2000003712) — ITmedia Mobile｜要確認｜2026-12-04T01:27:00+00:00 UTC｜feed_published
 - [Apple announces its 2026 App Store Award winners](https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php) — GSMArena｜要確認｜2026-12-04T06:04:02+00:00 UTC｜feed_published
