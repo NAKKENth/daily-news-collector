@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "77739e056d106c82c9e56856",
-      "topic": "NASCAR",
-      "title": "Ty Gibbs Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Ty Gibbs Archives NASCAR.com",
-      "published_utc": "2026-12-01T04:46:34+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T04:46:34+00:00",
-          "title": "Ty Gibbs Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "797d00db282c8e995314203e",
       "topic": "F1",
       "title": "Sergio Perez News, Results, Career, Biography & Standings - PlanetF1",
@@ -444,32 +418,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T04:47:45+00:00",
           "title": "Spire Motorsports Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "d0e4d99463be687b34c219e9",
-      "topic": "F1",
-      "title": "Williams News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yVURnc0JGZmxGRFdQYU0zNGRMd3pzczk5ZW5CTEF3eW4wSk5yUjNFc2xrdHlyMXZYcTE3eFF4dTN6bzd1SmVTZHFKZl9BbTA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Williams News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-01T07:48:17+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yVURnc0JGZmxGRFdQYU0zNGRMd3pzczk5ZW5CTEF3eW4wSk5yUjNFc2xrdHlyMXZYcTE3eFF4dTN6bzd1SmVTZHFKZl9BbTA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T07:48:17+00:00",
-          "title": "Williams News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
     },
@@ -4301,6 +4249,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "de41d7099e88",
       "sources": [
         {
           "url": "https://autoracer.it/ferrari-ecco-gli-ordini-di-scuderia-e-stata-presa-la-giusta-decisione",
@@ -4331,6 +4280,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "63df78397391",
       "sources": [
         {
           "url": "https://autoracer.it/gp-qatar-ferrari-hamilton-gap-cavalli-miglioramenti-vettura-vasseur-2027",
@@ -4361,6 +4311,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "352637246c65",
       "sources": [
         {
           "url": "https://autoracer.it/gp-abu-dhabi-2026-pirelli-preview-mescole-morbide-strategie-test",
@@ -4391,6 +4342,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "0a2af0f49d28",
       "sources": [
         {
           "url": "https://autoracer.it/red-bull-gp-qatar-verstappen-hadjar",
@@ -6209,11 +6161,11 @@
     {
       "id": "1c93858bb993936a23ad81f5",
       "topic": "F1",
-      "title": "BMW Alpina könnte ein neues Flaggschiff planen: Kommt der V12 zurück? - Auto Motor und Sport",
+      "title": "BMW Alpina könnte ein neues Spitzenmodell mit V12 planen - Auto Motor und Sport",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXhCUDBPNGdqR2cwQWxJUlpXWkpBdWhaclRrRl85SE9EeUc2WUhzT2hwQllkenVFdFE1NndIenYzY1VtSzlCd2cyNUItSnA3Qm9pNnR3TFZkdE9hOHdWYm1hTGFCdTlXNW9xME12S1hidTZleGhnX19QNFY1REpDdlpUX3k1RkFqbjludGtUMGl1OEktb05XVi1sQkhnRGs0Z2JoMnJaX2dEdzhkbS1Ec2s3TG4?oc=5",
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
-      "description": "BMW Alpina könnte ein neues Flaggschiff planen: Kommt der V12 zurück? Auto Motor und Sport",
+      "description": "BMW Alpina könnte ein neues Spitzenmodell mit V12 planen Auto Motor und Sport",
       "published_utc": "2026-12-01T11:51:20+00:00",
       "date_jst": "2026-12-01",
       "timestamp_basis": "google_news_index",
@@ -6228,7 +6180,7 @@
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T11:51:20+00:00",
-          "title": "BMW Alpina könnte ein neues Flaggschiff planen: Kommt der V12 zurück? - Auto Motor und Sport"
+          "title": "BMW Alpina könnte ein neues Spitzenmodell mit V12 planen - Auto Motor und Sport"
         }
       ]
     },
@@ -11094,6 +11046,114 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T09:01:13+00:00",
           "title": "Austin Dillon - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "4ddb6a0e847abd12fc6c7a4d",
+      "topic": "F1",
+      "title": "GP Abu Dhabi, Pirelli porta le mescole più morbide: \"Strategie aperte\". Martedì giornata di test - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQy1vbmNmT2xyNVBnVW5IM25DWUF3eG12cjlJNF9ZMlFvUkI4UjFyYmRNOExjd2lpQ2t3RkcxczV0QzRLRVlSRTJmeU9NYlRSLUhyeXZ6dFJDdENHM2p2bTA2TFZMUzhwTE51N1dMWVlUbzhfMXpGWmRHNG9BaGR2QW9PVnI2ZDFURk5Kd0NzNA?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "GP Abu Dhabi, Pirelli porta le mescole più morbide: \"Strategie aperte\". Martedì giornata di test AutoRacer.it",
+      "published_utc": "2026-12-01T12:22:35+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "352637246c65",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQy1vbmNmT2xyNVBnVW5IM25DWUF3eG12cjlJNF9ZMlFvUkI4UjFyYmRNOExjd2lpQ2t3RkcxczV0QzRLRVlSRTJmeU9NYlRSLUhyeXZ6dFJDdENHM2p2bTA2TFZMUzhwTE51N1dMWVlUbzhfMXpGWmRHNG9BaGR2QW9PVnI2ZDFURk5Kd0NzNA?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T12:22:35+00:00",
+          "title": "GP Abu Dhabi, Pirelli porta le mescole più morbide: \"Strategie aperte\". Martedì giornata di test - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "68e115a25c37dae7ba18ebd3",
+      "topic": "F1",
+      "title": "Ferrari, Hamilton: \"Le mie richieste hanno contribuito a spingere avanti la vettura\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2xHUUpUU0l0ZWdFMklrR1dPZ3JvM185eWxaODhHLWx5dC1MREhldGpFYmR1dUVUTm1zdTAzM09tMTN5V1libnVHMFhFTVF0aGc2RnJWUklsWnk3X241M2RzZENJM3k0eVpkSThKTENVaWdaeGhfVVhPZ3haaFlhV1k3Z0JCYlhaV3daSzQzcFpyX1RrSlQtNW9R?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Ferrari, Hamilton: \"Le mie richieste hanno contribuito a spingere avanti la vettura\" AutoRacer.it",
+      "published_utc": "2026-12-01T13:27:36+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "63df78397391",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2xHUUpUU0l0ZWdFMklrR1dPZ3JvM185eWxaODhHLWx5dC1MREhldGpFYmR1dUVUTm1zdTAzM09tMTN5V1libnVHMFhFTVF0aGc2RnJWUklsWnk3X241M2RzZENJM3k0eVpkSThKTENVaWdaeGhfVVhPZ3haaFlhV1k3Z0JCYlhaV3daSzQzcFpyX1RrSlQtNW9R?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T13:27:36+00:00",
+          "title": "Ferrari, Hamilton: \"Le mie richieste hanno contribuito a spingere avanti la vettura\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "0bcec8c3310cc4e5829e124b",
+      "topic": "F1",
+      "title": "Red Bull terza forza in Qatar. Verstappen: \"Sassi hanno danneggiato metà ala anteriore e creato fori nella fiancata\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSazhwMEszd25TZHFYQ283UXM1SzRaeEVsemgzMGJJTXhQMWRWNVd2dVBtVXdJM0hqd3B1M05pUVMyOS1BQUJ2NGk1NjZ1RVcxZS1KcjNRdWM0Ni0teDlYOHo2M29ZLXVs?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Red Bull terza forza in Qatar. Verstappen: \"Sassi hanno danneggiato metà ala anteriore e creato fori nella fiancata\" AutoRacer.it",
+      "published_utc": "2026-12-01T11:12:32+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "0a2af0f49d28",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSazhwMEszd25TZHFYQ283UXM1SzRaeEVsemgzMGJJTXhQMWRWNVd2dVBtVXdJM0hqd3B1M05pUVMyOS1BQUJ2NGk1NjZ1RVcxZS1KcjNRdWM0Ni0teDlYOHo2M29ZLXVs?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T11:12:32+00:00",
+          "title": "Red Bull terza forza in Qatar. Verstappen: \"Sassi hanno danneggiato metà ala anteriore e creato fori nella fiancata\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "97ab7d033378b199f017f021",
+      "topic": "F1",
+      "title": "FERRARI, ECCO GLI ORDINI DI SCUDERIA: é stata presa la giusta decisione? - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDZIajhxQ2o0eURXXzBtLVFHNUsxUDRTVERuQld2ZFlZeVVTNnpUTUhSMjRQVVJObnJoSGdSSVVpazM0TkxtRlRvUGxyM3hVY0I4Mll3N2VXNk9qSEVqTndUQ3RXR1FBNEpURzFQcEZPN3VXbmpoUWJLWVpxakU2UlROMVpjcldrVmdZMndISFpnalRQTnc?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "FERRARI, ECCO GLI ORDINI DI SCUDERIA: é stata presa la giusta decisione? AutoRacer.it",
+      "published_utc": "2026-12-01T14:05:45+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "de41d7099e88",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDZIajhxQ2o0eURXXzBtLVFHNUsxUDRTVERuQld2ZFlZeVVTNnpUTUhSMjRQVVJObnJoSGdSSVVpazM0TkxtRlRvUGxyM3hVY0I4Mll3N2VXNk9qSEVqTndUQ3RXR1FBNEpURzFQcEZPN3VXbmpoUWJLWVpxakU2UlROMVpjcldrVmdZMndISFpnalRQTnc?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:05:45+00:00",
+          "title": "FERRARI, ECCO GLI ORDINI DI SCUDERIA: é stata presa la giusta decisione? - AutoRacer.it"
         }
       ]
     }

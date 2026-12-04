@@ -13,7 +13,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Austin Cindric Archives NASCAR.com",
-      "published_utc": "2026-12-03T06:24:27+00:00",
+      "published_utc": "2026-12-03T01:24:27+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -26,8 +26,34 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:24:27+00:00",
+          "published_utc": "2026-12-03T01:24:27+00:00",
           "title": "Austin Cindric Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "c0a773e7e0a6c13ef88e4418",
+      "topic": "NASCAR",
+      "title": "Ryan Preece Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ryan Preece Archives NASCAR.com",
+      "published_utc": "2026-12-03T03:38:29+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T03:38:29+00:00",
+          "title": "Ryan Preece Archives - NASCAR.com"
         }
       ]
     },
@@ -39,7 +65,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Noah Gragson Archives NASCAR.com",
-      "published_utc": "2026-12-03T06:24:27+00:00",
+      "published_utc": "2026-12-03T03:24:27+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +78,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:24:27+00:00",
+          "published_utc": "2026-12-03T03:24:27+00:00",
           "title": "Noah Gragson Archives - NASCAR.com"
         }
       ]
@@ -84,6 +110,32 @@
       ]
     },
     {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-03T03:04:24+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T03:04:24+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "ea40ab3297b05b888b96c8ad",
       "topic": "NASCAR",
       "title": "Zack Albert - NASCAR.com",
@@ -91,7 +143,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Zack Albert NASCAR.com",
-      "published_utc": "2026-12-02T21:49:10+00:00",
+      "published_utc": "2026-12-03T10:49:10+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,8 +156,34 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T21:49:10+00:00",
+          "published_utc": "2026-12-03T10:49:10+00:00",
           "title": "Zack Albert - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "77739e056d106c82c9e56856",
+      "topic": "NASCAR",
+      "title": "Ty Gibbs Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ty Gibbs Archives NASCAR.com",
+      "published_utc": "2026-12-03T06:53:32+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T06:53:32+00:00",
+          "title": "Ty Gibbs Archives - NASCAR.com"
         }
       ]
     },
@@ -132,32 +210,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T15:10:01+00:00",
           "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "d426940256d98cdfad84c081",
-      "topic": "F1",
-      "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNOVkxlSkppd0d3SEJ3VER0SGlVWW9OZkxVUnlZcTQ4LVp4UmMwN3huQ0xHTmp1VU1rTVhpUkg3RDFyS01qR0xBTHJqa21GVzA0OElsVnd3ZXI5VFZjdkRNbEJYZFBlVHBiVk95UHhHUkEzMF9rem9GZkc3dzFydXlsZTRHM1pvME9uZXI4UlBNaGYwWXNOeU4xMzhGT2tDYVd0d21LX2NZSnBpMFRpeWhIWEk4MkRBQ1RRR0RTS2lnd3Q1WXF5ZkFTRExlMkFobFNDY1p3?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Kings of Leon complete star-studded line-up for Abu Dhabi GP Formula 1",
-      "published_utc": "2026-12-03T07:08:54+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNOVkxlSkppd0d3SEJ3VER0SGlVWW9OZkxVUnlZcTQ4LVp4UmMwN3huQ0xHTmp1VU1rTVhpUkg3RDFyS01qR0xBTHJqa21GVzA0OElsVnd3ZXI5VFZjdkRNbEJYZFBlVHBiVk95UHhHUkEzMF9rem9GZkc3dzFydXlsZTRHM1pvME9uZXI4UlBNaGYwWXNOeU4xMzhGT2tDYVd0d21LX2NZSnBpMFRpeWhIWEk4MkRBQ1RRR0RTS2lnd3Q1WXF5ZkFTRExlMkFobFNDY1p3?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T07:08:54+00:00",
-          "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1"
         }
       ]
     },
@@ -247,7 +299,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "William Byron Archives NASCAR.com",
-      "published_utc": "2026-12-02T15:38:29+00:00",
+      "published_utc": "2026-12-03T03:38:29+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -260,7 +312,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T15:38:29+00:00",
+          "published_utc": "2026-12-03T03:38:29+00:00",
           "title": "William Byron Archives - NASCAR.com"
         }
       ]
@@ -273,7 +325,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Chase Briscoe Archives NASCAR.com",
-      "published_utc": "2026-12-03T06:24:26+00:00",
+      "published_utc": "2026-12-03T01:24:26+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -286,7 +338,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:24:26+00:00",
+          "published_utc": "2026-12-03T01:24:26+00:00",
           "title": "Chase Briscoe Archives - NASCAR.com"
         }
       ]
@@ -299,7 +351,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Josh Berry Archives NASCAR.com",
-      "published_utc": "2026-12-03T07:00:21+00:00",
+      "published_utc": "2026-12-03T03:00:21+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -312,7 +364,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T07:00:21+00:00",
+          "published_utc": "2026-12-03T03:00:21+00:00",
           "title": "Josh Berry Archives - NASCAR.com"
         }
       ]
@@ -325,7 +377,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Richard Childress Racing Archives NASCAR.com",
-      "published_utc": "2026-12-03T06:12:23+00:00",
+      "published_utc": "2026-12-03T01:12:23+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,7 +390,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:12:23+00:00",
+          "published_utc": "2026-12-03T01:12:23+00:00",
           "title": "Richard Childress Racing Archives - NASCAR.com"
         }
       ]
@@ -392,58 +444,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T16:59:50+00:00",
           "title": "IMSA class guide - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "664907c15e0801b80e1e5c1e",
-      "topic": "NASCAR",
-      "title": "Drivers Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wX1FKeUxoV1hFTE5PNVNPTGFHNUJwcWw0WmhtNkhSRm9lZGxoaW4teHkzaDlpV3lpQzNELXpQWHZYSTdmOUtrTV9HdjE3cVBSZlZ1RGRsUU43SlplNmE0TA?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Drivers Archives NASCAR.com",
-      "published_utc": "2026-12-02T17:55:14+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wX1FKeUxoV1hFTE5PNVNPTGFHNUJwcWw0WmhtNkhSRm9lZGxoaW4teHkzaDlpV3lpQzNELXpQWHZYSTdmOUtrTV9HdjE3cVBSZlZ1RGRsUU43SlplNmE0TA?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T17:55:14+00:00",
-          "title": "Drivers Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "ad73841af6cde0cec3ff8690",
-      "topic": "NASCAR",
-      "title": "Nathan Solomon - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iMlB3WmJ1NUJiUEQzMzNxdEJfUEc2SzREX2pubUgwSmFnN1hHSk1RU0tTRDBrRmpmMTNnSG1qeFR3S3lGc0NmSHFKdF9DUWR6XzZlbHVIeWs4a2hKWWNkMg?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Nathan Solomon NASCAR.com",
-      "published_utc": "2026-12-02T22:48:43+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iMlB3WmJ1NUJiUEQzMzNxdEJfUEc2SzREX2pubUgwSmFnN1hHSk1RU0tTRDBrRmpmMTNnSG1qeFR3S3lGc0NmSHFKdF9DUWR6XzZlbHVIeWs4a2hKWWNkMg?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T22:48:43+00:00",
-          "title": "Nathan Solomon - NASCAR.com"
         }
       ]
     },
@@ -533,7 +533,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Zane Smith Archives NASCAR.com",
-      "published_utc": "2026-12-03T06:40:30+00:00",
+      "published_utc": "2026-12-03T01:40:30+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -546,7 +546,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:40:30+00:00",
+          "published_utc": "2026-12-03T01:40:30+00:00",
           "title": "Zane Smith Archives - NASCAR.com"
         }
       ]
@@ -559,7 +559,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Hyak Motorsports Archives NASCAR.com",
-      "published_utc": "2026-12-03T06:26:30+00:00",
+      "published_utc": "2026-12-03T01:26:30+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -572,7 +572,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:26:30+00:00",
+          "published_utc": "2026-12-03T01:26:30+00:00",
           "title": "Hyak Motorsports Archives - NASCAR.com"
         }
       ]
@@ -585,7 +585,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Chris Buescher Archives NASCAR.com",
-      "published_utc": "2026-12-02T15:24:27+00:00",
+      "published_utc": "2026-12-03T03:24:27+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -598,34 +598,8 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T15:24:27+00:00",
+          "published_utc": "2026-12-03T03:24:27+00:00",
           "title": "Chris Buescher Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "abd3d4cd37920d1c82194324",
-      "topic": "NASCAR",
-      "title": "Rick Ware Racing Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96dTdKV3NyR1Zncm9mTGVCNGxCMjhnbTJPRDFZcGNDRkVYRFlzRFpDdE85QnlSd21nSG9PTGo5X2E3QXo1TjJMbmRIb01Yc0lzMzIzNWlHUkF3STQxOFJYWThzT0YyQVRtTmZpcDdNVTYzOVNu?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Rick Ware Racing Archives NASCAR.com",
-      "published_utc": "2026-12-02T16:34:30+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96dTdKV3NyR1Zncm9mTGVCNGxCMjhnbTJPRDFZcGNDRkVYRFlzRFpDdE85QnlSd21nSG9PTGo5X2E3QXo1TjJMbmRIb01Yc0lzMzIzNWlHUkF3STQxOFJYWThzT0YyQVRtTmZpcDdNVTYzOVNu?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T16:34:30+00:00",
-          "title": "Rick Ware Racing Archives - NASCAR.com"
         }
       ]
     },
@@ -730,32 +704,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T06:43:50+00:00",
           "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "b69260fdc386c2465bab59fa",
-      "topic": "NASCAR",
-      "title": "Staff Report - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PTlpSOVA1VXQtclpVZFlfckM3eWRDb2NXYk0tWU1QZTRUUmZYdWlKaDZ5V0FtdnNicXY3V1hHOEFyUGtkeXN2eVNDZVJmRWdKQ2Q4cDdxOFZWV2M3YU5CenhIbXk?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Staff Report NASCAR.com",
-      "published_utc": "2026-12-02T15:24:27+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PTlpSOVA1VXQtclpVZFlfckM3eWRDb2NXYk0tWU1QZTRUUmZYdWlKaDZ5V0FtdnNicXY3V1hHOEFyUGtkeXN2eVNDZVJmRWdKQ2Q4cDdxOFZWV2M3YU5CenhIbXk?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T15:24:27+00:00",
-          "title": "Staff Report - NASCAR.com"
         }
       ]
     },
@@ -934,6 +882,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "d02d73b9a180",
       "sources": [
         {
           "url": "https://autoracer.it/brembo-la-particolarita-di-abu-dhabi-poche-frenate-ma-impegnative",
@@ -964,6 +913,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a85dc2fc3780",
       "sources": [
         {
           "url": "https://autoracer.it/ufficiale-max-verstappen-partecipera-alla-24-ore-di-daytona-tutto-sullesordio-nellimsa",
@@ -3311,6 +3261,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "f06b0bcf6cb9",
       "sources": [
         {
           "url": "https://autoracer.it/brembo-quirinale-incontro-presidente-mattarella-freni-carbonio-f1",
@@ -3624,7 +3575,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "MAN TGE: Ab 2027 auch wieder mit E-Antrieb Auto Motor und Sport",
-      "published_utc": "2026-12-03T08:26:40+00:00",
+      "published_utc": "2026-12-03T12:27:55+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3637,7 +3588,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T08:26:40+00:00",
+          "published_utc": "2026-12-03T12:27:55+00:00",
           "title": "MAN TGE: Ab 2027 auch wieder mit E-Antrieb - Auto Motor und Sport"
         }
       ]
@@ -3807,7 +3758,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "Inside Line: Where Would You Have Liked The Borg To Visit? INDYCAR.com",
-      "published_utc": "2026-12-02T22:43:41+00:00",
+      "published_utc": "2026-12-02T22:33:29+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3821,7 +3772,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T22:43:41+00:00",
+          "published_utc": "2026-12-02T22:33:29+00:00",
           "title": "Inside Line: Where Would You Have Liked The Borg To Visit? - INDYCAR.com"
         }
       ]
@@ -4371,6 +4322,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "d75b46eace96",
       "sources": [
         {
           "url": "https://autoracer.it/gp-abu-dhabi-2026-leclerc-hamilton-bilancio-ferrari-stagione-2027",
@@ -4401,6 +4353,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "39d244d1a79e",
       "sources": [
         {
           "url": "https://autoracer.it/norris-abu-dhabi-mclaren-critiche-power-unit-regolamento-2026-batteria-f1",
@@ -4431,6 +4384,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "8697440b5ea4",
       "sources": [
         {
           "url": "https://autoracer.it/antonelli-abu-dhabi-mercedes-test-w17-qatar-nordschleife-2027",
@@ -4461,6 +4415,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "0ea88ad4ad64",
       "sources": [
         {
           "url": "https://autoracer.it/hamilton-concorda-rosberg-piano-ferrari-leclerc-abu-dhabi-2026",
@@ -4491,6 +4446,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "5f48c8cc670b",
       "sources": [
         {
           "url": "https://autoracer.it/sorpresa-mercedes-prova-ala-rotante-ispirazione-macarena-ferrari-f1-2027",
@@ -4521,6 +4477,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "361722648212",
       "sources": [
         {
           "url": "https://autoracer.it/mercedes-test-2027-abu-dhabi-w17-frankenstein-risolvere-rebus-pacchetto-malesia",
@@ -6473,7 +6430,7 @@
     {
       "id": "36a040a2902bc04cd879d08b",
       "topic": "F1",
-      "title": "Herta misses out on another Cadillac role after not being picked for seat",
+      "title": "Herta 'not going to be Cadillac reserve' either after not being picked for seat",
       "url": "https://www.gpblog.com/en/news/herta-misses-out-on-another-cadillac-role-after-not-being-picked-for-seat",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -6492,7 +6449,7 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T14:52:00+00:00",
-          "title": "Herta misses out on another Cadillac role after not being picked for seat"
+          "title": "Herta 'not going to be Cadillac reserve' either after not being picked for seat"
         }
       ]
     },
@@ -7492,7 +7449,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Aston Martin announces double driver change as Alonso and Stroll miss Abu Dhabi GP FP1 PlanetF1",
-      "published_utc": "2026-12-03T13:02:45+00:00",
+      "published_utc": "2026-12-03T08:41:59+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7505,7 +7462,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T13:02:45+00:00",
+          "published_utc": "2026-12-03T08:41:59+00:00",
           "title": "Aston Martin announces double driver change as Alonso and Stroll miss Abu Dhabi GP FP1 - PlanetF1"
         }
       ]
@@ -7533,32 +7490,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T13:32:05+00:00",
           "title": "Lewis Hamilton lifts lid on private Ferrari talks after Qatar GP team orders - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "5c151dbbe0598fcf1fe49914",
-      "topic": "F1",
-      "title": "Kimi Antonelli makes F1 driver dinner offer as Verstappen lands Mercedes ‘bonus’ quip - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sNFRORmpvS0hyTXpHSFU0b3FPU09xcWE4czNXSzQxQ3gxcktNS3BwaVVrRHZpSTdYRTZ4QThuVFR2azZfWEkzRUNEX3lRTUdHZmNBWGFmX0MzYU5BNGF4RUFLQzg1YUQwdl8wRHh1Vm5JRDJQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Kimi Antonelli makes F1 driver dinner offer as Verstappen lands Mercedes ‘bonus’ quip PlanetF1",
-      "published_utc": "2026-12-03T14:17:07+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sNFRORmpvS0hyTXpHSFU0b3FPU09xcWE4czNXSzQxQ3gxcktNS3BwaVVrRHZpSTdYRTZ4QThuVFR2azZfWEkzRUNEX3lRTUdHZmNBWGFmX0MzYU5BNGF4RUFLQzg1YUQwdl8wRHh1Vm5JRDJQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T14:17:07+00:00",
-          "title": "Kimi Antonelli makes F1 driver dinner offer as Verstappen lands Mercedes ‘bonus’ quip - PlanetF1"
         }
       ]
     },
@@ -7596,7 +7527,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Aston Martin pressed on Esteban Ocon 2027 potential PlanetF1",
-      "published_utc": "2026-12-03T13:10:52+00:00",
+      "published_utc": "2026-12-03T13:52:06+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7609,34 +7540,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T13:10:52+00:00",
+          "published_utc": "2026-12-03T13:52:06+00:00",
           "title": "Aston Martin pressed on Esteban Ocon 2027 potential - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "1acd08dda1dc2d70c1bd4fc2",
-      "topic": "F1",
-      "title": "Red Bull identify weakness after ‘Hadjar effect’ failures - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tdlJxYUtaOHUwazhnSEtCd0FGZDlNV3A4SE1xbl9mQ2tuMlFNWDNqUVFsbk5lZUluSnBmQUlpT3JRYUVSQVRhRm1SYVBhS2JhY3FjQVNvVnpsVTkwODk5MnFvNUdueDRnOVY5dVRkWkU5UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull identify weakness after ‘Hadjar effect’ failures PlanetF1",
-      "published_utc": "2026-12-03T09:10:53+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tdlJxYUtaOHUwazhnSEtCd0FGZDlNV3A4SE1xbl9mQ2tuMlFNWDNqUVFsbk5lZUluSnBmQUlpT3JRYUVSQVRhRm1SYVBhS2JhY3FjQVNvVnpsVTkwODk5MnFvNUdueDRnOVY5dVRkWkU5UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T09:10:53+00:00",
-          "title": "Red Bull identify weakness after ‘Hadjar effect’ failures - PlanetF1"
         }
       ]
     },
@@ -7856,7 +7761,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ford Bronco Sport/Escape-Rückruf: Giftige Abgase im Innenraum Auto Motor und Sport",
-      "published_utc": "2026-12-03T10:26:48+00:00",
+      "published_utc": "2026-12-03T12:28:54+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7869,7 +7774,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T10:26:48+00:00",
+          "published_utc": "2026-12-03T12:28:54+00:00",
           "title": "Ford Bronco Sport/Escape-Rückruf: Giftige Abgase im Innenraum - Auto Motor und Sport"
         }
       ]
@@ -8194,7 +8099,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Bahn vs Lkw am Bahnübergang: Das geht doch gut aus, oder? Auto Motor und Sport",
-      "published_utc": "2026-12-03T10:21:48+00:00",
+      "published_utc": "2026-12-03T06:23:01+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8207,7 +8112,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T10:21:48+00:00",
+          "published_utc": "2026-12-03T06:23:01+00:00",
           "title": "Bahn vs Lkw am Bahnübergang: Das geht doch gut aus, oder? - Auto Motor und Sport"
         }
       ]
@@ -8625,32 +8530,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T12:32:01+00:00",
           "title": "Ladepreis bis zu 1,35 Euro pro kWh: Warum Sie heute zu dieser Zeit nicht laden sollten - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "40accfb192283bbf3a84f931",
-      "topic": "F1",
-      "title": "Drohnenjäger im Vergleich: Die 4 stärksten Flugabwehrsysteme der Welt - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlA2dlpfcGlLajFpM0tPOFJkRlJYVi1lRUt6M1ZqQ3A2Y0tRSFlzNVBXa2VXUlR4UmZrMDhncjVxRXZ1ZEFOaWxrTzBkRWJGdUxCbWF4OWdaY1lucXRuSTgyakFQTkstRHhLa0ZEYlNoYjBBSzVBUnh4RlE4eGEwekdaR0J2dnRaZEhFOElKOUNLc2o3T2MxekM4SzBxR2kzT3E2UWlMM0NpU2ZBWWRuMENuY0xiZw?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Drohnenjäger im Vergleich: Die 4 stärksten Flugabwehrsysteme der Welt Auto Motor und Sport",
-      "published_utc": "2026-12-03T11:06:53+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlA2dlpfcGlLajFpM0tPOFJkRlJYVi1lRUt6M1ZqQ3A2Y0tRSFlzNVBXa2VXUlR4UmZrMDhncjVxRXZ1ZEFOaWxrTzBkRWJGdUxCbWF4OWdaY1lucXRuSTgyakFQTkstRHhLa0ZEYlNoYjBBSzVBUnh4RlE4eGEwekdaR0J2dnRaZEhFOElKOUNLc2o3T2MxekM4SzBxR2kzT3E2UWlMM0NpU2ZBWWRuMENuY0xiZw?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T11:06:53+00:00",
-          "title": "Drohnenjäger im Vergleich: Die 4 stärksten Flugabwehrsysteme der Welt - Auto Motor und Sport"
         }
       ]
     },
@@ -11506,6 +11385,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "c8b486c06227",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWp3TktGeHpiZ2tUNzNpZ2t1ZGRqUEE2ejhSZmtkWEd2Y192eUZHSFNEYXFmTU1qMVE3d2hUYlJ6azZrWVQxM1Y3bTl0Y1NJbkc2TFN5V0NDNGRhdWUtOExaMlptRnV0SVV2alhqSjA1UC1mMTVneFc0MnNxSWpCNTB2SjF0bThEVXRiUUFtVDZ5eE1WV19OaFdQeUFONUZ3M3F1RA?oc=5",
@@ -12008,6 +11888,380 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T13:29:43+00:00",
           "title": "Rally de Arrecifes - Day 2 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6f9b53f7ffc299dd0083dc79",
+      "topic": "IndyCar",
+      "title": "Rookie Program - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10QVpYM3drYWtKTnlDa0p4VGFCcTJUZFhEM2E2bXNURmNmcVhvVWpvRmVGbGRXUGtXcE9wQ2tiN2NpR0xRbHRaRGVsaWc3SkJkVTl3dngyZ080MWFHdDR4YTdhS3VGQzg?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Rookie Program INDYCAR.com",
+      "published_utc": "2026-12-03T08:01:58+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10QVpYM3drYWtKTnlDa0p4VGFCcTJUZFhEM2E2bXNURmNmcVhvVWpvRmVGbGRXUGtXcE9wQ2tiN2NpR0xRbHRaRGVsaWc3SkJkVTl3dngyZ080MWFHdDR4YTdhS3VGQzg?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:01:58+00:00",
+          "title": "Rookie Program - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "d4344f65a7829b43b03578ea",
+      "topic": "F1",
+      "title": "Sorpresa Mercedes: prova ad Abu Dhabi un’ala reverse ispirata alla Macarena Ferrari - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmc0aXpqLWlrNndOVy1NU24tUUdYb2RpdjE0Um9qbHNBSG5NeGlid0gzdDVQUHVZaFdDV3dVTGZfQUp3cDdtcEczUXN6aEFpaVp1emN6UjIyUlBfU3pEOWVvZzRMVHhhQllfUkI3R3VES2xEZjRqeHROQ0lWTTROM3lsVkE3ZnlleE5aT2pvS2gyX0tDa2JLUEdR?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Sorpresa Mercedes: prova ad Abu Dhabi un’ala reverse ispirata alla Macarena Ferrari AutoRacer.it",
+      "published_utc": "2026-12-03T10:32:59+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "5f48c8cc670b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmc0aXpqLWlrNndOVy1NU24tUUdYb2RpdjE0Um9qbHNBSG5NeGlid0gzdDVQUHVZaFdDV3dVTGZfQUp3cDdtcEczUXN6aEFpaVp1emN6UjIyUlBfU3pEOWVvZzRMVHhhQllfUkI3R3VES2xEZjRqeHROQ0lWTTROM3lsVkE3ZnlleE5aT2pvS2gyX0tDa2JLUEdR?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:32:59+00:00",
+          "title": "Sorpresa Mercedes: prova ad Abu Dhabi un’ala reverse ispirata alla Macarena Ferrari - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "7c1520c42234cdd42af4e741",
+      "topic": "F1",
+      "title": "Hamilton sposa l’assist di Rosberg: “Ho già un piano, sediamoci a tavolino” - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONXhPdnhjUnMtSy1HNURKbEoxUVJULTduZmNfTlFmRlhhQUdLSUpodWJHbXJlQWhKLVNRMWVyZlotU2xoUUh2UXV5dmQ4STU3dFFDNlJYQ1V0M29uRXNxZmJuNC1jbldvS0NOQ3RyaVhtS2prSDMwQTlLcWtYS0hMd0o4VkJXSGlidWdPdQ?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Hamilton sposa l’assist di Rosberg: “Ho già un piano, sediamoci a tavolino” AutoRacer.it",
+      "published_utc": "2026-12-03T12:03:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "0ea88ad4ad64",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONXhPdnhjUnMtSy1HNURKbEoxUVJULTduZmNfTlFmRlhhQUdLSUpodWJHbXJlQWhKLVNRMWVyZlotU2xoUUh2UXV5dmQ4STU3dFFDNlJYQ1V0M29uRXNxZmJuNC1jbldvS0NOQ3RyaVhtS2prSDMwQTlLcWtYS0hMd0o4VkJXSGlidWdPdQ?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:03:03+00:00",
+          "title": "Hamilton sposa l’assist di Rosberg: “Ho già un piano, sediamoci a tavolino” - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "907f932f5b8c02d0ed897a0e",
+      "topic": "F1",
+      "title": "Leclerc su Hamilton: \"Normale che mi passasse al via in Qatar, ma ciò che dico al team resta tra noi\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVZvTnJGanJGeTJPSzk5WXBPVW0tZm5iYUJMSjhoUVp0cXZlWUFzRGxyWGo5U2w1VUhWOG5PX1NXVjRwN3E1NEVxNEdyVG5Yd3dHbXhaNnBPSDdwS0xIV0syNmNNbW4zc203V2wwWU8zQUhQTmdtdTFMTWVvc3JmUk9FTkZZYlRXa01McDQxT2I?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Leclerc su Hamilton: \"Normale che mi passasse al via in Qatar, ma ciò che dico al team resta tra noi\" AutoRacer.it",
+      "published_utc": "2026-12-03T14:10:28+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "d75b46eace96",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVZvTnJGanJGeTJPSzk5WXBPVW0tZm5iYUJMSjhoUVp0cXZlWUFzRGxyWGo5U2w1VUhWOG5PX1NXVjRwN3E1NEVxNEdyVG5Yd3dHbXhaNnBPSDdwS0xIV0syNmNNbW4zc203V2wwWU8zQUhQTmdtdTFMTWVvc3JmUk9FTkZZYlRXa01McDQxT2I?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T14:10:28+00:00",
+          "title": "Leclerc su Hamilton: \"Normale che mi passasse al via in Qatar, ma ciò che dico al team resta tra noi\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "c68621bc7b7f8dda165c17fe",
+      "topic": "F1",
+      "title": "Brembo, la particolarità di Abu Dhabi: poche frenate ma impegnative - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0t4MkV5ZEFId09md3pDa0RyR0tCSkJKVFNJMnVBanYtdEZwN0dJV1k0Y3F0WGVWSks0aU5reUJSUTF2ZWNGZXZMOW0yTENtWXBESW9LdXJlUlBKS1R0QlYwR0ZCS0tqSzQxS0VGRm1DN3k4RER5M3ZZX1MtSmlLWmxKc09FSU1jZnh5NWF5dEU?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Brembo, la particolarità di Abu Dhabi: poche frenate ma impegnative AutoRacer.it",
+      "published_utc": "2026-12-02T16:11:11+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "d02d73b9a180",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0t4MkV5ZEFId09md3pDa0RyR0tCSkJKVFNJMnVBanYtdEZwN0dJV1k0Y3F0WGVWSks0aU5reUJSUTF2ZWNGZXZMOW0yTENtWXBESW9LdXJlUlBKS1R0QlYwR0ZCS0tqSzQxS0VGRm1DN3k4RER5M3ZZX1MtSmlLWmxKc09FSU1jZnh5NWF5dEU?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:11:11+00:00",
+          "title": "Brembo, la particolarità di Abu Dhabi: poche frenate ma impegnative - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "6f5adbb84570bd71046350ce",
+      "topic": "F1",
+      "title": "Brembo protagonista al Quirinale: incontro con il Presidente Mattarella - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTNCMHRNblFNck9xclEtZTg3aVBPa3VOa3NjMFJFU1BGMXY0b1NETmEtd0lURGI0Z1VRZmdzcTdtUktqS2NuUnRCdDdzLU9SQ1A3cFppeUotU1dObzBmYkJ2eGd6VllkQkpRVm15dVJKenIxWE5wMU1yVHhPb01ua0RCMHh0N3laRlM3c3o4R0c?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Brembo protagonista al Quirinale: incontro con il Presidente Mattarella AutoRacer.it",
+      "published_utc": "2026-12-03T08:12:56+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "f06b0bcf6cb9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTNCMHRNblFNck9xclEtZTg3aVBPa3VOa3NjMFJFU1BGMXY0b1NETmEtd0lURGI0Z1VRZmdzcTdtUktqS2NuUnRCdDdzLU9SQ1A3cFppeUotU1dObzBmYkJ2eGd6VllkQkpRVm15dVJKenIxWE5wMU1yVHhPb01ua0RCMHh0N3laRlM3c3o4R0c?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:12:56+00:00",
+          "title": "Brembo protagonista al Quirinale: incontro con il Presidente Mattarella - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "ba526316f7a1ce98ef9dce72",
+      "topic": "F1",
+      "title": "Antonelli conferma i test Mercedes ad Abu Dhabi: \"Qui non sarà un Qatar bis. Nordschleife? Non nel 2027\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEtidk1jZ3Rmb3NOZkEwc1BYSEVCNUNJU2g2bWx3OTZRdW82MlN3WHdVZzd1ajZRR3BNUlRTcTA2a2Q5VnVLX0dJb0lKYlhFZjY4alRiWEoxcWhZLVQwVDVScFhjS0hoMlZZbk95cjYxMXN5eUxIck9xVHg4WEVjX0VkaWJrRENYbDAw?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Antonelli conferma i test Mercedes ad Abu Dhabi: \"Qui non sarà un Qatar bis. Nordschleife? Non nel 2027\" AutoRacer.it",
+      "published_utc": "2026-12-03T12:18:05+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "8697440b5ea4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEtidk1jZ3Rmb3NOZkEwc1BYSEVCNUNJU2g2bWx3OTZRdW82MlN3WHdVZzd1ajZRR3BNUlRTcTA2a2Q5VnVLX0dJb0lKYlhFZjY4alRiWEoxcWhZLVQwVDVScFhjS0hoMlZZbk95cjYxMXN5eUxIck9xVHg4WEVjX0VkaWJrRENYbDAw?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:18:05+00:00",
+          "title": "Antonelli conferma i test Mercedes ad Abu Dhabi: \"Qui non sarà un Qatar bis. Nordschleife? Non nel 2027\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "48fdcb6c456de4bc7fdb6fed",
+      "topic": "F1",
+      "title": "Mercedes, test 2027 ad Abu Dhabi: una W17 Frankenstein per risolvere il rebus del pacchetto Malesia - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFVvYVZnVlUzaDFWU2gtVE9CYjhDMjI3YzJaQkVLdFZjUUljY1QyZ3NPbkFUZTRiRVFoM3ZDVkwwbmNtMlAxTDhvNUo2Vm1uWFl6X09QdkcxTUI2WVdWVGN0WVlYZTRiUWE5a2dtTE1PWDVxcWN2TGJNQUUxakxjcGNUZE5sb1N1S0Y5OFNtMVBDbjdQR1pEdmlKWDgtV1VrN1hJ?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Mercedes, test 2027 ad Abu Dhabi: una W17 Frankenstein per risolvere il rebus del pacchetto Malesia AutoRacer.it",
+      "published_utc": "2026-12-03T10:14:42+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "361722648212",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFVvYVZnVlUzaDFWU2gtVE9CYjhDMjI3YzJaQkVLdFZjUUljY1QyZ3NPbkFUZTRiRVFoM3ZDVkwwbmNtMlAxTDhvNUo2Vm1uWFl6X09QdkcxTUI2WVdWVGN0WVlYZTRiUWE5a2dtTE1PWDVxcWN2TGJNQUUxakxjcGNUZE5sb1N1S0Y5OFNtMVBDbjdQR1pEdmlKWDgtV1VrN1hJ?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:14:42+00:00",
+          "title": "Mercedes, test 2027 ad Abu Dhabi: una W17 Frankenstein per risolvere il rebus del pacchetto Malesia - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "b9c15f55511eac0490c945f6",
+      "topic": "F1",
+      "title": "Norris: \"Odio le batterie, ci sono aspetti che non dovrebbero far parte delle corse. La F1 dovrebbe premiare chi frena più tardi\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEZOUmphUW5sNGJ5SE9keDJWZ3R6bGUwekRPS1AzVm04X202MVNYS1JhWVhpRzdMckE3RnRWZUJEVmI5a2ZDbGdsYkN1aDJWd0Z6YUFtNDZLRklTek1Kdzh5UDlHbktjWjlUSzlsTTVxeWVSeGZzOFJnaC1IOXF6b1BZMFVkb1FNRm9jSl9fdE5tRzMzQ3BjcFZBZw?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Norris: \"Odio le batterie, ci sono aspetti che non dovrebbero far parte delle corse. La F1 dovrebbe premiare chi frena più tardi\" AutoRacer.it",
+      "published_utc": "2026-12-03T13:08:10+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "39d244d1a79e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEZOUmphUW5sNGJ5SE9keDJWZ3R6bGUwekRPS1AzVm04X202MVNYS1JhWVhpRzdMckE3RnRWZUJEVmI5a2ZDbGdsYkN1aDJWd0Z6YUFtNDZLRklTek1Kdzh5UDlHbktjWjlUSzlsTTVxeWVSeGZzOFJnaC1IOXF6b1BZMFVkb1FNRm9jSl9fdE5tRzMzQ3BjcFZBZw?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T13:08:10+00:00",
+          "title": "Norris: \"Odio le batterie, ci sono aspetti che non dovrebbero far parte delle corse. La F1 dovrebbe premiare chi frena più tardi\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "539ea22906a0d1b8593694d7",
+      "topic": "F1",
+      "title": "Ufficiale, Max Verstappen parteciperà alla 24 Ore di Daytona: tutto sull’esordio nell’IMSA - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWdZN2JuUTFYalpDMGhlRjZrRFU3X242OHI0WUtCVFZPVVRvOUJ1RWlxcHdHQ0VrWmtFTEx1a0pNOFUxWE1HZzJXOXBUOFMwR2ZHc0tUUFhCSERmWWhqRDBXZW04OU9Wd1dCOWc3S2xUOHJuanVRbG95MlMtRkhmbjNJUVQtZ19wcFlESjU0QXlwQkFjVGFTUmVoSVUtQkd1MGJLNnRuWThiTW5B?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Ufficiale, Max Verstappen parteciperà alla 24 Ore di Daytona: tutto sull’esordio nell’IMSA AutoRacer.it",
+      "published_utc": "2026-12-02T19:05:58+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a85dc2fc3780",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWdZN2JuUTFYalpDMGhlRjZrRFU3X242OHI0WUtCVFZPVVRvOUJ1RWlxcHdHQ0VrWmtFTEx1a0pNOFUxWE1HZzJXOXBUOFMwR2ZHc0tUUFhCSERmWWhqRDBXZW04OU9Wd1dCOWc3S2xUOHJuanVRbG95MlMtRkhmbjNJUVQtZ19wcFlESjU0QXlwQkFjVGFTUmVoSVUtQkd1MGJLNnRuWThiTW5B?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T19:05:58+00:00",
+          "title": "Ufficiale, Max Verstappen parteciperà alla 24 Ore di Daytona: tutto sull’esordio nell’IMSA - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "093e23e4c7314c50a997d462",
+      "topic": "F1",
+      "title": "Brand Unknown Merchandise, Brand Unknown Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR284REVVU0FoM0RiWjVwb0ttUTQ1bkhYWkNETVZSUG9YN080V3hxTHRkVGZrYUVocDhYaHFxZ0hBeUVKNjNDdVE1VEZkRUs3OENqQ2dzYWFfRms5MC05bUpNMTYwcWpzc2xLSXdQN0c5cjhBZk9QZXh0LVRIREFxVmNvQmhCU1IzSmoyZmhoV2tWeWNBb1Ria1VPTVNtdVNBUUFMQlpSdDZ1anROOGN4azRscmVLMml0UVFKVC00aEFxVm1oQU1xcWJfa1VyNFVv?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Brand Unknown Merchandise, Brand Unknown Apparel, Clothing F1 Store",
+      "published_utc": "2026-12-03T10:34:47+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "c8b486c06227",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR284REVVU0FoM0RiWjVwb0ttUTQ1bkhYWkNETVZSUG9YN080V3hxTHRkVGZrYUVocDhYaHFxZ0hBeUVKNjNDdVE1VEZkRUs3OENqQ2dzYWFfRms5MC05bUpNMTYwcWpzc2xLSXdQN0c5cjhBZk9QZXh0LVRIREFxVmNvQmhCU1IzSmoyZmhoV2tWeWNBb1Ria1VPTVNtdVNBUUFMQlpSdDZ1anROOGN4azRscmVLMml0UVFKVC00aEFxVm1oQU1xcWJfa1VyNFVv?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:34:47+00:00",
+          "title": "Brand Unknown Merchandise, Brand Unknown Apparel, Clothing - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "e1e99cd5cef10707130c0a13",
+      "topic": "F1",
+      "title": "Kimi Antonelli F1 Fanwear , Kimi Antonelli Formula 1 Fanwear - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2pxZERVeENuYV9QUWJtZmhYUU95d2dIeUNwdzRKRW5aUGY1QldBbzBzcF9HcXFYWElFVkFWd2ZPOHpLbXVsOXhyUm50Y1RnN1hLVHJWNDNKN01ZanRCQXlzZXJydWZaN3ZTajJwSEdDdWpEUzNnR05NQkpvX3B4YzMzQnhvN1dHOFpFVmxyazNTT2pjRVZuUTYwVklfYk40bDVGV0lsT1J6VGc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Kimi Antonelli F1 Fanwear , Kimi Antonelli Formula 1 Fanwear F1 Store",
+      "published_utc": "2026-12-03T14:34:33+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2pxZERVeENuYV9QUWJtZmhYUU95d2dIeUNwdzRKRW5aUGY1QldBbzBzcF9HcXFYWElFVkFWd2ZPOHpLbXVsOXhyUm50Y1RnN1hLVHJWNDNKN01ZanRCQXlzZXJydWZaN3ZTajJwSEdDdWpEUzNnR05NQkpvX3B4YzMzQnhvN1dHOFpFVmxyazNTT2pjRVZuUTYwVklfYk40bDVGV0lsT1J6VGc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T14:34:33+00:00",
+          "title": "Kimi Antonelli F1 Fanwear , Kimi Antonelli Formula 1 Fanwear - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "fb355ce00f7b7bdd6015ee09",
+      "topic": "F1",
+      "title": "Nico Rosberg: Tough for George Russell going from next king to dropping down at Mercedes - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVUNUV0JjT0xnelBoYWJsRTMzcUpxaXhtemlHU3JNVHJ1ZUc2enBqWDlPUkJoWTkyRWwwTE1LWFFKT2NtYlA3RDl4THhwenhhOWh0NkRILTRpX2N0ZTVJQ1dyTDBUN1Z2cXgxZFhWUGNPeUc3bVN5UmwzYUJZLVhlTzJFNV9EVnZjWlZIQ2FuRExETTNYbkh1RkRaTEh2NmJUZzZhWVZPMThsUkI2RjZHenlRNHFNcklpNWxaWU5BUzl1WHY5REh1d1lYQQ?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Nico Rosberg: Tough for George Russell going from next king to dropping down at Mercedes Sky Sports",
+      "published_utc": "2026-12-02T20:25:36+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVUNUV0JjT0xnelBoYWJsRTMzcUpxaXhtemlHU3JNVHJ1ZUc2enBqWDlPUkJoWTkyRWwwTE1LWFFKT2NtYlA3RDl4THhwenhhOWh0NkRILTRpX2N0ZTVJQ1dyTDBUN1Z2cXgxZFhWUGNPeUc3bVN5UmwzYUJZLVhlTzJFNV9EVnZjWlZIQ2FuRExETTNYbkh1RkRaTEh2NmJUZzZhWVZPMThsUkI2RjZHenlRNHFNcklpNWxaWU5BUzl1WHY5REh1d1lYQQ?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:25:36+00:00",
+          "title": "Nico Rosberg: Tough for George Russell going from next king to dropping down at Mercedes - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "1c64b3519f27cd8bdf67056a",
+      "topic": "NASCAR",
+      "title": "Shane van Gisbergen Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIeF93Z3dxNk81anpWRUVVZUhxejdSMnVacDRJNUlTeG1oMC1oMURRQS1NOWVfc05nQ2t3MnE0Qm5vQ3Z2aWhUVU80VnMtdzdnQjMyM3diN1dJTXJVQmFQQTVoOXVpeEd1UF9iNVJ1ckZsNFE1OFVvMC1DMA?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Shane van Gisbergen Archives NASCAR.com",
+      "published_utc": "2026-12-03T04:45:19+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIeF93Z3dxNk81anpWRUVVZUhxejdSMnVacDRJNUlTeG1oMC1oMURRQS1NOWVfc05nQ2t3MnE0Qm5vQ3Z2aWhUVU80VnMtdzdnQjMyM3diN1dJTXJVQmFQQTVoOXVpeEd1UF9iNVJ1ckZsNFE1OFVvMC1DMA?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T04:45:19+00:00",
+          "title": "Shane van Gisbergen Archives - NASCAR.com"
         }
       ]
     }

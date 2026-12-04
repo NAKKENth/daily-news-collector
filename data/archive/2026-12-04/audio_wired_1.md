@@ -1,0 +1,52 @@
+# wired / 2026-12-04 / 候補 1–50
+
+- [Kiwi Ears、ダイナミック＋BA＋平面磁界のトライブリッドイヤホン「KE4 II」。偏りのないバランスの取れたサウンドを追求](https://www.phileweb.com/news/d-av/202612/04/66540.html) — PHILE WEB｜優先｜2026-12-03T15:00:00+00:00 UTC｜article_metadata
+- [Linsoul、幅広いジャンルを心地よく楽しめる6ドライバー／トライブリッドイヤホン「Avant」](https://www.phileweb.com/news/d-av/202612/04/66552.html) — PHILE WEB｜優先｜2026-12-04T07:13:53+00:00 UTC｜article_metadata
+- [NUARL、ハイレゾ再生からビジネス通話まで1本で請け負うUSB-Cイヤホン「ComiLynks」](https://www.phileweb.com/news/d-av/202612/04/66543.html) — PHILE WEB｜優先｜2026-12-04T01:00:00+00:00 UTC｜article_metadata
+- [ROSESELSA、大口径化した80年代レトロ風ヘッドホン「DISTANT MOUNTAIN 50」](https://www.phileweb.com/news/d-av/202612/04/66548.html) — PHILE WEB｜優先｜2026-12-04T05:35:22+00:00 UTC｜article_metadata
+- [Sony WH-CH730N Headphones Review](https://www.rtings.com/headphones/reviews/sony/wh-ch730n) — RTINGS Headphones｜優先｜2026-12-03T19:29:22+00:00 UTC｜feed_published
+- [ZiiGaat、海外レビュアーと共同開発した重低音＆ボーカル重視のイヤホン「Thunder」](http://www.phileweb.com/news/d-av/202612/04/66553.html) — PHILE WEB｜優先｜2026-12-04T08:42:17+00:00 UTC｜feed_published
+- [iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」](https://www.phileweb.com/news/d-av/202612/04/66538.html) — PHILE WEB｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
+- [【12/11発売】TWISTURAから月と女神がモチーフのケーブル『LUNARA・月輪』『Eos・黎明女神』10基BAドライバー搭載有線イヤホン『OMEGA』が登場！](https://e-earphone.blog/?p=1563058) — e earphone｜優先｜2026-12-04T02:00:00+00:00 UTC｜feed_published
+- [【12/11発売】ZiiGaatから⽶国オーディオレビューチャンネル・『Z Reviews』と共同開発の有線イヤホン登場！](https://e-earphone.blog/?p=1563007) — e earphone｜優先｜2026-12-04T01:45:00+00:00 UTC｜feed_published
+- [【12/11発売】finalから有線イヤホン『E1000』に待望のUSB-Cモデルが登場！](https://e-earphone.blog/?p=1563669) — e earphone｜優先｜2026-12-04T09:00:00+00:00 UTC｜feed_published
+- [【12/11発売】iBasso AudioからCS43198を6基搭載したDAC DC07 Ultra と1DD+6BA+2平面+1骨伝導の有線イヤホンEXEMPLARが登場！](https://e-earphone.blog/?p=1563022) — e earphone｜優先｜2026-12-04T02:00:00+00:00 UTC｜feed_published
+- [米イヤホンブランド「VOLK AUDIO」が「SAINT XIII」へ改名。国内代理店業務はアユートが継続](https://www.phileweb.com/news/d-av/202612/04/66547.html) — PHILE WEB｜優先｜2026-12-04T04:10:54+00:00 UTC｜article_metadata
+- [10万円台「LSX II LT」から、次世代「LS LUXE」まで。KEFが全力で開発ワイヤレスHi-Fiスピーカー3機種を聴く\[Sponsored\]](https://av.watch.impress.co.jp/docs/topic/special/2156622.html) — AV Watch Audio｜要確認｜2026-12-03T23:00:00+00:00 UTC｜feed_published
+- [2026年の「音の日」式典が開催。「音の匠」受賞のTOAが語る安心・安全を支える音づくり](http://www.phileweb.com/news/audio/202612/04/28492.html) — PHILE WEB｜要確認｜2026-12-04T11:48:59+00:00 UTC｜feed_published
+- [B&W、広島で「800 D5」フルラインナップ試聴会。12/5に「エディオン広島本店オーディオフェア」内にて開催](http://www.phileweb.com/news/audio/202612/04/28493.html) — PHILE WEB｜要確認｜2026-12-04T11:31:49+00:00 UTC｜feed_published
+- [Bose’s best noise canceling headphones drop to a record-low $349](https://www.soundguys.com/bose-quietcomfort-ultra-headphones-2nd-gen-sand-deal-167261) — SoundGuys｜要確認｜2026-12-03T16:10:48+00:00 UTC｜feed_published
+- [Kiwi Ears、コンパクトで4.4mmバランス2系統同時出力できるDACアンプ「Allegro BAL」](https://av.watch.impress.co.jp/docs/news/2161948.html) — AV Watch Audio｜要確認｜2026-12-04T03:30:00+00:00 UTC｜feed_published
+- [Logitech G733 Lightspeed gaming headset falls under $80 on Amazon](https://www.soundguys.com/logitech-g733-lightspeed-amazon-deal-167262) — SoundGuys｜要確認｜2026-12-03T16:21:32+00:00 UTC｜feed_published
+- [NUARL、ノイズ低減マイクやハイレゾ対応DAC搭載のUSB-C接続イヤフォン。8800円](https://av.watch.impress.co.jp/docs/news/2161703.html) — AV Watch Audio｜要確認｜2026-12-04T01:00:00+00:00 UTC｜feed_published
+- [Save 20% on the SteelSeries Arctis Nova 7P Gen 2 gaming headset](https://www.soundguys.com/steelseries-arctis-nova-7p-gen-2-deal-167256) — SoundGuys｜要確認｜2026-12-03T15:25:08+00:00 UTC｜feed_published
+- [The New Limiting Factor in SSD Performance: Heat](https://xmems.com/blog/the-new-limiting-factor-in-ssd-performance-heat) — xMEMS｜要確認｜2026-12-03T20:00:59+00:00 UTC｜feed_published
+- [VGP2027金賞のTCL「C7L」は価格以上の完成度！ 最新SQD-Mini LEDの実力を映画／アニメで検証](http://www.phileweb.com/review/article/202612/04/6758.html) — PHILE WEB｜要確認｜2026-12-04T01:51:46+00:00 UTC｜feed_published
+- [VISION EARS、イヤモニ「VEシリーズ」に耳型の要らないユニバーサルモデルが追加](http://www.phileweb.com/news/d-av/202612/04/66545.html) — PHILE WEB｜要確認｜2026-12-04T03:22:32+00:00 UTC｜feed_published
+- [Volumio、フラグシップ・ネットワークトランスポート「Rivo ULTRA」。12/15発売](http://www.phileweb.com/news/audio/202612/04/28491.html) — PHILE WEB｜要確認｜2026-12-04T06:26:32+00:00 UTC｜feed_published
+- [mora、最大80％OFFの「冬のハイレゾプライスオフ2026」。2200以上の作品が安く](http://www.phileweb.com/news/d-av/202612/04/66551.html) — PHILE WEB｜要確認｜2026-12-04T07:16:10+00:00 UTC｜feed_published
+- [「オーディオフェスタ・イン・ナゴヤ2027」2/13、14開催決定。入場予約受付を開始](http://www.phileweb.com/news/audio/202612/04/28489.html) — PHILE WEB｜要確認｜2026-12-04T03:03:02+00:00 UTC｜feed_published
+- [「ポタフェス 2026冬 秋葉原」12月12日、13日開催。全180ブランド出展](https://av.watch.impress.co.jp/docs/news/2162040.html) — AV Watch Audio｜要確認｜2026-12-04T06:30:00+00:00 UTC｜feed_published
+- [『ちいかわ』がNHK紅白歌合戦でスペシャルステージ出演決定](http://www.phileweb.com/news/hobby/202612/04/8777.html) — PHILE WEB｜要確認｜2026-12-04T08:49:54+00:00 UTC｜feed_published
+- [【#ポタフェス 2026冬 秋葉原】1F大型ブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1562187) — e earphone｜要確認｜2026-12-04T01:59:00+00:00 UTC｜feed_published
+- [【#ポタフェス 2026冬 秋葉原】2Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1562189) — e earphone｜要確認｜2026-12-04T01:59:00+00:00 UTC｜feed_published
+- [【#ポタフェス 2026冬 秋葉原】B1Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1562191) — e earphone｜要確認｜2026-12-04T01:59:00+00:00 UTC｜feed_published
+- [【12/11発売】Linsoulから、2DD＋3BA＋1MEMSトライブリッド・ドライバー 『Avant』 が登場！](https://e-earphone.blog/?p=1562973) — e earphone｜要確認｜2026-12-04T01:45:00+00:00 UTC｜feed_published
+- [【12/11発売】NOBUNAGA Labsから曇りなき正確な定位と音域のコントラストを鮮明に描写するPCUHD初採用の独自複合導体リケーブルINSPHEREシリーズが登場！](https://e-earphone.blog/?p=1563235) — e earphone｜要確認｜2026-12-04T03:00:00+00:00 UTC｜feed_published
+- [【12/4発売】VISION EARSのVE ONE/VE PRO/VE PURE/VE XCONのUniversal FitとVE ZENセミカスタムが登場！](https://e-earphone.blog/?p=1563079) — e earphone｜要確認｜2026-12-04T02:00:00+00:00 UTC｜feed_published
+- [【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1555991) — e earphone｜要確認｜2026-12-04T08:00:00+00:00 UTC｜feed_published
+- [【驚異の振動】SkullcandyからCRUSHER 1080が発売したのでCRUSHERシリーズ4製品比較してみた！](https://e-earphone.blog/?p=1562677) — e earphone｜要確認｜2026-12-04T11:00:00+00:00 UTC｜feed_published
+- [これは新しい映画館のスタイルだ！ MOVIXさいたま、日本初の音響透過型LEDスクリーンの鮮烈な画と音を体験](http://www.phileweb.com/news/d-av/202612/04/66549.html) — PHILE WEB｜要確認｜2026-12-04T09:07:00+00:00 UTC｜feed_published
+- [タワーレコード、“九州最大級”の新店舗「ラシック福岡天神店」を2027年4月にオープン](http://www.phileweb.com/news/hobby/202612/04/8776.html) — PHILE WEB｜要確認｜2026-12-04T08:53:29+00:00 UTC｜feed_published
+- [フォステクス、スピーカーユニット製品16機種を2027/1/20より価格改定](http://www.phileweb.com/news/audio/202612/04/28490.html) — PHILE WEB｜要確認｜2026-12-04T03:55:21+00:00 UTC｜feed_published
+- [ミライスピーカー、“曲面サウンド”がさらに進化したテレビ用スピーカー「ミライスピーカー・ウェーブ」](http://www.phileweb.com/news/d-av/202612/04/66544.html) — PHILE WEB｜要確認｜2026-12-04T03:06:27+00:00 UTC｜feed_published
+- [中国JCALLY、小さくともハイパワーなドングル型DAC／アンプ「Galaxy Sonata」](http://www.phileweb.com/news/d-av/202612/04/66550.html) — PHILE WEB｜要確認｜2026-12-04T08:21:17+00:00 UTC｜feed_published
+- [今こそ“CDという名の青春”を鳴らせ！「CDレコプレーヤー」で自宅に眠っていたアルバムを満喫してみた](http://www.phileweb.com/review/article/202612/04/6753.html) — PHILE WEB｜要確認｜2026-12-03T18:30:33+00:00 UTC｜feed_published
+- [映画『VIVANT』ついに公開！前売りで興収30億円超、公式から「ネタバレ隔離チャット」にも絶賛の声](http://www.phileweb.com/news/hobby/202612/04/8773.html) — PHILE WEB｜要確認｜2026-12-04T03:32:25+00:00 UTC｜feed_published
+- [最新機種にこだわらなければ手頃にiPhoneをゲット可能？“整備品”にも注目](http://www.phileweb.com/news/hobby/202612/04/8775.html) — PHILE WEB｜要確認｜2026-12-04T08:04:13+00:00 UTC｜feed_published
+- [編集後記2026年12月4日](https://av.watch.impress.co.jp/docs/common/kouki/2162187.html) — AV Watch Audio｜要確認｜2026-12-04T12:00:00+00:00 UTC｜feed_published
+- [飯田ピアノ、平面磁界ヘッドホンブランドABYSSの取り扱いを開始](http://www.phileweb.com/news/audio/202612/04/28488.html) — PHILE WEB｜要確認｜2026-12-04T00:56:42+00:00 UTC｜feed_published
+- [Bose QuietComfort Ultra Headphones (2nd Gen) are $100 off in Driftwood Sand - Android Authority](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2NZMHZyLWlKaHUzbjBpOEZ5d2R5cHhmU0lyWm1ucW9STGpHM1J3SUJsUGFWM3BRQlR5em1uU2ZhQU1Ed1dxanVRSWNRYjVfR1VRZDlod0FvWW9iWUpqeThHenZaV0tnTGhDQlA4QWExLVNxV2tRUHVLZUJsaXowWkpZRWRlWFhIVWJSWmNJWXhDVnFzcENFS1NB?oc=5) — Android Authority TWS｜要確認｜2026-12-03T16:07:00+00:00 UTC｜discovery_index
+- [Cables - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmNJNU5weWV1di1Bc1JDbVg1Qk1NbjVCZ2xFcWQxZTlna2w2clhGbXFwckxhYlF0VTk0TG5fOGdoUDVrSWlLVkJHSnh5M21yZHppYmFkOUdWUHNUbTVMYVhmWWxJekF6WG5xYV9EWnVpZ2hRZHpucHdLcmNmYmx6ZHpCZw?oc=5) — Linsoul｜要確認｜2026-12-03T18:49:20+00:00 UTC｜discovery_index
+- [Custom Art - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12RVZfZEpoQTFmTXdCWTUzT1g2SDVyX3ZILVk2dVl2YVhzaVQwX3g4VDFQbXMtS0hLbkNvamhyUmpfbThST0lISUVvWFViVUprMy1INkFRQk10WnRKUGVkZHpsd1VtOEE?oc=5) — Linsoul｜要確認｜2026-12-03T18:51:18+00:00 UTC｜discovery_index
+- [DACs & amps - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5) — Linsoul｜要確認｜2026-12-03T18:49:30+00:00 UTC｜discovery_index

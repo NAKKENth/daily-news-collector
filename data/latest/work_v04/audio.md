@@ -1,212 +1,202 @@
-# audio preflight v0.4 | 2026-12-03 JST
-生成: 2026-12-04T13:38:04+00:00
-候補 195行 / 見出しグループ 187 / 同一見出し整理 8行。候補のみ。
+# audio preflight v0.4 | 2026-12-04 JST
+生成: 2026-12-04T19:28:42+00:00
+候補 186行 / 見出しグループ 177 / 同一見出し整理 9行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:deferred, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual
 
-## priority (87)
+## priority (96)
 ### wired
-C0194 TOPPING L30 Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-l30-nfca-modules-uhgf-technology-0-3uv-ultra-low-noise-cost-effective-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:4bae7c7a7858
-C0182 TOPPING A90 Discrete Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a90-discrete-fully-dirscrete-balanced-headphone-amplifier-nfca-2-gain-settings-4pin-xlr-4-4-balanced-6-35mm-se-output-pre-amplifier | 別候補はaudit参照 | 調査束 v03:5d7a9c8d02f3
-C0155 MOONDROP COSMO 100mm Planar Full-Size Flagship Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-cosmo-100mm-full-size-flagship-planar-headphone | 別候補はaudit参照 | 調査束 v03:81c7e7243cc8
-C0181 LITTLEDOT MKII Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-ampli | 別候補はaudit参照 | 調査束 v03:eb876599bee9
-C0183 TOPPING A30 PRO Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a30-pro-hi-res-audio-class-a-incredible-power-nfca-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:fc682578fe1e
-C0009 DJ Headphones - Technics | Technics | 12/03 08:44 discovery_index | 見出し検索
-C0015 DUNU PRS 6 / PRS6 1DD+4BA+1 MEMS Tribrid IEMs | HiFiGo | 12/03 03:18 discovery_index | 見出し検索
-C0128 DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dynamelody-blossom
-C0161 HarmonicDyne BAROQUE 60mm Dynamic Flagship Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-baroque-60mm-dynamic-flagship-driver-over-ear-headphone
-C0160 HarmonicDyne Black Hole 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-black-hole-50mm-dynamic-driver-over-ear-headphone
-C0140 HE BULIANSHI 1DD + 4BA In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-bulianshi-1dd-4ba-in-ear-headphone
-C0141 HE CHANGHEYIN Sonic Eartips XUAN YING Edition [PRE ORDER] | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-changheyin-sonic-eartips-xuan-ying-edition
-C0007 Headphone Cable - shenzhenaudio | shenzhenaudio | 12/03 19:34 discovery_index | 見出し検索
-C0112 iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」 | PHILE WEB | 12/03 22:27 feed_published | http://www.phileweb.com/news/d-av/202612/04/66538.html
-C0104 Iems with a fuller note weight at upper mid range for electric guitar up to $3.5 K | Head-Fi.org | 12/03 20:37 discovery_index | 見出し検索
-C0011 In-ear Headphone - shenzhenaudio | shenzhenaudio | 12/03 19:23 discovery_index | 見出し検索
-C0076 Kiwi Ears、ダイナミック＋BA＋平面磁界のトライブリッドイヤホン「KE4 II」。偏りのないバランスの取れたサウンドを追求 | PHILE WEB | 12/03 20:43 feed_published | http://www.phileweb.com/news/d-av/202612/04/66540.html
-C0146 MOONDROP CHU II 10mm Dynamic Driver In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-chu-2-10mm-dynamic-in-ear-headphone
-C0158 MOONDROP HORIZON 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-horizon-50mm-dynamic-driver-over-ear-headphone
-C0189 MOONDROP JOKER 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-joker-50mm-dynamic-driver-full-size-headphone-1
-C0187 MOONDROP PARA 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-para-full-size-planar-headphone
-C0157 MOONDROP PARA II 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-para-ii-full-size-planar-headphone
-C0149 MOONDROP QUARKS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-quarks-earphone-closed-anterior-cavity-micro-dynamic-driver-in-ear-earbuds
-C0159 MOONDROP SKYLAND 100mm Planar Flagship Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-skyland-100mm-planar-flagship-full-size-over-ear-headphone
-C0186 MOONDROP VENUS 100mm Full-Size Planar Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-venus-flagship-full-size-planar-headphone
-C0188 MOONDROP VOID 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-void-dynamic-driver-full-size-headphone
-C0147 MOONDROP x Crinacle DUSK 2DD+2BA+2Planar In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-x-crinacle-dusk-2dd-2ba-2planar-in-ear-headphone
-C0153 MOONDROP: Gravity GM-01 PRO 50mm Dynamic Driver Professional Gaming Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-gravity-gm-01-pro-50mm-dynamic-driver-professional-gaming-over-ear-headphone
-C0148 MOONDROP: Gravity Position 10mm Dynamic Driver Professional Gaming In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-gravity-position-10mm-dynamic-driver-professional-gaming-in-ear-headphone
-C0115 NOBUNAGA Labs、ブランド初のPCUHD複合導体を採用したイヤホンケーブル「INSPHEREシリーズ」 | PHILE WEB | 12/03 23:42 feed_published | http://www.phileweb.com/news/d-av/202612/04/66541.html
-C0071 QED「Performance Audio 40i」が生産完了。後継機種は未定 | PHILE WEB | 12/03 19:12 feed_published | http://www.phileweb.com/news/audio/202612/03/28487.html
-C0041 Shop ear cushions for QuietComfort Headphones (2nd Gen). Restore comfort and fit with this replacement kit. Order now and get free shipping. | Bose | 12/03 07:42 discovery_index | 見出し検索
-C0154 SIMGOT EP5 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/simgot-ep5-50mm-dynamic-driver-over-ear-headphone
-C0191 SINGXER SA1 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
-C0184 SINGXER SA1 V2 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
-C0064 The BEST Portable DACs and Amps! TOP 6 Audiophile Picks of 2026 | Head-Fi.org | 12/03 05:37 discovery_index | 見出し検索
-C0162 TRN Cove 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/trn-cove-50mm-dynamic-driver-over-ear-headphone
-C0126 TRN Cove | Open-Back Over-Ear Headphone | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/trn-cove
-C0152 TRUTHEAR GATE 10mm Dynamic Driver In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-gate-dynamic-driver-in-ear-headphone
-C0145 TRUTHEAR HEXA 1DD 3BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-hexa-1dd-3ba-hybird-earphones-with-0-78-2pin-cable-earbuds
-C0151 TRUTHEAR NOVA 1DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-nova-1dd-4ba-in-ear-headphone
-C0144 TRUTHEAR x Crinacle ZERO Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-zero-earphone-dual-dynamic-drivers-pu-lcp-composite-diaphragm-in-ear-headphone
-C0143 TRUTHEAR x Crinacle ZERO: RED Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zero-red-dual-dynamic-drivers-in-ear-headphone
-C0150 TRUTHEAR x Crinacle Zero:BLUE2 Dual Dynamic Drivers In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zeroblue2-dual-dynamic-drivers-in-ear-headphone
-C0113 TWISTURA、空中配線クロスオーバーを採用した10BAイヤホン「OMEGA」 | PHILE WEB | 12/03 22:13 feed_published | http://www.phileweb.com/news/d-av/202612/04/66539.html
-C0048 【限定100セット】オーディオアクセサリー創刊50周年記念！光城精工コラボ「KOJO TECHNOLOGY ジョンがる入門セット」予約開始 | PHILE WEB | 12/03 15:56 feed_published | http://www.phileweb.com/news/audio/202612/03/28484.html
-C0070 子供向けヘッドホンやAIお絵かきプリンターなど試せる「myFirst store 二子玉川 蔦屋家電」12月4日オープン | PHILE WEB | 12/03 19:25 article_metadata | https://www.phileweb.com/news/d-av/202612/03/66536.html
+C0185 TOPPING L30 Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-l30-nfca-modules-uhgf-technology-0-3uv-ultra-low-noise-cost-effective-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:4bae7c7a7858
+C0173 TOPPING A90 Discrete Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a90-discrete-fully-dirscrete-balanced-headphone-amplifier-nfca-2-gain-settings-4pin-xlr-4-4-balanced-6-35mm-se-output-pre-amplifier | 別候補はaudit参照 | 調査束 v03:5d7a9c8d02f3
+C0146 MOONDROP COSMO 100mm Planar Full-Size Flagship Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-cosmo-100mm-full-size-flagship-planar-headphone | 別候補はaudit参照 | 調査束 v03:81c7e7243cc8
+C0172 LITTLEDOT MKII Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-ampli | 別候補はaudit参照 | 調査束 v03:eb876599bee9
+C0174 TOPPING A30 PRO Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a30-pro-hi-res-audio-class-a-incredible-power-nfca-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:fc682578fe1e
+C0021 Bose QuietComfort Ultra Headphones (2nd Gen) are $100 off in Driftwood Sand | Android Authority | 12/04 01:07 discovery_index | 見出し検索
+C0016 Bose’s best noise canceling headphones drop to a record-low $349 | SoundGuys | 12/04 01:10 feed_published | https://www.soundguys.com/bose-quietcomfort-ultra-headphones-2nd-gen-sand-deal-167261
+C0152 HarmonicDyne BAROQUE 60mm Dynamic Flagship Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-baroque-60mm-dynamic-flagship-driver-over-ear-headphone
+C0151 HarmonicDyne Black Hole 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-black-hole-50mm-dynamic-driver-over-ear-headphone
+C0131 HE BULIANSHI 1DD + 4BA In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-bulianshi-1dd-4ba-in-ear-headphone
+C0132 HE CHANGHEYIN Sonic Eartips XUAN YING Edition [PRE ORDER] | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-changheyin-sonic-eartips-xuan-ying-edition
+C0062 iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」 | PHILE WEB | 12/04 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66538.html
+C0023 Kiwi Ears、ダイナミック＋BA＋平面磁界のトライブリッドイヤホン「KE4 II」。偏りのないバランスの取れたサウンドを追求 | PHILE WEB | 12/04 00:00 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66540.html
+C0076 Linsoul、幅広いジャンルを心地よく楽しめる6ドライバー／トライブリッドイヤホン「Avant」 | PHILE WEB | 12/04 16:13 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66552.html
+C0137 MOONDROP CHU II 10mm Dynamic Driver In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-chu-2-10mm-dynamic-in-ear-headphone
+C0149 MOONDROP HORIZON 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-horizon-50mm-dynamic-driver-over-ear-headphone
+C0180 MOONDROP JOKER 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-joker-50mm-dynamic-driver-full-size-headphone-1
+C0178 MOONDROP PARA 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-para-full-size-planar-headphone
+C0148 MOONDROP PARA II 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-para-ii-full-size-planar-headphone
+C0140 MOONDROP QUARKS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-quarks-earphone-closed-anterior-cavity-micro-dynamic-driver-in-ear-earbuds
+C0150 MOONDROP SKYLAND 100mm Planar Flagship Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-skyland-100mm-planar-flagship-full-size-over-ear-headphone
+C0177 MOONDROP VENUS 100mm Full-Size Planar Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-venus-flagship-full-size-planar-headphone
+C0179 MOONDROP VOID 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-void-dynamic-driver-full-size-headphone
+C0138 MOONDROP x Crinacle DUSK 2DD+2BA+2Planar In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-x-crinacle-dusk-2dd-2ba-2planar-in-ear-headphone
+C0144 MOONDROP: Gravity GM-01 PRO 50mm Dynamic Driver Professional Gaming Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-gravity-gm-01-pro-50mm-dynamic-driver-professional-gaming-over-ear-headphone
+C0139 MOONDROP: Gravity Position 10mm Dynamic Driver Professional Gaming In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-gravity-position-10mm-dynamic-driver-professional-gaming-in-ear-headphone
+C0053 NUARL、ハイレゾ再生からビジネス通話まで1本で請け負うUSB-Cイヤホン「ComiLynks」 | PHILE WEB | 12/04 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66543.html
+C0009 Refurbished Headphones | JBL | 12/04 19:32 discovery_index | 見出し検索
+C0073 ROSESELSA、大口径化した80年代レトロ風ヘッドホン「DISTANT MOUNTAIN 50」 | PHILE WEB | 12/04 14:35 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66548.html
+C0145 SIMGOT EP5 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/simgot-ep5-50mm-dynamic-driver-over-ear-headphone
+C0182 SINGXER SA1 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
+C0175 SINGXER SA1 V2 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
+C0012 Sony WH-CH730N Headphones Review | RTINGS Headphones | 12/04 04:29 feed_published | https://www.rtings.com/headphones/reviews/sony/wh-ch730n
+C0018 The New Limiting Factor in SSD Performance: Heat | xMEMS | 12/04 05:00 feed_published | https://xmems.com/blog/the-new-limiting-factor-in-ssd-performance-heat
+C0153 TRN Cove 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/trn-cove-50mm-dynamic-driver-over-ear-headphone
+C0143 TRUTHEAR GATE 10mm Dynamic Driver In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-gate-dynamic-driver-in-ear-headphone
+C0136 TRUTHEAR HEXA 1DD 3BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-hexa-1dd-3ba-hybird-earphones-with-0-78-2pin-cable-earbuds
+C0142 TRUTHEAR NOVA 1DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-nova-1dd-4ba-in-ear-headphone
+C0135 TRUTHEAR x Crinacle ZERO Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-zero-earphone-dual-dynamic-drivers-pu-lcp-composite-diaphragm-in-ear-headphone
+C0134 TRUTHEAR x Crinacle ZERO: RED Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zero-red-dual-dynamic-drivers-in-ear-headphone
+C0141 TRUTHEAR x Crinacle Zero:BLUE2 Dual Dynamic Drivers In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zeroblue2-dual-dynamic-drivers-in-ear-headphone
+C0069 Volumio、フラグシップ・ネットワークトランスポート「Rivo ULTRA」。12/15発売 | PHILE WEB | 12/04 15:26 feed_published | http://www.phileweb.com/news/audio/202612/04/28491.html
+C0089 ZiiGaat、海外レビュアーと共同開発した重低音＆ボーカル重視のイヤホン「Thunder」 | PHILE WEB | 12/04 17:42 feed_published | http://www.phileweb.com/news/d-av/202612/04/66553.html
+C0068 「オーディオフェスタ・イン・ナゴヤ2027」2/13、14開催決定。入場予約受付を開始 | PHILE WEB | 12/04 12:03 feed_published | http://www.phileweb.com/news/audio/202612/04/28489.html
+C0082 【12/11発売】finalから有線イヤホン『E1000』に待望のUSB-Cモデルが登場！ | e earphone | 12/04 18:00 feed_published | https://e-earphone.blog/?p=1563669
+C0043 【12/11発売】iBasso AudioからCS43198を6基搭載したDAC DC07 Ultra と1DD+6BA+2平面+1骨伝導の有線イヤホンEXEMPLARが登場！ | e earphone | 12/04 11:00 feed_published | https://e-earphone.blog/?p=1563022
+C0048 【12/11発売】Linsoulから、2DD＋3BA＋1MEMSトライブリッド・ドライバー 『Avant』 が登場！ | e earphone | 12/04 10:45 feed_published | https://e-earphone.blog/?p=1562973
+C0066 【12/11発売】NOBUNAGA Labsから曇りなき正確な定位と音域のコントラストを鮮明に描写するPCUHD初採用の独自複合導体リケーブルINSPHEREシリーズが登場！ | e earphone | 12/04 12:00 feed_published | https://e-earphone.blog/?p=1563235
+C0042 【12/11発売】TWISTURAから月と女神がモチーフのケーブル『LUNARA・月輪』『Eos・黎明女神』10基BAドライバー搭載有線イヤホン『OMEGA』が登場！ | e earphone | 12/04 11:00 feed_published | https://e-earphone.blog/?p=1563058
+C0047 【12/11発売】ZiiGaatから⽶国オーディオレビューチャンネル・『Z Reviews』と共同開発の有線イヤホン登場！ | e earphone | 12/04 10:45 feed_published | https://e-earphone.blog/?p=1563007
+C0041 【12/4発売】VISION EARSのVE ONE/VE PRO/VE PURE/VE XCONのUniversal FitとVE ZENセミカスタムが登場！ | e earphone | 12/04 11:00 feed_published | https://e-earphone.blog/?p=1563079
+C0081 【驚異の振動】SkullcandyからCRUSHER 1080が発売したのでCRUSHERシリーズ4製品比較してみた！ | e earphone | 12/04 20:00 feed_published | https://e-earphone.blog/?p=1562677
+C0072 米イヤホンブランド「VOLK AUDIO」が「SAINT XIII」へ改名。国内代理店業務はアユートが継続 | PHILE WEB | 12/04 13:10 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66547.html
+C0052 飯田ピアノ、平面磁界ヘッドホンブランドABYSSの取り扱いを開始 | PHILE WEB | 12/04 09:56 feed_published | http://www.phileweb.com/news/audio/202612/04/28488.html
 ### portable_dac
-C0176 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 別候補はaudit参照 | 調査束 v03:035ce72368cb
-C0132 Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included) | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1 | 別候補はaudit参照 | 調査束 v03:ae9e4de55511
-C0016 (PR) Sony Introduces the UAB-C200 USB DAC | TechPowerUp | 12/03 06:19 feed_published | https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac
-C0130 02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer | Shanling | 日時不明 unknown | https://en.shanling.com/article/101513
-C0166 7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz
-C0008 dac | Audio Science Review (ASR) Forum | 12/03 01:12 discovery_index | 見出し検索
-C0111 iBasso Audio、シーラスロジックDAC6基による“並列直駆動”を実現したポータブルDAC／アンプ「DC07Ultra」 | PHILE WEB | 12/03 22:09 feed_published | http://www.phileweb.com/news/d-av/202612/04/66534.html
-C0077 Kiwi Ears、デュアル4.4mmバランス端子を搭載したポータブルDAC／アンプ「Allegro BAL」 | PHILE WEB | 12/03 21:30 feed_published | http://www.phileweb.com/news/d-av/202612/04/66542.html
-C0164 MOONDROP CLICK Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-click-mini-portable-usb-dac-amp-support-line-control-cnc-carved-shell-headphone-amplifier
-C0165 MOONDROP DAWN PRO 2 Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-2-dual-cs43198-portable-usb-dac-amp
-C0163 MOONDROP DAWN PRO Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-dual-cs43131-portable-usb-dac-amp
-C0172 MOONDROP ECHO A Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-echo-a-portable-usb-dac-amp
-C0168 MOONDROP MOONRIVER 2:TI Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-moon-river-2-portable-dac-amp
-C0023 Sennheiser Accentum Wireless headphones with a PC dongle drop under $100 | Android Authority | 12/03 00:12 discovery_index | 見出し検索
-C0173 SMSL SU1 AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/smsl-su-1-akm-ak4493s-chip-xu316-dsd512-pcm768khz-32bit-usb-mqa-audio-decoder
-C0169 TANCHJIM LUNA Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-luna-dual-cs43198-portable-usb-dac-amp
-C0167 TANCHJIM SPACE Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-space-dual-cs43131-portable-usb-dac-amp
-C0174 TOPPING D10S ES9038Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d10-mini-usb-dac-css-xmos-xu208-es9018k2m-opa2134-audio-amplifier-decoder
-C0177 TOPPING D50 III Dual ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d50-iii-dual-es9039q2m-digital-to-analog-convertor-dac
-C0178 TOPPING E30 II Dual AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e30-ii-dual-ak4493s-decoder-dac-with-remote-control-hi-res-decoder
-C0175 TOPPING E70V AK4191+AK4499EX Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e70v-ak4191-ak4499ex-dac-xu316-rca-xlr-output-decoder-with-remote-control-support-dsd512-pcm768khz-decoding-e70-velvet
-C0171 TRN TE+ CX31993 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/trn-te-cx31993-portable-usb-dac-amp
-C0170 TRUTHEAR KEYX CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/truthear-keyx-cs43131-portable-usb-dac-amp
-C0040 unknown dac settings to me | Audio Science Review (ASR) Forum | 12/03 06:46 discovery_index | 見出し検索
-C0142 XDUOO Rohm BD34302EKV E2 DAC Card | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-rohm-bd34302ekv-e2-dac-card
-C0043 米ソニー、“Powered by Walkman”のUSB DAC | AV Watch Audio | 12/03 14:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2161555.html
+C0167 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 別候補はaudit参照 | 調査束 v03:035ce72368cb
+C0123 Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included) | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1 | 別候補はaudit参照 | 調査束 v03:ae9e4de55511
+C0121 02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer | Shanling | 日時不明 unknown | https://en.shanling.com/article/101513
+C0157 7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz
+C0051 Astell&Kern、ハイエンドポータブルDAC／アンプ「AK HC5」のブラックモデル。付属レザーケースも黒で統一 | PHILE WEB | 12/04 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66535.html
+C0037 Astell&Kern初のハイエンドポータブルUSB DAC「AK HC5」にブラックモデル。付属ケースも黒 | AV Watch Audio | 12/04 11:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2161606.html
+C0117 FIIO JA11 DAC & Fiio JT7 | Audio Science Review (ASR) Forum | 12/04 19:37 discovery_index | 見出し検索
+C0118 FS: UK: miniDSP Flex Balanced, pristine £500 | Audio Science Review (ASR) Forum | 12/04 18:21 discovery_index | 見出し検索
+C0061 iBasso Audio、シーラスロジックDAC6基による“並列直駆動”を実現したポータブルDAC／アンプ「DC07Ultra」 | PHILE WEB | 12/04 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66534.html
+C0036 iBasso、「CS43198」×6基搭載ポータブルDACアンプ「DC07Ultra」。10ドライバイヤフォンも | AV Watch Audio | 12/04 11:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2161642.html
+C0024 Kiwi Ears、デュアル4.4mmバランス端子を搭載したポータブルDAC／アンプ「Allegro BAL」 | PHILE WEB | 12/04 00:00 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66542.html
+C0155 MOONDROP CLICK Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-click-mini-portable-usb-dac-amp-support-line-control-cnc-carved-shell-headphone-amplifier
+C0156 MOONDROP DAWN PRO 2 Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-2-dual-cs43198-portable-usb-dac-amp
+C0154 MOONDROP DAWN PRO Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-dual-cs43131-portable-usb-dac-amp
+C0163 MOONDROP ECHO A Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-echo-a-portable-usb-dac-amp
+C0159 MOONDROP MOONRIVER 2:TI Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-moon-river-2-portable-dac-amp
+C0113 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索
+C0114 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索
+C0164 SMSL SU1 AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/smsl-su-1-akm-ak4493s-chip-xu316-dsd512-pcm768khz-32bit-usb-mqa-audio-decoder
+C0160 TANCHJIM LUNA Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-luna-dual-cs43198-portable-usb-dac-amp
+C0158 TANCHJIM SPACE Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-space-dual-cs43131-portable-usb-dac-amp
+C0165 TOPPING D10S ES9038Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d10-mini-usb-dac-css-xmos-xu208-es9018k2m-opa2134-audio-amplifier-decoder
+C0168 TOPPING D50 III Dual ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d50-iii-dual-es9039q2m-digital-to-analog-convertor-dac
+C0169 TOPPING E30 II Dual AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e30-ii-dual-ak4493s-decoder-dac-with-remote-control-hi-res-decoder
+C0166 TOPPING E70V AK4191+AK4499EX Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e70v-ak4191-ak4499ex-dac-xu316-rca-xlr-output-decoder-with-remote-control-support-dsd512-pcm768khz-decoding-e70-velvet
+C0162 TRN TE+ CX31993 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/trn-te-cx31993-portable-usb-dac-amp
+C0161 TRUTHEAR KEYX CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/truthear-keyx-cs43131-portable-usb-dac-amp
+C0133 XDUOO Rohm BD34302EKV E2 DAC Card | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-rohm-bd34302ekv-e2-dac-card
+C0065 「手のひらサイズのフラッグシップ」USB DAC。中国JCALLYから | AV Watch Audio | 12/04 11:46 article_metadata | https://av.watch.impress.co.jp/docs/news/2161912.html
+C0049 【12/11発売】Kiwi Earsから、4ドライバートライブリッド有線イヤホン 『KE4 II』 ＆ アルミ筐体ポータブルDAC/アンプ 『Allegro BAL』と 『Coda』がそれぞれ登場！ | e earphone | 12/04 10:45 feed_published | https://e-earphone.blog/?p=1562917
+C0070 ソニー、ウォークマンのサウンドを継承するUSB-DAC「UAB-C200」海外発表 | PHILE WEB | 12/04 12:18 article_metadata | https://www.phileweb.com/news/d-av/202612/04/66546.html
 ### tws
-C0067 Apple Music Launches as a Native App in BMW and Mini Vehicles | MacRumors | 12/03 22:28 article_metadata | https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles
-C0003 Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan | samsung.com | 12/03 19:55 discovery_index | 見出し検索
-C0138 HATSUNE MIKU X MOONDROP Mirage True Wireless Headphone (TWS) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/hatsune-miku-x-moondrop-mirage-true-wireless-headphone-tws
-C0013 JBL Live 780NC | Wireless over-ear Noise Cancelling headphones | JBL | 12/03 14:46 discovery_index | 見出し検索
-C0012 JBL Tune Beam 2 | True Wireless Noise Cancelling Earbuds | JBL | 12/03 00:04 discovery_index | 見出し検索
-C0156 MOONDROP EDGE 2 40mm Dynamic Driver Portable Wireless Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-edge-2-40mm-dynamic-driver-portable-wireless-over-ear-headphone
-C0029 New Android malware uses fake low-battery warnings to steal financial data | Android Authority | 12/03 04:23 discovery_index | 見出し検索
-C0017 No new AirPods Pro this year, but this feature makes mine sound brand new | 9to5Mac AirPods | 12/03 06:52 feed_published | https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new
-C0055 Philips、80年代風のポップなデザインを採用した完全ワイヤレスイヤホンとBluetoothヘッドホン | PHILE WEB | 12/03 13:53 article_metadata | https://www.phileweb.com/news/d-av/202612/03/66530.html
-C0066 PHILIPS、レトロスタイルヘッドフォン「The Ringo Duo」。Bluetooth/有線接続に対応 | AV Watch Audio | 12/03 20:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2161707.html
-C0068 Shokz OpenDots ONE clip-on earbuds fall to $109.99, saving you $90 | SoundGuys | 12/03 23:29 article_metadata | https://www.soundguys.com/shokz-opendots-one-deal-167134
-C0056 Sudio、“Sound by Bose”のBluetoothヘッドホン「SoundBase」。最大70時間のロングバッテリー | PHILE WEB | 12/03 15:27 article_metadata | https://www.phileweb.com/news/d-av/202612/03/66532.html
-C0033 【12/11発売】PHILIPSから、レトロ感あるワイヤレスイヤホン 『Moving Sound The Buds』 & ワイヤレスヘッドホン 『Moving Sound The Ringo Duo』 登場！ | e earphone | 12/03 11:00 feed_published | https://e-earphone.blog/?p=1562870
+C0103 AirPods 5 with ANC just dropped to under $100 for the first time | 9to5Mac AirPods | 12/04 21:16 feed_published | https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time
+C0020 Earbuds | Android Authority | 12/04 01:24 discovery_index | 見出し検索
+C0094 Fine-tune your performance with AI vocal removal | JBL | 12/04 03:26 discovery_index | 見出し検索
+C0129 HATSUNE MIKU X MOONDROP Mirage True Wireless Headphone (TWS) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/hatsune-miku-x-moondrop-mirage-true-wireless-headphone-tws
+C0092 JBL Live Beam 4 | True wireless Noise Cancelling earbuds | JBL UK | 12/04 07:41 discovery_index | 見出し検索
+C0106 Justin Bieber is launching $25 USB-C wired earbuds | Android Authority | 12/04 18:22 discovery_index | 見出し検索
+C0147 MOONDROP EDGE 2 40mm Dynamic Driver Portable Wireless Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-edge-2-40mm-dynamic-driver-portable-wireless-over-ear-headphone
+C0091 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/04 07:55 discovery_index | 見出し検索
+C0038 「iPhoneでも、LDACで聴ける毎日を」iFi audio小型BTトランスミッタ「UP Play」。aptX Lossless対応機も | AV Watch Audio | 12/04 10:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2161721.html
 ### bluetooth_dac
-C0134 FiiO BTR19 ESS ES9027SPRO Bluetooth Portable DAC & Headphone Amplifier | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-btr19
+C0101 FiiO BTR19 ESS ES9027SPRO Bluetooth Portable DAC & Headphone Amplifier | HiFiGo | 12/04 19:27 discovery_index | 見出し検索 | 調査束 v03:e179a6703bc0
+C0125 FiiO BTR19 ESS ES9027SPRO Bluetooth Portable DAC & Headphone Amplifier | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-btr19 | 調査束 v03:e179a6703bc0
 
 ## direct (36)
 ### wired
-C0079 ELAC、“Debut Reference 3.0”のフロア型スピーカー「DFR 53」 | PHILE WEB | 12/03 20:16 feed_published | http://www.phileweb.com/news/audio/202612/04/28481.html
-C0078 ELAC、すぐに使い始められる“優しくて高性能”なアナログプレーヤー「MIRACORD 40」 | PHILE WEB | 12/03 19:31 feed_published | http://www.phileweb.com/news/audio/202612/04/28480.html
-C0074 Epomaker GX1 Gaming Headset Review | Hardware Busters | 12/03 18:33 article_metadata | https://hwbusters.com/audio/epomaker-gx1-review
-C0133 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
-C0114 iFi audio、K2テクノロジー搭載のBluetooth送信機「UP Play」「UP Play Max」 | PHILE WEB | 12/03 22:49 feed_published | http://www.phileweb.com/news/d-av/202612/04/66537.html
-C0046 NHK、アニメ『エスパー魔美』を2027年秋より放送。藤子・F・不二雄原作、制作はマッドハウス | PHILE WEB | 12/03 17:06 feed_published | http://www.phileweb.com/news/hobby/202612/03/8769.html
-C0057 SOULNOTE、2027年3月から一部製品を価格改定 | PHILE WEB | 12/03 14:06 feed_published | http://www.phileweb.com/news/audio/202612/03/28482.html
-C0180 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
-C0127 TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/trn-baiji
-C0139 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
-C0019 “燃えないモバイルバッテリー”実現？ 期待の「2つの新素材」とは | PHILE WEB | 12/03 09:06 feed_published | http://www.phileweb.com/review/column/202612/03/3258.html
-C0031 「レコードって面白い。針を変えたらもっと面白い」。“はじめてのアナログプレーヤー” 発刊記念イベント | PHILE WEB | 12/03 06:30 article_metadata | https://www.phileweb.com/news/audio/202612/03/28461.html
-C0049 『サンベア・コンサート キース・ジャレット イン ジャパン 1976』出版記念LP鑑賞会が12/5に開催 | PHILE WEB | 12/03 14:18 feed_published | http://www.phileweb.com/news/audio/202612/03/28478.html
-C0044 【12/5(土)、6(日)】ポタフェス前の大盤振る舞い！ばらまきeイヤルーレット【eイヤ秋葉原店】 | e earphone | 12/03 16:11 feed_published | https://e-earphone.blog/?p=1562969
-C0053 【Qobuzストリーミングランキング】宇多田ヒカル「Intentions」がダウンロードと2冠！アイスランドの歌姫ビョークのライブ盤もトップ10入り | PHILE WEB | 12/03 12:50 feed_published | http://www.phileweb.com/news/d-av/202612/03/66529.html
-C0054 【Qobuzダウンロードランキング】宇多田ヒカルの新曲「Intentions」がさっそく首位に！ 2位はピーター・ガブリエル『o＼i』 | PHILE WEB | 12/03 12:48 feed_published | http://www.phileweb.com/news/d-av/202612/03/66528.html
-C0051 【新入荷】寺島レコードのアナログ盤3タイトルがPHILEWEB.SHOPに登場！大橋祐子5年ぶりの新作LPも | PHILE WEB | 12/03 15:04 feed_published | http://www.phileweb.com/news/audio/202612/03/28483.html
-C0050 【楽天スーパーSALE】フィリップスの65V型4Kテレビが12/10の1時間限定で半額に！ | PHILE WEB | 12/03 17:28 feed_published | http://www.phileweb.com/news/d-av/202612/03/66533.html
-C0058 アニメ『ゲゲゲの鬼太郎』第5期続編、『帰ってきたゲゲゲの鬼太郎 百壱物語』2027年秋に公開。高山みなみ続投、当時のスタッフも再集結 | PHILE WEB | 12/03 15:48 feed_published | http://www.phileweb.com/news/hobby/202612/03/8768.html
-C0045 クアルコムが日本にロボット開発拠点をオープン。スマートホームとの関わりとは？ | PHILE WEB | 12/03 12:50 feed_published | http://www.phileweb.com/review/column/202612/03/3260.html
-C0091 コスパと音質で要注目の中華ブランド。Fosi Audioの実力をオリオスペックにて体験！ | PHILE WEB | 12/03 11:06 feed_published | http://www.phileweb.com/news/audio/202612/04/28464.html
-C0047 コール徳島店、「新型ウォークマン『NW-WM1ZM3』『NW-ZX900』エージング機vs未エージング機比較試聴イベント」を今週末12/5・6開催 | PHILE WEB | 12/03 14:16 feed_published | http://www.phileweb.com/news/d-av/202612/03/66526.html
-C0034 ダイナミックオーディオ「マラソン試聴会アンコール2026」を12/19、20に開催。国産ブランドを中心に全6プログラム | PHILE WEB | 12/03 10:54 feed_published | http://www.phileweb.com/news/audio/202612/03/28479.html
-C0090 劇場公開時は口コミでブームに。“正しい答え”を考え続けるヒューマンサスペンス | PHILE WEB | 12/03 19:24 feed_published | http://www.phileweb.com/review/column/202612/04/3259.html
-C0052 日本レコード協会、2026年1月 - 9月の音楽ソフト／配信売上推計を公表。累計約3043億円で前年同期比103％ | PHILE WEB | 12/03 16:21 feed_published | http://www.phileweb.com/news/audio/202612/03/28485.html
+C0040 10万円台「LSX II LT」から、次世代「LS LUXE」まで。KEFが全力で開発ワイヤレスHi-Fiスピーカー3機種を聴く[Sponsored] | AV Watch Audio | 12/04 08:00 feed_published | https://av.watch.impress.co.jp/docs/topic/special/2156622.html
+C0084 2026年の「音の日」式典が開催。「音の匠」受賞のTOAが語る安心・安全を支える音づくり | PHILE WEB | 12/04 20:48 feed_published | http://www.phileweb.com/news/audio/202612/04/28492.html
+C0085 B&W、広島で「800 D5」フルラインナップ試聴会。12/5に「エディオン広島本店オーディオフェア」内にて開催 | PHILE WEB | 12/04 20:31 feed_published | http://www.phileweb.com/news/audio/202612/04/28493.html
+C0124 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
+C0064 Kiwi Ears、コンパクトで4.4mmバランス2系統同時出力できるDACアンプ「Allegro BAL」 | AV Watch Audio | 12/04 12:30 feed_published | https://av.watch.impress.co.jp/docs/news/2161948.html
+C0015 Logitech G733 Lightspeed gaming headset falls under $80 on Amazon | SoundGuys | 12/04 01:21 feed_published | https://www.soundguys.com/logitech-g733-lightspeed-amazon-deal-167262
+C0071 mora、最大80％OFFの「冬のハイレゾプライスオフ2026」。2200以上の作品が安く | PHILE WEB | 12/04 16:16 feed_published | http://www.phileweb.com/news/d-av/202612/04/66551.html
+C0039 NUARL、ノイズ低減マイクやハイレゾ対応DAC搭載のUSB-C接続イヤフォン。8800円 | AV Watch Audio | 12/04 10:00 feed_published | https://av.watch.impress.co.jp/docs/news/2161703.html
+C0017 Save 20% on the SteelSeries Arctis Nova 7P Gen 2 gaming headset | SoundGuys | 12/04 00:25 feed_published | https://www.soundguys.com/steelseries-arctis-nova-7p-gen-2-deal-167256
+C0171 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
+C0050 VGP2027金賞のTCL「C7L」は価格以上の完成度！ 最新SQD-Mini LEDの実力を映画／アニメで検証 | PHILE WEB | 12/04 10:51 feed_published | http://www.phileweb.com/review/article/202612/04/6758.html
+C0075 VISION EARS、イヤモニ「VEシリーズ」に耳型の要らないユニバーサルモデルが追加 | PHILE WEB | 12/04 12:22 feed_published | http://www.phileweb.com/news/d-av/202612/04/66545.html
+C0130 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
+C0063 「ポタフェス 2026冬 秋葉原」12月12日、13日開催。全180ブランド出展 | AV Watch Audio | 12/04 15:30 feed_published | https://av.watch.impress.co.jp/docs/news/2162040.html
+C0086 『ちいかわ』がNHK紅白歌合戦でスペシャルステージ出演決定 | PHILE WEB | 12/04 17:49 feed_published | http://www.phileweb.com/news/hobby/202612/04/8777.html
+C0046 【#ポタフェス 2026冬 秋葉原】1F大型ブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】 | e earphone | 12/04 10:59 feed_published | https://e-earphone.blog/?p=1562187
+C0045 【#ポタフェス 2026冬 秋葉原】2Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】 | e earphone | 12/04 10:59 feed_published | https://e-earphone.blog/?p=1562189
+C0044 【#ポタフェス 2026冬 秋葉原】B1Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】 | e earphone | 12/04 10:59 feed_published | https://e-earphone.blog/?p=1562191
+C0008 【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 | e earphone | 12/04 17:00 feed_published | https://e-earphone.blog/?p=1555991
+C0083 これは新しい映画館のスタイルだ！ MOVIXさいたま、日本初の音響透過型LEDスクリーンの鮮烈な画と音を体験 | PHILE WEB | 12/04 18:07 feed_published | http://www.phileweb.com/news/d-av/202612/04/66549.html
+C0087 タワーレコード、“九州最大級”の新店舗「ラシック福岡天神店」を2027年4月にオープン | PHILE WEB | 12/04 17:53 feed_published | http://www.phileweb.com/news/hobby/202612/04/8776.html
+C0074 フォステクス、スピーカーユニット製品16機種を2027/1/20より価格改定 | PHILE WEB | 12/04 12:55 feed_published | http://www.phileweb.com/news/audio/202612/04/28490.html
+C0077 ミライスピーカー、“曲面サウンド”がさらに進化したテレビ用スピーカー「ミライスピーカー・ウェーブ」 | PHILE WEB | 12/04 12:06 feed_published | http://www.phileweb.com/news/d-av/202612/04/66544.html
+C0088 中国JCALLY、小さくともハイパワーなドングル型DAC／アンプ「Galaxy Sonata」 | PHILE WEB | 12/04 17:21 feed_published | http://www.phileweb.com/news/d-av/202612/04/66550.html
+C0025 今こそ“CDという名の青春”を鳴らせ！「CDレコプレーヤー」で自宅に眠っていたアルバムを満喫してみた | PHILE WEB | 12/04 03:30 feed_published | http://www.phileweb.com/review/article/202612/04/6753.html
+C0067 映画『VIVANT』ついに公開！前売りで興収30億円超、公式から「ネタバレ隔離チャット」にも絶賛の声 | PHILE WEB | 12/04 12:32 feed_published | http://www.phileweb.com/news/hobby/202612/04/8773.html
+C0090 最新機種にこだわらなければ手頃にiPhoneをゲット可能？“整備品”にも注目 | PHILE WEB | 12/04 17:04 feed_published | http://www.phileweb.com/news/hobby/202612/04/8775.html
+C0080 編集後記2026年12月4日 | AV Watch Audio | 12/04 21:00 feed_published | https://av.watch.impress.co.jp/docs/common/kouki/2162187.html
 ### portable_dac
-C0125 01 2026-12 Notice of Price Increase on 14 Shanling models Effective to 1st of January 2027 | Shanling | 日時不明 unknown | https://en.shanling.com/article/101512
-C0129 FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154752.html
-C0080 Questyle MEX Review | Headfonia | 12/03 07:30 article_metadata | https://www.headfonia.com/questyle-mex-review
-C0136 The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154990.html
-C0135 The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154991.html
-C0137 The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154989.html
+C0120 FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154752.html
+C0127 The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154990.html
+C0126 The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154991.html
+C0128 The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154989.html
 ### tws
-C0018 Cuisinart 2-Slice Motorized CPT-525 Toaster Review | RTINGS Headphones | 12/03 06:12 feed_published | https://www.rtings.com/toaster/reviews/cuisinart/2-slice-motorized-cpt-525
-C0075 Holiday travel is easier with Beats Studio Pro at half price | SoundGuys | 12/03 23:41 article_metadata | https://www.soundguys.com/deal-beats-studio-pro-167252
-C0069 JBL Clip 4 drops to a record low of $39.95 | SoundGuys | 12/03 23:28 article_metadata | https://www.soundguys.com/jbl-clip-4-deal-167251
-C0073 Microsoft Surface Laptop Ultra 15 (2026) Laptop Review | RTINGS Headphones | 12/03 23:41 feed_published | https://www.rtings.com/laptop/reviews/microsoft/surface-laptop-ultra-15-2026
-C0072 XGIMI HORIZON 30 Pro Projector Review | RTINGS Headphones | 12/03 23:45 feed_published | https://www.rtings.com/projector/reviews/xgimi/horizon-30-pro
+C0014 Endgame Gear OP1w 4k v2 Mouse Review | RTINGS Headphones | 12/04 01:15 feed_published | https://www.rtings.com/mouse/reviews/endgame-gear/op1w-4k-v2
+C0104 MOVA Z70 Ultra Roller Complete Robot Vacuum Review | RTINGS Headphones | 12/04 23:24 feed_published | https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete
+C0032 Samsung HW-Q930H Soundbar Review | RTINGS Headphones | 12/04 07:12 feed_published | https://www.rtings.com/soundbar/reviews/samsung/hw-q930h
+C0013 WiiM Bar Soundbar Review | RTINGS Headphones | 12/04 03:06 feed_published | https://www.rtings.com/soundbar/reviews/wiim/bar
 
-## discovery (64)
+## discovery (45)
 ### wired
-C0103 *PD* Evenir Ascension 895 EUR / 990 USD | Head-Fi.org | 12/03 07:59 discovery_index | 見出し検索
-C0063 Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Real Step Up (Blind Buy) | Head-Fi.org | 12/03 04:55 discovery_index | 見出し検索
-C0124 BGVP DM9 | Head-Fi.org | 12/03 23:48 discovery_index | 見出し検索
-C0006 Cable adapters - Linsoul Audio | Linsoul Audio | 12/03 03:31 discovery_index | 見出し検索
-C0059 Celest x CVJ IRIS | Head-Fi.org | 12/03 14:44 discovery_index | 見出し検索
-C0120 CVJ TENHAWK - Reviews | Head-Fi.org | 12/03 07:25 discovery_index | 見出し検索
-C0106 DCA Expanse | Head-Fi.org | 12/03 11:12 discovery_index | 見出し検索
-C0098 Effect Audio FUSION 1 (2023) cable, with Pentaconn OFC 4.4mm termination and ConX® Basic Set (2-Pin 0.78mm and MMCX) | Head-Fi.org | 12/03 23:25 discovery_index | 見出し検索
-C0102 Grado G-pads | Head-Fi.org | 12/03 17:43 discovery_index | 見出し検索
-C0001 GUSTARD C26 C26 Ultra 10MHz Audio Clock | shenzhenaudio | 12/03 04:26 discovery_index | 見出し検索
-C0121 Gustard R30 (black) | Head-Fi.org | 12/03 01:55 discovery_index | 見出し検索
-C0061 Hello and question | Head-Fi.org | 12/03 06:08 discovery_index | 見出し検索
-C0099 Holo Spring 3 KTE | Head-Fi.org | 12/03 05:00 discovery_index | 見出し検索
-C0122 Sony MDR Z1R | Head-Fi.org | 12/03 01:55 discovery_index | 見出し検索
-C0123 SoundTime Glaze Pro | Head-Fi.org | 12/03 00:01 discovery_index | 見出し検索
-C0105 Symphonium Helios | Head-Fi.org | 12/03 23:13 discovery_index | 見出し検索
-C0101 TTVJ Grado Deluxe Flat Pads | Head-Fi.org | 12/03 17:27 discovery_index | 見出し検索
-C0100 Venture Electronics Monk GT-I | Head-Fi.org | 12/03 22:56 discovery_index | 見出し検索
-C0062 Vintage or New Turntable | Head-Fi.org | 12/03 07:58 discovery_index | 見出し検索
-C0107 ZMF ATRIUM CLOSED | Head-Fi.org | 12/03 07:59 discovery_index | 見出し検索
-C0060 ZMF Atrium Closed “Accelerate” Resin | Head-Fi.org | 12/03 07:59 discovery_index | 見出し検索
+C0001 Cables - Linsoul Audio | Linsoul Audio | 12/04 03:49 discovery_index | 見出し検索
+C0002 Custom Art - Linsoul Audio | Linsoul Audio | 12/04 03:51 discovery_index | 見出し検索
+C0004 DACs & amps - Linsoul Audio | Linsoul Audio | 12/04 03:49 discovery_index | 見出し検索
+C0003 Digital audio players | Linsoul Audio | 12/04 03:49 discovery_index | 見出し検索
+C0029 DUNU CONCEPT R CD player | Head-Fi.org | 12/04 00:05 discovery_index | 見出し検索
+C0030 DX200Ti Limited Edition (1 of 66 Worldwide, Titanium) + Stock Unmodded AMP1Ti | Head-Fi.org | 12/04 03:35 discovery_index | 見出し検索
+C0031 Faith Audio e800 | Head-Fi.org | 12/04 03:35 discovery_index | 見出し検索
+C0098 Fiio M27 +spare battery pack | Head-Fi.org | 12/04 20:15 discovery_index | 見出し検索
+C0100 Focal Elex | Head-Fi.org | 12/04 13:19 discovery_index | 見出し検索
+C0095 Focal Utopia OG 2020 | Head-Fi.org | 12/04 19:36 discovery_index | 見出し検索
+C0099 Hello | Head-Fi.org | 12/04 11:34 discovery_index | 見出し検索
+C0027 iBasso DX180 | Head-Fi.org | 12/04 06:08 discovery_index | 見出し検索
+C0059 Kiwi Ears Punch | Head-Fi.org | 12/04 07:09 discovery_index | 見出し検索
+C0060 Luxury & Precision E7 Exclusive Edition + AD1955 Card (Dual AK4497 + Dual AD1955), Complete Box | Head-Fi.org | 12/04 09:40 discovery_index | 見出し検索
+C0105 Meze Audio ARTA Review | Headfonics | 12/04 20:03 discovery_index | 見出し検索
+C0097 Punch Audio Martilo | Head-Fi.org | 12/04 13:19 discovery_index | 見出し検索
+C0005 Register - shenzhenaudio | shenzhenaudio | 12/04 00:29 discovery_index | 見出し検索
+C0096 Rotel RC-1572mkII preamplifier (EU, 230V) | Head-Fi.org | 12/04 13:19 discovery_index | 見出し検索
+C0054 Sablon Audio Panatela Reserva USB cable | Head-Fi.org | 12/04 05:42 discovery_index | 見出し検索
+C0102 Search Results | HiFiGo | 12/04 06:07 discovery_index | 見出し検索
+C0028 Symphonium Titan | Head-Fi.org | 12/04 03:35 discovery_index | 見出し検索
+C0057 Xenns Tea Pro / Tea Pro SE / Top Pro / Sound Rhyme SR10 | Head-Fi.org | 12/04 07:15 discovery_index | 見出し検索
+C0058 ZMF ATRIUM CLOSED | Head-Fi.org | 12/04 07:06 discovery_index | 見出し検索
 ### portable_dac
-C0108 3. M25/M25 R2R buttons, multifunction buttons, and ports | FiiO | 12/03 23:21 discovery_index | 見出し検索
-C0030 iVilius | Audio Science Review (ASR) Forum | 12/03 00:24 discovery_index | 見出し検索
-C0085 Re-Hi! Thanks for the help in the past and some new questions. | Audio Science Review (ASR) Forum | 12/03 07:16 discovery_index | 見出し検索
+C0112 Buckeye NCx252MP 6-Ch Amp Review | Audio Science Review (ASR) Forum | 12/04 13:36 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:f31938ed4aa6
+C0055 [EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B Cable | Head-Fi.org | 12/04 09:40 discovery_index | 見出し検索
+C0115 Buckeye NCx252MP 6-Ch Amp Review | Page 3 | Audio Science Review (ASR) Forum | 12/04 13:36 discovery_index | 見出し検索
+C0078 LT-LT4 | FiiO | 12/04 14:55 discovery_index | 見出し検索
+C0079 Spdif from my pc = no 24 bit from my wiim ultra | Audio Science Review (ASR) Forum | 12/04 03:28 discovery_index | 見出し検索
+C0056 Topping D30 Pro DAC | Head-Fi.org | 12/04 06:44 discovery_index | 見出し検索
 ### tws
-C0010 Galaxy Buds4 Pro vs Galaxy Buds3 Pro: Which one should you choose? | samsung.com | 12/03 05:17 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:6cea48eefe8b
-C0025 ASUS ROG Harpe II Ace drops $55 to a record low | Android Authority | 12/03 03:05 discovery_index | 見出し検索
-C0032 Background applications | OnePlus Community | 12/03 00:24 discovery_index | 見出し検索
-C0087 Bellevue 2026 - Bluetooth | Bluetooth® Technology Website | 12/03 22:49 discovery_index | 見出し検索
-C0002 Bluetooth® High Data Throughput communications guide | Bluetooth® Technology Website | 12/03 10:38 discovery_index | 見出し検索
-C0086 China Member Group face to face meeting and member reception – December 2026 | Bluetooth® Technology Website | 12/03 09:52 discovery_index | 見出し検索
-C0116 Exclusive: Samsung is working on big upgrades for Portrait Video mode | Android Authority | 12/03 20:15 discovery_index | 見出し検索
-C0004 Features & Opinions | Android Authority | 12/03 21:14 discovery_index | 見出し検索
-C0036 Google Calculator’s unit and currency conversion tools are starting to roll out | Android Authority | 12/03 07:41 discovery_index | 見出し検索
-C0028 Google Home could make Favorites more customizable with tile sizing options | Android Authority | 12/03 06:17 discovery_index | 見出し検索
-C0037 Google Home Premium could soon add a new ‘Lite’ subscription | Android Authority | 12/03 06:55 discovery_index | 見出し検索
-C0109 Google Meet combines recording, transcript, and note alerts into one badge | Android Authority | 12/03 14:48 discovery_index | 見出し検索
-C0118 Google Messages for web could get a new UI, RCS group controls, and mentions | Android Authority | 12/03 20:47 discovery_index | 見出し検索
-C0022 Google Messages starts testing its roomier settings page in beta | Android Authority | 12/03 02:07 discovery_index | 見出し検索
-C0026 Google rolls out December Pixel update with new fixes and Quick Settings lock | Android Authority | 12/03 05:03 discovery_index | 見出し検索
-C0039 Google Wallet order tracking may soon let you manually mark packages as delivered | Android Authority | 12/03 02:46 discovery_index | 見出し検索
-C0082 I tested the Snapdragon 8 Elite Gen 6 and Extreme, and cooling matters more than ever | Android Authority | 12/03 19:00 discovery_index | 見出し検索
-C0119 I tried button navigation for a week, and I might never go back to gestures | Android Authority | 12/03 20:00 discovery_index | 見出し検索
-C0089 Member Summit + UPF Testing: Kyoto 2027 - Bluetooth | Bluetooth® Technology Website | 12/03 10:21 discovery_index | 見出し検索
-C0088 Member Summit + UPF Testing: Milan 2026 - Bluetooth SIG | Bluetooth® Technology Website | 12/03 12:03 discovery_index | 見出し検索
-C0035 Member | Qualcomm | 12/03 08:46 discovery_index | 見出し検索
-C0065 Member | Qualcomm | 12/03 10:44 discovery_index | 見出し検索
-C0038 Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel | Android Authority | 12/03 02:11 discovery_index | 見出し検索
-C0097 Portable Bluetooth Party Microphones | JBL | 12/03 23:58 discovery_index | 見出し検索
-C0042 Product Detail | Bose | 12/03 11:19 discovery_index | 見出し検索
-C0093 Product Detail | Bose | 12/03 11:19 discovery_index | 見出し検索
-C0096 Product Detail | Bose | 12/03 11:21 discovery_index | 見出し検索
-C0092 Product Detail | Bose | 12/03 11:43 discovery_index | 見出し検索
-C0095 Product Detail | Bose | 12/03 11:45 discovery_index | 見出し検索
-C0094 Product Detail | Bose | 12/03 12:03 discovery_index | 見出し検索
-C0021 Properly synch airpods to computer not PC not reading via bluetooth. It used to read my old airpods. | Microsoft Learn | 12/03 05:57 discovery_index | 見出し検索
-C0024 Samsung's HW-B400F soundbar is half price on Amazon | Android Authority | 12/03 01:08 discovery_index | 見出し検索
-C0014 SDO collaboration - Bluetooth | Bluetooth® Technology Website | 12/03 16:54 discovery_index | 見出し検索
-C0083 Snap's $2,195 Specs are a brilliant tech demo, but that's all they are | Android Authority | 12/03 23:00 discovery_index | 見出し検索
-C0110 Survey reveals users overwhelmingly want RCS to work beyond Google Messages | Android Authority | 12/03 19:40 discovery_index | 見出し検索
-C0117 Telegram announces a News feed, Dictator AI, and auto-translated messages | Android Authority | 12/03 14:24 discovery_index | 見出し検索
-C0084 Verizon expands 5G coverage to key New York City subway tunnels | Android Authority | 12/03 21:10 discovery_index | 見出し検索
-C0005 Writer | Android Authority | 12/03 16:59 discovery_index | 見出し検索
-C0027 You may soon be able to unpair your Pixel Watch without a factory reset | Android Authority | 12/03 06:38 discovery_index | 見出し検索
-C0020 Zebra Technologies TC73/78 | Qualcomm | 12/03 04:44 discovery_index | 見出し検索
+C0010 SDO collaboration - Bluetooth | Bluetooth® Technology Website | 12/04 12:12 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:e037346976ab
+C0109 Android 17 breaks Ray-Ban Meta calls on some phones | Android Authority | 12/04 22:29 discovery_index | 見出し検索
+C0108 Android 17-based LineageOS PC port adds hardware video decoding, desktop Chromium, and more | Android Authority | 12/04 19:17 discovery_index | 見出し検索
+C0026 Build your perfect sound for every room | JBL UK | 12/04 02:56 discovery_index | 見出し検索
+C0006 Chethan Rao | Android Authority | 12/04 16:59 discovery_index | 見出し検索
+C0019 First look: Google Tasks search interface starts coming together | Android Authority | 12/04 02:24 discovery_index | 見出し検索
+C0107 Google is rethinking how Circle to Search handles screenshots | Android Authority | 12/04 02:40 discovery_index | 見出し検索
+C0035 Google Meet can now turn lengthy meeting recordings into short video recaps | Android Authority | 12/04 06:45 discovery_index | 見出し検索
+C0033 Googlebook December update keeps your Glowbar Disco going all night | Android Authority | 12/04 05:37 discovery_index | 見出し検索
+C0007 Member Summit + UPF Testing: Bellevue 2026 - Bluetooth | Bluetooth® Technology Website | 12/04 12:44 discovery_index | 見出し検索
+C0093 News Archive | JBL | 12/04 18:07 discovery_index | 見出し検索
+C0022 Run with the Shokz OpenFit 2 for $40 less on Amazon | Android Authority | 12/04 01:29 discovery_index | 見出し検索
+C0119 Shop Refurbished Bose Lifestyle Ultra Soundbar for Immersive Home Theater Sound | Bose | 12/04 15:11 discovery_index | 見出し検索
+C0034 Snapseed is working on hearts, 5-star ratings, and new search filters | Android Authority | 12/04 04:08 discovery_index | 見出し検索
+C0110 Verizon cuts prepaid plan prices and introduces new $45 unlimited plan | Android Authority | 12/04 04:55 discovery_index | 見出し検索
+C0111 Verizon is giving away gift cards, VIP vacations, and more through Shine this December | Android Authority | 12/04 17:51 discovery_index | 見出し検索
 
 ## audit (0)

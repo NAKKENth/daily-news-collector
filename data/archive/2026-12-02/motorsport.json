@@ -6,84 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c0a773e7e0a6c13ef88e4418",
-      "topic": "NASCAR",
-      "title": "Ryan Preece Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Ryan Preece Archives NASCAR.com",
-      "published_utc": "2026-12-02T14:38:29+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T14:38:29+00:00",
-          "title": "Ryan Preece Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "136a83da35b58ef2478b63e9",
-      "topic": "NASCAR",
-      "title": "Joey Logano Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Joey Logano Archives NASCAR.com",
-      "published_utc": "2026-12-02T14:04:24+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T14:04:24+00:00",
-          "title": "Joey Logano Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "7cf433ad74d3ffe345fc8e11",
-      "topic": "F1",
-      "title": "From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQlJSME1MeG5tV05VcFVPV0RDMVc1d1U4NW94SzJfS0I4Vm5xSXVJLVVwenFBSGxIZEl1TDlWdWhDeFhwQVJRUWlmb002ZUZQMzc3MW5OOGQ5RXdNQ2ZIOGZtcXBHa3Q2dThvSkJzY1hscTdncUhaOUc4SVZfRG9sa2pPYl9DVUo0cVQ1Wjl5c09uQTVtY01VcUxXdnZUa28xTldPcVFIUXBIaFgwbUdRLUsyVE91V3ZMZmlpYWNZTzBtYUt5MG96b1c0cFh2ZHhIVk9pbnBLV2JmUQ?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records Formula 1",
-      "published_utc": "2026-12-02T01:05:09+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQlJSME1MeG5tV05VcFVPV0RDMVc1d1U4NW94SzJfS0I4Vm5xSXVJLVVwenFBSGxIZEl1TDlWdWhDeFhwQVJRUWlmb002ZUZQMzc3MW5OOGQ5RXdNQ2ZIOGZtcXBHa3Q2dThvSkJzY1hscTdncUhaOUc4SVZfRG9sa2pPYl9DVUo0cVQ1Wjl5c09uQTVtY01VcUxXdnZUa28xTldPcVFIUXBIaFgwbUdRLUsyVE91V3ZMZmlpYWNZTzBtYUt5MG96b1c0cFh2ZHhIVk9pbnBLV2JmUQ?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T01:05:09+00:00",
-          "title": "From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "5e07bc0eb138e51fa3cd4bfe",
       "topic": "F1",
       "title": "‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix - Formula 1",
@@ -3063,6 +2985,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "1457a0da1ec5",
       "sources": [
         {
           "url": "https://autoracer.it/stella-sfida-mclaren-redbull-mondiale-costruttori-preoccupazione-salto-avanti-mercedes",
@@ -4082,6 +4005,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "356503ef1cea",
       "sources": [
         {
           "url": "https://autoracer.it/haas-ala-reverse-test-abu-dhabi-2027",
@@ -4112,6 +4036,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "2cbf5231fa0b",
       "sources": [
         {
           "url": "https://autoracer.it/gp-abu-dhabi-2026-ferrari-preview-vasseur-test-beganovic",
@@ -4142,6 +4067,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "5fe089c687fe",
       "sources": [
         {
           "url": "https://autoracer.it/ferrari-ad-abu-dhabi-ultimo-atto-poi-il-lavoro-per-i-test-con-hamilton-leclerc-e-beganovic",
@@ -8269,7 +8195,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Ty Gibbs NASCAR.com",
-      "published_utc": "2026-12-02T05:21:01+00:00",
+      "published_utc": "2026-12-01T15:21:01+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8282,7 +8208,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T05:21:01+00:00",
+          "published_utc": "2026-12-01T15:21:01+00:00",
           "title": "Ty Gibbs - NASCAR.com"
         }
       ]
@@ -9452,7 +9378,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "INDYCAR Drivers Get REALLY Honest About Each Other INDYCAR.com",
-      "published_utc": "2026-12-02T03:55:30+00:00",
+      "published_utc": "2026-12-02T09:55:30+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9465,7 +9391,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T03:55:30+00:00",
+          "published_utc": "2026-12-02T09:55:30+00:00",
           "title": "INDYCAR Drivers Get REALLY Honest About Each Other - INDYCAR.com"
         }
       ]
@@ -9805,6 +9731,114 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T06:23:42+00:00",
           "title": "2027 東京オートサロン ニュース - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "d8b09fff2342702e0e9d28eb",
+      "topic": "F1",
+      "title": "Haas, ecco di nuovo l’ala reverse: altri test ad Abu Dhabi in ottica 2027 - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVNzh0WVhORnd5QUtHY0tCLWYwVjhLZF96c0pGMDNjNWVSbU4yUy1Qb1h6b1VqdlFOblZUYzZNTmtDdURnRHhWODZERkdLRTVMV3JsNVNKbWVNamF2T2xIOGt4VVpwTkY3Q2c?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Haas, ecco di nuovo l’ala reverse: altri test ad Abu Dhabi in ottica 2027 AutoRacer.it",
+      "published_utc": "2026-12-02T14:04:57+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "356503ef1cea",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVNzh0WVhORnd5QUtHY0tCLWYwVjhLZF96c0pGMDNjNWVSbU4yUy1Qb1h6b1VqdlFOblZUYzZNTmtDdURnRHhWODZERkdLRTVMV3JsNVNKbWVNamF2T2xIOGt4VVpwTkY3Q2c?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:04:57+00:00",
+          "title": "Haas, ecco di nuovo l’ala reverse: altri test ad Abu Dhabi in ottica 2027 - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "a8be9dcac07c26a29be08574",
+      "topic": "F1",
+      "title": "Ferrari, ad Abu Dhabi ultimo atto poi il lavoro per i test con Hamilton, Leclerc e Beganovic - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjZoTUJVS0U5cUJzTVZ3MElXRS1YNDB2elVlNlZJbFJzM3JWOVpEQzFNa3RoTFlmVUJqemhMMDlKNGhncXhzZjhDbDlpMjZDcXhKS2lNN1hmTDRsbzZoMVJZazdWaHpGRmprMHdqQTU0VGZPSlo4ak9iMV82SS1ybThtS2h6c0dpdVhRdFJEZndiYnNIZFY4S3FUWWRFLTF5SWRYZ1p4UUtoRVV5N09jU2N3?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Ferrari, ad Abu Dhabi ultimo atto poi il lavoro per i test con Hamilton, Leclerc e Beganovic AutoRacer.it",
+      "published_utc": "2026-12-02T09:38:35+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "5fe089c687fe",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjZoTUJVS0U5cUJzTVZ3MElXRS1YNDB2elVlNlZJbFJzM3JWOVpEQzFNa3RoTFlmVUJqemhMMDlKNGhncXhzZjhDbDlpMjZDcXhKS2lNN1hmTDRsbzZoMVJZazdWaHpGRmprMHdqQTU0VGZPSlo4ak9iMV82SS1ybThtS2h6c0dpdVhRdFJEZndiYnNIZFY4S3FUWWRFLTF5SWRYZ1p4UUtoRVV5N09jU2N3?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T09:38:35+00:00",
+          "title": "Ferrari, ad Abu Dhabi ultimo atto poi il lavoro per i test con Hamilton, Leclerc e Beganovic - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "6943c6241d68db74c2333914",
+      "topic": "F1",
+      "title": "Ferrari, Vasseur: \"Le ultime gare ci hanno dato diversi elementi su cui lavorare e da cui imparare\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnpRSkw2TklFTDJmeXAtSGthUWstZkN3aWo3NGM1NlpOVzBHUnJMeVA2NnE2OFF1bmtiOElOc3huWWs2alN3YTVodWRQS1BaWWVyelMzVTdkenFUQUE3NlhYc2NxclJBbV9mVFFiaVVBYjhZOWJXN3ZvX094eUkyYWplNnY?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Ferrari, Vasseur: \"Le ultime gare ci hanno dato diversi elementi su cui lavorare e da cui imparare\" AutoRacer.it",
+      "published_utc": "2026-12-02T13:42:59+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "2cbf5231fa0b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnpRSkw2TklFTDJmeXAtSGthUWstZkN3aWo3NGM1NlpOVzBHUnJMeVA2NnE2OFF1bmtiOElOc3huWWs2alN3YTVodWRQS1BaWWVyelMzVTdkenFUQUE3NlhYc2NxclJBbV9mVFFiaVVBYjhZOWJXN3ZvX094eUkyYWplNnY?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:42:59+00:00",
+          "title": "Ferrari, Vasseur: \"Le ultime gare ci hanno dato diversi elementi su cui lavorare e da cui imparare\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "e7269462221d8fb3b0ad62c5",
+      "topic": "F1",
+      "title": "Lotta serrata ad Abu Dhabi tra McLaren e Red Bull ma Stella ammette: \"Mercedes ha alzato di nuovo l'asticella\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2tLbHdsV25oVDJvLXl0SjFic0xVcFlwckJjTjRrYmlRUjJZR0FPNkllbm1zY3JMeHk1WlNEX1FIeEJsS3Uxc1cyekcxajE0aDVCSlZkWm5WeVZjcjlZSkQ5Q2hBTXdsaDlicVNQYTFGLTI3eHVLZlF1d3A5ak5hellTRTJHM0VfQkNBcnhpVFJDVXZ1SHRpVS14cmtBaDZxRS16Uk5UbkNoQkdM?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Lotta serrata ad Abu Dhabi tra McLaren e Red Bull ma Stella ammette: \"Mercedes ha alzato di nuovo l'asticella\" AutoRacer.it",
+      "published_utc": "2026-12-02T07:58:35+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "1457a0da1ec5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2tLbHdsV25oVDJvLXl0SjFic0xVcFlwckJjTjRrYmlRUjJZR0FPNkllbm1zY3JMeHk1WlNEX1FIeEJsS3Uxc1cyekcxajE0aDVCSlZkWm5WeVZjcjlZSkQ5Q2hBTXdsaDlicVNQYTFGLTI3eHVLZlF1d3A5ak5hellTRTJHM0VfQkNBcnhpVFJDVXZ1SHRpVS14cmtBaDZxRS16Uk5UbkNoQkdM?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T07:58:35+00:00",
+          "title": "Lotta serrata ad Abu Dhabi tra McLaren e Red Bull ma Stella ammette: \"Mercedes ha alzato di nuovo l'asticella\" - AutoRacer.it"
         }
       ]
     }

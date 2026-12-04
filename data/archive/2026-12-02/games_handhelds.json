@@ -240,32 +240,6 @@
       ]
     },
     {
-      "id": "fa76274b19dd05d36ead8b51",
-      "topic": "handhelds",
-      "title": "The Outer Worlds 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSUdaME5vdDVyNENHamFMMGtzd0lOU3dycG9SMnAzbkpLUEJETVhzd3U2OWNXTlVSMk04OVdNYlE1QV9wN0tCb0lMaGxiQlhRa2Rxekh0QzE1QWZyLV8wN21TN2VPR09nalVIa3JFaw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "The Outer Worlds 2 Steam",
-      "published_utc": "2026-12-01T21:46:47+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSUdaME5vdDVyNENHamFMMGtzd0lOU3dycG9SMnAzbkpLUEJETVhzd3U2OWNXTlVSMk04OVdNYlE1QV9wN0tCb0lMaGxiQlhRa2Rxekh0QzE1QWZyLV8wN21TN2VPR09nalVIa3JFaw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T21:46:47+00:00",
-          "title": "The Outer Worlds 2 - Steam"
-        }
-      ]
-    },
-    {
       "id": "2e430d1fd87cdf2d08fedb2f",
       "topic": "handhelds",
       "title": "Save 45% on Yet Another Zombie Survivors on Steam - Steam",
@@ -448,32 +422,6 @@
       ]
     },
     {
-      "id": "06ccc30bfdd8a8b5c170504a",
-      "topic": "handhelds",
-      "title": "Save 75% on Little Nightmares on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VajMzOUhra3BabFgxMTFKczhnQzh0d2RSQ2lJaHNONEVFanVYbzBnWEgxZUsyREdQQmdoSGtob19DM0F0LVdFNU9QTXlENmVYeE1BRjA0YzRONWE1b2tWRmNCMFNkcVpnZnBZVw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 75% on Little Nightmares on Steam Steam",
-      "published_utc": "2026-12-01T19:23:48+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VajMzOUhra3BabFgxMTFKczhnQzh0d2RSQ2lJaHNONEVFanVYbzBnWEgxZUsyREdQQmdoSGtob19DM0F0LVdFNU9QTXlENmVYeE1BRjA0YzRONWE1b2tWRmNCMFNkcVpnZnBZVw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T19:23:48+00:00",
-          "title": "Save 75% on Little Nightmares on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "e43a45b682fdf59d2f65a9b0",
       "topic": "handhelds",
       "title": "Resonance: A Plague Tale Legacy - Steam",
@@ -548,6 +496,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T00:31:45+00:00",
           "title": "Le Mans Ultimate - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1ed46440c0aafad36cf52567",
+      "topic": "racing_games",
+      "title": "Arctic Drive on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Arctic Drive on Steam Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Db2N4QXJxbEtaYnFJbnJLNEJYUEtaZ2JPVW15NWstTlI2eV9kaVlJX19VYWhDWnRJc1lYcGhzU0xEMEJXeXNTMl82OWc1WmYtME93TVVoYmZ6SFEwWnBfUVMzOEVfdjg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "Arctic Drive on Steam - Steam"
         }
       ]
     },
@@ -704,32 +678,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T00:31:45+00:00",
           "title": "Happy Wheels on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "ac4371023a19c5c73fd11537",
-      "topic": "racing_games",
-      "title": "Driving Rogue - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ob2pCU0pxdExGT1FDTGpJZVl5VmlBUHoyUURWT1VYNzVoWTJpcXJ3SVVOYmVmX1F6UUZidllwNmJOaWRCZWpNQWZSUnI2cElOTlUtbmthUVhtOVpickJ5cldNR2RIN2Zm?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Driving Rogue Steam",
-      "published_utc": "2026-12-02T08:15:57+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ob2pCU0pxdExGT1FDTGpJZVl5VmlBUHoyUURWT1VYNzVoWTJpcXJ3SVVOYmVmX1F6UUZidllwNmJOaWRCZWpNQWZSUnI2cElOTlUtbmthUVhtOVpickJ5cldNR2RIN2Zm?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T08:15:57+00:00",
-          "title": "Driving Rogue - Steam"
         }
       ]
     },
@@ -1094,32 +1042,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T21:46:47+00:00",
           "title": "Crusader Kings III - Steam"
-        }
-      ]
-    },
-    {
-      "id": "bd1e2dab389a567386d238f7",
-      "topic": "handhelds",
-      "title": "Call of Duty®: Warzone™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YakdaMDUtSFJSQnY4LVJwSTlvZVdFRVp3UnZTTlp6ZVEtSE9mR0NvLWo2MGJQdzJMVWlXcjJ5WllpYmVuQ29jYy1hUFpUY2FKTk4waGwzc0ZNMG5sLWQtQ1BiOW1pNHBRVkluREtFRHlaZw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Call of Duty®: Warzone™ Steam",
-      "published_utc": "2026-12-01T18:30:18+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YakdaMDUtSFJSQnY4LVJwSTlvZVdFRVp3UnZTTlp6ZVEtSE9mR0NvLWo2MGJQdzJMVWlXcjJ5WllpYmVuQ29jYy1hUFpUY2FKTk4waGwzc0ZNMG5sLWQtQ1BiOW1pNHBRVkluREtFRHlaZw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T18:30:18+00:00",
-          "title": "Call of Duty®: Warzone™ - Steam"
         }
       ]
     },
@@ -1682,28 +1604,28 @@
       ]
     },
     {
-      "id": "9b54e1b38bb8314e6c3ed738",
+      "id": "80e4ca4b8d86d1e315b61fc4",
       "topic": "racing_games",
-      "title": "Finland - KymiRing F1 25 (Update) - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkVlVklWTVNrcVZTOXZYbXVTTHVLcXBRVmNWNG9rZWs4N0g4dk8wcTJfTVAyN001d0k2NUNqUDRiSFRJRFdIVG5WT29lcWJHbnFpSEZjNlNaYmM2Nk9XZURGS2c4cDRGRDI3WE1PNm94THZKdTkyTjc4bHl1UFZTR0FMcw?oc=5",
+      "title": "Mushy Shutoko GPS 0.10.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KaWs2YmtkTDVFczh1Ml9vNnotRDUtNXVGbU9QemR3NUE1aEREc0xQaHZpQWpKWDRhZW9uSUlqQUN5UHUyb3RGTkd1LWR2NWh3ZXpBTVk3RXNseDZWN3duenM3cVA1bDc1NkE?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Finland - KymiRing F1 25 (Update) - Reviews overtake.gg",
-      "published_utc": "2026-12-01T20:02:40+00:00",
+      "description": "Mushy Shutoko GPS 0.10.2 overtake.gg",
+      "published_utc": "2026-12-02T11:32:33+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "レースゲーム候補",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkVlVklWTVNrcVZTOXZYbXVTTHVLcXBRVmNWNG9rZWs4N0g4dk8wcTJfTVAyN001d0k2NUNqUDRiSFRJRFdIVG5WT29lcWJHbnFpSEZjNlNaYmM2Nk9XZURGS2c4cDRGRDI3WE1PNm94THZKdTkyTjc4bHl1UFZTR0FMcw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KaWs2YmtkTDVFczh1Ml9vNnotRDUtNXVGbU9QemR3NUE1aEREc0xQaHZpQWpKWDRhZW9uSUlqQUN5UHUyb3RGTkd1LWR2NWh3ZXpBTVk3RXNseDZWN3duenM3cVA1bDc1NkE?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T20:02:40+00:00",
-          "title": "Finland - KymiRing F1 25 (Update) - Reviews - overtake.gg"
+          "published_utc": "2026-12-02T11:32:33+00:00",
+          "title": "Mushy Shutoko GPS 0.10.2 - overtake.gg"
         }
       ]
     },
@@ -1745,7 +1667,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "Willow's Trail Steam",
-      "published_utc": "2026-12-02T13:23:00+00:00",
+      "published_utc": "2026-12-01T16:09:42+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1758,7 +1680,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T13:23:00+00:00",
+          "published_utc": "2026-12-01T16:09:42+00:00",
           "title": "Willow's Trail - Steam"
         }
       ]
@@ -1786,32 +1708,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T06:46:44+00:00",
           "title": "FINAL FANTASY XV WINDOWS EDITION - Steam"
-        }
-      ]
-    },
-    {
-      "id": "b7a611b992a055526b59f790",
-      "topic": "handhelds",
-      "title": "RuneScape ® - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJRTdPMmhhVkVhMk80aWlrQ2RlRnZJVzBGOHk1dnFiZEhEYlY1YnNaRjhndUUySU9SOTN1YWdpbW9GeVN0dnVwMVlVdElzazFNQWlocEtyWmhGdnlUQlFDR05nRQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "RuneScape ® Steam",
-      "published_utc": "2026-12-01T17:11:07+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJRTdPMmhhVkVhMk80aWlrQ2RlRnZJVzBGOHk1dnFiZEhEYlY1YnNaRjhndUUySU9SOTN1YWdpbW9GeVN0dnVwMVlVdElzazFNQWlocEtyWmhGdnlUQlFDR05nRQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T17:11:07+00:00",
-          "title": "RuneScape ® - Steam"
         }
       ]
     },
@@ -1890,32 +1786,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T19:55:50+00:00",
           "title": "Finland - KymiRing F1 25 (Update) 3.00 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "000cf6fef438f17a10cb5835",
-      "topic": "racing_games",
-      "title": "Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHhTcThwSXRlNkhjTnp3MW1kN1JiWVlVR2F5dTJpSmtmaGlNNWlLcnRzcllKZGo2andNUHZYenk1anRybnBYTHcyM2J5VFBMNkd2WjZ6aWxUV3JHZFhIZDJiaGVVTTNIYW5Mb3Y2dkl6UEx0RkZFdHR3ZnhXYVVYaXR6cFdsYkdQdEdlTjlveHBWQzhKSVJMNGNFOFgzNzZsOGtNU1o2bG1XUQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 1.1 overtake.gg",
-      "published_utc": "2026-12-01T17:09:38+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHhTcThwSXRlNkhjTnp3MW1kN1JiWVlVR2F5dTJpSmtmaGlNNWlLcnRzcllKZGo2andNUHZYenk1anRybnBYTHcyM2J5VFBMNkd2WjZ6aWxUV3JHZFhIZDJiaGVVTTNIYW5Mb3Y2dkl6UEx0RkZFdHR3ZnhXYVVYaXR6cFdsYkdQdEdlTjlveHBWQzhKSVJMNGNFOFgzNzZsOGtNU1o2bG1XUQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T17:09:38+00:00",
-          "title": "Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 1.1 - overtake.gg"
         }
       ]
     },
@@ -3649,58 +3519,6 @@
       ]
     },
     {
-      "id": "6daf7be80879d19d3f42725f",
-      "topic": "handhelds",
-      "title": "MapleStory - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "MapleStory Steam",
-      "published_utc": "2026-12-01T18:32:39+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T18:32:39+00:00",
-          "title": "MapleStory - Steam"
-        }
-      ]
-    },
-    {
-      "id": "20af3cbc5fafb70bad8bc95f",
-      "topic": "handhelds",
-      "title": "WITCH ON THE HOLY NIGHT - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZUoxRkg2Q2tGYXMxZllTTllLWFowX216Y2pOTDMzUVA4a21pZW9XM3g4Vk9PQ3ZmTHhfQ291ODI2bHZhWUcwSVhsS2dLSXY5ZW5uZ1REeURmS29obDExdnhGSU1xZXlOWG9lczhBSDRXb2tJWWc?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "WITCH ON THE HOLY NIGHT Steam",
-      "published_utc": "2026-12-01T20:55:28+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZUoxRkg2Q2tGYXMxZllTTllLWFowX216Y2pOTDMzUVA4a21pZW9XM3g4Vk9PQ3ZmTHhfQ291ODI2bHZhWUcwSVhsS2dLSXY5ZW5uZ1REeURmS29obDExdnhGSU1xZXlOWG9lczhBSDRXb2tJWWc?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T20:55:28+00:00",
-          "title": "WITCH ON THE HOLY NIGHT - Steam"
-        }
-      ]
-    },
-    {
       "id": "9ca25a047034fe52f16ab657",
       "topic": "handhelds",
       "title": "Planet Zoo - Steam",
@@ -4999,6 +4817,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T11:49:27+00:00",
           "title": "Custom Wheel Dash + Dash Editor 2.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "bac8d73a1872bcb559b8249c",
+      "topic": "handhelds",
+      "title": "inZOI: Spotlight - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEOUFETTNPaEhlRkoyZ0pqM21HR2tyWHdxXzkyeHpIZXE1a3pEYjdHY3dzZXpSU3FaSzViYVZlT3VCRDgzcHhkTnlsUkp4S0FtMnZIYTZqdDJ0aHdvQ3VqX21acnVDbjJJVnpN?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "inZOI: Spotlight Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEOUFETTNPaEhlRkoyZ0pqM21HR2tyWHdxXzkyeHpIZXE1a3pEYjdHY3dzZXpSU3FaSzViYVZlT3VCRDgzcHhkTnlsUkp4S0FtMnZIYTZqdDJ0aHdvQ3VqX21acnVDbjJJVnpN?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "inZOI: Spotlight - Steam"
+        }
+      ]
+    },
+    {
+      "id": "45facdd6a8033778ee3ae1f4",
+      "topic": "handhelds",
+      "title": "Put Out The Sun - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MMkY3Y2YxOVRSWkVDS182VjR4R21jMGE5TVBqN2dzVlcyY19QeHV6bjlYcDNlOTh4anlvckhMY21RNzdPakVLVGZyYmFkeTE3NWRjS0VhUzVEemdYd1JuUFUwT2tabTVid0xF?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Put Out The Sun Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MMkY3Y2YxOVRSWkVDS182VjR4R21jMGE5TVBqN2dzVlcyY19QeHV6bjlYcDNlOTh4anlvckhMY21RNzdPakVLVGZyYmFkeTE3NWRjS0VhUzVEemdYd1JuUFUwT2tabTVid0xF?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "Put Out The Sun - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5ad9e5d662fa946f01f3ba4f",
+      "topic": "handhelds",
+      "title": "Little St. Files Mayhem - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IcXgxSlVzQU1oQ2Q4X25sMWhVOVoteDVfcjRNOGF2ellELVRCd0VuMUgtTDFPSDRIUG9vRklxVi00QVctS1gzdmJrMl9WNkEwN0dKaU1nMXlKWnZXLTdrMF9pcE9ZYWxuUDhZdFNOd29Gblpl?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Little St. Files Mayhem Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IcXgxSlVzQU1oQ2Q4X25sMWhVOVoteDVfcjRNOGF2ellELVRCd0VuMUgtTDFPSDRIUG9vRklxVi00QVctS1gzdmJrMl9WNkEwN0dKaU1nMXlKWnZXLTdrMF9pcE9ZYWxuUDhZdFNOd29Gblpl?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "Little St. Files Mayhem - Steam"
+        }
+      ]
+    },
+    {
+      "id": "065576c4ca7160cd640b0498",
+      "topic": "handhelds",
+      "title": "Colonials - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDTTBkSzhDdDVxMHdhZ1Y0RzVPSEQ4UlVWU0Zhd2UycDdfcUloSTlkVnRyZWpTOWE5dXltNmI2dFA3dXhPaEZlT1NaUVBmdktTWThCUXVpZ3RhdXVLbm93NlFGOA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Colonials Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDTTBkSzhDdDVxMHdhZ1Y0RzVPSEQ4UlVWU0Zhd2UycDdfcUloSTlkVnRyZWpTOWE5dXltNmI2dFA3dXhPaEZlT1NaUVBmdktTWThCUXVpZ3RhdXVLbm93NlFGOA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "Colonials - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4a1c85c56762102dcf64c9ef",
+      "topic": "handhelds",
+      "title": "Climbing Gym Manager - Steam",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YeTNrcVNDV2EtLXNuZzN4RFByUU0yWndZQ3VLYmpzbURCYWlzSTNKTEc0XzhCQlhFRDM4dW1FbGR4dTd0SXVBdUJEX0dZNl8ybHJ0ZlBZZFJHLTd1UkRrNGttZnJmZnpYdE1uOHNaZlVKZw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Climbing Gym Manager Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YeTNrcVNDV2EtLXNuZzN4RFByUU0yWndZQ3VLYmpzbURCYWlzSTNKTEc0XzhCQlhFRDM4dW1FbGR4dTd0SXVBdUJEX0dZNl8ybHJ0ZlBZZFJHLTd1UkRrNGttZnJmZnpYdE1uOHNaZlVKZw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "Climbing Gym Manager - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9d558a4bce84cf09fefe0755",
+      "topic": "handhelds",
+      "title": "Rayman Legends Retold Official Release Times - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zcUVyVndJLWh2cEp2R2wwM0lRdnp5VFYtY195WGlIX2V2ZnN1bW1OUkNkVS1oX2tKZ0dMOVd6YU9UTEd5cXUxMFRkN3VDSjd1YWhuRnUxbDJ3LUtLZFF0aE1fc2VWUk9hNHNTYmg3aUFOZzJYRWNBMjdiMA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Rayman Legends Retold Official Release Times Steam",
+      "published_utc": "2026-12-01T17:08:16+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zcUVyVndJLWh2cEp2R2wwM0lRdnp5VFYtY195WGlIX2V2ZnN1bW1OUkNkVS1oX2tKZ0dMOVd6YU9UTEd5cXUxMFRkN3VDSjd1YWhuRnUxbDJ3LUtLZFF0aE1fc2VWUk9hNHNTYmg3aUFOZzJYRWNBMjdiMA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T17:08:16+00:00",
+          "title": "Rayman Legends Retold Official Release Times - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5cac644e15b3ee28fd486ea0",
+      "topic": "racing_games",
+      "title": "Prove Cronometrate - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CcVY3Z0xxUWFtSzYyVGl2elliSWxBTTFLd2p0S2JxcS1aWUZkREhJbVE4WmFzWU5FQktxU0VFN1lTZ0lid1FGMVhia0c5dDc1MVhIaEdfZ1BjdU53WW92V0V3bnhTSkRoTEp4VkpQSmdxUlk0?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Prove Cronometrate - Updates overtake.gg",
+      "published_utc": "2026-12-01T17:12:57+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CcVY3Z0xxUWFtSzYyVGl2elliSWxBTTFLd2p0S2JxcS1aWUZkREhJbVE4WmFzWU5FQktxU0VFN1lTZ0lid1FGMVhia0c5dDc1MVhIaEdfZ1BjdU53WW92V0V3bnhTSkRoTEp4VkpQSmdxUlk0?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T17:12:57+00:00",
+          "title": "Prove Cronometrate - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "aa231dd8c121533e6f843bea",
+      "topic": "racing_games",
+      "title": "Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ01ZamFRd3NhQkZlLUY2VHRfb2ViZFMydk5abEthNWlIcmN0U0tXRzFSX0Zxc0JpQldQS2RGN2tzUnMwUDlmZEdLZG4tWmFSdXYxdlZnQjZCQ2pjQ09IX3lDR3BoaFZJTDBocUJaeWxaXzhSWnFrT0p1c2JwazZidVp2bHFzR2xySC02anEwQWhwY3FZRFRPb0R4dWtibmFLMlF4allnWjAwcUttZm9YVHVVWQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 - Updates overtake.gg",
+      "published_utc": "2026-12-01T17:09:38+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ01ZamFRd3NhQkZlLUY2VHRfb2ViZFMydk5abEthNWlIcmN0U0tXRzFSX0Zxc0JpQldQS2RGN2tzUnMwUDlmZEdLZG4tWmFSdXYxdlZnQjZCQ2pjQ09IX3lDR3BoaFZJTDBocUJaeWxaXzhSWnFrT0p1c2JwazZidVp2bHFzR2xySC02anEwQWhwY3FZRFRPb0R4dWtibmFLMlF4allnWjAwcUttZm9YVHVVWQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T17:09:38+00:00",
+          "title": "Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 - Updates - overtake.gg"
         }
       ]
     }

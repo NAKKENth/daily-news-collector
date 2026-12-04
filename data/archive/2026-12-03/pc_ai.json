@@ -6,6 +6,58 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "709f9ad3a60fa06930104734",
+      "topic": "pc",
+      "title": "Agentic Coding - NVIDIA Build - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Build",
+      "description": "Agentic Coding - NVIDIA Build NVIDIA",
+      "published_utc": "2026-12-03T12:00:48+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Build",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:00:48+00:00",
+          "title": "Agentic Coding - NVIDIA Build - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "503a04457b5a117f2475be7a",
+      "topic": "pc",
+      "title": "Open Weights - NVIDIA Build - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaFppXzBRSWhDV2t6WjF1ZWk1OVlENlJmQlczU19KUTl0dTk5ZTZ6WUVhOVdubm56WEwydnM2NklVQ0NjZFpkdzhLdElsNEtBeUdEdTI5RHlISkQ2RlQ0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Build",
+      "description": "Open Weights - NVIDIA Build NVIDIA",
+      "published_utc": "2026-12-03T12:00:48+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaFppXzBRSWhDV2t6WjF1ZWk1OVlENlJmQlczU19KUTl0dTk5ZTZ6WUVhOVdubm56WEwydnM2NklVQ0NjZFpkdzhLdElsNEtBeUdEdTI5RHlISkQ2RlQ0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Build",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:00:48+00:00",
+          "title": "Open Weights - NVIDIA Build - NVIDIA"
+        }
+      ]
+    },
+    {
       "id": "99f5abd2ea5ff0e7fcb1a62d",
       "topic": "pc",
       "title": "Intel Partner Alliance - Intel",
@@ -32,14 +84,14 @@
       ]
     },
     {
-      "id": "2510007fe4056fc812337296",
+      "id": "b158b17edd54d4954ad3cf63",
       "topic": "ai",
-      "title": "ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2VuWUJGUzYxeUxmWFMwQnNuaUZxb2draFQ5YUJOWWpEU19fNnJlRlE3RVZFQ1l4cDZ3Q05UeVhwTU9PcHItSnh5U0tsRWtISjBmY0xzeE1qbUdnd2dta1JlYXY0R05paklOT2hDUFlKU3dsRWd4cXg4OXRaVnlYOGxkTmxRS2hIMjFpLVNISkw1eUFOUkZhZg?oc=5",
+      "title": "Bidding strategies and how pricing works in ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTgyWWlDYkkxdXBNRlJEZG03dDgzMmNKOVQ0eElvaGJuQW9lcDhiZFNPWEpvcEJKYVMtT0M0Ulhnbm1IWHUzenBiemwzOUZnbnN2VDl1NDhDS2NQeU5SaXRUYng3dlo1WU4xcDVrLU9ucVlWdkY1TUpTQ1ZNdFBLTThQeUhudWVxbE9fT29vODZxUzRTV2lYczZTdjVaRlZteHc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T07:44:29+00:00",
+      "description": "Bidding strategies and how pricing works in ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-02T18:29:03+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -48,38 +100,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2VuWUJGUzYxeUxmWFMwQnNuaUZxb2draFQ5YUJOWWpEU19fNnJlRlE3RVZFQ1l4cDZ3Q05UeVhwTU9PcHItSnh5U0tsRWtISjBmY0xzeE1qbUdnd2dta1JlYXY0R05paklOT2hDUFlKU3dsRWd4cXg4OXRaVnlYOGxkTmxRS2hIMjFpLVNISkw1eUFOUkZhZg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTgyWWlDYkkxdXBNRlJEZG03dDgzMmNKOVQ0eElvaGJuQW9lcDhiZFNPWEpvcEJKYVMtT0M0Ulhnbm1IWHUzenBiemwzOUZnbnN2VDl1NDhDS2NQeU5SaXRUYng3dlo1WU4xcDVrLU9ucVlWdkY1TUpTQ1ZNdFBLTThQeUhudWVxbE9fT29vODZxUzRTV2lYczZTdjVaRlZteHc?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T07:44:29+00:00",
-          "title": "ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "bfdb725572b2ac7cfd0e46cd",
-      "topic": "ai",
-      "title": "Composer predictions in Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWV9ab1dGRVJIdGwwR0Y3cWFtbmVZRExRUDVuWUlQankyaGpVaG1zR0VvR1Raa2hYb1FZaGN2MHJuUTVkVjBXZXNqNi1randWMUFBbDRVOWdlY3NGNnAxUXZWQUllbkVwbDYxamlOWnNZcmdXX01sM0s5bWNoYjA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Composer predictions in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T15:56:48+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWV9ab1dGRVJIdGwwR0Y3cWFtbmVZRExRUDVuWUlQankyaGpVaG1zR0VvR1Raa2hYb1FZaGN2MHJuUTVkVjBXZXNqNi1randWMUFBbDRVOWdlY3NGNnAxUXZWQUllbkVwbDYxamlOWnNZcmdXX01sM0s5bWNoYjA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T15:56:48+00:00",
-          "title": "Composer predictions in Codex | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-02T18:29:03+00:00",
+          "title": "Bidding strategies and how pricing works in ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -292,84 +318,6 @@
       ]
     },
     {
-      "id": "4e778748b9c43230852e9f0f",
-      "topic": "pc",
-      "title": "PC Processor and Graphics Community - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "PC Processor and Graphics Community AMD",
-      "published_utc": "2026-12-03T06:07:11+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:07:11+00:00",
-          "title": "PC Processor and Graphics Community - AMD"
-        }
-      ]
-    },
-    {
-      "id": "efcbe4f0fc778b9a07afe8f2",
-      "topic": "pc",
-      "title": "Community Forums - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "Community Forums AMD",
-      "published_utc": "2026-12-03T13:07:11+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T13:07:11+00:00",
-          "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-02T21:54:15+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T21:54:15+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
       "id": "16aa1bbdfc7944bc630ecfa1",
       "topic": "pc",
       "title": "Newsroom - Intel - Intel",
@@ -396,14 +344,40 @@
       ]
     },
     {
-      "id": "39d1fa9538d4c79b83c48ef8",
+      "id": "9c66527ab55c4abdc1982522",
       "topic": "ai",
-      "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzU2eXpCVGpLbE92cU9rWlYwbGtnWjk0MDlBRFRVVmVHaUNuVDBpaW5mY1h5cjRGOE44YlpZSFdzMnVBYThXdEMzTXJuRzVETlItWmgzRHBETmJ4MWwxWkN1S1hKamw2eElfQ2xNWkxJeFNRS2J3ZzV2eDM0ODRIUWpnbjZOMDFyNTk5eA?oc=5",
+      "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3ZsMThuLTFaT3VEYTRxQ1NoOXpwZTkzYU1lSDJSc3h2cFhOeFZCUk5UejVvMjV2NFhfcHZNTGUzVW0yTmVBeGFOWVhuTmk3NU1xTFQ3a1REdXpOZXVNWVpiajlhRHJ2OWlvYzNSQXZoRGJReEZfSXFxZU8tREdKbXpLdHdIajc5Nmc?oc=5",
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
-      "description": "Custom GPT retirement and migration FAQ | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T12:46:37+00:00",
+      "description": "Moving to the new ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-02T18:09:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3ZsMThuLTFaT3VEYTRxQ1NoOXpwZTkzYU1lSDJSc3h2cFhOeFZCUk5UejVvMjV2NFhfcHZNTGUzVW0yTmVBeGFOWVhuTmk3NU1xTFQ3a1REdXpOZXVNWVpiajlhRHJ2OWlvYzNSQXZoRGJReEZfSXFxZU8tREdKbXpLdHdIajc5Nmc?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:09:03+00:00",
+          "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "e9510e1394dd2c7bf4e17784",
+      "topic": "ai",
+      "title": "ChatGPT Desktop Referral Promotions - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWVweF9lTVJ4SWYyS214VjlvWl92dFhYMmp2VkJRV0l1bHpzTm8wT1B6SXc4VXRlMHVneW45dWVKU2xHT1ZNZkpBQnV2TmQxVWxyeDhKYTlpVHVULThxSHhlWTZMMlYwVjdhcklnancwaV9BbV9iSm52MGhpNG5oaXdiNGVxaGs?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Desktop Referral Promotions OpenAI Help Center",
+      "published_utc": "2026-12-02T17:20:46+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -412,12 +386,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzU2eXpCVGpLbE92cU9rWlYwbGtnWjk0MDlBRFRVVmVHaUNuVDBpaW5mY1h5cjRGOE44YlpZSFdzMnVBYThXdEMzTXJuRzVETlItWmgzRHBETmJ4MWwxWkN1S1hKamw2eElfQ2xNWkxJeFNRS2J3ZzV2eDM0ODRIUWpnbjZOMDFyNTk5eA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWVweF9lTVJ4SWYyS214VjlvWl92dFhYMmp2VkJRV0l1bHpzTm8wT1B6SXc4VXRlMHVneW45dWVKU2xHT1ZNZkpBQnV2TmQxVWxyeDhKYTlpVHVULThxSHhlWTZMMlYwVjdhcklnancwaV9BbV9iSm52MGhpNG5oaXdiNGVxaGs?oc=5",
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T12:46:37+00:00",
-          "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-02T17:20:46+00:00",
+          "title": "ChatGPT Desktop Referral Promotions - OpenAI Help Center"
         }
       ]
     },
@@ -455,7 +429,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using College Planner in ChatGPT OpenAI Help Center",
-      "published_utc": "2026-12-03T06:39:12+00:00",
+      "published_utc": "2026-12-03T12:49:44+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -468,8 +442,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:39:12+00:00",
+          "published_utc": "2026-12-03T12:49:44+00:00",
           "title": "Using College Planner in ChatGPT - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "6e1e9322cb067fc6fadbb8c7",
+      "topic": "ai",
+      "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOOEF3NjNueHgweHowVzV3ODAybE1XaE1KZHJ5eWM4ZmhtODFkc255ZGVWSmxLVDZLRW42eW91bzJTdUdFUm9QOU45a0JEZ2ttRDh1YlFyZmcxY2dvdVlTM3oyeGpVOV93dzNxSEp1cHZOMXVrb3VybkhrOGhGazRVX0hRaFNkTFJlZE9NMVhiYzJ2cHZN?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Managing legacy Codex seats in ChatGPT Business OpenAI Help Center",
+      "published_utc": "2026-12-02T17:36:51+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOOEF3NjNueHgweHowVzV3ODAybE1XaE1KZHJ5eWM4ZmhtODFkc255ZGVWSmxLVDZLRW42eW91bzJTdUdFUm9QOU45a0JEZ2ttRDh1YlFyZmcxY2dvdVlTM3oyeGpVOV93dzNxSEp1cHZOMXVrb3VybkhrOGhGazRVX0hRaFNkTFJlZE9NMVhiYzJ2cHZN?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:36:51+00:00",
+          "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center"
         }
       ]
     },
@@ -522,6 +522,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T16:11:49+00:00",
           "title": "Share artifacts | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "c3dbddd43bb16254af2372ed",
+      "topic": "pc",
+      "title": "DLSS 5 - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUxkLTZhUkRGMGtLd29RYTVZYnZmczE2RUxrS1B5NGctTi1zb0dBUWdXZjNKSUx5V0hhOVJ0dlVKLVVzal9QY0dpdHZLaE9UaVpXQk5yMW1XcnZsQmphS0NvUFZkM1BjeGgxbmtucXZXZlQxOVlPNWRFanNPSE91Q0ZmRHM0emJLNVZ3RHNUWm51T3NMU004eEZ2Um8tclAwY3YyTUNnMk10SWg3Ykl4Y1NyVl9ybU5QSlB2S0x3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "DLSS 5 - NVIDIA NVIDIA",
+      "published_utc": "2026-12-03T05:12:35+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUxkLTZhUkRGMGtLd29RYTVZYnZmczE2RUxrS1B5NGctTi1zb0dBUWdXZjNKSUx5V0hhOVJ0dlVKLVVzal9QY0dpdHZLaE9UaVpXQk5yMW1XcnZsQmphS0NvUFZkM1BjeGgxbmtucXZXZlQxOVlPNWRFanNPSE91Q0ZmRHM0emJLNVZ3RHNUWm51T3NMU004eEZ2Um8tclAwY3YyTUNnMk10SWg3Ykl4Y1NyVl9ybU5QSlB2S0x3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:12:35+00:00",
+          "title": "DLSS 5 - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -682,32 +708,6 @@
       ]
     },
     {
-      "id": "fa3bf34c47b664a583f21e49",
-      "topic": "ai",
-      "title": "Managing app permissions in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN21jTWNRSzB4WFF1eHZjaEs1Z1Z5MmFQc2hrMUdwcmZTVkVRUTUyaWF1Tkx0SGFGTGN6RjNscFZYU0xUUVZxMXNCTkNTTTQySmptU2g5Z0xLTDlCQmZNa1VueUhjSW8zX1VQclhsYlB0cVhaNS1QaExCWGs2U0JuQUVGUzFEcEU?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing app permissions in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T06:34:37+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN21jTWNRSzB4WFF1eHZjaEs1Z1Z5MmFQc2hrMUdwcmZTVkVRUTUyaWF1Tkx0SGFGTGN6RjNscFZYU0xUUVZxMXNCTkNTTTQySmptU2g5Z0xLTDlCQmZNa1VueUhjSW8zX1VQclhsYlB0cVhaNS1QaExCWGs2U0JuQUVGUzFEcEU?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:34:37+00:00",
-          "title": "Managing app permissions in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "600fc9838bbd0b399f14e76c",
       "topic": "ai",
       "title": "Managing active sessions in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -786,32 +786,6 @@
       ]
     },
     {
-      "id": "50ba6faabdade67805abbd22",
-      "topic": "ai",
-      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T07:34:28+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T07:34:28+00:00",
-          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "addbeda7a6c0b9c517c2cb8f",
       "topic": "pc",
       "title": "OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App",
@@ -834,58 +808,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T04:53:42+00:00",
           "title": "OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App"
-        }
-      ]
-    },
-    {
-      "id": "4ee6bc3b15ffd1821e9e5e75",
-      "topic": "ai",
-      "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T12:17:20+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T12:17:20+00:00",
-          "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "54094cdad12ed663bddfe1c7",
-      "topic": "ai",
-      "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T06:00:02+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:00:02+00:00",
-          "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -994,32 +916,6 @@
       ]
     },
     {
-      "id": "a6f6093591f6c8defeff528f",
-      "topic": "ai",
-      "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Financial Services | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T18:35:32+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T18:35:32+00:00",
-          "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "76de39f686693bdaf74a859a",
       "topic": "ai",
       "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -1053,7 +949,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "GPT-Rosalind for life sciences research | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T07:08:49+00:00",
+      "published_utc": "2026-12-03T14:28:11+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1066,20 +962,20 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T07:08:49+00:00",
+          "published_utc": "2026-12-03T14:28:11+00:00",
           "title": "GPT-Rosalind for life sciences research | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
     {
-      "id": "bba2a2d31579c2d898670a70",
+      "id": "dafc70bb0829afcea6e915eb",
       "topic": "ai",
-      "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
+      "title": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzJQcUlBZzdmb3UwQWkzX1NWb0trUjlCbFlhQk53R3dmNWJJX0lCRlltc3NqMHVYNGtDbERQeXZURHdaelFzN25yS1VtNWtPdUhfVEZaejBlUmRvOENqdUZkblZad3FLeHlGN0NPMjk5RHFEOVVranViOUk2ck9pSEJpMEZ6SEl5aXo3MHlHcU4?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T17:46:53+00:00",
+      "description": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-02T18:03:07+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1088,38 +984,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzJQcUlBZzdmb3UwQWkzX1NWb0trUjlCbFlhQk53R3dmNWJJX0lCRlltc3NqMHVYNGtDbERQeXZURHdaelFzN25yS1VtNWtPdUhfVEZaejBlUmRvOENqdUZkblZad3FLeHlGN0NPMjk5RHFEOVVranViOUk2ck9pSEJpMEZ6SEl5aXo3MHlHcU4?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T17:46:53+00:00",
-          "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "33a51612b6e2af3b6356ca6c",
-      "topic": "ai",
-      "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2FyWWNPeFVEemtaVVZ2d3JIX3M0NG1wQ2h0ZGJjWEh6RWFweGJNRHFMZkNfajNJREFrY3FybW1DZHQtX2RrdHAxSGRvUUdGTmJKcDJSeUdpOFp5cHltcThhYnU0UVE3Q2ptdWZnaHRSX096YUtidDRneXNITWt5cS11UDQ1blVSWXc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Dots privacy, security, and safety FAQs | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-02T23:30:56+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2FyWWNPeFVEemtaVVZ2d3JIX3M0NG1wQ2h0ZGJjWEh6RWFweGJNRHFMZkNfajNJREFrY3FybW1DZHQtX2RrdHAxSGRvUUdGTmJKcDJSeUdpOFp5cHltcThhYnU0UVE3Q2ptdWZnaHRSX096YUtidDRneXNITWt5cS11UDQ1blVSWXc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T23:30:56+00:00",
-          "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-02T18:03:07+00:00",
+          "title": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1146,6 +1016,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T18:43:38+00:00",
           "title": "Set break reminders and quiet hours | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "47805e932fedba83a9560d6a",
+      "topic": "ai",
+      "title": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-02T15:29:40+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T15:29:40+00:00",
+          "title": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -8147,7 +8043,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports Reuters",
-      "published_utc": "2026-12-03T00:40:00+00:00",
+      "published_utc": "2026-12-03T02:11:35+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8160,7 +8056,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T00:40:00+00:00",
+          "published_utc": "2026-12-03T02:11:35+00:00",
           "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports - Reuters"
         }
       ]
@@ -13982,32 +13878,6 @@
       ]
     },
     {
-      "id": "833df694af93e4ed18778c96",
-      "topic": "pc",
-      "title": "AMD Software: Agility SDK Retail Edition 26.20.12.04 - AMD",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUi1waUtaQ0Z3SjlSc0V1MmZxZ3VIVW95bUd0aW1VTk5RdTlvU3NSb0Nsd3ZJZjN1QXRSdlMtSnJ1cVRXME5oUW9DZ1ZWVkx0UTZGTEgwU3RmaVhsbm1vTmh6cHZiQU5ORk5zWGFrbGoyLUZrekl4NFQzLTkwZUoxbUpmQmh5SEk2Vk5oQXRUYlpyR1V0NzJxNTdyT0JpZnVNT3dzTA?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "AMD Software: Agility SDK Retail Edition 26.20.12.04 AMD",
-      "published_utc": "2026-12-02T17:53:41+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUi1waUtaQ0Z3SjlSc0V1MmZxZ3VIVW95bUd0aW1VTk5RdTlvU3NSb0Nsd3ZJZjN1QXRSdlMtSnJ1cVRXME5oUW9DZ1ZWVkx0UTZGTEgwU3RmaVhsbm1vTmh6cHZiQU5ORk5zWGFrbGoyLUZrekl4NFQzLTkwZUoxbUpmQmh5SEk2Vk5oQXRUYlpyR1V0NzJxNTdyT0JpZnVNT3dzTA?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T17:53:41+00:00",
-          "title": "AMD Software: Agility SDK Retail Edition 26.20.12.04 - AMD"
-        }
-      ]
-    },
-    {
       "id": "e7fb8dcfeba46a262310cd48",
       "topic": "pc",
       "title": "Product Development Engineer (Data Analytics & AI/ML) in Hsinchu, Taiwan | Advanced Micro Devices, Inc - AMD",
@@ -14554,6 +14424,32 @@
       ]
     },
     {
+      "id": "56b3b6e464c6dcf70c1adfcd",
+      "topic": "pc",
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal Reuters",
+      "published_utc": "2026-12-03T11:02:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:02:00+00:00",
+          "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters"
+        }
+      ]
+    },
+    {
       "id": "f1c45172c58ba6e2239aa6aa",
       "topic": "ai",
       "title": "UK BEV sales surge to record high since ZEV Mandate launch, industry data shows - Reuters",
@@ -14654,6 +14550,812 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T17:18:49+00:00",
           "title": "Use Claude Cowork safely | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "dfd215803f1dd40ac285496b",
+      "topic": "pc",
+      "title": "Senior Engineer/ Engineer – Package Silicon Integration Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0NQUjliSlVtNXh4R2hIY192SHRLWjNtNkl2TWcwZFhjTkJCSUlMakczUFp4ai1GZlRmWnZ3bGlSRzFDQmpQS3lfT1JqbUdJR1BpNGtsT0FQa1VPWjF2Q3pjNHNtbXl3RDhyN1ExZk05TEFpMU1ScVhhY2ViT1g4bWVxZXl3OTViTGR5TDZMSENJRlVraUZ6dGZaYm4?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Senior Engineer/ Engineer – Package Silicon Integration Engineer Micron",
+      "published_utc": "2026-12-03T07:35:48+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0NQUjliSlVtNXh4R2hIY192SHRLWjNtNkl2TWcwZFhjTkJCSUlMakczUFp4ai1GZlRmWnZ3bGlSRzFDQmpQS3lfT1JqbUdJR1BpNGtsT0FQa1VPWjF2Q3pjNHNtbXl3RDhyN1ExZk05TEFpMU1ScVhhY2ViT1g4bWVxZXl3OTViTGR5TDZMSENJRlVraUZ6dGZaYm4?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T07:35:48+00:00",
+          "title": "Senior Engineer/ Engineer – Package Silicon Integration Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "fbe76ad8184e12f7395e2d2c",
+      "topic": "pc",
+      "title": "Staff Engineer, ASIC Analog Design – AI/CAD - Micron",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13MlJmc1FVQWwtVmhrNHpiMVY5Q2pBVW9UVkZQenQ2WkV3OHN2bklhbkJ4YW5XX2cxSkFuel96Qm9yTjZ4cUkycGxUX0tBcDFfRWNOLWFTQlNIUWtjWWx0NndIOEY3MlFNczZaWXM0cDZZOHc?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Staff Engineer, ASIC Analog Design – AI/CAD Micron",
+      "published_utc": "2026-12-03T14:00:59+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13MlJmc1FVQWwtVmhrNHpiMVY5Q2pBVW9UVkZQenQ2WkV3OHN2bklhbkJ4YW5XX2cxSkFuel96Qm9yTjZ4cUkycGxUX0tBcDFfRWNOLWFTQlNIUWtjWWx0NndIOEY3MlFNczZaWXM0cDZZOHc?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T14:00:59+00:00",
+          "title": "Staff Engineer, ASIC Analog Design – AI/CAD - Micron"
+        }
+      ]
+    },
+    {
+      "id": "db7499cca7e2baeb9477de4f",
+      "topic": "pc",
+      "title": "ENGINEER, MTB QE OPS - Micron",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YVnlGS1NISjVqR0dlUkFWYWN6V2VsLU0wVWpPS3dnclRoV0tLRmlQbGFGdkdSM0ZPeEZLZjRaZ0k2Wkh3ZThHd2I1aE9NRmQwaXFlenpSd3lUazdMZHBvN2xnY1FiMC1CVnF3V1NIOA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "ENGINEER, MTB QE OPS Micron",
+      "published_utc": "2026-12-03T12:27:23+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YVnlGS1NISjVqR0dlUkFWYWN6V2VsLU0wVWpPS3dnclRoV0tLRmlQbGFGdkdSM0ZPeEZLZjRaZ0k2Wkh3ZThHd2I1aE9NRmQwaXFlenpSd3lUazdMZHBvN2xnY1FiMC1CVnF3V1NIOA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:27:23+00:00",
+          "title": "ENGINEER, MTB QE OPS - Micron"
+        }
+      ]
+    },
+    {
+      "id": "c8cafa80c1c5904cd44f2157",
+      "topic": "pc",
+      "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions - Microsoft Dev Blogs",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYmtIM2ZINEc3TU1HeUdZOHlDMWt0amVLS0lwUW1Wa09ROUM5aE9ZU3ByN2hMODV6ek8xTFVEMldLSjN5Ump0WU1oZmkwSnhNXy1JVVA0bXJCMC12b0xXYlZ0bXNWelpUQzVReGZnWGl0YU15SkVlcDBoTVREc0lIczR0NUVzV25jdEtmZ2lhaGxMY0VndUF5VGk1dmw0V0hSdmZmV2RqSzRaMlVFNlFrbk9fZDFYbkJPTzBUTldycU4xVTg3M25B?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Dev Blogs",
+      "description": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions Microsoft Dev Blogs",
+      "published_utc": "2026-12-03T00:41:01+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYmtIM2ZINEc3TU1HeUdZOHlDMWt0amVLS0lwUW1Wa09ROUM5aE9ZU3ByN2hMODV6ek8xTFVEMldLSjN5Ump0WU1oZmkwSnhNXy1JVVA0bXJCMC12b0xXYlZ0bXNWelpUQzVReGZnWGl0YU15SkVlcDBoTVREc0lIczR0NUVzV25jdEtmZ2lhaGxMY0VndUF5VGk1dmw0V0hSdmZmV2RqSzRaMlVFNlFrbk9fZDFYbkJPTzBUTldycU4xVTg3M25B?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Dev Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:41:01+00:00",
+          "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions - Microsoft Dev Blogs"
+        }
+      ]
+    },
+    {
+      "id": "825f737f12ae794a5403f004",
+      "topic": "pc",
+      "title": "Microsoft announces quarterly dividend - Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd08xVnNtODBRaUxCUkUzTkdyTnFMcXpHTGRQeEdtSGppeXVha3JraklJcXQteENWcWxaZW1xRk1GMGVPTXFzY2N5QkVlMnlFbkVmblQ3a2E4RWZDY01TOHBPNkFTVDlvRDU5WHdiUWZRSWt1cF9QdHE3WUpaV1JLWVNmSGMtS21iYm1kSVRVeEk?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Source",
+      "description": "Microsoft announces quarterly dividend Microsoft Source",
+      "published_utc": "2026-12-02T22:55:16+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd08xVnNtODBRaUxCUkUzTkdyTnFMcXpHTGRQeEdtSGppeXVha3JraklJcXQteENWcWxaZW1xRk1GMGVPTXFzY2N5QkVlMnlFbkVmblQ3a2E4RWZDY01TOHBPNkFTVDlvRDU5WHdiUWZRSWt1cF9QdHE3WUpaV1JLWVNmSGMtS21iYm1kSVRVeEk?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Source",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:55:16+00:00",
+          "title": "Microsoft announces quarterly dividend - Microsoft Source"
+        }
+      ]
+    },
+    {
+      "id": "987bce91016d4711d99ad035",
+      "topic": "pc",
+      "title": "Microsoft to move London office to Belgrove House in 2028 - Microsoft UK Stories",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE01Q1F0dUdBbGNUaktFZWhxMkd2SmZ3WFZGeDFEbjJtaWExVzg5T0RCdzJkZ294dE5vZEs5ME93dFRqS0RGMC1ZZlIydlJSYTdVcGJsdFJZajBTS2s0M0FSOTB2dTdxdUpJb1FRX2xJa1BMZVN0WlJYTDkzYm91NWxrMEVxbXA5SWJibVVfQVVhQUpxSjRzTWswZlQtS1VxTjdhY19qaVF3R0E3Ym1XT0otOTRGbS1XV2xNdTk0S090cmFD?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft UK Stories",
+      "description": "Microsoft to move London office to Belgrove House in 2028 Microsoft UK Stories",
+      "published_utc": "2026-12-03T05:33:08+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE01Q1F0dUdBbGNUaktFZWhxMkd2SmZ3WFZGeDFEbjJtaWExVzg5T0RCdzJkZ294dE5vZEs5ME93dFRqS0RGMC1ZZlIydlJSYTdVcGJsdFJZajBTS2s0M0FSOTB2dTdxdUpJb1FRX2xJa1BMZVN0WlJYTDkzYm91NWxrMEVxbXA5SWJibVVfQVVhQUpxSjRzTWswZlQtS1VxTjdhY19qaVF3R0E3Ym1XT0otOTRGbS1XV2xNdTk0S090cmFD?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft UK Stories",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:33:08+00:00",
+          "title": "Microsoft to move London office to Belgrove House in 2028 - Microsoft UK Stories"
+        }
+      ]
+    },
+    {
+      "id": "f14072d5badbc1e96f8222ae",
+      "topic": "pc",
+      "title": "Suspect unauthorized sign-in 2 Dec ~09:00 CET, but none shown in activity log - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUy1oTFBJRjRmRVhKdU96X0VQNkhBQ29vMDFtZWZQYUhnT3hWTHEyR3R3Y2JhdTVfOHVpMUV3cThzOXBEZGlLd3hIcGdkbkZmWG1UdG1OaHUxRUpjWExwTmFPOTByOFJZakdhOTNYT1Bqa0M5WWo4VDk0R082djBEWWtLMzhxc3N1TkU4UDNwbUNZOEt0R2ZrUmg5UW5IeHpsanhBSHNiZEdmNDVOX29F?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Suspect unauthorized sign-in 2 Dec ~09:00 CET, but none shown in activity log Microsoft Learn",
+      "published_utc": "2026-12-02T20:40:49+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUy1oTFBJRjRmRVhKdU96X0VQNkhBQ29vMDFtZWZQYUhnT3hWTHEyR3R3Y2JhdTVfOHVpMUV3cThzOXBEZGlLd3hIcGdkbkZmWG1UdG1OaHUxRUpjWExwTmFPOTByOFJZakdhOTNYT1Bqa0M5WWo4VDk0R082djBEWWtLMzhxc3N1TkU4UDNwbUNZOEt0R2ZrUmg5UW5IeHpsanhBSHNiZEdmNDVOX29F?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:40:49+00:00",
+          "title": "Suspect unauthorized sign-in 2 Dec ~09:00 CET, but none shown in activity log - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "0eeaeb1297f76bbbbe3fc544",
+      "topic": "pc",
+      "title": "Sole Global Admin Locked Out of Microsoft 365 – MFA Error 500121 – Data Protection Assistance Needed - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2dvQ21tR082SEhGWVZrRXdlbldSd04wWW05bVFCRHVuNjZIbGFzZTA4TFlRbGcwSGlSYnVOSHFvYmR1eklxam5Xak9IMFB2RFJBVHMxZk12bGIzekFUN1llSXhON0VQdFRxOU5vbjZ4bVFqQzF3VjQ0T25xbGpCUGlNZ2JfS19RaXhFZzlSZl9MaktzSG5DeDU0YWhEc3pncmZfWDAtNTRWWXhGcnc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Sole Global Admin Locked Out of Microsoft 365 – MFA Error 500121 – Data Protection Assistance Needed Microsoft Learn",
+      "published_utc": "2026-12-03T10:41:07+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2dvQ21tR082SEhGWVZrRXdlbldSd04wWW05bVFCRHVuNjZIbGFzZTA4TFlRbGcwSGlSYnVOSHFvYmR1eklxam5Xak9IMFB2RFJBVHMxZk12bGIzekFUN1llSXhON0VQdFRxOU5vbjZ4bVFqQzF3VjQ0T25xbGpCUGlNZ2JfS19RaXhFZzlSZl9MaktzSG5DeDU0YWhEc3pncmZfWDAtNTRWWXhGcnc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:41:07+00:00",
+          "title": "Sole Global Admin Locked Out of Microsoft 365 – MFA Error 500121 – Data Protection Assistance Needed - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "4e3f4131f3a8ce148bb8b11f",
+      "topic": "pc",
+      "title": "MVPs Everywhere: How Community Leaders Helped Shape Microsoft Ignite 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMkxidVVsUm5pZ0hCS2hXb0x3NjAzbkVSZFVZNTl0VXNfUkozaEM5RktuVE5FV1d3andsZ1ZteXVJZlhkTnU0dDc5ZDZYdTBsb2hyazc0N3E4TVdmRjBSVWc5bm5qbF92bHY5VW1yY3BERjUyc1h6U0VTaEJXaFZVY213YkRXakFDNndEX1h1aVgwajFVbGtDWUY2V0M4RHNBd3FXTFhWTXl5U3FrNWtoOEhZVm9pUjBRWFpmM2p0TEZ1OThjSzVuZ3BR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "MVPs Everywhere: How Community Leaders Helped Shape Microsoft Ignite 2026 Microsoft Community Hub",
+      "published_utc": "2026-12-02T22:52:49+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMkxidVVsUm5pZ0hCS2hXb0x3NjAzbkVSZFVZNTl0VXNfUkozaEM5RktuVE5FV1d3andsZ1ZteXVJZlhkTnU0dDc5ZDZYdTBsb2hyazc0N3E4TVdmRjBSVWc5bm5qbF92bHY5VW1yY3BERjUyc1h6U0VTaEJXaFZVY213YkRXakFDNndEX1h1aVgwajFVbGtDWUY2V0M4RHNBd3FXTFhWTXl5U3FrNWtoOEhZVm9pUjBRWFpmM2p0TEZ1OThjSzVuZ3BR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:52:49+00:00",
+          "title": "MVPs Everywhere: How Community Leaders Helped Shape Microsoft Ignite 2026 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "d5215312d3185124243f6016",
+      "topic": "pc",
+      "title": "PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmh2RGptbGJzSlV6WFlPcnpGVDJNZ2pVSGNObkJoNlpIaU9zR21RM2p6aExEYW12SVIzdVh6MXhDcHAzSE16T0k5ZzhtWm00WkxZcUZ4cWQxdTFnc1JKbVUyQkRfTVZkbHlCN0ZEdEt2YTdTY1NvMXdfUDFPaEl5bVdQb0FCZXlYcDdueDJvZTVwSndobnl1OVctUEJMSFVmYmY4R1ZON1BSaGNuTFVXY2ZjTFRSRDFBTmEwT1VPc2g?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache Microsoft Community Hub",
+      "published_utc": "2026-12-02T17:56:43+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmh2RGptbGJzSlV6WFlPcnpGVDJNZ2pVSGNObkJoNlpIaU9zR21RM2p6aExEYW12SVIzdVh6MXhDcHAzSE16T0k5ZzhtWm00WkxZcUZ4cWQxdTFnc1JKbVUyQkRfTVZkbHlCN0ZEdEt2YTdTY1NvMXdfUDFPaEl5bVdQb0FCZXlYcDdueDJvZTVwSndobnl1OVctUEJMSFVmYmY4R1ZON1BSaGNuTFVXY2ZjTFRSRDFBTmEwT1VPc2g?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:56:43+00:00",
+          "title": "PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "ed5116e8a56f99a8db10b537",
+      "topic": "pc",
+      "title": "Pharmaceutical Company Management Software – Appdxa - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDBSUzdYM1JPX2JFNENDWVFMQ3A5RTIyZE9jMHk0ejlQQ1U4emhrU3A4bWhwLTJLd1RPakNfQ2JRNFRQMTNleHZEYXYwNEJtM2pyX0ZZWXUzQ0dLOU4tX2ZGbU1FS2Nxa1FYN1FVZGFvQWE5cEIyQkpidW43Z3ZfQll2WUY3aFJueEZyZURJYUNIMVNEOGhlNXJucTA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Pharmaceutical Company Management Software – Appdxa - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-03T08:00:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDBSUzdYM1JPX2JFNENDWVFMQ3A5RTIyZE9jMHk0ejlQQ1U4emhrU3A4bWhwLTJLd1RPakNfQ2JRNFRQMTNleHZEYXYwNEJtM2pyX0ZZWXUzQ0dLOU4tX2ZGbU1FS2Nxa1FYN1FVZGFvQWE5cEIyQkpidW43Z3ZfQll2WUY3aFJueEZyZURJYUNIMVNEOGhlNXJucTA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:00:00+00:00",
+          "title": "Pharmaceutical Company Management Software – Appdxa - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "d34daafab8cac0bd9a2d1f97",
+      "topic": "pc",
+      "title": "Belgrove House Results Page - Microsoft UK Stories",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQnJEQW0zVDdNY2dkNlVlVDVybmVGbDl4RkoyaEVoUjZGM09GV1J3d2FKYXpXSjNaRDk4djZEZGVMZ01Zc2w4amJRNE8ySHJHZ09DSlZqdURQUkMxVTl5RQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft UK Stories",
+      "description": "Belgrove House Results Page Microsoft UK Stories",
+      "published_utc": "2026-12-03T09:33:38+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQnJEQW0zVDdNY2dkNlVlVDVybmVGbDl4RkoyaEVoUjZGM09GV1J3d2FKYXpXSjNaRDk4djZEZGVMZ01Zc2w4amJRNE8ySHJHZ09DSlZqdURQUkMxVTl5RQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft UK Stories",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T09:33:38+00:00",
+          "title": "Belgrove House Results Page - Microsoft UK Stories"
+        }
+      ]
+    },
+    {
+      "id": "3881c53c9d9b8ec57439559e",
+      "topic": "pc",
+      "title": "Configure dbt Fusion 2.0.0 in dbt Job (Preview) - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMS04YklVY0lOSnNjQWxfQVR0TERaVTNPSmo0cDNjOW05NW9zQVJsYllROVZMS0FFSXZwWUktbk9ZemdtRG1ZdzJUN09zQzZGUTR4QkhyWGRmem5uaTcxQmphUWFGSXF0T0ZpbHdueFFnOFpOZ0c5RExKcnFyaHdYOQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Configure dbt Fusion 2.0.0 in dbt Job (Preview) Microsoft Learn",
+      "published_utc": "2026-12-03T01:53:45+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMS04YklVY0lOSnNjQWxfQVR0TERaVTNPSmo0cDNjOW05NW9zQVJsYllROVZMS0FFSXZwWUktbk9ZemdtRG1ZdzJUN09zQzZGUTR4QkhyWGRmem5uaTcxQmphUWFGSXF0T0ZpbHdueFFnOFpOZ0c5RExKcnFyaHdYOQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T01:53:45+00:00",
+          "title": "Configure dbt Fusion 2.0.0 in dbt Job (Preview) - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "b5df15a6cda675f94890fafd",
+      "topic": "pc",
+      "title": "Partner Blog | Microsoft Ignite 2026 | Build the skills to lead Frontier Transformation - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcEI2RXZHVl9QelgtMW50WmVBN3NzdFlLdzQ1TWdTVWpyZ2JUTGs2WXhZaUp3a0tQTVNGOXJUYTVwcndFVnMzV284VXhtLVdpd2RaS2NGUERoZUFOVHotenVNQWZlNmw5M0M4ZEswMnZtbm1PRmtCd3N2LU1jSy10Uy13bHpWQ1JHM00yVWZLVUtMMl80ZENaa0pGaXoteGFFR0Z1Sm8xbFR1NHZxbERvMWZ2OFY1WkdhZ3VrWENmU2wxWjVNTGM1QlVscVNXVERMeEpIOW9tX1I?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Partner Blog | Microsoft Ignite 2026 | Build the skills to lead Frontier Transformation Microsoft Community Hub",
+      "published_utc": "2026-12-02T18:26:10+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcEI2RXZHVl9QelgtMW50WmVBN3NzdFlLdzQ1TWdTVWpyZ2JUTGs2WXhZaUp3a0tQTVNGOXJUYTVwcndFVnMzV284VXhtLVdpd2RaS2NGUERoZUFOVHotenVNQWZlNmw5M0M4ZEswMnZtbm1PRmtCd3N2LU1jSy10Uy13bHpWQ1JHM00yVWZLVUtMMl80ZENaa0pGaXoteGFFR0Z1Sm8xbFR1NHZxbERvMWZ2OFY1WkdhZ3VrWENmU2wxWjVNTGM1QlVscVNXVERMeEpIOW9tX1I?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:26:10+00:00",
+          "title": "Partner Blog | Microsoft Ignite 2026 | Build the skills to lead Frontier Transformation - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "6b16d834b7a3c1f0fa2e01b6",
+      "topic": "pc",
+      "title": "Make Your Photos Shine with OneDrive’s Intelligent Editing Tools - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVczRU9uY0pHX0RXajRUY1dGZXVxQ1NRQXVmaHZLRUdVZ1ZVakZYV0tmU0hXZUk0QjEwa3h5b2RlRHNzVDEwM0F4UFpiaDFhTFJCcDR4RmFGLTRUdHBaRU95c2ZMSXhTNlg1aGd4VS04SWVYT29vMkFRSGpjNS1Cck5EMm96VVZDaThHMkxvMWZrQ25rVHAyNjg5azZCZE1iWFR0LVE0bzJBSmlmTWFaOUctZVJBQXJGV3Z4dXpBb3dGRE53X1duNldKd1Nyd2M?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Make Your Photos Shine with OneDrive’s Intelligent Editing Tools Microsoft Community Hub",
+      "published_utc": "2026-12-03T00:17:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVczRU9uY0pHX0RXajRUY1dGZXVxQ1NRQXVmaHZLRUdVZ1ZVakZYV0tmU0hXZUk0QjEwa3h5b2RlRHNzVDEwM0F4UFpiaDFhTFJCcDR4RmFGLTRUdHBaRU95c2ZMSXhTNlg1aGd4VS04SWVYT29vMkFRSGpjNS1Cck5EMm96VVZDaThHMkxvMWZrQ25rVHAyNjg5azZCZE1iWFR0LVE0bzJBSmlmTWFaOUctZVJBQXJGV3Z4dXpBb3dGRE53X1duNldKd1Nyd2M?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:17:03+00:00",
+          "title": "Make Your Photos Shine with OneDrive’s Intelligent Editing Tools - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "a4726ace71aa16815be4493a",
+      "topic": "pc",
+      "title": "Future of Work Archives - Microsoft UK Stories",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5ZFV2NHpMZHBtNmY3ODNDOXFOYkl1SW9BU05wSWU1UDhhZFJLcDRYd09JNUhZaEs3bTlUck5NQ0t4NlNEaHFmSWExREhYQmFtcldWV1ZFZ29LQlk0alFnSw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft UK Stories",
+      "description": "Future of Work Archives Microsoft UK Stories",
+      "published_utc": "2026-12-03T11:34:45+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5ZFV2NHpMZHBtNmY3ODNDOXFOYkl1SW9BU05wSWU1UDhhZFJLcDRYd09JNUhZaEs3bTlUck5NQ0t4NlNEaHFmSWExREhYQmFtcldWV1ZFZ29LQlk0alFnSw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft UK Stories",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:34:45+00:00",
+          "title": "Future of Work Archives - Microsoft UK Stories"
+        }
+      ]
+    },
+    {
+      "id": "f8009da111bcc03678cbaecd",
+      "topic": "pc",
+      "title": "8 Ball Pool Classic - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWHktVjhOY20wcGpVbzM3N2FlOThzWlI3QzZWM0tBbkNjRXhELTR2ZHRqWUlrV2tZOHdYM1BEcTBvYmtLTUxMUmZwOWZmX0ZtZ0ktU2pzZm0xQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "8 Ball Pool Classic Microsoft Store",
+      "published_utc": "2026-12-03T02:40:39+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWHktVjhOY20wcGpVbzM3N2FlOThzWlI3QzZWM0tBbkNjRXhELTR2ZHRqWUlrV2tZOHdYM1BEcTBvYmtLTUxMUmZwOWZmX0ZtZ0ktU2pzZm0xQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T02:40:39+00:00",
+          "title": "8 Ball Pool Classic - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "f310a05be29e83125f08966a",
+      "topic": "pc",
+      "title": "Rover: Interaction-Preserving Video Reshooting - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2SGhCVjZOQXZ4dUFzWkNXVDF2S0xvUTVIMkZjbU1hc28yandad1NDY1o3dTZqRjU4ZlQzTmh2eVZpUTZ2Z1E0X1pqM2hOdHNhN0hEd212eFllSkR3dXNoTEd3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Rover: Interaction-Preserving Video Reshooting NVIDIA",
+      "published_utc": "2026-12-02T17:32:41+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2SGhCVjZOQXZ4dUFzWkNXVDF2S0xvUTVIMkZjbU1hc28yandad1NDY1o3dTZqRjU4ZlQzTmh2eVZpUTZ2Z1E0X1pqM2hOdHNhN0hEd212eFllSkR3dXNoTEd3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:32:41+00:00",
+          "title": "Rover: Interaction-Preserving Video Reshooting - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "fdb508108213f09d970c6567",
+      "topic": "pc",
+      "title": "Accelerating the Quantum Timeline - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDB3RFh2OUJUb29raVZ1dVZCS0ZFS3hsbzRUZ1Y2U1ZqeXZQSWtnaVFFZXpDdk1vZ0plVzVFMWpGSW1BYkZyUHJLNUtyWG5Tdk9oLTNqekRlZTNVTWhTLWZ6Q0puQlBKNTFiMjlOQlZLclhxT3Y5Wml6cjZ2OE1SWEV2c051TFdWamItZURBTVI4c3NaTVdRYUhRS1VVNkZPTWZ2N0M2TmlqQ0EwUElWeXNTS1V4V0NhWEpR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Accelerating the Quantum Timeline NVIDIA",
+      "published_utc": "2026-12-03T00:41:19+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDB3RFh2OUJUb29raVZ1dVZCS0ZFS3hsbzRUZ1Y2U1ZqeXZQSWtnaVFFZXpDdk1vZ0plVzVFMWpGSW1BYkZyUHJLNUtyWG5Tdk9oLTNqekRlZTNVTWhTLWZ6Q0puQlBKNTFiMjlOQlZLclhxT3Y5Wml6cjZ2OE1SWEV2c051TFdWamItZURBTVI4c3NaTVdRYUhRS1VVNkZPTWZ2N0M2TmlqQ0EwUElWeXNTS1V4V0NhWEpR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:41:19+00:00",
+          "title": "Accelerating the Quantum Timeline - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "7222ca1d55628d227ca042ad",
+      "topic": "pc",
+      "title": "Developer Relations Manager – AI Natives - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6dmxTOTdqNkcyMzRFUmlwZzhoVlotQThtMkdTUTB1cUgwblNJRlQ5dkhHd3pjTFhRSUtHLWNVS1NCRGtQcXlSZVJXMFFfcmZfRXRrSEJWaG1EVFdnUDhUUl9mVkU0TVdPZk1meHdBc0g5LWZ6TXVDeDVycw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Developer Relations Manager – AI Natives NVIDIA",
+      "published_utc": "2026-12-03T00:35:31+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6dmxTOTdqNkcyMzRFUmlwZzhoVlotQThtMkdTUTB1cUgwblNJRlQ5dkhHd3pjTFhRSUtHLWNVS1NCRGtQcXlSZVJXMFFfcmZfRXRrSEJWaG1EVFdnUDhUUl9mVkU0TVdPZk1meHdBc0g5LWZ6TXVDeDVycw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:35:31+00:00",
+          "title": "Developer Relations Manager – AI Natives - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "69b113dd7de1089c3223935c",
+      "topic": "pc",
+      "title": "Yihan Pang - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wbGRIUnFDT181Szl1RmZKUXU0VG0xRlhvMm1fcVVramt6eDBXbXd6dXBkbTI5d0otNEt1Z0k1SzFrMXpCNFViUWM2cjlqbDBqY2V0UzkwSVVsemFzUGkwaTQwRGJkTEU?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Yihan Pang NVIDIA",
+      "published_utc": "2026-12-03T06:57:10+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wbGRIUnFDT181Szl1RmZKUXU0VG0xRlhvMm1fcVVramt6eDBXbXd6dXBkbTI5d0otNEt1Z0k1SzFrMXpCNFViUWM2cjlqbDBqY2V0UzkwSVVsemFzUGkwaTQwRGJkTEU?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T06:57:10+00:00",
+          "title": "Yihan Pang - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e06eeca7cbd72f3d8d1eb37d",
+      "topic": "pc",
+      "title": "Senior Manager, Global Recruiting Operations and Programs - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JZWlWbVYwanhZdUdieEhYYmVyUTVfaHgxWVk3dk1wLV9LVERDcnZ5MTlNeENzc0FWWGxFUWl5bm1JR05sVjNBc1NLM2w4d3Uyem1WOFNoYnhvVG1hUXFrZVZIT2E3TnRoN3V1d0tOdGVzQy1zVklqRW8tWQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Manager, Global Recruiting Operations and Programs NVIDIA",
+      "published_utc": "2026-12-02T22:17:16+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JZWlWbVYwanhZdUdieEhYYmVyUTVfaHgxWVk3dk1wLV9LVERDcnZ5MTlNeENzc0FWWGxFUWl5bm1JR05sVjNBc1NLM2w4d3Uyem1WOFNoYnhvVG1hUXFrZVZIT2E3TnRoN3V1d0tOdGVzQy1zVklqRW8tWQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T22:17:16+00:00",
+          "title": "Senior Manager, Global Recruiting Operations and Programs - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "77c30117c01f3784ddd3167d",
+      "topic": "pc",
+      "title": "Isaac ROS Grasping - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3FtOTRZNVVOWHNDMDFMODNLNFUzQ1l3dUZJZXF5dk9qRHFCbUJoZ0NNQWUyY0htOUd1OEtfS0VMV1ZPVGdiUnp0eEhwLTA4NDJjakM5U3N2THhLcUtubW9lcmcxbWNWbXZ4bVRpVzgxeGRaRENIeDJlcjN0dFVxMHVaT1ZVcVlVSWV3RXpuN2F1Z2t1Si1zTk1jRnpyZTh3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Isaac ROS Grasping NVIDIA",
+      "published_utc": "2026-12-03T02:29:52+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3FtOTRZNVVOWHNDMDFMODNLNFUzQ1l3dUZJZXF5dk9qRHFCbUJoZ0NNQWUyY0htOUd1OEtfS0VMV1ZPVGdiUnp0eEhwLTA4NDJjakM5U3N2THhLcUtubW9lcmcxbWNWbXZ4bVRpVzgxeGRaRENIeDJlcjN0dFVxMHVaT1ZVcVlVSWV3RXpuN2F1Z2t1Si1zTk1jRnpyZTh3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T02:29:52+00:00",
+          "title": "Isaac ROS Grasping - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "925cf58d21e7c498b2f1c39f",
+      "topic": "pc",
+      "title": "Legal Counsel, AI Governance - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12LVFrb3NBY2VSY2IxdGpGMEV1b3FDbDBMbnhGX3p1YWU1VmE1Z1JhVEJFaF8tbENWU2dvOU9JcWFINnYtbkFMQzhyclpFN2YzYUpQemJQVzhSTmJNY1N5cldFR3RwWG1uT29VNjBR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Legal Counsel, AI Governance NVIDIA",
+      "published_utc": "2026-12-03T00:17:56+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12LVFrb3NBY2VSY2IxdGpGMEV1b3FDbDBMbnhGX3p1YWU1VmE1Z1JhVEJFaF8tbENWU2dvOU9JcWFINnYtbkFMQzhyclpFN2YzYUpQemJQVzhSTmJNY1N5cldFR3RwWG1uT29VNjBR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T00:17:56+00:00",
+          "title": "Legal Counsel, AI Governance - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "49a3c8695b504c90380428a8",
+      "topic": "pc",
+      "title": "Senior Machine Learning Engineer, Cosmos Engineering - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CZGZKcEN3ZE9ELUtJN09CWXVHNnA3a1JJU2pCRnBKdmVwTDd2bks5NlNwUjZPOWdORUN3dTgyVEN1dVYxVW13Y0gzVzNBRFdvWmE2Vjl2aE8tcGc2dDlweFJiZWk4NFVlWWJzWFloZFBxUU1nVXg0c0E4QUlzUQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Machine Learning Engineer, Cosmos Engineering NVIDIA",
+      "published_utc": "2026-12-02T20:32:21+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CZGZKcEN3ZE9ELUtJN09CWXVHNnA3a1JJU2pCRnBKdmVwTDd2bks5NlNwUjZPOWdORUN3dTgyVEN1dVYxVW13Y0gzVzNBRFdvWmE2Vjl2aE8tcGc2dDlweFJiZWk4NFVlWWJzWFloZFBxUU1nVXg0c0E4QUlzUQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:32:21+00:00",
+          "title": "Senior Machine Learning Engineer, Cosmos Engineering - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "03bb33fd1532e0625914d73a",
+      "topic": "pc",
+      "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93YUFXbHRzYk15T2lWd3hmajRYc0VqcUhtRGNWalhBRFBBZTFpSzVGSXRZQVcyV0VNUzJ3X1N0Y2JHXzZyTmRrQ1picUFkd2pRbDZCMzltaXRDa0xMLVhIQ3JsRHVZLTlBWV9OOEJHWWVMMGFXTXRn?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "PhD Research Intern, Quantum and AI for Chemistry - 2027 NVIDIA",
+      "published_utc": "2026-12-02T23:11:08+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93YUFXbHRzYk15T2lWd3hmajRYc0VqcUhtRGNWalhBRFBBZTFpSzVGSXRZQVcyV0VNUzJ3X1N0Y2JHXzZyTmRrQ1picUFkd2pRbDZCMzltaXRDa0xMLVhIQ3JsRHVZLTlBWV9OOEJHWWVMMGFXTXRn?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T23:11:08+00:00",
+          "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "13e2a27d643e648d0fef65d3",
+      "topic": "pc",
+      "title": "CES 2027 | Samsung Semiconductor Global - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HNEZfbGowcW1wLWZoTnRuZjhkcm85bG4tZ1hRakg3QzVUQjA4cnBseVl2MzJkRjhTYzlMOHpZZ1ZXMV9YX0o5X0Qxb3lqaFptbG5za0Z5QW1vM0pqcV93?oc=5",
+      "source": "Samsung Semiconductor",
+      "publisher": "samsung.com",
+      "description": "CES 2027 | Samsung Semiconductor Global samsung.com",
+      "published_utc": "2026-12-03T05:56:25+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HNEZfbGowcW1wLWZoTnRuZjhkcm85bG4tZ1hRakg3QzVUQjA4cnBseVl2MzJkRjhTYzlMOHpZZ1ZXMV9YX0o5X0Qxb3lqaFptbG5za0Z5QW1vM0pqcV93?oc=5",
+          "source": "Samsung Semiconductor",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:56:25+00:00",
+          "title": "CES 2027 | Samsung Semiconductor Global - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "682bbd25a4905b3d0287b930",
+      "topic": "pc",
+      "title": "Sr. Manager, Strategic Sponsorships in Santa Clara, California | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42R0hsQmNJYmY4MG5tMUFhZTl6d0NrbUQtTm1oODNReXg5aVc0THNGZm5UWjJxV3Z5Sl81Y1ROc2JISEhRbGhaWGJtcktKSC1HWng4MmV2Tnc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Sr. Manager, Strategic Sponsorships in Santa Clara, California | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-03T10:48:57+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42R0hsQmNJYmY4MG5tMUFhZTl6d0NrbUQtTm1oODNReXg5aVc0THNGZm5UWjJxV3Z5Sl81Y1ROc2JISEhRbGhaWGJtcktKSC1HWng4MmV2Tnc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T10:48:57+00:00",
+          "title": "Sr. Manager, Strategic Sponsorships in Santa Clara, California | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "b028bdf69681844f14652393",
+      "topic": "smartphones",
+      "title": "Carrier-locked Galaxy A25 5G models are now getting Android 17-based One UI 9 in the US - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajFreHlTRUFCT2ktU2U1MUlUS1pjTjVSZk5aWmFZNlJIeUlZREpFSDk4NjhNcVAwOTdYTWlFeFF5X21uTzJrUFNhTzVSTkpna0dfaVRqM0VBZ1EzZ08xaVFUNnhUaTRZb0lxVVQ3UjVjdnFnNTdxRG9wUGVIVllMUEFzZW5qMlZSMVJoYUV4ek5LNGVPM1E?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Carrier-locked Galaxy A25 5G models are now getting Android 17-based One UI 9 in the US Android Authority",
+      "published_utc": "2026-12-03T08:30:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajFreHlTRUFCT2ktU2U1MUlUS1pjTjVSZk5aWmFZNlJIeUlZREpFSDk4NjhNcVAwOTdYTWlFeFF5X21uTzJrUFNhTzVSTkpna0dfaVRqM0VBZ1EzZ08xaVFUNnhUaTRZb0lxVVQ3UjVjdnFnNTdxRG9wUGVIVllMUEFzZW5qMlZSMVJoYUV4ek5LNGVPM1E?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:30:00+00:00",
+          "title": "Carrier-locked Galaxy A25 5G models are now getting Android 17-based One UI 9 in the US - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8f7ab4b5e30ef21363de78a6",
+      "topic": "smartphones",
+      "title": "Will the Galaxy S27 Pro have a 10MP or 12MP zoom camera? New leak says both - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZk1zUVFZUTk5OHNqY0ptOWp1RUpTZC1NMWdWRjh2YnBGMzg1bGJkQ2hjU0p0dDBtV3M2SnRUY3h1RVFoZElYV2o5UE00SWhVcVZLa004dGpCb3hmeGFMNnlJdFBDSmFZSjdyYl9qdnJiVE1md2ptM0ZCbDkwX2VWQXdENmJobkVhZUtqaQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Will the Galaxy S27 Pro have a 10MP or 12MP zoom camera? New leak says both Android Authority",
+      "published_utc": "2026-12-03T13:38:00+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZk1zUVFZUTk5OHNqY0ptOWp1RUpTZC1NMWdWRjh2YnBGMzg1bGJkQ2hjU0p0dDBtV3M2SnRUY3h1RVFoZElYV2o5UE00SWhVcVZLa004dGpCb3hmeGFMNnlJdFBDSmFZSjdyYl9qdnJiVE1md2ptM0ZCbDkwX2VWQXdENmJobkVhZUtqaQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T13:38:00+00:00",
+          "title": "Will the Galaxy S27 Pro have a 10MP or 12MP zoom camera? New leak says both - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "4cf79577dba171e7f3bc5524",
+      "topic": "ai",
+      "title": "Pricing and billing for dots in ChatGPT Enterprise - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODlYZk5Fb2FUZWIzb3d6dS1nUHdxZVNmbktxTXZRQW1MT2lHX1lVNVpOVVB5RWVMY0tyZEhxOENSeUNWRmRvUkprMk4wdGc0cHp0b0hjWEM4SzZRendLZF95V0NZY2NBNWpDZklzVmhkdzEwMkRlU2dscmg4UXNFelkxRlFldkN3TDhwLV9TaFhIai1WLUZzeURFRHp2R00?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Pricing and billing for dots in ChatGPT Enterprise OpenAI Help Center",
+      "published_utc": "2026-12-02T15:56:18+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODlYZk5Fb2FUZWIzb3d6dS1nUHdxZVNmbktxTXZRQW1MT2lHX1lVNVpOVVB5RWVMY0tyZEhxOENSeUNWRmRvUkprMk4wdGc0cHp0b0hjWEM4SzZRendLZF95V0NZY2NBNWpDZklzVmhkdzEwMkRlU2dscmg4UXNFelkxRlFldkN3TDhwLV9TaFhIai1WLUZzeURFRHp2R00?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T15:56:18+00:00",
+          "title": "Pricing and billing for dots in ChatGPT Enterprise - OpenAI Help Center"
         }
       ]
     }

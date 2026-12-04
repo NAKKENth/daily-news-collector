@@ -1,5 +1,6 @@
-# wired / 2026-12-02 / 候補 51–78
+# wired / 2026-12-02 / 候補 51–79
 
+- [Hidizs ap80 pro max grey - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE5JS3NiTWZyV0RGRU1TTE1DOHFMNHB4SDhYcDJtSU9RYzZCMTIxaVk2RlRXVTZJTDRhSW0ybElFMHJ3Vy1KZGhlX1F4bmg5QnkwNnZnT0UzMGg3UzNKeHVaOC04TllyR2FoZ0hGTUJLc2hObTZqSE9B?oc=5) — Head-Fi｜要確認｜2026-12-02T08:00:00+00:00 UTC｜discovery_index
 - [Holo Audio Spring 2 KTE (L3) - Head-Fi.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NRG1zYXNWZ1JRVHNKWjdxbXJqaFU4bC1rVjQ3YnIyNmo5SnhpNDY2STZ2eHFvZUFsNnJCYTFiM0s0T0t3TDdmNUllbnRkRkI2NDZVS0ZtbW8wV2VfZ01pLWEwOW1abENybDhLcjdrbnBoVzJiOFA5MFhn?oc=5) — Head-Fi｜要確認｜2026-12-02T01:51:36+00:00 UTC｜discovery_index
 - [Introduction - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xTFpOZWlZV29pZXE1UGgxd2xLT29KWTFwX1lOd3MzOUxJb0RZc3JTTkhfc3VEWEdiM0V0LXJ0MHpHOTZ3eHo1MVNLTkUtQ3pETUVZSmFiVjl6cUFISWFPaG1VS1dESUZiTUF6c2JwbWstSzQ?oc=5) — Head-Fi｜要確認｜2026-12-01T20:12:31+00:00 UTC｜discovery_index
 - [JM Audio XTC Legend Beryllium 64 ohm - Head-Fi.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk04d2ZVWEpILUtVMExQcFY3WVRNOEJQS2dxb3RhOHRxdDBEa19pX0VKMXYtQkZaUl9JRXY5aHZUZDAzV3UwSzhpUTJYVHVvUS1tVE5uaV9nb2d2NGFnaVVTX2Y2VjIwX3oyX1NvYWVuVXp2VEt3WmtWX0NURlZLNllHNU9WcDQ?oc=5) — Head-Fi｜要確認｜2026-12-01T22:50:43+00:00 UTC｜discovery_index

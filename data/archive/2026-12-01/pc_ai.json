@@ -32,84 +32,6 @@
       ]
     },
     {
-      "id": "709f9ad3a60fa06930104734",
-      "topic": "pc",
-      "title": "Agentic Coding - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "Agentic Coding - NVIDIA Build NVIDIA",
-      "published_utc": "2026-11-30T21:15:29+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T21:15:29+00:00",
-          "title": "Agentic Coding - NVIDIA Build - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "503a04457b5a117f2475be7a",
-      "topic": "pc",
-      "title": "Open Weights - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaFppXzBRSWhDV2t6WjF1ZWk1OVlENlJmQlczU19KUTl0dTk5ZTZ6WUVhOVdubm56WEwydnM2NklVQ0NjZFpkdzhLdElsNEtBeUdEdTI5RHlISkQ2RlQ0?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "Open Weights - NVIDIA Build NVIDIA",
-      "published_utc": "2026-11-30T21:15:29+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaFppXzBRSWhDV2t6WjF1ZWk1OVlENlJmQlczU19KUTl0dTk5ZTZ6WUVhOVdubm56WEwydnM2NklVQ0NjZFpkdzhLdElsNEtBeUdEdTI5RHlISkQ2RlQ0?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T21:15:29+00:00",
-          "title": "Open Weights - NVIDIA Build - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "be67ea9fc3f668a6515000be",
-      "topic": "pc",
-      "title": "T - http ://go.microsoft.com - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "T - http ://go.microsoft.com Microsoft",
-      "published_utc": "2026-12-01T10:57:20+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T10:57:20+00:00",
-          "title": "T - http ://go.microsoft.com - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "f4937c4878d0b538ee79b321",
       "topic": "ai",
       "title": "Release notes | Claude Help Center - Claude Help Center",
@@ -184,32 +106,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T22:12:03+00:00",
           "title": "Available beta and research preview features | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "10348de9a3307b1ba61bba74",
-      "topic": "ai",
-      "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T11:30:36+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T11:30:36+00:00",
-          "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -426,32 +322,6 @@
       ]
     },
     {
-      "id": "c3dbddd43bb16254af2372ed",
-      "topic": "pc",
-      "title": "DLSS 5 - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUxkLTZhUkRGMGtLd29RYTVZYnZmczE2RUxrS1B5NGctTi1zb0dBUWdXZjNKSUx5V0hhOVJ0dlVKLVVzal9QY0dpdHZLaE9UaVpXQk5yMW1XcnZsQmphS0NvUFZkM1BjeGgxbmtucXZXZlQxOVlPNWRFanNPSE91Q0ZmRHM0emJLNVZ3RHNUWm51T3NMU004eEZ2Um8tclAwY3YyTUNnMk10SWg3Ykl4Y1NyVl9ybU5QSlB2S0x3?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "DLSS 5 - NVIDIA NVIDIA",
-      "published_utc": "2026-11-30T16:24:21+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUxkLTZhUkRGMGtLd29RYTVZYnZmczE2RUxrS1B5NGctTi1zb0dBUWdXZjNKSUx5V0hhOVJ0dlVKLVVzal9QY0dpdHZLaE9UaVpXQk5yMW1XcnZsQmphS0NvUFZkM1BjeGgxbmtucXZXZlQxOVlPNWRFanNPSE91Q0ZmRHM0emJLNVZ3RHNUWm51T3NMU004eEZ2Um8tclAwY3YyTUNnMk10SWg3Ykl4Y1NyVl9ybU5QSlB2S0x3?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T16:24:21+00:00",
-          "title": "DLSS 5 - NVIDIA - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "92e0fdb91cffccc7d54048e4",
       "topic": "pc",
       "title": "NVIDIA GeForce - NVIDIA",
@@ -552,32 +422,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T22:08:53+00:00",
           "title": "Access audit logs | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "3feba7f904fcad8d1cb3f5d5",
-      "topic": "ai",
-      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T09:33:20+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T09:33:20+00:00",
-          "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -743,32 +587,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T04:07:46+00:00",
           "title": "India's Nifty 50 turns positive for 2026 after best month in over six years - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "3cde8a715aa8fca843fc82df",
-      "topic": "ai",
-      "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T13:09:19+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T13:09:19+00:00",
-          "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5180,32 +4998,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T16:04:17+00:00",
           "title": "Does NVIDIA Build return an internal model ID for Nemotron 3.5 Super VL? - NVIDIA Developer Forums"
-        }
-      ]
-    },
-    {
-      "id": "bbbb04f497faa59c0c6424fa",
-      "topic": "pc",
-      "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Blog",
-      "description": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology NVIDIA Blog",
-      "published_utc": "2026-12-01T10:00:52+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Blog",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T10:00:52+00:00",
-          "title": "NVIDIA GTC Washington, D.C.: Building the Future of American Technology - NVIDIA Blog"
         }
       ]
     },
@@ -13737,14 +13529,14 @@
       ]
     },
     {
-      "id": "9b3c82864fe5e94bf59f2229",
+      "id": "a1e27f5a5bab43aafcba3046",
       "topic": "ai",
-      "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUlvYlhqSGxqLUJtNU1pbEp2M3FPQmlsaHRPQTNpX3p0V3NlMTRfTkE1bExFWmVCWWcyemJEMU1vWDF4am9fOFdQdXFlRWJ1dEh0Mnh0aHhUSnhNMVJ4TjdBMTduZXU4WF92NWxvU0ZRdGRsRWdoQ251U29nQ1ZzdXBhaUFtSHBfM1FZQzJCQQ?oc=5",
+      "title": "ChatGPT for Teens | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5cnl6TFhQZWJTNThGaHdycHFMWWVHUUNhV1JVQXl1OEItRUtxalZXNDM1aEpNeFpLeTRTNE9RRmdnbFhUZkhCWW9aVm02bWs2QjFDUFpVOHl2Q2UwXzJDTlFINTNaT2tHX2NmMk1ZMA?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Back to School offer for students | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-01T12:24:33+00:00",
+      "description": "ChatGPT for Teens | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-01T14:11:23+00:00",
       "date_jst": "2026-12-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -13753,12 +13545,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUlvYlhqSGxqLUJtNU1pbEp2M3FPQmlsaHRPQTNpX3p0V3NlMTRfTkE1bExFWmVCWWcyemJEMU1vWDF4am9fOFdQdXFlRWJ1dEh0Mnh0aHhUSnhNMVJ4TjdBMTduZXU4WF92NWxvU0ZRdGRsRWdoQ251U29nQ1ZzdXBhaUFtSHBfM1FZQzJCQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5cnl6TFhQZWJTNThGaHdycHFMWWVHUUNhV1JVQXl1OEItRUtxalZXNDM1aEpNeFpLeTRTNE9RRmdnbFhUZkhCWW9aVm02bWs2QjFDUFpVOHl2Q2UwXzJDTlFINTNaT2tHX2NmMk1ZMA?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T12:24:33+00:00",
-          "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-01T14:11:23+00:00",
+          "title": "ChatGPT for Teens | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -15768,6 +15560,474 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T11:45:17+00:00",
           "title": "Lloyds Bank CEO says lender sees no fresh AI security concerns yet from recent breakthroughs - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "98a91ce5f2fa0b2209b9b6ae",
+      "topic": "pc",
+      "title": "Intern - Advanced Packaging Technology Development Process Integration - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oeFE2U2RhVUtwR25oVEZfR3hPSnNDUTJwRUhzODgzMWJpYXJjZHZoQlcxc0hxbTlkZFZJc0c0Zmo4M25SaVhpRUNlYVNaWEtKZ1JPQk5fVVQ2RGdIc0ZlVEZR?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern - Advanced Packaging Technology Development Process Integration Micron",
+      "published_utc": "2026-12-01T01:38:07+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oeFE2U2RhVUtwR25oVEZfR3hPSnNDUTJwRUhzODgzMWJpYXJjZHZoQlcxc0hxbTlkZFZJc0c0Zmo4M25SaVhpRUNlYVNaWEtKZ1JPQk5fVVQ2RGdIc0ZlVEZR?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T01:38:07+00:00",
+          "title": "Intern - Advanced Packaging Technology Development Process Integration - Micron"
+        }
+      ]
+    },
+    {
+      "id": "6d5c5a8430c454d8e80317ee",
+      "topic": "pc",
+      "title": "Principal Recruiter U.S. Expansion Global Ops - Micron",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OdlhiVEJLNjU2U0ZuVWNJSldpeHpVaFZsdy0zdnl2THJwRTRtQkhpLU92dWxPZHJIODlmZUtXRzM2NVhvU0ZHUXh1YVJyejE3enNvSzZGd2lRZGNkcXZxeGp0TkhpdE5BMFVqaWZ6ZV9CczVX?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Principal Recruiter U.S. Expansion Global Ops Micron",
+      "published_utc": "2026-12-01T02:35:44+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OdlhiVEJLNjU2U0ZuVWNJSldpeHpVaFZsdy0zdnl2THJwRTRtQkhpLU92dWxPZHJIODlmZUtXRzM2NVhvU0ZHUXh1YVJyejE3enNvSzZGd2lRZGNkcXZxeGp0TkhpdE5BMFVqaWZ6ZV9CczVX?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T02:35:44+00:00",
+          "title": "Principal Recruiter U.S. Expansion Global Ops - Micron"
+        }
+      ]
+    },
+    {
+      "id": "5636891256c683cc18b85520",
+      "topic": "ai",
+      "title": "Connect ChatGPT to Fabric IQ - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GZXkwSjc1cjB0Wkh3UkpoNGE4Mkt1ZlFJcjk4akdZSlVhSmZzQkpjRC05dllHUDlJMlctTnVzWmZqZHpSZ1ZaVG9ldEEwMlR2aHdzWFRWN21KQ2xWUjBCNUNOTG8ydHRuV2laZ0w2aW9WenBKUWtZaw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Connect ChatGPT to Fabric IQ Microsoft Learn",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GZXkwSjc1cjB0Wkh3UkpoNGE4Mkt1ZlFJcjk4akdZSlVhSmZzQkpjRC05dllHUDlJMlctTnVzWmZqZHpSZ1ZaVG9ldEEwMlR2aHdzWFRWN21KQ2xWUjBCNUNOTG8ydHRuV2laZ0w2aW9WenBKUWtZaw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Connect ChatGPT to Fabric IQ - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "3f0e5d39c9138672eaf0d7c4",
+      "topic": "pc",
+      "title": "Use views in Fabric Warehouse and SQL analytics endpoint - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CYkRfd29aZnpnQUpHUFlvWEFJaHBaajdmaEZPYlpWeXJYbkVLVUY5THl4bGxLZ3c4TzFWM0ZOYzd0N2M3ZWZLa0NFdXdldUlQTXVzekQydm9ycXBTVmhiZzNEeU83M21DSG1ndmQ0RGJaQkc4SWVWNA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Use views in Fabric Warehouse and SQL analytics endpoint Microsoft Learn",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CYkRfd29aZnpnQUpHUFlvWEFJaHBaajdmaEZPYlpWeXJYbkVLVUY5THl4bGxLZ3c4TzFWM0ZOYzd0N2M3ZWZLa0NFdXdldUlQTXVzekQydm9ycXBTVmhiZzNEeU83M21DSG1ndmQ0RGJaQkc4SWVWNA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Use views in Fabric Warehouse and SQL analytics endpoint - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "b98b56acfee38d2d814a15b2",
+      "topic": "pc",
+      "title": "Hardcore Survival Kit - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVE1ZZjVHcU1BaEd0bzJObk8wVUZHUEhLWVdUZjREQTA0SjNZU3pBS1hrVUk0bE1YN1dWRTJET2tCRVA3dC13QXVscnhsLVpqRVpBbEdCRjVhQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Hardcore Survival Kit Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVE1ZZjVHcU1BaEd0bzJObk8wVUZHUEhLWVdUZjREQTA0SjNZU3pBS1hrVUk0bE1YN1dWRTJET2tCRVA3dC13QXVscnhsLVpqRVpBbEdCRjVhQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Hardcore Survival Kit - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "06ecadc033a1bc943eab1373",
+      "topic": "pc",
+      "title": "Removedor de Voz e Instrumentos - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTX0lpb2QxZGFTRHhrcnVKZ3lvOHZTN1BzY0stQ2N4UEdvR3J6eG9PdWZqMkxZaVJLV1pYU1l5UDRsbEFwdFV4Q3JQci1qTVFUU2s2cmVGTnRxdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Removedor de Voz e Instrumentos Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTX0lpb2QxZGFTRHhrcnVKZ3lvOHZTN1BzY0stQ2N4UEdvR3J6eG9PdWZqMkxZaVJLV1pYU1l5UDRsbEFwdFV4Q3JQci1qTVFUU2s2cmVGTnRxdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Removedor de Voz e Instrumentos - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "21f60ca35bba16d622c50d0a",
+      "topic": "pc",
+      "title": "PUvniverse - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVGxLcjdQaC1IV2MzRmlva3N4aVdfaTBvam8tcGs2QjNtOUJ1MG1DTUF5MUpjcXNhUF80T3B3QXhUcHNORXRhZzNYcTVZR3JpdWNzS1lNTHMzdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "PUvniverse Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVGxLcjdQaC1IV2MzRmlva3N4aVdfaTBvam8tcGs2QjNtOUJ1MG1DTUF5MUpjcXNhUF80T3B3QXhUcHNORXRhZzNYcTVZR3JpdWNzS1lNTHMzdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "PUvniverse - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "991a3c5cc33a1bbfdcf3ea6a",
+      "topic": "pc",
+      "title": "Use Fabric IQ in Microsoft Foundry - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NeGVGX3ljRWNwX1RXcWVvMVFUMktKbmF1Wk9seXh1WU9aekt6SlNSUkRiWGhURGhtUENTMlFsd2duV0NrYktNT0xnYjQ4emppZWh2bkdTYVM0R3ZnQ2pfSDc1WVY5RVJHbkFkQW5leEE2d2tIcjUzOHVXTUM?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Use Fabric IQ in Microsoft Foundry Microsoft Learn",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NeGVGX3ljRWNwX1RXcWVvMVFUMktKbmF1Wk9seXh1WU9aekt6SlNSUkRiWGhURGhtUENTMlFsd2duV0NrYktNT0xnYjQ4emppZWh2bkdTYVM0R3ZnQ2pfSDc1WVY5RVJHbkFkQW5leEE2d2tIcjUzOHVXTUM?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Use Fabric IQ in Microsoft Foundry - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "3871e0fcf99562a6405f493f",
+      "topic": "pc",
+      "title": "Use scalar functions in Microsoft Fabric Warehouse and SQL analytics endpoint - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGFwN2ZlSnVJZW55d1pXZTIxNmVRSmRSbFJ6WnREUHJnb05RQlp6VHgwTWhIUl9Dc1hqZnJMRThfZUVhZ3FqWGVxaGlLMnRzcGw5MmhHNW51clVjWm54dnJvVmpIcmctaUFuLVdkZW9ZR1BtSVdKR2hnQUkwamlYbWtjOFBEVzg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Use scalar functions in Microsoft Fabric Warehouse and SQL analytics endpoint Microsoft Learn",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGFwN2ZlSnVJZW55d1pXZTIxNmVRSmRSbFJ6WnREUHJnb05RQlp6VHgwTWhIUl9Dc1hqZnJMRThfZUVhZ3FqWGVxaGlLMnRzcGw5MmhHNW51clVjWm54dnJvVmpIcmctaUFuLVdkZW9ZR1BtSVdKR2hnQUkwamlYbWtjOFBEVzg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Use scalar functions in Microsoft Fabric Warehouse and SQL analytics endpoint - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "83f0a0c22513c4c7fd2a4799",
+      "topic": "pc",
+      "title": "ClipTiles · 摘贴 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oYXhIaklrOFNGenRtX1k0UURLUmZobmdSaTBOQU1qQzBibHBXQ0hYNWcxdzFfM3pDaXRFdElQX2pNZDB1NU1YdWRTUGZGVDNxMGRLSDhTV0J0QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ClipTiles · 摘贴 Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oYXhIaklrOFNGenRtX1k0UURLUmZobmdSaTBOQU1qQzBibHBXQ0hYNWcxdzFfM3pDaXRFdElQX2pNZDB1NU1YdWRTUGZGVDNxMGRLSDhTV0J0QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "ClipTiles · 摘贴 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "c52d0a14492546359d4e72b0",
+      "topic": "pc",
+      "title": "Grant Read Access to OneLake Writeback Data - Microsoft Fabric - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHdxaWJZOXpYTzF1RVZTVHZCdVB5XzN2WlBCTWhhaWk2SHhRNEpMYTdMVFZZNnI5b21RVkZwQzNqSm9wZlMzOWpXT3ZFYms2ZU1ya3dwZjIxZHM5LXFhSS03bE9maEc4aHlXbHBBS3Ytc19RNk5wWkhLeWFqcVNITUFuc2F5VzQ5Y08tdU5NVTIyQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Grant Read Access to OneLake Writeback Data - Microsoft Fabric Microsoft Learn",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHdxaWJZOXpYTzF1RVZTVHZCdVB5XzN2WlBCTWhhaWk2SHhRNEpMYTdMVFZZNnI5b21RVkZwQzNqSm9wZlMzOWpXT3ZFYms2ZU1ya3dwZjIxZHM5LXFhSS03bE9maEc4aHlXbHBBS3Ytc19RNk5wWkhLeWFqcVNITUFuc2F5VzQ5Y08tdU5NVTIyQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Grant Read Access to OneLake Writeback Data - Microsoft Fabric - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "391c93a49332d037858d4417",
+      "topic": "pc",
+      "title": "Sofano - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OUjZJc3ZyeVdGMWxzSmdwTl9zcTlaMHVLMDFreGlneXRKSHNwOFVhTl9helVtRk9ZbDNYNWREaXhlY1VQOF9jWUlQQXd5bXhIeG1RRnRaVy1NUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Sofano Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OUjZJc3ZyeVdGMWxzSmdwTl9zcTlaMHVLMDFreGlneXRKSHNwOFVhTl9helVtRk9ZbDNYNWREaXhlY1VQOF9jWUlQQXd5bXhIeG1RRnRaVy1NUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Sofano - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "5a3b5837a3625813c91adfc6",
+      "topic": "pc",
+      "title": "CodeMux - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZV09lVlUyb3UyTWQ1cHJ3dlp6dUlTNHllRE5yN2Q2MVBtUTRpZjN5ZnRTRnBNYUNNNEZLZ1UwUGw1aE1vRkt3VUNseExhSVpoUUlCWHR4X1U1dw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "CodeMux Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZV09lVlUyb3UyTWQ1cHJ3dlp6dUlTNHllRE5yN2Q2MVBtUTRpZjN5ZnRTRnBNYUNNNEZLZ1UwUGw1aE1vRkt3VUNseExhSVpoUUlCWHR4X1U1dw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "CodeMux - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "1f827ef4097c2a593ac6c1f5",
+      "topic": "pc",
+      "title": "VaultNote Encrypted Journal - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zQW5iQkRncWwzcTVfd1g2QV8zSGFkYlJIOHlfTVFSU24tRUMxRmVxbDdVaG5KN1ZCV2JpMVo2eEFDYmhhMkQwZldhU1gxUTJldjJFay1pdUlsZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "VaultNote Encrypted Journal Microsoft Store",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zQW5iQkRncWwzcTVfd1g2QV8zSGFkYlJIOHlfTVFSU24tRUMxRmVxbDdVaG5KN1ZCV2JpMVo2eEFDYmhhMkQwZldhU1gxUTJldjJFay1pdUlsZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "VaultNote Encrypted Journal - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "126b1ce0258ac91ed91aa30b",
+      "topic": "pc",
+      "title": "Aerial Omniverse DT Emsolver - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUN3S2plelpXMk1kb3RqR2lNNTFxTnFfa2pYZGRuVzBqcHQzMTNEbFBGbERkQll3eWRQN05lQ2tza29IS1pWTGhvbW5sQjg5Q2NObjNzNm0xWDhlaGVvaWZsdFNIRXc5WHFob0xVZkNZMXFXeHR4RUR2TTR4dkgyQ3NFRVR1dw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Aerial Omniverse DT Emsolver NVIDIA",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUN3S2plelpXMk1kb3RqR2lNNTFxTnFfa2pYZGRuVzBqcHQzMTNEbFBGbERkQll3eWRQN05lQ2tza29IS1pWTGhvbW5sQjg5Q2NObjNzNm0xWDhlaGVvaWZsdFNIRXc5WHFob0xVZkNZMXFXeHR4RUR2TTR4dkgyQ3NFRVR1dw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Aerial Omniverse DT Emsolver - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e5a3f16522cf26b0d7e91b96",
+      "topic": "pc",
+      "title": "AI Power & Performance Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVp0WVdxcEFLUzUzamN5RmI4NzJuUFhIT0h6emNETm9PYmpOcWhJMGktS3ViSEc4SC0tVU1ESldnQVZMcmpqRHdaWFN0LXYyU01lckJ1TDg2bDV3SjlxZlktWmVUa1VoTUtRSXZiOVo4eGxRSE03QVBRUDVaQU80UTBVRkFfamtmcjhFcU4xVXBPdHJheWdsZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AI Power & Performance Engineer in Bangalore, India | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-01T14:23:14+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVp0WVdxcEFLUzUzamN5RmI4NzJuUFhIT0h6emNETm9PYmpOcWhJMGktS3ViSEc4SC0tVU1ESldnQVZMcmpqRHdaWFN0LXYyU01lckJ1TDg2bDV3SjlxZlktWmVUa1VoTUtRSXZiOVo4eGxRSE03QVBRUDVaQU80UTBVRkFfamtmcjhFcU4xVXBPdHJheWdsZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T14:23:14+00:00",
+          "title": "AI Power & Performance Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "c7043d4e4790572bb41c3165",
+      "topic": "pc",
+      "title": "Versal Architecture and Product Data Sheet: Overview (DS950) - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oQmVEQUdLOVpub0lMX19ub3F0djJKLW1KMVVZdnlrUFVmUG9qV08zWlc3RGthc0VHN1pZa2dyWXp5Um1NMVo1M2lNUjFMOG9qM21VdW9yNV90Zk9SQWRqWGhlMzRwa3lsVHZ3c3JYOTRteVVFV1p2MWx3?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Versal Architecture and Product Data Sheet: Overview (DS950) AMD Technical Information Portal",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oQmVEQUdLOVpub0lMX19ub3F0djJKLW1KMVVZdnlrUFVmUG9qV08zWlc3RGthc0VHN1pZa2dyWXp5Um1NMVo1M2lNUjFMOG9qM21VdW9yNV90Zk9SQWRqWGhlMzRwa3lsVHZ3c3JYOTRteVVFV1p2MWx3?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Versal Architecture and Product Data Sheet: Overview (DS950) - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "f42e0faf402ba4015e8ae435",
+      "topic": "ai",
+      "title": "Anthropic has delayed its next Claude model by at least six weeks - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVldDRTBNdlFLX1NzMDR3NDY1dWhHUGpQcTNrdlZJcDRpMk1ta2FMUVZFN1REcUhHdWc2NHN6b1lfN2RKNUtidU5rOGZHQVFwaEtPQ1RncU9ZZVlfS0pLb0ZBdDZrUFBnZmxfaElDT00zZXZZdXBYUm0zdEM1MGlnc1lmUkpyUUU?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Anthropic has delayed its next Claude model by at least six weeks Android Authority",
+      "published_utc": "2026-12-01T08:45:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVldDRTBNdlFLX1NzMDR3NDY1dWhHUGpQcTNrdlZJcDRpMk1ta2FMUVZFN1REcUhHdWc2NHN6b1lfN2RKNUtidU5rOGZHQVFwaEtPQ1RncU9ZZVlfS0pLb0ZBdDZrUFBnZmxfaElDT00zZXZZdXBYUm0zdEM1MGlnc1lmUkpyUUU?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:45:00+00:00",
+          "title": "Anthropic has delayed its next Claude model by at least six weeks - Android Authority"
         }
       ]
     }
