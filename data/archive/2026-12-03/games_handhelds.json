@@ -6,31 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3207 - nv2a: Reclaim framebuffer before parking CPU for renderer switch (@mborgerson) * #3189 - nv2a/gl: Download dirty surfaces before vertex fetch (@abaire) * #3192 - nv2a: Clear sync_pending on early return (@abaire) * #3201 - docs: Extend notes on testing (@abaire) * #3204 - nv2a: Implement two-sided lighting (@abaire) * #31",
-      "published_utc": "2026-12-02T23:06:01+00:00",
+      "id": "50e08fb0a8bc1bfecb706fa7",
+      "topic": "racing_games",
+      "title": "Driver Display 2.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FR0p3cE9TWWl3eF85Q0tPb1FfWlpROUNIRmNONEtDbmR0bzBsUjhCZFBMcXdUREw4T2xkU0FNTXNWMlROQlVSNmh1X3lCb3JtUzNuLWRCRzNTYWFUR05vVWVWOEUtdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Driver Display 2.3 overtake.gg",
+      "published_utc": "2026-12-03T06:38:25+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-02T23:06:01+00:00",
-          "title": "Latest Development Build"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FR0p3cE9TWWl3eF85Q0tPb1FfWlpROUNIRmNONEtDbmR0bzBsUjhCZFBMcXdUREw4T2xkU0FNTXNWMlROQlVSNmh1X3lCb3JtUzNuLWRCRzNTYWFUR05vVWVWOEUtdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T06:38:25+00:00",
+          "title": "Driver Display 2.3 - overtake.gg"
         }
       ],
-      "prerelease": true
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
       "id": "c61171bf4e49fb36474007f9",
@@ -505,6 +506,32 @@
       ]
     },
     {
+      "id": "e96b361b273c951a45c8f58d",
+      "topic": "racing_games",
+      "title": "F1® 25 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1® 25 Steam",
+      "published_utc": "2026-12-03T12:01:18+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:01:18+00:00",
+          "title": "F1® 25 - Steam"
+        }
+      ]
+    },
+    {
       "id": "12ce6230d955ee4f65519c66",
       "topic": "racing_games",
       "title": "Ahorra un 75 % en «Resident Evil 5 - Steam",
@@ -553,32 +580,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T23:05:38+00:00",
           "title": "Forza Horizon 5 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "c4b471b0aae660188b7cacaa",
-      "topic": "racing_games",
-      "title": "GRAND TIDDY ADVENTURES 🚨 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMkZuaXVQRHJjVUhNdkxuOXpaNGQyT3EtWmFjR1JHam5LVFl6MkNBZHNyRHBIaG9YZE9ua1lOcFpRNHVFZFo1akgyMjM5emo3MDFLNE5idFpRMVk5cFJRVC1OMjlpOTN3SlhvMlZ3SzVzWE9r?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "GRAND TIDDY ADVENTURES 🚨 Steam",
-      "published_utc": "2026-12-03T04:01:36+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMkZuaXVQRHJjVUhNdkxuOXpaNGQyT3EtWmFjR1JHam5LVFl6MkNBZHNyRHBIaG9YZE9ua1lOcFpRNHVFZFo1akgyMjM5emo3MDFLNE5idFpRMVk5cFJRVC1OMjlpOTN3SlhvMlZ3SzVzWE9r?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T04:01:36+00:00",
-          "title": "GRAND TIDDY ADVENTURES 🚨 - Steam"
         }
       ]
     },
@@ -954,7 +955,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "MXGP 26 - The Official Game Steam",
-      "published_utc": "2026-12-03T02:47:01+00:00",
+      "published_utc": "2026-12-03T06:29:00+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -967,34 +968,8 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T02:47:01+00:00",
+          "published_utc": "2026-12-03T06:29:00+00:00",
           "title": "MXGP 26 - The Official Game - Steam"
-        }
-      ]
-    },
-    {
-      "id": "f050c8fd9b1dc6866dae00a2",
-      "topic": "racing_games",
-      "title": "Assetto Corsa EVO - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-12-02T23:21:44+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLUZFcmNpWEwtRFNBeEl0MW9xODJxYUZUb2hnWXFpQjNEdVBjNG91UGdjVEo4NUFYQXRiNGY0WmlZNFA4QUw5SGl3MTJuRTNlSkNLVFNnTEpUZGRqbmFQODNoNDhOYU1WdXdYR3pB?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T23:21:44+00:00",
-          "title": "Assetto Corsa EVO - Steam"
         }
       ]
     },
@@ -1021,6 +996,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T17:05:08+00:00",
           "title": "WRC 7 FIA World Rally Championship - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bec8fbdde5e0ee0ba51b2fad",
+      "topic": "racing_games",
+      "title": "F1® 25: 2026 Season Pack - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpN0hjV2x6MDl6eU5uY2RDSXZrNnd0NFd5aE8zZTU1MlRXWEFBcjByVUVzN0prOE1HREVvSDVTMzZTbEZXMUdMZ3hrMFVZbjBOdjQ2V0JCMDFDLUdGOVVIalktM0dxeFd0czd6RE51TmNpMWww?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1® 25: 2026 Season Pack Steam",
+      "published_utc": "2026-12-03T07:14:19+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpN0hjV2x6MDl6eU5uY2RDSXZrNnd0NFd5aE8zZTU1MlRXWEFBcjByVUVzN0prOE1HREVvSDVTMzZTbEZXMUdMZ3hrMFVZbjBOdjQ2V0JCMDFDLUdGOVVIalktM0dxeFd0czd6RE51TmNpMWww?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T07:14:19+00:00",
+          "title": "F1® 25: 2026 Season Pack - Steam"
         }
       ]
     },
@@ -1162,7 +1163,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "The Thrill of the Fight 2 Steam",
-      "published_utc": "2026-12-03T02:48:38+00:00",
+      "published_utc": "2026-12-03T05:39:51+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1175,20 +1176,20 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T02:48:38+00:00",
+          "published_utc": "2026-12-03T05:39:51+00:00",
           "title": "The Thrill of the Fight 2 - Steam"
         }
       ]
     },
     {
-      "id": "0b1f3e44b767d0bc1795c546",
+      "id": "20922c3351164ca441b5ca95",
       "topic": "racing_games",
-      "title": "The Crew™ 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+      "title": "Grounded 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yWlliS3NxTWpoa0ZPbTJLRlJ4MV9lYkVDbzItQ2xfbjNsMlRibUtTdzBZVEUyYXhkUkIwdmhrbWpPd1pIcDN3dHRod09YUDFQTGltaHoyOHpzVlE0c08yM2ltMTk?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "The Crew™ 2 Steam",
-      "published_utc": "2026-12-03T05:21:00+00:00",
+      "description": "Grounded 2 Steam",
+      "published_utc": "2026-12-03T12:31:15+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1197,38 +1198,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yWlliS3NxTWpoa0ZPbTJLRlJ4MV9lYkVDbzItQ2xfbjNsMlRibUtTdzBZVEUyYXhkUkIwdmhrbWpPd1pIcDN3dHRod09YUDFQTGltaHoyOHpzVlE0c08yM2ltMTk?oc=5",
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T05:21:00+00:00",
-          "title": "The Crew™ 2 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "3be2531774a2b3c3ae854cbc",
-      "topic": "racing_games",
-      "title": "Train Sim World® 7 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LXzdzOE9GZ2k1NThjbUw2ZVh1SExHSjdVdXZnZm1zRGphbmxaUjJRVUtMWmxTdWhfN3NlQ2hNWXNpSVY1d0QwUE1LT25lNDhsckZnelhJLXQ5cjZMbjFVTWNjSmJXMldZMTJTNWV3?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Train Sim World® 7 Steam",
-      "published_utc": "2026-12-03T00:28:02+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LXzdzOE9GZ2k1NThjbUw2ZVh1SExHSjdVdXZnZm1zRGphbmxaUjJRVUtMWmxTdWhfN3NlQ2hNWXNpSVY1d0QwUE1LT25lNDhsckZnelhJLXQ5cjZMbjFVTWNjSmJXMldZMTJTNWV3?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T00:28:02+00:00",
-          "title": "Train Sim World® 7 - Steam"
+          "published_utc": "2026-12-03T12:31:15+00:00",
+          "title": "Grounded 2 - Steam"
         }
       ]
     },
@@ -1385,32 +1360,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T16:57:01+00:00",
           "title": "Save 80% on Mafia: Definitive Edition on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "f13d316db353ed9d2e39ada1",
-      "topic": "racing_games",
-      "title": "Nomad Drive on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QNkJRRXlIdHkwR3Axc2x6SmRMOXVnN25maVJab0thUTZSUVVKRE9saGREUlBvdzBGc29KdmJ6bS1KbTktME81MDhmOEptUlBDUUFWOWItYlJvSjJVTmM1MzNLUVFBdw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Nomad Drive on Steam Steam",
-      "published_utc": "2026-12-03T07:38:54+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QNkJRRXlIdHkwR3Axc2x6SmRMOXVnN25maVJab0thUTZSUVVKRE9saGREUlBvdzBGc29KdmJ6bS1KbTktME81MDhmOEptUlBDUUFWOWItYlJvSjJVTmM1MzNLUVFBdw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T07:38:54+00:00",
-          "title": "Nomad Drive on Steam - Steam"
         }
       ]
     },
@@ -2751,6 +2700,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5a969930ac2e",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmdLc1BBWG9VTFBqcjVhQ3RfWEVKSEo0aFhzUWJrVGNLSUVPR1hwSlFwSDBPNEFZdFluTm5sdnVlSElDck9POEZtenhZTVRudUxUNmZjUHd5THZUT21ZV3Q4d1NIMFZsRExfVGVFSnFsdnowaWFOR2NhQzZrMkc1bUg2bjFWdExNWWd4TjFEN0FJZnRRQlhaQzZtaEYteVNOX0tXU1BSWFFVdw?oc=5",
@@ -3464,6 +3414,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5ab1ed54c218",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFFmUjkwSXlNTjhyS01PdXBYLXhiUmhPd1Z3cWNVRTBhVlAwdzlnN3ZPSDV1Z09MakN0RDZPa0MxaFl1X21XWEpUQlBRTjNJUFBEaEtmb2oxajlnczlYVXphSVJnZDJ0RWVERE5hM3NBRG1OZE81VERYbUxQUlFHTFZpODNOLUNNYk1jVE5vcjdCX2ZCS2U1UEVNN253aXhOazBSTk55NDdpelFfMVE?oc=5",
@@ -3603,32 +3554,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T20:55:19+00:00",
           "title": "Trackmania - Steam"
-        }
-      ]
-    },
-    {
-      "id": "f8498f1085c1e537ab30bfb0",
-      "topic": "racing_games",
-      "title": "Forza Motorsport - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ER0xXSzd5MlRZU3lma3JmNGg2SVczeENtV1ZhYW5wYV94RDBVdkU1bUJqdXBTdkREdXhaWDBnOFlxX1JVZVFqWVA3R2JEYnVvWGRVN1BFOXFoYVpvM1NFdWZZY29mQ21RNE1wdA?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Forza Motorsport Steam",
-      "published_utc": "2026-12-02T18:48:21+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ER0xXSzd5MlRZU3lma3JmNGg2SVczeENtV1ZhYW5wYV94RDBVdkU1bUJqdXBTdkREdXhaWDBnOFlxX1JVZVFqWVA3R2JEYnVvWGRVN1BFOXFoYVpvM1NFdWZZY29mQ21RNE1wdA?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T18:48:21+00:00",
-          "title": "Forza Motorsport - Steam"
         }
       ]
     },
@@ -4673,32 +4598,6 @@
       ]
     },
     {
-      "id": "c9007f7763e09f66c9cf4b48",
-      "topic": "racing_games",
-      "title": "Firehawk: FPV Drone Shooter - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBucllvcEZNczNsY1RqcEZKUnV5aU1LWTBXUHdKanZPTnZMVDBCYmdfUTBleXlMNGFlRTRQQlZpTl9NcHFqYzlGU3RGS2JRSi0zWHpiWElDbGMzWjRieXlTa1VjOHR1cUN2Y1Vsd3RudHFoejZPUlphekVB?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Firehawk: FPV Drone Shooter Steam",
-      "published_utc": "2026-12-03T04:43:41+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBucllvcEZNczNsY1RqcEZKUnV5aU1LWTBXUHdKanZPTnZMVDBCYmdfUTBleXlMNGFlRTRQQlZpTl9NcHFqYzlGU3RGS2JRSi0zWHpiWElDbGMzWjRieXlTa1VjOHR1cUN2Y1Vsd3RudHFoejZPUlphekVB?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T04:43:41+00:00",
-          "title": "Firehawk: FPV Drone Shooter - Steam"
-        }
-      ]
-    },
-    {
       "id": "8ba237c3fdfd49756bee4efd",
       "topic": "racing_games",
       "title": "Need for Speed™ Unbound - Steam",
@@ -4777,32 +4676,6 @@
       ]
     },
     {
-      "id": "ffd1199db946a34881c5d695",
-      "topic": "racing_games",
-      "title": "NIGHT-RUNNERS™ PROLOGUE - Steam",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12QzN0Z1BuNml4eWgydm9RTkpsbWRkeGJNbE1fV0RpRHNFdDBxTUE3VlkxbzB5TXlJSFdyUHdHbm1ETWRYZDk3UjNZM3BPZ3U4Ukh0ODRxUzQxb0RCSDdOQmxuSzB0VHU4em1BM01Dak56M3c?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "NIGHT-RUNNERS™ PROLOGUE Steam",
-      "published_utc": "2026-12-03T01:16:08+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12QzN0Z1BuNml4eWgydm9RTkpsbWRkeGJNbE1fV0RpRHNFdDBxTUE3VlkxbzB5TXlJSFdyUHdHbm1ETWRYZDk3UjNZM3BPZ3U4Ukh0ODRxUzQxb0RCSDdOQmxuSzB0VHU4em1BM01Dak56M3c?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T01:16:08+00:00",
-          "title": "NIGHT-RUNNERS™ PROLOGUE - Steam"
-        }
-      ]
-    },
-    {
       "id": "7bef28c78ff9de1ab57d7d4e",
       "topic": "racing_games",
       "title": "VHOLUME - Steam",
@@ -4836,7 +4709,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Car Mechanic Simulator 2021 Steam",
-      "published_utc": "2026-12-03T03:21:23+00:00",
+      "published_utc": "2026-12-03T12:04:54+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4849,7 +4722,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T03:21:23+00:00",
+          "published_utc": "2026-12-03T12:04:54+00:00",
           "title": "Car Mechanic Simulator 2021 - Steam"
         }
       ]
@@ -4914,7 +4787,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Bloodstained: Ritual of the Night Steam",
-      "published_utc": "2026-12-03T06:15:33+00:00",
+      "published_utc": "2026-12-03T07:06:04+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4927,8 +4800,140 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T06:15:33+00:00",
+          "published_utc": "2026-12-03T07:06:04+00:00",
           "title": "Bloodstained: Ritual of the Night - Steam"
+        }
+      ]
+    },
+    {
+      "id": "faa945c6d97d827683cee003",
+      "topic": "racing_games",
+      "title": "Teammate Tracker [Swofty Addon] - Head-to-Head, Pace & Race Recap v1.3.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2ljWFZtdnJ1clMwSHB5dXhxNXozMHhYLVNiTDJHdFMwa3JHYTYwcm0xeGZVZW12N1BSRmkxcXd1VTBvLXE0bkd1RzdyckJTUjdTMGhCQjl6MzhRTlJrS1IzSDBFU3ExS1B1Vk82a25XblF5UzBxaUh6ZVpTM05kVUhMNHY3UTBhdF9iaWtZZVdGemhfS3FZZGtBZUxVemMw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Teammate Tracker [Swofty Addon] - Head-to-Head, Pace & Race Recap v1.3.0 overtake.gg",
+      "published_utc": "2026-12-03T05:37:33+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2ljWFZtdnJ1clMwSHB5dXhxNXozMHhYLVNiTDJHdFMwa3JHYTYwcm0xeGZVZW12N1BSRmkxcXd1VTBvLXE0bkd1RzdyckJTUjdTMGhCQjl6MzhRTlJrS1IzSDBFU3ExS1B1Vk82a25XblF5UzBxaUh6ZVpTM05kVUhMNHY3UTBhdF9iaWtZZVdGemhfS3FZZGtBZUxVemMw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T05:37:33+00:00",
+          "title": "Teammate Tracker [Swofty Addon] - Head-to-Head, Pace & Race Recap v1.3.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b00ce23633ecb798197db6eb",
+      "topic": "racing_games",
+      "title": "Rally de Portugal Lousã - Original Stage 2026-12-02 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXZaZzhsRzliQjVmMll3TFVtWElyQ01NWmd3eHR0Yy1GaTBUUWZLZzBVNk5MYUNHNFNIVV9nb2N3UVhiVEc0VUMyYjlvZnhldW5BWEc0czNJTTdyTWtTTGpZR1pNWkg0bkJzU3NpUF84VEdwMjF2WDVhX2hlU1lMMGFFZmVuLWFqRjREVw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Rally de Portugal Lousã - Original Stage 2026-12-02 overtake.gg",
+      "published_utc": "2026-12-02T23:53:23+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXZaZzhsRzliQjVmMll3TFVtWElyQ01NWmd3eHR0Yy1GaTBUUWZLZzBVNk5MYUNHNFNIVV9nb2N3UVhiVEc0VUMyYjlvZnhldW5BWEc0czNJTTdyTWtTTGpZR1pNWkg0bkJzU3NpUF84VEdwMjF2WDVhX2hlU1lMMGFFZmVuLWFqRjREVw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T23:53:23+00:00",
+          "title": "Rally de Portugal Lousã - Original Stage 2026-12-02 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a124116e7ea24137164aa6b9",
+      "topic": "racing_games",
+      "title": "Skoda Fabia Rally2 - Ricardo Sousa / Luís Marques - Prolama v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWc5cHFKbWRxVnVRU0VmSmxDUlBzVUphdXhXT0FlNDF0eEk1M2NRM1ZBZjFwQ1JNejI5WmpxU0lMdmVJb2Jsa2x4b1ZlclN0dVhfTU8wU1gtOEd2VFhUOFJ3em5ZV1hEVWpQdUFSbzRxVjlOMy1pZkFNZHFKMEVJUmNmZ09wY09WQUpjNDZGQ1lyUnBvV0h4UF9TMzNERDM2?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Skoda Fabia Rally2 - Ricardo Sousa / Luís Marques - Prolama v1.0 overtake.gg",
+      "published_utc": "2026-12-03T08:30:23+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5a969930ac2e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWc5cHFKbWRxVnVRU0VmSmxDUlBzVUphdXhXT0FlNDF0eEk1M2NRM1ZBZjFwQ1JNejI5WmpxU0lMdmVJb2Jsa2x4b1ZlclN0dVhfTU8wU1gtOEd2VFhUOFJ3em5ZV1hEVWpQdUFSbzRxVjlOMy1pZkFNZHFKMEVJUmNmZ09wY09WQUpjNDZGQ1lyUnBvV0h4UF9TMzNERDM2?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:30:23+00:00",
+          "title": "Skoda Fabia Rally2 - Ricardo Sousa / Luís Marques - Prolama v1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c536eb26d05307810be708f6",
+      "topic": "racing_games",
+      "title": "Tigani Motorsports 7eleven livery (Macau 2026) - AMG Mercedes GT3 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXBTRE1ZVno5bnFxd0JrMER5NmNsMlZZTkt4MnFsc19WUEtrb045emR0QnRuaUpmbXdLajhxMGxKWVVpUTU0QTdzSUJkbWI3OXV1S3ZjVTRFR0ktd3ZLbEpTQlhqSVpndE1NaG5CYWgzdmNWbXVjcC1tbk00RnBFMzdmSGdIQ2l3b2MzR1VwQkM0UWFTOGU3YXZRX3c1cWtrMGFUbQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Tigani Motorsports 7eleven livery (Macau 2026) - AMG Mercedes GT3 1.0 overtake.gg",
+      "published_utc": "2026-12-03T11:01:36+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5ab1ed54c218",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXBTRE1ZVno5bnFxd0JrMER5NmNsMlZZTkt4MnFsc19WUEtrb045emR0QnRuaUpmbXdLajhxMGxKWVVpUTU0QTdzSUJkbWI3OXV1S3ZjVTRFR0ktd3ZLbEpTQlhqSVpndE1NaG5CYWgzdmNWbXVjcC1tbk00RnBFMzdmSGdIQ2l3b2MzR1VwQkM0UWFTOGU3YXZRX3c1cWtrMGFUbQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:01:36+00:00",
+          "title": "Tigani Motorsports 7eleven livery (Macau 2026) - AMG Mercedes GT3 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c68ba0a0240c3bd8591dd832",
+      "topic": "racing_games",
+      "title": "Frostpunk - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81c0xJZE9paFh6MlVUQmZjWWo4TkoyeWpJYlNINnNudXNVenVNanpVSW9oMWxaR0RjRVdpSHp2T2s1Wnk0RmdNMldoeXpieHY3X1V5TjdJdGJvMXhsWFFadURn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Frostpunk Steam",
+      "published_utc": "2026-12-03T12:05:04+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81c0xJZE9paFh6MlVUQmZjWWo4TkoyeWpJYlNINnNudXNVenVNanpVSW9oMWxaR0RjRVdpSHp2T2s1Wnk0RmdNMldoeXpieHY3X1V5TjdJdGJvMXhsWFFadURn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:05:04+00:00",
+          "title": "Frostpunk - Steam"
         }
       ]
     }

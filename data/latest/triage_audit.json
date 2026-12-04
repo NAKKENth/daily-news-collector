@@ -18,15 +18,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "a8611ff11692c8546bdc8c60",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95dkJFUVFkejZWekZ6dlRISjZ4MzRpM1dCWWNGWEhzU3BWYWtIRFJwX3JmSUd0RVhPWEo3dGZnNUY3WnZJMElYSElfdjU4TVJGSkc0b0R4TUxOakVMMzBmNXdpaGJxbUY3NEdrVENZOVA0TTg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "e2ce58e22cda740df316c44b",
     "group": "motorsport",
     "topic": "WRC",
@@ -1420,5 +1411,77 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVdDUXRHMWlQTmctOUtIUTFpNDlCb2NTWkxKMXo2TjNudEZrcmN2aVRYdmcwcURCRXAzRXJLVUp3NVBndXdrWDFpU2tvUmZ5cVlLcUlPS1ZzWnNMTURfOWx5bEd1M0pIdUxwUkRYRzF2MUxhcFpsdEZWSDRRYkl6bzE2QVBuT25CMEU2RWI4MS1HdVJSeUk3bjhKcktZSnRKUHhxRGw0N3BlcUE?oc=5",
     "triage": "exclude",
     "reason": "競技・ランキング"
+  },
+  {
+    "id": "968ae6cda2086f687cf151a0",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING DX3 Pro+ ES9038Q2M Desktop DAC & Headphone Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-dx3pro-bluetooth-5-0-ldac-es9038q2m-dsd512-dac-nfca-headphone-amplifier-pre-amplifier",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "0600e97f8c820d75dc3eb14c",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING DX5 II Dual ES9039Q2M Desktop DAC & Headphone Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-dx5-ii-dual-es9039q2m-desktop-dac-headphone-amplifier",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "74df46e83eec2b5a1af67bfc",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING MX3s Desktop DAC & Headphone Amplifier & Speaker Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-mx3s-dac-with-built-in-bluetooth-receiver-headphone-amplifier-digital-amplifier",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "7a86e7f1172d0a9b1c18bb21",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING DX1 II ES9039Q2M Desktop DAC & Headphone Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-dx1-ii-es9039q2m-desktop-dac-headphone-amplifier-1",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "e1387b98080ad7d212f2fea1",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING DX3 Pro+ ES9038Q2M Desktop DAC & Headphone Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-dx3pro-bluetooth-5-0-ldac-es9038q2m-dsd512-dac-nfca-headphone-amplifier-pre-amplifier",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "340a827a8e6b082e2f390543",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING DX5 II Dual ES9039Q2M Desktop DAC & Headphone Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-dx5-ii-dual-es9039q2m-desktop-dac-headphone-amplifier",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "0fd9f5171b4338bd86596e0d",
+    "group": "audio",
+    "topic": "wired",
+    "title": "TOPPING DX1 AK4493S Desktop DAC & Headphone Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-dx1-ak4493s-desktop-dac-headphone-amplifier",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "fedd1ed47a0af81193b82c42",
+    "group": "audio",
+    "topic": "wired",
+    "title": "SMSL DA9 Speaker Amplifier",
+    "url": "https://shenzhenaudio.com/collections/best-sellers-for-amps/products/smsl-da-9-bluetooth-5-0-njw1194-hi-res-audio-high-quality-power-amplifier",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

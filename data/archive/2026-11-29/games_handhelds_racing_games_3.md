@@ -1,6 +1,5 @@
-# racing_games / 2026-11-29 / 候補 101–116
+# racing_games / 2026-11-29 / 候補 101–115
 
-- [Update : AI and Qualifications: Finalized - Updates - overtake.gg](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSGtOUEpnZUpEVDZEU0x5cl9feDBkdU9WZGg3bHNtR2J0N2lmeGxpS3FIQ1ByejZfOHlIT01yQ3BpSF8xSXhoeUZISzFHSWxhOGJnUkZvclV0a01DcTQwVW5XaTNNR3E4eklhYmFyZlFkZjM1aklPMmtnNnpGOHhiQlVOc0lNNXpseWRTc3lBYw?oc=5) — OverTake｜要確認｜2026-11-28T21:17:14+00:00 UTC｜discovery_index
 - [Update : AI and Qualifications: Finalized 3.0 - overtake.gg](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUlVhcC1JUTB3ZHhYZXM3Ui1EM2FHNkpESFpEaE1EdXFia3FGN3NsRGhneVlqZ2lLY25ud0FiYTFvS2p3YnVBd3BvM0VPckotUkcyWjhialQ0M2N0OExDOXVfUEFOQU9NTXl1a1RKRzVoNDBObWNrLUdmNHFGLU1KNksxSGcxaTh1SDBGTExhbw?oc=5) — OverTake｜要確認｜2026-11-28T20:48:58+00:00 UTC｜discovery_index｜同一話題候補 5b09812a3fc5
 - [Update : AI and Qualifications: Finalized 3.0 - overtake.gg](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmZON01rRlFCbEZfRkpIUmUzU1VQVlhlaHRZdm1DODRnRERNSDAyQTdpeHcxdmd3amtwTDF2cUNDQ0NidmJESmNYUXRjUnBraHFXaUlxZVZlWjVPTF96WjlsZ3JpLWttZFVOMjEtaFgwSlJVOVJXRU1Ua29rTDhjSlJGYmVHdw?oc=5) — OverTake｜要確認｜2026-11-28T20:48:58+00:00 UTC｜discovery_index｜同一話題候補 5b09812a3fc5
 - [Vairano Roadcourse 2026-11-29 - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kZFpackc2enJadGRnQVdvdjFuOEtTSDJMU1VPLUF6VmVmTzBTZ2wzcmZXQ250Mlhkei1yc1lfTDBvWndCY3kxdlZYSFhaQkRsejlmMXV0MV9fMDBsV254VXl5SnpMZ2d2OHFJcVR6Wkg1a1JY?oc=5) — OverTake｜要確認｜2026-11-29T08:15:57+00:00 UTC｜discovery_index

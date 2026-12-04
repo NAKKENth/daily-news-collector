@@ -1,4 +1,4 @@
-# WRC / 2026-12-03 / 候補 1–39
+# WRC / 2026-12-03 / 候補 1–40
 
 - [Fourmaux set for WRC co-driver change in 2027](https://www.autosport.com/wrc/news/fourmaux-set-for-wrc-co-driver-change-in-2027/10880004) — Autosport all｜優先｜2026-12-03T08:15:22+00:00 UTC｜feed_published
 - [New WRC team targets world champion – “At least I got the co-driver”](https://rallyjournal.com/new-wrc-team-targets-world-champion-at-least-i-got-the-co-driver) — RallyJournal｜優先｜2026-12-03T09:05:00+00:00 UTC｜article_metadata
@@ -32,6 +32,7 @@
 - [Lot David - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vRExFZVhQemtkbm1GazFhQjYwTHF2OEJsV0hqclMzU1JFWkt0cWtLZzBWcmFuVDJhVjg5Q1BhWC1ETDZzOGNPeHpQVGQ3VDBITjVVaXNneElhcGFXNkpaRA?oc=5) — eWRC results｜要確認｜2026-12-03T05:06:00+00:00 UTC｜discovery_index
 - [Patuini - eWRC-results.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE95dnlYU1dydjBhYW9tQlJ0eWlTSE5zOTVxN2Z3QkNIV3hwZlI0bS0zXzBKLUtFc3M0aW9EUGNsYTFOQ2lNdktoMnRocUZMeE1FUUU1aUJ0bGhESFU?oc=5) — eWRC results｜要確認｜2026-12-03T14:33:19+00:00 UTC｜discovery_index
 - [Pilla - eWRC-results.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMGplM2NBd0E3TUt6UTg2VnVuNnlTZEdwMldkY01RZzJ1Y2lpYzhsXzZsQ0VkWUtXSzc2MXR4MHdySzh1V1hzUmdwSXJKSG85S25XSC1OWUE?oc=5) — eWRC results｜要確認｜2026-12-03T14:56:22+00:00 UTC｜discovery_index
+- [Rally de Arrecifes - Day 2 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmwtVDA1c2dFYi1QaERXUlhzc2gtOV8wV3REUmkxZXlzMmlEWVhhTDlSTUlDTGhseVkzNEN0SjhtWFhrbjhfWlJFTzhGUUY5a2xWS0FhbWNDd2RVU3praF9pQnFnUmlVZ21SUU4wTm5WOHBsbkZXTnBYeFYyckt1Tmh3X09od01M?oc=5) — eWRC results｜要確認｜2026-12-03T13:29:43+00:00 UTC｜discovery_index
 - [Tranchant Yoann - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QaTZ0QWFvRmtORFB5WHllU3NmbkpHVnd5Z3V2eW5KcmhWYURtaWlyQjNPTTE3UkF4UGxvTnI3SDI0NmY5SXFlUTBwVFhEWEJacDVSTHJpQ1lXY1c1bk5mY21RRWdfUmV2?oc=5) — eWRC results｜要確認｜2026-12-02T23:26:50+00:00 UTC｜discovery_index
 - [Turakina Valley Road 2 (26.955km) - Silver Fern Rally 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE82N0U0eUlyN3NudW9YMnZWSUhSWDJJM3dXcGFTeFRzMmY3MkVBTzdLSEVYVDk4WkxSLVZKRGNJZVE0bmJ6WEpaU0U5ZzFoT3phU2RndlluV25XQ1dTeWtyNkphSDd2NUV1d1E5cTYxUzdvd0M5Mk1RaGlvcVVnTm8?oc=5) — eWRC results｜要確認｜2026-12-03T01:19:11+00:00 UTC｜discovery_index
 - [Veret Sandrine - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JS3NTdVZ2OUh3djRUaWhhU054dXBCdWhYM1ZPYUE4bjhuRnR2Tl9RcDhqZWJwbGYzX0FnTm5TTV9wTEpOWmYxVUpOZk5kRHgxNnVyQ2NlbEt2SU96MzBtV294aVF3NFk?oc=5) — eWRC results｜要確認｜2026-12-03T01:13:09+00:00 UTC｜discovery_index

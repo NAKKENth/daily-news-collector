@@ -1,6 +1,10 @@
-# pc_hardware | 2026-12-03 JST | 2026-12-04T07:43:51+00:00 | 候補のみ
+# pc_hardware | 2026-12-03 JST | 2026-12-04T13:38:04+00:00 | 候補のみ
 ## discovery (197)
 ### pc_technology
+C0294 Is CRIU with CUDA supported on Jetson AGX Thor and Orin NX? Dump fails on JetPack 7.2.1 | NVIDIA Developer Forums | 12/03 16:03 discovery_index | 見出し検索・詳細JSON参照
+C0123 Is Publisher back? | Microsoft Learn | 12/03 00:10 discovery_index | 見出し検索・詳細JSON参照
+C0027 Jensen Huang attends Nvidia GTC conference, Fox Business reports | Reuters | 12/03 04:02 discovery_index | 見出し検索・詳細JSON参照
+C0125 Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C. | NVIDIA Blog | 12/03 04:55 discovery_index | 見出し検索・詳細JSON参照
 C0278 Jetson Xavier NX PCIe Root Complex and Zynq XCZU15EG Endpoint – Startup Timing and PERST# Synchronization Issue | NVIDIA Developer Forums | 12/03 22:45 discovery_index | 見出し検索・詳細JSON参照
 C0233 LawgiSkill | Microsoft Marketplace | 12/03 18:23 discovery_index | 見出し検索・詳細JSON参照
 C0060 Layout 365 | Microsoft Marketplace | 12/03 01:26 discovery_index | 見出し検索・詳細JSON参照
@@ -91,8 +95,4 @@ C0132 XFree86/Linux-x86_64/620.73.04 | NVIDIA | 12/03 01:23 discovery_index | �
 C0098 Zure - AI Readiness and Roadmap | Microsoft Marketplace | 12/03 03:25 discovery_index | 見出し検索・詳細JSON参照
 C0007 社区论坛 | AMD | 12/03 10:09 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (3)
-### pc_technology
-C0142 【本日みつけたお買い得品】G TUNEのRTX 5060搭載ゲーミングPCが約4万4千円オフに | PC Watch | 12/03 10:47 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161469.html | retail_or_referral_promotion
-C0143 【本日みつけたお買い得品】M.2スロットを3基のRyzenミニPCが約1万4千円オフ | PC Watch | 12/03 09:55 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161437.html | retail_or_referral_promotion
-C0144 【本日みつけたお買い得品】VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き | PC Watch | 12/03 09:34 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html | retail_or_referral_promotion
+## audit (0)

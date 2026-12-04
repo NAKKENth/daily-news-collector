@@ -18,7 +18,6 @@
 - [『ルパン三世 グッバイ・パートナー』、BS12「日曜アニメ劇場」にて12/13無料放送](http://www.phileweb.com/news/hobby/202611/30/8751.html) — PHILE WEB｜要確認｜2026-11-30T07:13:06+00:00 UTC｜feed_published
 - [【2026年12月】人気アイテムを買取強化いたします！【買取WANTED】](https://e-earphone.blog/?p=1562457) — e earphone｜要確認｜2026-11-30T10:15:20+00:00 UTC｜feed_published
 - [【日本初上陸！】見た目も音も最高の台湾発ブランド「Rossi＆Wing」の7製品をご紹介！](https://e-earphone.blog/?p=1555071) — e earphone｜要確認｜2026-11-30T02:00:00+00:00 UTC｜feed_published
-- [【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1555991) — e earphone｜要確認｜2026-11-30T02:00:00+00:00 UTC｜feed_published
 - [【鬼買取】11月30日(月)～12月6日(日) 対象機種を高額買取いたします！](https://e-earphone.blog/?p=1562692) — e earphone｜要確認｜2026-11-30T07:40:41+00:00 UTC｜feed_published
 - [水月雨、デュアルダイナミックドライバー搭載の「原点 - Authentic」受注販売。約50万円](https://av.watch.impress.co.jp/docs/news/2160431.html) — AV Watch Audio｜要確認｜2026-11-30T04:26:10+00:00 UTC｜article_metadata
 - [水月雨、デュアルダイナミック構成を採用したコンセプトモデル「原点 - Authentic」](http://www.phileweb.com/news/d-av/202611/30/66506.html) — PHILE WEB｜要確認｜2026-11-30T07:27:09+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [HiFi & Headphone Audio Meetup of Silicon Valley, Jan 22, 2027 - Head-Fi.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSk5ZSUpWVkZDNksyN29HNmE2R3dYSTFZZEhvNlRweGFaa1BEZEFMdUFkcG9LZm5BVVREdGhMTlpjM0ZxX2lnSFo0Ul93Q0M3WHJsQW5TSEtTejg4emtCcHBzd0hhcmtxdy14TS0wSjVJdW9BaUZFZ0JXZkJ6SE94QUxvQnZ3QmtqYURMT2RLZDRsRmctekdua1VYMGxTRVRhc1NCNERpWS1aYkVlN25n?oc=5) — Head-Fi｜要確認｜2026-11-29T16:03:11+00:00 UTC｜discovery_index
 - [INM Audio INM5 Reference - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9OY2hLZWZSMTFpemFfc282X0dSSktLQWw3YWdvUzBRQjQ2bVNRYTJSOVoxM1drdU1uWG5nbmt6VmlxUXNVT2ttdDVlSVR5ODd3dGFZWF9SVTlkSGY4RWRWckZjMVNsN1gwUkk1NFNMcm5Wdw?oc=5) — Head-Fi｜要確認｜2026-11-30T13:53:44+00:00 UTC｜discovery_index
 - [Ice Lab Lumira - MusicTeck](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0akVldG03aFp3aFlUT056Qkx2QnFCSF9qWjl4SDhGWjIzbXZuM0k2VVhwd2hVY3ozX1R5ZWJoUjA3TjhXQ2w4VEh1RV9Mem53TGZWVkVjbWpXQlJtLXpn?oc=5) — MusicTeck｜要確認｜2026-11-30T03:39:27+00:00 UTC｜discovery_index
+- [Intro post - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZRVdfR2lEeUdxQThNbVBrU1NuRjFzYmFWOTA2WU1yMEJKVDZUM3dnTGQtczdmVFJ3aEFpOXRwNzAxcEcwWlBlcmVjNzN1Tm1QSk5kUHV6eEV2WTJ2YzZFYUpSOG1pMVp5YTgwbG5WTm8?oc=5) — Head-Fi｜要確認｜2026-11-30T06:59:48+00:00 UTC｜discovery_index

@@ -6,6 +6,58 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "c0a773e7e0a6c13ef88e4418",
+      "topic": "NASCAR",
+      "title": "Ryan Preece Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ryan Preece Archives NASCAR.com",
+      "published_utc": "2026-12-02T14:38:29+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:38:29+00:00",
+          "title": "Ryan Preece Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-02T14:04:24+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:04:24+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "7cf433ad74d3ffe345fc8e11",
       "topic": "F1",
       "title": "From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records - Formula 1",
@@ -80,6 +132,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T03:04:15+00:00",
           "title": "Front Row Motorsports Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "5c578c4d40771b711dcea5e6",
+      "topic": "NASCAR",
+      "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Cup Series Chase Archives NASCAR.com",
+      "published_utc": "2026-12-02T14:54:31+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T14:54:31+00:00",
+          "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
     },
@@ -8316,32 +8394,6 @@
       ]
     },
     {
-      "id": "a0bae4ee1be044fee6b186a7",
-      "topic": "IndyCar",
-      "title": "The RACER Mailbag, December 2 - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96TklPLWZtU0p2alIyZnVRRC1xU0NMYnhYNGNCU0Zra19lM3lDUWZrWnh1WjF5VGFkMVk4bVlfY0p2SjNhOGs2cFVXaDJ5bU83SmltSGZRSXNXT1BiM3Rhd1JxMEtOaVlVeEt3?oc=5",
-      "source": "RACER",
-      "publisher": "Racer",
-      "description": "The RACER Mailbag, December 2 RACER - Racing News",
-      "published_utc": "2026-12-02T10:00:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96TklPLWZtU0p2alIyZnVRRC1xU0NMYnhYNGNCU0Zra19lM3lDUWZrWnh1WjF5VGFkMVk4bVlfY0p2SjNhOGs2cFVXaDJ5bU83SmltSGZRSXNXT1BiM3Rhd1JxMEtOaVlVeEt3?oc=5",
-          "source": "RACER",
-          "publisher": "Racer",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T10:00:00+00:00",
-          "title": "The RACER Mailbag, December 2 - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "999446075f2c59aa5028998a",
       "topic": "other_motorsport",
       "title": "フォーミュラ・リージョナル・アジア ニュース - autosport web",
@@ -9649,6 +9701,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T12:46:08+00:00",
           "title": "Shakedown | 6. Pavia Rally Circuit - Storico 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3a9440a1e2dbd8da3ccfe97e",
+      "topic": "IndyCar",
+      "title": "No. 00 - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5uSXY4N3d4NHNNWDQ4VTF1NS1QMmFaS09iUGdwLWlfT3BJWmduOEtwb0tTZnExY3NtV1RwUHVVcFFrS2Vp?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "No. 00 RACER - Racing News",
+      "published_utc": "2026-12-01T20:12:16+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5uSXY4N3d4NHNNWDQ4VTF1NS1QMmFaS09iUGdwLWlfT3BJWmduOEtwb0tTZnExY3NtV1RwUHVVcFFrS2Vp?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T20:12:16+00:00",
+          "title": "No. 00 - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "f2481a91726b4e9ca5549ae7",
+      "topic": "IndyCar",
+      "title": "Conrad laursen - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1SkpkSFkzT2g1UmlDUFZBdTFlb3NWTUxrNE9ZWWg3eERYMW9hVlZkZlpsOEdwMkpsS3JDXzh0R0FmVkdTMGxNUWsxYVQ5Zms?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Conrad laursen RACER - Racing News",
+      "published_utc": "2026-12-01T20:07:25+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1SkpkSFkzT2g1UmlDUFZBdTFlb3NWTUxrNE9ZWWg3eERYMW9hVlZkZlpsOEdwMkpsS3JDXzh0R0FmVkdTMGxNUWsxYVQ5Zms?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T20:07:25+00:00",
+          "title": "Conrad laursen - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "e19c4a0bfa667203e0ac7a19",
+      "topic": "other_motorsport",
+      "title": "2027 フォーミュラ・リージョナル・アジア ニュース - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNRnZ5Z0ZoMVV5N1ViWGlsSjZKZ0h5Uk9WWldHNFkzUUVudGx6bDZ1dGpmekZLZ2E0bnowUmZuWjFraS1zUzlsMkVNQURVdGNQd2V1OWFOQ25SZnFidXBJZWZsUFRWa01pRWxVcVRPNjdNOEYtYVhpal8ydEJkSkhDbmhmU0E2ajZELWtzV0R6ank3TGFhdnktVU5hb3BYX2xpNjgxcHlfRjNhWWNGdWdER1JyX2JtTkVtcF9fS2xvM2lVMERQWXZ3UW5jaXBTMl9RYkwyVHZlWXFsYWx2bzFQVFVnVjhLWEloVUVYVmdHZS1vaUNqNFgzUnZhb0tpZkZUcTdXWHNuRHJtREpmOTU1X1Rn?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "2027 フォーミュラ・リージョナル・アジア ニュース autosport web",
+      "published_utc": "2026-12-02T12:29:53+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNRnZ5Z0ZoMVV5N1ViWGlsSjZKZ0h5Uk9WWldHNFkzUUVudGx6bDZ1dGpmekZLZ2E0bnowUmZuWjFraS1zUzlsMkVNQURVdGNQd2V1OWFOQ25SZnFidXBJZWZsUFRWa01pRWxVcVRPNjdNOEYtYVhpal8ydEJkSkhDbmhmU0E2ajZELWtzV0R6ank3TGFhdnktVU5hb3BYX2xpNjgxcHlfRjNhWWNGdWdER1JyX2JtTkVtcF9fS2xvM2lVMERQWXZ3UW5jaXBTMl9RYkwyVHZlWXFsYWx2bzFQVFVnVjhLWEloVUVYVmdHZS1vaUNqNFgzUnZhb0tpZkZUcTdXWHNuRHJtREpmOTU1X1Rn?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T12:29:53+00:00",
+          "title": "2027 フォーミュラ・リージョナル・アジア ニュース - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "aef62b930e329f6a0046f6aa",
+      "topic": "other_motorsport",
+      "title": "2027 東京オートサロン ニュース - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2RUa3R6eDUwamptM0ItR1JnUlFlZXZsNlpiLW9zQXVlZU1GS0NDUHRSZGktYjVZa3B2WENPUXBqYldWcUk0eS1ObU4xZi1ic1JSc2FJTUNOc0FQM0ZUR0NHbUhYTVBlVVZ5UXlvXzdhdnBETTBvTXVDYmlnZ1NweWl0SXpwZEFkMk9NTTh4SmowYUJOUUhfSmZFckxWakJRWHRXLTJn?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "2027 東京オートサロン ニュース autosport web",
+      "published_utc": "2026-12-02T06:23:42+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2RUa3R6eDUwamptM0ItR1JnUlFlZXZsNlpiLW9zQXVlZU1GS0NDUHRSZGktYjVZa3B2WENPUXBqYldWcUk0eS1ObU4xZi1ic1JSc2FJTUNOc0FQM0ZUR0NHbUhYTVBlVVZ5UXlvXzdhdnBETTBvTXVDYmlnZ1NweWl0SXpwZEFkMk9NTTh4SmowYUJOUUhfSmZFckxWakJRWHRXLTJn?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:23:42+00:00",
+          "title": "2027 東京オートサロン ニュース - autosport web"
         }
       ]
     }

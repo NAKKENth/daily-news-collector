@@ -1,16 +1,16 @@
 # pc / 2026-12-03 / 候補 101–150
 
+- [Stanford&#8217;s Niobium Phosphide Ribbons Conduct Better as They Shrink, the Opposite of Copper](https://hwbusters.com/news/stanfords-niobium-phosphide-ribbons-conduct-better-as-they-shrink-the-opposite-of-copper) — Hardware Busters｜要確認｜2026-12-02T19:09:48+00:00 UTC｜article_metadata
+- [SteamVR 2.19 und SteamOS 0.5: Valve macht VR-Streaming sichtbar schärfer](https://www.computerbase.de/news/gaming/steamvr-2-19-und-steamos-0-5-valve-macht-vr-streaming-sichtbar-schaerfer.100654) — ComputerBase｜要確認｜2026-12-03T11:00:00+00:00 UTC｜feed_published
 - [Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L Bays and Dual AMD EPYC Canisters](https://www.storagereview.com/news/supermicro-vast-data-dbox-2-95pb-1u-e1l-all-flash) — StorageReview｜要確認｜2026-12-02T16:24:39+00:00 UTC｜feed_published
 - [Tekken 8: 103-Jährige fordert andere Senioren im Kampfsport heraus](https://www.computerbase.de/news/gaming/tekken-8-103-jaehrige-fordert-andere-senioren-im-kampfsport-heraus.100646) — ComputerBase｜要確認｜2026-12-03T12:30:00+00:00 UTC｜feed_published
 - [Tom Henderson Says The Game Awards 2026 Might Have Many Big Announcements, and FromSoftware’s Rumored New GHOSTLIGHTS Game Could Be Among Them](https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor) — Wccftech｜要確認｜2026-12-03T14:15:00+00:00 UTC｜feed_published
 - [Trollheim: Gnomes: 95K Spieler im Playtest und ein fester Termin für Early Access](https://www.computerbase.de/news/gaming/trollheim-gnomes-95k-spieler-im-playtest-und-ein-fester-termin-fuer-early-access.100640) — ComputerBase｜要確認｜2026-12-02T17:22:00+00:00 UTC｜feed_published
 - [Undead Labs Takes State of Decay 3 to Secret Mode After Leaving Xbox, With PC Early Access on March 2, 2027](https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027) — Wccftech｜要確認｜2026-12-02T16:48:25+00:00 UTC｜article_metadata
+- [VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html) — PC Watch｜要確認｜2026-12-03T00:34:51+00:00 UTC｜article_metadata
 - [Xbox Series X and S Games Could Get Anywhere From 2% to 16% Shader Performance Gains From a Brand-New Mesa-Based AMD Compiler](https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler) — Wccftech｜要確認｜2026-12-02T22:00:00+00:00 UTC｜feed_published
-- [【やじうまPC Watch】カセットが「かわいい平成レトロ」に、「ちゃお」付録は声を吹き込む録音機](https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html) — PC Watch｜要確認｜2026-12-03T05:26:17+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】G TUNEのRTX 5060搭載ゲーミングPCが約4万4千円オフに](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161469.html) — PC Watch｜要確認｜2026-12-03T01:47:13+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】M.2スロットを3基のRyzenミニPCが約1万4千円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161437.html) — PC Watch｜要確認｜2026-12-03T00:55:59+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html) — PC Watch｜要確認｜2026-12-03T00:34:51+00:00 UTC｜feed_published
 - [ほぼすべてのDAIVが集結。マウスが建設DX展で、ローカルAIミニPCなど展示](https://pc.watch.impress.co.jp/docs/news/2161377.html) — PC Watch｜要確認｜2026-12-02T21:38:00+00:00 UTC｜article_metadata
+- [カセットが「かわいい平成レトロ」に、「ちゃお」付録は声を吹き込む録音機](https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html) — PC Watch｜要確認｜2026-12-03T05:26:17+00:00 UTC｜article_metadata
 - [バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ](https://pc.watch.impress.co.jp/docs/news/2161718.html) — PC Watch｜要確認｜2026-12-03T09:16:04+00:00 UTC｜article_metadata
 - [ラピトリ/8Kポーリングレート対応のゲーミングキーボード「GravaStar Mercury V60 Ultra / V75」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161407.html) — AKIBA PC Hotline｜要確認｜2026-12-03T04:30:00+00:00 UTC｜article_metadata
 - [地球全土を『マインクラフト』に再現する「WorldCraft」で秋葉原の街を歩いてみた](https://akiba-pc.watch.impress.co.jp/docs/column/sspcgame/2161386.html) — AKIBA PC Hotline｜要確認｜2026-12-03T00:05:00+00:00 UTC｜article_metadata
