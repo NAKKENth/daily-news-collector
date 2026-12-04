@@ -1,4 +1,4 @@
-# handhelds / 2026-11-28 / 候補 1–50
+# handhelds / 2026-11-28 / 候補 1–49
 
 - [AYANEO Finally Announces ICE Blue KONKR Pocket Advance](https://retrohandhelds.gg/ayaneo-finally-announces-ice-blue-konkr-pocket-advance) — Retro Handhelds｜優先｜2026-11-27T15:49:54+00:00 UTC｜article_metadata
 - [A mopping monster with a water pistol: Ecovacs Deebot X12S OmniCyclone review](https://www.notebookcheck.net/A-mopping-monster-with-a-water-pistol-Ecovacs-Deebot-X12S-OmniCyclone-review.1461694.0.html) — Notebookcheck Handheld｜要確認｜2026-11-27T17:30:00+00:00 UTC｜article_metadata
@@ -13,7 +13,6 @@
 - [Black Desert on Steam - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QcVk4dUNTVk1pUjJPRENHaDRob2dSMjVWcDBlc2MtQmttR2FuWERqeGwybUdmajFIUF9kZTJGY21XMzhuS3ZmMkw3Vy1kU1ZGdkg2Ql9NY1ZJVjhsbTcxOVhDZGxVdw?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T19:21:05+00:00 UTC｜discovery_index
 - [Bloons TD 6 - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56WWFYRDZ3TjFPNnFXTlp1SWpzOG9rem1IYmw3UnJrN19HMnRRUGdSMWt4Z1Z1R3Zzd2FXVExHLWdJV2lRTE5hUEh1d2hjZk9ma01jdUlTOVdrVklQT0ttYnJNUFA?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T20:36:23+00:00 UTC｜discovery_index
 - [Bruisers 2D Boxing - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GQlNwUkhxUGc5VnlNdnE0ektPWEZvS2NLTUdWNm9QUnBEbVRQVEszN25xTnB0b0pHX0lLeGpiV3NGMkprMk1mWHRmRk11aUU0YXRRcDVicWhGbUV1WVlYZXZtcXUySjJRSDZUcVh6dw?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T16:37:53+00:00 UTC｜discovery_index
-- [CPM 2 - Steam](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5) — Valve Steam Deck｜要確認｜2026-11-28T12:01:18+00:00 UTC｜discovery_index
 - [Call of Duty®: Modern Warfare® - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TLTAwUVBLVmdlRnpaRUdkQnV5dG85OGhiZ3JvUjdfaUxwMWRpVWZlemJYSzdnYy16TXF1Zlk4NG1vdEFHQVR0N2RKNDl0a1JZa0FTcEFhaW9YVUtQS2ZtSFVvek9RVTd4Z2tnb2ZXclBaa09qaGVKLTl2UQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T18:42:09+00:00 UTC｜discovery_index
 - [Corsair Cove - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFYXFGMEhWQ0tMTUxfV0pDeXBmdzcxY1BoRVp6bmxPcGxhbFZjSU9rOGZ5Yy1XbzNJSl9NUG5falYyckdGcW5JLVZGbnQ1TlJ1dVNuYkV0WVNTazRMRHdBWmhzTWN0WWM?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T15:47:32+00:00 UTC｜discovery_index
 - [Cry of Fear - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRmlLRUtxOUNLM0hYTEM4S0dReWsteDNUNkh5emJTdGpUcnRnMWEza0xybFlBLThtVGJQazEydUNrV3lMVkpOX1hMMnRjeVZBX2g0UDdlcE1uLV9TRkpMOVUxYTk?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T18:16:50+00:00 UTC｜discovery_index

@@ -12,7 +12,7 @@
 - [【本日みつけたお買い得品】VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html) — PC Watch｜要確認｜2026-12-03T00:34:51+00:00 UTC｜feed_published
 - [ほぼすべてのDAIVが集結。マウスが建設DX展で、ローカルAIミニPCなど展示](https://pc.watch.impress.co.jp/docs/news/2161377.html) — PC Watch｜要確認｜2026-12-02T21:38:00+00:00 UTC｜feed_published
 - [バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ](https://pc.watch.impress.co.jp/docs/news/2161718.html) — PC Watch｜要確認｜2026-12-03T09:16:04+00:00 UTC｜feed_published
-- [ラピトリ/8Kポーリングレート対応のゲーミングキーボード「GravaStar Mercury V60 Ultra / V75」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161407.html) — AKIBA PC Hotline｜要確認｜2026-12-03T04:30:00+00:00 UTC｜feed_published
+- [ラピトリ/8Kポーリングレート対応のゲーミングキーボード「GravaStar Mercury V60 Ultra / V75」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161407.html) — AKIBA PC Hotline｜要確認｜2026-12-03T04:30:00+00:00 UTC｜article_metadata
 - [地球全土を『マインクラフト』に再現する「WorldCraft」で秋葉原の街を歩いてみた](https://akiba-pc.watch.impress.co.jp/docs/column/sspcgame/2161386.html) — AKIBA PC Hotline｜要確認｜2026-12-03T00:05:00+00:00 UTC｜article_metadata
 - [強誘電体で軽量/低電力な次世代HDD実現へ。WDと東京科学大学が研究拠点設立](https://pc.watch.impress.co.jp/docs/news/2161540.html) — PC Watch｜要確認｜2026-12-03T03:23:30+00:00 UTC｜feed_published
 - [最大リード1,000MB/sのポータブルSSD「SANDISK Portable SSD（V3）」が入荷、500GBと1TB](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160223.html) — AKIBA PC Hotline｜要確認｜2026-12-03T06:05:00+00:00 UTC｜article_metadata

@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-03 JST | 対象日と日時不明
-生成 2026-12-03T22:53:09+00:00 / 候補 309件
+生成 2026-12-04T02:36:51+00:00 / 候補 309件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -72,7 +72,7 @@ C0164 (PR) Schenker Launches SLIM 14 Compact and Lightweight 14-inch Laptop with
 C0157 (PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity | TechPowerUp | 12/03 15:01 feed_published | https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity
 C0037 2026年11月のWindowsシェア率公開 | NichePCGamer | 12/03 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134432.html
 C0032 2層式ラジエーターや5インチLCD搭載の水冷クーラー「iCUE LINK TITAN II 360 ULTRA LX LCD」がCORSAIRから | AKIBA PC Hotline | 12/03 07:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161037.html
-C0176 32GBメモリ搭載のビデオカード「Intel Arc Pro B65 Creator 32GB」がASRockから、価格は約29万円 | AKIBA PC Hotline | 12/03 11:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html
+C0176 32GBメモリ搭載のビデオカード「Intel Arc Pro B65 Creator 32GB」がASRockから、価格は約29万円 | AKIBA PC Hotline | 12/03 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html
 C0035 4990X BFCと4980X BFCがリーク！Nova Lake 52コアと44コアのハイエンドモデル | NichePCGamer | 12/03 05:56 feed_published | https://www.nichepcgamer.com/archives/post-134484.html
 C0030 AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines | Tom’s Hardware | 12/03 06:00 feed_published | https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage
 C0042 AnythingLLM 1.19.0 Hands-On: Running Local LLMs on Windows | StorageReview | 12/03 00:31 feed_published | https://www.storagereview.com/review/anythingllm-1-19-0-hands-on-running-local-llms-on-windows
@@ -94,7 +94,7 @@ C0012 Fritz!Box: Tausende potenzielle Lücken und Preiserhöhung zum Januar | Co
 C0156 Frontier AI Lab Rumored to Have Cracked Advanced Cryptography | TechPowerUp | 12/03 16:06 feed_published | https://www.techpowerup.com/355439/frontier-ai-lab-rumored-to-have-cracked-advanced-cryptography
 C0166 GIGABYTE Teases AORUS Z990 Master Duo X Motherboard | TechPowerUp | 12/03 21:29 feed_published | https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard
 C0010 Half-Life 3: Leak zeigt mutmaßlich 15 Jahre alten Prototyp | ComputerBase | 12/03 05:01 feed_published | https://www.computerbase.de/news/gaming/half-life-3-leak-zeigt-mutmasslich-15-jahre-alten-prototyp.100642
-C0177 HYTE製PCケース向けのLEDストリップ「HYTE ARGB NOODLE LN80」が5日発売 | AKIBA PC Hotline | 12/03 11:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161389.html
+C0177 HYTE製PCケース向けのLEDストリップ「HYTE ARGB NOODLE LN80」が5日発売 | AKIBA PC Hotline | 12/03 11:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161389.html
 C0197 Instagram Declares War on Undisclosed AI-Generated Content, Will Restrict the Reach of Posts and Repeat Offenders | Wccftech | 12/03 21:40 feed_published | https://wccftech.com/instagram-declares-war-on-undisclosed-ai-generated-content-will-restrict-the-reach-of-posts-and-repeat-offenders
 C0190 Intel CFO David Zinsner Says The Company Is “Very Confident” In 14A; Firm Expecting Risk Production To Start In Early 2027 As Firm Removes Some Risk Factors For Technology | Wccftech | 12/03 23:37 feed_published | https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology
 C0046 Intel’s Flagship Nova Lake-S “4990X BFC” And “4980X BFC” To Carry Dual Compute Tiles With 44-52 Cores And Up To 288 MB bLLC Cache | Wccftech | 12/03 03:46 feed_published | https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores

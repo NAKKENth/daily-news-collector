@@ -344,32 +344,6 @@
       ]
     },
     {
-      "id": "44b963907c443ceb07de46ac",
-      "topic": "F1",
-      "title": "Latest F1 News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Latest F1 News PlanetF1",
-      "published_utc": "2026-12-02T10:03:19+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T10:03:19+00:00",
-          "title": "Latest F1 News - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "f56de3a37732efd7a61d3213",
       "topic": "F1",
       "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Formula 1",
@@ -418,32 +392,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T22:29:45+00:00",
           "title": "Ty Majeski - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "eee4232d7bde161abf22867f",
-      "topic": "F1",
-      "title": "Why the Las Vegas Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1MzRzlvNEs1WGxrNmV3NmNNa3BydjV6WW4wMVRLOEpxdDR5elhMTVZmaHNrc3k0bWRnNkdkTmdvM05DbXlxd0F0Sm9YQTlKaXVKakJXWHVpQ3pGVHVWbEdIMHdCU1RkWlpqNDAxWDhqTEtPeUVVblg1ZDJBZ0xjYktGSjVKQ2luSWlUNlNuc0NoXzJCdDl0ZVVid1R2emlKRFZPcTBhVVVQaFliNHdBWkhLSmo3dHVkNDV1aWJyWDJVWVhKZHVhR2lUdll3Szlw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Las Vegas Grand Prix is special Formula 1",
-      "published_utc": "2026-12-02T13:28:11+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1MzRzlvNEs1WGxrNmV3NmNNa3BydjV6WW4wMVRLOEpxdDR5elhMTVZmaHNrc3k0bWRnNkdkTmdvM05DbXlxd0F0Sm9YQTlKaXVKakJXWHVpQ3pGVHVWbEdIMHdCU1RkWlpqNDAxWDhqTEtPeUVVblg1ZDJBZ0xjYktGSjVKQ2luSWlUNlNuc0NoXzJCdDl0ZVVid1R2emlKRFZPcTBhVVVQaFliNHdBWkhLSmo3dHVkNDV1aWJyWDJVWVhKZHVhR2lUdll3Szlw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T13:28:11+00:00",
-          "title": "Why the Las Vegas Grand Prix is special - Formula 1"
         }
       ]
     },
@@ -5164,7 +5112,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Hyundai bringt Carbon-Zubehör für den Ioniq 6 N in Deutschland. Auto Motor und Sport",
-      "published_utc": "2026-12-02T11:51:29+00:00",
+      "published_utc": "2026-12-02T05:50:04+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5177,7 +5125,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T11:51:29+00:00",
+          "published_utc": "2026-12-02T05:50:04+00:00",
           "title": "Hyundai bringt Carbon-Zubehör für den Ioniq 6 N in Deutschland. - Auto Motor und Sport"
         }
       ]
@@ -5476,7 +5424,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Regierung einigt sich auf neuen Spritpreisdeckel: Warum Tankstellen mehr verlangen dürfen Auto Motor und Sport",
-      "published_utc": "2026-12-02T10:51:28+00:00",
+      "published_utc": "2026-12-02T05:52:56+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5489,7 +5437,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T10:51:28+00:00",
+          "published_utc": "2026-12-02T05:52:56+00:00",
           "title": "Regierung einigt sich auf neuen Spritpreisdeckel: Warum Tankstellen mehr verlangen dürfen - Auto Motor und Sport"
         }
       ]

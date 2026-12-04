@@ -1,6 +1,5 @@
-# racing_games / 2026-11-30 / 候補 101–126
+# racing_games / 2026-11-30 / 候補 101–125
 
-- [RevZone Progressive Career 2017-2021 (MotoGP 24) 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbURDR21JZjh5a3JUbEN0RVRGZWNjRUNSd0k1X1F4b1RZUWppSmhrWjdoRnFCazBFTTU2OUlxNWZkVm05clYzaFllVmxGdGJlOWczN05SQk1oamdQcEpweTJfOVZ5THhFR2haMUxrY25pTnZRRHJiV0ZZWVFSendkM1A2a1o5OHdnN3p1QTJYZnhiQWJ2ZjBiN1R3?oc=5) — OverTake｜要確認｜2026-11-29T20:34:32+00:00 UTC｜discovery_index｜同一話題候補 14b504b76adb
 - [Rival Stars Horse Racing: Desktop Edition - Steam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTBKRzRFLUJ2QXJsSHJMcXJuX0FoYXVHeFFPWGlHVHFpWEU4TlFLcHdUbVM1bzBiS2VDekZwU0c2enhGNS1Wa3czcDNRUnUtZ3FJVVZCVzdDWFBkbk15UEE1TnVyWlNzdGE5dWljanpvRzNVMjhlNjdjX0dXd1NXUWhkQUJCbXBsdVk2bg?oc=5) — Steam racing updates｜要確認｜2026-11-30T13:11:37+00:00 UTC｜discovery_index
 - [Save 60% on SnowRunner on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSmxhM1R2Q1ktN3dva2NNWGE3RzIwTGU4X3A3M3pSMU9WaHF3RGtObGhvWHJ1RG1LTzh6VmpNbmNCeDNzQzlSd3pzM25icFRnRl8yRVBhSHdkb3F0RUNsX244Z3Y?oc=5) — Steam racing updates｜要確認｜2026-11-30T12:04:56+00:00 UTC｜discovery_index
 - [Save 80% on Assetto Corsa Competizione on Steam - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE5hcldHQmMyN2Z3QUkzWEFkaVpXS1RoNENJdGVyUHViNDRNOWRzb2JEaW9UM2lhckdiRU5FdnQzaGNDdWVpZ2lrWUhJSVUxOEdNT01VVEg4bW1zRmd4bTRla0NjMm5uNDFpanFLNENUWHk0djlrQVpQNg?oc=5) — Steam racing updates｜要確認｜2026-11-30T12:30:24+00:00 UTC｜discovery_index

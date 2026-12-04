@@ -1,5 +1,6 @@
-# handhelds / 2026-12-03 / 候補 51–83
+# handhelds / 2026-12-03 / 候補 51–84
 
+- [Librarian: Tidy Up the Arcane Library! - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXhnQ3pkT0dmUXZVRVBOTEtGckk3NDM2bWhOcUpLTEZ3RWFmZm45RGplQlBxeHVITnJ2MEdmNW1hNEZ2S2dLN00ybXJpaF82cl95RGNxbjZtdlZxRDI5V0ZzUWZGV0MzaWhWOVN4blBxRFBXNnEzSkV1RU4xN2JydFhQX25mVmc?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T17:03:10+00:00 UTC｜discovery_index
 - [Lies of P - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EaFdnUk9QQlpBZEFSYmF1eG13SEh3cDJnZW41c1BEdUxDajdVa2FaOHdQcUY2S3p4amFpU2lfTVJkc2FNcjAzVllZUDRhaUs4Z0ZrRGxYU3RiTEhuN05IV3FSaw?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T15:54:51+00:00 UTC｜discovery_index
 - [METAL GEAR SOLID Δ: SNAKE EATER - Steam](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYjNTZTZRWTFieHlCS1BhQUkzUGI0ZWhDblVVNmhEeDdWN3lac3pwWWJOWi1TcThsZ1kweFdUU0hOUFB0TlZuckU5MWl6Vi1TT2NKRy1fUGJwYlNIVG81Z0FieVlKblZtSUlCSzgxRExzVkxoQ25Fa3FEUnEyT0VrWGlWdlJtQQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T21:54:15+00:00 UTC｜discovery_index
 - [Minecraft Dungeons on Steam - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE9GTU83OXg0S2UyYVR4SUxJWmZvNER2ZGxCNVUwc2dkd0xrMEVIT3cyNFFxRENuVmxKbHgyTHA4OXNtaTh3aTJDZkgwWHhlcmotS0xjS3JVWXdXMVh5Z2l4UjQ2QnA5VXZOWmhCajlOMA?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T16:58:47+00:00 UTC｜discovery_index

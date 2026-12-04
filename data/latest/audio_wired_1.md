@@ -1,6 +1,8 @@
 # wired / 2026-12-03 / 候補 1–50
 
 - [Kiwi Ears、ダイナミック＋BA＋平面磁界のトライブリッドイヤホン「KE4 II」。偏りのないバランスの取れたサウンドを追求](http://www.phileweb.com/news/d-av/202612/04/66540.html) — PHILE WEB｜優先｜2026-12-03T11:43:01+00:00 UTC｜feed_published
+- [TWISTURA、空中配線クロスオーバーを採用した10BAイヤホン「OMEGA」](http://www.phileweb.com/news/d-av/202612/04/66539.html) — PHILE WEB｜優先｜2026-12-03T13:13:12+00:00 UTC｜feed_published
+- [iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」](http://www.phileweb.com/news/d-av/202612/04/66538.html) — PHILE WEB｜優先｜2026-12-03T13:27:07+00:00 UTC｜feed_published
 - [子供向けヘッドホンやAIお絵かきプリンターなど試せる「myFirst store 二子玉川 蔦屋家電」12月4日オープン](https://www.phileweb.com/news/d-av/202612/03/66536.html) — PHILE WEB｜優先｜2026-12-03T10:25:32+00:00 UTC｜article_metadata
 - [Shop ear cushions for QuietComfort Headphones (2nd Gen). Restore comfort and fit with this replacement kit. Order now and get free shipping. - Bose](https://news.google.com/rss/articles/CBMigwJBVV95cUxQWldJOFpVZU1rc2tFS25BMlZtUkNOTFY5TnlXcW9YQW1qLVg3MmNDZ2Q4RENKVmszdjFrMXNsYmNtTTlVZVNZVWZnZXBBOGlENUZjTXdWSDJVRVZZdHl6b0U1aE1ianI4T3hQcWtjVlZDSjl5VHMtQ3lCN0FfOFZ0WWRxQUNCWDdOYmwxUlRaa1drd0pqUzVMWmEtVmg4Z1I1d253dFUtbWQ2cjFkdTdJNm9EclIzMmtRZGlkdUhNMkVlS2FlNllLeUo2aDNFTHVLa0s1cHFaOUtSSlR1OVpKYm1sbVNXQlI3bjktU0pGN3JRVWdDZFVjdVRjQWJrVnZuRkI4?oc=5) — Bose｜優先｜2026-12-02T22:42:39+00:00 UTC｜discovery_index
 - [ELAC、“Debut Reference 3.0”のフロア型スピーカー「DFR 53」](http://www.phileweb.com/news/audio/202612/04/28481.html) — PHILE WEB｜要確認｜2026-12-03T11:16:11+00:00 UTC｜feed_published
@@ -9,6 +11,7 @@
 - [NHK、アニメ『エスパー魔美』を2027年秋より放送。藤子・F・不二雄原作、制作はマッドハウス](http://www.phileweb.com/news/hobby/202612/03/8769.html) — PHILE WEB｜要確認｜2026-12-03T08:06:07+00:00 UTC｜feed_published
 - [QED「Performance Audio 40i」が生産完了。後継機種は未定](http://www.phileweb.com/news/audio/202612/03/28487.html) — PHILE WEB｜要確認｜2026-12-03T10:12:33+00:00 UTC｜feed_published
 - [SOULNOTE、2027年3月から一部製品を価格改定](http://www.phileweb.com/news/audio/202612/03/28482.html) — PHILE WEB｜要確認｜2026-12-03T05:06:21+00:00 UTC｜feed_published
+- [iFi audio、K2テクノロジー搭載のBluetooth送信機「UP Play」「UP Play Max」](http://www.phileweb.com/news/d-av/202612/04/66537.html) — PHILE WEB｜要確認｜2026-12-03T13:49:03+00:00 UTC｜feed_published
 - [“燃えないモバイルバッテリー”実現？ 期待の「2つの新素材」とは](http://www.phileweb.com/review/column/202612/03/3258.html) — PHILE WEB｜要確認｜2026-12-03T00:06:54+00:00 UTC｜feed_published
 - [「レコードって面白い。針を変えたらもっと面白い」。“はじめてのアナログプレーヤー” 発刊記念イベント](https://www.phileweb.com/news/audio/202612/03/28461.html) — PHILE WEB｜要確認｜2026-12-02T21:30:00+00:00 UTC｜article_metadata
 - [『サンベア・コンサート キース・ジャレット イン ジャパン 1976』出版記念LP鑑賞会が12/5に開催](http://www.phileweb.com/news/audio/202612/03/28478.html) — PHILE WEB｜要確認｜2026-12-03T05:18:06+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [Vintage or New Turntable - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9nUUZrSEdhSVlRZHBIS3ZTdjNLNmJQNlNqQ042ZEMzX0owd1YwWk1WMXUxUGhkYzZmQnVYZGVDSXg4NGNNd3hhWERMT3Rsa1B1bXBLM2FTQ0hLOWVrWXJ4UEJ3WXJkazg5UlpCSkYyazV0UQ?oc=5) — Head-Fi｜要確認｜2026-12-02T22:58:26+00:00 UTC｜discovery_index
 - [ZMF ATRIUM CLOSED - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1hS1Y0emJQVWJFekNic2lTTEF3aUp5Q3ZUcUpyTTlHMzJwSzJucV85U28wYWROSXg5WDVaMlJTdEQ0SjF6Z0tpZk5CSURyUV85aGJYUkN2WkNOUmZQbG9xZmFKaHE3VUhUYUkzbExn?oc=5) — Head-Fi｜要確認｜2026-12-02T22:59:08+00:00 UTC｜discovery_index
 - [ZMF Atrium Closed “Accelerate” Resin - Head-Fi.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPT24wbVFVYkVnRWJPV1ZVQ2NIMExPQmRkUGYzNHJ5SzVXWjN5TGlpa3FvZVcyb2J2b3pSNGhaanJLYlFHNGdrSHczUlRMRm1MWllMcnRtQUdDeUNLajBLeVV5SWV5Y2RMNlVKQzRWVDN3c0M0U29NQzJxdmwwRnBhOURLTTZsblNtTGM2LXA5dGRmVDFMLWpsQndSdnI?oc=5) — Head-Fi｜要確認｜2026-12-02T22:59:08+00:00 UTC｜discovery_index
-- [DynaMelody Blossom | 8-Driver Tribrid IEM with Advanced Acoustic Design](https://www.linsoul.com/products/dynamelody-blossom) — Linsoul｜要確認｜日時不明 UTC｜unknown
-- [TRN Baiji | Natural Warmth. Immersive Sound Hi-Fi In-Ear Monitors](https://www.linsoul.com/products/trn-baiji) — Linsoul｜要確認｜日時不明 UTC｜unknown
-- [TRN Cove | Open-Back Over-Ear Headphone](https://www.linsoul.com/products/trn-cove) — Linsoul｜要確認｜日時不明 UTC｜unknown

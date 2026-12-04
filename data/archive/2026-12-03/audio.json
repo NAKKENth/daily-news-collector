@@ -399,11 +399,11 @@
     {
       "id": "6379d227c2792e7ea7fca9a4",
       "topic": "portable_dac",
-      "title": "Sony Introduces the UAB-C200 USB DAC",
+      "title": "(PR) Sony Introduces the UAB-C200 USB DAC",
       "url": "https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Sony today announced the UAB-C200, a compact USB DAC that brings high-quality sound to music played on a smartphone or PC using wired headphones, leveraging audio technology inherited from Walkman. The cable separates the signal lines and power ground, while a gold-plated USB plug helps reduce...",
+      "description": "Sony today announced the UAB-C200, a compact USB DAC that brings high-quality sound to music played on a smartphone or PC using wired headphones, leveraging audio technology inherited from Walkman. The cable separates the signal lines and power ground, while a gold-plated USB plug helps reduce contact resistance for clear, high-quality sound. It al",
       "published_utc": "2026-12-02T21:19:49+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "source_feed_published",
@@ -418,7 +418,7 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-02T21:19:49+00:00",
-          "title": "Sony Introduces the UAB-C200 USB DAC"
+          "title": "(PR) Sony Introduces the UAB-C200 USB DAC"
         }
       ],
       "discovery_url": null,
@@ -465,7 +465,7 @@
     {
       "id": "1b895965f619f04e2ce8b82f",
       "topic": "tws",
-      "title": "Cuisinart 2-Slice Motorized CPT-525 Review",
+      "title": "Cuisinart 2-Slice Motorized CPT-525 Toaster Review",
       "url": "https://www.rtings.com/toaster/reviews/cuisinart/2-slice-motorized-cpt-525",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -484,7 +484,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-02T21:12:46+00:00",
-          "title": "Cuisinart 2-Slice Motorized CPT-525 Review"
+          "title": "Cuisinart 2-Slice Motorized CPT-525 Toaster Review"
         },
         {
           "url": "https://www.rtings.com/toaster/reviews/cuisinart/2-slice-motorized-cpt-525",
@@ -1943,7 +1943,7 @@
     {
       "id": "69b481b5cd2c2f287d26d4ff",
       "topic": "tws",
-      "title": "XGIMI HORIZON 30 Pro Review",
+      "title": "XGIMI HORIZON 30 Pro Projector Review",
       "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-pro",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1962,7 +1962,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T14:45:45+00:00",
-          "title": "XGIMI HORIZON 30 Pro Review"
+          "title": "XGIMI HORIZON 30 Pro Projector Review"
         },
         {
           "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-pro",
@@ -1981,7 +1981,7 @@
     {
       "id": "97e32e7d10ea39035535b5b2",
       "topic": "tws",
-      "title": "Microsoft Surface Laptop Ultra 15 (2026) Review",
+      "title": "Microsoft Surface Laptop Ultra 15 (2026) Laptop Review",
       "url": "https://www.rtings.com/laptop/reviews/microsoft/surface-laptop-ultra-15-2026",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -2000,7 +2000,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T14:41:30+00:00",
-          "title": "Microsoft Surface Laptop Ultra 15 (2026) Review"
+          "title": "Microsoft Surface Laptop Ultra 15 (2026) Laptop Review"
         },
         {
           "url": "https://www.rtings.com/laptop/reviews/microsoft/surface-laptop-ultra-15-2026",
@@ -2988,6 +2988,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T10:40:00+00:00",
           "title": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "d53fa4aa9134d9ce331ac13a",
+      "topic": "portable_dac",
+      "title": "iBasso Audio、シーラスロジックDAC6基による“並列直駆動”を実現したポータブルDAC／アンプ「DC07Ultra」",
+      "url": "http://www.phileweb.com/news/d-av/202612/04/66534.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "iBasso AudioのポータブルUSB DACアンプ「DC07Ultra」が、12月11日（金）に発売される。",
+      "published_utc": "2026-12-03T13:09:39+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/04/66534.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-03T13:09:39+00:00",
+          "title": "iBasso Audio、シーラスロジックDAC6基による“並列直駆動”を実現したポータブルDAC／アンプ「DC07Ultra」"
+        }
+      ]
+    },
+    {
+      "id": "43a0fe1bd349f0c4f526fb05",
+      "topic": "wired",
+      "title": "iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」",
+      "url": "http://www.phileweb.com/news/d-av/202612/04/66538.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "MUSINは、同社取り扱いブランドiBasso Audioから、片側あたり4種類／計10基のドライバーを搭載するクアッドブリッド構成のイヤホン「EXEMPLAR（エグゼンプラー）」を12月11日（金）に発売する。",
+      "published_utc": "2026-12-03T13:27:07+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/04/66538.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-03T13:27:07+00:00",
+          "title": "iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」"
+        }
+      ]
+    },
+    {
+      "id": "7dbcb82bdf4563be04e5f889",
+      "topic": "wired",
+      "title": "TWISTURA、空中配線クロスオーバーを採用した10BAイヤホン「OMEGA」",
+      "url": "http://www.phileweb.com/news/d-av/202612/04/66539.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "MUSINは、同社取り扱いブランドTWISTURAより、片側当たりBAドライバー10基を搭載したイヤホン「OMEGA」、ならびにイヤホン用交換ケーブル2モデルを12月11日（金）に発売する。",
+      "published_utc": "2026-12-03T13:13:12+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/04/66539.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-03T13:13:12+00:00",
+          "title": "TWISTURA、空中配線クロスオーバーを採用した10BAイヤホン「OMEGA」"
+        }
+      ]
+    },
+    {
+      "id": "980623cda642d8a749458d87",
+      "topic": "wired",
+      "title": "iFi audio、K2テクノロジー搭載のBluetooth送信機「UP Play」「UP Play Max」",
+      "url": "http://www.phileweb.com/news/d-av/202612/04/66537.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、同社取り扱いブランドiFi audioから、USB Type-C接続のBluetoothトランスミッター「UP Play」を12月11日（金）に、また上位モデル「UP Play Max」を12月18日（金）に発売する。",
+      "published_utc": "2026-12-03T13:49:03+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/04/66537.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-03T13:49:03+00:00",
+          "title": "iFi audio、K2テクノロジー搭載のBluetooth送信機「UP Play」「UP Play Max」"
         }
       ]
     }

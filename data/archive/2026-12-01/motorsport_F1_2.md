@@ -1,6 +1,5 @@
 # F1 / 2026-12-01 / 候補 51–100
 
-- [Liam Lawson apologises for "rude" clash with Arvid Lindblad in F1 Qatar GP](https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481) — Motorsport EN F1｜要確認｜2026-12-01T09:20:34+00:00 UTC｜feed_published
 - [Liam Lawson crowned 'best of the rest' as Kimi Antonelli gets 'political' - International Media reacts](https://racingnews365.com/liam-lawson-crowned-best-of-the-rest-as-kimi-antonelli-gets-political-international-media-reacts) — RacingNews365｜要確認｜2026-11-30T17:00:00+00:00 UTC｜article_metadata
 - [Liam Lawson involved in impressive F1 season record during Qatar GP](https://racingnews365.com/liam-lawson-involved-in-impressive-f1-season-record-during-qatar-gp) — RacingNews365｜要確認｜2026-11-30T17:45:00+00:00 UTC｜article_metadata
 - [Marquez to test for Ducati two days after retirement](https://www.the-race.com/motogp/marc-marquez-testing-ducati-two-days-after-motogp-retirement) — The Race｜要確認｜2026-11-30T16:36:46+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [”Aivan täynnä reikiä” – Max Verstappenilta karu paljastus](https://www.rallit.fi/aivan-taynna-reikia-max-verstappenilta-karu-paljastus) — Rallit｜要確認｜2026-11-30T18:15:00+00:00 UTC｜feed_published
 - [【海外F1記者の視点】「メキシコやブラジルと、どちらが危険だ？」カタールでの発言がまたも物議。FIA会長ベン・スレイエムの資質を改めて考える](https://jp.motorsport.com/f1/news/who-slept-worst-last-night-mohammed-ben-sulayem/10879537) — Motorsport JP｜要確認｜2026-12-01T11:00:59+00:00 UTC｜feed_published
 - [アストンマーティン・ホンダの1年目最終戦。アップデート版ソフトウェアを投入へ……ホンダ折原エンジニア「来季にしっかり繋げていく」](https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-preview-honda/10879592) — Motorsport JP｜要確認｜2026-12-01T10:43:48+00:00 UTC｜feed_published
+- [アレックス・マルケス、兄マルクの引退に涙「世界最高の兄だと誇りを持って言える」](https://jp.motorsport.com/motogp/news/alex-marquez-on-end-of-marcs-motogp-career-something-inside-me-feels-like-its-breaking/10879330) — Motorsport JP｜要確認｜2026-12-01T10:01:23+00:00 UTC｜feed_published
