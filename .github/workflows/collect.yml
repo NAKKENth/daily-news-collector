@@ -56,6 +56,7 @@ jobs:
             fi
           fi
       - name: Commit updated public candidate index
+        id: collection
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -64,6 +65,19 @@ jobs:
             git commit -m "Collect news candidates $(date -u +'%Y-%m-%dT%H:%MZ')" \
               -m "Collection-Run: ${GITHUB_RUN_ID}/${GITHUB_RUN_ATTEMPT}"
             git push
+            echo "published_at=$(date -u +'%Y-%m-%dT%H:%M:%S.%6NZ')" >> "$GITHUB_OUTPUT"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            echo "scope=$(python -c 'import json; print(json.load(open("data/latest/manifest.json"))["scope"])')" >> "$GITHUB_OUTPUT"
           else
             echo 'No changes'
           fi
+      - name: Publish Work reference
+        if: steps.collection.outputs.scope == 'all'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COLLECTION_SHA: ${{ steps.collection.outputs.sha }}
+          COLLECTION_PUBLISHED_AT: ${{ steps.collection.outputs.published_at }}
+        run: |
+          bash scripts/publish_work_reference.sh early \
+            --sha "$COLLECTION_SHA" --published-at "$COLLECTION_PUBLISHED_AT"

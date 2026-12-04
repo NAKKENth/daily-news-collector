@@ -29,6 +29,61 @@ def generation(scope='all', minute=0, sha='a', current=None, recovery=None):
 
 
 class SelectionTests(unittest.TestCase):
+    def test_collection_publishes_verified_all_before_cron_and_keeps_it(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            groups = defaultdict(list)
+            now = pickup.utc_clock(DAY, 5, 22)
+            receipt = {'id': 47194612244, 'attempt': 1}
+            all_data = generation('all', -24)
+            pickup.publish(root, DAY, groups, 'early', now, receipt, snapshots=[all_data])
+            path = root / 'data/work/pickup' / f'{DAY}.json'
+            before = path.read_bytes()
+            record = read_json(path)
+            self.assertEqual((record['sha'], record['scope'], record['publication_run']),
+                             (all_data['sha'], 'all', receipt))
+            self.assertTrue(pickup.usable_record(record, DAY, now))
+            core = generation('core', -1, 'core')
+            with patch('work_pickup.history', return_value=[core]):
+                pickup.publish(root, DAY, groups, 'pin', CUTOFF)
+            self.assertEqual(path.read_bytes(), before)
+
+    def test_callback_repairs_missing_pin_once_and_defers_the_first_diff(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            groups = defaultdict(list, {DAY: [('a', ['1', '1'])]})
+            now = pickup.utc_clock(DAY, 5, 22)
+            receipt = {'id': 47195163211, 'attempt': 1}
+            with patch('work_pickup.history', return_value=[generation('all', -24)]), \
+                    patch('work_pickup.refresh_deltas') as delta, \
+                    patch('work_pickup.completed_step', return_value=now):
+                pickup.publish_completed_collection(root, DAY, groups, now, receipt)
+                delta.assert_not_called()
+                path = root / 'data/work/pickup' / f'{DAY}.json'
+                before = path.read_bytes()
+                self.assertEqual(read_json(path)['publication_run'], receipt)
+                pickup.publish_completed_collection(root, DAY, groups, now, receipt)
+                delta.assert_called_once()
+                self.assertEqual(path.read_bytes(), before)
+
+    def test_early_rejects_core_post_cutoff_future_and_unpublished_data(self):
+        self.assertIsNone(pickup.pickup_record(DAY, [generation('core', -12)], CUTOFF, early=True))
+        self.assertIsNone(pickup.pickup_record(DAY, [generation('all', 1)], CUTOFF + timedelta(minutes=2), early=True))
+        self.assertIsNone(pickup.pickup_record(DAY, [generation('all', -1)], CUTOFF - timedelta(minutes=2), early=True))
+        self.assertIsNone(pickup.pickup_record(DAY, [generation('all', -1)], pickup.utc_clock(DAY, 6, 0), early=True))
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            pickup.publish(root, DAY, {}, 'early', CUTOFF, snapshots=[generation('core', -1)])
+            self.assertFalse((root / 'data/work/pickup' / f'{DAY}.json').exists())
+
+    def test_early_verification_crossing_0600_leaves_web_fallback_uniform(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            work_start = pickup.utc_clock(DAY, 6, 0)
+            pickup.publish(root, DAY, {}, 'early', work_start - timedelta(seconds=1),
+                           clock=lambda: work_start, snapshots=[generation('all', -1)])
+            self.assertFalse((root / 'data/work/pickup' / f'{DAY}.json').exists())
+
     def test_all_wins_even_when_core_is_newer_and_partial_is_usable(self):
         chosen = pickup.pickup_record(DAY, [generation('all', -7), generation('core', -1, 'b')], CUTOFF)
         self.assertEqual((chosen['scope'], chosen['sha'], chosen['collection_status']), ('all', 'a', 'partial'))

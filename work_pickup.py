@@ -192,12 +192,16 @@ def select(snapshots, cutoff):
     return max(eligible, key=lambda x: (x['scope'] == 'all', x['published'], x['sha']), default=None)
 
 
-def pickup_record(day, snapshots, now, run=None):
+def pickup_record(day, snapshots, now, run=None, *, early=False):
     cutoff = utc_clock(day, 5, 45)
-    if now < cutoff:
+    if not early and now < cutoff:
         raise ValueError('Pickup cannot be fixed before 05:45 JST')
-    # A job that starts after 06:00 can only publish the common web fallback.
-    selected = select(snapshots, cutoff) if now < utc_clock(day, 6, 0) else None
+    if early:
+        snapshots = [snapshot for snapshot in snapshots if snapshot['scope'] == 'all']
+    selected = select(snapshots, min(now, cutoff)) if now < utc_clock(day, 6, 0) else None
+    # Leave the date open for the scheduled fallback when this path has no all.
+    if early and not selected:
+        return None
     result = dict.fromkeys((
         'sha', 'generated_at_utc', 'published_at_utc', 'manifest_url', 'manifest_sha256',
         'index_url', 'index_sha256', 'collection_status',
@@ -382,15 +386,18 @@ def freeze_delta_input(root, day, selected, now):
     return meta
 
 
-def publish(root, day, by_day, mode, now, run=None, clock=None):
+def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=None):
     pin_path = root / 'data/work/pickup' / f'{day}.json'
-    if mode == 'pin':
+    if mode in ('pin', 'early'):
         if pin_path.exists():
             print(f'Pickup already fixed for {day}')
             return
         cutoff = utc_clock(day, 5, 45)
-        snapshots = list(history(by_day[day], latest=cutoff)) if now < utc_clock(day, 6, 0) else []
-        picked = pickup_record(day, snapshots, clock() if clock else now, run)
+        if snapshots is None:
+            snapshots = list(history(by_day[day], latest=cutoff)) if now < utc_clock(day, 6, 0) else []
+        picked = pickup_record(day, snapshots, clock() if clock else now, run, early=mode == 'early')
+        if picked is None:
+            return
         selected = next((x for x in snapshots if x['sha'] == picked['sha']), None)
         picked['late_index'] = freeze_delta_input(root, day, selected, now)
         pin_path.parent.mkdir(parents=True, exist_ok=True)
@@ -411,30 +418,63 @@ def publish(root, day, by_day, mode, now, run=None, clock=None):
     refresh_deltas(root, day, by_day[day], pin)
 
 
+def publish_completed_collection(root, day, grouped, now, receipt, clock=None):
+    # Repair a missed early pin while it can still be shared by all four tasks.
+    today_pin = root / 'data/work/pickup' / f'{day}.json'
+    created = False
+    if now < utc_clock(day, 6, 0) and not today_pin.exists():
+        publish(root, day, grouped, 'early', now, receipt, clock)
+        created = today_pin.exists()
+    for target, lines in grouped.items():
+        if created and target == day:
+            # This step's publication receipt is still pending.
+            continue
+        if day - timedelta(days=HISTORY_DAYS) <= target <= day and lines:
+            publish(root, target, grouped, 'delta', now, receipt)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode', choices=['pin', 'delta'])
+    parser.add_argument('mode', choices=['early', 'pin', 'delta'])
     parser.add_argument('--ref', default='origin/main')
     parser.add_argument('--state', type=Path, required=True)
     parser.add_argument('--run', type=int, required=True)
     parser.add_argument('--attempt', type=int, required=True)
     parser.add_argument('--date', type=date.fromisoformat)
+    parser.add_argument('--sha')
+    parser.add_argument('--published-at', type=utc)
     args = parser.parse_args()
+
+    def clock():
+        return datetime.now(UTC)
+
+    receipt = {'id': args.run, 'attempt': args.attempt}
+    if args.mode == 'early':
+        if not args.sha or not args.published_at:
+            parser.error('early requires --sha and --published-at')
+        day = day_from_commit(args.sha)
+        now = clock()
+        if now >= utc_clock(day, 6, 0) or args.published_at > min(now, utc_clock(day, 5, 45)):
+            print(f'Outside the all publication window for {day}')
+            return
+        # The immediately preceding collection step pushed this SHA. Verify it
+        # belongs to the fetched public main and validate its complete pack.
+        git('merge-base', '--is-ancestor', args.sha, args.ref)
+        package = verify_snapshot(lambda path: commit_file(args.sha, path), day, args.published_at)
+        publish(args.state, day, {}, 'early', now, receipt, clock,
+                snapshots=[dict(package, sha=args.sha, published=args.published_at)])
+        return
     dispatched = dispatch_time(args.run)
     day = args.date or (
         scheduled_target(dispatched, '45 20 * * *') if args.mode == 'pin'
         else dispatched.astimezone(JST).date() - timedelta(days=1)
     )
     grouped = generations(args.ref)
-    now = datetime.now(UTC)
-    receipt = {'id': args.run, 'attempt': args.attempt}
+    now = clock()
     if args.mode == 'pin':
-        publish(args.state, day, grouped, 'pin', now, receipt, clock=lambda: datetime.now(UTC))
+        publish(args.state, day, grouped, 'pin', now, receipt, clock)
     else:
-        # Match the actual data publication, even when a collection ran after midnight.
-        for target, lines in grouped.items():
-            if day - timedelta(days=HISTORY_DAYS) <= target <= day and lines:
-                publish(args.state, target, grouped, 'delta', now, receipt)
+        publish_completed_collection(args.state, day, grouped, now, receipt, clock)
 
 
 if __name__ == '__main__':
