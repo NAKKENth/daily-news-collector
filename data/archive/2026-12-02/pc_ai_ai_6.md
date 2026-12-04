@@ -1,6 +1,5 @@
-# ai / 2026-12-02 / 候補 251–270
+# ai / 2026-12-02 / 候補 251–269
 
-- [Use Claude for Apple Watch | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUVBtTDR4TE4yR1lVTTBtdDUwejFMVWdhX2dYYVgzV1JlSTlEZzhjTDFkMVRYNjBsNGlWdmVVX1VaZ3FMb0FLbFoxZ1lnLU8xWEtsWUI3WnluWkJDMW1fMEk4bmc1QW50dmtHdnBLZEdIZmtyN1l3eVBSaGwya1E?oc=5) — Claude Help｜要確認｜2026-12-01T19:14:28+00:00 UTC｜discovery_index
 - [Use Claude with iOS apps | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tOTJKdTExVXozcGJmb3VuMzJkZWpqcTdMakNVbzhJT2h1Y1AySU9BZHhpLWs2T2ZPZWdud1ZXTEpUQ1JwYWljZWVsRlR5bEZaSXA4T3o1UXRIZEZianZUdUlBZW4zOTA5LU9aOTVNS1BuTngxVWlMakxXczg?oc=5) — Claude Help｜要確認｜2026-12-01T19:18:41+00:00 UTC｜discovery_index
 - [Use Codex with Amazon Bedrock - OpenAI Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVmR2YXU0XzFFZGJldmNlTVFWZEZWMi03b3JlcjFJZl9WQUpONjRlblZzQ1FSVndtbFVNdFI4VXB3STNfY2RmSWtCdEZ0NzBvMTFHN1lGaWxFUk1nNTJUazdVTFNEekhhWGNSOWRrNWZjNHY1ZXNKVzJvaUlIRkU?oc=5) — OpenAI Help｜要確認｜2026-12-02T09:41:07+00:00 UTC｜discovery_index
 - [Use Personal Finance in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSTI1M0NHelVvaXo3MW8zOExIY19Zc2lmbjJVM1JGSWlhYzVKdTZYa1loWmR2dUN3dVphQmZZTnNPYmYxOG9obUstSHpmQnRiYy1fQ21wMVJGeUw2WVhJWWxLWUVPRmYyZXdZbGhRaVltOGk5UzBGa0JYX0pGaE5UOGhoWU4?oc=5) — Claude Help｜要確認｜2026-12-02T00:57:51+00:00 UTC｜discovery_index

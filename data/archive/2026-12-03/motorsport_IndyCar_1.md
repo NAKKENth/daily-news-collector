@@ -1,6 +1,6 @@
 # IndyCar / 2026-12-03 / 候補 1–16
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-02T15:10:01+00:00 UTC｜discovery_index
+- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-02T19:47:45+00:00 UTC｜discovery_index
 - [Best/Worst: Rick Mears - RACER - Racing News](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zQUhWWElMZEtGd1NPaTREMFBkZ0VFYm5RUGVvY2EwcWJiUEwzV3Z5bW92QnlXZk5FV2tTeE4wRHhQSFptSGQzZGVNbEt0X0lnQ2xsUC1IcjkzMHlqMU9Z?oc=5) — RACER｜要確認｜2026-12-03T10:00:00+00:00 UTC｜discovery_index
 - [Fim awards - RACER - Racing News](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iTFlvQWZoZDJMV3QwTWxZVHZMcWFoNEkyR1RjQ0d5NS1qa1pvOWtXYjlLYUhLTFUzZlRJRVVpUHR1ZkxyZFdvSXJR?oc=5) — RACER｜要確認｜2026-12-02T18:22:19+00:00 UTC｜discovery_index
 - [Hyperfest - RACER - Racing News](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuXzgyNk90T0cwZ2NVc25ZNWlHVmEtUWpUOENNelNBdE5jVWY2NXZNRm5TMDJDcXJ3Q29ZdHZwTVp1RjlnbVE?oc=5) — RACER｜要確認｜2026-12-03T14:57:53+00:00 UTC｜discovery_index

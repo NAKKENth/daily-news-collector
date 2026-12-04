@@ -162,34 +162,6 @@
       ]
     },
     {
-      "id": "9004383be61a562482fe7ce7",
-      "topic": "F1",
-      "title": "Max Verstappen News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News & Rumours PlanetF1",
-      "published_utc": "2026-11-30T02:30:11+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T02:30:11+00:00",
-          "title": "Max Verstappen News & Rumours - PlanetF1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "9d18ef400d7d0075cf824a9b",
       "topic": "NASCAR",
       "title": "AJ Allmendinger Archives - NASCAR.com",

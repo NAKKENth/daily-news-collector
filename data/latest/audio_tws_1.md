@@ -1,4 +1,4 @@
-# tws / 2026-12-04 / 候補 1–37
+# tws / 2026-12-04 / 候補 1–39
 
 - [AirPods 5 with ANC just dropped to under $100 for the first time](https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time) — 9to5Mac AirPods｜優先｜2026-12-04T12:16:54+00:00 UTC｜feed_published
 - [「iPhoneでも、LDACで聴ける毎日を」iFi audio小型BTトランスミッタ「UP Play」。aptX Lossless対応機も](https://av.watch.impress.co.jp/docs/news/2161721.html) — AV Watch Audio｜優先｜2026-12-04T01:00:00+00:00 UTC｜article_metadata
@@ -8,6 +8,7 @@
 - [Endgame Gear OP1w 4k v2 Mouse Review](https://www.rtings.com/mouse/reviews/endgame-gear/op1w-4k-v2) — RTINGS Headphones｜要確認｜2026-12-03T16:15:59+00:00 UTC｜feed_published
 - [MOVA Z70 Ultra Roller Complete Robot Vacuum Review](https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete) — RTINGS Headphones｜要確認｜2026-12-04T14:24:54+00:00 UTC｜feed_published
 - [Samsung HW-Q930H Soundbar Review](https://www.rtings.com/soundbar/reviews/samsung/hw-q930h) — RTINGS Headphones｜要確認｜2026-12-03T22:12:10+00:00 UTC｜feed_published
+- [Sony WH-CH730N Review](https://www.rtings.com/headphones/reviews/sony/wh-ch730n) — RTINGS Headphones｜要確認｜2026-12-03T19:29:22+00:00 UTC｜feed_published
 - [WiiM Bar Soundbar Review](https://www.rtings.com/soundbar/reviews/wiim/bar) — RTINGS Headphones｜要確認｜2026-12-03T18:06:51+00:00 UTC｜feed_published
 - [Android 17 breaks Ray-Ban Meta calls on some phones - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUQxX2pwWWppbE1qeHZ0ZWlFZDV1cWk5Q3dYQ3BTUnY0OUhwa2dmb3dwX1ZiOEpLQzdMdEo3S1U3bExIcld3dFlWWklxeUlOUFM4dlE1WlpZOEtXOFlWcVJYZXBDS3pYS21fckNJdGtqeDlMdVlaUjZVbHhIUGUyRFk0Nzc1N0E?oc=5) — Android Authority TWS｜要確認｜2026-12-04T13:29:00+00:00 UTC｜discovery_index
 - [Android 17-based LineageOS PC port adds hardware video decoding, desktop Chromium, and more - Android Authority](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakJZZV9HcS1zdnhHT21OejFZSHFBU3RxX1NNX2wzLUpwdVJ5SDVlY3dZSnRPU1hDMkQtYWFYZFVqTVc2dElSWFpXT0M1TDF1YTFxcWdTVEVyT3NNaDdiUkgzcnJiSVpiT01aMldvNXU4X3UtUXN5TWNGc0NiUVc4VFJpUzVIaWc2X1lN?oc=5) — Android Authority TWS｜要確認｜2026-12-04T10:17:00+00:00 UTC｜discovery_index
@@ -27,6 +28,7 @@
 - [News Archive - JBL Newsroom](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tUllRU2paUjdSUF91MGNxa1U2Q182S25TRGx0VU5rNW1kZWNjTjAtVWhkUXhnWE4wNHlIREs1NVVfM2dDUjhHc2lSS1RsQQ?oc=5) — JBL｜要確認｜2026-12-04T09:07:46+00:00 UTC｜discovery_index
 - [News Archive - JBL Newsroom](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xMUxRT0xTaGNHRFV2T3lJbWtXa1RlVkRhaEd1X2JrUVhQdFVsZTZyZnRRa3Z4NVVkenlWZkRXS3JPaDJGS18wUFkxOEQ?oc=5) — JBL｜要確認｜2026-12-04T12:11:31+00:00 UTC｜discovery_index
 - [Open Earbuds - JBL](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5) — JBL｜要確認｜2026-12-04T13:22:48+00:00 UTC｜discovery_index
+- [PD Noble FoKus Artemis Bluetooth Headphones - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPY01NN2dpMVpiUGtqZWRUd3JZWWM0aDBQM2ZZT25qU1B6VFhZcTFmV29aS1dicWN4RmRYZGZYd0RELWtMRlE0eXlSQUliczJTOWNOVEl1bENHMURuYU10QUFvSDFjMDNZbnI1bmJ3QjhoeWtPb1hiSDd4UmVxMXRiSGlMcFZLZUM2dk96bzIwdTk?oc=5) — Head-Fi｜要確認｜2026-12-04T04:20:58+00:00 UTC｜discovery_index
 - [Press Contact - JBL Newsroom](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWemRVcVRIRnVqTUxwUW9IRlBEa2VpNHVZMEREZFI3MlMwLVpsUUxOd0JNZUlXYTJOeU0xM2tFNlpWUDl1Y0lzZkhwYw?oc=5) — JBL｜要確認｜2026-12-04T14:06:20+00:00 UTC｜discovery_index
 - [Run with the Shokz OpenFit 2 for $40 less on Amazon - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTE1YY0wxampEamdqRkZ1LU1CekgzVnZYak90bEVfN2xNcmh4Qm9DWXV4d202T1F2R2RFaFgwMktrTkNzRWRfeG1ubTVjQ0NiQXRnelA3ZjFpcDQ5WUQ3TWNGczN2clNKdVF2bnAwVUNHNUFORjExbXdkRQ?oc=5) — Android Authority TWS｜要確認｜2026-12-03T16:29:00+00:00 UTC｜discovery_index
 - [SDO collaboration - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXZVNnRDcjRwc1hjSjM3Zm5aN0pKRjExZkxvYzIzY2QyZzh4a2Z6Sld5LWI3VkU3eWpXTFZDS1Exc0FUNmZwR3NqR2I5UFhOYnkxcTZoR3pkNmhBcFdoaDdoNmkxX3lxbDBaM0dfRTZnTEprVzZsMXVDa3h0S1hpVC1qNHRkWjJrdXZj?oc=5) — Bluetooth SIG｜要確認｜2026-12-04T03:12:45+00:00 UTC｜discovery_index｜同一話題候補 e037346976ab

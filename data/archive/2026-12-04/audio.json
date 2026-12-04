@@ -348,8 +348,8 @@
     },
     {
       "id": "57f536470254a29049ee444f",
-      "topic": "wired",
-      "title": "Sony WH-CH730N Headphones Review",
+      "topic": "tws",
+      "title": "Sony WH-CH730N Review",
       "url": "https://www.rtings.com/headphones/reviews/sony/wh-ch730n",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -359,8 +359,8 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
           "url": "https://www.rtings.com/headphones/reviews/sony/wh-ch730n",
@@ -368,7 +368,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T19:29:22+00:00",
-          "title": "Sony WH-CH730N Headphones Review"
+          "title": "Sony WH-CH730N Review"
         },
         {
           "url": "https://www.rtings.com/headphones/reviews/sony/wh-ch730n",
@@ -378,7 +378,11 @@
           "published_utc": "2026-12-03T19:29:22+00:00",
           "title": "Sony WH-CH730N Headphones Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-03T14:29:22-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "f98d751b0be22482fcd2f59a",
@@ -3442,6 +3446,318 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T03:27:05+00:00",
           "title": "BAR 500MK2 - JBL"
+        }
+      ]
+    },
+    {
+      "id": "030c421da0b454d4de5e7a47",
+      "topic": "tws",
+      "title": "PD Noble FoKus Artemis Bluetooth Headphones - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY01NN2dpMVpiUGtqZWRUd3JZWWM0aDBQM2ZZT25qU1B6VFhZcTFmV29aS1dicWN4RmRYZGZYd0RELWtMRlE0eXlSQUliczJTOWNOVEl1bENHMURuYU10QUFvSDFjMDNZbnI1bmJ3QjhoeWtPb1hiSDd4UmVxMXRiSGlMcFZLZUM2dk96bzIwdTk?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "PD Noble FoKus Artemis Bluetooth Headphones Head-Fi.org",
+      "published_utc": "2026-12-04T04:20:58+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY01NN2dpMVpiUGtqZWRUd3JZWWM0aDBQM2ZZT25qU1B6VFhZcTFmV29aS1dicWN4RmRYZGZYd0RELWtMRlE0eXlSQUliczJTOWNOVEl1bENHMURuYU10QUFvSDFjMDNZbnI1bmJ3QjhoeWtPb1hiSDd4UmVxMXRiSGlMcFZLZUM2dk96bzIwdTk?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:20:58+00:00",
+          "title": "PD Noble FoKus Artemis Bluetooth Headphones - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6a16def9f40e575634fa6cca",
+      "topic": "wired",
+      "title": "ZMF Eikon / Eikon Classic, Resin Stabilized, \"Viewmaster\" - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnQ4OHFrTzB1bjVCTzVJQ19SQmVfSkh1dTJ3cHhRVjg0OTZJckliZFFBZVhXVWRCeHRQZmwxVXY4S2JhWUF5b0tqVk54M25ZZEhud1hnNURNdFV6Y2M3WWZqWU5nMzFhc1p4RV8xaDdzRlhjVU9tMFJlOUVJaEdyOWs5d0hnVTNPM2tJN2FSZGMwSmFpTjNjQ3BVUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZMF Eikon / Eikon Classic, Resin Stabilized, \"Viewmaster\" Head-Fi.org",
+      "published_utc": "2026-12-04T04:19:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnQ4OHFrTzB1bjVCTzVJQ19SQmVfSkh1dTJ3cHhRVjg0OTZJckliZFFBZVhXVWRCeHRQZmwxVXY4S2JhWUF5b0tqVk54M25ZZEhud1hnNURNdFV6Y2M3WWZqWU5nMzFhc1p4RV8xaDdzRlhjVU9tMFJlOUVJaEdyOWs5d0hnVTNPM2tJN2FSZGMwSmFpTjNjQ3BVUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:19:06+00:00",
+          "title": "ZMF Eikon / Eikon Classic, Resin Stabilized, \"Viewmaster\" - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e1db25de67cbadddde4498e9",
+      "topic": "wired",
+      "title": "Astell Kern Se180 Sem 1-3-4 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44bTZlLWliY0k4bjhSeW8xcnR0TTlzWkVMMUtPbTRidlRXMTYwdmxDWURDaXRDMVdHTHMtQnBpbjBsWHJOcW02MlhZQmtydWRFU2lPQS14QWVtQVpwc3pKWWtGTlFQQ1E5cEt6LVVycEVZckNBczRFNkZfMA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Astell Kern Se180 Sem 1-3-4 Head-Fi.org",
+      "published_utc": "2026-12-04T13:49:51+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44bTZlLWliY0k4bjhSeW8xcnR0TTlzWkVMMUtPbTRidlRXMTYwdmxDWURDaXRDMVdHTHMtQnBpbjBsWHJOcW02MlhZQmtydWRFU2lPQS14QWVtQVpwc3pKWWtGTlFQQ1E5cEt6LVVycEVZckNBczRFNkZfMA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:49:51+00:00",
+          "title": "Astell Kern Se180 Sem 1-3-4 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3bb833db693bbeeef2d5985e",
+      "topic": "wired",
+      "title": "Taiko Extreme server with upgraded USB/Ethernet card - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2JJY2gydUtHb3VDTXMtWnpQYUxSYnc4UkpBMTJ4OUkyMjhleW5DQXFTSWxSZ2RmU0RlZHdqOEdSRzZydkEwbEtXSFRLZzZTWXlrdmtLOW1UVC14X0d4b0FYZ2lhM2dVVzkxY1g0cW9yR2VzRGFDd0pOd1plM3JJZUFlc1hwa0ZzcTFXY1RtM2lOUmhxRGhyLTVWNHI?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Taiko Extreme server with upgraded USB/Ethernet card Head-Fi.org",
+      "published_utc": "2026-12-04T04:19:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2JJY2gydUtHb3VDTXMtWnpQYUxSYnc4UkpBMTJ4OUkyMjhleW5DQXFTSWxSZ2RmU0RlZHdqOEdSRzZydkEwbEtXSFRLZzZTWXlrdmtLOW1UVC14X0d4b0FYZ2lhM2dVVzkxY1g0cW9yR2VzRGFDd0pOd1plM3JJZUFlc1hwa0ZzcTFXY1RtM2lOUmhxRGhyLTVWNHI?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:19:06+00:00",
+          "title": "Taiko Extreme server with upgraded USB/Ethernet card - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b119c711b3a13fe6f4229aeb",
+      "topic": "wired",
+      "title": "Sennheiser HD 480 Pro - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMYVlpTm5HbW5ub0JUV2ZlcUZQNlVmVEtseHdPdjVyMVRVUlN6NTFUaFJKRmtjNk9yQmRIZWIzWjJxU0F1YlJUcDVnUGYyczd0LVJFdTNzOXFQZVRONGstTnNBWFNUd2dTbEJveFJweFBWbmM?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sennheiser HD 480 Pro Head-Fi.org",
+      "published_utc": "2026-12-04T04:19:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMYVlpTm5HbW5ub0JUV2ZlcUZQNlVmVEtseHdPdjVyMVRVUlN6NTFUaFJKRmtjNk9yQmRIZWIzWjJxU0F1YlJUcDVnUGYyczd0LVJFdTNzOXFQZVRONGstTnNBWFNUd2dTbEJveFJweFBWbmM?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:19:06+00:00",
+          "title": "Sennheiser HD 480 Pro - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8473b73ce09b779a132da257",
+      "topic": "wired",
+      "title": "ELROG ER5U4G - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZeVV4amtzYkFzTGItTzVYQ1NhX0NTM0w2aUZGNVltLVFYcVpnZUxUaUo4Y3ZXNWgydllJM0ltSE1MRzNwSVctblIycFlHMXNqLThidnd1VnNHZUJXd0dhWlJIQVhGbWM?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ELROG ER5U4G Head-Fi.org",
+      "published_utc": "2026-12-04T14:16:14+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZeVV4amtzYkFzTGItTzVYQ1NhX0NTM0w2aUZGNVltLVFYcVpnZUxUaUo4Y3ZXNWgydllJM0ltSE1MRzNwSVctblIycFlHMXNqLThidnd1VnNHZUJXd0dhWlJIQVhGbWM?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:16:14+00:00",
+          "title": "ELROG ER5U4G - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ecacfee126756bef9097655b",
+      "topic": "wired",
+      "title": "5' pure silver 16 core audeze zmf Meze mini 4 pin xlr to 4.4mm FREE Ship and paypal - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObnVSblpSYVpqaktkdzdBQUxEWk1PTHFobGdyOWNtYjlYbV80a21teGN5clJadVpvSmVKM1pDcmdNWlF1RjFmMDJkOXB2NDU1UldVTUZVZGZzNk02OWRxa2dJNzdnd0tkNUdIOGF3ZVdpUjdZUjFDSWtNbk1oLXI0cjlqMmN4YWV3LTZyR2tjdTczbmVfNnhpcDFTRUltbm1jRUtaUGEzQnFkR0E0QU5mX0xEUEdPUzB5OE90UnhhZnJYejV1?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "5' pure silver 16 core audeze zmf Meze mini 4 pin xlr to 4.4mm FREE Ship and paypal Head-Fi.org",
+      "published_utc": "2026-12-04T00:43:49+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObnVSblpSYVpqaktkdzdBQUxEWk1PTHFobGdyOWNtYjlYbV80a21teGN5clJadVpvSmVKM1pDcmdNWlF1RjFmMDJkOXB2NDU1UldVTUZVZGZzNk02OWRxa2dJNzdnd0tkNUdIOGF3ZVdpUjdZUjFDSWtNbk1oLXI0cjlqMmN4YWV3LTZyR2tjdTczbmVfNnhpcDFTRUltbm1jRUtaUGEzQnFkR0E0QU5mX0xEUEdPUzB5OE90UnhhZnJYejV1?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:43:49+00:00",
+          "title": "5' pure silver 16 core audeze zmf Meze mini 4 pin xlr to 4.4mm FREE Ship and paypal - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ef37f3c05f19028aa071973e",
+      "topic": "wired",
+      "title": "Ferrum HYPSOS including all original parts - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1VuX3NwRXF2VkZxYTdXQkVpQ1ZwTGJlYnE1S1NSWE8wNjlQb1AyWG12NllzODU5MklFUjdTajZ3SlZqT1hQWjBiRkNyTmQ3UUxBOUFNZ1FZQ19EVjVjN2ZDajlUUU9zWlRYVEp6V2w1N1lBNGl2cmkwd2o0V2FsUkk1aDg5dWxuLWlySGZ6Zw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Ferrum HYPSOS including all original parts Head-Fi.org",
+      "published_utc": "2026-12-04T11:15:24+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1VuX3NwRXF2VkZxYTdXQkVpQ1ZwTGJlYnE1S1NSWE8wNjlQb1AyWG12NllzODU5MklFUjdTajZ3SlZqT1hQWjBiRkNyTmQ3UUxBOUFNZ1FZQ19EVjVjN2ZDajlUUU9zWlRYVEp6V2w1N1lBNGl2cmkwd2o0V2FsUkk1aDg5dWxuLWlySGZ6Zw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:15:24+00:00",
+          "title": "Ferrum HYPSOS including all original parts - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e52162daf98adaf22ce63ec2",
+      "topic": "wired",
+      "title": "ZMF Ori 3.0 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Qb05YRVh5TFpOMDJYdU1pY0hYTHNuM0cteWhVNV9XTVNSblZEU2xfRVBTWHF0YWpqU2VkYnMya2d2M1JiNGN5M2Q0cUFRMzFlM01HS2lXVWV3TU9UWWxwS042RmlNZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZMF Ori 3.0 Head-Fi.org",
+      "published_utc": "2026-12-04T00:19:44+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Qb05YRVh5TFpOMDJYdU1pY0hYTHNuM0cteWhVNV9XTVNSblZEU2xfRVBTWHF0YWpqU2VkYnMya2d2M1JiNGN5M2Q0cUFRMzFlM01HS2lXVWV3TU9UWWxwS042RmlNZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:19:44+00:00",
+          "title": "ZMF Ori 3.0 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6d5f2b6042dca37d8ddfa912",
+      "topic": "wired",
+      "title": "Kiwi Ears Aether - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WWC1KMU5EUUg1UTNPR3hqenJVbHIxYWdpZ2tNd1hMUEJZWmtVSG54T2NyczdtNUxWc2UxQjkzQXljOWE2VXZoV2NEZGVCdERhM2dhOWVMVllWamxTck92UWRlcmJKUkMtZzF1TA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Kiwi Ears Aether Head-Fi.org",
+      "published_utc": "2026-12-04T04:19:05+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WWC1KMU5EUUg1UTNPR3hqenJVbHIxYWdpZ2tNd1hMUEJZWmtVSG54T2NyczdtNUxWc2UxQjkzQXljOWE2VXZoV2NEZGVCdERhM2dhOWVMVllWamxTck92UWRlcmJKUkMtZzF1TA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:19:05+00:00",
+          "title": "Kiwi Ears Aether - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8670a66af2341d4478bb0b88",
+      "topic": "wired",
+      "title": "Woo Audio Wa2 with upgrade tubes - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2VvTGpMb1ozdXdzUHpVU1l4bUZBd2lHTDNGSGU0UTRiUGtzR3habFdZcHprbUQyWUxJckNSUjBybzRhVTRvWV9KVThGWjRtRnpMblUzcV8tRjRpLWpsczhZOWZRR0QydmdpUTBSUElOc1JKTi03MVVJdHNwdUpkVnF3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Woo Audio Wa2 with upgrade tubes Head-Fi.org",
+      "published_utc": "2026-12-04T04:19:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2VvTGpMb1ozdXdzUHpVU1l4bUZBd2lHTDNGSGU0UTRiUGtzR3habFdZcHprbUQyWUxJckNSUjBybzRhVTRvWV9KVThGWjRtRnpMblUzcV8tRjRpLWpsczhZOWZRR0QydmdpUTBSUElOc1JKTi03MVVJdHNwdUpkVnF3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:19:06+00:00",
+          "title": "Woo Audio Wa2 with upgrade tubes - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "33708c98579a3a940af10d2f",
+      "topic": "wired",
+      "title": "*Pending* Shanling M8T w/ carry case - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTV90M1VfLUVlTjhwOHBOOTRkTTNES1c0VDBoZ2w0QnUzS05ram5DcFFEWW9Ma3BBNUs4U1VJMTRmOXBlT3JkWDQ0cmdwbHhHaF9sVkJvdVhPeWlCZ0VxNkU1aHlEdW5RVU83R0ZSLUt6OWFfNFhkM0Jtd2M4ZVNVdV9Baw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "*Pending* Shanling M8T w/ carry case Head-Fi.org",
+      "published_utc": "2026-12-04T04:20:58+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTV90M1VfLUVlTjhwOHBOOTRkTTNES1c0VDBoZ2w0QnUzS05ram5DcFFEWW9Ma3BBNUs4U1VJMTRmOXBlT3JkWDQ0cmdwbHhHaF9sVkJvdVhPeWlCZ0VxNkU1aHlEdW5RVU83R0ZSLUt6OWFfNFhkM0Jtd2M4ZVNVdV9Baw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:20:58+00:00",
+          "title": "*Pending* Shanling M8T w/ carry case - Head-Fi.org"
         }
       ]
     }

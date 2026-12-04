@@ -195,7 +195,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
-      "published_utc": "2026-12-02T15:10:01+00:00",
+      "published_utc": "2026-12-02T19:47:45+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -208,7 +208,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T15:10:01+00:00",
+          "published_utc": "2026-12-02T19:47:45+00:00",
           "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
         }
       ]
@@ -7520,32 +7520,6 @@
       ]
     },
     {
-      "id": "f71afcd9c8316ea57de83faa",
-      "topic": "F1",
-      "title": "Aston Martin pressed on Esteban Ocon 2027 potential - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WXlGUlNRdF9ld0xiVFlLMzZ0SVBxLWFaLXlrMG1lb0Y3b2NfUXR1TDQ1LXB3X2tZNWExdUs3Nm1vNlBmTlBYbEpXLWllRXBHUEE5RG9SZUZzeDNHMDRkMFdsT2lfWTlMRFM1Sw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Aston Martin pressed on Esteban Ocon 2027 potential PlanetF1",
-      "published_utc": "2026-12-03T13:52:06+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WXlGUlNRdF9ld0xiVFlLMzZ0SVBxLWFaLXlrMG1lb0Y3b2NfUXR1TDQ1LXB3X2tZNWExdUs3Nm1vNlBmTlBYbEpXLWllRXBHUEE5RG9SZUZzeDNHMDRkMFdsT2lfWTlMRFM1Sw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T13:52:06+00:00",
-          "title": "Aston Martin pressed on Esteban Ocon 2027 potential - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "8d1fbf7f2cee463009edf9f1",
       "topic": "F1",
       "title": "Lance Stroll issues injury update after Abu Dhabi GP doubts - PlanetF1",
@@ -12288,6 +12262,266 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T16:07:00+00:00",
           "title": "RACER Radio: Ode to the V8 - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "b5861c3b0a2764fe2c1844ea",
+      "topic": "WRC",
+      "title": "Jade Christian - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Oc1hPMDlQaFZlMnJheVlNaWFXY0hrT0ZjUnFxTUw3OGt6UWVYVTFNdUVrdTJud2hoS3ZDUmF2UUJrSWVkanNQWXplaF9YdXpVWnFSSFU1MG5XZGJZX25tbG9JYUM?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Jade Christian eWRC-results.com",
+      "published_utc": "2026-12-03T08:59:30+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Oc1hPMDlQaFZlMnJheVlNaWFXY0hrT0ZjUnFxTUw3OGt6UWVYVTFNdUVrdTJud2hoS3ZDUmF2UUJrSWVkanNQWXplaF9YdXpVWnFSSFU1MG5XZGJZX25tbG9JYUM?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T08:59:30+00:00",
+          "title": "Jade Christian - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a28cd970d196d68775cc3ccf",
+      "topic": "WRC",
+      "title": "Björklund Hampus - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTy1ybHpjOUxXZ0F1ekFfVzFfQUh1ZXJsTndsTDEtVzdtMFJ2SXhrZ3ZkNmw3Q1Q3SC1JOHAzN25ORWFCbWhoc1Y5SFNjRFZZTlNMV0IxY1Y1bE12STktSWlOcnRVM2Nlc3c?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Björklund Hampus eWRC-results.com",
+      "published_utc": "2026-12-02T18:01:43+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTy1ybHpjOUxXZ0F1ekFfVzFfQUh1ZXJsTndsTDEtVzdtMFJ2SXhrZ3ZkNmw3Q1Q3SC1JOHAzN25ORWFCbWhoc1Y5SFNjRFZZTlNMV0IxY1Y1bE12STktSWlOcnRVM2Nlc3c?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:01:43+00:00",
+          "title": "Björklund Hampus - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8bf98b8c11201c8b66d4c46e",
+      "topic": "WRC",
+      "title": "Johansson Anna - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfd3JkS3pGMTNndEw0ZXlDVW84WXc5VGlnOENmbnEzNWs5cGF5NTNBQXlVajQ2MUNtS3p6anFsMGRvejQ5ZnFyMHo2NTNlLUNUdUF2a2VTMjlqTlhheFRfRWYyTlJqU1E?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Johansson Anna eWRC-results.com",
+      "published_utc": "2026-12-02T18:01:40+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfd3JkS3pGMTNndEw0ZXlDVW84WXc5VGlnOENmbnEzNWs5cGF5NTNBQXlVajQ2MUNtS3p6anFsMGRvejQ5ZnFyMHo2NTNlLUNUdUF2a2VTMjlqTlhheFRfRWYyTlJqU1E?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T18:01:40+00:00",
+          "title": "Johansson Anna - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "4dae62caa2c8642e2dbe6ec2",
+      "topic": "WRC",
+      "title": "Vidal Sylvain - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OLUd0UzBVUW5ud0wzWElHT09xMGZsdDZ5ZXN3WTVfS1JCd3Q0TmpIUjlXTW8xVHRBcUVjN203Ym53ak16bFM5UDlmWEJpTjlzRmYzUGNLVGdPZ2FySkJKTmRn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Vidal Sylvain eWRC-results.com",
+      "published_utc": "2026-12-03T13:22:58+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OLUd0UzBVUW5ud0wzWElHT09xMGZsdDZ5ZXN3WTVfS1JCd3Q0TmpIUjlXTW8xVHRBcUVjN203Ym53ak16bFM5UDlmWEJpTjlzRmYzUGNLVGdPZ2FySkJKTmRn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T13:22:58+00:00",
+          "title": "Vidal Sylvain - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "4b3c2eead4ca03fbb11eaa68",
+      "topic": "WRC",
+      "title": "Girard Mathieu - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCTkJHMjRfTl82UU5xdEprdUJjWTZRanhjeVZIQWNFREwxZGZWTnFwc2FsLXRtejRwTWJYeElqaUtRN2V5VDY1a0R5N0F1aGRERDNXN0FQd09ZM1E1V2NNZjFNb3hBUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Girard Mathieu eWRC-results.com",
+      "published_utc": "2026-12-02T16:07:35+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCTkJHMjRfTl82UU5xdEprdUJjWTZRanhjeVZIQWNFREwxZGZWTnFwc2FsLXRtejRwTWJYeElqaUtRN2V5VDY1a0R5N0F1aGRERDNXN0FQd09ZM1E1V2NNZjFNb3hBUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:07:35+00:00",
+          "title": "Girard Mathieu - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5e533c0a928a827b1e3e5aa4",
+      "topic": "WRC",
+      "title": "Pellisson Franck - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GaW1Pb0w1NGJ1SEJ0M3JoYUprOU5aWjhXYnZ2SlNpQU8xQlVzMVRSZkx3Ym9OSWp6cFB2WHpfZjZ3Q3lzbE9PcDZIZENobVpMd0RCMjRyMDlqNnlwZVFuci16dTVpRE0?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pellisson Franck eWRC-results.com",
+      "published_utc": "2026-12-02T20:27:56+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GaW1Pb0w1NGJ1SEJ0M3JoYUprOU5aWjhXYnZ2SlNpQU8xQlVzMVRSZkx3Ym9OSWp6cFB2WHpfZjZ3Q3lzbE9PcDZIZENobVpMd0RCMjRyMDlqNnlwZVFuci16dTVpRE0?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:27:56+00:00",
+          "title": "Pellisson Franck - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "fc228912ffcbb34be6947ab4",
+      "topic": "F1",
+      "title": "Wimmer Audi A6 (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRTV0WU04S2ViWWdEMVBJX2M2YUpTWmV2TFFsU1lxU2NwamFPUjBfTlkxQy1aaFkzcldlUGtxQXo5QzFLVzNoNjd1U1Bpa0lYSzFkcjJNREdYMnh0Sjgtc2t1dXlLZlE3eGVndHNUQWp1bUwyVU5aMVVyOTUxTHdvZzVENA?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Wimmer Audi A6 (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-03T12:49:36+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRTV0WU04S2ViWWdEMVBJX2M2YUpTWmV2TFFsU1lxU2NwamFPUjBfTlkxQy1aaFkzcldlUGtxQXo5QzFLVzNoNjd1U1Bpa0lYSzFkcjJNREdYMnh0Sjgtc2t1dXlLZlE3eGVndHNUQWp1bUwyVU5aMVVyOTUxTHdvZzVENA?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:49:36+00:00",
+          "title": "Wimmer Audi A6 (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "b780351cc53fa7157f2be8bc",
+      "topic": "F1",
+      "title": "Digit Power Fiat 500 (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXBzZmVPR3dfSjROYVduNk1ZWmlqZjhrTDF4WEE1WGJjNWlZZWR4YmxVcFl4aHpIX29xQzlfbF9xdVZ1WlNWeWJUdkpKLTF4dVZmRl9zWjZoTHBmcFVtUWlhbDM1R1F2WEpKS05IbXpTUVp3QWxReENuV1MxeVFaWjVOcU9SM1lhaC1F?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Digit Power Fiat 500 (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-02T20:36:33+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXBzZmVPR3dfSjROYVduNk1ZWmlqZjhrTDF4WEE1WGJjNWlZZWR4YmxVcFl4aHpIX29xQzlfbF9xdVZ1WlNWeWJUdkpKLTF4dVZmRl9zWjZoTHBmcFVtUWlhbDM1R1F2WEpKS05IbXpTUVp3QWxReENuV1MxeVFaWjVOcU9SM1lhaC1F?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T20:36:33+00:00",
+          "title": "Digit Power Fiat 500 (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "0645b104a28754b3ee7634d1",
+      "topic": "F1",
+      "title": "Lincoln LS (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42Q3lsNS00Y0NDOFNyY1pXYUUxaF8za0drb2hCdXRiWWZZSVpsdGJ5Z0E5ajI0SDk3dlhCQWJqUkktWUtEMEtTdXlhaXB4ZWNjbmtZVDgyamhjTExuaDRCOE4tYWM0bjhJQTJtQ3Y4WEpQUUlNVW8tVUlWZXo2QQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Lincoln LS (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-02T17:44:06+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42Q3lsNS00Y0NDOFNyY1pXYUUxaF8za0drb2hCdXRiWWZZSVpsdGJ5Z0E5ajI0SDk3dlhCQWJqUkktWUtEMEtTdXlhaXB4ZWNjbmtZVDgyamhjTExuaDRCOE4tYWM0bjhJQTJtQ3Y4WEpQUUlNVW8tVUlWZXo2QQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T17:44:06+00:00",
+          "title": "Lincoln LS (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "36ecdd936377ebe916a1981a",
+      "topic": "NASCAR",
+      "title": "Snowball Derby 2026: Entry list, schedule, how to watch this year's Super Late Model race at Five Flags Speedway - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUk0d1V3ZnhHQjNJZDk0VXNZRXN2TkNyN2tQdVBDdzc4VFFab2EwdWZnbDUwbUUwZGpvZlNDdFQ2QU1SWjF6enNyZFV2YTJBdVo0UFJQa3pRUFU2UnhqX05zeThvMVZhWndMRHRWdVl6UWxIT19DYWxTczFpQjNWRTU3Mm0zc0Q4QXhEWS13?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Snowball Derby 2026: Entry list, schedule, how to watch this year's Super Late Model race at Five Flags Speedway NASCAR.com",
+      "published_utc": "2026-12-03T13:57:29+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUk0d1V3ZnhHQjNJZDk0VXNZRXN2TkNyN2tQdVBDdzc4VFFab2EwdWZnbDUwbUUwZGpvZlNDdFQ2QU1SWjF6enNyZFV2YTJBdVo0UFJQa3pRUFU2UnhqX05zeThvMVZhWndMRHRWdVl6UWxIT19DYWxTczFpQjNWRTU3Mm0zc0Q4QXhEWS13?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T13:57:29+00:00",
+          "title": "Snowball Derby 2026: Entry list, schedule, how to watch this year's Super Late Model race at Five Flags Speedway - NASCAR.com"
         }
       ]
     }

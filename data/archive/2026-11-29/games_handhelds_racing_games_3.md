@@ -1,6 +1,5 @@
-# racing_games / 2026-11-29 / 候補 101–113
+# racing_games / 2026-11-29 / 候補 101–112
 
-- [Vairano Roadcourse 2026-11-29 - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE1kZFpackc2enJadGRnQVdvdjFuOEtTSDJMU1VPLUF6VmVmTzBTZ2wzcmZXQ250Mlhkei1yc1lfTDBvWndCY3kxdlZYSFhaQkRsejlmMXV0MV9fMDBsV254VXl5SnpMZ2d2OHFJcVR6Wkg1a1JY?oc=5) — OverTake｜要確認｜2026-11-29T08:15:57+00:00 UTC｜discovery_index
 - [Verve Racing 0.16.9 - overtake.gg](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHRUc1NWtMdGdzUVNVTmRUcmNXSG56T2xsa0VvdUhybDJpREdBa0JxS045NFVieldLTklwVGpSRXVrdFlYOGNDY0RzU2Y4YzdVY0NETDFYOFBtU3lVc0dBZFo4UQ?oc=5) — OverTake｜要確認｜2026-11-29T00:10:30+00:00 UTC｜discovery_index
 - [Williams FW47 Cockpit Sound - Reviews - overtake.gg](https://news.google.com/rss/articles/CBMigAFBVV95cUxOckloRnJESUFCejRjc2hNenhyOEZ1Rk5TTC1JejZ4VjVxLURRay1BWUlCMkgtd2FOby1ncDhLbDFHRVRaZGtFdkk3QVZlMlNXRkE1TXhROFdNelRBQlFERmRSSVd1VFVCZ09ycW5sZDBEN2kwbDVXVFBITWxFa2NwRA?oc=5) — OverTake｜要確認｜2026-11-29T08:55:43+00:00 UTC｜discovery_index
 - [Williams FW47 Cockpit Sound 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMid0FVX3lxTE9heUYwUWk5U1lMS21aT1p3aGhkSHU2ZktzRmxHYjdLX0xoWm5UYzMxV2k4THRWcTRUYWtiTFRVQ1Jkcm5lYXluUjRZOV9jV3RwT2djVTRrYVZIM2xTTXVHeUhmdEl1c1pCRmI3RmxQVmNnd3dGRWRv?oc=5) — OverTake｜要確認｜2026-11-29T08:55:43+00:00 UTC｜discovery_index

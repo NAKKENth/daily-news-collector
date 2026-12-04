@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-01T04:16:31+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T04:16:31+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "b6f5ea396268e65e84e1b58c",
       "topic": "NASCAR",
       "title": "Kyle Busch Archives - NASCAR.com",
@@ -210,32 +184,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T16:45:21+00:00",
           "title": "How does the FIA sports car driver grading system work? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "21263410766cbbd877553367",
-      "topic": "F1",
-      "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mercedes News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-01T07:00:15+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T07:00:15+00:00",
-          "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
     },
@@ -396,32 +344,6 @@
       ]
     },
     {
-      "id": "61e767ab6db470688e78385d",
-      "topic": "F1",
-      "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYTFNV25qVFFoZXZBeXF3X3JjY2lPWnpHeW8yQU9GM3RrdHB5M1RCdlQ5NmppelAyVDdKV01aWGtzdkFsR1pPalRkcnREVUNESUtKeEpBZw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lando Norris News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-01T04:48:26+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYTFNV25qVFFoZXZBeXF3X3JjY2lPWnpHeW8yQU9GM3RrdHB5M1RCdlQ5NmppelAyVDdKV01aWGtzdkFsR1pPalRkcnREVUNESUtKeEpBZw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T04:48:26+00:00",
-          "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "02bd333d58d80221523abd25",
       "topic": "F1",
       "title": "Alex Albon News, Results, Career, Biography & Standings - PlanetF1",
@@ -470,32 +392,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T16:50:44+00:00",
           "title": "2026 Qatar Grand Prix: The debris and pit stop that cost Russell the chance of victory - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "15702bf2cb7b060df188239e",
-      "topic": "F1",
-      "title": "Red Bull News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull News & Rumours PlanetF1",
-      "published_utc": "2026-12-01T09:05:54+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T09:05:54+00:00",
-          "title": "Red Bull News & Rumours - PlanetF1"
         }
       ]
     },
@@ -11128,6 +11024,188 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T14:05:45+00:00",
           "title": "FERRARI, ECCO GLI ORDINI DI SCUDERIA: é stata presa la giusta decisione? - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "f4fdaf83398bb1376b888550",
+      "topic": "WRC",
+      "title": "Richieri L - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xVEdlSlNVYldYX3NTQk5Cd2RDUWhrb3RWcGt5dzhadmZRWWlWUUp4cHdKVVJpRXlCUm5YbVdPWkRkR0NXLUtPcmlfTDFNN3BRWVFBdFhQSzRLVDZpQWdN?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Richieri L eWRC-results.com",
+      "published_utc": "2026-12-01T05:48:50+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xVEdlSlNVYldYX3NTQk5Cd2RDUWhrb3RWcGt5dzhadmZRWWlWUUp4cHdKVVJpRXlCUm5YbVdPWkRkR0NXLUtPcmlfTDFNN3BRWVFBdFhQSzRLVDZpQWdN?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T05:48:50+00:00",
+          "title": "Richieri L - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7e1013d88a89b48de06c6c51",
+      "topic": "WRC",
+      "title": "Widerberg Karin - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00eERKYlVmdGItMHdBQmcwWF9JSXVqTy1nNWU1V1NPbTU4OUQyZU9EZno4NWlzdS13LTkzcVgyTWNJMkhoajRiMW9QQVc0Y3FlS2Z5MGluSkNqOFFDYzdtZFpXbk1xME9I?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Widerberg Karin eWRC-results.com",
+      "published_utc": "2026-11-30T22:15:31+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00eERKYlVmdGItMHdBQmcwWF9JSXVqTy1nNWU1V1NPbTU4OUQyZU9EZno4NWlzdS13LTkzcVgyTWNJMkhoajRiMW9QQVc0Y3FlS2Z5MGluSkNqOFFDYzdtZFpXbk1xME9I?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:15:31+00:00",
+          "title": "Widerberg Karin - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d7a51eca96d8dc45d22362af",
+      "topic": "WRC",
+      "title": "Nurminen Kimmo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uMl9tNUo0SlUwWlVmNGdIR3B3YXc0bFp3cU1CMWR6SWRsamd5LTNnbEJOYlpodDhFbnJuU2syT3lpNTUyb3NnMHdmRGpILU9sQUVfSWt2UjdtdzduXzZETUhIU2Y?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Nurminen Kimmo eWRC-results.com",
+      "published_utc": "2026-12-01T05:48:50+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uMl9tNUo0SlUwWlVmNGdIR3B3YXc0bFp3cU1CMWR6SWRsamd5LTNnbEJOYlpodDhFbnJuU2syT3lpNTUyb3NnMHdmRGpILU9sQUVfSWt2UjdtdzduXzZETUhIU2Y?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T05:48:50+00:00",
+          "title": "Nurminen Kimmo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5fe1425c1577d8a00f50219c",
+      "topic": "WRC",
+      "title": "Johansson Thomas / Jakobsson Carl-Inge | 5 Trofé Östergyllen 1983 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdWdaeEtCN1R2OXBRU18xM2hKVGh1U2NpXzhDWDgxV0JSNWpjQkp1cUZpak5VWUQ5d3I5WkZkOHg2Qm4xUXFYS1FPTFJBcmlValVlY0U5dXhERWo2QkZrVzlkaXZvbkJOcGR5dEJiblliZHJ5NFY0?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Johansson Thomas / Jakobsson Carl-Inge | 5 Trofé Östergyllen 1983 eWRC-results.com",
+      "published_utc": "2026-11-30T22:31:33+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdWdaeEtCN1R2OXBRU18xM2hKVGh1U2NpXzhDWDgxV0JSNWpjQkp1cUZpak5VWUQ5d3I5WkZkOHg2Qm4xUXFYS1FPTFJBcmlValVlY0U5dXhERWo2QkZrVzlkaXZvbkJOcGR5dEJiblliZHJ5NFY0?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:31:33+00:00",
+          "title": "Johansson Thomas / Jakobsson Carl-Inge | 5 Trofé Östergyllen 1983 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "181ec4a00b2f91ba6cb5b647",
+      "topic": "WRC",
+      "title": "Eriksson Mikael / Ek Jonas | Tåsjöbacken 2007 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10c0g4b2hUWkhPeWFpT2dLTkx3ZzZtU3NyaE9pd0R0OXZZeE9YLXdEMlpsUUtjRDRURFFxT2lTX09UanpoOFlnWXNYNnR6dlEzbGd3M3JNZGxzSXRnY1RnRU40akkzN3dYY2k3YzNIUE0?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Eriksson Mikael / Ek Jonas | Tåsjöbacken 2007 eWRC-results.com",
+      "published_utc": "2026-11-30T22:09:28+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10c0g4b2hUWkhPeWFpT2dLTkx3ZzZtU3NyaE9pd0R0OXZZeE9YLXdEMlpsUUtjRDRURFFxT2lTX09UanpoOFlnWXNYNnR6dlEzbGd3M3JNZGxzSXRnY1RnRU40akkzN3dYY2k3YzNIUE0?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:09:28+00:00",
+          "title": "Eriksson Mikael / Ek Jonas | Tåsjöbacken 2007 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "bb16bae7aa88141458eedd50",
+      "topic": "WRC",
+      "title": "Marklund Jan-Olov / Marklund Tom | Tåsjöbacken 2007 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aM0c4UHN2bThpRW04WTQxMWdSOGtzRnVEbTVNWDhUTWVZLWJ4ckh4TzA0WmxGcElweXV1TkQ5TzNXYm9SWXB2bExzSW1ZVUU0ekVhRUItakZVN3FGWDg4Sl94MlRBSy1sakV4NjFNVFI?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Marklund Jan-Olov / Marklund Tom | Tåsjöbacken 2007 eWRC-results.com",
+      "published_utc": "2026-11-30T22:48:34+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aM0c4UHN2bThpRW04WTQxMWdSOGtzRnVEbTVNWDhUTWVZLWJ4ckh4TzA0WmxGcElweXV1TkQ5TzNXYm9SWXB2bExzSW1ZVUU0ekVhRUItakZVN3FGWDg4Sl94MlRBSy1sakV4NjFNVFI?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-11-30T22:48:34+00:00",
+          "title": "Marklund Jan-Olov / Marklund Tom | Tåsjöbacken 2007 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e715c47718d850c1959dd8e5",
+      "topic": "F1",
+      "title": "Liste des Homologations / Pays - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IZWVraUJQRHY0Y2FMRFA0UmhMNHlmUWJ4aU04WTJmMG5hMEx6bEZHclhGTXppUm1tb25KaTlGc2Q3M2xHTDcwaFFKR2s2V3g3SWFMSF9jOUtGOE8tWTNXOUdMaTh0T0pwOFVuZGlQWTdMdGFsLTFESjRZZFlhUQ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Liste des Homologations / Pays Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-01T08:00:00+00:00",
+      "date_jst": "2026-12-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IZWVraUJQRHY0Y2FMRFA0UmhMNHlmUWJ4aU04WTJmMG5hMEx6bEZHclhGTXppUm1tb25KaTlGc2Q3M2xHTDcwaFFKR2s2V3g3SWFMSF9jOUtGOE8tWTNXOUdMaTh0T0pwOFVuZGlQWTdMdGFsLTFESjRZZFlhUQ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T08:00:00+00:00",
+          "title": "Liste des Homologations / Pays - Federation Internationale de l'Automobile"
         }
       ]
     }
