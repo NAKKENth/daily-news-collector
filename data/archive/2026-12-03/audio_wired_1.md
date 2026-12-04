@@ -1,6 +1,7 @@
 # wired / 2026-12-03 / 候補 1–50
 
 - [Kiwi Ears、ダイナミック＋BA＋平面磁界のトライブリッドイヤホン「KE4 II」。偏りのないバランスの取れたサウンドを追求](http://www.phileweb.com/news/d-av/202612/04/66540.html) — PHILE WEB｜優先｜2026-12-03T11:43:01+00:00 UTC｜feed_published
+- [NOBUNAGA Labs、ブランド初のPCUHD複合導体を採用したイヤホンケーブル「INSPHEREシリーズ」](http://www.phileweb.com/news/d-av/202612/04/66541.html) — PHILE WEB｜優先｜2026-12-03T14:42:50+00:00 UTC｜feed_published
 - [TWISTURA、空中配線クロスオーバーを採用した10BAイヤホン「OMEGA」](http://www.phileweb.com/news/d-av/202612/04/66539.html) — PHILE WEB｜優先｜2026-12-03T13:13:12+00:00 UTC｜feed_published
 - [iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」](http://www.phileweb.com/news/d-av/202612/04/66538.html) — PHILE WEB｜優先｜2026-12-03T13:27:07+00:00 UTC｜feed_published
 - [子供向けヘッドホンやAIお絵かきプリンターなど試せる「myFirst store 二子玉川 蔦屋家電」12月4日オープン](https://www.phileweb.com/news/d-av/202612/03/66536.html) — PHILE WEB｜優先｜2026-12-03T10:25:32+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Venture Electronics Monk GT-I - Head-Fi.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ob0Nvc1ViS1FPOC1sdHdZQVdWNDE0N1luSGZ3eldmUjRpd2RIekhsbGJHWW5Cd0lmTUdkZE9oYmYweDFfVnlVNUFtbFptcms4X1hacUFUc3RhVy13Mk5uQjF6THFSWGpCYTJrYndaSGt4eWFmV3BGTw?oc=5) — Head-Fi｜要確認｜2026-12-03T13:56:25+00:00 UTC｜discovery_index
 - [Vintage or New Turntable - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9nUUZrSEdhSVlRZHBIS3ZTdjNLNmJQNlNqQ042ZEMzX0owd1YwWk1WMXUxUGhkYzZmQnVYZGVDSXg4NGNNd3hhWERMT3Rsa1B1bXBLM2FTQ0hLOWVrWXJ4UEJ3WXJkazg5UlpCSkYyazV0UQ?oc=5) — Head-Fi｜要確認｜2026-12-02T22:58:26+00:00 UTC｜discovery_index
 - [ZMF ATRIUM CLOSED - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1hS1Y0emJQVWJFekNic2lTTEF3aUp5Q3ZUcUpyTTlHMzJwSzJucV85U28wYWROSXg5WDVaMlJTdEQ0SjF6Z0tpZk5CSURyUV85aGJYUkN2WkNOUmZQbG9xZmFKaHE3VUhUYUkzbExn?oc=5) — Head-Fi｜要確認｜2026-12-02T22:59:08+00:00 UTC｜discovery_index
-- [ZMF Atrium Closed “Accelerate” Resin - Head-Fi.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPT24wbVFVYkVnRWJPV1ZVQ2NIMExPQmRkUGYzNHJ5SzVXWjN5TGlpa3FvZVcyb2J2b3pSNGhaanJLYlFHNGdrSHczUlRMRm1MWllMcnRtQUdDeUNLajBLeVV5SWV5Y2RMNlVKQzRWVDN3c0M0U29NQzJxdmwwRnBhOURLTTZsblNtTGM2LXA5dGRmVDFMLWpsQndSdnI?oc=5) — Head-Fi｜要確認｜2026-12-02T22:59:08+00:00 UTC｜discovery_index

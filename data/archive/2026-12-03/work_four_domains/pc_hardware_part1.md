@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-03 JST | 対象日と日時不明
-生成 2026-12-04T02:36:51+00:00 / 候補 309件
+生成 2026-12-04T07:43:51+00:00 / 候補 309件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -74,6 +74,8 @@ C0037 2026年11月のWindowsシェア率公開 | NichePCGamer | 12/03 00:03 feed
 C0032 2層式ラジエーターや5インチLCD搭載の水冷クーラー「iCUE LINK TITAN II 360 ULTRA LX LCD」がCORSAIRから | AKIBA PC Hotline | 12/03 07:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161037.html
 C0176 32GBメモリ搭載のビデオカード「Intel Arc Pro B65 Creator 32GB」がASRockから、価格は約29万円 | AKIBA PC Hotline | 12/03 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161394.html
 C0035 4990X BFCと4980X BFCがリーク！Nova Lake 52コアと44コアのハイエンドモデル | NichePCGamer | 12/03 05:56 feed_published | https://www.nichepcgamer.com/archives/post-134484.html
+C0141 Air派も本気で乗り換え検討か!? 300g超軽い“触れる”16型MacBook Pro | PC Watch | 12/03 11:29 article_metadata | https://pc.watch.impress.co.jp/docs/column/hothot/2161222.html
+C0028 Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待 | PC Watch | 12/03 06:13 article_metadata | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html
 C0030 AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines | Tom’s Hardware | 12/03 06:00 feed_published | https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage
 C0042 AnythingLLM 1.19.0 Hands-On: Running Local LLMs on Windows | StorageReview | 12/03 00:31 feed_published | https://www.storagereview.com/review/anythingllm-1-19-0-hands-on-running-local-llms-on-windows
 C0160 Apple Music im Auto: BMW und Mini integrieren Musikstreaming-Dienst nativ | ComputerBase | 12/03 18:29 feed_published | https://www.computerbase.de/news/mobilitaet/apple-music-im-auto-bmw-und-mini-integrieren-musikstreaming-dienst-nativ.100651
@@ -122,12 +124,10 @@ C0192 Tom Henderson Says The Game Awards 2026 Might Have Many Big Announcements,
 C0013 Trollheim: Gnomes: 95K Spieler im Playtest und ein fester Termin für Early Access | ComputerBase | 12/03 02:22 feed_published | https://www.computerbase.de/news/gaming/trollheim-gnomes-95k-spieler-im-playtest-und-ein-fester-termin-fuer-early-access.100640
 C0048 Undead Labs Takes State of Decay 3 to Secret Mode After Leaving Xbox, With PC Early Access on March 2, 2027 | Wccftech | 12/03 01:48 article_metadata | https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027
 C0044 Xbox Series X and S Games Could Get Anywhere From 2% to 16% Shader Performance Gains From a Brand-New Mesa-Based AMD Compiler | Wccftech | 12/03 07:00 feed_published | https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler
-C0141 【Hothotレビュー】Air派も本気で乗り換え検討か!? 300g超軽い“触れる”16型MacBook Pro | PC Watch | 12/03 11:29 feed_published | https://pc.watch.impress.co.jp/docs/column/hothot/2161222.html
 C0154 【やじうまPC Watch】カセットが「かわいい平成レトロ」に、「ちゃお」付録は声を吹き込む録音機 | PC Watch | 12/03 14:26 feed_published | https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html
-C0028 【やじうまミニレビュー】Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待 | PC Watch | 12/03 06:13 feed_published | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html
-C0163 バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ | PC Watch | 12/03 18:16 feed_published | https://pc.watch.impress.co.jp/docs/news/2161718.html
+C0163 バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ | PC Watch | 12/03 18:16 article_metadata | https://pc.watch.impress.co.jp/docs/news/2161718.html
 C0179 地球全土を『マインクラフト』に再現する「WorldCraft」で秋葉原の街を歩いてみた | AKIBA PC Hotline | 12/03 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/sspcgame/2161386.html
-C0155 強誘電体で軽量/低電力な次世代HDD実現へ。WDと東京科学大学が研究拠点設立 | PC Watch | 12/03 12:23 feed_published | https://pc.watch.impress.co.jp/docs/news/2161540.html
+C0155 強誘電体で軽量/低電力な次世代HDD実現へ。WDと東京科学大学が研究拠点設立 | PC Watch | 12/03 12:23 article_metadata | https://pc.watch.impress.co.jp/docs/news/2161540.html
 C0182 部分產品將採用 3 組 EPS 8 PIN 供電設計，ASUS 釋出 Intel 900 系列主機板宣傳短片 | BenchLife | 12/03 12:01 article_metadata | https://benchlife.info/asus-teases-intel-z990-motherboad-with-3-eps-8-pin-and-2l-ilm
 
 ## discovery (197)

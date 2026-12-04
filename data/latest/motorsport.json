@@ -734,32 +734,6 @@
       ]
     },
     {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-12-03T08:18:34+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T08:18:34+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "eee4232d7bde161abf22867f",
       "topic": "F1",
       "title": "Why the Las Vegas Grand Prix is special - Formula 1",
@@ -1301,7 +1275,9 @@
           "published_utc": "2026-12-02T17:00:15+00:00",
           "title": "TR3 Switches to Lamborghini Temerario GT3s, Adds Pro Entry"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "fbc2345dbe82cec8a1d13fac",
@@ -1355,7 +1331,9 @@
           "published_utc": "2026-12-02T15:14:38+00:00",
           "title": "Six Mercedes-AMG Entries Confirmed for Rolex 24"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/iwsc/six-mercedes-amg-entries-confirmed-for-rolex-24"
     },
     {
       "id": "c16f78eb7c7c86ab8e2096c6",
@@ -1726,12 +1704,12 @@
       "url": "https://www.dailysportscar.com/2026/12/02/mercedes-amg-confirms-six-car-daytona-24h-fleet.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Today’s announcement of Max Verstappen running in this year’s Rolex 24 At Daytona is the headliner in Mercedes-AMG’s six-car customer fleet for the 65th edition of the race. The #03 Verstappen Racing Mercedes-AMG GT3 EVO, run by Lone Star Racing, will compete in the GTD Pro class alongside the already-announced #69 Bartone Bros. Racing with […] The",
+      "description": "Mercedes-AMG Confirms Six-Car Daytona 24H Fleet | 75 Express GTD Pro entry and second Winward Racing car confirmed via manufacturer.......",
       "published_utc": "2026-12-02T15:10:39+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1739,11 +1717,15 @@
           "url": "https://www.dailysportscar.com/2026/12/02/mercedes-amg-confirms-six-car-daytona-24h-fleet.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T15:10:39+00:00",
           "title": "Mercedes-AMG Confirms Six-Car Daytona 24H Fleet"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T16:10:39+01:00",
+      "article_modified_raw": "2026-12-03T08:13:25+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4f46b1e8b10106ceb416791f",
@@ -2079,9 +2061,9 @@
       "description": "The fight between McLaren and Red Bull for third is not the only duel remaining in the constructors' championship.",
       "published_utc": "2026-12-02T17:10:00+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2089,11 +2071,15 @@
           "url": "https://racingnews365.com/why-haas-versus-audi-has-multi-million-significance-in-major-finale-showdown",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T17:10:00+00:00",
           "title": "Why Haas versus Audi has multi-million significance in major finale showdown"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T18:10:00+01:00",
+      "article_modified_raw": "2026-12-03T08:16:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a10fdc2b77c448a040d1aadc",
@@ -2165,9 +2151,9 @@
       "description": "Oliver Bearman has fired stinging criticism of Haas's performance in Qatar - as a final race showdown looms large for the team.",
       "published_utc": "2026-12-02T15:30:00+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2175,11 +2161,15 @@
           "url": "https://racingnews365.com/oliver-bearman-fires-stinging-eaten-alive-criticism-after-haas-error",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-02T15:30:00+00:00",
           "title": "Oliver Bearman fires stinging 'eaten alive' criticism after Haas error"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T16:30:00+01:00",
+      "article_modified_raw": "2026-12-02T16:51:24+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f25529d681cddc3dea347928",
@@ -2353,7 +2343,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Max Verstappen makes major GT announcement ahead of F1 2026 finale – round-up PlanetF1",
-      "published_utc": "2026-12-03T02:36:09+00:00",
+      "published_utc": "2026-12-02T18:10:41+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2366,7 +2356,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T02:36:09+00:00",
+          "published_utc": "2026-12-02T18:10:41+00:00",
           "title": "Max Verstappen makes major GT announcement ahead of F1 2026 finale – round-up - PlanetF1"
         }
       ]
@@ -3423,12 +3413,12 @@
       "url": "https://rallyjournal.com/kris-meeke-gets-behind-the-wheel-of-hyundai-with-an-all-too-familiar-outcome",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "The Northern Irish driver crashed into a ditch during Hyundai's development testing. Artikkeli Kris Meeke gets behind the wheel of Hyundai – with an all-too-familiar outcome julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "The Northern Irish driver crashed into a ditch during Hyundai's development testing.",
       "published_utc": "2026-12-03T06:10:00+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3436,11 +3426,15 @@
           "url": "https://rallyjournal.com/kris-meeke-gets-behind-the-wheel-of-hyundai-with-an-all-too-familiar-outcome",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T06:10:00+00:00",
           "title": "Kris Meeke gets behind the wheel of Hyundai – with an all-too-familiar outcome"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T06:10:00+00:00",
+      "article_modified_raw": "2026-12-03T06:47:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b674eae0e58f86dd3ff1ddb4",
@@ -3517,6 +3511,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T06:03:06+00:00",
           "title": "Mercedes mayhem, Lando Norris surprise and more Abu Dhabi GP predictions - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "8f1c2e21760a07276702b387",
+      "topic": "F1",
+      "title": "Charles Leclerc confirms Ferrari investigation after Qatar Grand Prix - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMDU3eGRkczNZTFpnR0gwcHhpNlZSZG1SUUtmM0R4ZnlyaEVZcEY4RDVrcEdkZElzNFZfaDh3eklDSThtNy1LeVhtSm1VQjRpTEZyQ1hncTI4ZlF5SGhpM2tTNkNsWjNNTm9OakRkSThQLU12eUVqay15NWJxVXRQOTZEckJkT0pvZkFlb2tMSnhsNmM?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Charles Leclerc confirms Ferrari investigation after Qatar Grand Prix PlanetF1",
+      "published_utc": "2026-12-03T02:08:05+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMDU3eGRkczNZTFpnR0gwcHhpNlZSZG1SUUtmM0R4ZnlyaEVZcEY4RDVrcEdkZElzNFZfaDh3eklDSThtNy1LeVhtSm1VQjRpTEZyQ1hncTI4ZlF5SGhpM2tTNkNsWjNNTm9OakRkSThQLU12eUVqay15NWJxVXRQOTZEckJkT0pvZkFlb2tMSnhsNmM?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T02:08:05+00:00",
+          "title": "Charles Leclerc confirms Ferrari investigation after Qatar Grand Prix - PlanetF1"
         }
       ]
     },
@@ -4276,7 +4296,9 @@
           "published_utc": "2026-12-03T12:31:49+00:00",
           "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "319f06eea0e944807e6291b8",
@@ -4302,7 +4324,9 @@
           "published_utc": "2026-12-03T12:16:06+00:00",
           "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7f6b8f5549c97d295d00008b",
@@ -4328,7 +4352,9 @@
           "published_utc": "2026-12-03T11:58:40+00:00",
           "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\""
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091"
     },
     {
       "id": "0cdd8e3127808b764ffd68da",
@@ -5264,7 +5290,9 @@
           "published_utc": "2026-12-03T13:11:17+00:00",
           "title": "Grasser Confirms Lamborghini Departure After 13 Seasons"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e4294ab09ba1b4c4a9a5b6c3",
@@ -5290,7 +5318,9 @@
           "published_utc": "2026-12-03T12:58:43+00:00",
           "title": "Tincknell: “Tons of Positives” to Take from Year Two of Valkyrie"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e6531337963f04958294fd35",
@@ -5316,7 +5346,9 @@
           "published_utc": "2026-12-03T11:56:25+00:00",
           "title": "Barnicoat, Gray Join Kaiser at Algarve Pro"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6488f05ae560f14b4f4576f6",
@@ -5355,12 +5387,12 @@
       "url": "https://rallyjournal.com/kalle-rovanpera-remains-doubtful-about-hankook-tyres-i-dont-think-there-is-much-of-an-option",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "The Finnish star's previous season on the Korean tyres did not go entirely as expected. Artikkeli Kalle Rovanperä remains doubtful about Hankook tyres – “I don’t think there is much of an option” julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "The Finnish star's previous season on the Korean tyres did not go entirely as expected.",
       "published_utc": "2026-12-03T11:30:00+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5368,11 +5400,15 @@
           "url": "https://rallyjournal.com/kalle-rovanpera-remains-doubtful-about-hankook-tyres-i-dont-think-there-is-much-of-an-option",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T11:30:00+00:00",
           "title": "Kalle Rovanperä remains doubtful about Hankook tyres – “I don’t think there is much of an option”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T11:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8459c8eec129e10c05395f66",
@@ -5588,7 +5624,11 @@
           "published_utc": "2026-12-03T14:59:06+00:00",
           "title": "Campbell Completes Myers Riley Mustang GT3 Lineup for Daytona"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-03",
+      "enrichment": "url_only"
     },
     {
       "id": "a32e1887fcdc16d1a798cbc3",
@@ -5670,7 +5710,9 @@
           "published_utc": "2026-12-02T18:05:00+00:00",
           "title": "Top five roles on Motorsport Jobs this week"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "55116dd0ee07247d401c8b7d",
@@ -6331,12 +6373,12 @@
       "url": "https://www.dailysportscar.com/2026/12/03/grasser-confirms-lamborghini-exit.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Grasser Racing Team has confirmed that it has mutually parted ways with Lamborghini after 15 years representing the Italian marque in GT3 competition worldwide. The Austrian squad acted as one of Lamborghini’s leading factory-supported teams throughout the lifecycle of the Hurácan GT3 before also playing a role in the debut of the Temerario GT3 thi",
+      "description": "Grasser Confirms Lamborghini Exit",
       "published_utc": "2026-12-03T13:47:43+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6344,11 +6386,15 @@
           "url": "https://www.dailysportscar.com/2026/12/03/grasser-confirms-lamborghini-exit.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T13:47:43+00:00",
           "title": "Grasser Confirms Lamborghini Exit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T14:47:43+01:00",
+      "article_modified_raw": "2026-12-03T14:47:43+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7d75fcf027ace50c1f4efdca",
@@ -6357,12 +6403,12 @@
       "url": "https://www.dailysportscar.com/2026/12/03/tr3-racing-reveals-two-car-temerario-gt3-programme-for-gt-world-america.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "This week, TR3 Racing announced it will enter two new Lamborghini Temerario GT3s in the 2027 GT World Challenge America powered by AWS series. The South Florida-based team will lead Lamborghini’s first full-season programme in GT World America since 2022, and first with the Temerario GT3 following an up-and-down first season in competition. TR3 Rac",
+      "description": "TR3 Racing Reveals Two-Car Temerario GT3 Programme For GT World America",
       "published_utc": "2026-12-03T11:38:34+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6370,25 +6416,29 @@
           "url": "https://www.dailysportscar.com/2026/12/03/tr3-racing-reveals-two-car-temerario-gt3-programme-for-gt-world-america.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T11:38:34+00:00",
           "title": "TR3 Racing Reveals Two-Car Temerario GT3 Programme For GT World America"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T12:38:34+01:00",
+      "article_modified_raw": "2026-12-03T21:08:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fca075792f29f68acf17d2f2",
       "topic": "WEC",
-      "title": "Barnicoat & Gray Join Algarve Pro Racing For 2027 ELMS",
+      "title": "Barnicoat &#038; Gray Join Algarve Pro Racing For 2027 ELMS",
       "url": "https://www.dailysportscar.com/2026/12/03/barnicoat-gray-join-algarve-pro-racing-for-2027-elms.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Algarve Pro Racing has confirmed its second crew for the 2027 European Le Mans Series season, with Oliver Gray and Ben Barnicoat joining the Portuguese squad. The British pair will share the #25 ORECA 07 – Gibson LMP2 with Matthias Kaiser for an assault on the LMP2 Pro class. Gray is switching to Algarve Pro […] The post Barnicoat & Gray Join Algar",
+      "description": "Barnicoat & Gray Join Algarve Pro Racing For 2027 ELMS",
       "published_utc": "2026-12-03T11:29:19+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6396,11 +6446,15 @@
           "url": "https://www.dailysportscar.com/2026/12/03/barnicoat-gray-join-algarve-pro-racing-for-2027-elms.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T11:29:19+00:00",
-          "title": "Barnicoat & Gray Join Algarve Pro Racing For 2027 ELMS"
+          "title": "Barnicoat &#038; Gray Join Algarve Pro Racing For 2027 ELMS"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T12:29:19+01:00",
+      "article_modified_raw": "2026-12-03T12:29:19+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cdf40f9d0b763f9ce510dd34",
@@ -6409,12 +6463,12 @@
       "url": "https://www.dailysportscar.com/2026/12/03/is-signatech-genesis-bound.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "A recent report from German publication Motorsport Aktuell has suggested a surprise third Genesis GMR-001 could line up on the FIA WEC grid in 2027, operated separately from the factory effort, by former Alpine service provider Signatech. If a deal has come off, it would be a huge surprise and mark a new direction for […] The post Is Signatech Real",
+      "description": "Is Signatech Really Genesis-Bound In 2027?",
       "published_utc": "2026-12-03T09:42:24+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6422,11 +6476,15 @@
           "url": "https://www.dailysportscar.com/2026/12/03/is-signatech-genesis-bound.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T09:42:24+00:00",
           "title": "Is Signatech Really Genesis-Bound In 2027?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T10:42:24+01:00",
+      "article_modified_raw": "2026-12-03T10:45:57+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "36a040a2902bc04cd879d08b",
@@ -7302,9 +7360,9 @@
       "description": "Mercedes has thrown down a gauntlet all other F1 teams must now match - and then beat.",
       "published_utc": "2026-12-03T06:20:00+00:00",
       "date_jst": "2026-12-03",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7312,11 +7370,15 @@
           "url": "https://racingnews365.com/mclaren-air-elements-of-concern-as-mercedes-finally-unleash-hidden-performance",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T06:20:00+00:00",
           "title": "McLaren air 'elements of concern' as Mercedes finally unleash hidden performance"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T07:20:00+01:00",
+      "article_modified_raw": "2026-12-03T09:56:28+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cf91104ed0a24c62c67233e9",
@@ -7438,7 +7500,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Aston Martin announces double driver change as Alonso and Stroll miss Abu Dhabi GP FP1 PlanetF1",
-      "published_utc": "2026-12-03T14:01:05+00:00",
+      "published_utc": "2026-12-03T13:02:45+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7451,7 +7513,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T14:01:05+00:00",
+          "published_utc": "2026-12-03T13:02:45+00:00",
           "title": "Aston Martin announces double driver change as Alonso and Stroll miss Abu Dhabi GP FP1 - PlanetF1"
         }
       ]
@@ -7542,7 +7604,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Aston Martin pressed on Esteban Ocon 2027 potential PlanetF1",
-      "published_utc": "2026-12-03T13:23:39+00:00",
+      "published_utc": "2026-12-03T13:10:52+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7555,7 +7617,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T13:23:39+00:00",
+          "published_utc": "2026-12-03T13:10:52+00:00",
           "title": "Aston Martin pressed on Esteban Ocon 2027 potential - PlanetF1"
         }
       ]
@@ -7568,7 +7630,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Red Bull identify weakness after ‘Hadjar effect’ failures PlanetF1",
-      "published_utc": "2026-12-03T09:23:39+00:00",
+      "published_utc": "2026-12-03T09:10:53+00:00",
       "date_jst": "2026-12-03",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7581,7 +7643,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T09:23:39+00:00",
+          "published_utc": "2026-12-03T09:10:53+00:00",
           "title": "Red Bull identify weakness after ‘Hadjar effect’ failures - PlanetF1"
         }
       ]
@@ -7947,32 +8009,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T16:28:59+00:00",
           "title": "a-workx BMW 2er Bewertungen - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "9c234c926fd8ee6ce61e78ef",
-      "topic": "F1",
-      "title": "Maserati Grecale Mezzanotte Sondermodell: Ein Dreizack zur Mitternacht - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmdjQXVHaTk1eVVrS2IwTzlEUFNxUXhtTXROUndGRWNLSUo4eUVsRDRaclY1dVhLeF9kWnhkbkEtTHZCbC00eUtFWUpSX3VTYW9kcFduWV82bnVsU003WksycUZwbFFqajY3LXV5ZFdrY3gwU01qUkFGLUFKdk9XZlpxem9zVU9Tc1ZSTVREazA?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Maserati Grecale Mezzanotte Sondermodell: Ein Dreizack zur Mitternacht Auto Motor und Sport",
-      "published_utc": "2026-12-03T05:00:41+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmdjQXVHaTk1eVVrS2IwTzlEUFNxUXhtTXROUndGRWNLSUo4eUVsRDRaclY1dVhLeF9kWnhkbkEtTHZCbC00eUtFWUpSX3VTYW9kcFduWV82bnVsU003WksycUZwbFFqajY3LXV5ZFdrY3gwU01qUkFGLUFKdk9XZlpxem9zVU9Tc1ZSTVREazA?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T05:00:41+00:00",
-          "title": "Maserati Grecale Mezzanotte Sondermodell: Ein Dreizack zur Mitternacht - Auto Motor und Sport"
         }
       ]
     },
@@ -8597,58 +8633,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T12:32:01+00:00",
           "title": "Ladepreis bis zu 1,35 Euro pro kWh: Warum Sie heute zu dieser Zeit nicht laden sollten - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "dd137c6af98f75879a860753",
-      "topic": "F1",
-      "title": "Drohen bald Engpässe am Schnelllader: Wie gut ist Deutschland wirklich aufgestellt? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVFrQktfZW5OeWNiNWdVdXF0aGtScGRqNS1tZ0ZwbE5BMTVQOEdiM3NNX1NNbGpHZ1FhUlBkM1ZaUHlNSlluUXAtTTVlNWJPaGV4Mm9lZ1cxNXJSNm45Qi11T2xOVHhnYVBCdmRfOW53Nll4QXF2YmVvRU9mWXcyVzRuUHAtZDJSWDVUQUFvVEhrbVhrWXY4ZHd0WHR5aDhOV21hMm5KWmF3U2lZYkZtMWM1RnRXUVhBTkYyamM0NDVJcmZkbGc?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Drohen bald Engpässe am Schnelllader: Wie gut ist Deutschland wirklich aufgestellt? Auto Motor und Sport",
-      "published_utc": "2026-12-03T05:53:02+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVFrQktfZW5OeWNiNWdVdXF0aGtScGRqNS1tZ0ZwbE5BMTVQOEdiM3NNX1NNbGpHZ1FhUlBkM1ZaUHlNSlluUXAtTTVlNWJPaGV4Mm9lZ1cxNXJSNm45Qi11T2xOVHhnYVBCdmRfOW53Nll4QXF2YmVvRU9mWXcyVzRuUHAtZDJSWDVUQUFvVEhrbVhrWXY4ZHd0WHR5aDhOV21hMm5KWmF3U2lZYkZtMWM1RnRXUVhBTkYyamM0NDVJcmZkbGc?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T05:53:02+00:00",
-          "title": "Drohen bald Engpässe am Schnelllader: Wie gut ist Deutschland wirklich aufgestellt? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "af7d4946fb7113dc0fcc84ac",
-      "topic": "F1",
-      "title": "Formel 1: Rückblick auf Abu Dhabi 2016: Titeldrama mit unerwartetem Ende - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTR2dU8yTEJyQ3dxSVhOR2tQeU9YbGdRRGExTlFVZ2pqMjdPR1cyeWluLVVXeGxwMndUczFZV0lCLTJNd3RIY1JKRjY5R1pWMTNiT2kwdXNCYWRmVE5pVDNMdDh3alBXMVRySmd3YmpPTFFlZ2NKVlN6a0tnem12MlZ4cEkzX2VmcHh2b21B?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Formel 1: Rückblick auf Abu Dhabi 2016: Titeldrama mit unerwartetem Ende Auto Motor und Sport",
-      "published_utc": "2026-12-02T23:49:21+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTR2dU8yTEJyQ3dxSVhOR2tQeU9YbGdRRGExTlFVZ2pqMjdPR1cyeWluLVVXeGxwMndUczFZV0lCLTJNd3RIY1JKRjY5R1pWMTNiT2kwdXNCYWRmVE5pVDNMdDh3alBXMVRySmd3YmpPTFFlZ2NKVlN6a0tnem12MlZ4cEkzX2VmcHh2b21B?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T23:49:21+00:00",
-          "title": "Formel 1: Rückblick auf Abu Dhabi 2016: Titeldrama mit unerwartetem Ende - Auto Motor und Sport"
         }
       ]
     },
@@ -11074,6 +11058,32 @@
       ]
     },
     {
+      "id": "2778b90f8c752d2883e47979",
+      "topic": "IndyCar",
+      "title": "Inside Line Extra: Biggest 2027 Story at AJ Foyt Racing? - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HMWFmUkc5MV9fT1BYdm4zNlZTa1hRWVE4YVppcWlGaUJKZ0NMSVEtMlBpNWpRS29ua1hMVzZVeGU4V3IzZUJBazJmTy1LQzB3RDJoM3ZvWElQOE8tbkNWUXhpbzFzX3NCQVJwa2FtTzRPWEk?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Inside Line Extra: Biggest 2027 Story at AJ Foyt Racing? INDYCAR.com",
+      "published_utc": "2026-12-03T06:20:20+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HMWFmUkc5MV9fT1BYdm4zNlZTa1hRWVE4YVppcWlGaUJKZ0NMSVEtMlBpNWpRS29ua1hMVzZVeGU4V3IzZUJBazJmTy1LQzB3RDJoM3ZvWElQOE8tbkNWUXhpbzFzX3NCQVJwa2FtTzRPWEk?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T06:20:20+00:00",
+          "title": "Inside Line Extra: Biggest 2027 Story at AJ Foyt Racing? - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "746ce2665d2b05c4611c1253",
       "topic": "F1",
       "title": "Digi-Tec Mercedes C-Klasse (Generation) Bewertungen - Auto Motor und Sport",
@@ -11778,9 +11788,9 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 15,
-    "partial": 8,
-    "deferred": 2,
+    "partial": 5,
+    "ok": 9,
+    "deferred": 11,
     "empty": 1,
     "skipped": 7
   }

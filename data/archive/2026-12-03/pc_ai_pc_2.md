@@ -1,5 +1,7 @@
 # pc / 2026-12-03 / 候補 51–100
 
+- [At Long Last, Marvel’s Iron Man Teaser Sets Its Full Reveal for December 3, Over Four Years After Motive First Teased the Game](https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive) — Wccftech｜要確認｜2026-12-02T17:00:00+00:00 UTC｜feed_published
+- [BOE starts making OLED iPad Air panels before Apple's final approval](https://www.gsmarena.com/boe_starts_making_oled_ipad_air_panels_before_apples_final_approval-news-75745.php) — GSMArena｜要確認｜2026-12-03T01:01:02+00:00 UTC｜feed_published
 - [Biwin Mini SSD CL100 1 TB im Test: Diese SSD ist kleiner als ein 5-Cent-Stück](https://www.computerbase.de/artikel/storage/biwin-mini-ssd-cl100-1-tb-test.100162) — ComputerBase｜要確認｜2026-12-03T08:00:00+00:00 UTC｜feed_published
 - [CB-Funk-Podcast #195: Ihr wolltet mehr Gaming? Hier ist mehr Gaming!](https://www.computerbase.de/news/gaming/cb-funk-podcast-195-ihr-wolltet-mehr-gaming-hier-ist-mehr-gaming.100638) — ComputerBase｜要確認｜2026-12-02T17:00:00+00:00 UTC｜feed_published
 - [Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm](https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income) — Tom’s Hardware｜要確認｜2026-12-03T13:52:34+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [Raijintek Introduces ENYO WT20, WT10, and WT5 E-ATX Server and Workstation Chassis](https://www.techpowerup.com/355426/raijintek-introduces-enyo-wt20-wt10-and-wt5-e-atx-server-and-workstation-chassis) — TechPowerUp｜要確認｜2026-12-02T22:24:45+00:00 UTC｜feed_published
 - [Stanford&#8217;s Niobium Phosphide Ribbons Conduct Better as They Shrink, the Opposite of Copper](https://hwbusters.com/news/stanfords-niobium-phosphide-ribbons-conduct-better-as-they-shrink-the-opposite-of-copper) — Hardware Busters｜要確認｜2026-12-02T19:09:48+00:00 UTC｜article_metadata
 - [SteamVR 2.19 und SteamOS 0.5: Valve macht VR-Streaming sichtbar schärfer](https://www.computerbase.de/news/gaming/steamvr-2-19-und-steamos-0-5-valve-macht-vr-streaming-sichtbar-schaerfer.100654) — ComputerBase｜要確認｜2026-12-03T11:00:00+00:00 UTC｜feed_published
-- [Supermicro and VAST Data Fit 2.95PB of Raw Flash in a 1U DBox With 32 E1.L Bays and Dual AMD EPYC Canisters](https://www.storagereview.com/news/supermicro-vast-data-dbox-2-95pb-1u-e1l-all-flash) — StorageReview｜要確認｜2026-12-02T16:24:39+00:00 UTC｜feed_published
-- [Tekken 8: 103-Jährige fordert andere Senioren im Kampfsport heraus](https://www.computerbase.de/news/gaming/tekken-8-103-jaehrige-fordert-andere-senioren-im-kampfsport-heraus.100646) — ComputerBase｜要確認｜2026-12-03T12:30:00+00:00 UTC｜feed_published

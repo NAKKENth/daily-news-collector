@@ -1,6 +1,5 @@
 # F1 / 2026-12-01 / 候補 51–100
 
-- [Liam Lawson crowned 'best of the rest' as Kimi Antonelli gets 'political' - International Media reacts](https://racingnews365.com/liam-lawson-crowned-best-of-the-rest-as-kimi-antonelli-gets-political-international-media-reacts) — RacingNews365｜要確認｜2026-11-30T17:00:00+00:00 UTC｜article_metadata
 - [Liam Lawson involved in impressive F1 season record during Qatar GP](https://racingnews365.com/liam-lawson-involved-in-impressive-f1-season-record-during-qatar-gp) — RacingNews365｜要確認｜2026-11-30T17:45:00+00:00 UTC｜article_metadata
 - [Marquez to test for Ducati two days after retirement](https://www.the-race.com/motogp/marc-marquez-testing-ducati-two-days-after-motogp-retirement) — The Race｜要確認｜2026-11-30T16:36:46+00:00 UTC｜feed_published
 - [Martin in Ducati, Pavesio smentisce: &#8220;Jorge e Ogura vogliono affrontare la sfida Yamaha&#8221;](https://www.formulapassion.it/motogp/motogp-news/martin-in-ducati-pavesio-smentisce-jorge-e-ogura-vogliono-affrontare-la-sfida-yamaha) — FormulaPassion｜要確認｜2026-12-01T13:53:48+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [【海外F1記者の視点】「メキシコやブラジルと、どちらが危険だ？」カタールでの発言がまたも物議。FIA会長ベン・スレイエムの資質を改めて考える](https://jp.motorsport.com/f1/news/who-slept-worst-last-night-mohammed-ben-sulayem/10879537) — Motorsport JP｜要確認｜2026-12-01T11:00:59+00:00 UTC｜feed_published
 - [アストンマーティン・ホンダの1年目最終戦。アップデート版ソフトウェアを投入へ……ホンダ折原エンジニア「来季にしっかり繋げていく」](https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-preview-honda/10879592) — Motorsport JP｜要確認｜2026-12-01T10:43:48+00:00 UTC｜feed_published
 - [アレックス・マルケス、兄マルクの引退に涙「世界最高の兄だと誇りを持って言える」](https://jp.motorsport.com/motogp/news/alex-marquez-on-end-of-marcs-motogp-career-something-inside-me-feels-like-its-breaking/10879330) — Motorsport JP｜要確認｜2026-12-01T10:01:23+00:00 UTC｜feed_published
+- [ホルヘ・マルティン、アプリリアとの別れに感慨「かつては”殺意さえ抱いた”人たちが恋しくなる」](https://jp.motorsport.com/motogp/news/jorge-martin-on-aprilia-exit-i-will-miss-the-people-i-wanted-to-kill-last-year/10879288) — Motorsport JP｜要確認｜2026-12-01T03:16:00+00:00 UTC｜feed_published

@@ -191,32 +191,6 @@
       ]
     },
     {
-      "id": "7e44c54201d76620b2234688",
-      "topic": "tws",
-      "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth SIG - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNG9TUnZHdnNtb2syWFZCeVExYTJ3dmx0dGx2WG4yRTI2ZWI1RnhhaWFpNjY2TUtCblhYZGRiOGlNSHh4YVVoR2J6b1h0b3Q4WXozOGFoVmx0dlAwb0lXVHEweW5ac3FDLW9xUzhzd0l0RF8xS3phSi11Y3Zldw?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth SIG Bluetooth® Technology Website",
-      "published_utc": "2026-12-02T08:46:00+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNG9TUnZHdnNtb2syWFZCeVExYTJ3dmx0dGx2WG4yRTI2ZWI1RnhhaWFpNjY2TUtCblhYZGRiOGlNSHh4YVVoR2J6b1h0b3Q4WXozOGFoVmx0dlAwb0lXVHEweW5ac3FDLW9xUzhzd0l0RF8xS3phSi11Y3Zldw?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T08:46:00+00:00",
-          "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth SIG - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "bc069de7eb4069951ea8db54",
       "topic": "tws",
       "title": "Healthcare & wellness blueprint - Bluetooth SIG - Bluetooth® Technology Website",
@@ -3743,6 +3717,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T17:54:03+00:00",
           "title": "Sennheiser MOMENTUM 4 Wireless – Pride Edition Headphones - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "42f04495ae135dff2ec572c6",
+      "topic": "tws",
+      "title": "Google has started rolling out the Pixel Camera 11 update to older Pixels - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EV1dLNkhHZmEwekZzNWU5SXkwcWdLZy1OQ3cwWno1Z2dKLWJmU3RFNWRrS0JTcUVYOEZPaGhRdk1BZVRNLUJDMVVDbHZyRWdRQ3RKZnoxV0hqbFpHOTB2djhONG51Z3hGWk1WR3FjMVViVFZveV95N245TFg2ZXc?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google has started rolling out the Pixel Camera 11 update to older Pixels Android Authority",
+      "published_utc": "2026-12-02T05:30:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EV1dLNkhHZmEwekZzNWU5SXkwcWdLZy1OQ3cwWno1Z2dKLWJmU3RFNWRrS0JTcUVYOEZPaGhRdk1BZVRNLUJDMVVDbHZyRWdRQ3RKZnoxV0hqbFpHOTB2djhONG51Z3hGWk1WR3FjMVViVFZveV95N245TFg2ZXc?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T05:30:00+00:00",
+          "title": "Google has started rolling out the Pixel Camera 11 update to older Pixels - Android Authority"
         }
       ]
     }
