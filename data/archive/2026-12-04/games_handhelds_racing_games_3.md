@@ -1,6 +1,5 @@
-# racing_games / 2026-12-04 / 候補 101–119
+# racing_games / 2026-12-04 / 候補 101–118
 
-- [UNO Racing 992 GT3 R Livery 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMid0FVX3lxTFByd25WMVpackRtZnFyTk90TnlaZXU4R2JXSExIVWFKeXg2RkVCZWU2a01kYlpvNjlqaTBlWDN1NzRzcHZWcWhGcEctZmZEam94TVlTQnlLZTdocWxPSC1jSDJ2WHJZWldEZFQybG1fOFlPSTlLb3ZN?oc=5) — OverTake｜要確認｜2026-12-04T07:48:23+00:00 UTC｜discovery_index｜同一話題候補 63c254a43fc0
 - [Verve Racing - Reviews | Page 2 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHVVZoOVQ4MV9pRG5Td0dhemJWTmh3eFhoZW85Q0JZSVdiNll6bFVKM3pvOGx6N3V4QUpyZEl6QTRvcm1wdWZGdTVPWWZpMGljekI2UHBHNWtVaVB5SVRjOHBNOFptd2hlUjBGUDlHSnJhc0lyalE?oc=5) — OverTake｜要確認｜2026-12-03T20:36:52+00:00 UTC｜discovery_index
 - [Voxotron - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81MEJ6MGlXbjJfNmljNlllYnozRXk4RzBuYTM1aWdKaTBFUXNFV3pkNUprOUg1WERwV25UWWdFRmFQQk1fbkw3alNtWWhWT0xleGRFeEZXQnFmMW9nelZLT1Z3?oc=5) — Steam racing updates｜要確認｜2026-12-03T19:24:55+00:00 UTC｜discovery_index
 - [WORKS: Motorsport Factory - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPR0l3cGF6X3p6SkEtTHNsdVUyeDFvX2hZQkRJdXFxcmlheTkwdV9oMmpPS0ZWZUk1U3EzdGtod2dWTFEtYmwzb1BXNnJ1a01SM3JhbUtiZmlHR1hDYXVuZTJFQzVrcjN2Qk90WUtFWUgxS0xfNzZz?oc=5) — Steam racing updates｜要確認｜2026-12-04T14:20:45+00:00 UTC｜discovery_index

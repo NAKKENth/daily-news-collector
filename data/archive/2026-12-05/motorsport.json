@@ -422,6 +422,32 @@
       ]
     },
     {
+      "id": "15702bf2cb7b060df188239e",
+      "topic": "F1",
+      "title": "Red Bull News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Red Bull News & Rumours PlanetF1",
+      "published_utc": "2026-12-05T12:32:28+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T12:32:28+00:00",
+          "title": "Red Bull News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "0cbc318557a8f86812e70ab4",
       "topic": "F1",
       "title": "Lewis Hamilton pitched plan to Ferrari to control on-track battles with Leclerc - PlanetF1",
@@ -497,7 +523,9 @@
           "published_utc": "2026-12-04T16:46:36+00:00",
           "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "3c67f6cfecc8251b78bd9379",
@@ -523,7 +551,9 @@
           "published_utc": "2026-12-04T16:16:24+00:00",
           "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "1d5481aed48f2ae0e5ea8881",
@@ -759,7 +789,9 @@
           "published_utc": "2026-12-04T17:58:59+00:00",
           "title": "De Phillippi, Verhagen to Defend GTD Pro Title in Hanley BMW"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/iwsc/de-phillippi-verhagen-to-defend-gtd-pro-title-in-hanley-bmw"
     },
     {
       "id": "6ba33e36517f5321dcfb3ab7",
@@ -785,7 +817,9 @@
           "published_utc": "2026-12-04T17:57:17+00:00",
           "title": "BMW Drivers Hesse, Klingmann to Make LMGT3 Debuts"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "3234ce0878d285c669e3fd7a",
@@ -811,7 +845,9 @@
           "published_utc": "2026-12-04T17:51:53+00:00",
           "title": "Harper Confirmed in WRT’s Reshuffled BMW GTP Lineup"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "21d2265186bd6a15d88c19c1",
@@ -837,7 +873,9 @@
           "published_utc": "2026-12-04T17:00:37+00:00",
           "title": "Marcus, Hampus Ericsson in GTD Pro TR3 Lamborghini at Daytona"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "3299fb21bee3851ba6f75492",
@@ -846,12 +884,12 @@
       "url": "https://rallyjournal.com/sami-pajari-crashes-heavily-spectator-actions-come-under-scrutiny",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Toyota's Sami Pajari endured a deeply disappointing start to Rallye du Dévoluy. Artikkeli Sami Pajari crashes heavily – spectator actions come under scrutiny julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Toyota's Sami Pajari endured a deeply disappointing start to Rallye du Dévoluy.",
       "published_utc": "2026-12-04T17:29:43+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -859,11 +897,15 @@
           "url": "https://rallyjournal.com/sami-pajari-crashes-heavily-spectator-actions-come-under-scrutiny",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:29:43+00:00",
           "title": "Sami Pajari crashes heavily – spectator actions come under scrutiny"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:29:43+00:00",
+      "article_modified_raw": "2026-12-04T17:29:46+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f460361ac8e376c5755607b0",
@@ -1324,16 +1366,16 @@
     {
       "id": "7735eea69366378950fbf1ef",
       "topic": "WEC",
-      "title": "Verhagen & De Phillippi To Defend GTD Pro Championship With HMI",
+      "title": "Verhagen &#038; De Phillippi To Defend GTD Pro Championship With HMI",
       "url": "https://www.dailysportscar.com/2026/12/04/verhagen-de-phillippi-to-defend-gtd-pro-championship-with-hmi.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Hanley Motorsports Incorporated (HMI) purchased the assets of reigning IMSA GTD Pro champion team Paul Miller Racing in the off-season – and today, the team has announced it will retain the title-winning core line-up of Neil Verhagen and Connor De Phillippi. BMW M works drivers Verhagen and De Phillippi will pilot the #46 BMW M4 […] The post Verhag",
+      "description": "Verhagen & De Phillippi To Defend GTD Pro Championship With HMI | All-works line-up in #46 BMW with Hesse and Pepper set for endurance races",
       "published_utc": "2026-12-04T18:00:35+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1341,11 +1383,15 @@
           "url": "https://www.dailysportscar.com/2026/12/04/verhagen-de-phillippi-to-defend-gtd-pro-championship-with-hmi.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T18:00:35+00:00",
-          "title": "Verhagen & De Phillippi To Defend GTD Pro Championship With HMI"
+          "title": "Verhagen &#038; De Phillippi To Defend GTD Pro Championship With HMI"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T19:00:35+01:00",
+      "article_modified_raw": "2026-12-04T22:01:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5469a1ef6cb08327fa0743a8",
@@ -1384,12 +1430,12 @@
       "url": "https://www.dailysportscar.com/2026/12/04/tr3-racing-enters-daytona-with-new-lamborghini-temerario-gt3.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Two days after announcing it will field a pair of Lamborghini Temerario GT3s in GT World Challenge America, South Florida-based TR3 Racing has announced it will enter the upcoming Rolex 24 At Daytona, also running the new Temerario GT3. Lamborghini Squadra Corse factory driver Andrea Caldarelli will headline the four-driver crew in the #63 Lamborgh",
+      "description": "TR3 Racing Enters Daytona With New Lamborghini Temerario GT3 | Caldarelli, Morad, and the Ericsson brothers set to battle in GTD Pro......",
       "published_utc": "2026-12-04T17:20:25+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1397,11 +1443,15 @@
           "url": "https://www.dailysportscar.com/2026/12/04/tr3-racing-enters-daytona-with-new-lamborghini-temerario-gt3.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:20:25+00:00",
           "title": "TR3 Racing Enters Daytona With New Lamborghini Temerario GT3"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:20:25+01:00",
+      "article_modified_raw": "2026-12-04T22:04:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4cb8ddc5f5b7f809f47e207c",
@@ -1629,9 +1679,9 @@
       "description": "Isack Hadjar had a tough day at the office on Friday in Abu Dhabi.",
       "published_utc": "2026-12-04T17:04:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1639,11 +1689,15 @@
           "url": "https://racingnews365.com/isack-hadjar-voices-red-bull-almost-crashed-concern-in-abu-dhabi",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:04:00+00:00",
           "title": "Isack Hadjar voices Red Bull 'almost crashed' concern in Abu Dhabi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:04:00+01:00",
+      "article_modified_raw": "2026-12-05T08:00:47+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f4571e21527b5a937028c865",
@@ -1655,9 +1709,9 @@
       "description": "Lance Stroll was summoned to the stewards following an incident involving Oscar Piastri during FP2.",
       "published_utc": "2026-12-04T16:09:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1665,11 +1719,15 @@
           "url": "https://racingnews365.com/lance-stroll-learns-stewards-verdict-after-frightening-incident",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:09:00+00:00",
           "title": "Lance Stroll learns stewards' verdict after frightening incident"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:09:00+01:00",
+      "article_modified_raw": "2026-12-04T20:00:33+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "15a0dea1f9f780ba7a980adf",
@@ -1733,9 +1791,9 @@
       "description": "Porsche's quest to take Ayhancan Güven from DTM to Formula E is officially complete.",
       "published_utc": "2026-12-04T15:01:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1743,11 +1801,15 @@
           "url": "https://racingnews365.com/fia-grant-dtm-champion-licence-as-formula-e-switch-confirmed",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:01:00+00:00",
           "title": "FIA grant DTM champion licence as Formula E switch confirmed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T16:01:00+01:00",
+      "article_modified_raw": "2026-12-03T18:48:16+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7b9f21835c033cbf60638973",
@@ -1835,7 +1897,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "FIA confirms Lance Stroll punishment after Oscar Piastri investigation PlanetF1",
-      "published_utc": "2026-12-04T16:15:30+00:00",
+      "published_utc": "2026-12-05T13:52:13+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1848,7 +1910,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:15:30+00:00",
+          "published_utc": "2026-12-05T13:52:13+00:00",
           "title": "FIA confirms Lance Stroll punishment after Oscar Piastri investigation - PlanetF1"
         }
       ]
@@ -2227,7 +2289,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "PRACTICE DEBRIEF: Are we set for a McLaren vs Red Bull shootout in Abu Dhabi? Formula 1",
-      "published_utc": "2026-12-04T17:41:56+00:00",
+      "published_utc": "2026-12-04T17:11:18+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2240,7 +2302,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:41:56+00:00",
+          "published_utc": "2026-12-04T17:11:18+00:00",
           "title": "PRACTICE DEBRIEF: Are we set for a McLaren vs Red Bull shootout in Abu Dhabi? - Formula 1"
         }
       ]
@@ -2805,7 +2867,9 @@
           "published_utc": "2026-12-04T19:58:14+00:00",
           "title": "JDC-Miller Porsche 963 to Remain in 2025 Spec"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a211d7f1c71c088072734a16",
@@ -5026,12 +5090,12 @@
       "url": "https://rallyjournal.com/new-wrc-cars-have-sparked-discontent-sami-pajari-takes-a-different-view",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Sami Pajari's preparations for the 2027 rally season suffered an unfortunate setback on the Devoluy Rally shakedown when his car slid off the road. Artikkeli New WRC cars have sparked discontent – Sami Pajari takes a different view julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Sami Pajari's preparations for the 2027 rally season suffered an unfortunate setback on the Devoluy Rally shakedown when his car slid off the road.",
       "published_utc": "2026-12-05T06:45:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5039,11 +5103,15 @@
           "url": "https://rallyjournal.com/new-wrc-cars-have-sparked-discontent-sami-pajari-takes-a-different-view",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T06:45:00+00:00",
           "title": "New WRC cars have sparked discontent – Sami Pajari takes a different view"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T06:45:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ba1c6fc31eeaa2984f3f6709",
@@ -5069,7 +5137,9 @@
           "published_utc": "2026-12-05T11:39:23+00:00",
           "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639"
     },
     {
       "id": "ad8f95322b24889561321cad",
@@ -5095,7 +5165,9 @@
           "published_utc": "2026-12-05T09:11:00+00:00",
           "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "80f42b5572a7b63082bc376d",
@@ -5324,12 +5396,12 @@
       "url": "https://rallyjournal.com/kalle-rovanpera-opens-up-on-his-future-plans",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Kalle Rovanperä's plans for a career in single-seater racing were derailed by health issues right at the start of last year. Artikkeli Kalle Rovanperä opens up on his future plans julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Kalle Rovanperä's plans for a career in single-seater racing were derailed by health issues right at the start of last year.",
       "published_utc": "2026-12-05T11:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5337,11 +5409,15 @@
           "url": "https://rallyjournal.com/kalle-rovanpera-opens-up-on-his-future-plans",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:30:00+00:00",
           "title": "Kalle Rovanperä opens up on his future plans"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T11:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ea5eb8b8b13702bf091bbe1f",
@@ -5350,12 +5426,12 @@
       "url": "https://rallyjournal.com/sebastien-ogier-makes-surprise-move-not-seen-for-12-years",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Toyota's Sébastien Ogier spent two days testing the new Toyota GR GT3 racing car at the Barcelona circuit ahead of its competition debut next year. Artikkeli Sébastien Ogier makes surprise move not seen for 12 years julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Toyota's Sébastien Ogier spent two days testing the new Toyota GR GT3 racing car at the Barcelona circuit ahead of its competition debut next year.",
       "published_utc": "2026-12-05T09:12:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5363,11 +5439,15 @@
           "url": "https://rallyjournal.com/sebastien-ogier-makes-surprise-move-not-seen-for-12-years",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T09:12:00+00:00",
           "title": "Sébastien Ogier makes surprise move not seen for 12 years"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T09:12:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ed776a07ff4e5c43801c9ffa",
@@ -6800,6 +6880,32 @@
       ]
     },
     {
+      "id": "27ce0420093af30de165b91e",
+      "topic": "F1",
+      "title": "Lewis Hamilton branded ‘hypocrite’ by Elon Musk over ‘trillionaire’ theory - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kcGtUWmdUZjg1Zl9ZZVlXUUJYNTBtTDQ4a2RUWGw1VlRfMmJEYzRGSGhWSXZyTW9JR3BGX25QTXdLZkE4V0w1YUVrZF9YVDBFcXBiSGZzSklkcmZwOWtnbTBTc09CUGhhOUxIUkhyNWh1eXdSNEJNMC1ZUF8?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton branded ‘hypocrite’ by Elon Musk over ‘trillionaire’ theory PlanetF1",
+      "published_utc": "2026-12-05T11:51:07+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kcGtUWmdUZjg1Zl9ZZVlXUUJYNTBtTDQ4a2RUWGw1VlRfMmJEYzRGSGhWSXZyTW9JR3BGX25QTXdLZkE4V0w1YUVrZF9YVDBFcXBiSGZzSklkcmZwOWtnbTBTc09CUGhhOUxIUkhyNWh1eXdSNEJNMC1ZUF8?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T11:51:07+00:00",
+          "title": "Lewis Hamilton branded ‘hypocrite’ by Elon Musk over ‘trillionaire’ theory - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "c320e5791950e8a16fd6f1ba",
       "topic": "F1",
       "title": "Toto Wolff makes new admission after damning Cadillac F1 sale comments - PlanetF1",
@@ -6859,7 +6965,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Charles Leclerc calls for new Ferrari investigation in F1 2027 warning PlanetF1",
-      "published_utc": "2026-12-05T13:08:25+00:00",
+      "published_utc": "2026-12-05T01:36:09+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6872,34 +6978,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:08:25+00:00",
+          "published_utc": "2026-12-05T01:36:09+00:00",
           "title": "Charles Leclerc calls for new Ferrari investigation in F1 2027 warning - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "851fb9dbf5a22930553d0953",
-      "topic": "F1",
-      "title": "800 Volt allein reichen nicht – BMW i3 und Mercedes C 400 im großen Duell - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWTJfT1hLb2R0SGV1amNvRGtLU3pzd0F2VlZ1ajg5YjNpSkVrcExwZzVZeHU1a0plOUUwWGVIYUtheWl5Z3ZPQWJkZDJaelhnQTRaQ1VtVkJNckpkdUxpQ2FUaDVBLURSSzNQZzRUQndhMlhPeFI0bzd0VDI1ekZBN1hfYURKQk1sOWNmODFhdFBqRl9QeTBZ?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "800 Volt allein reichen nicht – BMW i3 und Mercedes C 400 im großen Duell Auto Motor und Sport",
-      "published_utc": "2026-12-05T04:06:55+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWTJfT1hLb2R0SGV1amNvRGtLU3pzd0F2VlZ1ajg5YjNpSkVrcExwZzVZeHU1a0plOUUwWGVIYUtheWl5Z3ZPQWJkZDJaelhnQTRaQ1VtVkJNckpkdUxpQ2FUaDVBLURSSzNQZzRUQndhMlhPeFI0bzd0VDI1ekZBN1hfYURKQk1sOWNmODFhdFBqRl9QeTBZ?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T04:06:55+00:00",
-          "title": "800 Volt allein reichen nicht – BMW i3 und Mercedes C 400 im großen Duell - Auto Motor und Sport"
         }
       ]
     },
@@ -6963,7 +7043,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Robotersoldat Dasheng: Was Chinas Kampfroboter und sein Wolfsrudel können Auto Motor und Sport",
-      "published_utc": "2026-12-05T09:21:58+00:00",
+      "published_utc": "2026-12-05T12:39:54+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6976,7 +7056,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T09:21:58+00:00",
+          "published_utc": "2026-12-05T12:39:54+00:00",
           "title": "Robotersoldat Dasheng: Was Chinas Kampfroboter und sein Wolfsrudel können - Auto Motor und Sport"
         }
       ]
@@ -6989,7 +7069,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Neue Pirelli-Reifen: Zwei Intermediates und C6-Comeback Auto Motor und Sport",
-      "published_utc": "2026-12-05T12:48:25+00:00",
+      "published_utc": "2026-12-05T08:27:26+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7002,7 +7082,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:48:25+00:00",
+          "published_utc": "2026-12-05T08:27:26+00:00",
           "title": "Formel 1: Neue Pirelli-Reifen: Zwei Intermediates und C6-Comeback - Auto Motor und Sport"
         }
       ]
@@ -7041,7 +7121,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "So werden Sie zum Experten: Mögliche Probleme am 3er (F30) selbst erkennen Auto Motor und Sport",
-      "published_utc": "2026-12-05T12:08:18+00:00",
+      "published_utc": "2026-12-05T07:06:58+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7054,7 +7134,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:08:18+00:00",
+          "published_utc": "2026-12-05T07:06:58+00:00",
           "title": "So werden Sie zum Experten: Mögliche Probleme am 3er (F30) selbst erkennen - Auto Motor und Sport"
         }
       ]
@@ -7223,7 +7303,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "\"Weil die Firma das jetzt braucht\": Von diesen 14 Autos hat sich JP Kraemer getrennt Auto Motor und Sport",
-      "published_utc": "2026-12-05T11:32:05+00:00",
+      "published_utc": "2026-12-05T14:47:08+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7236,7 +7316,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T11:32:05+00:00",
+          "published_utc": "2026-12-05T14:47:08+00:00",
           "title": "\"Weil die Firma das jetzt braucht\": Von diesen 14 Autos hat sich JP Kraemer getrennt - Auto Motor und Sport"
         }
       ]
@@ -7275,7 +7355,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Bis zu 2.000 Kilo am Haken: Das ist für den elektrischen Zeekr 8X vorgesehen Auto Motor und Sport",
-      "published_utc": "2026-12-05T12:53:13+00:00",
+      "published_utc": "2026-12-05T09:51:58+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7288,7 +7368,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:53:13+00:00",
+          "published_utc": "2026-12-05T09:51:58+00:00",
           "title": "Bis zu 2.000 Kilo am Haken: Das ist für den elektrischen Zeekr 8X vorgesehen - Auto Motor und Sport"
         }
       ]
@@ -7301,7 +7381,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Bußgelder-Aufschlag: Hier zahlen Sie mit 205 PS mehr Strafe Auto Motor und Sport",
-      "published_utc": "2026-12-05T05:53:17+00:00",
+      "published_utc": "2026-12-05T10:42:09+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7314,7 +7394,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T05:53:17+00:00",
+          "published_utc": "2026-12-05T10:42:09+00:00",
           "title": "Bußgelder-Aufschlag: Hier zahlen Sie mit 205 PS mehr Strafe - Auto Motor und Sport"
         }
       ]
@@ -7327,7 +7407,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "„Fahrer sind traumatisierte Kinder“ Auto Motor und Sport",
-      "published_utc": "2026-12-05T05:58:18+00:00",
+      "published_utc": "2026-12-05T09:56:58+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7340,7 +7420,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T05:58:18+00:00",
+          "published_utc": "2026-12-05T09:56:58+00:00",
           "title": "„Fahrer sind traumatisierte Kinder“ - Auto Motor und Sport"
         }
       ]
@@ -7561,7 +7641,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "250 bis 300 Kilometer geplant: Welche Reichweite VW für den ID. Up anstrebt Auto Motor und Sport",
-      "published_utc": "2026-12-05T13:16:58+00:00",
+      "published_utc": "2026-12-05T06:12:55+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7574,7 +7654,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:16:58+00:00",
+          "published_utc": "2026-12-05T06:12:55+00:00",
           "title": "250 bis 300 Kilometer geplant: Welche Reichweite VW für den ID. Up anstrebt - Auto Motor und Sport"
         }
       ]
@@ -7981,7 +8061,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "F1 Abu Dhabi GP: Qualifying and final practice updates, results, stream and highlights from final Formula 1 round of 2026 at Yas Marina Circuit Sky Sports",
-      "published_utc": "2026-12-05T12:06:10+00:00",
+      "published_utc": "2026-12-05T10:08:08+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7994,7 +8074,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:06:10+00:00",
+          "published_utc": "2026-12-05T10:08:08+00:00",
           "title": "F1 Abu Dhabi GP: Qualifying and final practice updates, results, stream and highlights from final Formula 1 round of 2026 at Yas Marina Circuit - Sky Sports"
         }
       ]
@@ -8318,12 +8398,12 @@
       "url": "https://rallyjournal.com/kalle-rovanpera-shows-no-rust-as-he-takes-immediate-rally-lead",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Finnish star Kalle Rovanperä made a lively return to competitive rallying in France on Saturday. Artikkeli Kalle Rovanperä shows no rust as he takes immediate rally lead julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Finnish star Kalle Rovanperä made a lively return to competitive rallying in France on Saturday.",
       "published_utc": "2026-12-05T14:29:18+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8331,11 +8411,15 @@
           "url": "https://rallyjournal.com/kalle-rovanpera-shows-no-rust-as-he-takes-immediate-rally-lead",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T14:29:18+00:00",
           "title": "Kalle Rovanperä shows no rust as he takes immediate rally lead"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T14:29:18+00:00",
+      "article_modified_raw": "2026-12-05T14:29:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ae616d7fabd88fe61fcd3cb8",
@@ -8344,12 +8428,12 @@
       "url": "https://rallyjournal.com/french-motorsport-crisis-takes-new-turn-amid-major-behind-the-scenes-talks",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "The French motorsport federation FFSA said in a statement issued yesterday that it is still awaiting the sports ministry's formal decision on its licence. Artikkeli French motorsport crisis takes new turn amid major behind-the-scenes talks julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "The French motorsport federation FFSA said in a statement issued yesterday that it is still awaiting the sports ministry's formal decision on its licence.",
       "published_utc": "2026-12-05T13:35:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8357,11 +8441,15 @@
           "url": "https://rallyjournal.com/french-motorsport-crisis-takes-new-turn-amid-major-behind-the-scenes-talks",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T13:35:00+00:00",
           "title": "French motorsport crisis takes new turn amid major behind-the-scenes talks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T13:35:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ee40cb75c1dc1b773191fe2",
@@ -8599,7 +8687,9 @@
           "published_utc": "2026-12-05T09:55:34+00:00",
           "title": "バッテリーなんて大っ嫌いだ！ ノリス、2030年の次世代PUを待ち望む「今はレースにあってはならない、不必要な要素がたくさん」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b663017088f03fe3fb8a9ffd",
@@ -8625,7 +8715,9 @@
           "published_utc": "2026-12-05T09:12:15+00:00",
           "title": "2027年のF1、C6タイヤ復活＆インターミディエイトタイヤが2種類に！ ピレリが新タイヤレンジを発表"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/f1-2027-rd9-pirelli-tyre-renge-c6-2intermidieitetyre/10880595"
     },
     {
       "id": "087cde1109e021062534eb40",
@@ -8733,7 +8825,9 @@
           "published_utc": "2026-12-05T07:03:51+00:00",
           "title": "ストロール、アブダビGPのFP2でピアストリとニアミスし戒告処分。不具合に加えピットリミッターも誤作動"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d1773a615c09ba98c98edde4",
@@ -8759,7 +8853,9 @@
           "published_utc": "2026-12-05T04:12:17+00:00",
           "title": "ハミルトンは「戦略責任者でもチーフでもない」フェラーリ代表、ドライバー提案認めつつも釘刺し？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7b4bb34ec2bf84e93f6ef874",
@@ -8813,7 +8909,9 @@
           "published_utc": "2026-12-05T03:28:49+00:00",
           "title": "レッドブル、マクラーレンの速さに驚き「何か上積みを見つけなければならない」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c8a3c52cac698ebf91116aed",
@@ -8839,7 +8937,9 @@
           "published_utc": "2026-12-05T03:01:19+00:00",
           "title": "メルセデス、カタール圧勝から一転アブダビは初日0.6秒遅れ！ 「今シーズンで最も厳しい金曜日」改善のためチーム奔走"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6fa43af6ae211e50a5235e94",
@@ -8934,12 +9034,12 @@
       "url": "https://www.dailysportscar.com/2026/12/05/gt500-standings-finalised-after-rookie-racing-appeal-dismissed.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "The Japan Automobile Federation (JAF) has dismissed the appeal from ROOKIE Racing (TGR Team ENEOS ROOKIE) which had been disqualified from the penultimate race of the Autobacs SUPER GT Series at Mobility Resort Motegi. The #14 Toyota GR Supra GT500 of Nirei Fukuzumi and Kazuya Oshima finished second in the race before being disqualified due […] The",
+      "description": "The Japan Automobile Federation (JAF) has dismissed the appeal from ROOKIE Racing (TGR Team ENEOS ROOKIE) which had been disqualified from the penultimate race",
       "published_utc": "2026-12-05T09:10:41+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8947,11 +9047,15 @@
           "url": "https://www.dailysportscar.com/2026/12/05/gt500-standings-finalised-after-rookie-racing-appeal-dismissed.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T09:10:41+00:00",
           "title": "GT500 Standings Finalised After ROOKIE Racing Appeal Dismissed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T10:10:41+01:00",
+      "article_modified_raw": "2026-12-05T17:43:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "270b9cb8f88536f423dbf6a1",
@@ -8968,6 +9072,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e5ead15cdb96",
       "sources": [
         {
           "url": "https://www.dailysportscar.com/2026/12/04/sebring-12hrs-2027-from-project-100.html",
@@ -9582,16 +9687,16 @@
     {
       "id": "f645317888c6903f43b94109",
       "topic": "F1",
-      "title": "Tesla Cybercab, “atti indicibili” di alcuni passeggeri",
+      "title": "Tesla Cybercab, &#8220;atti indicibili&#8221; di alcuni passeggeri",
       "url": "https://www.formulapassion.it/auto/auto-news/tesla-cybercab-atti-indicibili-passeggeri-musk",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Secondo Musk i sedili dovranno essere progettati per essere facili da pulire in caso di contaminazione da fluidi corporei",
+      "description": "Secondo il CEO di Tesla i sedili dovranno essere progettati per essere facili da pulire in caso di contaminazione da fluidi corporei",
       "published_utc": "2026-12-05T12:45:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9599,11 +9704,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/tesla-cybercab-atti-indicibili-passeggeri-musk",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T12:45:00+00:00",
-          "title": "Tesla Cybercab, “atti indicibili” di alcuni passeggeri"
+          "title": "Tesla Cybercab, &#8220;atti indicibili&#8221; di alcuni passeggeri"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:45:00+00:00",
+      "article_modified_raw": "2026-12-05T12:45:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c421e9bf82aff64e59509e96",
@@ -9667,9 +9776,9 @@
       "description": "Qualifying at the Yas Marina Circuit has been red-flagged in Q2.",
       "published_utc": "2026-12-05T14:38:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9677,11 +9786,15 @@
           "url": "https://racingnews365.com/abu-dhabi-gp-qualifying-red-flagged-with-significant-championship-implications",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T14:38:00+00:00",
           "title": "Abu Dhabi GP qualifying red-flagged with significant championship implications"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:38:00+01:00",
+      "article_modified_raw": "2026-12-05T19:27:52+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "90aa1e4c0632079830042f31",
@@ -9693,9 +9806,9 @@
       "description": "Oliver Bearman is preparing to lead Haas into a final race showdown with Audi for seventh in the constructors' standings.",
       "published_utc": "2026-12-05T12:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9703,11 +9816,15 @@
           "url": "https://racingnews365.com/a-small-fish-in-a-big-pond-why-final-f1-race-showdown-is-so-important-for-haas",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T12:30:00+00:00",
           "title": "'A small fish in a big pond' - Why final F1 race showdown is so important for Haas"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T13:30:00+01:00",
+      "article_modified_raw": "2026-12-05T14:01:38+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8d6922a15f46e0a0770b3666",
@@ -9827,9 +9944,9 @@
       "description": "Alex Albon will be working with a new race engineer for the 2027 F1 season.",
       "published_utc": "2026-12-05T10:50:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9837,11 +9954,15 @@
           "url": "https://racingnews365.com/alex-albon-to-run-touching-tribute-as-vital-williams-relationship-to-end",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T10:50:00+00:00",
           "title": "Alex Albon to run touching tribute as vital Williams relationship to end"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T11:50:00+01:00",
+      "article_modified_raw": "2026-12-05T11:50:41+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b0f1b56cf04ae78409157801",
@@ -11576,32 +11697,6 @@
       ]
     },
     {
-      "id": "2589a94c025ac9224e284b2d",
-      "topic": "F1",
-      "title": "Isack Hadjar telemetry data under microscope as key Red Bull decision emerges - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlFlQ1RpMEFIVFc1Qk1lckl6LWNDVUZVTTFCTEZFS2ttTG05Z2lhWk44Q2ZlM012bXJhRUZobVBLXzhOTkt2MXFsQW50NEcwbFNMWTFVaDRVMGxXM1ZiVlJUYmVBRFExazRfOVYwMU1ZdUFpU0NERXgtUnc0MHJxTWJUT0NEOTZjMVR4YjR2V3c1Nmc0SHV6RHRhV1VKcEtaUElPVFpB?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Isack Hadjar telemetry data under microscope as key Red Bull decision emerges PlanetF1",
-      "published_utc": "2026-12-05T08:14:21+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlFlQ1RpMEFIVFc1Qk1lckl6LWNDVUZVTTFCTEZFS2ttTG05Z2lhWk44Q2ZlM012bXJhRUZobVBLXzhOTkt2MXFsQW50NEcwbFNMWTFVaDRVMGxXM1ZiVlJUYmVBRFExazRfOVYwMU1ZdUFpU0NERXgtUnc0MHJxTWJUT0NEOTZjMVR4YjR2V3c1Nmc0SHV6RHRhV1VKcEtaUElPVFpB?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:14:21+00:00",
-          "title": "Isack Hadjar telemetry data under microscope as key Red Bull decision emerges - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "5eeded3165c7e5d052e634fe",
       "topic": "F1",
       "title": "‘Is he driving it?’ – Lando Norris addresses McLaren claim over F1 2026 improvements - PlanetF1",
@@ -11609,7 +11704,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "‘Is he driving it?’ – Lando Norris addresses McLaren claim over F1 2026 improvements PlanetF1",
-      "published_utc": "2026-12-05T11:07:34+00:00",
+      "published_utc": "2026-12-05T13:38:25+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11622,7 +11717,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T11:07:34+00:00",
+          "published_utc": "2026-12-05T13:38:25+00:00",
           "title": "‘Is he driving it?’ – Lando Norris addresses McLaren claim over F1 2026 improvements - PlanetF1"
         }
       ]
@@ -11635,7 +11730,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "FIA confirms Abu Dhabi Grand Prix punishment after Verstappen investigation PlanetF1",
-      "published_utc": "2026-12-05T12:53:05+00:00",
+      "published_utc": "2026-12-05T13:38:10+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11648,7 +11743,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:53:05+00:00",
+          "published_utc": "2026-12-05T13:38:10+00:00",
           "title": "FIA confirms Abu Dhabi Grand Prix punishment after Verstappen investigation - PlanetF1"
         }
       ]
@@ -11661,7 +11756,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Reicht eine HU für diese Mercedes W124 ohne reguläre Erstzulassung? Auto Motor und Sport",
-      "published_utc": "2026-12-05T14:13:26+00:00",
+      "published_utc": "2026-12-05T14:20:36+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11674,34 +11769,8 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T14:13:26+00:00",
+          "published_utc": "2026-12-05T14:20:36+00:00",
           "title": "Reicht eine HU für diese Mercedes W124 ohne reguläre Erstzulassung? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "b20e35fc03f95eda70886f96",
-      "topic": "F1",
-      "title": "Formel 1: GP Abu Dhabi Qualifying: Rückschlag für Audi im Kampf um P7 - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ241OThxaGQzSEJJRFpFbTJ2bGdVelBNbFBSWm5JNWF2N0E5czNocGp6ZW92VnZpcExlam9kNGVmOU1uSzVCblNhX2VLZ3lSZ2hpMFNhY0p3WUtERFBlVHoxcy1HLTlCTmN3dXprTEtiVEpmSnVOYnd1dzNoalhENFRmblRVNG9ZcHRsVmotOA?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Formel 1: GP Abu Dhabi Qualifying: Rückschlag für Audi im Kampf um P7 Auto Motor und Sport",
-      "published_utc": "2026-12-05T00:20:43+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ241OThxaGQzSEJJRFpFbTJ2bGdVelBNbFBSWm5JNWF2N0E5czNocGp6ZW92VnZpcExlam9kNGVmOU1uSzVCblNhX2VLZ3lSZ2hpMFNhY0p3WUtERFBlVHoxcy1HLTlCTmN3dXprTEtiVEpmSnVOYnd1dzNoalhENFRmblRVNG9ZcHRsVmotOA?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T00:20:43+00:00",
-          "title": "Formel 1: GP Abu Dhabi Qualifying: Rückschlag für Audi im Kampf um P7 - Auto Motor und Sport"
         }
       ]
     },
@@ -11975,6 +12044,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T13:05:38+00:00",
           "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "da9ec7d3587faa139f4896e6",
+      "topic": "F1",
+      "title": "What are the tyre strategy options for the Abu Dhabi GP? - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0ozb1FDRkJYVzduaTZtLUxZVURiRW5SbGlHRmxMbll6OWVKbTM5clV5emhPZjBqVzlxMDl2M1VPM2c0VFF0UWpIN2NycVphTTNrQ0dTTmNsRzVRR2tfdnV1OVVHWW05V3hRVjgwRHNmOXFpVjBTVVBaOGQ4ZkVkT05FRjFPSUFPV2hKV2dwMGhvSjBURnlLdGM2SS1XcnVpa1U4T2wyTTVOVF8tLUNoam0weGUzSTBsMnBycWJoMlhWR2xjS0J0UWtNSQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "What are the tyre strategy options for the Abu Dhabi GP? Formula 1",
+      "published_utc": "2026-12-05T13:16:30+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0ozb1FDRkJYVzduaTZtLUxZVURiRW5SbGlHRmxMbll6OWVKbTM5clV5emhPZjBqVzlxMDl2M1VPM2c0VFF0UWpIN2NycVphTTNrQ0dTTmNsRzVRR2tfdnV1OVVHWW05V3hRVjgwRHNmOXFpVjBTVVBaOGQ4ZkVkT05FRjFPSUFPV2hKV2dwMGhvSjBURnlLdGM2SS1XcnVpa1U4T2wyTTVOVF8tLUNoam0weGUzSTBsMnBycWJoMlhWR2xjS0J0UWtNSQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:16:30+00:00",
+          "title": "What are the tyre strategy options for the Abu Dhabi GP? - Formula 1"
         }
       ]
     },
@@ -12367,6 +12462,63 @@
           "title": "Chervier Jean-Claude - eWRC-results.com"
         }
       ]
+    },
+    {
+      "id": "3d311242d267ca17809acab6",
+      "topic": "F1",
+      "title": "Abu Dhabi GP: Lewis Hamilton reveals why he set up annual Formula 1 drivers' dinner! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVpCWUExcG9nU1liajIzSXkwVjFac0RtdVdBa251b2xZNlBaaGZvbXhUNmVycVl4ZDdMdnNYcXBPWGpxRVJCVGtpeG5fVDhSNVNEaWVkUzJzY0hUc1JQanFHM1NpLUQ0bUtwV3N4bk5xQVpZdy1EWkluMFRQRl82YXlaQXV2UXN5TnBGZlhtejlqU0Frc3ZKRlBITEJNRGI2Ni1idFF2Z0l0ZGprNkZIeTdwVmk1QzZLZm5ER1l2VEF2Ulk?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Abu Dhabi GP: Lewis Hamilton reveals why he set up annual Formula 1 drivers' dinner! Sky Sports",
+      "published_utc": "2026-12-04T15:29:56+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVpCWUExcG9nU1liajIzSXkwVjFac0RtdVdBa251b2xZNlBaaGZvbXhUNmVycVl4ZDdMdnNYcXBPWGpxRVJCVGtpeG5fVDhSNVNEaWVkUzJzY0hUc1JQanFHM1NpLUQ0bUtwV3N4bk5xQVpZdy1EWkluMFRQRl82YXlaQXV2UXN5TnBGZlhtejlqU0Frc3ZKRlBITEJNRGI2Ni1idFF2Z0l0ZGprNkZIeTdwVmk1QzZLZm5ER1l2VEF2Ulk?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T15:29:56+00:00",
+          "title": "Abu Dhabi GP: Lewis Hamilton reveals why he set up annual Formula 1 drivers' dinner! - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "548c097e77977f51fd7e08a7",
+      "topic": "WEC",
+      "title": "Sebring 12hrs 2027: Convenient, Economic Hotel Room Opportunities From Project 100",
+      "url": "https://www.dailysportscar.com/2026/10/18/top-accommodation-options-from-3-60-bedrooms-on-a-single-site-from-project-100.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "Accommodation Options From Project 100 | Le Mans 24 Hours 2027 | cottages, villas, farmhouses, manors and châteaux for teams, drivers & guests",
+      "published_utc": "2026-12-04T17:49:47+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e5ead15cdb96",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/10/18/top-accommodation-options-from-3-60-bedrooms-on-a-single-site-from-project-100.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-04T17:49:47+00:00",
+          "title": "Sebring 12hrs 2027: Convenient, Economic Hotel Room Opportunities From Project 100"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:49:47+01:00",
+      "article_modified_raw": "2026-12-05T08:22:29+01:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

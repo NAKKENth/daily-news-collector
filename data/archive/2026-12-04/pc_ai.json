@@ -91,7 +91,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T18:52:47+00:00",
+      "published_utc": "2026-12-03T21:51:52+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +104,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:52:47+00:00",
+          "published_utc": "2026-12-03T21:51:52+00:00",
           "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -403,7 +403,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T17:14:26+00:00",
+      "published_utc": "2026-12-03T20:20:19+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -416,8 +416,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:14:26+00:00",
+          "published_utc": "2026-12-03T20:20:19+00:00",
           "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "2016be3ae1e2cdbc2f1ea8ac",
+      "topic": "ai",
+      "title": "Set up the Microsoft 365 connector | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRi1BZ29kdG9maVJLb0lMM0o2b1pLcURvdDcyQ1lqS1B1c1ZaVzdOVlkyN2t6cDZtSTJTMXdycW5KRnAxMjlrYWdOYnVOZ1NOQTAzRFZveVVvQzE5ZTlmcGFXRGlCUkdLWW9WdldSZ2wxbVlmYmZlb05kSkg0N3NRZ3E0MTdZX1F3YkE?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Set up the Microsoft 365 connector | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-03T18:01:42+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRi1BZ29kdG9maVJLb0lMM0o2b1pLcURvdDcyQ1lqS1B1c1ZaVzdOVlkyN2t6cDZtSTJTMXdycW5KRnAxMjlrYWdOYnVOZ1NOQTAzRFZveVVvQzE5ZTlmcGFXRGlCUkdLWW9WdldSZ2wxbVlmYmZlb05kSkg0N3NRZ3E0MTdZX1F3YkE?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:01:42+00:00",
+          "title": "Set up the Microsoft 365 connector | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -548,58 +574,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T18:41:53+00:00",
           "title": "Turn on the new version of projects for your Team or Enterprise organization - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "4ee6bc3b15ffd1821e9e5e75",
-      "topic": "ai",
-      "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T18:36:42+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:36:42+00:00",
-          "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "54094cdad12ed663bddfe1c7",
-      "topic": "ai",
-      "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-03T18:30:41+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:30:41+00:00",
-          "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -860,32 +834,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T00:18:03+00:00",
           "title": "Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "8f6ce48446f64f36f4e50adb",
-      "topic": "ai",
-      "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "NSA and Big Tech sound alarm over AI threat to encryption Reuters",
-      "published_utc": "2026-12-04T10:14:41+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T10:14:41+00:00",
-          "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters"
         }
       ]
     },
@@ -6438,32 +6386,6 @@
       ]
     },
     {
-      "id": "eb6d2163682774d99e4b0ba3",
-      "topic": "ai",
-      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Reuters",
-      "published_utc": "2026-12-04T08:51:59+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T08:51:59+00:00",
-          "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters"
-        }
-      ]
-    },
-    {
       "id": "f6eae0ee083737f6c6e34a69",
       "topic": "ai",
       "title": "US bar associations disable websites amid cyberattacks - Reuters",
@@ -6486,32 +6408,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:53:43+00:00",
           "title": "US bar associations disable websites amid cyberattacks - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "56b3b6e464c6dcf70c1adfcd",
-      "topic": "pc",
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal Reuters",
-      "published_utc": "2026-12-04T13:58:25+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T13:58:25+00:00",
-          "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters"
         }
       ]
     },

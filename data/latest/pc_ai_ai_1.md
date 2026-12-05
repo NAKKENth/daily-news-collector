@@ -24,6 +24,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -39,14 +40,13 @@
 - [Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording](https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis) — Tom’s Hardware｜要確認｜2026-12-05T12:42:33+00:00 UTC｜feed_published
 - [CarPlay gains a new app in an uncommon category](https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category) — 9to5Mac｜要確認｜2026-12-04T20:26:07+00:00 UTC｜feed_published
 - [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) — The Verge｜要確認｜2026-12-04T23:32:35+00:00 UTC｜feed_published
-- [Chrome will stop trusting popular HTTPS certificates in March](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march) — Ars Technica｜要確認｜2026-12-04T20:09:20+00:00 UTC｜feed_published
+- [Chrome will stop trusting popular HTTPS certificates in March](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march) — Ars Technica｜要確認｜2026-12-04T20:09:20+00:00 UTC｜article_metadata
 - [Drugs aren’t good for everyone](https://www.theverge.com/tldr/1050779/dare-for-adults) — The Verge｜要確認｜2026-12-04T22:57:14+00:00 UTC｜feed_published
 - [Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up](https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math) — Wccftech｜要確認｜2026-12-05T11:50:13+00:00 UTC｜article_metadata
 - [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook) — The Verge｜要確認｜2026-12-04T21:42:36+00:00 UTC｜feed_published
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI｜要確認｜2026-12-04T16:00:00+00:00 UTC｜feed_published
 - [Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says](https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says) — 9to5Google｜要確認｜2026-12-05T01:00:00+00:00 UTC｜feed_published
-- [Google AI Ultra 加入者 2 倍以上増加と Pichai CEO が発信。一方で上限約 40% 減とするユーザー報告も](https://helentech.jp/news-google-ai-ultra-growth-and-quota-reports-94471) — HelenTech｜要確認｜2026-12-05T03:37:49+00:00 UTC｜feed_published
-- [Google Health アプリ、バージョン 5.14 が配信開始。「今日」タブの検索機能やドラッグ＆ドロップ編集に対応](https://helentech.jp/news-google-health-5-14-update-94462) — HelenTech｜要確認｜2026-12-05T02:11:49+00:00 UTC｜feed_published
-- [Google フォーム、共有ドライブ上のフォームでもファイルアップロード質問に対応。回答ファイルもチームで管理可能に](https://helentech.jp/news-google-forms-adds-shared-drive-file-uploads-94466) — HelenTech｜要確認｜2026-12-05T02:38:57+00:00 UTC｜feed_published
-- [Google、Chrome の自動ブラウジング機能を AI Plus ユーザーにも拡大。米国とインドが対象](https://helentech.jp/news-chrome-auto-browse-expands-ai-plus-us-india-94476) — HelenTech｜要確認｜2026-12-05T04:51:31+00:00 UTC｜feed_published
-- [Google、Pixel 向けに Android 18 Beta 1 を配信開始。2 週間ごとの更新サイクルへ移行](https://helentech.jp/news-pixel-android-18-beta-1-release-94453) — HelenTech｜要確認｜2026-12-05T01:38:48+00:00 UTC｜feed_published
+- [Google AI Ultra 加入者 2 倍以上増加と Pichai CEO が発信。一方で上限約 40% 減とするユーザー報告も](https://helentech.jp/news-google-ai-ultra-growth-and-quota-reports-94471) — HelenTech｜要確認｜2026-12-05T03:37:49+00:00 UTC｜article_metadata
+- [Google Health アプリ、バージョン 5.14 が配信開始。「今日」タブの検索機能やドラッグ＆ドロップ編集に対応](https://helentech.jp/news-google-health-5-14-update-94462) — HelenTech｜要確認｜2026-12-05T02:11:49+00:00 UTC｜article_metadata
+- [Google フォーム、共有ドライブ上のフォームでもファイルアップロード質問に対応。回答ファイルもチームで管理可能に](https://helentech.jp/news-google-forms-adds-shared-drive-file-uploads-94466) — HelenTech｜要確認｜2026-12-05T02:38:57+00:00 UTC｜article_metadata
+- [Google、Chrome の自動ブラウジング機能を AI Plus ユーザーにも拡大。米国とインドが対象](https://helentech.jp/news-chrome-auto-browse-expands-ai-plus-us-india-94476) — HelenTech｜要確認｜2026-12-05T04:51:31+00:00 UTC｜article_metadata

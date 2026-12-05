@@ -1,10 +1,11 @@
-# pc_hardware_recovery | 2026-12-05 JST | 2026-12-05T21:11:37+00:00 | 候補のみ
-## discovery (306)
+# pc_hardware_recovery | 2026-12-05 JST | 2026-12-05T21:57:43+00:00 | 候補のみ
+## discovery (307)
 ### pc_technology
-R0131 Staff Engineer, ASIC Analog Design – AI/CAD | Micron | 12/03 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0141 Sr. Manager, Strategic Sponsorships in Santa Clara, California | Advanced Micro Devices, Inc | AMD | 12/03 19:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0132 Staff Engineer, ASIC Analog Design – AI/CAD | Micron | 12/03 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0112 Staff Engineer, FE Central Planning Strategic Program | Micron | 12/03 17:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0067 Staff Recruiter - Global Operations Facilities & Construction | Micron | 12/03 10:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0120 Suspect unauthorized sign-in 2 Dec ~09:00 CET, but none shown in activity log | Microsoft Learn | 12/03 05:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0121 Suspect unauthorized sign-in 2 Dec ~09:00 CET, but none shown in activity log | Microsoft Learn | 12/03 05:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0093 Talent Acquisition Operations Specialist (Contract) in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/03 23:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0104 Talent Acquisition Operations Specialist (Contract) in San Jose, California | Advanced Micro Devices, Inc | AMD | 12/03 13:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0110 The best youtube downloader software for Windows with 4K HD? | Microsoft Community Hub | 12/03 21:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
@@ -12,7 +13,7 @@ R0100 Tianyi Hu | NVIDIA | 12/03 15:57 discovery_index | 見出し検索・詳�
 R0064 Troubleshoot ASP.NET Core on Azure App Service and IIS | Microsoft Learn | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0068 Wall Street ends mixed; Nvidia weighs on Nasdaq | Reuters | 12/03 07:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0058 WARP is now redistributable with your Windows applications | Microsoft Dev Blogs | 12/03 03:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0134 Yihan Pang | NVIDIA | 12/03 15:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0135 Yihan Pang | NVIDIA | 12/03 15:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0088 Yu-Hsiang Huang | NVIDIA | 12/03 15:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0014 403 “Authorization failed” on integrate.api.nvidia.com | NVIDIA Developer Forums | 12/04 15:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0010 Add a Gmail account to Outlook for Windows | Microsoft Support | 12/04 11:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04

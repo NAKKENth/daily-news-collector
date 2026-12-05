@@ -1,4 +1,4 @@
-# smartphones / 2026-12-05 / 候補 1–21
+# smartphones / 2026-12-05 / 候補 1–22
 
 - [Here&#039;s why iPhone 18 production keeps getting delayed](https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php) — GSMArena｜優先｜2026-12-04T22:28:02+00:00 UTC｜article_metadata
 - [Sonos adds iPhone home screen widgets to its iOS app](https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets) — The Verge｜優先｜2026-12-04T16:00:12+00:00 UTC｜article_metadata
@@ -18,6 +18,7 @@
 - [Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2](https://www.notebookcheck.net/Ugreen-Magflow-Pro-power-bank-reviewed-This-is-the-best-feature-besides-Qi2.1467660.0.html) — Notebookcheck mobile｜要確認｜2026-12-04T23:31:00+00:00 UTC｜feed_published
 - [YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも](https://www.itmedia.co.jp/news/article/2612/05/2000003748) — ITmedia Mobile｜要確認｜2026-12-05T00:29:00+00:00 UTC｜feed_published
 - [ドコモの料金プラン改定 ahamoのリニューアル感を高めた理由は？](https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html) — ITmedia Mobile｜要確認｜2026-12-05T04:15:00+00:00 UTC｜feed_published
-- [参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入](https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html) — ITmedia Mobile｜要確認｜2026-12-04T22:00:00+00:00 UTC｜feed_published
+- [参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮！ 今週の製造業ニュース](https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html) — ITmedia Mobile｜要確認｜2026-12-05T07:00:00+00:00 UTC｜article_metadata
 - [Here’s a rare look at the prototype Pixel 2 XL HTC made - Android Authority](https://news.google.com/rss/articles/CBMie0FVX3lxTE5KU09jUU9yVGFTNm5aUmNJbWN3Y2x1cnFvR3BhOEx6ZmFzZ19mZHZyMl9veEs4cFVtUVZnQnpLT0x2SzRQMVZYRW5DLUcyVW9lUUY2VTF6eFZ4ZnJTcmNtWnRtWm1UeVM2YkNoWG1pZzFYbGx2Z2NORFJQVQ?oc=5) — Android Authority TWS｜要確認｜2026-12-04T19:01:00+00:00 UTC｜discovery_index
 - [This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested - Android Authority](https://news.google.com/rss/articles/CBMif0FVX3lxTE05T3BGM1F1MW9uN3NnLWxGZDFtMzlTOWxfUzdiTXpQOGFWM1BRMGQ1Q1VGSWFtX3pVY3I0LW9NYkR6REtsTXp5NlM5Z1BtLUpDWWoyVVZrcjJWVkZyR3RSaDJIV3BIX2d1TW9vbjN2SklYZVFXSHdiVlktcDBfNzg?oc=5) — Android Authority TWS｜要確認｜2026-12-05T12:00:00+00:00 UTC｜discovery_index
+- [\[CLOSED\] ColorOS 17 India: Why Are We Still Waiting? - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LTlNkaWdFMFA1ZEc4MUFrRlJYUURtR084aXhGdUtWeWlNSDd0em1LeW96THlZb25zR01jaFItSjFWRzZCQVd0RWhfRkF5TDVJRWdrbUh5WTc1YXJaTG1aTmJXMXIzbGs?oc=5) — OnePlus Audio｜要確認｜2026-12-04T22:29:45+00:00 UTC｜discovery_index

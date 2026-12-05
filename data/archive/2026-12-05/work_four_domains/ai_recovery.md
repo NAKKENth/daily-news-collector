@@ -1,11 +1,11 @@
 # ai | 2026-12-05 JST | 見逃し回収
-生成 2026-12-05T21:11:37+00:00 / 候補 181件
+生成 2026-12-05T21:57:43+00:00 / 候補 181件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (98)
+## priority (99)
 ### services
 R0162 Gemini 4 Neon vs Claude Opus 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 11/29 21:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-29
 R0160 Using the ChatGPT Windows app | OpenAI Help Center | OpenAI Help Center | 11/29 00:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-29
@@ -61,8 +61,8 @@ R0061 What's New in Copilot in SharePoint: December 2026 | Microsoft Community H
 R0030 Agent Security and local work sync in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/03 05:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0028 Changing the language of ChatGPT’s menus and controls | OpenAI Help Center | OpenAI Help Center | 12/03 02:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0033 ChatGPT Agents App in Slack | OpenAI Help Center | OpenAI Help Center | 12/03 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0013 ChatGPT Back to School offer for students | OpenAI Help Center | OpenAI Help Center | 12/03 03:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0012 ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center | OpenAI Help Center | 12/03 02:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0013 ChatGPT Back to School offer for students | OpenAI Help Center | OpenAI Help Center | 12/03 04:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0012 ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center | OpenAI Help Center | 12/03 04:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0024 ChatGPT with Slack and Microsoft Teams | OpenAI Help Center | OpenAI Help Center | 12/03 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0027 Creating and editing documents, spreadsheets, and presentations with ChatGPT Work | OpenAI Help Center | OpenAI Help Center | 12/03 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0037 Delete your Claude account | Claude Help Center | Claude Help Center | 12/03 08:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
@@ -76,9 +76,10 @@ R0038 Rosalind Academic Plan | OpenAI Help Center | OpenAI Help Center | 12/03 0
 R0039 Sign in with ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/03 01:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0014 Use research on Claude | Claude Help Center | Claude Help Center | 12/03 09:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0034 Using ChatGPT in Viber | OpenAI Help Center | 12/03 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0004 Customizing your appearance settings | Claude Help Center | Claude Help Center | 12/04 04:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0003 How do I log out of all active sessions? | Claude Help Center | Claude Help Center | 12/04 03:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0001 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 12/04 09:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0005 Customizing your appearance settings | Claude Help Center | Claude Help Center | 12/04 04:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0004 How do I log out of all active sessions? | Claude Help Center | Claude Help Center | 12/04 03:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0002 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 12/04 09:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0001 Set up the Microsoft 365 connector | Claude Help Center | Claude Help Center | 12/04 03:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 ### models
 R0123 Anthropic has delayed its next Claude model by at least six weeks | Android Authority | 12/01 17:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
 R0151 Step 5 vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/01 22:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
@@ -107,11 +108,11 @@ R0011 Manage usage limits and overages in ChatGPT Enterprise and Edu | OpenAI He
 R0044 Pricing and billing for dots in ChatGPT Enterprise | OpenAI Help Center | 12/03 00:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0046 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/03 01:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0022 Understanding ChatGPT and Codex usage limits | OpenAI Help Center | OpenAI Help Center | 12/03 05:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0002 How to redeem a Claude gift subscription | Claude Help Center | 12/04 04:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0003 How to redeem a Claude gift subscription | Claude Help Center | 12/04 04:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 
 ## direct (0)
 
-## discovery (83)
+## discovery (82)
 ### services
 R0173 Argentina's bid to stop UK oil activity near Falklands rejected by international court | Reuters | 11/28 21:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-28
 R0179 French sugar groups offer drought-hit farmers aid to secure plantings | Reuters | 11/28 02:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-28
@@ -165,10 +166,9 @@ R0020 MiniMax-M4 - 지능, 성능 및 가격 분석 | Artificial Analysis | 12/0
 R0041 MiniMax-M4：智能、性能与价格分析 | Artificial Analysis | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0018 PODCAST: Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated) | Reuters | 12/03 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0021 Scary pace of AI needs more intelligent oversight, less self-policing, says Kraft Heinz CEO | Reuters | 12/03 02:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0006 Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets | Reuters | 12/04 17:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0007 Kimi K3.1 Pro vs. gpt-oss-120b：发布智能、性能与价格对比 | Artificial Analysis | 12/04 23:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0008 Qwen4 35B A3B - 지능, 성능 및 가격 분석 | Artificial Analysis | 12/04 12:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0005 US judge grants class-action status in lawsuit over Trump transgender military service ban | Reuters | 12/04 05:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0006 US judge grants class-action status in lawsuit over Trump transgender military service ban | Reuters | 12/04 05:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 ### models
 R0134 AA-Safety-Adversarial Benchmark | Artificial Analysis | 12/01 22:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01 | 調査束 v03:89520b68e718
 R0136 FORTRESS-AA Benchmark | Artificial Analysis | 12/01 19:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01

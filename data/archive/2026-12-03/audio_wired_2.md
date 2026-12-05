@@ -1,6 +1,5 @@
-# wired / 2026-12-03 / 候補 51–61
+# wired / 2026-12-03 / 候補 51–60
 
-- [In-ear Headphone - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-03T10:23:08+00:00 UTC｜discovery_index
 - [Sony MDR Z1R - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bEthdTNTWWZYVXB2a2wtMm9WZW9EODlXZUZUSFJqelFLblNXdW1sYVppQlBXSGR1TW1pMjBZNjl0WC1xTDAyWEJ3bDkzNDlGMmVMQXZiTDVCNHNpNUUtcFVUREZMREU?oc=5) — Head-Fi｜要確認｜2026-12-02T16:55:45+00:00 UTC｜discovery_index
 - [SoundTime Glaze Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE94bmVrOG5oZU15MVlsaHFRV1d1Y1h6ZFFrbGppZVpMblBxYkYyZVJaa0RHd1U2b3JXWUdrV0RVbDlicHF2dVR2NEJrTnd3WmZqV2lTRzJvVlh4Tzlrck8wT1BNS2Y2Z0dOcGpF?oc=5) — Head-Fi｜要確認｜2026-12-02T15:01:52+00:00 UTC｜discovery_index
 - [Symphonium Helios - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaWt1a2M5bTE1X3JWd3dfRzhOTnZHZlFWOHlJelpaSE54NEhOTlpJaVBnYzhQVzZWaTNMd1M1d3RkWlU5dEZHSzVQN2tPQjVvazlrbURENVhlSDdLdlhfRHBMNmIzcmJIUVV6Mkdn?oc=5) — Head-Fi｜要確認｜2026-12-03T14:13:23+00:00 UTC｜discovery_index
