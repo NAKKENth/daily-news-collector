@@ -1,7 +1,6 @@
-# IndyCar / 2026-12-02 / 候補 1–27
+# IndyCar / 2026-12-02 / 候補 1–26
 
 - [Dunne considering IndyCar move after missing out on Formula 1 opportunity](https://www.gpblog.com/en/news/dunne-considering-indycar-move-after-missing-out-on-formula-1-opportunity) — GPblog｜優先｜2026-12-01T18:01:00+00:00 UTC｜article_metadata
-- [Indy 500 Winners Put Their Cooking Skills to the Test - INDYCAR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPOGJZWkVlQ3RmdGlxNWZJakF4MW5IWWZFNGVULUdrZ1lDSGNmVUxSWm92am5zOVlNZl9VQmRJZUdzV3g0TkY4SlIzMldPSFQ4MUZDWEFtZExLdlhjLUI5elphVVM4TVpLcTlPaDJ1UkNJVEpaZ1puWjNiNThlczZlQTNtSlBPenFSdzJIVTM4UTBWWDBFNnNXbHFlNVp1Zw?oc=5) — IndyCar Official｜優先｜2026-12-02T14:30:07+00:00 UTC｜discovery_index
 - [75th mobil 1 twelve hours of sebring - RACER - Racing News](https://news.google.com/rss/articles/CBMie0FVX3lxTE90XzFValc4NldpeUZ4Q0hFN3lEeE9pUWRZYlpWSGhFTEJiQWo5ZHhFdVl6bWpMV2tLYmlxQ2w3U05OY21IQ25QUWZlWDNtUGJxaU9DT3Y1WDVxbE55RlZuZ3hLRkVyZ0lwYkVNYnFiOFRHOHhnb2FDajMzTQ?oc=5) — RACER｜要確認｜2026-12-02T04:50:26+00:00 UTC｜discovery_index
 - [BTCC confirms team entries for 2027 - RACER - Racing News](https://news.google.com/rss/articles/CBMickFVX3lxTE9TWVUyczAzSFR6MkZTSEpxc3M0dDVya1puT0t4N24wR2V1bEZoSi1rUFNnTm5HTERnVkxiZHEwYUl5ZmJzclJ5RE9VMW1UcFlJTnRGQVA5eDc5enRvTlVjNGRHSjg0S3R4OWdzUU4xM2VSZw?oc=5) — RACER｜要確認｜2026-12-01T15:35:00+00:00 UTC｜discovery_index
 - [BorgWarner Extends Partnership with IMS, INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ORUotZTJQWDNtSjBxZnVXZGplRk51Nnp0QkVIMEUyLVVqSWJ6dTdIR0cyRXhHWGNsUFd2VE9RcERMcng3VmVraEpwX2xSY0hZaHNwSnRaZVNObEw5TGticnFJNC1DdjZ5S1E?oc=5) — IndyCar Official｜要確認｜2026-12-01T15:30:37+00:00 UTC｜discovery_index

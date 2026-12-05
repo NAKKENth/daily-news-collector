@@ -1,34 +1,32 @@
 # pc_hardware | 2026-12-05 JST | 対象日と日時不明
-生成 2026-12-05T19:15:33+00:00 / 候補 218件
+生成 2026-12-05T21:11:37+00:00 / 候補 218件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:empty, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial, pc_ai-samsung-semiconductor:empty, pc_ai-sk-hynix:empty, pc_ai-techpowerup:ok cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-videocardz:empty
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 
-## priority (31)
+## priority (30)
 ### processors
 C0079 AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works | TechPowerUp | 12/05 05:17 feed_published | https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works
 C0023 AMD Releases Ryzen Chipset Driver 8.11.26.148 | TechPowerUp | 12/05 02:52 feed_published | https://www.techpowerup.com/355491/amd-releases-ryzen-chipset-driver-8-11-26-148
 C0039 AMD Ryzen Chipset Driver 8.11.26.148公開 | NichePCGamer | 12/05 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134586.html
 C0099 Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned | TechPowerUp | 12/05 23:27 feed_published | https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned
 C0098 Intel Core Ultra Series 4 "Nova Lake" CPU Badges Surface | TechPowerUp | 12/05 23:42 feed_published | https://www.techpowerup.com/355513/intel-core-ultra-series-4-nova-lake-cpu-badges-surface
-C0084 Intel’s Nova Lake processors will not require new CPU cooler | Tom’s Hardware | 12/05 06:30 feed_published | https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support
+C0084 Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support | Tom’s Hardware | 12/05 06:30 article_metadata | https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support
 C0077 Minisforum Swaps Out Ryzen AI Max+ Pro 495 and Drops Price on Ryzen AI Max+ 495 Mini PC | TechPowerUp | 12/05 05:59 feed_published | https://www.techpowerup.com/355501/minisforum-swaps-out-ryzen-ai-max-pro-495-and-drops-price-on-ryzen-ai-max-495-mini-pc
 C0066 Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs | AMD | 12/05 00:00 discovery_index | 見出し検索・詳細JSON参照
 C0097 Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather | Tom’s Hardware | 12/05 20:00 feed_published | https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class
 ### memory_storage
 C0138 Engineer/Senior Engineer - STPG PE NAND | Micron | 12/05 21:33 discovery_index | 見出し検索・詳細JSON参照
-C0083 Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers | Tom’s Hardware | 12/05 05:44 feed_published | https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review
+C0083 Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers | Tom’s Hardware | 12/05 05:44 article_metadata | https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review
 C0106 Micron Is “Pretty Much Out” of Phone Storage, and Its NAND Now Goes to Data Center SSDs | Hardware Busters | 12/05 22:09 feed_published | https://hwbusters.com/news/micron-is-pretty-much-out-of-phone-storage-and-its-nand-now-goes-to-data-center-ssds
 C0144 Principal Design Engineer, HBM | Micron | 12/05 23:48 discovery_index | 見出し検索・詳細JSON参照
 C0151 Staff Engineer, PD Adv NAND Dry Etch | Micron | 12/05 08:19 discovery_index | 見出し検索・詳細JSON参照
 C0120 V-Color 128GB DDR5 OC RDIMM Modules Hit 8000 MT/s On GIGABYTE’s WRX90 AI TOP Board For Threadripper PRO Workstations | Wccftech | 12/05 21:38 article_metadata | https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s
-### semiconductors
-C0030 Intel Foundry customers mulling equity investments, CFO reveals | Tom’s Hardware | 12/05 00:30 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered
 ### ai_hardware
 C0074 Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory | GSMArena | 12/05 05:53 article_metadata | https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php
 ### windows
-C0100 Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB | Tom’s Hardware | 12/05 23:47 feed_published | https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
+C0100 Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems — adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support | Tom’s Hardware | 12/05 23:47 article_metadata | https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
 C0053 Windows error 0x8007046a blocking network shares and Windows Update | Microsoft Community Hub | 12/05 00:19 discovery_index | 見出し検索・詳細JSON参照
 C0075 新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた | PC Watch | 12/05 06:09 article_metadata | https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html
 ### displays
@@ -45,13 +43,14 @@ C0021 Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same D
 C0107 Nova Lake Needs a New Motherboard, but Your LGA1851 Cooler Fits LGA1954 Unchanged | Hardware Busters | 12/05 19:10 article_metadata | https://hwbusters.com/news/nova-lake-needs-a-new-motherboard-but-your-lga1851-cooler-fits-lga1954-unchanged
 C0011 Release Notes - Nvidia Download | NVIDIA | 12/05 09:17 discovery_index | 見出し検索・詳細JSON参照
 
-## direct (63)
+## direct (64)
 ### processors
 C0042 Intel on Custom Xeon for AWS: Diamond Rapids M9i Previews Up to 67% Faster CPU Inference for Agentic AI | StorageReview | 12/05 03:35 feed_published | https://www.storagereview.com/news/intel-custom-xeon-aws-diamond-rapids-ec2-m9i-agentic-ai
 ### memory_storage
 C0041 Micron 9650 PRO First Look: 27GB/s Reads and 5.5 Million IOPS From the First PCIe Gen6 SSD in Our Lab | StorageReview | 12/05 03:36 feed_published | https://www.storagereview.com/review/micron-9650-pro-first-look
 ### semiconductors
 C0117 Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Will Not Come Back, As TSMC’s C.C. Wei Issues NVIDIA A Snub | Wccftech | 12/05 23:50 article_metadata | https://wccftech.com/you-cant-unlose-your-virginity-chamath-palihapitiya-says-jensen-huangs-peak-era-wont-come-back-as-tsmcs-c-c-wei-issues-nvidia-a-snub
+C0030 Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered | Tom’s Hardware | 12/05 00:30 article_metadata | https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered
 C0102 Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion | 9to5Mac | 12/05 06:50 feed_published | https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion
 C0114 TSMC adds $100B to Arizona factory because everyone is thirsty for chips | TechCrunch | 12/05 07:07 feed_published | https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips
 C0115 TSMC breaks ground on fifth Arizona chipmaking plant | The Verge | 12/05 07:57 feed_published | https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
@@ -74,7 +73,7 @@ C0020 Even Refurbished PS5s Need a Pre-Order Now | TechPowerUp | 12/05 04:05 fee
 C0109 Freedom24 Parent Freedom Holding Denies SEC Fraud Allegations | Hardware Busters | 12/05 05:32 feed_published | https://hwbusters.com/news/freedom24-parent-freedom-holding-denies-sec-fraud-allegations
 C0111 G.SKILL Webサイトがハッキング。マルウェア入りアプリが配布される。ダウンロードリンクが改ざん。感染していないか確認を | NichePCGamer | 12/05 08:11 feed_published | https://www.nichepcgamer.com/archives/post-134602.html
 C0088 Ghostlights: Leak Predicts New FromSoftware Soulslike Coming To The Game Awards | TechPowerUp | 12/05 07:36 feed_published | https://www.techpowerup.com/355503/ghostlights-leak-predicts-new-fromsoftware-soulslike-coming-to-the-game-awards
-C0012 GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026 | TechPowerUp | 12/05 08:16 feed_published | https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026
+C0012 GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026 | TechPowerUp | 12/05 17:04 feed_published | https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026
 C0095 Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories | Tom’s Hardware | 12/05 21:30 feed_published | https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic
 C0086 Graphics Card Shipments Drop 9.9% in Q3 2026 as Buyers Pull Back, AMD Gains Ground | TechPowerUp | 12/05 10:08 feed_published | https://www.techpowerup.com/355500/graphics-card-shipments-drop-9-9-in-q3-2026-as-buyers-pull-back-amd-gains-ground
 C0108 Graphics Card Shipments Fell 9.9% in Q3, a Quarter That Usually Grows by Double Digits | Hardware Busters | 12/05 16:10 feed_published | https://hwbusters.com/news/graphics-card-shipments-fell-9-9-in-q3-a-quarter-that-usually-grows-by-double-digits
@@ -107,9 +106,9 @@ C0125 Teardown PC Technical Analysis – Voxel Ray Tracing Meets NVIDIA DLSS 4.5
 C0038 VKD3D-Proton 3.2 Rewrites Its Shader Structurizer So New DX12 Games Are Likelier to Just Work on Linux | Hardware Busters | 12/05 01:08 feed_published | https://hwbusters.com/news/vkd3d-proton-3-2-rewrites-its-shader-structurizer-so-new-dx12-games-are-likelier-to-just-work-on-linux
 C0091 WireGuard v2: KI-Fortschritte läuten das Ende der bisherigen Kryptografie ein | ComputerBase | 12/05 20:57 feed_published | https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686
 C0085 Your LGA1851 Cooler Should Carry Over to Nova Lake-S, More Vendors Confirm | TechPowerUp | 12/05 10:40 feed_published | https://www.techpowerup.com/355505/your-lga1851-cooler-should-carry-over-to-nova-lake-s-more-vendors-confirm
-C0036 「パソコン工房 × えなこ 2027 カレンダー」がもらえるキャンペーンが5日から | AKIBA PC Hotline | 12/05 00:03 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162148.html
+C0036 「パソコン工房 × えなこ 2027 カレンダー」がもらえるキャンペーンが5日から | AKIBA PC Hotline | 12/05 00:03 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162148.html
 C0076 【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch | PC Watch | 12/05 06:06 feed_published | https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html
-C0104 オリオde生配信の萌えキャラ「沼子ちゃん」の2027年カレンダーがオリオスペックで配布スタート | AKIBA PC Hotline | 12/05 07:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162229.html
+C0104 オリオde生配信の萌えキャラ「沼子ちゃん」の2027年カレンダーがオリオスペックで配布スタート | AKIBA PC Hotline | 12/05 07:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162229.html
 C0033 モバイルバッテリーやプロジェクターなどAnker製品が最大52%OFF！楽天スーパーSALE | AKIBA PC Hotline | 12/05 00:20 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161778.html
 C0103 暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう USBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし | AKIBA PC Hotline | 12/05 10:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2162213.html
 C0034 買い回りでAppleギフトカードもお得！楽天スーパーSALE | AKIBA PC Hotline | 12/05 00:15 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161783.html

@@ -448,6 +448,32 @@
       ]
     },
     {
+      "id": "774bf6944df14e639371e74e",
+      "topic": "IndyCar",
+      "title": "What is BoP? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wY2FrMmtRN0FvNlhZMHptdV9RNndwcmlOSWhxaFZlUkY5aFNLekhteG1XcGFvMnc0QU1rLUh2aGVSZGZvSll0TjNFbDlzVWp5MUc0M1dRSkNrMERGTG5UMVU3dmRTcGtMT1RHV0hOZktfMWc?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What is BoP? RACER - Racing News",
+      "published_utc": "2026-12-03T12:05:12+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wY2FrMmtRN0FvNlhZMHptdV9RNndwcmlOSWhxaFZlUkY5aFNLekhteG1XcGFvMnc0QU1rLUh2aGVSZGZvSll0TjNFbDlzVWp5MUc0M1dRSkNrMERGTG5UMVU3dmRTcGtMT1RHV0hOZktfMWc?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:05:12+00:00",
+          "title": "What is BoP? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "7d7edaf1734c057c37b2dbbd",
       "topic": "F1",
       "title": "McLaren: News, Results, Standings, Schedule - PlanetF1",
@@ -578,6 +604,32 @@
       ]
     },
     {
+      "id": "87d1e2fd6621f9de37f24cfb",
+      "topic": "F1",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
+      "published_utc": "2026-12-02T15:43:50+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T15:43:50+00:00",
+          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
+        }
+      ]
+    },
+    {
       "id": "cfa27e13aa118d733722357a",
       "topic": "F1",
       "title": "Keith Collantine - RaceFans",
@@ -678,6 +730,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T06:43:50+00:00",
           "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "276186595ff14c3ddd7c0e0c",
+      "topic": "NASCAR",
+      "title": "Denny Hamlin Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWldnRGlmaUl3YkZ6T1FQUVhfVkFnQmpOS1RoZzIyc2lBQ1JOcFNkT2tPbVRkRHpkV0hGUENyaGs4RW5tYTZjLUZnSDM2N0k3V0NfMW5mMVZpTjRxUk5tV2ZINUIxRFJJUkhyVEtLRk1qdw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Denny Hamlin Archives NASCAR.com",
+      "published_utc": "2026-12-03T02:27:28+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWldnRGlmaUl3YkZ6T1FQUVhfVkFnQmpOS1RoZzIyc2lBQ1JOcFNkT2tPbVRkRHpkV0hGUENyaGs4RW5tYTZjLUZnSDM2N0k3V0NfMW5mMVZpTjRxUk5tV2ZINUIxRFJJUkhyVEtLRk1qdw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T02:27:28+00:00",
+          "title": "Denny Hamlin Archives - NASCAR.com"
         }
       ]
     },
@@ -2592,6 +2670,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T17:31:29+00:00",
           "title": "What Really Happened at Road America? - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "3d37b393c61ac5cec68e6b81",
+      "topic": "IndyCar",
+      "title": "Indy 500 Winners Put Their Cooking Skills to the Test - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGJZWkVlQ3RmdGlxNWZJakF4MW5IWWZFNGVULUdrZ1lDSGNmVUxSWm92am5zOVlNZl9VQmRJZUdzV3g0TkY4SlIzMldPSFQ4MUZDWEFtZExLdlhjLUI5elphVVM4TVpLcTlPaDJ1UkNJVEpaZ1puWjNiNThlczZlQTNtSlBPenFSdzJIVTM4UTBWWDBFNnNXbHFlNVp1Zw?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Indy 500 Winners Put Their Cooking Skills to the Test INDYCAR.com",
+      "published_utc": "2026-12-02T16:21:15+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGJZWkVlQ3RmdGlxNWZJakF4MW5IWWZFNGVULUdrZ1lDSGNmVUxSWm92am5zOVlNZl9VQmRJZUdzV3g0TkY4SlIzMldPSFQ4MUZDWEFtZExLdlhjLUI5elphVVM4TVpLcTlPaDJ1UkNJVEpaZ1puWjNiNThlczZlQTNtSlBPenFSdzJIVTM4UTBWWDBFNnNXbHFlNVp1Zw?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T16:21:15+00:00",
+          "title": "Indy 500 Winners Put Their Cooking Skills to the Test - INDYCAR.com"
         }
       ]
     },

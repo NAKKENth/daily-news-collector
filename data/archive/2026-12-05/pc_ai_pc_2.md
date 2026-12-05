@@ -1,6 +1,6 @@
 # pc / 2026-12-05 / 候補 51–100
 
-- [Intel CPU搭載NASなどTerraMaster製品が最大20%オフ！楽天スーパーSALE](https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161758.html) — AKIBA PC Hotline｜要確認｜2026-12-04T15:10:00+00:00 UTC｜feed_published
+- [Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered](https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered) — Tom’s Hardware｜要確認｜2026-12-04T15:30:00+00:00 UTC｜article_metadata
 - [Intel on Custom Xeon for AWS: Diamond Rapids M9i Previews Up to 67% Faster CPU Inference for Agentic AI](https://www.storagereview.com/news/intel-custom-xeon-aws-diamond-rapids-ec2-m9i-agentic-ai) — StorageReview｜要確認｜2026-12-04T18:35:33+00:00 UTC｜feed_published
 - [Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online](https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future) — Tom’s Hardware｜要確認｜2026-12-04T21:00:00+00:00 UTC｜feed_published
 - [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger) — TechCrunch｜要確認｜2026-12-04T18:52:15+00:00 UTC｜feed_published
@@ -32,9 +32,9 @@
 - [VKD3D-Proton 3.2 Rewrites Its Shader Structurizer So New DX12 Games Are Likelier to Just Work on Linux](https://hwbusters.com/news/vkd3d-proton-3-2-rewrites-its-shader-structurizer-so-new-dx12-games-are-likelier-to-just-work-on-linux) — Hardware Busters｜要確認｜2026-12-04T16:08:26+00:00 UTC｜feed_published
 - [WireGuard v2: KI-Fortschritte läuten das Ende der bisherigen Kryptografie ein](https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686) — ComputerBase｜要確認｜2026-12-05T11:57:00+00:00 UTC｜feed_published
 - [Your LGA1851 Cooler Should Carry Over to Nova Lake-S, More Vendors Confirm](https://www.techpowerup.com/355505/your-lga1851-cooler-should-carry-over-to-nova-lake-s-more-vendors-confirm) — TechPowerUp｜要確認｜2026-12-05T01:40:50+00:00 UTC｜feed_published
-- [「パソコン工房 × えなこ 2027 カレンダー」がもらえるキャンペーンが5日から](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162148.html) — AKIBA PC Hotline｜要確認｜2026-12-04T15:03:00+00:00 UTC｜feed_published
+- [「パソコン工房 × えなこ 2027 カレンダー」がもらえるキャンペーンが5日から](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162148.html) — AKIBA PC Hotline｜要確認｜2026-12-04T15:03:00+00:00 UTC｜article_metadata
 - [【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch](https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html) — PC Watch｜要確認｜2026-12-04T21:06:00+00:00 UTC｜feed_published
-- [オリオde生配信の萌えキャラ「沼子ちゃん」の2027年カレンダーがオリオスペックで配布スタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162229.html) — AKIBA PC Hotline｜要確認｜2026-12-04T22:30:00+00:00 UTC｜feed_published
+- [オリオde生配信の萌えキャラ「沼子ちゃん」の2027年カレンダーがオリオスペックで配布スタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162229.html) — AKIBA PC Hotline｜要確認｜2026-12-04T22:30:00+00:00 UTC｜article_metadata
 - [モバイルバッテリーやプロジェクターなどAnker製品が最大52%OFF！楽天スーパーSALE](https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161778.html) — AKIBA PC Hotline｜要確認｜2026-12-04T15:20:00+00:00 UTC｜feed_published
 - [暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう USBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし](https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2162213.html) — AKIBA PC Hotline｜要確認｜2026-12-05T01:00:00+00:00 UTC｜feed_published
 - [買い回りでAppleギフトカードもお得！楽天スーパーSALE](https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161783.html) — AKIBA PC Hotline｜要確認｜2026-12-04T15:15:00+00:00 UTC｜feed_published

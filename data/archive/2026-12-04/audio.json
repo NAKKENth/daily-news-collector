@@ -3936,6 +3936,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2d650728e930",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcy1uWG54VXBpUHZreFExQmxhZlNXWlctV0xsbG85X3BOVmhibm1YeDZKUndVNXh5bG40MlNELTl2Zmk0Y2c1Q3AycTlidlVjUTlENHhqYkRrSHd0Ry1waGJoYkpZdjdJQ0M0SzJDV1J5NnNFNHg1NWJrNU9aUWJqdEtMRmJOaWY4Ti1wcW0yMjRwLTlfV01rZFU4WDFCVy1tVzVfVC03b3BmXzY3Q1lQaUt3?oc=5",
@@ -4178,6 +4179,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T11:27:26+00:00",
           "title": "Bowers & Wilkins Pi8 Earbuds - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7d760cb488e76d25cdbe5f5b",
+      "topic": "tws",
+      "title": "Chrome will start showing a full-page warning for some websites in March, and here’s why - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2R2TDc5YzVSVlVvU25HY0U2aDFoTXk0RUxEeXpEMjk1bE1CNGNNejgtNE9JSnVBbEFqSEFSWGZmUG1mVUVtWGFsVG5PUGthUDV5WVcweExrZkRvd08xcmx0bE1DYmc4UEhsb0pHay1xcGhmMkFvT1dtYVB4YVRMNmxYczhaTW96eFpRWm9uZUJrNTQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Chrome will start showing a full-page warning for some websites in March, and here’s why Android Authority",
+      "published_utc": "2026-12-04T11:14:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2R2TDc5YzVSVlVvU25HY0U2aDFoTXk0RUxEeXpEMjk1bE1CNGNNejgtNE9JSnVBbEFqSEFSWGZmUG1mVUVtWGFsVG5PUGthUDV5WVcweExrZkRvd08xcmx0bE1DYmc4UEhsb0pHay1xcGhmMkFvT1dtYVB4YVRMNmxYczhaTW96eFpRWm9uZUJrNTQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:14:00+00:00",
+          "title": "Chrome will start showing a full-page warning for some websites in March, and here’s why - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "43b00b61dadaf1c26313adbb",
+      "topic": "tws",
+      "title": "First Google and US govt, now GrapheneOS isn’t playing around with security either - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWjEzRThzYjVrbUctSk9HNlJuNkxDdURrSHFPWjhKOU9keEJaaU1xRnNqZDRvdzNCVF9lX3MxUTBpcHBTSm1aWXktU2hBTE1DSUZtd3lZWGxzMUdMMnVrZFRTUXRma2JyLXVzTjdR?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "First Google and US govt, now GrapheneOS isn’t playing around with security either Android Authority",
+      "published_utc": "2026-12-04T13:09:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWjEzRThzYjVrbUctSk9HNlJuNkxDdURrSHFPWjhKOU9keEJaaU1xRnNqZDRvdzNCVF9lX3MxUTBpcHBTSm1aWXktU2hBTE1DSUZtd3lZWGxzMUdMMnVrZFRTUXRma2JyLXVzTjdR?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:09:00+00:00",
+          "title": "First Google and US govt, now GrapheneOS isn’t playing around with security either - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "213b6e150e3385b2b6f49b8b",
+      "topic": "portable_dac",
+      "title": "Etymotic ER4XR and It varying THD levels - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXFTTDhxR01sV1J5X3NIY0VyZG1VUUVFaFRNMnBKcUd4LWt6SjhFT1AwcTdjeGdjejViRmJuc3hleUhUZU1sR3p5YzVEdk5FTy1USmFscDlvbTkxYzJ2Qkh5RWpyYlhQb0FtWWR1cVpDdUlXS3pDUk9LMnVRZXRsbkc4ckNHMTZkeEZqbXhIQVhkVnhRT1c1QjBPTnVQQXVySnpRYS1mSWc1QQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Etymotic ER4XR and It varying THD levels Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T14:36:35+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2d650728e930",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXFTTDhxR01sV1J5X3NIY0VyZG1VUUVFaFRNMnBKcUd4LWt6SjhFT1AwcTdjeGdjejViRmJuc3hleUhUZU1sR3p5YzVEdk5FTy1USmFscDlvbTkxYzJ2Qkh5RWpyYlhQb0FtWWR1cVpDdUlXS3pDUk9LMnVRZXRsbkc4ckNHMTZkeEZqbXhIQVhkVnhRT1c1QjBPTnVQQXVySnpRYS1mSWc1QQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:36:35+00:00",
+          "title": "Etymotic ER4XR and It varying THD levels - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "ee6274124715fd6fda3fed66",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQ3hXeEtVYWFhd0dQZENlOHZFbXFUR1BuNUVuSzU1SXlmVFNvbDYyUDFaSGNKNFhVOGhHSGxkb3ZSWXVjSzN3aDZpOFdUU01xWi1fRzJrNTJENW95TWNBVE9lbFEzT3A0T2gtb2haM19Cb0U?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQ3hXeEtVYWFhd0dQZENlOHZFbXFUR1BuNUVuSzU1SXlmVFNvbDYyUDFaSGNKNFhVOGhHSGxkb3ZSWXVjSzN3aDZpOFdUU01xWi1fRzJrNTJENW95TWNBVE9lbFEzT3A0T2gtb2haM19Cb0U?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC - Audio Science Review (ASR) Forum"
         }
       ]
     }

@@ -1316,32 +1316,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "95d6a74faaffff707d019395",
-      "topic": "racing_games",
-      "title": "STAR WARS: Galactic Racer™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNlg0ZC1nZ2JjZmI0Z3NsVW5vR0JCVkZzWmNTb1hzU2FCSFhSR0J3bXM3VlRNQVZ2eDk1aXllRU9mR0NIOUttaUlmTG9sOGZ1c0tHQ3JR?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "STAR WARS: Galactic Racer™ Steam",
-      "published_utc": "2026-12-01T22:51:09+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNlg0ZC1nZ2JjZmI0Z3NsVW5vR0JCVkZzWmNTb1hzU2FCSFhSR0J3bXM3VlRNQVZ2eDk1aXllRU9mR0NIOUttaUlmTG9sOGZ1c0tHQ3JR?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T22:51:09+00:00",
-          "title": "STAR WARS: Galactic Racer™ - Steam"
-        }
-      ]
-    },
-    {
       "id": "14af3eb164c5dd397aad338e",
       "topic": "racing_games",
       "title": "F1 2026 Sound Mod (Swofty / FMOD) 1.0.0 - overtake.gg",
@@ -5075,6 +5049,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T07:17:26+00:00",
           "title": "Road Rash™: 30th Anniversary Edition - Steam"
+        }
+      ]
+    },
+    {
+      "id": "965e751aad0e9f5848b88ea2",
+      "topic": "racing_games",
+      "title": "Persistent Drive - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42eXhRd1RJczRIbHNnR2J0Vmh1VWRPbnVJYlVzTEM0cFRreXgzRGIteF9FRXdPZlJJNnp6QlNaQm9hTlVPV2JpLWlpWUxMclgyVjEyWUNjUlh4WEhGbnBMdXdxMkFGcHpoVkMybTlPeWI4Zw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Persistent Drive - Updates overtake.gg",
+      "published_utc": "2026-12-02T11:52:24+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42eXhRd1RJczRIbHNnR2J0Vmh1VWRPbnVJYlVzTEM0cFRreXgzRGIteF9FRXdPZlJJNnp6QlNaQm9hTlVPV2JpLWlpWUxMclgyVjEyWUNjUlh4WEhGbnBMdXdxMkFGcHpoVkMybTlPeWI4Zw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T11:52:24+00:00",
+          "title": "Persistent Drive - Updates - overtake.gg"
         }
       ]
     }

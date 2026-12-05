@@ -143,7 +143,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T16:38:02+00:00",
+      "published_utc": "2026-12-05T11:38:49+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -156,7 +156,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:38:02+00:00",
+          "published_utc": "2026-12-05T11:38:49+00:00",
           "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -214,6 +214,32 @@
       ]
     },
     {
+      "id": "1b5e0407568a1686dcbf0050",
+      "topic": "ai",
+      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-04T20:57:35+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T20:57:35+00:00",
+          "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "6c1b62b4b3d2c74c4873d378",
       "topic": "ai",
       "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? - OpenAI Help Center",
@@ -262,6 +288,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T19:20:43+00:00",
           "title": "Install an artifact as an app | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f2013cbb198589140f6a5970",
+      "topic": "ai",
+      "title": "Set up and manage the new unified Claude experience for your Team organization | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnNvSDFGNXRjOW1WOTBIQ2htLUg1cDBjdlcwWTM3WTlDdXFsUmJkQ2VSLVpXY1Q3eUZ4QUI0cmhNX0tMdm9TUEZzWmNtUWpETmozaTZwdjZKZUR5cDV2R0k3V2c5RF9YYkgtUDB5QWdUMlI4Y1doX0dPRHllNUF1dUdIMFZnRU1FaVZvNjA0emdzaWRvSWhHVHFmdldRSGY4bk1JRV9SeU13WHRwMlpta2hubjZfRFU4ZmhCYVJqZHpDdGo5?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Set up and manage the new unified Claude experience for your Team organization | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-04T19:12:21+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnNvSDFGNXRjOW1WOTBIQ2htLUg1cDBjdlcwWTM3WTlDdXFsUmJkQ2VSLVpXY1Q3eUZ4QUI0cmhNX0tMdm9TUEZzWmNtUWpETmozaTZwdjZKZUR5cDV2R0k3V2c5RF9YYkgtUDB5QWdUMlI4Y1doX0dPRHllNUF1dUdIMFZnRU1FaVZvNjA0emdzaWRvSWhHVHFmdldRSGY4bk1JRV9SeU13WHRwMlpta2hubjZfRFU4ZmhCYVJqZHpDdGo5?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T19:12:21+00:00",
+          "title": "Set up and manage the new unified Claude experience for your Team organization | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -374,14 +426,14 @@
       "enrichment": "url_only"
     },
     {
-      "id": "f1762d4218fb1abf882c4f2d",
+      "id": "01b43d722cf3a3a402bf4c42",
       "topic": "ai",
-      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+      "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXp6S1hPcjV1V2xfUl9lUmE1SzE5OUF5QVVOZjBaZTVEcDh2RHNPRlpXTWpjRDBWeG5YWlI2SThoYV8tSlNoN2lFeFpCbjAwZWIwZTVCQWxxdVZZUEZGQnVyMktUdHA1R1lSeDd6R25mVGxmdy1UTC1WV0ZIak9WdHVTS09xZ2s?oc=5",
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
-      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T11:44:22+00:00",
+      "description": "Managing dots in ChatGPT workspaces | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-04T15:24:32+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -390,12 +442,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXp6S1hPcjV1V2xfUl9lUmE1SzE5OUF5QVVOZjBaZTVEcDh2RHNPRlpXTWpjRDBWeG5YWlI2SThoYV8tSlNoN2lFeFpCbjAwZWIwZTVCQWxxdVZZUEZGQnVyMktUdHA1R1lSeDd6R25mVGxmdy1UTC1WV0ZIak9WdHVTS09xZ2s?oc=5",
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T11:44:22+00:00",
-          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-04T15:24:32+00:00",
+          "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -407,7 +459,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Desktop Referral Promotions OpenAI Help Center",
-      "published_utc": "2026-12-05T09:35:14+00:00",
+      "published_utc": "2026-12-05T09:58:50+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -420,8 +472,60 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T09:35:14+00:00",
+          "published_utc": "2026-12-05T09:58:50+00:00",
           "title": "ChatGPT Desktop Referral Promotions - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "a3bf63ac8b9552e515f7dd2d",
+      "topic": "ai",
+      "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVpjVTlxSWp4Z1BzZnpHMzhGT3BRWEdYTTlCVTBlc0NqeXBobzd1d2RFREZxZ3FnQ0RHRlRSZmZWc3FaUFg0Ulp4RV9aWHJqWUlUenRKMmN4VGphM20wZGpReWxUcWdwRE13dGQtcFVEV1RJSVRzRjBYYzVwLVhUSExFcW4wUl9QbFpmSHc1aUIxUQ?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "OpenAI Daybreak: Set up access for your team OpenAI Help Center",
+      "published_utc": "2026-12-05T13:00:34+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVpjVTlxSWp4Z1BzZnpHMzhGT3BRWEdYTTlCVTBlc0NqeXBobzd1d2RFREZxZ3FnQ0RHRlRSZmZWc3FaUFg0Ulp4RV9aWHJqWUlUenRKMmN4VGphM20wZGpReWxUcWdwRE13dGQtcFVEV1RJSVRzRjBYYzVwLVhUSExFcW4wUl9QbFpmSHc1aUIxUQ?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:00:34+00:00",
+          "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "14e6f908be60c5a38c8b8e76",
+      "topic": "ai",
+      "title": "Prism to Codex migration guide - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnZKNkxrd01HNU9oUng1VHJ4QnRST3Jka3ZnTktaQnBzOVVjWllfbzlKdXZvSHI5R0h4cFRlVnBXY0dFR0pza0x6NGlFMlVaeUtjOFdkSWxGNU02d3FUalBCZU9zX2pLZWRnUFhpTC1KNEN2LWpVUXNBSnZOdEJqbA?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "Prism to Codex migration guide OpenAI Help Center",
+      "published_utc": "2026-12-04T19:26:26+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnZKNkxrd01HNU9oUng1VHJ4QnRST3Jka3ZnTktaQnBzOVVjWllfbzlKdXZvSHI5R0h4cFRlVnBXY0dFR0pza0x6NGlFMlVaeUtjOFdkSWxGNU02d3FUalBCZU9zX2pLZWRnUFhpTC1KNEN2LWpVUXNBSnZOdEJqbA?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T19:26:26+00:00",
+          "title": "Prism to Codex migration guide - OpenAI Help Center"
         }
       ]
     },
@@ -511,7 +615,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Managing usage with GPT-6 Astra in Work and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T08:52:13+00:00",
+      "published_utc": "2026-12-04T22:00:38+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -524,7 +628,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:52:13+00:00",
+          "published_utc": "2026-12-04T22:00:38+00:00",
           "title": "Managing usage with GPT-6 Astra in Work and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -532,12 +636,12 @@
     {
       "id": "3cde8a715aa8fca843fc82df",
       "topic": "ai",
-      "title": "How resets work in Codex - OpenAI Help Center",
+      "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "How resets work in Codex OpenAI Help Center",
-      "published_utc": "2026-12-04T22:26:08+00:00",
+      "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-04T22:34:27+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -550,8 +654,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:26:08+00:00",
-          "title": "How resets work in Codex - OpenAI Help Center"
+          "published_utc": "2026-12-04T22:34:27+00:00",
+          "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -563,7 +667,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T04:10:06+00:00",
+      "published_utc": "2026-12-05T04:12:33+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -576,7 +680,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T04:10:06+00:00",
+          "published_utc": "2026-12-05T04:12:33+00:00",
           "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -589,7 +693,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T01:40:36+00:00",
+      "published_utc": "2026-12-05T10:42:43+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -602,7 +706,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T01:40:36+00:00",
+          "published_utc": "2026-12-05T10:42:43+00:00",
           "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -615,7 +719,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Billing & Payment | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T22:06:15+00:00",
+      "published_utc": "2026-12-04T22:08:52+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -628,7 +732,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:06:15+00:00",
+          "published_utc": "2026-12-04T22:08:52+00:00",
           "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -641,7 +745,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Buying and redeeming OpenAI gift cards | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T22:00:52+00:00",
+      "published_utc": "2026-12-04T22:09:33+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -654,7 +758,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:00:52+00:00",
+          "published_utc": "2026-12-04T22:09:33+00:00",
           "title": "Buying and redeeming OpenAI gift cards | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -693,7 +797,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T03:57:25+00:00",
+      "published_utc": "2026-12-05T03:16:28+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -706,7 +810,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T03:57:25+00:00",
+          "published_utc": "2026-12-05T03:16:28+00:00",
           "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -719,7 +823,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T22:20:59+00:00",
+      "published_utc": "2026-12-04T22:36:34+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -732,7 +836,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:20:59+00:00",
+          "published_utc": "2026-12-04T22:36:34+00:00",
           "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -771,7 +875,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Managing credits and spend controls in ChatGPT Business | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T03:32:11+00:00",
+      "published_utc": "2026-12-05T11:15:34+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -784,7 +888,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T03:32:11+00:00",
+          "published_utc": "2026-12-05T11:15:34+00:00",
           "title": "Managing credits and spend controls in ChatGPT Business | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -868,13 +972,39 @@
       ]
     },
     {
+      "id": "00f6870664ba589351870471",
+      "topic": "ai",
+      "title": "Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZvOWZPdjl5b3hrdW0xSkRBUWJob1pYTjRVc2ZuWk9GdHdubFJwdG9SRWgtUk1EQU41Q3BseEJfS0l1aFRYdC12U2JWTFVELUd6SVJXYkQyakg5UzN1THNpb25oRmlXczV1ZjFoTlBtM2ptRGtoU1lKWUFwRkR5Y09ETW9ucUFzdW1N?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-04T17:36:39+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZvOWZPdjl5b3hrdW0xSkRBUWJob1pYTjRVc2ZuWk9GdHdubFJwdG9SRWgtUk1EQU41Q3BseEJfS0l1aFRYdC12U2JWTFVELUd6SVJXYkQyakg5UzN1THNpb25oRmlXczV1ZjFoTlBtM2ptRGtoU1lKWUFwRkR5Y09ETW9ucUFzdW1N?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T17:36:39+00:00",
+          "title": "Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "9d87a2f7ed15c9a61ff512cf",
       "topic": "ai",
-      "title": "ChatGPT for Clinicians - OpenAI Help Center",
+      "title": "ChatGPT for Clinicians | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0N3JnWktlajdpNTN1bWE5SG5LejQ5cERZMjVsdTRQbGlvS00yTksyOFJPRHppYXhVNWdzSFh5UUhtM3NIbGpYNkZBVUtUSmpvOUVCZ1htS21BWUFNcnNTazBJSVRQOUtCZ2hiRWhzS2tNQ0x2dkE?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Clinicians OpenAI Help Center",
+      "description": "ChatGPT for Clinicians | OpenAI Help Center OpenAI Help Center",
       "published_utc": "2026-12-05T01:22:08+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
@@ -889,7 +1019,33 @@
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T01:22:08+00:00",
-          "title": "ChatGPT for Clinicians - OpenAI Help Center"
+          "title": "ChatGPT for Clinicians | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "6d7a0d7fc55fac911b8fdcb4",
+      "topic": "ai",
+      "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using OpenAI models in Cursor | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-05T02:36:53+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T02:36:53+00:00",
+          "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -948,18 +1104,18 @@
     {
       "id": "e7164b1f154922c1dda4a68b",
       "topic": "ai",
-      "title": "Frequently asked questions - OpenAI Help Center",
+      "title": "Frequently asked questions | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpa1RzTzg2NE5RaWUzQlQwYXNqSDl0RHJSbW00VkE0TGZTSXRTa21CQk9uN3ZwVURjcDhuakhvUnRiUkpJZlZnSDY2MlRuY1dqLTJNZXBmaks2dmxKeWp5aXl2TTUyQnlBR0tSTV83TmdzajBRZEhCQV90Yw?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Frequently asked questions OpenAI Help Center",
+      "description": "Frequently asked questions | OpenAI Help Center OpenAI Help Center",
       "published_utc": "2026-12-05T00:08:48+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "AI候補",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpa1RzTzg2NE5RaWUzQlQwYXNqSDl0RHJSbW00VkE0TGZTSXRTa21CQk9uN3ZwVURjcDhuakhvUnRiUkpJZlZnSDY2MlRuY1dqLTJNZXBmaks2dmxKeWp5aXl2TTUyQnlBR0tSTV83TmdzajBRZEhCQV90Yw?oc=5",
@@ -967,7 +1123,7 @@
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T00:08:48+00:00",
-          "title": "Frequently asked questions - OpenAI Help Center"
+          "title": "Frequently asked questions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1026,11 +1182,11 @@
     {
       "id": "0f0fbad45c60e427b7bfa413",
       "topic": "ai",
-      "title": "ChatGPT Enterprise admin quickstart - OpenAI Help Center",
+      "title": "ChatGPT Enterprise admin quickstart | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXR1VUxxVmN1UVp1aGpIYm1zeTc3U0lSc2FnTy1VOVVpb2ZZTVNCZDFENDRrLWdtNkxCNjBySjRYNUdWYVlTUjVNSVlXai1aeDdqUFYxaFR6M1hKU2NwTnFYOEhneVc0MFRUS3BucjN2dzVRSk5paVBhNHVUMlNBZnRudnU3Sjg?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Enterprise admin quickstart OpenAI Help Center",
+      "description": "ChatGPT Enterprise admin quickstart | OpenAI Help Center OpenAI Help Center",
       "published_utc": "2026-12-05T00:59:29+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
@@ -1045,7 +1201,33 @@
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T00:59:29+00:00",
-          "title": "ChatGPT Enterprise admin quickstart - OpenAI Help Center"
+          "title": "ChatGPT Enterprise admin quickstart | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "63e200cb50daca2582b74567",
+      "topic": "ai",
+      "title": "OpenAI + Yubico YubiKey bundle | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11X0IzMlhZS0tTRjk4RmlmM28zbHhuT3JhTzBHbkRWZUpObWNmd25GZXFKemphMkp6RHNhcWk1Z3JXT3diZmZKWDh6eU9QbmpyRXRrXzVMdmhJZUlZZGtuRWJFREtwQ3VJbnJKaEJrQ280SGgtRDJNZXVUU3FKZw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "OpenAI + Yubico YubiKey bundle | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-04T15:34:23+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11X0IzMlhZS0tTRjk4RmlmM28zbHhuT3JhTzBHbkRWZUpObWNmd25GZXFKemphMkp6RHNhcWk1Z3JXT3diZmZKWDh6eU9QbmpyRXRrXzVMdmhJZUlZZGtuRWJFREtwQ3VJbnJKaEJrQ280SGgtRDJNZXVUU3FKZw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T15:34:23+00:00",
+          "title": "OpenAI + Yubico YubiKey bundle | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1161,7 +1343,7 @@
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
       "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging applications in military modeling, simulation and training, defe",
-      "published_utc": "2026-12-04T23:16:17+00:00",
+      "published_utc": "2026-12-05T08:04:01+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1174,7 +1356,7 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T23:16:17+00:00",
+          "published_utc": "2026-12-05T08:04:01+00:00",
           "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026"
         }
       ]
@@ -1748,28 +1930,32 @@
     {
       "id": "b99888fc8187db341c5d42a1",
       "topic": "pc",
-      "title": "Intel Foundry customers mulling equity investments, CFO reveals",
+      "title": "Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
+      "description": "Intel has plenty of cash.",
       "published_utc": "2026-12-04T15:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:30:00+00:00",
-          "title": "Intel Foundry customers mulling equity investments, CFO reveals"
+          "title": "Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T15:30:00+00:00",
+      "article_modified_raw": "2026-12-04T15:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e19b77bc84dc2d4f4e9a347b",
@@ -1821,7 +2007,9 @@
           "published_utc": "2026-12-04T16:05:05+00:00",
           "title": "Retired teacher hid AirTags inside stuffed animals, caught thieves stealing donations for kids"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "efb0d5d9cf856e7c08da1291",
@@ -1963,9 +2151,9 @@
       "description": "ユニットコムは、全国のパソコン工房店舗・WEB通販サイトにて「パソコン工房 × えなこ 2027 カレンダー」をプレゼントするキャンペーンを、12月5日（土）～2027年1月11日（月・祝）の期間限定で開催する。",
       "published_utc": "2026-12-04T15:03:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1973,11 +2161,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162148.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:03:00+00:00",
           "title": "「パソコン工房 × えなこ 2027 カレンダー」がもらえるキャンペーンが5日から"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T00:03:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8ff8aeb2ea3bd22f211bcbd5",
@@ -1989,9 +2181,9 @@
       "description": "重量調整に対応したASUSのワイヤレスゲーミングマウス「ROG Gladius IV Ace」に、新色の「Aqua Blue」が追加された。",
       "published_utc": "2026-12-04T15:02:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1999,11 +2191,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162220.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:02:00+00:00",
           "title": "ASUSの軽量ゲーミングマウス「ROG Gladius IV Ace」にAmazon専売カラーのアクアブルー"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T00:02:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eb398847152f2e9fd2341bb7",
@@ -2015,9 +2211,9 @@
       "description": "MMOやMOBA向けのワイヤレスゲーミングマウス「ROG Spatha X 65K Gaming Mouse」がASUSから登場。",
       "published_utc": "2026-12-04T15:01:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2025,11 +2221,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162203.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:01:00+00:00",
           "title": "12ボタン搭載ゲーミングマウス「ROG Spatha X 65K」がASUSから、重量や重心の調整に対応"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T00:01:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7ba829f88dcc2043b658e7f6",
@@ -2041,9 +2241,9 @@
       "description": "96%レイアウトを採用したワイヤレスゲーミングキーボード「ROG Strix Morph 96 X Wireless Gaming Keyboard」がASUSから発売された。",
       "published_utc": "2026-12-04T15:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2051,11 +2251,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162198.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:00:00+00:00",
           "title": "ASUSの96%ゲーミングキーボード「ROG Strix Morph 96 X Wireless」が登場、リストレスト付き"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T00:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "407573c6d53a031648e9b625",
@@ -3240,6 +3444,32 @@
       ]
     },
     {
+      "id": "ea1a06ba8fca7c52e37139b8",
+      "topic": "ai",
+      "title": "Salesforce plugin in ChatGPT - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtcFpfX0hHX0p2VHBVakRTMU4zUWo4dUtmdVVXclBWencxNXN6ejRDZWtTTVd2N050OUp2QWsyZmJsaExiWVFPT1J5Y3RYMU5ORjk4?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Salesforce plugin in ChatGPT OpenAI Help Center",
+      "published_utc": "2026-12-04T22:38:55+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtcFpfX0hHX0p2VHBVakRTMU4zUWo4dUtmdVVXclBWencxNXN6ejRDZWtTTVd2N050OUp2QWsyZmJsaExiWVFPT1J5Y3RYMU5ORjk4?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T22:38:55+00:00",
+          "title": "Salesforce plugin in ChatGPT - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "37120b3140581cbe91d00af3",
       "topic": "ai",
       "title": "King Charles and tech giants set out principles for human-centred AI - Reuters",
@@ -3546,12 +3776,12 @@
       "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
+      "description": "The spec sheet undersells this 1 DWPD E3.S drive",
       "published_utc": "2026-12-04T20:44:46+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3559,11 +3789,15 @@
           "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T20:44:46+00:00",
           "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T20:44:46Z",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6c7b7968b5d13f501debb1dc",
@@ -3620,16 +3854,16 @@
     {
       "id": "60caa649a5f1dc6d49899f23",
       "topic": "pc",
-      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
+      "title": "Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support",
       "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
+      "description": "You may not have to buy a new cooler, at least.",
       "published_utc": "2026-12-04T21:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3637,11 +3871,15 @@
           "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T21:30:00+00:00",
-          "title": "Intel’s Nova Lake processors will not require new CPU cooler"
+          "title": "Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T21:30:00+00:00",
+      "article_modified_raw": "2026-12-04T21:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "02e8a211ffbeb7faaa4842d8",
@@ -3745,7 +3983,9 @@
           "published_utc": "2026-12-05T01:00:00+00:00",
           "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says"
     },
     {
       "id": "def5e17627fefc208732a454",
@@ -3938,6 +4178,32 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T23:31:00+00:00",
           "title": "Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2"
+        }
+      ]
+    },
+    {
+      "id": "de20e42381f697c3272a8e8d",
+      "topic": "ai",
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports Reuters",
+      "published_utc": "2026-12-04T20:11:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T20:11:00+00:00",
+          "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters"
         }
       ]
     },
@@ -4814,6 +5080,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fef8059e1f23",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0lweThLZHJTbFFGeTl6NENSN2puOGpCbC1GcWtlMTZSWGtDcmx0NGJ5Z0xOclNXdHFvRXl1enozcVhuWERPaHJydGhiXzEyQ1VRQjQ3RExLMmU4RFpheEl1czBZQWhiYmk1bU5SM2F0cTRHXzVRMzNrTFYyb1lVUVdPbDMyWEN1V3hFNjIwd0dzdw?oc=5",
@@ -4990,7 +5257,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Composer predictions OpenAI Help Center",
-      "published_utc": "2026-12-05T08:02:07+00:00",
+      "published_utc": "2026-12-05T12:53:32+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5003,7 +5270,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:02:07+00:00",
+          "published_utc": "2026-12-05T12:53:32+00:00",
           "title": "Composer predictions - OpenAI Help Center"
         }
       ]
@@ -5188,7 +5455,9 @@
           "published_utc": "2026-12-05T14:42:52+00:00",
           "title": "Intel Core Ultra Series 4 \"Nova Lake\" CPU Badges Surface"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355513/intel-core-ultra-series-4-nova-lake-cpu-badges-surface"
     },
     {
       "id": "83c2b274375c11939d8f996e",
@@ -5251,16 +5520,16 @@
     {
       "id": "7061699af356d9738d9e82ae",
       "topic": "pc",
-      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems — adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+      "description": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition.",
       "published_utc": "2026-12-05T14:47:15+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -5268,11 +5537,15 @@
           "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T14:47:15+00:00",
-          "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB"
+          "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems — adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T14:47:15+00:00",
+      "article_modified_raw": "2026-12-05T14:47:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7b85bdd1458a57c06c7d6a21",
@@ -5350,7 +5623,9 @@
           "published_utc": "2026-12-05T01:29:02+00:00",
           "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "dd9d6ef5b44937b5772c9e00",
@@ -5376,7 +5651,9 @@
           "published_utc": "2026-12-05T01:26:27+00:00",
           "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals"
     },
     {
       "id": "f2aa4f04349b381a1e96be59",
@@ -5402,7 +5679,9 @@
           "published_utc": "2026-12-04T22:58:39+00:00",
           "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d24211c5c8220448370440c9",
@@ -5428,7 +5707,9 @@
           "published_utc": "2026-12-04T22:54:59+00:00",
           "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7ebc2cbd19f7d756c9f1cb82",
@@ -5534,7 +5815,9 @@
           "published_utc": "2026-12-04T20:26:07+00:00",
           "title": "CarPlay gains a new app in an uncommon category"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f36a79b755f41bc8878769fa",
@@ -5834,9 +6117,9 @@
       "description": "オリオスペックの萌えキャラ「沼子ちゃん」の2027年版カレンダーが登場。買い物をした人に先着で配布中（なくなり次第）。",
       "published_utc": "2026-12-04T22:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5844,11 +6127,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162229.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T22:30:00+00:00",
           "title": "オリオde生配信の萌えキャラ「沼子ちゃん」の2027年カレンダーがオリオスペックで配布スタート"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T07:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b6f10a8610527cc9edfea240",
@@ -9768,6 +10055,371 @@
       "article_published_raw": "2026-12-05T00:00:00.000Z",
       "article_modified_raw": "2026-12-05T17:20:17.324Z",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "c1143149dac4dd755566f891",
+      "topic": "ai",
+      "title": "Manage model access for your organization | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUtfZFNCV3NTSzA1UGswSGVHSm1qdWI5bkdjQXljUUNqdGFDU2ZyQnRxT1VrdzlYd1B6QVRLeC1lN2xMaHp4NEV6NkZIb3l2Q1F5TmJYc0c4X2lBa0llTkRYNFV5ek9ZaHM2MTBxSVFMN0lyaWhibHJUYVIzZWRiLXRWT3cwc3p3RFNuR3pXZ2xGdTQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Manage model access for your organization | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-04T19:24:40+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUtfZFNCV3NTSzA1UGswSGVHSm1qdWI5bkdjQXljUUNqdGFDU2ZyQnRxT1VrdzlYd1B6QVRLeC1lN2xMaHp4NEV6NkZIb3l2Q1F5TmJYc0c4X2lBa0llTkRYNFV5ek9ZaHM2MTBxSVFMN0lyaWhibHJUYVIzZWRiLXRWT3cwc3p3RFNuR3pXZ2xGdTQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T19:24:40+00:00",
+          "title": "Manage model access for your organization | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "ba027d60bc403517ba5a29c9",
+      "topic": "ai",
+      "title": "Get started with centralized management | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Get started with centralized management | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-04T19:24:17+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T19:24:17+00:00",
+          "title": "Get started with centralized management | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "60a2b452a04c7bd24c979939",
+      "topic": "ai",
+      "title": "Predicciones del cuadro de redacción en Codex - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWtja3FFOUIyaVJ4alVkUEZOdDJNeWxXUDIzT1VkN0JQQUQ5SXFTYUk1cmllQmNHd1doZ2trcHVSLU4wQjUyR0YyWGpucEt1d1pFdXZmUFljc0VQeDNBQ01IZ3QtOWRrS2Z1eG9WbkdSbm1BOWFUc3BOajdxSjBwNXVnaGo?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Predicciones del cuadro de redacción en Codex OpenAI Help Center",
+      "published_utc": "2026-12-05T13:06:49+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWtja3FFOUIyaVJ4alVkUEZOdDJNeWxXUDIzT1VkN0JQQUQ5SXFTYUk1cmllQmNHd1doZ2trcHVSLU4wQjUyR0YyWGpucEt1d1pFdXZmUFljc0VQeDNBQ01IZ3QtOWRrS2Z1eG9WbkdSbm1BOWFUc3BOajdxSjBwNXVnaGo?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:06:49+00:00",
+          "title": "Predicciones del cuadro de redacción en Codex - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "c622dfaf7cccec58886131b8",
+      "topic": "ai",
+      "title": "Few clients report cost savings from law firms' AI use - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Few clients report cost savings from law firms' AI use Reuters",
+      "published_utc": "2026-12-04T20:30:10+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T20:30:10+00:00",
+          "title": "Few clients report cost savings from law firms' AI use - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "4513ce299032f93aea43ec19",
+      "topic": "ai",
+      "title": "GPT-6.2 Astra vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSl9hZnVhcDI3Y2xPMVdTS2wyT0hNSUdKUzVFQ2xvcndydVBhRkRfYzFlYjV3N1lGOGNyWHB3ZHI1T1gtTFp1dWJkR1hQRTlQTndkbVE1NFVod01qREdjbW5pdzFQcU9UVk8tZ0xJeGhQOE1GNFUzU1NQN0R4Rl9ROTgxb0RhVkVnS090bjJn?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GPT-6.2 Astra vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-05T13:31:35+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSl9hZnVhcDI3Y2xPMVdTS2wyT0hNSUdKUzVFQ2xvcndydVBhRkRfYzFlYjV3N1lGOGNyWHB3ZHI1T1gtTFp1dWJkR1hQRTlQTndkbVE1NFVod01qREdjbW5pdzFQcU9UVk8tZ0xJeGhQOE1GNFUzU1NQN0R4Rl9ROTgxb0RhVkVnS090bjJn?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:31:35+00:00",
+          "title": "GPT-6.2 Astra vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "20232af4224dfcc98766f9db",
+      "topic": "ai",
+      "title": "Qwen4 Max vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFpES24yNC1GVUk0b01TdWhRa05SRHNUTF9lWDdkWkN3Tl9aVjg3OFppQnZ1V0NudDJXQnpmZHhrZW5GSTBYUzdwN3FhMG1QcnZPZGZNaXNpbmFfalYzeDlFclBXVjR0cHNBRFZ6dXRlS2tjb2phczNySzV1M3V1UThnOU5QRFE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 Max vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen Artificial Analysis",
+      "published_utc": "2026-12-05T10:49:01+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFpES24yNC1GVUk0b01TdWhRa05SRHNUTF9lWDdkWkN3Tl9aVjg3OFppQnZ1V0NudDJXQnpmZHhrZW5GSTBYUzdwN3FhMG1QcnZPZGZNaXNpbmFfalYzeDlFclBXVjR0cHNBRFZ6dXRlS2tjb2phczNySzV1M3V1UThnOU5QRFE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T10:49:01+00:00",
+          "title": "Qwen4 Max vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "8f015a518fbbae1e41bd7ee2",
+      "topic": "ai",
+      "title": "Qwen4 Max vs. Gemini 4 Carbon：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzJVWWlibFozMHBCLUwyaTVqWld0TzBqa1pxUGt0QzNIT2lCb1loTFR1NUVieTBRR0lQLWZiZ1VzV3VqYWlZTkhSb0VldldZZ3VFU0RkQlBpT1BrYWNsLXVGTVRrWGlqN2I2N3FpeVNnUmhPMkFxREMzeG9EWHpJOTRUYkgyVGs?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 Max vs. Gemini 4 Carbon：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-05T14:22:04+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzJVWWlibFozMHBCLUwyaTVqWld0TzBqa1pxUGt0QzNIT2lCb1loTFR1NUVieTBRR0lQLWZiZ1VzV3VqYWlZTkhSb0VldldZZ3VFU0RkQlBpT1BrYWNsLXVGTVRrWGlqN2I2N3FpeVNnUmhPMkFxREMzeG9EWHpJOTRUYkgyVGs?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:22:04+00:00",
+          "title": "Qwen4 Max vs. Gemini 4 Carbon：リリースの知能・性能・料金の比較 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "e4456f8e7c9ed82441c0130b",
+      "topic": "ai",
+      "title": "Gemini 4 Argon vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0dLNkxVWERaTVBWTmdqb0xsX0o3QTFna0F4eGpEeXZ4R2NtNFJiMUpNWHRVMm9laHVBYk83NmdNVEZocHJfSlp6V0toWS02b1F2NGRvVXFGZFJNdDFONlZkZFdsZFA5NW1qdnU4Wlhyc1JPdDZJdHVsTmhjLWhYaU5FWmQ0NVFHbkE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Gemini 4 Argon vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-05T12:16:55+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0dLNkxVWERaTVBWTmdqb0xsX0o3QTFna0F4eGpEeXZ4R2NtNFJiMUpNWHRVMm9laHVBYk83NmdNVEZocHJfSlp6V0toWS02b1F2NGRvVXFGZFJNdDFONlZkZFdsZFA5NW1qdnU4Wlhyc1JPdDZJdHVsTmhjLWhYaU5FWmQ0NVFHbkE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T12:16:55+00:00",
+          "title": "Gemini 4 Argon vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "b73460ceb527fc97e2023dbd",
+      "topic": "ai",
+      "title": "Gemini 4 Argon vs. Nova 2.0 Omni：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOG11dzRkYnlINnM3YTh0VlVEdUJyNDF0Y3pHZXdBbUFheHh2RjdSal9iVVQ0bnFNVC04ZWMzZ3pFclAzcHNjQWJuNmdtN2RfMFB3bGZJeWJZRDNFUG1HMldzQ0ViSHQzamtpbGpIY1pHY2hOVkktVklQVFljMVJNZzVBQXJ3TDdnd2xZ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Gemini 4 Argon vs. Nova 2.0 Omni：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-05T09:36:27+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOG11dzRkYnlINnM3YTh0VlVEdUJyNDF0Y3pHZXdBbUFheHh2RjdSal9iVVQ0bnFNVC04ZWMzZ3pFclAzcHNjQWJuNmdtN2RfMFB3bGZJeWJZRDNFUG1HMldzQ0ViSHQzamtpbGpIY1pHY2hOVkktVklQVFljMVJNZzVBQXJ3TDdnd2xZ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T09:36:27+00:00",
+          "title": "Gemini 4 Argon vs. Nova 2.0 Omni：リリースの知能・性能・料金の比較 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "a779f1a9b0c7207e2b3a64c0",
+      "topic": "ai",
+      "title": "Qwen4 Max vs. Qwen3.5 4B – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTdUaWpDTzdnRzVVTnlac0JMS21icVY3RVVFc1owMTFnT2RDMlhxQWFPTU44SDU3aHJOZnFKUmdqYVZWbzN3UEFOb3IteXVRdGlnUTVPT0M5ZDBiaEpUeUJwZmVFcWRocHFEeFFobkZYSXZpRnJ4bGI2ZFUxQkpHUg?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 Max vs. Qwen3.5 4B – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen Artificial Analysis",
+      "published_utc": "2026-12-05T14:22:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTdUaWpDTzdnRzVVTnlac0JMS21icVY3RVVFc1owMTFnT2RDMlhxQWFPTU44SDU3aHJOZnFKUmdqYVZWbzN3UEFOb3IteXVRdGlnUTVPT0M5ZDBiaEpUeUJwZmVFcWRocHFEeFFobkZYSXZpRnJ4bGI2ZFUxQkpHUg?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:22:00+00:00",
+          "title": "Qwen4 Max vs. Qwen3.5 4B – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "a6a9914090956189e467d0a4",
+      "topic": "ai",
+      "title": "Qwen4 Max vs. Muse Ember：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGZ1SHFKd1l2ajVGbWswcF9ZaHA4WnVJNC1YM3doam9hLXVGYWZkM1BsQ0dIWldLUVZuQkNkRm9Ib0VYMFBwYzllTDlvOTlwZ2Q3RVJ5UVBUR2ZwMkViQURtT3Awci05elZKMVJsYXloNzZMYUYzQ0UzQWdrU2ZGYQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 Max vs. Muse Ember：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-05T14:19:47+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGZ1SHFKd1l2ajVGbWswcF9ZaHA4WnVJNC1YM3doam9hLXVGYWZkM1BsQ0dIWldLUVZuQkNkRm9Ib0VYMFBwYzllTDlvOTlwZ2Q3RVJ5UVBUR2ZwMkViQURtT3Awci05elZKMVJsYXloNzZMYUYzQ0UzQWdrU2ZGYQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:19:47+00:00",
+          "title": "Qwen4 Max vs. Muse Ember：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2d80ffae0edbaeafb35389b6",
+      "topic": "ai",
+      "title": "Qwen4 Max vs. Kimi K3.1 Pro: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX191NzB4ajM1MS1yS05ibkRjLUZDd1ZOVHZsT25ud3VWTGNzX0puOVJkX2NqUkZaRkthVXppVExwT3REMVdvMVEyMmhBUTZfV2VWSGlWRUJDOEV5NUhmdlE4cHZxaUN6Yml5akRORk03cXNudVgzd0dVeFVfT2JOV2hjZU8?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 Max vs. Kimi K3.1 Pro: 릴리스 지능, 성능 및 가격 비교 Artificial Analysis",
+      "published_utc": "2026-12-05T07:22:14+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX191NzB4ajM1MS1yS05ibkRjLUZDd1ZOVHZsT25ud3VWTGNzX0puOVJkX2NqUkZaRkthVXppVExwT3REMVdvMVEyMmhBUTZfV2VWSGlWRUJDOEV5NUhmdlE4cHZxaUN6Yml5akRORk03cXNudVgzd0dVeFVfT2JOV2hjZU8?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T07:22:14+00:00",
+          "title": "Qwen4 Max vs. Kimi K3.1 Pro: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "b1153d5594f561381a551d97",
+      "topic": "ai",
+      "title": "Muse Wonder vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFN3NXBJZ1R2WjNPVUFmMXZVMm50UmlmekRFcjFlejBYYi1CZ0pKcGo0THcxQkRYVEpVeUd1Rms0S05oZ0lNYXotdXprQXVKNE9LUmtJbU1JaF9OZUVGX2JoSmpwSWllRkN6U0h5ckhhTUhBbHA1b18wUEp5bXFNMnNUS0EyUQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Wonder vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-05T01:31:32+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fef8059e1f23",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFN3NXBJZ1R2WjNPVUFmMXZVMm50UmlmekRFcjFlejBYYi1CZ0pKcGo0THcxQkRYVEpVeUd1Rms0S05oZ0lNYXotdXprQXVKNE9LUmtJbU1JaF9OZUVGX2JoSmpwSWllRkN6U0h5ckhhTUhBbHA1b18wUEp5bXFNMnNUS0EyUQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T01:31:32+00:00",
+          "title": "Muse Wonder vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "00840bc7d7633824aa45c299",
+      "topic": "ai",
+      "title": "Kimi K3.1 Pro vs. MiMo-V2.6-Pro：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFlSX0FCYUNwbk9oWFNxakR6MjMyLW9kWk8xZUVfQk1xa2F6NFIwSWNGX3IyTUk4YmxUVUNsNE9rTkIwc2xUOERMQjBDbXhTTlplWGxrd3JFck1pNFJLRFpvel9DajFWcXg2akRvNXBDa1lQQTk0RnBXQmtYY2FISUpnWDRQclNJRVE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Kimi K3.1 Pro vs. MiMo-V2.6-Pro：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-05T13:42:50+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFlSX0FCYUNwbk9oWFNxakR6MjMyLW9kWk8xZUVfQk1xa2F6NFIwSWNGX3IyTUk4YmxUVUNsNE9rTkIwc2xUOERMQjBDbXhTTlplWGxrd3JFck1pNFJLRFpvel9DajFWcXg2akRvNXBDa1lQQTk0RnBXQmtYY2FISUpnWDRQclNJRVE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:42:50+00:00",
+          "title": "Kimi K3.1 Pro vs. MiMo-V2.6-Pro：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -10795,13 +11447,40 @@
           "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "ee4b4dfd49ad6ac07af5c126",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-05T19:15:33+00:00 → 今回観測 2026-12-05T21:11:37+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 31,
-    "partial": 5,
-    "deferred": 3,
-    "empty": 4,
+    "ok": 12,
+    "partial": 6,
+    "empty": 1,
+    "skipped": 24,
     "manual": 3
   }
 }

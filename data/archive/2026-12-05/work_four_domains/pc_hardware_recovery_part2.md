@@ -1,6 +1,8 @@
-# pc_hardware_recovery | 2026-12-05 JST | 2026-12-05T19:15:33+00:00 | 候補のみ
-## discovery (305)
+# pc_hardware_recovery | 2026-12-05 JST | 2026-12-05T21:11:37+00:00 | 候補のみ
+## discovery (306)
 ### pc_technology
+R0131 Staff Engineer, ASIC Analog Design – AI/CAD | Micron | 12/03 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0112 Staff Engineer, FE Central Planning Strategic Program | Micron | 12/03 17:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0067 Staff Recruiter - Global Operations Facilities & Construction | Micron | 12/03 10:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0120 Suspect unauthorized sign-in 2 Dec ~09:00 CET, but none shown in activity log | Microsoft Learn | 12/03 05:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0093 Talent Acquisition Operations Specialist (Contract) in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/03 23:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03

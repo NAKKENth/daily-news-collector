@@ -1,5 +1,6 @@
 # F1 / 2026-12-03 / 候補 51–100
 
+- [Antonelli's Nurburgring 24 plan explained (and Verstappen's view)](https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen) — The Race｜要確認｜2026-12-03T12:07:26+00:00 UTC｜feed_published
 - [Antonelli: &#8220;Sarebbe bello avere più lotta nel 2027&#8221;. Ma non cita la Ferrari&#8230;](https://www.formulapassion.it/f1/f1-news/antonelli-bello-avere-lotta-2027-verstappen-mclaren-russell-ferrari) — FormulaPassion｜要確認｜2026-12-03T12:02:05+00:00 UTC｜article_metadata
 - [Aston Martin has experienced driver on standby in case of Stroll’s absence](https://www.gpblog.com/en/news/aston-martin-has-experienced-driver-on-standby-in-case-of-strolls-absence) — GPblog｜要確認｜2026-12-02T19:00:00+00:00 UTC｜article_metadata
 - [Aston Martin remains cautious about Stroll’s participation in Abu Dhabi](https://www.gpblog.com/en/exclusive-news/aston-martin-remains-cautious-about-strolls-participation-in-abu-dhabi) — GPblog｜要確認｜2026-12-02T17:00:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Max Verstappen scolded as F1 fans agree with brutal criticism](https://racingnews365.com/max-verstappen-scolded-as-f1-fans-agree-with-brutal-criticism) — RacingNews365｜要確認｜2026-12-02T19:00:00+00:00 UTC｜article_metadata
 - [Max Verstappen's touching tribute to Marc Marquez says it all](https://www.gpblog.com/en/motogp/max-verstappen-marc-marquez-retirement-tribute-motogp) — GPblog｜要確認｜2026-12-03T13:25:00+00:00 UTC｜article_metadata
 - [Max Verstapppen confirms Daytona news and teammates - F1 Today](https://www.gpblog.com/en/news/verstappen-confirms-24-hour-race-participation-with-teammates-revealed-f1-today) — GPblog｜要確認｜2026-12-02T20:15:00+00:00 UTC｜feed_published
-- [McLaren air 'elements of concern' as Mercedes finally unleash hidden performance](https://racingnews365.com/mclaren-air-elements-of-concern-as-mercedes-finally-unleash-hidden-performance) — RacingNews365｜要確認｜2026-12-03T06:20:00+00:00 UTC｜article_metadata
