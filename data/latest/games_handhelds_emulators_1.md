@@ -1,5 +1,10 @@
-# emulators / 2026-12-04 / 候補 1–3
+# emulators / 2026-12-05 / 候補 1–8
 
-- [Latest Development Build](https://github.com/xemu-project/xemu/releases/tag/pre-release) — xemu｜優先｜2026-12-04T08:10:00+00:00 UTC｜github_event
-- [Merged PR #15083: Netplay: zero-initialize packet-relay structs](https://github.com/dolphin-emu/dolphin/pull/15083) — Dolphin merged PR｜優先｜2026-12-04T03:24:54+00:00 UTC｜github_event
-- [Merged PR #15000: NetPlay: Eliminate dependence on SFML.](https://github.com/dolphin-emu/dolphin/pull/15000) — Dolphin merged PR｜要確認｜2026-12-04T06:43:28+00:00 UTC｜github_event
+- [Merged PR #15041: NetPlay: validate incoming Wii save metadata](https://github.com/dolphin-emu/dolphin/pull/15041) — Dolphin merged PR｜優先｜2026-12-05T00:00:16+00:00 UTC｜github_event
+- [Merged PR #15072: DolphinQt: fix jiggling sliders in the settings for stereoscopy](https://github.com/dolphin-emu/dolphin/pull/15072) — Dolphin merged PR｜優先｜2026-12-05T01:20:45+00:00 UTC｜github_event
+- [Merged PR #15087: MemoryWidget: Ignore Hex checkbox if Float or Double selected](https://github.com/dolphin-emu/dolphin/pull/15087) — Dolphin merged PR｜優先｜2026-12-05T01:14:22+00:00 UTC｜github_event
+- [Merged PR #20162: sys_process: Do not autoexit when a reboot is pending](https://github.com/RPCS3/rpcs3/pull/20162) — RPCS3 merged PR｜優先｜2026-12-05T09:24:07+00:00 UTC｜github_event
+- [Merged PR #20192: sceNp: allow NULL entitlement in sceNpManagerGetEntitlementById](https://github.com/RPCS3/rpcs3/pull/20192) — RPCS3 merged PR｜優先｜2026-12-04T15:09:13+00:00 UTC｜github_event
+- [Merged PR #20198: rsx/zcull/interpreter: Minor fixes](https://github.com/RPCS3/rpcs3/pull/20198) — RPCS3 merged PR｜優先｜2026-12-05T12:05:27+00:00 UTC｜github_event
+- [Merged PR #14923: NetPlay: bound pending timebase reports](https://github.com/dolphin-emu/dolphin/pull/14923) — Dolphin merged PR｜要確認｜2026-12-05T00:59:33+00:00 UTC｜github_event
+- [Merged PR #20172: spu: don't compile the same object concurrently](https://github.com/RPCS3/rpcs3/pull/20172) — RPCS3 merged PR｜要確認｜2026-12-05T10:22:22+00:00 UTC｜github_event

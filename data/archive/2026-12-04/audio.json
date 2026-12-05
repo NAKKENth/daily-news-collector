@@ -215,32 +215,6 @@
       "enrichment": "not_article"
     },
     {
-      "id": "f87378393004ea4aaf39c3ba",
-      "topic": "tws",
-      "title": "Open Earbuds - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Open Earbuds JBL",
-      "published_utc": "2026-12-04T13:22:48+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T13:22:48+00:00",
-          "title": "Open Earbuds - JBL"
-        }
-      ]
-    },
-    {
       "id": "884a7b1cd46b34f15ca6aec3",
       "topic": "wired",
       "title": "Refurbished Headphones - JBL",
@@ -281,6 +255,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "65182d3cf2e4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
@@ -288,6 +263,33 @@
           "publisher": "JBL",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T10:38:38+00:00",
+          "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "9223ffb5622ce9582c8cd7c8",
+      "topic": "tws",
+      "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdGxEOFBsZ3BDREhEWHZJdVNpOVVIaXk2ZXpFanlMcllXZ2VWWkxadk1RdWR3NkJ0Zm9BSzFkUGI5X2RsN2t0TGEyc09Yc01NVG5USkh0a0hPbTFQOThfMlhhRkFkaGV6SUVhM3BhVE90RHk5YzNBSTNqTXdnajQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones JBL",
+      "published_utc": "2026-12-04T13:18:05+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "65182d3cf2e4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdGxEOFBsZ3BDREhEWHZJdVNpOVVIaXk2ZXpFanlMcllXZ2VWWkxadk1RdWR3NkJ0Zm9BSzFkUGI5X2RsN2t0TGEyc09Yc01NVG5USkh0a0hPbTFQOThfMlhhRkFkaGV6SUVhM3BhVE90RHk5YzNBSTNqTXdnajQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:18:05+00:00",
           "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
         }
       ]
@@ -509,7 +511,7 @@
       "url": "https://xmems.com/blog/the-new-limiting-factor-in-ssd-performance-heat",
       "source": "xMEMS",
       "publisher": "xMEMS",
-      "description": "By Kevin Hughes, Director of Business Development, Thermal Management BU, xMEMS Labs For years, the storage industry has treated performance as a race between controllers, NAND flash, and interface speeds. Every new generation of SSD promised higher throughput, lower latency, and bigger benchmark numbers. PCIe Gen 5 delivered speeds that would have",
+      "description": "For years, the storage industry has treated performance as a race between controllers, NAND flash, and interface speeds. Every new generation of SSD promised higher throughput, lower latency, and bigger benchmark numbers. PCIe Gen 5 delivered speeds that would have seemed impossible just a few years ago, and the industry continues to push forward. ",
       "published_utc": "2026-12-03T20:00:59+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "source_feed_published",
@@ -2830,6 +2832,36 @@
       ]
     },
     {
+      "id": "dda25ec39d2a7760da96b357",
+      "topic": "portable_dac",
+      "title": "FiiO Presents M25 and M25 R2R Flagship-Tier AKM & R2R DAC Android Hi-Res Audio Players",
+      "url": "https://hifigo.com/blogs/news/fiio-presents-m25-and-m25-r2r-flagship-tier-akm-r2r-dac-android-hi-res-audio-players",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "FiiO needs no introduction among the audiophiles. It is one of the most active brands in the HiFi audio industry with regular releases happening almost every month. This time around, they have released a new evolution for their upper-tier Hi-Res Android Digital Audio Players, presenting the FiiO M25 and M25 R2R. As you",
+      "published_utc": "2026-12-04T08:48:08+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://hifigo.com/blogs/news/fiio-presents-m25-and-m25-r2r-flagship-tier-akm-r2r-dac-android-hi-res-audio-players",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-04T08:48:08+00:00",
+          "title": "FiiO Presents M25 and M25 R2R Flagship-Tier AKM & R2R DAC Android Hi-Res Audio Players"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T03:48:08-05:00",
+      "article_modified_raw": "2026-12-04T12:42:01-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
       "id": "b34a9c53a10644477047dcfe",
       "topic": "tws",
       "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
@@ -4094,6 +4126,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T13:53:18+00:00",
           "title": "New Purifi DAC | Page 4 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "2cac3ac6ce76fa11861fe640",
+      "topic": "wired",
+      "title": "2- Seagate IronWolf Pro -18TB HDD - Recertified - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzMwcXRTWXJBcXNLcEE0dHcza3FVYzVSNkI1VlRiNHkybDNyM1VUUUt3Wm9VZHIwNEVyWktqYmRQX1A1bWdmRnRXN2JkUTF6elY2ZEk5UlpHT2gxbTBCRm5vM1I1b3VlX3NTSGxrS3g0Vl9yRUNhYWtDdmh0cS1TY2VaT3lkbXZsRGJ0OWh5V2Q?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "2- Seagate IronWolf Pro -18TB HDD - Recertified Head-Fi.org",
+      "published_utc": "2026-12-04T07:38:11+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzMwcXRTWXJBcXNLcEE0dHcza3FVYzVSNkI1VlRiNHkybDNyM1VUUUt3Wm9VZHIwNEVyWktqYmRQX1A1bWdmRnRXN2JkUTF6elY2ZEk5UlpHT2gxbTBCRm5vM1I1b3VlX3NTSGxrS3g0Vl9yRUNhYWtDdmh0cS1TY2VaT3lkbXZsRGJ0OWh5V2Q?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T07:38:11+00:00",
+          "title": "2- Seagate IronWolf Pro -18TB HDD - Recertified - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "dfad0ab897273508b782b82f",
+      "topic": "tws",
+      "title": "Bowers & Wilkins Pi8 Earbuds - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5cVljR2R0WUh0WUs5R3IzWHE1dmRtZVh1VTdySGRnQl85SkRBNTdvalFFTENWWnlWSUFvM211ZTNqc0NfZl9OUlltemx6MHg3bUlBWWhqUGl2bFRLZUx2Vmx5QWJjNjhTX3pPZHJJSUh3TmVjQUFNZFBR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Bowers & Wilkins Pi8 Earbuds Head-Fi.org",
+      "published_utc": "2026-12-04T11:27:26+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5cVljR2R0WUh0WUs5R3IzWHE1dmRtZVh1VTdySGRnQl85SkRBNTdvalFFTENWWnlWSUFvM211ZTNqc0NfZl9OUlltemx6MHg3bUlBWWhqUGl2bFRLZUx2Vmx5QWJjNjhTX3pPZHJJSUh3TmVjQUFNZFBR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:27:26+00:00",
+          "title": "Bowers & Wilkins Pi8 Earbuds - Head-Fi.org"
         }
       ]
     }

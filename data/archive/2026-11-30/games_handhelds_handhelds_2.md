@@ -1,8 +1,5 @@
-# handhelds / 2026-11-30 / 候補 51–60
+# handhelds / 2026-11-30 / 候補 51–57
 
-- [Titan Quest II - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1jM0lqM05zT010cWRMRVdncDZfZkdMOTJOcjFjSGpSWWVTWkFDdzRldmUzZG81MmV0OGFYQ1ByeGl6b1hUX1dtazBuT2RFOFhxdjRPZ3lIQnBEZW5uWDZuTG0wVTZoc2p6bWc?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T19:10:17+00:00 UTC｜discovery_index
-- [Unpacking - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVkM3Yzh4dDM5WlJtd2JtaXdfcGtvZVFNUVlzWmRUQUpWcFVKUmhSMkZyaG5KX2d2bXRoZHFNS0MtYV9zZ1VPR1ZTWWREMmJPdDFqYU5zem5jZDlmVGoxUDBRSQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T18:30:03+00:00 UTC｜discovery_index
-- [Unravel Two - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtMUtqTkdVTXhTakttWS1OR2NUYXFVcDJ3bG9kc3dCbVhySjl5ZzNvVkFHb2ZDV0lkOXB6bFJ5SERCRXBCOUc0TmlUUGFuZWtaWm9GYVZ1cHJleFZvTFJrRm44SGl3dw?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T18:15:04+00:00 UTC｜discovery_index
 - [VTube Studio - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TQ3RUTlhxRnpzU3gxc3lfcmtNalpWWEhRMmlWeDR4cnpoQm1wdU1IaVZyRTJLLWc4a2thd3Vfd0otSWxvb0dma0llWnpkZ2V4Z0dyWmRxVzFZaTd4VDFBVUZPamp2NTQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T17:40:29+00:00 UTC｜discovery_index
 - [Warframe - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xMGZmazdsMVBHWmVScEMzbUJwRDVyN19wSGRobU1JWHBjdWl3T2RVejBVRE9UaXN2aDA4ZXc5RGJiNU1BRmZYeWlfMGZ4TU1RX3o1WTFZV3dDQjNHNmgtRQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-29T19:32:01+00:00 UTC｜discovery_index
 - [Warhammer 40,000: Chaos Gate - Daemonhunters - Steam](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2tvVmhDTVFGbHFFcnhTcHhuckt3WWlfVkVPeHpSWHpla3R6dHpDT2RaZERfdkljbW1GcmtieTRKS29MWUtPanBLOFM5Q1M1dWFTR2VSNDZUN0dFd2xfT0k4c21Qc3gzSzNJbzhyVkE4VXpKQU9Jd29YNC1tb3lUUXZwdGUwdWR6dE1RTg?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T14:36:35+00:00 UTC｜discovery_index

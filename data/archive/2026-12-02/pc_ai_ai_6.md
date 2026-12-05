@@ -1,5 +1,6 @@
-# ai / 2026-12-02 / 候補 251–263
+# ai / 2026-12-02 / 候補 251–264
 
+- [Use dictation on Claude Mobile | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVVZR2diRUVpdXp2WGNjdVFfZ1hHdkJJSlcwNUxjUFFRWUVvUXU0UnA4RUZRX19GdXV1YkJ1OHZyS2stR1NYZWpCMWJBN1lKNEJDczVwNzJIMDNkMzc4cVc3SmFaWVZrTFdiLTA3N1p6RHByN2JWRUNSaW5IUloyQVdHbjQ?oc=5) — Claude Help｜要確認｜2026-12-01T21:51:22+00:00 UTC｜discovery_index
 - [Use incognito chats | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMidkFVX3lxTE4yd2pqeS1icnZHZDRoY09GNE5Oem1zUmw1WXREQjd4TWdBaUdoekpsWi1taU1vYndUQjdrNURYbmJpYk9sb1dZbElhaHBNZHFLb3JYY0FJejg1cXM0X1NjVFRoVXRfVXFyTzVTbDFpZ0U3UXlya0E?oc=5) — Claude Help｜要確認｜2026-12-01T18:28:43+00:00 UTC｜discovery_index
 - [Use plugins in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Hb1VBZHdNeFA5Y0ZVNThGZThoX3g1RTBlVUR1TElUOHVxb3FZb0VOeXhRbUdZckJINjdvN2tBaWlkVElDdVd6OWtGNVRaWVRKUDB5djBZeUFnallHckw3QWdEXzFzdUhmZm1MQTk4REw3T04wTUxsNA?oc=5) — Claude Help｜要確認｜2026-12-02T00:56:01+00:00 UTC｜discovery_index
 - [Use voice mode | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMib0FVX3lxTE53UW9IUFlteW5IS3pIdndkdnBHZ1pDWVBzV25CWnJsTjlHei1EZ2c1NmxFelZKZUVGd3BySFdYMlZSRXlOcE5TRjh0dlZIVHFhM3lYNW16ekpSRXMwQmdKTUtHdElEbkI5SW5xdC1oTQ?oc=5) — Claude Help｜要確認｜2026-12-01T23:16:37+00:00 UTC｜discovery_index

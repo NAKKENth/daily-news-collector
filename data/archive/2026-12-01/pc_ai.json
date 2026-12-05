@@ -140,58 +140,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "3bc47abb7978f3ebe0a4752d",
-      "topic": "pc",
-      "title": "Developer technologies - Microsoft Q&A - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Developer technologies - Microsoft Q&A Microsoft",
-      "published_utc": "2026-12-01T12:59:15+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T12:59:15+00:00",
-          "title": "Developer technologies - Microsoft Q&A - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-01T13:51:37+00:00",
-      "date_jst": "2026-12-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T13:51:37+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
-    },
-    {
       "id": "7a33ca7bc062721f95fd2b4a",
       "topic": "ai",
       "title": "View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center",

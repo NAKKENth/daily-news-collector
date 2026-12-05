@@ -396,6 +396,32 @@
       ]
     },
     {
+      "id": "1a578f68abb53522fa7e9bbb",
+      "topic": "NASCAR",
+      "title": "All about NASCAR’s Next Gen car - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGhIUGRSWFhEZnpCQ3lOU0RsOGo3Yi1NdTg3RDZRR2Q2b0UtU3hRYU5XT3B2RU5ialRTaGoyOVgyaDJGcl9FdEwyUEd4SE9ZZm9PNWhnZDc3bVJVNE83Wm9xemNyQ3lSZFRDUVdkUFA3RXZLWWdTWWJ3QWl2Q1lEUldxSG8xMWdP?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "All about NASCAR’s Next Gen car RACER - Racing News",
+      "published_utc": "2026-12-03T11:33:38+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGhIUGRSWFhEZnpCQ3lOU0RsOGo3Yi1NdTg3RDZRR2Q2b0UtU3hRYU5XT3B2RU5ialRTaGoyOVgyaDJGcl9FdEwyUEd4SE9ZZm9PNWhnZDc3bVJVNE83Wm9xemNyQ3lSZFRDUVdkUFA3RXZLWWdTWWJ3QWl2Q1lEUldxSG8xMWdP?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T11:33:38+00:00",
+          "title": "All about NASCAR’s Next Gen car - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "dc7baa1997f3a0ae35f052fa",
       "topic": "IndyCar",
       "title": "What was ‘The Split’? - RACER - Racing News",
@@ -418,32 +444,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T16:38:08+00:00",
           "title": "What was ‘The Split’? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "af87ec1919e2ec44857e087b",
-      "topic": "IndyCar",
-      "title": "IMSA class guide - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWlPMmVzX25WYnJGbVNBTTZidHlDQ1g1bk5Hbi1kTGlWelYzQTVaUDREOERucnhaOTRocDRhTGs5R2duWUd1ZllGNTZKTlJjQkllWmJfT0Z2ZDIxeUNSaTc4dXl4dFRuSkpYdW1yQ2s1M0YwSmRkV3Bn?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "IMSA class guide RACER - Racing News",
-      "published_utc": "2026-12-02T16:59:50+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWlPMmVzX25WYnJGbVNBTTZidHlDQ1g1bk5Hbi1kTGlWelYzQTVaUDREOERucnhaOTRocDRhTGs5R2duWUd1ZllGNTZKTlJjQkllWmJfT0Z2ZDIxeUNSaTc4dXl4dFRuSkpYdW1yQ2s1M0YwSmRkV3Bn?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T16:59:50+00:00",
-          "title": "IMSA class guide - RACER - Racing News"
         }
       ]
     },
@@ -578,6 +578,32 @@
       ]
     },
     {
+      "id": "cfa27e13aa118d733722357a",
+      "topic": "F1",
+      "title": "Keith Collantine - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Keith Collantine RaceFans",
+      "published_utc": "2026-12-03T12:39:30+00:00",
+      "date_jst": "2026-12-03",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T12:39:30+00:00",
+          "title": "Keith Collantine - RaceFans"
+        }
+      ]
+    },
+    {
       "id": "eee4232d7bde161abf22867f",
       "topic": "F1",
       "title": "Why the Las Vegas Grand Prix is special - Formula 1",
@@ -678,32 +704,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T11:35:39+00:00",
           "title": "NASCAR O'Reilly Auto Parts Series Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "939b02bc4991375ce4b75354",
-      "topic": "F1",
-      "title": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnp1VVJpdmpnRHhxQkphZTBrejN1NkpBS1p5bUtFY3NPY0xUSUJ1TXlTZW13bkpzLWdvTjlEX3ExMjQ0OTY3eDRZUFNIeGlmbnhSR0FqNlp5bGluRGFSNjUtajMtUTVXUG84NlBNVmtyYkdMWlZfVjBJTUxScHlER3UwbHQ3cEFtYmVOYWs4UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ PlanetF1",
-      "published_utc": "2026-12-02T17:59:56+00:00",
-      "date_jst": "2026-12-03",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnp1VVJpdmpnRHhxQkphZTBrejN1NkpBS1p5bUtFY3NPY0xUSUJ1TXlTZW13bkpzLWdvTjlEX3ExMjQ0OTY3eDRZUFNIeGlmbnhSR0FqNlp5bGluRGFSNjUtajMtUTVXUG84NlBNVmtyYkdMWlZfVjBJTUxScHlER3UwbHQ3cEFtYmVOYWs4UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T17:59:56+00:00",
-          "title": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ - PlanetF1"
         }
       ]
     },

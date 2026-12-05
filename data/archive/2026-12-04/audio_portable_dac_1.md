@@ -1,7 +1,8 @@
-# portable_dac / 2026-12-04 / 候補 1–26
+# portable_dac / 2026-12-04 / 候補 1–27
 
 - [Astell&amp;Kern、ハイエンドポータブルDAC／アンプ「AK HC5」のブラックモデル。付属レザーケースも黒で統一](https://www.phileweb.com/news/d-av/202612/04/66535.html) — PHILE WEB｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
 - [Astell&amp;Kern初のハイエンドポータブルUSB DAC「AK HC5」にブラックモデル。付属ケースも黒](https://av.watch.impress.co.jp/docs/news/2161606.html) — AV Watch Audio｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
+- [FiiO Presents M25 and M25 R2R Flagship-Tier AKM & R2R DAC Android Hi-Res Audio Players](https://hifigo.com/blogs/news/fiio-presents-m25-and-m25-r2r-flagship-tier-akm-r2r-dac-android-hi-res-audio-players) — HiFiGo｜優先｜2026-12-04T08:48:08+00:00 UTC｜article_metadata
 - [Kiwi Ears、デュアル4.4mmバランス端子を搭載したポータブルDAC／アンプ「Allegro BAL」](https://www.phileweb.com/news/d-av/202612/04/66542.html) — PHILE WEB｜優先｜2026-12-03T15:00:00+00:00 UTC｜article_metadata
 - [iBasso Audio、シーラスロジックDAC6基による“並列直駆動”を実現したポータブルDAC／アンプ「DC07Ultra」](https://www.phileweb.com/news/d-av/202612/04/66534.html) — PHILE WEB｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
 - [iBasso、「CS43198」×6基搭載ポータブルDACアンプ「DC07Ultra」。10ドライバイヤフォンも](https://av.watch.impress.co.jp/docs/news/2161642.html) — AV Watch Audio｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata

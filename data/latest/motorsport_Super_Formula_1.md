@@ -1,4 +1,0 @@
-# Super Formula / 2026-12-04 / 候補 1–2
-
-- [12月9～11日開催。スーパーフォーミュラ合同・ルーキーテストin鈴鹿の観戦情報が明らかに - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93dTZvdTBvczBOQ0ZXbVFYREZHdDB3VUU1VF9EZkktY0l6bUVyMkdnRlJVMXdVMDZvNUV1S044T1MteG51Vm1XZlJEVU8wLWswczRuSm53?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T05:00:00+00:00 UTC｜discovery_index
-- [2026スーパーフォーミュラ鈴鹿合同・ルーキーテスト ニュース - autosport web](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQZFd0bWFGejZSSUM1MkgtN0ZTdEtUQmxvcmxJamotcHhOYjRiM2ZRUEQtYUhDT1p2OXIzSkZ6M1FLV0hEZnhMSHFqQkdOeHBPQUcycHh1UFQ3eFZEb25pdnV2V0lwNjdLbzF0eG9pckhVX3BCQzg1Z2wyT2JJSnlhRDdJUjdVcFF5Wi1SamNzTHNhZXlDbzRBNXpQaFJvRmQxSURWblhDRjZNWENLcHBKZ1MzemtsR3NxcDFyUGVMVnVyUDg3OGRyZlhKQlNFbUg5eThOUU1OX3VDM0lOU2JTUHNic29PenRJelhCS2FIa0RibGY5TnozSFBDVHZmVHhXanpYaERjRzZJZlhYdW51Qnl4dWFXNVJ4XzdrSXppaDVIYXRFUndaX3J3ZW5sdm9OSFlhdFpUVXpJMXhQMExFOQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T05:03:27+00:00 UTC｜discovery_index

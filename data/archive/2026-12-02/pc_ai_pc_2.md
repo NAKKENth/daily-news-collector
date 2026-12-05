@@ -1,5 +1,6 @@
 # pc / 2026-12-02 / 候補 51–100
 
+- [(PR) Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale](https://www.techpowerup.com/355373/waymo-selects-amd-to-help-power-autonomous-driving-compute-at-scale) — TechPowerUp｜要確認｜2026-12-01T16:07:47+00:00 UTC｜feed_published
 - [18年前からあったUEFIの脆弱性、AnthropicとGoogleがAIで発見](https://pc.watch.impress.co.jp/docs/news/2161229.html) — PC Watch｜要確認｜2026-12-02T07:18:27+00:00 UTC｜feed_published
 - [AI-Assisted Open-Source NVIDIA Driver Aims To Strip Away GPU Software Restrictions, Boosts Tesla V100 Memory Bandwidth By Nearly 27%](https://wccftech.com/ai-assisted-open-source-nvidia-driver-aims-to-strip-away-gpu-software-restrictions-boosts-tesla-v100-memory-bandwidth-by-nearly-27) — Wccftech｜要確認｜2026-12-01T16:20:28+00:00 UTC｜article_metadata
 - [AMD Adds Seven Ryzen 8000 Chips to AM5, and Each One Is an Existing Part Running 100 MHz Slower](https://hwbusters.com/news/amd-adds-seven-ryzen-8000-chips-to-am5-and-each-one-is-an-existing-part-running-100-mhz-slower) — Hardware Busters｜要確認｜2026-12-02T07:09:50+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [MSI、早くもZ990マザーボードを予告！Nova LakeデスクトップCPU向けMAG Z990 TOMAHAWK WIFI7](https://www.nichepcgamer.com/archives/post-134444.html) — NichePCGamer｜要確認｜2026-12-01T15:03:01+00:00 UTC｜feed_published
 - [Marvel’s Blade Reportedly Moves to 2028 and Is Well Over Budget, but Xbox Might Have Found a Buyer for Arkane Studios](https://wccftech.com/marvels-blade-2028-over-budget-xbox-buyer-arkane-studios) — Wccftech｜要確認｜2026-12-01T17:45:00+00:00 UTC｜feed_published
 - [Meta、AIエージェント「Muse」専用の手のひらデバイス「Muse Charm」](https://pc.watch.impress.co.jp/docs/news/2161149.html) — PC Watch｜要確認｜2026-12-02T03:43:44+00:00 UTC｜feed_published
-- [Micron&#8217;s 1γ DDR5 Modules Now Sampling, Enable 64 GB CUDIMM &amp; CSODIMM Memory With Up To 9200 MT/s Speeds &amp; 20% Less Power](https://wccftech.com/microns-1γ-ddr5-modules-sampling-64-gb-cudimm-csodimm-memory-9200-mtps) — Wccftech｜要確認｜2026-12-01T18:21:01+00:00 UTC｜article_metadata｜同一話題候補 02e5067fb1d4

@@ -1,5 +1,6 @@
-# wired / 2026-12-04 / 候補 51–83
+# wired / 2026-12-04 / 候補 51–84
 
+- [Astell Kern Se180 Sem 1-3-4 - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE44bTZlLWliY0k4bjhSeW8xcnR0TTlzWkVMMUtPbTRidlRXMTYwdmxDWURDaXRDMVdHTHMtQnBpbjBsWHJOcW02MlhZQmtydWRFU2lPQS14QWVtQVpwc3pKWWtGTlFQQ1E5cEt6LVVycEVZckNBczRFNkZfMA?oc=5) — Head-Fi｜要確認｜2026-12-04T13:49:51+00:00 UTC｜discovery_index
 - [Bose QuietComfort Ultra Headphones (2nd Gen) are $100 off in Driftwood Sand - Android Authority](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2NZMHZyLWlKaHUzbjBpOEZ5d2R5cHhmU0lyWm1ucW9STGpHM1J3SUJsUGFWM3BRQlR5em1uU2ZhQU1Ed1dxanVRSWNRYjVfR1VRZDlod0FvWW9iWUpqeThHenZaV0tnTGhDQlA4QWExLVNxV2tRUHVLZUJsaXowWkpZRWRlWFhIVWJSWmNJWXhDVnFzcENFS1NB?oc=5) — Android Authority TWS｜要確認｜2026-12-03T16:07:00+00:00 UTC｜discovery_index
 - [Cables - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmNJNU5weWV1di1Bc1JDbVg1Qk1NbjVCZ2xFcWQxZTlna2w2clhGbXFwckxhYlF0VTk0TG5fOGdoUDVrSWlLVkJHSnh5M21yZHppYmFkOUdWUHNUbTVMYVhmWWxJekF6WG5xYV9EWnVpZ2hRZHpucHdLcmNmYmx6ZHpCZw?oc=5) — Linsoul｜要確認｜2026-12-03T18:49:20+00:00 UTC｜discovery_index
 - [Custom Art - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12RVZfZEpoQTFmTXdCWTUzT1g2SDVyX3ZILVk2dVl2YVhzaVQwX3g4VDFQbXMtS0hLbkNvamhyUmpfbThST0lISUVvWFViVUprMy1INkFRQk10WnRKUGVkZHpsd1VtOEE?oc=5) — Linsoul｜要確認｜2026-12-03T18:51:18+00:00 UTC｜discovery_index

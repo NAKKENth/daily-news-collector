@@ -1,6 +1,5 @@
 # F1 / 2026-12-04 / 候補 51–100
 
-- [F1 LIVE | Follow FP1 of the Abu Dhabi GP here!](https://www.gpblog.com/en/live/f1-live-follow-fp1-of-the-abu-dhabi-gp-here) — GPblog｜要確認｜2026-12-04T08:30:00+00:00 UTC｜feed_published
 - [F1 LIVE | Verstappen battles McLaren for top spot in Abu Dhabi GP FP2](https://www.gpblog.com/en/live/f1-live-follow-fp2-of-the-abu-dhabi-gp-here) — GPblog｜要確認｜2026-12-04T12:00:00+00:00 UTC｜feed_published
 - [F1 driver dinner in Abu Dhabi held with three figures absent](https://racingnews365.com/f1-driver-dinner-in-abu-dhabi-held-with-three-figures-absent) — RacingNews365｜要確認｜2026-12-04T07:10:00+00:00 UTC｜article_metadata
 - [F1 drivers react after freak marshal incident: ‘You cannot go right’](https://racingnews365.com/f1-drivers-react-after-freak-marshal-incident-you-cannot-go-right) — RacingNews365｜要確認｜2026-12-03T19:00:00+00:00 UTC｜article_metadata
@@ -9,6 +8,7 @@
 - [F1-tähden kärsivällisyys koetuksella – tallin kehitystahti ei riitä](https://www.rallit.fi/f1-tahden-karsivallisyys-koetuksella-tallin-kehitystahti-ei-riita) — Rallit｜要確認｜2026-12-04T14:41:00+00:00 UTC｜feed_published
 - [F1アブダビGP FP1速報｜岩佐歩夢が強印象の5番手！ 首位フェルスタッペンに0.3秒差で続く](https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-fp1-sokuho-report/10880310) — Motorsport JP｜要確認｜2026-12-04T10:31:37+00:00 UTC｜feed_published
 - [F1アブダビGP FP2速報｜ノリスが最速、フェルスタッペン2番手。トップ4を異なる4チームが占める激戦に！](https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-fp2-sokuho-report/10880403) — Motorsport JP｜要確認｜2026-12-04T14:01:21+00:00 UTC｜feed_published
+- [FIA stewards launch investigation after FP2 incident at the Abu Dhabi GP](https://www.gpblog.com/en/news/piastri-incident-to-be-investigated-after-avoiding-huge-collision-in-fp2) — GPblog｜要確認｜2026-12-04T14:25:00+00:00 UTC｜feed_published
 - [FP1 Abu Dhabi: Verstappen davanti, prove di 2027 per Mercedes e Ferrari](https://autoracer.it/fp1-abu-dhabi-verstappen-davanti-prove-di-2027-per-mercedes-e-ferrari) — AutoRacer｜要確認｜2026-12-04T10:38:01+00:00 UTC｜article_metadata
 - [FP2 Abu Dhabi: Norris il più veloce davanti a Verstappen. Ferrari in sordina](https://autoracer.it/fp2-abu-dhabi-norris-il-piu-veloce-davanti-verstappen-ferrari-in-sordina) — AutoRacer｜要確認｜2026-12-04T14:11:15+00:00 UTC｜article_metadata
 - [Fabio Quartararo gives HRC Honda reason to dream again](https://www.gpblog.com/en/motogp/fabio-quartararo-honda-hrc-motogp-revival-2027) — GPblog｜要確認｜2026-12-03T16:30:00+00:00 UTC｜feed_published
@@ -20,6 +20,7 @@
 - [George Russell drops ‘don’t care’ claim after Max Verstappen stitch-up](https://racingnews365.com/george-russell-drops-dont-care-claim-after-max-verstappen-stitch-up) — RacingNews365｜要確認｜2026-12-03T16:00:00+00:00 UTC｜article_metadata
 - [George Russell tests his fiancée's patience with Abu Dhabi "impulse purchase"](https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306) — Motorsport EN F1｜要確認｜2026-12-04T09:09:47+00:00 UTC｜feed_published
 - [Hamilton breaks down Vasseur's decision to keep Ferrari drivers apart](https://www.gpblog.com/en/news/hamilton-makes-telling-admission-over-ferraris-qatar-gp-team-orders) — GPblog｜要確認｜2026-12-04T06:01:00+00:00 UTC｜article_metadata
+- [Hamilton takes Ferrari plan into his own hands as Verstappen gets farewell wish - F1 Today](https://www.gpblog.com/en/news/verstappen-gets-lambiase-farewell-as-hamilton-presents-plan-to-ferrari-f1-today) — GPblog｜要確認｜2026-12-03T20:15:00+00:00 UTC｜feed_published
 - [Hamilton: &#8220;La Ferrari tratta equamente me e Leclerc. Piena fiducia in Vasseur e Charles&#8221;](https://www.formulapassion.it/f1/f1-news/hamilton-la-ferrari-tratta-equamente-me-e-leclerc-piena-fiducia-in-vasseur-e-charles) — FormulaPassion｜要確認｜2026-12-03T16:00:00+00:00 UTC｜article_metadata
 - [How F1 went wrong for Vandoorne](https://www.the-race.com/formula-1/how-f1-went-wrong-for-vandoorne) — The Race｜要確認｜2026-12-04T12:56:06+00:00 UTC｜feed_published
 - [Important update on Alonso and Stroll after missing Abu Dhabi GP FP1](https://www.gpblog.com/en/news/important-update-on-alonso-and-stroll-after-their-announced-absence-from-fp1) — GPblog｜要確認｜2026-12-04T08:15:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Mercedes to run two different cars in crucial Abu Dhabi F1 experiment](https://racingnews365.com/mercedes-to-run-split-abu-dhabi-gp-programme-in-crucial-f1-experiment) — RacingNews365｜要確認｜2026-12-04T09:00:00+00:00 UTC｜article_metadata
 - [Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot](https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322) — Motorsport EN F1｜要確認｜2026-12-04T11:35:41+00:00 UTC｜feed_published
 - [Mike Krack expected to move on from Aston Martin](https://www.gpblog.com/en/breaking-news/aston-martin-parts-ways-with-former-team-principal-mike-krack) — GPblog｜要確認｜2026-12-03T15:42:00+00:00 UTC｜feed_published
-- [Norris strikes back to beat Verstappen in Abu Dhabi FP2](https://www.gpblog.com/en/breaking-news/norris-strikes-back-to-beat-verstappen-in-abu-dhabi-fp2) — GPblog｜要確認｜2026-12-04T14:00:00+00:00 UTC｜feed_published

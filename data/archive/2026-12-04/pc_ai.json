@@ -396,6 +396,32 @@
       ]
     },
     {
+      "id": "3f5106ebc4ede0c414fa51fe",
+      "topic": "pc",
+      "title": "business - Microsoft - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yWEZYYjFIUDZ1R01GUlBNSC1HNnNnUnkxMFdoTmRURnBXZnVYQ0gyVVFSWTh5bGJ2M0xxNjVhcTNkUFhOYy1ndUxsZUZ3amxnaXRTQnB2c0ZJWHZncWhncGx2Y21md1E1a29z?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "business - Microsoft Microsoft",
+      "published_utc": "2026-12-04T07:38:15+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yWEZYYjFIUDZ1R01GUlBNSC1HNnNnUnkxMFdoTmRURnBXZnVYQ0gyVVFSWTh5bGJ2M0xxNjVhcTNkUFhOYy1ndUxsZUZ3amxnaXRTQnB2c0ZJWHZncWhncGx2Y21md1E1a29z?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T07:38:15+00:00",
+          "title": "business - Microsoft - Microsoft"
+        }
+      ]
+    },
+    {
       "id": "ce3e067eed6364d1769cd7c6",
       "topic": "ai",
       "title": "Privacy Center in ChatGPT - OpenAI Help Center",
@@ -470,32 +496,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T23:53:06+00:00",
           "title": "Teams in ChatGPT - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "cc9d9bfcd721b5bc29b5ef78",
-      "topic": "pc",
-      "title": "GTC DC - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ZnZ3U05qRm1fMnM2RVJCQkotVUR4TTg0ZVYzQndpRlpWSi1GZHppZ0RZWTRwQmZYTzJ5eUNqOW0tUGtrWnIxQ1VoM1ZEZXdpcEFVT2tLc1pRZUZfNTdkN3BTdkQzZWIxOVJ5RVBfZEtpTExXYlRpVQ?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "GTC DC - NVIDIA NVIDIA",
-      "published_utc": "2026-12-04T14:53:40+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ZnZ3U05qRm1fMnM2RVJCQkotVUR4TTg0ZVYzQndpRlpWSi1GZHppZ0RZWTRwQmZYTzJ5eUNqOW0tUGtrWnIxQ1VoM1ZEZXdpcEFVT2tLc1pRZUZfNTdkN3BTdkQzZWIxOVJ5RVBfZEtpTExXYlRpVQ?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T14:53:40+00:00",
-          "title": "GTC DC - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -864,6 +864,32 @@
       ]
     },
     {
+      "id": "8f6ce48446f64f36f4e50adb",
+      "topic": "ai",
+      "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "NSA and Big Tech sound alarm over AI threat to encryption Reuters",
+      "published_utc": "2026-12-04T10:14:41+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:14:41+00:00",
+          "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters"
+        }
+      ]
+    },
+    {
       "id": "41d76f159937a14526e52a2c",
       "topic": "ai",
       "title": "China's central bank to assess AI impact, keep policy supportive - Reuters",
@@ -886,32 +912,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T01:44:19+00:00",
           "title": "China's central bank to assess AI impact, keep policy supportive - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "db243c2c05dc41025dd20411",
-      "topic": "ai",
-      "title": "AI cyberattacks stir business leaders on who should shoulder the costs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTZENTdXSGFmMk91d3dvazMyMi02b0paUmJvSktTeVdKVUFDYWs2RnZic0ZZRV9nU0czSTctc2VDRW5WQW1rMjB1VXdVN0VHRUVvMTV3OFc4Sng1OVhEa1hfLVFhempTcjdxM0RjbHBXbjhtcng3ejlpSjV3TGxBbU5QTklZUG43ejVGeTFYd2J4WC1sSmV4c0Yta2F4YV8zOTZtVzdzcmxiQzktcnVQZDBQYWxnQ1k?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "AI cyberattacks stir business leaders on who should shoulder the costs Reuters",
-      "published_utc": "2026-12-03T17:05:27+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTZENTdXSGFmMk91d3dvazMyMi02b0paUmJvSktTeVdKVUFDYWs2RnZic0ZZRV9nU0czSTctc2VDRW5WQW1rMjB1VXdVN0VHRUVvMTV3OFc4Sng1OVhEa1hfLVFhempTcjdxM0RjbHBXbjhtcng3ejlpSjV3TGxBbU5QTklZUG43ejVGeTFYd2J4WC1sSmV4c0Yta2F4YV8zOTZtVzdzcmxiQzktcnVQZDBQYWxnQ1k?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:05:27+00:00",
-          "title": "AI cyberattacks stir business leaders on who should shoulder the costs - Reuters"
         }
       ]
     },
@@ -5641,7 +5641,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "COMMENTARY: Trading Day: AI, tech doubts swirl Reuters",
-      "published_utc": "2026-12-04T11:44:47+00:00",
+      "published_utc": "2026-12-03T22:00:00+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5654,7 +5654,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T11:44:47+00:00",
+          "published_utc": "2026-12-03T22:00:00+00:00",
           "title": "COMMENTARY: Trading Day: AI, tech doubts swirl - Reuters"
         }
       ]
@@ -6438,6 +6438,32 @@
       ]
     },
     {
+      "id": "eb6d2163682774d99e4b0ba3",
+      "topic": "ai",
+      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Reuters",
+      "published_utc": "2026-12-04T08:51:59+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:51:59+00:00",
+          "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters"
+        }
+      ]
+    },
+    {
       "id": "f6eae0ee083737f6c6e34a69",
       "topic": "ai",
       "title": "US bar associations disable websites amid cyberattacks - Reuters",
@@ -6460,6 +6486,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:53:43+00:00",
           "title": "US bar associations disable websites amid cyberattacks - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "56b3b6e464c6dcf70c1adfcd",
+      "topic": "pc",
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal Reuters",
+      "published_utc": "2026-12-04T13:58:25+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:58:25+00:00",
+          "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters"
         }
       ]
     },
@@ -11672,32 +11724,6 @@
       ]
     },
     {
-      "id": "46cf0108be8266d64f5410d8",
-      "topic": "pc",
-      "title": "AMD Ryzen™ Chipset Driver Release Notes 8.11.26.148 - AMD",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEJVbHFpaE5YWU50NDlDVXBRWC00Y282YjJ0ZFktb0Qzdm42eU9Nc3FGWVFaVV9YbnR3cE1tUzUxMnphVFB2TTIyMU5vdU13bFJBVzdfd3NWemFmYXB3WXlVdUl1bWU4NU04RVg3ZGswdndaLTZUS3lzQTJhb1c5X2FhY3hVVTd1WXdzQmtmd19pT1RLWE1OWnBSZ2VmUQ?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "AMD Ryzen™ Chipset Driver Release Notes 8.11.26.148 AMD",
-      "published_utc": "2026-12-03T21:04:23+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEJVbHFpaE5YWU50NDlDVXBRWC00Y282YjJ0ZFktb0Qzdm42eU9Nc3FGWVFaVV9YbnR3cE1tUzUxMnphVFB2TTIyMU5vdU13bFJBVzdfd3NWemFmYXB3WXlVdUl1bWU4NU04RVg3ZGswdndaLTZUS3lzQTJhb1c5X2FhY3hVVTd1WXdzQmtmd19pT1RLWE1OWnBSZ2VmUQ?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T21:04:23+00:00",
-          "title": "AMD Ryzen™ Chipset Driver Release Notes 8.11.26.148 - AMD"
-        }
-      ]
-    },
-    {
       "id": "d27bfc36fc58105dab671dcb",
       "topic": "pc",
       "title": "Accelerating Development Workflows with Agentic AI in AMD Vitis™ Tools - AMD",
@@ -12352,6 +12378,32 @@
       ]
     },
     {
+      "id": "8d04f6d750fcc5721ff414d5",
+      "topic": "pc",
+      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling Reuters",
+      "published_utc": "2026-12-04T13:56:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:56:00+00:00",
+          "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters"
+        }
+      ]
+    },
+    {
       "id": "0288f848021de9b8f3ac8d75",
       "topic": "ai",
       "title": "US FERC grants Delfin LNG extension until 2030 for Louisiana onshore facilities - Reuters",
@@ -12530,6 +12582,1202 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T18:09:40+00:00",
           "title": "Use Claude in Chrome safely | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "29efc1a418ddfa010b029cd0",
+      "topic": "pc",
+      "title": "Intern - Equipment Technician - Micron",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3NyTmx2RjYzNmNUcUtwYlV0dFJjZ3NZWG4td2w4TXViQ1ktLWhReVNpdWlTS3N5UzFtVDVQT2I5QnpmVi1GMGpUc2ZtZldhNzA4cG9HR1U3SUFxa1lLQXlMel84TzVZeWxQeUtILTZINi00dlRxcERHWUlBdHpuNmpscmhDS3loekdoMXozdG96cS1ONkRJemJtWW92MXg2NE9Zeld2R2YzSmZDWXVtV0JQLVBzempjSFRzMDN2TTlGaENxcXRhQ2VuQjI3dw?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern - Equipment Technician Micron",
+      "published_utc": "2026-12-04T12:01:59+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3NyTmx2RjYzNmNUcUtwYlV0dFJjZ3NZWG4td2w4TXViQ1ktLWhReVNpdWlTS3N5UzFtVDVQT2I5QnpmVi1GMGpUc2ZtZldhNzA4cG9HR1U3SUFxa1lLQXlMel84TzVZeWxQeUtILTZINi00dlRxcERHWUlBdHpuNmpscmhDS3loekdoMXozdG96cS1ONkRJemJtWW92MXg2NE9Zeld2R2YzSmZDWXVtV0JQLVBzempjSFRzMDN2TTlGaENxcXRhQ2VuQjI3dw?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:01:59+00:00",
+          "title": "Intern - Equipment Technician - Micron"
+        }
+      ]
+    },
+    {
+      "id": "0685ca51a8c64c266a3c0848",
+      "topic": "pc",
+      "title": "Quality & Reliability Engineer (NAND) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ReDM4eGx5a0FtaWwzNmR5bWhWZVdZVEVZSURuNDZRRWxsZlFCM1MyM2ltOEx6bXZPc0FFMzl0ekpYUFpycS1seE5oVTdtZ3ZWeGxBY0RiRWlzZkxRMzNkRGZQbw?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Quality & Reliability Engineer (NAND) Micron",
+      "published_utc": "2026-12-03T23:08:53+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ReDM4eGx5a0FtaWwzNmR5bWhWZVdZVEVZSURuNDZRRWxsZlFCM1MyM2ltOEx6bXZPc0FFMzl0ekpYUFpycS1seE5oVTdtZ3ZWeGxBY0RiRWlzZkxRMzNkRGZQbw?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:08:53+00:00",
+          "title": "Quality & Reliability Engineer (NAND) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "85baa6c23b2a9f3b34291ef6",
+      "topic": "pc",
+      "title": "Senior/Staff/Principal - Adv Pkg TD Integrator - Micron",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xQzBoemxkcnpTTE1QLTJ5RWQ0dW9jeGVYZVhIbkpvdXZsTlp6VVhVUk44bWMwMFRsbFk1eXlNQVZQRmIwaFlqZmdKbFFGcGVyNWdLdFprRXRkeTlRY2VJaVRFOElXdUR4QWdzbzd1ZmxlQ2xGYWRN?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Senior/Staff/Principal - Adv Pkg TD Integrator Micron",
+      "published_utc": "2026-12-03T23:15:42+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xQzBoemxkcnpTTE1QLTJ5RWQ0dW9jeGVYZVhIbkpvdXZsTlp6VVhVUk44bWMwMFRsbFk1eXlNQVZQRmIwaFlqZmdKbFFGcGVyNWdLdFprRXRkeTlRY2VJaVRFOElXdUR4QWdzbzd1ZmxlQ2xGYWRN?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:15:42+00:00",
+          "title": "Senior/Staff/Principal - Adv Pkg TD Integrator - Micron"
+        }
+      ]
+    },
+    {
+      "id": "5818a7be1ef8e76ef6d48bc9",
+      "topic": "pc",
+      "title": "FE GLOBAL PLN PRE MOR, SR Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BM1diam9pWFdJaGlNSU42TWxQcEk1MVNkM2J1dDRrYVpiWGVZaWE5UlJTdWxSTW5qLXQ3cVVMS3JpSUprUTZla2JqUEdXU3ZrZk1TbnFSYm9TZVNXdHdPTnlzNHFIa3g5dDhtSmlCQQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "FE GLOBAL PLN PRE MOR, SR Engineer Micron",
+      "published_utc": "2026-12-04T03:37:01+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BM1diam9pWFdJaGlNSU42TWxQcEk1MVNkM2J1dDRrYVpiWGVZaWE5UlJTdWxSTW5qLXQ3cVVMS3JpSUprUTZla2JqUEdXU3ZrZk1TbnFSYm9TZVNXdHdPTnlzNHFIa3g5dDhtSmlCQQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:37:01+00:00",
+          "title": "FE GLOBAL PLN PRE MOR, SR Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "ee629d1d9baf5c1622e4c2b9",
+      "topic": "pc",
+      "title": "QDR Process Technician - Micron",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWGNXam1FWmtETFBxTkRIYUhINU9jZVpNeUF4Wm9fT2J4MFAzQ3JwTkJuLWRHR095WmF1UVlkUFRvRFlTN1F1NmU0TkE0WEJzRGpkV1hPSmp4cnlxREVlT2lWT3laQWVadjE5aQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "QDR Process Technician Micron",
+      "published_utc": "2026-12-03T23:50:23+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWGNXam1FWmtETFBxTkRIYUhINU9jZVpNeUF4Wm9fT2J4MFAzQ3JwTkJuLWRHR095WmF1UVlkUFRvRFlTN1F1NmU0TkE0WEJzRGpkV1hPSmp4cnlxREVlT2lWT3laQWVadjE5aQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:50:23+00:00",
+          "title": "QDR Process Technician - Micron"
+        }
+      ]
+    },
+    {
+      "id": "ed80282d3fe798652678714f",
+      "topic": "pc",
+      "title": "SENIOR ENGINEER HBM LAYOUT - Micron",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2o0VkRSWVc5YWM3MUFKTFY1bDVHbHcxd0tmWlN2QWJwbHVwdEZyTmVGT29ZTllCYm9lWmtwTENWY0ZvWi1Md0xIUHFuRmhlRW9ZNUwtZjVaclh5d2J4Z2JVZUd2dWM2d1Z4T0J0UGRSUnAwLUpVc2FUZ3lIV01pZERMbDh2NWROZkNOQTR4YkY1Ul8wWjBBa2FIY2IwaVk?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "SENIOR ENGINEER HBM LAYOUT Micron",
+      "published_utc": "2026-12-03T22:10:43+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2o0VkRSWVc5YWM3MUFKTFY1bDVHbHcxd0tmWlN2QWJwbHVwdEZyTmVGT29ZTllCYm9lWmtwTENWY0ZvWi1Md0xIUHFuRmhlRW9ZNUwtZjVaclh5d2J4Z2JVZUd2dWM2d1Z4T0J0UGRSUnAwLUpVc2FUZ3lIV01pZERMbDh2NWROZkNOQTR4YkY1Ul8wWjBBa2FIY2IwaVk?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:10:43+00:00",
+          "title": "SENIOR ENGINEER HBM LAYOUT - Micron"
+        }
+      ]
+    },
+    {
+      "id": "5851927c7be0de01b15a3e31",
+      "topic": "pc",
+      "title": "Electrical Shift Technician – Facilities Operations - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWmVsT01tTER4cGdzT1ZkMWFqSDg1VHVGa0ptQWF1c2tQWVk0Umw5MzFXaS0wN1VZQzc2WWM3RXlHYWxLTGNER0w2d2FYWGxRSllDUzJUczkwVzdpNnJvakUxSFVLQ3N0Z0xjeWRIUk5ENHhpMERHTWx6MnJlaXlVaGJWa2JKZHhyOUhGNGEzRXB4UjdhMnVJcEE3QTlYaWZ1ejN0OVd5Tm55N1duTTItWFFNa1pWR0trR2ZOUG1INHVVQQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Electrical Shift Technician – Facilities Operations Micron",
+      "published_utc": "2026-12-04T00:34:19+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWmVsT01tTER4cGdzT1ZkMWFqSDg1VHVGa0ptQWF1c2tQWVk0Umw5MzFXaS0wN1VZQzc2WWM3RXlHYWxLTGNER0w2d2FYWGxRSllDUzJUczkwVzdpNnJvakUxSFVLQ3N0Z0xjeWRIUk5ENHhpMERHTWx6MnJlaXlVaGJWa2JKZHhyOUhGNGEzRXB4UjdhMnVJcEE3QTlYaWZ1ejN0OVd5Tm55N1duTTItWFFNa1pWR0trR2ZOUG1INHVVQQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:34:19+00:00",
+          "title": "Electrical Shift Technician – Facilities Operations - Micron"
+        }
+      ]
+    },
+    {
+      "id": "fab74aef6f0a62b23496d214",
+      "topic": "pc",
+      "title": "Intern - Front End Materials Category Supplier Manager (CSM) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTG0wS1hGTFJqci1zSFJvSnp1QlZoRlh6ZGluWWItaWxWNE5EbFhJTnppVjN0MXVOcHJSX2Q1bl9ObkZfOFFtQ083TTlIT2kxeHBnY21QX2JaOEFKYkFQNHhUT05RLVBuSTRIckFGUk1vN3JnUFUyMGFpRURpMUZHTQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern - Front End Materials Category Supplier Manager (CSM) Micron",
+      "published_utc": "2026-12-03T20:35:14+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTG0wS1hGTFJqci1zSFJvSnp1QlZoRlh6ZGluWWItaWxWNE5EbFhJTnppVjN0MXVOcHJSX2Q1bl9ObkZfOFFtQ083TTlIT2kxeHBnY21QX2JaOEFKYkFQNHhUT05RLVBuSTRIckFGUk1vN3JnUFUyMGFpRURpMUZHTQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T20:35:14+00:00",
+          "title": "Intern - Front End Materials Category Supplier Manager (CSM) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "c4e8c7f952c336cbe4dda5dc",
+      "topic": "pc",
+      "title": "ENGINEER, F16N DE ME - Micron",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjdKOWY5TTJJSEVTYVFhUkhNTWl2ck92MlR1MXNYbzFGUGR5RTNiODM5ekRQN2xGSEtQcnZaRlVRWUtDcDVxTmxnRzZsTEdIbUp2Wlo2NkM0aFBGclZyYWZTUWpnalNfcnJwWkFSbUw2ZXNabTdRNXIwNFQweG5PYUtDcFZLRVlSalFEdmJSbw?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "ENGINEER, F16N DE ME Micron",
+      "published_utc": "2026-12-03T16:53:07+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjdKOWY5TTJJSEVTYVFhUkhNTWl2ck92MlR1MXNYbzFGUGR5RTNiODM5ekRQN2xGSEtQcnZaRlVRWUtDcDVxTmxnRzZsTEdIbUp2Wlo2NkM0aFBGclZyYWZTUWpnalNfcnJwWkFSbUw2ZXNabTdRNXIwNFQweG5PYUtDcFZLRVlSalFEdmJSbw?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T16:53:07+00:00",
+          "title": "ENGINEER, F16N DE ME - Micron"
+        }
+      ]
+    },
+    {
+      "id": "12d030317b6fbccfa8140682",
+      "topic": "pc",
+      "title": "Principal Engineer, ATCQE - Micron",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3h2RjB6enJsXzVzS25GZHpaWUx3bDVLMU1IX2VJNm1pdlZ2SUVhZng0ZGpVT1hKSlRTdy1wdTAyT0haSWVPbElQeFpLcEJFbXlBQW9pZHJNVHEyQUgtcTJOR2l5Ym5sbFliUENESENRRTdVT1RpeC1LVjhHdEh6a0JCMkxzRWF6MlNnUWU2NVBickxTTFE1cVJrc0hGam1MTTROMXZuSDctN1dSVnhF?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Principal Engineer, ATCQE Micron",
+      "published_utc": "2026-12-04T01:28:40+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3h2RjB6enJsXzVzS25GZHpaWUx3bDVLMU1IX2VJNm1pdlZ2SUVhZng0ZGpVT1hKSlRTdy1wdTAyT0haSWVPbElQeFpLcEJFbXlBQW9pZHJNVHEyQUgtcTJOR2l5Ym5sbFliUENESENRRTdVT1RpeC1LVjhHdEh6a0JCMkxzRWF6MlNnUWU2NVBickxTTFE1cVJrc0hGam1MTTROMXZuSDctN1dSVnhF?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:28:40+00:00",
+          "title": "Principal Engineer, ATCQE - Micron"
+        }
+      ]
+    },
+    {
+      "id": "6ca692431b88dfb349ee4638",
+      "topic": "pc",
+      "title": "Equipment Development Engineer – Wafer Bonding - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRTlvdzM3UVd2ZEg0cmVNZ25qWFEtUDRDU2poTW1RYW1rSXMtN0U5RXJfWENGSG52Y3I5cnpULTdwZUh5RlJIcXNJX0t0b1lFQUk5TERfa2lnSmYyX0FXaG5qcFBSd29EV3NWOU5qdUlGaHRNMzlkR1hGZ2VxcThhLW4yZmFKcm9zWVFFTWRvemNhRlNrd05iOEE5UlVsNktvSHJLeEVQcTFCOFhvTGlUbnRCSGRBS1dyOWNTOWFrWVhDQ05vdWh6a3I5UWU4a08wazFnSEEtX3d5NGRNYzJVUzJiTDNvR0tGVjY1NS1iZHVKbUZu?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Equipment Development Engineer – Wafer Bonding Micron",
+      "published_utc": "2026-12-03T17:38:33+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRTlvdzM3UVd2ZEg0cmVNZ25qWFEtUDRDU2poTW1RYW1rSXMtN0U5RXJfWENGSG52Y3I5cnpULTdwZUh5RlJIcXNJX0t0b1lFQUk5TERfa2lnSmYyX0FXaG5qcFBSd29EV3NWOU5qdUlGaHRNMzlkR1hGZ2VxcThhLW4yZmFKcm9zWVFFTWRvemNhRlNrd05iOEE5UlVsNktvSHJLeEVQcTFCOFhvTGlUbnRCSGRBS1dyOWNTOWFrWVhDQ05vdWh6a3I5UWU4a08wazFnSEEtX3d5NGRNYzJVUzJiTDNvR0tGVjY1NS1iZHVKbUZu?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:38:33+00:00",
+          "title": "Equipment Development Engineer – Wafer Bonding - Micron"
+        }
+      ]
+    },
+    {
+      "id": "5f1b010c0d780def222f8115",
+      "topic": "pc",
+      "title": "Technician, Metrology & RealTime Defects Analysis (MRDA) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnZqYXp6VGRPcFhlczEyQ00yYlNxZWxwLXh5eG9fUkRxS0x3U0kzQlh4NDJaT0dxWVRMSUtFZ2h3T25EM29xSTFVeWtVOWxYemxEUEdzZGhNQTBiVUFNZURHOGNJOTZFVDJMaTZBcWtacTUwOHk5V3hPc3VMZjVkN25ScVR6TGFtZ2VuY2g5QWZJZVJN?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Technician, Metrology & RealTime Defects Analysis (MRDA) Micron",
+      "published_utc": "2026-12-03T22:40:37+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnZqYXp6VGRPcFhlczEyQ00yYlNxZWxwLXh5eG9fUkRxS0x3U0kzQlh4NDJaT0dxWVRMSUtFZ2h3T25EM29xSTFVeWtVOWxYemxEUEdzZGhNQTBiVUFNZURHOGNJOTZFVDJMaTZBcWtacTUwOHk5V3hPc3VMZjVkN25ScVR6TGFtZ2VuY2g5QWZJZVJN?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:40:37+00:00",
+          "title": "Technician, Metrology & RealTime Defects Analysis (MRDA) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "cecd186788e0f7797f90e2ca",
+      "topic": "pc",
+      "title": "SR ENGINEER CVD ADV. NAND PD - Micron",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTAzbDFsYmI0YVJMNXZvS0VhQjcxd2ZhdGZZbHBWbVBJSEhqckhvU0xrSFh2d29MOVZmNUtXNDBKNVI0OVlnRTRndlV3ZEEwLTNmYld6VmhxaE5OaXJ6UER0Ykp0SzYxMnd6cng5aUxyTGlIRUZPMVpoamJpZmxZd1dpak9FQUxGUi1wSg?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "SR ENGINEER CVD ADV. NAND PD Micron",
+      "published_utc": "2026-12-03T22:40:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTAzbDFsYmI0YVJMNXZvS0VhQjcxd2ZhdGZZbHBWbVBJSEhqckhvU0xrSFh2d29MOVZmNUtXNDBKNVI0OVlnRTRndlV3ZEEwLTNmYld6VmhxaE5OaXJ6UER0Ykp0SzYxMnd6cng5aUxyTGlIRUZPMVpoamJpZmxZd1dpak9FQUxGUi1wSg?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:40:06+00:00",
+          "title": "SR ENGINEER CVD ADV. NAND PD - Micron"
+        }
+      ]
+    },
+    {
+      "id": "528712426b0631e1294acfe0",
+      "topic": "pc",
+      "title": "Principal Foundry Interface Design Engineer, HBM - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNMU5HeWt0djFMUW9XU2Vua3dJbnVhLTNYUGlZMERVSFpWMFA5Z3RGWHNnMVRkX2Via08wZlozcC1zTFh0Q19jcVhGT1JLNjJ3WERQc1h6alRIWFdNUlFVcV9yUExYMFMwbFJYN3pWYjBCU0UtS1RIUFV6aUhsSkdsSzdUSHM1aW8wY1BzdEdVdDBEeDFFYkJSc3JOMnFlQlduWE1BSHNCbXV3Z1lVVGtlSUcyVzg4Y3Z4aVhPaWhYVVVTREQ2OXJFQTl5X0pUWWlBSFpxRjhnTWUzYWNXdHdWVmk1UjNOUHVwcWpLbFRFcE5TZ1VIRDU0WWxGeFlUdVNtTG9nS1VGS19QaGs5OTNtOUI5d0tfWkpnZThmMGEzYlgzSV9sZUludmxIWjNDbVJuY0Fkb28zemtxOGNqenlDR3A4R1pzbXNUZkdNR2JKZVlxQnpYT1hUVlJ1TUdQSFRma2pOQTc5bk1tUllxQjYwTWgxR1FWTkNPaU5UNzV3?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Principal Foundry Interface Design Engineer, HBM Micron",
+      "published_utc": "2026-12-03T22:50:12+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNMU5HeWt0djFMUW9XU2Vua3dJbnVhLTNYUGlZMERVSFpWMFA5Z3RGWHNnMVRkX2Via08wZlozcC1zTFh0Q19jcVhGT1JLNjJ3WERQc1h6alRIWFdNUlFVcV9yUExYMFMwbFJYN3pWYjBCU0UtS1RIUFV6aUhsSkdsSzdUSHM1aW8wY1BzdEdVdDBEeDFFYkJSc3JOMnFlQlduWE1BSHNCbXV3Z1lVVGtlSUcyVzg4Y3Z4aVhPaWhYVVVTREQ2OXJFQTl5X0pUWWlBSFpxRjhnTWUzYWNXdHdWVmk1UjNOUHVwcWpLbFRFcE5TZ1VIRDU0WWxGeFlUdVNtTG9nS1VGS19QaGs5OTNtOUI5d0tfWkpnZThmMGEzYlgzSV9sZUludmxIWjNDbVJuY0Fkb28zemtxOGNqenlDR3A4R1pzbXNUZkdNR2JKZVlxQnpYT1hUVlJ1TUdQSFRma2pOQTc5bk1tUllxQjYwTWgxR1FWTkNPaU5UNzV3?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:50:12+00:00",
+          "title": "Principal Foundry Interface Design Engineer, HBM - Micron"
+        }
+      ]
+    },
+    {
+      "id": "3d7e73b767b70289ab7c5247",
+      "topic": "pc",
+      "title": "Dry System Mechanical Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkZXMmJNUVhRY3JPS1FYVFFTS3I5cE9WLUJXWGxJSVlGN1U0UnkxaWtEdWp4dkhkZHRTdnpKSDlEUDVKZDVQMlFfTVE4aGNQcDhwcG9xV3FXU2Q3QmVfWmdPaWlKcUdTWDU4amh3eXFOVnZqZThQWHlqcVJPbk9hN0YxWUtZb18yU1MyZkMxOA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Dry System Mechanical Engineer Micron",
+      "published_utc": "2026-12-03T20:21:37+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkZXMmJNUVhRY3JPS1FYVFFTS3I5cE9WLUJXWGxJSVlGN1U0UnkxaWtEdWp4dkhkZHRTdnpKSDlEUDVKZDVQMlFfTVE4aGNQcDhwcG9xV3FXU2Q3QmVfWmdPaWlKcUdTWDU4amh3eXFOVnZqZThQWHlqcVJPbk9hN0YxWUtZb18yU1MyZkMxOA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T20:21:37+00:00",
+          "title": "Dry System Mechanical Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "0febcacb5d44a6e49b0c394f",
+      "topic": "pc",
+      "title": "Shift Technician – Gas Operations (Facilities) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIRXN5WFBlS2JJTC15ZWpEc3FMeEt6WU1fNTRlaEU5XzFCemhqSkFQOC1yaFlCZjZ2dVZJcEZ2Wm9xcHVJR0JGM2dQOVJ1MWRhUjFGdDFnVVJCQkZoOXphZU9SUUdYV3lXTEduZUxROW0yNEN1bl9qNTVxQ3NYWmc?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Shift Technician – Gas Operations (Facilities) Micron",
+      "published_utc": "2026-12-04T10:54:55+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIRXN5WFBlS2JJTC15ZWpEc3FMeEt6WU1fNTRlaEU5XzFCemhqSkFQOC1yaFlCZjZ2dVZJcEZ2Wm9xcHVJR0JGM2dQOVJ1MWRhUjFGdDFnVVJCQkZoOXphZU9SUUdYV3lXTEduZUxROW0yNEN1bl9qNTVxQ3NYWmc?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:54:55+00:00",
+          "title": "Shift Technician – Gas Operations (Facilities) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "d4ed3fd59a8d27cb718e322f",
+      "topic": "pc",
+      "title": "Software Engineer - IT Enterprise Applications - Micron",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92a3BERXZZb1pvdzBaOTM4cy1oVUEtbHAzRU80SFR6R0xubDJIVGZ2YXZLSUpldExUa0pRdnlOWnNXR2hScENJeFlZei12b3hlSWgydzRHeHRvZTBQaHN6a2Y2MktBV2NabDdKZDRxbVRuSTluSWJ2bDZ5b3Bibzg?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Software Engineer - IT Enterprise Applications Micron",
+      "published_utc": "2026-12-04T02:17:08+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92a3BERXZZb1pvdzBaOTM4cy1oVUEtbHAzRU80SFR6R0xubDJIVGZ2YXZLSUpldExUa0pRdnlOWnNXR2hScENJeFlZei12b3hlSWgydzRHeHRvZTBQaHN6a2Y2MktBV2NabDdKZDRxbVRuSTluSWJ2bDZ5b3Bibzg?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:17:08+00:00",
+          "title": "Software Engineer - IT Enterprise Applications - Micron"
+        }
+      ]
+    },
+    {
+      "id": "08e0cd544cf8299bcf083db0",
+      "topic": "pc",
+      "title": "Director, Environmental Health and Safety (Clay, NY) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92SXJvX1ZGYkdpYzdLZVVZSkxaYW5ZNUtTSkF0WHdpNWtvT1U5QTJlaFYxRUU5ZlBQS09BdlF0b3lqaW0xTC1uSlI3U3o0NTVRRmtRaS0yQmFLR0tzRnJGRFRodVgwY1dwd1pLdl9mbHFTaW8zWExaSFE1VGlLXzg?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Director, Environmental Health and Safety (Clay, NY) Micron",
+      "published_utc": "2026-12-04T00:11:31+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92SXJvX1ZGYkdpYzdLZVVZSkxaYW5ZNUtTSkF0WHdpNWtvT1U5QTJlaFYxRUU5ZlBQS09BdlF0b3lqaW0xTC1uSlI3U3o0NTVRRmtRaS0yQmFLR0tzRnJGRFRodVgwY1dwd1pLdl9mbHFTaW8zWExaSFE1VGlLXzg?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:11:31+00:00",
+          "title": "Director, Environmental Health and Safety (Clay, NY) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "2abe88444fe735c5764ac8ec",
+      "topic": "pc",
+      "title": "Interconnect Model Development/Support CAD Staff Engineer/Senior Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jZWpnckctdFY3c21MQjREM0xKbHIzXzVYc3JKRUpmdnRfcUxCeFRCMlN2R2lZMkNzdGo3RDNPRTMtLUViem9iY1dnTHh2aUJZams4WEhfZmEwNzFtdHZLUFRuV3V6VkMtc3VPcXVDZXRaQQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Interconnect Model Development/Support CAD Staff Engineer/Senior Engineer Micron",
+      "published_utc": "2026-12-04T04:08:08+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jZWpnckctdFY3c21MQjREM0xKbHIzXzVYc3JKRUpmdnRfcUxCeFRCMlN2R2lZMkNzdGo3RDNPRTMtLUViem9iY1dnTHh2aUJZams4WEhfZmEwNzFtdHZLUFRuV3V6VkMtc3VPcXVDZXRaQQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:08:08+00:00",
+          "title": "Interconnect Model Development/Support CAD Staff Engineer/Senior Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "67fcc4230984a49991972b34",
+      "topic": "pc",
+      "title": "What's New in Microsoft Teams | October - December 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnZkdzllTGUyajBHdDl3a3Z2cEhsNjVPOWVMY3FYZjAyRnEyUnoxb1NJWFZUdnQyTVUzNDRHUl9OS200ZFltSlFYOEZOMG5vSnd0eHBhamlUQ09GaUhtSENBLUZ3aU44UV92cmFxMmFaX1VnRVI0b0F1ZS1nUHdhNkYwUDFTQ2t3RG1kNlE0V0JBMDNTTjdCQUVPeGZnUmg2d2ppOTI2Rm5kTG5LeFdwQ3Fsb05EVllGMXN3N1l3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "What's New in Microsoft Teams | October - December 2026 Microsoft Community Hub",
+      "published_utc": "2026-12-04T11:05:46+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnZkdzllTGUyajBHdDl3a3Z2cEhsNjVPOWVMY3FYZjAyRnEyUnoxb1NJWFZUdnQyTVUzNDRHUl9OS200ZFltSlFYOEZOMG5vSnd0eHBhamlUQ09GaUhtSENBLUZ3aU44UV92cmFxMmFaX1VnRVI0b0F1ZS1nUHdhNkYwUDFTQ2t3RG1kNlE0V0JBMDNTTjdCQUVPeGZnUmg2d2ppOTI2Rm5kTG5LeFdwQ3Fsb05EVllGMXN3N1l3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:05:46+00:00",
+          "title": "What's New in Microsoft Teams | October - December 2026 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "ea7e87b49c5ae5127c52020c",
+      "topic": "pc",
+      "title": "Locked out of administrator account on home 365 - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDNYcG9ZRi04N3MxV01NXzA1WUpKV0RuNlZRZXdtNVNpSmVzM2hmWHJ6RFd0XzAwS3JCdURXeTJuTl84b0tsOU9jTUw1YUtUanA4Qno0d1lJbVVPZTJ5UGQtTXBRbk5oVTFtRHFETEhOQjJSN1c5cXUxZDZodjJxdnp2MGhqcWFfQXU3MkFZMmx3RVpSclZJVWFOTno5OHZiU2pBd25oSmRiN2s?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Locked out of administrator account on home 365 Microsoft Learn",
+      "published_utc": "2026-12-03T21:31:29+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDNYcG9ZRi04N3MxV01NXzA1WUpKV0RuNlZRZXdtNVNpSmVzM2hmWHJ6RFd0XzAwS3JCdURXeTJuTl84b0tsOU9jTUw1YUtUanA4Qno0d1lJbVVPZTJ5UGQtTXBRbk5oVTFtRHFETEhOQjJSN1c5cXUxZDZodjJxdnp2MGhqcWFfQXU3MkFZMmx3RVpSclZJVWFOTno5OHZiU2pBd25oSmRiN2s?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T21:31:29+00:00",
+          "title": "Locked out of administrator account on home 365 - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "88b035977d3cd9e15876d743",
+      "topic": "pc",
+      "title": "please help me install it - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFh2U3JqRC1pQUZwNnFPUmhVYldtTGRkWEV4TFdUVjcwaEc2WUtVczF1c1VxN0x6WEhuT3BhTGdjMEd5ZXhrRE0zQzRZeUdWbFEwSVBrcTRJM1poMGs2QkJkOTluSFE3TjdKZ3NHYjFQZ3JORG5JdkxMejFZZ0ZRMXZrcWZ6SkVCckVVYnVR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "please help me install it Microsoft Learn",
+      "published_utc": "2026-12-03T21:53:58+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFh2U3JqRC1pQUZwNnFPUmhVYldtTGRkWEV4TFdUVjcwaEc2WUtVczF1c1VxN0x6WEhuT3BhTGdjMEd5ZXhrRE0zQzRZeUdWbFEwSVBrcTRJM1poMGs2QkJkOTluSFE3TjdKZ3NHYjFQZ3JORG5JdkxMejFZZ0ZRMXZrcWZ6SkVCckVVYnVR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T21:53:58+00:00",
+          "title": "please help me install it - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "c991f74a0d15b33462200cae",
+      "topic": "pc",
+      "title": "Surface Pro Flex Keyboard Charging issues - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmRxTGRwR3kwdjJSWnR5UjZ6UGtBdXJCajdtbk1SSmhvTjNERnNkUGg5SVpZMEVLWnAzZ1ZSQkFwNlJPUkJlSjRyUkxCTFE0bnU3MGRkdzBsSk14WUFiWVJZalJ0cHQ1aTAzLXdyLVA1cUUxY2xtVDZmemJIUXFDb3B2eV82Wmk1UjRaOHhIWk8xZ1dNMzVEZVoxeTZrNXItRWEw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Surface Pro Flex Keyboard Charging issues Microsoft Learn",
+      "published_utc": "2026-12-03T23:45:36+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmRxTGRwR3kwdjJSWnR5UjZ6UGtBdXJCajdtbk1SSmhvTjNERnNkUGg5SVpZMEVLWnAzZ1ZSQkFwNlJPUkJlSjRyUkxCTFE0bnU3MGRkdzBsSk14WUFiWVJZalJ0cHQ1aTAzLXdyLVA1cUUxY2xtVDZmemJIUXFDb3B2eV82Wmk1UjRaOHhIWk8xZ1dNMzVEZVoxeTZrNXItRWEw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:45:36+00:00",
+          "title": "Surface Pro Flex Keyboard Charging issues - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "e4932c26cb08b7e20efca9bb",
+      "topic": "pc",
+      "title": "Add a Gmail account to Outlook for Windows - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFhUYlA2STVQOW1lc2hwWlJkRjc4QlN5S1ludXJEVlIzT1l6ZVpVb3E2UFFZaEpDczN0LWtoQXZyNFBfS3UzajV5OV9nUzZyVmR5WVpST2tIUkl0bHQ4bnJpMUhQVXRVVUxNN0NYZFhRN0ZVa0hXM0E4Mng3eURxSnpGY1BrSHU1c1lJQXZYbE5NM3pJWkdjeTBlM29BblJaZkdkRDVIemNNQmM?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Add a Gmail account to Outlook for Windows Microsoft Support",
+      "published_utc": "2026-12-04T02:16:11+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFhUYlA2STVQOW1lc2hwWlJkRjc4QlN5S1ludXJEVlIzT1l6ZVpVb3E2UFFZaEpDczN0LWtoQXZyNFBfS3UzajV5OV9nUzZyVmR5WVpST2tIUkl0bHQ4bnJpMUhQVXRVVUxNN0NYZFhRN0ZVa0hXM0E4Mng3eURxSnpGY1BrSHU1c1lJQXZYbE5NM3pJWkdjeTBlM29BblJaZkdkRDVIemNNQmM?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:16:11+00:00",
+          "title": "Add a Gmail account to Outlook for Windows - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "b72ac1019852e5f6eb3817ef",
+      "topic": "smartphones",
+      "title": "How do I change my audio output to my iPhone? - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGh3SFlfNW5ZNTBDbXA1Rm04d2x4VjFtYXFNV1hQaDNlLTJTeWt0ek53RFh0MHM0eXdwQlI4elQ5ZnZkTzJ0NEZaeHdHYUZMN0tVcXBTMlJSanlfUzRXLXNySUU3cVREYVZ2blVDU3pJalNCNkl3SnUwLW9WSnNyZVVVbTRBbXFwbVhYYVVUcUc3bUxpRUUweVYzcG00QjBzUlZCaWo5UQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "How do I change my audio output to my iPhone? Microsoft Learn",
+      "published_utc": "2026-12-03T18:09:15+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGh3SFlfNW5ZNTBDbXA1Rm04d2x4VjFtYXFNV1hQaDNlLTJTeWt0ek53RFh0MHM0eXdwQlI4elQ5ZnZkTzJ0NEZaeHdHYUZMN0tVcXBTMlJSanlfUzRXLXNySUU3cVREYVZ2blVDU3pJalNCNkl3SnUwLW9WSnNyZVVVbTRBbXFwbVhYYVVUcUc3bUxpRUUweVYzcG00QjBzUlZCaWo5UQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:09:15+00:00",
+          "title": "How do I change my audio output to my iPhone? - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "232f20141565083dd657af90",
+      "topic": "pc",
+      "title": "Customer Self Service - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNejJrVDV3WDBrS1lYOWFTTEZJaW81NFJZNkp1VXlodFVnTmNQbVdIU2hlc0NJbkFXLWpaT0pwcjdsRzRiQjh0ZjRFeHF4VXU3QXdWWVlJUm0ya3JfcVc2NkJtam9VdzRrRFN5eTV1WU9WVmhpdEg3WUk5Y3l0MFFKbjM3X0V0YTVvN1E2TUxfalNXYWlIb1RzVnotQ1VYS3lrNFRYOUprQVFqSzNXMDlHVGdkZGhNWFBHRGFiel83dHhfNmNROC1xZWQ4ODVFVHVLOWpQb0F2MDA3b3IxX3cw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Customer Self Service Microsoft Marketplace",
+      "published_utc": "2026-12-04T11:45:41+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNejJrVDV3WDBrS1lYOWFTTEZJaW81NFJZNkp1VXlodFVnTmNQbVdIU2hlc0NJbkFXLWpaT0pwcjdsRzRiQjh0ZjRFeHF4VXU3QXdWWVlJUm0ya3JfcVc2NkJtam9VdzRrRFN5eTV1WU9WVmhpdEg3WUk5Y3l0MFFKbjM3X0V0YTVvN1E2TUxfalNXYWlIb1RzVnotQ1VYS3lrNFRYOUprQVFqSzNXMDlHVGdkZGhNWFBHRGFiel83dHhfNmNROC1xZWQ4ODVFVHVLOWpQb0F2MDA3b3IxX3cw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:45:41+00:00",
+          "title": "Customer Self Service - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "9a713dc44144353c5199041c",
+      "topic": "pc",
+      "title": "ICH E6 R3 introduced new terminology. what are those - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMDRmNC1jdlp6dmlySmFvWW10WXQ1QXlSdjJoR1dKWXBrZjZSOFBlR3VuTXhnSDB1YWlHZFJwdVpzYUVzVmQ0eExUTzdfZTFBUVVEMHFrNEpsUEdxTEZoNDlPZEhHZi04cXFaNUpsNm1LN2hId1FzeDdZWHJSRlc0SUUyM1hGVWc5YUhEX1VUclBTbnQ0X0lYdWhXUkNUQXVsRXFNdUhURldON0VhUjBr?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "ICH E6 R3 introduced new terminology. what are those Microsoft Learn",
+      "published_utc": "2026-12-03T16:03:08+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMDRmNC1jdlp6dmlySmFvWW10WXQ1QXlSdjJoR1dKWXBrZjZSOFBlR3VuTXhnSDB1YWlHZFJwdVpzYUVzVmQ0eExUTzdfZTFBUVVEMHFrNEpsUEdxTEZoNDlPZEhHZi04cXFaNUpsNm1LN2hId1FzeDdZWHJSRlc0SUUyM1hGVWc5YUhEX1VUclBTbnQ0X0lYdWhXUkNUQXVsRXFNdUhURldON0VhUjBr?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T16:03:08+00:00",
+          "title": "ICH E6 R3 introduced new terminology. what are those - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "a5d5afd07558a7fd2b41ccca",
+      "topic": "pc",
+      "title": "Excel PDF Export Produces Blank Pages When Conditional Formatting Icon Sets Are Present - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0tVRHUtUnZhVTU1T2pGQ2dwSWxGSnRST1dIUEk3WVNFZWxTbTY5R3lLMG83QzRqR3VDMVU1WDZYdWV0TzlQTGFYb0VScDJWUFdMRjRSZjJIR0NVT1dZSHh1VkozVTVVQnROY0pQWmtNVzVydEZkMl9Ca1VWZnlDNWVWSzhkMlJyOFJRX0tHSWJxRy1hTlB6dXE3NVFWWlRKN3lFUDBmcTlZbGtrazZZ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Excel PDF Export Produces Blank Pages When Conditional Formatting Icon Sets Are Present Microsoft Learn",
+      "published_utc": "2026-12-04T01:36:03+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0tVRHUtUnZhVTU1T2pGQ2dwSWxGSnRST1dIUEk3WVNFZWxTbTY5R3lLMG83QzRqR3VDMVU1WDZYdWV0TzlQTGFYb0VScDJWUFdMRjRSZjJIR0NVT1dZSHh1VkozVTVVQnROY0pQWmtNVzVydEZkMl9Ca1VWZnlDNWVWSzhkMlJyOFJRX0tHSWJxRy1hTlB6dXE3NVFWWlRKN3lFUDBmcTlZbGtrazZZ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:36:03+00:00",
+          "title": "Excel PDF Export Produces Blank Pages When Conditional Formatting Icon Sets Are Present - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "aaaaa1bff160d79ec53784e2",
+      "topic": "pc",
+      "title": "Gif Service not availavle - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWhWNl96OVZvSkVEdUN3aVlIY3ZFUEx5TlpwQ1U0aU9XTEF3RkVBWFpWTTgxcnB0YmluVGwyR1pPbENEMTBfd0ttX0lGQ0xVX2NRakxGLTZCTThfTVB3SzVJX3E4RGVhRVFJUDFvcEtCMHdBd1REV0IyOGNJUUdFZ202X1Z6bkZYcHBXbDdB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Gif Service not availavle Microsoft Learn",
+      "published_utc": "2026-12-03T18:11:09+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWhWNl96OVZvSkVEdUN3aVlIY3ZFUEx5TlpwQ1U0aU9XTEF3RkVBWFpWTTgxcnB0YmluVGwyR1pPbENEMTBfd0ttX0lGQ0xVX2NRakxGLTZCTThfTVB3SzVJX3E4RGVhRVFJUDFvcEtCMHdBd1REV0IyOGNJUUdFZ202X1Z6bkZYcHBXbDdB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:11:09+00:00",
+          "title": "Gif Service not availavle - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "cbf2eb4a536658c8ca975692",
+      "topic": "pc",
+      "title": "Windows Server Core authentication 29706 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3NUcU8xMnBNWW5RcTl6QVNacVFOd1ZuVDhMM3lUMi1rdW5sLVk4bzhRZWluVFVVbnIwY2RKU2ZLdnRuZHJvYjVlb0JqVFBWMmU5YkFFaGFhakRmUmwzbnVIWUdDb0dhNkx0elFycm5ueXhqNFdKVEdzX3ctWVJYTEItRVVsRjRKYjh6OFVuSkt6UDZKTlB0SFFZaXpxYTZKb3paeFhOcURuRm5GOXhrZk1HSGh1ZVNrbHc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Windows Server Core authentication 29706 Microsoft Community Hub",
+      "published_utc": "2026-12-03T18:10:59+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3NUcU8xMnBNWW5RcTl6QVNacVFOd1ZuVDhMM3lUMi1rdW5sLVk4bzhRZWluVFVVbnIwY2RKU2ZLdnRuZHJvYjVlb0JqVFBWMmU5YkFFaGFhakRmUmwzbnVIWUdDb0dhNkx0elFycm5ueXhqNFdKVEdzX3ctWVJYTEItRVVsRjRKYjh6OFVuSkt6UDZKTlB0SFFZaXpxYTZKb3paeFhOcURuRm5GOXhrZk1HSGh1ZVNrbHc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:10:59+00:00",
+          "title": "Windows Server Core authentication 29706 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "af3bf4539ac0251c427ecf6b",
+      "topic": "pc",
+      "title": "403 “Authorization failed” on integrate.api.nvidia.com - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDZtVTJ5UWszZUlVVk1FT09SbnJTVHhxREdrWm1MWGRWTm1EQ2Z4bTdrbENZQlB2Z2I3NXFEUlEyZGhveDN2MXJBUnBMU2M1ejdTam02ay1QUUZ4N3hTUWEwUjhJd3ZXcmFVd0NvRkhGOFhLMy1kc1JaQUlOM0pwb081STByQ2ZWNThDM1JHdnFTX0RjQjd4WUNTUHZCZw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "403 “Authorization failed” on integrate.api.nvidia.com NVIDIA Developer Forums",
+      "published_utc": "2026-12-04T06:26:38+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDZtVTJ5UWszZUlVVk1FT09SbnJTVHhxREdrWm1MWGRWTm1EQ2Z4bTdrbENZQlB2Z2I3NXFEUlEyZGhveDN2MXJBUnBMU2M1ejdTam02ay1QUUZ4N3hTUWEwUjhJd3ZXcmFVd0NvRkhGOFhLMy1kc1JaQUlOM0pwb081STByQ2ZWNThDM1JHdnFTX0RjQjd4WUNTUHZCZw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T06:26:38+00:00",
+          "title": "403 “Authorization failed” on integrate.api.nvidia.com - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "bb5e2942fc6301c998252cf4",
+      "topic": "pc",
+      "title": "Memory leak in DeepStream 9.1 - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52ZlZGbEhrOFpILWIzVEtLWk05M2Q3eU1NRGRrbmhYYm1ad3NJU1puck0taGUzLW9fTFFwalJZa2lGNUVHR3ozc2N3RTFVaEhEQ1VGTjNuU1dpVE9WQXMta3lWYW5kWldFTW1kMnFFOFdlSlRhV2l0elVrdXZkRGc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Memory leak in DeepStream 9.1 NVIDIA Developer Forums",
+      "published_utc": "2026-12-04T08:45:55+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52ZlZGbEhrOFpILWIzVEtLWk05M2Q3eU1NRGRrbmhYYm1ad3NJU1puck0taGUzLW9fTFFwalJZa2lGNUVHR3ozc2N3RTFVaEhEQ1VGTjNuU1dpVE9WQXMta3lWYW5kWldFTW1kMnFFOFdlSlRhV2l0elVrdXZkRGc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:45:55+00:00",
+          "title": "Memory leak in DeepStream 9.1 - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "c82db0b6d0e8dba175cb4bdd",
+      "topic": "pc",
+      "title": "Author: Eduardo Arango Gutierrez | NVIDIA Technical Blog - NVIDIA Developer",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JYnppa0R5SjN0S2NqTUczMDlSeEtCMzdPeW5sM01LaFBOd0dGMjZ1VGlBTWpIM3hTSlplRGZPR1F4Z2s0QlNjTzlEVXVMUjNEU0R0VmkxSFc0aUxSUjB3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer",
+      "description": "Author: Eduardo Arango Gutierrez | NVIDIA Technical Blog NVIDIA Developer",
+      "published_utc": "2026-12-03T18:48:48+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JYnppa0R5SjN0S2NqTUczMDlSeEtCMzdPeW5sM01LaFBOd0dGMjZ1VGlBTWpIM3hTSlplRGZPR1F4Z2s0QlNjTzlEVXVMUjNEU0R0VmkxSFc0aUxSUjB3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:48:48+00:00",
+          "title": "Author: Eduardo Arango Gutierrez | NVIDIA Technical Blog - NVIDIA Developer"
+        }
+      ]
+    },
+    {
+      "id": "162eb3cbc59d5ce8bc62e619",
+      "topic": "pc",
+      "title": "Qwen4-35B-A3B-FP8 is live - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1RHM0c1BHZDVDRTRKVlNsTEFOX0JxSFJXdUJBZW0tSE40c1ljNnp6RmFUakJEMzVnM2lreVlvUmRHUkI0ZWUxVk9JVFZHWmlmc0R4ZTcyTlpjaVd0N1pKeHVPS3NoekFmcGhjZFhkTFBLM0hhQWd0R29R?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Qwen4-35B-A3B-FP8 is live NVIDIA Developer Forums",
+      "published_utc": "2026-12-04T02:26:34+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1RHM0c1BHZDVDRTRKVlNsTEFOX0JxSFJXdUJBZW0tSE40c1ljNnp6RmFUakJEMzVnM2lreVlvUmRHUkI0ZWUxVk9JVFZHWmlmc0R4ZTcyTlpjaVd0N1pKeHVPS3NoekFmcGhjZFhkTFBLM0hhQWd0R29R?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:26:34+00:00",
+          "title": "Qwen4-35B-A3B-FP8 is live - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "8369508274dee09a8a9d4a74",
+      "topic": "pc",
+      "title": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tY3FkU01BZFVUSElLcmc5NXRMaU9QMFpCTVU5YU5fdGlJbGFoV1QyVkFjMGVFa1RWdldNQ1VfdmRyWDZ5YTVYNmJKNVJ6dw?oc=5",
+      "source": "TSMC",
+      "publisher": "TSMC",
+      "description": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited TSMC",
+      "published_utc": "2026-12-04T12:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tY3FkU01BZFVUSElLcmc5NXRMaU9QMFpCTVU5YU5fdGlJbGFoV1QyVkFjMGVFa1RWdldNQ1VfdmRyWDZ5YTVYNmJKNVJ6dw?oc=5",
+          "source": "TSMC",
+          "publisher": "TSMC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:00:00+00:00",
+          "title": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited - TSMC"
+        }
+      ]
+    },
+    {
+      "id": "520d7696881c6ce73b11a6e1",
+      "topic": "pc",
+      "title": "Physical Verification Engineer in Hyderabad, India | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QMTViUzY3Tm5nOVRBb2YwQ0Y4VkR4TzNTSjdGVTY4QkU1SHRaR2lWZXRaaVVPTWRqQnp4UV8wNGFsUExLdzhwLW5qT1VienRLcUZJS3NMMXBUeUJ3YmJUVW12cVh0Y1Z0bzl3?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Physical Verification Engineer in Hyderabad, India | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-04T03:12:53+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QMTViUzY3Tm5nOVRBb2YwQ0Y4VkR4TzNTSjdGVTY4QkU1SHRaR2lWZXRaaVVPTWRqQnp4UV8wNGFsUExLdzhwLW5qT1VienRLcUZJS3NMMXBUeUJ3YmJUVW12cVh0Y1Z0bzl3?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:12:53+00:00",
+          "title": "Physical Verification Engineer in Hyderabad, India | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "08f65935c2682dd6e3f1e0e7",
+      "topic": "pc",
+      "title": "Senior Field Application Engineer - HPC in Netherlands | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yeEdBS2lYUFVPbmZOaEgzMVlEYW03M2FrSFNPMXktTEJubHpGVDlUdDNGNHh6YnRySXFVbmtadnJybHJUdmQ2X28tX1pCRzBXUWtNcjJIT1hReDA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Senior Field Application Engineer - HPC in Netherlands | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-03T16:02:10+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yeEdBS2lYUFVPbmZOaEgzMVlEYW03M2FrSFNPMXktTEJubHpGVDlUdDNGNHh6YnRySXFVbmtadnJybHJUdmQ2X28tX1pCRzBXUWtNcjJIT1hReDA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T16:02:10+00:00",
+          "title": "Senior Field Application Engineer - HPC in Netherlands | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "3363bd1cc63e293add1bbd1d",
+      "topic": "pc",
+      "title": "Senior Manager, Enterprise AI Software GTM in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40UWR4TFcxRmlKV1A2OXRtTG9WZ0ktQ1c1SkZ3Um9SU0stQW85MVpmcF90SThLTndwbVMwZnQtaWRnaUpEaVFheE5UUFZrYzR0MlV2M0pGdkVRcDJw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Senior Manager, Enterprise AI Software GTM in Austin, Texas | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-04T02:45:30+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40UWR4TFcxRmlKV1A2OXRtTG9WZ0ktQ1c1SkZ3Um9SU0stQW85MVpmcF90SThLTndwbVMwZnQtaWRnaUpEaVFheE5UUFZrYzR0MlV2M0pGdkVRcDJw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:45:30+00:00",
+          "title": "Senior Manager, Enterprise AI Software GTM in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "e2d0bced47c4c82ad58bc270",
+      "topic": "pc",
+      "title": "Senior Product Development Engineer - Characterization in Singapore, Singapore | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQzc2TURyQXZUUTJZVDRDVlc3TFgxUE5nQTZOTzk3ekpYaUk2WE1NUVdCLXRTck0tdXNEVHRMc0t1bGM5cng4UndKUVJfellWbFdvc1VWUUwtRGNWUlh6WEFPbGlZUHdTTXVB?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Senior Product Development Engineer - Characterization in Singapore, Singapore | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-04T01:12:34+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQzc2TURyQXZUUTJZVDRDVlc3TFgxUE5nQTZOTzk3ekpYaUk2WE1NUVdCLXRTck0tdXNEVHRMc0t1bGM5cng4UndKUVJfellWbFdvc1VWUUwtRGNWUlh6WEFPbGlZUHdTTXVB?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:12:34+00:00",
+          "title": "Senior Product Development Engineer - Characterization in Singapore, Singapore | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a8ff9e43d19d3f7f486845e1",
+      "topic": "pc",
+      "title": "Senior Network Engineer – GPU Cluster Networking in Hyderabad, India | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DZ3NIREhQekNMZXpBWDF5anloYmMtRXoxYU05cDFhdHc4MGltcDh6bzlOZDVPeUJzS0dUQXgyMElyeFFlbHd1VmlmVXpIb1IzbnhWZ0lDclZSWXJxR0RmVnVZcEktSV8xN0tZ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Senior Network Engineer – GPU Cluster Networking in Hyderabad, India | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-04T03:08:50+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DZ3NIREhQekNMZXpBWDF5anloYmMtRXoxYU05cDFhdHc4MGltcDh6bzlOZDVPeUJzS0dUQXgyMElyeFFlbHd1VmlmVXpIb1IzbnhWZ0lDclZSWXJxR0RmVnVZcEktSV8xN0tZ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:08:50+00:00",
+          "title": "Senior Network Engineer – GPU Cluster Networking in Hyderabad, India | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d9daaec7f47d3f4e340f2809",
+      "topic": "pc",
+      "title": "Sr. Business Planning Analyst in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWGhaVTBLQU9MUkFmZ3VuUWdVSG5GZS03c3BaWEtEQnJfMG5oLTl1UXpzREZUUTRPOFlReVVPT2hmZkhaaGllX2txb2ZjX3RtYXE2OHZGZzNfUXlhamw0b0VPNldnNGM4bWltZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Sr. Business Planning Analyst in MARKHAM, Canada | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-03T18:29:46+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWGhaVTBLQU9MUkFmZ3VuUWdVSG5GZS03c3BaWEtEQnJfMG5oLTl1UXpzREZUUTRPOFlReVVPT2hmZkhaaGllX2txb2ZjX3RtYXE2OHZGZzNfUXlhamw0b0VPNldnNGM4bWltZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:29:46+00:00",
+          "title": "Sr. Business Planning Analyst in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "078a72dc96b771cf41d6919c",
+      "topic": "pc",
+      "title": "Advanced Packaging Integration Engineer in Santa Clara, California | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydERfQW8zeGV5STdpbTNzZi1mLS1UZkFSbFFXb2ZDNm1wNkk3UGhfOUhfZnBmOUFpQkduUW1QdjRKVWNyNmJNY2tzUDBycXpxUXc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Advanced Packaging Integration Engineer in Santa Clara, California | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-03T15:04:28+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydERfQW8zeGV5STdpbTNzZi1mLS1UZkFSbFFXb2ZDNm1wNkk3UGhfOUhfZnBmOUFpQkduUW1QdjRKVWNyNmJNY2tzUDBycXpxUXc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T15:04:28+00:00",
+          "title": "Advanced Packaging Integration Engineer in Santa Clara, California | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "23a614f97337ca96d54ad22d",
+      "topic": "pc",
+      "title": "ZCU216 burn damage near U80 at power-up - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWXFIMG1QT0ZSWFh2VFlMeEczLVJ1SFp0d2NKT2RSNjhsN3E3M2p0cEt4SWRIX01JcGhyQWxDczljRUhpa3ZkM3VKSGVYbUZuRGxGOGVseEU0U0FSYmQ0ZHlfejdOWnpCVmE0WU1SVU1VLTE3QzdzYVdjOG5EYXd3OXhZOUhySVFoOTF2RTBMMXBWNkNtX1o2bFRIbkNFYy0xbkE?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "ZCU216 burn damage near U80 at power-up AMD",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWXFIMG1QT0ZSWFh2VFlMeEczLVJ1SFp0d2NKT2RSNjhsN3E3M2p0cEt4SWRIX01JcGhyQWxDczljRUhpa3ZkM3VKSGVYbUZuRGxGOGVseEU0U0FSYmQ0ZHlfejdOWnpCVmE0WU1SVU1VLTE3QzdzYVdjOG5EYXd3OXhZOUhySVFoOTF2RTBMMXBWNkNtX1o2bFRIbkNFYy0xbkE?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "ZCU216 burn damage near U80 at power-up - AMD"
+        }
+      ]
+    },
+    {
+      "id": "adcbe7514fce6e38e8daa548",
+      "topic": "ai",
+      "title": "US judge grants class-action status in lawsuit over Trump transgender military service ban - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVldRc0VSN0dZY0NuT09UbWgwNTE4Y19kOGc2dWR3YzRyWm1OTVNhaTF5OGZpRXhHb294UUplNGJUaHJXeWJ5YnJ5bzdONkZ0MnI3WlE5OXdnemFBRm55NU1SU1VVQkdHcmxvcWg5b1F2d29EWndPcTZvdjhFaFZ5YV84ZVdrSWNab0VRWTliY09kd21RR2hMdGphQm50OU91MFc3SzM5YzcxUWRMMTR2OXBhZFAyY3BkYnFGdG1jRHZZNjBURUgw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US judge grants class-action status in lawsuit over Trump transgender military service ban Reuters",
+      "published_utc": "2026-12-03T20:22:31+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVldRc0VSN0dZY0NuT09UbWgwNTE4Y19kOGc2dWR3YzRyWm1OTVNhaTF5OGZpRXhHb294UUplNGJUaHJXeWJ5YnJ5bzdONkZ0MnI3WlE5OXdnemFBRm55NU1SU1VVQkdHcmxvcWg5b1F2d29EWndPcTZvdjhFaFZ5YV84ZVdrSWNab0VRWTliY09kd21RR2hMdGphQm50OU91MFc3SzM5YzcxUWRMMTR2OXBhZFAyY3BkYnFGdG1jRHZZNjBURUgw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T20:22:31+00:00",
+          "title": "US judge grants class-action status in lawsuit over Trump transgender military service ban - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "79128185de1648d86e467f8c",
+      "topic": "ai",
+      "title": "Qwen4 35B A3B - 지능, 성능 및 가격 분석 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oc3N5T0pNM2ZiRzJQX3ROLUxVb1V0X041ZVpLU1I3V19WRWFtMnVyX1ozcENpcXVNS2lBUU54VVhvMG5BQWc5NnE3TzY4WGlVbkszTWF0Zi1xZFR6ZUkxbld2NA?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 35B A3B - 지능, 성능 및 가격 분석 Artificial Analysis",
+      "published_utc": "2026-12-04T03:11:48+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oc3N5T0pNM2ZiRzJQX3ROLUxVb1V0X041ZVpLU1I3V19WRWFtMnVyX1ozcENpcXVNS2lBUU54VVhvMG5BQWc5NnE3TzY4WGlVbkszTWF0Zi1xZFR6ZUkxbld2NA?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:11:48+00:00",
+          "title": "Qwen4 35B A3B - 지능, 성능 및 가격 분석 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "927d57b66dff2fe0172f3f5c",
+      "topic": "ai",
+      "title": "Kimi K3.1 Pro vs. gpt-oss-120b：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVdsRm1JQllwclpXeGlWemhiT0dKSms3RUhMWUhua3kxTjRhakxTVjlaXy1udWFwUjI1TWNpT0lFQXJyeGxEREJFVnJ0REJxZV96dmgtQVFYeEYtSVI0RHhLNmVubmUyejRpUnJpR296NkFnajctWFR0OEJXN29wVDg4d0g3Q2pJ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Kimi K3.1 Pro vs. gpt-oss-120b：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-04T14:21:19+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVdsRm1JQllwclpXeGlWemhiT0dKSms3RUhMWUhua3kxTjRhakxTVjlaXy1udWFwUjI1TWNpT0lFQXJyeGxEREJFVnJ0REJxZV96dmgtQVFYeEYtSVI0RHhLNmVubmUyejRpUnJpR296NkFnajctWFR0OEJXN29wVDg4d0g3Q2pJ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:21:19+00:00",
+          "title": "Kimi K3.1 Pro vs. gpt-oss-120b：发布智能、性能与价格对比 - Artificial Analysis"
         }
       ]
     }

@@ -136,32 +136,6 @@
       ]
     },
     {
-      "id": "ff0d921961b7e65a84e5317d",
-      "topic": "F1",
-      "title": "Why don't F1 cars refuel during pitstops? - Racer",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE0yZ2o0OFFhS0JxOGFkdTlKQ2NoRG4ydzJDREZPbHYxOE5zdjVkZTZJR2hZMVl4ZEpUeUF1aXVnWFcwdk10VGo0a3l3RHpfTUh5N3dGSm5RdmJtcV92RjJzNk1SUmhzc0ltSXowbjE3TU04dVVpTzBCajhOTzB1OVNqajJxeFVUaW8yblBwX2cxZ3NGNVptdg?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "Why don't F1 cars refuel during pitstops? Racer",
-      "published_utc": "2026-12-01T17:15:39+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE0yZ2o0OFFhS0JxOGFkdTlKQ2NoRG4ydzJDREZPbHYxOE5zdjVkZTZJR2hZMVl4ZEpUeUF1aXVnWFcwdk10VGo0a3l3RHpfTUh5N3dGSm5RdmJtcV92RjJzNk1SUmhzc0ltSXowbjE3TU04dVVpTzBCajhOTzB1OVNqajJxeFVUaW8yblBwX2cxZ3NGNVptdg?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T17:15:39+00:00",
-          "title": "Why don't F1 cars refuel during pitstops? - Racer"
-        }
-      ]
-    },
-    {
       "id": "57e6f862b940a753b72dd715",
       "topic": "IndyCar",
       "title": "Road courses! Street courses! Ovals! Your guide to racing's different track types - Racer",
@@ -3222,6 +3196,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T07:42:38+00:00",
           "title": "Alex Albon makes huge announcement with ‘lifetime contract signed’ - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "939b02bc4991375ce4b75354",
+      "topic": "F1",
+      "title": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnp1VVJpdmpnRHhxQkphZTBrejN1NkpBS1p5bUtFY3NPY0xUSUJ1TXlTZW13bkpzLWdvTjlEX3ExMjQ0OTY3eDRZUFNIeGlmbnhSR0FqNlp5bGluRGFSNjUtajMtUTVXUG84NlBNVmtyYkdMWlZfVjBJTUxScHlER3UwbHQ3cEFtYmVOYWs4UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ PlanetF1",
+      "published_utc": "2026-12-02T06:50:37+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnp1VVJpdmpnRHhxQkphZTBrejN1NkpBS1p5bUtFY3NPY0xUSUJ1TXlTZW13bkpzLWdvTjlEX3ExMjQ0OTY3eDRZUFNIeGlmbnhSR0FqNlp5bGluRGFSNjUtajMtUTVXUG84NlBNVmtyYkdMWlZfVjBJTUxScHlER3UwbHQ3cEFtYmVOYWs4UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T06:50:37+00:00",
+          "title": "Martin Brundle presents George Russell theory to ‘anonymous legends and experts’ - PlanetF1"
         }
       ]
     },
@@ -9995,6 +9995,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T18:24:56+00:00",
           "title": "Kyle Busch - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "3ecc8805e0fce0ae24ce4eec",
+      "topic": "WEC",
+      "title": "Page 48 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1Z2eDZqTi1HNmh0cFp6UlFSQzA3Z3F2NnBUQ2dmX0MyVFAySHJnYXduMTJLMW9fU0Q2QU5EWDd1UGhhXzJwVjBXSnVJUUZJUV82ZmZNZFI0M0NWa3lqcDNZY3UzdC1kbzhZSVhJbTRyaHJrRzVjNU1VbjluMkRBOHJRc0pGUElya0dLeHJQX041UE9xd1E?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Page 48 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage RaceFans",
+      "published_utc": "2026-12-02T13:46:28+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1Z2eDZqTi1HNmh0cFp6UlFSQzA3Z3F2NnBUQ2dmX0MyVFAySHJnYXduMTJLMW9fU0Q2QU5EWDd1UGhhXzJwVjBXSnVJUUZJUV82ZmZNZFI0M0NWa3lqcDNZY3UzdC1kbzhZSVhJbTRyaHJrRzVjNU1VbjluMkRBOHJRc0pGUElya0dLeHJQX041UE9xd1E?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T13:46:28+00:00",
+          "title": "Page 48 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
         }
       ]
     }

@@ -1,5 +1,6 @@
-# NASCAR / 2026-12-03 / 候補 1–25
+# NASCAR / 2026-12-03 / 候補 1–26
 
+- [All about NASCAR’s Next Gen car - RACER - Racing News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGhIUGRSWFhEZnpCQ3lOU0RsOGo3Yi1NdTg3RDZRR2Q2b0UtU3hRYU5XT3B2RU5ialRTaGoyOVgyaDJGcl9FdEwyUEd4SE9ZZm9PNWhnZDc3bVJVNE83Wm9xemNyQ3lSZFRDUVdkUFA3RXZLWWdTWWJ3QWl2Q1lEUldxSG8xMWdP?oc=5) — RACER｜要確認｜2026-12-03T11:33:38+00:00 UTC｜discovery_index
 - [Austin Cindric Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZVFJaHpGMXpVV0Q4M1VZYjlOb3NhcmZLaVFYcV9iYUVIXzRVZUNsY3hLdEJJS2dRMjhYWXh3VWdkb1hXX3o2ZDE1U2g1TmNqd2MwN3F4VzlOQ3NsRTdXME9zZHl1RzhWR3p3OTFzWDNLd25k?oc=5) — NASCAR Official｜要確認｜2026-12-03T01:24:27+00:00 UTC｜discovery_index
 - [Chase Briscoe Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5) — NASCAR Official｜要確認｜2026-12-03T01:24:26+00:00 UTC｜discovery_index
 - [Chris Buescher Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBRRTJ1Q0YtcWp5Wk4yZzlsdnM5RmxoZGltNUJ2VDJvWHNUdER4c1NvaURSTnNtaV9RdkRRMUthaHFPa1MyQklaTHhhdDdjalJFUXVsSEdFclJQTVF6ZE5vQzJQUEJnYU1yYXdIMVotdzc5QXBr?oc=5) — NASCAR Official｜要確認｜2026-12-03T03:24:27+00:00 UTC｜discovery_index
