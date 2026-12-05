@@ -1,6 +1,5 @@
-# racing_games / 2026-12-03 / 候補 51–85
+# racing_games / 2026-12-03 / 候補 51–84
 
-- [Melville Sportscar Course - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdWZkal91eUJyT0UwcnZzQjJodjc4RTVaZDZQaFpYWjFGUHZUZ2s5WUdVWGFieGZHYnduVHZ4R0pab3pQTEM4S1lMckZ1YWlqeTNyTnRwbjc5aS1JQ25neWJRODNMcHJLcldKSmMtVzVwdFBZ?oc=5) — OverTake｜要確認｜2026-12-03T07:33:08+00:00 UTC｜discovery_index｜同一話題候補 93b22f7a8771
 - [Mods | Page 3916 - overtake.gg](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xWnFwdDlPdlM4ajFwMzVLa3IwLXBwY0RWUVhtRXlJOVNQQy1oUDJ1NER4aXprYjlGb1J0WlFLRmtqd2RZLUMxZnN3UHc2QkpEMHFqd1FMOA?oc=5) — OverTake｜要確認｜2026-12-03T08:44:13+00:00 UTC｜discovery_index
 - [Motocross The Game - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5) — Steam racing updates｜要確認｜2026-12-02T23:19:23+00:00 UTC｜discovery_index
 - [Persistent Drive - Extra info - overtake.gg](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUwxalF6UG9sVUxsS2g4UjZhZ0M2R0V4Y2RVYjQzZFJXZDdOSFpObFVYdEJfSDk0WVM3MC1tcDFQak9nLWNKbFpLQ0p1Snh0SHNvNl95dEhMVG0zNGdHTXdpTS02TzdtSTFHeHRTTU9WdzdoQUdDMDhqTTBwckQ5c1luU01MZw?oc=5) — OverTake｜要確認｜2026-12-03T01:25:44+00:00 UTC｜discovery_index

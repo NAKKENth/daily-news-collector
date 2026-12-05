@@ -4,6 +4,7 @@
 - [Linsoul、幅広いジャンルを心地よく楽しめる6ドライバー／トライブリッドイヤホン「Avant」](https://www.phileweb.com/news/d-av/202612/04/66552.html) — PHILE WEB｜優先｜2026-12-04T07:13:53+00:00 UTC｜article_metadata
 - [NUARL、ハイレゾ再生からビジネス通話まで1本で請け負うUSB-Cイヤホン「ComiLynks」](https://www.phileweb.com/news/d-av/202612/04/66543.html) — PHILE WEB｜優先｜2026-12-04T01:00:00+00:00 UTC｜article_metadata
 - [ROSESELSA、大口径化した80年代レトロ風ヘッドホン「DISTANT MOUNTAIN 50」](https://www.phileweb.com/news/d-av/202612/04/66548.html) — PHILE WEB｜優先｜2026-12-04T05:35:22+00:00 UTC｜article_metadata
+- [Sony WH-CH730N Headphones Review](https://www.rtings.com/headphones/reviews/sony/wh-ch730n) — RTINGS Headphones｜優先｜2026-12-03T19:29:22+00:00 UTC｜feed_published
 - [ZiiGaat、海外レビュアーと共同開発した重低音＆ボーカル重視のイヤホン「Thunder」](http://www.phileweb.com/news/d-av/202612/04/66553.html) — PHILE WEB｜優先｜2026-12-04T08:42:17+00:00 UTC｜feed_published
 - [iBasso Audio、4種類／計10基のドライバーを調和させたクアッドブリッドイヤホン「EXEMPLAR」](https://www.phileweb.com/news/d-av/202612/04/66538.html) — PHILE WEB｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
 - [【12/11発売】TWISTURAから月と女神がモチーフのケーブル『LUNARA・月輪』『Eos・黎明女神』10基BAドライバー搭載有線イヤホン『OMEGA』が登場！](https://e-earphone.blog/?p=1563058) — e earphone｜優先｜2026-12-04T02:00:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Kiwi Ears、コンパクトで4.4mmバランス2系統同時出力できるDACアンプ「Allegro BAL」](https://av.watch.impress.co.jp/docs/news/2161948.html) — AV Watch Audio｜要確認｜2026-12-04T03:30:00+00:00 UTC｜feed_published
 - [Logitech G733 Lightspeed gaming headset falls under $80 on Amazon](https://www.soundguys.com/logitech-g733-lightspeed-amazon-deal-167262) — SoundGuys｜要確認｜2026-12-03T16:21:32+00:00 UTC｜feed_published
 - [NUARL、ノイズ低減マイクやハイレゾ対応DAC搭載のUSB-C接続イヤフォン。8800円](https://av.watch.impress.co.jp/docs/news/2161703.html) — AV Watch Audio｜要確認｜2026-12-04T01:00:00+00:00 UTC｜feed_published
-- [Save 20% on the SteelSeries Arctis Nova 7P Gen 2 gaming headset](https://www.soundguys.com/steelseries-arctis-nova-7p-gen-2-deal-167256) — SoundGuys｜要確認｜2026-12-03T15:25:08+00:00 UTC｜feed_published

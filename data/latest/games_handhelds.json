@@ -215,6 +215,34 @@
       ]
     },
     {
+      "id": "bd28146c69eaf87f3396cfe6",
+      "topic": "handhelds",
+      "title": "CPM 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "CPM 2 Steam",
+      "published_utc": "2026-12-03T23:25:15+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:25:15+00:00",
+          "title": "CPM 2 - Steam"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
+    },
+    {
       "id": "4e56427368629ef5484aeaec",
       "topic": "handhelds",
       "title": "Tom Clancy’s The Division® 2 - Steam",
@@ -378,7 +406,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa Rally Steam",
-      "published_utc": "2026-12-03T17:38:02+00:00",
+      "published_utc": "2026-12-03T21:58:32+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -391,7 +419,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:38:02+00:00",
+          "published_utc": "2026-12-03T21:58:32+00:00",
           "title": "Assetto Corsa Rally - Steam"
         }
       ]
@@ -404,7 +432,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "STAR WARS: Galactic Racer™ Steam",
-      "published_utc": "2026-12-03T21:37:23+00:00",
+      "published_utc": "2026-12-04T00:41:22+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -417,7 +445,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T21:37:23+00:00",
+          "published_utc": "2026-12-04T00:41:22+00:00",
           "title": "STAR WARS: Galactic Racer™ - Steam"
         }
       ]
@@ -430,7 +458,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "F1® 25 Steam",
-      "published_utc": "2026-12-03T18:21:04+00:00",
+      "published_utc": "2026-12-03T21:16:05+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -443,7 +471,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:21:04+00:00",
+          "published_utc": "2026-12-03T21:16:05+00:00",
           "title": "F1® 25 - Steam"
         }
       ]
@@ -690,7 +718,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-03T19:19:31+00:00",
+      "published_utc": "2026-12-03T22:11:21+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -703,7 +731,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T19:19:31+00:00",
+          "published_utc": "2026-12-03T22:11:21+00:00",
           "title": "Happy Wheels on Steam - Steam"
         }
       ]
@@ -768,7 +796,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-12-04T11:24:54+00:00",
+      "published_utc": "2026-12-03T23:38:59+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -781,7 +809,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T11:24:54+00:00",
+          "published_utc": "2026-12-03T23:38:59+00:00",
           "title": "Assetto Corsa EVO - Steam"
         }
       ]
@@ -835,6 +863,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T18:29:57+00:00",
           "title": "tModLoader - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7ea29e838f9b20bf03c87cea",
+      "topic": "racing_games",
+      "title": "FULL THROTTLE RALLY - Steam",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41SlB4cFQ0S0lvWUh1di0xbExrUHc3dmtqb1pkV3hVVHNqbkVudlRxNXBMZ1pCUGhrVVhpbW1EYmx5RXpubDB4elh2Z1pfZmJCLXNZTS1lNTBUT2N3TVVDYnlPYVk1aDdYVEItanlDVEM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FULL THROTTLE RALLY Steam",
+      "published_utc": "2026-12-03T22:40:11+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41SlB4cFQ0S0lvWUh1di0xbExrUHc3dmtqb1pkV3hVVHNqbkVudlRxNXBMZ1pCUGhrVVhpbW1EYmx5RXpubDB4elh2Z1pfZmJCLXNZTS1lNTBUT2N3TVVDYnlPYVk1aDdYVEItanlDVEM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:40:11+00:00",
+          "title": "FULL THROTTLE RALLY - Steam"
         }
       ]
     },
@@ -950,7 +1004,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "The Crew™ 2 Steam",
-      "published_utc": "2026-12-03T18:29:57+00:00",
+      "published_utc": "2026-12-03T22:22:55+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -963,7 +1017,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:29:57+00:00",
+          "published_utc": "2026-12-03T22:22:55+00:00",
           "title": "The Crew™ 2 - Steam"
         }
       ]
@@ -1002,7 +1056,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Grounded 2 Steam",
-      "published_utc": "2026-12-03T21:40:18+00:00",
+      "published_utc": "2026-12-04T00:43:14+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1015,7 +1069,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T21:40:18+00:00",
+          "published_utc": "2026-12-04T00:43:14+00:00",
           "title": "Grounded 2 - Steam"
         }
       ]
@@ -1028,7 +1082,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Train Sim World® 7 Steam",
-      "published_utc": "2026-12-03T16:25:51+00:00",
+      "published_utc": "2026-12-04T01:26:22+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1041,7 +1095,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T16:25:51+00:00",
+          "published_utc": "2026-12-04T01:26:22+00:00",
           "title": "Train Sim World® 7 - Steam"
         }
       ]
@@ -1132,7 +1186,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa Competizione Steam",
-      "published_utc": "2026-12-03T19:48:30+00:00",
+      "published_utc": "2026-12-03T22:48:31+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1145,7 +1199,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T19:48:30+00:00",
+          "published_utc": "2026-12-03T22:48:31+00:00",
           "title": "Assetto Corsa Competizione - Steam"
         }
       ]
@@ -1184,7 +1238,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "over the hill Steam",
-      "published_utc": "2026-12-03T20:59:17+00:00",
+      "published_utc": "2026-12-03T23:45:10+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1197,8 +1251,34 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T20:59:17+00:00",
+          "published_utc": "2026-12-03T23:45:10+00:00",
           "title": "over the hill - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8c4b081dd3d0e710ce28ffd7",
+      "topic": "racing_games",
+      "title": "GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode 6.54 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUDRTek5zZEFkNW5ZTEhpdkVsazV2Z0F6OTVoR0tXUkFGRFNlQVEyeVVPSlltRHNYUTBzWFdyTFozZXQtUXY2VllINU5ORHhsZ0FFelR6Yk50SjNaOUxDYjZ4aThSN0pIZG9tVjc2aTRhN3JULVV0Ull5Zk82YkxBRjR1MVBXMk56NzVXWVZUd3gwZmp0Y1RaTU1NakhTeWRMeWtCNDdQcS1ZVTctZjJKaUw5VDc2OTkxQk1NV3Zma29aQzVU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode 6.54 overtake.gg",
+      "published_utc": "2026-12-03T19:26:13+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUDRTek5zZEFkNW5ZTEhpdkVsazV2Z0F6OTVoR0tXUkFGRFNlQVEyeVVPSlltRHNYUTBzWFdyTFozZXQtUXY2VllINU5ORHhsZ0FFelR6Yk50SjNaOUxDYjZ4aThSN0pIZG9tVjc2aTRhN3JULVV0Ull5Zk82YkxBRjR1MVBXMk56NzVXWVZUd3gwZmp0Y1RaTU1NakhTeWRMeWtCNDdQcS1ZVTctZjJKaUw5VDc2OTkxQk1NV3Zma29aQzVU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T19:26:13+00:00",
+          "title": "GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode 6.54 - overtake.gg"
         }
       ]
     },
@@ -1827,7 +1907,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Trackmania Steam",
-      "published_utc": "2026-12-03T19:47:00+00:00",
+      "published_utc": "2026-12-03T22:43:09+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1840,7 +1920,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T19:47:00+00:00",
+          "published_utc": "2026-12-03T22:43:09+00:00",
           "title": "Trackmania - Steam"
         }
       ]
@@ -1853,7 +1933,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Forza Motorsport Steam",
-      "published_utc": "2026-12-04T11:38:30+00:00",
+      "published_utc": "2026-12-03T21:33:09+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1866,7 +1946,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T11:38:30+00:00",
+          "published_utc": "2026-12-03T21:33:09+00:00",
           "title": "Forza Motorsport - Steam"
         }
       ]
@@ -2329,7 +2409,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Firehawk: FPV Drone Shooter Steam",
-      "published_utc": "2026-12-04T11:26:13+00:00",
+      "published_utc": "2026-12-03T23:05:19+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2342,7 +2422,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T11:26:13+00:00",
+          "published_utc": "2026-12-03T23:05:19+00:00",
           "title": "Firehawk: FPV Drone Shooter - Steam"
         }
       ]
@@ -5209,7 +5289,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "My Winter Car Steam",
-      "published_utc": "2026-12-03T18:02:43+00:00",
+      "published_utc": "2026-12-03T23:25:15+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5222,7 +5302,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:02:43+00:00",
+          "published_utc": "2026-12-03T23:25:15+00:00",
           "title": "My Winter Car - Steam"
         }
       ]
@@ -5231,8 +5311,8 @@
   "date_unknown": [],
   "health": {
     "partial": 8,
-    "ok": 15,
-    "empty": 9,
+    "ok": 16,
+    "empty": 8,
     "skipped": 9,
     "manual": 4
   }

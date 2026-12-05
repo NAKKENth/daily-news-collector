@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-04 JST | 対象日と日時不明
-生成 2026-12-04T22:01:40+00:00 / 候補 214件
+生成 2026-12-05T01:44:43+00:00 / 候補 214件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -58,7 +58,7 @@ C0038 Elizabeth Warren Says It’s Time To Break Up NVIDIA If It Thinks It Has B
 C0041 Steam Records A Big Jump In 8 GB And 12 GB GPU Share As RTX 5070 Climbs Near 4.0% While 8 GB Cards Gain Ground | Wccftech | 12/04 00:38 article_metadata | https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share
 ### memory_storage
 C0144 Best Buy Accused Of Stealing 4TB SSD Worth $1,100 During Gaming Laptop Service; Owner Says High-Capacity Drive Was Replaced With 1TB OEM One | Wccftech | 12/04 23:04 article_metadata | https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service
-C0044 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃 | PC Watch | 12/04 06:24 feed_published | https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
+C0044 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃 | PC Watch | 12/04 06:24 article_metadata | https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
 C0123 Ein Jahr nach dem Crucial-Aus: Micron stellt DDR5-9200 vor, Gamer dürfen nur zuschauen | ComputerBase | 12/04 23:37 feed_published | https://www.computerbase.de/news/arbeitsspeicher/ein-jahr-nach-dem-crucial-aus-micron-stellt-ddr5-9200-vor-aber-gamer-duerfen-nur-zuschauen.100674
 C0116 Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS | Tom’s Hardware | 12/04 22:00 feed_published | https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0
 ### semiconductors
@@ -71,7 +71,7 @@ C0025 Razer Huntsman V3 HE Magnetic 8KHz Keyboard Review | RTINGS Monitor | 12/0
 C0019 (PR) EA and Marvel Games Announce Marvel's Iron Man Arriving in 2027 | TechPowerUp | 12/04 03:57 feed_published | https://www.techpowerup.com/355454/ea-and-marvel-games-announce-marvels-iron-man-arriving-in-2027
 C0084 (PR) Nightdive Studios and Atari Revive Alien Trilogy with a Definitive Edition Launching in 2027 | TechPowerUp | 12/04 08:37 feed_published | https://www.techpowerup.com/355463/nightdive-studios-and-atari-revive-alien-trilogy-with-a-definitive-edition-launching-in-2027
 C0095 15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開 | PC Watch | 12/04 13:56 article_metadata | https://pc.watch.impress.co.jp/docs/news/2161978.html
-C0113 300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売 | PC Watch | 12/04 17:02 feed_published | https://pc.watch.impress.co.jp/docs/news/2162103.html
+C0113 300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売 | PC Watch | 12/04 17:02 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162103.html
 C0024 4枚刺しで120Bモデルも動くIntel Arc Pro B70搭載ビデオカードがASUSから | AKIBA PC Hotline | 12/04 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161665.html
 C0026 Amazon Orders 120 More New Glenn Launches for Leo, and Becomes the First Customer for the Giant 9×4 | Hardware Busters | 12/04 04:10 article_metadata | https://hwbusters.com/news/amazon-orders-120-more-new-glenn-launches-for-leo-and-becomes-the-first-customer-for-the-giant-9x4
 C0112 ASRock Phantom Gaming Z990 NOVA Motherboard Teased | TechPowerUp | 12/04 19:18 feed_published | https://www.techpowerup.com/355476/asrock-phantom-gaming-z990-nova-motherboard-teased

@@ -1,5 +1,6 @@
 # wired / 2026-12-04 / 候補 51–100
 
+- [Save 20% on the SteelSeries Arctis Nova 7P Gen 2 gaming headset](https://www.soundguys.com/steelseries-arctis-nova-7p-gen-2-deal-167256) — SoundGuys｜要確認｜2026-12-03T15:25:08+00:00 UTC｜feed_published
 - [The New Limiting Factor in SSD Performance: Heat](https://xmems.com/blog/the-new-limiting-factor-in-ssd-performance-heat) — xMEMS｜要確認｜2026-12-03T20:00:59+00:00 UTC｜feed_published
 - [VGP2027金賞のTCL「C7L」は価格以上の完成度！ 最新SQD-Mini LEDの実力を映画／アニメで検証](http://www.phileweb.com/review/article/202612/04/6758.html) — PHILE WEB｜要確認｜2026-12-04T01:51:46+00:00 UTC｜feed_published
 - [VISION EARS、イヤモニ「VEシリーズ」に耳型の要らないユニバーサルモデルが追加](http://www.phileweb.com/news/d-av/202612/04/66545.html) — PHILE WEB｜要確認｜2026-12-04T03:22:32+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Meze Audio ARTA Review - Headfonics](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95RUo4Q183Ymx3Nk9ZRThxeDl3T3hTd29xajl2a25aTkRZSzBXM3pFb2lvdVRqMnpxMDJmb2JJRVpyNTItMG56NVFtWDNxREFNMXllRnNlNjJiZw?oc=5) — Headfonics｜要確認｜2026-12-04T11:03:57+00:00 UTC｜discovery_index
 - [Punch Audio Martilo - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE04elFFVGpUNkFvQkMzMFFraEhobHVoR0x1dmhZYkJCeVFjanlsRk9nOUFQb1dIbDhPRW53VUFHd2JOMU0zV0lWRDBwT0N6b1JnMTFZMDNjRGxEaFREdThyeUxRT2o2UWhLV0dWeGdjeXQ?oc=5) — Head-Fi｜要確認｜2026-12-04T04:19:05+00:00 UTC｜discovery_index
 - [Refurbished Headphones - JBL](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5) — JBL｜要確認｜2026-12-04T10:32:01+00:00 UTC｜discovery_index
-- [Register - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-03T15:29:19+00:00 UTC｜discovery_index

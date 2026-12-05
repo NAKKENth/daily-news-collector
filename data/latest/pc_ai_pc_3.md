@@ -6,10 +6,10 @@
 - [YMTC Set to Surpass SK hynix in NAND Production by the End of 2027](https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027) — TechPowerUp｜要確認｜2026-12-04T06:59:37+00:00 UTC｜feed_published
 - [Öffentliche Anhörung: Jensen Huang im Kreuzverhör, weitere Vorladungen folgen](https://www.computerbase.de/news/wirtschaft/oeffentliche-anhoerung-jensen-huang-im-kreuzverhoer-weitere-vorladungen-folgen.100664) — ComputerBase｜要確認｜2026-12-03T22:08:00+00:00 UTC｜feed_published
 - [“We Make Baldur’s Gate 3 Look Like a Linear Game” – Divinity’s World Design Will Give Players The Freedom To Reshape It With Their Actions](https://wccftech.com/baldurs-gate-3-linear-game-divinitys-world-design-reshape) — Wccftech｜要確認｜2026-12-04T10:56:01+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】ロジクールのラピッドトリガー対応ゲーミングマウスが6,250円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161923.html) — PC Watch｜要確認｜2026-12-04T03:12:28+00:00 UTC｜feed_published
 - [プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞ \[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/special/2161736.html) — PC Watch｜要確認｜2026-12-04T02:00:00+00:00 UTC｜feed_published
 - [ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売](https://pc.watch.impress.co.jp/docs/news/2162038.html) — PC Watch｜要確認｜2026-12-04T06:46:03+00:00 UTC｜article_metadata
 - [メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた](https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html) — PC Watch｜要確認｜2026-12-03T21:12:00+00:00 UTC｜article_metadata
+- [ロジクールのラピッドトリガー対応ゲーミングマウスが6,250円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2161923.html) — PC Watch｜要確認｜2026-12-04T03:12:28+00:00 UTC｜article_metadata
 - [半固体電池やトラックボールなどサンワサプライ製品1,600点以上が最大半額！楽天スーパーSALE](https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161784.html) — AKIBA PC Hotline｜要確認｜2026-12-04T11:00:00+00:00 UTC｜article_metadata
 - [双子兄弟と父の親子制作のファミコンソフト「CAPTURE THE GAMES MAGAZINE VOL.1」が店頭入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161755.html) — AKIBA PC Hotline｜要確認｜2026-12-03T15:05:00+00:00 UTC｜article_metadata
 - [古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に](https://pc.watch.impress.co.jp/docs/news/2162097.html) — PC Watch｜要確認｜2026-12-04T07:50:45+00:00 UTC｜article_metadata

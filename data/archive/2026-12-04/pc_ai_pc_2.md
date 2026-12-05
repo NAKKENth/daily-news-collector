@@ -1,6 +1,6 @@
 # pc / 2026-12-04 / 候補 51–100
 
-- [DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃](https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html) — PC Watch｜要確認｜2026-12-03T21:24:00+00:00 UTC｜feed_published
+- [DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃](https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html) — PC Watch｜要確認｜2026-12-03T21:24:00+00:00 UTC｜article_metadata
 - [DirectStorage 1.4: Microsoft sagt XXL-Spiele­installationen den Kampf an](https://www.computerbase.de/news/storage/directstorage-1-4-microsoft-will-spieleinstallationen-schrumpfen-lassen.100659) — ComputerBase｜要確認｜2026-12-04T05:30:00+00:00 UTC｜feed_published
 - [Dispatch Season 2 Is Confirmed by AdHoc Studio, Brings Back Aaron Paul as Robert Robertson III and Carries Over Player Decisions From Season 1](https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul) — Wccftech｜要確認｜2026-12-04T08:15:00+00:00 UTC｜feed_published
 - [Ein Jahr nach dem Crucial-Aus: Micron stellt DDR5-9200 vor, Gamer dürfen nur zuschauen](https://www.computerbase.de/news/arbeitsspeicher/ein-jahr-nach-dem-crucial-aus-micron-stellt-ddr5-9200-vor-aber-gamer-duerfen-nur-zuschauen.100674) — ComputerBase｜要確認｜2026-12-04T14:37:00+00:00 UTC｜feed_published

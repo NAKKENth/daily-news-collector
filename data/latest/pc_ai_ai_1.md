@@ -28,6 +28,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -37,7 +38,7 @@
 - [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale) — The Verge｜要確認｜2026-12-03T18:42:42+00:00 UTC｜feed_published
 - [Amazon bans AI toys that taught kids about bondage and finding knives](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns) — The Verge｜要確認｜2026-12-03T16:24:27+00:00 UTC｜feed_published
 - [Amazon tightens safety rules after AI toys teach kids about knives and sex](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex) — Ars Technica｜要確認｜2026-12-03T21:38:30+00:00 UTC｜article_metadata
-- [An unprecedented El Niño is making a bad climate situation worse](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027) — Ars Technica｜要確認｜2026-12-04T14:59:01+00:00 UTC｜feed_published
+- [An unprecedented El Niño is making a bad climate situation worse](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027) — Ars Technica｜要確認｜2026-12-04T14:59:01+00:00 UTC｜article_metadata
 - [Apple Arcade adds four games, including Plants vs. Zombies and a Balatro-style solitaire](https://9to5mac.com/2026/12/03/apple-arcade-adds-four-games-including-plants-vs-zombies-and-a-balatro-style-solitaire) — 9to5Mac｜要確認｜2026-12-03T21:21:04+00:00 UTC｜feed_published
 - [Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it](https://9to5mac.com/2026/12/03/apple-calendars-tentpole-ios-27-feature-isnt-for-everyone-heres-how-to-disable-it) — 9to5Mac｜要確認｜2026-12-03T20:05:05+00:00 UTC｜feed_published
 - [Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac](https://9to5mac.com/2026/12/03/happy-hour-619) — 9to5Mac｜要確認｜2026-12-03T21:57:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Chrome に成りすます Android マルウェア「TZRat」が発見。画面を勝手に外部へ送信](https://helentech.jp/news-android-malware-tzrat-discovered-94446) — HelenTech｜要確認｜2026-12-04T04:44:54+00:00 UTC｜article_metadata
 - [Chrome、2027 年 3 月から ECDSA P-256 認証局の信頼を停止。未対応サイトは全画面警告へ](https://helentech.jp/news-chrome-stops-trusting-ecdsa-p256-ca-keys-94451) — HelenTech｜要確認｜2026-12-04T11:47:07+00:00 UTC｜article_metadata
 - [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b) — TechCrunch｜要確認｜2026-12-03T21:43:28+00:00 UTC｜feed_published
-- [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill) — TechCrunch｜要確認｜2026-12-04T14:14:01+00:00 UTC｜feed_published

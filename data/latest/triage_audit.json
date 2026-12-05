@@ -279,6 +279,15 @@
     "reason": "対象外機器・サービス"
   },
   {
+    "id": "8e7d6283becf8aa40f08a87c",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Wireless over-ear Noise Cancelling headphones - JBL",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wQmdXbFgzREtnQWMyMWFEakN3eTB0bERwaUg1enJ2SWVGQUR6YWFxQm1QQWF1X2s1X2Y2Y1RxRkFkdDdmWC1yVzE4TlNLaGZp?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "0d7ee3889801955197e4685e",
     "group": "audio",
     "topic": "tws",
@@ -1294,5 +1303,50 @@
     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxObmM4b2pkdHVybjFCeUR3bWZWa1BYZFpXUUg0eTB6d3NDazM0NWNWbEFiSDdBLW1YeWE2Qnp0V3NKdzNid0NwWHNxWXZxU2NGdlJ4cVhVelFjVGxJcVF5bXUtRHc2c1BwNFNSRTdIaWZKcE1SWllsVWEwNU1SaXlDSXc3YnJ0LVE4OWdzRkg5LUNIQm11cUM0SENwTDJESXFBSmVPeWloX2lEZTdDNVh5YmU0QjgxSnllSWc3Zi1kbWhBaWNuV3o3aTl1bHNzdVNEZGNoMW1UV1AxalhEN3RmMWhFTXd3ejZ2ZkRxblRIc1ZhTXZzZTY4NmU2aFpQLURzU01CSkJNbmM1amxDcTFWTlNTV3puWmhMN1dJeGt3ZXU3TFM2U0VOOHR1N3BGODJHd3R1UWtQLS1VcnpYQTNpSEJ3Y2xDNUh3YUNoanVPVkJBcmd2aXJwTUpjRjd3U2ktN3YxNkt3?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "1b100e595f8f337dd565d980",
+    "group": "audio",
+    "topic": "wired",
+    "title": "最新MacBook Airが3万円引き！ Amazonブラックフライデーで狙うべきノートPC3選",
+    "url": "http://www.phileweb.com/news/hobby/202612/05/8780.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4af24c9ebac18466f43e26ed",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Kindle本もブラックフライデーでお買い得！「最大80％オフ」「50％ポイント還元」「99円セール」開催中",
+    "url": "http://www.phileweb.com/news/hobby/202612/05/8781.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "8df70d74c78bc60ec47de0a9",
+    "group": "audio",
+    "topic": "wired",
+    "title": "【終了迫る】マンガもラノベも読み放題！「Kindle+」3か月99円キャンペーン実施中",
+    "url": "http://www.phileweb.com/news/hobby/202612/05/8779.html",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "514683e50b6fe9a38d363d4b",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3FobGhOTlJfeVBCcjRuWFZBWm54dHN5SWYtX21YU0s4Rl94OFJXVlBTeXFjS2FGZnpEYWxadW9LT2FtY05oZzFmRkx3T1JRMUVBUWsyai1ieXp6eWtCbFEwbm5VSmpWU0tNODREY3pjR0dKcWhseUNXTFc0RXp4YXhNMlJiemVGci1HUzVJeEtRd2poMF8zd1ZiN2NVVkpSSUJkc2kzSl9pYUI0ZUc0NXdLZ3o0bFF3cjNZTUNUczJ1M296dGtoUHJIb0Y2cktVdUlQUjNHbjQtQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "34db2b5eb43eab51a1976cd9",
+    "group": "audio",
+    "topic": "portable_dac",
+    "title": "Repurposing old Logitech Z4 subwoofer - Audio Science Review (ASR) Forum",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWItV25fUEpYNldzUFhFaGliV0pFYXFEMDJ3N1owbkFzQmxVM3pGTk5NNHJ3OGloek4ybGR0RXA2S0x6QklzQUg0S0lEX2liNFZtVGQ2N2hQdU1DQ29EMXByZ2pfUFFnQ2x3cm5LZHRXNm15ZmQ0MHFqem1CczdoWC1NeE9lcy0zUDgtdVhuR0ZXdHlYeXBJdk52NXd2QmsxYnFreHRB?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器"
   }
 ]

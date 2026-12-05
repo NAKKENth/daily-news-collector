@@ -1,6 +1,11 @@
-# ai | 2026-12-04 JST | 2026-12-04T22:01:40+00:00 | 候補のみ
+# ai | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
 ## discovery (86)
 ### models
+C0098 Amazon Ergo vs. Gemma 4 12B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
+C0162 Amazon Ergo vs. Gemma 4 26B A4B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:38 discovery_index | 見出し検索・詳細JSON参照
+C0119 Amazon Ergo vs. Gemma 4 26B A4B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
+C0087 Amazon Ergo vs. GLM-5.3: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:31 discovery_index | 見出し検索・詳細JSON参照
+C0086 Amazon Ergo vs. GPT-6 Luna: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索・詳細JSON参照
 C0083 Amazon Ergo vs. GPT-6.1 Terra: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:36 discovery_index | 見出し検索・詳細JSON参照
 C0084 Amazon Ergo vs. GPT-6.2 Astra: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:36 discovery_index | 見出し検索・詳細JSON参照
 C0145 Amazon Ergo vs. GPT-6.2 Astra：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索・詳細JSON参照
@@ -32,11 +37,11 @@ C0125 Amazon Ergo vs. Qwen3.8 27B：发布智能、性能与价格对比 | Artif
 C0123 Amazon Ergo vs. Qwen4 Max：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
 C0104 Amazon Ergo vs. Step 5：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
 C0121 Amazon Ergo vs. Tencent Hy4：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
-C0068 China's DeepSeek sets limits on open-source models as global AI safety fears mount | Reuters | 12/04 00:24 discovery_index | 見出し検索・詳細JSON参照
+C0067 China's DeepSeek sets limits on open-source models as global AI safety fears mount | Reuters | 12/04 00:24 discovery_index | 見出し検索・詳細JSON参照
 C0111 Chinese AI models help find encryption flaws as global security fears mount | Reuters | 12/04 02:02 discovery_index | 見出し検索・詳細JSON参照
-C0217 GPT-6.2 Astra vs. DeepSeek V4 Pro 0813: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 16:08 discovery_index | 見出し検索・詳細JSON参照
+C0216 GPT-6.2 Astra vs. DeepSeek V4 Pro 0813: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 16:08 discovery_index | 見出し検索・詳細JSON参照
 C0141 Hong Kong court finds three guilty of model's gruesome murder | Reuters | 12/04 16:32 discovery_index | 見出し検索・詳細JSON参照
-C0215 Nemotron 3.5 Super VL vs. Qwen3.5 122B A10B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 14:01 discovery_index | 見出し検索・詳細JSON参照
+C0214 Nemotron 3.5 Super VL vs. Qwen3.5 122B A10B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 14:01 discovery_index | 見出し検索・詳細JSON参照
 C0074 OpenBMB: Models Intelligence, Performance & Price | Artificial Analysis | 12/04 00:08 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (0)

@@ -35,7 +35,7 @@
 - [(PR) EA and Marvel Games Announce Marvel's Iron Man Arriving in 2027](https://www.techpowerup.com/355454/ea-and-marvel-games-announce-marvels-iron-man-arriving-in-2027) — TechPowerUp｜要確認｜2026-12-03T18:57:43+00:00 UTC｜feed_published
 - [(PR) Nightdive Studios and Atari Revive Alien Trilogy with a Definitive Edition Launching in 2027](https://www.techpowerup.com/355463/nightdive-studios-and-atari-revive-alien-trilogy-with-a-definitive-edition-launching-in-2027) — TechPowerUp｜要確認｜2026-12-03T23:37:37+00:00 UTC｜feed_published
 - [15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開](https://pc.watch.impress.co.jp/docs/news/2161978.html) — PC Watch｜要確認｜2026-12-04T04:56:01+00:00 UTC｜article_metadata
-- [300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売](https://pc.watch.impress.co.jp/docs/news/2162103.html) — PC Watch｜要確認｜2026-12-04T08:02:54+00:00 UTC｜feed_published
+- [300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売](https://pc.watch.impress.co.jp/docs/news/2162103.html) — PC Watch｜要確認｜2026-12-04T08:02:54+00:00 UTC｜article_metadata
 - [4枚刺しで120Bモデルも動くIntel Arc Pro B70搭載ビデオカードがASUSから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161665.html) — AKIBA PC Hotline｜要確認｜2026-12-03T15:00:00+00:00 UTC｜article_metadata
 - [AMD Reaffirms Its Neural Rendering Ambitions, Promises To Bring FSR To More Older & Next-Gen GPUs: “We Did It For Love”](https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love) — Wccftech｜要確認｜2026-12-04T14:49:30+00:00 UTC｜feed_published
 - [ASRock Phantom Gaming Z990 NOVA Motherboard Teased](https://www.techpowerup.com/355476/asrock-phantom-gaming-z990-nova-motherboard-teased) — TechPowerUp｜要確認｜2026-12-04T10:18:38+00:00 UTC｜feed_published

@@ -1,0 +1,4 @@
+# other_motorsport / 2026-12-04 / 候補 51–52
+
+- [新人躍進。FIA F2デビュー2戦目のスレイターがPP獲得。ウゴチュクウが2番手／第14戦予選 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RZUY0bVR2SC05ME00UUg0T040TDRZY3hZU1BuZ2xQQ3Zud0t0MlpxdW56YzVyZ0hpb2RUV1ZHNHEwdXhuVzlQLWFtTVZtWWs?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T11:49:00+00:00 UTC｜discovery_index
+- [背中を痛めたストロールがアブダビに無事出場、FP2から走行へ。FP1はアロンソも欠席、クロフォードとバンドーンが走行 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MMkVkenYwU3BrZE0xOXpUUklnYW9yVnNNbDZYb3dEVXVpbHV4bWhnNFo2UFg4N2xrbXBlVkM0MzFHU1pGbE1B?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T00:05:00+00:00 UTC｜discovery_index

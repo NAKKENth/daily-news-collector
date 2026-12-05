@@ -1,11 +1,13 @@
-# racing_games / 2026-12-04 / 候補 101–111
+# racing_games / 2026-12-04 / 候補 101–113
 
+- [base livery - overtake.gg](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LTGx2YzU4S0JodTZoMnp0OEJRWXVQQnAwdmwyS3hoQ2VFb2p4RnVmMDZnY0g0eE9IZEh3WHZYSU9IVko1VTQ4T3JZVlhyZEhhekNJ?oc=5) — OverTake｜要確認｜2026-12-03T20:04:43+00:00 UTC｜discovery_index
+- [big sur - overtake.gg](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2N3A5UlZvd3p5MmZGa1Q4LVBmTm50UnYtU3BGbnc0WUxITkVSRUFRak9GZ2VKcTVyTHFZUVV3TDhUNWxQTlp6b3BfXzl3dw?oc=5) — OverTake｜要確認｜2026-12-03T20:02:44+00:00 UTC｜discovery_index
 - [bixby bridge - overtake.gg](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KN3FNWFBrSERyS0otQ2FYZ0VYMmJTWGZ2WFZLaFNaR215WjdjbmEzZE5KeUVqaFBfXzBvdmxDbHVhMUw2SkQxbFFweGcxQS1LWVhFSw?oc=5) — OverTake｜要確認｜2026-12-03T19:56:50+00:00 UTC｜discovery_index
 - [ca-2 - overtake.gg](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hU21wdjdUc0tTdktuMi1NdjRDT0NnVmRIMkU5aVZWa2xvemIyWVhJSjdkd3dnZHJvTWY3dWljOENCOHZ4RDN0cDN3?oc=5) — OverTake｜要確認｜2026-12-03T19:56:49+00:00 UTC｜discovery_index
 - [gt4_ford_mustang - overtake.gg](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01X01NVVgzQWI3end4YjV6VFRUdEtaYVVqbUdPVXVSaFhNT3Z4SENGc1pGODBRZWlIZUYwcDNQQnNBYzNpZkpaXzNlRWZDMjZmRXdheTE1dndBQQ?oc=5) — OverTake｜要確認｜2026-12-03T19:56:45+00:00 UTC｜discovery_index
 - [hrc honda - overtake.gg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LcXNDM0pQanJxdHF3eFRLYjdzdnZSREZ4Z004RHJpa0lRbXk4OGRDVk1ESkc3VEgtTWRnWjQ5TVVGMG5LV29KWDVvcVpKRjhI?oc=5) — OverTake｜要確認｜2026-12-03T19:56:50+00:00 UTC｜discovery_index
 - [no sponsors - overtake.gg](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Wbk8yU1N2dElwY05LR0t3cmJsZm1tZnhxMVdxWml6VEtEdWczMWw1ZHptWkd5clBIWHhuZXJXMTBsRjlvY3ZVZHZpMDZqRDFEWDRr?oc=5) — OverTake｜要確認｜2026-12-03T19:56:50+00:00 UTC｜discovery_index
-- [over the hill - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5) — Steam racing updates｜要確認｜2026-12-03T20:59:17+00:00 UTC｜discovery_index
+- [over the hill - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5) — Steam racing updates｜要確認｜2026-12-03T23:45:10+00:00 UTC｜discovery_index
 - [peugeot 306 ii maxi - overtake.gg](https://news.google.com/rss/articles/CBMiXkFVX3lxTE03V2x3d1pmZFhkaDYzZ0Qyc0pMQklUcmtKVERDTnlYMm1ZMm8yMThEYlp5ZWZuTzB3bFl5R3V3Q1BnZlJzMFR1c0VfNlpVb0RWeFpxZVdRS0xKOXZIc0E?oc=5) — OverTake｜要確認｜2026-12-03T20:02:44+00:00 UTC｜discovery_index
 - [qualy - overtake.gg](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JUGRuYklNeUxHam9tSWl2Ym9VLTNhZDZwdGw3VzhjQU93SmNqTnBvRlNEMnczZzhfRjNtS0tEa0NtQlJCSDUydml0Yw?oc=5) — OverTake｜要確認｜2026-12-03T19:56:48+00:00 UTC｜discovery_index
 - [qualy overlay - overtake.gg](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtMUlSbG1ZRXprWkhtT05halRNeExDNEVOVFdCUXlIckwyajQ1aVJfcWNjRFRZTVQ2Q3FfUTVZX2YwSkp6d1BBZWZWbkNHbkJqMHRhT2VR?oc=5) — OverTake｜要確認｜2026-12-03T19:56:48+00:00 UTC｜discovery_index

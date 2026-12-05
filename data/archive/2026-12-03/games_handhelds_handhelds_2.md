@@ -1,6 +1,5 @@
-# handhelds / 2026-12-03 / 候補 51–72
+# handhelds / 2026-12-03 / 候補 51–71
 
-- [Order of the Sinking Star - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE45ZlNTeDB6RHdoTFJrV3FfbzUtVlBjektFSnVjemtvQ2tzUy1ZNERhWk0tWDNGVzVsamFpSmhZbXZDbjBsMmgtMlpydVRFTXFGYUo5cXo3ai1qMjJ2QTF2akpMSS1XNC1lWDhjc0VNNjBQZ3VkYXJN?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T21:27:04+00:00 UTC｜discovery_index
 - [Paralives - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvdGhaZ2VqZ1g0Q1pod2FnVWZjdUY5NU5rUE9UVEd2bGNiaWt1RWdQQnJJcjExQkp0ZDI0alFFemhzUktSc3YxcUtfQmdlSnpZSnBiSjYyaWVvZ1BOck5vdWZmOA?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T21:44:49+00:00 UTC｜discovery_index
 - [Pixel Life Demo - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE81TjFNZmgycFNPSTVZb1hJa1lSZkcxSGVMX0Fmcmg2eHdqVldWNnlWb1ZQaG9ZWlJGMUJzZkJSM1hDTjljQlpiZGR4T0VhVGdCRzJiODhreDRuV0NzUTJ0OHA0OTZFQjE0QTV3?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T15:04:41+00:00 UTC｜discovery_index
 - [Portal - Steam](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrNEQ1QnlHVWp6eF9VRXFMX0JSVFI3YVdZY3gxZGNIeGJsaWNqWXlsUWZhcTZzWE5EdjJiQ1FYOUcyZkduangtTG5EWm5zVUFZdmRtLUlmT0dQQQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-02T23:28:46+00:00 UTC｜discovery_index

@@ -1,5 +1,6 @@
-# wired / 2026-12-04 / 候補 51–81
+# wired / 2026-12-04 / 候補 51–82
 
+- [Cables - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmNJNU5weWV1di1Bc1JDbVg1Qk1NbjVCZ2xFcWQxZTlna2w2clhGbXFwckxhYlF0VTk0TG5fOGdoUDVrSWlLVkJHSnh5M21yZHppYmFkOUdWUHNUbTVMYVhmWWxJekF6WG5xYV9EWnVpZ2hRZHpucHdLcmNmYmx6ZHpCZw?oc=5) — Linsoul｜要確認｜2026-12-03T18:49:20+00:00 UTC｜discovery_index
 - [Custom Art - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12RVZfZEpoQTFmTXdCWTUzT1g2SDVyX3ZILVk2dVl2YVhzaVQwX3g4VDFQbXMtS0hLbkNvamhyUmpfbThST0lISUVvWFViVUprMy1INkFRQk10WnRKUGVkZHpsd1VtOEE?oc=5) — Linsoul｜要確認｜2026-12-03T18:51:18+00:00 UTC｜discovery_index
 - [DACs & amps - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5) — Linsoul｜要確認｜2026-12-03T18:49:30+00:00 UTC｜discovery_index
 - [DUNU CONCEPT R CD player - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1abHNkb0FCR3VqcDA0QWRacEc5ejFFNVhhVDJnX2ppVTFLMFMxWGR6YVFKeVlrWlpzeDhjc0h2cnpGZlI2Uk5HQVlMZU44eFpvQ1p4Q3NpX0JaTkFiQjV2TjJWdmNFdlk2ZFdCQXN5dU1TeFlrLXRz?oc=5) — Head-Fi｜要確認｜2026-12-03T15:05:57+00:00 UTC｜discovery_index

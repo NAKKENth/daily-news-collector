@@ -307,7 +307,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "e037346976ab",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXZVNnRDcjRwc1hjSjM3Zm5aN0pKRjExZkxvYzIzY2QyZzh4a2Z6Sld5LWI3VkU3eWpXTFZDS1Exc0FUNmZwR3NqR2I5UFhOYnkxcTZoR3pkNmhBcFdoaDdoNmkxX3lxbDBaM0dfRTZnTEprVzZsMXVDa3h0S1hpVC1qNHRkWjJrdXZj?oc=5",
@@ -320,36 +319,9 @@
       ]
     },
     {
-      "id": "8f8f380df6d995bad751141f",
-      "topic": "tws",
-      "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "SDO collaboration - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-03T22:10:25+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "e037346976ab",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T22:10:25+00:00",
-          "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "57f536470254a29049ee444f",
-      "topic": "tws",
-      "title": "Sony WH-CH730N Review",
+      "topic": "wired",
+      "title": "Sony WH-CH730N Headphones Review",
       "url": "https://www.rtings.com/headphones/reviews/sony/wh-ch730n",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -359,8 +331,8 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.rtings.com/headphones/reviews/sony/wh-ch730n",
@@ -368,7 +340,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-03T19:29:22+00:00",
-          "title": "Sony WH-CH730N Review"
+          "title": "Sony WH-CH730N Headphones Review"
         },
         {
           "url": "https://www.rtings.com/headphones/reviews/sony/wh-ch730n",
@@ -3761,6 +3733,214 @@
           "title": "*Pending* Shanling M8T w/ carry case - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "3be4fd46cacdce6efcd4b1e4",
+      "topic": "portable_dac",
+      "title": "13. How to use USB playback mode? - FiiO",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5raFFNRlB1dEtTQVJ6RUl4MHJKa01KcUFtanlLRFowMEx1UmtOWG4zRmFFcjRXYkRlUll2T2N6NE1aaGZqX3IxUF92YkNUOXpwMWZxNQ?oc=5",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "13. How to use USB playback mode? FiiO",
+      "published_utc": "2026-12-04T14:20:19+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5raFFNRlB1dEtTQVJ6RUl4MHJKa01KcUFtanlLRFowMEx1UmtOWG4zRmFFcjRXYkRlUll2T2N6NE1aaGZqX3IxUF92YkNUOXpwMWZxNQ?oc=5",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:20:19+00:00",
+          "title": "13. How to use USB playback mode? - FiiO"
+        }
+      ]
+    },
+    {
+      "id": "f9eb07c4a5c1c069bdb500f1",
+      "topic": "tws",
+      "title": "DoorDash says hackers used AI to break into its systems - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGo5SU9lNG1uR3ZEck9HZVJJYzFpUHJuQkgwaEZpY0ZibmFSZ1NIVEZDYVhOUHVSZU9idmgwRHg3b0k3ZE9ZNlFialg3NS10UUlPWE5aWDdmU3lUci1yWU1kLXk2bFBWWlFPdEFIaWpHcVJxT2dqR2tFcW8zNi1NT3J3WWdDUQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "DoorDash says hackers used AI to break into its systems Android Authority",
+      "published_utc": "2026-12-04T02:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGo5SU9lNG1uR3ZEck9HZVJJYzFpUHJuQkgwaEZpY0ZibmFSZ1NIVEZDYVhOUHVSZU9idmgwRHg3b0k3ZE9ZNlFialg3NS10UUlPWE5aWDdmU3lUci1yWU1kLXk2bFBWWlFPdEFIaWpHcVJxT2dqR2tFcW8zNi1NT3J3WWdDUQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:00:00+00:00",
+          "title": "DoorDash says hackers used AI to break into its systems - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "14620e67920f0ecbbfea0979",
+      "topic": "tws",
+      "title": "Samsung's 34-inch ultrawide ViewFinity S5 hits a record-low $189.99 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5c0MwRDlWSFFWSkdDWjJYa1JqYlZmUUR1bTVlUDd3WFJsZnd2V1ZTVEZLaURXRWlITC16aWRIbGtJRlJVSDFkZU1CdU1lTkNQRXFwNFRYUW9WNDRueUpycVR6c3k0eWlxYUUyY3QwMXVSelo0NzdWLUdvVQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Samsung's 34-inch ultrawide ViewFinity S5 hits a record-low $189.99 Android Authority",
+      "published_utc": "2026-12-03T17:07:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5c0MwRDlWSFFWSkdDWjJYa1JqYlZmUUR1bTVlUDd3WFJsZnd2V1ZTVEZLaURXRWlITC16aWRIbGtJRlJVSDFkZU1CdU1lTkNQRXFwNFRYUW9WNDRueUpycVR6c3k0eWlxYUUyY3QwMXVSelo0NzdWLUdvVQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:07:00+00:00",
+          "title": "Samsung's 34-inch ultrawide ViewFinity S5 hits a record-low $189.99 - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "a28d0aa247c469b12f14491f",
+      "topic": "tws",
+      "title": "Samsung's Android laptops could support Maintenance mode and wireless charging - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFZzb2p6OXJfYjREMG9KTXd5ZjhCWDdNSzVmWFZoNm1mdXpxTlpsWVZKVkk0ZjJKdUxBOGpQbk56QXljczdZN2RwUmdnNF9KU1JEV3VFQ3M5cWVHU24zZWdLU1RQZnMydW5IbnhNSEZYczFxRnhLVmJyR25QSWtVVVpqcVZITlJNR3REdHlpS1RkQzR3WFZ3dmpjaXkxWFl4MEJYMHFqWW8?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Samsung's Android laptops could support Maintenance mode and wireless charging Android Authority",
+      "published_utc": "2026-12-03T16:44:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFZzb2p6OXJfYjREMG9KTXd5ZjhCWDdNSzVmWFZoNm1mdXpxTlpsWVZKVkk0ZjJKdUxBOGpQbk56QXljczdZN2RwUmdnNF9KU1JEV3VFQ3M5cWVHU24zZWdLU1RQZnMydW5IbnhNSEZYczFxRnhLVmJyR25QSWtVVVpqcVZITlJNR3REdHlpS1RkQzR3WFZ3dmpjaXkxWFl4MEJYMHFqWW8?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T16:44:00+00:00",
+          "title": "Samsung's Android laptops could support Maintenance mode and wireless charging - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "ecfa4f21d55652b1394d496d",
+      "topic": "portable_dac",
+      "title": "Câbles for measurements with REW ? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3J2WEpBTzg3NjJuS3pfTDFvT2ZzVjhGaEk5VnZfa1lMZ3VNanFlTWJkNkhaSTF4N1BrX1NjZm43azVVQXM1cGstOUpfTVZUNF9mNm5ZQzRUdmlSbWpIMGNTdElNVlI1TnR5QU9UV1M1YW50VUpzSlc2S21WNEtpd0RubHdRTDQ5TWgxU2RacGk1Y3FfUEJDQXo5azJWNHktZHc3MmFn?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Câbles for measurements with REW ? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-03T20:14:41+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3J2WEpBTzg3NjJuS3pfTDFvT2ZzVjhGaEk5VnZfa1lMZ3VNanFlTWJkNkhaSTF4N1BrX1NjZm43azVVQXM1cGstOUpfTVZUNF9mNm5ZQzRUdmlSbWpIMGNTdElNVlI1TnR5QU9UV1M1YW50VUpzSlc2S21WNEtpd0RubHdRTDQ5TWgxU2RacGk1Y3FfUEJDQXo5azJWNHktZHc3MmFn?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T20:14:41+00:00",
+          "title": "Câbles for measurements with REW ? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "cd3e914a8a284b852e5886bb",
+      "topic": "portable_dac",
+      "title": "Earthworks M23 G2 measurement mic - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc1pyYm8tUEFheDNZT2pvdFVqY0tRaWd6bDlBR0J2X2xZd3BoN3NJX1hBVnBvTGcxV1Mzd201V0g1UU9NZVdSTEdOcER6WGFyLXREejhqMENURGdpY29mWjhtY2EtbURBY1lYR25pbEFtZlpzbHR3VlZEWjZkWmhIR1E3bHpDaTJUVU9XYWxmWVBudG01aHV2SFI3ZHNnR1RT?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Earthworks M23 G2 measurement mic Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-03T18:53:32+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc1pyYm8tUEFheDNZT2pvdFVqY0tRaWd6bDlBR0J2X2xZd3BoN3NJX1hBVnBvTGcxV1Mzd201V0g1UU9NZVdSTEdOcER6WGFyLXREejhqMENURGdpY29mWjhtY2EtbURBY1lYR25pbEFtZlpzbHR3VlZEWjZkWmhIR1E3bHpDaTJUVU9XYWxmWVBudG01aHV2SFI3ZHNnR1RT?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:53:32+00:00",
+          "title": "Earthworks M23 G2 measurement mic - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "d1c72c3644edc73d189038a6",
+      "topic": "portable_dac",
+      "title": "Etymotic ER4XR and It varying THD levels - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcy1uWG54VXBpUHZreFExQmxhZlNXWlctV0xsbG85X3BOVmhibm1YeDZKUndVNXh5bG40MlNELTl2Zmk0Y2c1Q3AycTlidlVjUTlENHhqYkRrSHd0Ry1waGJoYkpZdjdJQ0M0SzJDV1J5NnNFNHg1NWJrNU9aUWJqdEtMRmJOaWY4Ti1wcW0yMjRwLTlfV01rZFU4WDFCVy1tVzVfVC03b3BmXzY3Q1lQaUt3?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Etymotic ER4XR and It varying THD levels Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T14:36:35+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcy1uWG54VXBpUHZreFExQmxhZlNXWlctV0xsbG85X3BOVmhibm1YeDZKUndVNXh5bG40MlNELTl2Zmk0Y2c1Q3AycTlidlVjUTlENHhqYkRrSHd0Ry1waGJoYkpZdjdJQ0M0SzJDV1J5NnNFNHg1NWJrNU9aUWJqdEtMRmJOaWY4Ti1wcW0yMjRwLTlfV01rZFU4WDFCVy1tVzVfVC03b3BmXzY3Q1lQaUt3?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:36:35+00:00",
+          "title": "Etymotic ER4XR and It varying THD levels - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "e5b1df842fce20bf1f48dddd",
+      "topic": "tws",
+      "title": "Mini AI-powered microphone with real-time vocal removal - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BVW1WSnJQQXdsbUQ2THpCWVdFcXlldVlwb2pBTUd6VVRxd0xBN2hIS3hnWHF5cW5DYmJYYVVDV0J6cnBrclo0YXBJb1FaQ0hiQmhv?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Mini AI-powered microphone with real-time vocal removal JBL UK",
+      "published_utc": "2026-12-04T08:02:56+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BVW1WSnJQQXdsbUQ2THpCWVdFcXlldVlwb2pBTUd6VVRxd0xBN2hIS3hnWHF5cW5DYmJYYVVDV0J6cnBrclo0YXBJb1FaQ0hiQmhv?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:02:56+00:00",
+          "title": "Mini AI-powered microphone with real-time vocal removal - JBL UK"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -5589,9 +5769,9 @@
     }
   ],
   "health": {
-    "partial": 18,
-    "ok": 10,
-    "deferred": 9,
+    "partial": 25,
+    "ok": 8,
+    "deferred": 4,
     "empty": 1,
     "skipped": 4,
     "manual": 2
