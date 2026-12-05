@@ -18,6 +18,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "e6e723bee931510a5491936b",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOa1FKZTR0MDNweklhN1daUmhPMEJENWZtTzJGN1g2SVBoTC1QWE9XVEtPRUZKeVFyWFpyR0dqNXQ0aHQ2cm9BRzcxQ05TSXdRMDRJRmFQSVdfMW1sZURYT0xmSi1nQUwzVDdxYnhBRHhOdDlTZkZFSm1ueU5Id3Z6QmFJbGhramtBemdwWEFjMEotRVdQajNWYzQ4eEozcDd3QWkwWTg5LXBKbXM4Vk9uRUhOVVk3Z0JEem5oeEp5VTR5NTROdUFNRllieFo1aF9ZNVB5aXc2LXdZM290V25DVlhxeUE1aHQ3YUtoQXdsdU1CQVcyU2VMeEU0emJFUWdVcG5yaGIzZUFSWVBxZHBEU0pYb2pwTWc2d1BNQVVDRk1xWGpwa0xreDl4eEZjTUVsN3pEQWZYNktsb1dBZzhRWnJCZUdxRndVY28yZ0ZXdFJDOWZSNmNvTVRnYjc0dWpJbGFlVWNyaFN2czRsa0VSemFyMm80dXc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "671d7cfecf2907de4da7a1bb",
     "group": "motorsport",
     "topic": "WRC",
@@ -567,15 +576,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "2587f6b2dbbe27ce029ddc31",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "MotoGP新時代の幕開け。バレンシア公式テストで見えた各メーカーの現在地 - autosport web",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nVXRvTFNqN2ptZU51NHhQb1VicHdtVkFDbEVUdm10cjk3cl9IM2JyNnVzTmlqRmtTeTdvdElDcU9Ba2VwU1o1RnFn?oc=5",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
     "id": "968ae6cda2086f687cf151a0",
     "group": "audio",
     "topic": "wired",
@@ -1035,15 +1035,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "d22f2ebfbcc7fa7a34586096",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQWW1wdWVZSzJSS2xCYzV2eFpOdE5QZkFnYV9iWWcxdEV0bTJKUW91alFNUzlaZHl3bHo1M2dTajhiNmVORUduSER5RURuVG5YMkp0blJMOERxdGE1bi0tVTI3bWJzbnQ3UHZOMTdfc01rWVBlZlZzdGZNSHNmODhNeVJUUlg3TkZhNWd4MzBuekdJSldPVmFzbXhkUjZsMUxBd21TM2ZMMDJITGFjWE1MYW9aM0ZNcW5YNlRHS2RUUFJ1YXBaSDFpOU1yem9iLXBZdUtpMzFKVEpLWm9RZGFKcE9CZ1hwNzNMNzQ5cjZLaXRwb1VleE1TZG11bWpCbjNxRFNSVWJkUU5fZi0zVF95U08taDROR1NwcWU4SVpraTFmaXlsT3hBRzZiLWJGSnhlRE51VTVBQ0lhX09KcGJucV9zbDRJRjZfbHM1YXl1a3gwX0xWSlprdG8zUWdZdTJtOFBickx3?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "acdeb51be8905238d554b55f",
     "group": "audio",
     "topic": "wired",
@@ -1348,5 +1339,14 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWItV25fUEpYNldzUFhFaGliV0pFYXFEMDJ3N1owbkFzQmxVM3pGTk5NNHJ3OGloek4ybGR0RXA2S0x6QklzQUg0S0lEX2liNFZtVGQ2N2hQdU1DQ29EMXByZ2pfUFFnQ2x3cm5LZHRXNm15ZmQ0MHFqem1CczdoWC1NeE9lcy0zUDgtdVhuR0ZXdHlYeXBJdk52NXd2QmsxYnFreHRB?oc=5",
     "triage": "exclude",
     "reason": "対象外機器"
+  },
+  {
+    "id": "5682f09c62b3d41f2da5d18c",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Google's Fitbit Air reportedly outsold WHOOP to become the top-selling screenless band - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0xtbGpHY0xMUFFUbzdLS21NcXRNQV9NRlNrUURRSEpfT280U2xCM0V1VkxicHMxT0tTZmtsZW1GX0toelMwWVVtUVVqRC1vRjR3Z3h6ZGJLM0Ytc0x6ODRCMVM2eUp3NmU0azY3OTkxeWVNTmU2T2ZLdFQ2SUdhTXhoenBnWlE?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

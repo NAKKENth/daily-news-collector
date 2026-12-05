@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "8c273ccddc02602ecfa078d5",
-      "topic": "racing_games",
-      "title": "Game Over Assetto Corsa 2.0.9 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Game Over Assetto Corsa 2.0.9 overtake.gg",
-      "published_utc": "2026-12-01T17:26:10+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-01T17:26:10+00:00",
-          "title": "Game Over Assetto Corsa 2.0.9 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "172b0abeaceb7041ff432b60",
       "topic": "handhelds",
       "title": "Slay the Spire 2 - Steam",
@@ -184,32 +158,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T18:18:22+00:00",
           "title": "TBH: Task Bar Hero - Steam"
-        }
-      ]
-    },
-    {
-      "id": "72fbf00df6718e0521136db8",
-      "topic": "racing_games",
-      "title": "Sonic Racing: CrossWorlds - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Sonic Racing: CrossWorlds Steam",
-      "published_utc": "2026-12-02T12:38:19+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T12:38:19+00:00",
-          "title": "Sonic Racing: CrossWorlds - Steam"
         }
       ]
     },
@@ -942,6 +890,32 @@
       ]
     },
     {
+      "id": "21dac4853257b950553ce14b",
+      "topic": "racing_games",
+      "title": "Pigeon Ball - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5adEJSZGktd3FzVFJhNUJiZ0RnczBLbldBOGZES250WjA3LVd2d0U5SGtrTjVkR0FGdnpLWkFXZ1NxdzhOc2N2V2tkd2o5N3N6enhjMTJ6aWlVc3doOE1hZkwzMlRpQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Pigeon Ball Steam",
+      "published_utc": "2026-12-02T08:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5adEJSZGktd3FzVFJhNUJiZ0RnczBLbldBOGZES250WjA3LVd2d0U5SGtrTjVkR0FGdnpLWkFXZ1NxdzhOc2N2V2tkd2o5N3N6enhjMTJ6aWlVc3doOE1hZkwzMlRpQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T08:00:00+00:00",
+          "title": "Pigeon Ball - Steam"
+        }
+      ]
+    },
+    {
       "id": "8dfb0ca1f898ca36ab54217a",
       "topic": "racing_games",
       "title": "STAR WARS: Galactic Racer™ Deluxe Upgrade - Steam",
@@ -1553,11 +1527,11 @@
     {
       "id": "7d5f35115b71f93e7e501e27",
       "topic": "racing_games",
-      "title": "CART 94-95, Dennis Vitolo Project Indy 1996 2026-12-01 - overtake.gg",
+      "title": "CART 94-95, Dennis Vitolo Project Indy 1996 - Reviews - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObENBcC1uTTJoNHJ3VHZ4V002NFYyMW5zcEcxcHRQZkloamU4S0hLN25ick5XVmVvMUpZc1VZLWswMmlEWkdnSUhMWHZGTzctdzh1NWVEQXF5bDFiTWNVanY3TGFUWlhtYm9hRVZNT1BjX25DaHZlVmlXUFN4Y0o4OFA4Sm11Z1hXMlVMS0hETHA1ZXA0?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "CART 94-95, Dennis Vitolo Project Indy 1996 2026-12-01 overtake.gg",
+      "description": "CART 94-95, Dennis Vitolo Project Indy 1996 - Reviews overtake.gg",
       "published_utc": "2026-12-01T15:21:39+00:00",
       "date_jst": "2026-12-02",
       "timestamp_basis": "google_news_index",
@@ -1565,7 +1539,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "3df98c088511",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObENBcC1uTTJoNHJ3VHZ4V002NFYyMW5zcEcxcHRQZkloamU4S0hLN25ick5XVmVvMUpZc1VZLWswMmlEWkdnSUhMWHZGTzctdzh1NWVEQXF5bDFiTWNVanY3TGFUWlhtYm9hRVZNT1BjX25DaHZlVmlXUFN4Y0o4OFA4Sm11Z1hXMlVMS0hETHA1ZXA0?oc=5",
@@ -1573,7 +1546,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T15:21:39+00:00",
-          "title": "CART 94-95, Dennis Vitolo Project Indy 1996 2026-12-01 - overtake.gg"
+          "title": "CART 94-95, Dennis Vitolo Project Indy 1996 - Reviews - overtake.gg"
         }
       ]
     },
@@ -4391,7 +4364,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "3df98c088511",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzU4aUotNU54RUdvRTRMd2dBMVpXVmxRT05uZHdkLWE4Sk9GV3BhQXNPVUk3M0NsaGhadlVxRmxlWGNRUk1WeFAwY1JEUHBNVThHclFKdGZIeHlwSTZ5NUNjS1otM2d3VXNoSFJTWFp6Q3YwT2JyT2dxNV9LcTBrUnpiNlA5RWtVMkw0?oc=5",
@@ -5077,6 +5049,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-01T22:38:58+00:00",
           "title": "Techspeed Karts - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cde252d6e4a11c1916a7e714",
+      "topic": "racing_games",
+      "title": "F1 SoundBridge 2.0 | A New Era of Racing Audio - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUZZZUtVeTc0bnNCdVNxTjdCckVKcjhGc0JlUU52aF9EbE5FdFhkQlFYMzJKMWpFd3FiTk5aaUZWY0RFRmZyVnRHaHppTENBajdnV1dMcnNrM1FXdllJOUZpaW40UVZlOTBHbFcxT0Q4RWUwcUhSWTM1NHQ2V1R4QW5pLUxBWkNOdmlMNU1vSUUxNlhqbnJj?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 SoundBridge 2.0 | A New Era of Racing Audio - Reviews overtake.gg",
+      "published_utc": "2026-12-02T03:47:18+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUZZZUtVeTc0bnNCdVNxTjdCckVKcjhGc0JlUU52aF9EbE5FdFhkQlFYMzJKMWpFd3FiTk5aaUZWY0RFRmZyVnRHaHppTENBajdnV1dMcnNrM1FXdllJOUZpaW40UVZlOTBHbFcxT0Q4RWUwcUhSWTM1NHQ2V1R4QW5pLUxBWkNOdmlMNU1vSUUxNlhqbnJj?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-02T03:47:18+00:00",
+          "title": "F1 SoundBridge 2.0 | A New Era of Racing Audio - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0102f85c148e5ee2502f2834",
+      "topic": "racing_games",
+      "title": "Astemo #17 Livery - Sakura Prestige-GT Class 1 2026 - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUlRTHA4bEVFNFQ0b0Vnc05TMDlUczJIc2YycFFVSzd1cTFiWTIyb1lXRmlIZ1ltX3djMy1pbnZqRGhTekNrVk56QTZ6R1pYZDBUUld1Tk00SXVSb1BtUjd6UDF2UlBjLWREVTZWNFpBbFV4cm12WnlUQ3l4c2JSc1d4TmI2MTM5UXVmXzNyZFZVMkpqZHNOMW9ucXI?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Astemo #17 Livery - Sakura Prestige-GT Class 1 2026 - Reviews overtake.gg",
+      "published_utc": "2026-12-01T20:34:48+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUlRTHA4bEVFNFQ0b0Vnc05TMDlUczJIc2YycFFVSzd1cTFiWTIyb1lXRmlIZ1ltX3djMy1pbnZqRGhTekNrVk56QTZ6R1pYZDBUUld1Tk00SXVSb1BtUjd6UDF2UlBjLWREVTZWNFpBbFV4cm12WnlUQ3l4c2JSc1d4TmI2MTM5UXVmXzNyZFZVMkpqZHNOMW9ucXI?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-01T20:34:48+00:00",
+          "title": "Astemo #17 Livery - Sakura Prestige-GT Class 1 2026 - Reviews - overtake.gg"
         }
       ]
     }

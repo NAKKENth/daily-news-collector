@@ -1,8 +1,7 @@
-# NASCAR / 2026-12-01 / 候補 1–17
+# NASCAR / 2026-12-01 / 候補 1–16
 
 - [Austin Dillon - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XUlRKX0FuQlJDbHhlQkdsLXJ4eGhMU0owcUhBWGtoRXdYNmlaelQ3T3lyRWZkNzA2bHJaLURCRjdJODFkMmN3X3F1TUUzMVNmQ0lBV0NVWHo?oc=5) — NASCAR Official｜要確認｜2026-12-01T09:01:13+00:00 UTC｜discovery_index
 - [Bubba Wallace Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5) — NASCAR Official｜要確認｜2026-11-30T16:56:22+00:00 UTC｜discovery_index
-- [Carson Hocevar Archives - NASCAR.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE50SS1PRFRYTEpLc003eWVZeWtjYVJNRXNndUxUcmxzZVFBY1NBbmpROUhBT3VsMWZfU2NSanJFZ1ZyTXdzY2NDWlN4d21QMkVBNE9DaXNSaW5wbXlMWUk4LTRqV0JoNE5VTnMwSHB5bThvWWpPQ1FYcmItMThqVmc?oc=5) — NASCAR Official｜要確認｜2026-12-01T04:02:23+00:00 UTC｜discovery_index
 - [Chase Briscoe - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE15VVZXYk04X0ZsWThIY1Zjc3I5Q3ROMndWajVIQXY4ZjNxMER0aFhXeEpYRlVlWUlhdTBYZ0t5X2NqY0FnX2pFUFVFZjRBRUdNaV9EUjJvNWs?oc=5) — NASCAR Official｜要確認｜2026-12-01T05:20:24+00:00 UTC｜discovery_index
 - [Chase Elliott Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5) — NASCAR Official｜要確認｜2026-12-01T05:39:38+00:00 UTC｜discovery_index
 - [Hendrick teammates William Byron, Chase Elliott strive for growth in 2027 - NASCAR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNclJGQkllcUpkRFMtVGF1VTV5LTAtV1UwRzYtZm84VHJ0OTdLMjRzdXFDbTcxWUVGai15NjltXzE5ZVkyejNnWGtTUzNjQ0dsMlk2bWJoSk5vdERDclNkdHFuTEFlMWlabnExQ3BxWVdENzdrY2I5Qk9XT3lpUjNuZG9FR1NvZHZsS0w2NDByeXVxSEJ2dEI1NnBrOTNZZHc?oc=5) — NASCAR Official｜要確認｜2026-12-01T14:28:56+00:00 UTC｜discovery_index

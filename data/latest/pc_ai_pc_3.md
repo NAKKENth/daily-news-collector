@@ -1,11 +1,11 @@
 # pc / 2026-12-04 / 候補 101–150
 
+- [VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000](https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000) — TechPowerUp｜要確認｜2026-12-03T23:58:29+00:00 UTC｜feed_published
 - [Videoschnitt-Software: DaVinci Resolve unterstützt jetzt mehr Audiokanäle und RW2](https://www.computerbase.de/news/apps/videoschnitt-software-davinci-resolve-21-2-1-mit-mehr-audio-kanaelen-und-rw2-support.100667) — ComputerBase｜要確認｜2026-12-04T08:30:00+00:00 UTC｜feed_published
 - [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties) — TechCrunch｜要確認｜2026-12-03T15:48:02+00:00 UTC｜feed_published
 - [Xiaomi 18 seemingly shows up on Geekbench confirming its chipset](https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php) — GSMArena｜要確認｜2026-12-04T14:06:02+00:00 UTC｜article_metadata
 - [YMTC Set to Surpass SK hynix in NAND Production by the End of 2027](https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027) — TechPowerUp｜要確認｜2026-12-04T06:59:37+00:00 UTC｜feed_published
 - [Öffentliche Anhörung: Jensen Huang im Kreuzverhör, weitere Vorladungen folgen](https://www.computerbase.de/news/wirtschaft/oeffentliche-anhoerung-jensen-huang-im-kreuzverhoer-weitere-vorladungen-folgen.100664) — ComputerBase｜要確認｜2026-12-03T22:08:00+00:00 UTC｜feed_published
-- [“We Make Baldur’s Gate 3 Look Like a Linear Game” – Divinity’s World Design Will Give Players The Freedom To Reshape It With Their Actions](https://wccftech.com/baldurs-gate-3-linear-game-divinitys-world-design-reshape) — Wccftech｜要確認｜2026-12-04T10:56:01+00:00 UTC｜feed_published
 - [プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞](https://pc.watch.impress.co.jp/docs/topic/special/2161736.html) — PC Watch｜要確認｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
 - [ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売](https://pc.watch.impress.co.jp/docs/news/2162038.html) — PC Watch｜要確認｜2026-12-04T06:46:03+00:00 UTC｜article_metadata
 - [メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた](https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html) — PC Watch｜要確認｜2026-12-03T21:12:00+00:00 UTC｜article_metadata

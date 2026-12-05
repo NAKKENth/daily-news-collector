@@ -4,6 +4,6 @@
 
 - [emulators 1–7件](games_handhelds_emulators_1.md)
 - [handhelds 1–50件](games_handhelds_handhelds_1.md)
-- [handhelds 51–71件](games_handhelds_handhelds_2.md)
+- [handhelds 51–70件](games_handhelds_handhelds_2.md)
 - [racing_games 1–50件](games_handhelds_racing_games_1.md)
-- [racing_games 51–84件](games_handhelds_racing_games_2.md)
+- [racing_games 51–85件](games_handhelds_racing_games_2.md)

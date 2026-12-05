@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-04 / 候補 1–48
+# portable_dac / 2026-12-04 / 候補 1–50
 
 - [Astell&amp;Kern、ハイエンドポータブルDAC／アンプ「AK HC5」のブラックモデル。付属レザーケースも黒で統一](https://www.phileweb.com/news/d-av/202612/04/66535.html) — PHILE WEB｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
 - [Astell&amp;Kern初のハイエンドポータブルUSB DAC「AK HC5」にブラックモデル。付属ケースも黒](https://av.watch.impress.co.jp/docs/news/2161606.html) — AV Watch Audio｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
@@ -11,6 +11,9 @@
 - [FIIO JA11 DAC & Fiio JT7 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjZmM01uY2p5NXlzR1JiX3FFVGszTkJ3X0tNbmVXNWRmSFdPN2VCZjluMjNnNmFPdC0yaVdmRkdTa1hSaWNWbGVlQllWTFM2cjRJaXE5Z1VUc3AyVkJXakVxYW9MeUlJNkRWdHE2R1RIeUZyWnVQOXFNVW56RXZsc3QtZTFkNGlrMWw2V1hwNzNiQQ?oc=5) — Audio Science Review｜優先｜2026-12-04T10:37:58+00:00 UTC｜discovery_index
 - [New Purifi DAC - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTZSamxwaWJtal85bXNLQXJ1alZlOW12RHMyNFV1aGRHbkpxYmhTS3FpTHR4VU9BRy13a3UzMW92OV92ZUxvRm9XOVZ6YVkyckRXdFdZU05PZHZDbElmVGdyVEpCV3Job2lUbHRYVHpGUDk4U2xleVdoNm1sVHlUZU56NmJfTFE?oc=5) — Audio Science Review｜優先｜2026-12-04T13:53:18+00:00 UTC｜discovery_index
 - [New Purifi DAC - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMic0FVX3lxTE4ycUo1ZFAwQXBfWHZ0X3Ywc3FlSENScnpmaGlxUEE2ZXlidXM5dDdobVQ3dVd1bk55LUFIZEZHMFpyZV9GNjBndzhhVHZnUWJ3SXptNFg0VUhhWFZBMjRfbm9wa3oxanZVb0NDVko3WHByOTA?oc=5) — Audio Science Review｜優先｜2026-12-04T13:53:18+00:00 UTC｜discovery_index
+- [New Purifi DAC | Page 2 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMijwFBVV95cUxNR0ozS0Nwd0EtV2VWS0RKeHpXRjk1RmhjRkJjRjBpRno1RzlWNnY2N0NycVF5c2ZUWDh0ZlNBM0ZXSXV4aU9nWm5xWGdtVm9ERnpLSVBKbXR2OFF6dkcwSzZfdmxnQW1kVnotZk1DRGxaTHlMS3FScGJrZmNBMld6Y0Q5cFdyWFR5SXpRQWJXVQ?oc=5) — Audio Science Review｜優先｜2026-12-04T13:53:18+00:00 UTC｜discovery_index
+- [New Purifi DAC | Page 3 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkZVUFZwOGp0c3BrdFZWRDhhdkVVWU1rbWRWSWhlSEQ3c0NxajZZMnh0VWg4ZnFldU1RdlFUZ3VaaE9GRFJsU0dwMVlQMWRqVjNEZF9UVHhrRXRUazZOcW9SV1lpUVdaM0t4U29jZ3FzZ3UySlo1elhSNVVEZzhqR0NGTUY3R1FrTmxjTmluQQ?oc=5) — Audio Science Review｜優先｜2026-12-04T13:53:18+00:00 UTC｜discovery_index
+- [New Purifi DAC | Page 4 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnNoanRjdEtUTS0zckNZek5NcjJyUGNkOFVQd3BXMnFjZF8wUGFXcE5BWWtaN2QxT1FfUHF5RklaZU0zY2hhMlBmcVVybHpBcG1FMHRMbEdZaU5KeG52Nkt3V1VUOWJGR2R6cnRGcGZ6QWdzdnJnbUpoaDlwcTNKaFo4TUpkUFN5RERmQUZlYw?oc=5) — Audio Science Review｜優先｜2026-12-04T13:53:18+00:00 UTC｜discovery_index
 - [02 2026-12 Introducing Shanling SM3.3 - Flagship Streamer Dual R2R DAC & Tube Streamer](https://en.shanling.com/article/101513) — Shanling｜優先｜日時不明 UTC｜unknown
 - [7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [Luxury Precision W4ACG - Portable USB DAC/AMP Headphone AMP (Leather Case Included)](https://shop.musicteck.com/collections/new-arrivals/products/luxury-precision-w4acg-portable-usb-dac-amp-headphone-amp-1) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 ae9e4de55511
@@ -47,4 +50,3 @@
 - [SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC)](https://shenzhenaudio.com/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 035ce72368cb
 - [The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04](https://www.fiio.com/newsinfo/1154991.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04](https://www.fiio.com/newsinfo/1154990.html) — FiiO｜要確認｜日時不明 UTC｜unknown
-- [The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04](https://www.fiio.com/newsinfo/1154989.html) — FiiO｜要確認｜日時不明 UTC｜unknown

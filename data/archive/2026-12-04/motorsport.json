@@ -58,58 +58,6 @@
       ]
     },
     {
-      "id": "fffe0a3bec60ba0ef12ff712",
-      "topic": "F1",
-      "title": "F1 Race News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 Race News PlanetF1",
-      "published_utc": "2026-12-04T10:53:46+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T10:53:46+00:00",
-          "title": "F1 Race News - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "70480ccd9020f99179378468",
-      "topic": "F1",
-      "title": "George Russell News, Results, Career, Biography & Standings archives - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jZS1EUFJyZkMwN1QzN19vUW4yLWVJdDJlaU1vZGJPVWNEVlhraWlPNDRubDRwclRaOUpPemtuWlpDNnN2cERodEtwbEVwQVR2RGxjSFZaWC1XUQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell News, Results, Career, Biography & Standings archives PlanetF1",
-      "published_utc": "2026-12-03T19:43:38+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jZS1EUFJyZkMwN1QzN19vUW4yLWVJdDJlaU1vZGJPVWNEVlhraWlPNDRubDRwclRaOUpPemtuWlpDNnN2cERodEtwbEVwQVR2RGxjSFZaWC1XUQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T19:43:38+00:00",
-          "title": "George Russell News, Results, Career, Biography & Standings archives - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1aa098b937169650ba239d84",
       "topic": "F1",
       "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
@@ -320,6 +268,32 @@
       ]
     },
     {
+      "id": "127de5d86c086daad46e3b95",
+      "topic": "NASCAR",
+      "title": "Racing Teams Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PS010ZG53RmY5Z1dvcy1jbjZ4UjJhRXFlVGluZ2REYlpMZVU5WlhvUE9UbUhpN3g3QzBVLXA3SHdzaWpMOW5UaTJGclpEemduZHlpT2ZRbWRWQnJuXzJodFNWQXpDNXhNNWRNQW5PUQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Racing Teams Archives NASCAR.com",
+      "published_utc": "2026-12-03T17:27:22+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PS010ZG53RmY5Z1dvcy1jbjZ4UjJhRXFlVGluZ2REYlpMZVU5WlhvUE9UbUhpN3g3QzBVLXA3SHdzaWpMOW5UaTJGclpEemduZHlpT2ZRbWRWQnJuXzJodFNWQXpDNXhNNWRNQW5PUQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:27:22+00:00",
+          "title": "Racing Teams Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "4ba01a6d500e73a8402ccb26",
       "topic": "IndyCar",
       "title": "What is a green-white-checker? - RACER - Racing News",
@@ -372,32 +346,6 @@
       ]
     },
     {
-      "id": "21263410766cbbd877553367",
-      "topic": "F1",
-      "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mercedes News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-04T07:38:22+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T07:38:22+00:00",
-          "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "abd3d4cd37920d1c82194324",
       "topic": "NASCAR",
       "title": "Rick Ware Racing Archives - NASCAR.com",
@@ -405,7 +353,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Rick Ware Racing Archives NASCAR.com",
-      "published_utc": "2026-12-04T05:49:29+00:00",
+      "published_utc": "2026-12-03T17:49:29+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -418,34 +366,8 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T05:49:29+00:00",
+          "published_utc": "2026-12-03T17:49:29+00:00",
           "title": "Rick Ware Racing Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "44b963907c443ceb07de46ac",
-      "topic": "F1",
-      "title": "Latest F1 News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Latest F1 News PlanetF1",
-      "published_utc": "2026-12-04T07:03:55+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T07:03:55+00:00",
-          "title": "Latest F1 News - PlanetF1"
         }
       ]
     },
@@ -691,7 +613,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Staff Report NASCAR.com",
-      "published_utc": "2026-12-04T03:41:09+00:00",
+      "published_utc": "2026-12-03T15:41:09+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -704,7 +626,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T03:41:09+00:00",
+          "published_utc": "2026-12-03T15:41:09+00:00",
           "title": "Staff Report - NASCAR.com"
         }
       ]
@@ -762,32 +684,6 @@
       ]
     },
     {
-      "id": "62a558d6e14041636cd1ba07",
-      "topic": "F1",
-      "title": "Lewis Hamilton makes ‘phenomenal’ Mercedes claim after dominant season - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4NTN1cU5YYUU5cTdmb0VhdVVJenRxVFZBTmZBaktGM0pDaDlLM1c1Ni12R194bE0tMHdEMUcyb3YxYm9DMHk1TS10dXlsZjNDemNBNG1BNjVSbFlQbnpUSU5LRGhIQXdEb1VnM2JudEY?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton makes ‘phenomenal’ Mercedes claim after dominant season PlanetF1",
-      "published_utc": "2026-12-04T04:27:43+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4NTN1cU5YYUU5cTdmb0VhdVVJenRxVFZBTmZBaktGM0pDaDlLM1c1Ni12R194bE0tMHdEMUcyb3YxYm9DMHk1TS10dXlsZjNDemNBNG1BNjVSbFlQbnpUSU5LRGhIQXdEb1VnM2JudEY?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T04:27:43+00:00",
-          "title": "Lewis Hamilton makes ‘phenomenal’ Mercedes claim after dominant season - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "a588cc28146faa6caa8e88ba",
       "topic": "F1",
       "title": "Nach EU-Importbegrenzung: Omoda und Jaecoo passen Hybridstrategie an - Auto Motor und Sport",
@@ -810,32 +706,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:32:46+00:00",
           "title": "Nach EU-Importbegrenzung: Omoda und Jaecoo passen Hybridstrategie an - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "cf56017d115f74ed92f98df9",
-      "topic": "F1",
-      "title": "F1 Abu Dhabi GP LIVE: Friday Practice updates, results, stream, highlights from final 2026 Formula 1 race weekend at Yas Marina Circuit - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUUVNVmxVRVNLMnc5cHNUdFlVanROMW1DcFdPd28tT1RROEZiRVhhci1KQVJKcjBlT3M2RUNIMEdwNmNVMlI3T2VNLXB2SFVJLVZFTmRwbndzMXdERi1jUXphZDdxQzl2dXBMcjBBa3hIUDRNYUg2a1FiQ0ZxSjZCRmNPSW1UY2N2Y0E0UUVncjBvNk5sOG9UTnZDbkRkWGo1LWpUVmJnSUhBakVBQzlqaDg0aFo5UGREUGdxT3RxeUVzVEF2OG5faWhEX3QwMkRsdEljSEFZV05NZDFjYzJxaV9td2I1dFpDTzAxMHkzUXY1djFNaGVmTGVzaDVZUnR5ZkMyYks2anFzQ3M?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "F1 Abu Dhabi GP LIVE: Friday Practice updates, results, stream, highlights from final 2026 Formula 1 race weekend at Yas Marina Circuit Sky Sports",
-      "published_utc": "2026-12-04T14:32:51+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUUVNVmxVRVNLMnc5cHNUdFlVanROMW1DcFdPd28tT1RROEZiRVhhci1KQVJKcjBlT3M2RUNIMEdwNmNVMlI3T2VNLXB2SFVJLVZFTmRwbndzMXdERi1jUXphZDdxQzl2dXBMcjBBa3hIUDRNYUg2a1FiQ0ZxSjZCRmNPSW1UY2N2Y0E0UUVncjBvNk5sOG9UTnZDbkRkWGo1LWpUVmJnSUhBakVBQzlqaDg0aFo5UGREUGdxT3RxeUVzVEF2OG5faWhEX3QwMkRsdEljSEFZV05NZDFjYzJxaV9td2I1dFpDTzAxMHkzUXY1djFNaGVmTGVzaDVZUnR5ZkMyYks2anFzQ3M?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T14:32:51+00:00",
-          "title": "F1 Abu Dhabi GP LIVE: Friday Practice updates, results, stream, highlights from final 2026 Formula 1 race weekend at Yas Marina Circuit - Sky Sports"
         }
       ]
     },
@@ -1150,16 +1020,16 @@
     {
       "id": "0c2d5969d8bdc68e0b2e6230",
       "topic": "F1",
-      "title": "DENZA Z9GT, consegna speciale per i Campioni d’Italia",
+      "title": "DENZA Z9GT, consegna speciale per i Campioni d&#8217;Italia",
       "url": "https://www.formulapassion.it/auto/auto-news/denza-z8t-accordo-byd-inter-consegna-speciale",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il marchio del Gruppo BYD rafforza la partnership la società interista attraverso la consegna di 36 esemplari di Z9GT",
+      "description": "DENZA rafforza la partnership la società interista attraverso la consegna di 36 esemplari della shooting brake sportiva Z9GT",
       "published_utc": "2026-12-03T18:13:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1167,11 +1037,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/denza-z8t-accordo-byd-inter-consegna-speciale",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T18:13:00+00:00",
-          "title": "DENZA Z9GT, consegna speciale per i Campioni d’Italia"
+          "title": "DENZA Z9GT, consegna speciale per i Campioni d&#8217;Italia"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T18:13:00+00:00",
+      "article_modified_raw": "2026-12-03T18:13:05+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3e42ffc1452aeec495d5e1cc",
@@ -1261,9 +1135,9 @@
       "description": "Il Presidente Emerito Alberto Bombassei e una delegazione del Gruppo Brembo ha incontrato il Presidente della Repubblica Sergio Mattarella",
       "published_utc": "2026-12-03T16:37:14+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1271,11 +1145,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/brembo-visita-quirinale-omaggia-mattarella-disco-freno",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T16:37:14+00:00",
           "title": "Brembo in visita al Quirinale e omaggia Mattarella con un disco freno"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T16:37:14+00:00",
+      "article_modified_raw": "2026-12-03T16:37:18+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7f7a177a6792797007fbc046",
@@ -1306,16 +1184,16 @@
     {
       "id": "17b7cc4a480413d6658edd8d",
       "topic": "F1",
-      "title": "Hamilton: “La Ferrari tratta equamente me e Leclerc. Piena fiducia in Vasseur e Charles”",
+      "title": "Hamilton: &#8220;La Ferrari tratta equamente me e Leclerc. Piena fiducia in Vasseur e Charles&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/hamilton-la-ferrari-tratta-equamente-me-e-leclerc-piena-fiducia-in-vasseur-e-charles",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il campione inglese ha sottolineato l'impegno della Ferrari per la parità di trattamento tra i piloti",
+      "description": "Lewis Hamilton ha sottolineato l'impegno di Vasseur e della Ferrari per la parità di trattamento tra lui e Charles Leclerc",
       "published_utc": "2026-12-03T16:00:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1323,11 +1201,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/hamilton-la-ferrari-tratta-equamente-me-e-leclerc-piena-fiducia-in-vasseur-e-charles",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T16:00:00+00:00",
-          "title": "Hamilton: “La Ferrari tratta equamente me e Leclerc. Piena fiducia in Vasseur e Charles”"
+          "title": "Hamilton: &#8220;La Ferrari tratta equamente me e Leclerc. Piena fiducia in Vasseur e Charles&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T16:00:00+00:00",
+      "article_modified_raw": "2026-12-03T16:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d42a34cde24123e96dc8d9f3",
@@ -2869,7 +2751,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
-      "possible_event_id": "fe1131fa8dbb",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalFiM0Q5WjMtTWJaeW9wbVRDcmZvUWZ1aHhzazNhR1Q5Qnp3TmRrNFUtN25vWGdtVEJwbXpfS2VubF9lYkJTbkp6U3JlQ2c0ZGJMVG5vaENfUjdVYjVIWHloY1JOS3lLNzFUcGVoM18zQ2h6bHdfZHdmc01iNnAzbENqZnROeU9fd0Q4dkt2Z29FajRzcXNqM3BlZUVRWjVz?oc=5",
@@ -3676,6 +3557,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "dd08ef1fd62e",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xalhrc2NUaXBXcW1jQkpiei1ESGNFVXlMWXFLSnQyXzJKT3dMOElQREd6T0NTSHBMOUZiU0pCVXdDcjFTbUtSc05UVkdocGxvWkxxT2R1TnZiM1JkQUgyYnY3TVQ?oc=5",
@@ -4029,33 +3911,6 @@
       ]
     },
     {
-      "id": "1e52b2fdc698445565fd8601",
-      "topic": "NASCAR",
-      "title": "Tyler Ankrum on O’Reilly move in 2027: ‘I love what Viking has going on’ - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQk1yWVRwSktiRDZMaW1vRGFUazdpdENMWm01Qkp6MFlzZXZTWjhfdGFDRVJqOHlmVW1FbFFrTWUzaWRNdmtLczRoM3dtSVc5cTFHMG9ULUZTRnAzaktOYW9Vc0R3d184MnhXdG9FcFdZU1R0bXllVW9CeUJLWXNvYUFacnBGUHdreEhsYVEyOVo0V2J6NFdraW42d0ExSFltdEJnLXhzaF8xV3l6dGhBZzU4dzBhRUdoUHR6Rw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Tyler Ankrum on O’Reilly move in 2027: ‘I love what Viking has going on’ NASCAR.com",
-      "published_utc": "2026-12-03T17:24:52+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "possible_event_id": "fe1131fa8dbb",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQk1yWVRwSktiRDZMaW1vRGFUazdpdENMWm01Qkp6MFlzZXZTWjhfdGFDRVJqOHlmVW1FbFFrTWUzaWRNdmtLczRoM3dtSVc5cTFHMG9ULUZTRnAzaktOYW9Vc0R3d184MnhXdG9FcFdZU1R0bXllVW9CeUJLWXNvYUFacnBGUHdreEhsYVEyOVo0V2J6NFdraW42d0ExSFltdEJnLXhzaF8xV3l6dGhBZzU4dzBhRUdoUHR6Rw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:24:52+00:00",
-          "title": "Tyler Ankrum on O’Reilly move in 2027: ‘I love what Viking has going on’ - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "bad26d311459af7288c8b0f0",
       "topic": "F1",
       "title": "F1 drivers’ dinner 2026 - RaceFans",
@@ -4323,7 +4178,9 @@
           "published_utc": "2026-12-04T04:51:19+00:00",
           "title": "Grove Switches to Ford for Bathurst 12H Return"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return"
     },
     {
       "id": "9c92f4961aea9a4407baa877",
@@ -4582,6 +4439,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T05:00:18+00:00",
           "title": "Taaveniku Petra - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0cbc318557a8f86812e70ab4",
+      "topic": "F1",
+      "title": "Lewis Hamilton pitched plan to Ferrari to control on-track battles with Leclerc - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdEdHZTV5NFlrbTNFaG85VV8xOEVoeDdIa3c1bVl4MkhDVWgtVWQycldYNzJkVXhlTXVoSEFrdGVQWFBCUTROdGlNY0dFZVdwZEVIbVZsYVZsZWxHOGZOeE80U3hHVk1RN3JCU1FlbUhVQnN3OE8xYUpfYmMzdDZuOTBwSQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton pitched plan to Ferrari to control on-track battles with Leclerc PlanetF1",
+      "published_utc": "2026-12-04T05:32:41+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdEdHZTV5NFlrbTNFaG85VV8xOEVoeDdIa3c1bVl4MkhDVWgtVWQycldYNzJkVXhlTXVoSEFrdGVQWFBCUTROdGlNY0dFZVdwZEVIbVZsYVZsZWxHOGZOeE80U3hHVk1RN3JCU1FlbUhVQnN3OE8xYUpfYmMzdDZuOTBwSQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T05:32:41+00:00",
+          "title": "Lewis Hamilton pitched plan to Ferrari to control on-track battles with Leclerc - PlanetF1"
         }
       ]
     },
@@ -5991,6 +5874,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "b0116df1633d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmVFem9rUm9UNkp0aVZHN1RFRDNLMXF5b3BXdXFfaW5rOXQtZ3FDZ090c0p3Vm9tZFpjdFExQlZwN1AySHltX1JrNkcyMml3bHdWNWZkS1UzdTliMnZSYzZGbm1OYk1ZM2JIR2tFQVdFaVFOOVoxZzctaGJ3ZHU3R0dIUU5fUGxzMllnVVJLNVE3bWNsalpoOElIc3dlNFBtdTRoQg?oc=5",
@@ -6010,7 +5894,7 @@
       "source": "FIA",
       "publisher": "Federation Internationale de l'Automobile",
       "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
-      "published_utc": "2026-12-04T05:47:39+00:00",
+      "published_utc": "2026-12-04T13:42:09+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6024,7 +5908,7 @@
           "source": "FIA",
           "publisher": "Federation Internationale de l'Automobile",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T05:47:39+00:00",
+          "published_utc": "2026-12-04T13:42:09+00:00",
           "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
         }
       ]
@@ -6090,7 +5974,7 @@
       "source": "FIA",
       "publisher": "Federation Internationale de l'Automobile",
       "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
-      "published_utc": "2026-12-04T07:44:02+00:00",
+      "published_utc": "2026-12-04T13:42:09+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6104,7 +5988,7 @@
           "source": "FIA",
           "publisher": "Federation Internationale de l'Automobile",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T07:44:02+00:00",
+          "published_utc": "2026-12-04T13:42:09+00:00",
           "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
         }
       ]
@@ -6170,7 +6054,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "'It's been a wild journey' – Gasly honours Prost as he prepares for 200th Grand Prix start Formula 1",
-      "published_utc": "2026-12-04T12:35:22+00:00",
+      "published_utc": "2026-12-04T12:43:52+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6183,7 +6067,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T12:35:22+00:00",
+          "published_utc": "2026-12-04T12:43:52+00:00",
           "title": "'It's been a wild journey' – Gasly honours Prost as he prepares for 200th Grand Prix start - Formula 1"
         }
       ]
@@ -6274,7 +6158,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "FP1 Highlights: 2026 Abu Dhabi Grand Prix Formula 1",
-      "published_utc": "2026-12-04T12:42:52+00:00",
+      "published_utc": "2026-12-04T12:51:05+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6287,7 +6171,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T12:42:52+00:00",
+          "published_utc": "2026-12-04T12:51:05+00:00",
           "title": "FP1 Highlights: 2026 Abu Dhabi Grand Prix - Formula 1"
         }
       ]
@@ -8504,12 +8388,12 @@
       "url": "https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-abu-dhabi-2026-yas-marina-prove-libere-2-fp2-aggiornamenti-ferrari-leclerc-hamilton-verstappen",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La cronaca live minuto per minuto della seconda sessione di prove del fine settimana a Yas Marina",
+      "description": "Segui la cronaca minuto per minuto in diretta delle prove libere 2 del GP Abu Dhabi F1, LIVE dalle 13.45 di venerdì 4 dicembre 2026",
       "published_utc": "2026-12-04T14:00:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8517,11 +8401,15 @@
           "url": "https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-abu-dhabi-2026-yas-marina-prove-libere-2-fp2-aggiornamenti-ferrari-leclerc-hamilton-verstappen",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T14:00:00+00:00",
           "title": "F1 GP Abu Dhabi 2026, Yas Marina: la cronaca delle FP2, minuto per minuto"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T14:00:00+00:00",
+      "article_modified_raw": "2026-12-04T15:15:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f40b9552168d1f841ac82b33",
@@ -8559,9 +8447,9 @@
       "description": "L'analisi telemetrica mostra una Red Bull in gran forma e una Ferrari incoraggiante ad Abu Dhabi",
       "published_utc": "2026-12-04T12:23:41+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8569,11 +8457,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-telemetria-fp1-red-bull-parte-forte-ferrari-buona-lento",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T12:23:41+00:00",
           "title": "Abu Dhabi, telemetria FP1: Red Bull parte forte, Ferrari buona nel lento. Per ora sfida a 4"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T12:23:41+00:00",
+      "article_modified_raw": "2026-12-04T13:24:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "93364d977ec2688a36714525",
@@ -8585,9 +8477,9 @@
       "description": "Antonelli disputerà il weekend di Abu Dhabi con una configurazione anomala della sua Mercedes per indirizzare lo sviluppo del 2027",
       "published_utc": "2026-12-04T12:13:12+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8595,11 +8487,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/kimi-testa-mercedes-atipica-caccia-risposte-2027",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T12:13:12+00:00",
           "title": "F1 | Kimi testa una Mercedes atipica a caccia di risposte per il 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T12:13:12+00:00",
+      "article_modified_raw": "2026-12-04T12:13:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f273a289c32837f4382ce33a",
@@ -9110,12 +9006,12 @@
       "url": "https://www.dailysportscar.com/2026/12/04/young-talents-join-united-for-2027-elms-campaign.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Reigning champion United Autosports will again field three cars in the European Le Mans Series in 2027, with its McLaren LMGT3 Evo returning alongside its pair of ORECA 07 – Gibson LMP2s as part of a record 48-car grid. The Anglo-American squad won the 2026 LMP2 Championship with the trio of Ben Hanley, Gregoire Saucy […] The post Young Talents Joi",
+      "description": "Reigning champion United Autosports will again field three cars in the European Le Mans Series in 2027, with its McLaren LMGT3 Evo returning",
       "published_utc": "2026-12-04T14:00:15+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9123,11 +9019,15 @@
           "url": "https://www.dailysportscar.com/2026/12/04/young-talents-join-united-for-2027-elms-campaign.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T14:00:15+00:00",
           "title": "Young Talents Join United For 2027 ELMS Campaign"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T15:00:15+01:00",
+      "article_modified_raw": "2026-12-04T22:25:15+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "afdca838151db84fd9d3792d",
@@ -9166,12 +9066,12 @@
       "url": "https://www.dailysportscar.com/2026/12/04/trulli-to-drive-jdc-miller-porsche-963-at-imsa-sanctioned-test.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Porsche Motorsport Asia Pacific selected driver Enzo Trulli will test a top-category prototype for the first time next week, with the 21-year-old set to pilot JDC-Miller MotorSports’ Porsche 963 GTP at the Daytona International Speedway. Trulli will join the race-winning privateer outfit for the IMSA Sanctioned Test at the Florida venue as he round",
+      "description": "Trulli To Drive JDC-Miller Porsche 963 At IMSA Sanctioned Test | Trulli will join the race-winning privateer outfit for the IMSA Test at the Florida venue",
       "published_utc": "2026-12-04T12:25:37+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9179,11 +9079,15 @@
           "url": "https://www.dailysportscar.com/2026/12/04/trulli-to-drive-jdc-miller-porsche-963-at-imsa-sanctioned-test.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T12:25:37+00:00",
           "title": "Trulli To Drive JDC-Miller Porsche 963 At IMSA Sanctioned Test"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T13:25:37+01:00",
+      "article_modified_raw": "2026-12-04T22:15:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "919da2b69b58ead10f047ef3",
@@ -9192,12 +9096,12 @@
       "url": "https://www.dailysportscar.com/2026/12/04/porsche-motorsport-asia-pacific-expands-talent-pool-for-2027.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Porsche Motorsport Asia Pacific is expanding its talent pool for 2027, with drivers now being supported across the brand’s GT3, Cup and GT4 customer programmes. The entry point for the talent pool remains the Assessment Test, which was held last month at the Sepang International Circuit. 12 drivers were in attendance, including former 24 Hours […] ",
+      "description": "Porsche Motorsport Asia Pacific is expanding its talent pool for 2027, with drivers now being supported across the brand’s GT3, Cup and GT4 customer programmes",
       "published_utc": "2026-12-04T11:42:25+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9205,11 +9109,15 @@
           "url": "https://www.dailysportscar.com/2026/12/04/porsche-motorsport-asia-pacific-expands-talent-pool-for-2027.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T11:42:25+00:00",
           "title": "Porsche Motorsport Asia Pacific Expands Talent Pool For 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T12:42:25+01:00",
+      "article_modified_raw": "2026-12-04T22:13:01+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3043aa586b820a12bc336a1a",
@@ -9248,12 +9156,12 @@
       "url": "https://www.dailysportscar.com/2026/12/04/vector-sport-confirms-two-car-lmp2-pro-effort-for-2027.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Both of Vector Sport’s ORECA 07 – Gibsons will compete in the LMP2 Pro class in the 2027 European Le Mans Series, as the team looks to build off scoring its maiden victory earlier this year. The British outfit triumphed in LMP2 Pro/Am at July’s 4 Hours of Imola, in a season which saw it […] The post Vector Sport Confirms Two-Car LMP2 Pro Effort For",
+      "description": "Both of Vector Sport’s ORECA 07 will compete in the LMP2 Pro class in the 2027 European Le Mans Series, as the team looks to build on scoring its maiden victory",
       "published_utc": "2026-12-04T09:45:34+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9261,11 +9169,15 @@
           "url": "https://www.dailysportscar.com/2026/12/04/vector-sport-confirms-two-car-lmp2-pro-effort-for-2027.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T09:45:34+00:00",
           "title": "Vector Sport Confirms Two-Car LMP2 Pro Effort For 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T10:45:34+01:00",
+      "article_modified_raw": "2026-12-04T22:09:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e1bc9d4c2d792e9d571f19fd",
@@ -9873,9 +9785,9 @@
       "description": "McLaren is eagerly awaiting the arrival of Gianpiero Lambiase from Red Bull.",
       "published_utc": "2026-12-04T14:49:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9883,11 +9795,15 @@
           "url": "https://racingnews365.com/mclaren-reveal-agreement-with-red-bull-over-gianpiero-lambiase-exit-plan",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T14:49:00+00:00",
           "title": "McLaren reveal 'plan in place' with Red Bull over Gianpiero Lambiase exit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T15:49:00+01:00",
+      "article_modified_raw": "2026-12-05T14:00:44+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "462b0904bcf16f6427392720",
@@ -10019,9 +9935,9 @@
       "description": "A frightening incident during FP2 in Abu Dhabi has seen the stewards spring into action!",
       "published_utc": "2026-12-04T13:24:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10029,11 +9945,15 @@
           "url": "https://racingnews365.com/scary-abu-dhabi-fp2-near-miss-prompts-f1-stewards-investigation",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T13:24:00+00:00",
           "title": "Scary Abu Dhabi FP2 near-miss prompts F1 stewards investigation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T14:24:00+01:00",
+      "article_modified_raw": "2026-12-04T19:59:21+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4d75d090847f11dfd516a6e0",
@@ -10045,9 +9965,9 @@
       "description": "The F1 drivers gathered in Abu Dhabi on Thursday night for a get-together dinner - but who footed the bill?",
       "published_utc": "2026-12-04T12:45:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10055,11 +9975,15 @@
           "url": "https://racingnews365.com/who-paid-for-the-f1-driver-dinner-in-abu-dhabi",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T12:45:00+00:00",
           "title": "Who paid for the F1 driver dinner in Abu Dhabi?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T13:45:00+01:00",
+      "article_modified_raw": "2026-12-05T14:00:40+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a6f4b6c3cffe5859eb4a5b42",
@@ -10251,9 +10175,9 @@
       "description": "Mercedes is set for a weekend of experiments in Abu Dhabi this weekend as it looks to the 2027 F1 season.",
       "published_utc": "2026-12-04T09:00:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10261,11 +10185,15 @@
           "url": "https://racingnews365.com/mercedes-to-run-split-abu-dhabi-gp-programme-in-crucial-f1-experiment",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T09:00:00+00:00",
           "title": "Mercedes to run two different cars in crucial Abu Dhabi F1 experiment"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T10:00:00+01:00",
+      "article_modified_raw": "2026-12-04T09:26:29+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "270f9499c4144fb2f511eab4",
@@ -10277,9 +10205,9 @@
       "description": "A close family member of Max Verstappen sadly passed away this week.",
       "published_utc": "2026-12-04T08:45:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10287,11 +10215,15 @@
           "url": "https://racingnews365.com/max-verstappen-to-carry-tribute-in-abu-dhabi-after-death-of-family-member",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T08:45:00+00:00",
           "title": "Max Verstappen to carry tribute in Abu Dhabi after death of family member"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T09:45:00+01:00",
+      "article_modified_raw": "2026-12-05T07:59:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a5e4a96ec913f09b14acd06b",
@@ -10453,9 +10385,9 @@
       "description": "Mercedes is not expecting to destroy its rivals in Abu Dhabi like it did in Qatar.",
       "published_utc": "2026-12-04T06:25:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10463,11 +10395,15 @@
           "url": "https://racingnews365.com/toto-wolff-urges-mercedes-caution-after-demolishing-f1-rivals",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T06:25:00+00:00",
           "title": "Toto Wolff urges Mercedes caution after demolishing F1 rivals"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T07:25:00+01:00",
+      "article_modified_raw": "2026-12-04T08:01:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b10b5233550d1d4639aaad49",
@@ -10578,58 +10514,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T11:45:18+00:00",
           "title": "George Russell 'quicker' with F1 driver dinner bill as Antonelli beaten - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "7b9f21835c033cbf60638973",
-      "topic": "F1",
-      "title": "Oscar Piastri delivers McLaren verdict after Stroll near-miss - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkYxN1BoMjY5MFI0dElvbmJYZ2g1OE9HUjhkVXdIUHI3YVJpa1MtX2RiX3kyWFQyT1hDQmhsajZHVC1aNTQxdWpIM3c5WlM5RzBTT3paOG1KYVY5ZERTbFhoVTJCZXRKajhhTzNMdk5PZGhhM0JKWEg3QjAzaVRQREtaQVY?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Oscar Piastri delivers McLaren verdict after Stroll near-miss PlanetF1",
-      "published_utc": "2026-12-04T05:54:38+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkYxN1BoMjY5MFI0dElvbmJYZ2g1OE9HUjhkVXdIUHI3YVJpa1MtX2RiX3kyWFQyT1hDQmhsajZHVC1aNTQxdWpIM3c5WlM5RzBTT3paOG1KYVY5ZERTbFhoVTJCZXRKajhhTzNMdk5PZGhhM0JKWEg3QjAzaVRQREtaQVY?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T05:54:38+00:00",
-          "title": "Oscar Piastri delivers McLaren verdict after Stroll near-miss - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "628435cf9d3c6989b2b0802c",
-      "topic": "F1",
-      "title": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QQ2stcFV6bDM0TDJJbUYyMC0wcnNZMGhVbktwbHpsVVpOZC1pVC1NWjJ6VEZ0azJVUU1yRF9ZSGhoT3FlSURTWmU1WEgxNmc1V2FUTkJ2RTE5SXd3cWpkWHlfdHhfa2lGdXpwY01Xdml4VXV5Nm1aWmpzX0JyYUE?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur PlanetF1",
-      "published_utc": "2026-12-04T08:32:34+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QQ2stcFV6bDM0TDJJbUYyMC0wcnNZMGhVbktwbHpsVVpOZC1pVC1NWjJ6VEZ0azJVUU1yRF9ZSGhoT3FlSURTWmU1WEgxNmc1V2FUTkJ2RTE5SXd3cWpkWHlfdHhfa2lGdXpwY01Xdml4VXV5Nm1aWmpzX0JyYUE?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T08:32:34+00:00",
-          "title": "Lewis Hamilton revelation over Ferrari plan draws response from Vasseur - PlanetF1"
         }
       ]
     },
@@ -10849,7 +10733,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Weniger Einnahmen: Erster Kfz-Steuer-Vorschlag trifft E-Autos und SUV Auto Motor und Sport",
-      "published_utc": "2026-12-04T09:51:32+00:00",
+      "published_utc": "2026-12-04T08:07:46+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10862,7 +10746,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T09:51:32+00:00",
+          "published_utc": "2026-12-04T08:07:46+00:00",
           "title": "Weniger Einnahmen: Erster Kfz-Steuer-Vorschlag trifft E-Autos und SUV - Auto Motor und Sport"
         }
       ]
@@ -10875,7 +10759,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ford macht dicht - „Warum erst jetzt?“ Auto-Experte Reindl über Werkschließung Auto Motor und Sport",
-      "published_utc": "2026-12-04T12:24:26+00:00",
+      "published_utc": "2026-12-04T09:52:51+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10888,7 +10772,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T12:24:26+00:00",
+          "published_utc": "2026-12-04T09:52:51+00:00",
           "title": "Ford macht dicht - „Warum erst jetzt?“ Auto-Experte Reindl über Werkschließung - Auto Motor und Sport"
         }
       ]
@@ -10901,7 +10785,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Porsche ruft 14.345 Panamera und 911 wegen eines Kabeldefekts im Lenkrad zurück Auto Motor und Sport",
-      "published_utc": "2026-12-04T10:43:31+00:00",
+      "published_utc": "2026-12-04T07:11:23+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10914,7 +10798,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T10:43:31+00:00",
+          "published_utc": "2026-12-04T07:11:23+00:00",
           "title": "Porsche ruft 14.345 Panamera und 911 wegen eines Kabeldefekts im Lenkrad zurück - Auto Motor und Sport"
         }
       ]
@@ -11052,11 +10936,11 @@
     {
       "id": "a743f50f6c10a2e6a7263785",
       "topic": "F1",
-      "title": "Ein Rubin macht diesen Range Rover einzigartig - Auto Motor und Sport",
+      "title": "Superluxus-Sondermodell: Dieser Range Rover trägt einen echten Rubin - Auto Motor und Sport",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFlsYUktakk5T1BfM0xPOVhLcnc0eWdURnM4V0hpNmJTaEx1VWtEaHMtYkE3R0hwQUFEbVZjMjY4Nk4tTkthZFV2dlJESi1LNFpPaWRTMXpBYnB1YzdyeXRXTjNveG1SWGdxN0FIRmhhYjNVUTl0anJGa1Q4T2gtVEZ5QnJycmtkRmpVVWdJVVphSktFTTJrYTUxQzg3Z0pIRi11RXh1cEJzcjhQNDQ2dHBYYmhzQQ?oc=5",
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
-      "description": "Ein Rubin macht diesen Range Rover einzigartig Auto Motor und Sport",
+      "description": "Superluxus-Sondermodell: Dieser Range Rover trägt einen echten Rubin Auto Motor und Sport",
       "published_utc": "2026-12-04T08:07:46+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
@@ -11071,7 +10955,7 @@
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T08:07:46+00:00",
-          "title": "Ein Rubin macht diesen Range Rover einzigartig - Auto Motor und Sport"
+          "title": "Superluxus-Sondermodell: Dieser Range Rover trägt einen echten Rubin - Auto Motor und Sport"
         }
       ]
     },
@@ -11083,7 +10967,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "PKw-Neuzulassungen in Deutschland: Elektroautos überholen alle Auto Motor und Sport",
-      "published_utc": "2026-12-04T04:13:44+00:00",
+      "published_utc": "2026-12-04T13:47:56+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11096,7 +10980,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T04:13:44+00:00",
+          "published_utc": "2026-12-04T13:47:56+00:00",
           "title": "PKw-Neuzulassungen in Deutschland: Elektroautos überholen alle - Auto Motor und Sport"
         }
       ]
@@ -11161,7 +11045,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "BYD-Werk verzögert sich weiter: Doch kein China-Speed bei BYD in Ungarn Auto Motor und Sport",
-      "published_utc": "2026-12-04T08:17:16+00:00",
+      "published_utc": "2026-12-04T14:22:56+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11174,7 +11058,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T08:17:16+00:00",
+          "published_utc": "2026-12-04T14:22:56+00:00",
           "title": "BYD-Werk verzögert sich weiter: Doch kein China-Speed bei BYD in Ungarn - Auto Motor und Sport"
         }
       ]
@@ -11228,32 +11112,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T12:52:56+00:00",
           "title": "„Das Fahrerlager ist wie ein Zoo“ - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "da637db6744e5463ca1cda51",
-      "topic": "F1",
-      "title": "Formel 1: Spontankauf in Abu Dhabi: Russell gönnt sich limitiertes AMG-Cabrio - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXdBOXhCTnJlamgxbkVuNzRwcmdaUTczVmVvNHppcDFpTXpPZ1JfTjZEYV9YSkNYaThwaTdrSUs2aWowcHF6RG9ZZUpkYVBtYjhJUENYdXJIZXRKVTllZXQ5eTNmTFlsSXc5ZTZ2UzI1MzVDa2E5TlQyTjBncEs3a2dlZkdVdHo5SGh3akNmTQ?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Formel 1: Spontankauf in Abu Dhabi: Russell gönnt sich limitiertes AMG-Cabrio Auto Motor und Sport",
-      "published_utc": "2026-12-04T06:55:07+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXdBOXhCTnJlamgxbkVuNzRwcmdaUTczVmVvNHppcDFpTXpPZ1JfTjZEYV9YSkNYaThwaTdrSUs2aWowcHF6RG9ZZUpkYVBtYjhJUENYdXJIZXRKVTllZXQ5eTNmTFlsSXc5ZTZ2UzI1MzVDa2E5TlQyTjBncEs3a2dlZkdVdHo5SGh3akNmTQ?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T06:55:07+00:00",
-          "title": "Formel 1: Spontankauf in Abu Dhabi: Russell gönnt sich limitiertes AMG-Cabrio - Auto Motor und Sport"
         }
       ]
     },
@@ -11437,33 +11295,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T13:41:58+00:00",
           "title": "Document 11 - FIA Document Management System - Federation Internationale de l'Automobile"
-        }
-      ]
-    },
-    {
-      "id": "334d3708688cc9c7155c8d56",
-      "topic": "F1",
-      "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdCNGJlbzZ0Ri1iWUZTY0g2RjFyN2hWZ0pXeHZmQ0ZJcHA1VVp4X19fYklXX2xoWEV3X2txVGUxWkI5NmZEaFBNRTJ2YXB1VXNISGMxN2hOZWpPOVhmS19FeFFPQ0NoNDBoZ0RsYlFlYnE3aVRNMWJpcFBRenp6S2xrSGFrcVRhNV9VVlBsUnM1aEFaUktYMHdfOE80SEV1ZEJoT3d3MmYwaENzVlp6SjJsVQ?oc=5",
-      "source": "FIA",
-      "publisher": "Federation Internationale de l'Automobile",
-      "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
-      "published_utc": "2026-12-04T14:31:32+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "c99762429b14",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdCNGJlbzZ0Ri1iWUZTY0g2RjFyN2hWZ0pXeHZmQ0ZJcHA1VVp4X19fYklXX2xoWEV3X2txVGUxWkI5NmZEaFBNRTJ2YXB1VXNISGMxN2hOZWpPOVhmS19FeFFPQ0NoNDBoZ0RsYlFlYnE3aVRNMWJpcFBRenp6S2xrSGFrcVRhNV9VVlBsUnM1aEFaUktYMHdfOE80SEV1ZEJoT3d3MmYwaENzVlp6SjJsVQ?oc=5",
-          "source": "FIA",
-          "publisher": "Federation Internationale de l'Automobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T14:31:32+00:00",
-          "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
         }
       ]
     },
@@ -13579,33 +13410,6 @@
       ]
     },
     {
-      "id": "4a17c3cafef8eee184ae42af",
-      "topic": "F1",
-      "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGhIR3N1clpVT09uWWFiTFQxX1JacE9HNE1HM1pnQ2tYRWZySlpTZDlDUnlMVlpCVFJCZjRyUWtfaWZGeEVtanRoc3Jodm1SeWRWYTltR295RVgxMk8tbGZSSGkxUWxyTWtjTmlpaXAzMjkxM2VJZDNwaUJ3eThPRUxIbWdMMWZoUGhhQjBzVzdqVzFXZUlfQg?oc=5",
-      "source": "FIA",
-      "publisher": "Federation Internationale de l'Automobile",
-      "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
-      "published_utc": "2026-12-04T13:42:07+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "c99762429b14",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGhIR3N1clpVT09uWWFiTFQxX1JacE9HNE1HM1pnQ2tYRWZySlpTZDlDUnlMVlpCVFJCZjRyUWtfaWZGeEVtanRoc3Jodm1SeWRWYTltR295RVgxMk8tbGZSSGkxUWxyTWtjTmlpaXAzMjkxM2VJZDNwaUJ3eThPRUxIbWdMMWZoUGhhQjBzVzdqVzFXZUlfQg?oc=5",
-          "source": "FIA",
-          "publisher": "Federation Internationale de l'Automobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T13:42:07+00:00",
-          "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
-        }
-      ]
-    },
-    {
       "id": "ee45de872bf2b13ab20d82b6",
       "topic": "F1",
       "title": "2026 YAS MARINA EVENT - Federation Internationale de l'Automobile",
@@ -14491,6 +14295,559 @@
           "title": "Ben hodgkinson - RACER - Racing News"
         }
       ]
+    },
+    {
+      "id": "1fdb63c53b357e23eef04b8c",
+      "topic": "WRC",
+      "title": "WRC Rally Saudi Arabia 2027 - WRC.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdC0tX3VfZ0QwTkR0dXRJU1RkRDBIUUVHQldXQkhJbmRCcW5scGdqOE9LTDZKcnZsVjRUSXlxeGRNQnF0bTREdmJRX1J0NjRzUUY1aDRlRXJpcDV5Qk1hTk1Qc25ySS00ZVNfb1BhcGlWcGV5N0xGd1dTYUxuNmFuNTFHNU9tYTNLek5RVjNBX2ZLR2stVGZ3Qi1WcXczRi1raDNub3MzLTU?oc=5",
+      "source": "WRC Official",
+      "publisher": "WRC.com",
+      "description": "WRC Rally Saudi Arabia 2027 WRC.com",
+      "published_utc": "2026-12-04T07:43:37+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdC0tX3VfZ0QwTkR0dXRJU1RkRDBIUUVHQldXQkhJbmRCcW5scGdqOE9LTDZKcnZsVjRUSXlxeGRNQnF0bTREdmJRX1J0NjRzUUY1aDRlRXJpcDV5Qk1hTk1Qc25ySS00ZVNfb1BhcGlWcGV5N0xGd1dTYUxuNmFuNTFHNU9tYTNLek5RVjNBX2ZLR2stVGZ3Qi1WcXczRi1raDNub3MzLTU?oc=5",
+          "source": "WRC Official",
+          "publisher": "WRC.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T07:43:37+00:00",
+          "title": "WRC Rally Saudi Arabia 2027 - WRC.com"
+        }
+      ]
+    },
+    {
+      "id": "75e29be5876771b748cf3c32",
+      "topic": "other_motorsport",
+      "title": "【写真9】ルイス・ハミルトン（フェラーリ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rTmI0M21ydVEzZ1RlODhud3FfNjJXY25FY1lndWtjWU5wLXY2eFVZbl95cU1SZU13YUFGbzBBNDRNdExVdjdZNGR6MlE5OVEzamVoMEtVWXpyQjJFZDB6Vm1ua0ZuM3kyNHg2SU9B?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真9】ルイス・ハミルトン（フェラーリ） autosport web",
+      "published_utc": "2026-12-04T02:54:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rTmI0M21ydVEzZ1RlODhud3FfNjJXY25FY1lndWtjWU5wLXY2eFVZbl95cU1SZU13YUFGbzBBNDRNdExVdjdZNGR6MlE5OVEzamVoMEtVWXpyQjJFZDB6Vm1ua0ZuM3kyNHg2SU9B?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:54:00+00:00",
+          "title": "【写真9】ルイス・ハミルトン（フェラーリ） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7479ebc267991b5023b80c38",
+      "topic": "Dakar",
+      "title": "48 Dakar - SSV 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaZF8xMzlVY3JLamV0TjlmOGZMRTZXakpIbm1hbEwzZ2p6Q0NpVC13SjdkdEhwWm5nSXJRUTZnYlZFakppelRrY3Y1YWs4SktyRU1sa1pheWFCbVNwRFhDWnBLQ2ZQS3BTSEFRVEZIU1B2aDg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "48 Dakar - SSV 2026 eWRC-results.com",
+      "published_utc": "2026-12-04T13:32:16+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaZF8xMzlVY3JLamV0TjlmOGZMRTZXakpIbm1hbEwzZ2p6Q0NpVC13SjdkdEhwWm5nSXJRUTZnYlZFakppelRrY3Y1YWs4SktyRU1sa1pheWFCbVNwRFhDWnBLQ2ZQS3BTSEFRVEZIU1B2aDg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:32:16+00:00",
+          "title": "48 Dakar - SSV 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "077540e282dbc9b492cfdc34",
+      "topic": "WRC",
+      "title": "Omelka Dominik / Kunst Jakub | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHEwUmh1aWJBTTRHTUQ3a2s1Nmp4YzM3SmVZa2ExV0R3SWFnamdkX0hvckhIMjRtZVlIVWQ1SEJIb0xGZjlLcjRYY3JZRS1yaTVCT2lRQVhuU3piQ0l3djFEYU4zNE9JWUVJb1M0c2RUUXBBdnZMM2pQM01YVFFfWmRPdTlkZw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Omelka Dominik / Kunst Jakub | 16 Mikuláš Rally Slušovice 2026 eWRC-results.com",
+      "published_utc": "2026-12-04T01:39:49+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHEwUmh1aWJBTTRHTUQ3a2s1Nmp4YzM3SmVZa2ExV0R3SWFnamdkX0hvckhIMjRtZVlIVWQ1SEJIb0xGZjlLcjRYY3JZRS1yaTVCT2lRQVhuU3piQ0l3djFEYU4zNE9JWUVJb1M0c2RUUXBBdnZMM2pQM01YVFFfWmRPdTlkZw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:39:49+00:00",
+          "title": "Omelka Dominik / Kunst Jakub | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a6af9803dfd2c862a3ecb570",
+      "topic": "WRC",
+      "title": "Bellandi C. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TVhzWlU0Y05sX1h4Q0pnb0MtLXlwTl9OMDQtbDVKY182akhCMG5tbWpXN0JXa0Q4WUI5LWo0WU15TmNPYUE3bXU4QncySVNXcnhtMHRhNTZLX3p1bnBZ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bellandi C. eWRC-results.com",
+      "published_utc": "2026-12-04T14:46:50+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TVhzWlU0Y05sX1h4Q0pnb0MtLXlwTl9OMDQtbDVKY182akhCMG5tbWpXN0JXa0Q4WUI5LWo0WU15TmNPYUE3bXU4QncySVNXcnhtMHRhNTZLX3p1bnBZ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:46:50+00:00",
+          "title": "Bellandi C. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8340beab10de8b5c9ced536f",
+      "topic": "WRC",
+      "title": "Fournier André - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jQkxrMzZzbl9aeFExN3ozeE9vMkppQ0cxNnpSN2Z4cEFFdmg0TFRXazRfOFNPcmlSXzNzbVdqTlh0eE1paTFjUnl2cl81Q0hFdWV5ZTJXVWJzSGt3V3hNc3hwTnE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Fournier André eWRC-results.com",
+      "published_utc": "2026-12-04T13:37:53+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jQkxrMzZzbl9aeFExN3ozeE9vMkppQ0cxNnpSN2Z4cEFFdmg0TFRXazRfOFNPcmlSXzNzbVdqTlh0eE1paTFjUnl2cl81Q0hFdWV5ZTJXVWJzSGt3V3hNc3hwTnE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:37:53+00:00",
+          "title": "Fournier André - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f953c8e58bf31a167e00c615",
+      "topic": "WRC",
+      "title": "de Souza Amorim Bento | 13 Rallye Automobile Monte-Carlo 1934 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdE8yMUdtT2luVEZ2Y1FSbTlKblBHS3lVblFBT3V1cE9MZlYxVTR3YjkzR1pwT3FxQ0pxVnhiNGFyNVNReEN1ZmllbXNEbnlyZkZUeUJmeG11WTA1N2Rwam5ZaUJUbHFKMGMxN255ZmJIRlNvVGxmMGNPSWFUM3VVTDBVLVZwSlBkb21ickRn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "de Souza Amorim Bento | 13 Rallye Automobile Monte-Carlo 1934 eWRC-results.com",
+      "published_utc": "2026-12-04T09:59:44+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdE8yMUdtT2luVEZ2Y1FSbTlKblBHS3lVblFBT3V1cE9MZlYxVTR3YjkzR1pwT3FxQ0pxVnhiNGFyNVNReEN1ZmllbXNEbnlyZkZUeUJmeG11WTA1N2Rwam5ZaUJUbHFKMGMxN255ZmJIRlNvVGxmMGNPSWFUM3VVTDBVLVZwSlBkb21ickRn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T09:59:44+00:00",
+          "title": "de Souza Amorim Bento | 13 Rallye Automobile Monte-Carlo 1934 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "bd5e2dfecd09ee054cfbc10d",
+      "topic": "WRC",
+      "title": "Bixley Indiana - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CTGlWMDNfcGdLUjE0bDZSLXc3R2FqSmRlWmljazRJYTVpWXZ6dml5aElVUVRKcWREa2Y1bWZGVHVFTHRseTZjMFE0eTV5eTRac2tkSFMwdnUyOTMxQlJjb2dyQVZjUjg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bixley Indiana eWRC-results.com",
+      "published_utc": "2026-12-04T14:15:20+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CTGlWMDNfcGdLUjE0bDZSLXc3R2FqSmRlWmljazRJYTVpWXZ6dml5aElVUVRKcWREa2Y1bWZGVHVFTHRseTZjMFE0eTV5eTRac2tkSFMwdnUyOTMxQlJjb2dyQVZjUjg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:15:20+00:00",
+          "title": "Bixley Indiana - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "aaed91437c8c35abb3bce1de",
+      "topic": "WRC",
+      "title": "Martini Miki - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9taVNxcm1iaW04MnBDTkFJd195M25vaVYxekd2UjZQMjlNdnZnVno1bHpBQmdmYTVaUHVhd3JwY1ZIbTZ6UFNKOTNBal91enZldjRGa29iMUhlRnV2bW80a2ZkQzI?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Martini Miki eWRC-results.com",
+      "published_utc": "2026-12-04T12:41:17+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9taVNxcm1iaW04MnBDTkFJd195M25vaVYxekd2UjZQMjlNdnZnVno1bHpBQmdmYTVaUHVhd3JwY1ZIbTZ6UFNKOTNBal91enZldjRGa29iMUhlRnV2bW80a2ZkQzI?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:41:17+00:00",
+          "title": "Martini Miki - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "40047e6177109407ac1f04ef",
+      "topic": "IndyCar",
+      "title": "Jack Jeffers Wants Texas Connection After First INDY NXT Test - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZlBINGNDWXhwTTF1WlRuZ3JvYW5zcDNoc2gyQ09HV3RKRGo0N0ZBYXQ1b1NmODN3ZFI1SzJRZVNsbzlmV0lrR0FpN04teWo0NFNfMDE3Vzc1eERpU0w4V05LLTIzMHA2akNFV2Z3?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Jack Jeffers Wants Texas Connection After First INDY NXT Test INDYCAR.com",
+      "published_utc": "2026-12-03T17:28:51+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "dd08ef1fd62e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZlBINGNDWXhwTTF1WlRuZ3JvYW5zcDNoc2gyQ09HV3RKRGo0N0ZBYXQ1b1NmODN3ZFI1SzJRZVNsbzlmV0lrR0FpN04teWo0NFNfMDE3Vzc1eERpU0w4V05LLTIzMHA2akNFV2Z3?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:28:51+00:00",
+          "title": "Jack Jeffers Wants Texas Connection After First INDY NXT Test - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "b4ee737bb8a0f8324c1efad2",
+      "topic": "F1",
+      "title": "FORMULA 1 AWS HUNGARIAN GRAND PRIX 2026 - Budapest - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0l4TDNwVDBXRThVTU4xUGtkR2JUQS1QOUpha2paMWdra1pURkhEbk9KOXlDaHdUQ2lkOXZrTjR6dFJwRy0yeGtiYnRQa0QtT0oxUDgybHZjT2ZneHFWOGhkQm9mM1gxUy1XRlhlbEMxZnRxRnd5a0xuajZnUXllT3M2bXNUQWRpS2czcmZHM3RBNlpuczdtVm5mb0w?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 AWS HUNGARIAN GRAND PRIX 2026 - Budapest Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-04T13:24:09+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "b0116df1633d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0l4TDNwVDBXRThVTU4xUGtkR2JUQS1QOUpha2paMWdra1pURkhEbk9KOXlDaHdUQ2lkOXZrTjR6dFJwRy0yeGtiYnRQa0QtT0oxUDgybHZjT2ZneHFWOGhkQm9mM1gxUy1XRlhlbEMxZnRxRnd5a0xuajZnUXllT3M2bXNUQWRpS2czcmZHM3RBNlpuczdtVm5mb0w?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:24:09+00:00",
+          "title": "FORMULA 1 AWS HUNGARIAN GRAND PRIX 2026 - Budapest - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "f4d95f2ecc08d60657c25f88",
+      "topic": "F1",
+      "title": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026 - Monza - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTBqbjBYVHRVTEVEcWlTLWxaNHhPWnVKT2c4WXpDczVrcEY4NGlsSGRNbmdOM1VSemt4MkdDRVJ6SGh4YWYxZnM4WVRnSFdka2cyOXZLRHJlemdfQ3ZUeHRrMFRRTUpHam91VWYtM3BCVV83MVNFOXh0TkE5NUozbEM4YTVFbmJLckx1b3VWVXp2VjdaMXVZOHZxVjJuRm8?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026 - Monza Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-04T11:31:35+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "49ec266b6089",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTBqbjBYVHRVTEVEcWlTLWxaNHhPWnVKT2c4WXpDczVrcEY4NGlsSGRNbmdOM1VSemt4MkdDRVJ6SGh4YWYxZnM4WVRnSFdka2cyOXZLRHJlemdfQ3ZUeHRrMFRRTUpHam91VWYtM3BCVV83MVNFOXh0TkE5NUozbEM4YTVFbmJLckx1b3VWVXp2VjdaMXVZOHZxVjJuRm8?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:31:35+00:00",
+          "title": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026 - Monza - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "24efe44163c038388c1d85b5",
+      "topic": "F1",
+      "title": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026 - Madrid Qualifying Session Sector Analysis - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmlsVGFyMkdsUWJBVm5TZDBvV1BVSWFNQzNaMG5EU05mUWl5Wm1BUXB0aWxMcFc3d1hpUV9Gbi1raFVJUkVBUjhlNWhaOEQ2MVN5QW45NEZzTHE5TXpSb3lobnh3YlVxbTBlb0V4SV8zRXVuUkNqLV9sU3E0MllqRUM4cDhRTmZHcHI4bWZZbVd0Vlp6blNiekpOWWM3aTBPZkNNemZUMA?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026 - Madrid Qualifying Session Sector Analysis Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-04T12:51:25+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmlsVGFyMkdsUWJBVm5TZDBvV1BVSWFNQzNaMG5EU05mUWl5Wm1BUXB0aWxMcFc3d1hpUV9Gbi1raFVJUkVBUjhlNWhaOEQ2MVN5QW45NEZzTHE5TXpSb3lobnh3YlVxbTBlb0V4SV8zRXVuUkNqLV9sU3E0MllqRUM4cDhRTmZHcHI4bWZZbVd0Vlp6blNiekpOWWM3aTBPZkNNemZUMA?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:51:25+00:00",
+          "title": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026 - Madrid Qualifying Session Sector Analysis - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "a67cbab53227e8e217ef15e7",
+      "topic": "F1",
+      "title": "2026 Abu Dhabi GP FP2: Onboard with Lando Norris for the fastest lap of Friday practice - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYndublZkTHRVMURpaTZMUzE5eFNreTlzN2dkbDVueUpBR2RJV0JHaU9zQ2hUQUItT0pZU0VsUlA5WnV5SkF4czU2cnFVZjByUlp4dEZxMUh6LVRCdDM0MUl1bjlTMVpCM29tbjR5UmJSWEIxSEdKcXRjQ003ckFTVXo2Q0xqUWlKLW40c24tU1NlZGRuY0RKQ1RlbG82VU9OZ3VNUHFBVF9KbS1lQnE3RHZIMGV6UWxkUzJZaUxhOUQ0cVh0d3NJZWxIUTh4SENVdklUeWZZRQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "2026 Abu Dhabi GP FP2: Onboard with Lando Norris for the fastest lap of Friday practice Formula 1",
+      "published_utc": "2026-12-04T14:49:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYndublZkTHRVMURpaTZMUzE5eFNreTlzN2dkbDVueUpBR2RJV0JHaU9zQ2hUQUItT0pZU0VsUlA5WnV5SkF4czU2cnFVZjByUlp4dEZxMUh6LVRCdDM0MUl1bjlTMVpCM29tbjR5UmJSWEIxSEdKcXRjQ003ckFTVXo2Q0xqUWlKLW40c24tU1NlZGRuY0RKQ1RlbG82VU9OZ3VNUHFBVF9KbS1lQnE3RHZIMGV6UWxkUzJZaUxhOUQ0cVh0d3NJZWxIUTh4SENVdklUeWZZRQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:49:00+00:00",
+          "title": "2026 Abu Dhabi GP FP2: Onboard with Lando Norris for the fastest lap of Friday practice - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "0f5d15aae18c52dbaa126346",
+      "topic": "F1",
+      "title": "FP1 run in Abu Dhabi ‘a nice surprise’ – Vandoorne - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEJGS3FKMVVFb2VHS1hOdjFwZk1jQzFXZFhYYndTZU92OGJUeUpCZC1ER200cnlzek9jSXlYSzdQci11dW90U21JQ1BUaEVXYUsyMExkaU95UWFTNExTYWFBWUoteUNBZEhicDV2dVdVN3Jfa2tFbERncmNYN0pDY0VYLTNPSlFaZTcwVGtoQkxHbmJqeS1fX29vNERVNjhRTXc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "FP1 run in Abu Dhabi ‘a nice surprise’ – Vandoorne Formula 1",
+      "published_utc": "2026-12-04T14:53:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEJGS3FKMVVFb2VHS1hOdjFwZk1jQzFXZFhYYndTZU92OGJUeUpCZC1ER200cnlzek9jSXlYSzdQci11dW90U21JQ1BUaEVXYUsyMExkaU95UWFTNExTYWFBWUoteUNBZEhicDV2dVdVN3Jfa2tFbERncmNYN0pDY0VYLTNPSlFaZTcwVGtoQkxHbmJqeS1fX29vNERVNjhRTXc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:53:00+00:00",
+          "title": "FP1 run in Abu Dhabi ‘a nice surprise’ – Vandoorne - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "a454a3bab7add0eb08a6ffd4",
+      "topic": "F1",
+      "title": "2026 Abu Dhabi GP FP2: Gasly apologises after Hulkenberg near-miss - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmRtZ2VVZWNhZy1fNF9uX3p3T3JpSWJmUTdiYnVpUExsM3R5bTYxYzBWa2hTUFR1UDZMSS1DVzhPdWN1WVRZUXZsTTAxbElWbE5tX2k5cTZtcFhHU0ZjN0dLNTlRUzduSER2b2F5MnlYOGNyNWlHUlRiUVd2cS1wbnhIVUFvWmVzVFkxdW5lSGM3MXpvSkpGZGgtcENhaFNnRUI0MnNkSklPcnNZWDBqX0RHNDNtUTFFOU0w?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "2026 Abu Dhabi GP FP2: Gasly apologises after Hulkenberg near-miss Formula 1",
+      "published_utc": "2026-12-04T14:27:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmRtZ2VVZWNhZy1fNF9uX3p3T3JpSWJmUTdiYnVpUExsM3R5bTYxYzBWa2hTUFR1UDZMSS1DVzhPdWN1WVRZUXZsTTAxbElWbE5tX2k5cTZtcFhHU0ZjN0dLNTlRUzduSER2b2F5MnlYOGNyNWlHUlRiUVd2cS1wbnhIVUFvWmVzVFkxdW5lSGM3MXpvSkpGZGgtcENhaFNnRUI0MnNkSklPcnNZWDBqX0RHNDNtUTFFOU0w?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:27:00+00:00",
+          "title": "2026 Abu Dhabi GP FP2: Gasly apologises after Hulkenberg near-miss - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "38964d8330c5782caf525f3a",
+      "topic": "F1",
+      "title": "McLaren F1 Team Christmas Jumpers , McLaren F1 Racing Christmas Jumpers - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPanV3dkgzLWhqTHllMThhcGExNENuOHFsZ3N3ZGVoS2lHallsQldZTXlhaEstNmFaNHFnYlBjb21CU0owWVFIdjh2UGxlcFZGZ3BPQ0xwRlBRYWRxV1E2UWp2TFh5TkxCOVlFREFhb0RIZDhaS21wVTRGZEhHOGtkbmo3LWh6emNvMzduNzhxYk1wallWRzVwS2F1ZjFpQkRHS1U3cm5sVWpXVFlSbXZ5N05nNzJEZ2IwWTI0T0lYVGJNMk5yRHFLT1lUYVFMcHI3VkEyUS1BaG40MTdhSmx5Q2RB?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "McLaren F1 Team Christmas Jumpers , McLaren F1 Racing Christmas Jumpers F1 Store",
+      "published_utc": "2026-12-04T12:32:41+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPanV3dkgzLWhqTHllMThhcGExNENuOHFsZ3N3ZGVoS2lHallsQldZTXlhaEstNmFaNHFnYlBjb21CU0owWVFIdjh2UGxlcFZGZ3BPQ0xwRlBRYWRxV1E2UWp2TFh5TkxCOVlFREFhb0RIZDhaS21wVTRGZEhHOGtkbmo3LWh6emNvMzduNzhxYk1wallWRzVwS2F1ZjFpQkRHS1U3cm5sVWpXVFlSbXZ5N05nNzJEZ2IwWTI0T0lYVGJNMk5yRHFLT1lUYVFMcHI3VkEyUS1BaG40MTdhSmx5Q2RB?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:32:41+00:00",
+          "title": "McLaren F1 Team Christmas Jumpers , McLaren F1 Racing Christmas Jumpers - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "9f10e6034a29a01e18d961b6",
+      "topic": "F1",
+      "title": "Abu Dhabi GP: Toto Wolff justifies Cadillac comments - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0MyWVFWeGtzMElld1dZVmdMTnVtUEFkaktodXZSdzliTnl0OWR2c0p5OFNBSzRoNTZfVlZDcnZXbnQyZkxhVVBLMHhWTlNXRHFOeHA4LURENmJmdTNXSFZHNXR3QWtXS3VHZ2c2X2Z5dGxFbHdCcHJITVhTTnBEZDF1VWxHYm5VeVFvOWJaV21VeFpBZXhLVFZkYw?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Abu Dhabi GP: Toto Wolff justifies Cadillac comments Sky Sports",
+      "published_utc": "2026-12-04T12:26:27+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0MyWVFWeGtzMElld1dZVmdMTnVtUEFkaktodXZSdzliTnl0OWR2c0p5OFNBSzRoNTZfVlZDcnZXbnQyZkxhVVBLMHhWTlNXRHFOeHA4LURENmJmdTNXSFZHNXR3QWtXS3VHZ2c2X2Z5dGxFbHdCcHJITVhTTnBEZDF1VWxHYm5VeVFvOWJaV21VeFpBZXhLVFZkYw?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:26:27+00:00",
+          "title": "Abu Dhabi GP: Toto Wolff justifies Cadillac comments - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "693d40ceca65663d15cf69d9",
+      "topic": "NASCAR",
+      "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Cup Series latest news | News and Results from NASCAR NASCAR.com",
+      "published_utc": "2026-12-03T15:24:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T15:24:06+00:00",
+          "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "a13804e07285d594982ddeb2",
+      "topic": "NASCAR",
+      "title": "Josh Berry - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZWTNqVTJoeGNfdVd5TnJzYk5oNGFKWXBJSTQyNmwzRnE2cnBkZTVsOWtySHhUSXNvSGwwd1ZYZjNRVjVydEl6dHdQZXluQ3ZQTkpHdQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Josh Berry NASCAR.com",
+      "published_utc": "2026-12-04T12:18:08+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZWTNqVTJoeGNfdVd5TnJzYk5oNGFKWXBJSTQyNmwzRnE2cnBkZTVsOWtySHhUSXNvSGwwd1ZYZjNRVjVydEl6dHdQZXluQ3ZQTkpHdQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:18:08+00:00",
+          "title": "Josh Berry - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "b82df10cc18052a36210fa8d",
+      "topic": "WEC",
+      "title": "Capacity 48-Car Grid Announced For 2027 European Le Mans Series",
+      "url": "https://www.dailysportscar.com/2026/12/04/capacity-48-car-grid-announced-for-2027-european-le-mans-series.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "The European Le Mans Series will feature a record 48-car field in 2027, with the ACO's leading European endurance series once again heavily oversubscribed.",
+      "published_utc": "2026-12-04T14:11:54+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/12/04/capacity-48-car-grid-announced-for-2027-european-le-mans-series.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-04T14:11:54+00:00",
+          "title": "Capacity 48-Car Grid Announced For 2027 European Le Mans Series"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T15:11:54+01:00",
+      "article_modified_raw": "2026-12-04T22:23:47+01:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],
