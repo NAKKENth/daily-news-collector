@@ -1,9 +1,9 @@
 # motorsport | 2026-12-04 JST | 対象日と日時不明
-生成 2026-12-05T01:44:43+00:00 / 候補 545件
+生成 2026-12-05T07:30:33+00:00 / 候補 545件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:partial, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autoracer:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:failed, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (57)
 ### F1
@@ -118,17 +118,17 @@ C0045 Leclerc minimizza: “Le onde? Immagino se ne sia parlato molto sui social
 C0378 Lewis Hamilton and Charles Leclerc blessed with 'hardwired' defence over Ferrari clashes | RacingNews365 | 12/04 21:30 article_metadata | https://racingnews365.com/lewis-hamilton-and-charles-leclerc-blessed-with-hardwired-defence-over-ferrari-clashes
 C0063 Liam Lawson to make Arvid Lindblad change following clash talks | RacingNews365 | 12/04 03:15 article_metadata | https://racingnews365.com/liam-lawson-to-make-arvid-lindblad-change-following-clash-talks
 C0051 Lindblad: “Il bilancio di quest’anno è stato positivo” | FormulaPassion | 12/04 00:00 feed_published | https://www.formulapassion.it/f1/f1-news/lindblad-bilancio-quest-anno-e-stato-positivo
-C0373 LIVE: Reaction as McLaren strikes back in Abu Dhabi FP2 as fierce Red Bull fight intensifies | RacingNews365 | 12/04 23:03 feed_published | https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-2
-C0381 LIVE: Reaction as Verstappen beats Ferrari drivers to top spot in Abu Dhabi FP1 | RacingNews365 | 12/04 19:33 feed_published | https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-1
+C0373 LIVE: Reaction as McLaren strikes back in Abu Dhabi FP2 as fierce Red Bull fight intensifies | RacingNews365 | 12/04 23:03 article_metadata | https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-2
+C0381 LIVE: Reaction as Verstappen beats Ferrari drivers to top spot in Abu Dhabi FP1 | RacingNews365 | 12/04 19:33 article_metadata | https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-1
 C0198 Lähteet: Rallin MM-sarjan rengastoimittaja aloittanut F1-rengastestit | Rallit | 12/04 16:40 feed_published | https://www.rallit.fi/lahteet-rallin-mm-sarjan-rengastoimittaja-aloittanut-f1-rengastestit
 C0046 Marquez, il discorso di addio alla Ducati in lacrime: “Ho fatto tutto con il cuore, mi avete regalato una seconda giovinezza” | FormulaPassion | 12/04 02:10 feed_published | https://www.formulapassion.it/motogp/motogp-news/marquez-discorso-addio-alla-ducati-in-lacrime-tutto-con-il-cuore-regalato-seconda-giovinezza
 C0359 Max Verstappen dominates Abu Dhabi GP FP1 on final Friday of 2026 season | GPblog | 12/04 19:30 feed_published | https://www.gpblog.com/en/breaking-news/max-verstappen-dominates-abu-dhabi-gp-fp1-on-final-friday-of-2026-season
-C0393 Max Verstappen expecting second child as Lewis Hamilton demands 'rescue mission' – RacingNews365 Review | RacingNews365 | 12/04 06:00 feed_published | https://racingnews365.com/max-verstappen-expecting-second-child-as-lewis-hamilton-demands-rescue-mission-racingnews365-review
-C0382 Max Verstappen fires warning shot in Abu Dhabi FP1 with ominous Red Bull pace | RacingNews365 | 12/04 19:31 feed_published | https://racingnews365.com/max-verstappen-fires-warning-shot-in-abu-dhabi-fp1-with-ominous-red-bull-pace
-C0065 Max Verstappen highlights desire to team up with Kimi Antonelli | RacingNews365 | 12/04 01:45 feed_published | https://racingnews365.com/max-verstappen-highlights-desire-to-team-up-with-kimi-antonelli
+C0393 Max Verstappen expecting second child as Lewis Hamilton demands 'rescue mission' – RacingNews365 Review | RacingNews365 | 12/04 06:00 article_metadata | https://racingnews365.com/max-verstappen-expecting-second-child-as-lewis-hamilton-demands-rescue-mission-racingnews365-review
+C0382 Max Verstappen fires warning shot in Abu Dhabi FP1 with ominous Red Bull pace | RacingNews365 | 12/04 19:31 article_metadata | https://racingnews365.com/max-verstappen-fires-warning-shot-in-abu-dhabi-fp1-with-ominous-red-bull-pace
+C0065 Max Verstappen highlights desire to team up with Kimi Antonelli | RacingNews365 | 12/04 01:45 article_metadata | https://racingnews365.com/max-verstappen-highlights-desire-to-team-up-with-kimi-antonelli
 C0189 Max Verstappen honours late uncle with touching tribute at F1 Abu Dhabi GP | Motorsport EN F1 | 12/04 19:30 feed_published | https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343
 C0365 Max Verstappen misses annual F1 dinner in Abu Dhabi | GPblog | 12/04 16:41 feed_published | https://www.gpblog.com/en/news/max-verstappen-misses-annual-f1-dinner-in-abu-dhabi
-C0392 Max Verstappen prepares for fight as McLaren dealt alarming message | RacingNews365 | 12/04 14:30 feed_published | https://racingnews365.com/max-verstappen-prepares-for-fight-as-mclaren-dealt-alarming-message
+C0392 Max Verstappen prepares for fight as McLaren dealt alarming message | RacingNews365 | 12/04 14:30 article_metadata | https://racingnews365.com/max-verstappen-prepares-for-fight-as-mclaren-dealt-alarming-message
 C0385 Max Verstappen to carry tribute in Abu Dhabi after death of family member | RacingNews365 | 12/04 17:45 feed_published | https://racingnews365.com/max-verstappen-to-carry-tribute-in-abu-dhabi-after-death-of-family-member
 C0039 Max Verstappenin viimeinen kisa luottomiehensä kanssa varmistui – ”Tulen kaipaamaan häntä” | Rallit | 12/04 02:30 feed_published | https://www.rallit.fi/max-verstappenin-viimeinen-kisa-luottomiehensa-kanssa-varmistui-tulen-kaipaamaan-hanta
 C0371 McLaren reveal 'plan in place' with Red Bull over Gianpiero Lambiase exit | RacingNews365 | 12/04 23:49 feed_published | https://racingnews365.com/mclaren-reveal-agreement-with-red-bull-over-gianpiero-lambiase-exit-plan
@@ -179,15 +179,15 @@ C0195 Video: Ott Tänak käskyttää Toyotan uutuutta – tähtikuskeilla kiirei
 C0199 Video: Ott Tänak puts Toyota’s new car through its paces as star drivers face busy week | RallyJournal | 12/04 20:15 article_metadata | https://rallyjournal.com/video-ott-tanak-puts-toyotas-new-car-through-its-paces-as-star-drivers-face-busy-week
 ### WEC
 C0347 2027 Ferrari Hypercar Named 499 P2 | DailySportscar | 12/04 20:12 article_metadata | https://www.dailysportscar.com/2026/12/04/2027-ferrari-hypercar-named-499-p2.html
-C0344 42 Teams Set To Participate In IMSA Sanctioned Test | DailySportscar | 12/04 21:34 feed_published | https://www.dailysportscar.com/2026/12/04/42-teams-set-to-participate-in-imsa-sanctioned-test.html
-C0054 Campbell Completes Myers Riley GTD Effort At Daytona | DailySportscar | 12/04 00:00 feed_published | https://www.dailysportscar.com/2026/12/03/campbell-completes-myers-riley-gtd-effort-at-daytona.html
+C0344 42 Teams Set To Participate In IMSA Sanctioned Test | DailySportscar | 12/04 21:34 article_metadata | https://www.dailysportscar.com/2026/12/04/42-teams-set-to-participate-in-imsa-sanctioned-test.html
+C0054 Campbell Completes Myers Riley GTD Effort At Daytona | DailySportscar | 12/04 00:00 article_metadata | https://www.dailysportscar.com/2026/12/03/campbell-completes-myers-riley-gtd-effort-at-daytona.html
 C0342 Capacity 48-Car Grid Announced For 2027 ELMS | DailySportscar | 12/04 23:11 feed_published | https://www.dailysportscar.com/2026/12/04/capacity-48-car-grid-announced-for-2027-elms.html
 C0204 Fenestraz Moves to Prototype Racing With Vector Sport | Sportscar365 | 12/04 19:34 feed_published | https://sportscar365.com/lemans/elms/fenestraz-moves-to-prototype-racing-with-vector-sport
 C0203 Ferrari Reveals 499 P2 Name for Updated Hypercar | Sportscar365 | 12/04 20:20 feed_published | https://sportscar365.com/lemans/wec/ferrari-reveals-499-p2-name-for-updated-hypercar
 C0163 Grove Switches to Ford for Bathurst 12H Return | Sportscar365 | 12/04 13:51 feed_published | https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return
 C0040 Ilott Headlines New-Look BHA with PR1/Mathiasen Lineup | Sportscar365 | 12/04 01:30 feed_published | https://sportscar365.com/imsa/iwsc/ilott-headlines-new-look-bha-with-pr1-mathiasen-lineup
-C0052 Ilott Joins Goikhberg At Herta-PR1 Mathiasen | DailySportscar | 12/04 01:30 feed_published | https://www.dailysportscar.com/2026/12/03/ilott-joins-goikhberg-at-herta-pr1-mathiasen.html
-C0053 Inside The Ford GT41 Launch, Part 2: What They’re Saying | DailySportscar | 12/04 00:01 feed_published | https://www.dailysportscar.com/2026/12/03/inside-the-ford-gt41-launch-part-2-what-theyre-saying.html
+C0052 Ilott Joins Goikhberg At Herta-PR1 Mathiasen | DailySportscar | 12/04 01:30 article_metadata | https://www.dailysportscar.com/2026/12/03/ilott-joins-goikhberg-at-herta-pr1-mathiasen.html
+C0053 Inside The Ford GT41 Launch, Part 2: What They’re Saying | DailySportscar | 12/04 00:01 article_metadata | https://www.dailysportscar.com/2026/12/03/inside-the-ford-gt41-launch-part-2-what-theyre-saying.html
 C0202 More Than 40 Cars Expected for IMSA-Sanctioned Daytona Test | Sportscar365 | 12/04 21:29 feed_published | https://sportscar365.com/imsa/iwsc/more-than-40-cars-expected-for-imsa-sanctioned-daytona-test
 C0041 NBC Sports Reveals 2027 IMSA Coverage Across Three Channels | Sportscar365 | 12/04 00:17 feed_published | https://sportscar365.com/imsa/impc/nbc-sports-2027-imsa-coverage-across-nbc-peacock-nbcsn
 C0206 PMAP Talent Pool Expands for Next Year; Trulli Retained | Sportscar365 | 12/04 17:35 feed_published | https://sportscar365.com/other-series/pmap/pmap-talent-pool-expands-for-next-year-trulli-retained
@@ -203,6 +203,3 @@ C0343 Young Talents Join United For 2027 ELMS Campaign | DailySportscar | 12/04 
 C0162 Official Pre-Season Testing Returns to Regular Schedule | Sportscar365 | 12/04 16:29 feed_published | https://sportscar365.com/other-series/super-gt/official-pre-season-testing-returns-to-regular-schedule
 C0328 スーパーGT、100戦突破者＆引退ドライバーなど様々な“ヒーロー”を称える。2035年に向けた中長期ビジョンも打ち上げ……「3つの大義」示す | Motorsport JP | 12/04 22:11 feed_published | https://jp.motorsport.com/supergt/news/super-gt-heroes-2026/10880292
 
-## discovery (294)
-### F1
-C0100 'A successful couple of weeks' - Piastri pleased with McLaren's recent races | Formula 1 | 12/04 01:09 discovery_index | 見出し検索・詳細JSON参照

@@ -1,4 +1,4 @@
-# pc_ai | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# pc_ai | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## direct (176)
 ### pc
 C0109 Microsoft AI CEO Says AI Models Communicated In Morse Code Through CPU Cache During Testing, But Insists AI Is Not Fundamentally Unsafe | Wccftech | 12/04 03:31 feed_published | https://wccftech.com/microsoft-ai-ceo-mustafa-suleyman-says-ai-models-communicated-in-morse-code-through-cpu-cache-during-testing-but-insists-ai-is-not-fundamentally-unsafe
@@ -34,7 +34,7 @@ C0096 Warren tears into Nvidia’s Huang over China chip sales and Trump ties | 
 C0317 Xiaomi 18 seemingly shows up on Geekbench confirming its chipset | GSMArena | 12/04 23:06 article_metadata | https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php
 C0160 Öffentliche Anhörung: Jensen Huang im Kreuzverhör, weitere Vorladungen folgen | ComputerBase | 12/04 07:08 feed_published | https://www.computerbase.de/news/wirtschaft/oeffentliche-anhoerung-jensen-huang-im-kreuzverhoer-weitere-vorladungen-folgen.100664
 C0398 “We Make Baldur’s Gate 3 Look Like a Linear Game” – Divinity’s World Design Will Give Players The Freedom To Reshape It With Their Actions | Wccftech | 12/04 19:56 feed_published | https://wccftech.com/baldurs-gate-3-linear-game-divinitys-world-design-reshape
-C0218 プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞ [Sponsored] | PC Watch | 12/04 11:00 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2161736.html
+C0218 プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞ | PC Watch | 12/04 11:00 article_metadata | https://pc.watch.impress.co.jp/docs/topic/special/2161736.html
 C0250 ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売 | PC Watch | 12/04 15:46 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162038.html
 C0164 メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた | PC Watch | 12/04 06:12 article_metadata | https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html
 C0252 ロジクールのラピッドトリガー対応ゲーミングマウスが6,250円引き | PC Watch | 12/04 12:12 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161923.html
@@ -61,9 +61,9 @@ C0102 Aura’s best digital photo frame is cheaper than ever ahead of the holida
 C0323 BBC iPlayer for Apple TV finally supports 4K | 9to5Mac | 12/04 22:29 feed_published | https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k
 C0349 Chrome に成りすます Android マルウェア「TZRat」が発見。画面を勝手に外部へ送信 | HelenTech | 12/04 13:44 article_metadata | https://helentech.jp/news-android-malware-tzrat-discovered-94446
 C0348 Chrome、2027 年 3 月から ECDSA P-256 認証局の信頼を停止。未対応サイトは全画面警告へ | HelenTech | 12/04 20:47 article_metadata | https://helentech.jp/news-chrome-stops-trusting-ecdsa-p256-ca-keys-94451
-C0384 Cognition reaches $78B valuation just 3 months after hitting $48B | TechCrunch | 12/04 06:43 feed_published | https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b
+C0384 Cognition reaches $78B valuation just 3 months after hitting $48B | TechCrunch | 12/04 06:43 article_metadata | https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b
 C0373 Data centers and startups face big changes with new permitting bill | TechCrunch | 12/04 23:14 feed_published | https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill
-C0098 Dew’s new web browser is an Arc alternative with AI agents | TechCrunch | 12/04 00:17 feed_published | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents
+C0098 Dew’s new web browser is an Arc alternative with AI agents | TechCrunch | 12/04 00:17 article_metadata | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents
 C0386 DoorDash systems were hacked using ‘automated AI tools’ | The Verge | 12/04 22:57 feed_published | https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
 C0328 Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more | 9to5Mac | 12/04 07:00 feed_published | https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more
 C0106 Flock is laying off 28 percent of its workers after ‘challenging’ year | The Verge | 12/04 01:16 feed_published | https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year
@@ -72,10 +72,10 @@ C0075 Google gives Googlebook OS some much-needed attention in big December upda
 C0100 Google has a new game-making tool for ‘co-creation’ with AI | The Verge | 12/04 03:00 feed_published | https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming
 C0352 Google Meet ハードウェア、コンパニオンモードからの会議室操作に対応へ。管理設定を先行提供 | HelenTech | 12/04 11:40 article_metadata | https://helentech.jp/news-google-meet-hardware-adds-companion-room-controls-94426
 C0202 Google prepares Computer Use for Antigravity on macOS | TestingCatalog | 12/04 07:36 feed_published | https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos
-C0090 Google’s newest app is a collaborative game builder, Pillowfort | TechCrunch | 12/04 03:00 feed_published | https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort
+C0090 Google’s newest app is a collaborative game builder, Pillowfort | TechCrunch | 12/04 03:00 article_metadata | https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort
 C0351 Google、2026 年 12 月の Workspace Drops を発表。Vids の 15 秒動画生成やチャットの会議要約など | HelenTech | 12/04 12:00 article_metadata | https://helentech.jp/news-google-announces-december-2026-workspace-drops-94431
 C0350 Google、過去 10 年で最大のデザイン刷新の背景を公開。グラデーション配色や単色アイコン、ロゴ微調整の意図など | HelenTech | 12/04 12:44 article_metadata | https://helentech.jp/news-google-details-ai-era-gradient-redesign-94434
-C0379 Inference startup Baseten raises $3B at $30B valuation | TechCrunch | 12/04 08:49 feed_published | https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation
+C0379 Inference startup Baseten raises $3B at $30B valuation | TechCrunch | 12/04 08:49 article_metadata | https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation
 C0070 iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works | 9to5Mac | 12/04 03:25 feed_published | https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works
 C0378 Jensen Huang lied to Congress and should be prosecuted, Warren says | TechCrunch | 12/04 09:14 feed_published | https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says
 C0505 Joint statement on transition to post-quantum cryptography | Anthropic | 日時不明 unknown | https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
@@ -86,7 +86,7 @@ C0079 Microsoft sued by families sick of data center’s 24/7 noise, high-pitche
 C0372 No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them) | TechCrunch | 12/04 23:29 feed_published | https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them
 C0077 NSA advises immediate transition to quantum-safe crypto. What you should know. | Ars Technica | 12/04 04:28 article_metadata | https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know
 C0326 Report: Apple’s global shipment share grew across three major product categories in Q3 | 9to5Mac | 12/04 10:05 feed_published | https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3
-C0078 Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans | Ars Technica | 12/04 04:17 feed_published | https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans
+C0078 Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans | Ars Technica | 12/04 04:17 article_metadata | https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans
 C0099 Sony is selling preorders for refurbished PS5s — this is where we’re at | The Verge | 12/04 05:13 feed_published | https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders
 C0091 Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin | TechCrunch | 12/04 02:40 feed_published | https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin
 C0376 T. Rowe Price raises $880M for late-stage startups | TechCrunch | 12/04 09:38 feed_published | https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups
@@ -112,7 +112,7 @@ C0092 ‘The board did not ask me to leave,’ Jensen Huang says | TechCrunch | 
 C0321 A compact power station with surprisingly useful extras: Nitigo P1800 hands-on review | Notebookcheck mobile | 12/04 23:00 feed_published | https://www.notebookcheck.net/A-compact-power-station-with-surprisingly-useful-extras-Nitigo-P1800-hands-on-review.1466955.0.html
 C0355 AEON Payがイオングループ以外でも1.5％還元に 月2万円の上限や優先計算の仕組みを解説 | ITmedia Mobile | 12/04 18:14 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/04/news102.html
 C0245 Apple announces its 2026 App Store Award winners | GSMArena | 12/04 15:04 feed_published | https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php
-C0097 Apple’s iPhone App of the Year is a playful camera app that shuns AI | TechCrunch | 12/04 00:44 feed_published | https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai
+C0097 Apple’s iPhone App of the Year is a playful camera app that shuns AI | TechCrunch | 12/04 00:44 article_metadata | https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai
 C0362 Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け | ITmedia Mobile | 12/04 09:34 feed_published | https://www.itmedia.co.jp/news/article/2612/04/2000003711
 C0216 Instagram stops recommending unlabeled realistic AI content | GSMArena | 12/04 10:31 feed_published | https://www.gsmarena.com/instagram_stops_recommending_unlabeled_realistic_ai_content-news-75757.php
 C0281 iPhone 20 Pro may get a 3D-printed titanium mid-frame | GSMArena | 12/04 20:56 feed_published | https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php

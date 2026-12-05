@@ -29,6 +29,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -49,4 +50,3 @@
 - [BBC iPlayer for Apple TV finally supports 4K](https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k) — 9to5Mac｜要確認｜2026-12-04T13:29:06+00:00 UTC｜feed_published
 - [Chrome に成りすます Android マルウェア「TZRat」が発見。画面を勝手に外部へ送信](https://helentech.jp/news-android-malware-tzrat-discovered-94446) — HelenTech｜要確認｜2026-12-04T04:44:54+00:00 UTC｜article_metadata
 - [Chrome、2027 年 3 月から ECDSA P-256 認証局の信頼を停止。未対応サイトは全画面警告へ](https://helentech.jp/news-chrome-stops-trusting-ecdsa-p256-ca-keys-94451) — HelenTech｜要確認｜2026-12-04T11:47:07+00:00 UTC｜article_metadata
-- [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b) — TechCrunch｜要確認｜2026-12-03T21:43:28+00:00 UTC｜feed_published

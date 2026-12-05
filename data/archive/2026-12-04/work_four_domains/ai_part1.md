@@ -1,13 +1,13 @@
 # ai | 2026-12-04 JST | 対象日と日時不明
-生成 2026-12-05T01:44:43+00:00 / 候補 273件
+生成 2026-12-05T07:30:33+00:00 / 候補 274件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 failed https://chatgpt.com/pricing/
 
-## priority (127)
+## priority (128)
 ### services
 C0109 3 Gemini holiday trends — and prompts to try | blog.google | 12/04 04:01 discovery_index | 見出し検索・詳細JSON参照
 C0150 32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer | Tom’s Hardware | 12/04 21:10 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more
@@ -36,6 +36,7 @@ C0265 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0270 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0272 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0273 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0274 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0203 Claude Fable 5.2 vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/04 19:45 discovery_index | 見出し検索・詳細JSON参照
 C0205 Claude Fable 5.2 vs. Gemini 4 Argon: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 19:57 discovery_index | 見出し検索・詳細JSON参照
 C0206 Claude Fable 5.2 vs. Nova 2.0 Omni: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/04 17:55 discovery_index | 見出し検索・詳細JSON参照
@@ -156,7 +157,7 @@ C0062 Aura’s best digital photo frame is cheaper than ever ahead of the holida
 C0167 BBC iPlayer for Apple TV finally supports 4K | 9to5Mac | 12/04 22:29 feed_published | https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k
 C0183 Chrome に成りすます Android マルウェア「TZRat」が発見。画面を勝手に外部へ送信 | HelenTech | 12/04 13:44 article_metadata | https://helentech.jp/news-android-malware-tzrat-discovered-94446
 C0182 Chrome、2027 年 3 月から ECDSA P-256 認証局の信頼を停止。未対応サイトは全画面警告へ | HelenTech | 12/04 20:47 article_metadata | https://helentech.jp/news-chrome-stops-trusting-ecdsa-p256-ca-keys-94451
-C0199 Cognition reaches $78B valuation just 3 months after hitting $48B | TechCrunch | 12/04 06:43 feed_published | https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b
+C0199 Cognition reaches $78B valuation just 3 months after hitting $48B | TechCrunch | 12/04 06:43 article_metadata | https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b
 C0190 Data centers and startups face big changes with new permitting bill | TechCrunch | 12/04 23:14 feed_published | https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill
 C0201 DoorDash systems were hacked using ‘automated AI tools’ | The Verge | 12/04 22:57 feed_published | https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
 C0172 Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more | 9to5Mac | 12/04 07:00 feed_published | https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more
@@ -165,9 +166,9 @@ C0050 Ford issues massive recall after exhaust leaks kill two | Ars Technica | 1
 C0045 Google gives Googlebook OS some much-needed attention in big December update | Ars Technica | 12/04 05:01 article_metadata | https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more
 C0060 Google has a new game-making tool for ‘co-creation’ with AI | The Verge | 12/04 03:00 feed_published | https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming
 C0186 Google Meet ハードウェア、コンパニオンモードからの会議室操作に対応へ。管理設定を先行提供 | HelenTech | 12/04 11:40 article_metadata | https://helentech.jp/news-google-meet-hardware-adds-companion-room-controls-94426
-C0054 Google’s newest app is a collaborative game builder, Pillowfort | TechCrunch | 12/04 03:00 feed_published | https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort
+C0054 Google’s newest app is a collaborative game builder, Pillowfort | TechCrunch | 12/04 03:00 article_metadata | https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort
 C0184 Google、過去 10 年で最大のデザイン刷新の背景を公開。グラデーション配色や単色アイコン、ロゴ微調整の意図など | HelenTech | 12/04 12:44 article_metadata | https://helentech.jp/news-google-details-ai-era-gradient-redesign-94434
-C0195 Inference startup Baseten raises $3B at $30B valuation | TechCrunch | 12/04 08:49 feed_published | https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation
+C0195 Inference startup Baseten raises $3B at $30B valuation | TechCrunch | 12/04 08:49 article_metadata | https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation
 C0194 Jensen Huang lied to Congress and should be prosecuted, Warren says | TechCrunch | 12/04 09:14 feed_published | https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says
 C0246 Joint statement on transition to post-quantum cryptography | Anthropic | 日時不明 unknown | https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 C0061 LinkedIn still has a ton of AI posts | The Verge | 12/04 02:30 feed_published | https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase
@@ -176,7 +177,7 @@ C0049 Microsoft sued by families sick of data center’s 24/7 noise, high-pitche
 C0189 No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them) | TechCrunch | 12/04 23:29 feed_published | https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them
 C0047 NSA advises immediate transition to quantum-safe crypto. What you should know. | Ars Technica | 12/04 04:28 article_metadata | https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know
 C0170 Report: Apple’s global shipment share grew across three major product categories in Q3 | 9to5Mac | 12/04 10:05 feed_published | https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3
-C0048 Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans | Ars Technica | 12/04 04:17 feed_published | https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans
+C0048 Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans | Ars Technica | 12/04 04:17 article_metadata | https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans
 C0059 Sony is selling preorders for refurbished PS5s — this is where we’re at | The Verge | 12/04 05:13 feed_published | https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders
 C0055 Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin | TechCrunch | 12/04 02:40 feed_published | https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin
 C0193 T. Rowe Price raises $880M for late-stage startups | TechCrunch | 12/04 09:38 feed_published | https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups
@@ -201,7 +202,7 @@ C0056 ‘The board did not ask me to leave,’ Jensen Huang says | TechCrunch | 
 ### local_ai
 C0171 LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app | 9to5Mac | 12/04 07:47 feed_published | https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app
 ### agents
-C0058 Dew’s new web browser is an Arc alternative with AI agents | TechCrunch | 12/04 00:17 feed_published | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents
+C0058 Dew’s new web browser is an Arc alternative with AI agents | TechCrunch | 12/04 00:17 article_metadata | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents
 C0114 Google prepares Computer Use for Antigravity on macOS | TestingCatalog | 12/04 07:36 feed_published | https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos
 ### image_video
 C0185 Google、2026 年 12 月の Workspace Drops を発表。Vids の 15 秒動画生成やチャットの会議要約など | HelenTech | 12/04 12:00 article_metadata | https://helentech.jp/news-google-announces-december-2026-workspace-drops-94431
@@ -251,5 +252,3 @@ C0079 안전성 평가 | Artificial Analysis | 12/04 00:37 discovery_index | 見
 C0091 Amazon Ergo vs. Beam 1.0：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
 C0163 Amazon Ergo vs. DeepSeek V4.1 Flash 1017: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:38 discovery_index | 見出し検索・詳細JSON参照
 C0105 Amazon Ergo vs. DeepSeek V4.1 Flash 1017：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
-C0164 Amazon Ergo vs. ERNIE 5.5 Flash Preview: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:36 discovery_index | 見出し検索・詳細JSON参照
-C0088 Amazon Ergo vs. EXAONE 4.5 33B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:37 discovery_index | 見出し検索・詳細JSON参照

@@ -2,7 +2,7 @@
 
 - [Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck](https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit) — Tom’s Hardware｜要確認｜2026-12-04T10:00:00+00:00 UTC｜feed_published
 - [Report: Apple’s global shipment share grew across three major product categories in Q3](https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3) — 9to5Mac｜要確認｜2026-12-04T01:05:01+00:00 UTC｜feed_published
-- [Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans](https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans) — Ars Technica｜要確認｜2026-12-03T19:17:46+00:00 UTC｜feed_published
+- [Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans](https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans) — Ars Technica｜要確認｜2026-12-03T19:17:46+00:00 UTC｜article_metadata
 - [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — OpenAI｜要確認｜2026-12-04T00:00:00+00:00 UTC｜feed_published
 - [Sony is selling preorders for refurbished PS5s — this is where we’re at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders) — The Verge｜要確認｜2026-12-03T20:13:23+00:00 UTC｜feed_published
 - [Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin](https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin) — TechCrunch｜要確認｜2026-12-03T17:40:44+00:00 UTC｜feed_published

@@ -9,6 +9,7 @@
 - [「オーディオフェスタ・イン・ナゴヤ2027」2/13、14開催決定。入場予約受付を開始](http://www.phileweb.com/news/audio/202612/04/28489.html) — PHILE WEB｜要確認｜2026-12-04T03:03:02+00:00 UTC｜feed_published
 - [「ポタフェス 2026冬 秋葉原」12月12日、13日開催。全180ブランド出展](https://av.watch.impress.co.jp/docs/news/2162040.html) — AV Watch Audio｜要確認｜2026-12-04T06:30:00+00:00 UTC｜feed_published
 - [『ちいかわ』がNHK紅白歌合戦でスペシャルステージ出演決定](http://www.phileweb.com/news/hobby/202612/04/8777.html) — PHILE WEB｜要確認｜2026-12-04T08:49:54+00:00 UTC｜feed_published
+- [『ふてほど』『時をかける少女』『最高の教師』などが再登場。TVerで俳優＆名作ドラマ特集配信](http://www.phileweb.com/news/hobby/202612/05/8782.html) — PHILE WEB｜要確認｜2026-12-04T11:22:02+00:00 UTC｜feed_published
 - [【#ポタフェス 2026冬 秋葉原】1F大型ブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1562187) — e earphone｜要確認｜2026-12-04T01:59:00+00:00 UTC｜feed_published
 - [【#ポタフェス 2026冬 秋葉原】2Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1562189) — e earphone｜要確認｜2026-12-04T01:59:00+00:00 UTC｜feed_published
 - [【#ポタフェス 2026冬 秋葉原】B1Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1562191) — e earphone｜要確認｜2026-12-04T01:59:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Luxury & Precision E7 Exclusive Edition + AD1955 Card (Dual AK4497 + Dual AD1955), Complete Box - Head-Fi.org](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaUwtVzN4VUFIR0szdm0wUU1nc2FYOWZXaEhPdVE2UVJfckNZeWFpQ0Jab1RPdmR0bjhfeURPQk5GWWtWdXZEWlV2MFUxOUl1WWhMSHBOT1JWVV9GSnA1SjcwdUFRQVlVWlBmcW9yOUNUdm5FbDhxNmJYQzJqTUJlOUxjcDRaTzV0ZU5uZlRkbWMxMWNmdWZ0VDVMVUNUMFJJR1JINzRGeHBkVVBzWDFoOV9wZjR1SVZRUFljZ2Q3Vl9ZVWduQjNXSG5R?oc=5) — Head-Fi｜要確認｜2026-12-04T00:40:12+00:00 UTC｜discovery_index
 - [Meze Audio ARTA Review - Headfonics](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95RUo4Q183Ymx3Nk9ZRThxeDl3T3hTd29xajl2a25aTkRZSzBXM3pFb2lvdVRqMnpxMDJmb2JJRVpyNTItMG56NVFtWDNxREFNMXllRnNlNjJiZw?oc=5) — Headfonics｜要確認｜2026-12-04T11:03:57+00:00 UTC｜discovery_index
 - [Punch Audio Martilo - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE04elFFVGpUNkFvQkMzMFFraEhobHVoR0x1dmhZYkJCeVFjanlsRk9nOUFQb1dIbDhPRW53VUFHd2JOMU0zV0lWRDBwT0N6b1JnMTFZMDNjRGxEaFREdThyeUxRT2o2UWhLV0dWeGdjeXQ?oc=5) — Head-Fi｜要確認｜2026-12-04T04:19:05+00:00 UTC｜discovery_index
-- [Refurbished Headphones - JBL](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5) — JBL｜要確認｜2026-12-04T10:32:01+00:00 UTC｜discovery_index

@@ -1,6 +1,8 @@
-# ai | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# ai | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## discovery (86)
 ### models
+C0164 Amazon Ergo vs. ERNIE 5.5 Flash Preview: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:36 discovery_index | 見出し検索・詳細JSON参照
+C0088 Amazon Ergo vs. EXAONE 4.5 33B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:37 discovery_index | 見出し検索・詳細JSON参照
 C0098 Amazon Ergo vs. Gemma 4 12B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照
 C0162 Amazon Ergo vs. Gemma 4 26B A4B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:38 discovery_index | 見出し検索・詳細JSON参照
 C0119 Amazon Ergo vs. Gemma 4 26B A4B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索・詳細JSON参照

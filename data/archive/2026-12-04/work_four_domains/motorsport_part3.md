@@ -1,6 +1,7 @@
-# motorsport | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# motorsport | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## audit (67)
 ### WRC
+C0493 Klíma Milan | eWRC-results.com | 12/04 14:10 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0299 lg_itinerary | 12. Rally de Arrecifes - Day 1 2026 | eWRC-results.com | 12/04 19:11 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0168 Luostarinen Jari | eWRC-results.com | 12/04 07:54 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0483 Mazzi | eWRC-results.com | 12/04 17:06 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

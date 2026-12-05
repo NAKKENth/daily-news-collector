@@ -1,4 +1,4 @@
-# pc_ai | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# pc_ai | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## discovery (185)
 ### pc
 C0419 What's new in Microsoft Entra: December 2026 | Microsoft Community Hub | 12/04 01:12 discovery_index | 見出し検索

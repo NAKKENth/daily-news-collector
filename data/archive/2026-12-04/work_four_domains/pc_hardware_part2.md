@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# pc_hardware | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## discovery (96)
 ### pc_technology
 C0168 The quantum entanglement story hidden in AI’s recent breakthroughs in complexity theory | Microsoft Quantum | 12/04 05:23 discovery_index | 見出し検索・詳細JSON参照

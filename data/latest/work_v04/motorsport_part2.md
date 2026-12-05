@@ -1,6 +1,8 @@
-# motorsport | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# motorsport | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## discovery (279)
 ### F1
+C0223 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku | Federation Internationale de l'Automobile | 12/04 11:11 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:8546c5a5b4d0
+C0216 Document 11 - FIA Document Management System | Federation Internationale de l'Automobile | 12/04 14:55 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:a35b43442463
 C0082 2026 ABU DHABI GRAND PRIX | Federation Internationale de l'Automobile | 12/04 01:12 discovery_index | 7候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:c99762429b14
 C0100 'A successful couple of weeks' - Piastri pleased with McLaren's recent races | Formula 1 | 12/04 01:09 discovery_index | 見出し検索
 C0086 'Different story compared to Qatar' – Antonelli downplays Mercedes pace advantage in Abu Dhabi | Formula 1 | 12/04 00:06 discovery_index | 見出し検索

@@ -2061,9 +2061,9 @@
       "description": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
       "published_utc": "2026-12-03T19:17:46+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2071,11 +2071,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T19:17:46+00:00",
           "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T19:17:46+00:00",
+      "article_modified_raw": "2026-12-03T19:24:56+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "03418f9ea28dc9bc4504149d",
@@ -2398,16 +2402,16 @@
     {
       "id": "15365b3c4262c9a078a44a7a",
       "topic": "ai",
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "title": "Google&#8217;s newest app is a collaborative game builder, Pillowfort",
       "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "Pillowfort will be available to users aged 18 and above at launch.",
       "published_utc": "2026-12-03T18:00:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2415,11 +2419,15 @@
           "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T18:00:00+00:00",
-          "title": "Google’s newest app is a collaborative game builder, Pillowfort"
+          "title": "Google&#8217;s newest app is a collaborative game builder, Pillowfort"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T18:00:00+00:00",
+      "article_modified_raw": "2026-12-04T02:33:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2450414405844fd9a075b182",
@@ -2513,9 +2521,9 @@
       "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
       "published_utc": "2026-12-03T16:40:08+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2523,11 +2531,15 @@
           "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T16:40:08+00:00",
           "title": "Huang explains why Nvidia banned Megaspeed in June 2025"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T16:40:08+00:00",
+      "article_modified_raw": "2026-12-03T21:50:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "59c7a2d1745a6fbd0553b857",
@@ -2595,9 +2607,9 @@
       "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
       "published_utc": "2026-12-03T15:44:54+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -2605,25 +2617,29 @@
           "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T15:44:54+00:00",
           "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T15:44:54+00:00",
+      "article_modified_raw": "2026-12-03T18:08:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e2a19033a0bc2f5bca21a69f",
       "topic": "ai",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
       "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
       "published_utc": "2026-12-03T15:17:42+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2631,11 +2647,15 @@
           "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T15:17:42+00:00",
-          "title": "Dew’s new web browser is an Arc alternative with AI agents"
+          "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T15:17:42+00:00",
+      "article_modified_raw": "2026-12-03T18:48:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d36977b7a69f5baf24d5af2c",
@@ -5770,16 +5790,16 @@
     {
       "id": "9b19278b2f16a369de3ad78d",
       "topic": "pc",
-      "title": "プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞ [Sponsored]",
+      "title": "プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞",
       "url": "https://pc.watch.impress.co.jp/docs/topic/special/2161736.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "「CNC削り出しのアルミで、重さは約1kg、厚さは12.7mm。この薄型ノートPC、いくらだと思いますか？」答えは、16万円台から。プレミアムノートPC「XPS」シリーズに加わったエントリーモデル「Dell XPS 13」を、動画で徹底チェックしました。",
       "published_utc": "2026-12-04T02:00:00+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5787,11 +5807,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/topic/special/2161736.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T02:00:00+00:00",
-          "title": "プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞ [Sponsored]"
+          "title": "プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T11:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cda8056b7525a1c9c0238d23",
@@ -10156,12 +10180,12 @@
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
-      "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "description": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
       "published_utc": "2026-12-03T23:49:46+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10169,11 +10193,15 @@
           "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T23:49:46+00:00",
           "title": "Inference startup Baseten raises $3B at $30B valuation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T23:49:46+00:00",
+      "article_modified_raw": "2026-12-04T19:47:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f8de9a78a5496cc0b5f07e49",
@@ -10289,9 +10317,9 @@
       "description": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
       "published_utc": "2026-12-03T21:43:28+00:00",
       "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10299,11 +10327,15 @@
           "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-03T21:43:28+00:00",
           "title": "Cognition reaches $78B valuation just 3 months after hitting $48B"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-03T21:43:28+00:00",
+      "article_modified_raw": "2026-12-04T03:33:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c94a434524194c43d07c6d87",
@@ -14230,11 +14262,39 @@
           "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "cf929b6f30a139a9b05d6d5f",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-05T01:44:43+00:00 → 今回観測 2026-12-05T07:30:33+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 12,
-    "partial": 6,
+    "ok": 10,
+    "deferred": 6,
+    "partial": 2,
     "empty": 1,
     "skipped": 24,
     "manual": 3

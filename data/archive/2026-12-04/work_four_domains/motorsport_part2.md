@@ -1,6 +1,9 @@
-# motorsport | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# motorsport | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
+## direct (127)
+### Super GT
 ## discovery (294)
 ### F1
+C0100 'A successful couple of weeks' - Piastri pleased with McLaren's recent races | Formula 1 | 12/04 01:09 discovery_index | 見出し検索・詳細JSON参照
 C0086 'Different story compared to Qatar' – Antonelli downplays Mercedes pace advantage in Abu Dhabi | Formula 1 | 12/04 00:06 discovery_index | 見出し検索・詳細JSON参照
 C0084 'Everything is very clear' on Ferrari team orders – Leclerc | Formula 1 | 12/04 00:39 discovery_index | 見出し検索・詳細JSON参照
 C0093 'It's been a very good year' - Lawson 'happy' Racing Bulls 'in a good position' | Formula 1 | 12/04 00:29 discovery_index | 見出し検索・詳細JSON参照
@@ -327,4 +330,3 @@ C0486 Fratelli Pietro | eWRC-results.com | 12/04 11:42 discovery_index | 見出�
 C0127 Ghillotti | eWRC-results.com | 12/04 02:06 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0491 Horsák Oldřich / Bobek Jaroslav | 31 Rallye Automobile Monte-Carlo 1962 | eWRC-results.com | 12/04 20:35 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0172 Junttila Rauno | eWRC-results.com | 12/04 08:29 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
-C0493 Klíma Milan | eWRC-results.com | 12/04 14:10 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
 ## discovery (393)
 ### handhelds
 R0096 OceanBait | Steam | 12/01 02:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01

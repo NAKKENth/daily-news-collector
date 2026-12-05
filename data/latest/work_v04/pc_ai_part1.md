@@ -1,14 +1,14 @@
 # pc_ai preflight v0.4 | 2026-12-04 JST
-生成: 2026-12-05T01:44:43+00:00
-候補 532行 / 見出しグループ 530 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-05T07:30:33+00:00
+候補 533行 / 見出しグループ 531 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: failed https://chatgpt.com/pricing/（観測は発表日時の証明ではない）
 
-## priority (169)
+## priority (170)
 ### pc
 C0285 (PR) ASRock All-in-One Liquid Coolers Fully Support the Upcoming Intel LGA1954 Socket | TechPowerUp | 12/04 21:16 feed_published | https://www.techpowerup.com/355479/asrock-all-in-one-liquid-coolers-fully-support-the-upcoming-intel-lga1954-socket
 C0287 (PR) ESGAMING Introduces FLOAT M360: A Floating-Chassis PC Case with Direct GPU Airflow | TechPowerUp | 12/04 19:36 feed_published | https://www.techpowerup.com/355477/esgaming-introduces-float-m360-a-floating-chassis-pc-case-with-direct-gpu-airflow
@@ -72,6 +72,7 @@ C0524 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0529 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0531 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0532 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0533 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0492 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0496 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0500 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -215,7 +216,7 @@ C0279 Google Chrome 158: 229 Schwachstellen erfordern sofortiges Update | Comput
 C0055 GTA-6-Darsteller: NDA zwang Vater zu fünf Jahren Schweigepflicht vor Familie | ComputerBase | 12/04 01:24 feed_published | https://www.computerbase.de/news/gaming/nda-gta-6-darsteller-verraet-sohn-nach-fuenf-jahren-seine-rolle.100650
 C0240 GTA-6-Effekt: Rockstars Klassiker erleben einen zweiten Frühling | ComputerBase | 12/04 16:21 feed_published | https://www.computerbase.de/news/gaming/gta-6-effekt-rockstars-klassiker-erleben-einen-zweiten-fruehling.100663
 C0392 Guns of Eschaton Review – A First-Person Western Soulslike That Plays Like Nothing Else, but Its Friction Will Divide Players | Wccftech | 12/04 23:00 feed_published | https://wccftech.com/review/guns-of-eschaton-review-a-first-person-western-soulslike-that-plays-like-nothing-else-but-its-friction-will-divide-players
-C0094 Huang explains why Nvidia banned Megaspeed in June 2025 | TechCrunch | 12/04 01:40 feed_published | https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025
+C0094 Huang explains why Nvidia banned Megaspeed in June 2025 | TechCrunch | 12/04 01:40 article_metadata | https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025
 C0393 Intel Becomes The Only Foundry Able To Mass-Produce 9x Reticle Packages Spanning 120 x 120 mm, With 240 x 240 mm Quarter-Panel Designs In Development | Wccftech | 12/04 22:06 feed_published | https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development
 C0058 KI-Kennzeichnung: Öffentlich-rechtliche und private Medien stellen Regeln auf | ComputerBase | 12/04 00:18 feed_published | https://www.computerbase.de/news/netzpolitik/ki-kennzeichnung-oeffentlich-rechtliche-und-private-medien-stellen-regeln-auf.100655
 C0343 Lenovo 全新創作型 Yoga Tab Plus Gen 2 強悍登場 | BenchLife | 12/04 10:06 article_metadata | https://benchlife.info/lenovo-yoga-tab-plus-gen-2

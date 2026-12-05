@@ -10,7 +10,7 @@
 - [AEON Payがイオングループ以外でも1.5％還元に 月2万円の上限や優先計算の仕組みを解説](https://www.itmedia.co.jp/mobile/articles/2612/04/news102.html) — ITmedia Mobile｜要確認｜2026-12-04T09:14:00+00:00 UTC｜feed_published
 - [AWSとOpenAIが協力してFDEを展開へ](https://www.itmedia.co.jp/news/article/2612/04/2000003712) — ITmedia Mobile｜要確認｜2026-12-04T01:27:00+00:00 UTC｜feed_published
 - [Apple announces its 2026 App Store Award winners](https://www.gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php) — GSMArena｜要確認｜2026-12-04T06:04:02+00:00 UTC｜feed_published
-- [Apple’s iPhone App of the Year is a playful camera app that shuns AI](https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai) — TechCrunch｜要確認｜2026-12-03T15:44:54+00:00 UTC｜feed_published
+- [Apple’s iPhone App of the Year is a playful camera app that shuns AI](https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai) — TechCrunch｜要確認｜2026-12-03T15:44:54+00:00 UTC｜article_metadata
 - [Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け](https://www.itmedia.co.jp/news/article/2612/04/2000003711) — ITmedia Mobile｜要確認｜2026-12-04T00:34:00+00:00 UTC｜feed_published
 - [Instagram stops recommending unlabeled realistic AI content](https://www.gsmarena.com/instagram_stops_recommending_unlabeled_realistic_ai_content-news-75757.php) — GSMArena｜要確認｜2026-12-04T01:31:02+00:00 UTC｜feed_published
 - [KDDI「ドローンを必要ときに呼べる」サービスに「ニーズは確実にある」 全国に1000拠点のポート設置へ](https://www.itmedia.co.jp/business/articles/2612/04/news061.html) — ITmedia Mobile｜要確認｜2026-12-03T20:30:00+00:00 UTC｜feed_published

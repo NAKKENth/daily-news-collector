@@ -1,5 +1,6 @@
-# wired / 2026-12-04 / 候補 101–122
+# wired / 2026-12-04 / 候補 101–123
 
+- [Refurbished Headphones - JBL](https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZzhUcm1lWUhTNnhmWERTUlUtbFNOZzE0M2NWRUZrRG00Q1lfaWZYdGFTMm0zN2h2aVBWYlVEWFdfcVl4cVhIQW41dEVSbEh3XzN5cDdB?oc=5) — JBL｜要確認｜2026-12-04T10:32:01+00:00 UTC｜discovery_index
 - [Register - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-03T15:29:19+00:00 UTC｜discovery_index
 - [Rotel RC-1572mkII preamplifier (EU, 230V) - Head-Fi.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTnV6TXBYOXpJb2Mya0pNVnN0QWNFRU5CdG05aEdNa1cweTZEcldBMTJlMllfdzdhdjBBY1lpdWUxSUtaY1l5SjlWTmk5alFUNmZaVkZnSzR0cm1ZZ0RqVExMSHRKa09KR0dDZ1NMRUFnakdFMGN3ZDRTdTNyYjNkaG1rLW1jSkhYN2c?oc=5) — Head-Fi｜要確認｜2026-12-04T04:19:07+00:00 UTC｜discovery_index
 - [Sablon Audio Panatela Reserva USB cable - Head-Fi.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRW9LOF9NWDBydDBob0wwamZjaXVHZWR0SnFfZGVDRTBLaGNyRnZQcmh3Z3lUcnVhU2tKVTI2OHlVRkdRaTdkcy0zcF9nX21YYUJtSXNaNC1ReU9hYldWQzRSOGR2ZndVcllKb19hRk53aHgwQVN6Y0V3eTNYd0lTX1VqT1I3cm9GRVFB?oc=5) — Head-Fi｜要確認｜2026-12-03T20:42:12+00:00 UTC｜discovery_index

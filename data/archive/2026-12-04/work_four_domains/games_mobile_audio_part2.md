@@ -1,20 +1,23 @@
-# games_mobile_audio | 2026-12-04 JST | 2026-12-05T01:44:43+00:00 | 候補のみ
-## direct (84)
+# games_mobile_audio | 2026-12-04 JST | 2026-12-05T07:30:33+00:00 | 候補のみ
+## direct (85)
+### game_peripherals
+C0020 ロジクールのラピッドトリガー対応ゲーミングマウスが6,250円引き | PC Watch | 12/04 12:12 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2161923.html
 ### wired
 C0286 10万円台「LSX II LT」から、次世代「LS LUXE」まで。KEFが全力で開発ワイヤレスHi-Fiスピーカー3機種を聴く[Sponsored] | AV Watch Audio | 12/04 08:00 feed_published | https://av.watch.impress.co.jp/docs/topic/special/2156622.html
 C0330 2026年の「音の日」式典が開催。「音の匠」受賞のTOAが語る安心・安全を支える音づくり | PHILE WEB | 12/04 20:48 feed_published | http://www.phileweb.com/news/audio/202612/04/28492.html
 C0331 B&W、広島で「800 D5」フルラインナップ試聴会。12/5に「エディオン広島本店オーディオフェア」内にて開催 | PHILE WEB | 12/04 20:31 feed_published | http://www.phileweb.com/news/audio/202612/04/28493.html
-C0395 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
-C0458 Ice Lab Spectrumica | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica
+C0396 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
+C0459 Ice Lab Spectrumica | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica
 C0310 Kiwi Ears、コンパクトで4.4mmバランス2系統同時出力できるDACアンプ「Allegro BAL」 | AV Watch Audio | 12/04 12:30 feed_published | https://av.watch.impress.co.jp/docs/news/2161948.html
 C0317 mora、最大80％OFFの「冬のハイレゾプライスオフ2026」。2200以上の作品が安く | PHILE WEB | 12/04 16:16 feed_published | http://www.phileweb.com/news/d-av/202612/04/66551.html
 C0285 NUARL、ノイズ低減マイクやハイレゾ対応DAC搭載のUSB-C接続イヤフォン。8800円 | AV Watch Audio | 12/04 10:00 feed_published | https://av.watch.impress.co.jp/docs/news/2161703.html
-C0442 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
+C0443 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
 C0296 VGP2027金賞のTCL「C7L」は価格以上の完成度！ 最新SQD-Mini LEDの実力を映画／アニメで検証 | PHILE WEB | 12/04 10:51 feed_published | http://www.phileweb.com/review/article/202612/04/6758.html
 C0321 VISION EARS、イヤモニ「VEシリーズ」に耳型の要らないユニバーサルモデルが追加 | PHILE WEB | 12/04 12:22 feed_published | http://www.phileweb.com/news/d-av/202612/04/66545.html
-C0401 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
+C0402 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
 C0309 「ポタフェス 2026冬 秋葉原」12月12日、13日開催。全180ブランド出展 | AV Watch Audio | 12/04 15:30 feed_published | https://av.watch.impress.co.jp/docs/news/2162040.html
 C0332 『ちいかわ』がNHK紅白歌合戦でスペシャルステージ出演決定 | PHILE WEB | 12/04 17:49 feed_published | http://www.phileweb.com/news/hobby/202612/04/8777.html
+C0391 『ふてほど』『時をかける少女』『最高の教師』などが再登場。TVerで俳優＆名作ドラマ特集配信 | PHILE WEB | 12/04 20:22 feed_published | http://www.phileweb.com/news/hobby/202612/05/8782.html
 C0292 【#ポタフェス 2026冬 秋葉原】1F大型ブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】 | e earphone | 12/04 10:59 feed_published | https://e-earphone.blog/?p=1562187
 C0291 【#ポタフェス 2026冬 秋葉原】2Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】 | e earphone | 12/04 10:59 feed_published | https://e-earphone.blog/?p=1562189
 C0290 【#ポタフェス 2026冬 秋葉原】B1Fブースの注目製品をまとめました！【12月12日(土)・13日(日)開催】 | e earphone | 12/04 10:59 feed_published | https://e-earphone.blog/?p=1562191
@@ -28,11 +31,11 @@ C0271 今こそ“CDという名の青春”を鳴らせ！「CDレコプレー�
 C0313 映画『VIVANT』ついに公開！前売りで興収30億円超、公式から「ネタバレ隔離チャット」にも絶賛の声 | PHILE WEB | 12/04 12:32 feed_published | http://www.phileweb.com/news/hobby/202612/04/8773.html
 C0326 編集後記2026年12月4日 | AV Watch Audio | 12/04 21:00 feed_published | https://av.watch.impress.co.jp/docs/common/kouki/2162187.html
 ### portable_dac
-C0391 FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154752.html
-C0457 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 調査束 v03:035ce72368cb
-C0398 The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154990.html
-C0397 The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154991.html
-C0399 The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154989.html
+C0392 FIIO QX11 Firmware V1.32 Released: New Minimalist Portrait UI with Album Art Display! 2026-12-02 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154752.html
+C0458 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 調査束 v03:035ce72368cb
+C0399 The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154990.html
+C0398 The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154991.html
+C0400 The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154989.html
 ### tws
 C0261 Endgame Gear OP1w 4k v2 Mouse Review | RTINGS Headphones | 12/04 01:15 feed_published | https://www.rtings.com/mouse/reviews/endgame-gear/op1w-4k-v2
 C0350 MOVA Z70 Ultra Roller Complete Robot Vacuum Review | RTINGS Headphones | 12/04 23:24 feed_published | https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete
