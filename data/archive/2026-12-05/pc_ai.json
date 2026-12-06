@@ -1580,12 +1580,12 @@
       "url": "https://www.computerbase.de/news/storage/mehr-speicherplatz-ki-beschleunigt-suche-nach-neuem-material-fuer-hdds.100679",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Japanische Forscher des National Institute for Materials Science (NIMS) haben mit Hilfe von KI eine Materialkombination herausgefunden, mit der sich die Speicherdichte bei Festplatten potenziell weiter steigern lässt. Die passende Kombination sei in nur zwei Suchzyklen gefunden worden.",
+      "description": "Japanische Forscher haben mit Hilfe von KI eine Materialkombination herausgefunden, mit der sich die Speicherdichte bei HDDs steigern lässt.",
       "published_utc": "2026-12-04T17:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1593,11 +1593,15 @@
           "url": "https://www.computerbase.de/news/storage/mehr-speicherplatz-ki-beschleunigt-suche-nach-neuem-material-fuer-hdds.100679",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:30:00+00:00",
           "title": "Mehr Speicherplatz: KI beschleunigt Suche nach neuem Material für HDDs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:30:00+01:00",
+      "article_modified_raw": "2026-12-04T18:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "932d8607623c0974611fb32c",
@@ -1666,12 +1670,12 @@
       "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Apple just hit another milestone in its iPhone Duo app optimization push. Just two weeks ago we got confirmation that 200,000 apps were ready to take advantage of the foldable iPhone’s display, Apple SVP of Worldwide Marketing Greg Joswiak verified that the figure has now doubled and stands at over 400,000 apps. This development comes exactly 6 wee",
+      "description": "That's over 400,000 apps ready to take advantage of the foldable form factor. Apple just hit another milestone in its iPhone Duo app optimization push....",
       "published_utc": "2026-12-04T17:54:02+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -1679,25 +1683,29 @@
           "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:54:02+00:00",
           "title": "A fifth of all iOS apps are now optimized for the iPhone Duo"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:54:02+01:00",
+      "article_modified_raw": "2026-12-04T18:54:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d6ead21924fdd7105a49dff7",
       "topic": "smartphones",
-      "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming",
+      "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here&#039;s when it&#039;s coming",
       "url": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in September, already puts a lot of emphasis on on-device AI. Now the company's CEO, Cristiano Amon, has revealed that Qualcomm will announce a dedicated AI coprocessor at Mobile World Congress in March. Speaking at the UBS Global Technology and AI Conference earlier this week, Amon",
+      "description": "It's meant to handle the kind of AI work some people now run on a Mac mini. Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in...",
       "published_utc": "2026-12-04T16:33:02+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1705,11 +1713,15 @@
           "url": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:33:02+00:00",
-          "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming"
+          "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here&#039;s when it&#039;s coming"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:33:02+01:00",
+      "article_modified_raw": "2026-12-04T17:33:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eaba35cf10431207309c18f8",
@@ -2534,7 +2546,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134586.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "AMDは、AMD Ryzen Chipset Driver バージョン8.11.26.148を公開しました。 AMD Ryzen Chipset Driver 8.11.26.148 リリースハイライト・変更内容 以下の […]",
+      "description": "AMDは、AMD Ryzen Chipset Driver バージョン8.11.26.148を公開しました。 AMD Ryzen Chipset Driver 8.11.26.148 リリースハイラ...",
       "published_utc": "2026-12-04T15:03:52+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "source_feed_published",
@@ -2551,7 +2563,11 @@
           "published_utc": "2026-12-04T15:03:52+00:00",
           "title": "AMD Ryzen Chipset Driver 8.11.26.148公開"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/05",
+      "article_modified_raw": "2026/12/05",
+      "enrichment": "url_only"
     },
     {
       "id": "0b1f2c779c12e2f35f06c863",
@@ -4124,12 +4140,12 @@
       "url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Samsung's Galaxy S26 FE promises much of the flagship Galaxy experience at a considerably lower price than the Galaxy S26+. Both phones offer a 6.7-inch OLED screen, a triple-camera setup, a 4,900mAh battery and 45W wired charging, along with Samsung's familiar One UI software. But the similarities only go so far. The Plus has a more advanced displ",
+      "description": "Is the Galaxy S26 FE enough, or is the proper flagship worth the extra bucks? Samsung's Galaxy S26 FE promises much of the flagship Galaxy experience at a...",
       "published_utc": "2026-12-05T00:31:02+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -4137,11 +4153,15 @@
           "url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T00:31:02+00:00",
           "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T01:31:02+01:00",
+      "article_modified_raw": "2026-12-05T01:31:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d5297f01489114025042a80c",
@@ -4274,40 +4294,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T22:36:40+00:00",
           "title": "Ghostlights: Leak Predicts New FromSoftware Soulslike Coming To The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "00f3501d583a02c5ff618de6",
-      "topic": "smartphones",
-      "title": "Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2",
-      "url": "https://www.notebookcheck.net/Ugreen-Magflow-Pro-power-bank-reviewed-This-is-the-best-feature-besides-Qi2.1467660.0.html",
-      "source": "Notebookcheck mobile",
-      "publisher": "Notebookcheck mobile",
-      "description": "With the MagFlow Pro, the well-known accessory brand Ugreen is entering the high-end Qi2 power bank market. The gadget offers some interesting features, but Ugreen misses the mark in a few areas.",
-      "published_utc": "2026-12-04T23:31:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Ugreen-Magflow-Pro-power-bank-reviewed-This-is-the-best-feature-besides-Qi2.1467660.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-04T23:31:00+00:00",
-          "title": "Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Ugreen-Magflow-Pro-power-bank-reviewed-This-is-the-best-feature-besides-Qi2.1467660.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T23:31:00+00:00",
-          "title": "Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2"
         }
       ]
     },
@@ -4474,12 +4460,12 @@
       "url": "https://www.computerbase.de/news/storage/im-test-vor-15-jahren-die-crucial-m4-hatte-ein-mhd-von-nur-216-tagen.100593",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Mit der Firmware 0009 steigerte Crucial die Leistung seiner SSD M4 (im Test vor 15 Jahren) nachträglich um bis zu 20 Prozent. Anfang 2012 wurde allerdings ein kurioser Firmware-Fehler bekannt: Nach exakt 5.184 Betriebsstunden verweigerte die SSD ihren Dienst – und fortan nach jeder weiteren Stunde.",
+      "description": "Ein Firmware-Update machte die Crucial M4 bis zu 20 Prozent schneller. Doch die SSD hatte unfreiwillig ein Mindesthaltbarkeitsdatum.",
       "published_utc": "2026-12-05T07:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4487,11 +4473,15 @@
           "url": "https://www.computerbase.de/news/storage/im-test-vor-15-jahren-die-crucial-m4-hatte-ein-mhd-von-nur-216-tagen.100593",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T07:00:00+00:00",
           "title": "Im Test vor 15 Jahren: Die Crucial M4 hatte ein MHD von nur 216 Tagen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T08:00:00+01:00",
+      "article_modified_raw": "2026-12-05T08:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7ae6d7a46e7a02e764bf4543",
@@ -4526,16 +4516,16 @@
     {
       "id": "fb4f7a17370f201cad5abbf8",
       "topic": "smartphones",
-      "title": "Huawei's wide Pura flagship said to feature dual periscope cameras",
+      "title": "Huawei&#039;s wide Pura flagship said to feature dual periscope cameras",
       "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "According to recent rumors, Huawei's successor to the Pura 90 Pro Max will feature a wide display, similar to the Pura X View. The Pura 100 Pro Max is expected to debut in the first half of next year, and a tipster has now shared some details about its camera setup. Tipster Digital Chat Station has revealed the camera specifications of the so-calle",
+      "description": "It’s expected to be called the Pura 100 Pro Max. According to recent rumors, Huawei's successor to the Pura 90 Pro Max will feature a wide display, similar...",
       "published_utc": "2026-12-05T03:01:02+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4543,11 +4533,15 @@
           "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T03:01:02+00:00",
-          "title": "Huawei's wide Pura flagship said to feature dual periscope cameras"
+          "title": "Huawei&#039;s wide Pura flagship said to feature dual periscope cameras"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T04:01:02+01:00",
+      "article_modified_raw": "2026-12-05T04:01:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3eef6160127c63cbe087e012",
@@ -4612,16 +4606,16 @@
     {
       "id": "7a8575c8c6f225965b7e098a",
       "topic": "smartphones",
-      "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
+      "title": "Christmas is early: Google announces Android 18 Beta 1, and it&#039;s already available for Pixel devices",
       "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\" Google says this build kicks off its bi-weekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17 QPR3 Beta program. The company will be \"moving quickly\" from this Beta to its Platform Stability mile",
+      "description": "Google will release bi-weekly OTA updates during the Android 18 development cycle. Google took everyone by surprise by announcing the release of Android 18...",
       "published_utc": "2026-12-05T12:07:02+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4629,11 +4623,15 @@
           "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T12:07:02+00:00",
-          "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices"
+          "title": "Christmas is early: Google announces Android 18 Beta 1, and it&#039;s already available for Pixel devices"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T13:07:02+01:00",
+      "article_modified_raw": "2026-12-05T13:07:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cb2801728ea26cfb4ae98dc8",
@@ -4642,12 +4640,12 @@
       "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "The Oppo Find X10 is currently available in the UK in three colors: Glacier Blue, Mist Grey, and Glow Coral. On December 10, the Find X10 will get a new color - Olive Green. Oppo hasn't revealed pricing for the Find X10 Olive Green yet, but it will likely cost the same as the other colorways: 12GB/256GB at £1,099 and 12GB/512GB at £1,249. Note that",
+      "description": "It's currently available in Glacier Blue, Mist Grey, and Glow Coral colors in the UK. The Oppo Find X10 is currently available in the UK in three colors:...",
       "published_utc": "2026-12-05T09:07:02+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4655,11 +4653,15 @@
           "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T09:07:02+00:00",
           "title": "Oppo Find X10 will get a new color in the UK next week"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T10:07:02+01:00",
+      "article_modified_raw": "2026-12-05T10:07:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8d1bb7f1d3ced9689ba864db",
@@ -6660,16 +6662,16 @@
     {
       "id": "b0428b9753b1607cb80d22c6",
       "topic": "smartphones",
-      "title": "ドコモの料金プラン改定 ahamoのリニューアル感を高めた理由は？",
+      "title": "ドコモの料金プラン改定　ahamoのリニューアル感を高めた理由は？：Mobile Weekly Top10",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "12月1日付で、ドコモのほぼ全ての料金プランで価格改定がありました。特にahamoはプランの内容が大きめに変更されています。",
-      "published_utc": "2026-12-05T04:15:00+00:00",
+      "published_utc": "2026-12-05T13:15:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6677,25 +6679,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T04:15:00+00:00",
-          "title": "ドコモの料金プラン改定 ahamoのリニューアル感を高めた理由は？"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T13:15:00+00:00",
+          "title": "ドコモの料金プラン改定　ahamoのリニューアル感を高めた理由は？：Mobile Weekly Top10"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T13:15:00Z",
+      "article_modified_raw": "2026-12-05T13:18:00Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6b533332db094476625329f6",
       "topic": "smartphones",
-      "title": "AI時代のマウスは「機械式時計」に近づく？ 創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く",
+      "title": "AI時代のマウスは「機械式時計」に近づく？　創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く（1/4 ページ）",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "便利さを追うテクノロジー製品には、体や心への負担という代償が伴いがちだ。マウスやキーボードで知られるLogitech（ロジクール）は、その負担に正面から向き合ってきた。同社でマウスとキーボードの事業を統括するアート・オグニーブ氏に、製品作りの考え方とAI時代の展望を聞いた。",
-      "published_utc": "2026-12-05T03:00:00+00:00",
+      "published_utc": "2026-12-05T12:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6703,25 +6709,29 @@
           "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T03:00:00+00:00",
-          "title": "AI時代のマウスは「機械式時計」に近づく？ 創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T12:00:00+00:00",
+          "title": "AI時代のマウスは「機械式時計」に近づく？　創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く（1/4 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:00:00Z",
+      "article_modified_raw": "2026-12-05T11:40:00Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a19661bdc0a7cde5e911c45b",
       "topic": "smartphones",
-      "title": "4キャリアの“無料海外ローミング競争”が激化 楽天モバイルが10GBに増量できた理由と狙い",
+      "title": "4キャリアの“無料海外ローミング競争”が激化　楽天モバイルが10GBに増量できた理由と狙い：石野純也のMobile Eye（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "楽天モバイルは海外ローミングの無料データ容量を従来の5倍となる10GBへ拡大した。世界各国のキャリアとの直接交渉による調達コスト削減がこの大幅増量を支えている。他社も無料化を進める中、十分な容量を武器に魅力を高めていく。",
-      "published_utc": "2026-12-05T02:28:00+00:00",
+      "published_utc": "2026-12-05T11:28:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6729,11 +6739,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T02:28:00+00:00",
-          "title": "4キャリアの“無料海外ローミング競争”が激化 楽天モバイルが10GBに増量できた理由と狙い"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T11:28:00+00:00",
+          "title": "4キャリアの“無料海外ローミング競争”が激化　楽天モバイルが10GBに増量できた理由と狙い：石野純也のMobile Eye（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T11:28:00Z",
+      "article_modified_raw": "2026-12-05T11:34:00Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b08b5b0451a5ab5e42d632e1",
@@ -6768,16 +6782,16 @@
     {
       "id": "5353b1800a74c8ea84d75885",
       "topic": "smartphones",
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
       "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
-      "published_utc": "2026-12-05T00:29:00+00:00",
+      "published_utc": "2026-12-05T09:29:59+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6785,11 +6799,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T00:29:00+00:00",
-          "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T09:29:59+00:00",
+          "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T09:29:59Z",
+      "article_modified_raw": "2026-12-05T09:29:59Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bb66bc7e83916f6b3f3539fd",
@@ -6854,16 +6872,16 @@
     {
       "id": "ed53867b1f9e06f2bf182f91",
       "topic": "smartphones",
-      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
-      "published_utc": "2026-12-04T22:00:00+00:00",
+      "published_utc": "2026-12-05T07:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6871,11 +6889,15 @@
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T22:00:00+00:00",
-          "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T07:00:00+00:00",
+          "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T07:00:00Z",
+      "article_modified_raw": "2026-12-05T07:00:00Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7609e2e5e89e59ec152922da",
@@ -6914,7 +6936,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134602.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "オーバークロックメモリで有名なG.SKILLのWebサイトがハッキングされた模様です。そしてマルウェア入りアプリが配布されました。 [shudoxxx] G.SKILLの公式URLは『gskill.com』です。しかし、 […]",
+      "description": "オーバークロックメモリで有名なG.SKILLのWebサイトがハッキングされた模様です。そしてマルウェア入りアプリが配布されました。 G.SKILLの公式URLは『gskill.com』です。しかし、...",
       "published_utc": "2026-12-04T23:11:52+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "source_feed_published",
@@ -6931,7 +6953,11 @@
           "published_utc": "2026-12-04T23:11:52+00:00",
           "title": "G.SKILL Webサイトがハッキング。マルウェア入りアプリが配布される。ダウンロードリンクが改ざん。感染していないか確認を"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/05",
+      "article_modified_raw": "2026/12/05",
+      "enrichment": "url_only"
     },
     {
       "id": "294ebe1f72322000729dfc82",
@@ -6940,7 +6966,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134597.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Microsoftは、Microsoft Teamsの会議に参加できない不具合が発生していることを発表しました。 不具合概要 Microsoft Teamsの会議に参加しようとすると、接続に失敗して会議に参加できない場合 […]",
+      "description": "Microsoftは、Microsoft Teamsの会議に参加できない不具合が発生していることを発表しました。 不具合概要 Microsoft Teamsの会議に参加しようとすると、接続に失敗して...",
       "published_utc": "2026-12-04T22:22:08+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "source_feed_published",
@@ -6957,7 +6983,11 @@
           "published_utc": "2026-12-04T22:22:08+00:00",
           "title": "Microsoft Teamsの会議に参加できない不具合。一部ユーザーに影響。原因はコードのバグ ［Update 1］"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/05",
+      "article_modified_raw": "2026/12/05",
+      "enrichment": "url_only"
     },
     {
       "id": "063234df58f2cd37acf7e8d5",
@@ -7662,12 +7692,12 @@
       "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The Taiwan Semiconductor Manufacturing Company (TSMC) has managed to reduce its development timeline for the next-generation 1-nanometer chip manufacturing process technology by six months, says a new report from the Taiwanese media. TSMC is currently producing chips with the 2-nanometer process technology, and the firm's current technology roadmap",
+      "description": "TSMC's 2nm node already uses gate-all-around transistors instead of FinFET, and 1nm is the next big step for the market leader.",
       "published_utc": "2026-12-04T20:10:20+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7675,11 +7705,15 @@
           "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T20:10:20+00:00",
           "title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T20:10:20+00:00",
+      "article_modified_raw": "2026-12-04T20:10:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d2beff66acb8f8b0096f0a28",

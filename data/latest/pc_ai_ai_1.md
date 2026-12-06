@@ -26,6 +26,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -49,4 +50,3 @@
 - [Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says](https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says) — 9to5Google｜要確認｜2026-12-05T01:00:00+00:00 UTC｜feed_published
 - [Google AI Ultra 加入者 2 倍以上増加と Pichai CEO が発信。一方で上限約 40% 減とするユーザー報告も](https://helentech.jp/news-google-ai-ultra-growth-and-quota-reports-94471) — HelenTech｜要確認｜2026-12-05T03:37:49+00:00 UTC｜article_metadata
 - [Google Health アプリ、バージョン 5.14 が配信開始。「今日」タブの検索機能やドラッグ＆ドロップ編集に対応](https://helentech.jp/news-google-health-5-14-update-94462) — HelenTech｜要確認｜2026-12-05T02:11:49+00:00 UTC｜article_metadata
-- [Google フォーム、共有ドライブ上のフォームでもファイルアップロード質問に対応。回答ファイルもチームで管理可能に](https://helentech.jp/news-google-forms-adds-shared-drive-file-uploads-94466) — HelenTech｜要確認｜2026-12-05T02:38:57+00:00 UTC｜article_metadata

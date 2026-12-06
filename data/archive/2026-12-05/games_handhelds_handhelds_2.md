@@ -1,5 +1,6 @@
-# handhelds / 2026-12-05 / 候補 51–56
+# handhelds / 2026-12-05 / 候補 51–57
 
+- [Vampire Survivors - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5) — Valve Steam Deck｜要確認｜2026-12-04T16:47:19+00:00 UTC｜discovery_index
 - [WITCH ON THE HOLY NIGHT - Steam](https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZUoxRkg2Q2tGYXMxZllTTllLWFowX216Y2pOTDMzUVA4a21pZW9XM3g4Vk9PQ3ZmTHhfQ291ODI2bHZhWUcwSVhsS2dLSXY5ZW5uZ1REeURmS29obDExdnhGSU1xZXlOWG9lczhBSDRXb2tJWWc?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T09:56:13+00:00 UTC｜discovery_index
 - [Where Winds Meet - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE90UUJmTlhhcS1JbkFXeHR0WEwzamtTWm9WRGVWdTJKck1qbHQySTB1a1BJWkMxcmZ3bV9VeXI1eDlsb2Rwd2t4clR3a1NKbXk5NkZQb19HWGg3d2RCT0loekhsWHc2YzFHd3J2eQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-04T19:00:38+00:00 UTC｜discovery_index
 - [Who's Aller - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0weVFpbGlsWHJHVjVtUEluSkZJVnQxb3NaVF9RckltYkFHaDNxSjRyeVBLZnBZb1hIYXdIY1VsRHRUd25mWTNLX0hxbDBhVkVxbTRHWDd3c2N3TDlCam11WHJMWGU?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T14:22:58+00:00 UTC｜discovery_index

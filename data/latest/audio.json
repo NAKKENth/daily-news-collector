@@ -693,7 +693,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T20:24:19+00:00",
-          "title": "Razer Basilisk V4 Pro Mouse Review"
+          "title": "Razer Basilisk V4 Pro Review"
         }
       ]
     },
@@ -727,7 +727,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T19:38:47+00:00",
-          "title": "Keychron G6 HE Mouse Review"
+          "title": "Keychron G6 HE Review"
         }
       ]
     },
@@ -4247,9 +4247,10 @@
     }
   ],
   "health": {
-    "partial": 15,
+    "partial": 14,
     "ok": 7,
     "deferred": 15,
+    "failed": 1,
     "empty": 1,
     "skipped": 4,
     "manual": 2

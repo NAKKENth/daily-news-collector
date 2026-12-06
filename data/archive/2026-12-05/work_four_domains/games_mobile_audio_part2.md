@@ -1,70 +1,72 @@
-# games_mobile_audio | 2026-12-05 JST | 2026-12-06T01:30:00+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-05 JST | 2026-12-06T07:30:14+00:00 | 候補のみ
 ## discovery (189)
 ### racing_games
-C0037 Save 20% on STAR WARS: Galactic Racer | Steam | 12/05 00:48 discovery_index | 見出し検索・詳細JSON参照
+C0075 REVLINE | Steam | 12/05 20:24 discovery_index | 見出し検索・詳細JSON参照
+C0043 Rising Storm 2: Vietnam | Steam | 12/05 05:11 discovery_index | 見出し検索・詳細JSON参照
+C0036 Save 20% on STAR WARS: Galactic Racer | Steam | 12/05 00:48 discovery_index | 見出し検索・詳細JSON参照
 C0184 Skip company & engine logo screens 0.7 | overtake.gg | 12/05 01:02 discovery_index | 見出し検索・詳細JSON参照
-C0064 STAR WARS: Galactic Racer™ | Steam | 12/05 03:35 discovery_index | 見出し検索・詳細JSON参照
+C0063 STAR WARS: Galactic Racer™ | Steam | 12/05 03:35 discovery_index | 見出し検索・詳細JSON参照
 C0147 Steam Curators | Steam | 12/05 06:00 discovery_index | 見出し検索・詳細JSON参照
-C0043 The Crew Motorfest | Steam | 12/05 05:26 discovery_index | 見出し検索・詳細JSON参照
+C0042 The Crew Motorfest | Steam | 12/05 05:26 discovery_index | 見出し検索・詳細JSON参照
 C0120 This AI & Livery Manager for Automobilista 2 is a Must Have App! | overtake.gg | 12/05 18:00 discovery_index | 見出し検索・詳細JSON参照
-C0075 Trackmania | Steam | 12/05 02:08 discovery_index | 見出し検索・詳細JSON参照
-C0053 Train Sim World® 7 | Steam | 12/05 05:10 discovery_index | 見出し検索・詳細JSON参照
+C0074 Trackmania | Steam | 12/05 02:08 discovery_index | 見出し検索・詳細JSON参照
+C0052 Train Sim World® 7 | Steam | 12/05 05:10 discovery_index | 見出し検索・詳細JSON参照
 C0145 TT Isle Of Man: Ride on the Edge 3 | Steam | 12/05 19:32 discovery_index | 見出し検索・詳細JSON参照
 C0137 weather planner | overtake.gg | 12/05 21:58 discovery_index | 見出し検索・詳細JSON参照
 ### handhelds
-C0090 A Short Quest Demo | Steam | 12/05 01:48 discovery_index | 見出し検索・詳細JSON参照
+C0089 A Short Quest Demo | Steam | 12/05 01:48 discovery_index | 見出し検索・詳細JSON参照
 C0162 Arkham Horror: The Card Game | Steam | 12/05 07:38 discovery_index | 見出し検索・詳細JSON参照
-C0070 Avatar: Frontiers of Pandora™ | Steam | 12/05 00:03 discovery_index | 見出し検索・詳細JSON参照
+C0069 Avatar: Frontiers of Pandora™ | Steam | 12/05 00:03 discovery_index | 見出し検索・詳細JSON参照
 C0172 Buy LEGO Batman: Legacy of the Dark Knight | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
-C0058 Call of Duty®: Warzone™ | Steam | 12/05 01:08 discovery_index | 見出し検索・詳細JSON参照
+C0057 Call of Duty®: Warzone™ | Steam | 12/05 01:08 discovery_index | 見出し検索・詳細JSON参照
 C0167 Clair Obscur: Expedition 33 | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
-C0073 Command & Conquer Red Alert™ 2 and Yuri’s Revenge™ | Steam | 12/05 03:16 discovery_index | 見出し検索・詳細JSON参照
-C0077 Dead Cells | Steam | 12/05 01:10 discovery_index | 見出し検索・詳細JSON参照
-C0048 Detroit: Become Human | Steam | 12/05 03:00 discovery_index | 見出し検索・詳細JSON参照
-C0056 Dragon's Dogma 2 | Steam | 12/05 01:20 discovery_index | 見出し検索・詳細JSON参照
-C0071 Dune: Awakening | Steam | 12/05 03:08 discovery_index | 見出し検索・詳細JSON参照
-C0066 Dying Light | Steam | 12/05 00:52 discovery_index | 見出し検索・詳細JSON参照
-C0041 eBaseball™: PRO SPIRIT | Steam | 12/05 20:54 discovery_index | 見出し検索・詳細JSON参照
-C0050 Escape the Backrooms | Steam | 12/05 01:13 discovery_index | 見出し検索・詳細JSON参照
-C0055 Farming Simulator 25 | Steam | 12/05 01:07 discovery_index | 見出し検索・詳細JSON参照
-C0029 Garry's Mod | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
-C0068 God of War | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
-C0051 GreedFall | Steam | 12/05 01:32 discovery_index | 見出し検索・詳細JSON参照
+C0072 Command & Conquer Red Alert™ 2 and Yuri’s Revenge™ | Steam | 12/05 03:16 discovery_index | 見出し検索・詳細JSON参照
+C0076 Dead Cells | Steam | 12/05 01:10 discovery_index | 見出し検索・詳細JSON参照
+C0047 Detroit: Become Human | Steam | 12/05 03:00 discovery_index | 見出し検索・詳細JSON参照
+C0055 Dragon's Dogma 2 | Steam | 12/05 01:20 discovery_index | 見出し検索・詳細JSON参照
+C0070 Dune: Awakening | Steam | 12/05 03:08 discovery_index | 見出し検索・詳細JSON参照
+C0065 Dying Light | Steam | 12/05 00:52 discovery_index | 見出し検索・詳細JSON参照
+C0040 eBaseball™: PRO SPIRIT | Steam | 12/05 20:54 discovery_index | 見出し検索・詳細JSON参照
+C0049 Escape the Backrooms | Steam | 12/05 01:13 discovery_index | 見出し検索・詳細JSON参照
+C0054 Farming Simulator 25 | Steam | 12/05 01:07 discovery_index | 見出し検索・詳細JSON参照
+C0028 Garry's Mod | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
+C0067 God of War | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
+C0050 GreedFall | Steam | 12/05 01:32 discovery_index | 見出し検索・詳細JSON参照
 C0168 Half-Life | Steam | 12/05 01:08 discovery_index | 見出し検索・詳細JSON参照
-C0039 Hood Warfare 2 | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
+C0038 Hood Warfare 2 | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
 C0175 inZOI | Steam | 12/05 02:49 discovery_index | 見出し検索・詳細JSON参照
 C0169 L.A. Noire | Steam | 12/05 01:34 discovery_index | 見出し検索・詳細JSON参照
-C0060 Mafia: Definitive Edition | Steam | 12/05 06:46 discovery_index | 見出し検索・詳細JSON参照
-C0069 MapleStory | Steam | 12/05 02:26 discovery_index | 見出し検索・詳細JSON参照
-C0033 Minecraft Dungeons II | Steam | 12/05 04:08 discovery_index | 見出し検索・詳細JSON参照
-C0049 Mount & Blade II: Bannerlord | Steam | 12/05 02:54 discovery_index | 見出し検索・詳細JSON参照
+C0059 Mafia: Definitive Edition | Steam | 12/05 06:46 discovery_index | 見出し検索・詳細JSON参照
+C0068 MapleStory | Steam | 12/05 02:26 discovery_index | 見出し検索・詳細JSON参照
+C0032 Minecraft Dungeons II | Steam | 12/05 04:08 discovery_index | 見出し検索・詳細JSON参照
+C0048 Mount & Blade II: Bannerlord | Steam | 12/05 02:54 discovery_index | 見出し検索・詳細JSON参照
 C0163 My Own Hero Party | Steam | 12/05 14:27 discovery_index | 見出し検索・詳細JSON参照
-C0040 Ori and the Will of the Wisps | Steam | 12/05 02:53 discovery_index | 見出し検索・詳細JSON参照
+C0039 Ori and the Will of the Wisps | Steam | 12/05 02:53 discovery_index | 見出し検索・詳細JSON参照
 C0170 Pathfinder: Wrath of the Righteous - Enhanced Edition | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
-C0067 Pixel Life | Steam | 12/05 00:15 discovery_index | 見出し検索・詳細JSON参照
-C0030 PRAGMATA | Steam | 12/05 02:11 discovery_index | 見出し検索・詳細JSON参照
+C0066 Pixel Life | Steam | 12/05 00:15 discovery_index | 見出し検索・詳細JSON参照
+C0029 PRAGMATA | Steam | 12/05 02:11 discovery_index | 見出し検索・詳細JSON参照
 C0177 REPLACED | Steam | 12/05 04:11 discovery_index | 見出し検索・詳細JSON参照
 C0171 Resident Evil 7 Biohazard | Steam | 12/05 03:10 discovery_index | 見出し検索・詳細JSON参照
 C0178 Save 30% on YAPYAP on Steam | Steam | 12/05 02:53 discovery_index | 見出し検索・詳細JSON参照
-C0057 Save 70% on Stellaris on Steam | Steam | 12/05 03:12 discovery_index | 見出し検索・詳細JSON参照
-C0031 Save 80% on Fallout 76 on Steam | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
+C0056 Save 70% on Stellaris on Steam | Steam | 12/05 03:12 discovery_index | 見出し検索・詳細JSON参照
+C0030 Save 80% on Fallout 76 on Steam | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
 C0174 Save 90% on Darkwood on Steam | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
 C0165 Snoozin' Santa: Gift Heist | Steam | 12/05 19:42 discovery_index | 見出し検索・詳細JSON参照
 C0166 Swords of the Savage Coast | Steam | 12/05 07:13 discovery_index | 見出し検索・詳細JSON参照
 C0176 Tabletop Simulator | Steam | 12/05 04:11 discovery_index | 見出し検索・詳細JSON参照
-C0059 The Lord of the Rings: Return to Moria™ | Steam | 12/05 20:13 discovery_index | 見出し検索・詳細JSON参照
-C0034 The Planet Crafter | Steam | 12/05 02:09 discovery_index | 見出し検索・詳細JSON参照
-C0028 Tomb Raider Game of the Year | Steam | 12/05 03:20 discovery_index | 見出し検索・詳細JSON参照
-C0032 Vampire Survivors | Steam | 12/05 01:47 discovery_index | 見出し検索・詳細JSON参照
-C0078 Where Winds Meet | Steam | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照
+C0058 The Lord of the Rings: Return to Moria™ | Steam | 12/05 20:13 discovery_index | 見出し検索・詳細JSON参照
+C0033 The Planet Crafter | Steam | 12/05 02:09 discovery_index | 見出し検索・詳細JSON参照
+C0027 Tomb Raider Game of the Year | Steam | 12/05 03:20 discovery_index | 見出し検索・詳細JSON参照
+C0031 Vampire Survivors | Steam | 12/05 01:47 discovery_index | 見出し検索・詳細JSON参照
+C0077 Where Winds Meet | Steam | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照
 C0164 Who's Aller | Steam | 12/05 23:22 discovery_index | 見出し検索・詳細JSON参照
-C0072 WITCH ON THE HOLY NIGHT | Steam | 12/05 18:56 discovery_index | 見出し検索・詳細JSON参照
+C0071 WITCH ON THE HOLY NIGHT | Steam | 12/05 18:56 discovery_index | 見出し検索・詳細JSON参照
 C0173 WorldBox - God Simulator | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
 ### smartphones
-C0027 [CLOSED] ColorOS 17 India: Why Are We Still Waiting? | OnePlus Community | 12/05 07:29 discovery_index | 見出し検索・詳細JSON参照
-C0013 Here’s a rare look at the prototype Pixel 2 XL HTC made | Android Authority | 12/05 04:01 discovery_index | 見出し検索・詳細JSON参照
-C0026 I can’t close the CoPilot side window on the IPad One Note app. | Microsoft Learn | 12/05 20:10 discovery_index | 見出し検索・詳細JSON参照
-C0014 This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested | Android Authority | 12/05 21:00 discovery_index | 見出し検索・詳細JSON参照
+C0026 [CLOSED] ColorOS 17 India: Why Are We Still Waiting? | OnePlus Community | 12/05 07:29 discovery_index | 見出し検索・詳細JSON参照
+C0012 Here’s a rare look at the prototype Pixel 2 XL HTC made | Android Authority | 12/05 04:01 discovery_index | 見出し検索・詳細JSON参照
+C0025 I can’t close the CoPilot side window on the IPad One Note app. | Microsoft Learn | 12/05 20:10 discovery_index | 見出し検索・詳細JSON参照
+C0013 This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested | Android Authority | 12/05 21:00 discovery_index | 見出し検索・詳細JSON参照
 ### wired
 C0230 10' DCA Artic Define XLR | Head-Fi.org | 12/05 08:23 discovery_index | 見出し検索・詳細JSON参照
 C0218 [PD2] Lotoo Paw Gold Touch 2 (LPGT2) + LTTP WT1 + 2 cases | Head-Fi.org | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照

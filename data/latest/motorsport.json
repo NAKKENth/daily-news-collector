@@ -1024,16 +1024,16 @@
     {
       "id": "a277461d5e400d26b272de4d",
       "topic": "F1",
-      "title": "Norris: “Abu Dhabi, che ricordi…Noi primi? La classifica dei tempi non dice tutto”",
+      "title": "Norris: &#8220;Abu Dhabi, che ricordi&#8230;Noi primi? La classifica dei tempi non dice tutto&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/norris-abu-dhabi-che-ricordi-noi-primi-la-classifica-dei-tempi-non-dice-tutto",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "L'inglese della McLaren è stato il più veloce di tutti durante le FP2 di Abu Dhabi",
       "published_utc": "2026-12-04T17:40:51+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1041,11 +1041,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/norris-abu-dhabi-che-ricordi-noi-primi-la-classifica-dei-tempi-non-dice-tutto",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:40:51+00:00",
-          "title": "Norris: “Abu Dhabi, che ricordi…Noi primi? La classifica dei tempi non dice tutto”"
+          "title": "Norris: &#8220;Abu Dhabi, che ricordi&#8230;Noi primi? La classifica dei tempi non dice tutto&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:40:51+00:00",
+      "article_modified_raw": "2026-12-04T17:50:10+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bd6b0a601db3a032e2a48bf9",
@@ -1054,12 +1058,12 @@
       "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/telemetria-prove-libere-gp-abu-dhabi-2026-ferrari-non-pervenuta-poco-grip-potenza-power-unit",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "McLaren e Red Bull vicine e diverse. Mercedes cerca il compromesso tra lento e veloce, sulla Ferrari pesano allunghi e poco grip",
+      "description": "L'analisi della telemetria evidenzia che la Ferrari perde praticamente un secondo al giro negli allunghi, un'eternità",
       "published_utc": "2026-12-04T17:20:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1067,11 +1071,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/telemetria-prove-libere-gp-abu-dhabi-2026-ferrari-non-pervenuta-poco-grip-potenza-power-unit",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:20:00+00:00",
           "title": "Abu Dhabi: McLaren di trazione, RedBull di allungo. Ferrari non pervenuta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:20:00+00:00",
+      "article_modified_raw": "2026-12-04T17:20:25+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c2a18603cbc59ce122a33361",
@@ -1128,16 +1136,16 @@
     {
       "id": "1d46686af199b550e03ba828",
       "topic": "F1",
-      "title": "Antonelli: “Venerdì difficile, se vogliamo lottare per la vittoria servirà molto lavoro”",
+      "title": "Antonelli: &#8220;Venerdì difficile, se vogliamo lottare per la vittoria servirà molto lavoro&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/antonelli-venerdi-difficile-se-vogliamo-lottare-per-la-vittoria-servira-molto-lavoro",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il campione del mondo ha sottolineato come la scuderia di Brackley sia al momento più indietro rispetto ai diretti concorrenti in questo weekend",
+      "description": "Il campione del mondo ha sottolineato come la scuderia di Brackley sia al momento più indietro rispetto ai concorrenti in questo weekend",
       "published_utc": "2026-12-04T16:56:12+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1145,25 +1153,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/antonelli-venerdi-difficile-se-vogliamo-lottare-per-la-vittoria-servira-molto-lavoro",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:56:12+00:00",
-          "title": "Antonelli: “Venerdì difficile, se vogliamo lottare per la vittoria servirà molto lavoro”"
+          "title": "Antonelli: &#8220;Venerdì difficile, se vogliamo lottare per la vittoria servirà molto lavoro&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T16:56:12+00:00",
+      "article_modified_raw": "2026-12-04T17:13:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cc2caf2c0ced1332f6f2f42d",
       "topic": "F1",
-      "title": "Hamilton, Abu Dhabi inizia in salita: “Ho faticato e sono indietro, bisogna trovare prestazione”",
+      "title": "Hamilton, Abu Dhabi inizia in salita: &#8220;Ho faticato e sono indietro, bisogna trovare prestazione&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/lewis-hamilton-abu-dhabi-inizia-salita-faticato-ferrari-indietro-bisogna-trovare-prestazione",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'inglese è tutt'altro che soddisfatto dalla prima giornata d'attività in pista a Yas Marina",
+      "description": "Il commento di Lewis Hamilton al venerdì di prove libere del GP di Abu Dhabi, chiuso all'ottavo posto con quasi un secondo di gap dalla vetta",
       "published_utc": "2026-12-04T16:44:10+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1171,11 +1183,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/lewis-hamilton-abu-dhabi-inizia-salita-faticato-ferrari-indietro-bisogna-trovare-prestazione",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:44:10+00:00",
-          "title": "Hamilton, Abu Dhabi inizia in salita: “Ho faticato e sono indietro, bisogna trovare prestazione”"
+          "title": "Hamilton, Abu Dhabi inizia in salita: &#8220;Ho faticato e sono indietro, bisogna trovare prestazione&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T16:44:10+00:00",
+      "article_modified_raw": "2026-12-04T16:45:35+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4596b13380f7887738159241",
@@ -1206,16 +1222,16 @@
     {
       "id": "5a5f2498dddf56f5379a1c3f",
       "topic": "F1",
-      "title": "Leclerc: “Tra FP1 e FP2 sensazioni migliorate. Ma le prestazioni non lo hanno rispecchiato”",
+      "title": "Leclerc: &#8220;Tra FP1 e FP2 sensazioni migliorate. Ma le prestazioni non lo hanno rispecchiato&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/leclerc-tra-fp1-e-fp2-sensazioni-migliorate-ma-le-prestazioni-non-lo-hanno-rispecchiato",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il monegasco della Ferrari ha chiuso al quarto posto il turno di FP2, staccato però di oltre sei decimi dal miglior tempo",
       "published_utc": "2026-12-04T16:23:15+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1223,11 +1239,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/leclerc-tra-fp1-e-fp2-sensazioni-migliorate-ma-le-prestazioni-non-lo-hanno-rispecchiato",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:23:15+00:00",
-          "title": "Leclerc: “Tra FP1 e FP2 sensazioni migliorate. Ma le prestazioni non lo hanno rispecchiato”"
+          "title": "Leclerc: &#8220;Tra FP1 e FP2 sensazioni migliorate. Ma le prestazioni non lo hanno rispecchiato&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T16:23:15+00:00",
+      "article_modified_raw": "2026-12-04T16:39:17+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c226a07e466c4c16ed074e05",
@@ -1284,16 +1304,16 @@
     {
       "id": "d048b15fcb3fafe1a543faf8",
       "topic": "F1",
-      "title": "Brown pronto ad accogliere Lambiase: “Con Red Bull abbiamo definito un accordo”",
+      "title": "Brown pronto ad accogliere Lambiase: &#8220;Con Red Bull abbiamo definito un accordo&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/brown-pronto-ad-accogliere-lambiase-con-red-bull-abbiamo-definito-un-accordo",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Lo storico ingegnere di pista di Max Verstappen è alla sua ultima gara con la Red Bull",
       "published_utc": "2026-12-04T15:33:47+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1301,11 +1321,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/brown-pronto-ad-accogliere-lambiase-con-red-bull-abbiamo-definito-un-accordo",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:33:47+00:00",
-          "title": "Brown pronto ad accogliere Lambiase: “Con Red Bull abbiamo definito un accordo”"
+          "title": "Brown pronto ad accogliere Lambiase: &#8220;Con Red Bull abbiamo definito un accordo&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T15:33:47+00:00",
+      "article_modified_raw": "2026-12-04T15:39:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "585e570b7436c4ef4bd65866",
@@ -1657,9 +1681,9 @@
       "description": "Mercedes were well off the front-running pace from Red Bull and McLaren in the first two free practice sessions at the Abu Dhabi Grand Prix, a staggering turnaround from last weekend.",
       "published_utc": "2026-12-04T17:50:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1667,11 +1691,15 @@
           "url": "https://racingnews365.com/mercedes-reveal-urgent-focus-of-attention-after-alarming-loss-of-pace",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:50:00+00:00",
           "title": "Mercedes reveal 'urgent focus of attention' after alarming loss of pace"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:50:00+01:00",
+      "article_modified_raw": "2026-12-05T08:00:15+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "82b18aed39f648a60aa51b70",
@@ -1743,9 +1771,9 @@
       "description": "Nico Hulkenberg was left unhappy with Alpine's Pierre Gasly after a close call during FP2 in Abu Dhabi.",
       "published_utc": "2026-12-04T16:02:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1753,11 +1781,15 @@
           "url": "https://racingnews365.com/pierre-gasly-discovers-fate-after-scary-high-speed-incident-in-abu-dhabi",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:02:00+00:00",
           "title": "Pierre Gasly discovers fate after scary high-speed incident in Abu Dhabi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:02:00+01:00",
+      "article_modified_raw": "2026-12-04T20:00:22+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "54089c77d7905d35337aabf2",
@@ -1769,9 +1801,9 @@
       "description": "Oscar Piastri took to the grass at high-speed during second practice in Abu Dhabi.",
       "published_utc": "2026-12-04T15:16:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1779,11 +1811,15 @@
           "url": "https://racingnews365.com/oscar-piastri-opens-up-on-scary-lance-stroll-incident-pretty-hairy",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:16:00+00:00",
           "title": "Oscar Piastri opens up on scary Lance Stroll incident: ‘Pretty hairy’"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T16:16:00+01:00",
+      "article_modified_raw": "2026-12-04T20:00:11+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6538482ee589f71b8d350699",
@@ -9768,9 +9804,9 @@
       "description": "Oliver Bearman and Max Verstappen will both visit the stewards.",
       "published_utc": "2026-12-05T14:58:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9778,11 +9814,15 @@
           "url": "https://racingnews365.com/oliver-bearman-under-investigation-after-max-verstappen-close-call",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T14:58:00+00:00",
           "title": "Oliver Bearman under investigation after Max Verstappen close-call"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:58:00+01:00",
+      "article_modified_raw": "2026-12-05T19:28:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cc038bbf956384e9adb88471",
@@ -10004,9 +10044,9 @@
       "description": "Red Bull boss Laurent Mekies has shared that Max Verstappen was, at the start of the 2026 F1 season, \"extremely uncomfortable.\"",
       "published_utc": "2026-12-05T10:05:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10014,11 +10054,15 @@
           "url": "https://racingnews365.com/red-bull-share-severe-doubts-that-made-max-verstappen-extremely-uncomfortable",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T10:05:00+00:00",
           "title": "Red Bull share severe doubts that made Max Verstappen 'extremely uncomfortable'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T11:05:00+01:00",
+      "article_modified_raw": "2026-12-05T14:01:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8d189c39115b7930fabfb350",
@@ -10236,9 +10280,9 @@
       "description": "Check out all the biggest stories of practice Friday at the Abu Dhabi Grand Prix with the latest edition of the RacingNews365 Review!",
       "published_utc": "2026-12-04T21:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10246,11 +10290,15 @@
           "url": "https://racingnews365.com/max-verstappen-makes-heartfelt-gesture-as-f1-drivers-complete-popular-tradition-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T21:00:00+00:00",
           "title": "Max Verstappen makes heartfelt gesture as F1 drivers complete popular tradition - RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T22:00:00+01:00",
+      "article_modified_raw": "2026-12-05T11:49:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7eab599481adef03dd7038f7",
@@ -12878,8 +12926,7 @@
   "date_unknown": [],
   "health": {
     "ok": 8,
-    "deferred": 14,
-    "partial": 3,
+    "deferred": 17,
     "empty": 1,
     "skipped": 7
   }

@@ -1,4 +1,4 @@
-# motorsport | 2026-12-05 JST | 2026-12-06T01:30:00+00:00 | 候補のみ
+# motorsport | 2026-12-05 JST | 2026-12-06T07:30:14+00:00 | 候補のみ
 ## discovery (217)
 ### F1
 C0456 Abu Dhabi GP: How Lance Stroll's meltdown caused near-miss with Oscar Piastri | Sky Sports | 12/05 19:30 discovery_index | 見出し検索・詳細JSON参照

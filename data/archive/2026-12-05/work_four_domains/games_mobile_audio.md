@@ -1,29 +1,29 @@
 # games_mobile_audio | 2026-12-05 JST | 対象日と日時不明
-生成 2026-12-06T01:30:00+00:00 / 候補 345件
+生成 2026-12-06T07:30:14+00:00 / 候補 345件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:failed, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:failed, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 
 ## priority (120)
 ### racing_games
 C0113 A Drift-Built Toyota Corolla Van is Coming to Gran Turismo | GTPlanet | 12/05 18:57 article_metadata | https://www.gtplanet.net/a-drift-built-toyota-corolla-van-is-coming-to-gran-turismo-20261205
-C0061 Assetto Corsa Competizione | Steam | 12/05 20:05 discovery_index | 見出し検索・詳細JSON参照
-C0035 Assetto Corsa Rally | Steam | 12/05 17:34 discovery_index | 見出し検索・詳細JSON参照
-C0074 Assetto Corsa Series Mods & Downloads | Page 2155 | overtake.gg | 12/05 02:34 discovery_index | 見出し検索・詳細JSON参照
+C0060 Assetto Corsa Competizione | Steam | 12/05 20:05 discovery_index | 見出し検索・詳細JSON参照
+C0034 Assetto Corsa Rally | Steam | 12/05 17:34 discovery_index | 見出し検索・詳細JSON参照
+C0073 Assetto Corsa Series Mods & Downloads | Page 2155 | overtake.gg | 12/05 02:34 discovery_index | 見出し検索・詳細JSON参照
 C0150 BMW Stuns Favorites in Gran Turismo’s 2026 Manufacturers Cup | GTPlanet | 12/05 23:42 article_metadata | https://www.gtplanet.net/bmw-stuns-favorites-in-gran-turismos-2026-manufacturers-cup-20261205
-C0085 Ferrari Purosangue set to make Assetto Corsa EVO debut | Traxion | 12/05 01:12 article_metadata | https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut
-C0065 Finland - KymiRing F1 25 (Update) - Reviews | overtake.gg | 12/05 00:49 discovery_index | 見出し検索・詳細JSON参照
-C0036 Forza Horizon 5 | Steam | 12/05 06:22 discovery_index | 見出し検索・詳細JSON参照
-C0092 Free Roam, Career Mode or New Tracks: Which of Next Week's Sim Racing Updates Tickle Your Fancy? | overtake.gg | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e1da826ccb84
+C0084 Ferrari Purosangue set to make Assetto Corsa EVO debut | Traxion | 12/05 01:12 article_metadata | https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut
+C0064 Finland - KymiRing F1 25 (Update) - Reviews | overtake.gg | 12/05 00:49 discovery_index | 見出し検索・詳細JSON参照
+C0035 Forza Horizon 5 | Steam | 12/05 06:22 discovery_index | 見出し検索・詳細JSON参照
+C0091 Free Roam, Career Mode or New Tracks: Which of Next Week's Sim Racing Updates Tickle Your Fancy? | overtake.gg | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e1da826ccb84
 C0132 Free Roam, Career Mode or New Tracks: Which of Next Week's Sim Racing Updates Tickle Your Fancy? | overtake.gg | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e1da826ccb84
 C0109 Gran Turismo 7 Autumn Ring Gameplay: All Five Layouts in Direct Capture | GTPlanet | 12/05 12:38 article_metadata | https://www.gtplanet.net/gran-turismo-7-autumn-ring-gameplay-all-five-layouts-in-direct-capture-20261204
-C0083 Gran Turismo 7 Spec IV Part 2: Sneak Preview of (Almost) All the New Content | GTPlanet | 12/05 01:15 article_metadata | https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-sneak-preview-of-almost-all-the-new-content-20261204
+C0082 Gran Turismo 7 Spec IV Part 2: Sneak Preview of (Almost) All the New Content | GTPlanet | 12/05 01:15 article_metadata | https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-sneak-preview-of-almost-all-the-new-content-20261204
 C0112 Gran Turismo Creator Wants Next Game to “Put Forward a New Concept” | GTPlanet | 12/05 19:43 article_metadata | https://www.gtplanet.net/gran-turismo-creator-wants-next-game-to-put-forward-a-new-concept-20261205
 C0110 Honda Racing to Become Official Partner of the Gran Turismo World Series in 2027 | GTPlanet | 12/05 11:00 article_metadata | https://www.gtplanet.net/honda-racing-to-become-official-partner-of-the-gran-turismo-world-series-in-2027-20261204
 C0119 Honda’s HRC division becomes 2027 Gran Turismo World Series partner | Traxion | 12/05 18:01 article_metadata | https://traxion.gg/hondas-hrc-division-becomes-gran-turismo-world-series-partner-for-2027
 C0117 HRC ‘Honda’ NSX Gr.4 completes Gran Turismo 7 Spec IV update roster | Traxion | 12/05 18:43 article_metadata | https://traxion.gg/hrc-honda-nsx-gr-4-completes-gran-turismo-7-spec-iv-update
-C0089 Polyphony Founder Kazunori Yamauchi Believes Gran Turismo 7 Is Now the Best-Selling Gran Turismo Ever, Passing Gran Turismo 3’s 14.89 Million Units | Wccftech | 12/05 00:00 article_metadata | https://wccftech.com/gran-turismo-7-best-selling-gran-turismo-ever-kazunori-yamauchi
+C0088 Polyphony Founder Kazunori Yamauchi Believes Gran Turismo 7 Is Now the Best-Selling Gran Turismo Ever, Passing Gran Turismo 3’s 14.89 Million Units | Wccftech | 12/05 00:00 article_metadata | https://wccftech.com/gran-turismo-7-best-selling-gran-turismo-ever-kazunori-yamauchi
 C0152 Rennsport set to give 911 GT4 R its sim racing debut | Traxion | 12/05 22:34 article_metadata | https://traxion.gg/rennsport-set-to-give-911-gt4-r-its-sim-racing-debut
 C0179 Smart app control is blocking Forza Horizon 6 launched through Xbox/App Store | Microsoft Learn | 12/05 22:18 discovery_index | 見出し検索・詳細JSON参照
 C0116 This modified Corolla Van will be recreated in Gran Turismo | Traxion | 12/05 19:14 article_metadata | https://traxion.gg/gran-turismo-awards-2026-won-by-corolla-van-will-be-recreated-in-game
@@ -35,29 +35,29 @@ C0156 Merged PR #15041: NetPlay: validate incoming Wii save metadata | dolphin-e
 C0154 Merged PR #15072: DolphinQt: fix jiggling sliders in the settings for stereoscopy | dolphin-emu/dolphin | 12/05 10:20 github_event | https://github.com/dolphin-emu/dolphin/pull/15072
 C0155 Merged PR #15087: MemoryWidget: Ignore Hex checkbox if Float or Double selected | dolphin-emu/dolphin | 12/05 10:14 github_event | https://github.com/dolphin-emu/dolphin/pull/15087
 C0161 Merged PR #20162: sys_process: Do not autoexit when a reboot is pending | RPCS3/rpcs3 | 12/05 18:24 github_event | https://github.com/RPCS3/rpcs3/pull/20162
-C0088 Merged PR #20192: sceNp: allow NULL entitlement in sceNpManagerGetEntitlementById | RPCS3/rpcs3 | 12/05 00:09 github_event | https://github.com/RPCS3/rpcs3/pull/20192
+C0087 Merged PR #20192: sceNp: allow NULL entitlement in sceNpManagerGetEntitlementById | RPCS3/rpcs3 | 12/05 00:09 github_event | https://github.com/RPCS3/rpcs3/pull/20192
 C0159 Merged PR #20198: rsx/zcull/interpreter: Minor fixes | RPCS3/rpcs3 | 12/05 21:05 github_event | https://github.com/RPCS3/rpcs3/pull/20198
 ### handhelds
-C0105 FEX Release FEX-2612 | FEX-Emu/FEX | 12/05 08:24 github_event | https://github.com/FEX-Emu/FEX/releases/tag/FEX-2612
-C0086 Merged PR #3716: SM8750: write wcd939x HPH PCM crosstalk regs when compander is off | ROCKNIX/distribution | 12/05 01:58 github_event | https://github.com/ROCKNIX/distribution/pull/3716
-C0087 Merged PR #3718: SM8550: fix Pocket DS lower panel power and S2K keys | ROCKNIX/distribution | 12/05 01:25 github_event | https://github.com/ROCKNIX/distribution/pull/3718
+C0104 FEX Release FEX-2612 | FEX-Emu/FEX | 12/05 08:24 github_event | https://github.com/FEX-Emu/FEX/releases/tag/FEX-2612
+C0085 Merged PR #3716: SM8750: write wcd939x HPH PCM crosstalk regs when compander is off | ROCKNIX/distribution | 12/05 01:58 github_event | https://github.com/ROCKNIX/distribution/pull/3716
+C0086 Merged PR #3718: SM8550: fix Pocket DS lower panel power and S2K keys | ROCKNIX/distribution | 12/05 01:25 github_event | https://github.com/ROCKNIX/distribution/pull/3718
 C0115 nightly-20261205 | ROCKNIX/distribution-nightly | 12/05 22:23 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261205
 C0129 Project CARS 3 DashPanel dualscreen for Android Bannerlator on AYN Thor - Fixed version - Tutorial | overtake.gg | 12/05 14:02 discovery_index | 見出し検索・詳細JSON参照
 ### smartphones
 C0255 Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new | Android Authority | 12/05 05:43 discovery_index | 見出し検索・詳細JSON参照
 C0261 Android 18's dessert codename is a Japanese treat you've probably never tried | Android Authority | 12/05 17:48 discovery_index | 見出し検索・詳細JSON参照
-C0010 Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices | GSMArena | 12/05 21:07 feed_published | https://www.gsmarena.com/google_android_18_beta_1-news-75792.php
-C0025 ClaudeがApple Watchでの音声対話に対応 全プランで利用可 | ITmedia Mobile | 12/05 07:00 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747
+C0009 Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices | GSMArena | 12/05 21:07 article_metadata | https://www.gsmarena.com/google_android_18_beta_1-news-75792.php
+C0024 ClaudeがApple Watchでの音声対話に対応 全プランで利用可（1/2 ページ） | ITmedia Mobile | 12/05 16:00 article_metadata | https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747
 C0257 Google just changed how Android 18 will be released, and here's the full timeline | Android Authority | 12/05 16:33 discovery_index | 見出し検索・詳細JSON参照
-C0017 Google、Pixel 向けに Android 18 Beta 1 を配信開始。2 週間ごとの更新サイクルへ移行 | HelenTech | 12/05 10:38 article_metadata | https://helentech.jp/news-pixel-android-18-beta-1-release-94453
+C0016 Google、Pixel 向けに Android 18 Beta 1 を配信開始。2 週間ごとの更新サイクルへ移行 | HelenTech | 12/05 10:38 article_metadata | https://helentech.jp/news-pixel-android-18-beta-1-release-94453
 C0007 Here's why iPhone 18 production keeps getting delayed | GSMArena | 12/05 07:28 article_metadata | https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php
-C0012 Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales | Tom’s Hardware | 12/05 20:30 feed_published | https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6
+C0011 Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales | Tom’s Hardware | 12/05 20:30 feed_published | https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6
 C0264 Onenote problems in Android 17 | OnePlus Community | 12/05 10:28 discovery_index | 見出し検索・詳細JSON参照
 C0005 Sonos adds iPhone home screen widgets to its iOS app | The Verge | 12/05 01:00 article_metadata | https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets
-C0015 WhatsApp is urging iPhone users to update iOS amid ongoing security threats | 9to5Mac | 12/05 05:15 feed_published | https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats
-C0018 ドコモの料金プラン改定 ahamoのリニューアル感を高めた理由は？ | ITmedia Mobile | 12/05 13:15 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html
-C0023 ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定 | ITmedia Mobile | 12/05 17:00 article_metadata | https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746
-C0021 開くか閉じるか、それとも――「iPhone Duo」のカメラはどう撮るのがベスト？（1/4 ページ） | ITmedia Mobile | 12/05 20:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html
+C0014 WhatsApp is urging iPhone users to update iOS amid ongoing security threats | 9to5Mac | 12/05 05:15 feed_published | https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats
+C0017 ドコモの料金プラン改定 ahamoのリニューアル感を高めた理由は？：Mobile Weekly Top10 | ITmedia Mobile | 12/05 22:15 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html
+C0022 ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定 | ITmedia Mobile | 12/05 17:00 article_metadata | https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746
+C0020 開くか閉じるか、それとも――「iPhone Duo」のカメラはどう撮るのがベスト？（1/4 ページ） | ITmedia Mobile | 12/05 20:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html
 ### wired
 C0222 Daruma Audio、音楽ジャンル別チューニングを施したダイナミックイヤホン「天籟」シリーズ3モデル。ミミゴトで事前予約販売 | PHILE WEB | 12/05 13:00 article_metadata | https://www.phileweb.com/news/d-av/202612/05/66555.html
 C0274 Flathead earbud drivers recommendation | Head-Fi.org | 12/05 00:17 discovery_index | 見出し検索・詳細JSON参照
@@ -142,20 +142,20 @@ C0114 GT World Series 2026 Finals Live Stream: Manufacturers Cup | GTPlanet | 12
 C0153 Merged PR #14923: NetPlay: bound pending timebase reports | dolphin-emu/dolphin | 12/05 09:59 github_event | https://github.com/dolphin-emu/dolphin/pull/14923
 C0160 Merged PR #20172: spu: don't compile the same object concurrently | RPCS3/rpcs3 | 12/05 19:22 github_event | https://github.com/RPCS3/rpcs3/pull/20172
 ### handhelds
-C0084 Hiroshi Is An Ambient Music Workstation For The New Nintendo 3DS | Retro Dodo | 12/05 00:59 article_metadata | https://retrododo.com/hiroshi-is-an-ambient-music-workstation-for-the-new-nintendo-3ds
+C0083 Hiroshi Is An Ambient Music Workstation For The New Nintendo 3DS | Retro Dodo | 12/05 00:59 article_metadata | https://retrododo.com/hiroshi-is-an-ambient-music-workstation-for-the-new-nintendo-3ds
 C0158 Merged PR #3717: linux: S922X: v7.3.7 | ROCKNIX/distribution | 12/05 22:28 github_event | https://github.com/ROCKNIX/distribution/pull/3717
 C0157 Merged PR #3720: quirks: S922X: initialise VPP_POST_BLEND_BLEND_DUMMY_DATA to black | ROCKNIX/distribution | 12/05 22:06 github_event | https://github.com/ROCKNIX/distribution/pull/3720
+C0105 Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2 | Notebookcheck Handheld | 12/05 08:31 article_metadata | https://www.notebookcheck.net/Ugreen-Magflow-Pro-power-bank-reviewed-This-is-the-best-feature-besides-Qi2.1467660.0.html
 ### smartphones
-C0020 4キャリアの“無料海外ローミング競争”が激化 楽天モバイルが10GBに増量できた理由と狙い | ITmedia Mobile | 12/05 11:28 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html
-C0001 A fifth of all iOS apps are now optimized for the iPhone Duo | GSMArena | 12/05 02:54 feed_published | https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php
-C0019 AI時代のマウスは「機械式時計」に近づく？ 創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く | ITmedia Mobile | 12/05 12:00 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html
-C0009 Huawei's wide Pura flagship said to feature dual periscope cameras | GSMArena | 12/05 12:01 feed_published | https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php
-C0011 Oppo Find X10 will get a new color in the UK next week | GSMArena | 12/05 18:07 feed_published | https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php
-C0006 Samsung Galaxy S26 FE vs. Galaxy S26 Plus | GSMArena | 12/05 09:31 feed_published | https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php
-C0008 Ugreen Magflow Pro power bank reviewed: This is the best feature besides Qi2 | Notebookcheck mobile | 12/05 08:31 feed_published | https://www.notebookcheck.net/Ugreen-Magflow-Pro-power-bank-reviewed-This-is-the-best-feature-besides-Qi2.1467660.0.html
-C0022 YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも | ITmedia Mobile | 12/05 09:29 feed_published | https://www.itmedia.co.jp/news/article/2612/05/2000003748
-C0024 参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮！ 今週の製造業ニュース | ITmedia Mobile | 12/05 16:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html
-C0016 防災に役立つ電動浄水器やiPhone用背面モニターなどがお得！楽天スーパーSALE | AKIBA PC Hotline | 12/05 06:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161760.html
+C0019 4キャリアの“無料海外ローミング競争”が激化 楽天モバイルが10GBに増量できた理由と狙い：石野純也のMobile Eye（1/2 ページ） | ITmedia Mobile | 12/05 20:28 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html
+C0001 A fifth of all iOS apps are now optimized for the iPhone Duo | GSMArena | 12/05 02:54 article_metadata | https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php
+C0018 AI時代のマウスは「機械式時計」に近づく？ 創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く（1/4 ページ） | ITmedia Mobile | 12/05 21:00 article_metadata | https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html
+C0008 Huawei's wide Pura flagship said to feature dual periscope cameras | GSMArena | 12/05 12:01 article_metadata | https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php
+C0010 Oppo Find X10 will get a new color in the UK next week | GSMArena | 12/05 18:07 article_metadata | https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php
+C0006 Samsung Galaxy S26 FE vs. Galaxy S26 Plus | GSMArena | 12/05 09:31 article_metadata | https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php
+C0021 YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも | ITmedia Mobile | 12/05 18:29 article_metadata | https://www.itmedia.co.jp/news/article/2612/05/2000003748
+C0023 参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮！ 今週の製造業ニュース | ITmedia Mobile | 12/05 16:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html
+C0015 防災に役立つ電動浄水器やiPhone用背面モニターなどがお得！楽天スーパーSALE | AKIBA PC Hotline | 12/05 06:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161760.html
 ### game_peripherals
 C0003 12ボタン搭載ゲーミングマウス「ROG Spatha X 65K」がASUSから、重量や重心の調整に対応 | AKIBA PC Hotline | 12/05 00:01 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162203.html
 C0004 ASUSの96%ゲーミングキーボード「ROG Strix Morph 96 X Wireless」が登場、リストレスト付き | AKIBA PC Hotline | 12/05 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162198.html
@@ -185,40 +185,40 @@ C0204 SteelSeries Rival Pro Mini Mouse Review | RTINGS Headphones | 12/05 04:14 
 ### racing_games
 C0186 #80 // MERCEDES-AMG TEAM RAVENOL RACING AMG GT3 24H N 2026 1.0 | overtake.gg | 12/05 22:50 discovery_index | 見出し検索・詳細JSON参照
 C0123 AC Vehicle Lab 1.0.0 | overtake.gg | 12/05 21:57 discovery_index | 見出し検索・詳細JSON参照
-C0038 Ahorra un 75 % en «Resident Evil 5 | Steam | 12/05 00:44 discovery_index | 見出し検索・詳細JSON参照
-C0079 American Truck Simulator | Steam | 12/05 03:32 discovery_index | 見出し検索・詳細JSON参照
+C0037 Ahorra un 75 % en «Resident Evil 5 | Steam | 12/05 00:44 discovery_index | 見出し検索・詳細JSON参照
+C0078 American Truck Simulator | Steam | 12/05 03:32 discovery_index | 見出し検索・詳細JSON参照
 C0138 B4391 - The Cynfal Pass - History | overtake.gg | 12/05 13:40 discovery_index | 見出し検索・詳細JSON参照
 C0148 Beat Saber | Steam | 12/05 05:19 discovery_index | 見出し検索・詳細JSON参照
-C0046 Bus Simulator 27 on Steam | Steam | 12/05 05:36 discovery_index | 見出し検索・詳細JSON参照
-C0081 Car Flipper | Steam | 12/05 06:59 discovery_index | 見出し検索・詳細JSON参照
-C0080 Car Mechanic Simulator 2021 | Steam | 12/05 04:51 discovery_index | 見出し検索・詳細JSON参照
+C0045 Bus Simulator 27 on Steam | Steam | 12/05 05:36 discovery_index | 見出し検索・詳細JSON参照
+C0080 Car Flipper | Steam | 12/05 06:59 discovery_index | 見出し検索・詳細JSON参照
+C0079 Car Mechanic Simulator 2021 | Steam | 12/05 04:51 discovery_index | 見出し検索・詳細JSON参照
 C0146 CarX Drift Racing Online 2 | Steam | 12/05 00:10 discovery_index | 見出し検索・詳細JSON参照
-C0047 City Car Driving | Steam | 12/05 04:34 discovery_index | 見出し検索・詳細JSON参照
-C0095 Classic seasons driver faces 1.2.1 | overtake.gg | 12/05 00:50 discovery_index | 見出し検索・詳細JSON参照
+C0046 City Car Driving | Steam | 12/05 04:34 discovery_index | 見出し検索・詳細JSON参照
+C0094 Classic seasons driver faces 1.2.1 | overtake.gg | 12/05 00:50 discovery_index | 見出し検索・詳細JSON参照
 C0126 CUSTOM FFB STUDIO BY AMSOZ 1.00 | overtake.gg | 12/05 12:08 discovery_index | 見出し検索・詳細JSON参照
-C0099 D 290 · Route des Gorges 1.1 | overtake.gg | 12/05 05:29 discovery_index | 見出し検索・詳細JSON参照
+C0098 D 290 · Route des Gorges 1.1 | overtake.gg | 12/05 05:29 discovery_index | 見出し検索・詳細JSON参照
 C0180 Delta Salvage / Witham Motorsport – Škoda Fabia R5 1.0 | overtake.gg | 12/05 22:35 discovery_index | 見出し検索・詳細JSON参照
 C0121 Ecumaster dashboard v 1.0 | overtake.gg | 12/05 16:57 discovery_index | 見出し検索・詳細JSON参照
-C0103 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Extra info | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0102 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - History | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0101 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0104 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Updates | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0094 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 2.0 | overtake.gg | 12/05 01:42 discovery_index | 見出し検索・詳細JSON参照
+C0102 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Extra info | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0101 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - History | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0100 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0103 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Updates | overtake.gg | 12/05 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0093 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 2.0 | overtake.gg | 12/05 01:42 discovery_index | 見出し検索・詳細JSON参照
 C0108 Euphoria Hillside Park – 3D Vegetation , Particules & More | overtake.gg | 12/05 07:21 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:1765acffc6c0
 C0125 Euphoria Hillside Park – 3D Vegetation , Particules & More | overtake.gg | 12/05 07:21 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:1765acffc6c0
 C0134 Euphoria Hillside Park – 3D Vegetation , Particules & More - History | overtake.gg | 12/05 13:40 discovery_index | 見出し検索・詳細JSON参照
 C0131 F1 1990 for F1 25 v1.0.0 | overtake.gg | 12/05 20:59 discovery_index | 見出し検索・詳細JSON参照
 C0107 F1 Onboard T-Cam PPF Filter 1.0 | overtake.gg | 12/05 08:27 discovery_index | 見出し検索・詳細JSON参照
-C0093 Ferrari Purosangue Confirmed for AC EVO v0.10 | overtake.gg | 12/05 01:18 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:086604d5dc16
+C0092 Ferrari Purosangue Confirmed for AC EVO v0.10 | overtake.gg | 12/05 01:18 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:086604d5dc16
 C0133 Ferrari Purosangue Confirmed for AC EVO v0.10 | overtake.gg | 12/05 01:18 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:086604d5dc16
 C0185 Ferrari Purosangue Confirmed for AC EVO v0.10 | overtake.gg | 12/05 01:18 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:086604d5dc16
-C0091 Formula Atlantic John Mcdonald #11 - 1976 - Ralt RT1 1.0 | overtake.gg | 12/05 03:41 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:6f569be15b0a
-C0098 Formula Atlantic John Mcdonald #11 - 1976 - Ralt RT1 1.0 | overtake.gg | 12/05 03:41 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:6f569be15b0a
+C0090 Formula Atlantic John Mcdonald #11 - 1976 - Ralt RT1 1.0 | overtake.gg | 12/05 03:41 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:6f569be15b0a
+C0097 Formula Atlantic John Mcdonald #11 - 1976 - Ralt RT1 1.0 | overtake.gg | 12/05 03:41 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:6f569be15b0a
 C0122 Formula Atlantic John Mcdonald #11 - 1976 - Ralt RT1 1.0 | overtake.gg | 12/05 03:41 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:6f569be15b0a
-C0054 FPV SkyDive : FPV Drone Simulator | Steam | 12/05 04:36 discovery_index | 見出し検索・詳細JSON参照
-C0082 Frostpunk | Steam | 12/05 04:31 discovery_index | 見出し検索・詳細JSON参照
+C0053 FPV SkyDive : FPV Drone Simulator | Steam | 12/05 04:36 discovery_index | 見出し検索・詳細JSON参照
+C0081 Frostpunk | Steam | 12/05 04:31 discovery_index | 見出し検索・詳細JSON参照
 C0149 Ghostrunner 2 | Steam | 12/05 20:09 discovery_index | 見出し検索・詳細JSON参照
-C0052 Grounded 2 | Steam | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照
+C0051 Grounded 2 | Steam | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照
 C0135 Herborn - Dillenburg - History | overtake.gg | 12/05 13:40 discovery_index | 見出し検索・詳細JSON参照
 C0124 JAnVi ACR Stages: Bassacutena - Sardinia / Bessenay - France / Ouninpohja - Finland 1.31 | overtake.gg | 12/05 19:07 discovery_index | 見出し検索・詳細JSON参照
 C0106 Lamborghini Steam F1 26 MyTeam Livery 1.0 | overtake.gg | 12/05 04:45 discovery_index | 見出し検索・詳細JSON参照
@@ -226,89 +226,89 @@ C0130 Live Car Swap 1.0 | overtake.gg | 12/05 11:16 discovery_index | 見出し�
 C0142 Live Car Swap 1.0 | overtake.gg | 12/05 11:19 discovery_index | 見出し検索・詳細JSON参照
 C0127 LMU Livery Generator by Quantum Apex 1.0.1 | overtake.gg | 12/05 21:53 discovery_index | 見出し検索・詳細JSON参照
 C0144 Make Way | Steam | 12/05 19:45 discovery_index | 見出し検索・詳細JSON参照
-C0042 MX vs ATV Legends | Steam | 12/05 03:22 discovery_index | 見出し検索・詳細JSON参照
-C0045 My Summer Car | Steam | 12/05 19:53 discovery_index | 見出し検索・詳細JSON参照
-C0100 Nexus - Your Source To Most Things F1TV. (Swofty Addon) 1.0.1 | overtake.gg | 12/05 05:12 discovery_index | 見出し検索・詳細JSON参照
-C0062 Nomad Drive on Steam | Steam | 12/05 04:55 discovery_index | 見出し検索・詳細JSON参照
+C0041 MX vs ATV Legends | Steam | 12/05 03:22 discovery_index | 見出し検索・詳細JSON参照
+C0044 My Summer Car | Steam | 12/05 19:53 discovery_index | 見出し検索・詳細JSON参照
+C0099 Nexus - Your Source To Most Things F1TV. (Swofty Addon) 1.0.1 | overtake.gg | 12/05 05:12 discovery_index | 見出し検索・詳細JSON参照
+C0061 Nomad Drive on Steam | Steam | 12/05 04:55 discovery_index | 見出し検索・詳細JSON参照
 C0141 Okutadami_wide_VR46kazu 1.0 | overtake.gg | 12/05 12:56 discovery_index | 見出し検索・詳細JSON参照
-C0063 over the hill | Steam | 12/05 20:57 discovery_index | 見出し検索・詳細JSON参照
+C0062 over the hill | Steam | 12/05 20:57 discovery_index | 見出し検索・詳細JSON参照
 C0187 Papa's Pizzeria Deluxe | Steam | 12/05 01:21 discovery_index | 見出し検索・詳細JSON参照
 C0143 Party Animals | Steam | 12/05 02:57 discovery_index | 見出し検索・詳細JSON参照
 C0140 Peugeot 206 | Salonen/Heinonen - 2002 1.0 | overtake.gg | 12/05 19:05 discovery_index | 見出し検索・詳細JSON参照
+C0095 Portaria Hillclimb 1.0 | overtake.gg | 12/05 00:24 discovery_index | 見出し検索・詳細JSON参照
 C0096 Portaria Hillclimb 1.0 | overtake.gg | 12/05 00:24 discovery_index | 見出し検索・詳細JSON参照
-C0097 Portaria Hillclimb 1.0 | overtake.gg | 12/05 00:24 discovery_index | 見出し検索・詳細JSON参照
 C0181 Portaria Hillclimb 1.0 | overtake.gg | 12/05 00:24 discovery_index | 見出し検索・詳細JSON参照
 C0139 pure planner | overtake.gg | 12/05 21:58 discovery_index | 見出し検索・詳細JSON参照
 C0182 Quantum Apex Livery Tool 1.0.1 | overtake.gg | 12/05 22:31 discovery_index | 見出し検索・詳細JSON参照
 C0136 Race Regulations - History | overtake.gg | 12/05 13:40 discovery_index | 見出し検索・詳細JSON参照
 C0183 Racing Bulls VCARB 02 Cockpit Sound 1.0 | overtake.gg | 12/05 22:27 discovery_index | 見出し検索・詳細JSON参照
 C0128 Redbull RB22 Updated chasis (still looks a bit ugly) 1.3.0 | overtake.gg | 12/05 19:32 discovery_index | 見出し検索・詳細JSON参照
-C0076 REVLINE | Steam | 12/05 20:24 discovery_index | 見出し検索・詳細JSON参照
-C0044 Rising Storm 2: Vietnam | Steam | 12/05 05:11 discovery_index | 見出し検索・詳細JSON参照
-C0037 Save 20% on STAR WARS: Galactic Racer | Steam | 12/05 00:48 discovery_index | 見出し検索・詳細JSON参照
+C0075 REVLINE | Steam | 12/05 20:24 discovery_index | 見出し検索・詳細JSON参照
+C0043 Rising Storm 2: Vietnam | Steam | 12/05 05:11 discovery_index | 見出し検索・詳細JSON参照
+C0036 Save 20% on STAR WARS: Galactic Racer | Steam | 12/05 00:48 discovery_index | 見出し検索・詳細JSON参照
 C0184 Skip company & engine logo screens 0.7 | overtake.gg | 12/05 01:02 discovery_index | 見出し検索・詳細JSON参照
-C0064 STAR WARS: Galactic Racer™ | Steam | 12/05 03:35 discovery_index | 見出し検索・詳細JSON参照
+C0063 STAR WARS: Galactic Racer™ | Steam | 12/05 03:35 discovery_index | 見出し検索・詳細JSON参照
 C0147 Steam Curators | Steam | 12/05 06:00 discovery_index | 見出し検索・詳細JSON参照
-C0043 The Crew Motorfest | Steam | 12/05 05:26 discovery_index | 見出し検索・詳細JSON参照
+C0042 The Crew Motorfest | Steam | 12/05 05:26 discovery_index | 見出し検索・詳細JSON参照
 C0120 This AI & Livery Manager for Automobilista 2 is a Must Have App! | overtake.gg | 12/05 18:00 discovery_index | 見出し検索・詳細JSON参照
-C0075 Trackmania | Steam | 12/05 02:08 discovery_index | 見出し検索・詳細JSON参照
-C0053 Train Sim World® 7 | Steam | 12/05 05:10 discovery_index | 見出し検索・詳細JSON参照
+C0074 Trackmania | Steam | 12/05 02:08 discovery_index | 見出し検索・詳細JSON参照
+C0052 Train Sim World® 7 | Steam | 12/05 05:10 discovery_index | 見出し検索・詳細JSON参照
 C0145 TT Isle Of Man: Ride on the Edge 3 | Steam | 12/05 19:32 discovery_index | 見出し検索・詳細JSON参照
 C0137 weather planner | overtake.gg | 12/05 21:58 discovery_index | 見出し検索・詳細JSON参照
 ### handhelds
-C0090 A Short Quest Demo | Steam | 12/05 01:48 discovery_index | 見出し検索・詳細JSON参照
+C0089 A Short Quest Demo | Steam | 12/05 01:48 discovery_index | 見出し検索・詳細JSON参照
 C0162 Arkham Horror: The Card Game | Steam | 12/05 07:38 discovery_index | 見出し検索・詳細JSON参照
-C0070 Avatar: Frontiers of Pandora™ | Steam | 12/05 00:03 discovery_index | 見出し検索・詳細JSON参照
+C0069 Avatar: Frontiers of Pandora™ | Steam | 12/05 00:03 discovery_index | 見出し検索・詳細JSON参照
 C0172 Buy LEGO Batman: Legacy of the Dark Knight | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
-C0058 Call of Duty®: Warzone™ | Steam | 12/05 01:08 discovery_index | 見出し検索・詳細JSON参照
+C0057 Call of Duty®: Warzone™ | Steam | 12/05 01:08 discovery_index | 見出し検索・詳細JSON参照
 C0167 Clair Obscur: Expedition 33 | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
-C0073 Command & Conquer Red Alert™ 2 and Yuri’s Revenge™ | Steam | 12/05 03:16 discovery_index | 見出し検索・詳細JSON参照
-C0077 Dead Cells | Steam | 12/05 01:10 discovery_index | 見出し検索・詳細JSON参照
-C0048 Detroit: Become Human | Steam | 12/05 03:00 discovery_index | 見出し検索・詳細JSON参照
-C0056 Dragon's Dogma 2 | Steam | 12/05 01:20 discovery_index | 見出し検索・詳細JSON参照
-C0071 Dune: Awakening | Steam | 12/05 03:08 discovery_index | 見出し検索・詳細JSON参照
-C0066 Dying Light | Steam | 12/05 00:52 discovery_index | 見出し検索・詳細JSON参照
-C0041 eBaseball™: PRO SPIRIT | Steam | 12/05 20:54 discovery_index | 見出し検索・詳細JSON参照
-C0050 Escape the Backrooms | Steam | 12/05 01:13 discovery_index | 見出し検索・詳細JSON参照
-C0055 Farming Simulator 25 | Steam | 12/05 01:07 discovery_index | 見出し検索・詳細JSON参照
-C0029 Garry's Mod | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
-C0068 God of War | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
-C0051 GreedFall | Steam | 12/05 01:32 discovery_index | 見出し検索・詳細JSON参照
+C0072 Command & Conquer Red Alert™ 2 and Yuri’s Revenge™ | Steam | 12/05 03:16 discovery_index | 見出し検索・詳細JSON参照
+C0076 Dead Cells | Steam | 12/05 01:10 discovery_index | 見出し検索・詳細JSON参照
+C0047 Detroit: Become Human | Steam | 12/05 03:00 discovery_index | 見出し検索・詳細JSON参照
+C0055 Dragon's Dogma 2 | Steam | 12/05 01:20 discovery_index | 見出し検索・詳細JSON参照
+C0070 Dune: Awakening | Steam | 12/05 03:08 discovery_index | 見出し検索・詳細JSON参照
+C0065 Dying Light | Steam | 12/05 00:52 discovery_index | 見出し検索・詳細JSON参照
+C0040 eBaseball™: PRO SPIRIT | Steam | 12/05 20:54 discovery_index | 見出し検索・詳細JSON参照
+C0049 Escape the Backrooms | Steam | 12/05 01:13 discovery_index | 見出し検索・詳細JSON参照
+C0054 Farming Simulator 25 | Steam | 12/05 01:07 discovery_index | 見出し検索・詳細JSON参照
+C0028 Garry's Mod | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
+C0067 God of War | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
+C0050 GreedFall | Steam | 12/05 01:32 discovery_index | 見出し検索・詳細JSON参照
 C0168 Half-Life | Steam | 12/05 01:08 discovery_index | 見出し検索・詳細JSON参照
-C0039 Hood Warfare 2 | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
+C0038 Hood Warfare 2 | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
 C0175 inZOI | Steam | 12/05 02:49 discovery_index | 見出し検索・詳細JSON参照
 C0169 L.A. Noire | Steam | 12/05 01:34 discovery_index | 見出し検索・詳細JSON参照
-C0060 Mafia: Definitive Edition | Steam | 12/05 06:46 discovery_index | 見出し検索・詳細JSON参照
-C0069 MapleStory | Steam | 12/05 02:26 discovery_index | 見出し検索・詳細JSON参照
-C0033 Minecraft Dungeons II | Steam | 12/05 04:08 discovery_index | 見出し検索・詳細JSON参照
-C0049 Mount & Blade II: Bannerlord | Steam | 12/05 02:54 discovery_index | 見出し検索・詳細JSON参照
+C0059 Mafia: Definitive Edition | Steam | 12/05 06:46 discovery_index | 見出し検索・詳細JSON参照
+C0068 MapleStory | Steam | 12/05 02:26 discovery_index | 見出し検索・詳細JSON参照
+C0032 Minecraft Dungeons II | Steam | 12/05 04:08 discovery_index | 見出し検索・詳細JSON参照
+C0048 Mount & Blade II: Bannerlord | Steam | 12/05 02:54 discovery_index | 見出し検索・詳細JSON参照
 C0163 My Own Hero Party | Steam | 12/05 14:27 discovery_index | 見出し検索・詳細JSON参照
-C0040 Ori and the Will of the Wisps | Steam | 12/05 02:53 discovery_index | 見出し検索・詳細JSON参照
+C0039 Ori and the Will of the Wisps | Steam | 12/05 02:53 discovery_index | 見出し検索・詳細JSON参照
 C0170 Pathfinder: Wrath of the Righteous - Enhanced Edition | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
-C0067 Pixel Life | Steam | 12/05 00:15 discovery_index | 見出し検索・詳細JSON参照
-C0030 PRAGMATA | Steam | 12/05 02:11 discovery_index | 見出し検索・詳細JSON参照
+C0066 Pixel Life | Steam | 12/05 00:15 discovery_index | 見出し検索・詳細JSON参照
+C0029 PRAGMATA | Steam | 12/05 02:11 discovery_index | 見出し検索・詳細JSON参照
 C0177 REPLACED | Steam | 12/05 04:11 discovery_index | 見出し検索・詳細JSON参照
 C0171 Resident Evil 7 Biohazard | Steam | 12/05 03:10 discovery_index | 見出し検索・詳細JSON参照
 C0178 Save 30% on YAPYAP on Steam | Steam | 12/05 02:53 discovery_index | 見出し検索・詳細JSON参照
-C0057 Save 70% on Stellaris on Steam | Steam | 12/05 03:12 discovery_index | 見出し検索・詳細JSON参照
-C0031 Save 80% on Fallout 76 on Steam | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
+C0056 Save 70% on Stellaris on Steam | Steam | 12/05 03:12 discovery_index | 見出し検索・詳細JSON参照
+C0030 Save 80% on Fallout 76 on Steam | Steam | 12/05 02:48 discovery_index | 見出し検索・詳細JSON参照
 C0174 Save 90% on Darkwood on Steam | Steam | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
 C0165 Snoozin' Santa: Gift Heist | Steam | 12/05 19:42 discovery_index | 見出し検索・詳細JSON参照
 C0166 Swords of the Savage Coast | Steam | 12/05 07:13 discovery_index | 見出し検索・詳細JSON参照
 C0176 Tabletop Simulator | Steam | 12/05 04:11 discovery_index | 見出し検索・詳細JSON参照
-C0059 The Lord of the Rings: Return to Moria™ | Steam | 12/05 20:13 discovery_index | 見出し検索・詳細JSON参照
-C0034 The Planet Crafter | Steam | 12/05 02:09 discovery_index | 見出し検索・詳細JSON参照
-C0028 Tomb Raider Game of the Year | Steam | 12/05 03:20 discovery_index | 見出し検索・詳細JSON参照
-C0032 Vampire Survivors | Steam | 12/05 01:47 discovery_index | 見出し検索・詳細JSON参照
-C0078 Where Winds Meet | Steam | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照
+C0058 The Lord of the Rings: Return to Moria™ | Steam | 12/05 20:13 discovery_index | 見出し検索・詳細JSON参照
+C0033 The Planet Crafter | Steam | 12/05 02:09 discovery_index | 見出し検索・詳細JSON参照
+C0027 Tomb Raider Game of the Year | Steam | 12/05 03:20 discovery_index | 見出し検索・詳細JSON参照
+C0031 Vampire Survivors | Steam | 12/05 01:47 discovery_index | 見出し検索・詳細JSON参照
+C0077 Where Winds Meet | Steam | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照
 C0164 Who's Aller | Steam | 12/05 23:22 discovery_index | 見出し検索・詳細JSON参照
-C0072 WITCH ON THE HOLY NIGHT | Steam | 12/05 18:56 discovery_index | 見出し検索・詳細JSON参照
+C0071 WITCH ON THE HOLY NIGHT | Steam | 12/05 18:56 discovery_index | 見出し検索・詳細JSON参照
 C0173 WorldBox - God Simulator | Steam | 12/05 02:06 discovery_index | 見出し検索・詳細JSON参照
 ### smartphones
-C0027 [CLOSED] ColorOS 17 India: Why Are We Still Waiting? | OnePlus Community | 12/05 07:29 discovery_index | 見出し検索・詳細JSON参照
-C0013 Here’s a rare look at the prototype Pixel 2 XL HTC made | Android Authority | 12/05 04:01 discovery_index | 見出し検索・詳細JSON参照
-C0026 I can’t close the CoPilot side window on the IPad One Note app. | Microsoft Learn | 12/05 20:10 discovery_index | 見出し検索・詳細JSON参照
-C0014 This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested | Android Authority | 12/05 21:00 discovery_index | 見出し検索・詳細JSON参照
+C0026 [CLOSED] ColorOS 17 India: Why Are We Still Waiting? | OnePlus Community | 12/05 07:29 discovery_index | 見出し検索・詳細JSON参照
+C0012 Here’s a rare look at the prototype Pixel 2 XL HTC made | Android Authority | 12/05 04:01 discovery_index | 見出し検索・詳細JSON参照
+C0025 I can’t close the CoPilot side window on the IPad One Note app. | Microsoft Learn | 12/05 20:10 discovery_index | 見出し検索・詳細JSON参照
+C0013 This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested | Android Authority | 12/05 21:00 discovery_index | 見出し検索・詳細JSON参照
 ### wired
 C0230 10' DCA Artic Define XLR | Head-Fi.org | 12/05 08:23 discovery_index | 見出し検索・詳細JSON参照
 C0218 [PD2] Lotoo Paw Gold Touch 2 (LPGT2) + LTTP WT1 + 2 cases | Head-Fi.org | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照
