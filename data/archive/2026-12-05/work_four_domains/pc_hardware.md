@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-05 JST | 対象日と日時不明
-生成 2026-12-06T07:30:14+00:00 / 候補 217件
+生成 2026-12-06T13:16:53+00:00 / 候補 220件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (30)
 ### processors
@@ -53,7 +53,7 @@ C0116 Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Wil
 C0029 Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered | Tom’s Hardware | 12/05 00:30 article_metadata | https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered
 C0101 Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion | 9to5Mac | 12/05 06:50 feed_published | https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion
 C0113 TSMC adds $100B to Arizona factory because everyone is thirsty for chips | TechCrunch | 12/05 07:07 article_metadata | https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips
-C0114 TSMC breaks ground on fifth Arizona chipmaking plant | The Verge | 12/05 07:57 feed_published | https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+C0114 TSMC breaks ground on fifth Arizona chipmaking plant | The Verge | 12/05 07:57 article_metadata | https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
 C0123 TSMC CEO C.C. Wei Jokes Every Meeting With Trump Costs Another $100 Billion, As Trump Says First Advanced 1.4-nanometer Chips Will Be Made In US | Wccftech | 12/05 07:27 article_metadata | https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us
 C0125 TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes | Wccftech | 12/05 05:10 article_metadata | https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes
 ### ai_hardware
@@ -62,7 +62,7 @@ C0018 Qualcomm is working on a dedicated AI chip for phones and tablets, here's 
 ### pc_technology
 C0024 Activision's First Halo Game Will Be Developed By a New Studio with Talent From Fortnite, Apex Legends, and Destiny | TechPowerUp | 12/05 01:07 feed_published | https://www.techpowerup.com/355466/activisions-first-halo-game-will-be-developed-by-a-new-studio-with-talent-from-fortnite-apex-legends-and-destiny
 C0075 AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ | PC Watch | 12/05 06:06 article_metadata | https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html
-C0039 Alice & Bob Joins HPE’s Quantum Scaling Alliance, Aiming Cat Qubits at HPE Cray Supercomputers | StorageReview | 12/05 04:13 feed_published | https://www.storagereview.com/news/alice-bob-hpe-quantum-scaling-alliance-cat-qubits-cray-supercomputers
+C0039 Alice & Bob Joins HPE's Quantum Scaling Alliance, Aiming Cat Qubits at HPE Cray Supercomputers | StorageReview | 12/05 04:13 feed_published | https://www.storagereview.com/news/alice-bob-hpe-quantum-scaling-alliance-cat-qubits-cray-supercomputers
 C0008 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/05 00:02 feed_published | https://www.nichepcgamer.com/archives/post-134081.html
 C0046 Arizona Attorney General Kris Mayes Warns She Could Use Nuisance Laws Against SpaceX’s 6 GW Colossus 3 Data Center As Firm Outlines $3.6 Billion In Infrastructure Upgrades And Up To 1,000 Jobs | Wccftech | 12/05 00:00 article_metadata | https://wccftech.com/arizona-attorney-general-kris-mayes-warns-she-could-use-nuisance-laws-against-spacexs-6-gw-colossus-3-data-center-as-firm-outlines-3-6-billion-in-infrastructure-upgrades-and-up-to-1000-jobs
 C0118 At least Seven Corsair Nautilus II AIO Coolers Leaked In Just Two Months While Corsair Is Yet To Provide An Explanation | Wccftech | 12/05 22:51 article_metadata | https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months
@@ -113,7 +113,7 @@ C0102 暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズ�
 C0033 買い回りでAppleギフトカードもお得！楽天スーパーSALE | AKIBA PC Hotline | 12/05 00:15 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161783.html
 C0030 防災にも役立つポータブル電源などJackery製品が最大半額！楽天スーパーSALE | AKIBA PC Hotline | 12/05 00:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2161716.html
 
-## discovery (122)
+## discovery (125)
 ### processors
 C0196 Customer Program Manager – EPYC Hyperscale Platforms in Santa Clara, California | Advanced Micro Devices, Inc | AMD | 12/05 11:21 discovery_index | 見出し検索・詳細JSON参照
 C0185 Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization | NVIDIA Technical Blog | NVIDIA Developer | 12/05 01:05 discovery_index | 見出し検索・詳細JSON参照
@@ -124,6 +124,7 @@ C0139 Senior Engineer, DPG LPDDR Verification | Micron | 12/05 22:49 discovery_i
 ### semiconductors
 C0208 AMD and TSMC: Building the Future of Advanced Computing in America | AMD | 12/05 08:21 discovery_index | 見出し検索・詳細JSON参照
 C0192 TSMC Celebrates Continued U.S. Expansion | TSMC | 12/05 12:22 discovery_index | 見出し検索・詳細JSON参照
+C0219 TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion | Reuters | 12/05 06:34 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
 C0067 Compute Less, Hold More: Prefill/Decode Disaggregation for Coding Agents with ATOMesh on AMD Instinct MI355X GPUs | ROCm™ Blogs | 12/05 02:02 discovery_index | 見出し検索・詳細JSON参照
 ### windows
@@ -178,6 +179,7 @@ C0202 Increasing Inference Capacity with Pebble and AMD | AMD | 12/05 02:12 disc
 C0217 Intel Unified Login | Intel | 12/05 03:07 discovery_index | 見出し検索・詳細JSON参照
 C0142 Intern - Product Test Development Engineer | Micron | 12/05 23:57 discovery_index | 見出し検索・詳細JSON参照
 C0160 Intern - SMS Pathfinding Engineering | Micron | 12/05 06:18 discovery_index | 見出し検索・詳細JSON参照
+C0218 Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO | Reuters | 12/05 09:00 discovery_index | 見出し検索・詳細JSON参照
 C0207 Lead Silicon verification Engineer in Hyderabad, India | Advanced Micro Devices, Inc | AMD | 12/05 00:48 discovery_index | 見出し検索・詳細JSON参照
 C0172 Locked out of hacked Microsoft account – recovery form keeps giving an error | Microsoft Learn | 12/05 23:31 discovery_index | 見出し検索・詳細JSON参照
 C0212 Manager - Post Silicon Validation (PCIe, HSIO, SOC/IP Validation) in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/05 21:25 discovery_index | 見出し検索・詳細JSON参照
@@ -187,6 +189,7 @@ C0061 Msoft 365 activation | Microsoft Learn | 12/05 02:44 discovery_index | 見
 C0161 MTC16C2085S1VC64BH1 SPD | Micron | 12/05 18:23 discovery_index | 見出し検索・詳細JSON参照
 C0050 my camera shows a mirror image. | Microsoft Learn | 12/05 02:44 discovery_index | 見出し検索・詳細JSON参照
 C0147 New College Grad - Computer Engineer, Central Engineering | Micron | 12/05 20:15 discovery_index | 見出し検索・詳細JSON参照
+C0220 Nvidia's Huang to appear before US House intelligence panel on December 10 | Reuters | 12/05 07:41 discovery_index | 見出し検索・詳細JSON参照
 C0069 Octave KV: A Native 3-bit KV Cache for AMD GPUs in vLLM | ROCm™ Blogs | 12/05 02:18 discovery_index | 見出し検索・詳細JSON参照
 C0007 OpenVINO Toolkit - Intel | Intel | 12/05 07:45 discovery_index | 見出し検索・詳細JSON参照
 C0190 Orin AGX dev kit thermal material | NVIDIA Developer Forums | 12/05 09:02 discovery_index | 見出し検索・詳細JSON参照
@@ -225,7 +228,7 @@ C0194 Staff Verification Engineer in Hyderabad, India | Advanced Micro Devices, 
 C0132 Staff/Principal Data Scientist - Smart Manufacturing and AI | Micron | 12/05 19:26 discovery_index | 見出し検索・詳細JSON参照
 C0200 Staff/Principal Platform Security Firmware Engineer in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/05 07:44 discovery_index | 見出し検索・詳細JSON参照
 C0156 Staff/Senior Engineer, Frontend Global AMHS | Micron | 12/05 13:09 discovery_index | 見出し検索・詳細JSON参照
-C0013 Stocks slip on Nvidia filing delay | Reuters | 12/05 06:44 discovery_index | 見出し検索・詳細JSON参照
+C0013 Stocks slip on Nvidia filing delay | Reuters | 12/05 08:55 discovery_index | 見出し検索・詳細JSON参照
 C0195 Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/05 11:07 discovery_index | 見出し検索・詳細JSON参照
 C0005 T - http ://go.microsoft.com | Microsoft | 12/05 00:23 discovery_index | 見出し検索・詳細JSON参照
 C0056 Teams channel notifications stopped reaching members after a Microsoft 365 group membership change | Microsoft Learn | 12/05 03:44 discovery_index | 見出し検索・詳細JSON参照

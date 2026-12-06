@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "b057e5beb64dda9cb998a4d7",
-      "topic": "wired",
-      "title": "Register - shenzhenaudio - shenzhenaudio",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5",
-      "source": "SHENZHENAUDIO",
-      "publisher": "shenzhenaudio",
-      "description": "Register - shenzhenaudio shenzhenaudio",
-      "published_utc": "2026-12-03T15:29:19+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5",
-          "source": "SHENZHENAUDIO",
-          "publisher": "shenzhenaudio",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T15:29:19+00:00",
-          "title": "Register - shenzhenaudio - shenzhenaudio"
-        }
-      ]
-    },
-    {
       "id": "08347a2411935b9c81b16a10",
       "topic": "tws",
       "title": "Writer - Android Authority",
@@ -264,6 +238,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T10:38:38+00:00",
           "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "96c5f282d0e5ff6f51360774",
+      "topic": "tws",
+      "title": "Sennheiser AMBEO Soundbar Mini – Compact 3D Soundbar - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYzQ4ZGpkZDA0Sl9DQkpLTzI3OS14NjgyM2JuT1lRbGRhZDQ3bk1MaHBtLXE2WVBUTEFNLUNxeThEYUphalVpdS1GS19tZFNIc0sxRHN1cl9Lc0h3dHJuZ1JTNDNXV2lqLXlHRmJtblpueHFZazFJ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser AMBEO Soundbar Mini – Compact 3D Soundbar eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-03T15:10:36+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VYzQ4ZGpkZDA0Sl9DQkpLTzI3OS14NjgyM2JuT1lRbGRhZDQ3bk1MaHBtLXE2WVBUTEFNLUNxeThEYUphalVpdS1GS19tZFNIc0sxRHN1cl9Lc0h3dHJuZ1JTNDNXV2lqLXlHRmJtblpueHFZazFJ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T15:10:36+00:00",
+          "title": "Sennheiser AMBEO Soundbar Mini – Compact 3D Soundbar - eu.sennheiser-hearing.com"
         }
       ]
     },
@@ -3956,7 +3956,7 @@
       "source": "JBL",
       "publisher": "JBL UK",
       "description": "Mini AI-powered microphone with real-time vocal removal JBL UK",
-      "published_utc": "2026-12-04T08:02:56+00:00",
+      "published_utc": "2026-12-04T03:03:10+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3969,7 +3969,7 @@
           "source": "JBL",
           "publisher": "JBL UK",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T08:02:56+00:00",
+          "published_utc": "2026-12-04T03:03:10+00:00",
           "title": "Mini AI-powered microphone with real-time vocal removal - JBL UK"
         }
       ]
@@ -4302,6 +4302,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "590fed8340dc",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEJJYThmY29fdE11WlhTT093WHVSM3FqZ2N2eEJXai1ZZ2stQVhOQkh1RDVBcGtLLW10S1BQOGdvMmYxemdDeXVjMHp5UFQwMkdCZHhyRlJoa1ZZZ0xKTlVEVXJMRWg0N2ZQVHpBRWUzazNNeDgxMEE2MXA5eHB1dFhoNDlvd0lXd2VhUmh2VFY5aW9oc1laYnBEVQ?oc=5",
@@ -4310,32 +4311,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T19:11:43+00:00",
           "title": "IP67 waterproof and dustproof - JBL"
-        }
-      ]
-    },
-    {
-      "id": "ac47a00e2f06d4c72fb320dd",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-      "source": "Sennheiser",
-      "publisher": "uk.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
-      "published_utc": "2026-12-03T19:09:25+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-          "source": "Sennheiser",
-          "publisher": "uk.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T19:09:25+00:00",
-          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
         }
       ]
     },
@@ -4388,6 +4363,267 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T03:58:54+00:00",
           "title": "Luxury & Precision EA4 Portable Tube AMP - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "69ec3df69750512b7778fab9",
+      "topic": "tws",
+      "title": "Google Health's manual rest controls aren't broken, but Google is looking into blank live metrics - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0Q3Mmhubl90MDdFNVF5Z3lISnMxeExqVVFLVlBnZHh1Q0c5R2I0b2dkLVVlMzFxRzU2OWZXdWtjZlhtVXRiSExlOVNNbjdqdmxDRV9kQzhXV3JrZ2tHWE93NXYxUXRhVldyQnppaUpPSHBGRmtjYlpxWFhldFVtS241ZmFjSF9zOXhaQ0hFZVBXdw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Health's manual rest controls aren't broken, but Google is looking into blank live metrics Android Authority",
+      "published_utc": "2026-12-04T11:35:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0Q3Mmhubl90MDdFNVF5Z3lISnMxeExqVVFLVlBnZHh1Q0c5R2I0b2dkLVVlMzFxRzU2OWZXdWtjZlhtVXRiSExlOVNNbjdqdmxDRV9kQzhXV3JrZ2tHWE93NXYxUXRhVldyQnppaUpPSHBGRmtjYlpxWFhldFVtS241ZmFjSF9zOXhaQ0hFZVBXdw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:35:00+00:00",
+          "title": "Google Health's manual rest controls aren't broken, but Google is looking into blank live metrics - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "6dbfea78e39e9c46f15a1d11",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 6 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1VsdHVFem9tVUNOd0cycWxsVm5zekZnZWlLaVF2djVGTWdlUmZKY3l6Qm5aSGQzemo5Q2kyMGttbm9xbXhNNlJUQ055LWppSU55WmRrUk9vR2dDTXJiRXpzTFcwT18zcmNSWmJSVFlDYkl2SlNjNFUxdkd4OWZKaTh5Ykl3WWt2b0VYUWQxaw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 6 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1VsdHVFem9tVUNOd0cycWxsVm5zekZnZWlLaVF2djVGTWdlUmZKY3l6Qm5aSGQzemo5Q2kyMGttbm9xbXhNNlJUQ055LWppSU55WmRrUk9vR2dDTXJiRXpzTFcwT18zcmNSWmJSVFlDYkl2SlNjNFUxdkd4OWZKaTh5Ykl3WWt2b0VYUWQxaw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 6 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "cb8f4c4a7ca37c55e3c464c8",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 8 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEJPb1FwcDZaOHN6dlV6NGZyOWZ4Wi0tYTRlMVV1Q1dOYUtwS2NNamotdVRCcGMzMDZGaS1lUXJMcFM5bG9hd0FYMzJQS0Y4d0xKc21OSTNHVXpvMGs1ODZsY1RQNGY5RGVWbFpQaFg1dC1WMHZGR0dsOVRZeF9uSnNjcGdOUUJMQUREVVRMSQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 8 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEJPb1FwcDZaOHN6dlV6NGZyOWZ4Wi0tYTRlMVV1Q1dOYUtwS2NNamotdVRCcGMzMDZGaS1lUXJMcFM5bG9hd0FYMzJQS0Y4d0xKc21OSTNHVXpvMGs1ODZsY1RQNGY5RGVWbFpQaFg1dC1WMHZGR0dsOVRZeF9uSnNjcGdOUUJMQUREVVRMSQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 8 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "f7fbfb0bf8e03af065245240",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 9 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUS1iVkRmUm8tWkRELXBiMHBmVThnOUdnYzFRN05vNTBpak9FcklqYkJwN1ctQTdadVZxWGswY0x3OFgzSE9mM001U3RkRTVTcFM5RUw3bHlzaEhWX05MRDI2RUI3b3VNMFdseVRZLXktZGJPeGZRMlJhSUJYY3VvWXQ3VkVFbGNMOEpZLWNTRQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 9 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUS1iVkRmUm8tWkRELXBiMHBmVThnOUdnYzFRN05vNTBpak9FcklqYkJwN1ctQTdadVZxWGswY0x3OFgzSE9mM001U3RkRTVTcFM5RUw3bHlzaEhWX05MRDI2RUI3b3VNMFdseVRZLXktZGJPeGZRMlJhSUJYY3VvWXQ3VkVFbGNMOEpZLWNTRQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 9 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "2655af5388a3622c90320c35",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 10 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVhfTUhyYUNBZDRNUVhfR3NhbVlseWZQS01CVG5qZjlhVy1iWFBjUTQ2Uzl1eUhab2hhMVAxNnZNTElFVl9PV0hpeEtVdHJCVHBBWEw0Y1BZelhWdEZGd2lXVm1pUXNHU0M4UHpvZDEzV2VoWXBXRG9SYlpxM09kUU00ckRyWlVVWDhpSC1qamM?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 10 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVhfTUhyYUNBZDRNUVhfR3NhbVlseWZQS01CVG5qZjlhVy1iWFBjUTQ2Uzl1eUhab2hhMVAxNnZNTElFVl9PV0hpeEtVdHJCVHBBWEw0Y1BZelhWdEZGd2lXVm1pUXNHU0M4UHpvZDEzV2VoWXBXRG9SYlpxM09kUU00ckRyWlVVWDhpSC1qamM?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 10 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "ca38a67a80ba7ff454645b40",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 5 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmplaWdGUEdETVk5NTV2dDQxZnRoNXZJTGRpeTlJZkMxaUU3UVJ1SlhvUG9panItYm1rWDJnSlBXNzFjNEpkdzA1TnlxdE55bi1Ia3hULTg4VkotMVNIeW5YUHZJTkhLZGZiZWo5NTI5cHV2c0xxUmJVSmFwdGxRSmJGOWo2Q2V3bkpOb2J1VQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 5 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmplaWdGUEdETVk5NTV2dDQxZnRoNXZJTGRpeTlJZkMxaUU3UVJ1SlhvUG9panItYm1rWDJnSlBXNzFjNEpkdzA1TnlxdE55bi1Ia3hULTg4VkotMVNIeW5YUHZJTkhLZGZiZWo5NTI5cHV2c0xxUmJVSmFwdGxRSmJGOWo2Q2V3bkpOb2J1VQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 5 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "4a44341e81c168674c6fec4e",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 7 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPXzBZMFdwY1J5SGRzODMwUlROZFVzbVhjT3NTZlJEVUlIaldwVnVPWEJQcWZDVmNBSUVKSnJMdHAtNnEzaGRFVE85c1JOSEhQeFVOUHVvb0hHT0djbXZUdVRYc3U1MFU1TkV5bW9WaFJJZzNUYWFXeUVMWnlac3lBT2toY0tXU0FNZDkxbC1scw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 7 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPXzBZMFdwY1J5SGRzODMwUlROZFVzbVhjT3NTZlJEVUlIaldwVnVPWEJQcWZDVmNBSUVKSnJMdHAtNnEzaGRFVE85c1JOSEhQeFVOUHVvb0hHT0djbXZUdVRYc3U1MFU1TkV5bW9WaFJJZzNUYWFXeUVMWnlac3lBT2toY0tXU0FNZDkxbC1scw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 7 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "8d8818c99d825e093de9c996",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 11 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjBhMDlRRGZBbkswcHJyU3RFalhuMUpkV0hDZlpfcDVFVFNyeGRGM0E5RUVWRGpLWnZkcGV3ajBkcHY5VFRGS1VpQW9qSDc5aHRKOTRZTlFTSHFfUWpSOXRyN2cwTlBPdDlTTFFBNDZDMGtKOXZpQ0JCM25XeXFGQ1RqZTRuQlVfc1J1RlpSU0Q?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 11 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjBhMDlRRGZBbkswcHJyU3RFalhuMUpkV0hDZlpfcDVFVFNyeGRGM0E5RUVWRGpLWnZkcGV3ajBkcHY5VFRGS1VpQW9qSDc5aHRKOTRZTlFTSHFfUWpSOXRyN2cwTlBPdDlTTFFBNDZDMGtKOXZpQ0JCM25XeXFGQ1RqZTRuQlVfc1J1RlpSU0Q?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 11 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "b9ffb741641f0d7062be6a33",
+      "topic": "tws",
+      "title": "IP67 waterproof and dustproof - JBL",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTlUwT1F0a3NlSHM2UVBaYVhlNnZfeUpoZGlXbUdTcUpCZ08yTkNBeG5kVUl3WTE5Y3phSGUxYmk1bDN3UkFvS2pwMWwwdklGbDlrWHBDZHVnMHU5Z1o1ZnMxYzBtVzJQN2I0QW84NDdEdVVrQjJDWXBITVFtLXZfYzVONlJkUQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "IP67 waterproof and dustproof JBL",
+      "published_utc": "2026-12-03T18:59:36+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "590fed8340dc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTlUwT1F0a3NlSHM2UVBaYVhlNnZfeUpoZGlXbUdTcUpCZ08yTkNBeG5kVUl3WTE5Y3phSGUxYmk1bDN3UkFvS2pwMWwwdklGbDlrWHBDZHVnMHU5Z1o1ZnMxYzBtVzJQN2I0QW84NDdEdVVrQjJDWXBITVFtLXZfYzVONlJkUQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:59:36+00:00",
+          "title": "IP67 waterproof and dustproof - JBL"
+        }
+      ]
+    },
+    {
+      "id": "5e48eccbe8814c2524d8616e",
+      "topic": "tws",
+      "title": "Écouteurs sans fil Bluetooth Sennheiser ACCENTUM - Sennheiser Canada",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTUtnRnpFUnJzQWRqNTJ0RTctaXNtTE9tbmk0Mjg2d1o2VllJdHNxcjI2dTZRZmtxT1FpZFNwTF9fdXM2UW1MbnJjSThBWktqc1FPV1VOT19jY0NlRmNjLWwtaUtGdlFPSTItdEI4YWJWekdETmRFYU0xU04xR3BhekRmdnJya1VFTHYtaVlCRUltWC1YOVhIZEFVVWJUUzZYazVwdmN1SnRMajZsX0xtQzhGRlBGYmZ4NmozQXBmMi1wbW1FYjVPeGQ5UUpUcFVWcG9VRUpQQnctRWM?oc=5",
+      "source": "Sennheiser",
+      "publisher": "Sennheiser Canada",
+      "description": "Écouteurs sans fil Bluetooth Sennheiser ACCENTUM Sennheiser Canada",
+      "published_utc": "2026-12-03T17:42:21+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTUtnRnpFUnJzQWRqNTJ0RTctaXNtTE9tbmk0Mjg2d1o2VllJdHNxcjI2dTZRZmtxT1FpZFNwTF9fdXM2UW1MbnJjSThBWktqc1FPV1VOT19jY0NlRmNjLWwtaUtGdlFPSTItdEI4YWJWekdETmRFYU0xU04xR3BhekRmdnJya1VFTHYtaVlCRUltWC1YOVhIZEFVVWJUUzZYazVwdmN1SnRMajZsX0xtQzhGRlBGYmZ4NmozQXBmMi1wbW1FYjVPeGQ5UUpUcFVWcG9VRUpQQnctRWM?oc=5",
+          "source": "Sennheiser",
+          "publisher": "Sennheiser Canada",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:42:21+00:00",
+          "title": "Écouteurs sans fil Bluetooth Sennheiser ACCENTUM - Sennheiser Canada"
         }
       ]
     }

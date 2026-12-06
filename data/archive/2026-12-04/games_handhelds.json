@@ -737,32 +737,6 @@
       ]
     },
     {
-      "id": "dab019dd3c5018d6703020d0",
-      "topic": "racing_games",
-      "title": "MXGP 26 - The Official Game - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxYUpfclFqV0hqdGl4R054NGM1Q3RDQ0xDazMwbUplMWQ3eHd0dWEtQVo0V3ozaGUycHcxR1JxbE9FRl9oM19yVTdoeVdKaEkyWklvaVZ5QTNzQzNpbk02RHJrYzlIUU5vVVc0WHRPRWpMQ01GQVJjUg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "MXGP 26 - The Official Game Steam",
-      "published_utc": "2026-12-03T17:38:11+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxYUpfclFqV0hqdGl4R054NGM1Q3RDQ0xDazMwbUplMWQ3eHd0dWEtQVo0V3ozaGUycHcxR1JxbE9FRl9oM19yVTdoeVdKaEkyWklvaVZ5QTNzQzNpbk02RHJrYzlIUU5vVVc0WHRPRWpMQ01GQVJjUg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:38:11+00:00",
-          "title": "MXGP 26 - The Official Game - Steam"
-        }
-      ]
-    },
-    {
       "id": "f050c8fd9b1dc6866dae00a2",
       "topic": "racing_games",
       "title": "Assetto Corsa EVO - Steam",
@@ -1179,32 +1153,6 @@
       ]
     },
     {
-      "id": "4e1abc7906e37fa8f5dc4d4d",
-      "topic": "racing_games",
-      "title": "Voxotron - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81MEJ6MGlXbjJfNmljNlllYnozRXk4RzBuYTM1aWdKaTBFUXNFV3pkNUprOUg1WERwV25UWWdFRmFQQk1fbkw3alNtWWhWT0xleGRFeEZXQnFmMW9nelZLT1Z3?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Voxotron Steam",
-      "published_utc": "2026-12-03T19:24:55+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81MEJ6MGlXbjJfNmljNlllYnozRXk4RzBuYTM1aWdKaTBFUXNFV3pkNUprOUg1WERwV25UWWdFRmFQQk1fbkw3alNtWWhWT0xleGRFeEZXQnFmMW9nelZLT1Z3?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T19:24:55+00:00",
-          "title": "Voxotron - Steam"
-        }
-      ]
-    },
-    {
       "id": "099063f429ef40439bd7d27a",
       "topic": "racing_games",
       "title": "Retro UI - complete retro HUD suite for Assetto Corsa 2.9.1 - overtake.gg",
@@ -1227,6 +1175,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T19:05:12+00:00",
           "title": "Retro UI - complete retro HUD suite for Assetto Corsa 2.9.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "832659fc87c37c1f68300c82",
+      "topic": "racing_games",
+      "title": "Retro UI - complete retro HUD suite for Assetto Corsa - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW85RzltYi1ueXYyaWFmNlRBUGc1blRIanNmX2ZQTkZMR3NodXdCOTRpMGY1VkVCUHduV0g0clB5LWxYYUktTEgxNWZ1TDBIQmllMnhkZ1FPcjNNaW5wQm1SRDh0RzhSQVZDMjk4OGlfbjc1b2cwTVNYSTBvRUFvb3lLUXhDckN5bnpTRVY3TVUwcC04eEZOa21GaGxMSTVy?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Retro UI - complete retro HUD suite for Assetto Corsa - Updates overtake.gg",
+      "published_utc": "2026-12-03T19:05:12+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW85RzltYi1ueXYyaWFmNlRBUGc1blRIanNmX2ZQTkZMR3NodXdCOTRpMGY1VkVCUHduV0g0clB5LWxYYUktTEgxNWZ1TDBIQmllMnhkZ1FPcjNNaW5wQm1SRDh0RzhSQVZDMjk4OGlfbjc1b2cwTVNYSTBvRUFvb3lLUXhDckN5bnpTRVY3TVUwcC04eEZOa21GaGxMSTVy?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T19:05:12+00:00",
+          "title": "Retro UI - complete retro HUD suite for Assetto Corsa - Updates - overtake.gg"
         }
       ]
     },
@@ -2194,32 +2168,6 @@
       ]
     },
     {
-      "id": "8ba237c3fdfd49756bee4efd",
-      "topic": "racing_games",
-      "title": "Need for Speed™ Unbound - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMm41VXBPdEI5Y0R1bTl1YWE1MDRRa1VNZjloVVlwakszVXhnaHpHU2RBRXVVUkNkOE5ISm8wcjh2eWM4YXNfRzktM1pnUWkzd1FrR1ZrTE5rM0V0TWRSTmlyM3VETEtRUVduXzVCOEN5NjRC?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Need for Speed™ Unbound Steam",
-      "published_utc": "2026-12-03T16:41:39+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMm41VXBPdEI5Y0R1bTl1YWE1MDRRa1VNZjloVVlwakszVXhnaHpHU2RBRXVVUkNkOE5ISm8wcjh2eWM4YXNfRzktM1pnUWkzd1FrR1ZrTE5rM0V0TWRSTmlyM3VETEtRUVduXzVCOEN5NjRC?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T16:41:39+00:00",
-          "title": "Need for Speed™ Unbound - Steam"
-        }
-      ]
-    },
-    {
       "id": "2ab1ea3142fc8dab808a01b5",
       "topic": "racing_games",
       "title": "Mercedes-AMG A 45 S 4MATIC+ To Arrive In AC EVO v0.10 - overtake.gg",
@@ -2978,32 +2926,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T10:00:01+00:00",
           "title": "Formula 1 Abu Dhabi Grand Prix Preview: All Eyes on Yas Marina for the 2026 Season Finale - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "092f56e4cc2aa52830c16f60",
-      "topic": "racing_games",
-      "title": "F1 2026 Track Sponsor REWORK - SILVERSTONE GP - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2pEZ1RPcXJTUFc0cnVOcGZPLXp2Yi1OZWtjdHl2Z05BMDFuRHd3Y2cxVlVjQ1luRHplV0xxeTBuTlI5QVVLVUxtMXp3cU1kb29mT1FMRndUY1ZWeWNMVUlLQV9GdFlZcG4zUmctc2p2cW5wdmxRWVdTRXk5SVNnWmg4Z2p0N1VrYXdpSA?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2026 Track Sponsor REWORK - SILVERSTONE GP overtake.gg",
-      "published_utc": "2026-12-04T08:35:42+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2pEZ1RPcXJTUFc0cnVOcGZPLXp2Yi1OZWtjdHl2Z05BMDFuRHd3Y2cxVlVjQ1luRHplV0xxeTBuTlI5QVVLVUxtMXp3cU1kb29mT1FMRndUY1ZWeWNMVUlLQV9GdFlZcG4zUmctc2p2cW5wdmxRWVdTRXk5SVNnWmg4Z2p0N1VrYXdpSA?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T08:35:42+00:00",
-          "title": "F1 2026 Track Sponsor REWORK - SILVERSTONE GP - overtake.gg"
         }
       ]
     },
@@ -4902,32 +4824,6 @@
       ]
     },
     {
-      "id": "a6a0b5ec9130b8293bf0ad05",
-      "topic": "racing_games",
-      "title": "My Winter Car - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQUJDa0tsU0dtS0pZa3lNeGVlWFA0OUw3N0g2cUNuT2c3NmhoMTRzdkpFb1RoSjh5YjFja1BkV3VTNkRScktQdTVKZWE1Tzh4UFRkMm9MWFhyYWFvU21jUDlzZC1RZVJy?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "My Winter Car Steam",
-      "published_utc": "2026-12-03T23:25:15+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQUJDa0tsU0dtS0pZa3lNeGVlWFA0OUw3N0g2cUNuT2c3NmhoMTRzdkpFb1RoSjh5YjFja1BkV3VTNkRScktQdTVKZWE1Tzh4UFRkMm9MWFhyYWFvU21jUDlzZC1RZVJy?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T23:25:15+00:00",
-          "title": "My Winter Car - Steam"
-        }
-      ]
-    },
-    {
       "id": "843c4d232dbb1cfe0b2ac32d",
       "topic": "racing_games",
       "title": "ACF Race Control – Advanced Race Management for Assetto Corsa - Updates - overtake.gg",
@@ -5060,28 +4956,28 @@
       ]
     },
     {
-      "id": "e91fdf19292a3114801c6250",
+      "id": "bc46532e4b346aa2d0b8887f",
       "topic": "racing_games",
-      "title": "Need for Speed™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
+      "title": "Save 15% on Corner Cutters on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NU0NIX3EyaU1pRVlhazRlSnpZUGFCUXJNemszNDE3eDdGZFZ5RzlFeVU4Tnk2UUpFVV9tR2swRndEbzlscHhSRlVFSlRVNHlmMy0yaWhpNC1uTDQ1ZmpZSDhZcGFCVTZZZ1E?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Need for Speed™ Steam",
-      "published_utc": "2026-12-04T14:38:05+00:00",
+      "description": "Save 15% on Corner Cutters on Steam Steam",
+      "published_utc": "2026-12-04T08:00:00+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "レースゲーム候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NU0NIX3EyaU1pRVlhazRlSnpZUGFCUXJNemszNDE3eDdGZFZ5RzlFeVU4Tnk2UUpFVV9tR2swRndEbzlscHhSRlVFSlRVNHlmMy0yaWhpNC1uTDQ1ZmpZSDhZcGFCVTZZZ1E?oc=5",
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T14:38:05+00:00",
-          "title": "Need for Speed™ - Steam"
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Save 15% on Corner Cutters on Steam - Steam"
         }
       ]
     },
@@ -5398,14 +5294,14 @@
       ]
     },
     {
-      "id": "8c49ad299bbf2bda4c6f1fce",
+      "id": "710f629432105ee22d1afe63",
       "topic": "racing_games",
-      "title": "Type For Speed Demo - Steam",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TVp1QUtseF9Eam40ZzkxZmFDNlFHdl9kM0JnNnVmOF9KMmZTcWZRdHFJa3ZXYlE0NUplUHZrbm1hTlJnY3ZRMjgwVV9ZTnBMbWh2cm5BQVN1MTRmTUZyeG96dmZyV2Z4LUZKQVJfUlk?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Type For Speed Demo Steam",
-      "published_utc": "2026-12-04T06:16:50+00:00",
+      "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTdmYUduZlBGb1RWcXBoalNwdEN2YXVLdFJvMWV5ZlpJLTNrNnhjdzFVTUU3QkNCUFlFREFjNWVXMFhYVkdoZzdkNTV0RUZNYm5nWTROUmdKTHl2OEh4cllDMzREWEpoTGRwaU9vZHJDbWhVam1ybTkyX2l2VWxPdWo2N2ZLRzRiRVhUMktqbk9oQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews overtake.gg",
+      "published_utc": "2026-12-04T14:31:35+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5414,12 +5310,64 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TVp1QUtseF9Eam40ZzkxZmFDNlFHdl9kM0JnNnVmOF9KMmZTcWZRdHFJa3ZXYlE0NUplUHZrbm1hTlJnY3ZRMjgwVV9ZTnBMbWh2cm5BQVN1MTRmTUZyeG96dmZyV2Z4LUZKQVJfUlk?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTdmYUduZlBGb1RWcXBoalNwdEN2YXVLdFJvMWV5ZlpJLTNrNnhjdzFVTUU3QkNCUFlFREFjNWVXMFhYVkdoZzdkNTV0RUZNYm5nWTROUmdKTHl2OEh4cllDMzREWEpoTGRwaU9vZHJDbWhVam1ybTkyX2l2VWxPdWo2N2ZLRzRiRVhUMktqbk9oQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:31:35+00:00",
+          "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "35f635ae4b456b65b50110fe",
+      "topic": "racing_games",
+      "title": "[AMS2] F1 2021 Season - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWN25aaDN0NnBiOHZVdXpFTnFJdE9WbkZINDZfUnd5enZ0T3hEaXhGYm5PMlh3c2JxYWxDc3VmeFBpd3p2cE90eXhDbnZRMldPWkdGRXM4cktKendpX1FIcVNsRVlCYlE0RXhTSzFVX01MdWo3SGc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "[AMS2] F1 2021 Season - Reviews overtake.gg",
+      "published_utc": "2026-12-03T19:27:36+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWN25aaDN0NnBiOHZVdXpFTnFJdE9WbkZINDZfUnd5enZ0T3hEaXhGYm5PMlh3c2JxYWxDc3VmeFBpd3p2cE90eXhDbnZRMldPWkdGRXM4cktKendpX1FIcVNsRVlCYlE0RXhTSzFVX01MdWo3SGc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T19:27:36+00:00",
+          "title": "[AMS2] F1 2021 Season - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "319eb294c8ba0f6979cd73bf",
+      "topic": "racing_games",
+      "title": "Corner Cutters - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGJVRXBZYm1CVmduU05Qby1NbzZaNVNEdTVRNE5GQ1R2OENYa2RFZmg1aW14XzJNVldqVkxORFdVMHRoYkNGMmhPR2xNbk5TejVtS3BBN2NrVG80VTRxT25DOHZYeVZJemoxa0N3VlFSb1hnNnc0VGg3QzAzQjRJTXQwcGpnNjhQS0FKbA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Corner Cutters Steam",
+      "published_utc": "2026-12-04T00:49:20+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGJVRXBZYm1CVmduU05Qby1NbzZaNVNEdTVRNE5GQ1R2OENYa2RFZmg1aW14XzJNVldqVkxORFdVMHRoYkNGMmhPR2xNbk5TejVtS3BBN2NrVG80VTRxT25DOHZYeVZJemoxa0N3VlFSb1hnNnc0VGg3QzAzQjRJTXQwcGpnNjhQS0FKbA?oc=5",
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T06:16:50+00:00",
-          "title": "Type For Speed Demo - Steam"
+          "published_utc": "2026-12-04T00:49:20+00:00",
+          "title": "Corner Cutters - Steam"
         }
       ]
     }

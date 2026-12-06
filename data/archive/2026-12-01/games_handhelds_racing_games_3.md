@@ -1,6 +1,5 @@
-# racing_games / 2026-12-01 / 候補 101–127
+# racing_games / 2026-12-01 / 候補 101–126
 
-- [Stanley #100 Livery - Sakura Prestige-GT Class 1 2026 1.00 - overtake.gg](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmowam9VOVpmZ0ViVTE5RldDTUJNc1g5M2dMS3owN0pMalB5a2Z5UDNiN3dra3ByV2JVT2xZTmtSTjJXYmdHMFN1d0hiS2c2M0lSQ25tbkhENDl2UHZaOExVYzVwUldHZktjVkVldGZrN0RKOF93UWlXd0MtdXh4OUNYR0FUOF9KeWZCcWg1djFRVDVEOHc?oc=5) — OverTake｜要確認｜2026-12-01T03:36:26+00:00 UTC｜discovery_index｜同一話題候補 04676259ee9d
 - [The Riftbreaker - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1TQS1PejdUc1BTZVJZRDl1djlfSjlkTENqNC1tWVZhNEh4T2dYcTZNbXc4SDFjZTNGdE51NHl0VkN5NHA2emJkbWc5VEIyOEoydE01cFFSUV9VYXRFS2tBWlNEV3h4QklNbGc?oc=5) — Steam racing updates｜要確認｜2026-12-01T07:21:44+00:00 UTC｜discovery_index
 - [The Woodlands - History - overtake.gg](https://news.google.com/rss/articles/CBMibkFVX3lxTE1XTEJIYUFnSXVrS0xaNE1lVmVVYWdYVjJiQnliWGpuUVB1R1NUV1B4WnY5ZnZKM25kYVNNN2gwUFRuamlDRzdGT25nYlQtdDJGMF9ZRGh5cUQxOTVZZUY5S3B3V01lNVhIQmY1QVFR?oc=5) — OverTake｜要確認｜2026-12-01T14:01:38+00:00 UTC｜discovery_index
 - [The Woodlands 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWT2xsbXVZQ2NZek9NdUdsa1BvcV8wTVI3SGZzRkVWM2pwOHV2V0RTOGdTTC0wRHFZV0U4SEpVLWxSZXdxS0FmZURmTmc3cGpNUURFN1dTRDAtekNjY2MyRF9rNnc?oc=5) — OverTake｜要確認｜2026-12-01T08:59:31+00:00 UTC｜discovery_index

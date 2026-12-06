@@ -1,4 +1,4 @@
-# WEC / 2026-12-05 / 候補 1–18
+# WEC / 2026-12-05 / 候補 1–19
 
 - [Harper Moves Up To GTP With BMW; Hypercar Line-ups Unchanged](https://www.dailysportscar.com/2026/12/04/harper-moves-up-to-gtp-with-bmw-hypercar-line-ups-unchanged.html) — DailySportscar｜優先｜2026-12-04T18:01:06+00:00 UTC｜article_metadata
 - [Hesse &#038; Klingmann To Make FIA WEC Debuts With Team WRT](https://www.dailysportscar.com/2026/12/04/hesse-klingmann-to-make-fia-wec-debuts-with-team-wrt.html) — DailySportscar｜優先｜2026-12-04T18:00:00+00:00 UTC｜article_metadata
@@ -18,3 +18,4 @@
 - [WATCH: 2016 24 Hours of Le Mans](https://www.dailysportscar.com/2026/12/05/watch-2016-24-hours-of-le-mans.html) — DailySportscar｜要確認｜2026-12-05T13:33:44+00:00 UTC｜article_metadata
 - [BMW confirms 2027 FIA WEC rosters - RACER - Racing News](https://news.google.com/rss/articles/CBMib0FVX3lxTFBUVUpjSGNPemNxamdfTF9FMkdHNXlnOGlJdnRZdUwxeE55eTVuWW5LUkJPOEVMcHR2VEdzREJOZzZ4bWtNYlM2dDk1aElnUXJXU0RlTXFlbHZvc2VLNk9JMVJIc2QxVzFzZEgxWlVLOA?oc=5) — RACER｜要確認｜2026-12-04T19:30:00+00:00 UTC｜discovery_index
 - [BMW confirms 2027 Hypercar line-ups and LMGT3 Pro drivers - FIA WEC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQy1GczB0blFTZFlYU1JZd1NjZFNOdWVYd0treXEyZzIyTmFsS0RaTGEzbW5tN25aZE5fMDRjVThaUkZpdjI4cTduUDgwR1VtRGQxaVVQU0o4WXF6YThzX1owcF9rS3hkR1RRcDIxWHp1dnNZZkVBd2gxSDJKQ2NtQlRyYjZIc2N6SkVoUG9mS2xsdE1CdWhjWFVn?oc=5) — FIA WEC｜要確認｜2026-12-04T18:00:00+00:00 UTC｜discovery_index
+- [Page 482 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcUlQckhtRGZCLWxtMEQ2MFBZS1JKRmJXcU5Kb3k4RVRaVGxFSHFHTVl3UHVvRlM4cGVKY1o0a1dMbzczYk1Ydm5jUEhaMzFkeEV2RDQ0S3Uwdml6cXdKbmlzQnVJUkUyRk9GLTdORDV3aE44NTRGdHhldFJ4ZTF3OG84SkFpcFRfU2hmNFVPMHFQemJlU0ZB?oc=5) — RaceFans｜要確認｜2026-12-05T07:41:23+00:00 UTC｜discovery_index

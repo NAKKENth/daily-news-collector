@@ -1,8 +1,5 @@
-# wired / 2026-12-03 / 候補 51–60
+# wired / 2026-12-03 / 候補 51–57
 
-- [Sony MDR Z1R - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bEthdTNTWWZYVXB2a2wtMm9WZW9EODlXZUZUSFJqelFLblNXdW1sYVppQlBXSGR1TW1pMjBZNjl0WC1xTDAyWEJ3bDkzNDlGMmVMQXZiTDVCNHNpNUUtcFVUREZMREU?oc=5) — Head-Fi｜要確認｜2026-12-02T16:55:45+00:00 UTC｜discovery_index
-- [SoundTime Glaze Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE94bmVrOG5oZU15MVlsaHFRV1d1Y1h6ZFFrbGppZVpMblBxYkYyZVJaa0RHd1U2b3JXWUdrV0RVbDlicHF2dVR2NEJrTnd3WmZqV2lTRzJvVlh4Tzlrck8wT1BNS2Y2Z0dOcGpF?oc=5) — Head-Fi｜要確認｜2026-12-02T15:01:52+00:00 UTC｜discovery_index
-- [Symphonium Helios - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaWt1a2M5bTE1X3JWd3dfRzhOTnZHZlFWOHlJelpaSE54NEhOTlpJaVBnYzhQVzZWaTNMd1M1d3RkWlU5dEZHSzVQN2tPQjVvazlrbURENVhlSDdLdlhfRHBMNmIzcmJIUVV6Mkdn?oc=5) — Head-Fi｜要確認｜2026-12-03T14:13:23+00:00 UTC｜discovery_index
 - [Symphonium Meteor - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHNDdVd05uLVEtYkZsY25SOFZVNkdBTE52X1JIeFgzSTFmcWU1RnRKTmZCeEpPNlJlQk5rTFlQMGtzeGdZSzFyQi1pTEtoU1hHSGUwS1N2R1hpYzZiamNMbW9jcGtSbElOQVVYeFZB?oc=5) — Head-Fi｜要確認｜2026-12-03T14:13:23+00:00 UTC｜discovery_index
 - [TTVJ Grado Deluxe Flat Pads - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ORXRybW93YXJ1THBSakx0Z0VQMVJiRV8zMm5ISUtIa1ZBdGs5Q0NXRmVLbGFUc1VMM1FPM2JHMjZGTkVvQTV3UEFacFYtY2NSc1JzcXo3SWJYeHNxVUUzTzBMeTVlUjdVcXVLNVZMSHpVdldrNzVhbGFaZw?oc=5) — Head-Fi｜要確認｜2026-12-03T08:27:21+00:00 UTC｜discovery_index
 - [The BEST Portable DACs and Amps! TOP 6 Audiophile Picks of 2026 - Head-Fi.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUxpa3F5aE15Rk5LTXhlZmZSdnhIaGh1eHRpTXBvSHVFQUJWZkUyUkN3LURtbFVHQ25TQWpzVWE5NldTX0xzY0xZSF9rdV9lay1rRDNyTlZFUDB4cW1YUWRBamJ2My1zMEppYlhuNTN2SDlXUHBiQ0UzZmFpTDRNLTRQbHRlWTFMU2o3dTNTeFhxS3BVdHMwVDVhTUI5eTBkNFYtYQ?oc=5) — Head-Fi｜要確認｜2026-12-02T20:37:49+00:00 UTC｜discovery_index

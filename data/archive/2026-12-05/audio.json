@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "4bb09f4e438ada7b39e1ceb6",
-      "topic": "tws",
-      "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Bluetooth® High Data Throughput communications guide Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T10:52:32+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T10:52:32+00:00",
-          "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "f139943ba66bc0dc4388b18d",
       "topic": "tws",
       "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -193,32 +167,6 @@
       ]
     },
     {
-      "id": "f87378393004ea4aaf39c3ba",
-      "topic": "tws",
-      "title": "Open Earbuds - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Open Earbuds JBL",
-      "published_utc": "2026-12-05T01:25:34+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T01:25:34+00:00",
-          "title": "Open Earbuds - JBL"
-        }
-      ]
-    },
-    {
       "id": "bdb7276d5fe62d191e575b97",
       "topic": "wired",
       "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio",
@@ -241,6 +189,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T01:42:27+00:00",
           "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "a41e5fda14de07bcfa77aa07",
+      "topic": "wired",
+      "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-05T06:33:09+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T06:33:09+00:00",
+          "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
         }
       ]
     },
@@ -319,6 +293,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T13:53:48+00:00",
           "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "4ba0eef97a2b07948f7a8831",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcWN5dHVhVFZuZVFXcnFBTXl4VXh3REF0cDRKVGRVYkdOdi1KcjdRQlhoaU1TdTFpZnNpNHBKZmk4WUM2dEFrT2djUHVqTGhoLW5zTWczdDhQUEtoNWZBV2w5WjVtSzBnTXRCMw?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones uk.sennheiser-hearing.com",
+      "published_utc": "2026-12-05T13:30:11+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcWN5dHVhVFZuZVFXcnFBTXl4VXh3REF0cDRKVGRVYkdOdi1KcjdRQlhoaU1TdTFpZnNpNHBKZmk4WUM2dEFrT2djUHVqTGhoLW5zTWczdDhQUEtoNWZBV2w5WjVtSzBnTXRCMw?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:30:11+00:00",
+          "title": "Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones - uk.sennheiser-hearing.com"
         }
       ]
     },
@@ -444,7 +444,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T19:22:54+00:00",
-          "title": "Revolution InstaGLO R90 Toaster Review"
+          "title": "Revolution InstaGLO R90 Review"
         }
       ]
     },
@@ -478,7 +478,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T19:14:45+00:00",
-          "title": "SteelSeries Rival Pro Mini Mouse Review"
+          "title": "SteelSeries Rival Pro Mini Review"
         }
       ]
     },
@@ -512,7 +512,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T17:28:56+00:00",
-          "title": "adidas Adizero Evo SL 2 Running Shoe Review"
+          "title": "adidas Adizero Evo SL 2 Review"
         }
       ]
     },
@@ -625,7 +625,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T20:53:17+00:00",
-          "title": "Qiaodan Leili 2.0 GT Running Shoe Review"
+          "title": "Qiaodan Leili 2.0 GT Review"
         }
       ]
     },
@@ -659,7 +659,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T20:40:00+00:00",
-          "title": "Diadora Nucleo 3 Running Shoe Review"
+          "title": "Diadora Nucleo 3 Review"
         }
       ]
     },
@@ -2536,6 +2536,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T23:23:42+00:00",
           "title": "Focal Bathys MG - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d5ff336181d5ea4591bed1c0",
+      "topic": "tws",
+      "title": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOazdjcFlLVE5xTFZadm1jSENOd1Jid3dxWXpreFVub0hLTmZJdzgzSUpCX252eWNQR3NFYXVwVXBxTTEwaENiSFdWWDV2dVJPOVlQWTZSSmU0N1oxV2VjcF9HR1p0VmQwWkFNcFhTTWh1TGR6Yk9kM0E2YVZxNlFfaU5fWEF1aURrYm45N05WdDQzTVVHaUxzUjNlQ3paV2lSU1VwRFRObHowalk5NGJiYzlFS3d5YkRfc2loTW5uYXZIZURzR1FNUi1UVE56X0xNWlNIUVBFTkdtcjVOeDkxNWFFcw?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-05T13:40:41+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOazdjcFlLVE5xTFZadm1jSENOd1Jid3dxWXpreFVub0hLTmZJdzgzSUpCX252eWNQR3NFYXVwVXBxTTEwaENiSFdWWDV2dVJPOVlQWTZSSmU0N1oxV2VjcF9HR1p0VmQwWkFNcFhTTWh1TGR6Yk9kM0E2YVZxNlFfaU5fWEF1aURrYm45N05WdDQzTVVHaUxzUjNlQ3paV2lSU1VwRFRObHowalk5NGJiYzlFS3d5YkRfc2loTW5uYXZIZURzR1FNUi1UVE56X0xNWlNIUVBFTkdtcjVOeDkxNWFFcw?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:40:41+00:00",
+          "title": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore - eu.sennheiser-hearing.com"
         }
       ]
     }

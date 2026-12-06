@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-04T01:20:55+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:20:55+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d426940256d98cdfad84c081",
       "topic": "F1",
       "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
@@ -56,60 +82,6 @@
           "title": "From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records - Formula 1"
         }
       ]
-    },
-    {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-04T12:26:02+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T12:26:02+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "9004383be61a562482fe7ce7",
-      "topic": "F1",
-      "title": "Max Verstappen News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News & Rumours PlanetF1",
-      "published_utc": "2026-12-04T01:12:47+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T01:12:47+00:00",
-          "title": "Max Verstappen News & Rumours - PlanetF1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
       "id": "e61cb6c6c63e90ae55b2b572",
@@ -346,32 +318,6 @@
       ]
     },
     {
-      "id": "861eeb29f88878d61ae01448",
-      "topic": "F1",
-      "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mclaren News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-03T16:38:21+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T16:38:21+00:00",
-          "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "abd3d4cd37920d1c82194324",
       "topic": "NASCAR",
       "title": "Rick Ware Racing Archives - NASCAR.com",
@@ -398,28 +344,54 @@
       ]
     },
     {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-12-03T18:07:14+00:00",
+      "id": "0516a1a90905f67dc5bf7f71",
+      "topic": "NASCAR",
+      "title": "Bubba Wallace Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Bubba Wallace Archives NASCAR.com",
+      "published_utc": "2026-12-04T07:50:59+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aY1pIaUhzN2I0YjluWXlvNE52SHJNQU9odFZWR1Axcm1SVjctcGp5TThCOHpUM0hENmhleElfbnVtN1libnBaYUx1STk4U29SaWtzZWtzQTNWdzVWUnM5d2FHeFh5aVduMWpsYVRmMnk1eVE?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T07:50:59+00:00",
+          "title": "Bubba Wallace Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "8064ab8a81794f0b056a44af",
+      "topic": "F1",
+      "title": "Aston Martin News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zaU5reTAtalhtdVpzajhuR3JYV1cyUENZNzhvbnpYNU9nQ3otME9yMzd0SEo0OTFHMDl1NFVqM0ZfMG9SaTFRMHM1VF9PdUdUVVBESGFGbDFpb0k?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Aston Martin News & Rumours PlanetF1",
+      "published_utc": "2026-12-04T12:26:02+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zaU5reTAtalhtdVpzajhuR3JYV1cyUENZNzhvbnpYNU9nQ3otME9yMzd0SEo0OTFHMDl1NFVqM0ZfMG9SaTFRMHM1VF9PdUdUVVBESGFGbDFpb0k?oc=5",
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:07:14+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
+          "published_utc": "2026-12-04T12:26:02+00:00",
+          "title": "Aston Martin News & Rumours - PlanetF1"
         }
       ]
     },
@@ -602,32 +574,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T04:09:19+00:00",
           "title": "The beginner’s guide to the 2026 Formula 1 regulations - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "8c7d0dbc7fc880c3ca5af5c6",
-      "topic": "F1",
-      "title": "Lewis Hamilton News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton News & Rumours PlanetF1",
-      "published_utc": "2026-12-03T18:17:10+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:17:10+00:00",
-          "title": "Lewis Hamilton News & Rumours - PlanetF1"
         }
       ]
     },
@@ -3592,6 +3538,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:28:51+00:00",
           "title": "Jack Jeffers Wants Texas Connection After First INDY NXT Test - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "2778b90f8c752d2883e47979",
+      "topic": "IndyCar",
+      "title": "Inside Line Extra: Biggest 2027 Story at AJ Foyt Racing? - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HMWFmUkc5MV9fT1BYdm4zNlZTa1hRWVE4YVppcWlGaUJKZ0NMSVEtMlBpNWpRS29ua1hMVzZVeGU4V3IzZUJBazJmTy1LQzB3RDJoM3ZvWElQOE8tbkNWUXhpbzFzX3NCQVJwa2FtTzRPWEk?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Inside Line Extra: Biggest 2027 Story at AJ Foyt Racing? INDYCAR.com",
+      "published_utc": "2026-12-03T18:24:36+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HMWFmUkc5MV9fT1BYdm4zNlZTa1hRWVE4YVppcWlGaUJKZ0NMSVEtMlBpNWpRS29ua1hMVzZVeGU4V3IzZUJBazJmTy1LQzB3RDJoM3ZvWElQOE8tbkNWUXhpbzFzX3NCQVJwa2FtTzRPWEk?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:24:36+00:00",
+          "title": "Inside Line Extra: Biggest 2027 Story at AJ Foyt Racing? - INDYCAR.com"
         }
       ]
     },
@@ -10597,32 +10569,6 @@
       ]
     },
     {
-      "id": "1d2c1b8011350e04d122b3e2",
-      "topic": "F1",
-      "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WY1hEX1lfOGtNaGwzTk9CYkNCWExDV2ZINU9qcXhsakxGS29QR3lCYlRDN3Jhd0F2VkxoTnZ5MFFHcEtsN3BBSzh3NDV4YjVVQUVWR1JCQQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Esteban Ocon News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-04T02:12:04+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WY1hEX1lfOGtNaGwzTk9CYkNCWExDV2ZINU9qcXhsakxGS29QR3lCYlRDN3Jhd0F2VkxoTnZ5MFFHcEtsN3BBSzh3NDV4YjVVQUVWR1JCQQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T02:12:04+00:00",
-          "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "4a61f89aa6a96a65a0d9f307",
       "topic": "F1",
       "title": "Haas and Audi locked in ‘gloves off’ Abu Dhabi battle - PlanetF1",
@@ -10656,7 +10602,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Über diese verpassten Chancen ärgert sich Hülkenberg besonders Auto Motor und Sport",
-      "published_utc": "2026-12-04T11:02:55+00:00",
+      "published_utc": "2026-12-04T11:02:56+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10669,7 +10615,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T11:02:55+00:00",
+          "published_utc": "2026-12-04T11:02:56+00:00",
           "title": "Formel 1: Über diese verpassten Chancen ärgert sich Hülkenberg besonders - Auto Motor und Sport"
         }
       ]
@@ -14777,7 +14723,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Josh Berry NASCAR.com",
-      "published_utc": "2026-12-04T12:18:08+00:00",
+      "published_utc": "2026-12-03T21:18:08+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -14790,7 +14736,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T12:18:08+00:00",
+          "published_utc": "2026-12-03T21:18:08+00:00",
           "title": "Josh Berry - NASCAR.com"
         }
       ]
@@ -15186,6 +15132,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T21:13:22+00:00",
           "title": "f1 drivers end of season dinner 2026 (5) - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "db76ce54364849a2d3c2cf8a",
+      "topic": "F1",
+      "title": "F1 Schedule 2026 - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4dUtJNkllM01VQU9WUTVDMmdqRUtJVmFlN3Z6dTFpYmZELV9sNi02THZEVV94bktlcmNhdU1FbTgybkxXMHlVZDd6TWRVZw?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 Schedule 2026 Sky Sports",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4dUtJNkllM01VQU9WUTVDMmdqRUtJVmFlN3Z6dTFpYmZELV9sNi02THZEVV94bktlcmNhdU1FbTgybkxXMHlVZDd6TWRVZw?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "F1 Schedule 2026 - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "9f36d24e7f3c51dcc77f7655",
+      "topic": "IndyCar",
+      "title": "Amg gt3 evo - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ySTV4aFlhZW9FZV9uUjdlWlNyTW9iZ0lDNkpiS3k0c1FDcTNoaExzZm50SXZuaW93M3daTmY0YjhlM3A3d09kdlJtcGdqQQ?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Amg gt3 evo RACER - Racing News",
+      "published_utc": "2026-12-03T22:17:53+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ySTV4aFlhZW9FZV9uUjdlWlNyTW9iZ0lDNkpiS3k0c1FDcTNoaExzZm50SXZuaW93M3daTmY0YjhlM3A3d09kdlJtcGdqQQ?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:17:53+00:00",
+          "title": "Amg gt3 evo - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "0f373b72626883345e8543be",
+      "topic": "Super Formula",
+      "title": "国内最⾼峰のモータースポーツ“SUPER FORMULA” 早くも2027シーズンに向けてエンジン始動！ 12/9(⽔)･10(⽊)･11(⾦)合同･ルーキーテストin鈴⿅サーキット開催 - スーパーフォーミュラ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TbmV5YUtCOHVhMkd5VXlnbDN3ZVUtbmxxNjkyZ0Q4NTd4Z1BvQms5OThPMERFeF9pRHJqb2x2OUFrVENKb0RzSWJ3TFhScG1pZVZaYk53?oc=5",
+      "source": "Super Formula Official",
+      "publisher": "スーパーフォーミュラ",
+      "description": "国内最⾼峰のモータースポーツ“SUPER FORMULA” 早くも2027シーズンに向けてエンジン始動！ 12/9(⽔)･10(⽊)･11(⾦)合同･ルーキーテストin鈴⿅サーキット開催 スーパーフォーミュラ",
+      "published_utc": "2026-12-04T03:12:16+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TbmV5YUtCOHVhMkd5VXlnbDN3ZVUtbmxxNjkyZ0Q4NTd4Z1BvQms5OThPMERFeF9pRHJqb2x2OUFrVENKb0RzSWJ3TFhScG1pZVZaYk53?oc=5",
+          "source": "Super Formula Official",
+          "publisher": "スーパーフォーミュラ",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:12:16+00:00",
+          "title": "国内最⾼峰のモータースポーツ“SUPER FORMULA” 早くも2027シーズンに向けてエンジン始動！ 12/9(⽔)･10(⽊)･11(⾦)合同･ルーキーテストin鈴⿅サーキット開催 - スーパーフォーミュラ"
+        }
+      ]
+    },
+    {
+      "id": "a87875cfdb2b1d0c923251d1",
+      "topic": "Super GT",
+      "title": "チームインフォ - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1idUxaVkZyUlNKTTRMd2xtb0ZIM3dxOVExS1FvTl9kVlNSWlVhQzJzNkxnc3pXcmF3QW9GWHJIekNseVhEM2hnZm4tYkIxSXludlJmTHRIVlpoLXlKVHAzUVNENUVPNEE2TWhxQXR3?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "チームインフォ Super GT",
+      "published_utc": "2026-12-03T19:43:43+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1idUxaVkZyUlNKTTRMd2xtb0ZIM3dxOVExS1FvTl9kVlNSWlVhQzJzNkxnc3pXcmF3QW9GWHJIekNseVhEM2hnZm4tYkIxSXludlJmTHRIVlpoLXlKVHAzUVNENUVPNEE2TWhxQXR3?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T19:43:43+00:00",
+          "title": "チームインフォ - Super GT"
+        }
+      ]
+    },
+    {
+      "id": "56ce02c52b545d4d787cb3b8",
+      "topic": "other_motorsport",
+      "title": "【写真2】ジャック・クロフォードとストフェル・バンドーン（アストンマーティン） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aUWxjdUo0c0RWUDVYUF9tNFJoWEk1Q215d3ozcUthLVJaazIwdHZHazNXWklQQndBUzQxZmhJbDJxMnh0Y1RkTFlBNkNpZzRIaGN3MDdWWC1SR3U1UWppVnNrQU9PREhDd0VIaGdNR01lODhDcWliYTV6Yw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真2】ジャック・クロフォードとストフェル・バンドーン（アストンマーティン） autosport web",
+      "published_utc": "2026-12-03T23:59:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aUWxjdUo0c0RWUDVYUF9tNFJoWEk1Q215d3ozcUthLVJaazIwdHZHazNXWklQQndBUzQxZmhJbDJxMnh0Y1RkTFlBNkNpZzRIaGN3MDdWWC1SR3U1UWppVnNrQU9PREhDd0VIaGdNR01lODhDcWliYTV6Yw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:59:00+00:00",
+          "title": "【写真2】ジャック・クロフォードとストフェル・バンドーン（アストンマーティン） - autosport web"
         }
       ]
     }
