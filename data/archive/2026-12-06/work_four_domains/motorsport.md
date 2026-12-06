@@ -1,39 +1,39 @@
 # motorsport | 2026-12-06 JST | 対象日と日時不明
-生成 2026-12-06T21:13:38+00:00 / 候補 574件
+生成 2026-12-06T21:58:41+00:00 / 候補 577件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:partial, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:partial, motorsport-racefans:deferred, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:failed, motorsport-wrcwings:empty
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autoracer:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (94)
 ### F1
 C0036 "They got rid of the old guy" - Lewis Hamilton lands Helmut Marko dig after Isack Hadjar's maiden F1 pole | Motorsport EN F1 | 12/06 01:18 feed_published | https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753
-C0276 'Dirty money' - McLaren joins Cadillac F1 sale talk criticism | The Race | 12/06 17:07 feed_published | https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale
+C0276 'Dirty money' - McLaren joins Cadillac F1 sale talk criticism | The Race | 12/06 17:07 article_metadata | https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale
 C0527 2026 Abu Dhabi Grand Prix race result and final championship points | RaceFans | 12/06 23:49 discovery_index | 見出し検索・詳細JSON参照 | 調査束 F1:abu dhabi:standings
 C0092 2026 F1 Abu Dhabi Grand Prix - Qualifying results | RacingNews365 | 12/06 00:09 article_metadata | https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-qualifying-results
 C0476 2026 F1 Abu Dhabi Grand Prix - Yas Marina results | RacingNews365 | 12/06 23:33 article_metadata | https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-results
-C0485 2026 FIA Formula 2 - Abu Dhabi Feature race results | RacingNews365 | 12/06 19:33 feed_published | https://racingnews365.com/2026-fia-formula-2-abu-dhabi-feature-race-results
+C0485 2026 FIA Formula 2 - Abu Dhabi Feature race results | RacingNews365 | 12/06 19:33 article_metadata | https://racingnews365.com/2026-fia-formula-2-abu-dhabi-feature-race-results
 C0486 Abu Dhabi agrees bumper new long-term F1 season-finale contract | RacingNews365 | 12/06 19:03 article_metadata | https://racingnews365.com/abu-dhabi-agrees-bumper-new-long-term-f1-season-finale-contract
 C0249 Abu Dhabi GP lands 10-year contract extension with F1 until 2040 | Autosport F1 | 12/06 19:17 feed_published | https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913 | 調査束 v03:b85cebe84f3b
 C0259 Abu Dhabi GP lands 10-year contract extension with F1 until 2040 | Motorsport EN F1 | 12/06 19:12 feed_published | https://www.motorsport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880902 | 調査束 v03:b85cebe84f3b
+C0577 Abu Dhabi GP: Alex Dunne crowned F2 Champion following stunning upset! | Sky Sports | 12/06 20:08 discovery_index | 見出し検索・詳細JSON参照
 C0460 Abu Dhabi Grand Prix secures long-term to remain on the F1 calendar | GPblog | 12/06 19:07 article_metadata | https://www.gpblog.com/en/breaking-news/abu-dhabi-grand-prix-secures-long-term-to-remain-on-the-f1-calendar
-C0083 Adjusted F2 Abu Dhabi Sprint Race results after penalty hands Nikola Tsolov podium | RacingNews365 | 12/06 02:55 feed_published | https://racingnews365.com/2026-abu-dhabi-grand-prix-f2-sprint-race-results
-C0488 Alex Dunne crowned F2 champion as disaster strikes Red Bull rival | RacingNews365 | 12/06 18:30 feed_published | https://racingnews365.com/alex-dunne-crowned-f2-champion-as-disaster-strikes-red-bull-rival
+C0083 Adjusted F2 Abu Dhabi Sprint Race results after penalty hands Nikola Tsolov podium | RacingNews365 | 12/06 02:55 article_metadata | https://racingnews365.com/2026-abu-dhabi-grand-prix-f2-sprint-race-results
+C0488 Alex Dunne crowned F2 champion as disaster strikes Red Bull rival | RacingNews365 | 12/06 18:30 article_metadata | https://racingnews365.com/alex-dunne-crowned-f2-champion-as-disaster-strikes-red-bull-rival
 C0478 Arvid Lindblad ends rookie F1 season with unwanted hat-trick | RacingNews365 | 12/06 22:18 article_metadata | https://racingnews365.com/arvid-lindblad-ends-rookie-f1-season-with-unwanted-hat-trick
 C0251 Brown voices stinging criticism of Cadillac F1 owner: "TWG isn't great for the sport" | Autosport F1 | 12/06 17:58 feed_published | https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887
 C0516 Dunne crowned F2 champion as Ugochukwu claims maiden win | Formula 1 | 12/06 21:35 discovery_index | 見出し検索・詳細JSON参照
-C0419 F1 2026 Abu Dhabi Grand Prix race result | The Race | 12/06 23:37 feed_published | https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result | 調査束 F1:abu dhabi:results
+C0419 F1 2026 Abu Dhabi Grand Prix race result | The Race | 12/06 23:37 article_metadata | https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result | 調査束 F1:abu dhabi:results
 C0040 F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP | Motorsport EN F1 | 12/06 00:17 feed_published | https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451
 C0331 F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit | Sky Sports | 12/06 20:25 discovery_index | 見出し検索・詳細JSON参照
 C0026 F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli | Autosport F1 | 12/06 00:15 feed_published | https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692
 C0041 F1 Abu Dhabi GP: Isack Hadjar takes stunning maiden pole | Motorsport EN F1 | 12/06 00:15 feed_published | https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687
 C0412 F1 Abu Dhabi GP: Max Verstappen beats Oscar Piastri to sensational victory | Motorsport EN F1 | 12/06 23:45 feed_published | https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975
 C0409 F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller | Autosport F1 | 12/06 23:46 feed_published | https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977
-C0047 F1 Abu Dhabi Grand Prix qualifying results | The Race | 12/06 00:10 feed_published | https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-qualifying-results
+C0047 F1 Abu Dhabi Grand Prix qualifying results | The Race | 12/06 00:10 article_metadata | https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-qualifying-results
 C0063 F1 Full Results | Hadjar secures maiden Pole Position for the Abu Dhabi GP | GPblog | 12/06 00:08 article_metadata | https://www.gpblog.com/en/news/f1-full-results-hadjar-secures-maiden-pole-position-for-the-abu-dhabi-gp | 調査束 F1:abu dhabi:results
 C0452 F1 Full Results | Verstappen secures victory at season finale in Abu Dhabi | GPblog | 12/06 23:31 article_metadata | https://www.gpblog.com/en/news/f1-full-results-verstappen-secures-victory-at-season-finale-in-abu-dhabi
 C0127 F1 News, Live Race Coverage, Results & Standings | PlanetF1.com | PlanetF1 | 12/06 22:53 discovery_index | 見出し検索・詳細JSON参照
-C0016 F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts | Sky Sports | 12/06 19:04 discovery_index | 見出し検索・詳細JSON参照
 C0451 F1 Standings | McLaren beat Red Bull to P3 after last lap drama | GPblog | 12/06 23:31 article_metadata | https://www.gpblog.com/en/news/f1-standings-mclaren-beat-red-bull-to-p3-after-last-lap-drama
 C0051 F1アブダビGP予選速報｜アイザック・ハジャーが初ポールポジションを獲得。絶対エースのフェルスタッペン、メルセデスらを下す | Motorsport JP | 12/06 00:10 feed_published | https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-sokuho-report/10880685
 C0421 F1アブダビGP決勝速報｜フェルスタッペンが凄すぎる。”戦友”ランビアーゼとの最終戦を勝利で飾る。手に汗握る激戦 | Motorsport JP | 12/06 23:35 feed_published | https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-race-sokuho-report/10880968
@@ -57,7 +57,7 @@ C0027 Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's appro
 C0037 Max Verstappen admits “weird” balance struggle as Isack Hadjar takes Abu Dhabi pole | Motorsport EN F1 | 12/06 01:06 feed_published | https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740
 C0410 Max Verstappen dedicates emotional Abu Dhabi win to late uncle: "I promised my family" | Motorsport EN F1 | 12/06 23:59 feed_published | https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005
 C0453 Max Verstappen leaves it late to storm to Abu Dhabi victory | GPblog | 12/06 23:21 article_metadata | https://www.gpblog.com/en/news/max-verstappen-leaves-it-late-to-storm-to-abu-dhabi-victory
-C0012 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 12/06 00:53 discovery_index | 見出し検索・詳細JSON参照
+C0013 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 12/06 00:53 discovery_index | 見出し検索・詳細JSON参照
 C0477 Max Verstappen problems throw multi-million-dollar Red Bull fight in McLaren's favour | RacingNews365 | 12/06 23:02 article_metadata | https://racingnews365.com/max-verstappen-problems-throw-multi-million-dollar-red-bull-fight-in-mclarens-favour
 C0256 McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull | Motorsport EN F1 | 12/06 20:13 feed_published | https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922
 C0248 McLaren details Lambiase's future F1 role and agreement with Red Bull | Autosport F1 | 12/06 19:53 feed_published | https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940
@@ -68,17 +68,17 @@ C0468 Piastri reveals his game plan to get the better of Verstappen in Abu Dhabi
 C0309 R14 TKO – After Race ABB FIA FORMULA E WORLD CHAMPIONSHIP Doc No.: 67 Posted at: 00:07 | Federation Internationale de l'Automobile | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照
 C0480 Red Bull comfortably backed to hand McLaren final day F1 defeat | RacingNews365 | 12/06 21:30 article_metadata | https://racingnews365.com/red-bull-comfortably-backed-to-hand-mclaren-final-day-f1-defeat
 C0057 Stewards reach verdict over Verstappen's Abu Dhabi pit lane scare | GPblog | 12/06 01:04 article_metadata | https://www.gpblog.com/en/breaking-news/stewards-reach-verdict-over-verstappens-abu-dhabi-pit-lane-scare
-C0082 Updated F2 championship standings after post-race penalty with title implications | RacingNews365 | 12/06 02:59 feed_published | https://racingnews365.com/2026-f2-championship-standings-after-yas-marina-sprint-race
+C0082 Updated F2 championship standings after post-race penalty with title implications | RacingNews365 | 12/06 02:59 article_metadata | https://racingnews365.com/2026-f2-championship-standings-after-yas-marina-sprint-race
 C0458 Vasseur lets Hamilton and Leclerc race freely in Abu Dhabi finale | GPblog | 12/06 20:05 article_metadata | https://www.gpblog.com/en/news/vasseur-lets-hamilton-and-leclerc-race-freely-in-abu-dhabi-finale
-C0450 Verstappen and Lambiase share emotional team radio after their last win together | GPblog | 12/06 23:42 feed_published | https://www.gpblog.com/en/news/verstappen-and-lambiase-share-emotional-team-radio-after-their-last-win-together
-C0061 Verstappen fumes at Bearman after near miss in Abu Dhabi qualifying | GPblog | 12/06 00:11 feed_published | https://www.gpblog.com/en/news/verstappen-involved-in-pit-lane-scare-as-fia-launches-investigation
-C0058 Verstappen leaves little room for doubt when asked about helping Hadjar | GPblog | 12/06 00:50 feed_published | https://www.gpblog.com/en/news/verstappen-sets-the-record-straight-over-helping-hadjar-win-his-first-f1-race
+C0450 Verstappen and Lambiase share emotional team radio after their last win together | GPblog | 12/06 23:42 article_metadata | https://www.gpblog.com/en/news/verstappen-and-lambiase-share-emotional-team-radio-after-their-last-win-together
+C0061 Verstappen fumes at Bearman after near miss in Abu Dhabi qualifying | GPblog | 12/06 00:11 article_metadata | https://www.gpblog.com/en/news/verstappen-involved-in-pit-lane-scare-as-fia-launches-investigation
+C0058 Verstappen leaves little room for doubt when asked about helping Hadjar | GPblog | 12/06 00:50 article_metadata | https://www.gpblog.com/en/news/verstappen-sets-the-record-straight-over-helping-hadjar-win-his-first-f1-race
 C0528 Verstappen passes Piastri to win his final race with Lambiase | RaceFans | 12/06 23:53 discovery_index | 見出し検索・詳細JSON参照
-C0418 Verstappen wins Abu Dhabi GP, stewards decide McLaren-Red Bull fight | The Race | 12/06 23:56 feed_published | https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight
-C0449 Verstappen: 'I promised my family I would win for my uncle' | GPblog | 12/06 23:47 feed_published | https://www.gpblog.com/en/news/verstappen-i-promised-my-family-i-would-win-for-my-uncle
+C0418 Verstappen wins Abu Dhabi GP, stewards decide McLaren-Red Bull fight | The Race | 12/06 23:56 article_metadata | https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight
+C0449 Verstappen: 'I promised my family I would win for my uncle' | GPblog | 12/06 23:47 article_metadata | https://www.gpblog.com/en/news/verstappen-i-promised-my-family-i-would-win-for-my-uncle
 C0262 Will Max Verstappen help Isack Hadjar to his first F1 victory? | Motorsport EN F1 | 12/06 17:19 feed_published | https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846
 C0252 Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target' | Autosport F1 | 12/06 17:19 feed_published | https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878
-C0045 Winners and losers from F1 2026 Abu Dhabi Grand Prix qualifying | The Race | 12/06 01:33 feed_published | https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers
+C0045 Winners and losers from F1 2026 Abu Dhabi Grand Prix qualifying | The Race | 12/06 01:33 article_metadata | https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers
 C0279 Winners and losers from the 2026 Abu Dhabi Grand Prix Qualifying | PlanetF1 | 12/06 15:18 discovery_index | 見出し検索・詳細JSON参照
 C0260 Zak Brown voices stinging criticism of Cadillac F1 owner: "TWG isn't great for the sport" | Motorsport EN F1 | 12/06 17:58 feed_published | https://www.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880882
 C0050 アイザック・ハジャーが覚醒！ 予選完全制覇で自身初ポールポジション獲得。MISAMOがプレゼンターを務める｜F1アブダビGP予選 | Motorsport JP | 12/06 00:35 feed_published | https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-detail-report/10880686
@@ -111,13 +111,13 @@ C0346 予選前からパドックでは注目の的。世界で活躍する日�
 ## direct (135)
 ### F1
 C0035 "On my side, again, it didn't work out" – Max Verstappen puzzled by persistent balance issues | Motorsport EN F1 | 12/06 01:26 feed_published | https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759
-C0496 2026 F1 Abu Dhabi Grand Prix - Yas Marina start time today | RacingNews365 | 12/06 13:30 feed_published | https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-start-time-today
+C0496 2026 F1 Abu Dhabi Grand Prix - Yas Marina start time today | RacingNews365 | 12/06 13:30 article_metadata | https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-start-time-today
 C0039 2026 F1 Abu Dhabi Grand Prix starting grid | Motorsport EN F1 | 12/06 00:26 feed_published | https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724
 C0064 Abu Dhabi, Hadjar fa una gran pole. Ferrari più vicina delle aspettative | FormulaPassion | 12/06 03:21 feed_published | https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-hadjar-fa-una-gran-pole-ferrari-piu-vicina-delle-aspettative
 C0442 Abu Dhabi, l’eternità della noia | FormulaPassion | 12/06 23:53 feed_published | https://www.formulapassion.it/editoriale/abu-dhabi-leternita-della-noia
 C0077 Abu Dhabi, prove ufficiali di prossimo anno | FormulaPassion | 12/06 00:20 feed_published | https://www.formulapassion.it/editoriale/abu-dhabi-prove-ufficiali-di-prossimo-anno
 C0446 Albo d’Oro GP Abu Dhabi | FormulaPassion | 12/06 23:31 feed_published | https://www.formulapassion.it/f1/f1-albo-doro/f1-albo-doro-gp-abu-dhabi
-C0482 Alex Dunne highlights 'weird scenario' of F2 title-clinching moment | RacingNews365 | 12/06 20:20 feed_published | https://racingnews365.com/alex-dunne-highlights-weird-scenario-of-f2-title-clinching-moment
+C0482 Alex Dunne highlights 'weird scenario' of F2 title-clinching moment | RacingNews365 | 12/06 20:20 article_metadata | https://racingnews365.com/alex-dunne-highlights-weird-scenario-of-f2-title-clinching-moment
 C0133 Analisi qualifiche Abu Dhabi: Hadjar esalta la Red Bull, Ferrari tradita dalla potenza nel finale | AutoRacer | 12/06 03:20 feed_published | https://autoracer.it/qualifiche-abu-dhabi-analisi-pole-hadjar-mercedes-confronto-w17-prestazione-ferrari-mclaren
 C0069 Antonelli: “Contento della prestazione. Domani si decide in curva-1” | FormulaPassion | 12/06 01:31 feed_published | https://www.formulapassion.it/f1/f1-news/antonelli-contento-della-prestazione-domani-si-decide-in-curva-1-qualifiche-abu-dhabi-hadjar
 C0076 Capolavoro Hadjar: è la prima pole ‘vera’ per un compagno di Verstappen da Gedda 2022 | FormulaPassion | 12/06 00:26 feed_published | https://www.formulapassion.it/f1/f1-news/capolavoro-hadjar-e-la-prima-pole-vera-per-un-compagno-di-verstappen-da-gedda-2022
@@ -129,7 +129,7 @@ C0079 F1 GP Abu Dhabi 2026, Yas Marina: la cronaca delle qualifiche, minuto per 
 C0456 F1 LIVE | Max Verstappen beats Oscar Piastri to Abu Dhabi GP victory | GPblog | 12/06 21:01 feed_published | https://www.gpblog.com/en/live/f1-live-follow-the-2026-f1-abu-dhabi-grand-prix-here
 C0495 F2 final race title permutations for Alex Dunne and Nikola Tsolov | RacingNews365 | 12/06 14:00 feed_published | https://racingnews365.com/f2-final-race-title-permutations-for-alex-dunne-and-nikola-tsolov
 C0461 F2 title battle ends after Turn 1 crash involving future Red Bull driver | GPblog | 12/06 18:25 feed_published | https://www.gpblog.com/en/breaking-news/f2-title-battle-ends-after-turn-1-crash-involving-future-red-bull-driver
-C0137 Ferrari cresciuta dopo un venerdì di test “ma i valori oggi sono questi. Difficile il podio, ma coglieremo le opportunità” | AutoRacer | 12/06 00:49 feed_published | https://autoracer.it/ferrari-qualifiche-abu-dhabi-ioverno-progressi-sf26-podio-gara-commissari-f1-2027
+C0137 Ferrari cresciuta dopo un venerdì di test “ma i valori oggi sono questi. Difficile il podio, ma coglieremo le opportunità” | AutoRacer | 12/06 00:49 article_metadata | https://autoracer.it/ferrari-qualifiche-abu-dhabi-ioverno-progressi-sf26-podio-gara-commissari-f1-2027
 C0462 Ferrari team boss reveals whether team orders would continue for Abu Dhabi | GPblog | 12/06 18:10 feed_published | https://www.gpblog.com/en/news/ferrari-team-boss-reveals-whether-team-orders-would-continue-for-abu-dhabi
 C0454 FIA confirm starting grid for the Abu Dhabi GP | GPblog | 12/06 21:23 feed_published | https://www.gpblog.com/en/news/fia-confirm-starting-grid-for-the-abu-dhabi-gp
 C0479 FIA president clarifies Mexico-Brazil comment meaning after controversy | RacingNews365 | 12/06 21:54 feed_published | https://racingnews365.com/fia-president-clarifies-mexico-brazil-comment-meaning-after-controversy
@@ -140,7 +140,7 @@ C0034 George Russell "nervous" for wedding speech at Alex Albon's upcoming Thail
 C0089 George Russell reveals pole-costing mistake in impossible-to-predict qualifying | RacingNews365 | 12/06 00:25 feed_published | https://racingnews365.com/george-russell-reveals-pole-costing-mistake-in-impossible-to-predict-qualifying
 C0078 GP Abu Dhabi 2026, griglia di partenza: Hadjar, pole a sorpresa! Kimi gran 2°, Max 4°. Ferrari mai in lotta: Hamilton 6, Leclerc 8° | FormulaPassion | 12/06 00:19 feed_published | https://www.formulapassion.it/f1/f1-risultati/qualifiche-abu-dhabi-pole-hadjar-antonelli-verstappen-norris-mercedes-ferrari-leclerc-hamilton-mclaren
 C0445 GP Abu Dhabi 2026, ordine di arrivo: McLaren la butta via, Max vince e piange con GP! Kimi 3°, Ferrari anonima: Hamilton 6°, poi Leclerc | FormulaPassion | 12/06 23:45 feed_published | https://www.formulapassion.it/f1/f1-risultati/gp-abu-dhabi-classifica-ordine-arrivo-ferrari-antonelli-verstappen-hadjar-hamilton-piastri-mercedes-leclerc
-C0537 GP Abu Dhabi: rimonta capolavoro di Verstappen, beffate le McLaren. Lontane le Ferrari | AutoRacer | 12/06 23:57 feed_published | https://autoracer.it/gp-abu-dhabi-2026-risultati-gara-verstappen-piastri-antonelli
+C0537 GP Abu Dhabi: rimonta capolavoro di Verstappen, beffate le McLaren. Lontane le Ferrari | AutoRacer | 12/06 23:57 article_metadata | https://autoracer.it/gp-abu-dhabi-2026-risultati-gara-verstappen-piastri-antonelli
 C0074 Hadjar in pole ad Abu Dhabi: “A un certo punto dell’anno avevo smesso di crederci” | FormulaPassion | 12/06 00:30 feed_published | https://www.formulapassion.it/f1/f1-news/hadjar-pole-position-abu-dhabi-avevo-smesso-crederci-redbull-record-prost
 C0059 Hadjar reveals key personal breakthrough after beating Verstappen for pole | GPblog | 12/06 00:35 feed_published | https://www.gpblog.com/en/news/hadjar-explains-an-important-personal-step-after-beating-verstappen
 C0470 Hadjar stuns Verstappen and Mercedes with maiden F1 pole in Abu Dhabi - F1 Today | GPblog | 12/06 05:15 feed_published | https://www.gpblog.com/en/news/hadjar-steals-verstappens-thunder-with-sensational-maiden-f1-pole-f1-today
@@ -148,8 +148,8 @@ C0046 Hadjar takes commanding first F1 pole in Abu Dhabi GP qualifying | The Rac
 C0062 Hadjar takes stunning first career pole and defeats the Mercedes in Abu Dhabi | GPblog | 12/06 00:09 feed_published | https://www.gpblog.com/en/breaking-news/hadjar-takes-stunning-first-career-pole-and-defeats-the-mercedes-in-abu-dhabi
 C0466 Hamilton lays bare Ferrari's persistent struggle that refuses to go away | GPblog | 12/06 15:01 article_metadata | https://www.gpblog.com/en/news/hamilton-lays-bare-ferraris-persistent-struggle-that-refuses-to-go-away
 C0070 Hamilton risponde a Vasseur: “Mi sento incompreso, ma non mi fermerò. Non so se Fred lo sa…” | FormulaPassion | 12/06 01:21 feed_published | https://www.formulapassion.it/f1/f1-news/ferrari-f1-hamilton-risponde-vasseur-mi-sento-incompreso-non-mi-fermero-non-so-se-fred-lo-sa
-C0136 Hamilton risponde: “Incompreso? Le cose non sono semplici, amo il team e non ho mai detto di essere io il progettista” | AutoRacer | 12/06 01:23 feed_published | https://autoracer.it/hamilton-abu-dhabi-chiarisce-dichiarazioni-sviluppo-ferrari-vasseur
-C0134 Hamilton: “Ottimo bilanciamento e giri da pole, ma eravamo lenti nei rettilinei” | AutoRacer | 12/06 02:03 feed_published | https://autoracer.it/gp-abu-dhabi-2026-qualifiche-hamilton-sesto-ferrari-rettilinei-hadjar
+C0136 Hamilton risponde: “Incompreso? Le cose non sono semplici, amo il team e non ho mai detto di essere io il progettista” | AutoRacer | 12/06 01:23 article_metadata | https://autoracer.it/hamilton-abu-dhabi-chiarisce-dichiarazioni-sviluppo-ferrari-vasseur
+C0134 Hamilton: “Ottimo bilanciamento e giri da pole, ma eravamo lenti nei rettilinei” | AutoRacer | 12/06 02:03 article_metadata | https://autoracer.it/gp-abu-dhabi-2026-qualifiche-hamilton-sesto-ferrari-rettilinei-hadjar
 C0261 How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry' | Motorsport EN F1 | 12/06 17:42 feed_published | https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849
 C0073 Ioverno (Ferrari): “Difficile infastidire gli altri per il podio, proveremo a cogliere le occasioni se ci saranno stravolgimenti” | FormulaPassion | 12/06 00:50 feed_published | https://www.formulapassion.it/f1/f1-news/ferrari-non-si-illude-gp-abu-dhabi-podio-difficile-terza-fila-hamilton-quarta-leclerc
 C0088 Isack Hadjar admits doubt over Red Bull breakthrough after maiden pole | RacingNews365 | 12/06 00:35 feed_published | https://racingnews365.com/isack-hadjar-admits-doubt-over-red-bull-breakthrough-after-maiden-pole
@@ -158,7 +158,7 @@ C0090 Isack Hadjar roars to maiden F1 pole position after thumping Max Verstappe
 C0474 Lando Norris facing post-race investigation in multi-million dollar decision | RacingNews365 | 12/06 23:44 feed_published | https://racingnews365.com/lando-norris-facing-post-race-investigation-in-multi-million-dollar-decision
 C0084 Lando Norris makes unanimous hype claim as McLaren reality bites | RacingNews365 | 12/06 02:15 feed_published | https://racingnews365.com/lando-norris-makes-unanimous-hype-claim-as-mclaren-reality-bites
 C0038 Laurent Mekies explains why Isack Hadjar found grip that Max Verstappen couldn’t in Abu Dhabi | Motorsport EN F1 | 12/06 00:53 feed_published | https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732
-C0135 Leclerc: “Già in Q1 avevo capito che era dura. Felice di voltare pagina sulle macchine di quest’anno” | AutoRacer | 12/06 01:35 feed_published | https://autoracer.it/gp-abu-dhabi-2026-qualifiche-leclerc-ottavo-gara-bilancio
+C0135 Leclerc: “Già in Q1 avevo capito che era dura. Felice di voltare pagina sulle macchine di quest’anno” | AutoRacer | 12/06 01:35 article_metadata | https://autoracer.it/gp-abu-dhabi-2026-qualifiche-leclerc-ottavo-gara-bilancio
 C0071 Leclerc: “Prima stagione senza pole dal 2020? Non è che le qualifiche in passato abbiano portato tante vittorie…” | FormulaPassion | 12/06 01:14 feed_published | https://www.formulapassion.it/f1/f1-news/leclerc-prima-stagione-senza-pole-dal-2020-non-e-che-le-qualifiche-in-passato-abbiano-portato-tante-vittorie
 C0085 Lewis Hamilton aims subtle Helmut Marko dig after Isack Hadjar pole | RacingNews365 | 12/06 02:00 feed_published | https://racingnews365.com/lewis-hamilton-aims-subtle-helmut-marko-dig-after-isack-hadjar-pole
 C0494 Lewis Hamilton makes 'rather not' claim ahead of F1 finale showdown | RacingNews365 | 12/06 14:30 feed_published | https://racingnews365.com/lewis-hamilton-makes-rather-not-claim-ahead-of-f1-finale-showdown
@@ -200,7 +200,7 @@ C0075 Team radio Ferrari | Hamilton: “Perso potenza all’ultima curva”, Lec
 C0471 Teary Max Verstappen reveals family ‘promise’ after saddening uncle loss | RacingNews365 | 12/06 23:53 feed_published | https://racingnews365.com/teary-max-verstappen-reveals-family-promise-after-saddening-uncle-loss
 C0043 The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap | The Race | 12/06 02:53 feed_published | https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap
 C0141 Three factors behind F1's Abu Dhabi pecking order shake-up | The Race | 12/06 04:39 feed_published | https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up
-C0253 UFFICIALE F1 ad Abu Dhabi fino al 2040: arriva anche il title sponsor L’Imad | AutoRacer | 12/06 20:27 feed_published | https://autoracer.it/f1-gp-abu-dhabi-rinnovo-calendario-2040-title-sponsor-imad
+C0253 UFFICIALE F1 ad Abu Dhabi fino al 2040: arriva anche il title sponsor L’Imad | AutoRacer | 12/06 20:27 article_metadata | https://autoracer.it/f1-gp-abu-dhabi-rinnovo-calendario-2040-title-sponsor-imad
 C0028 Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale | Motorsport EN F1 | 12/06 03:00 feed_published | https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703
 C0065 Vasseur: “A 65 millesimi dal terzo posto, ma non possiamo essere soddisfatti” | FormulaPassion | 12/06 02:50 feed_published | https://www.formulapassion.it/f1/f1-news/vasseur-a-65-millesimi-dal-terzo-posto-ma-non-possiamo-essere-soddisfatti
 C0463 Verstappen and Hamilton have a key advantage over their rivals in Abu Dhabi | GPblog | 12/06 17:32 feed_published | https://www.gpblog.com/en/news/verstappen-and-hamilton-have-a-key-advantage-over-their-rivals-in-abu-dhabi
@@ -249,7 +249,7 @@ C0417 WRT, Random Vandals Honored at BMW M Night of Trophies | Sportscar365 | 12
 ### other_motorsport
 C0420 Dunne wins F2 title after Tsolov taken out of decider | Autosport all | 12/06 19:01 feed_published | https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900
 
-## discovery (234)
+## discovery (237)
 ### F1
 C0182 'A great result for the team' - P3 Russell pleased after 'strong' Abu Dhabi Qualifying | Formula 1 | 12/06 01:08 discovery_index | 見出し検索・詳細JSON参照
 C0168 'A great reward for him' – F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi | Formula 1 | 12/06 03:32 discovery_index | 見出し検索・詳細JSON参照
@@ -275,6 +275,7 @@ C0166 2026 YAS MARINA EVENT | Federation Internationale de l'Automobile | 12/06 
 C0317 2026 YAS MARINA EVENT | Federation Internationale de l'Automobile | 12/06 02:48 discovery_index | 見出し検索・詳細JSON参照
 C0502 Ab Dezember 2026 zählt bei Toyotas Hybridangebot auch der Standort des Werks | Auto Motor und Sport | 12/06 21:48 discovery_index | 見出し検索・詳細JSON参照
 C0184 Abu Dhabi GP Qualifying: Isack Hadjar claims maiden F1 pole after outpacing Red Bull team-mate Max Verstappen at season finale | Sky Sports | 12/06 01:31 discovery_index | 見出し検索・詳細JSON参照
+C0576 Abu Dhabi GP: Arvid Lindblad's sarcastic response to Pierre Gasly following race-ending collision | Sky Sports | 12/06 22:20 discovery_index | 見出し検索・詳細JSON参照
 C0337 Abu Dhabi GP: Fernando Alonso on fatherhood, next season and the strongest drivers on the grid! | Sky Sports | 12/06 16:30 discovery_index | 見出し検索・詳細JSON参照
 C0335 Abu Dhabi GP: FIA President Mohammed Ben Sulayem defends Mexico-Brazil safety comment | Sky Sports | 12/06 20:40 discovery_index | 見出し検索・詳細JSON参照
 C0186 Abu Dhabi GP: Isack Hadjar analyses his maiden pole lap in Abu Dhabi | Sky Sports | 12/06 01:31 discovery_index | 見出し検索・詳細JSON参照
@@ -292,7 +293,7 @@ C0334 Alex Dunne claims F2 title after opening lap DRAMA sees Nikola Tsolov spin
 C0530 Alex Dunne, 2026 | RaceFans | 12/06 22:16 discovery_index | 見出し検索・詳細JSON参照
 C0189 Andrea Kimi Antonelli, Mercedes, Yas Marina, 2026 | RaceFans | 12/06 02:40 discovery_index | 見出し検索・詳細JSON参照
 C0099 Antonelli was “distracted” by Russell’s error at turn five on final flying lap | RaceFans | 12/06 02:46 discovery_index | 見出し検索・詳細JSON参照
-C0010 Aston Martin News, Results, Standings, Schedule & History | PlanetF1 | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照
+C0011 Aston Martin News, Results, Standings, Schedule & History | PlanetF1 | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照
 C0296 Audi-Neuheiten: Diese Modelle kommen 2027 | Auto Motor und Sport | 12/06 21:09 discovery_index | 見出し検索・詳細JSON参照
 C0286 Australien bekommt den Ford Bronco Basecamp ab dem zweiten Halbjahr 2027 | Auto Motor und Sport | 12/06 15:32 discovery_index | 見出し検索・詳細JSON参照
 C0325 Bearman assesses Haas’ chances in P7 battle with Audi | Formula 1 | 12/06 20:15 discovery_index | 見出し検索・詳細JSON参照
@@ -353,6 +354,7 @@ C0095 Hadjar says calming his emotions “definitely helped” after taking firs
 C0167 Hadjar storms to maiden pole position in Abu Dhabi from Antonelli and Russell | Formula 1 | 12/06 00:27 discovery_index | 見出し検索・詳細JSON参照
 C0179 HELI CAM: See how Hadjar beat Antonelli to claim his first ever pole | Formula 1 | 12/06 02:32 discovery_index | 見出し検索・詳細JSON参照
 C0129 Helmut Marko the target of Lewis Hamilton dig after Red Bull 'got rid of old guy' | PlanetF1 | 12/06 03:41 discovery_index | 見出し検索・詳細JSON参照
+C0005 How are Indy cars and F1 cars different? - RACER - Racing News | Racer | 12/06 07:54 discovery_index | 見出し検索・詳細JSON参照
 C0324 How Racing Bulls bounced back to secure double Q3 | Formula 1 | 12/06 20:17 discovery_index | 見出し検索・詳細JSON参照
 C0284 Isack Hadjar confused by Red Bull Abu Dhabi pole pace | PlanetF1 | 12/06 15:56 discovery_index | 見出し検索・詳細JSON参照
 C0122 Isack Hadjar stuns F1 rivals with sensational first career pole in Abu Dhabi | PlanetF1 | 12/06 00:18 discovery_index | 見出し検索・詳細JSON参照
@@ -361,7 +363,7 @@ C0188 Isack Hadjar, Red Bull, Yas Marina, 2026 | RaceFans | 12/06 00:02 discover
 C0504 Jaguar E-Type mit Corvette-V8: bis zu 495 PS im Klassiker | Auto Motor und Sport | 12/06 23:24 discovery_index | 見出し検索・詳細JSON参照
 C0514 Kristoffersson crowned inaugural FIA Rallycross World Cup winner in Jakarta | Federation Internationale de l'Automobile | 12/06 23:25 discovery_index | 見出し検索・詳細JSON参照
 C0128 Lando Norris makes McLaren confession after tough Abu Dhabi qualifying | PlanetF1 | 12/06 02:16 discovery_index | 見出し検索・詳細JSON参照
-C0015 Latest F1 News | PlanetF1 | 12/06 01:24 discovery_index | 見出し検索・詳細JSON参照
+C0016 Latest F1 News | PlanetF1 | 12/06 01:24 discovery_index | 見出し検索・詳細JSON参照
 C0280 Lewis Hamilton Ferrari ‘plan’ triggers Charles Leclerc response | PlanetF1 | 12/06 15:56 discovery_index | 見出し検索・詳細JSON参照
 C0183 Lewis Hamilton hails Isack Hadjar over Red Bull driver's maiden F1 pole position at Abu Dhabi Grand Prix | Sky Sports | 12/06 01:54 discovery_index | 見出し検索・詳細JSON参照
 C0019 Lewis Hamilton News & Rumours | PlanetF1 | 12/06 14:02 discovery_index | 見出し検索・詳細JSON参照
@@ -373,11 +375,11 @@ C0501 Max Verstappen denies Oscar Piastri in Abu Dhabi with ‘falling apart’ 
 C0121 Max Verstappen explains Red Bull issues after Hadjar takes Abu Dhabi pole | PlanetF1 | 12/06 01:58 discovery_index | 見出し検索・詳細JSON参照
 C0003 Max Verstappen News & Rumours | PlanetF1 | 12/06 15:32 discovery_index | 見出し検索・詳細JSON参照
 C0281 Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi | PlanetF1 | 12/06 17:01 discovery_index | 見出し検索・詳細JSON参照
-C0011 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 12/06 10:00 discovery_index | 見出し検索・詳細JSON参照
+C0012 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 12/06 10:00 discovery_index | 見出し検索・詳細JSON参照
 C0319 McLaren share latest on how Lambiase will fit into team structure as they dismiss ‘fake news’ | Formula 1 | 12/06 17:45 discovery_index | 見出し検索・詳細JSON参照
 C0278 McLaren shuts down 'fake news' as GianPiero Lambiase questions dominate Abu Dhabi 'chat' | PlanetF1 | 12/06 18:06 discovery_index | 見出し検索・詳細JSON参照
 C0098 McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | RaceFans | 12/06 02:22 discovery_index | 見出し検索・詳細JSON参照
-C0013 Mercedes News, Results, Standings, Schedule & History | PlanetF1 | 12/06 02:26 discovery_index | 見出し検索・詳細JSON参照
+C0014 Mercedes News, Results, Standings, Schedule & History | PlanetF1 | 12/06 02:26 discovery_index | 見出し検索・詳細JSON参照
 C0130 Mercedes theory presented by Kimi Antonelli as Qatar advantage lost | PlanetF1 | 12/06 13:52 discovery_index | 見出し検索・詳細JSON参照
 C0326 OFFICIAL GRID: Who starts where behind Hadjar in Abu Dhabi | Formula 1 | 12/06 21:07 discovery_index | 見出し検索・詳細JSON参照
 C0518 ONBOARD: Isack Hadjar’s 2026 Pirelli Pole Position Award lap at the Abu Dhabi Grand Prix | Formula 1 | 12/06 02:52 discovery_index | 見出し検索・詳細JSON参照
@@ -415,7 +417,7 @@ C0293 VW Beetle "Herbie" von 1963: Das soll der Film-Käfer kosten | Auto Motor 
 C0289 VWs fiesester Knopf: Die polarisierende Aufpreis-Strategie | Auto Motor und Sport | 12/06 20:09 discovery_index | 見出し検索・詳細JSON参照
 C0178 What are the tyre strategy options for the Abu Dhabi GP? | Formula 1 | 12/06 04:15 discovery_index | 見出し検索・詳細JSON参照
 C0004 What is ADUO in F1? - RACER - Racing News | Racer | 12/06 02:20 discovery_index | 見出し検索・詳細JSON参照
-C0009 What makes the Abu Dhabi Grand Prix special – and why you should see it | Formula 1 | 12/06 13:39 discovery_index | 見出し検索・詳細JSON参照
+C0010 What makes the Abu Dhabi Grand Prix special – and why you should see it | Formula 1 | 12/06 13:39 discovery_index | 見出し検索・詳細JSON参照
 C0177 What the teams said – Qualifying in Abu Dhabi | Formula 1 | 12/06 03:49 discovery_index | 見出し検索・詳細JSON参照
 C0174 What To Watch For in the Abu Dhabi Grand Prix | Formula 1 | 12/06 03:47 discovery_index | 見出し検索・詳細JSON参照
 C0292 Zwei Motoren, zwei Fahrerstände: So arbeitet der Mercedes STTS | Auto Motor und Sport | 12/06 20:09 discovery_index | 見出し検索・詳細JSON参照
@@ -435,6 +437,7 @@ C0243 Christian | FIA WEC | 12/06 00:01 discovery_index | 見出し検索・詳�
 C0534 Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage | RaceFans | 12/06 22:30 discovery_index | 見出し検索・詳細JSON参照
 C0500 Iron Lynx announces 2027 Mercedes-AMG line-ups | FIA WEC | 12/06 18:00 discovery_index | 見出し検索・詳細JSON参照
 C0306 Mercedes verpasst seinen Hypercar-Motoren Noise-Cancelling-Kopfhörer | Auto Motor und Sport | 12/06 18:02 discovery_index | 見出し検索・詳細JSON参照
+C0575 Page 64 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage | RaceFans | 12/06 20:13 discovery_index | 見出し検索・詳細JSON参照
 C0540 Team Qatar by Iron Lynx to move up to WEC in 2027 | RACER - Racing News | 12/06 22:21 discovery_index | 見出し検索・詳細JSON参照
 C0244 Team WRT retains two-thirds of race-winning #69 crew | FIA WEC | 12/06 00:00 discovery_index | 見出し検索・詳細JSON参照
 ### Super GT
@@ -447,11 +450,11 @@ C0102 Good job, but not quick enough for McLaren in Abu Dhabi qualifying | RACER
 C0539 Porsche Formula E team retains Wehrlein and Müller | RACER - Racing News | 12/06 23:37 discovery_index | 見出し検索・詳細JSON参照
 C0103 Russell pleasantly surprised to be back in the mix in ‘strange’ Abu Dhabi weekend | RACER - Racing News | 12/06 02:31 discovery_index | 見出し検索・詳細JSON参照
 C0101 Time on the couch tees up Hadjar’s next step | RACER - Racing News | 12/06 02:52 discovery_index | 見出し検索・詳細JSON参照
-C0006 What are sidepods for? - RACER - Racing News | Racer | 12/06 02:23 discovery_index | 見出し検索・詳細JSON参照
-C0005 What do the different colored flags mean? | RACER - Racing News | 12/06 22:21 discovery_index | 見出し検索・詳細JSON参照
-C0007 What is clipping and super clipping? - RACER - Racing News | Racer | 12/06 07:04 discovery_index | 見出し検索・詳細JSON参照
-C0014 What is the difference between a battery and a supercapacitor? | RACER - Racing News | 12/06 07:55 discovery_index | 見出し検索・詳細JSON参照
-C0008 What is the difference between Virtual Safety Car and a Full Course Yellow? | RACER - Racing News | 12/06 07:52 discovery_index | 見出し検索・詳細JSON参照
+C0007 What are sidepods for? - RACER - Racing News | Racer | 12/06 02:23 discovery_index | 見出し検索・詳細JSON参照
+C0006 What do the different colored flags mean? | RACER - Racing News | 12/06 22:21 discovery_index | 見出し検索・詳細JSON参照
+C0008 What is clipping and super clipping? - RACER - Racing News | Racer | 12/06 07:04 discovery_index | 見出し検索・詳細JSON参照
+C0015 What is the difference between a battery and a supercapacitor? | RACER - Racing News | 12/06 07:55 discovery_index | 見出し検索・詳細JSON参照
+C0009 What is the difference between Virtual Safety Car and a Full Course Yellow? | RACER - Racing News | 12/06 07:52 discovery_index | 見出し検索・詳細JSON参照
 ### NASCAR
 C0341 Haeden Plybon is determined to bring a Snowball Derby triumph to the Pacific Northwest | NASCAR.com | 12/06 12:48 discovery_index | 見出し検索・詳細JSON参照
 C0340 Men's Gear, Mens Apparel, Guys Clothes | NASCAR Shop | 12/06 13:38 discovery_index | 見出し検索・詳細JSON参照

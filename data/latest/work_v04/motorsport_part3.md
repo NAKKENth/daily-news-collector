@@ -1,6 +1,13 @@
-# motorsport | 2026-12-06 JST | 2026-12-06T21:13:38+00:00 | 候補のみ
+# motorsport | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
 ## audit (111)
 ### WRC
+C0405 Chiariglione Pierre-Joseph | eWRC-results.com | 12/06 11:53 discovery_index | 見出し検索
+C0392 De Bonis Umberto / Fusina Roberto | 30 Rallye Automobile Monte-Carlo 1961 | eWRC-results.com | 12/06 09:17 discovery_index | 見出し検索
+C0233 Demitris Pieri - null null - FMSC Rally Sprint 2018 | eWRC-results.com | 12/06 08:31 discovery_index | 見出し検索
+C0234 Desollière | eWRC-results.com | 12/06 02:40 discovery_index | 見出し検索
+C0381 Entries Baja Astrakhan 2026 | eWRC-results.com | 12/06 17:25 discovery_index | 見出し検索
+C0397 Entries Baja Grozny 2026 | eWRC-results.com | 12/06 17:23 discovery_index | 見出し検索
+C0382 Entries Baja Uralskiy Rubezh 2026 | eWRC-results.com | 12/06 17:23 discovery_index | 見出し検索
 C0383 Entries Baja Velikaya Step 2026 | eWRC-results.com | 12/06 17:23 discovery_index | 見出し検索
 C0379 Entries Baja Vvedenskiye Prostory 2026 | eWRC-results.com | 12/06 17:23 discovery_index | 見出し検索
 C0396 Entries Pavia Rally Circuit - Storico/Classico 2026 | eWRC-results.com | 12/06 17:23 discovery_index | 見出し検索

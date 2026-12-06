@@ -663,7 +663,9 @@
           "published_utc": "2026-12-06T13:47:06+00:00",
           "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out"
     },
     {
       "id": "402baa7415259d1ab8bac20f",
@@ -1338,6 +1340,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T23:25:48+00:00",
           "title": "Finally got my hands on the OnePlus 27W Freezing Point Magne - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "495d1bbdf0744dc7ca8d98e1",
+      "topic": "wired",
+      "title": "往年の銘機を蘇らせるマイスター、ティーエス・プロ。寺島靖国氏、柴崎 功氏、炭山アキラ氏が訪ねた",
+      "url": "http://www.phileweb.com/review/article/202612/07/6747.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "オーディオの銘機の価値を見極め、確かな技術で再び音楽を奏でる1台へと蘇らせる。そんな取り組みを続けているティーエス・プロの各サービスを、寺島靖国氏、柴崎 功氏、炭山アキラ氏の3名がそれぞれ訪ねた。",
+      "published_utc": "2026-12-06T12:51:01+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/07/6747.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-06T12:51:01+00:00",
+          "title": "往年の銘機を蘇らせるマイスター、ティーエス・プロ。寺島靖国氏、柴崎 功氏、炭山アキラ氏が訪ねた"
+        }
+      ]
+    },
+    {
+      "id": "7062c74e7e2aac2033046e78",
+      "topic": "wired",
+      "title": "Evoaria evo one ti - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MOWZldVRiZ0RYOXNyREZ3Mm1tUExzaEhaX3FSVS1DSlJENFhXZzVZMEY2b3JTZGFfY1pCc092akNXTWVrcktqOGkwbS1JeWw5U2phU0FLeDI4RVFScWUzV0JaYVVCTFdodGxVbEJzRQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Evoaria evo one ti Head-Fi.org",
+      "published_utc": "2026-12-06T14:44:45+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MOWZldVRiZ0RYOXNyREZ3Mm1tUExzaEhaX3FSVS1DSlJENFhXZzVZMEY2b3JTZGFfY1pCc092akNXTWVrcktqOGkwbS1JeWw5U2phU0FLeDI4RVFScWUzV0JaYVVCTFdodGxVbEJzRQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T14:44:45+00:00",
+          "title": "Evoaria evo one ti - Head-Fi.org"
         }
       ]
     }

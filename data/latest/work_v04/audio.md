@@ -1,70 +1,70 @@
 # audio preflight v0.4 | 2026-12-06 JST
-生成: 2026-12-06T21:13:38+00:00
-候補 115行 / 見出しグループ 108 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-06T21:58:41+00:00
+候補 117行 / 見出しグループ 110 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:deferred, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (62)
 ### wired
-C0113 TOPPING L30 Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-l30-nfca-modules-uhgf-technology-0-3uv-ultra-low-noise-cost-effective-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:4bae7c7a7858
-C0101 TOPPING A90 Discrete Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a90-discrete-fully-dirscrete-balanced-headphone-amplifier-nfca-2-gain-settings-4pin-xlr-4-4-balanced-6-35mm-se-output-pre-amplifier | 別候補はaudit参照 | 調査束 v03:5d7a9c8d02f3
-C0074 MOONDROP COSMO 100mm Planar Full-Size Flagship Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-cosmo-100mm-full-size-flagship-planar-headphone | 別候補はaudit参照 | 調査束 v03:81c7e7243cc8
-C0100 LITTLEDOT MKII Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-ampli | 別候補はaudit参照 | 調査束 v03:eb876599bee9
-C0102 TOPPING A30 PRO Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a30-pro-hi-res-audio-class-a-incredible-power-nfca-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:fc682578fe1e
+C0115 TOPPING L30 Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-l30-nfca-modules-uhgf-technology-0-3uv-ultra-low-noise-cost-effective-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:4bae7c7a7858
+C0103 TOPPING A90 Discrete Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a90-discrete-fully-dirscrete-balanced-headphone-amplifier-nfca-2-gain-settings-4pin-xlr-4-4-balanced-6-35mm-se-output-pre-amplifier | 別候補はaudit参照 | 調査束 v03:5d7a9c8d02f3
+C0076 MOONDROP COSMO 100mm Planar Full-Size Flagship Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-cosmo-100mm-full-size-flagship-planar-headphone | 別候補はaudit参照 | 調査束 v03:81c7e7243cc8
+C0102 LITTLEDOT MKII Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-ampli | 別候補はaudit参照 | 調査束 v03:eb876599bee9
+C0104 TOPPING A30 PRO Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a30-pro-hi-res-audio-class-a-incredible-power-nfca-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:fc682578fe1e
 C0046 Dali IO-12 Headphones | Head-Fi.org | 12/06 17:41 discovery_index | 見出し検索
-C0080 HarmonicDyne BAROQUE 60mm Dynamic Flagship Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-baroque-60mm-dynamic-flagship-driver-over-ear-headphone
-C0079 HarmonicDyne Black Hole 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-black-hole-50mm-dynamic-driver-over-ear-headphone
-C0059 HE BULIANSHI 1DD + 4BA In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-bulianshi-1dd-4ba-in-ear-headphone
-C0060 HE CHANGHEYIN Sonic Eartips XUAN YING Edition [PRE ORDER] | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-changheyin-sonic-eartips-xuan-ying-edition
+C0082 HarmonicDyne BAROQUE 60mm Dynamic Flagship Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-baroque-60mm-dynamic-flagship-driver-over-ear-headphone
+C0081 HarmonicDyne Black Hole 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/harmonicdyne-black-hole-50mm-dynamic-driver-over-ear-headphone
+C0061 HE BULIANSHI 1DD + 4BA In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-bulianshi-1dd-4ba-in-ear-headphone
+C0062 HE CHANGHEYIN Sonic Eartips XUAN YING Edition [PRE ORDER] | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/he-changheyin-sonic-eartips-xuan-ying-edition
 C0009 Headphone Cable - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索
 C0011 In-ear Headphone - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索
-C0065 MOONDROP CHU II 10mm Dynamic Driver In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-chu-2-10mm-dynamic-in-ear-headphone
-C0077 MOONDROP HORIZON 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-horizon-50mm-dynamic-driver-over-ear-headphone
-C0108 MOONDROP JOKER 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-joker-50mm-dynamic-driver-full-size-headphone-1
-C0106 MOONDROP PARA 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-para-full-size-planar-headphone
-C0076 MOONDROP PARA II 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-para-ii-full-size-planar-headphone
-C0068 MOONDROP QUARKS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-quarks-earphone-closed-anterior-cavity-micro-dynamic-driver-in-ear-earbuds
-C0078 MOONDROP SKYLAND 100mm Planar Flagship Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-skyland-100mm-planar-flagship-full-size-over-ear-headphone
-C0105 MOONDROP VENUS 100mm Full-Size Planar Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-venus-flagship-full-size-planar-headphone
-C0107 MOONDROP VOID 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-void-dynamic-driver-full-size-headphone
-C0066 MOONDROP x Crinacle DUSK 2DD+2BA+2Planar In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-x-crinacle-dusk-2dd-2ba-2planar-in-ear-headphone
-C0072 MOONDROP: Gravity GM-01 PRO 50mm Dynamic Driver Professional Gaming Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-gravity-gm-01-pro-50mm-dynamic-driver-professional-gaming-over-ear-headphone
-C0067 MOONDROP: Gravity Position 10mm Dynamic Driver Professional Gaming In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-gravity-position-10mm-dynamic-driver-professional-gaming-in-ear-headphone
-C0073 SIMGOT EP5 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/simgot-ep5-50mm-dynamic-driver-over-ear-headphone
-C0110 SINGXER SA1 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
-C0103 SINGXER SA1 V2 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
-C0081 TRN Cove 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/trn-cove-50mm-dynamic-driver-over-ear-headphone
-C0071 TRUTHEAR GATE 10mm Dynamic Driver In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-gate-dynamic-driver-in-ear-headphone
-C0064 TRUTHEAR HEXA 1DD 3BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-hexa-1dd-3ba-hybird-earphones-with-0-78-2pin-cable-earbuds
-C0070 TRUTHEAR NOVA 1DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-nova-1dd-4ba-in-ear-headphone
-C0063 TRUTHEAR x Crinacle ZERO Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-zero-earphone-dual-dynamic-drivers-pu-lcp-composite-diaphragm-in-ear-headphone
-C0062 TRUTHEAR x Crinacle ZERO: RED Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zero-red-dual-dynamic-drivers-in-ear-headphone
-C0069 TRUTHEAR x Crinacle Zero:BLUE2 Dual Dynamic Drivers In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zeroblue2-dual-dynamic-drivers-in-ear-headphone
+C0067 MOONDROP CHU II 10mm Dynamic Driver In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-chu-2-10mm-dynamic-in-ear-headphone
+C0079 MOONDROP HORIZON 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-horizon-50mm-dynamic-driver-over-ear-headphone
+C0110 MOONDROP JOKER 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-joker-50mm-dynamic-driver-full-size-headphone-1
+C0108 MOONDROP PARA 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-para-full-size-planar-headphone
+C0078 MOONDROP PARA II 100mm Planar Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-para-ii-full-size-planar-headphone
+C0070 MOONDROP QUARKS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-quarks-earphone-closed-anterior-cavity-micro-dynamic-driver-in-ear-earbuds
+C0080 MOONDROP SKYLAND 100mm Planar Flagship Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-skyland-100mm-planar-flagship-full-size-over-ear-headphone
+C0107 MOONDROP VENUS 100mm Full-Size Planar Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-venus-flagship-full-size-planar-headphone
+C0109 MOONDROP VOID 50mm Dynamic Driver Full-Size Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/moondrop-void-dynamic-driver-full-size-headphone
+C0068 MOONDROP x Crinacle DUSK 2DD+2BA+2Planar In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-x-crinacle-dusk-2dd-2ba-2planar-in-ear-headphone
+C0074 MOONDROP: Gravity GM-01 PRO 50mm Dynamic Driver Professional Gaming Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-gravity-gm-01-pro-50mm-dynamic-driver-professional-gaming-over-ear-headphone
+C0069 MOONDROP: Gravity Position 10mm Dynamic Driver Professional Gaming In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/moondrop-gravity-position-10mm-dynamic-driver-professional-gaming-in-ear-headphone
+C0075 SIMGOT EP5 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/simgot-ep5-50mm-dynamic-driver-over-ear-headphone
+C0112 SINGXER SA1 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
+C0105 SINGXER SA1 V2 Headphone Amplifier & Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier
+C0083 TRN Cove 50mm Dynamic Driver Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/trn-cove-50mm-dynamic-driver-over-ear-headphone
+C0073 TRUTHEAR GATE 10mm Dynamic Driver In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-gate-dynamic-driver-in-ear-headphone
+C0066 TRUTHEAR HEXA 1DD 3BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-hexa-1dd-3ba-hybird-earphones-with-0-78-2pin-cable-earbuds
+C0072 TRUTHEAR NOVA 1DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-nova-1dd-4ba-in-ear-headphone
+C0065 TRUTHEAR x Crinacle ZERO Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-zero-earphone-dual-dynamic-drivers-pu-lcp-composite-diaphragm-in-ear-headphone
+C0064 TRUTHEAR x Crinacle ZERO: RED Dual Dynamic Drivers In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zero-red-dual-dynamic-drivers-in-ear-headphone
+C0071 TRUTHEAR x Crinacle Zero:BLUE2 Dual Dynamic Drivers In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-iems/products/truthear-x-crinacle-zeroblue2-dual-dynamic-drivers-in-ear-headphone
 C0042 ZiiGaat x B_Media Jade 1DD+2BA+2MP+1MEMS | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索
 ### portable_dac
-C0095 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 別候補はaudit参照 | 調査束 v03:035ce72368cb
-C0085 7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz
-C0083 MOONDROP CLICK Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-click-mini-portable-usb-dac-amp-support-line-control-cnc-carved-shell-headphone-amplifier
-C0084 MOONDROP DAWN PRO 2 Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-2-dual-cs43198-portable-usb-dac-amp
-C0082 MOONDROP DAWN PRO Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-dual-cs43131-portable-usb-dac-amp
-C0091 MOONDROP ECHO A Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-echo-a-portable-usb-dac-amp
-C0087 MOONDROP MOONRIVER 2:TI Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-moon-river-2-portable-dac-amp
-C0092 SMSL SU1 AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/smsl-su-1-akm-ak4493s-chip-xu316-dsd512-pcm768khz-32bit-usb-mqa-audio-decoder
-C0088 TANCHJIM LUNA Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-luna-dual-cs43198-portable-usb-dac-amp
-C0086 TANCHJIM SPACE Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-space-dual-cs43131-portable-usb-dac-amp
-C0093 TOPPING D10S ES9038Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d10-mini-usb-dac-css-xmos-xu208-es9018k2m-opa2134-audio-amplifier-decoder
-C0096 TOPPING D50 III Dual ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d50-iii-dual-es9039q2m-digital-to-analog-convertor-dac
-C0097 TOPPING E30 II Dual AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e30-ii-dual-ak4493s-decoder-dac-with-remote-control-hi-res-decoder
-C0094 TOPPING E70V AK4191+AK4499EX Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e70v-ak4191-ak4499ex-dac-xu316-rca-xlr-output-decoder-with-remote-control-support-dsd512-pcm768khz-decoding-e70-velvet
-C0090 TRN TE+ CX31993 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/trn-te-cx31993-portable-usb-dac-amp
-C0089 TRUTHEAR KEYX CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/truthear-keyx-cs43131-portable-usb-dac-amp
-C0061 XDUOO Rohm BD34302EKV E2 DAC Card | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-rohm-bd34302ekv-e2-dac-card
+C0097 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 別候補はaudit参照 | 調査束 v03:035ce72368cb
+C0087 7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz
+C0085 MOONDROP CLICK Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-click-mini-portable-usb-dac-amp-support-line-control-cnc-carved-shell-headphone-amplifier
+C0086 MOONDROP DAWN PRO 2 Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-2-dual-cs43198-portable-usb-dac-amp
+C0084 MOONDROP DAWN PRO Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-dual-cs43131-portable-usb-dac-amp
+C0093 MOONDROP ECHO A Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-echo-a-portable-usb-dac-amp
+C0089 MOONDROP MOONRIVER 2:TI Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-moon-river-2-portable-dac-amp
+C0094 SMSL SU1 AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/smsl-su-1-akm-ak4493s-chip-xu316-dsd512-pcm768khz-32bit-usb-mqa-audio-decoder
+C0090 TANCHJIM LUNA Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-luna-dual-cs43198-portable-usb-dac-amp
+C0088 TANCHJIM SPACE Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-space-dual-cs43131-portable-usb-dac-amp
+C0095 TOPPING D10S ES9038Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d10-mini-usb-dac-css-xmos-xu208-es9018k2m-opa2134-audio-amplifier-decoder
+C0098 TOPPING D50 III Dual ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-d50-iii-dual-es9039q2m-digital-to-analog-convertor-dac
+C0099 TOPPING E30 II Dual AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e30-ii-dual-ak4493s-decoder-dac-with-remote-control-hi-res-decoder
+C0096 TOPPING E70V AK4191+AK4499EX Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/topping-e70v-ak4191-ak4499ex-dac-xu316-rca-xlr-output-decoder-with-remote-control-support-dsd512-pcm768khz-decoding-e70-velvet
+C0092 TRN TE+ CX31993 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/trn-te-cx31993-portable-usb-dac-amp
+C0091 TRUTHEAR KEYX CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/truthear-keyx-cs43131-portable-usb-dac-amp
+C0063 XDUOO Rohm BD34302EKV E2 DAC Card | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-rohm-bd34302ekv-e2-dac-card
 ### tws
 C0022 1000X series | WH-1000XM4C Wireless Noise Cancelling Headphones | Sony | 12/06 02:51 discovery_index | 見出し検索
-C0057 HATSUNE MIKU X MOONDROP Mirage True Wireless Headphone (TWS) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/hatsune-miku-x-moondrop-mirage-true-wireless-headphone-tws
-C0075 MOONDROP EDGE 2 40mm Dynamic Driver Portable Wireless Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-edge-2-40mm-dynamic-driver-portable-wireless-over-ear-headphone
+C0059 HATSUNE MIKU X MOONDROP Mirage True Wireless Headphone (TWS) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/hatsune-miku-x-moondrop-mirage-true-wireless-headphone-tws
+C0077 MOONDROP EDGE 2 40mm Dynamic Driver Portable Wireless Over-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-over-ear-headphones/products/moondrop-edge-2-40mm-dynamic-driver-portable-wireless-over-ear-headphone
 C0010 Open Earbuds | JBL | 12/06 05:10 discovery_index | 見出し検索
 C0047 Request for assistance - galaxy buds 4 pro connectivity issue.. | samsung.com | 12/06 16:16 discovery_index | 見出し検索
 C0021 S23 One UI 9: Bluetooth headphones reconnect with no audio after power cycle | samsung.com | 12/06 13:23 discovery_index | 見出し検索
@@ -72,24 +72,25 @@ C0045 VE Slim Metal Ti (4.4mm) Earbuds | Head-Fi.org | 12/06 14:39 discovery_ind
 C0017 WH-CH730N Wireless Noise Cancelling Headphones | Sony | 12/06 00:24 discovery_index | 見出し検索
 C0002 Wireless Headphone - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索
 ### bluetooth_dac
-C0053 FiiO BTR19 ESS ES9027SPRO Bluetooth Portable DAC & Headphone Amplifier | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-btr19
+C0055 FiiO BTR19 ESS ES9027SPRO Bluetooth Portable DAC & Headphone Amplifier | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-btr19
 
-## direct (10)
+## direct (11)
 ### wired
-C0052 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
-C0115 Ice Lab Spectrumica | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica
-C0099 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
-C0058 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
+C0054 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
+C0117 Ice Lab Spectrumica | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica
+C0101 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
+C0060 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
 C0019 【鬼買取】12月7日(月)～12月13日(日) 対象機種を高額買取いたします！ | e earphone | 12/06 16:00 feed_published | https://e-earphone.blog/?p=1563757
+C0052 往年の銘機を蘇らせるマイスター、ティーエス・プロ。寺島靖国氏、柴崎 功氏、炭山アキラ氏が訪ねた | PHILE WEB | 12/06 21:51 feed_published | http://www.phileweb.com/review/article/202612/07/6747.html
 ### portable_dac
-C0055 The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154990.html
-C0054 The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154991.html
-C0056 The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154989.html
+C0057 The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154990.html
+C0056 The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154991.html
+C0058 The new firmware V5.0.0 for SNOWSKY ECHO MINI is now available! 2026-12-04 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1154989.html
 ### tws
 C0020 AirPods a cair durante a corrida? Veja o que importa mesmo nos auriculares para treinar | VideoCardz | 12/06 20:29 feed_published | https://tugatech.com.pt/t95678-airpods-a-cair-durante-a-corrida-veja-o-que-importa-mesmo-nos-auriculares-para-treinar
 C0025 AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89 | 9to5Mac | 12/06 22:47 feed_published | https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out
 
-## discovery (36)
+## discovery (37)
 ### wired
 C0004 Account - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索
 C0026 Aroma Audio Jewel | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索
@@ -100,6 +101,7 @@ C0007 Cable adapters - Linsoul Audio | Linsoul Audio | 12/06 04:10 discovery_ind
 C0031 Closed: [EU] HD800S with xtras | Head-Fi.org | 12/06 14:39 discovery_index | 見出し検索
 C0028 Decware Taboo MKiii | Head-Fi.org | 12/06 20:42 discovery_index | 見出し検索
 C0030 Dita Ventura | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索
+C0053 Evoaria evo one ti | Head-Fi.org | 12/06 23:44 discovery_index | 見出し検索
 C0001 GUSTARD C26 C26 Ultra 10MHz Audio Clock | shenzhenaudio | 12/06 04:31 discovery_index | 見出し検索
 C0041 Kiwi Ears Astral 1DD+6BA | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索
 C0034 KOSS A550 vs Aune AR3000 or Hifiman Edition XV | Head-Fi.org | 12/06 19:40 discovery_index | 見出し検索

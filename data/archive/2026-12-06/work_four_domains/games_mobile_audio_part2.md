@@ -1,6 +1,10 @@
-# games_mobile_audio | 2026-12-06 JST | 2026-12-06T21:13:38+00:00 | 候補のみ
-## discovery (158)
+# games_mobile_audio | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
+## discovery (160)
+### smartphones
+C0012 I have a dozen Pixel 11 series cases, and these are the ones I ended up using | Android Authority | 12/06 19:00 discovery_index | 見出し検索・詳細JSON参照
 ### wired
+C0176 Account - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索・詳細JSON参照
+C0198 Aroma Audio Jewel | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索・詳細JSON参照
 C0180 Audio Cable - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索・詳細JSON参照
 C0215 Audio Technica ATH ADX-3000 w Extras $675 | Head-Fi.org | 12/06 08:55 discovery_index | 見出し検索・詳細JSON参照
 C0208 Audirect 4.4mm interconnect cable | Head-Fi.org | 12/06 19:40 discovery_index | 見出し検索・詳細JSON参照
@@ -8,6 +12,7 @@ C0179 Cable adapters - Linsoul Audio | Linsoul Audio | 12/06 04:10 discovery_ind
 C0203 Closed: [EU] HD800S with xtras | Head-Fi.org | 12/06 14:39 discovery_index | 見出し検索・詳細JSON参照
 C0200 Decware Taboo MKiii | Head-Fi.org | 12/06 20:42 discovery_index | 見出し検索・詳細JSON参照
 C0202 Dita Ventura | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索・詳細JSON参照
+C0225 Evoaria evo one ti | Head-Fi.org | 12/06 23:44 discovery_index | 見出し検索・詳細JSON参照
 C0173 GUSTARD C26 C26 Ultra 10MHz Audio Clock | shenzhenaudio | 12/06 04:31 discovery_index | 見出し検索・詳細JSON参照
 C0213 Kiwi Ears Astral 1DD+6BA | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索・詳細JSON参照
 C0206 KOSS A550 vs Aune AR3000 or Hifiman Edition XV | Head-Fi.org | 12/06 19:40 discovery_index | 見出し検索・詳細JSON参照

@@ -91,7 +91,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-06T13:55:36+00:00",
+      "published_utc": "2026-12-06T13:56:59+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +104,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T13:55:36+00:00",
+          "published_utc": "2026-12-06T13:56:59+00:00",
           "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -689,7 +689,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-06T04:37:16+00:00",
+      "published_utc": "2026-12-06T04:38:49+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -702,34 +702,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T04:37:16+00:00",
+          "published_utc": "2026-12-06T04:38:49+00:00",
           "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "de3c4141c810e4f0a6c2123f",
-      "topic": "ai",
-      "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMDNlUURtOHBPVFFEeEM4M3dkNjdGZTFuZE5FSFdRWi1XeFRianJnQXQ0dlAwX0JYZXFWMUJSdTBfY0JISDI3eksxSUhYQUdDb3JGOFMyYm8zbnhZOTZYQU9XY1FmQktwSnNSbg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Billing & Payment | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T18:27:10+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMDNlUURtOHBPVFFEeEM4M3dkNjdGZTFuZE5FSFdRWi1XeFRianJnQXQ0dlAwX0JYZXFWMUJSdTBfY0JISDI3eksxSUhYQUdDb3JGOFMyYm8zbnhZOTZYQU9XY1FmQktwSnNSbg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T18:27:10+00:00",
-          "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1131,7 +1105,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-05T20:22:51+00:00",
+      "published_utc": "2026-12-05T18:32:45+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1144,7 +1118,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T20:22:51+00:00",
+          "published_utc": "2026-12-05T18:32:45+00:00",
           "title": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1156,8 +1130,8 @@
       "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging applications in military modeling, simulation and training, defe",
-      "published_utc": "2026-12-06T00:27:49+00:00",
+      "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging...",
+      "published_utc": "2026-12-06T01:09:48+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1170,10 +1144,14 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T00:27:49+00:00",
+          "published_utc": "2026-12-06T01:09:48+00:00",
           "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "87fea6cc907daa840a3e579d",
@@ -1254,32 +1232,6 @@
       ]
     },
     {
-      "id": "212f646bdf7d23549e16815c",
-      "topic": "ai",
-      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
-      "published_utc": "2026-12-06T01:22:17+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T01:22:17+00:00",
-          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters"
-        }
-      ]
-    },
-    {
       "id": "20308a1924d1255e5778dac1",
       "topic": "pc",
       "title": "Nvidia in Erklärungsnot: Chefetage räumt erhebliche Mängel bei Finanzkontrollen ein",
@@ -1312,12 +1264,12 @@
       "url": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Beim Übertakten einer GeForce RTX 3050 stieß der Overclocker SkatterBencher im Jahr 2023 auf ein kurioses Phänomen: Mit steigender GPU-Spannung sank die Leistung seiner modifizierten Grafikkarte. Drei Jahre später hat er mithilfe von Claude Code die Ursache gefunden.",
+      "description": "Drei Jahre blieb die Drosselung einer RTX 3050 ein Rätsel. Mit Claude findet ein Overclocker die Ursache und gewinnt in FurMark 18 Prozent.",
       "published_utc": "2026-12-05T17:40:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1325,11 +1277,15 @@
           "url": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T17:40:00+00:00",
           "title": "Drei Jahre ein Rätsel: Overclocker entlarvt versteckte Übertaktungs­bremse der RTX 3050 mit KI"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T18:40:00+01:00",
+      "article_modified_raw": "2026-12-05T18:40:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6a00cf436344ac4a9b5eb316",
@@ -1338,12 +1294,12 @@
       "url": "https://www.computerbase.de/news/gaming/metro-2039-18-minuten-gameplay-zeigen-die-shooter-fortsetzung.100684",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Metro 2039 „gone Gold for Launch on February 4“ meldet der Publisher Deep Silver. Zu der kommenden Fortsetzung der beliebten Shooter-Serie wurde zudem ein weiteres Gameplay-Video veröffentlicht, das in gut 18 Minuten schon sehr viel von dem Spiel zeigt.",
+      "description": "„Metro 2039 gone Gold for Launch on February 4“, meldet der Publisher Deep Silver und zeigt zugleich besonders umfangreiches Gameplay.",
       "published_utc": "2026-12-05T17:20:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1351,11 +1307,15 @@
           "url": "https://www.computerbase.de/news/gaming/metro-2039-18-minuten-gameplay-zeigen-die-shooter-fortsetzung.100684",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T17:20:00+00:00",
           "title": "Metro 2039: 18 Minuten Gameplay und Gold-Status für den Shooter"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T18:20:00+01:00",
+      "article_modified_raw": "2026-12-05T18:20:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a18687c6da55f0a0fe7422d6",
@@ -1390,12 +1350,12 @@
       "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last November, Meta announced a “third-party chats” feature for WhatsApp users in the European Union (EU) to comply with the bloc's Digital Markets Act (DMA) interoperability requirements. This let WhatsApp users chat directly with users of Balsio (then called BirdyChat) and Haiket without creating accounts with those apps. Now, Meta has announced ",
+      "description": "Third-party app support for one-to-one chats was announced last year. Last November, Meta announced a “third-party chats” feature for WhatsApp users in the...",
       "published_utc": "2026-12-05T15:07:02+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1403,11 +1363,15 @@
           "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:07:02+00:00",
           "title": "WhatsApp third-party group chats announced in Europe by Meta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:07:02+01:00",
+      "article_modified_raw": "2026-12-05T16:07:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d19377b1d4713f9180692702",
@@ -1416,12 +1380,12 @@
       "url": "https://www.testingcatalog.com/google-tests-new-flow-agent-with-long-video-creation-support",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Google Flow is getting a more powerful agent with full-screen chat and long video creation, alongside Omni 1.3 and Nano Banana rumors.",
+      "description": "Google Flow is rolling out a new Flow agent with a full-screen prompt bar and longer video generation, as Omni 1.3 and a new Nano Banana model are rumored.",
       "published_utc": "2026-12-05T15:17:10+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1429,11 +1393,15 @@
           "url": "https://www.testingcatalog.com/google-tests-new-flow-agent-with-long-video-creation-support",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:17:10+00:00",
           "title": "Google tests new Flow Agent with long video creation support"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:17:10.000+00:00",
+      "article_modified_raw": "2026-12-05T15:17:10.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2f354f1beead5c1309976feb",
@@ -1442,12 +1410,12 @@
       "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+      "description": "A solid budget option for gamers",
       "published_utc": "2026-12-05T16:13:39+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1455,11 +1423,15 @@
           "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:13:39+00:00",
           "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:13:39Z",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "96970e64d9dc59e14d675438",
@@ -1468,12 +1440,12 @@
       "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
+      "description": "A competitive gaming laptop at a tempting price",
       "published_utc": "2026-12-05T15:11:20+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -1481,11 +1453,15 @@
           "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:11:20+00:00",
           "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:11:20+00:00",
+      "article_modified_raw": "2026-12-05T15:11:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e4f0a05f9e64fb06e825487c",
@@ -1760,12 +1736,12 @@
       "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching […]",
+      "description": "Charl Laubscher, one of the minds behind Telepathic Instruments’ viral Orchid Synth, shares the best advice he’s ever received and his favorite video games.",
       "published_utc": "2026-12-05T16:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1773,11 +1749,15 @@
           "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:00:00+00:00",
           "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:00:00+00:00",
+      "article_modified_raw": "2026-12-05T16:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8b500f5262354d634f08e14d",
@@ -1786,12 +1766,12 @@
       "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. […]",
+      "description": "The PlayStation Console Ornament With Light and Sound is on sale at Amazon ahead of the holidays for $19.91 ($9 off), nearly matching its lowest price to date.",
       "published_utc": "2026-12-05T15:58:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1799,11 +1779,15 @@
           "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:58:00+00:00",
           "title": "Hallmark’s PlayStation ornament is a great console replica for just $20"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:58:00+00:00",
+      "article_modified_raw": "2026-12-05T15:58:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6266b657f2bd83d92a08e214",
@@ -1812,12 +1796,12 @@
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "description": "Humanoid robots might be coming sooner than we think, says Oliver Cameron, the head of world model maker Odyssey.",
       "published_utc": "2026-12-05T15:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1825,11 +1809,15 @@
           "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:00:00+00:00",
           "title": "How to train your robot, with Odyssey CEO Oliver Cameron"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:00:00+00:00",
+      "article_modified_raw": "2026-12-05T15:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ea88581365464d5722107699",
@@ -2006,12 +1994,12 @@
       "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high resolution stills with fast continuous capture, while also including RAW video capture. The Nikon Z70 has a new 41MP APS-C (or DX in old Nikon parlance) back-illuminated CMOS sensor, which Nikon claims is the world's highest resolution for a sensor in t",
+      "description": "Can also record 8K 60fps 12-bit RAW video internally. Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high...",
       "published_utc": "2026-12-05T21:06:02+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2019,11 +2007,15 @@
           "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T21:06:02+00:00",
           "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T22:06:02+01:00",
+      "article_modified_raw": "2026-12-05T22:06:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "69e81ffb83e85ac71c3883e4",
@@ -2032,7 +2024,7 @@
       "url": "https://www.techpowerup.com/355517/g-skill-pulls-rgb-software-after-download-links-pointed-to-malware",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Readers who installed G.Skill's RGB lighting software from its website recently should probably run their PCs through a malware scan. Apparently, G.Skill's website was compromised, and attackers changed the download links on it to point to gskill.cfd instead of gskill.com. That is a lookalike domain recently registered on December 1, and probably o",
+      "description": "Readers who installed G.Skill's RGB lighting software from its website recently should probably run their PCs through a malware scan. Apparently, G.Skill's website was compromised, and attackers changed the download links on it to point to gskill.cfd instead of gskill.com. That is a lookalike...",
       "published_utc": "2026-12-05T20:35:30+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2049,7 +2041,11 @@
           "published_utc": "2026-12-05T20:35:30+00:00",
           "title": "G.Skill Pulls RGB Software After Download Links Pointed to Malware"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "63ee74821f7a493b127b4700",
@@ -2058,7 +2054,7 @@
       "url": "https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Geoff Keighley is making a pretty big promise for this year's Game Awards. In a post on X , the show's host and producer said that the ceremony will premiere a new technology live on stage, claiming that it \"will literally change your future.\" That's a really lofty claim, and Keighley also added that it is a rare opportunity and a first for the sho",
+      "description": "Geoff Keighley is making a pretty big promise for this year's Game Awards. In a post on X, the show's host and producer said that the ceremony will premiere a new technology live on stage, claiming that it \"will literally change your future.\" That's a really lofty claim, and Keighley also added...",
       "published_utc": "2026-12-05T20:00:01+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2075,7 +2071,11 @@
           "published_utc": "2026-12-05T20:00:01+00:00",
           "title": "Geoff Keighley Teases Mysterious \"Soul\" Technology for The Game Awards 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "01361c181a600e817623bbeb",
@@ -2084,7 +2084,7 @@
       "url": "https://www.techpowerup.com/355514/intels-iron-rapids-xeon-gets-outside-help-unified-core-comes-later",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Intel revealed some more details about its Xeon plans beyond 2028. At the UBS Global Technology and AI Conference on December 1, CFO Dave Zinsner revealed that Iron Rapids, the server family slated to follow Coral Rapids, is getting architecture help from a group that sits partly outside the company. He also called it the first Xeon fully shaped by",
+      "description": "Intel revealed some more details about its Xeon plans beyond 2028. At the UBS Global Technology and AI Conference on December 1, CFO Dave Zinsner revealed that Iron Rapids, the server family slated to follow Coral Rapids, is getting architecture help from a group that sits partly outside the...",
       "published_utc": "2026-12-05T19:15:43+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2101,7 +2101,11 @@
           "published_utc": "2026-12-05T19:15:43+00:00",
           "title": "Intel's \"Iron Rapids\" Xeon Gets Outside Help, Unified Core Comes Later"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "f2f97d5c85583e126c7e71fd",
@@ -2131,9 +2135,9 @@
           "url": "https://www.notebookcheck.net/A-top-tier-smartphone-with-a-best-in-class-Zeiss-camera-incredible-battery-life-Vivo-X500-Pro-Max-reviewed.1469094.0.html",
           "source": "Notebookcheck mobile",
           "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T19:55:00+00:00",
-          "title": "Vivo X500 Pro Max review: Spectacular battery life meets top-of-the-line cameras"
+          "title": "A top-tier smartphone with a best-in-class Zeiss camera & incredible battery life: Vivo X500 Pro Max reviewed"
         }
       ],
       "discovery_url": null,
@@ -2142,52 +2146,18 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "3714c001bafeed826077cabe",
-      "topic": "smartphones",
-      "title": "Flexispot C7 Morpher review: An exceptionally adjustable ergonomic office chair",
-      "url": "https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html",
-      "source": "Notebookcheck mobile",
-      "publisher": "Notebookcheck mobile",
-      "description": "Remarkably adjustable. | The Flexispot C7 Morpher stands out for its wide range of adjustments. But is this ergonomic office chair worth around €800, and where does it fall short in everyday use? Our review finds out.",
-      "published_utc": "2026-12-05T19:16:00+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-05T19:16:00+00:00",
-          "title": "Flexispot C7 Morpher review: An exceptionally adjustable ergonomic office chair"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T19:16:00+00:00",
-          "title": "Flexispot C7 Morpher review: An exceptionally adjustable ergonomic office chair"
-        }
-      ]
-    },
-    {
       "id": "af464099cfeb48baafcfd4d5",
       "topic": "pc",
-      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair — customer files police report over missing hardware",
       "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
+      "description": "A costly repair surprise.",
       "published_utc": "2026-12-05T21:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2195,11 +2165,15 @@
           "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T21:00:00+00:00",
-          "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair"
+          "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair — customer files police report over missing hardware"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T21:00:00+00:00",
+      "article_modified_raw": "2026-12-05T21:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "14df4b952eff73c6e3bc40a6",
@@ -2286,12 +2260,12 @@
       "url": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Instagram brought back its chronological Following feed in 2022, showing only posts from accounts you follow with the newest first, but there was no way to make it the default, so you'd still land on the algorithm-based Home feed every time you opened the app. Now US teens are getting a version of it for both Home and Reels, and this time it can be",
+      "description": "Supervising parents can even make that the default view. Instagram brought back its chronological Following feed in 2022, showing only posts from accounts...",
       "published_utc": "2026-12-06T00:08:02+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2299,11 +2273,15 @@
           "url": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T00:08:02+00:00",
           "title": "Instagram is rolling out a recommendation-free feed for US teens"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T01:08:02+01:00",
+      "article_modified_raw": "2026-12-06T01:08:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "897fc96bb232a326d08a4dde",
@@ -2329,7 +2307,9 @@
           "published_utc": "2026-12-06T01:23:36+00:00",
           "title": "Valve's Leak Streak Continues as Left 4 Dead 2 Source Code Surfaces"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces"
     },
     {
       "id": "5e9230fabb84d1ab8803922b",
@@ -2338,7 +2318,7 @@
       "url": "https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "NVIDIA has reportedly told its server suppliers and manufacturing partners to halt all server shipments immediately. The report comes from Nikkei Asia , citing documents and emails, and apparently the instructions came late last month, shortly after Jensen Huang was reinstated as CEO. With that in effect, getting an NVIDIA server delivered has repo",
+      "description": "NVIDIA has reportedly told its server suppliers and manufacturing partners to halt all server shipments immediately. The report comes from Nikkei Asia, citing documents and emails, and apparently the instructions came late last month, shortly after Jensen Huang was reinstated as CEO. With that in...",
       "published_utc": "2026-12-06T00:55:59+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2355,7 +2335,11 @@
           "published_utc": "2026-12-06T00:55:59+00:00",
           "title": "NVIDIA Reportedly Halts All Server Shipments for Export Compliance Re-Checks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "80ab31da31b81c8fc8c4a6a3",
@@ -2454,12 +2438,12 @@
       "url": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "A locked video model called Black Falcon leads Higgsfield Arena, and leakers say it is Alibaba's Wan 4.0. Alibaba has not confirmed it.",
+      "description": "Black Falcon, a locked video model, now tops Higgsfield Arena. Leakers link it to Alibaba's unreleased Wan 4.0, with 45-second 1080p clips reported.",
       "published_utc": "2026-12-05T23:57:24+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2467,11 +2451,15 @@
           "url": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T23:57:24+00:00",
           "title": "Alibaba is testing Wan 4.0 video model under \"Black Falcon\""
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T23:57:24.000+00:00",
+      "article_modified_raw": "2026-12-05T23:57:24.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b6e34a93fca9f968c595f9c6",
@@ -2508,12 +2496,12 @@
       "url": "https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w49.100676",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Wir haben diese Woche die wohl kleinste SSD der Welt getestet. Die Biwin Mini SSD CL100 erinnert vom Format her an eine Speicherkarte, doch bietet sie echte SSD-Technik. Das proprietäre Format hat jedoch auch Nachteile. Bei den News hat es diese Woche mal nicht GTA 6 an die Spitze geschafft, sondern ein Rechtsstreit von Samsung.",
+      "description": "Wir haben diese Woche die wohl kleinste SSD der Welt getestet. Bei den News hat es diese Woche mal nicht GTA 6 an die Spitze geschafft.",
       "published_utc": "2026-12-06T07:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2521,11 +2509,15 @@
           "url": "https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w49.100676",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T07:00:00+00:00",
           "title": "Wochenrück- und Ausblick: Eine winzige SSD bekommt riesige Aufmerksamkeit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T08:00:00+01:00",
+      "article_modified_raw": "2026-12-06T08:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a9ba4c221d1fe1a0255acf5d",
@@ -2534,12 +2526,12 @@
       "url": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Wer auf Nummer sicher gehen will, lädt Software direkt beim Hersteller herunter. Kunden von G.Skill wurde nun genau das zum Verhängnis. Angreifer haben die Downloadlinks auf der Website des Speicherherstellers manipuliert und darüber Schadsoftware für Windows verbreitet.",
+      "description": "Unbekannte haben die Website von G.Skill manipuliert. Hinter den Downloads zur RGB-Steuerung verbarg sich eine Hintertür für Windows.",
       "published_utc": "2026-12-06T06:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2547,11 +2539,15 @@
           "url": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T06:00:00+00:00",
           "title": "G.Skill gehackt: Offizielle Software-Downloads verteilen Schadsoftware"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T07:00:00+01:00",
+      "article_modified_raw": "2026-12-06T07:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f02fe7f5481110890330b204",
@@ -2620,12 +2616,12 @@
       "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "This is the Xiaomi Clip, a premium entry into the clip-on buds market, which has been growing in popularity of late. They cost a not insignificant €150 and come in four colors - Graphite Black, Sand Gold, Pearl White, and Frost Purple. The box includes a tiny USB-A to USB-C cable. You can only charge the case (and buds) through the USB-C port; ther",
+      "description": "Xiaomi has done some innovation to make these inherently bad at music buds be good at music. This is the Xiaomi Clip, a premium entry into the clip-on buds...",
       "published_utc": "2026-12-06T03:07:02+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2633,11 +2629,15 @@
           "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T03:07:02+00:00",
           "title": "Xiaomi Clip unboxing and hands-on"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T04:07:02+01:00",
+      "article_modified_raw": "2026-12-06T04:07:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d87d084315d967c4c21ee20e",
@@ -2646,12 +2646,12 @@
       "url": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Anthropic und OpenAI haben in einer gemeinsamen Stellungnahme bestätigt, unabhängig voneinander Schwachstellen in kryptografischen Verfahren entdeckt zu haben, die derzeit im Internet eingesetzt werden. Um welche es sich handelt, sagen auch die KI-Labs nicht. RSA-2048 soll laut Medienberichten nicht kompromittiert sein.",
+      "description": "Anthropic und OpenAI bestätigen, unabhängig die Schwachstellen in aktuell genutzten Verschlüsselungen entdeckt zu haben.",
       "published_utc": "2026-12-06T12:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -2659,11 +2659,15 @@
           "url": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T12:30:00+00:00",
           "title": "Kryptografie-Beben: Die Schwäche steckt laut Anthropic und OpenAI in der Mathematik"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T13:30:00+01:00",
+      "article_modified_raw": "2026-12-06T13:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6e3c71ee78e4cd4613e76b92",
@@ -2672,12 +2676,12 @@
       "url": "https://www.computerbase.de/news/gaming/pc-konsolen-und-mobil-auf-welchen-plattformen-spielt-ihr-spiele.100581",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Die wichtigste Gaming-Plattform ist für die meisten Leser auf ComputerBase wenig überraschend der PC. Aber auf welchen Systemen spielt die Community noch? Auf neuen oder alten stationären Gaming-Konsolen? Auf einem der zahlreichen modernen Handhelds? Oder gar am Smartphone? Die Möglichkeiten sind vielfältiger denn je.",
+      "description": "Für die meisten Leser auf ComputerBase ist der PC die mit Abstand wichtigste Gaming-Plattform. Aber auf welchen Systemen spielt ihr noch?",
       "published_utc": "2026-12-06T11:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2685,11 +2689,15 @@
           "url": "https://www.computerbase.de/news/gaming/pc-konsolen-und-mobil-auf-welchen-plattformen-spielt-ihr-spiele.100581",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T11:00:00+00:00",
           "title": "PC, Konsolen und Mobil: Auf welchen Plattformen spielt ihr Spiele?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T12:00:00+01:00",
+      "article_modified_raw": "2026-12-06T12:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c786ef447f69757fa46b2187",
@@ -2698,12 +2706,12 @@
       "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts. Instagram will finally stop recommending realistic-looking and unlabeled AI content, which is increasingly problematic across the globe. In fact, th",
+      "description": "Also, iPhone 18e dummies are out. Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also...",
       "published_utc": "2026-12-06T12:09:02+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2711,11 +2719,15 @@
           "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T12:09:02+00:00",
           "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T13:09:02+01:00",
+      "article_modified_raw": "2026-12-06T13:09:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c576d45b3ce391432c8b5736",
@@ -2806,42 +2818,46 @@
     {
       "id": "4a12617628c5ea4d69fb562d",
       "topic": "pc",
-      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "title": "Enthusiast showcases their lavish 100+ graphics card collection — shelves of GPUs span every era with 3dfx, ATi, AMD, Intel, and Nvidia samples",
       "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
+      "description": "You’ll go green with envy, red with rage, and blue as a Battlemage from watching this.",
       "published_utc": "2026-12-06T12:44:33+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T12:44:33+00:00",
-          "title": "Enthusiast showcases their lavish 100+ graphics card collection"
+          "title": "Enthusiast showcases their lavish 100+ graphics card collection — shelves of GPUs span every era with 3dfx, ATi, AMD, Intel, and Nvidia samples"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T12:44:33+00:00",
+      "article_modified_raw": "2026-12-06T12:44:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6ebea6871de0b23bc54ee812",
       "topic": "pc",
-      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux — targets 'desktop and gaming' use while unlocking software limitations",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "description": "It won't replace official drivers anytime soon, but custom GPU drivers may finally be seeing a comeback.",
       "published_utc": "2026-12-06T12:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2849,11 +2865,15 @@
           "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T12:00:00+00:00",
-          "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux"
+          "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux — targets 'desktop and gaming' use while unlocking software limitations"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T12:00:00+00:00",
+      "article_modified_raw": "2026-12-06T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2d57a9a2fe13a55d0f18e2a1",
@@ -2910,11 +2930,11 @@
     {
       "id": "3fa3c43ddcc7a08cf91670b4",
       "topic": "pc",
-      "title": "Satélite científico ou arma em órbita? China terá disparado do espaço contra um míssil",
+      "title": "Satélite científico ou arma em órbita? China terá disparado do espaço contra um míssil | TugaTech",
       "url": "https://tugatech.com.pt/t95686-satelite-cientifico-ou-arma-em-orbita-china-tera-disparado-do-espaco-contra-um-missil",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O satélite chinês Shiyan-33, apresentado como um equipamento científico para investigar o ambiente espacial, terá disparado um projétil em outubro de 2026 para intercetar e destruir um míssil lançado da Terra. Segundo o Tom's Hardware, desconhece-se o local de lançamento do alvo e se a interceção resultou.",
+      "description": "O satélite chinês Shiyan-33, apresentado como um equipamento científico para investigar o ambiente espacial, terá disparado um projétil em outubro de 2026 para",
       "published_utc": "2026-12-06T12:00:07+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2929,18 +2949,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T12:00:07+00:00",
-          "title": "Satélite científico ou arma em órbita? China terá disparado do espaço contra um míssil"
+          "title": "Satélite científico ou arma em órbita? China terá disparado do espaço contra um míssil | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d098cc779aeb5182698dff30",
       "topic": "smartphones",
-      "title": "Falta de peças trava reparações do iPhone Duo: Apple volta a trocar equipamentos",
+      "title": "Falta de peças trava reparações do iPhone Duo: Apple volta a trocar equipamentos | TugaTech",
       "url": "https://tugatech.com.pt/t95685-falta-de-pecas-trava-reparacoes-do-iphone-duo-apple-volta-a-trocar-equipamentos",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "As Apple Stores internacionais enfrentam falta de ecrãs e componentes para reparar o iPhone Duo, o que levou a empresa a voltar a autorizar trocas diretas. Segundo a Bloomberg, citada pelo OnInvest, a fabricante comunicou esta semana às equipas a escassez de peças de substituição e indicou que o abastecimento voltará ao normal em breve.",
+      "description": "As Apple Stores internacionais enfrentam falta de ecrãs e componentes para reparar o iPhone Duo, o que levou a empresa a voltar a autorizar trocas diretas. Segu",
       "published_utc": "2026-12-06T11:50:25+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2955,14 +2979,18 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T11:50:25+00:00",
-          "title": "Falta de peças trava reparações do iPhone Duo: Apple volta a trocar equipamentos"
+          "title": "Falta de peças trava reparações do iPhone Duo: Apple volta a trocar equipamentos | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "c3211054d28772fe1b5494f3",
       "topic": "pc",
-      "title": "YouTube TV volta a encarecer o plano base: mensalidade dispara face à estreia",
+      "title": "YouTube TV volta a encarecer o plano base: mensalidade dispara face à estreia | TugaTech",
       "url": "https://tugatech.com.pt/t95684-youtube-tv-volta-a-encarecer-o-plano-base-mensalidade-dispara-face-a-estreia",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
@@ -2981,9 +3009,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T11:50:06+00:00",
-          "title": "YouTube TV volta a encarecer o plano base: mensalidade dispara face à estreia"
+          "title": "YouTube TV volta a encarecer o plano base: mensalidade dispara face à estreia | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d6b8061051e4e5206ad23ea6",
@@ -3562,16 +3594,16 @@
     {
       "id": "69889181b8c4b415c62cab07",
       "topic": "pc",
-      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad — millimeter-wave radar fits in a 4 to 5mm watch bezel, achieves over 92% gesture accuracy after a 4-minute AI calibration",
       "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A new device called the EpiPad allows users to interact with their forearms for device control.",
+      "description": "Scientists want to provide large, accurate, sensitive, touch surfaces for device interaction.",
       "published_utc": "2026-12-06T14:40:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3579,11 +3611,15 @@
           "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T14:40:00+00:00",
-          "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad"
+          "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad — millimeter-wave radar fits in a 4 to 5mm watch bezel, achieves over 92% gesture accuracy after a 4-minute AI calibration"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T14:40:00+00:00",
+      "article_modified_raw": "2026-12-06T14:40:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0fc02353d2b3e9fd22824197",
@@ -3640,11 +3676,11 @@
     {
       "id": "bbb0b56aa403be6f5d6a5a3e",
       "topic": "pc",
-      "title": "Windows 11 ganha novos temas e fundos de ecrã gratuitos na Microsoft Store sem alarido",
+      "title": "Windows 11 ganha novos temas e fundos de ecrã gratuitos na Microsoft Store sem alarido | TugaTech",
       "url": "https://tugatech.com.pt/t95689-windows-11-ganha-novos-temas-e-fundos-de-ecra-gratuitos-na-microsoft-store-sem-alarido",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Microsoft publicou discretamente dois novos conjuntos oficiais de temas e fundos de ecrã gratuitos para o Windows 11 na segunda metade do mês passado. As coleções, intituladas Premium Performance e Everyday Productivity, já podem ser transferidas diretamente a partir da Microsoft Store.",
+      "description": "A Microsoft publicou discretamente dois novos conjuntos oficiais de temas e fundos de ecrã gratuitos para o Windows 11 na segunda metade do mês passado. As cole",
       "published_utc": "2026-12-06T13:51:31+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -3659,18 +3695,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T13:51:31+00:00",
-          "title": "Windows 11 ganha novos temas e fundos de ecrã gratuitos na Microsoft Store sem alarido"
+          "title": "Windows 11 ganha novos temas e fundos de ecrã gratuitos na Microsoft Store sem alarido | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "145d5dde2ec122e6bc9d0ea3",
       "topic": "pc",
-      "title": "Ainda guarda as palavras-passe no Google Chrome? Há duas alternativas bem mais seguras",
+      "title": "Ainda guarda as palavras-passe no Google Chrome? Há duas alternativas bem mais seguras | TugaTech",
       "url": "https://tugatech.com.pt/t95687-ainda-guarda-as-palavras-passe-no-google-chrome-ha-duas-alternativas-bem-mais-seguras",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Bitwarden e o 1Password afirmam-se como as principais opções para substituir o gestor de palavras-passe do Google Chrome, com mais proteção e compatibilidade entre plataformas. Guardar credenciais no navegador supera a memorização de códigos repetidos, mas migrar para uma ferramenta dedicada compensa o esforço inicial.",
+      "description": "O Bitwarden e o 1Password afirmam-se como as principais opções para substituir o gestor de palavras-passe do Google Chrome, com mais proteção e compatibilidade",
       "published_utc": "2026-12-06T13:49:06+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -3685,18 +3725,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T13:49:06+00:00",
-          "title": "Ainda guarda as palavras-passe no Google Chrome? Há duas alternativas bem mais seguras"
+          "title": "Ainda guarda as palavras-passe no Google Chrome? Há duas alternativas bem mais seguras | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "6be185394d6c13f61188504f",
       "topic": "pc",
-      "title": "Jogar com o portátil na tomada estraga a bateria? Os erros de carregamento a evitar",
+      "title": "Jogar com o portátil na tomada estraga a bateria? Os erros de carregamento a evitar | TugaTech",
       "url": "https://tugatech.com.pt/t95688-jogar-com-o-portatil-na-tomada-estraga-a-bateria-os-erros-de-carregamento-a-evitar",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Manter o portátil ligado à tomada durante jogos ou tarefas exigentes não é o pior cenário para a bateria, desde que o calor e o limite de carga fiquem sob controlo. As baterias atuais resistem melhor ao desgaste do que as gerações anteriores, mas maus hábitos diários reduzem a autonomia por carga e antecipam a substituição.",
+      "description": "Manter o portátil ligado à tomada durante jogos ou tarefas exigentes não é o pior cenário para a bateria, desde que o calor e o limite de carga fiquem sob contr",
       "published_utc": "2026-12-06T13:42:24+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -3711,9 +3755,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T13:42:24+00:00",
-          "title": "Jogar com o portátil na tomada estraga a bateria? Os erros de carregamento a evitar"
+          "title": "Jogar com o portátil na tomada estraga a bateria? Os erros de carregamento a evitar | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "182373a1c401a5d188ad6e2e",
@@ -4228,16 +4276,16 @@
     {
       "id": "9b02d3a967a739cc0bec0098",
       "topic": "smartphones",
-      "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法 狙い目は実質24円と型落ちモデル？",
+      "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法　狙い目は実質24円と型落ちモデル？（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/06/news010.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Xperia 10 VIIIとAQUOS sense11は値上がりし通常価格は10万円前後となった。お得に買うならキャリアの端末購入プログラムやMNP割引の活用が有効である。性能差が小さいため、7万円台以下の型落ちモデルを選ぶのも賢い選択肢だ。",
-      "published_utc": "2026-12-06T05:09:00+00:00",
+      "published_utc": "2026-12-06T14:09:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4245,51 +4293,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/06/news010.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T05:09:00+00:00",
-          "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法 狙い目は実質24円と型落ちモデル？"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-06T14:09:00+00:00",
+          "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法　狙い目は実質24円と型落ちモデル？（1/2 ページ）"
         }
-      ]
-    },
-    {
-      "id": "c2f0dcfd18d67fa652725e77",
-      "topic": "smartphones",
-      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754",
-      "source": "ITmedia Mobile",
-      "publisher": "ITmedia Mobile",
-      "description": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。",
-      "published_utc": "2026-12-06T06:38:00+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754",
-          "source": "ITmedia Mobile",
-          "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T06:38:00+00:00",
-          "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請"
-        }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T14:09:00Z",
+      "article_modified_raw": "2026-12-06T15:54:00Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b533f65025ad0fe6c13c8d90",
       "topic": "smartphones",
-      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
       "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
-      "published_utc": "2026-12-05T22:42:00+00:00",
+      "published_utc": "2026-12-06T07:42:25+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4297,11 +4323,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T22:42:00+00:00",
-          "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-06T07:42:25+00:00",
+          "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T07:42:25Z",
+      "article_modified_raw": "2026-12-06T07:42:25Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9a89e61e7e383d9b4b443663",
@@ -4340,7 +4370,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134617.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Intel Core Ultra Series 4 / Nova Lakeのロゴがリークされました。 [shudoxxx] そのロゴがこちら。 Core Ultra Series 4: X9 / X7 / X5 Core […]",
+      "description": "Intel Core Ultra Series 4 / Nova Lakeのロゴがリークされました。 そのロゴがこちら。 Core Ultra Series 4: X9 / X7 / X5 Core...",
       "published_utc": "2026-12-05T21:35:06+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -4357,7 +4387,11 @@
           "published_utc": "2026-12-05T21:35:06+00:00",
           "title": "Intel Core Ultra Series 4 / Nova Lakeのロゴがリーク！Core Ultra X9 / X7 / X5ネームが使われる？"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/06",
+      "article_modified_raw": "2026/12/06",
+      "enrichment": "url_only"
     },
     {
       "id": "e4b72d9871a1173f4b63fa68",
@@ -4422,12 +4456,12 @@
       "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
+      "description": "More and more apps want to create viral moments like Spotify Wrapped, but the excitement surrounding yearly app recaps is starting to fade.",
       "published_utc": "2026-12-06T13:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4435,11 +4469,15 @@
           "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T13:00:00+00:00",
           "title": "There are too many yearly app recaps"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T13:00:00+00:00",
+      "article_modified_raw": "2026-12-06T13:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "22053db50a41480f5653bc26",
@@ -4448,12 +4486,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "description": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’",
       "published_utc": "2026-12-05T22:46:47+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4461,11 +4499,15 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T22:46:47+00:00",
           "title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T22:46:47+00:00",
+      "article_modified_raw": "2026-12-05T22:46:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "360a69195885b4d1d6556a8d",
@@ -4500,12 +4542,12 @@
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
+      "description": "Fortnite’s new “Infinite” era brings a way to let you storm other matches and a first-person battle royale mode.",
       "published_utc": "2026-12-05T20:33:04+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4513,11 +4555,15 @@
           "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T20:33:04+00:00",
           "title": "Fortnite launches its ‘next era’ with a new way to play"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T20:33:04+00:00",
+      "article_modified_raw": "2026-12-05T20:33:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "25225df1419b114cde8ebaee",
@@ -5692,6 +5738,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T00:22:30+00:00",
           "title": "HIPAA eligible products and functionality | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f9dbb54765fbbb06b84ec18e",
+      "topic": "ai",
+      "title": "Gemini 4 Argon vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0ZBMU5xNllVSnRwXzcybFlEZ0hkZGVYZW5pUlZET1c5Nl9xYTNwRndVUnNVN1NUcTMzR0hGb3lIbmpDdkdvSW05VlotbFZjNGY5RlFUWDhhNG05V0ZDemV5MGNzVWZkNFUzbERNeVF0emFlc1JPS0QxZUpCWm9CWDhEMG95b0oyaVE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Gemini 4 Argon vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-05T17:33:37+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0ZBMU5xNllVSnRwXzcybFlEZ0hkZGVYZW5pUlZET1c5Nl9xYTNwRndVUnNVN1NUcTMzR0hGb3lIbmpDdkdvSW05VlotbFZjNGY5RlFUWDhhNG05V0ZDemV5MGNzVWZkNFUzbERNeVF0emFlc1JPS0QxZUpCWm9CWDhEMG95b0oyaVE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T17:33:37+00:00",
+          "title": "Gemini 4 Argon vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6934fc8c011a1a898ddd12fd",
+      "topic": "pc",
+      "title": "Mistral Large 4 vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNXdDNUtmcnJUV01tWW9HazJOOTI3bm5PcUZHcE1jM3BVX2Z4b1hPSkU0S2ZobjdlbWFGRkIwWXZyQjEzN3NmVnM5SWVvaVQzLVlyVkNwV3BkUEFOb0FOVFdlcjdFYXhHNEpOdnU5M2pCalZaWEpQeWZTcTFrMWk4RlFfM0prYW5SRkxUYTV3MG5FZnNfc3AwSlBCYTllT2tXVkc0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Mistral Large 4 vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-05T18:43:21+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNXdDNUtmcnJUV01tWW9HazJOOTI3bm5PcUZHcE1jM3BVX2Z4b1hPSkU0S2ZobjdlbWFGRkIwWXZyQjEzN3NmVnM5SWVvaVQzLVlyVkNwV3BkUEFOb0FOVFdlcjdFYXhHNEpOdnU5M2pCalZaWEpQeWZTcTFrMWk4RlFfM0prYW5SRkxUYTV3MG5FZnNfc3AwSlBCYTllT2tXVkc0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T18:43:21+00:00",
+          "title": "Mistral Large 4 vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 - Artificial Analysis"
         }
       ]
     }

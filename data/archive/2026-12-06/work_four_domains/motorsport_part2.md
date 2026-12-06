@@ -1,12 +1,13 @@
-# motorsport | 2026-12-06 JST | 2026-12-06T21:13:38+00:00 | 候補のみ
+# motorsport | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
 ## direct (135)
 ### F1
+C0489 Sunday morning Yas Marina weather forecast for 2026 F1 Abu Dhabi Grand Prix | RacingNews365 | 12/06 18:20 feed_published | https://racingnews365.com/sunday-morning-yas-marina-weather-forecast-for-2026-f1-abu-dhabi-grand-prix
 C0443 Team radio Ferrari | Hamilton: “Come abbiamo fatto a perdere così tanto con la strategia?”, Leclerc verso la fine: “Penso spegnerò la radio” | FormulaPassion | 12/06 23:53 feed_published | https://www.formulapassion.it/f1/f1-news/team-radio-ferrari-hamilton-come-abbiamo-fatto-a-perdere-cosi-tanto-con-la-strategia-leclerc-verso-la-fine-penso-spegnero-la-radio
 C0075 Team radio Ferrari | Hamilton: “Perso potenza all’ultima curva”, Leclerc: “Non ditemi la posizione, è frustrante” | FormulaPassion | 12/06 00:29 feed_published | https://www.formulapassion.it/f1/f1-news/team-radio-ferrari-hamilton-perso-potenza-allultima-curva-leclerc-non-ditemi-la-posizione-e-frustrante
 C0471 Teary Max Verstappen reveals family ‘promise’ after saddening uncle loss | RacingNews365 | 12/06 23:53 feed_published | https://racingnews365.com/teary-max-verstappen-reveals-family-promise-after-saddening-uncle-loss
 C0043 The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap | The Race | 12/06 02:53 feed_published | https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap
 C0141 Three factors behind F1's Abu Dhabi pecking order shake-up | The Race | 12/06 04:39 feed_published | https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up
-C0253 UFFICIALE F1 ad Abu Dhabi fino al 2040: arriva anche il title sponsor L’Imad | AutoRacer | 12/06 20:27 feed_published | https://autoracer.it/f1-gp-abu-dhabi-rinnovo-calendario-2040-title-sponsor-imad
+C0253 UFFICIALE F1 ad Abu Dhabi fino al 2040: arriva anche il title sponsor L’Imad | AutoRacer | 12/06 20:27 article_metadata | https://autoracer.it/f1-gp-abu-dhabi-rinnovo-calendario-2040-title-sponsor-imad
 C0028 Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale | Motorsport EN F1 | 12/06 03:00 feed_published | https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703
 C0065 Vasseur: “A 65 millesimi dal terzo posto, ma non possiamo essere soddisfatti” | FormulaPassion | 12/06 02:50 feed_published | https://www.formulapassion.it/f1/f1-news/vasseur-a-65-millesimi-dal-terzo-posto-ma-non-possiamo-essere-soddisfatti
 C0463 Verstappen and Hamilton have a key advantage over their rivals in Abu Dhabi | GPblog | 12/06 17:32 feed_published | https://www.gpblog.com/en/news/verstappen-and-hamilton-have-a-key-advantage-over-their-rivals-in-abu-dhabi
@@ -55,7 +56,7 @@ C0417 WRT, Random Vandals Honored at BMW M Night of Trophies | Sportscar365 | 12
 ### other_motorsport
 C0420 Dunne wins F2 title after Tsolov taken out of decider | Autosport all | 12/06 19:01 feed_published | https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900
 
-## discovery (234)
+## discovery (237)
 ### F1
 C0182 'A great result for the team' - P3 Russell pleased after 'strong' Abu Dhabi Qualifying | Formula 1 | 12/06 01:08 discovery_index | 見出し検索・詳細JSON参照
 C0168 'A great reward for him' – F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi | Formula 1 | 12/06 03:32 discovery_index | 見出し検索・詳細JSON参照
@@ -81,6 +82,7 @@ C0166 2026 YAS MARINA EVENT | Federation Internationale de l'Automobile | 12/06 
 C0317 2026 YAS MARINA EVENT | Federation Internationale de l'Automobile | 12/06 02:48 discovery_index | 見出し検索・詳細JSON参照
 C0502 Ab Dezember 2026 zählt bei Toyotas Hybridangebot auch der Standort des Werks | Auto Motor und Sport | 12/06 21:48 discovery_index | 見出し検索・詳細JSON参照
 C0184 Abu Dhabi GP Qualifying: Isack Hadjar claims maiden F1 pole after outpacing Red Bull team-mate Max Verstappen at season finale | Sky Sports | 12/06 01:31 discovery_index | 見出し検索・詳細JSON参照
+C0576 Abu Dhabi GP: Arvid Lindblad's sarcastic response to Pierre Gasly following race-ending collision | Sky Sports | 12/06 22:20 discovery_index | 見出し検索・詳細JSON参照
 C0337 Abu Dhabi GP: Fernando Alonso on fatherhood, next season and the strongest drivers on the grid! | Sky Sports | 12/06 16:30 discovery_index | 見出し検索・詳細JSON参照
 C0335 Abu Dhabi GP: FIA President Mohammed Ben Sulayem defends Mexico-Brazil safety comment | Sky Sports | 12/06 20:40 discovery_index | 見出し検索・詳細JSON参照
 C0186 Abu Dhabi GP: Isack Hadjar analyses his maiden pole lap in Abu Dhabi | Sky Sports | 12/06 01:31 discovery_index | 見出し検索・詳細JSON参照
@@ -98,7 +100,7 @@ C0334 Alex Dunne claims F2 title after opening lap DRAMA sees Nikola Tsolov spin
 C0530 Alex Dunne, 2026 | RaceFans | 12/06 22:16 discovery_index | 見出し検索・詳細JSON参照
 C0189 Andrea Kimi Antonelli, Mercedes, Yas Marina, 2026 | RaceFans | 12/06 02:40 discovery_index | 見出し検索・詳細JSON参照
 C0099 Antonelli was “distracted” by Russell’s error at turn five on final flying lap | RaceFans | 12/06 02:46 discovery_index | 見出し検索・詳細JSON参照
-C0010 Aston Martin News, Results, Standings, Schedule & History | PlanetF1 | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照
+C0011 Aston Martin News, Results, Standings, Schedule & History | PlanetF1 | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照
 C0296 Audi-Neuheiten: Diese Modelle kommen 2027 | Auto Motor und Sport | 12/06 21:09 discovery_index | 見出し検索・詳細JSON参照
 C0286 Australien bekommt den Ford Bronco Basecamp ab dem zweiten Halbjahr 2027 | Auto Motor und Sport | 12/06 15:32 discovery_index | 見出し検索・詳細JSON参照
 C0325 Bearman assesses Haas’ chances in P7 battle with Audi | Formula 1 | 12/06 20:15 discovery_index | 見出し検索・詳細JSON参照
@@ -159,6 +161,7 @@ C0095 Hadjar says calming his emotions “definitely helped” after taking firs
 C0167 Hadjar storms to maiden pole position in Abu Dhabi from Antonelli and Russell | Formula 1 | 12/06 00:27 discovery_index | 見出し検索・詳細JSON参照
 C0179 HELI CAM: See how Hadjar beat Antonelli to claim his first ever pole | Formula 1 | 12/06 02:32 discovery_index | 見出し検索・詳細JSON参照
 C0129 Helmut Marko the target of Lewis Hamilton dig after Red Bull 'got rid of old guy' | PlanetF1 | 12/06 03:41 discovery_index | 見出し検索・詳細JSON参照
+C0005 How are Indy cars and F1 cars different? - RACER - Racing News | Racer | 12/06 07:54 discovery_index | 見出し検索・詳細JSON参照
 C0324 How Racing Bulls bounced back to secure double Q3 | Formula 1 | 12/06 20:17 discovery_index | 見出し検索・詳細JSON参照
 C0284 Isack Hadjar confused by Red Bull Abu Dhabi pole pace | PlanetF1 | 12/06 15:56 discovery_index | 見出し検索・詳細JSON参照
 C0122 Isack Hadjar stuns F1 rivals with sensational first career pole in Abu Dhabi | PlanetF1 | 12/06 00:18 discovery_index | 見出し検索・詳細JSON参照
@@ -167,7 +170,7 @@ C0188 Isack Hadjar, Red Bull, Yas Marina, 2026 | RaceFans | 12/06 00:02 discover
 C0504 Jaguar E-Type mit Corvette-V8: bis zu 495 PS im Klassiker | Auto Motor und Sport | 12/06 23:24 discovery_index | 見出し検索・詳細JSON参照
 C0514 Kristoffersson crowned inaugural FIA Rallycross World Cup winner in Jakarta | Federation Internationale de l'Automobile | 12/06 23:25 discovery_index | 見出し検索・詳細JSON参照
 C0128 Lando Norris makes McLaren confession after tough Abu Dhabi qualifying | PlanetF1 | 12/06 02:16 discovery_index | 見出し検索・詳細JSON参照
-C0015 Latest F1 News | PlanetF1 | 12/06 01:24 discovery_index | 見出し検索・詳細JSON参照
+C0016 Latest F1 News | PlanetF1 | 12/06 01:24 discovery_index | 見出し検索・詳細JSON参照
 C0280 Lewis Hamilton Ferrari ‘plan’ triggers Charles Leclerc response | PlanetF1 | 12/06 15:56 discovery_index | 見出し検索・詳細JSON参照
 C0183 Lewis Hamilton hails Isack Hadjar over Red Bull driver's maiden F1 pole position at Abu Dhabi Grand Prix | Sky Sports | 12/06 01:54 discovery_index | 見出し検索・詳細JSON参照
 C0019 Lewis Hamilton News & Rumours | PlanetF1 | 12/06 14:02 discovery_index | 見出し検索・詳細JSON参照
@@ -179,11 +182,11 @@ C0501 Max Verstappen denies Oscar Piastri in Abu Dhabi with ‘falling apart’ 
 C0121 Max Verstappen explains Red Bull issues after Hadjar takes Abu Dhabi pole | PlanetF1 | 12/06 01:58 discovery_index | 見出し検索・詳細JSON参照
 C0003 Max Verstappen News & Rumours | PlanetF1 | 12/06 15:32 discovery_index | 見出し検索・詳細JSON参照
 C0281 Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi | PlanetF1 | 12/06 17:01 discovery_index | 見出し検索・詳細JSON参照
-C0011 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 12/06 10:00 discovery_index | 見出し検索・詳細JSON参照
+C0012 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 12/06 10:00 discovery_index | 見出し検索・詳細JSON参照
 C0319 McLaren share latest on how Lambiase will fit into team structure as they dismiss ‘fake news’ | Formula 1 | 12/06 17:45 discovery_index | 見出し検索・詳細JSON参照
 C0278 McLaren shuts down 'fake news' as GianPiero Lambiase questions dominate Abu Dhabi 'chat' | PlanetF1 | 12/06 18:06 discovery_index | 見出し検索・詳細JSON参照
 C0098 McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | RaceFans | 12/06 02:22 discovery_index | 見出し検索・詳細JSON参照
-C0013 Mercedes News, Results, Standings, Schedule & History | PlanetF1 | 12/06 02:26 discovery_index | 見出し検索・詳細JSON参照
+C0014 Mercedes News, Results, Standings, Schedule & History | PlanetF1 | 12/06 02:26 discovery_index | 見出し検索・詳細JSON参照
 C0130 Mercedes theory presented by Kimi Antonelli as Qatar advantage lost | PlanetF1 | 12/06 13:52 discovery_index | 見出し検索・詳細JSON参照
 C0326 OFFICIAL GRID: Who starts where behind Hadjar in Abu Dhabi | Formula 1 | 12/06 21:07 discovery_index | 見出し検索・詳細JSON参照
 C0518 ONBOARD: Isack Hadjar’s 2026 Pirelli Pole Position Award lap at the Abu Dhabi Grand Prix | Formula 1 | 12/06 02:52 discovery_index | 見出し検索・詳細JSON参照
@@ -221,7 +224,7 @@ C0293 VW Beetle "Herbie" von 1963: Das soll der Film-Käfer kosten | Auto Motor 
 C0289 VWs fiesester Knopf: Die polarisierende Aufpreis-Strategie | Auto Motor und Sport | 12/06 20:09 discovery_index | 見出し検索・詳細JSON参照
 C0178 What are the tyre strategy options for the Abu Dhabi GP? | Formula 1 | 12/06 04:15 discovery_index | 見出し検索・詳細JSON参照
 C0004 What is ADUO in F1? - RACER - Racing News | Racer | 12/06 02:20 discovery_index | 見出し検索・詳細JSON参照
-C0009 What makes the Abu Dhabi Grand Prix special – and why you should see it | Formula 1 | 12/06 13:39 discovery_index | 見出し検索・詳細JSON参照
+C0010 What makes the Abu Dhabi Grand Prix special – and why you should see it | Formula 1 | 12/06 13:39 discovery_index | 見出し検索・詳細JSON参照
 C0177 What the teams said – Qualifying in Abu Dhabi | Formula 1 | 12/06 03:49 discovery_index | 見出し検索・詳細JSON参照
 C0174 What To Watch For in the Abu Dhabi Grand Prix | Formula 1 | 12/06 03:47 discovery_index | 見出し検索・詳細JSON参照
 C0292 Zwei Motoren, zwei Fahrerstände: So arbeitet der Mercedes STTS | Auto Motor und Sport | 12/06 20:09 discovery_index | 見出し検索・詳細JSON参照
@@ -241,6 +244,7 @@ C0243 Christian | FIA WEC | 12/06 00:01 discovery_index | 見出し検索・詳�
 C0534 Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage | RaceFans | 12/06 22:30 discovery_index | 見出し検索・詳細JSON参照
 C0500 Iron Lynx announces 2027 Mercedes-AMG line-ups | FIA WEC | 12/06 18:00 discovery_index | 見出し検索・詳細JSON参照
 C0306 Mercedes verpasst seinen Hypercar-Motoren Noise-Cancelling-Kopfhörer | Auto Motor und Sport | 12/06 18:02 discovery_index | 見出し検索・詳細JSON参照
+C0575 Page 64 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage | RaceFans | 12/06 20:13 discovery_index | 見出し検索・詳細JSON参照
 C0540 Team Qatar by Iron Lynx to move up to WEC in 2027 | RACER - Racing News | 12/06 22:21 discovery_index | 見出し検索・詳細JSON参照
 C0244 Team WRT retains two-thirds of race-winning #69 crew | FIA WEC | 12/06 00:00 discovery_index | 見出し検索・詳細JSON参照
 ### Super GT
@@ -253,11 +257,11 @@ C0102 Good job, but not quick enough for McLaren in Abu Dhabi qualifying | RACER
 C0539 Porsche Formula E team retains Wehrlein and Müller | RACER - Racing News | 12/06 23:37 discovery_index | 見出し検索・詳細JSON参照
 C0103 Russell pleasantly surprised to be back in the mix in ‘strange’ Abu Dhabi weekend | RACER - Racing News | 12/06 02:31 discovery_index | 見出し検索・詳細JSON参照
 C0101 Time on the couch tees up Hadjar’s next step | RACER - Racing News | 12/06 02:52 discovery_index | 見出し検索・詳細JSON参照
-C0006 What are sidepods for? - RACER - Racing News | Racer | 12/06 02:23 discovery_index | 見出し検索・詳細JSON参照
-C0005 What do the different colored flags mean? | RACER - Racing News | 12/06 22:21 discovery_index | 見出し検索・詳細JSON参照
-C0007 What is clipping and super clipping? - RACER - Racing News | Racer | 12/06 07:04 discovery_index | 見出し検索・詳細JSON参照
-C0014 What is the difference between a battery and a supercapacitor? | RACER - Racing News | 12/06 07:55 discovery_index | 見出し検索・詳細JSON参照
-C0008 What is the difference between Virtual Safety Car and a Full Course Yellow? | RACER - Racing News | 12/06 07:52 discovery_index | 見出し検索・詳細JSON参照
+C0007 What are sidepods for? - RACER - Racing News | Racer | 12/06 02:23 discovery_index | 見出し検索・詳細JSON参照
+C0006 What do the different colored flags mean? | RACER - Racing News | 12/06 22:21 discovery_index | 見出し検索・詳細JSON参照
+C0008 What is clipping and super clipping? - RACER - Racing News | Racer | 12/06 07:04 discovery_index | 見出し検索・詳細JSON参照
+C0015 What is the difference between a battery and a supercapacitor? | RACER - Racing News | 12/06 07:55 discovery_index | 見出し検索・詳細JSON参照
+C0009 What is the difference between Virtual Safety Car and a Full Course Yellow? | RACER - Racing News | 12/06 07:52 discovery_index | 見出し検索・詳細JSON参照
 ### NASCAR
 C0341 Haeden Plybon is determined to bring a Snowball Derby triumph to the Pacific Northwest | NASCAR.com | 12/06 12:48 discovery_index | 見出し検索・詳細JSON参照
 C0340 Men's Gear, Mens Apparel, Guys Clothes | NASCAR Shop | 12/06 13:38 discovery_index | 見出し検索・詳細JSON参照
@@ -275,9 +279,3 @@ C0367 【写真2】アイザック・ハジャー（レッドブル） | autospo
 C0373 【写真2】アンドレア・キミ・アントネッリ（メルセデス） | autosport web | 12/06 15:21 discovery_index | 見出し検索・詳細JSON参照
 C0548 【写真2】オスカー・ピアストリ（マクラーレン） | autosport web | 12/06 16:52 discovery_index | 見出し検索・詳細JSON参照
 C0369 【写真2】フェルナンド・アロンソ（アストンマーティン） | autosport web | 12/06 12:32 discovery_index | 見出し検索・詳細JSON参照
-C0370 【写真2】マックス・フェルスタッペン（レッドブル） | autosport web | 12/06 09:11 discovery_index | 見出し検索・詳細JSON参照
-C0552 【写真2】現場写真日記 | autosport web | 12/06 12:51 discovery_index | 見出し検索・詳細JSON参照
-C0362 【写真3】オリバー・ベアマン（ハース） | autosport web | 12/06 10:49 discovery_index | 見出し検索・詳細JSON参照
-C0366 【写真3】フェルナンド・アロンソ（アストンマーティン） | autosport web | 12/06 12:32 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:edbf188b24ec
-C0371 【写真3】フェルナンド・アロンソ（アストンマーティン） | autosport web | 12/06 10:22 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:edbf188b24ec
-C0363 【写真3】マックス・フェルスタッペン（レッドブル） | autosport web | 12/06 09:11 discovery_index | 見出し検索・詳細JSON参照

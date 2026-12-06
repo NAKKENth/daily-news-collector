@@ -35,6 +35,7 @@
 - [【12/11発売】Linsoulから、2DD＋3BA＋1MEMSトライブリッド・ドライバー 『Avant』 が登場！](https://e-earphone.blog/?p=1562973) — e earphone｜要確認｜2026-12-04T01:45:00+00:00 UTC｜feed_published
 - [【12/11発売】NOBUNAGA Labsから曇りなき正確な定位と音域のコントラストを鮮明に描写するPCUHD初採用の独自複合導体リケーブルINSPHEREシリーズが登場！](https://e-earphone.blog/?p=1563235) — e earphone｜要確認｜2026-12-04T03:00:00+00:00 UTC｜feed_published
 - [【12/4発売】VISION EARSのVE ONE/VE PRO/VE PURE/VE XCONのUniversal FitとVE ZENセミカスタムが登場！](https://e-earphone.blog/?p=1563079) — e earphone｜要確認｜2026-12-04T02:00:00+00:00 UTC｜feed_published
+- [【ミニレビュー】仮想アースの小さな巨人。光城精工のスティック型「Crystal Ep-B」の驚きの効果](http://www.phileweb.com/review/article/202612/07/6766.html) — PHILE WEB｜要確認｜2026-12-04T09:12:36+00:00 UTC｜feed_published
 - [【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】](https://e-earphone.blog/?p=1555991) — e earphone｜要確認｜2026-12-04T08:00:00+00:00 UTC｜feed_published
 - [【驚異の振動】SkullcandyからCRUSHER 1080が発売したのでCRUSHERシリーズ4製品比較してみた！](https://e-earphone.blog/?p=1562677) — e earphone｜要確認｜2026-12-04T11:00:00+00:00 UTC｜feed_published
 - [これは新しい映画館のスタイルだ！ MOVIXさいたま、日本初の音響透過型LEDスクリーンの鮮烈な画と音を体験](http://www.phileweb.com/news/d-av/202612/04/66549.html) — PHILE WEB｜要確認｜2026-12-04T09:07:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [飯田ピアノ、平面磁界ヘッドホンブランドABYSSの取り扱いを開始](http://www.phileweb.com/news/audio/202612/04/28488.html) — PHILE WEB｜要確認｜2026-12-04T00:56:42+00:00 UTC｜feed_published
 - [*Pending* Shanling M8T w/ carry case - Head-Fi.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTV90M1VfLUVlTjhwOHBOOTRkTTNES1c0VDBoZ2w0QnUzS05ram5DcFFEWW9Ma3BBNUs4U1VJMTRmOXBlT3JkWDQ0cmdwbHhHaF9sVkJvdVhPeWlCZ0VxNkU1aHlEdW5RVU83R0ZSLUt6OWFfNFhkM0Jtd2M4ZVNVdV9Baw?oc=5) — Head-Fi｜要確認｜2026-12-04T04:20:58+00:00 UTC｜discovery_index
 - [2- Seagate IronWolf Pro -18TB HDD - Recertified - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzMwcXRTWXJBcXNLcEE0dHcza3FVYzVSNkI1VlRiNHkybDNyM1VUUUt3Wm9VZHIwNEVyWktqYmRQX1A1bWdmRnRXN2JkUTF6elY2ZEk5UlpHT2gxbTBCRm5vM1I1b3VlX3NTSGxrS3g0Vl9yRUNhYWtDdmh0cS1TY2VaT3lkbXZsRGJ0OWh5V2Q?oc=5) — Head-Fi｜要確認｜2026-12-04T07:38:11+00:00 UTC｜discovery_index
-- [5' pure silver 16 core audeze zmf Meze mini 4 pin xlr to 4.4mm FREE Ship and paypal - Head-Fi.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxObnVSblpSYVpqaktkdzdBQUxEWk1PTHFobGdyOWNtYjlYbV80a21teGN5clJadVpvSmVKM1pDcmdNWlF1RjFmMDJkOXB2NDU1UldVTUZVZGZzNk02OWRxa2dJNzdnd0tkNUdIOGF3ZVdpUjdZUjFDSWtNbk1oLXI0cjlqMmN4YWV3LTZyR2tjdTczbmVfNnhpcDFTRUltbm1jRUtaUGEzQnFkR0E0QU5mX0xEUEdPUzB5OE90UnhhZnJYejV1?oc=5) — Head-Fi｜要確認｜2026-12-04T00:43:49+00:00 UTC｜discovery_index

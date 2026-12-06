@@ -1932,6 +1932,44 @@
       ]
     },
     {
+      "id": "8ed0efc59a6acc3787774197",
+      "topic": "handhelds",
+      "title": "Flexispot C7 Morpher review: An exceptionally adjustable ergonomic office chair",
+      "url": "https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "The Flexispot C7 Morpher stands out for its wide range of adjustments. But is this ergonomic office chair worth around €800, and where does it fall short in everyday use? Our review finds out.",
+      "published_utc": "2026-12-05T19:16:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T19:16:00+00:00",
+          "title": "Flexispot C7 Morpher review: An exceptionally adjustable ergonomic office chair"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-05T19:16:00+00:00",
+          "title": "Flexispot C7 Morpher review: An exceptionally adjustable ergonomic office chair"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T20:16:00+01:00",
+      "article_modified_raw": "2026-12-05T20:16:18+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
       "id": "e698c5967556c586b960ac5a",
       "topic": "racing_games",
       "title": "Skoda repsol by SKOON 2026-12-05 - overtake.gg",
@@ -4072,6 +4110,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T19:27:28+00:00",
           "title": "Asphalt Legends - Steam"
+        }
+      ]
+    },
+    {
+      "id": "42ba6f6d07e721fb8024916e",
+      "topic": "racing_games",
+      "title": "VRC Formula Alpha 2026 — F1 2026 Team Engine Audio Mod v1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmdiWFlGWFlCWTUyelhIdkNBY01FTElYWXZJS3Uya1BIaDFmZkVzNXpPYWV3Vng1QmtBaHl4MXFObHJaWHZ3a3BvRWNBOHdINC1OMWVWNnpaazgxZVNKclhNc2dDbFRTVnR4dElwS1MzbTR5UVNMRmpnMlJKZEFfUGhsdEZDX2FIM1Q5d09Yek9nb2d1QmRPOXZoN2ZlVnNGV1o2M2xB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "VRC Formula Alpha 2026 — F1 2026 Team Engine Audio Mod v1.1 overtake.gg",
+      "published_utc": "2026-12-05T15:44:40+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmdiWFlGWFlCWTUyelhIdkNBY01FTElYWXZJS3Uya1BIaDFmZkVzNXpPYWV3Vng1QmtBaHl4MXFObHJaWHZ3a3BvRWNBOHdINC1OMWVWNnpaazgxZVNKclhNc2dDbFRTVnR4dElwS1MzbTR5UVNMRmpnMlJKZEFfUGhsdEZDX2FIM1Q5d09Yek9nb2d1QmRPOXZoN2ZlVnNGV1o2M2xB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:44:40+00:00",
+          "title": "VRC Formula Alpha 2026 — F1 2026 Team Engine Audio Mod v1.1 - overtake.gg"
         }
       ]
     }

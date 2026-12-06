@@ -1,5 +1,7 @@
-# wired / 2026-12-06 / 候補 51–68
+# wired / 2026-12-06 / 候補 51–70
 
+- [Mark Levinson No.39 CD player - Head-Fi.org](https://news.google.com/rss/articles/CBMifkFVX3lxTE53TWlGSGdQeW9vYjRIWkY3QUxJSDlKdHRKa1p6Rlc4UEl4dUZtUVBoVjlfZ3pnSndUS3VWcU5Dd3VuNWxHM1UtWG51SnJyaTJjNndMNDVnZVF5bjhwSFIyNEJySEJWQkRNSkE3R2Y1alZEc05FbXRKbXN0dm54QQ?oc=5) — Head-Fi｜要確認｜2026-12-06T08:41:38+00:00 UTC｜discovery_index
+- [Meze empyrean 2 - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE05c0ZMcmtiX3JxSDdsRG5HbkVjNS1rVXlZdjlkcmQ1c3N1Znl2bGRXMGpxMW01UUFzX3hFSUxBNVdkN2F2MVJ0dzFERUQxSW9Oc29TZzl2WWJJSjlfa09VcUpxTFZrM0E0TEpr?oc=5) — Head-Fi｜要確認｜2026-12-06T02:12:27+00:00 UTC｜discovery_index
 - [Musician Pegasus - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRnRWTFN5MmdyNHBUbDBQMktGd21YRklXZGRLN2xKaVJETFdoOXBnREpJQlVibVhfS3RfTzZnRGkxV2NsYWowYVluZ1R1cnhSX0g3Zk1MQnBNSEppUHB0LXNnYm1ST1dqSXhuOQ?oc=5) — Head-Fi｜要確認｜2026-12-06T10:40:19+00:00 UTC｜discovery_index
 - [Mysticraft Myth - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE9vUHNVZFNWZ0w2SUVidGRwNlA2eGxyQ2pISWZZRjZfWDl5cjNZUl94eWJRb2I0MnBSNWZPbGNzZTk1bGtKc2x2V1ZOd29LdUM2M21xMnQyOFgyaFpfRlJlVVU4cklPNTJ6NkVV?oc=5) — Head-Fi｜要確認｜2026-12-05T16:59:07+00:00 UTC｜discovery_index
 - [Nightjar Singularity - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9sRzNSUTVTaU9HdjdleE9kaHJZOU9xMDlfRjNsbXZnQ3R3SnVmWmxlVWVOdGpVcG1TS05oQVZnZlR2SnQxdlNvOWw0YW01NG1uOXRsanhCMmZPQ0pOb0t6MnlTcFZQaGhzWmFYRGJVS2NlUQ?oc=5) — Head-Fi｜要確認｜2026-12-06T08:09:43+00:00 UTC｜discovery_index

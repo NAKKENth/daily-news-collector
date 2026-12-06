@@ -1,5 +1,6 @@
-# handhelds / 2026-12-06 / 候補 51–64
+# handhelds / 2026-12-06 / 候補 51–65
 
+- [SILENT HILL 2 - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aMmRGVTZlT2VIdHJaR1RmWXROTk1FMUswWHhRSnZWeTRudFNmV21FQ2RRbGFJeGQ3OHMzRW81c0NkS3NOaWJSNWczdFF0Q0VoZVB0M1V5emRTTko0VUxUSElWLThicmY4?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T18:35:56+00:00 UTC｜discovery_index
 - [Save 20% on Dispatch on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjZ1ZYYzdOS28ybEZtVjlkQ3hQY1lhTzZFZDdWVlNubTRXcTd1RkFMakRjMkw4N001U3V3b1VRXzNGZFNmbWVNR0VQQkZmdkxNNnpadWVCelpQdm1pRVFGZDhB?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T16:08:53+00:00 UTC｜discovery_index
 - [Save 40% on Mouthwashing on Steam - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRlZZZUlpckdldFVSMTBad211QjRuenQ0dUF2aC1lbkRkVWlQMHZyRmZpSzY1bU9CbFh6VElXMWVwcjBwSHZ0X0tHZUtqX1dzLTdhdE1qZ3h6MG84dDAwZVZxak1hUTA?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T17:22:13+00:00 UTC｜discovery_index
 - [Save 75% on Tropico 6 on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE82QjlkaHVYNW5FbXpRdGxUZUdQelRRVXZKVldwMlFqLVJFaElCcmRkbGU4TTNpWWRTVzBlc2Vxa2V0S3NTYk0wcDdJNTA0ejctNUxyV0ZtWXVtLTR1WkZjLWN3?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T16:13:51+00:00 UTC｜discovery_index
