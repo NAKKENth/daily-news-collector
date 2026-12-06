@@ -1,5 +1,6 @@
-# racing_games / 2026-12-04 / 候補 101–116
+# racing_games / 2026-12-04 / 候補 101–117
 
+- [WORKS: Motorsport Factory - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPR0l3cGF6X3p6SkEtTHNsdVUyeDFvX2hZQkRJdXFxcmlheTkwdV9oMmpPS0ZWZUk1U3EzdGtod2dWTFEtYmwzb1BXNnJ1a01SM3JhbUtiZmlHR1hDYXVuZTJFQzVrcjN2Qk90WUtFWUgxS0xfNzZz?oc=5) — Steam racing updates｜要確認｜2026-12-04T14:20:45+00:00 UTC｜discovery_index
 - [Wreckfest - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5) — Steam racing updates｜要確認｜2026-12-04T05:29:10+00:00 UTC｜discovery_index
 - [\[AMS2\] F1 2021 Season - Reviews - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTFBWN25aaDN0NnBiOHZVdXpFTnFJdE9WbkZINDZfUnd5enZ0T3hEaXhGYm5PMlh3c2JxYWxDc3VmeFBpd3p2cE90eXhDbnZRMldPWkdGRXM4cktKendpX1FIcVNsRVlCYlE0RXhTSzFVX01MdWo3SGc?oc=5) — OverTake｜要確認｜2026-12-03T19:27:36+00:00 UTC｜discovery_index
 - [\[AMS2\] F1 2021 Season 1.00 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE9uSlZMYUdlZGdfeTFKU2lpMWltOThjS3MzOFJoU3hjeHNzZWZGQkpSUFV4MmdGVTFjcW5qcnFTcFp6Zm1WeWJWVk90QW96dE1UbUVFcVVFbnYwODhxSUpDQ0dkWXVSWTNDTk9OWA?oc=5) — OverTake｜要確認｜2026-12-03T19:27:36+00:00 UTC｜discovery_index

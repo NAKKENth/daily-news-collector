@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-04 / 候補 1–36
+# portable_dac / 2026-12-04 / 候補 1–35
 
 - [Astell&amp;Kern、ハイエンドポータブルDAC／アンプ「AK HC5」のブラックモデル。付属レザーケースも黒で統一](https://www.phileweb.com/news/d-av/202612/04/66535.html) — PHILE WEB｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
 - [Astell&amp;Kern初のハイエンドポータブルUSB DAC「AK HC5」にブラックモデル。付属ケースも黒](https://av.watch.impress.co.jp/docs/news/2161606.html) — AV Watch Audio｜優先｜2026-12-04T02:00:00+00:00 UTC｜article_metadata
@@ -35,4 +35,3 @@
 - [LT-LT4 - FiiO](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uSnNJSWlLaEJaX19fbENkQzMzUlJ3RkFUV3ktaVp5ZEZoOThxWFI2VzVVRjBEVnJLYjZjMjNiMXozWXlQOEZfdGFOMEJxNU5ydEZPVHFXX0U?oc=5) — FiiO｜要確認｜2026-12-04T05:55:06+00:00 UTC｜discovery_index
 - [Spdif from my pc = no 24 bit from my wiim ultra - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMisAFBVV95cUxORDBzQ3hnSFZYaDZIRkxWSmgwOUpGWGstQzk5Z2prNWhESms1QVhfV2VpTFo0T3BLRDNmMnJtTzE4RUtnaUd1VnYzc1V1QWV6MWtDV2E0UTJMVDBUb1pWVHZaV3RxbDlZa0JNOGJhbjJaclRiQWh2S2NnYjAyVURucGptVGxwZUZnNEVodFRUNjNrSjFMR0c2WDBxZU5wUWQzQWM3MmhfeEFWY01aYXRSVw?oc=5) — Audio Science Review｜要確認｜2026-12-03T18:28:23+00:00 UTC｜discovery_index
 - [Topping D30 Pro DAC - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE5xdTBKTjEtTUFNWDFNZEZ0QjFUMkw3V3VKVTRtOVFtdWROYjl1eWwzaWxKNmpMR0ZGZjFhM2RiNFpvblNUUEp5aVpIcWhZN2cydXVrbXRaTTFFaUlpQmhzQmJYaVV0QkpjSUxJbXR0UXg?oc=5) — Head-Fi｜要確認｜2026-12-03T21:44:29+00:00 UTC｜discovery_index
-- [\[EU-IT\] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B Cable - Head-Fi.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTFFQmNyVjZvMkRNci1ObWpHSDFIakFFNkxsd2pza2R4X0I4RG94VlcyYk9lREdXNnhQOG1UX0JPbjJoeXVkNVA1cEhqSE5MQjNYamVaS3NIM2VHN1c3MVNoekVydUpBbmdUaVBjOFpIUFRXUXdReWxKZm1BdWxFTGlXN1l4N2ZtOFdzSUJJRWZHTXZIYTJfTnhXMWtwUGNsOWMtX0RvRHBWUQ?oc=5) — Head-Fi｜要確認｜2026-12-04T00:40:12+00:00 UTC｜discovery_index

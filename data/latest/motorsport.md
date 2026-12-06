@@ -1,19 +1,21 @@
-# モータースポーツ｜2026-12-05 JST 候補（v0.3）
+# モータースポーツ｜2026-12-06 JST 候補（v0.3）
 候補のみ。記事の日時・出来事・重要度は要検証。検索索引時刻・更新時刻・観測時刻は正式発表時刻ではない。
-日付付き候補 502件／日時不明 0件。全文はJSON・下記の分割ファイル。
+日付付き候補 538件／日時不明 0件。全文はJSON・下記の分割ファイル。
 
-- [Dakar 1–2件](motorsport_Dakar_1.md)
+- [Dakar 1–1件](motorsport_Dakar_1.md)
 - [F1 1–50件](motorsport_F1_1.md)
 - [F1 51–100件](motorsport_F1_2.md)
 - [F1 101–150件](motorsport_F1_3.md)
 - [F1 151–200件](motorsport_F1_4.md)
 - [F1 201–250件](motorsport_F1_5.md)
-- [F1 251–262件](motorsport_F1_6.md)
-- [IndyCar 1–26件](motorsport_IndyCar_1.md)
-- [NASCAR 1–30件](motorsport_NASCAR_1.md)
-- [Super GT 1–12件](motorsport_Super_GT_1.md)
-- [WEC 1–19件](motorsport_WEC_1.md)
+- [F1 251–300件](motorsport_F1_6.md)
+- [F1 301–350件](motorsport_F1_7.md)
+- [F1 351–362件](motorsport_F1_8.md)
+- [IndyCar 1–9件](motorsport_IndyCar_1.md)
+- [NASCAR 1–5件](motorsport_NASCAR_1.md)
+- [Super GT 1–2件](motorsport_Super_GT_1.md)
+- [WEC 1–18件](motorsport_WEC_1.md)
 - [WRC 1–50件](motorsport_WRC_1.md)
 - [WRC 51–100件](motorsport_WRC_2.md)
-- [WRC 101–117件](motorsport_WRC_3.md)
-- [other_motorsport 1–34件](motorsport_other_motorsport_1.md)
+- [WRC 101–111件](motorsport_WRC_3.md)
+- [other_motorsport 1–30件](motorsport_other_motorsport_1.md)

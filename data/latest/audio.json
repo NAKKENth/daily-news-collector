@@ -1,207 +1,46 @@
 {
   "schema_version": 2,
-  "date_jst": "2026-12-05",
+  "date_jst": "2026-12-06",
   "group": "audio",
   "title": "オーディオ",
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f139943ba66bc0dc4388b18d",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T04:36:07+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "ea713170a74d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T04:36:07+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "5db7f7e63c8a769351e8470d",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-04T23:38:13+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "8a3eab521609",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:38:13+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "2396e680a24882f63d7fc827",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNmU4RlF3NjU2Q0o1SGtzZWx1OHhhRG43YmhJQ2YxN0swVU5TcHlvWmhSMWJWakY0VVplVkcwMWdBZDRJZmpETVFzdWN6Y01VaHVjWTFENjNkZ1ltWVo4VGhwU0hQT3d4cVMtNzRZYnRQZWRN?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T09:53:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "ea713170a74d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNmU4RlF3NjU2Q0o1SGtzZWx1OHhhRG43YmhJQ2YxN0swVU5TcHlvWmhSMWJWakY0VVplVkcwMWdBZDRJZmpETVFzdWN6Y01VaHVjWTFENjNkZ1ltWVo4VGhwU0hQT3d4cVMtNzRZYnRQZWRN?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T09:53:54+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "344cfbb9203b18829db4c472",
-      "topic": "tws",
-      "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Working Group events calendar - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-04T18:25:10+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:25:10+00:00",
-          "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "7dff06ee12612f28268c8e92",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WTJSOGozbnl5QmZ3SkxzX3ZlNmhXbHV5VVVNZTB1UFdMemc1TUs1Ty00ME8yQWk4b1Q1TTRHOGpaU3dfNDlCcE44dDdtV1hzWWhYUmJfeFo2N2E1UmZlTGJyV2VlWURCOEdLSw?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T14:55:21+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "8a3eab521609",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WTJSOGozbnl5QmZ3SkxzX3ZlNmhXbHV5VVVNZTB1UFdMemc1TUs1Ty00ME8yQWk4b1Q1TTRHOGpaU3dfNDlCcE44dDdtV1hzWWhYUmJfeFo2N2E1UmZlTGJyV2VlWURCOEdLSw?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T14:55:21+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "bc069de7eb4069951ea8db54",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00MlFCTFhEYnJLZTdNck41Q01NcUhxM1I3Tnh0djZNRkNwVjEwb240cDRHamxvSmgxd214SERnRWJGSGFLa1lPOGxpVVFicmtEdnVaQWFNNmkwNnlQemJKLWJ5ZlY2Uk1wbXlQOGZSa0xQVDI4SGVNVg?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T02:54:17+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "ea713170a74d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00MlFCTFhEYnJLZTdNck41Q01NcUhxM1I3Tnh0djZNRkNwVjEwb240cDRHamxvSmgxd214SERnRWJGSGFLa1lPOGxpVVFicmtEdnVaQWFNNmkwNnlQemJKLWJ5ZlY2Uk1wbXlQOGZSa0xQVDI4SGVNVg?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T02:54:17+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "bdb7276d5fe62d191e575b97",
+      "id": "e7d3bc952a149478bd8e9f4a",
       "topic": "wired",
-      "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lWRUVCSW14ak55MXE1bnhicl9uOFpRNlNPNTFlUURBamltUDVfeGlCaGJvWnE1TmNKdDhleFE2YmtZYmhQQUp1UFg2dlBQWDNpQUUxVHZ2QkNyNGxjRzRZOXctYnV4Tm9JTFgzYWdJeVNsbUQ4WXpxd2pCa2M?oc=5",
+      "title": "GUSTARD C26 C26 Ultra 10MHz Audio Clock - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUzNYOVNRc1BkTV95ZUlwQnRJdEQ5am91c21pa0I5ek15OTdUdlhLOWtEYzQ2NUdNZkswMEl3NkNHUFpCQlVIckVUR2tmTTFYY3FLaHYtMUdHSDBKZVoyY1RpWDFuOVlhaHdFT2h0ZkFKaE9qRko1VmhiTG5sb2c?oc=5",
       "source": "SHENZHENAUDIO",
       "publisher": "shenzhenaudio",
-      "description": "MOONDROP UP 2.0 Headphone Upgrade Cable shenzhenaudio",
-      "published_utc": "2026-12-05T01:42:27+00:00",
-      "date_jst": "2026-12-05",
+      "description": "GUSTARD C26 C26 Ultra 10MHz Audio Clock shenzhenaudio",
+      "published_utc": "2026-12-05T19:31:28+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "対象オーディオ候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lWRUVCSW14ak55MXE1bnhicl9uOFpRNlNPNTFlUURBamltUDVfeGlCaGJvWnE1TmNKdDhleFE2YmtZYmhQQUp1UFg2dlBQWDNpQUUxVHZ2QkNyNGxjRzRZOXctYnV4Tm9JTFgzYWdJeVNsbUQ4WXpxd2pCa2M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUzNYOVNRc1BkTV95ZUlwQnRJdEQ5am91c21pa0I5ek15OTdUdlhLOWtEYzQ2NUdNZkswMEl3NkNHUFpCQlVIckVUR2tmTTFYY3FLaHYtMUdHSDBKZVoyY1RpWDFuOVlhaHdFT2h0ZkFKaE9qRko1VmhiTG5sb2c?oc=5",
           "source": "SHENZHENAUDIO",
           "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T01:42:27+00:00",
-          "title": "MOONDROP UP 2.0 Headphone Upgrade Cable - shenzhenaudio"
+          "published_utc": "2026-12-05T19:31:28+00:00",
+          "title": "GUSTARD C26 C26 Ultra 10MHz Audio Clock - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "a41e5fda14de07bcfa77aa07",
-      "topic": "wired",
-      "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
-      "source": "Sennheiser",
-      "publisher": "eu.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-05T06:33:09+00:00",
-      "date_jst": "2026-12-05",
+      "id": "2fa6ea08d6ec51276b26194a",
+      "topic": "tws",
+      "title": "Wireless Headphone - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONnBOOTMzWmpuWEJEUFRGVl9sTHJENVh5cVRVbkl1dnFzNDFvSXh3WDJTbjhOcUwtSWtnZVpIdVN4ZHpzZlhjZkdTd010OFN4RS1LYmRERDZqN1dNZm1HUlBHcmJmQzZnODBld2VlQ1I0WmJDc29FVzE5NFMzN090Z0ttZUxCRHpnUzFkSWoxRWt5c0lqUl96ZEpwWUppTnY1SlpZRnlta0NRcTMwY2RBQlo5eFFzODV5dGZoVURSX1phbTlTWE1zYnJzWjZsaEQyN0VPLVl0SF9OT2hHdnBRam9Maw?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Wireless Headphone - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:53+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -209,25 +48,25 @@
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QjI1eS1vaENNQktZcW94Wmh1YU1QZ3FyN2NRVzQxWVNiZDI1c0VTVEUwS2RESV95cnhIMkdtQVhTOHlnUUJBUHlaOWI2WmtMVEo0UURUTXUtOXRfNGluY2wwY3o0ZEpfSnJRUkhTVVVjT0U?oc=5",
-          "source": "Sennheiser",
-          "publisher": "eu.sennheiser-hearing.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONnBOOTMzWmpuWEJEUFRGVl9sTHJENVh5cVRVbkl1dnFzNDFvSXh3WDJTbjhOcUwtSWtnZVpIdVN4ZHpzZlhjZkdTd010OFN4RS1LYmRERDZqN1dNZm1HUlBHcmJmQzZnODBld2VlQ1I0WmJDc29FVzE5NFMzN090Z0ttZUxCRHpnUzFkSWoxRWt5c0lqUl96ZEpwWUppTnY1SlpZRnlta0NRcTMwY2RBQlo5eFFzODV5dGZoVURSX1phbTlTWE1zYnJzWjZsaEQyN0VPLVl0SF9OT2hHdnBRam9Maw?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T06:33:09+00:00",
-          "title": "Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
+          "published_utc": "2026-12-06T07:18:53+00:00",
+          "title": "Wireless Headphone - shenzhenaudio - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "2fc1cc74f0b628c26dfd7b6c",
-      "topic": "tws",
-      "title": "MOMENTUM 4 Wireless - ch.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMFB0Y3pwTWxicnNuNnhRenZia25HamdXOFdLNHJ3OW82MjNVSEM2V3ZUZUpTcG9aRDRYV3RjQXJVM2R4MW05cDZvdDhUZ05VSlRYZjBCTnlKVmhVQ2ZIN0gwT3FrSG5IbEc4Q09vcw?oc=5",
-      "source": "Sennheiser",
-      "publisher": "ch.sennheiser-hearing.com",
-      "description": "MOMENTUM 4 Wireless ch.sennheiser-hearing.com",
-      "published_utc": "2026-12-05T08:14:56+00:00",
-      "date_jst": "2026-12-05",
+      "id": "b057e5beb64dda9cb998a4d7",
+      "topic": "wired",
+      "title": "Register - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Register - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:50+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -235,51 +74,77 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMFB0Y3pwTWxicnNuNnhRenZia25HamdXOFdLNHJ3OW82MjNVSEM2V3ZUZUpTcG9aRDRYV3RjQXJVM2R4MW05cDZvdDhUZ05VSlRYZjBCTnlKVmhVQ2ZIN0gwT3FrSG5IbEc4Q09vcw?oc=5",
-          "source": "Sennheiser",
-          "publisher": "ch.sennheiser-hearing.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:14:56+00:00",
-          "title": "MOMENTUM 4 Wireless - ch.sennheiser-hearing.com"
+          "published_utc": "2026-12-06T07:18:50+00:00",
+          "title": "Register - shenzhenaudio - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "f3a2068e38269e4c53ac8b9b",
-      "topic": "tws",
-      "title": "Best Noise Cancelling Headphones & Earbuds - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fZk84SjBWU2tVelVpbHVVOWpiRWtZZFN0YnBXLXZzcFEwWWtvQXFONGY2TGhJTVkySHVXeUcwLWdST0oxakRUVHd5Z2dCbElDbDYyS2ZrVjhldEZu?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "Best Noise Cancelling Headphones & Earbuds JBL",
-      "published_utc": "2026-12-04T22:11:54+00:00",
-      "date_jst": "2026-12-05",
+      "id": "09f9abae03a4ccd318ec4a03",
+      "topic": "wired",
+      "title": "Account - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ScnNxN3p0b0RjMEw5RmU1VTZGdExsTzV6aXRHbHduUjBRZ0RSV2ozdTg2RGp3cjF4TzZIMDh6ZXFLR3JMYVRsSg?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Account - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:51+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "対象オーディオ候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fZk84SjBWU2tVelVpbHVVOWpiRWtZZFN0YnBXLXZzcFEwWWtvQXFONGY2TGhJTVkySHVXeUcwLWdST0oxakRUVHd5Z2dCbElDbDYyS2ZrVjhldEZu?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ScnNxN3p0b0RjMEw5RmU1VTZGdExsTzV6aXRHbHduUjBRZ0RSV2ozdTg2RGp3cjF4TzZIMDh6ZXFLR3JMYVRsSg?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:11:54+00:00",
-          "title": "Best Noise Cancelling Headphones & Earbuds - JBL"
+          "published_utc": "2026-12-06T07:18:51+00:00",
+          "title": "Account - shenzhenaudio - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "55c5ea6727917fd1378aebc8",
+      "id": "ed84b888e85cdd7f2c874fde",
+      "topic": "wired",
+      "title": "USB Interface - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "USB Interface - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:50+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:18:50+00:00",
+          "title": "USB Interface - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "4bb09f4e438ada7b39e1ceb6",
       "topic": "tws",
-      "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWhjM0VTODFDX3BpQkR2TUE4UG5MaEtROG1TM3lTTTduR2ZNSnNLNTViejlWanhBdFA0RG13UWdTNUxnbHhERmJnLW9UeG1LRmUtN2ZSdld5UG5paG5zTGZKNzFoTjNrSW5USjJwQ21La2Ntd0lldzRUZGdFUDVWTkxRTFAyak85VUdV?oc=5",
+      "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
       "source": "Bluetooth SIG",
       "publisher": "Bluetooth® Technology Website",
-      "description": "SDO collaboration - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T13:53:48+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Bluetooth® High Data Throughput communications guide Bluetooth® Technology Website",
+      "published_utc": "2026-12-06T07:35:49+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -287,25 +152,207 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWhjM0VTODFDX3BpQkR2TUE4UG5MaEtROG1TM3lTTTduR2ZNSnNLNTViejlWanhBdFA0RG13UWdTNUxnbHhERmJnLW9UeG1LRmUtN2ZSdld5UG5paG5zTGZKNzFoTjNrSW5USjJwQ21La2Ntd0lldzRUZGdFUDVWTkxRTFAyak85VUdV?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
           "source": "Bluetooth SIG",
           "publisher": "Bluetooth® Technology Website",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:53:48+00:00",
+          "published_utc": "2026-12-06T07:35:49+00:00",
+          "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "343b6ff78fcb43534f26bfd7",
+      "topic": "wired",
+      "title": "Cable adapters - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWlBZ3Z4ZTF0bUY0MDJNRWllbDQzcE1aOEVoQzFZMmpLNWhwQ01mV21NeDFnQjJVMFNCLUF5UU5MSlFIVjhObDNVbHBOTDJ3T0dwdUhkbnBqRFNhUHpEVDlBczhUUW5Ed2FSSU50OS1kcXVDN3JZOEVWdHhRcDNfbHNzVQ?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Cable adapters - Linsoul Audio Linsoul Audio",
+      "published_utc": "2026-12-05T19:10:40+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWlBZ3Z4ZTF0bUY0MDJNRWllbDQzcE1aOEVoQzFZMmpLNWhwQ01mV21NeDFnQjJVMFNCLUF5UU5MSlFIVjhObDNVbHBOTDJ3T0dwdUhkbnBqRFNhUHpEVDlBczhUUW5Ed2FSSU50OS1kcXVDN3JZOEVWdHhRcDNfbHNzVQ?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T19:10:40+00:00",
+          "title": "Cable adapters - Linsoul Audio - Linsoul Audio"
+        }
+      ]
+    },
+    {
+      "id": "88bf00b50e283966b499c694",
+      "topic": "wired",
+      "title": "Audio Cable - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVN0NXRuNmpzbTBIYmgtcHFwaVVLUk94N0FKRFVjeTBUZGgwR2FhanZXb0V0RTUwTWg5UThiMnpfSUlvdXRoVVRSdjRWc3J1OGdMWDRyY25GTVYwR2JZcEo5V0w3d1pGVkR4SFpkT0ZjWkxTelZSQTJhUWI5WDJBTXpKazBWYnlXZ0pzR0ZsX0RHa0ZSUzFuYlVVZXkySTJRNzF2bUF4OHdWMWxEb1RPbF8ydVFhb3hTV1RxdXQweEZUZExqaFI3eTlyVDJqYTdtbm11YWN2RGlfeEhFVkE?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Audio Cable - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:51+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVN0NXRuNmpzbTBIYmgtcHFwaVVLUk94N0FKRFVjeTBUZGgwR2FhanZXb0V0RTUwTWg5UThiMnpfSUlvdXRoVVRSdjRWc3J1OGdMWDRyY25GTVYwR2JZcEo5V0w3d1pGVkR4SFpkT0ZjWkxTelZSQTJhUWI5WDJBTXpKazBWYnlXZ0pzR0ZsX0RHa0ZSUzFuYlVVZXkySTJRNzF2bUF4OHdWMWxEb1RPbF8ydVFhb3hTV1RxdXQweEZUZExqaFI3eTlyVDJqYTdtbm11YWN2RGlfeEhFVkE?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:18:51+00:00",
+          "title": "Audio Cable - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "990990d683118874ed8ee134",
+      "topic": "wired",
+      "title": "Headphone Cable - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Headphone Cable - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:53+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:18:53+00:00",
+          "title": "Headphone Cable - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "f87378393004ea4aaf39c3ba",
+      "topic": "tws",
+      "title": "Open Earbuds - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Open Earbuds JBL",
+      "published_utc": "2026-12-05T20:10:19+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBudDFnelNqNlFaUDgyWF93VTBGZGprdDJFS2x6TE9oSGtVZTNDYzNfakcybktuZEhDTTVhaXlQM2EtY25ZNE5pVA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T20:10:19+00:00",
+          "title": "Open Earbuds - JBL"
+        }
+      ]
+    },
+    {
+      "id": "f301e16cc2ba9c809eb075ca",
+      "topic": "wired",
+      "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "In-ear Headphone - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-06T07:18:52+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:18:52+00:00",
+          "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "a5fd4b1ae4e8bd986f48f233",
+      "topic": "tws",
+      "title": "Microphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sNEw4R043ajdTekRENXBka0o3RzIwOU5OdUJCbTVIWWlYZ19pckYtYmIxTW12NnhoUkh5bWRfeXJBa2VRX0Fr?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Microphones JBL",
+      "published_utc": "2026-12-06T05:52:21+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sNEw4R043ajdTekRENXBka0o3RzIwOU5OdUJCbTVIWWlYZ19pckYtYmIxTW12NnhoUkh5bWRfeXJBa2VRX0Fr?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T05:52:21+00:00",
+          "title": "Microphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "8f8f380df6d995bad751141f",
+      "topic": "tws",
+      "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "SDO collaboration - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-05T15:52:27+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:52:27+00:00",
           "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website"
         }
       ]
     },
     {
-      "id": "4ba0eef97a2b07948f7a8831",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones - uk.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcWN5dHVhVFZuZVFXcnFBTXl4VXh3REF0cDRKVGRVYkdOdi1KcjdRQlhoaU1TdTFpZnNpNHBKZmk4WUM2dEFrT2djUHVqTGhoLW5zTWczdDhQUEtoNWZBV2w5WjVtSzBnTXRCMw?oc=5",
-      "source": "Sennheiser",
-      "publisher": "uk.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones uk.sennheiser-hearing.com",
-      "published_utc": "2026-12-05T13:30:11+00:00",
-      "date_jst": "2026-12-05",
+      "id": "1e6af01c71eeeb9df49173d6",
+      "topic": "portable_dac",
+      "title": "[EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B Cable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTFFQmNyVjZvMkRNci1ObWpHSDFIakFFNkxsd2pza2R4X0I4RG94VlcyYk9lREdXNnhQOG1UX0JPbjJoeXVkNVA1cEhqSE5MQjNYamVaS3NIM2VHN1c3MVNoekVydUpBbmdUaVBjOFpIUFRXUXdReWxKZm1BdWxFTGlXN1l4N2ZtOFdzSUJJRWZHTXZIYTJfTnhXMWtwUGNsOWMtX0RvRHBWUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B Cable Head-Fi.org",
+      "published_utc": "2026-12-06T06:01:17+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -313,117 +360,103 @@
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcWN5dHVhVFZuZVFXcnFBTXl4VXh3REF0cDRKVGRVYkdOdi1KcjdRQlhoaU1TdTFpZnNpNHBKZmk4WUM2dEFrT2djUHVqTGhoLW5zTWczdDhQUEtoNWZBV2w5WjVtSzBnTXRCMw?oc=5",
-          "source": "Sennheiser",
-          "publisher": "uk.sennheiser-hearing.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTFFQmNyVjZvMkRNci1ObWpHSDFIakFFNkxsd2pza2R4X0I4RG94VlcyYk9lREdXNnhQOG1UX0JPbjJoeXVkNVA1cEhqSE5MQjNYamVaS3NIM2VHN1c3MVNoekVydUpBbmdUaVBjOFpIUFRXUXdReWxKZm1BdWxFTGlXN1l4N2ZtOFdzSUJJRWZHTXZIYTJfTnhXMWtwUGNsOWMtX0RvRHBWUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:30:11+00:00",
-          "title": "Sennheiser MOMENTUM 4 Copper – Wireless ANC Headphones - uk.sennheiser-hearing.com"
+          "published_utc": "2026-12-06T06:01:17+00:00",
+          "title": "[EU-IT] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B Cable - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "e23c53a77d93eafbb00e06c1",
-      "topic": "bluetooth_dac",
-      "title": "FiiO Launches BTR19: High-End Bluetooth Portable DAC/AMP with Dual ES9027SPRO DAC Chips",
-      "url": "https://hifigo.com/blogs/news/fiio-launches-btr19-high-end-bluetooth-portable-dac-amp-with-dual-es9027spro-dac-chips",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "FiiO’s widely-acclaimed BTR series has always been the go-to choice for audiophiles requiring wireless HiFi convenience. FiiO is going to roll some eyes with its latest launch in the BTR series: the all-new FiiO BTR19. With the BTR19, FiiO is taking things into the true flagship territory, promising top-tier performanc",
-      "published_utc": "2026-12-04T18:43:38+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://hifigo.com/blogs/news/fiio-launches-btr19-high-end-bluetooth-portable-dac-amp-with-dual-es9027spro-dac-chips",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-04T18:43:38+00:00",
-          "title": "FiiO Launches BTR19: High-End Bluetooth Portable DAC/AMP with Dual ES9027SPRO DAC Chips"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-04T13:43:38-05:00",
-      "article_modified_raw": "2026-12-04T13:47:19-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "f8ebd62a1b44fe08341a3638",
+      "id": "df641a3f47ddbfb510de482e",
       "topic": "tws",
-      "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off",
-      "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off",
-      "source": "MacRumors",
-      "publisher": "MacRumors",
-      "description": "Apple launched the new line of (RED) products earlier this week, including a Silver AirPods Max 2 with (RED) detailing. On Amazon, you can now get this model for $449.00 , down from $549.00, now the first major discount on this version of the AirPods Max 2. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link an",
-      "published_utc": "2026-12-04T17:36:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
+      "title": "Pro Audio - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VVVBNQnNPdHpXSzhJTUxTXzBwa1NUOFpCaWE2YnNmcjNycHJkX1Jrc05xZzgzYXlXbXg2UTE3SVo3MnJ4aVFiVw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Pro Audio JBL",
+      "published_utc": "2026-12-06T07:55:28+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off",
-          "source": "MacRumors",
-          "publisher": "MacRumors",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T17:36:00+00:00",
-          "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off"
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VVVBNQnNPdHpXSzhJTUxTXzBwa1NUOFpCaWE2YnNmcjNycHJkX1Jrc05xZzgzYXlXbXg2UTE3SVo3MnJ4aVFiVw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:55:28+00:00",
+          "title": "Pro Audio - JBL"
         }
       ]
     },
     {
-      "id": "1e3c7f73380601d390f7ae63",
+      "id": "6c766e9530b69141b94e7e14",
       "topic": "tws",
-      "title": "AirPods Pro 4: Four new features coming next year",
-      "url": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year",
-      "source": "9to5Mac AirPods",
-      "publisher": "9to5Mac AirPods",
-      "description": "AirPods Pro 4 are coming next year, and early reporting points to at least four new features in the works. Here’s what rumors say. more…",
-      "published_utc": "2026-12-04T16:42:01+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "title": "WH-CH730N Wireless Noise Cancelling Headphones - Sony",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbHFOZkNfeDB6ZU9IZkh5UmszYWNFQmNmZUFrRk9rUk1GWTRGVndSdmxobkdBYXZjYThMM0EyM09WNlp4Wld2M2hoS3poVVNmRnBUTzdJR2U0VHlXMGRrVjNjQ0w1c19peWM5TFVtaTVsX21IVlFLOA?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "WH-CH730N Wireless Noise Cancelling Headphones Sony",
+      "published_utc": "2026-12-05T15:24:16+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year",
-          "source": "9to5Mac",
-          "publisher": "9to5Mac",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T16:42:01+00:00",
-          "title": "AirPods Pro 4: Four new features coming next year"
-        },
-        {
-          "url": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year",
-          "source": "9to5Mac AirPods",
-          "publisher": "9to5Mac AirPods",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T16:42:01+00:00",
-          "title": "AirPods Pro 4: Four new features coming next year"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbHFOZkNfeDB6ZU9IZkh5UmszYWNFQmNmZUFrRk9rUk1GWTRGVndSdmxobkdBYXZjYThMM0EyM09WNlp4Wld2M2hoS3poVVNmRnBUTzdJR2U0VHlXMGRrVjNjQ0w1c19peWM5TFVtaTVsX21IVlFLOA?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:24:16+00:00",
+          "title": "WH-CH730N Wireless Noise Cancelling Headphones - Sony"
         }
-      ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      ]
     },
     {
-      "id": "714b6b140d66d264beb3741d",
-      "topic": "tws",
-      "title": "Revolution InstaGLO R90 Toaster Review",
-      "url": "https://www.rtings.com/toaster/reviews/revolution/instaglo-r90",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The Revolution InstaGLO R90 is a high-end two-slice toaster with a touchscreen interface rather than a more conventional control scheme with buttons and dials. I...",
-      "published_utc": "2026-12-04T19:22:54+00:00",
-      "date_jst": "2026-12-05",
+      "id": "e991f1961d85136a83574050",
+      "topic": "portable_dac",
+      "title": "Hall0R - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcDh5dWZJODZvdk5mYnhCMkplTGpSdzh4UlE0VFUxNlE2MGpENWN0MnFIUUJEMU1ZbXQ0N2UzWnktbFJKemNtMXpGSWpDRDh6YWQtSWg0dVZVbzd5bEd1a2N4VXZEOFpkYlptaHpTSjRVaXZMNlVjX3hmdDVNdw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Hall0R Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-05T18:02:53+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcDh5dWZJODZvdk5mYnhCMkplTGpSdzh4UlE0VFUxNlE2MGpENWN0MnFIUUJEMU1ZbXQ0N2UzWnktbFJKemNtMXpGSWpDRDh6YWQtSWg0dVZVbzd5bEd1a2N4VXZEOFpkYlptaHpTSjRVaXZMNlVjX3hmdDVNdw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T18:02:53+00:00",
+          "title": "Hall0R - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "e32bf2ae2a4c7cbc447b7174",
+      "topic": "wired",
+      "title": "【鬼買取】12月7日(月)～12月13日(日) 対象機種を高額買取いたします！",
+      "url": "https://e-earphone.blog/?p=1563757",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "今週の買取強化アイテムをご紹介します！人気製品売るならまさに今！ イヤホン売るなら買うならe☆イヤホン！ 使わなくなったオーディオ機器、眠らせたままになっていませんか？ 週替わりでラインナップが変わる“鬼買取”今週の高価 […] 【鬼買取】12月7日(月)～12月13日(日) 対象機種を高額買取いたします！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-06T07:00:00+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
@@ -431,101 +464,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://www.rtings.com/toaster/reviews/revolution/instaglo-r90",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
+          "url": "https://e-earphone.blog/?p=1563757",
+          "source": "e earphone",
+          "publisher": "e earphone",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T19:22:54+00:00",
-          "title": "Revolution InstaGLO R90 Toaster Review"
-        },
-        {
-          "url": "https://www.rtings.com/toaster/reviews/revolution/instaglo-r90",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T19:22:54+00:00",
-          "title": "Revolution InstaGLO R90 Review"
+          "published_utc": "2026-12-06T07:00:00+00:00",
+          "title": "【鬼買取】12月7日(月)～12月13日(日) 対象機種を高額買取いたします！"
         }
       ]
     },
     {
-      "id": "8eab27c343aa8937075b10dd",
+      "id": "110185e20bd0c2bf2b823683",
       "topic": "tws",
-      "title": "SteelSeries Rival Pro Mini Mouse Review",
-      "url": "https://www.rtings.com/mouse/reviews/steelseries/rival-pro-mini",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The SteelSeries Rival Pro Mini is a lightweight wireless gaming mouse with a compact, right-handed ergonomic shape. It's the smaller of the two ergonomic models ...",
-      "published_utc": "2026-12-04T19:14:45+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/mouse/reviews/steelseries/rival-pro-mini",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T19:14:45+00:00",
-          "title": "SteelSeries Rival Pro Mini Mouse Review"
-        },
-        {
-          "url": "https://www.rtings.com/mouse/reviews/steelseries/rival-pro-mini",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T19:14:45+00:00",
-          "title": "SteelSeries Rival Pro Mini Review"
-        }
-      ]
-    },
-    {
-      "id": "dcb7d61fb95ffad65981efa6",
-      "topic": "tws",
-      "title": "adidas Adizero Evo SL 2 Running Shoe Review",
-      "url": "https://www.rtings.com/running-shoes/reviews/adidas/adizero-evo-sl-2",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The adidas Adizero Evo SL 2 is a lightweight performance trainer for any runner looking for a single shoe to handle all their training. It has the tough job of r...",
-      "published_utc": "2026-12-04T17:28:56+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/running-shoes/reviews/adidas/adizero-evo-sl-2",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T17:28:56+00:00",
-          "title": "adidas Adizero Evo SL 2 Running Shoe Review"
-        },
-        {
-          "url": "https://www.rtings.com/running-shoes/reviews/adidas/adizero-evo-sl-2",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T17:28:56+00:00",
-          "title": "adidas Adizero Evo SL 2 Review"
-        }
-      ]
-    },
-    {
-      "id": "8476a94bec7980afc0e003fe",
-      "topic": "tws",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "source": "The Verge",
-      "publisher": "The Verge",
-      "description": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
-      "published_utc": "2026-12-04T17:53:03+00:00",
-      "date_jst": "2026-12-05",
+      "title": "AirPods a cair durante a corrida? Veja o que importa mesmo nos auriculares para treinar",
+      "url": "https://tugatech.com.pt/t95678-airpods-a-cair-durante-a-corrida-veja-o-que-importa-mesmo-nos-auriculares-para-treinar",
+      "source": "VideoCardz",
+      "publisher": "VideoCardz",
+      "description": "Levar os auriculares do dia a dia para uma corrida pode acabar mal assim que o suor e o movimento os fazem escorregar. Para escolher auscultadores ou auriculares de desporto sem gastar dinheiro em vão, dois critérios mandam acima de tudo: uma fixação segura e certificação mínima IPX4 contra humidade.",
+      "published_utc": "2026-12-06T11:29:26+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
@@ -533,423 +490,103 @@
       "triage_reason": "オーディオへ再分類",
       "sources": [
         {
-          "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-          "source": "The Verge",
-          "publisher": "The Verge",
+          "url": "https://tugatech.com.pt/t95678-airpods-a-cair-durante-a-corrida-veja-o-que-importa-mesmo-nos-auriculares-para-treinar",
+          "source": "VideoCardz",
+          "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T17:53:03+00:00",
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today"
+          "published_utc": "2026-12-06T11:29:26+00:00",
+          "title": "AirPods a cair durante a corrida? Veja o que importa mesmo nos auriculares para treinar"
         }
       ]
     },
     {
-      "id": "0e14b0aad07061f913fc7d7a",
-      "topic": "portable_dac",
-      "title": "Purifi dac coming - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmY2TnV3RTZENGIyVUpOUm82V0djanZYWjRMcDA1OVp4VnRkOU5RUzFnbXgzYkdvM2x3d2laeHJVQ2Z5bVZUSWJRWFJJQ0xCbnRZUl9rOHJFRXVLSm9ZMURZZ2lEU2t2T3o5UDhqOVMtOGNObUJ2cHBCbi1PQVE5eUQxUU9zam5veHQ1MDRIRV8tLTg?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "Purifi dac coming Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-04T15:45:42+00:00",
-      "date_jst": "2026-12-05",
+      "id": "dc6a0462a6f6e858ff5efd9c",
+      "topic": "tws",
+      "title": "S23 One UI 9: Bluetooth headphones reconnect with no audio after power cycle - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQU9rVVplVk5CUDVDV1pZOGI3RTVEdElCTXZpSmFHaDFBSWhSQk9rcVhwVHhEa2d6OFhOQkpOZTJBRTgxZEV0enhyd1VPdTB1QkpoUkU1WG9HcnhCYkkwNldRQWlJSHJxLUt1Y1psN3kzMzdjSGlMN1V0SHpxeWlxSWlqeXNMdTRNRXF5VGZfSDYwem1lYVJEajhSWF9rY3NfY1RaTDVIYW5kRkxwcHh5blpzYXZuMmExM2QwVDRjUV82eW9TUEswUC1PVGxLY0x1NmgxanpjNFNyYi1JclVKT19Ba3NJRk5JRWFwSExRaw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "S23 One UI 9: Bluetooth headphones reconnect with no audio after power cycle samsung.com",
+      "published_utc": "2026-12-06T04:23:51+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
+      "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmY2TnV3RTZENGIyVUpOUm82V0djanZYWjRMcDA1OVp4VnRkOU5RUzFnbXgzYkdvM2x3d2laeHJVQ2Z5bVZUSWJRWFJJQ0xCbnRZUl9rOHJFRXVLSm9ZMURZZ2lEU2t2T3o5UDhqOVMtOGNObUJ2cHBCbi1PQVE5eUQxUU9zam5veHQ1MDRIRV8tLTg?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQU9rVVplVk5CUDVDV1pZOGI3RTVEdElCTXZpSmFHaDFBSWhSQk9rcVhwVHhEa2d6OFhOQkpOZTJBRTgxZEV0enhyd1VPdTB1QkpoUkU1WG9HcnhCYkkwNldRQWlJSHJxLUt1Y1psN3kzMzdjSGlMN1V0SHpxeWlxSWlqeXNMdTRNRXF5VGZfSDYwem1lYVJEajhSWF9rY3NfY1RaTDVIYW5kRkxwcHh5blpzYXZuMmExM2QwVDRjUV82eW9TUEswUC1PVGxLY0x1NmgxanpjNFNyYi1JclVKT19Ba3NJRk5JRWFwSExRaw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T15:45:42+00:00",
-          "title": "Purifi dac coming - Audio Science Review (ASR) Forum"
+          "published_utc": "2026-12-06T04:23:51+00:00",
+          "title": "S23 One UI 9: Bluetooth headphones reconnect with no audio after power cycle - samsung.com"
         }
       ]
     },
     {
-      "id": "cfdb2fa9485758dd7c44f178",
+      "id": "112bccbe83349b3c4dc86e83",
+      "topic": "tws",
+      "title": "1000X series | WH-1000XM4C Wireless Noise Cancelling Headphones - Sony",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVE0xRE90R1l0emxycG91MTBrdm85djVJN1Zza3V2VWNGdWdyMFBpYm81cFpjUUgxWG9TU0NuUF9QbE9oaHRHclNPc1NDQTQxZnE1cXR6X1VmakdhS1NSLXVERlRLU3VtN0ZEZ3E2cHVQZFgzcjdDaWhlZw?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "1000X series | WH-1000XM4C Wireless Noise Cancelling Headphones Sony",
+      "published_utc": "2026-12-05T17:51:31+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVE0xRE90R1l0emxycG91MTBrdm85djVJN1Zza3V2VWNGdWdyMFBpYm81cFpjUUgxWG9TU0NuUF9QbE9oaHRHclNPc1NDQTQxZnE1cXR6X1VmakdhS1NSLXVERlRLU3VtN0ZEZ3E2cHVQZFgzcjdDaWhlZw?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T17:51:31+00:00",
+          "title": "1000X series | WH-1000XM4C Wireless Noise Cancelling Headphones - Sony"
+        }
+      ]
+    },
+    {
+      "id": "29bc0d877f6e2ac5f0c68e92",
       "topic": "portable_dac",
-      "title": "SMSL D400 MK2 DAC Review (NTTY) - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Pd0RtNmRmb2I4bzFJaFlzZjV2eDJBY2o1RjdoUmlPdDBVOG4xQjB5QmFTd19nSUpQczBOZVhDaG5QeUVzTTU1d014M0lybnVmRUJXRGxpcWRLUDQzSkF1QU1RSV9jWGhGbV81Mk80QWZzeDg?oc=5",
+      "title": "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYkp6aGkyOHBZYTZEdExHdzltOGJoamdfTENkOVF4S29IeTBHeDROeW1JaGJndUw5OVB6NndibzFIOHQzT0RfLTBjZXRXNURPc2x2Q1JLeEZVT1NMSEg1bVFaSVlCY21BNmNJNm1uS1BiTS1uV2l5R3A0cG9jRXVQX2ZOZmY0XzhIQlBwYk1vbHo3MVBrU1JKSmx5WDRnMVNxWDhUbXpqQXBzTGVsZnZDVko4YjE2dzRNV21BSU1pMFhTTlBmMUlTdmM5N0t2MlZvM21BTUJiSWpPWHBhTVBsNmFxOGJFUlRMYmc5SW9pUDU?oc=5",
       "source": "Audio Science Review",
       "publisher": "Audio Science Review (ASR) Forum",
-      "description": "SMSL D400 MK2 DAC Review (NTTY) Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-04T16:16:20+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-06T01:34:16+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "77e9983c6b89",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Pd0RtNmRmb2I4bzFJaFlzZjV2eDJBY2o1RjdoUmlPdDBVOG4xQjB5QmFTd19nSUpQczBOZVhDaG5QeUVzTTU1d014M0lybnVmRUJXRGxpcWRLUDQzSkF1QU1RSV9jWGhGbV81Mk80QWZzeDg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYkp6aGkyOHBZYTZEdExHdzltOGJoamdfTENkOVF4S29IeTBHeDROeW1JaGJndUw5OVB6NndibzFIOHQzT0RfLTBjZXRXNURPc2x2Q1JLeEZVT1NMSEg1bVFaSVlCY21BNmNJNm1uS1BiTS1uV2l5R3A0cG9jRXVQX2ZOZmY0XzhIQlBwYk1vbHo3MVBrU1JKSmx5WDRnMVNxWDhUbXpqQXBzTGVsZnZDVko4YjE2dzRNV21BSU1pMFhTTlBmMUlTdmM5N0t2MlZvM21BTUJiSWpPWHBhTVBsNmFxOGJFUlRMYmc5SW9pUDU?oc=5",
           "source": "Audio Science Review",
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:16:20+00:00",
-          "title": "SMSL D400 MK2 DAC Review (NTTY) - Audio Science Review (ASR) Forum"
+          "published_utc": "2026-12-06T01:34:16+00:00",
+          "title": "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy) - Audio Science Review (ASR) Forum"
         }
       ]
     },
     {
-      "id": "09259aaeb391052371355d52",
+      "id": "1418bbc51a2f304e35bc7485",
       "topic": "tws",
-      "title": "Qiaodan Leili 2.0 GT Running Shoe Review",
-      "url": "https://www.rtings.com/running-shoes/reviews/qiaodan/leili-2-0-gt",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The Qiaodan Leili 2.0 GT is a very lightweight, high-stack performance trainer intended for runners who want one shoe for faster daily training. It sits above th...",
-      "published_utc": "2026-12-04T20:53:17+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/running-shoes/reviews/qiaodan/leili-2-0-gt",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T20:53:17+00:00",
-          "title": "Qiaodan Leili 2.0 GT Running Shoe Review"
-        },
-        {
-          "url": "https://www.rtings.com/running-shoes/reviews/qiaodan/leili-2-0-gt",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T20:53:17+00:00",
-          "title": "Qiaodan Leili 2.0 GT Review"
-        }
-      ]
-    },
-    {
-      "id": "9f3f0ab21dbfd1a43ea2694a",
-      "topic": "tws",
-      "title": "Diadora Nucleo 3 Running Shoe Review",
-      "url": "https://www.rtings.com/running-shoes/reviews/diadora/nucleo-3",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The Diadora Nucleo 3 is a good daily trainer with mild stability features, best suited to easy and recovery runs. In Diadora's lineup, it's a firmer, more stable...",
-      "published_utc": "2026-12-04T20:40:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/running-shoes/reviews/diadora/nucleo-3",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T20:40:00+00:00",
-          "title": "Diadora Nucleo 3 Running Shoe Review"
-        },
-        {
-          "url": "https://www.rtings.com/running-shoes/reviews/diadora/nucleo-3",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T20:40:00+00:00",
-          "title": "Diadora Nucleo 3 Review"
-        }
-      ]
-    },
-    {
-      "id": "bb8fee14d12278d500f9363f",
-      "topic": "tws",
-      "title": "Razer Basilisk V4 Pro Mouse Review",
-      "url": "https://www.rtings.com/mouse/reviews/razer/basilisk-v4-pro",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The Razer Basilisk V4 Pro is a wireless gaming mouse that continues Razer's Basilisk lineup, which features right-handed ergonomic shapes with a thumb rest. It's...",
-      "published_utc": "2026-12-04T20:24:19+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/mouse/reviews/razer/basilisk-v4-pro",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T20:24:19+00:00",
-          "title": "Razer Basilisk V4 Pro Mouse Review"
-        },
-        {
-          "url": "https://www.rtings.com/mouse/reviews/razer/basilisk-v4-pro",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T20:24:19+00:00",
-          "title": "Razer Basilisk V4 Pro Review"
-        }
-      ]
-    },
-    {
-      "id": "b2a7afecc5388682d5def198",
-      "topic": "tws",
-      "title": "Keychron G6 HE Mouse Review",
-      "url": "https://www.rtings.com/mouse/reviews/keychron/g6-he",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The Keychron G6 HE is a lightweight wireless gaming mouse with a symmetrical shape. It uses what Keychron calls MagOptic switches, which combine optical and magn...",
-      "published_utc": "2026-12-04T19:38:47+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/mouse/reviews/keychron/g6-he",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T19:38:47+00:00",
-          "title": "Keychron G6 HE Mouse Review"
-        },
-        {
-          "url": "https://www.rtings.com/mouse/reviews/keychron/g6-he",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T19:38:47+00:00",
-          "title": "Keychron G6 HE Review"
-        }
-      ]
-    },
-    {
-      "id": "51063eb03da62fc2ade7c54c",
-      "topic": "tws",
-      "title": "Singcore S1 Pro review: Your next karaoke night gets an AI twist",
-      "url": "https://www.soundguys.com/singcore-s1-pro-review-your-next-karaoke-night-gets-an-ai-twist-164939",
-      "source": "SoundGuys",
-      "publisher": "SoundGuys",
-      "description": "Karaoke meets AI with this all-in-one entertainment system built for singing, streaming, and creating your own music.",
-      "published_utc": "2026-12-04T21:20:22+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.soundguys.com/singcore-s1-pro-review-your-next-karaoke-night-gets-an-ai-twist-164939",
-          "source": "SoundGuys",
-          "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T21:20:22+00:00",
-          "title": "Singcore S1 Pro review: Your next karaoke night gets an AI twist"
-        }
-      ]
-    },
-    {
-      "id": "6488e49c6aa2d9dda9a94a35",
-      "topic": "wired",
-      "title": "Focal elegia - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Cd29YYUNyUU1VSEMtSkJTNlo2VUwxcmZMQkxWaUVaUHo3UG90TmtLMGpVVzA5UTlfaHBDc1Z0ZldjRTNFVUNiemxEWTVsVkpYZk1YVE1TcFp6aWhkc2daQ0tDUXAzUG8?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Focal elegia Head-Fi.org",
-      "published_utc": "2026-12-04T17:29:32+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Cd29YYUNyUU1VSEMtSkJTNlo2VUwxcmZMQkxWaUVaUHo3UG90TmtLMGpVVzA5UTlfaHBDc1Z0ZldjRTNFVUNiemxEWTVsVkpYZk1YVE1TcFp6aWhkc2daQ0tDUXAzUG8?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:29:32+00:00",
-          "title": "Focal elegia - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "5a7b47c9baf7277d71ba231f",
-      "topic": "wired",
-      "title": "Chord mojo 2 - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VcUV3Qlpzc0tkdDlTajNOSHlTRFhLRy0wT3FJZVM0QnVsWEFiYl84RDlNZHIzWEFSVTNydUtUM0d6UDJZMDc3cU5rWExSNHBSV1NuTDFfMDhtMUJuUEFpZUxRdnRxR00?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Chord mojo 2 Head-Fi.org",
-      "published_utc": "2026-12-04T17:33:33+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VcUV3Qlpzc0tkdDlTajNOSHlTRFhLRy0wT3FJZVM0QnVsWEFiYl84RDlNZHIzWEFSVTNydUtUM0d6UDJZMDc3cU5rWExSNHBSV1NuTDFfMDhtMUJuUEFpZUxRdnRxR00?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:33:33+00:00",
-          "title": "Chord mojo 2 - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "cc106f61474cf7421153eaa5",
-      "topic": "wired",
-      "title": "Spiral Ear SE6 Nebula - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRMXpDdFZ5b0ZpQ1ZjQnFMR0plbUYzdlo0S21aR21sY2RpeU5kZnBHT3o1UGJDakE4VzhRcnhVc3B1REFWM19rcUJhUnBLM25Va09hVlJlV0VpUFBQd2RMS2Jid3BYNXRyazNaRlRaWGg4Tms?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Spiral Ear SE6 Nebula Head-Fi.org",
-      "published_utc": "2026-12-04T17:33:33+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRMXpDdFZ5b0ZpQ1ZjQnFMR0plbUYzdlo0S21aR21sY2RpeU5kZnBHT3o1UGJDakE4VzhRcnhVc3B1REFWM19rcUJhUnBLM25Va09hVlJlV0VpUFBQd2RMS2Jid3BYNXRyazNaRlRaWGg4Tms?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:33:33+00:00",
-          "title": "Spiral Ear SE6 Nebula - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "f2a619cb6e02562510bc7024",
-      "topic": "wired",
-      "title": "Astell and Kern PD5 with official case - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNGZqcGh4VmZpN2ZQTTJiV2RrdXQ1Uk9vRnBUZ2tXem9VYm9XTTZfVHFiX0ZRVUJteV9yRWwyVTVnTGxHcXA3Smd0YU5COGh1MWhTb1JrdHo5NzIteXpWekdOS0NXOHNhZnMtTGhlSGxVRDZKUFY5THZ5WGQ5dzg2VktOcTNrRlVWeHc?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Astell and Kern PD5 with official case Head-Fi.org",
-      "published_utc": "2026-12-04T17:29:32+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNGZqcGh4VmZpN2ZQTTJiV2RrdXQ1Uk9vRnBUZ2tXem9VYm9XTTZfVHFiX0ZRVUJteV9yRWwyVTVnTGxHcXA3Smd0YU5COGh1MWhTb1JrdHo5NzIteXpWekdOS0NXOHNhZnMtTGhlSGxVRDZKUFY5THZ5WGQ5dzg2VktOcTNrRlVWeHc?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:29:32+00:00",
-          "title": "Astell and Kern PD5 with official case - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "17d466e230b5532484bad1d3",
-      "topic": "wired",
-      "title": "[PD2] Lotoo Paw Gold Touch 2 (LPGT2) + LTTP WT1 + 2 cases - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1JqUHNJMmhwRy1xSDkwdlMta0RBNHUwNS1fVWNON2NhWmI2b3hSaURwVWxmMlJ6SjhISENscnNRWVJFTjFlUjNFV2d6SmFxQktkQ1RwN1NaLUJtLXJobDg1dHNsXzBTZ01GTVpzYWpYMDl5bGFTbDRwOVZyeENmSWFUT3BoSnlsclNZc3ZBbklXZzY4T1ZXYQ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "[PD2] Lotoo Paw Gold Touch 2 (LPGT2) + LTTP WT1 + 2 cases Head-Fi.org",
-      "published_utc": "2026-12-04T17:29:32+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1JqUHNJMmhwRy1xSDkwdlMta0RBNHUwNS1fVWNON2NhWmI2b3hSaURwVWxmMlJ6SjhISENscnNRWVJFTjFlUjNFV2d6SmFxQktkQ1RwN1NaLUJtLXJobDg1dHNsXzBTZ01GTVpzYWpYMDl5bGFTbDRwOVZyeENmSWFUT3BoSnlsclNZc3ZBbklXZzY4T1ZXYQ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:29:32+00:00",
-          "title": "[PD2] Lotoo Paw Gold Touch 2 (LPGT2) + LTTP WT1 + 2 cases - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "915f956fb3db53b08f0b30bf",
-      "topic": "portable_dac",
-      "title": "SMSL D400 MK2 DAC Review (NTTY) - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdklBVVVTS2Y2WWQxemV6S0dPTkxQUXJodjlOeUJxdkJ2NEFrNzZKZ0Z1d25qSDA5bnVjeWJTcHp3NU1KWUx4MDYwYkx2MFJVcEVfMkJpMXJ3UkZaRG9oNV9TbmdpMkc0aE4xTEM1Wi01Y09ycHlvVmlyb3pSUkhXc1lQQXVlaWdhNVlfUU9MMGdQTnVrajZKTVNuZw?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "SMSL D400 MK2 DAC Review (NTTY) Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-04T16:16:20+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "77e9983c6b89",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdklBVVVTS2Y2WWQxemV6S0dPTkxQUXJodjlOeUJxdkJ2NEFrNzZKZ0Z1d25qSDA5bnVjeWJTcHp3NU1KWUx4MDYwYkx2MFJVcEVfMkJpMXJ3UkZaRG9oNV9TbmdpMkc0aE4xTEM1Wi01Y09ycHlvVmlyb3pSUkhXc1lQQXVlaWdhNVlfUU9MMGdQTnVrajZKTVNuZw?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:16:20+00:00",
-          "title": "SMSL D400 MK2 DAC Review (NTTY) - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "c58bd4e5435e5db525034aa9",
-      "topic": "tws",
-      "title": "PC Splitter for Quantum 200 - JBL UK",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ncFpheUNMTzVrSk9FRlJfc2p2d0ZJNWRmX1NPRllremdOemhwSTVVcHp3VjhrY2FPcUVBQWwzZmd0Mk1LYmo3OGlic1d3UQ?oc=5",
-      "source": "JBL",
-      "publisher": "JBL UK",
-      "description": "PC Splitter for Quantum 200 JBL UK",
-      "published_utc": "2026-12-04T18:54:47+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ncFpheUNMTzVrSk9FRlJfc2p2d0ZJNWRmX1NPRllremdOemhwSTVVcHp3VjhrY2FPcUVBQWwzZmd0Mk1LYmo3OGlic1d3UQ?oc=5",
-          "source": "JBL",
-          "publisher": "JBL UK",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:54:47+00:00",
-          "title": "PC Splitter for Quantum 200 - JBL UK"
-        }
-      ]
-    },
-    {
-      "id": "27e51aa9765d4a4c497fe6fb",
-      "topic": "tws",
-      "title": "Two AI-powered microphones with real-time vocal removal - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96bFpaRXA0MWwtcnBuZHN6Z0lVczJWcFlTN3ZuUHNySlRLQ2s4UEYwdEpZS0g4QlVUeUlHQ1JSWEwzVjNsQU9ZRThJSWc2dw?oc=5",
+      "title": "PRX900 Series - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WZ3JSLVltOWdxb3VGNGNMZFVVVTloZDNyaEg3Ry1fSnpPRWNhY1BJbHNNM1c3OUFJMVV2RXBFOVd1ZG5yVERvMXZWZ1c1VXpvZUVWOWFkb0lsMGg3c283TkhLbGY?oc=5",
       "source": "JBL",
       "publisher": "JBL",
-      "description": "Two AI-powered microphones with real-time vocal removal JBL",
-      "published_utc": "2026-12-05T08:11:23+00:00",
-      "date_jst": "2026-12-05",
+      "description": "PRX900 Series JBL",
+      "published_utc": "2026-12-05T20:11:44+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -957,63 +594,59 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96bFpaRXA0MWwtcnBuZHN6Z0lVczJWcFlTN3ZuUHNySlRLQ2s4UEYwdEpZS0g4QlVUeUlHQ1JSWEwzVjNsQU9ZRThJSWc2dw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WZ3JSLVltOWdxb3VGNGNMZFVVVTloZDNyaEg3Ry1fSnpPRWNhY1BJbHNNM1c3OUFJMVV2RXBFOVd1ZG5yVERvMXZWZ1c1VXpvZUVWOWFkb0lsMGg3c283TkhLbGY?oc=5",
           "source": "JBL",
           "publisher": "JBL",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:11:23+00:00",
-          "title": "Two AI-powered microphones with real-time vocal removal - JBL"
+          "published_utc": "2026-12-05T20:11:44+00:00",
+          "title": "PRX900 Series - JBL"
         }
       ]
     },
     {
-      "id": "ccde2fc9d91c163fdf5ff019",
-      "topic": "wired",
-      "title": "Daruma Audio、音楽ジャンル別チューニングを施したダイナミックイヤホン「天籟」シリーズ3モデル。ミミゴトで事前予約販売",
-      "url": "https://www.phileweb.com/news/d-av/202612/05/66555.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "Hi-Unit branding.（株）は、同社が展開する事前予約販売プラットフォーム「ミミゴト」より、Daruma Audioの有線イヤホン “天籟（てんらい）シリーズ” の3モデル「空（SORA）」、「燃（NEN）」、「吟（GIN）」のプロジェクトを12月12日（土）10時からスタートする。",
-      "published_utc": "2026-12-05T04:00:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "article_published",
+      "id": "522bd190d517f5ee56dcb607",
+      "topic": "tws",
+      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+      "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out",
+      "source": "9to5Mac",
+      "publisher": "9to5Mac",
+      "description": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149 , an incredible $100 off their usual price. Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89 . We recommend acting quickly as these could go away at any minute. Air",
+      "published_utc": "2026-12-06T13:47:06+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
       "sources": [
         {
-          "url": "http://www.phileweb.com/news/d-av/202612/05/66555.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
+          "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out",
+          "source": "9to5Mac",
+          "publisher": "9to5Mac",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T03:34:05+00:00",
-          "title": "Daruma Audio、音楽ジャンル別チューニングを施したダイナミックイヤホン「天籟」シリーズ3モデル。ミミゴトで事前予約販売"
+          "published_utc": "2026-12-06T13:47:06+00:00",
+          "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89"
         },
         {
-          "url": "https://www.phileweb.com/news/d-av/202612/05/66555.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-05T04:00:00+00:00",
-          "title": "Daruma Audio、音楽ジャンル別チューニングを施したダイナミックイヤホン「天籟」シリーズ3モデル。ミミゴトで事前予約販売"
+          "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out",
+          "source": "9to5Mac AirPods",
+          "publisher": "9to5Mac AirPods",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-06T13:47:06+00:00",
+          "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89"
         }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-05T13:00:00+09:00",
-      "article_modified_raw": "2026-12-05T12:34:05+09:00",
-      "enrichment": "article_metadata"
+      ]
     },
     {
-      "id": "4ffe6f307f3be54331804a69",
+      "id": "402baa7415259d1ab8bac20f",
       "topic": "wired",
-      "title": "pd507t - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DTE1qWGhOaUExZXg5NTVzSFF0QWY2dWhlTmtSRjFXVHpnSWZsOExpWm9la0pfbTN4UHpqbW9WWUllYkFQQ2Z4TU00MGw?oc=5",
+      "title": "Aroma Audio Jewel - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUmsySnBrNy1FbFJQUjJ1bXhFaWlYeGhCa0xQdFVxVTFRVWtJUXFsX1FVWF80ZElLSzhkQ0F5MzBKNFFELVNWd2NqaG04R1JZc1M3cTNNQlctWGFmQkRmNDByMVFIZnotakhkZ3JB?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "pd507t Head-Fi.org",
-      "published_utc": "2026-12-05T02:36:43+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Aroma Audio Jewel Head-Fi.org",
+      "published_utc": "2026-12-05T23:37:50+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1021,441 +654,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DTE1qWGhOaUExZXg5NTVzSFF0QWY2dWhlTmtSRjFXVHpnSWZsOExpWm9la0pfbTN4UHpqbW9WWUllYkFQQ2Z4TU00MGw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUmsySnBrNy1FbFJQUjJ1bXhFaWlYeGhCa0xQdFVxVTFRVWtJUXFsX1FVWF80ZElLSzhkQ0F5MzBKNFFELVNWd2NqaG04R1JZc1M3cTNNQlctWGFmQkRmNDByMVFIZnotakhkZ3JB?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T02:36:43+00:00",
-          "title": "pd507t - Head-Fi.org"
+          "published_utc": "2026-12-05T23:37:50+00:00",
+          "title": "Aroma Audio Jewel - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "88b16ba10bfb894eea7bf3e9",
-      "topic": "wired",
-      "title": "Vision Ears - ZEN - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84WlNsZFYzQl9FdmRWeWdYMXdXMnpodEZzMFlONEJ6ZHBqTFNUTWtiUjZvQlhnX1E0WVFOV2FhdGVSR2hXRVdXSFdTMjFBSzJ1V0QwMWxvSHYwS3pyUVBWUXp1M0pmREREVkFhZDhLTQ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Vision Ears - ZEN - Reviews Head-Fi.org",
-      "published_utc": "2026-12-04T17:21:17+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84WlNsZFYzQl9FdmRWeWdYMXdXMnpodEZzMFlONEJ6ZHBqTFNUTWtiUjZvQlhnX1E0WVFOV2FhdGVSR2hXRVdXSFdTMjFBSzJ1V0QwMWxvSHYwS3pyUVBWUXp1M0pmREREVkFhZDhLTQ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:21:17+00:00",
-          "title": "Vision Ears - ZEN - Reviews - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "97d5fb8803532f02ffdf768e",
-      "topic": "wired",
-      "title": "Effect Audio câble PHöNIX FE - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdjVYZHd3bk1mLWNZWm55VXRxU0JWYnByNkdsUGgyeF9BMlNiSGtCblZMRGJ4dzl3dmUzTU5xUC1vYlJVbkI3WEVtcVc5MkV2ZWFadjQ1SXlaaEpmZTZnWjNyVkN1VXg1UWhmd0VzUE9CREtQV2lKTllNT3dudmlJT2hFeGJLcEU5TWc?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Effect Audio câble PHöNIX FE Head-Fi.org",
-      "published_utc": "2026-12-05T08:26:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdjVYZHd3bk1mLWNZWm55VXRxU0JWYnByNkdsUGgyeF9BMlNiSGtCblZMRGJ4dzl3dmUzTU5xUC1vYlJVbkI3WEVtcVc5MkV2ZWFadjQ1SXlaaEpmZTZnWjNyVkN1VXg1UWhmd0VzUE9CREtQV2lKTllNT3dudmlJT2hFeGJLcEU5TWc?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:26:54+00:00",
-          "title": "Effect Audio câble PHöNIX FE - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "28c1b13e1395bff5dd668069",
-      "topic": "wired",
-      "title": "HIFIMAN DANACABLE LAZULI RHAPODY - 1/4″ plug, 4-pin XLR connector (2 meters) - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEJVSmp1Q0hteXAwRDZuUmozTk5DdFVoQmtmZ3Vsam5rWTFFVzVVcEw4LWEzRU1TNWxSVVBrd1ZBazVpTHIta0VVcG0wa25MQ2l4SDRZV1lNdVZPck1lQWNjQkVwbU5UZEtsd2JwNm83dHp2cy1hTHoxTjhYUHVldnhXNnUyZE1KeHNrNER2MnNiNF9aLUZTVHFDd3E3MWhjX204VVI3WGdaUm9LX3ByT2ZWd2E0YUw2TlpIT1ZfbHc?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "HIFIMAN DANACABLE LAZULI RHAPODY - 1/4″ plug, 4-pin XLR connector (2 meters) Head-Fi.org",
-      "published_utc": "2026-12-05T08:26:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEJVSmp1Q0hteXAwRDZuUmozTk5DdFVoQmtmZ3Vsam5rWTFFVzVVcEw4LWEzRU1TNWxSVVBrd1ZBazVpTHIta0VVcG0wa25MQ2l4SDRZV1lNdVZPck1lQWNjQkVwbU5UZEtsd2JwNm83dHp2cy1hTHoxTjhYUHVldnhXNnUyZE1KeHNrNER2MnNiNF9aLUZTVHFDd3E3MWhjX204VVI3WGdaUm9LX3ByT2ZWd2E0YUw2TlpIT1ZfbHc?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:26:54+00:00",
-          "title": "HIFIMAN DANACABLE LAZULI RHAPODY - 1/4″ plug, 4-pin XLR connector (2 meters) - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "9788dbdc65275fe949489ff4",
-      "topic": "wired",
-      "title": "COLORFLY LUNAR ROAM - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVQXhYU0ZXdkpvY2p5bUlvZFZUM1BXRkl3b1Y4M3MwZXdydnVhMjhGZkhWQUNwdHYwdm5ESmlGYXc2d1VmQkZabndDTVF4dVN5MGxKd0xRMTNkcHVsUUpBa3ZzXzI2Y0t1YVFj?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "COLORFLY LUNAR ROAM Head-Fi.org",
-      "published_utc": "2026-12-04T17:39:07+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVQXhYU0ZXdkpvY2p5bUlvZFZUM1BXRkl3b1Y4M3MwZXdydnVhMjhGZkhWQUNwdHYwdm5ESmlGYXc2d1VmQkZabndDTVF4dVN5MGxKd0xRMTNkcHVsUUpBa3ZzXzI2Y0t1YVFj?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:39:07+00:00",
-          "title": "COLORFLY LUNAR ROAM - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "d00e33a1094fb5e61c252d58",
-      "topic": "wired",
-      "title": "Hifiman EF6se - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JRlBLSHN2RXZIcXBxS2d1VTRQY3dFeG5IbDZ1SkZObnI1OWR4VFU1dklsR1E1UXlLRlVwakdrLWcyUHExUVIyQTZyNXk2eU9ibS1DSllGc2R0MWxwVVdWY19qSllXUVpJ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Hifiman EF6se Head-Fi.org",
-      "published_utc": "2026-12-04T23:23:42+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JRlBLSHN2RXZIcXBxS2d1VTRQY3dFeG5IbDZ1SkZObnI1OWR4VFU1dklsR1E1UXlLRlVwakdrLWcyUHExUVIyQTZyNXk2eU9ibS1DSllGc2R0MWxwVVdWY19qSllXUVpJ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:23:42+00:00",
-          "title": "Hifiman EF6se - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "162667e4024af36c0fe34716",
-      "topic": "wired",
-      "title": "Schiit Bifrost 3 - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84QW15UjBPdzBVRW1UYS1vTG1JUlRERjh1MW96RU9GcGM3d3VRWmtFcDdmeER3MWlWRkRhXzJRUkJYX21WSjAtZzJIaWl3YUZmTWNsc2JHUmJWcFdrWDRlZTBuWWNqOXExU0tLZA?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Schiit Bifrost 3 Head-Fi.org",
-      "published_utc": "2026-12-04T23:35:43+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84QW15UjBPdzBVRW1UYS1vTG1JUlRERjh1MW96RU9GcGM3d3VRWmtFcDdmeER3MWlWRkRhXzJRUkJYX21WSjAtZzJIaWl3YUZmTWNsc2JHUmJWcFdrWDRlZTBuWWNqOXExU0tLZA?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:35:43+00:00",
-          "title": "Schiit Bifrost 3 - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "10730b874ca148db54cf28c6",
-      "topic": "wired",
-      "title": "10' DCA Artic Define XLR - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXZUw0QmhucS12cjFtQmVkZGRJbHJCT3VhdjRYUWxIRzB3eHQwUXZlUHdCbjFQTU1BM3RCY1BfYURXSW5hRUZvQ1ZvTVh5c0JVZUFYMjJtZHFxSllkZDVKd3BXQkZGeUMyb0NRcDMxcTBacFByQ0E?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "10' DCA Artic Define XLR Head-Fi.org",
-      "published_utc": "2026-12-04T23:23:42+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXZUw0QmhucS12cjFtQmVkZGRJbHJCT3VhdjRYUWxIRzB3eHQwUXZlUHdCbjFQTU1BM3RCY1BfYURXSW5hRUZvQ1ZvTVh5c0JVZUFYMjJtZHFxSllkZDVKd3BXQkZGeUMyb0NRcDMxcTBacFByQ0E?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:23:42+00:00",
-          "title": "10' DCA Artic Define XLR - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "01d5dc3fb635111ea7d9f190",
-      "topic": "wired",
-      "title": "Cloue ESFP - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ZUpPZVFBcHotT2pDMEM2bnhXZThWdFZ1dGQtVWFrOWdRU2N0Tm0wbXg4N0s3aU55YkFZNjlnUlBQaUdZYkE0TTZkSmJvbnlWM2hxRTBkNnNqOXpnZjFOVWp4dWZMQTl2?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Cloue ESFP - Reviews Head-Fi.org",
-      "published_utc": "2026-12-04T18:02:58+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ZUpPZVFBcHotT2pDMEM2bnhXZThWdFZ1dGQtVWFrOWdRU2N0Tm0wbXg4N0s3aU55YkFZNjlnUlBQaUdZYkE0TTZkSmJvbnlWM2hxRTBkNnNqOXpnZjFOVWp4dWZMQTl2?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:02:58+00:00",
-          "title": "Cloue ESFP - Reviews - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "1e0a9552cf44d158450dcfd7",
-      "topic": "wired",
-      "title": "Thieaudio Origin, Penon Archangel, FlipEars Legion - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTdMUFZEZ1k4TG55cTA3Vl9rOXhtMEo5R245N2M5TVNXLVVhMDV4UFBCZ0MzRnllV0FzaHZ2YzJRLTJuWXRBSWVkOWFyTy1TU2hOQ1IzY1JFY29MNVhNcUhlNVNlVkxKMmI4UkZpVm5uVUpnaDRZblFDYjV5NDZ2S0gwekhOQktkWXlkUjZNa3RyX01qOThF?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Thieaudio Origin, Penon Archangel, FlipEars Legion Head-Fi.org",
-      "published_utc": "2026-12-04T22:20:50+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTdMUFZEZ1k4TG55cTA3Vl9rOXhtMEo5R245N2M5TVNXLVVhMDV4UFBCZ0MzRnllV0FzaHZ2YzJRLTJuWXRBSWVkOWFyTy1TU2hOQ1IzY1JFY29MNVhNcUhlNVNlVkxKMmI4UkZpVm5uVUpnaDRZblFDYjV5NDZ2S0gwekhOQktkWXlkUjZNa3RyX01qOThF?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:20:50+00:00",
-          "title": "Thieaudio Origin, Penon Archangel, FlipEars Legion - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "58b1a47484490844217d836d",
-      "topic": "wired",
-      "title": "COLORFLY LUNAR ROAM - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Lcy1mQVNWRE5qY1B6aFRaOWFTYVFTeENzY082OWJvLXA3SGI1dkRrWWItLUVEaHVMc2oxRFZuamNQaEFpQVpmeWdsLU5IXzhSSDVzYXdvdl9Jb0RRN0NqUmxPYVN6a3VLdnpXZE1BZGllRUdN?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "COLORFLY LUNAR ROAM - Reviews Head-Fi.org",
-      "published_utc": "2026-12-04T17:39:07+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Lcy1mQVNWRE5qY1B6aFRaOWFTYVFTeENzY082OWJvLXA3SGI1dkRrWWItLUVEaHVMc2oxRFZuamNQaEFpQVpmeWdsLU5IXzhSSDVzYXdvdl9Jb0RRN0NqUmxPYVN6a3VLdnpXZE1BZGllRUdN?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:39:07+00:00",
-          "title": "COLORFLY LUNAR ROAM - Reviews - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "2569b5d9afcfef70c09d099b",
-      "topic": "wired",
-      "title": "Schiit Mimir (Black, Forkbeard) - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaOEJqZms2SWlZdnV1Ql9FZ2JXYVIyX1ptbWtQLUFmVDlLYTg3SEFZM0FIVXg5WWZCNFlVbzNJb0tpQmJFZnVDWkV6UWVoYktWdF91NVNFUmhxZEp5WERBUElTUjg1ZkUwOEs4YkVMRlBuOGFQdmJSTU45Nm4?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Schiit Mimir (Black, Forkbeard) Head-Fi.org",
-      "published_utc": "2026-12-05T08:26:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaOEJqZms2SWlZdnV1Ql9FZ2JXYVIyX1ptbWtQLUFmVDlLYTg3SEFZM0FIVXg5WWZCNFlVbzNJb0tpQmJFZnVDWkV6UWVoYktWdF91NVNFUmhxZEp5WERBUElTUjg1ZkUwOEs4YkVMRlBuOGFQdmJSTU45Nm4?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:26:54+00:00",
-          "title": "Schiit Mimir (Black, Forkbeard) - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "eb167bf85b4ef79a95dc974f",
-      "topic": "wired",
-      "title": "Custom Walnut Two Shelf Desk Rack (Ideal For Schiit) - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVhaUDBGbjl3dklnWUNfOU82TGoybWhzbkczVm15RUV0M2ctc2t4bVVaVTlFeWk2SnI3VmhnazR6LVMzTTRkWDdsdFVxSjBvR1hLZkhMYUYzcTRNSVBISzVGUDhVci1lR2NBYUNkZ3YzQnZydzhXVHB4Mjk2R1E3QnFTUEVxNnJ4ZWpMY0pXQ2lKLVFFTlF6M3pB?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Custom Walnut Two Shelf Desk Rack (Ideal For Schiit) Head-Fi.org",
-      "published_utc": "2026-12-04T23:23:42+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVhaUDBGbjl3dklnWUNfOU82TGoybWhzbkczVm15RUV0M2ctc2t4bVVaVTlFeWk2SnI3VmhnazR6LVMzTTRkWDdsdFVxSjBvR1hLZkhMYUYzcTRNSVBISzVGUDhVci1lR2NBYUNkZ3YzQnZydzhXVHB4Mjk2R1E3QnFTUEVxNnJ4ZWpMY0pXQ2lKLVFFTlF6M3pB?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:23:42+00:00",
-          "title": "Custom Walnut Two Shelf Desk Rack (Ideal For Schiit) - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "d09148dba4ea592a1b4e618b",
-      "topic": "wired",
-      "title": "Headphones extender with no quality losses - Thread Gallery - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjZTSHY4cFJHQ2cxTUFsdWRHVVFGX3hsT1NFcmh4ZlhURGZOMGhja0FBOGZ6cXFJcTZ6dWZUb3Iwa0tGYWg0TnlBUHBnWU1TMnRSX2pEd1ozM0pjSmxYUTZhQUViY3dfbk8teXFkZmt0SXEtclhiQWFiUlppXzBTUFBzOVJRWlVCMlJHdTI3LWhPUQ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Headphones extender with no quality losses - Thread Gallery Head-Fi.org",
-      "published_utc": "2026-12-04T22:25:14+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjZTSHY4cFJHQ2cxTUFsdWRHVVFGX3hsT1NFcmh4ZlhURGZOMGhja0FBOGZ6cXFJcTZ6dWZUb3Iwa0tGYWg0TnlBUHBnWU1TMnRSX2pEd1ozM0pjSmxYUTZhQUViY3dfbk8teXFkZmt0SXEtclhiQWFiUlppXzBTUFBzOVJRWlVCMlJHdTI3LWhPUQ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:25:14+00:00",
-          "title": "Headphones extender with no quality losses - Thread Gallery - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "8003942a32f6706c506d8307",
-      "topic": "wired",
-      "title": "Brise Audio Fugaku - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00V0hZUENYbVNEZDBmMmgwdEJQcHF6RTgtNzQyTW10Y3ZLOVRBZlVrQ3NndndWQTlQaFBOcGlFRDV5V1hST2FXalBzYU5tWGRiSFJMWXNrdko1VUJiNDBLMTRSaklXaGdlWUZtTThoZEtQeFU?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Brise Audio Fugaku - Reviews Head-Fi.org",
-      "published_utc": "2026-12-04T16:00:59+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00V0hZUENYbVNEZDBmMmgwdEJQcHF6RTgtNzQyTW10Y3ZLOVRBZlVrQ3NndndWQTlQaFBOcGlFRDV5V1hST2FXalBzYU5tWGRiSFJMWXNrdko1VUJiNDBLMTRSaklXaGdlWUZtTThoZEtQeFU?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:00:59+00:00",
-          "title": "Brise Audio Fugaku - Reviews - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "31e9938dc304eefa8d08e2d6",
-      "topic": "bluetooth_dac",
-      "title": "FiiO BTR17 - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zRnVqUFRxcVNBSWQ1SkJDcE5xTXM4SmZNT1dpY2JEZ3NJc2d4NHhOOHZVeVM2Z21BZUl0OGhHRGVldDJTTUJBNXBCUHpHM1hjNjFUSEw1eEM3bVNJX3NqeVBqYnY?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "FiiO BTR17 Head-Fi.org",
-      "published_utc": "2026-12-05T05:25:47+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zRnVqUFRxcVNBSWQ1SkJDcE5xTXM4SmZNT1dpY2JEZ3NJc2d4NHhOOHZVeVM2Z21BZUl0OGhHRGVldDJTTUJBNXBCUHpHM1hjNjFUSEw1eEM3bVNJX3NqeVBqYnY?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T05:25:47+00:00",
-          "title": "FiiO BTR17 - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "ee5bcb0d68090ebdf0d7d726",
-      "topic": "wired",
-      "title": "Chord Hugo 2 + Leather Case - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsOURQYTFOS3RNWXU3dWJDZnNxWFB0aFUzUGlUbWZkdjNkdEt1eWE4MG5hTUR0Y29rN1MyQUhfcU0yczEzQ2FDMU1iazZnMTNBTDZ0enlqRzFZczZ3OWw4Q0RzRVd1S2FlVmVHLVBxMWZiLUlxVmhCQQ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Chord Hugo 2 + Leather Case Head-Fi.org",
-      "published_utc": "2026-12-05T10:44:17+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsOURQYTFOS3RNWXU3dWJDZnNxWFB0aFUzUGlUbWZkdjNkdEt1eWE4MG5hTUR0Y29rN1MyQUhfcU0yczEzQ2FDMU1iazZnMTNBTDZ0enlqRzFZczZ3OWw4Q0RzRVd1S2FlVmVHLVBxMWZiLUlxVmhCQQ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T10:44:17+00:00",
-          "title": "Chord Hugo 2 + Leather Case - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "23a8055314504d0ff0c6bc61",
+      "id": "69d267982b56bcc5ebfc65c2",
       "topic": "portable_dac",
-      "title": "Fosi Audio StepSense™ C1 Gaming Audio DAC - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHQ0bzU3NjJoTVI5UGdQVUtTTU1TT1JLR2FCZ0oxaWtRU3R0VVVLcWZadDhQLTdFOE1GMjZXc3VvbVQtcXF0ZjdZZFFHcWtqZVM1VlBEbG1HVHB5VHgxSlYyaGFXT3BveWt0bVlwSEgzazF1TmsxWktHbTNiYzk5dkQzU1ZCRjFQQThydzVuTFRONFE?oc=5",
+      "title": "Metrum/Sonnet Hex R2R dac - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95dndyRHFPc3J2bFdBUl9PbEFILVNUbW82WTl5NEZQUTdFVTBqMUgzVlJlWGtURGJNOWxoaUQ2ZE5xOFN4LVp2LTQ3akRnRDRzU3NibkV3a3pURXNnRTlpM1NvNXRPVHIwVklqamRQaWEtMHdONnZmNw?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Fosi Audio StepSense™ C1 Gaming Audio DAC Head-Fi.org",
-      "published_utc": "2026-12-04T18:21:57+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Metrum/Sonnet Hex R2R dac Head-Fi.org",
+      "published_utc": "2026-12-06T08:41:38+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1463,25 +680,25 @@
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHQ0bzU3NjJoTVI5UGdQVUtTTU1TT1JLR2FCZ0oxaWtRU3R0VVVLcWZadDhQLTdFOE1GMjZXc3VvbVQtcXF0ZjdZZFFHcWtqZVM1VlBEbG1HVHB5VHgxSlYyaGFXT3BveWt0bVlwSEgzazF1TmsxWktHbTNiYzk5dkQzU1ZCRjFQQThydzVuTFRONFE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95dndyRHFPc3J2bFdBUl9PbEFILVNUbW82WTl5NEZQUTdFVTBqMUgzVlJlWGtURGJNOWxoaUQ2ZE5xOFN4LVp2LTQ3akRnRDRzU3NibkV3a3pURXNnRTlpM1NvNXRPVHIwVklqamRQaWEtMHdONnZmNw?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:21:57+00:00",
-          "title": "Fosi Audio StepSense™ C1 Gaming Audio DAC - Head-Fi.org"
+          "published_utc": "2026-12-06T08:41:38+00:00",
+          "title": "Metrum/Sonnet Hex R2R dac - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "ef1cd417f1674af9f94df1af",
+      "id": "33ca5be8de7c0a2800251d14",
       "topic": "wired",
-      "title": "Brise Audio Fugaku - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYYjZaUjNqSUNWWmExLU8wQmhHb3B3WkJoMzdSSkVCVElKdVFhQ2RsUEgwRm1FZ1VIUE1fUjhBT2pMVnlQOWlIcXVHRnVjQ09laVlWZS1HUDJqc2RwM052WllORHMyOF9zUkE?oc=5",
+      "title": "Decware Taboo MKiii - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzSzVJZndhT1ZDSHpWdHY1V1FNQVlZTl85Nk9ubDVWbVQ1bkxWQXJFY05fZnVzNmlGRHNnZjA4b2lXTFplcEV2Ympkczl4TmY2cUl1MXNKZFI5cXI5ckhCOWJET1hmeTZlUXZfc1VUVGg?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Brise Audio Fugaku Head-Fi.org",
-      "published_utc": "2026-12-04T16:00:59+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Decware Taboo MKiii Head-Fi.org",
+      "published_utc": "2026-12-06T11:42:11+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1489,25 +706,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYYjZaUjNqSUNWWmExLU8wQmhHb3B3WkJoMzdSSkVCVElKdVFhQ2RsUEgwRm1FZ1VIUE1fUjhBT2pMVnlQOWlIcXVHRnVjQ09laVlWZS1HUDJqc2RwM052WllORHMyOF9zUkE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzSzVJZndhT1ZDSHpWdHY1V1FNQVlZTl85Nk9ubDVWbVQ1bkxWQXJFY05fZnVzNmlGRHNnZjA4b2lXTFplcEV2Ympkczl4TmY2cUl1MXNKZFI5cXI5ckhCOWJET1hmeTZlUXZfc1VUVGg?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:00:59+00:00",
-          "title": "Brise Audio Fugaku - Head-Fi.org"
+          "published_utc": "2026-12-06T11:42:11+00:00",
+          "title": "Decware Taboo MKiii - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "10c917add88e8a32898f260d",
+      "id": "b99ee9478b3bd4b7cb6b48cb",
       "topic": "wired",
-      "title": "JPS Labs Superconductor HP Cable 4.4 Abyss Diana - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdS1qTmhRTTZzMURuNzhwZnF4UmVQV2g4MEM3XzV3MTFfUGZET0JGMjJFWWRaQ1VQYU1sdDhkRmFoaWxNSG1lTlZIVHRfVVhSSFExUkw1SUtrZkJvb0pYV01TUjZHZ1NDdGNqV1NqMDJTT2FBREprSE9IeEhTcV9ZVTJtRlVHREhkVDA1aFRON1FMUUtIX3hz?oc=5",
+      "title": "Mysticraft Myth - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vUHNVZFNWZ0w2SUVidGRwNlA2eGxyQ2pISWZZRjZfWDl5cjNZUl94eWJRb2I0MnBSNWZPbGNzZTk1bGtKc2x2V1ZOd29LdUM2M21xMnQyOFgyaFpfRlJlVVU4cklPNTJ6NkVV?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "JPS Labs Superconductor HP Cable 4.4 Abyss Diana Head-Fi.org",
-      "published_utc": "2026-12-04T23:23:42+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Mysticraft Myth Head-Fi.org",
+      "published_utc": "2026-12-05T16:59:07+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1515,25 +732,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdS1qTmhRTTZzMURuNzhwZnF4UmVQV2g4MEM3XzV3MTFfUGZET0JGMjJFWWRaQ1VQYU1sdDhkRmFoaWxNSG1lTlZIVHRfVVhSSFExUkw1SUtrZkJvb0pYV01TUjZHZ1NDdGNqV1NqMDJTT2FBREprSE9IeEhTcV9ZVTJtRlVHREhkVDA1aFRON1FMUUtIX3hz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vUHNVZFNWZ0w2SUVidGRwNlA2eGxyQ2pISWZZRjZfWDl5cjNZUl94eWJRb2I0MnBSNWZPbGNzZTk1bGtKc2x2V1ZOd29LdUM2M21xMnQyOFgyaFpfRlJlVVU4cklPNTJ6NkVV?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:23:42+00:00",
-          "title": "JPS Labs Superconductor HP Cable 4.4 Abyss Diana - Head-Fi.org"
+          "published_utc": "2026-12-05T16:59:07+00:00",
+          "title": "Mysticraft Myth - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "dfc6ea4c1c7d96f6c243f040",
+      "id": "647cd535d82b7b84434f7222",
       "topic": "wired",
-      "title": "Stax SR-007A (SZ2, Spritzer Mod, Case, Stand, Dust Cover) - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXY5MmthX3Q0MzN1emZFbURSQnVzSDZjeC0tSjhTSWdFelZ2YVZvc01mLUVLalJEb1NyNVhHeTZTWWhXT213eEhmcjFHQjN3ZWM4d2VPZEw2WWtELWdqeklYY21Ja3VRZmJkemhzTkIzNkZEQmQ5dk9FXzhpdUV4ZmNRaUhwV1otenVmNUtfcjVqT2NaS1ByeEthMA?oc=5",
+      "title": "Dita Ventura - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tT1VySEdQMEE0VVVqcF8zS3dGQVJrYlVVUmZDTHpMOVY2LXJrdTVWeFZKbVF6UWItdHBiaXJDUll5RldacTZXbzgyMDF0UjZfVVdPUkc3U3FhQWhMQ18xZEtJODNvOUk?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Stax SR-007A (SZ2, Spritzer Mod, Case, Stand, Dust Cover) Head-Fi.org",
-      "published_utc": "2026-12-05T02:36:16+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Dita Ventura Head-Fi.org",
+      "published_utc": "2026-12-05T23:37:50+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1541,25 +758,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXY5MmthX3Q0MzN1emZFbURSQnVzSDZjeC0tSjhTSWdFelZ2YVZvc01mLUVLalJEb1NyNVhHeTZTWWhXT213eEhmcjFHQjN3ZWM4d2VPZEw2WWtELWdqeklYY21Ja3VRZmJkemhzTkIzNkZEQmQ5dk9FXzhpdUV4ZmNRaUhwV1otenVmNUtfcjVqT2NaS1ByeEthMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tT1VySEdQMEE0VVVqcF8zS3dGQVJrYlVVUmZDTHpMOVY2LXJrdTVWeFZKbVF6UWItdHBiaXJDUll5RldacTZXbzgyMDF0UjZfVVdPUkc3U3FhQWhMQ18xZEtJODNvOUk?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T02:36:16+00:00",
-          "title": "Stax SR-007A (SZ2, Spritzer Mod, Case, Stand, Dust Cover) - Head-Fi.org"
+          "published_utc": "2026-12-05T23:37:50+00:00",
+          "title": "Dita Ventura - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "906fb2c69545f55aae94fce3",
+      "id": "aab927347e840016a65526f4",
       "topic": "wired",
-      "title": "Modhouse Tungsten V1 SS - b stock w/extras - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzIwUU1hUHF1VEJMSlVObmw0M3hJWE1BUTdoTU9sc3pUUnM3U1BKN1hWT1NTRVRJWGVyZTdreE9YM0FiU2xYSEhtVFBGODN3RXJlUHY0QXVPS1BjdFN4QTdNRlBHRVZtTFlSdGpMU1hLYUYxZE93dW9QWjZCT0lMaTBLd0pkejZJYVZkdg?oc=5",
+      "title": "Closed: [EU] HD800S with xtras - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZWp1ZURPY1pITjlGUWJzQlZVTkJ6WGo2RWF2Q3F6cnozcWJxX3U0VHhtb1NXSFhDeUVCQU5jNUFxSkI4QlhTU2RDOFNHZzYyVFdxbU1FQjVILWNsY0J6U0JhVzBxMzJRUWNoYWdGQnRJdw?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Modhouse Tungsten V1 SS - b stock w/extras Head-Fi.org",
-      "published_utc": "2026-12-05T05:25:48+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Closed: [EU] HD800S with xtras Head-Fi.org",
+      "published_utc": "2026-12-06T05:39:18+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1567,25 +784,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzIwUU1hUHF1VEJMSlVObmw0M3hJWE1BUTdoTU9sc3pUUnM3U1BKN1hWT1NTRVRJWGVyZTdreE9YM0FiU2xYSEhtVFBGODN3RXJlUHY0QXVPS1BjdFN4QTdNRlBHRVZtTFlSdGpMU1hLYUYxZE93dW9QWjZCT0lMaTBLd0pkejZJYVZkdg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZWp1ZURPY1pITjlGUWJzQlZVTkJ6WGo2RWF2Q3F6cnozcWJxX3U0VHhtb1NXSFhDeUVCQU5jNUFxSkI4QlhTU2RDOFNHZzYyVFdxbU1FQjVILWNsY0J6U0JhVzBxMzJRUWNoYWdGQnRJdw?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T05:25:48+00:00",
-          "title": "Modhouse Tungsten V1 SS - b stock w/extras - Head-Fi.org"
+          "published_utc": "2026-12-06T05:39:18+00:00",
+          "title": "Closed: [EU] HD800S with xtras - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "3b221f78d213f13b0809d1fc",
+      "id": "190252b1045144a9009f12fa",
       "topic": "wired",
-      "title": "Cloue ESFP - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xVzZTYWJhX3RlVUtCU3J6WEllWUpJX3FxQjFOMEFNYXUyYXJLc2J4NFhKWmpaQ1pDdE1pVFJHdmtnWVEyci02NHJZTXFYZC05TDBPa05QUklFQzA2ZmY0?oc=5",
+      "title": "Musician Pegasus - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRnRWTFN5MmdyNHBUbDBQMktGd21YRklXZGRLN2xKaVJETFdoOXBnREpJQlVibVhfS3RfTzZnRGkxV2NsYWowYVluZ1R1cnhSX0g3Zk1MQnBNSEppUHB0LXNnYm1ST1dqSXhuOQ?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Cloue ESFP Head-Fi.org",
-      "published_utc": "2026-12-04T18:02:58+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Musician Pegasus Head-Fi.org",
+      "published_utc": "2026-12-06T10:40:19+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1593,25 +810,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xVzZTYWJhX3RlVUtCU3J6WEllWUpJX3FxQjFOMEFNYXUyYXJLc2J4NFhKWmpaQ1pDdE1pVFJHdmtnWVEyci02NHJZTXFYZC05TDBPa05QUklFQzA2ZmY0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRnRWTFN5MmdyNHBUbDBQMktGd21YRklXZGRLN2xKaVJETFdoOXBnREpJQlVibVhfS3RfTzZnRGkxV2NsYWowYVluZ1R1cnhSX0g3Zk1MQnBNSEppUHB0LXNnYm1ST1dqSXhuOQ?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:02:58+00:00",
-          "title": "Cloue ESFP - Head-Fi.org"
+          "published_utc": "2026-12-06T10:40:19+00:00",
+          "title": "Musician Pegasus - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "9492faab30034ad1ce977215",
+      "id": "82b8e0bd0964d09af4c125d2",
       "topic": "wired",
-      "title": "LTA MZ3 - Linear Tube Audio MicroZOTL HPA/Preamp/Integrated + TOTL Tube Bundle - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1R1VmJPV3dTOEZjSG5kSlNzSkdvRlR4VGRkMTdCNl9DeXlFS1IxaWJMV0JJNDZPY00tSVNfMVpkUFh0WXJ6REJ0R3FKSHkweVlmSDRzaFNqX282T2hUX0tuVzRweGFMNThQWHR4dWkyV3hpUXZPX3hEUDE0Q2l1RDZOMVRVR0ZMX2JHbk5iNHRDelkzNkhWZjBXQUd4bWtRZGFpRG1yWDhwNVVDbkMyOWk3cktGaXU3a3c?oc=5",
+      "title": "Tubulus Concentus RCA 0.75m - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UbW5tbjBZaVlmOTVTZ0dJN29aR0FVdUlucy1scW15TlJ3cHNiRHVmZ2RsTmhBNkh1aXBtWHRsR1JRM1JjOGFUQVVVdTZEbXJOeXBwQjFhTHJCSERRbWdLZ3pxRFVtX09pSFlnc1oxa0VpRUVvTGxSYjdIRQ?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "LTA MZ3 - Linear Tube Audio MicroZOTL HPA/Preamp/Integrated + TOTL Tube Bundle Head-Fi.org",
-      "published_utc": "2026-12-04T23:35:44+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Tubulus Concentus RCA 0.75m Head-Fi.org",
+      "published_utc": "2026-12-06T14:44:45+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1619,25 +836,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1R1VmJPV3dTOEZjSG5kSlNzSkdvRlR4VGRkMTdCNl9DeXlFS1IxaWJMV0JJNDZPY00tSVNfMVpkUFh0WXJ6REJ0R3FKSHkweVlmSDRzaFNqX282T2hUX0tuVzRweGFMNThQWHR4dWkyV3hpUXZPX3hEUDE0Q2l1RDZOMVRVR0ZMX2JHbk5iNHRDelkzNkhWZjBXQUd4bWtRZGFpRG1yWDhwNVVDbkMyOWk3cktGaXU3a3c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UbW5tbjBZaVlmOTVTZ0dJN29aR0FVdUlucy1scW15TlJ3cHNiRHVmZ2RsTmhBNkh1aXBtWHRsR1JRM1JjOGFUQVVVdTZEbXJOeXBwQjFhTHJCSERRbWdLZ3pxRFVtX09pSFlnc1oxa0VpRUVvTGxSYjdIRQ?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:35:44+00:00",
-          "title": "LTA MZ3 - Linear Tube Audio MicroZOTL HPA/Preamp/Integrated + TOTL Tube Bundle - Head-Fi.org"
+          "published_utc": "2026-12-06T14:44:45+00:00",
+          "title": "Tubulus Concentus RCA 0.75m - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "a145e745c4b306b6fc1c57bf",
+      "id": "de77ec8ad17a56b63b60c1a7",
       "topic": "wired",
-      "title": "PLUSSOUND Copper Fusion Hybrid 8W - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnRpTHZqMHIzNkRXMkF3cXhXNFR5NjFBend5S2wtYXh5bTRrQ3dMeC1QNWNwRGFtOVpoa3JfOU92QXR2LXZ5VEltYnYzZmlVZHdKcGZtRTdBUElNWWNHZFprUDZVYVNfcVJScjBldmJodmZWa3ltUFJXb2N0RFRsbnRDYw?oc=5",
+      "title": "KOSS A550 vs Aune AR3000 or Hifiman Edition XV - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcThVWUw4UTBHN19jS185RUhPWG1uYlJtTEUtN2RlOE1XR1JBTWhXc1FXUEkyMG9hQTFoT1Iyc3lHVS1vazZPZTN6OEJ4UVFLWmNQbHREcHFJZm41MVFacndtV0F1eXBvRHlsSE5SdjFZVUROZG1VNkdXSVUwS0I0V3Z1VGktQnQ4bVlheVBoVUNTNUV1?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "PLUSSOUND Copper Fusion Hybrid 8W Head-Fi.org",
-      "published_utc": "2026-12-05T05:25:48+00:00",
-      "date_jst": "2026-12-05",
+      "description": "KOSS A550 vs Aune AR3000 or Hifiman Edition XV Head-Fi.org",
+      "published_utc": "2026-12-06T10:40:19+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1645,25 +862,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnRpTHZqMHIzNkRXMkF3cXhXNFR5NjFBend5S2wtYXh5bTRrQ3dMeC1QNWNwRGFtOVpoa3JfOU92QXR2LXZ5VEltYnYzZmlVZHdKcGZtRTdBUElNWWNHZFprUDZVYVNfcVJScjBldmJodmZWa3ltUFJXb2N0RFRsbnRDYw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcThVWUw4UTBHN19jS185RUhPWG1uYlJtTEUtN2RlOE1XR1JBTWhXc1FXUEkyMG9hQTFoT1Iyc3lHVS1vazZPZTN6OEJ4UVFLWmNQbHREcHFJZm41MVFacndtV0F1eXBvRHlsSE5SdjFZVUROZG1VNkdXSVUwS0I0V3Z1VGktQnQ4bVlheVBoVUNTNUV1?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T05:25:48+00:00",
-          "title": "PLUSSOUND Copper Fusion Hybrid 8W - Head-Fi.org"
+          "published_utc": "2026-12-06T10:40:19+00:00",
+          "title": "KOSS A550 vs Aune AR3000 or Hifiman Edition XV - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "ee2e528a72a022a090964a8c",
+      "id": "5bcc8f5bfbad194ba1ced4b6",
       "topic": "wired",
-      "title": "Aune AR3000 (Update: Pending Sale) - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmZQWkdmOWtSOVhITU9CUlNQdzB4cThwal9iWWphdWgxX0FjbUVsY1Q5NV92M1VPNDRBN2ZqWk9qa0FBSU1wbXZOVnFiWWxGS0hwX1c2Vll5U2RVMkp5X3padFFhYUszQVZlTlBOdGVQSThma21KUnpnZkgwYlh0bg?oc=5",
+      "title": "Nightjar Singularity - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sRzNSUTVTaU9HdjdleE9kaHJZOU9xMDlfRjNsbXZnQ3R3SnVmWmxlVWVOdGpVcG1TS05oQVZnZlR2SnQxdlNvOWw0YW01NG1uOXRsanhCMmZPQ0pOb0t6MnlTcFZQaGhzWmFYRGJVS2NlUQ?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Aune AR3000 (Update: Pending Sale) Head-Fi.org",
-      "published_utc": "2026-12-04T21:21:57+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Nightjar Singularity Head-Fi.org",
+      "published_utc": "2026-12-06T08:09:43+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1671,25 +888,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmZQWkdmOWtSOVhITU9CUlNQdzB4cThwal9iWWphdWgxX0FjbUVsY1Q5NV92M1VPNDRBN2ZqWk9qa0FBSU1wbXZOVnFiWWxGS0hwX1c2Vll5U2RVMkp5X3padFFhYUszQVZlTlBOdGVQSThma21KUnpnZkgwYlh0bg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sRzNSUTVTaU9HdjdleE9kaHJZOU9xMDlfRjNsbXZnQ3R3SnVmWmxlVWVOdGpVcG1TS05oQVZnZlR2SnQxdlNvOWw0YW01NG1uOXRsanhCMmZPQ0pOb0t6MnlTcFZQaGhzWmFYRGJVS2NlUQ?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T21:21:57+00:00",
-          "title": "Aune AR3000 (Update: Pending Sale) - Head-Fi.org"
+          "published_utc": "2026-12-06T08:09:43+00:00",
+          "title": "Nightjar Singularity - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "0b8c27e7976b58e75cadffef",
+      "id": "3203998c76e28a2cf22cf3b3",
       "topic": "wired",
-      "title": "Focal Elegia - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UX2RqSVBPY255Y184Sm5sRGZlQnFNM0ZyUHdDWl9UOThMbzR3Sndsd051U0N4NkswSHVvYnJSMDlIZnZvNE9NUE8yZVdkajYyNzJ6TmFOQUh5WTlNMERUYjVPbXNyV1U?oc=5",
+      "title": "Audirect 4.4mm interconnect cable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPek1kNkJkelZuQUcyM0tQZG9vanBxa1NtWk1DbTR3cEhROExud3J1S0E4VzF6akpOZlRLUF9NTHNQcVNfTFZuUXdteklKVG5DdTI2RUNLWTBWcXdPdUhaUWhPbTFIemF4N0ZmaDJRRzJRczZJMVFFX2ozSmFHeFJHMUgwTQ?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Focal Elegia Head-Fi.org",
-      "published_utc": "2026-12-05T08:44:59+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Audirect 4.4mm interconnect cable Head-Fi.org",
+      "published_utc": "2026-12-06T10:40:19+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1697,25 +914,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UX2RqSVBPY255Y184Sm5sRGZlQnFNM0ZyUHdDWl9UOThMbzR3Sndsd051U0N4NkswSHVvYnJSMDlIZnZvNE9NUE8yZVdkajYyNzJ6TmFOQUh5WTlNMERUYjVPbXNyV1U?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPek1kNkJkelZuQUcyM0tQZG9vanBxa1NtWk1DbTR3cEhROExud3J1S0E4VzF6akpOZlRLUF9NTHNQcVNfTFZuUXdteklKVG5DdTI2RUNLWTBWcXdPdUhaUWhPbTFIemF4N0ZmaDJRRzJRczZJMVFFX2ozSmFHeFJHMUgwTQ?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:44:59+00:00",
-          "title": "Focal Elegia - Head-Fi.org"
+          "published_utc": "2026-12-06T10:40:19+00:00",
+          "title": "Audirect 4.4mm interconnect cable - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "b8c0692b4f0ac3a10326e43a",
+      "id": "905367416c7d0898f78c9934",
       "topic": "wired",
-      "title": "iBasso AMP18 - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43MkdoYVhnOGRoTFJtLU1TVXpWQUdjTDhISG1aYVJoakU3T3BqcV9TaHJ1SS1OTFRPWjVRdnA0SS1IUk9mTEdFNThnYWxlQXgzTk1KOHlFZzRzUHRWZzVvWlFHYlNiZWc?oc=5",
+      "title": "Mark Levinson No.39 CD player - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TWlGSGdQeW9vYjRIWkY3QUxJSDlKdHRKa1p6Rlc4UEl4dUZtUVBoVjlfZ3pnSndUS3VWcU5Dd3VuNWxHM1UtWG51SnJyaTJjNndMNDVnZVF5bjhwSFIyNEJySEJWQkRNSkE3R2Y1alZEc05FbXRKbXN0dm54QQ?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "iBasso AMP18 Head-Fi.org",
-      "published_utc": "2026-12-04T23:35:44+00:00",
-      "date_jst": "2026-12-05",
+      "description": "Mark Levinson No.39 CD player Head-Fi.org",
+      "published_utc": "2026-12-06T08:41:38+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1723,25 +940,207 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43MkdoYVhnOGRoTFJtLU1TVXpWQUdjTDhISG1aYVJoakU3T3BqcV9TaHJ1SS1OTFRPWjVRdnA0SS1IUk9mTEdFNThnYWxlQXgzTk1KOHlFZzRzUHRWZzVvWlFHYlNiZWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TWlGSGdQeW9vYjRIWkY3QUxJSDlKdHRKa1p6Rlc4UEl4dUZtUVBoVjlfZ3pnSndUS3VWcU5Dd3VuNWxHM1UtWG51SnJyaTJjNndMNDVnZVF5bjhwSFIyNEJySEJWQkRNSkE3R2Y1alZEc05FbXRKbXN0dm54QQ?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:35:44+00:00",
-          "title": "iBasso AMP18 - Head-Fi.org"
+          "published_utc": "2026-12-06T08:41:38+00:00",
+          "title": "Mark Levinson No.39 CD player - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "38398b33f0d983f7ba38ca23",
-      "topic": "portable_dac",
-      "title": "News About the Hifi Earphones, Music Player, DAC and Amplifier - HiFiGo",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDTXRyeFVCcTF6WGxSdU9GcXdaWUJOdzdnMTNHeGt3RXpMeHR5NDE1QTRVLThMZndwdUQ3ZXRjRTMyZkJZU0FGb09mTDluc0d3VklrY2ZqZU9QWmFYbEM2M1JSVGdza3ZaWENZ?oc=5",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "News About the Hifi Earphones, Music Player, DAC and Amplifier HiFiGo",
-      "published_utc": "2026-12-05T04:18:09+00:00",
-      "date_jst": "2026-12-05",
+      "id": "3b987ff7f9ffd6f06cd6edcd",
+      "topic": "wired",
+      "title": "Onkyo SN-1 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SdnhCdVN0bU5PZUNHd2R5UUtmU3k1OVJuMlgwcy1XU3pkay13akRXbTZCRjFZTEVvNmI3dEpPQzkwOVF3QnAxQmQxOWJ0Q21aeGdyRkY5SzkxSmhZQmZOVDBSWmM?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Onkyo SN-1 Head-Fi.org",
+      "published_utc": "2026-12-06T05:39:18+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SdnhCdVN0bU5PZUNHd2R5UUtmU3k1OVJuMlgwcy1XU3pkay13akRXbTZCRjFZTEVvNmI3dEpPQzkwOVF3QnAxQmQxOWJ0Q21aeGdyRkY5SzkxSmhZQmZOVDBSWmM?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T05:39:18+00:00",
+          "title": "Onkyo SN-1 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "123abddd578da6aae68f45cb",
+      "topic": "wired",
+      "title": "Quill Acoustics Karma - pristine condition - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDA3akdpSHRxS2JXVjhmRUo4d3plZVpZNmNaeVNaN3pPTkxVaEUwalhmdkJvZ2VuZnRuVmc2UUNCcTM5YTd3bUNuakQ1dVhUbjc0ckZ2UWY3MnhMT3BwdkdmTUFSVjlRNVhXOHlHLTc5b2dUSDhNVENjMU5yalowVjZiZUh1TWxqWFhrWg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Quill Acoustics Karma - pristine condition Head-Fi.org",
+      "published_utc": "2026-12-05T17:51:55+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDA3akdpSHRxS2JXVjhmRUo4d3plZVpZNmNaeVNaN3pPTkxVaEUwalhmdkJvZ2VuZnRuVmc2UUNCcTM5YTd3bUNuakQ1dVhUbjc0ckZ2UWY3MnhMT3BwdkdmTUFSVjlRNVhXOHlHLTc5b2dUSDhNVENjMU5yalowVjZiZUh1TWxqWFhrWg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T17:51:55+00:00",
+          "title": "Quill Acoustics Karma - pristine condition - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6df15cd30e3e3fc25292267f",
+      "topic": "wired",
+      "title": "Letshuoer Cadenza 4 1DD+3BA - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KS2VHbm96TzhiZE05UndpWG5rSkV3a2luLVJnazUydHZUUkpFRHBhT3gwMWJVMVh2eGY1SHZDbFJwM2xSaDZkMWx0dzVJdmNQbjBjeWF5b3dNS0F1LUk5TFVuWFVVS1FBMm9ZeFBibXpzTzJFLWxSZXpWaw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Letshuoer Cadenza 4 1DD+3BA Head-Fi.org",
+      "published_utc": "2026-12-05T23:37:50+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KS2VHbm96TzhiZE05UndpWG5rSkV3a2luLVJnazUydHZUUkpFRHBhT3gwMWJVMVh2eGY1SHZDbFJwM2xSaDZkMWx0dzVJdmNQbjBjeWF5b3dNS0F1LUk5TFVuWFVVS1FBMm9ZeFBibXpzTzJFLWxSZXpWaw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T23:37:50+00:00",
+          "title": "Letshuoer Cadenza 4 1DD+3BA - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3a94a1afa1ea7f08e01d8e45",
+      "topic": "wired",
+      "title": "Kiwi Ears Astral 1DD+6BA - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ORDdBUjd4VlhNUVRReXFrdURQRHRzQVZOUDRUOEtxaWRvMXNRTFNXa0lUUGpTV1dUcHFOblBaN1hOZzktem05cm1EMVhSUGQtdmtBWTdZRzhKOFI0bGRaanczaXFwNXgwUU5OVlVNT2FpQUlfVzQ4?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Kiwi Ears Astral 1DD+6BA Head-Fi.org",
+      "published_utc": "2026-12-05T23:37:50+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ORDdBUjd4VlhNUVRReXFrdURQRHRzQVZOUDRUOEtxaWRvMXNRTFNXa0lUUGpTV1dUcHFOblBaN1hOZzktem05cm1EMVhSUGQtdmtBWTdZRzhKOFI0bGRaanczaXFwNXgwUU5OVlVNT2FpQUlfVzQ4?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T23:37:50+00:00",
+          "title": "Kiwi Ears Astral 1DD+6BA - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "695c04c12c508bb2b6a39da9",
+      "topic": "wired",
+      "title": "ZiiGaat x B_Media Jade 1DD+2BA+2MP+1MEMS - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3pVWEV3a1k3QzYyaTcwekdIU3BtUFpCLWtqUnNNOU5IN2NtaE5VQTV6NXpRd3JfQ0pHSmd6YzRWNWFSMW9Sc3NOOHBQY1RqUmZ1MVdfUHlsWnlTQWdaM2lJWkJwZFRxVDVQalFfYTVSZWt2SnhmeE91ZTBST2NPY3N1UUdXa1ZoVEcySA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZiiGaat x B_Media Jade 1DD+2BA+2MP+1MEMS Head-Fi.org",
+      "published_utc": "2026-12-05T23:37:50+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3pVWEV3a1k3QzYyaTcwekdIU3BtUFpCLWtqUnNNOU5IN2NtaE5VQTV6NXpRd3JfQ0pHSmd6YzRWNWFSMW9Sc3NOOHBQY1RqUmZ1MVdfUHlsWnlTQWdaM2lJWkJwZFRxVDVQalFfYTVSZWt2SnhmeE91ZTBST2NPY3N1UUdXa1ZoVEcySA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T23:37:50+00:00",
+          "title": "ZiiGaat x B_Media Jade 1DD+2BA+2MP+1MEMS - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3abbf774c0e0b8e6a291b968",
+      "topic": "wired",
+      "title": "Audio Technica ATH ADX-3000 w Extras $675 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHozRkJ3NHFDdFZKdENoeEQ1WWVjRUZDeWZmZnZpcEhjUXY2Tkp3QVltVDJYUHZCYkJhV2ViS0lRVVZzNkU1dGstTTRvQWctSGVjV2wxMmYycGhNVFpvZVFiNHpNWndxQ19GVFZwRkpfc2tLM1pPQU5xWDdjOWtnV2FFX0VIYTB5MXNGOQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Audio Technica ATH ADX-3000 w Extras $675 Head-Fi.org",
+      "published_utc": "2026-12-05T23:55:54+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHozRkJ3NHFDdFZKdENoeEQ1WWVjRUZDeWZmZnZpcEhjUXY2Tkp3QVltVDJYUHZCYkJhV2ViS0lRVVZzNkU1dGstTTRvQWctSGVjV2wxMmYycGhNVFpvZVFiNHpNWndxQ19GVFZwRkpfc2tLM1pPQU5xWDdjOWtnV2FFX0VIYTB5MXNGOQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T23:55:54+00:00",
+          "title": "Audio Technica ATH ADX-3000 w Extras $675 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d3cab62ade858a33c540bf36",
+      "topic": "wired",
+      "title": "Meze empyrean 2 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05c0ZMcmtiX3JxSDdsRG5HbkVjNS1rVXlZdjlkcmQ1c3N1Znl2bGRXMGpxMW01UUFzX3hFSUxBNVdkN2F2MVJ0dzFERUQxSW9Oc29TZzl2WWJJSjlfa09VcUpxTFZrM0E0TEpr?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Meze empyrean 2 Head-Fi.org",
+      "published_utc": "2026-12-06T02:12:27+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05c0ZMcmtiX3JxSDdsRG5HbkVjNS1rVXlZdjlkcmQ1c3N1Znl2bGRXMGpxMW01UUFzX3hFSUxBNVdkN2F2MVJ0dzFERUQxSW9Oc29TZzl2WWJJSjlfa09VcUpxTFZrM0E0TEpr?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T02:12:27+00:00",
+          "title": "Meze empyrean 2 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "de14c5075e1719c76017f2aa",
+      "topic": "tws",
+      "title": "VE Slim Metal Ti (4.4mm) Earbuds - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02ZGR0RW5uMGF2d3ItQUNHdHBfVzlsUUk5RzlNUkdDUkZ2V0RjTVhWc09fRlRmbjd2VndTNV9OLXB6eGo0VmREUWtUa1VBMDBjaE95S3BqZTZBYTBaMVpXYzJlclRJN2pVQTI3MFlSbHdHVDhBOFo1RlNsYnhQclk?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "VE Slim Metal Ti (4.4mm) Earbuds Head-Fi.org",
+      "published_utc": "2026-12-06T05:39:18+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1749,363 +1148,25 @@
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDTXRyeFVCcTF6WGxSdU9GcXdaWUJOdzdnMTNHeGt3RXpMeHR5NDE1QTRVLThMZndwdUQ3ZXRjRTMyZkJZU0FGb09mTDluc0d3VklrY2ZqZU9QWmFYbEM2M1JSVGdza3ZaWENZ?oc=5",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02ZGR0RW5uMGF2d3ItQUNHdHBfVzlsUUk5RzlNUkdDUkZ2V0RjTVhWc09fRlRmbjd2VndTNV9OLXB6eGo0VmREUWtUa1VBMDBjaE95S3BqZTZBYTBaMVpXYzJlclRJN2pVQTI3MFlSbHdHVDhBOFo1RlNsYnhQclk?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T04:18:09+00:00",
-          "title": "News About the Hifi Earphones, Music Player, DAC and Amplifier - HiFiGo"
+          "published_utc": "2026-12-06T05:39:18+00:00",
+          "title": "VE Slim Metal Ti (4.4mm) Earbuds - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "73bd9c1ed2fd46f64611186d",
+      "id": "a7a219207437028fa320a910",
       "topic": "wired",
-      "title": "FiiO K13 ESS Review - Headfonics",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wNU8wT0EyclBzV0p0R2RkQW5YLXFYci1kZnFTb1FpSE1GOUtkdGxtbFlBakFvMFltY2p3MWdUeEs2MHZPZ1FYb2YwWEZJOXdQZGxpMGNB?oc=5",
-      "source": "Headfonics",
-      "publisher": "Headfonics",
-      "description": "FiiO K13 ESS Review Headfonics",
-      "published_utc": "2026-12-05T10:54:56+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wNU8wT0EyclBzV0p0R2RkQW5YLXFYci1kZnFTb1FpSE1GOUtkdGxtbFlBakFvMFltY2p3MWdUeEs2MHZPZ1FYb2YwWEZJOXdQZGxpMGNB?oc=5",
-          "source": "Headfonics",
-          "publisher": "Headfonics",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T10:54:56+00:00",
-          "title": "FiiO K13 ESS Review - Headfonics"
-        }
-      ]
-    },
-    {
-      "id": "c23bcb94676c8decf5c9a733",
-      "topic": "wired",
-      "title": "Astral Acoustics × Alpha Omega Project TTG First Impressions: A Solid Tribrid Under $1,000 - MusicTeck",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlpDMFpQR3g5RWR2aUR1clRjQ21QT2Etck5FTHVCUE1zbi15TDNtNVRsRXZMMzFKQ09TWmxMSThfdHVrcGM4TGx5Y3FiNldDUGdiM2R4ZXkzVGkzcUJyMTNJMzdJYmpZajJXaTYtM0V1WmdDRXQ4Q3pxdFBmQ0RzWkNrUm53ajZQanV6a2NqRENEbl9rY0gzNHdTR1JaVkJaVjBKdTNpNHcwNF9vUXF2Z0x3NDdDTVJ4a0NKckxrcXkxSWdwN2RpT3cyOTN3dw?oc=5",
-      "source": "MusicTeck",
-      "publisher": "MusicTeck",
-      "description": "Astral Acoustics × Alpha Omega Project TTG First Impressions: A Solid Tribrid Under $1,000 MusicTeck",
-      "published_utc": "2026-12-04T20:55:35+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlpDMFpQR3g5RWR2aUR1clRjQ21QT2Etck5FTHVCUE1zbi15TDNtNVRsRXZMMzFKQ09TWmxMSThfdHVrcGM4TGx5Y3FiNldDUGdiM2R4ZXkzVGkzcUJyMTNJMzdJYmpZajJXaTYtM0V1WmdDRXQ4Q3pxdFBmQ0RzWkNrUm53ajZQanV6a2NqRENEbl9rY0gzNHdTR1JaVkJaVjBKdTNpNHcwNF9vUXF2Z0x3NDdDTVJ4a0NKckxrcXkxSWdwN2RpT3cyOTN3dw?oc=5",
-          "source": "MusicTeck",
-          "publisher": "MusicTeck",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T20:55:35+00:00",
-          "title": "Astral Acoustics × Alpha Omega Project TTG First Impressions: A Solid Tribrid Under $1,000 - MusicTeck"
-        }
-      ]
-    },
-    {
-      "id": "f40887f1db427171a7672410",
-      "topic": "tws",
-      "title": "Google AI Ultra users cry foul over 40% cut to usage limits - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jWm10dTFMb1VfTEtDbkxfbC1rMlZSd1J2WFMzQkhPVWV6ZmJ4MnBpSmVDazdsV3ByQ2dfeF9mWWRwd0tnNzdXMDZmWFhiWTQ1VU1OcnBRQUJCNkd6bDFSMTFIUzBnM0xPV2F1T01aWE9oWkpjbkFzOU4td2R1dw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google AI Ultra users cry foul over 40% cut to usage limits Android Authority",
-      "published_utc": "2026-12-04T22:40:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jWm10dTFMb1VfTEtDbkxfbC1rMlZSd1J2WFMzQkhPVWV6ZmJ4MnBpSmVDazdsV3ByQ2dfeF9mWWRwd0tnNzdXMDZmWFhiWTQ1VU1OcnBRQUJCNkd6bDFSMTFIUzBnM0xPV2F1T01aWE9oWkpjbkFzOU4td2R1dw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:40:00+00:00",
-          "title": "Google AI Ultra users cry foul over 40% cut to usage limits - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "45b984addda7accc29cab524",
-      "topic": "tws",
-      "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVzZMVW5yNmFfa0dtbTExVmVyZU5fQlN1NFVJdjRTZG1OUjFMLVJRRFpzRTR3WmhFM3RGeHR4TW5fLU5qc2V6R1JyazBtUVBiU1BJTmR6aEZpbmZ5QVR3akU2TjY0dzcxbnlV?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new Android Authority",
-      "published_utc": "2026-12-04T20:43:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVzZMVW5yNmFfa0dtbTExVmVyZU5fQlN1NFVJdjRTZG1OUjFMLVJRRFpzRTR3WmhFM3RGeHR4TW5fLU5qc2V6R1JyazBtUVBiU1BJTmR6aEZpbmZ5QVR3akU2TjY0dzcxbnlV?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T20:43:00+00:00",
-          "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "26190654737fe6be676d3ffa",
-      "topic": "tws",
-      "title": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmlaWFlFSGhoOFZ0ZVNISmlPS05pTFlRbk1qQ3pnRmhUNVVxT3F4UUFUVGY3R3g0eWlUWGZYc2dSTU50WHh2UEU3SGhYeTFGRS1iVHRBSUVMbmpYcnNoUkNZY3o5dFU2UVpObUI1cm9zV2lNaEhDdmJVRnVpbWl1U01Ra2NCb0ZaUkZhTTR6cU4?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing Android Authority",
-      "published_utc": "2026-12-04T19:50:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmlaWFlFSGhoOFZ0ZVNISmlPS05pTFlRbk1qQ3pnRmhUNVVxT3F4UUFUVGY3R3g0eWlUWGZYc2dSTU50WHh2UEU3SGhYeTFGRS1iVHRBSUVMbmpYcnNoUkNZY3o5dFU2UVpObUI1cm9zV2lNaEhDdmJVRnVpbWl1U01Ra2NCb0ZaUkZhTTR6cU4?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T19:50:00+00:00",
-          "title": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "c120341d90c23e7a8b428679",
-      "topic": "tws",
-      "title": "Google just changed how Android 18 will be released, and here's the full timeline - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVczcUlDVlphS1A4Ukt3OURoLTNfR0h1RmF0RW9VVHdyd3FicHZIX2FWNndMYVFxa2U2MEFSTmpJWXM1ZzhybGRZRkdWSHdPalRwOVBGcHFTNk9pQ3BDaW1ZdElScTFtcGVJeDVoWEhWMEFXTmNLdDJtYUh6MUVLUm01YUo?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google just changed how Android 18 will be released, and here's the full timeline Android Authority",
-      "published_utc": "2026-12-05T07:33:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVczcUlDVlphS1A4Ukt3OURoLTNfR0h1RmF0RW9VVHdyd3FicHZIX2FWNndMYVFxa2U2MEFSTmpJWXM1ZzhybGRZRkdWSHdPalRwOVBGcHFTNk9pQ3BDaW1ZdElScTFtcGVJeDVoWEhWMEFXTmNLdDJtYUh6MUVLUm01YUo?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T07:33:00+00:00",
-          "title": "Google just changed how Android 18 will be released, and here's the full timeline - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "7cd1e49e23924a8ffb700901",
-      "topic": "tws",
-      "title": "Chrome’s auto browse feature is coming to the cheaper AI Plus tier - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSk13eVR3WVpWX3dkR0VyNnlTeUNuX2tMYzZjUUoyVl9Fc1BUYjQ1QktWdTRhaFhaWGpVdVhaNFU0UklZOW1HSzh5ZWhLUHJFTlBQVWtZWFdpT1lTbFB4TWZSR1NnaXIyWUduMlNzUmYyVy1KOE83Y21JV1NyMWtjRlAySHVJZw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Chrome’s auto browse feature is coming to the cheaper AI Plus tier Android Authority",
-      "published_utc": "2026-12-04T16:24:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSk13eVR3WVpWX3dkR0VyNnlTeUNuX2tMYzZjUUoyVl9Fc1BUYjQ1QktWdTRhaFhaWGpVdVhaNFU0UklZOW1HSzh5ZWhLUHJFTlBQVWtZWFdpT1lTbFB4TWZSR1NnaXIyWUduMlNzUmYyVy1KOE83Y21JV1NyMWtjRlAySHVJZw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:24:00+00:00",
-          "title": "Chrome’s auto browse feature is coming to the cheaper AI Plus tier - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "9a84aa665c03ad1b2dd22b52",
-      "topic": "tws",
-      "title": "T-Mobile Pixel users are getting their November and December updates at once - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3NYOVhHampicDhGbDRpZEdmRTRBaVNyQlE4bFN6ZXFUVS1ONjF4UXVGWTQxSkx4bk82dlBjSm96czBTMWVzVWZMLUI5QnNOZ0pGUXl4amVZb2RDbjg4Q1A5dy1KNDVCM2NRMmpMbWNySGFIU3FYQUMya2JwSXJoeDBWVU5UOVJhRW9yaVY2OVZTLWc?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "T-Mobile Pixel users are getting their November and December updates at once Android Authority",
-      "published_utc": "2026-12-04T21:21:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3NYOVhHampicDhGbDRpZEdmRTRBaVNyQlE4bFN6ZXFUVS1ONjF4UXVGWTQxSkx4bk82dlBjSm96czBTMWVzVWZMLUI5QnNOZ0pGUXl4amVZb2RDbjg4Q1A5dy1KNDVCM2NRMmpMbWNySGFIU3FYQUMya2JwSXJoeDBWVU5UOVJhRW9yaVY2OVZTLWc?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T21:21:00+00:00",
-          "title": "T-Mobile Pixel users are getting their November and December updates at once - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "42ab9dcb5ed6aa7db637c52f",
-      "topic": "tws",
-      "title": "Samsung Galaxy A18 5G may debut in 3 familiar colors - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1JMWmtGZmx2REFTS1RJUEZZclRMb244aE5PcnN1cklMcHBhNGZfX1R3NkwwUjlzQlBYd3VwUkgtNVFULTVmMExjZFFkVjE2bTBmSUJnVWhGa1ZXSkdTQW1fVVZFanY2RWpSdF9hcmdzRGgyMmZJcUh2RFVSNmJzMg?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Samsung Galaxy A18 5G may debut in 3 familiar colors Android Authority",
-      "published_utc": "2026-12-04T16:45:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1JMWmtGZmx2REFTS1RJUEZZclRMb244aE5PcnN1cklMcHBhNGZfX1R3NkwwUjlzQlBYd3VwUkgtNVFULTVmMExjZFFkVjE2bTBmSUJnVWhGa1ZXSkdTQW1fVVZFanY2RWpSdF9hcmdzRGgyMmZJcUh2RFVSNmJzMg?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:45:00+00:00",
-          "title": "Samsung Galaxy A18 5G may debut in 3 familiar colors - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "e42c0dbd954b6ada083c0b23",
-      "topic": "tws",
-      "title": "Android 18's dessert codename is a Japanese treat you've probably never tried - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjhyUVFqeTRvQlJmUHR2bHZXVEZmdUFXMjdfTWIwLXBRSWl2ZkI3TkRKQ2dnSDJicm9QSEl6MkRySTVjWG1ONDg2Und0LXZXbWpXd2xHYmFRM3NySHZIM292LUlnbzRTNWZkZ04wVkl3UG9CSlNvMUQ2SDNCVzZaNVNDUQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Android 18's dessert codename is a Japanese treat you've probably never tried Android Authority",
-      "published_utc": "2026-12-05T08:48:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjhyUVFqeTRvQlJmUHR2bHZXVEZmdUFXMjdfTWIwLXBRSWl2ZkI3TkRKQ2dnSDJicm9QSEl6MkRySTVjWG1ONDg2Und0LXZXbWpXd2xHYmFRM3NySHZIM292LUlnbzRTNWZkZ04wVkl3UG9CSlNvMUQ2SDNCVzZaNVNDUQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:48:00+00:00",
-          "title": "Android 18's dessert codename is a Japanese treat you've probably never tried - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "3002b6fef5090563b5f0c2f6",
-      "topic": "tws",
-      "title": "How do you create stereo pair/home theater group? - JBL",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0x0ZmxXM0xwQ0J2YkJQQjgzcEItMG9uUFhzUU5RNm50NXAycW5QdmFxYTZzYlhWaGdGaFRvRU1qN0ltbUR3NVA4RzV4T0lKMjZSeTM2MFZxZmpEbU9rYS1kTGtSR3pjOUJPbV9BdzZkSW1wU2p1MzRlR2plb3Z3U0xiZmUtQkUwYlJqYW5pSUNlU0p0WFlOZDcyLVE1ZXY5Wjh4aFl0Y0dEZ1lFemFfMl9uNkM?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "How do you create stereo pair/home theater group? JBL",
-      "published_utc": "2026-12-05T01:25:03+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0x0ZmxXM0xwQ0J2YkJQQjgzcEItMG9uUFhzUU5RNm50NXAycW5QdmFxYTZzYlhWaGdGaFRvRU1qN0ltbUR3NVA4RzV4T0lKMjZSeTM2MFZxZmpEbU9rYS1kTGtSR3pjOUJPbV9BdzZkSW1wU2p1MzRlR2plb3Z3U0xiZmUtQkUwYlJqYW5pSUNlU0p0WFlOZDcyLVE1ZXY5Wjh4aFl0Y0dEZ1lFemFfMl9uNkM?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T01:25:03+00:00",
-          "title": "How do you create stereo pair/home theater group? - JBL"
-        }
-      ]
-    },
-    {
-      "id": "dd60bc9941d8b1e2907e2fc5",
-      "topic": "tws",
-      "title": "LINE App doesn't transfer audio signal to BMW Bluetooth connect - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xanljOE5WTDRDVy1YUVdadVR1RXJPY3BtcFNtd1ZhdlctVGJkc0UyS1ExeFg5V2s4LWdHTE1lLTQ4RHBHcTN4OG5iWUFyMWZXOFZBcU1HWkZZX1V5VGFia3g3Q1ZEVUU?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "LINE App doesn't transfer audio signal to BMW Bluetooth connect OnePlus Community",
-      "published_utc": "2026-12-05T07:25:23+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xanljOE5WTDRDVy1YUVdadVR1RXJPY3BtcFNtd1ZhdlctVGJkc0UyS1ExeFg5V2s4LWdHTE1lLTQ4RHBHcTN4OG5iWUFyMWZXOFZBcU1HWkZZX1V5VGFia3g3Q1ZEVUU?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T07:25:23+00:00",
-          "title": "LINE App doesn't transfer audio signal to BMW Bluetooth connect - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "e5529f76f1ed8e6b38d2bb23",
-      "topic": "tws",
-      "title": "Onenote problems in Android 17 - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWThaV29mU2hORVRiN0lBSjFUX1ZpUkhtUVh5RjhDOEIyeWY0amxyTUVVem04QTl3d2dpSFVDbWZ2SGE3YWlibVBRY2NKcE1JZU9tcWdJdnk0S09HaG1BZ3YxU25uWWc?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Onenote problems in Android 17 OnePlus Community",
-      "published_utc": "2026-12-05T01:28:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWThaV29mU2hORVRiN0lBSjFUX1ZpUkhtUVh5RjhDOEIyeWY0amxyTUVVem04QTl3d2dpSFVDbWZ2SGE3YWlibVBRY2NKcE1JZU9tcWdJdnk0S09HaG1BZ3YxU25uWWc?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T01:28:00+00:00",
-          "title": "Onenote problems in Android 17 - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "ac732f5e76f3eb4fdc970c72",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones - uk.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lT0haVUlQSER2NU1OYk5RdjB6ZXpocnpKYkJlazJCZTc3c0trZmFDLTUyeC1aU1NFVFpqVDBaWGpnTkdRelBwREZFVjE1b3c5dGNFUVB5cTNXNjdfVHZvSEVZYXp1VzJ6SnJv?oc=5",
-      "source": "Sennheiser",
-      "publisher": "uk.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones uk.sennheiser-hearing.com",
-      "published_utc": "2026-12-05T07:56:46+00:00",
-      "date_jst": "2026-12-05",
+      "title": "Dali IO-12 Headphones - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtY283ZmJXUlNsbEtoQ1RsSTdJWnZycmpPRVV4UEZNNFg0bllPMHdETzVLM2k3bEFsbldMNXFoVkFFZllXcExnczk0QjROTS1CSC1RSV9pWnN6dWs0VDZkNS1ZRDY5TDh6bDR2U3h2RXZFc00?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Dali IO-12 Headphones Head-Fi.org",
+      "published_utc": "2026-12-06T08:41:38+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -2113,338 +1174,25 @@
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lT0haVUlQSER2NU1OYk5RdjB6ZXpocnpKYkJlazJCZTc3c0trZmFDLTUyeC1aU1NFVFpqVDBaWGpnTkdRelBwREZFVjE1b3c5dGNFUVB5cTNXNjdfVHZvSEVZYXp1VzJ6SnJv?oc=5",
-          "source": "Sennheiser",
-          "publisher": "uk.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T07:56:46+00:00",
-          "title": "Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones - uk.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
-      "id": "d570ab3ea7180bcd5829cfd5",
-      "topic": "wired",
-      "title": "Gladiator Cables 2-pin IEM cable - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZng3Tmc1R3hZbk5lOTBiODY1c3RTclhId0U4NjNpOGVWaVFLNjJLWDRtX0RqWkFxdXNKdHNOME00eXpEUTRRVVlmaHpOd3NwSUJndWFsUllSQ3g1WHNTTS1mZDN0VzNna0tNVjFBNTlIX2p2cVZMX1VwcGdYNk44RDRn?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Gladiator Cables 2-pin IEM cable Head-Fi.org",
-      "published_utc": "2026-12-05T14:47:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZng3Tmc1R3hZbk5lOTBiODY1c3RTclhId0U4NjNpOGVWaVFLNjJLWDRtX0RqWkFxdXNKdHNOME00eXpEUTRRVVlmaHpOd3NwSUJndWFsUllSQ3g1WHNTTS1mZDN0VzNna0tNVjFBNTlIX2p2cVZMX1VwcGdYNk44RDRn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtY283ZmJXUlNsbEtoQ1RsSTdJWnZycmpPRVV4UEZNNFg0bllPMHdETzVLM2k3bEFsbldMNXFoVkFFZllXcExnczk0QjROTS1CSC1RSV9pWnN6dWs0VDZkNS1ZRDY5TDh6bDR2U3h2RXZFc00?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T14:47:00+00:00",
-          "title": "Gladiator Cables 2-pin IEM cable - Head-Fi.org"
+          "published_utc": "2026-12-06T08:41:38+00:00",
+          "title": "Dali IO-12 Headphones - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "b3d180bb04ddc07123b47e24",
-      "topic": "wired",
-      "title": "【KBEAR Obsidian】Graphene & 6N OCC Hybrid Conductor Upgraded Cable - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTJ5SndzM0dEWVJLclUwcFJhcHg2STFYbmtMLWdUNnRmZnVQb2JfRnZRTG5VcXFENGV4RHZXWnpxa3poNVIyX2hIWnlidjc1VGgxMWx1UGlTcXVhbjRTN0g0Q1BrdW1QYjVoQ0FqdHFVU0VhdnRXSHdsN2M5NWFsRjVXQU1vVnd1VkdZUlZxZE9pSE9keWdQdEp6YmFSbkprbHlBcXA2bnlHZzhScGtvTElGcm9NYTEzdzViTUVoS1pBal9Q?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "【KBEAR Obsidian】Graphene & 6N OCC Hybrid Conductor Upgraded Cable - Reviews Head-Fi.org",
-      "published_utc": "2026-12-04T15:01:35+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTJ5SndzM0dEWVJLclUwcFJhcHg2STFYbmtMLWdUNnRmZnVQb2JfRnZRTG5VcXFENGV4RHZXWnpxa3poNVIyX2hIWnlidjc1VGgxMWx1UGlTcXVhbjRTN0g0Q1BrdW1QYjVoQ0FqdHFVU0VhdnRXSHdsN2M5NWFsRjVXQU1vVnd1VkdZUlZxZE9pSE9keWdQdEp6YmFSbkprbHlBcXA2bnlHZzhScGtvTElGcm9NYTEzdzViTUVoS1pBal9Q?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T15:01:35+00:00",
-          "title": "【KBEAR Obsidian】Graphene & 6N OCC Hybrid Conductor Upgraded Cable - Reviews - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "d1490cd356cb5b8abbdddde3",
-      "topic": "portable_dac",
-      "title": "XDUOO TA-32 - ROHM DAC & RCA NOS tubes - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUtuYWphc3ZNZXNMblQ2R0ZJRWhNTlltbG9CNW12emFWZWdjeXY0eUI3ekl2c2Z0Ni1rN0g5U3d3Q2VFS3RwUXJCdlBzeDRVU1I2YUdTdnZvTXJUVHdmcGtTM1NsckQwMExZUmZhazJMRUlCLXdkekJweEY0blBOclBMOE4?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "XDUOO TA-32 - ROHM DAC & RCA NOS tubes Head-Fi.org",
-      "published_utc": "2026-12-05T14:30:56+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUtuYWphc3ZNZXNMblQ2R0ZJRWhNTlltbG9CNW12emFWZWdjeXY0eUI3ekl2c2Z0Ni1rN0g5U3d3Q2VFS3RwUXJCdlBzeDRVU1I2YUdTdnZvTXJUVHdmcGtTM1NsckQwMExZUmZhazJMRUlCLXdkekJweEY0blBOclBMOE4?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T14:30:56+00:00",
-          "title": "XDUOO TA-32 - ROHM DAC & RCA NOS tubes - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "ba0796701cb469faff015482",
-      "topic": "wired",
-      "title": "【KBEAR Obsidian】Graphene & 6N OCC Hybrid Conductor Upgraded Cable - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0FMbXh4MWVJaEc4eEdnSVRaQ3A2SGpuczF0eGMtc21ETTluQnNXdDQ4bUZaVTg3LUlqWmNYaTRGaHdCVVBIN2JUNUMxcU5tUWRGVWEyQ1gzUUliVk5fYm8zNklyVHRlVkNVTk1XeXVja2ppMVZka2ZMU3hxMkZzSGw5bGNYV2huV0hDTFhYSUx0aThOTmREV3FZZ2VUNXJNSU9jMTFCMWZvNHpNeVE5MXRIejlBZldFZHU4?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "【KBEAR Obsidian】Graphene & 6N OCC Hybrid Conductor Upgraded Cable Head-Fi.org",
-      "published_utc": "2026-12-04T15:01:35+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0FMbXh4MWVJaEc4eEdnSVRaQ3A2SGpuczF0eGMtc21ETTluQnNXdDQ4bUZaVTg3LUlqWmNYaTRGaHdCVVBIN2JUNUMxcU5tUWRGVWEyQ1gzUUliVk5fYm8zNklyVHRlVkNVTk1XeXVja2ppMVZka2ZMU3hxMkZzSGw5bGNYV2huV0hDTFhYSUx0aThOTmREV3FZZ2VUNXJNSU9jMTFCMWZvNHpNeVE5MXRIejlBZldFZHU4?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T15:01:35+00:00",
-          "title": "【KBEAR Obsidian】Graphene & 6N OCC Hybrid Conductor Upgraded Cable - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "e3b6aa1d167f7464f376038d",
-      "topic": "wired",
-      "title": "Everything Tube DACs – Audio Note, LampizatOr, Abbas, SW1X & More - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX0hiajBIT2RtRGU5Zmw0WUMzWWlBODlzSUgxNThCY3FkRUQxQ1RGR3BtbUpDbm1DRmlaajFFcFJiaEotVE83S3JvYmphWWplZkFNWGp2U0h2VUdRVmRoc0VZcS15OW9OMW5ZaEdKLXN2ZThSWnh4M084bGJ6Y1hsbTBkdU1IOFIzSnlmTi1waTY3UjZMMnA4TGZjQkhqZWxxY1I2OEFBNEZicndrQmVWRExJVmVCd1hCR2VPY2dB?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Everything Tube DACs – Audio Note, LampizatOr, Abbas, SW1X & More Head-Fi.org",
-      "published_utc": "2026-12-04T17:36:31+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX0hiajBIT2RtRGU5Zmw0WUMzWWlBODlzSUgxNThCY3FkRUQxQ1RGR3BtbUpDbm1DRmlaajFFcFJiaEotVE83S3JvYmphWWplZkFNWGp2U0h2VUdRVmRoc0VZcS15OW9OMW5ZaEdKLXN2ZThSWnh4M084bGJ6Y1hsbTBkdU1IOFIzSnlmTi1waTY3UjZMMnA4TGZjQkhqZWxxY1I2OEFBNEZicndrQmVWRExJVmVCd1hCR2VPY2dB?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:36:31+00:00",
-          "title": "Everything Tube DACs – Audio Note, LampizatOr, Abbas, SW1X & More - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "8d6a9aa3bc5a4b41a3af9b4e",
-      "topic": "wired",
-      "title": "iFi Gryphon - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xM1pYcWQwclo4VW1VZndhbk40el94UnJPMjhpUDRyXzQ1TTBsOWVvOWRLU3NmdnlCUUZwVzFFREtfVERoWVdLd1JKbTdxNTVybTBUUmhCMENES3JTUV9oeUpNWlhidw?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "iFi Gryphon Head-Fi.org",
-      "published_utc": "2026-12-04T20:20:32+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xM1pYcWQwclo4VW1VZndhbk40el94UnJPMjhpUDRyXzQ1TTBsOWVvOWRLU3NmdnlCUUZwVzFFREtfVERoWVdLd1JKbTdxNTVybTBUUmhCMENES3JTUV9oeUpNWlhidw?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T20:20:32+00:00",
-          "title": "iFi Gryphon - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "6d337533971a510903820d9a",
-      "topic": "wired",
-      "title": "PD. Ibasso Amp 16 (EU only) - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZUzZsQUZiVGNMLWpNMF9pbFNtWGtDRDlOS1NJaGFXOWJMVTBlWUVSTGpBSXlYRm81bGJpYlNEMUFXRXE0eFRjcDNfVEhhWmhEMGRWUVBFSW1xTFpwQ19iSElwR0l6UHhRckp6MjR5Q3hIbUJXLWx3?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "PD. Ibasso Amp 16 (EU only) Head-Fi.org",
-      "published_utc": "2026-12-05T08:26:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZUzZsQUZiVGNMLWpNMF9pbFNtWGtDRDlOS1NJaGFXOWJMVTBlWUVSTGpBSXlYRm81bGJpYlNEMUFXRXE0eFRjcDNfVEhhWmhEMGRWUVBFSW1xTFpwQ19iSElwR0l6UHhRckp6MjR5Q3hIbUJXLWx3?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:26:54+00:00",
-          "title": "PD. Ibasso Amp 16 (EU only) - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "2341464de2d2caed4038c9de",
-      "topic": "wired",
-      "title": "ELROG ER300B - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42ZEVRUVJ6OTlPbDR2LXJYOUx4OFhTWUpQSWZDTmRHbldQbTJCcEFXaXhKNXJXVUpJVDVQRXpPSEZINWRhOWJLT1VPMThFenR2allKZWVUUHRrUm9GYlk2RG1DQzlEZmM?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "ELROG ER300B Head-Fi.org",
-      "published_utc": "2026-12-04T17:33:33+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42ZEVRUVJ6OTlPbDR2LXJYOUx4OFhTWUpQSWZDTmRHbldQbTJCcEFXaXhKNXJXVUpJVDVQRXpPSEZINWRhOWJLT1VPMThFenR2allKZWVUUHRrUm9GYlk2RG1DQzlEZmM?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:33:33+00:00",
-          "title": "ELROG ER300B - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "9598fd12c6e60db3e6b31968",
-      "topic": "wired",
-      "title": "Flathead earbud drivers recommendation - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUh4dUxVb1IwbU1QZE1fcXJqVkxRcWZUQnVxemNCS3o1c1JDRFotMkhEZHc4Y0U1cjkwMmxweWI2YURPTGxDckF1YmxVemRIU1RHbVU1NWsweWNmbWdtRk1DbW9yN3paaklhWm9wb2stTS1UOHkwbUZkeXBJbVlfU3BiSFRZdGM4Vy14a2lheGV4OHNzd2c?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Flathead earbud drivers recommendation Head-Fi.org",
-      "published_utc": "2026-12-04T15:17:43+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUh4dUxVb1IwbU1QZE1fcXJqVkxRcWZUQnVxemNCS3o1c1JDRFotMkhEZHc4Y0U1cjkwMmxweWI2YURPTGxDckF1YmxVemRIU1RHbVU1NWsweWNmbWdtRk1DbW9yN3paaklhWm9wb2stTS1UOHkwbUZkeXBJbVlfU3BiSFRZdGM4Vy14a2lheGV4OHNzd2c?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T15:17:43+00:00",
-          "title": "Flathead earbud drivers recommendation - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "cdf75e0174ed512b513ab96e",
-      "topic": "wired",
-      "title": "Search Results - HiFiGo",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT21XSWstSWhSY1NmYTNQUHRVNGR6bkc2Z3dVc1hRQ1FTSmlMVmxJN0otYVpmTXhZQTd5Z0NqVVVocXJ0eUZmQjdLRXFoYUQ4Xy1NVGdITWItQlYtSUlqVFZmdy1SaHN0WllUSENB?oc=5",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "Search Results HiFiGo",
-      "published_utc": "2026-12-05T00:24:20+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT21XSWstSWhSY1NmYTNQUHRVNGR6bkc2Z3dVc1hRQ1FTSmlMVmxJN0otYVpmTXhZQTd5Z0NqVVVocXJ0eUZmQjdLRXFoYUQ4Xy1NVGdITWItQlYtSUlqVFZmdy1SaHN0WllUSENB?oc=5",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T00:24:20+00:00",
-          "title": "Search Results - HiFiGo"
-        }
-      ]
-    },
-    {
-      "id": "26debfa54b34af1f44c236fa",
+      "id": "646697ec5f6433b08fd0ba89",
       "topic": "tws",
-      "title": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkhrdDJEU1pjekhkcDRNelpKVVNrbHhWNzBZMEhzUzhTR19SclJsRnNaODJOTWp5eTF0cXJaaWdQQ0VqeWdYdEF2TXp2c1VpcTFSV1F1QWF1NGJ1Qk5xMFhYVFFkeUFlbkJSS2hjMXRTTklJTEtSbExJUjBTZktWN0JLYXY5WjFZZjRfY2RB?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera Android Authority",
-      "published_utc": "2026-12-05T11:00:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkhrdDJEU1pjekhkcDRNelpKVVNrbHhWNzBZMEhzUzhTR19SclJsRnNaODJOTWp5eTF0cXJaaWdQQ0VqeWdYdEF2TXp2c1VpcTFSV1F1QWF1NGJ1Qk5xMFhYVFFkeUFlbkJSS2hjMXRTTklJTEtSbExJUjBTZktWN0JLYXY5WjFZZjRfY2RB?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T11:00:00+00:00",
-          "title": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "cee18bea126b753b5638564a",
-      "topic": "portable_dac",
-      "title": "SMSL D400 MK2 DAC Review (NTTY) - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1RXampTejRsdVotbHNwYWhsTDdCM1d0WWxyVjBBYUExbGJJc0JWNV9tWnNpVnI0Y3ZfNTVVdkdzLWJWS3RDbGprLTU4dVhUMzhsYlkwRHl2cndvb3JfRk56YWNPWkJDRmQ0YmVxaUI0VEZtNDNIT2ZCcXVaRmluc2JUMDM1M0VsWGxMR1lhbFZYS1pCSnJYQzBtclJ3S0ZpczJF?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "SMSL D400 MK2 DAC Review (NTTY) Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-04T16:16:20+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "77e9983c6b89",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1RXampTejRsdVotbHNwYWhsTDdCM1d0WWxyVjBBYUExbGJJc0JWNV9tWnNpVnI0Y3ZfNTVVdkdzLWJWS3RDbGprLTU4dVhUMzhsYlkwRHl2cndvb3JfRk56YWNPWkJDRmQ0YmVxaUI0VEZtNDNIT2ZCcXVaRmluc2JUMDM1M0VsWGxMR1lhbFZYS1pCSnJYQzBtclJ3S0ZpczJF?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:16:20+00:00",
-          "title": "SMSL D400 MK2 DAC Review (NTTY) - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "e461cf3684b35c0aa5deff9d",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery - eu.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MMmNMOUVEV0pMLWZOTk83T3N4cmhGRnZubjBJeHFRVlVUTzZEWTZUQVg5aEhLdjVnWnI3bkxleFFtYmQ5VlR6VjdaQkViWC1kdkRqZkhzOVQ2aHV2em1ZcFBHenhkSkpmUGR1dGFMeENUNU1VZDdr?oc=5",
-      "source": "Sennheiser",
-      "publisher": "eu.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-05T13:06:01+00:00",
-      "date_jst": "2026-12-05",
+      "title": "Request for assistance - galaxy buds 4 pro connectivity issue.. - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZG1iWjBYZk5ZMzBaY0Rkdl92VFBzektBYVBlVTJLM3NmbVdSN3dJZmp4TVdqOERjUmJGbFVZb0Fubmh1Y0MtaDRkQ1ktYlVMVHloSWgxTnNOeENVaVVqb09GV2x5ZTNoU21NNDJNcDc0Y0JHUGhIbFNXTWNZZWhBTlloY0NvQmlOZVNGZThYUThZMmdtWU5WUmRlVnc5SVFwWXRtTElxeHRPaURyams3UENlLW9ZU3lWakcwZU5uY1Rkbk5ZT1pKNHNNSnZ3VjJJQzFNVklSV0M?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Request for assistance - galaxy buds 4 pro connectivity issue.. samsung.com",
+      "published_utc": "2026-12-06T07:16:01+00:00",
+      "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -2452,116 +1200,12 @@
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MMmNMOUVEV0pMLWZOTk83T3N4cmhGRnZubjBJeHFRVlVUTzZEWTZUQVg5aEhLdjVnWnI3bkxleFFtYmQ5VlR6VjdaQkViWC1kdkRqZkhzOVQ2aHV2em1ZcFBHenhkSkpmUGR1dGFMeENUNU1VZDdr?oc=5",
-          "source": "Sennheiser",
-          "publisher": "eu.sennheiser-hearing.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZG1iWjBYZk5ZMzBaY0Rkdl92VFBzektBYVBlVTJLM3NmbVdSN3dJZmp4TVdqOERjUmJGbFVZb0Fubmh1Y0MtaDRkQ1ktYlVMVHloSWgxTnNOeENVaVVqb09GV2x5ZTNoU21NNDJNcDc0Y0JHUGhIbFNXTWNZZWhBTlloY0NvQmlOZVNGZThYUThZMmdtWU5WUmRlVnc5SVFwWXRtTElxeHRPaURyams3UENlLW9ZU3lWakcwZU5uY1Rkbk5ZT1pKNHNNSnZ3VjJJQzFNVklSV0M?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:06:01+00:00",
-          "title": "Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery - eu.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
-      "id": "2520bc2ed7c5147ed6ab5619",
-      "topic": "wired",
-      "title": "Schiit Vestri - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PNWxSVWxfWTV0UUJrTFVPMFBZUkx0Y2RQOEZjam9aVm5ta0dNOFVXZXRmLXRtdlU0Y0tXMlUyNEVHMW9CcmlVOW85NjNxdjQ4RjJ6RXlIcUE4c1Nld3lPS2xvaE9ob2RT?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Schiit Vestri Head-Fi.org",
-      "published_utc": "2026-12-05T08:26:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PNWxSVWxfWTV0UUJrTFVPMFBZUkx0Y2RQOEZjam9aVm5ta0dNOFVXZXRmLXRtdlU0Y0tXMlUyNEVHMW9CcmlVOW85NjNxdjQ4RjJ6RXlIcUE4c1Nld3lPS2xvaE9ob2RT?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:26:54+00:00",
-          "title": "Schiit Vestri - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "212fd45195e212e355490a7a",
-      "topic": "wired",
-      "title": "ZMF Burl storage box - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZDhKYnB6c3IxeWw4OF9fV1RSVHpxOVdMRmpkNFc2VHh0ekpBRVpPLVY0TzU1ZUxJTUQxMjdqUHQzVEI4OFUxWHA5akVpVVRZY2RuWmhfLUFnM0Z4MlVfR0Vlb3NuaXc0MWxjNlFNVHBxdw?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "ZMF Burl storage box Head-Fi.org",
-      "published_utc": "2026-12-05T08:26:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZDhKYnB6c3IxeWw4OF9fV1RSVHpxOVdMRmpkNFc2VHh0ekpBRVpPLVY0TzU1ZUxJTUQxMjdqUHQzVEI4OFUxWHA5akVpVVRZY2RuWmhfLUFnM0Z4MlVfR0Vlb3NuaXc0MWxjNlFNVHBxdw?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:26:54+00:00",
-          "title": "ZMF Burl storage box - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "5cc53ca366b183a043888687",
-      "topic": "wired",
-      "title": "Focal Bathys MG - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORG9laHVJeS1sRjF2ejNvUlV4NkVBaWVpdldrbDRjdWZUQm9yaVBsbXVBTkVleVNlbEJpMXltSnd6UHdTZmlhZWNNRWxRV21kWDZwcXYxdDJwcGdJOTktNXhLVVBBSFpKWkpV?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Focal Bathys MG Head-Fi.org",
-      "published_utc": "2026-12-04T23:23:42+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORG9laHVJeS1sRjF2ejNvUlV4NkVBaWVpdldrbDRjdWZUQm9yaVBsbXVBTkVleVNlbEJpMXltSnd6UHdTZmlhZWNNRWxRV21kWDZwcXYxdDJwcGdJOTktNXhLVVBBSFpKWkpV?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:23:42+00:00",
-          "title": "Focal Bathys MG - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "d5ff336181d5ea4591bed1c0",
-      "topic": "tws",
-      "title": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore - eu.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOazdjcFlLVE5xTFZadm1jSENOd1Jid3dxWXpreFVub0hLTmZJdzgzSUpCX252eWNQR3NFYXVwVXBxTTEwaENiSFdWWDV2dVJPOVlQWTZSSmU0N1oxV2VjcF9HR1p0VmQwWkFNcFhTTWh1TGR6Yk9kM0E2YVZxNlFfaU5fWEF1aURrYm45N05WdDQzTVVHaUxzUjNlQ3paV2lSU1VwRFRObHowalk5NGJiYzlFS3d5YkRfc2loTW5uYXZIZURzR1FNUi1UVE56X0xNWlNIUVBFTkdtcjVOeDkxNWFFcw?oc=5",
-      "source": "Sennheiser",
-      "publisher": "eu.sennheiser-hearing.com",
-      "description": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-05T13:40:41+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOazdjcFlLVE5xTFZadm1jSENOd1Jid3dxWXpreFVub0hLTmZJdzgzSUpCX252eWNQR3NFYXVwVXBxTTEwaENiSFdWWDV2dVJPOVlQWTZSSmU0N1oxV2VjcF9HR1p0VmQwWkFNcFhTTWh1TGR6Yk9kM0E2YVZxNlFfaU5fWEF1aURrYm45N05WdDQzTVVHaUxzUjNlQ3paV2lSU1VwRFRObHowalk5NGJiYzlFS3d5YkRfc2loTW5uYXZIZURzR1FNUi1UVE56X0xNWlNIUVBFTkdtcjVOeDkxNWFFcw?oc=5",
-          "source": "Sennheiser",
-          "publisher": "eu.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:40:41+00:00",
-          "title": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore - eu.sennheiser-hearing.com"
+          "published_utc": "2026-12-06T07:16:01+00:00",
+          "title": "Request for assistance - galaxy buds 4 pro connectivity issue.. - samsung.com"
         }
       ]
     }
@@ -4273,11 +2917,10 @@
     }
   ],
   "health": {
-    "partial": 24,
-    "ok": 8,
-    "deferred": 5,
-    "empty": 1,
-    "skipped": 4,
+    "partial": 16,
+    "ok": 13,
+    "deferred": 11,
+    "empty": 2,
     "manual": 2
   }
 }

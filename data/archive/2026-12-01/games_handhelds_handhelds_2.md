@@ -1,7 +1,5 @@
-# handhelds / 2026-12-01 / 候補 51–67
+# handhelds / 2026-12-01 / 候補 51–65
 
-- [Save 20% on SCRAPSCRAP on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RY21oS0dCMkFFYmhOeFZZV2RsUXZMWEdXMndtTUFjT1hHeS1BTmRtV2d0aFM4N3MwY2lJSkR4RXRIQWFxMXA0SzNTOG5wQ1otN3V4TmFOVWVsWkM3YnNXXzZoV1c?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T08:00:00+00:00 UTC｜discovery_index
-- [Save 25% on Ratatan on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TLW1uamlJZkZMS2VDd3FXa0JNMUNIVi1zcGU0bWxxZmNOVnlESE9EMEhHdmVtTW55bWcwa3FRV2FYVmpsRmFtWFd6VjZ6V3RyX2lkMTJVOUg3OHpsUkpURA?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T19:55:19+00:00 UTC｜discovery_index
 - [Save 30% on Capote on Steam - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOWEdFMFdGNUZTd3pBSmRDSmpGZ0plVjdjXzVZcU1oWHp5eXRmYWRJajVQOXEtQkN6LWx3dUx3ZHQ2TGo4VDNuRFJ5anl5TlZTOGg5Mk1WQ0tRcDhYUm04?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T18:15:21+00:00 UTC｜discovery_index
 - [Save 30% on Microsoft Flight Simulator 2024 on Steam - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDU3c2d0d09tQUp1OGR4UTFqMWNqV0xTVEVDMXljclNQcThweU9ISWowdkVuVEFLR3MyT1R2RW5vMDRoR2ljVTMtY3JGRlc2WE1fOXFHQzdnX2JZUmNkUzdMckc1MlVVVlF0OUtxbnd4WkVTSUV0dDl0UVUzYzZGag?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T22:08:07+00:00 UTC｜discovery_index
 - [Save 40% on Super Battle Golf on Steam - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVzJDczlDUUwzYmJjYUpUdkFsakZSS215eUE1MkZYT19PYWtIb2x2VmJHaFMyQzl2UmtNV09xNlQ1VGxsRWwxcE83Y2lBNkhvdzRWS3c1d0ZZenhJSlB2YjZyOTZLSVEydGhqelZR?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T10:12:52+00:00 UTC｜discovery_index

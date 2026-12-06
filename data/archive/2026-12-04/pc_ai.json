@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "390fb27a851426eb2ae51133",
-      "topic": "pc",
-      "title": "Outlook - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHhnWVpJQlJydWFWdkRxdk83TnpjcXM1LVE5UWttZlVBMHViYTdwTWVlbVVkVDB6VGJhcll4ZS1wTVM0NUhfa0hBczEtd092dHd4T1k4OTNvVUk3YTZrR2ktOHc1eVRRcmxpREhQNDhNOGFYSjd4QkYtelJTQ2xWMXFsc0dvLUI2VFlZaTZ1eU95UmZsaGhyRHJlMWJpQjItSEhPWkdrSE5LUQ?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Outlook - Microsoft Microsoft",
-      "published_utc": "2026-12-03T16:29:22+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHhnWVpJQlJydWFWdkRxdk83TnpjcXM1LVE5UWttZlVBMHViYTdwTWVlbVVkVDB6VGJhcll4ZS1wTVM0NUhfa0hBczEtd092dHd4T1k4OTNvVUk3YTZrR2ktOHc1eVRRcmxpREhQNDhNOGFYSjd4QkYtelJTQ2xWMXFsc0dvLUI2VFlZaTZ1eU95UmZsaGhyRHJlMWJpQjItSEhPWkdrSE5LUQ?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T16:29:22+00:00",
-          "title": "Outlook - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "c6964aa4a06e01d27f42f602",
       "topic": "pc",
       "title": "TSMC Online - TSMC",
@@ -262,32 +236,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T13:14:21+00:00",
           "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-04T00:04:44+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T00:04:44+00:00",
-          "title": "export-compliance-review - AMD - AMD"
         }
       ]
     },
@@ -548,6 +496,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T21:46:12+00:00",
           "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "010a6dd34611b61a95d04692",
+      "topic": "pc",
+      "title": "社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "社区论坛 AMD",
+      "published_utc": "2026-12-04T13:36:50+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:36:50+00:00",
+          "title": "社区论坛 - AMD"
         }
       ]
     },
@@ -4796,7 +4770,7 @@
       "source": "NVIDIA",
       "publisher": "NVIDIA Blog",
       "description": "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity NVIDIA Blog",
-      "published_utc": "2026-12-03T17:46:16+00:00",
+      "published_utc": "2026-12-03T19:19:54+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4809,7 +4783,7 @@
           "source": "NVIDIA",
           "publisher": "NVIDIA Blog",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:46:16+00:00",
+          "published_utc": "2026-12-03T19:19:54+00:00",
           "title": "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity - NVIDIA Blog"
         }
       ]
@@ -6627,7 +6601,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Hong Kong court finds three guilty of model's gruesome murder Reuters",
-      "published_utc": "2026-12-04T07:32:36+00:00",
+      "published_utc": "2026-12-04T04:56:00+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6640,7 +6614,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T07:32:36+00:00",
+          "published_utc": "2026-12-04T04:56:00+00:00",
           "title": "Hong Kong court finds three guilty of model's gruesome murder - Reuters"
         }
       ]
@@ -7749,7 +7723,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Morning Bid: From AI jitters to crypto nerves Reuters",
-      "published_utc": "2026-12-04T05:56:37+00:00",
+      "published_utc": "2026-12-04T05:35:00+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7762,7 +7736,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T05:56:37+00:00",
+          "published_utc": "2026-12-04T05:35:00+00:00",
           "title": "Morning Bid: From AI jitters to crypto nerves - Reuters"
         }
       ]
@@ -11894,6 +11868,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0cdf5a8238f4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3UzQWYxdDlQS0FJOF9ld0lVcG42SEh3Zk4zVW1Ub19vV2s1ZU1CQllrdnp4eEs1bjJfVlRqNzdnTW5ielF1dXBoNVAyYjliaXFiQWdTOHVvbmRUaDJRdGFPdnI1eFN6SV9vVmFoZDUtSWJkRWRldmlpYjZBRkkyTXZtajR1NFhRUVAxNDJGeWp6Zw?oc=5",
@@ -12084,6 +12059,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T21:20:11+00:00",
           "title": "Intel vPro® Activation │ Get Expert Activation Help - Intel"
+        }
+      ]
+    },
+    {
+      "id": "7070b4c59078d1e499f2422e",
+      "topic": "ai",
+      "title": "PODCAST: Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated) - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWNyLUlzS2JFYUt6TTBpazNsMEladjk3LW9vQllmNFNJUHZRZHZ2X2ZDV3loVVplYk03bTJQNDFMUV9YMjZXTkJMX0F5SUZqdnR0Ml9kczc2Z2V6QUYzekt3RW1vOExjem51YWxSUGp4VUFaaVF4b2pBd1ZrQ1hLRWlvdHlQQWo0Z2cwdWZHeDVwdFBlTWFIV0VScVR6VkpHOWNyYWRkbXhHNkNw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "PODCAST: Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated) Reuters",
+      "published_utc": "2026-12-03T21:58:02+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWNyLUlzS2JFYUt6TTBpazNsMEladjk3LW9vQllmNFNJUHZRZHZ2X2ZDV3loVVplYk03bTJQNDFMUV9YMjZXTkJMX0F5SUZqdnR0Ml9kczc2Z2V6QUYzekt3RW1vOExjem51YWxSUGp4VUFaaVF4b2pBd1ZrQ1hLRWlvdHlQQWo0Z2cwdWZHeDVwdFBlTWFIV0VScVR6VkpHOWNyYWRkbXhHNkNw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T21:58:02+00:00",
+          "title": "PODCAST: Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated) - Reuters"
         }
       ]
     },
@@ -14096,11 +14097,11 @@
     {
       "id": "9457301d8adef901c723c6b7",
       "topic": "ai",
-      "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound Reuters",
+      "description": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound Reuters",
       "published_utc": "2026-12-04T10:02:00+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
@@ -14115,7 +14116,7 @@
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T10:02:00+00:00",
-          "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters"
+          "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters"
         }
       ]
     },
@@ -14231,7 +14232,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Amundi is bullish on China's economy, but wary of its stocks Reuters",
-      "published_utc": "2026-12-03T17:27:00+00:00",
+      "published_utc": "2026-12-03T17:30:22+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -14244,7 +14245,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T17:27:00+00:00",
+          "published_utc": "2026-12-03T17:30:22+00:00",
           "title": "Amundi is bullish on China's economy, but wary of its stocks - Reuters"
         }
       ]
@@ -14404,6 +14405,1649 @@
           "title": "Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory - Android Authority"
         }
       ]
+    },
+    {
+      "id": "3d1ee51c9de9b792c0a1ef47",
+      "topic": "pc",
+      "title": "New College Grad - Process Control Engineer (SPC) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQVzFzWElhcHl4NWpoLU9PTEY4bDdFLWE5bXhRMmlIYThxV0tWdWo4cUdOZktsLVhLalhRejFYWHV5R2xiaGlVR0NOeGlKNjVRZ1ZZaE91d2hIcHZ4dzVWOGZHVHNxcVBaT3Jsd3NrV2Qwb0xSVWdaejhvZlotUUJFTmxBa1hQSkx1cnNfaVhveXRjbWxKdzBlWTZqQTMyLWdqbjcxb09mSmo0VHVEVkdPXzZmU1hpOGJfUlN5UGowQlRjaC16bWVoUWlRZUVuWHdPZGZOOG11Wng2SFpSWmFnY3hIY3RrcnNrUmQ4bm4wYnNWWUhFZ0VLcFpNeTA2LV83ZERmcGRwNVQ0NS1mOTdvMzBIMWYzMXc1N21yc0owcG1BajhaZlhGcGRsSGpON20yM1hEUVpXQmdMR3N3cXFSLUtJdi01Nll0SU56TWh0TlhoVFRZMGI5NEJmRVlZNGVv?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "New College Grad - Process Control Engineer (SPC) Micron",
+      "published_utc": "2026-12-03T22:19:34+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQVzFzWElhcHl4NWpoLU9PTEY4bDdFLWE5bXhRMmlIYThxV0tWdWo4cUdOZktsLVhLalhRejFYWHV5R2xiaGlVR0NOeGlKNjVRZ1ZZaE91d2hIcHZ4dzVWOGZHVHNxcVBaT3Jsd3NrV2Qwb0xSVWdaejhvZlotUUJFTmxBa1hQSkx1cnNfaVhveXRjbWxKdzBlWTZqQTMyLWdqbjcxb09mSmo0VHVEVkdPXzZmU1hpOGJfUlN5UGowQlRjaC16bWVoUWlRZUVuWHdPZGZOOG11Wng2SFpSWmFnY3hIY3RrcnNrUmQ4bm4wYnNWWUhFZ0VLcFpNeTA2LV83ZERmcGRwNVQ0NS1mOTdvMzBIMWYzMXc1N21yc0owcG1BajhaZlhGcGRsSGpON20yM1hEUVpXQmdMR3N3cXFSLUtJdi01Nll0SU56TWh0TlhoVFRZMGI5NEJmRVlZNGVv?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:19:34+00:00",
+          "title": "New College Grad - Process Control Engineer (SPC) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "82fd61f89b4ec639c93727d6",
+      "topic": "pc",
+      "title": "Intern - SSD Firmware - Micron",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2VjNzBJQ2FIUDF4ZTFJNVZaN2d3LXlVNVZWLXZueDdfenJqNWVQdVpOTUNBV0VFSUdWbklCNHNUYjU3MkJScEZkblhobjE1TFQxQURna3lFVS1aRkN4S3M1dXpTR3p3amMwQWRjWUJSekRITGJEUzlXTlBFVEdUcGs1bU9uYnpYM0tvQmZ1SnY0V0YwSFdrRlhhTW0?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern - SSD Firmware Micron",
+      "published_utc": "2026-12-03T23:40:15+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2VjNzBJQ2FIUDF4ZTFJNVZaN2d3LXlVNVZWLXZueDdfenJqNWVQdVpOTUNBV0VFSUdWbklCNHNUYjU3MkJScEZkblhobjE1TFQxQURna3lFVS1aRkN4S3M1dXpTR3p3amMwQWRjWUJSekRITGJEUzlXTlBFVEdUcGs1bU9uYnpYM0tvQmZ1SnY0V0YwSFdrRlhhTW0?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:40:15+00:00",
+          "title": "Intern - SSD Firmware - Micron"
+        }
+      ]
+    },
+    {
+      "id": "665af6864a246b9736f945a9",
+      "topic": "pc",
+      "title": "Product Engineer - NAND Engineering Tool Development - Micron",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVpsanJsSEdJMTRnU3lOZ2w2aVp3QlM3ZzNMN3Q2WENrV0dfTHFZV1BnYTdhVjlGRS1pdHdXQjZoREZLWWllMXhQbldocmJmRE44bkZtOEFCTmRjNVZmUHU1UU5yN2ZQa2xoeDdsVl9OYWtSYk83VWxmNUw4RFFvbjFPVUJVWkd6QzUzRXBkMA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Product Engineer - NAND Engineering Tool Development Micron",
+      "published_utc": "2026-12-03T22:51:46+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVpsanJsSEdJMTRnU3lOZ2w2aVp3QlM3ZzNMN3Q2WENrV0dfTHFZV1BnYTdhVjlGRS1pdHdXQjZoREZLWWllMXhQbldocmJmRE44bkZtOEFCTmRjNVZmUHU1UU5yN2ZQa2xoeDdsVl9OYWtSYk83VWxmNUw4RFFvbjFPVUJVWkd6QzUzRXBkMA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:51:46+00:00",
+          "title": "Product Engineer - NAND Engineering Tool Development - Micron"
+        }
+      ]
+    },
+    {
+      "id": "6e789947e2d93621828eae7a",
+      "topic": "pc",
+      "title": "Senior DRAM System Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXJqeXVhdU9yb2hCZFNXSy1BQko5dTJSSnN6SmNxQzZCWnNQaVMzbTg4VTdQbW1udzJJOGpwZGVxdVNfM01RSTNfelAyZzdDS282ZUw4TDlIcVBtZU9uTWxBdXh5b2xvdFplSlBzV1VPOFB3amZZb2d5N2tmX3ZrcXAxdkxuVTd4ZFY4c0VuT1JTaWpHdzk1ZFlKbGU?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Senior DRAM System Engineer Micron",
+      "published_utc": "2026-12-03T21:55:34+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXJqeXVhdU9yb2hCZFNXSy1BQko5dTJSSnN6SmNxQzZCWnNQaVMzbTg4VTdQbW1udzJJOGpwZGVxdVNfM01RSTNfelAyZzdDS282ZUw4TDlIcVBtZU9uTWxBdXh5b2xvdFplSlBzV1VPOFB3amZZb2d5N2tmX3ZrcXAxdkxuVTd4ZFY4c0VuT1JTaWpHdzk1ZFlKbGU?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T21:55:34+00:00",
+          "title": "Senior DRAM System Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "e2aed2e90c7fc021e3305637",
+      "topic": "pc",
+      "title": "Technician, Surface Lab - Micron",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XaERfOG5NRXBubjJJTTY4dkhORUFCSDdmdHFRRHM0R1J2bS1RLVhVQzgzSHlBX1lFdk9FR1V5a0Noa21VQ01XTUhoZUh2N29jdm8zZUlYOU0tb0lySDlIT3BpZEl4OWJxMUYxNkNwZUpPVUtwcVlJ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Technician, Surface Lab Micron",
+      "published_utc": "2026-12-03T21:14:49+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XaERfOG5NRXBubjJJTTY4dkhORUFCSDdmdHFRRHM0R1J2bS1RLVhVQzgzSHlBX1lFdk9FR1V5a0Noa21VQ01XTUhoZUh2N29jdm8zZUlYOU0tb0lySDlIT3BpZEl4OWJxMUYxNkNwZUpPVUtwcVlJ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T21:14:49+00:00",
+          "title": "Technician, Surface Lab - Micron"
+        }
+      ]
+    },
+    {
+      "id": "62c5ec71cd38a85eebe7b9f9",
+      "topic": "pc",
+      "title": "Principal Engineer, SSD Systems Design - Micron",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13NHdWVUJTUzRMY0VRZTVMb1E0bW5Ob2ZONWJkMGpqVEJlODhMRFpPXzlkN2JuWTY0YWswbmcyWnA2RU9jREM4YmhtX0NPT3RQeGNnTHdjX2JETjZSUHJ4cGR2ckpHV0ZXLUdMVXdVdzRPdE5s?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Principal Engineer, SSD Systems Design Micron",
+      "published_utc": "2026-12-03T22:12:41+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13NHdWVUJTUzRMY0VRZTVMb1E0bW5Ob2ZONWJkMGpqVEJlODhMRFpPXzlkN2JuWTY0YWswbmcyWnA2RU9jREM4YmhtX0NPT3RQeGNnTHdjX2JETjZSUHJ4cGR2ckpHV0ZXLUdMVXdVdzRPdE5s?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:12:41+00:00",
+          "title": "Principal Engineer, SSD Systems Design - Micron"
+        }
+      ]
+    },
+    {
+      "id": "52be8c28bba540d4d7f163b4",
+      "topic": "pc",
+      "title": "HVM ME Shift Process Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPd0Q1SzJnSkdtMXJ2QWxid1B3RkFOcnhjM3pUTWprYTlMMDNCWE9DOHVVQmQtOUwxRTJ1WjJhRXlhbFc3LXRuTjR3MXJlazRxbVdBdElhNWxWR3o5cGdFc0ZtUHc5RUdFUkY5RVkzSVBWSm92Vzc3SlpsemJ0YmkxaUhxcFliVFhsWWFFVDd0LXFncGlXclpGb2ozUkQ2UE5HZUMzVWNSMUl5TlBicGFxeEw4ZjAzSXhBV28tRWtNWk5FbWpGc3NmY3RiZ0hXOWhrcEdvdGtxMlROT0RmQ25IYTJzRHlkR0QxZHFtN2Q3WWxQNkQ1?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "HVM ME Shift Process Engineer Micron",
+      "published_utc": "2026-12-03T23:39:45+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPd0Q1SzJnSkdtMXJ2QWxid1B3RkFOcnhjM3pUTWprYTlMMDNCWE9DOHVVQmQtOUwxRTJ1WjJhRXlhbFc3LXRuTjR3MXJlazRxbVdBdElhNWxWR3o5cGdFc0ZtUHc5RUdFUkY5RVkzSVBWSm92Vzc3SlpsemJ0YmkxaUhxcFliVFhsWWFFVDd0LXFncGlXclpGb2ozUkQ2UE5HZUMzVWNSMUl5TlBicGFxeEw4ZjAzSXhBV28tRWtNWk5FbWpGc3NmY3RiZ0hXOWhrcEdvdGtxMlROT0RmQ25IYTJzRHlkR0QxZHFtN2Q3WWxQNkQ1?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:39:45+00:00",
+          "title": "HVM ME Shift Process Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "da8f14e898d0bc199f772591",
+      "topic": "pc",
+      "title": "AI Full Stack Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jczhYaVZHQ21QTlJtTWJjbGlrX1NsNlFTZ0VCNnZFZXUwMnpMRUNuRV90bjR2Y1NiaG5neDkxQzhEOV9QX294cmNFSEtJS1ZIalJPdWNGZTZRa1BUQ0RRRVI5RlJXUnh3bjFIV1NMWUdWc2xfTXpN?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "AI Full Stack Engineer Micron",
+      "published_utc": "2026-12-04T02:55:47+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jczhYaVZHQ21QTlJtTWJjbGlrX1NsNlFTZ0VCNnZFZXUwMnpMRUNuRV90bjR2Y1NiaG5neDkxQzhEOV9QX294cmNFSEtJS1ZIalJPdWNGZTZRa1BUQ0RRRVI5RlJXUnh3bjFIV1NMWUdWc2xfTXpN?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:55:47+00:00",
+          "title": "AI Full Stack Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "eac0113ef17777da5ea87638",
+      "topic": "pc",
+      "title": "Senior Engineer, Bulk Gas - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wY295RnVFMzMzZlh6dnJTME9nczBSVy1jbHZYVzRPemRiWmZpZmIwejZuUnlWTnBXN1VORnowS09vdmlTUURzMDRET2lFSEgydTZoN1Naa19qYXVmcG1lelN3?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Senior Engineer, Bulk Gas Micron",
+      "published_utc": "2026-12-03T23:49:57+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wY295RnVFMzMzZlh6dnJTME9nczBSVy1jbHZYVzRPemRiWmZpZmIwejZuUnlWTnBXN1VORnowS09vdmlTUURzMDRET2lFSEgydTZoN1Naa19qYXVmcG1lelN3?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:49:57+00:00",
+          "title": "Senior Engineer, Bulk Gas - Micron"
+        }
+      ]
+    },
+    {
+      "id": "47f3c0845e3f353b2c7c56a3",
+      "topic": "pc",
+      "title": "HVM EQUIP DF EQ - Micron",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3JkaTg0V0xBUEppZHlnR1R0cjZXMlBPWWY0WURqb2tGb3dVdnF6cFJUQnllLUZxaU14RDFUUEo3LTBSSkJkb3VPT2w1VVliVGFYSDFCclNmUXVVNndqLWFXMHh4MnJ3NFVzcW1HMjNoTW54X0NLTk82QldrbGpXWkhQbVJpbDhkVVpPMkplakdsSVF6anN2dnc4VVhfSHdudVBVZTFCNA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "HVM EQUIP DF EQ Micron",
+      "published_utc": "2026-12-04T03:54:01+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3JkaTg0V0xBUEppZHlnR1R0cjZXMlBPWWY0WURqb2tGb3dVdnF6cFJUQnllLUZxaU14RDFUUEo3LTBSSkJkb3VPT2w1VVliVGFYSDFCclNmUXVVNndqLWFXMHh4MnJ3NFVzcW1HMjNoTW54X0NLTk82QldrbGpXWkhQbVJpbDhkVVpPMkplakdsSVF6anN2dnc4VVhfSHdudVBVZTFCNA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:54:01+00:00",
+          "title": "HVM EQUIP DF EQ - Micron"
+        }
+      ]
+    },
+    {
+      "id": "d88da84d7ea9cb649bb4afcb",
+      "topic": "pc",
+      "title": "Intern- ADTS PIE RDA - Micron",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ0tBdXowTHp4Y1JBVDRVQW5XSmZBUGZLcXRKVEV3MHV6VXRTZDhKYk8wMjFhckQxZldRUXJKcWZiMmJMNGFGZWZXWU9HNk1VRWgyU2xDZ3U1dENGN25EWUxOenoyV1RzaFRiOTFidEtzMlU1dXliUzZxdENib1lFTnpDdkZMLS0zZGxNdHM1NA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern- ADTS PIE RDA Micron",
+      "published_utc": "2026-12-04T09:20:58+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ0tBdXowTHp4Y1JBVDRVQW5XSmZBUGZLcXRKVEV3MHV6VXRTZDhKYk8wMjFhckQxZldRUXJKcWZiMmJMNGFGZWZXWU9HNk1VRWgyU2xDZ3U1dENGN25EWUxOenoyV1RzaFRiOTFidEtzMlU1dXliUzZxdENib1lFTnpDdkZMLS0zZGxNdHM1NA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T09:20:58+00:00",
+          "title": "Intern- ADTS PIE RDA - Micron"
+        }
+      ]
+    },
+    {
+      "id": "3d704debb68533ae30fa65e1",
+      "topic": "pc",
+      "title": "OMT Facility Program Manager - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWRaR3owdl9fWUs3cURyVWs3TnVMUU85NWtTS2dpU1JNRFdYb29BeV9wWkZYMkxBR1k3X0Fsal9ZSkFzVWY1T3VnVVVrMnp2X1ZNWFh4anN2cnJ5MVd4TXlDZExWbFhIWDZwS2F6eTBSVHhjbFRNVG90cHh3RXpQaWlJQ1VieTc2dFkzWnYyMlZlTy1MYmZwRXQxel96NFJyM3l3ZmZOZmExLTRWb2YzdXcyQVVDa3BxeHloZzZNbkhkbk0?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "OMT Facility Program Manager Micron",
+      "published_utc": "2026-12-04T01:28:44+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWRaR3owdl9fWUs3cURyVWs3TnVMUU85NWtTS2dpU1JNRFdYb29BeV9wWkZYMkxBR1k3X0Fsal9ZSkFzVWY1T3VnVVVrMnp2X1ZNWFh4anN2cnJ5MVd4TXlDZExWbFhIWDZwS2F6eTBSVHhjbFRNVG90cHh3RXpQaWlJQ1VieTc2dFkzWnYyMlZlTy1MYmZwRXQxel96NFJyM3l3ZmZOZmExLTRWb2YzdXcyQVVDa3BxeHloZzZNbkhkbk0?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:28:44+00:00",
+          "title": "OMT Facility Program Manager - Micron"
+        }
+      ]
+    },
+    {
+      "id": "5a126121051c1194ce4321e8",
+      "topic": "pc",
+      "title": "Intern- Environmental, Health & Safety (EHS) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2xxa0xQNnY5Ulh3MXJVU3B0ZHNBRGI5c0tkUHVZVUduY0FNWTJNNXhxajdyV2plRnByRVo1Wkxjd00yRHV0UTlzdlZhekNCdUM3RjA0VWVRc2hOUGxCWGlTYVdSdkcxMmR1UjZfZUJVa0czOGFjWmlhcmZENzQyaEZLNFBKS2tMaklmdS1PRQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern- Environmental, Health & Safety (EHS) Micron",
+      "published_utc": "2026-12-04T00:16:55+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2xxa0xQNnY5Ulh3MXJVU3B0ZHNBRGI5c0tkUHVZVUduY0FNWTJNNXhxajdyV2plRnByRVo1Wkxjd00yRHV0UTlzdlZhekNCdUM3RjA0VWVRc2hOUGxCWGlTYVdSdkcxMmR1UjZfZUJVa0czOGFjWmlhcmZENzQyaEZLNFBKS2tMaklmdS1PRQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:16:55+00:00",
+          "title": "Intern- Environmental, Health & Safety (EHS) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "e39ee41b04b1a1e484e660c8",
+      "topic": "pc",
+      "title": "Engineer, NAND Silicon Design Validation - Micron",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5reGRZODVzTmFkVE1rVk5yTnlGNHdoTUFVQVpjeWNnc2dLUjVLU2NXWjgyeE9VZEZ6QTF6Z1Y3Q3BnNF9xRTVLby14Znc1cDI3LTJfOVRGTjh3cU5KT1hsVHZybWZ6QmM3ZGU2M0lzTlhXZDA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Engineer, NAND Silicon Design Validation Micron",
+      "published_utc": "2026-12-04T02:54:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5reGRZODVzTmFkVE1rVk5yTnlGNHdoTUFVQVpjeWNnc2dLUjVLU2NXWjgyeE9VZEZ6QTF6Z1Y3Q3BnNF9xRTVLby14Znc1cDI3LTJfOVRGTjh3cU5KT1hsVHZybWZ6QmM3ZGU2M0lzTlhXZDA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:54:18+00:00",
+          "title": "Engineer, NAND Silicon Design Validation - Micron"
+        }
+      ]
+    },
+    {
+      "id": "171bccfe7282b3599764b137",
+      "topic": "pc",
+      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGR3SUpYRDQyVFYyclZSWVlzSjFSbjRSdUV1cHhjSUlwMUk3Q0pnRGg3a0tSQ25tX0pkZVJSalkyb3BFRzQ4Q25XeURzOXpBTUNwcjVMNzk5dzBjQW10ZE9pZExCOHN2Rk5Da3plN1VYSG1NLXR2N1NKQnFQbi1GTFlnZ29rQVQ4UTl2NnYwT2Z2dHRBWWJLLW0tOHB6d1NYaVVvR05Rd0d3U2dOTGw4SG11VmVMemtfWVoyT0RIOXRNT1lieEQ3SGZyT2xtZFlqbXZXYUJZSzNNRm5VWkRSWDNMWFJxdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings Microsoft Community Hub",
+      "published_utc": "2026-12-03T20:03:53+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGR3SUpYRDQyVFYyclZSWVlzSjFSbjRSdUV1cHhjSUlwMUk3Q0pnRGg3a0tSQ25tX0pkZVJSalkyb3BFRzQ4Q25XeURzOXpBTUNwcjVMNzk5dzBjQW10ZE9pZExCOHN2Rk5Da3plN1VYSG1NLXR2N1NKQnFQbi1GTFlnZ29rQVQ4UTl2NnYwT2Z2dHRBWWJLLW0tOHB6d1NYaVVvR05Rd0d3U2dOTGw4SG11VmVMemtfWVoyT0RIOXRNT1lieEQ3SGZyT2xtZFlqbXZXYUJZSzNNRm5VWkRSWDNMWFJxdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T20:03:53+00:00",
+          "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "28ee0c16ebbc9f3c703daf33",
+      "topic": "pc",
+      "title": "djay Pro - DJ App & AI Mixer - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWG5fSHAzTjdhQi1iSTNfTmprWGJOWFgtamVhazVON0VHQWVxb2ZnZE8tTEh1dGVuSTdSWXpTNDR6RHIxOGdSQXJ0QkhrUFVwWmwxZF9xVE9sQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "djay Pro - DJ App & AI Mixer - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWG5fSHAzTjdhQi1iSTNfTmprWGJOWFgtamVhazVON0VHQWVxb2ZnZE8tTEh1dGVuSTdSWXpTNDR6RHIxOGdSQXJ0QkhrUFVwWmwxZF9xVE9sQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "djay Pro - DJ App & AI Mixer - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "addcdd8a478fcf690af8742c",
+      "topic": "pc",
+      "title": "Inside Track - Keeping executives at Microsoft connected in high-risk regions with secure travel routers - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTUpWdnN3OXFQRjlaOUNxazhnS01iNjliQzJ4UXUtcVFOTjMyWU5TQWxYNXI4OWhUWGp4MjZwQWV6bWt1akN1aVpQR0dEUndPcmFDSUx4RlltdnNQQWU0TUZDbVRoYll1Ti1TQ3ZaNEZDdUpZbVB4S3NRWm1PQkF5UTZvN1ppWDJqM2ZZYXVIY2t1aC1HNWt4Tl9Dak43SU43Mmo0NVQ5TmJYVWRFa0FEYlJkdUFuMzR1dlhSOE50cEtGVllndTR4cV90TDVBQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Inside Track - Keeping executives at Microsoft connected in high-risk regions with secure travel routers Microsoft",
+      "published_utc": "2026-12-03T16:30:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTUpWdnN3OXFQRjlaOUNxazhnS01iNjliQzJ4UXUtcVFOTjMyWU5TQWxYNXI4OWhUWGp4MjZwQWV6bWt1akN1aVpQR0dEUndPcmFDSUx4RlltdnNQQWU0TUZDbVRoYll1Ti1TQ3ZaNEZDdUpZbVB4S3NRWm1PQkF5UTZvN1ppWDJqM2ZZYXVIY2t1aC1HNWt4Tl9Dak43SU43Mmo0NVQ5TmJYVWRFa0FEYlJkdUFuMzR1dlhSOE50cEtGVllndTR4cV90TDVBQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T16:30:00+00:00",
+          "title": "Inside Track - Keeping executives at Microsoft connected in high-risk regions with secure travel routers - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "d87a861e4d14964db9a925c2",
+      "topic": "ai",
+      "title": "Overview of usage-based billing - Microsoft Copilot Studio - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUpqX0lWUXEtNUUwNTd4aTllSlVjN3c3WGs0dUZkV3ExdEkwNGlQR0hieGZNcTVFdXdReDZjZzlHck5fU0dfQVI4RlF0bkFBM09jTjI3RW1xTHk3WDNxeWFlZUJ0UnlWdUZtMElZb0xoWGFEWDFBVUVKZ1NOZW51UDhjVjZlUzFPcjFZTTBKdllCSkxTZUNzRGtvYm1lVW8tN1E?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Overview of usage-based billing - Microsoft Copilot Studio Microsoft Learn",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUpqX0lWUXEtNUUwNTd4aTllSlVjN3c3WGs0dUZkV3ExdEkwNGlQR0hieGZNcTVFdXdReDZjZzlHck5fU0dfQVI4RlF0bkFBM09jTjI3RW1xTHk3WDNxeWFlZUJ0UnlWdUZtMElZb0xoWGFEWDFBVUVKZ1NOZW51UDhjVjZlUzFPcjFZTTBKdllCSkxTZUNzRGtvYm1lVW8tN1E?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Overview of usage-based billing - Microsoft Copilot Studio - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "90c39be97a07474c7dde1cf1",
+      "topic": "ai",
+      "title": "Claude - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92cFlnQVFTVUhtT1NjNnFhTC02X2JwLTV3YmVlTmxoRi0yd2dnVjFKblQzbGJpdWlMRnVwem9zNFI1YWlsNEo3d2E2Z2RzYmtmaGdlaU1kamZuZXNmZzNIdnJYeW5INHhpX3JvTHlB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Claude Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92cFlnQVFTVUhtT1NjNnFhTC02X2JwLTV3YmVlTmxoRi0yd2dnVjFKblQzbGJpdWlMRnVwem9zNFI1YWlsNEo3d2E2Z2RzYmtmaGdlaU1kamZuZXNmZzNIdnJYeW5INHhpX3JvTHlB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Claude - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "57f9c45ccc734c048674a7a3",
+      "topic": "pc",
+      "title": "Snowdesk - Desktop Snow - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sMEo1NHNwak4xT3FIcFBRbGtIVUU2Z1NiaDM4VzQxYUxqWHJSY1padm52QWZFeWlpOVJhTjlIVDB5TTM2MnFjVldHek5qN0M5am54QjVOT0xfRmh0ai1MWFlUVjduUzZWNWgzaVZR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Snowdesk - Desktop Snow Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sMEo1NHNwak4xT3FIcFBRbGtIVUU2Z1NiaDM4VzQxYUxqWHJSY1padm52QWZFeWlpOVJhTjlIVDB5TTM2MnFjVldHek5qN0M5am54QjVOT0xfRmh0ai1MWFlUVjduUzZWNWgzaVZR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Snowdesk - Desktop Snow - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "3c1415f97aa8f04b291a4a68",
+      "topic": "pc",
+      "title": "MediaPilot - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56bHRPVHBEQnViQkY1Uld6VzZ2Tk5kRGE1dWNDd2FmWXdHX2pocjVqdjdjY2UxNXlQV3E0a05HdkVzeTdwd3ZPQXRtVTlsXzNjcU1Rb2xnVFNMZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "MediaPilot Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56bHRPVHBEQnViQkY1Uld6VzZ2Tk5kRGE1dWNDd2FmWXdHX2pocjVqdjdjY2UxNXlQV3E0a05HdkVzeTdwd3ZPQXRtVTlsXzNjcU1Rb2xnVFNMZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "MediaPilot - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "f1af7a31e4cd8ac49814f3a8",
+      "topic": "pc",
+      "title": "PoolSketch - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQUZ5Y3VYdHZmQ0tKQWxqUmw1XzNFdW1meDZwal9EXzc5OHZSWUZ6SGhSSF9BVnotM3p2cWdJV201M2FLd1BqcGpuY2pZM01nX3pwUGZ4WVFlbUt0Tko1V2J3RTlaR1Fn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "PoolSketch - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQUZ5Y3VYdHZmQ0tKQWxqUmw1XzNFdW1meDZwal9EXzc5OHZSWUZ6SGhSSF9BVnotM3p2cWdJV201M2FLd1BqcGpuY2pZM01nX3pwUGZ4WVFlbUt0Tko1V2J3RTlaR1Fn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "PoolSketch - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "ce022a4706226220abb3f26f",
+      "topic": "pc",
+      "title": "NetSpeedMeter by GrafiGrow - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82ZlhZOEJtak9PNzlScHZmVVJheWNVYkpqdF9iN3lQeDV6cWlBcjIySnNPUVNPanktby14ZmotZXF2U1ctQ2pwRXVkeDEwVW0tSWdaUFlFXzRxdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "NetSpeedMeter by GrafiGrow Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82ZlhZOEJtak9PNzlScHZmVVJheWNVYkpqdF9iN3lQeDV6cWlBcjIySnNPUVNPanktby14ZmotZXF2U1ctQ2pwRXVkeDEwVW0tSWdaUFlFXzRxdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "NetSpeedMeter by GrafiGrow - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "e582b514400ce073d511f2f8",
+      "topic": "pc",
+      "title": "Candy Star Jelly Saga - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFVlJoZUNMaUt5UjBUVDJwc0hWcjdOM092T0JSUWdPX3lEd3p1MzVYVi1CdjZUclg2aGtLbjFGQzV2Q1B1bVdMUHJNTjNwc2JMdzd0QW1hLVJZUVE4T1kwbS0zZkx6RDlqVWpIdHBUX2loSUNOeU9V?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Candy Star Jelly Saga Microsoft",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFVlJoZUNMaUt5UjBUVDJwc0hWcjdOM092T0JSUWdPX3lEd3p1MzVYVi1CdjZUclg2aGtLbjFGQzV2Q1B1bVdMUHJNTjNwc2JMdzd0QW1hLVJZUVE4T1kwbS0zZkx6RDlqVWpIdHBUX2loSUNOeU9V?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Candy Star Jelly Saga - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "73b1e6499e8be6649e0a5a86",
+      "topic": "pc",
+      "title": "PDF & Word Read Aloud: EchoDoc - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RMUo3a1JPeS15RXN0dWFDWGdhRmJGWDA2RzVtRVcxMEc5dG96QzBZUXFMWFE0S0JqVzJma3pzQjYweUJ2SkRLTFRkRnFmU3JLUlFrbXMtUTl0TWZYOTBXZEdIdldWWkpQa2dKY05OZWNWeWNJRG9Ha1IxSThrakE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "PDF & Word Read Aloud: EchoDoc - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RMUo3a1JPeS15RXN0dWFDWGdhRmJGWDA2RzVtRVcxMEc5dG96QzBZUXFMWFE0S0JqVzJma3pzQjYweUJ2SkRLTFRkRnFmU3JLUlFrbXMtUTl0TWZYOTBXZEdIdldWWkpQa2dKY05OZWNWeWNJRG9Ha1IxSThrakE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "PDF & Word Read Aloud: EchoDoc - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "688650ea6c7964ab944898dc",
+      "topic": "pc",
+      "title": "The Intelligent Healthcare Enterprise: Microsoft IQ in Action - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWFqTHd3aWJYdDUtZ2dXSjA0SVRXNVpRbDRWZHJYVHNUSXU1LVpMQTZJVFdtRlNxN2NXdWY2Q3V3TzBKYkpCQU1WcmhqOVg3VHVaUi1HSHM3QXFzTzBodWpnNmM2bDJ1QndpNmc2RGlmTFRLRGpUeDNDX1RhRmw4U1B1N19sb0NaOXFTMnM0dlhyOUUtNXI4b3lFZ3FpdVJhVFZjV0xGcnlkb21JbHVCVHY2NUZNMzNuSWFRS2I5NV8wajNPaWFJQjFWTEpFNGJQUTZOWUF3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "The Intelligent Healthcare Enterprise: Microsoft IQ in Action Microsoft Community Hub",
+      "published_utc": "2026-12-03T20:09:23+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWFqTHd3aWJYdDUtZ2dXSjA0SVRXNVpRbDRWZHJYVHNUSXU1LVpMQTZJVFdtRlNxN2NXdWY2Q3V3TzBKYkpCQU1WcmhqOVg3VHVaUi1HSHM3QXFzTzBodWpnNmM2bDJ1QndpNmc2RGlmTFRLRGpUeDNDX1RhRmw4U1B1N19sb0NaOXFTMnM0dlhyOUUtNXI4b3lFZ3FpdVJhVFZjV0xGcnlkb21JbHVCVHY2NUZNMzNuSWFRS2I5NV8wajNPaWFJQjFWTEpFNGJQUTZOWUF3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T20:09:23+00:00",
+          "title": "The Intelligent Healthcare Enterprise: Microsoft IQ in Action - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "94c3c1f2574a7246d70b5017",
+      "topic": "pc",
+      "title": "MeshForge Studio - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VajB6Z1d6bmhsM2JFc0UtRTg0UzVRcUcxMENPTGRfbGlZQS1MenBKck5ySE1xczBLa3IwamxLZjJESzdOdzVPZzdiRmNFRk5XcVNId0UyYmlqQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "MeshForge Studio Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VajB6Z1d6bmhsM2JFc0UtRTg0UzVRcUcxMENPTGRfbGlZQS1MenBKck5ySE1xczBLa3IwamxLZjJESzdOdzVPZzdiRmNFRk5XcVNId0UyYmlqQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "MeshForge Studio - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "fc23d4afdbd384b9b4d8de49",
+      "topic": "pc",
+      "title": "Floating Desktop Clock & Timer - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcDNBMmY2ODF0TzdGeUVCMWlsQk40NHlIVW13Slc4ZFd2bi12Z2thWDlCa1Vmc1ZHRTZKRlBORDF5QkRBdDRQMnBBUVZNWGZPdlpBdzRkbWx6UQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Floating Desktop Clock & Timer Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcDNBMmY2ODF0TzdGeUVCMWlsQk40NHlIVW13Slc4ZFd2bi12Z2thWDlCa1Vmc1ZHRTZKRlBORDF5QkRBdDRQMnBBUVZNWGZPdlpBdzRkbWx6UQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Floating Desktop Clock & Timer - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "d3d2410f36972a60715c51a0",
+      "topic": "pc",
+      "title": "Service, extended warranty and repair - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsRjFPaDB4ZjhESlVPWmRILTFjV19JdnRiTjVLNkJ5S3pTakFkZWhFdEE0dFUxY3NUel9QdmJjSWRXZG1jZF94ZE9SZGNQUHNRcUp3Mk5KNUVmUUtnUEZLT05MRUxMYTF1Vngw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Service, extended warranty and repair Microsoft Support",
+      "published_utc": "2026-12-03T23:27:15+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsRjFPaDB4ZjhESlVPWmRILTFjV19JdnRiTjVLNkJ5S3pTakFkZWhFdEE0dFUxY3NUel9QdmJjSWRXZG1jZF94ZE9SZGNQUHNRcUp3Mk5KNUVmUUtnUEZLT05MRUxMYTF1Vngw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:27:15+00:00",
+          "title": "Service, extended warranty and repair - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "e268232f1a939f22a458dfcc",
+      "topic": "pc",
+      "title": "BoxTiva STB Emulator - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XRTdDRHNmNVhLdHZnMUNzQTZMYW82ZzBOTTVnY1hZRFFFdlBUQk5vYjI5S0gzaWM5T0pkbjEzeFo4OGY3ZlRyeDVMUEpweDVtZlh6WllIYms3UQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "BoxTiva STB Emulator Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XRTdDRHNmNVhLdHZnMUNzQTZMYW82ZzBOTTVnY1hZRFFFdlBUQk5vYjI5S0gzaWM5T0pkbjEzeFo4OGY3ZlRyeDVMUEpweDVtZlh6WllIYms3UQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "BoxTiva STB Emulator - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "559e2bfed7eda9726b6f6b27",
+      "topic": "pc",
+      "title": "Time zones on repeating calendar events mismatch - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUhEdkNQN1R4SlZqNi1xX3hDN0htaGwyZ0NubVdjSVREMHQwbGsyMXpoRk5JNmtlX3p6OWJHUTNfRnRTMW5xOG8wSFBqNm1Odlk3ZnF6Uzc4YmFYWnZkTHBaMUYtRlJLWTZ6dld4dnlHTFRiWXdWdkdFaUVIRmZFVllhZkhORDNDUUlwdXNNeldlTUtuckFJUTZpd3BacUgtQnQ2STkxdGVEQndlUGhWZlRwVTFqYkxXTU5B?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Time zones on repeating calendar events mismatch Microsoft Community Hub",
+      "published_utc": "2026-12-03T17:22:35+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUhEdkNQN1R4SlZqNi1xX3hDN0htaGwyZ0NubVdjSVREMHQwbGsyMXpoRk5JNmtlX3p6OWJHUTNfRnRTMW5xOG8wSFBqNm1Odlk3ZnF6Uzc4YmFYWnZkTHBaMUYtRlJLWTZ6dld4dnlHTFRiWXdWdkdFaUVIRmZFVllhZkhORDNDUUlwdXNNeldlTUtuckFJUTZpd3BacUgtQnQ2STkxdGVEQndlUGhWZlRwVTFqYkxXTU5B?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:22:35+00:00",
+          "title": "Time zones on repeating calendar events mismatch - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "ac985f425f4b311a5528230b",
+      "topic": "pc",
+      "title": "MK AdminGuard - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43cXVBR0doeUhMU2lhWmFINkY2WkZ0MGdmaDVLUFJnSERPWnJVdGVNOFBDQ3ZiaEJKc0JleXFqN3hEcjJibGtsS29LeUJGX0I3Q1FyMUtZTUhXdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "MK AdminGuard Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43cXVBR0doeUhMU2lhWmFINkY2WkZ0MGdmaDVLUFJnSERPWnJVdGVNOFBDQ3ZiaEJKc0JleXFqN3hEcjJibGtsS29LeUJGX0I3Q1FyMUtZTUhXdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "MK AdminGuard - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "c0c59a53f8614fd0d928c42e",
+      "topic": "pc",
+      "title": "Can someone recommend the best vocal remover for Windows 10/11? - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYUo1LUUwTVdybEtwdmlvbjlNRXNiTkJpSm9fRXBSUUROVWZUMGg5NTdpVUFXcHFiQnZhUThxZ0VId0s3QlgybkRhdTYwZXpMQVJ5MlNNN3FzRXR0UW9SRjNUbzJmRnZ6NDZWczYxR0VFTklzYW4zX2FpcnhuQmFZQ2NwQVREdC1RM0RIM1NqOXhaV2FidnMtc2ZTbTRmek04U3NFVGhiRnBfazYwVXFaT3g5X18yenVEODZITEttS283Z3hoeUhnUG5GbkVndlRMeWlKN1dCS0kwSnNTRy1wSVhB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Can someone recommend the best vocal remover for Windows 10/11? Microsoft Community Hub",
+      "published_utc": "2026-12-04T12:11:34+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYUo1LUUwTVdybEtwdmlvbjlNRXNiTkJpSm9fRXBSUUROVWZUMGg5NTdpVUFXcHFiQnZhUThxZ0VId0s3QlgybkRhdTYwZXpMQVJ5MlNNN3FzRXR0UW9SRjNUbzJmRnZ6NDZWczYxR0VFTklzYW4zX2FpcnhuQmFZQ2NwQVREdC1RM0RIM1NqOXhaV2FidnMtc2ZTbTRmek04U3NFVGhiRnBfazYwVXFaT3g5X18yenVEODZITEttS283Z3hoeUhnUG5GbkVndlRMeWlKN1dCS0kwSnNTRy1wSVhB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:11:34+00:00",
+          "title": "Can someone recommend the best vocal remover for Windows 10/11? - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "c67371370d93d83a76f819a8",
+      "topic": "pc",
+      "title": "CanVPN: Fast Secure VPN for PC - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xMWIya0hhUVNJWDhVQUJheVBwd0RzZHNYMl9YS0t5SUM3ZjNTMXpQb0VwYTgydzBHZnFDeEluWTF2clN1N0FHX3FqeVNmbUNwUkI0S0p6M1lKUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "CanVPN: Fast Secure VPN for PC Microsoft Store",
+      "published_utc": "2026-12-03T15:37:34+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xMWIya0hhUVNJWDhVQUJheVBwd0RzZHNYMl9YS0t5SUM3ZjNTMXpQb0VwYTgydzBHZnFDeEluWTF2clN1N0FHX3FqeVNmbUNwUkI0S0p6M1lKUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T15:37:34+00:00",
+          "title": "CanVPN: Fast Secure VPN for PC - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "56038b986ee3d855afd1faf5",
+      "topic": "pc",
+      "title": "Recent News - NVIDIA Blog",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OXzYwY1I4eFNwMU5XalVVRFQ5bUloVGtYeDBUSTZLVXJaT0x0S0hjSzA0WWZsamYxZXB4aC1BLUJoT1dhLXg5U0pyenY3Zw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Blog",
+      "description": "Recent News NVIDIA Blog",
+      "published_utc": "2026-12-03T23:53:06+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OXzYwY1I4eFNwMU5XalVVRFQ5bUloVGtYeDBUSTZLVXJaT0x0S0hjSzA0WWZsamYxZXB4aC1BLUJoT1dhLXg5U0pyenY3Zw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:53:06+00:00",
+          "title": "Recent News - NVIDIA Blog"
+        }
+      ]
+    },
+    {
+      "id": "1d115df896b1b0b7bfaf5fb4",
+      "topic": "pc",
+      "title": "Module config_editor - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWhRV281NDZDOEFtbUtxVGJGZ0NFblZiX2Y2eVQzZmJpckFsRWpEeXMzaFMxOTVLUlFVZXBPM0llTWZNclY1aE5LZV9qSmxGVVRuaFFKLUNTOFd6akpRMHEwTlZFZDA0NHJaT3kwcld6cnBKVlBWOG8tNThzQk1FUHd5ZDhxc2U1RmhBUlJncy1ldExkR0NtdHZDbEFnZEdYbnB5ZFNlSW03Q0gw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Module config_editor NVIDIA Docs",
+      "published_utc": "2026-12-04T10:45:23+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWhRV281NDZDOEFtbUtxVGJGZ0NFblZiX2Y2eVQzZmJpckFsRWpEeXMzaFMxOTVLUlFVZXBPM0llTWZNclY1aE5LZV9qSmxGVVRuaFFKLUNTOFd6akpRMHEwTlZFZDA0NHJaT3kwcld6cnBKVlBWOG8tNThzQk1FUHd5ZDhxc2U1RmhBUlJncy1ldExkR0NtdHZDbEFnZEdYbnB5ZFNlSW03Q0gw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:45:23+00:00",
+          "title": "Module config_editor - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "e361d26149ab5e2076435d0f",
+      "topic": "pc",
+      "title": "Train a DFly2 Drafter for Speculative Decoding - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYk1abWdSV1d5Q25FVEJYbWFwQTdvd2ZNMDVpeXpSR1AtOFhONVY1eHZGdzEyeGMwVHR1TUZPaUxQZ2pnSHY3ZEhTUm5ZcWpFN1BBQ0szRHZaTDlHNGU1cUV2aUlaSm5zTU5KRFY5amw4cmZNRGhfOGFiMm4xU1hlNThKdUU4czdjM2cwNXdDQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Train a DFly2 Drafter for Speculative Decoding NVIDIA Docs",
+      "published_utc": "2026-12-04T06:24:05+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYk1abWdSV1d5Q25FVEJYbWFwQTdvd2ZNMDVpeXpSR1AtOFhONVY1eHZGdzEyeGMwVHR1TUZPaUxQZ2pnSHY3ZEhTUm5ZcWpFN1BBQ0szRHZaTDlHNGU1cUV2aUlaSm5zTU5KRFY5amw4cmZNRGhfOGFiMm4xU1hlNThKdUU4czdjM2cwNXdDQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T06:24:05+00:00",
+          "title": "Train a DFly2 Drafter for Speculative Decoding - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "5d0e866f4ba9ba6d095e9328",
+      "topic": "pc",
+      "title": "Struct Instruction Config - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVUNHN3ktRHZiWDZON0NmUGVPSXpSQkVGdVhnbXRxc2J5N3A1QjE5Nk1sS2pjaEJMdENYeFEwcldwd2RQU2ZRelp6UzhVSFYyUDZUQ2h5TzNXMnRMUUE0TEJvVy12QkpMMXRCdE5udFdxQ0ptZ1pEWVJKYjF0Ukswb0RwckdRMXJrLU5aY0p1MmZvZ1VHZEdBanlLNmw0UzJfalRzNEV6Mk1Sdmw4TFVxbjYycGVwLW5UNmZ4bVYzbHV5VWhKdUtV?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Struct Instruction Config NVIDIA Docs",
+      "published_utc": "2026-12-04T08:43:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVUNHN3ktRHZiWDZON0NmUGVPSXpSQkVGdVhnbXRxc2J5N3A1QjE5Nk1sS2pjaEJMdENYeFEwcldwd2RQU2ZRelp6UzhVSFYyUDZUQ2h5TzNXMnRMUUE0TEJvVy12QkpMMXRCdE5udFdxQ0ptZ1pEWVJKYjF0Ukswb0RwckdRMXJrLU5aY0p1MmZvZ1VHZEdBanlLNmw0UzJfalRzNEV6Mk1Sdmw4TFVxbjYycGVwLW5UNmZ4bVYzbHV5VWhKdUtV?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:43:18+00:00",
+          "title": "Struct Instruction Config - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "0c6054e0e0ea2d47f89c3915",
+      "topic": "pc",
+      "title": "Module validation - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFAxc3VnRE83VDhrZW1KaGIwX0l6TnhJVmx3eXJudFF5TUV5aDM1c3g1Z2ZJVVREaUdxZllNdEtqdmttc2NaeDQwTjFxejE5anIzUTc3WWI3U3J0Q2tKb3VFRldvaVJWM3ZiUWUzaHJnTF9sbmp3ejg4Wk1pR3JxODd5ZHBGZUh5X1pqTkU3UW9DZk94dDhRSDdnQV9QSXJtZ3VaRG43TUFMUW01eDNv?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Module validation NVIDIA Docs",
+      "published_utc": "2026-12-04T10:31:20+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFAxc3VnRE83VDhrZW1KaGIwX0l6TnhJVmx3eXJudFF5TUV5aDM1c3g1Z2ZJVVREaUdxZllNdEtqdmttc2NaeDQwTjFxejE5anIzUTc3WWI3U3J0Q2tKb3VFRldvaVJWM3ZiUWUzaHJnTF9sbmp3ejg4Wk1pR3JxODd5ZHBGZUh5X1pqTkU3UW9DZk94dDhRSDdnQV9QSXJtZ3VaRG43TUFMUW01eDNv?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:31:20+00:00",
+          "title": "Module validation - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "cd3eb64f2e5e582d448ece76",
+      "topic": "pc",
+      "title": "Module openai_responses - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGpIUFhtblZMbmtQTjVDbHZPNmkzVkswbG44dUQ4MkpaN3lBdzJSOGI5ZnpRLXNIV1lZTkh5ZzA3aDdTNVN2TGkzbV8xQXFpbUdadndpZXNybV9rbE1wN08yQ0dnSVZmbmJISU5JaVQ0a1VmS2ZhVjU5c2VkXzhRbDBWZUdDaUNWdjNTdkhtdV8xUWxQZXBJdXh0YkFmcHVSOHNsdV9fTzJ0Ykl0cnRz?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Module openai_responses NVIDIA Docs",
+      "published_utc": "2026-12-04T10:44:25+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGpIUFhtblZMbmtQTjVDbHZPNmkzVkswbG44dUQ4MkpaN3lBdzJSOGI5ZnpRLXNIV1lZTkh5ZzA3aDdTNVN2TGkzbV8xQXFpbUdadndpZXNybV9rbE1wN08yQ0dnSVZmbmJISU5JaVQ0a1VmS2ZhVjU5c2VkXzhRbDBWZUdDaUNWdjNTdkhtdV8xUWxQZXBJdXh0YkFmcHVSOHNsdV9fTzJ0Ykl0cnRz?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:44:25+00:00",
+          "title": "Module openai_responses - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "302096cfc73b576e666356a5",
+      "topic": "pc",
+      "title": "Module event - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGZtV1kxUlJhTFpFeTFQbnlKM3Zic2NxUDhGclVjZFRiVnk1VTVSM0xHUEUzV05kY09ia01HWHZRczBPNGRneExnM3Y3cG9kdS1pSE9ZODF2TDVDMGlnQm8wdWRHTWVkRXotQkh4MWcyWUJFcThYWnNFTDlheHF3YUdSRlRVSm5qdWVOa216RlVacjQzdk5PRWRrd3owZEtKWVRudWMwX3lKU2JsbGl3Z1Rpa25EQV9TdjNsUXFSYw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Module event NVIDIA Docs",
+      "published_utc": "2026-12-04T13:50:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGZtV1kxUlJhTFpFeTFQbnlKM3Zic2NxUDhGclVjZFRiVnk1VTVSM0xHUEUzV05kY09ia01HWHZRczBPNGRneExnM3Y3cG9kdS1pSE9ZODF2TDVDMGlnQm8wdWRHTWVkRXotQkh4MWcyWUJFcThYWnNFTDlheHF3YUdSRlRVSm5qdWVOa216RlVacjQzdk5PRWRrd3owZEtKWVRudWMwX3lKU2JsbGl3Z1Rpa25EQV9TdjNsUXFSYw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:50:18+00:00",
+          "title": "Module event - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "1eaab35f1ace7c52806105d9",
+      "topic": "pc",
+      "title": "Notices - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82QW9tbE9OUTI3Zm43UXdLZjJIbkdJbkswNWdlcHlsWDdxVFBVenhnb21rMjhOV1hOby02ZmgwclBxbEVBalFuWVdyZUNXdDMzY3dTdU83bzExZFBOMnh1N2xOX1VkOHlqcFFySGRTLXplaG43aEE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Notices NVIDIA Docs",
+      "published_utc": "2026-12-04T08:07:25+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82QW9tbE9OUTI3Zm43UXdLZjJIbkdJbkswNWdlcHlsWDdxVFBVenhnb21rMjhOV1hOby02ZmgwclBxbEVBalFuWVdyZUNXdDMzY3dTdU83bzExZFBOMnh1N2xOX1VkOHlqcFFySGRTLXplaG43aEE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:07:25+00:00",
+          "title": "Notices - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "8838bf6d4cc43526a8141bab",
+      "topic": "pc",
+      "title": "Enum Agent RunStatus - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3dYN3RpZTNnRE9tQ1FhS1pEQThnWVhpeG9STWlEc3FobTNGdTVTYTlfZjJCYVl0N2RfdXR6dWJ6d1hOQkxBXzUyZXpjMXlHTldLQzFDVW5zY3JiNU41bkFXcXQ5LXljZTVlTzdRX1dDT1Rob2NodldYMUZ2VjVEWDJRbU1sdDZoQWpPbTRyZkhpQUxGNGViVmlLekt1WVNEQjczX0V5ZDhQOXpXVElxQ2dHdzMwVlU4MlVvZ0tWam8yMVRsUnN2Y0RiX3A?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Enum Agent RunStatus NVIDIA Docs",
+      "published_utc": "2026-12-04T08:44:23+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3dYN3RpZTNnRE9tQ1FhS1pEQThnWVhpeG9STWlEc3FobTNGdTVTYTlfZjJCYVl0N2RfdXR6dWJ6d1hOQkxBXzUyZXpjMXlHTldLQzFDVW5zY3JiNU41bkFXcXQ5LXljZTVlTzdRX1dDT1Rob2NodldYMUZ2VjVEWDJRbU1sdDZoQWpPbTRyZkhpQUxGNGViVmlLekt1WVNEQjczX0V5ZDhQOXpXVElxQ2dHdzMwVlU4MlVvZ0tWam8yMVRsUnN2Y0RiX3A?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:44:23+00:00",
+          "title": "Enum Agent RunStatus - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "9df3659a6b95835c3aee5d46",
+      "topic": "pc",
+      "title": "NVIDIA Developer Program - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JLV9uV0lMLTBzWGtXWnZjRmlDSktxTnBmRERmSHBrc3JrUkhQaklGVkp5WmNUNHlsMjZIeEpqc1FjOU5DQmd5aTVoSHY?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA Developer Program NVIDIA",
+      "published_utc": "2026-12-03T18:41:20+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JLV9uV0lMLTBzWGtXWnZjRmlDSktxTnBmRERmSHBrc3JrUkhQaklGVkp5WmNUNHlsMjZIeEpqc1FjOU5DQmd5aTVoSHY?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:41:20+00:00",
+          "title": "NVIDIA Developer Program - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "7c2875e0223683e6ea1206ce",
+      "topic": "pc",
+      "title": "cudf.core.groupby.SeriesGroupBy.ewm - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUlzeDFfYXpQUE9nM1g3WFZKQkdiTXJJRkhMV2RuZEE1NExvSUJhQ1lJNU1kVFZXVTBNV1lLX3NVQko1RUMxQkpURG1qWEY1R2tNTUZMTk1adjd4LXlzWVFaMEo0Y25NVEYzVTBvOWJmUk51TXFNUzc5clVBVlFRVDFnRE9Pa1NmS1JNUjRzRnRxV2c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "cudf.core.groupby.SeriesGroupBy.ewm NVIDIA Docs",
+      "published_utc": "2026-12-04T09:02:59+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUlzeDFfYXpQUE9nM1g3WFZKQkdiTXJJRkhMV2RuZEE1NExvSUJhQ1lJNU1kVFZXVTBNV1lLX3NVQko1RUMxQkpURG1qWEY1R2tNTUZMTk1adjd4LXlzWVFaMEo0Y25NVEYzVTBvOWJmUk51TXFNUzc5clVBVlFRVDFnRE9Pa1NmS1JNUjRzRnRxV2c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T09:02:59+00:00",
+          "title": "cudf.core.groupby.SeriesGroupBy.ewm - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "d3b8bbf4eda2c3aff269e0c0",
+      "topic": "pc",
+      "title": "Module subscriber - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUQ4ZDBHdWVCcThuR0tzME9nclFpRjNwRkNjNkpJOVd2U0tDS012UXdRR3dIUlpVQXFhOFFIRjI0X0ZibzhoYldnLXFfRnVfMmV0UGhhOWplV01ucVlZaEZrVmRPWUlKZy1VZTBfUmw0cXhvdEZXT0VUaVNPQUhacS1Ld2I2bGJWY0JZaS1FQWNDZGZVZG5EQTlDYUxRSC03TmxvaTcwZkJuZ2x3T2c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Module subscriber NVIDIA Docs",
+      "published_utc": "2026-12-04T09:11:59+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUQ4ZDBHdWVCcThuR0tzME9nclFpRjNwRkNjNkpJOVd2U0tDS012UXdRR3dIUlpVQXFhOFFIRjI0X0ZibzhoYldnLXFfRnVfMmV0UGhhOWplV01ucVlZaEZrVmRPWUlKZy1VZTBfUmw0cXhvdEZXT0VUaVNPQUhacS1Ld2I2bGJWY0JZaS1FQWNDZGZVZG5EQTlDYUxRSC03TmxvaTcwZkJuZ2x3T2c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T09:11:59+00:00",
+          "title": "Module subscriber - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "8fe7f38ba8928ca0e1eb1e54",
+      "topic": "pc",
+      "title": "Consumer Integrations - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xubzdmcEV6REp4VDhJd0g2eC0tZXpSeWJxMW5KQnNhVV84RVcwRTVtT05rb3E5aVlWWXBFaGpCODFfcHJqbXdyVFhRZm5rZU5RU0RZMWZDYVRFeVBIZlRMN0pVRE9oV0VFby1fX2pyZVg2V3R0a2t4TG1rRjkzczF6TFJ5cV9NSk1Jck84SQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Consumer Integrations NVIDIA Docs",
+      "published_utc": "2026-12-04T14:23:38+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xubzdmcEV6REp4VDhJd0g2eC0tZXpSeWJxMW5KQnNhVV84RVcwRTVtT05rb3E5aVlWWXBFaGpCODFfcHJqbXdyVFhRZm5rZU5RU0RZMWZDYVRFeVBIZlRMN0pVRE9oV0VFby1fX2pyZVg2V3R0a2t4TG1rRjkzczF6TFJ5cV9NSk1Jck84SQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:23:38+00:00",
+          "title": "Consumer Integrations - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "6311a80c7585d63bb9b62826",
+      "topic": "pc",
+      "title": "Find Files in a Git Repository - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOazFwMElMNWtMQXZYanlLTHA1MmQxTzVpTWR6REtvQXh4SmtjdDFSTDFEbXloR2pqSlNBQktDMFNpalpCQ2dTWktQN2FhR0tCdDQ0dlZJSXR1Z0hla2lDOW96NlRXRDRfSGoyOFlFdjNOdWkwcmRlTzBrVUFQcFhGZFNiY0FCRjhRYTFSamdqQTB4cXM1ODMtdGI1WWExb2J5LTVTT3dMU1F2ZUtITGhyWW5nZGNVVmdXbzZwNnUtZzVObTRLNTFDS0NnckVqM29Jd1hGSk53eUt5eHgzdG44TWg4X3lEaXJabVhhOFBsbklNcHpNVWpMbWt2a0d3TjNOWDhj?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Find Files in a Git Repository NVIDIA Docs",
+      "published_utc": "2026-12-04T03:55:04+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOazFwMElMNWtMQXZYanlLTHA1MmQxTzVpTWR6REtvQXh4SmtjdDFSTDFEbXloR2pqSlNBQktDMFNpalpCQ2dTWktQN2FhR0tCdDQ0dlZJSXR1Z0hla2lDOW96NlRXRDRfSGoyOFlFdjNOdWkwcmRlTzBrVUFQcFhGZFNiY0FCRjhRYTFSamdqQTB4cXM1ODMtdGI1WWExb2J5LTVTT3dMU1F2ZUtITGhyWW5nZGNVVmdXbzZwNnUtZzVObTRLNTFDS0NnckVqM29Jd1hGSk53eUt5eHgzdG44TWg4X3lEaXJabVhhOFBsbklNcHpNVWpMbWt2a0d3TjNOWDhj?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:55:04+00:00",
+          "title": "Find Files in a Git Repository - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "e9c35df45648bfe622c25276",
+      "topic": "pc",
+      "title": "Struct Gauge Summary - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekNaY2dmTmJhcFo0c3F3N1FEeDJCYXp5dGxZOF9OckR6X0JFX2NvbHZOaTdLZEhBcnRjd0F5WGZKNjV0WjliaHdNZXUwYWVEcDlpX2ZnazhjdkxQbGZERU9URzF5UUlQbTNsR3R4bl9UZlZSbUM3a0FuSGtFUjdkRW83TVJOUUZnWV9XQXM0UjFFeWtSRFVSc0hJUDhxMzFRd0FJeHBFZ24xaHNKeGlzYng3U3BfLWxhQjJzWkMtNA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Struct Gauge Summary NVIDIA Docs",
+      "published_utc": "2026-12-04T04:57:39+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekNaY2dmTmJhcFo0c3F3N1FEeDJCYXp5dGxZOF9OckR6X0JFX2NvbHZOaTdLZEhBcnRjd0F5WGZKNjV0WjliaHdNZXUwYWVEcDlpX2ZnazhjdkxQbGZERU9URzF5UUlQbTNsR3R4bl9UZlZSbUM3a0FuSGtFUjdkRW83TVJOUUZnWV9XQXM0UjFFeWtSRFVSc0hJUDhxMzFRd0FJeHBFZ24xaHNKeGlzYng3U3BfLWxhQjJzWkMtNA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:57:39+00:00",
+          "title": "Struct Gauge Summary - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "fe1161e11c8931da89c64596",
+      "topic": "pc",
+      "title": "Manual account verification request for NVIDIA Build / NIM - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnhvZzVxMEZPZmYxcWMyTVhRaVItNnEwTDdqRVg0Z2MweUNFbjhSQk1wRE1oWFdFMFNlSkJRYWRDYXpna1F0RnNSb0Rzc0xlWm9zT1g4TGVhcldMVUV1MnlVOWdCUnFPd1hBaGpGaTJuSTE4VVdXSU9tR0N0X09BVG5ka1lHUnFyUlBKWG8tUUdTaHE2c2hramN5QXFpeXFPYURJ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual account verification request for NVIDIA Build / NIM NVIDIA Developer Forums",
+      "published_utc": "2026-12-04T12:12:13+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnhvZzVxMEZPZmYxcWMyTVhRaVItNnEwTDdqRVg0Z2MweUNFbjhSQk1wRE1oWFdFMFNlSkJRYWRDYXpna1F0RnNSb0Rzc0xlWm9zT1g4TGVhcldMVUV1MnlVOWdCUnFPd1hBaGpGaTJuSTE4VVdXSU9tR0N0X09BVG5ka1lHUnFyUlBKWG8tUUdTaHE2c2hramN5QXFpeXFPYURJ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:12:13+00:00",
+          "title": "Manual account verification request for NVIDIA Build / NIM - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "cde947ed81ca4a8644967e7c",
+      "topic": "pc",
+      "title": "Struct Memory Limit Event - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVzJ2aDZKNmtleXVxelljenBXaHJiNVl1eER0d2p2ZHA4WWFMTENrNG9CM0lNU0pWLURHZ2VxZkZka2ZCN3psZHZXV1RucXNPUVEzT3BXQjJuR3RBc2htcUt5b19xS1JLRi10SGNfTFFHdHdQWlRYTDJWdzRiSzhyamx4OEdaTlV4LUV5SUpqZ2hUbHNIWDQyYkFLRjF3OThqaWVvSGl4Z2pNNmJtQlBNbDhfMDZNdTRCNm5YdUdGUGJxZ00?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Struct Memory Limit Event NVIDIA Docs",
+      "published_utc": "2026-12-04T08:31:01+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVzJ2aDZKNmtleXVxelljenBXaHJiNVl1eER0d2p2ZHA4WWFMTENrNG9CM0lNU0pWLURHZ2VxZkZka2ZCN3psZHZXV1RucXNPUVEzT3BXQjJuR3RBc2htcUt5b19xS1JLRi10SGNfTFFHdHdQWlRYTDJWdzRiSzhyamx4OEdaTlV4LUV5SUpqZ2hUbHNIWDQyYkFLRjF3OThqaWVvSGl4Z2pNNmJtQlBNbDhfMDZNdTRCNm5YdUdGUGJxZ00?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:31:01+00:00",
+          "title": "Struct Memory Limit Event - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "46d87bf071d8ab1836a80c6c",
+      "topic": "pc",
+      "title": "Automotive Business Development Manager - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXgtdDUxR3pkNzloRThTVWdwMmZkenNPekhuRDlzVjY4ZEhRb2xIdTF2Rkk4OE44RnVLWlpwdzBVdXg4S3JGaEdYbV9lQjQzd3dlb19yUUJQWGhXMlRSdzExX25xNC1FYnotV1drclg3WWYxWWFEYVNUelZacDdJOU9CV0pTZ2x2WERuajFDaU1NYWR4RkFB?oc=5",
+      "source": "TSMC",
+      "publisher": "TSMC",
+      "description": "Automotive Business Development Manager TSMC",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0cdf5a8238f4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXgtdDUxR3pkNzloRThTVWdwMmZkenNPekhuRDlzVjY4ZEhRb2xIdTF2Rkk4OE44RnVLWlpwdzBVdXg4S3JGaEdYbV9lQjQzd3dlb19yUUJQWGhXMlRSdzExX25xNC1FYnotV1drclg3WWYxWWFEYVNUelZacDdJOU9CV0pTZ2x2WERuajFDaU1NYWR4RkFB?oc=5",
+          "source": "TSMC",
+          "publisher": "TSMC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Automotive Business Development Manager - TSMC"
+        }
+      ]
+    },
+    {
+      "id": "001398c888e7a120d96819ea",
+      "topic": "pc",
+      "title": "Is it possible to renew IP Evaluation License for 10G-BaseKR after 120 days? - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDQ3RC1QWEdEd29uc1VZc09MLXVvcVFMSDJuSXVXSUtvTWhPS0tJTjRfMTFobUxsM0hVTmxhQUtTYWFXMVNTZ09qY2F5cEpydmEycmxRMHhPczctR0tuYmJzSGdOSThwakdGenhaTjlabkYzb0N4eXFyd3pfUXZVTkVQSHNSRkhNSHlPeHdYbWpfTXl5SWRwUUtiVlktUXV5MEZWZzRNUUNuNUo1UDIzZmpFQnU4MXNMeEJEUno4YThqQThvQUpteWZvN0hnVEUtM2c?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Is it possible to renew IP Evaluation License for 10G-BaseKR after 120 days? AMD",
+      "published_utc": "2026-12-03T15:21:10+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDQ3RC1QWEdEd29uc1VZc09MLXVvcVFMSDJuSXVXSUtvTWhPS0tJTjRfMTFobUxsM0hVTmxhQUtTYWFXMVNTZ09qY2F5cEpydmEycmxRMHhPczctR0tuYmJzSGdOSThwakdGenhaTjlabkYzb0N4eXFyd3pfUXZVTkVQSHNSRkhNSHlPeHdYbWpfTXl5SWRwUUtiVlktUXV5MEZWZzRNUUNuNUo1UDIzZmpFQnU4MXNMeEJEUno4YThqQThvQUpteWZvN0hnVEUtM2c?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T15:21:10+00:00",
+          "title": "Is it possible to renew IP Evaluation License for 10G-BaseKR after 120 days? - AMD"
+        }
+      ]
+    },
+    {
+      "id": "459c9b45d71670df503f44ef",
+      "topic": "pc",
+      "title": "Out-of-Context Design Flow - Out-of-Context Design Flow - 2026.2 English - UG892 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYi1DTFZoTzU1VG8zVU9YV2JjSVJlYTF0ZHAtdG9nZGNDdjBrMks5YTJzMXBzdG9kSFpsMFNqM1hEREliWHFMUEVienRZNk9ZbFFTQS01WmZGYzZnRThCbEUzTERpLWYyRHIxa0Rva0JuUHRqSElpSF92UXhDZUxHWkNQS0REMC1USWRCV25uQjhZeEJl?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Out-of-Context Design Flow - Out-of-Context Design Flow - 2026.2 English - UG892 AMD Technical Information Portal",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYi1DTFZoTzU1VG8zVU9YV2JjSVJlYTF0ZHAtdG9nZGNDdjBrMks5YTJzMXBzdG9kSFpsMFNqM1hEREliWHFMUEVienRZNk9ZbFFTQS01WmZGYzZnRThCbEUzTERpLWYyRHIxa0Rva0JuUHRqSElpSF92UXhDZUxHWkNQS0REMC1USWRCV25uQjhZeEJl?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Out-of-Context Design Flow - Out-of-Context Design Flow - 2026.2 English - UG892 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "e61cf7853fcfc671d92bf157",
+      "topic": "pc",
+      "title": "Using Non-Project Mode - Using Non-Project Mode - 2026.2 English - UG892 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGVXSHBoTzAwY19fWmZKdjJNLTlSTGh1dW1tOFdzVi1nYktoU2I1R1dLdzFIV1VIMEVzSnduWVJPRi04M2JMQ19neDIxUjZpV19OUHBzcXQwOGV4QTdWd1o1SDFOUE8tZnBEQm9wRmFPVU15NVhGdm91ZUxiVl9SZDVjdTJsRVJ5SEd0VmtPVQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Using Non-Project Mode - Using Non-Project Mode - 2026.2 English - UG892 AMD Technical Information Portal",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGVXSHBoTzAwY19fWmZKdjJNLTlSTGh1dW1tOFdzVi1nYktoU2I1R1dLdzFIV1VIMEVzSnduWVJPRi04M2JMQ19neDIxUjZpV19OUHBzcXQwOGV4QTdWd1o1SDFOUE8tZnBEQm9wRmFPVU15NVhGdm91ZUxiVl9SZDVjdTJsRVJ5SEd0VmtPVQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Using Non-Project Mode - Using Non-Project Mode - 2026.2 English - UG892 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "a0ad4a7b7a7f7a2cd1e7d66a",
+      "topic": "pc",
+      "title": "想要使用BANK 800的nibble8的IO D29作为一个普通输入引脚，但是vivado显示invalid - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxPOUkzTy1RUjFITUlSYm5BbC1wSEg2VnlNdy1ONENOV2JBVUVEX2pycVc3LXQwQU1XbTY4c1NKM3NsN3Zhb2dVd2ppSGdGQmxaNURiZnlBdzhZT043Qi0tR0NuSnN3dklGY2pYX0prVTlLMVJWTnlWX08yYlp5eVNyY1MxeUJtY0o3azc5Y3Z1ODJ0YUJpajJRSDhMbW5ESWExTk5FRkI3ZU9xNHAyNW5fVnFkOTQ2WE5CajNISjlXd19GVkp1OXhmZjdXYzZpeHg2Q3Q4NlRsMHkyOWpNQWNnY01nRHV0ZzJKTmJ1Yi1raU9Rc2hxRk10ZEZlSUNwZkFPRVdSbTRidHNsbWI1UzdHLXhGWDJ1amdXblhhTXctZTNRcGU2dm85eVg5UFlMSWdDdVRUOHRXMGJTZFZOVlBoazM2VmJpdlh4Z0pfODVCRjcwMm11TnlHRnVjeTFkV1JTUndSOXRoYl9SOVRVMHROazRQT2JRa2ZaaDJaTVp2cVdSY3p0RGJSNkpKNG1zSzRJSmFjdXR3blhlQ1B5UW5HczltWXhYYUFsMGVVRGVyMklIMjRoQktrWG9ibTZNS0s3czBxMWdsNWlhN0VKNkRpcFhVem45NkdaUVhEX2ZmN1FCRV9NYkxaU1ZHSDRXdlFOZkZ0dVB4clg2ODdDSkpkS0VaajdFcVVGYzVOVGZXcGE0U1lPTk1ZXzNmbGFBNkJkZnQ1SWs4cXNLdm1yZTg0YmhpSGlVSGNraVoxclRURTdweU5aOTRlOTUtYm9wVjZLS3NRYmpQNVJQWVhHOVlwV0xCaFUydE4yZkdCdTVtWU1YdFpNNHZwaWJLbzlCWFRKSFhXLVRYLWhwbXBLTEt4Q2JhRERuZjBvRGdhQnFTa2xROVJ2UEotbFRYR0ZGNnhwckwwMzJCRExTZUhxSnhwWVdnOW5TU1ZJRS1Pa1FiaDNXUXR2NDlhZnRwQzI5UDdlTU9YT20xbkM2TlU?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "想要使用BANK 800的nibble8的IO D29作为一个普通输入引脚，但是vivado显示invalid AMD",
+      "published_utc": "2026-12-03T17:47:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxPOUkzTy1RUjFITUlSYm5BbC1wSEg2VnlNdy1ONENOV2JBVUVEX2pycVc3LXQwQU1XbTY4c1NKM3NsN3Zhb2dVd2ppSGdGQmxaNURiZnlBdzhZT043Qi0tR0NuSnN3dklGY2pYX0prVTlLMVJWTnlWX08yYlp5eVNyY1MxeUJtY0o3azc5Y3Z1ODJ0YUJpajJRSDhMbW5ESWExTk5FRkI3ZU9xNHAyNW5fVnFkOTQ2WE5CajNISjlXd19GVkp1OXhmZjdXYzZpeHg2Q3Q4NlRsMHkyOWpNQWNnY01nRHV0ZzJKTmJ1Yi1raU9Rc2hxRk10ZEZlSUNwZkFPRVdSbTRidHNsbWI1UzdHLXhGWDJ1amdXblhhTXctZTNRcGU2dm85eVg5UFlMSWdDdVRUOHRXMGJTZFZOVlBoazM2VmJpdlh4Z0pfODVCRjcwMm11TnlHRnVjeTFkV1JTUndSOXRoYl9SOVRVMHROazRQT2JRa2ZaaDJaTVp2cVdSY3p0RGJSNkpKNG1zSzRJSmFjdXR3blhlQ1B5UW5HczltWXhYYUFsMGVVRGVyMklIMjRoQktrWG9ibTZNS0s3czBxMWdsNWlhN0VKNkRpcFhVem45NkdaUVhEX2ZmN1FCRV9NYkxaU1ZHSDRXdlFOZkZ0dVB4clg2ODdDSkpkS0VaajdFcVVGYzVOVGZXcGE0U1lPTk1ZXzNmbGFBNkJkZnQ1SWs4cXNLdm1yZTg0YmhpSGlVSGNraVoxclRURTdweU5aOTRlOTUtYm9wVjZLS3NRYmpQNVJQWVhHOVlwV0xCaFUydE4yZkdCdTVtWU1YdFpNNHZwaWJLbzlCWFRKSFhXLVRYLWhwbXBLTEt4Q2JhRERuZjBvRGdhQnFTa2xROVJ2UEotbFRYR0ZGNnhwckwwMzJCRExTZUhxSnhwWVdnOW5TU1ZJRS1Pa1FiaDNXUXR2NDlhZnRwQzI5UDdlTU9YT20xbkM2TlU?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:47:00+00:00",
+          "title": "想要使用BANK 800的nibble8的IO D29作为一个普通输入引脚，但是vivado显示invalid - AMD"
+        }
+      ]
+    },
+    {
+      "id": "6d449def306d01d266349255",
+      "topic": "pc",
+      "title": "VEK280 FMC+ as receiver for an 8-lane JESD204C ADC at about 16.1 Gb/s (TI ADC12DJ5200RFEVM) - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTnUwSDJONEJmLXVFMk9tZVhYSmRZdk9EbDNXLW9TclVpMW1NdWhuWGE4QXZFQmxSQTBBTUdxcDdNTllFYjNzZlFyTGNnaWtqZ05HZzlzVFNlSk9RNTFVUFZQOG1sMV9jTEpza3BIT045cW1VSmpIU2NyOUJjemZjY0l6ZnF3eWhsOEpkMWJWOGhQUGlESExRakNDMHNGaTNKRmpFOElqTDBYV2xhV3NtQXhGQVFpaTlJWktpcDNRaV9yWEVGdVdENUgzUEhzQnE1MnluQWduMEFoeGlhRjhZSQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "VEK280 FMC+ as receiver for an 8-lane JESD204C ADC at about 16.1 Gb/s (TI ADC12DJ5200RFEVM) AMD",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTnUwSDJONEJmLXVFMk9tZVhYSmRZdk9EbDNXLW9TclVpMW1NdWhuWGE4QXZFQmxSQTBBTUdxcDdNTllFYjNzZlFyTGNnaWtqZ05HZzlzVFNlSk9RNTFVUFZQOG1sMV9jTEpza3BIT045cW1VSmpIU2NyOUJjemZjY0l6ZnF3eWhsOEpkMWJWOGhQUGlESExRakNDMHNGaTNKRmpFOElqTDBYV2xhV3NtQXhGQVFpaTlJWktpcDNRaV9yWEVGdVdENUgzUEhzQnE1MnluQWduMEFoeGlhRjhZSQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "VEK280 FMC+ as receiver for an 8-lane JESD204C ADC at about 16.1 Gb/s (TI ADC12DJ5200RFEVM) - AMD"
+        }
+      ]
+    },
+    {
+      "id": "cff2aaf2676e075fcd7518a3",
+      "topic": "pc",
+      "title": "From Smart Cities to Cognitive Cities: Enabling Autonomous Urban Infrastructure with Agentic AI - Intel",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdzFSV2JyZHhxVnpxeUNtdktOODJhYUxXd2dlcXNiZkVQSHlrOGZzR2FRZmZHRkhBbkpzT3ZJYWJjWDdVdlZ3N0REeW1TSVMtV0t6eWxkek5oUzNEbEFmb3JXQ3hkdkp3cDlmQjBibUxiZzNEOURoNFhMWjdOUkthc3Y4cFVmMG1mYzdqbjJibG41bW9Dd3ZUNEUxVV9kZVpWazhjNnRISXFIVms4SlVkRjhZVlg2SWpHZEs0c3JWU0w1TTU2emVDRW1RdjNacU9xblY0UktSZzFjM09EX2JjRmNZWnJQWWV0WTNXejN2eGYwSmdD?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "From Smart Cities to Cognitive Cities: Enabling Autonomous Urban Infrastructure with Agentic AI Intel",
+      "published_utc": "2026-12-04T10:12:37+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdzFSV2JyZHhxVnpxeUNtdktOODJhYUxXd2dlcXNiZkVQSHlrOGZzR2FRZmZHRkhBbkpzT3ZJYWJjWDdVdlZ3N0REeW1TSVMtV0t6eWxkek5oUzNEbEFmb3JXQ3hkdkp3cDlmQjBibUxiZzNEOURoNFhMWjdOUkthc3Y4cFVmMG1mYzdqbjJibG41bW9Dd3ZUNEUxVV9kZVpWazhjNnRISXFIVms4SlVkRjhZVlg2SWpHZEs0c3JWU0w1TTU2emVDRW1RdjNacU9xblY0UktSZzFjM09EX2JjRmNZWnJQWWV0WTNXejN2eGYwSmdD?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:12:37+00:00",
+          "title": "From Smart Cities to Cognitive Cities: Enabling Autonomous Urban Infrastructure with Agentic AI - Intel"
+        }
+      ]
+    },
+    {
+      "id": "350079c75fd46f577a2f9372",
+      "topic": "ai",
+      "title": "Florida court seeks investigation into prison AI use over inmate's filings - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVBXRURPVDNRS0Z2TF9GTmVBeWxNM0V5YkU3dl9CdVFQWnFCY1VDLXJYa2RvbzU1VHE3cnpUUnJDdVpGb0U0SWx3VnBIVHlrVVVzTWozazBlaldCWFJ4XzJOeWVFUGdaY0NiV2h0MXhfek5PTnM1M01DVnNJSFpkbGhVNFRQVlJNYUtNeFpqX3JzbXBlQl9iSVRSY2p2ZjBnbWMtTXFYQWpUR3kwcURpUWR4eDFBMjg5cnl3TTNvYWJyMGRR?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Florida court seeks investigation into prison AI use over inmate's filings Reuters",
+      "published_utc": "2026-12-03T23:17:51+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVBXRURPVDNRS0Z2TF9GTmVBeWxNM0V5YkU3dl9CdVFQWnFCY1VDLXJYa2RvbzU1VHE3cnpUUnJDdVpGb0U0SWx3VnBIVHlrVVVzTWozazBlaldCWFJ4XzJOeWVFUGdaY0NiV2h0MXhfek5PTnM1M01DVnNJSFpkbGhVNFRQVlJNYUtNeFpqX3JzbXBlQl9iSVRSY2p2ZjBnbWMtTXFYQWpUR3kwcURpUWR4eDFBMjg5cnl3TTNvYWJyMGRR?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:17:51+00:00",
+          "title": "Florida court seeks investigation into prison AI use over inmate's filings - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2261db392b2569010ca1b226",
+      "topic": "ai",
+      "title": "Anthropic hits record high as post-IPO slump fades - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Anthropic hits record high as post-IPO slump fades Reuters",
+      "published_utc": "2026-12-03T16:48:33+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T16:48:33+00:00",
+          "title": "Anthropic hits record high as post-IPO slump fades - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "6548d6f575a4d7a8b40186d4",
+      "topic": "ai",
+      "title": "COMMENTARY: Morning Bid: Stocks stumble near the finish line - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVNVZ3BOZ2JxX21pTmZrUTEzTmMwbU85VmVjSGRING9RWi1ET1pXR21qZDFvODdGUWl5X3ZLNFBUNjlScGN2eUpUb2F1ZkpDN3p2VDBIbzFlSFQyZVAwV1NGR0pHeFgzOWxBN2JhTC03Z3djZ080MHM2VXREZlA0cjN2Z1BSd0xDVkJaUFc3ZFhabmZueTBz?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "COMMENTARY: Morning Bid: Stocks stumble near the finish line Reuters",
+      "published_utc": "2026-12-04T11:44:28+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVNVZ3BOZ2JxX21pTmZrUTEzTmMwbU85VmVjSGRING9RWi1ET1pXR21qZDFvODdGUWl5X3ZLNFBUNjlScGN2eUpUb2F1ZkpDN3p2VDBIbzFlSFQyZVAwV1NGR0pHeFgzOWxBN2JhTC03Z3djZ080MHM2VXREZlA0cjN2Z1BSd0xDVkJaUFc3ZFhabmZueTBz?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:44:28+00:00",
+          "title": "COMMENTARY: Morning Bid: Stocks stumble near the finish line - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "65bb90c5fb6f27641a1b56b8",
+      "topic": "ai",
+      "title": "Muse Wonder vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2FNWU5haEN1bHJqd19mQXZablhDdTZxODhjV2x3Y2xUVlBidzAwRU9xcUVaMXpXSnlSQVljSjhNdWRadW9sdjdwNkJlMFo0enFDX2hDNlNTaW5sWTVfS0xlQWstN2JpSGUzTmxkQXJrSm4tcXFlbllfOVdMUW9KVGtIWQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Wonder vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-04T14:14:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2FNWU5haEN1bHJqd19mQXZablhDdTZxODhjV2x3Y2xUVlBidzAwRU9xcUVaMXpXSnlSQVljSjhNdWRadW9sdjdwNkJlMFo0enFDX2hDNlNTaW5sWTVfS0xlQWstN2JpSGUzTmxkQXJrSm4tcXFlbllfOVdMUW9KVGtIWQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:14:00+00:00",
+          "title": "Muse Wonder vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "4aefed5dfa8b6119a64e3b78",
+      "topic": "ai",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "publisher": "Anthropic",
+      "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "published_utc": "2026-12-04T00:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "Anthropic",
+          "publisher": "Anthropic",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-04T00:00:00+00:00",
+          "title": "Measuring model capabilities for pacing the frontier"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T00:00:00.000Z",
+      "article_modified_raw": "2026-12-05T19:46:51.669Z",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

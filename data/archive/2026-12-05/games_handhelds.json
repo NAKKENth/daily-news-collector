@@ -60,14 +60,14 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "0815b4cdc46a68f24b9bfc2b",
+      "id": "36f868adc37a66f3fbc57fe3",
       "topic": "handhelds",
-      "title": "PRAGMATA - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84cWd6MHdFN01QX1N5MV9qRktkenJka0ZtcEMyOHE4dWdwNXF5TkdCVk85d3g2bDBHTnJtREpJa09qdHl3OTJhRzlKT0lybkZrOXBOaGJqUzg0alJRZmRXMnBR?oc=5",
+      "title": "Sid Meier's Civilization VII - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1adWZxWW04VXZ6Nzdmb3RKUjR3TTFVSEZGeDVpanNzdk81WWtZd2Z3R3J0TzJwT052UV9mVVhkdVVnR1cwel84dFlqMVI1TkhPMURqNk1nbjVBZHRrMkw1Q3pJaUp6bFBVUVBxVnc1aEF4ZnpfV1owLXJpZw?oc=5",
       "source": "Valve Steam Deck",
       "publisher": "Steam",
-      "description": "PRAGMATA Steam",
-      "published_utc": "2026-12-04T17:11:27+00:00",
+      "description": "Sid Meier's Civilization VII Steam",
+      "published_utc": "2026-12-05T14:43:39+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -76,12 +76,38 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84cWd6MHdFN01QX1N5MV9qRktkenJka0ZtcEMyOHE4dWdwNXF5TkdCVk85d3g2bDBHTnJtREpJa09qdHl3OTJhRzlKT0lybkZrOXBOaGJqUzg0alJRZmRXMnBR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1adWZxWW04VXZ6Nzdmb3RKUjR3TTFVSEZGeDVpanNzdk81WWtZd2Z3R3J0TzJwT052UV9mVVhkdVVnR1cwel84dFlqMVI1TkhPMURqNk1nbjVBZHRrMkw1Q3pJaUp6bFBVUVBxVnc1aEF4ZnpfV1owLXJpZw?oc=5",
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:11:27+00:00",
-          "title": "PRAGMATA - Steam"
+          "published_utc": "2026-12-05T14:43:39+00:00",
+          "title": "Sid Meier's Civilization VII - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b5243d2f0420c4cff645a5e9",
+      "topic": "racing_games",
+      "title": "Slow Roads - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Slow Roads Steam",
+      "published_utc": "2026-12-05T14:52:03+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:52:03+00:00",
+          "title": "Slow Roads - Steam"
         }
       ]
     },
@@ -108,32 +134,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T17:48:45+00:00",
           "title": "Save 80% on Fallout 76 on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "2696b57b4ca4d91408920304",
-      "topic": "handhelds",
-      "title": "Vampire Survivors - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Vampire Survivors Steam",
-      "published_utc": "2026-12-04T16:47:19+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:47:19+00:00",
-          "title": "Vampire Survivors - Steam"
         }
       ]
     },
@@ -186,6 +186,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T17:09:36+00:00",
           "title": "The Planet Crafter - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1f6be54f764d5697a385a548",
+      "topic": "handhelds",
+      "title": "The Blood of Dawnwalker - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12YjRpVG5qZEpjYmRBSGV0UXdqd2lGek40cDNucFMyc1RWYjNDTVBpOWpLT2stSkZnbGd5UUhYTWc0RmUxM3VjOEV1RGVBOWF1TkM4REZROGlGRDc2N1M1UlE5ejdpUzlCeW9DTE0wMTdlanBZakE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "The Blood of Dawnwalker Steam",
+      "published_utc": "2026-12-05T14:49:47+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12YjRpVG5qZEpjYmRBSGV0UXdqd2lGek40cDNucFMyc1RWYjNDTVBpOWpLT2stSkZnbGd5UUhYTWc0RmUxM3VjOEV1RGVBOWF1TkM4REZROGlGRDc2N1M1UlE5ejdpUzlCeW9DTE0wMTdlanBZakE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:49:47+00:00",
+          "title": "The Blood of Dawnwalker - Steam"
         }
       ]
     },
@@ -379,7 +405,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Save 30% on MXGP 26 - The Official Game on Steam Steam",
-      "published_utc": "2026-12-05T05:27:44+00:00",
+      "published_utc": "2026-12-05T13:22:59+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -392,34 +418,8 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T05:27:44+00:00",
+          "published_utc": "2026-12-05T13:22:59+00:00",
           "title": "Save 30% on MXGP 26 - The Official Game on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "0058fe7970420b3c940244a0",
-      "topic": "racing_games",
-      "title": "Uncrashed : FPV Drone Simulator - Steam",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb3kySEloSmxEVXlhdHAtdkowUFAwTFd4VUo4ZzE3R0Zrb1pMLV9ja0lkN1FueGRNd0l1OWhDNDFZeEQ1WWQ3b3dGRW5vRGNSOXJ0T01qRERORGg5M1dfbkpDa2FfU0FNczZkTkUwbUN3R1JDR1d0bUJHTE0yUQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Uncrashed : FPV Drone Simulator Steam",
-      "published_utc": "2026-12-05T13:00:20+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb3kySEloSmxEVXlhdHAtdkowUFAwTFd4VUo4ZzE3R0Zrb1pMLV9ja0lkN1FueGRNd0l1OWhDNDFZeEQ1WWQ3b3dGRW5vRGNSOXJ0T01qRERORGg5M1dfbkpDa2FfU0FNczZkTkUwbUN3R1JDR1d0bUJHTE0yUQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:00:20+00:00",
-          "title": "Uncrashed : FPV Drone Simulator - Steam"
         }
       ]
     },
@@ -710,32 +710,6 @@
       ]
     },
     {
-      "id": "463ea52007685f54cb80e830",
-      "topic": "racing_games",
-      "title": "EA SPORTS FC™ 25 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wVnlHa3lhMzFBTEE5Wl9POHY5TW9sX2ZLZ05uV3hxRHZhNXdXbnVUOWh1VDVyV09xYU45OV9UaFRKM3JqMVR2ZjhjRnVWQXNoV2p4QjJLOXVnRjBnWndsQ21IV1FBRm9OenJF?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "EA SPORTS FC™ 25 Steam",
-      "published_utc": "2026-12-05T12:19:57+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wVnlHa3lhMzFBTEE5Wl9POHY5TW9sX2ZLZ05uV3hxRHZhNXdXbnVUOWh1VDVyV09xYU45OV9UaFRKM3JqMVR2ZjhjRnVWQXNoV2p4QjJLOXVnRjBnWndsQ21IV1FBRm9OenJF?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:19:57+00:00",
-          "title": "EA SPORTS FC™ 25 - Steam"
-        }
-      ]
-    },
-    {
       "id": "fe72eef3f9a15168ecf81707",
       "topic": "racing_games",
       "title": "FPV SkyDive : FPV Drone Simulator - Steam",
@@ -743,7 +717,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "FPV SkyDive : FPV Drone Simulator Steam",
-      "published_utc": "2026-12-04T22:35:32+00:00",
+      "published_utc": "2026-12-05T12:00:08+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -756,7 +730,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T22:35:32+00:00",
+          "published_utc": "2026-12-05T12:00:08+00:00",
           "title": "FPV SkyDive : FPV Drone Simulator - Steam"
         }
       ]
@@ -970,32 +944,6 @@
       ]
     },
     {
-      "id": "7fc0528843f04eec2e3ffd3b",
-      "topic": "racing_games",
-      "title": "over the hill - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "over the hill Steam",
-      "published_utc": "2026-12-05T12:11:16+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:11:16+00:00",
-          "title": "over the hill - Steam"
-        }
-      ]
-    },
-    {
       "id": "95d6a74faaffff707d019395",
       "topic": "racing_games",
       "title": "STAR WARS: Galactic Racer™ - Steam",
@@ -1074,6 +1022,32 @@
       ]
     },
     {
+      "id": "cf9c195a915a1f045a21bc14",
+      "topic": "handhelds",
+      "title": "Mini Crime City - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83RGV3Y2dHbHVEZXNzQnlSV29LdjZBTkpxREVMYktoMzc3UVFpbEtrSjhpMFdzNy1kMG9yLWNxNDRDdllkdEgtdVJ0ZU9KN1BxTldIOVRfOGZQSG43VVJ2cGVOSUZwdTVUaVkw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Mini Crime City Steam",
+      "published_utc": "2026-12-05T05:03:56+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83RGV3Y2dHbHVEZXNzQnlSV29LdjZBTkpxREVMYktoMzc3UVFpbEtrSjhpMFdzNy1kMG9yLWNxNDRDdllkdEgtdVJ0ZU9KN1BxTldIOVRfOGZQSG43VVJ2cGVOSUZwdTVUaVkw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T05:03:56+00:00",
+          "title": "Mini Crime City - Steam"
+        }
+      ]
+    },
+    {
       "id": "e2aee0e33d59d933210f213e",
       "topic": "handhelds",
       "title": "Pixel Life - Steam",
@@ -1126,32 +1100,6 @@
       ]
     },
     {
-      "id": "6daf7be80879d19d3f42725f",
-      "topic": "handhelds",
-      "title": "MapleStory - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "MapleStory Steam",
-      "published_utc": "2026-12-04T17:26:45+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:26:45+00:00",
-          "title": "MapleStory - Steam"
-        }
-      ]
-    },
-    {
       "id": "eb1d905743e3a7e8435259c0",
       "topic": "handhelds",
       "title": "Avatar: Frontiers of Pandora™ - Steam",
@@ -1178,32 +1126,6 @@
       ]
     },
     {
-      "id": "eef8cb7c63d55a5407917d9e",
-      "topic": "handhelds",
-      "title": "Dune: Awakening - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdGlpT1NCYjRXSHRLRjdMTGZZT2M0OHRUNWhWWUhwTEFCa2NGM0FFZTdnWlEzWkNaVzUzT3YyTVpUb2VfSGo2aUFKclI2NmdSYzFWUXZhQ0IzQnZWdE9KdEJkd01hU3FFenc?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Dune: Awakening Steam",
-      "published_utc": "2026-12-04T18:08:53+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdGlpT1NCYjRXSHRLRjdMTGZZT2M0OHRUNWhWWUhwTEFCa2NGM0FFZTdnWlEzWkNaVzUzT3YyTVpUb2VfSGo2aUFKclI2NmdSYzFWUXZhQ0IzQnZWdE9KdEJkd01hU3FFenc?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:08:53+00:00",
-          "title": "Dune: Awakening - Steam"
-        }
-      ]
-    },
-    {
       "id": "20af3cbc5fafb70bad8bc95f",
       "topic": "handhelds",
       "title": "WITCH ON THE HOLY NIGHT - Steam",
@@ -1211,7 +1133,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "WITCH ON THE HOLY NIGHT Steam",
-      "published_utc": "2026-12-05T09:56:13+00:00",
+      "published_utc": "2026-12-04T23:48:50+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1224,7 +1146,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T09:56:13+00:00",
+          "published_utc": "2026-12-04T23:48:50+00:00",
           "title": "WITCH ON THE HOLY NIGHT - Steam"
         }
       ]
@@ -1408,32 +1330,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T18:32:55+00:00",
           "title": "American Truck Simulator - Steam"
-        }
-      ]
-    },
-    {
-      "id": "ccc9fec4cc1147639718063f",
-      "topic": "racing_games",
-      "title": "Car Mechanic Simulator 2021 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JRHRUYTg4Ni1LS04zMmxNcDMxUktDOTdxMndidjQ2OHhLSmFTclVzMEYyM0lDN3NZbTJOVWozYkVVNkJZRzVSZXdyQ2t1dnF2dFZxemxTUVV4a0gzVURvZHhLeGVKNEs0cTdWTHpTcExISThJMEMxTWpXSQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Car Mechanic Simulator 2021 Steam",
-      "published_utc": "2026-12-05T13:15:57+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JRHRUYTg4Ni1LS04zMmxNcDMxUktDOTdxMndidjQ2OHhLSmFTclVzMEYyM0lDN3NZbTJOVWozYkVVNkJZRzVSZXdyQ2t1dnF2dFZxemxTUVV4a0gzVURvZHhLeGVKNEs0cTdWTHpTcExISThJMEMxTWpXSQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:15:57+00:00",
-          "title": "Car Mechanic Simulator 2021 - Steam"
         }
       ]
     },
@@ -2711,32 +2607,6 @@
       ]
     },
     {
-      "id": "f9f17d33e74b7f69c7a15239",
-      "topic": "racing_games",
-      "title": "Redbull RB22 Updated chasis (still looks a bit ugly) 1.3.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGNRY2l2dDBtQUxkdzY1M2ZsZWplZzhCTzJ0ZkZpaEFRa05CTHBpcVd5TWludnppcXhPWXJpTXBjQ0k2ZjEtUTFzQk1QSzNtRUk2Q1BvZVJBSjlveGlFUGFSaFFkRGFxcTNKUUxRcF8yZ21VT3pyRm5Ic1VWemhUVTNCczhTb2g2WEsxdUR4WnAxdEJ6WFE?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Redbull RB22 Updated chasis (still looks a bit ugly) 1.3.0 overtake.gg",
-      "published_utc": "2026-12-05T10:32:28+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGNRY2l2dDBtQUxkdzY1M2ZsZWplZzhCTzJ0ZkZpaEFRa05CTHBpcVd5TWludnppcXhPWXJpTXBjQ0k2ZjEtUTFzQk1QSzNtRUk2Q1BvZVJBSjlveGlFUGFSaFFkRGFxcTNKUUxRcF8yZ21VT3pyRm5Ic1VWemhUVTNCczhTb2g2WEsxdUR4WnAxdEJ6WFE?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T10:32:28+00:00",
-          "title": "Redbull RB22 Updated chasis (still looks a bit ugly) 1.3.0 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "0c0b8c3d4fb39ea92b17f47a",
       "topic": "handhelds",
       "title": "Project CARS 3 DashPanel dualscreen for Android Bannerlator on AYN Thor - Fixed version - Tutorial - overtake.gg",
@@ -3099,58 +2969,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T02:19:25+00:00",
           "title": "Live Car Swap 1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "e91fdf19292a3114801c6250",
-      "topic": "racing_games",
-      "title": "Need for Speed™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Need for Speed™ Steam",
-      "published_utc": "2026-12-05T12:00:08+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:00:08+00:00",
-          "title": "Need for Speed™ - Steam"
-        }
-      ]
-    },
-    {
-      "id": "1ebce914862adc71569c6d4a",
-      "topic": "racing_games",
-      "title": "Party Animals - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92dFpzZERqRFNWekhZNVhqVmh3VXp2eFNUQ0JwVVRiQURsY2tsOEJjTDYyTS1Ga0NfRzJfVnJTV09oX2pxNVZrOXhfNE04cUZkRGhTeFE5SUhRT0g5b3A2TkFvMjNBVUJx?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Party Animals Steam",
-      "published_utc": "2026-12-04T17:57:52+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92dFpzZERqRFNWekhZNVhqVmh3VXp2eFNUQ0JwVVRiQURsY2tsOEJjTDYyTS1Ga0NfRzJfVnJTV09oX2pxNVZrOXhfNE04cUZkRGhTeFE5SUhRT0g5b3A2TkFvMjNBVUJx?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:57:52+00:00",
-          "title": "Party Animals - Steam"
         }
       ]
     },
@@ -3791,32 +3609,6 @@
       ]
     },
     {
-      "id": "f6ec77b4bf12e2f25f72bae7",
-      "topic": "handhelds",
-      "title": "Half-Life - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0SlpPOGhFNWNic042YlIzZng1ZTMxTlRLZmhFeFlJM2JOSUxsMVdmRFJqYjRpQjVxZ0kzOGRSTFI2bHExU3hsUDViRWZ2OTA2M0VFQkZOczZsWU0?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Half-Life Steam",
-      "published_utc": "2026-12-04T16:08:25+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0SlpPOGhFNWNic042YlIzZng1ZTMxTlRLZmhFeFlJM2JOSUxsMVdmRFJqYjRpQjVxZ0kzOGRSTFI2bHExU3hsUDViRWZ2OTA2M0VFQkZOczZsWU0?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T16:08:25+00:00",
-          "title": "Half-Life - Steam"
-        }
-      ]
-    },
-    {
       "id": "4a53c9e72d779dcf04d7d7d7",
       "topic": "handhelds",
       "title": "L.A. Noire - Steam",
@@ -3891,32 +3683,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T18:10:51+00:00",
           "title": "Resident Evil 7 Biohazard - Steam"
-        }
-      ]
-    },
-    {
-      "id": "ae7d89983c16beca8d33d5c6",
-      "topic": "handhelds",
-      "title": "Buy LEGO Batman: Legacy of the Dark Knight - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVNVME5Md3FFUTNHSlB6VEg1YXREXzNWZTZEVzhpRUw1a2pveFhEN0xWQWlDVmFkNWwwRU0yMU1ZeU0xSDFxc2xwUnVTY0ItMWtETFhhdDk2WDNqR2Jrc1h6MW5IQlRFaGJfeHN2SlVWOGFuYThLbmh1aGpURU5sQTBCUUVYcmJL?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Buy LEGO Batman: Legacy of the Dark Knight Steam",
-      "published_utc": "2026-12-04T17:06:28+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVNVME5Md3FFUTNHSlB6VEg1YXREXzNWZTZEVzhpRUw1a2pveFhEN0xWQWlDVmFkNWwwRU0yMU1ZeU0xSDFxc2xwUnVTY0ItMWtETFhhdDk2WDNqR2Jrc1h6MW5IQlRFaGJfeHN2SlVWOGFuYThLbmh1aGpURU5sQTBCUUVYcmJL?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T17:06:28+00:00",
-          "title": "Buy LEGO Batman: Legacy of the Dark Knight - Steam"
         }
       ]
     },
@@ -4413,6 +4179,188 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T19:00:01+00:00",
           "title": "Free Roam, Career Mode or New Tracks: Which of Next Week's Sim Racing Updates Tickle Your Fancy? - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ff155744f48c99ae7a2bd967",
+      "topic": "racing_games",
+      "title": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmlxQXJueGZ0RUViOWphZ1UzLWFSMnRoUHhyUnB1NGROUVVmZUJuNmFWalVWMmtsNHQ0VHpNRFMxUElmQ2lpcUNHZDQzbUtSdER6bGlFZzc4aW1YTUdkX3laS3hUcjNLYlFxblVPMDRESDlBbGRCcXBTWVpYRlJFS2l6REEwZktSMFpSZWRJNnczMDZaUUI2Y0EwVldjV0JYU1E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version Steam",
+      "published_utc": "2026-12-05T14:25:26+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmlxQXJueGZ0RUViOWphZ1UzLWFSMnRoUHhyUnB1NGROUVVmZUJuNmFWalVWMmtsNHQ0VHpNRFMxUElmQ2lpcUNHZDQzbUtSdER6bGlFZzc4aW1YTUdkX3laS3hUcjNLYlFxblVPMDRESDlBbGRCcXBTWVpYRlJFS2l6REEwZktSMFpSZWRJNnczMDZaUUI2Y0EwVldjV0JYU1E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:25:26+00:00",
+          "title": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version - Steam"
+        }
+      ]
+    },
+    {
+      "id": "91a5d21b4d95780004cf3cf0",
+      "topic": "handhelds",
+      "title": "69番通路 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VWTRkOElWQng3MWZ2eG1NTm9VLWd0TVBoQ2Z2WWFsa1BKYU1tQmNWNGdLR3E2MjE5M2J0TUprTV84ekNMWGNDOUE5blctZjl1TGdUV3dmcUZjWXJ4VWM3bFUyQTBzQ3Y1Yzdva3JXNnBlM0VhcF9pSUtOdk95dw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "69番通路 Steam",
+      "published_utc": "2026-12-05T10:53:40+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VWTRkOElWQng3MWZ2eG1NTm9VLWd0TVBoQ2Z2WWFsa1BKYU1tQmNWNGdLR3E2MjE5M2J0TUprTV84ekNMWGNDOUE5blctZjl1TGdUV3dmcUZjWXJ4VWM3bFUyQTBzQ3Y1Yzdva3JXNnBlM0VhcF9pSUtOdk95dw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T10:53:40+00:00",
+          "title": "69番通路 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e8f12069b6457decdb3d7eee",
+      "topic": "handhelds",
+      "title": "Divinity: Original Sin 2 - Definitive Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjZyX2x4WjZFYmRreEpzaUFMYkFnZlA1SXRSdzBFdzZUYWdQWW1xS3YtMUg2Znp6VHIzZTlnZHpLWUJNel8xTmdyLUpvMXVabkowRnU0WWJvU01OeGhVemx6MW5nQmt4ZWhJdEtjTjhZN2Z6MDJPVERkVEthRUNaekVKWlRnOVFoYzlhdE9R?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Divinity: Original Sin 2 - Definitive Edition Steam",
+      "published_utc": "2026-12-05T14:01:20+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjZyX2x4WjZFYmRreEpzaUFMYkFnZlA1SXRSdzBFdzZUYWdQWW1xS3YtMUg2Znp6VHIzZTlnZHpLWUJNel8xTmdyLUpvMXVabkowRnU0WWJvU01OeGhVemx6MW5nQmt4ZWhJdEtjTjhZN2Z6MDJPVERkVEthRUNaekVKWlRnOVFoYzlhdE9R?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:01:20+00:00",
+          "title": "Divinity: Original Sin 2 - Definitive Edition - Steam"
+        }
+      ]
+    },
+    {
+      "id": "97ea5ab3a55438813e73e876",
+      "topic": "handhelds",
+      "title": "Assassin's Creed® Odyssey - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WdXVXUFFkeUN2dnpOMmwtRk1mWGZwRjVfMHF5OS1Ha1JOZW93cExHNDdYYWFYMHZQVDBsZHlSMkpONzJ1ZGlKYkJFNFA4Y0k4cTNzX0R1T0MyUGVwTmJfMGRydVRqZUVHdU9nLWZ5Wi1oNG1k?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Assassin's Creed® Odyssey Steam",
+      "published_utc": "2026-12-05T13:21:59+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WdXVXUFFkeUN2dnpOMmwtRk1mWGZwRjVfMHF5OS1Ha1JOZW93cExHNDdYYWFYMHZQVDBsZHlSMkpONzJ1ZGlKYkJFNFA4Y0k4cTNzX0R1T0MyUGVwTmJfMGRydVRqZUVHdU9nLWZ5Wi1oNG1k?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:21:59+00:00",
+          "title": "Assassin's Creed® Odyssey - Steam"
+        }
+      ]
+    },
+    {
+      "id": "633126698958bf9ed3b250da",
+      "topic": "handhelds",
+      "title": "Save 25% on Machine Party on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hWE1id0JMMWF4SjM0M19Tb0JvVzFiQ05yQk5wQWtrekpUaHVFVzZxTHMxd085aHc1LXlZazBTUVpzN0phYWVLbmRfVmFkRlNZY2tkeVhIdjJfbzVtS2JiSnRZSkFQbmpG?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Save 25% on Machine Party on Steam Steam",
+      "published_utc": "2026-12-05T13:38:53+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hWE1id0JMMWF4SjM0M19Tb0JvVzFiQ05yQk5wQWtrekpUaHVFVzZxTHMxd085aHc1LXlZazBTUVpzN0phYWVLbmRfVmFkRlNZY2tkeVhIdjJfbzVtS2JiSnRZSkFQbmpG?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:38:53+00:00",
+          "title": "Save 25% on Machine Party on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "58e1e2da5589fd78dfb8f28f",
+      "topic": "racing_games",
+      "title": "F1 Broadcast Lap Timer HUD - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QWnRORnFXOE9ZYUpyWVVCN2o3Mk5yazd3SkE3emw2VUtlLWhmRlhOSGFVSkF1eGlJN3pYRm4zTVZ1QXFNeEdVTmp2TWtsdUZZdDNSc0hKS3cyeWlyYWd4dDRieldxUlVZbkhYWi1oaE4zUENPR3M4dEpXaFpEeTQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 Broadcast Lap Timer HUD - Updates overtake.gg",
+      "published_utc": "2026-12-04T21:04:41+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QWnRORnFXOE9ZYUpyWVVCN2o3Mk5yazd3SkE3emw2VUtlLWhmRlhOSGFVSkF1eGlJN3pYRm4zTVZ1QXFNeEdVTmp2TWtsdUZZdDNSc0hKS3cyeWlyYWd4dDRieldxUlVZbkhYWi1oaE4zUENPR3M4dEpXaFpEeTQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T21:04:41+00:00",
+          "title": "F1 Broadcast Lap Timer HUD - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e449f4f1d80ab7a83921417e",
+      "topic": "racing_games",
+      "title": "Truck-kun is Supporting Me from Another World?! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTdmaXBfY3JRNmx4X0xGNFVBalZwd3N4ZC1GQloxaW5od3ZYVVpKeEloMnhjU05xYlpBd0p4MGtER1o2TkRfRDdmU3c3emNNY3F3SG9USWxFcFBPZzg3N1BpU1pEQk1WdzdBeVFwN2E5RVFsZjNSdmpDYVE4OEZJNXhwUFhENTdEa29QOG1paVA0Zw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Truck-kun is Supporting Me from Another World?! Steam",
+      "published_utc": "2026-12-05T05:27:45+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTdmaXBfY3JRNmx4X0xGNFVBalZwd3N4ZC1GQloxaW5od3ZYVVpKeEloMnhjU05xYlpBd0p4MGtER1o2TkRfRDdmU3c3emNNY3F3SG9USWxFcFBPZzg3N1BpU1pEQk1WdzdBeVFwN2E5RVFsZjNSdmpDYVE4OEZJNXhwUFhENTdEa29QOG1paVA0Zw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T05:27:45+00:00",
+          "title": "Truck-kun is Supporting Me from Another World?! - Steam"
         }
       ]
     }

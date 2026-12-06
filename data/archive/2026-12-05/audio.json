@@ -444,7 +444,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T19:22:54+00:00",
-          "title": "Revolution InstaGLO R90 Review"
+          "title": "Revolution InstaGLO R90 Toaster Review"
         }
       ]
     },
@@ -478,7 +478,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T19:14:45+00:00",
-          "title": "SteelSeries Rival Pro Mini Review"
+          "title": "SteelSeries Rival Pro Mini Mouse Review"
         }
       ]
     },
@@ -512,7 +512,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T17:28:56+00:00",
-          "title": "adidas Adizero Evo SL 2 Review"
+          "title": "adidas Adizero Evo SL 2 Running Shoe Review"
         }
       ]
     },
@@ -625,7 +625,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T20:53:17+00:00",
-          "title": "Qiaodan Leili 2.0 GT Review"
+          "title": "Qiaodan Leili 2.0 GT Running Shoe Review"
         }
       ]
     },
@@ -659,7 +659,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T20:40:00+00:00",
-          "title": "Diadora Nucleo 3 Review"
+          "title": "Diadora Nucleo 3 Running Shoe Review"
         }
       ]
     },
@@ -693,7 +693,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T20:24:19+00:00",
-          "title": "Razer Basilisk V4 Pro Review"
+          "title": "Razer Basilisk V4 Pro Mouse Review"
         }
       ]
     },
@@ -727,7 +727,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-04T19:38:47+00:00",
-          "title": "Keychron G6 HE Review"
+          "title": "Keychron G6 HE Mouse Review"
         }
       ]
     },
@@ -2562,6 +2562,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T13:40:41+00:00",
           "title": "Sennheiser ACCENTUM Plus Wireless – cuffie ANC, 50 ore - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "d5b3b7cbc12e09905ad1664e",
+      "topic": "wired",
+      "title": "iBasso D18 Crotalus - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TTzlzc0pDdXIzWWpWR2dwOXVPVmFPQnJWTUFaaTNNN3RIRmVJOVhjbWJsZGg1bnBNcVJRb2k5cEZoeHFjQmZ6YVpvT0JHOXVvMEFIYUlqaF9IUUlRUU5KejZwMjU4S2FlaUZB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iBasso D18 Crotalus Head-Fi.org",
+      "published_utc": "2026-12-04T16:26:54+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TTzlzc0pDdXIzWWpWR2dwOXVPVmFPQnJWTUFaaTNNN3RIRmVJOVhjbWJsZGg1bnBNcVJRb2k5cEZoeHFjQmZ6YVpvT0JHOXVvMEFIYUlqaF9IUUlRUU5KejZwMjU4S2FlaUZB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T16:26:54+00:00",
+          "title": "iBasso D18 Crotalus - Head-Fi.org"
         }
       ]
     }

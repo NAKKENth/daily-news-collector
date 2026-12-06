@@ -1,5 +1,6 @@
 # pc / 2026-12-04 / 候補 51–100
 
+- [Cronos: Lazarus im Test: Benchmarks zum DLC eines der schönsten Spiele aus 2025](https://www.computerbase.de/artikel/gaming/cronos-lazarus-benchmark-test.100627) — ComputerBase｜要確認｜2026-12-04T11:00:00+00:00 UTC｜feed_published
 - [DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃](https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html) — PC Watch｜要確認｜2026-12-03T21:24:00+00:00 UTC｜article_metadata
 - [DirectStorage 1.4: Microsoft sagt XXL-Spiele­installationen den Kampf an](https://www.computerbase.de/news/storage/directstorage-1-4-microsoft-will-spieleinstallationen-schrumpfen-lassen.100659) — ComputerBase｜要確認｜2026-12-04T05:30:00+00:00 UTC｜feed_published
 - [Dispatch Season 2 Is Confirmed by AdHoc Studio, Brings Back Aaron Paul as Robert Robertson III and Carries Over Player Decisions From Season 1](https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul) — Wccftech｜要確認｜2026-12-04T08:15:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [U.S. Senator Ruben Gallego Accuses Jensen Huang During Heated Hearing, “I Think You Sold Out Your Country,” As NVIDIA CEO Gets Warned Of Prosecution](https://wccftech.com/ruben-gallego-accuses-jensen-huang-sold-out-country-senate-hearing) — Wccftech｜要確認｜2026-12-03T20:10:03+00:00 UTC｜feed_published
 - [UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call](https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call) — Tom’s Hardware｜要確認｜2026-12-04T12:00:00+00:00 UTC｜feed_published
 - [US senators grill Jensen Huang on chip smuggling during brutal hearing](https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned) — Tom’s Hardware｜要確認｜2026-12-04T14:16:19+00:00 UTC｜feed_published
-- [VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000](https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000) — TechPowerUp｜要確認｜2026-12-03T23:58:29+00:00 UTC｜feed_published
