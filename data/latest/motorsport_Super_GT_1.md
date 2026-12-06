@@ -1,4 +1,5 @@
-# Super GT / 2026-12-06 / 候補 1–2
+# Super GT / 2026-12-06 / 候補 1–3
 
 - [スバルが2027年のスーパーGT参戦体制を発表。井口卓人／山内英輝のコンビを継続 - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JeFRoUnZEWUI1MnBnOFlEdUdmM0ZBRnNNeG4xM2lsWTN6UUFXOE5YNEYyX0trNVhRUElqaU4ydEdPdG00OHp5OHg5T0VwQQ?oc=5) — AUTOSPORT web｜優先｜2026-12-06T01:18:00+00:00 UTC｜discovery_index
+- [2026 NISMO FESTIVALが富士で開催！午前の雨も昼前に止みNISSANファンの熱気で大いに盛り上がる!! - Super GT](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPTXBiN3hpc1dacDRLMzJ3YjBxYkoxMVBtTlN2Sk5McmtfRkpZdE50RWpsY3BvSXp6b2MzTDZvdy0tQ1lRZHZuQ1hZeEJyQlkyOUhTWjdLcGl0eHZoMExudTlzMTNLTlhmSE5nZE9tYVJlZnF2dEZKRVl4NkxqMmdHREhxc3IzM29vTFF1OHdITnd2R0FNRVZ2TzBRMndPWnlqbU8wS2lHTUxuY3A4VHI4LVZwNVM4RWhiRkFLQTFsVXVQTWxxR04zckdYdHpXX3V5THZXMGZ5R09UT2REeXNuQ0hSRmVVMUxLUjBxd25CbnRucF8xYm43WmZzd1ZiWWY0VTd0aUFZcnNYa1pNbHRkY3ZJdVVfVHAzMklTck9Jdktld1VQSmZRUENfWW5vVWNkRm1fWHpaTVNSdGVGTXlKbzZYUQ?oc=5) — Super GT Official｜要確認｜2026-12-06T13:27:15+00:00 UTC｜discovery_index
 - [SUPER GT HEROES 2026 ニュース - autosport web](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxSXNmX0QzaklCRTh6NENvaVVnaDJ6SkFyYXhEYXZtTTAtR3EydEx0VHBsWVExWG9fWnU1UVFhcnBuREtpNklqWElVQXVCV0xKazU5SWFzbGljZw?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T08:12:28+00:00 UTC｜discovery_index

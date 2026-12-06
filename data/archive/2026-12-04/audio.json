@@ -295,32 +295,6 @@
       ]
     },
     {
-      "id": "e4ed3f12a69b58f68b065bcd",
-      "topic": "tws",
-      "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXZVNnRDcjRwc1hjSjM3Zm5aN0pKRjExZkxvYzIzY2QyZzh4a2Z6Sld5LWI3VkU3eWpXTFZDS1Exc0FUNmZwR3NqR2I5UFhOYnkxcTZoR3pkNmhBcFdoaDdoNmkxX3lxbDBaM0dfRTZnTEprVzZsMXVDa3h0S1hpVC1qNHRkWjJrdXZj?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "SDO collaboration - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-04T03:12:45+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXZVNnRDcjRwc1hjSjM3Zm5aN0pKRjExZkxvYzIzY2QyZzh4a2Z6Sld5LWI3VkU3eWpXTFZDS1Exc0FUNmZwR3NqR2I5UFhOYnkxcTZoR3pkNmhBcFdoaDdoNmkxX3lxbDBaM0dfRTZnTEprVzZsMXVDa3h0S1hpVC1qNHRkWjJrdXZj?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T03:12:45+00:00",
-          "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "57f536470254a29049ee444f",
       "topic": "wired",
       "title": "Sony WH-CH730N Headphones Review",
@@ -2508,6 +2482,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f046bfd904f7",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtckRza3FwUkdjdjNTWjhZSHpPMFBCMjBOZXdaS0FzVWdBUHBFSDZONFZuT3JJNWYyZmdqbE80MFNYNTZaNGtBQ25td1FkcXpOY29vS1U0MkVfZmRTY1F1MU0tLUktbk9pTEd2Y0k1SnBjTmQycFhmaUtQeEo0QQ?oc=5",
@@ -4289,6 +4264,32 @@
       ]
     },
     {
+      "id": "ac47a00e2f06d4c72fb320dd",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
+      "published_utc": "2026-12-03T18:23:33+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:23:33+00:00",
+          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
       "id": "ad23878caa68e2d2e59acf0a",
       "topic": "wired",
       "title": "Seagate IronWolf Pro -18TB X 2 - Recertified - Head-Fi.org",
@@ -4598,6 +4599,86 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:42:21+00:00",
           "title": "Écouteurs sans fil Bluetooth Sennheiser ACCENTUM - Sennheiser Canada"
+        }
+      ]
+    },
+    {
+      "id": "a39ea0d5d7493cb55073e2b2",
+      "topic": "tws",
+      "title": "Meta says Muse could expand to watches, home devices, and a phone-like device - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkdKQ0FUNnU2d2RUa18yMEN1dHVveHFfQWpqbktGME04cTlBSmZPd2pOSE1xMV93Wlh6RUdOZjVLazVPSGJEbVZZZnljMURudGdQbG1VSzRCckFVdm5NYmRtUkpaUU9pSnhfbXNOQjZTZmkxM0pfOENXYV9lZmF6NFNwcw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Meta says Muse could expand to watches, home devices, and a phone-like device Android Authority",
+      "published_utc": "2026-12-03T18:44:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkdKQ0FUNnU2d2RUa18yMEN1dHVveHFfQWpqbktGME04cTlBSmZPd2pOSE1xMV93Wlh6RUdOZjVLazVPSGJEbVZZZnljMURudGdQbG1VSzRCckFVdm5NYmRtUkpaUU9pSnhfbXNOQjZTZmkxM0pfOENXYV9lZmF6NFNwcw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T18:44:00+00:00",
+          "title": "Meta says Muse could expand to watches, home devices, and a phone-like device - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "44d916578e9286af6c192075",
+      "topic": "portable_dac",
+      "title": "Buckeye NCx252MP 6-Ch Amp Review - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnNwdlJyVmtLaWtaMTE3WW8xX0Y0TVJWZTFfeDUtT1lJNGVYT2RZZXBDamc2TV9Zb2VMN1VVR2hjcTd3SnRBSHRCOVBhOGM2LVJqX0V3YmVNYVF1aVhjYXpQenZRMzVIZ0lPbVVCRkVFYUZGaExOSHhreWMxTHJSM2Q0SzJKaGFVMFRzQ1RUbjQ1NjZ4Rmc2WXNNX3ROZ0RnU1d2NldDTQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Buckeye NCx252MP 6-Ch Amp Review Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T04:36:21+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f31938ed4aa6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnNwdlJyVmtLaWtaMTE3WW8xX0Y0TVJWZTFfeDUtT1lJNGVYT2RZZXBDamc2TV9Zb2VMN1VVR2hjcTd3SnRBSHRCOVBhOGM2LVJqX0V3YmVNYVF1aVhjYXpQenZRMzVIZ0lPbVVCRkVFYUZGaExOSHhreWMxTHJSM2Q0SzJKaGFVMFRzQ1RUbjQ1NjZ4Rmc2WXNNX3ROZ0RnU1d2NldDTQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:36:21+00:00",
+          "title": "Buckeye NCx252MP 6-Ch Amp Review - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "f844fdf26f786975a2846262",
+      "topic": "tws",
+      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDJIYW1oUWF1VDhZUURCV0RyLW1wdEFJZnV4eE5IaHZpeXBKM1dNdzk3cUVqVWhFQjVhRkVFOG1EYW5YRzB3Rlczd01TTE9ScEhzRmJqQVU2eXBtLXR4Mmt2LUg?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
+      "published_utc": "2026-12-04T12:11:07+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f046bfd904f7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDJIYW1oUWF1VDhZUURCV0RyLW1wdEFJZnV4eE5IaHZpeXBKM1dNdzk3cUVqVWhFQjVhRkVFOG1EYW5YRzB3Rlczd01TTE9ScEhzRmJqQVU2eXBtLXR4Mmt2LUg?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T12:11:07+00:00",
+          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
         }
       ]
     }

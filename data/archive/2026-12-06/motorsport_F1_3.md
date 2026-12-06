@@ -1,10 +1,10 @@
 # F1 / 2026-12-06 / 候補 101–150
 
-- [Hadjar in pole ad Abu Dhabi: “A un certo punto dell’anno avevo smesso di crederci”](https://www.formulapassion.it/f1/f1-news/hadjar-pole-position-abu-dhabi-avevo-smesso-crederci-redbull-record-prost) — FormulaPassion｜要確認｜2026-12-05T15:30:00+00:00 UTC｜feed_published
 - [Hadjar reveals key personal breakthrough after beating Verstappen for pole](https://www.gpblog.com/en/news/hadjar-explains-an-important-personal-step-after-beating-verstappen) — GPblog｜要確認｜2026-12-05T15:35:00+00:00 UTC｜feed_published
 - [Hadjar stuns Verstappen and Mercedes with maiden F1 pole in Abu Dhabi - F1 Today](https://www.gpblog.com/en/news/hadjar-steals-verstappens-thunder-with-sensational-maiden-f1-pole-f1-today) — GPblog｜要確認｜2026-12-05T20:15:00+00:00 UTC｜feed_published
 - [Hadjar takes commanding first F1 pole in Abu Dhabi GP qualifying](https://www.the-race.com/formula-1/isack-hadjar-first-f1-pole-position-abu-dhabi-gp) — The Race｜要確認｜2026-12-05T15:24:40+00:00 UTC｜feed_published
 - [Hadjar takes stunning first career pole and defeats the Mercedes in Abu Dhabi](https://www.gpblog.com/en/breaking-news/hadjar-takes-stunning-first-career-pole-and-defeats-the-mercedes-in-abu-dhabi) — GPblog｜要確認｜2026-12-05T15:09:00+00:00 UTC｜feed_published
+- [Hamilton lays bare Ferrari's persistent struggle that refuses to go away](https://www.gpblog.com/en/news/hamilton-lays-bare-ferraris-persistent-struggle-that-refuses-to-go-away) — GPblog｜要確認｜2026-12-06T06:01:00+00:00 UTC｜article_metadata
 - [Hamilton risponde a Vasseur: “Mi sento incompreso, ma non mi fermerò. Non so se Fred lo sa…”](https://www.formulapassion.it/f1/f1-news/ferrari-f1-hamilton-risponde-vasseur-mi-sento-incompreso-non-mi-fermero-non-so-se-fred-lo-sa) — FormulaPassion｜要確認｜2026-12-05T16:21:33+00:00 UTC｜feed_published
 - [Hamilton risponde: “Incompreso? Le cose non sono semplici, amo il team e non ho mai detto di essere io il progettista”](https://autoracer.it/hamilton-abu-dhabi-chiarisce-dichiarazioni-sviluppo-ferrari-vasseur) — AutoRacer｜要確認｜2026-12-05T16:23:50+00:00 UTC｜feed_published
 - [Hamilton: “Ottimo bilanciamento e giri da pole, ma eravamo lenti nei rettilinei”](https://autoracer.it/gp-abu-dhabi-2026-qualifiche-hamilton-sesto-ferrari-rettilinei-hadjar) — AutoRacer｜要確認｜2026-12-05T17:03:37+00:00 UTC｜feed_published
