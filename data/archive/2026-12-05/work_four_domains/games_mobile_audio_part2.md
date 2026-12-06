@@ -1,6 +1,8 @@
-# games_mobile_audio | 2026-12-05 JST | 2026-12-05T21:57:43+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-05 JST | 2026-12-06T01:30:00+00:00 | 候補のみ
 ## discovery (189)
 ### racing_games
+C0037 Save 20% on STAR WARS: Galactic Racer | Steam | 12/05 00:48 discovery_index | 見出し検索・詳細JSON参照
+C0184 Skip company & engine logo screens 0.7 | overtake.gg | 12/05 01:02 discovery_index | 見出し検索・詳細JSON参照
 C0064 STAR WARS: Galactic Racer™ | Steam | 12/05 03:35 discovery_index | 見出し検索・詳細JSON参照
 C0147 Steam Curators | Steam | 12/05 06:00 discovery_index | 見出し検索・詳細JSON参照
 C0043 The Crew Motorfest | Steam | 12/05 05:26 discovery_index | 見出し検索・詳細JSON参照

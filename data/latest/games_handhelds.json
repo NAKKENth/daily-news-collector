@@ -4250,9 +4250,10 @@
   ],
   "date_unknown": [],
   "health": {
-    "partial": 8,
-    "ok": 16,
-    "empty": 8,
+    "deferred": 6,
+    "partial": 6,
+    "empty": 9,
+    "ok": 11,
     "skipped": 9,
     "manual": 4
   }

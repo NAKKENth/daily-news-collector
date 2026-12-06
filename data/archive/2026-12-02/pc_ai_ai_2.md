@@ -15,7 +15,8 @@
 - [Huang defends China chip strategy, denies national security violations](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations) — TechCrunch｜要確認｜2026-12-01T15:10:22+00:00 UTC｜feed_published
 - [Is accountability coming for Trump administration's war on science?](https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science) — Ars Technica｜要確認｜2026-12-01T15:14:44+00:00 UTC｜article_metadata
 - [Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress) — Ars Technica｜要確認｜2026-12-01T18:40:54+00:00 UTC｜article_metadata
-- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — OpenAI｜要確認｜2026-12-02T08:00:00+00:00 UTC｜feed_published
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — OpenAI｜要確認｜2026-12-02T08:00:00+00:00 UTC｜feed_published｜同一話題候補 0393b88e5be1
+- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) — Anthropic｜要確認｜2026-12-02T00:00:00+00:00 UTC｜article_metadata｜同一話題候補 0393b88e5be1
 - [Making cement in seconds just needs a really big microwave](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave) — Ars Technica｜要確認｜2026-12-01T21:01:18+00:00 UTC｜article_metadata
 - [Meta is launching a new app to help you find local events](https://www.theverge.com/tech/1048365/meta-irl-local-events-app) — The Verge｜要確認｜2026-12-01T20:18:03+00:00 UTC｜feed_published
 - [Meta’s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale) — TechCrunch｜要確認｜2026-12-01T20:11:18+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [iOS 27.3: Three new changes just arrived in beta 3](https://9to5mac.com/2026/12/01/ios-27-3-three-new-changes-just-arrived-in-beta-3) — 9to5Mac｜要確認｜2026-12-01T15:28:21+00:00 UTC｜feed_published
 - [iPadOS 27.3, watchOS 27.3, and more available in public beta 3](https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3) — 9to5Mac｜要確認｜2026-12-01T18:05:12+00:00 UTC｜feed_published
 - [macOS 27.3 public beta 3 now available, here’s what to expect](https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect) — 9to5Mac｜要確認｜2026-12-01T18:07:31+00:00 UTC｜feed_published
-- [ソニー、写真の“真正性”を公開できるサービス「Camera Verify」提供対象者拡大。生成AI未使用など来歴を検証・確認可能](https://www.phileweb.com/news/d-camera/202612/02/1385.html) — PHILE WEB｜要確認｜2026-12-02T08:27:55+00:00 UTC｜article_metadata

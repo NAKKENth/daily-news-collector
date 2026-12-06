@@ -1,5 +1,6 @@
-# ai / 2026-12-02 / 候補 251–257
+# ai / 2026-12-02 / 候補 251–258
 
+- [Using Healthcare Public Data in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0pLQ3hnVHlvV1FfYWxEX1NpaHZLVDQ2VnQyaE0xVW9iMHBUTDNvRVJNUVdrbGRQQ1l4NzJqcmh6NnE5NS1ZdmRFbmoxMUJhMDhVYWktMFRMRk1LR1JfWWFENlBhRnhBTXZrY0ZvMjEyZkdjcEtPV3MxRTMxcUl3QVlRMTlXQUZaR2lZVjJBb1laMWNLRWxFcnpn?oc=5) — OpenAI Help｜要確認｜2026-12-02T07:49:54+00:00 UTC｜discovery_index
 - [Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5) — OpenAI｜要確認｜2026-12-02T07:10:21+00:00 UTC｜discovery_index
 - [Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5) — OpenAI Help｜要確認｜2026-12-02T03:42:29+00:00 UTC｜discovery_index
 - [What is Amazon Bedrock? - Claude Help Center](https://news.google.com/rss/articles/CBMieEFVX3lxTE5pZUt4bFVwV1AwNWpZTFVuVmkya2tOQ0NQNE1CRWpiYVJPeGdWaDFzemM0ZXo4eFFjdm1ySDR6LXdrbks0Zmg3VXpWRUVWb2ptcjBGZzNNN3hBaEtKd3dLWDZGSDl3bUMyWU10bG5DQ0dTUFRnS1QxOQ?oc=5) — Claude Help｜要確認｜2026-12-02T14:13:41+00:00 UTC｜discovery_index

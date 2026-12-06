@@ -1,14 +1,14 @@
 # pc_ai preflight v0.4 | 2026-12-05 JST
-生成: 2026-12-05T21:57:43+00:00
+生成: 2026-12-06T01:30:00+00:00
 候補 437行 / 見出しグループ 435 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:failed, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-videocardz:empty, pc_ai-wccftech:skipped
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: failed https://chatgpt.com/pricing/（観測は発表日時の証明ではない）
 
-## priority (152)
+## priority (154)
 ### pc
 C0253 4枚挿しでも150万円以下！ 35万円台の32GBカード「Intel Arc Pro B70」がアキバに登場 品薄のRTX 5090は118万円モデルが再入荷：古田雄介の「アキバ速報」（1/2 ページ） | ITmedia Mobile | 12/05 15:00 article_metadata | https://www.itmedia.co.jp/pcuser/articles/2612/05/news006.html
 C0136 Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory | GSMArena | 12/05 05:53 article_metadata | https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php
@@ -31,7 +31,7 @@ C0236 Micron Is “Pretty Much Out” of Phone Storage, and Its NAND Now Goes to
 C0139 Minisforum Swaps Out Ryzen AI Max+ Pro 495 and Drops Price on Ryzen AI Max+ 495 Mini PC | TechPowerUp | 12/05 05:59 feed_published | https://www.techpowerup.com/355501/minisforum-swaps-out-ryzen-ai-max-pro-495-and-drops-price-on-ryzen-ai-max-495-mini-pc
 C0237 Nova Lake Needs a New Motherboard, but Your LGA1851 Cooler Fits LGA1954 Unchanged | Hardware Busters | 12/05 19:10 article_metadata | https://hwbusters.com/news/nova-lake-needs-a-new-motherboard-but-your-lga1851-cooler-fits-lga1954-unchanged
 C0298 Principal Design Engineer, HBM | Micron | 12/05 23:48 discovery_index | 見出し検索
-C0050 Release Notes - Nvidia Download | NVIDIA | 12/05 09:17 discovery_index | 見出し検索
+C0051 Release Notes - Nvidia Download | NVIDIA | 12/05 09:17 discovery_index | 見出し検索
 C0126 Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs | AMD | 12/05 00:00 discovery_index | 見出し検索
 C0179 Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather | Tom’s Hardware | 12/05 20:00 feed_published | https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class
 C0305 Staff Engineer, PD Adv NAND Dry Etch | Micron | 12/05 08:19 discovery_index | 見出し検索
@@ -41,45 +41,46 @@ C0113 Windows error 0x8007046a blocking network shares and Windows Update | Micr
 C0137 新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた | PC Watch | 12/05 06:09 article_metadata | https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html
 C0234 最大540Hz駆動対応の27インチゲーミングモニターがAOCから、ドスパラ限定モデル | AKIBA PC Hotline | 12/05 06:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162205.html
 ### ai
-C0409 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0413 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0425 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0408 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0412 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0424 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0398 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0403 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0402 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0405 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0406 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0407 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0410 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0414 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0409 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0413 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0415 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0416 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0417 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0419 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0421 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0426 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0418 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0420 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0425 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0427 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0428 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0429 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0430 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0431 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0433 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0432 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0435 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0436 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0437 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0401 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0405 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0408 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0418 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0420 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0424 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0427 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0432 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0404 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0407 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0417 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0419 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0423 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0426 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0431 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0400 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0404 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0412 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0423 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0435 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0403 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0411 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0422 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0434 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0399 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0411 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0415 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0422 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0434 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0410 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0414 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0421 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0433 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0194 Muse Wonder vs. Qwen3.5 0.8B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/05 10:31 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:fef8059e1f23
 C0210 Anthropic tests new Opus Next and Sonnet Next checkpoints | TestingCatalog | 12/05 23:30 article_metadata | https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints
 C0029 Billing & Payment | OpenAI Help Center | OpenAI Help Center | 12/05 07:08 discovery_index | 見出し検索
@@ -138,17 +139,18 @@ C0388 Qwen4 Max vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und 
 C0389 Qwen4 Max vs. Gemini 4 Carbon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/05 23:22 discovery_index | 見出し検索
 C0193 Qwen4 Max vs. Qwen3.5 397B A17B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/05 04:44 discovery_index | 見出し検索
 C0133 Salesforce plugin in ChatGPT | OpenAI Help Center | 12/05 07:38 discovery_index | 見出し検索
-C0051 Set up and manage the new unified Claude experience for your Enterprise organization | Claude Help Center | Claude Help Center | 12/05 04:12 discovery_index | 見出し検索
+C0052 Set up and manage the new unified Claude experience for your Enterprise organization | Claude Help Center | Claude Help Center | 12/05 04:12 discovery_index | 見出し検索
 C0012 Set up and manage the new unified Claude experience for your Team organization | Claude Help Center | Claude Help Center | 12/05 04:12 discovery_index | 見出し検索
 C0147 Set up computer use for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/05 02:01 discovery_index | 見出し検索
 C0009 Setting up your business on ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/05 06:29 discovery_index | 見出し検索
 C0202 Textvorschläge im Eingabefeld in Codex | OpenAI Help Center | 12/05 16:44 discovery_index | 見出し検索
 C0043 Understanding card and device limits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/05 09:59 discovery_index | 見出し検索
+C0050 Unified Claude Coverage for HIPAA customers | Claude Help Center | 12/05 05:03 discovery_index | 見出し検索
 C0183 US appeals court revives news outlets' AI training lawsuit against OpenAI | Reuters | 12/05 03:43 discovery_index | 見出し検索
 C0036 Use Personal Finance in Claude | Claude Help Center | Claude Help Center | 12/05 08:11 discovery_index | 見出し検索
 C0033 Using cloud browser in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/05 07:36 discovery_index | 見出し検索
 C0034 Using Codex Cloud | OpenAI Help Center | OpenAI Help Center | 12/05 09:55 discovery_index | 見出し検索
-C0052 Using OneNote in ChatGPT and Codex | OpenAI Help Center | 12/05 01:06 discovery_index | 見出し検索
+C0053 Using OneNote in ChatGPT and Codex | OpenAI Help Center | 12/05 01:06 discovery_index | 見出し検索
 C0041 Using OpenAI models in Cursor | OpenAI Help Center | OpenAI Help Center | 12/05 11:36 discovery_index | 見出し検索
 C0006 Using the new experience in the ChatGPT mobile app | OpenAI Help Center | OpenAI Help Center | 12/05 20:38 discovery_index | 見出し検索
 C0031 Using your ChatGPT balance | OpenAI Help Center | 12/05 01:43 discovery_index | 見出し検索
@@ -165,7 +167,7 @@ C0245 ドコモの料金プラン改定 ahamoのリニューアル感を高め�
 C0250 ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定 | ITmedia Mobile | 12/05 17:00 article_metadata | https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746
 C0248 開くか閉じるか、それとも――「iPhone Duo」のカメラはどう撮るのがベスト？（1/4 ページ） | ITmedia Mobile | 12/05 20:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html
 
-## direct (117)
+## direct (115)
 ### pc
 C0086 12ボタン搭載ゲーミングマウス「ROG Spatha X 65K」がASUSから、重量や重心の調整に対応 | AKIBA PC Hotline | 12/05 00:01 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162203.html
 C0071 Activision's First Halo Game Will Be Developed By a New Studio with Talent From Fortnite, Apex Legends, and Destiny | TechPowerUp | 12/05 01:07 feed_published | https://www.techpowerup.com/355466/activisions-first-halo-game-will-be-developed-by-a-new-studio-with-talent-from-fortnite-apex-legends-and-destiny
@@ -176,16 +178,15 @@ C0107 Arizona Attorney General Kris Mayes Warns She Could Use Nuisance Laws Agai
 C0087 ASUSの96%ゲーミングキーボード「ROG Strix Morph 96 X Wireless」が登場、リストレスト付き | AKIBA PC Hotline | 12/05 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162198.html
 C0085 ASUSの軽量ゲーミングマウス「ROG Gladius IV Ace」にAmazon専売カラーのアクアブルー | AKIBA PC Hotline | 12/05 00:02 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162220.html
 C0271 At least Seven Corsair Nautilus II AIO Coolers Leaked In Just Two Months While Corsair Is Yet To Provide An Explanation | Wccftech | 12/05 22:51 article_metadata | https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months
-C0060 Blind Descent: Sci-Fi-Survivalspiel schickt Spieler in den Mars | ComputerBase | 12/05 03:13 feed_published | https://www.computerbase.de/news/gaming/blind-descent-sci-fi-survivalspiel-schickt-spieler-in-den-mars.100681
+C0060 Blind Descent: Sci-Fi-Survivalspiel schickt Spieler in den Mars | ComputerBase | 12/05 03:13 article_metadata | https://www.computerbase.de/news/gaming/blind-descent-sci-fi-survivalspiel-schickt-spieler-in-den-mars.100681
 C0070 CDPR To Break The Witcher 4 Silence At The Game Awards | TechPowerUp | 12/05 01:45 feed_published | https://www.techpowerup.com/355486/cdpr-to-break-the-witcher-4-silence-at-the-game-awards
 C0269 Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Will Not Come Back, As TSMC’s C.C. Wei Issues NVIDIA A Snub | Wccftech | 12/05 23:50 article_metadata | https://wccftech.com/you-cant-unlose-your-virginity-chamath-palihapitiya-says-jensen-huangs-peak-era-wont-come-back-as-tsmcs-c-c-wei-issues-nvidia-a-snub
 C0212 China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space | Tom’s Hardware | 12/05 23:06 feed_published | https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets
-C0167 Die Bann-Lawine rollt: Take-Two lässt binnen neun Tagen fast 14.000 Repos sperren | ComputerBase | 12/05 14:30 feed_published | https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683
+C0167 Die Bann-Lawine rollt: Take-Two lässt binnen neun Tagen fast 14.000 Repos sperren | ComputerBase | 12/05 14:30 article_metadata | https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683
 C0066 Even Refurbished PS5s Need a Pre-Order Now | TechPowerUp | 12/05 04:05 feed_published | https://www.techpowerup.com/355496/even-refurbished-ps5s-need-a-pre-order-now
 C0239 Freedom24 Parent Freedom Holding Denies SEC Fraud Allegations | Hardware Busters | 12/05 05:32 article_metadata | https://hwbusters.com/news/freedom24-parent-freedom-holding-denies-sec-fraud-allegations
 C0254 G.SKILL Webサイトがハッキング。マルウェア入りアプリが配布される。ダウンロードリンクが改ざん。感染していないか確認を | NichePCGamer | 12/05 08:11 feed_published | https://www.nichepcgamer.com/archives/post-134602.html
 C0158 Ghostlights: Leak Predicts New FromSoftware Soulslike Coming To The Game Awards | TechPowerUp | 12/05 07:36 feed_published | https://www.techpowerup.com/355503/ghostlights-leak-predicts-new-fromsoftware-soulslike-coming-to-the-game-awards
-C0053 GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026 | TechPowerUp | 12/05 17:04 feed_published | https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026
 C0176 Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories | Tom’s Hardware | 12/05 21:30 feed_published | https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic
 C0156 Graphics Card Shipments Drop 9.9% in Q3 2026 as Buyers Pull Back, AMD Gains Ground | TechPowerUp | 12/05 10:08 feed_published | https://www.techpowerup.com/355500/graphics-card-shipments-drop-9-9-in-q3-2026-as-buyers-pull-back-amd-gains-ground
 C0238 Graphics Card Shipments Fell 9.9% in Q3, a Quarter That Usually Grows by Double Digits | Hardware Busters | 12/05 16:10 article_metadata | https://hwbusters.com/news/graphics-card-shipments-fell-9-9-in-q3-a-quarter-that-usually-grows-by-double-digits
@@ -204,15 +205,15 @@ C0173 LGA1851 Coolers Should Carry Over to Nova Lake, More Vendors Confirm | Tec
 C0061 Mehr Speicherplatz: KI beschleunigt Suche nach neuem Material für HDDs | ComputerBase | 12/05 02:30 feed_published | https://www.computerbase.de/news/storage/mehr-speicherplatz-ki-beschleunigt-suche-nach-neuem-material-fuer-hdds.100679
 C0096 Micron 9650 PRO First Look: 27GB/s Reads and 5.5 Million IOPS From the First PCIe Gen6 SSD in Our Lab | StorageReview | 12/05 03:36 feed_published | https://www.storagereview.com/review/micron-9650-pro-first-look
 C0255 Microsoft Teamsの会議に参加できない不具合。一部ユーザーに影響。原因はコードのバグ ［Update 1］ | NichePCGamer | 12/05 07:22 feed_published | https://www.nichepcgamer.com/archives/post-134597.html
-C0170 Netflix GlowNet: KI macht aus 8-Bit-Videos 4K-HDR-Material mit 16 Bit | ComputerBase | 12/05 18:00 feed_published | https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685
-C0270 Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage | Wccftech | 12/05 23:15 feed_published | https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage
-C0104 New Big Marvel’s Wolverine Update Improves Combat, Adds 4 New Techniques, 2 Adaptations and 4 Nightmare Trials for Players Who Finished Logan’s Story | Wccftech | 12/05 02:30 feed_published | https://wccftech.com/marvels-wolverine-update-combat-techniques-nightmare-trials
-C0268 New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night | Wccftech | 12/05 23:53 feed_published | https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls
-C0274 Nintendo Stays Quiet on Zelda: Ocarina of Time Remake Expansion Plans, but a Fan-Made DLC Already Makes Sheik and Zelda Playable | Wccftech | 12/05 20:41 feed_published | https://wccftech.com/nintendo-zelda-ocarina-of-time-remake-expansion-dlc-sheik-zelda-playable
-C0135 Nova Lake: Intels 52-Kern-Flaggschiff soll 4990X BFC heißen | ComputerBase | 12/05 05:02 feed_published | https://www.computerbase.de/news/prozessoren/nova-lake-intels-52-kern-flaggschiff-soll-4990x-bfc-heissen.100682
+C0170 Netflix GlowNet: KI macht aus 8-Bit-Videos 4K-HDR-Material mit 16 Bit | ComputerBase | 12/05 18:00 article_metadata | https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685
+C0270 Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage | Wccftech | 12/05 23:15 article_metadata | https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage
+C0104 New Big Marvel’s Wolverine Update Improves Combat, Adds 4 New Techniques, 2 Adaptations and 4 Nightmare Trials for Players Who Finished Logan’s Story | Wccftech | 12/05 02:30 article_metadata | https://wccftech.com/marvels-wolverine-update-combat-techniques-nightmare-trials
+C0268 New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night | Wccftech | 12/05 23:53 article_metadata | https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls
+C0274 Nintendo Stays Quiet on Zelda: Ocarina of Time Remake Expansion Plans, but a Fan-Made DLC Already Makes Sheik and Zelda Playable | Wccftech | 12/05 20:41 article_metadata | https://wccftech.com/nintendo-zelda-ocarina-of-time-remake-expansion-dlc-sheik-zelda-playable
+C0135 Nova Lake: Intels 52-Kern-Flaggschiff soll 4990X BFC heißen | ComputerBase | 12/05 05:02 article_metadata | https://www.computerbase.de/news/prozessoren/nova-lake-intels-52-kern-flaggschiff-soll-4990x-bfc-heissen.100682
 C0157 PC Shipments to Hit Their Lowest Level Since 2005 in 2027 | TechPowerUp | 12/05 08:55 feed_published | https://www.techpowerup.com/355499/pc-shipments-to-hit-their-lowest-level-since-2005-in-2027
 C0177 Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes | Tom’s Hardware | 12/05 21:00 feed_published | https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge
 C0142 Playable LEGO PlayStation 1 Fully Funded on Kickstarter | TechPowerUp | 12/05 04:55 feed_published | https://www.techpowerup.com/355492/playable-lego-playstation-1-fully-funded-on-kickstarter
 C0068 PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops | TechPowerUp | 12/05 02:56 feed_published | https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops
-C0275 Quantic Dream’s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026 | Wccftech | 12/05 19:00 feed_published | https://wccftech.com/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026
-C0062 Rimworld: Abkehr von Unity multipliziert FPS und kürzt Ladezeiten | ComputerBase | 12/05 01:53 feed_published | https://www.computerbase.de/news/gaming/rimworld-abkehr-von-unity-multipliziert-fps-und-kuerzt-ladezeiten.100678
+C0275 Quantic Dream’s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026 | Wccftech | 12/05 19:00 article_metadata | https://wccftech.com/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026
+C0062 Rimworld: Abkehr von Unity multipliziert FPS und kürzt Ladezeiten | ComputerBase | 12/05 01:53 article_metadata | https://www.computerbase.de/news/gaming/rimworld-abkehr-von-unity-multipliziert-fps-und-kuerzt-ladezeiten.100678

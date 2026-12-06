@@ -1,5 +1,6 @@
-# ai / 2026-12-05 / 候補 151–157
+# ai / 2026-12-05 / 候補 151–158
 
+- [Use Personal Finance in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSTI1M0NHelVvaXo3MW8zOExIY19Zc2lmbjJVM1JGSWlhYzVKdTZYa1loWmR2dUN3dVphQmZZTnNPYmYxOG9obUstSHpmQnRiYy1fQ21wMVJGeUw2WVhJWWxLWUVPRmYyZXdZbGhRaVltOGk5UzBGa0JYX0pGaE5UOGhoWU4?oc=5) — Claude Help｜要確認｜2026-12-04T23:11:49+00:00 UTC｜discovery_index
 - [Using Codex Cloud | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMib0FVX3lxTE4zeEpUTTZPTXhINEdDMS1JOExTV3VNdXFCSDJyaTBEYnlwbmRZMzRiWWI4U2hfVXFCaDdlNk9aN0dBZUNXTlZnaTJvWW1RT1ZLN1VndWVJOEZySnFlWms2V1MwVHFHOHJEZUFPeVYydw?oc=5) — OpenAI Help｜要確認｜2026-12-05T00:55:47+00:00 UTC｜discovery_index
 - [Using OneNote in ChatGPT and Codex - OpenAI Help Center](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUVMbm9LNVZBd3ZWZEpGU2l6c1FTRFJwZDNPNTZ6b2dNU1JmdlA3NDBpWEdPWHhVSHJlNlJiYS1tWXpFajdNSTRfY2l5Yl95b2lpbW5hSjVEajBwNzdORndVeC1ybzhWdnpMMnJ4czhUa1ZoVmdCb0E5Ynh0SnhKRkQzeElGZw?oc=5) — OpenAI Help｜要確認｜2026-12-04T16:06:12+00:00 UTC｜discovery_index
 - [Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5) — OpenAI Help｜要確認｜2026-12-05T02:36:53+00:00 UTC｜discovery_index

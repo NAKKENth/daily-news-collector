@@ -1317,9 +1317,9 @@
       "description": "Ad Abu Dhabi si prospetta una lotta tra Verstappen e le McLaren, mentre Mercedes e Ferrari arrancano per motivi diversi",
       "published_utc": "2026-12-04T15:23:21+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1327,11 +1327,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-max-spaventa-mclaren-ferrari-senza-cavalli-ne-grip",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T15:23:21+00:00",
           "title": "Verstappen spaventa le McLaren, Ferrari senza cavalli né grip"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T15:23:21+00:00",
+      "article_modified_raw": "2026-12-04T15:23:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f860d15c79d4429677253d3f",
@@ -8579,7 +8583,9 @@
           "published_utc": "2026-12-05T13:10:08+00:00",
           "title": "ベガノビッチが一瞬の好機を見逃さず勝利。新人ウゴチュクに試練、ピットレーンでクラッシュ｜FIA F2ヤス・マリーナ戦スプリントレース"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/fia-f2/news/FIA-F2-2026-rd14-yasmarina-sprint-race-report/10880670"
     },
     {
       "id": "2aa0838a7588e57373eb441c",
@@ -8661,7 +8667,9 @@
           "published_utc": "2026-12-05T10:21:01+00:00",
           "title": "HRC、公式eモータースポーツイベント「Honda Racing eMS 2026 Online Time Trial」を12月11日から開催。オリジナル車両「HRC Prelude Gr.3」を採用"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7b685dd9e5c8f802f40ec370",
@@ -8771,7 +8779,9 @@
           "published_utc": "2026-12-05T08:23:26+00:00",
           "title": "マルティン、2027年に向け右肩と右手の手術受ける。ヤマハ移籍の新シーズンは万全状態での挑戦へ"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c0670931a15ffbba78d24d7a",
@@ -9668,9 +9678,9 @@
       "description": "Dai dati della telemetria delle FP3 di Abu Dhabi emerge una sfida McLaren-Mercedes per la pole. Ferrari lentissima in rettilineo",
       "published_utc": "2026-12-05T13:13:04+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9678,11 +9688,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/prove-telemetria-abu-dhabi-mclaren-favorita-per-la-pole-ma-ora-mercedes-fa-paura-ferrari-il-rettilineo-e-un-dramma",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T13:13:04+00:00",
           "title": "Abu Dhabi, McLaren favorita per la pole ma ora Mercedes fa paura. Ferrari, il rettilineo è un dramma"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T13:13:04+00:00",
+      "article_modified_raw": "2026-12-05T13:13:08+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f645317888c6903f43b94109",
@@ -9721,12 +9735,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/volkswagen-intesa-sindacati-slitta-nuovi-scioperi",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il sindacato IG Metall ha proposto al colosso tedesco un terzo round di trattative salariali per il 7 gennaio del prossimo anno",
+      "description": "Il sindacato IG Metall ha proposto a Volkswagen un terzo round di trattative salariali per il 7 gennaio del prossimo anno",
       "published_utc": "2026-12-05T11:45:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9734,11 +9748,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/volkswagen-intesa-sindacati-slitta-nuovi-scioperi",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:45:00+00:00",
           "title": "Volkswagen sfida i sindacati. Allarme nuovi scioperi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T11:45:00+00:00",
+      "article_modified_raw": "2026-12-05T11:45:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2de32946ce395c498bf6b0e4",
@@ -9836,9 +9854,9 @@
       "description": "In Abu Dhabi, Lewis Hamilton spoke out strongly against financial inequality in the world. In doing so, he specifically mentioned “a trillionaire”. He has responded.",
       "published_utc": "2026-12-05T11:50:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9846,11 +9864,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-sharply-criticised-by-worlds-richest-man-elon-musk",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:50:00+00:00",
           "title": "Lewis Hamilton sharply criticised by world's richest man Elon Musk"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:50:00+01:00",
+      "article_modified_raw": "2026-12-05T15:42:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9849e23e178da2a2d4961a10",
@@ -9862,9 +9884,9 @@
       "description": "Lando Norris was the driver to beat in Abu Dhabi final practice.",
       "published_utc": "2026-12-05T11:33:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9872,11 +9894,15 @@
           "url": "https://racingnews365.com/lando-norris-fastest-again-as-max-verstappen-issues-never-ever-complaint",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:33:00+00:00",
           "title": "Lando Norris fastest again as Max Verstappen issues 'never ever' complaint"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:33:00+01:00",
+      "article_modified_raw": "2026-12-05T14:01:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "94c281c5f33591753c0f7f2c",
@@ -9888,9 +9914,9 @@
       "description": "Follow all the action live from the final practice session ahead of the 2026 F1 Abu Dhabi Grand Prix at the Yas Marina Circuit.",
       "published_utc": "2026-12-05T11:33:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9898,11 +9924,15 @@
           "url": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-3",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:33:00+00:00",
           "title": "LIVE: Reaction as Norris sizzles to top final practice of 2026 season"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:33:00+01:00",
+      "article_modified_raw": "2026-12-05T13:58:10+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7d411dd9000e972cfd26a75b",
@@ -10026,9 +10056,9 @@
       "description": "Lando Norris and McLaren are hoping a recent upturn in performance can yield third place in the drivers' and constructors' standings.",
       "published_utc": "2026-12-05T08:50:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10036,11 +10066,15 @@
           "url": "https://racingnews365.com/lando-norris-wary-of-agreeing-with-bold-claim-made-by-mclaren-f1-boss",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T08:50:00+00:00",
           "title": "Lando Norris wary of agreeing with bold claim made by McLaren F1 boss"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T09:50:00+01:00",
+      "article_modified_raw": "2026-12-05T11:50:17+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7a4909caf2dee2e0d8dc6c16",
@@ -10142,9 +10176,9 @@
       "description": "Max Verstappen looks set to be right in the mix come the fight for Abu Dhabi pole and victory.",
       "published_utc": "2026-12-05T05:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10152,11 +10186,15 @@
           "url": "https://racingnews365.com/max-verstappen-concedes-red-bull-unknown-in-heated-mclaren-battle",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T05:30:00+00:00",
           "title": "Max Verstappen concedes Red Bull unknown in heated McLaren battle"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T06:30:00+01:00",
+      "article_modified_raw": "2026-12-05T08:00:27+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "698a638703e93eb3b3cd2236",
@@ -10224,9 +10262,9 @@
       "description": "Racing Bulls had its \"toughest Friday of the year\" at the Abu Dhabi Grand Prix, but Liam Lawson and Alan Permane expect a fix overnight at the Yas Marina Circuit.",
       "published_utc": "2026-12-04T19:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10234,11 +10272,15 @@
           "url": "https://racingnews365.com/liam-lawson-shares-vital-plan-as-racing-bulls-deliver-bold-claim",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T19:30:00+00:00",
           "title": "Liam Lawson shares vital plan as Racing Bulls deliver bold claim"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T20:30:00+01:00",
+      "article_modified_raw": "2026-12-05T08:00:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bd0d097704a29b9525b950ac",
@@ -12519,6 +12561,318 @@
       "article_published_raw": "2026-12-04T18:49:47+01:00",
       "article_modified_raw": "2026-12-05T08:22:29+01:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "38b04dd9cac1e24f28ab9798",
+      "topic": "WRC",
+      "title": "La Bachassette 1 (24.413km) - 11 Rallye National Hivernal du Dévoluy 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmNWTnIyU1V5dlFaV2J6alR1T0o3MTYtLTAyaG8zaFdoYUVpR1hqZDNaeGpoNDdYM2s3SzdmUHA5akItRC1CUko3WEtYYThzeVdjTlB3ODVhc2U5X2h0cEl1TGFXTzdqMlhraGVidTE0QXVLQlBZVmJ1X20tWk4tNHByMlItRjRUS2NLcF9nclhsTXhZZmZnTQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "La Bachassette 1 (24.413km) - 11 Rallye National Hivernal du Dévoluy 2026 eWRC-results.com",
+      "published_utc": "2026-12-04T19:06:39+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmNWTnIyU1V5dlFaV2J6alR1T0o3MTYtLTAyaG8zaFdoYUVpR1hqZDNaeGpoNDdYM2s3SzdmUHA5akItRC1CUko3WEtYYThzeVdjTlB3ODVhc2U5X2h0cEl1TGFXTzdqMlhraGVidTE0QXVLQlBZVmJ1X20tWk4tNHByMlItRjRUS2NLcF9nclhsTXhZZmZnTQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T19:06:39+00:00",
+          "title": "La Bachassette 1 (24.413km) - 11 Rallye National Hivernal du Dévoluy 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d533f9fabc4b9bb0ae3a0db7",
+      "topic": "WRC",
+      "title": "Alejandro Martins - Manuel Navarro Domínguez - Baja de Lagos - FPAK 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZkh1a1dvVVF1VmRvcmJLTFZSeDFCbi1GRGJTZDlheVVyc2NQOExpaFI4anZsQnkweVRZNWNzV3VNUnQ0ZElmdHNoYUVNUmp1eDFxN1RrVXZmclJXajFqNjc3TklMS1VYRndvckRCLU5CWmhJQklWTXg4TV96dlE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Alejandro Martins - Manuel Navarro Domínguez - Baja de Lagos - FPAK 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T14:42:01+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZkh1a1dvVVF1VmRvcmJLTFZSeDFCbi1GRGJTZDlheVVyc2NQOExpaFI4anZsQnkweVRZNWNzV3VNUnQ0ZElmdHNoYUVNUmp1eDFxN1RrVXZmclJXajFqNjc3TklMS1VYRndvckRCLU5CWmhJQklWTXg4TV96dlE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:42:01+00:00",
+          "title": "Alejandro Martins - Manuel Navarro Domínguez - Baja de Lagos - FPAK 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "06da17bb47139441d8e321c9",
+      "topic": "WRC",
+      "title": "Conceição 1 (13.78km) - 5 Rali de Tavira - Encivil 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0duTV9OTjh0ODhONWl5cXdDblMzdXFGVElMLW1URTNpS2hOQkhNTzB4SXZfOFpDTjR0OVNwalhtNUZOdC0ySkhqcmJDUTFGS2ZFTG5zQkdJYmIxb1RrOU45U3BMMXd0dGxaYlhoWEt0eUNJT2NkVGliMnpZbDRJdjM4NUNIcVE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Conceição 1 (13.78km) - 5 Rali de Tavira - Encivil 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T12:43:09+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0duTV9OTjh0ODhONWl5cXdDblMzdXFGVElMLW1URTNpS2hOQkhNTzB4SXZfOFpDTjR0OVNwalhtNUZOdC0ySkhqcmJDUTFGS2ZFTG5zQkdJYmIxb1RrOU45U3BMMXd0dGxaYlhoWEt0eUNJT2NkVGliMnpZbDRJdjM4NUNIcVE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T12:43:09+00:00",
+          "title": "Conceição 1 (13.78km) - 5 Rali de Tavira - Encivil 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3f7274b73d0296e923efed04",
+      "topic": "WRC",
+      "title": "Sfakianakis Minas / Zacharioudakis Zacharias | 1 Rally Sprint Arkadi 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMEZKMXdGSVVZWkR3OFdfTHlCMXdOdFBXSUFna2ZKYnhwakJKT0JXcUtuQ2R6T0tRYkU0Rm9qU2RhYnBUM0UtaHZyZzRFeUJ1STlRV3lzYU94dG9uOGUtUFlJa0JyXzBGTG9fc085c2R4a1hDc2lsbDBUZjk4THB4MGZB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Sfakianakis Minas / Zacharioudakis Zacharias | 1 Rally Sprint Arkadi 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T09:46:28+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMEZKMXdGSVVZWkR3OFdfTHlCMXdOdFBXSUFna2ZKYnhwakJKT0JXcUtuQ2R6T0tRYkU0Rm9qU2RhYnBUM0UtaHZyZzRFeUJ1STlRV3lzYU94dG9uOGUtUFlJa0JyXzBGTG9fc085c2R4a1hDc2lsbDBUZjk4THB4MGZB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T09:46:28+00:00",
+          "title": "Sfakianakis Minas / Zacharioudakis Zacharias | 1 Rally Sprint Arkadi 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6c08be0b1cd7377fa7c41f54",
+      "topic": "WRC",
+      "title": "Wagner Tomáš / Wagnerová Natálie | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmdmNG16QWN3dzRaRFgyTDhLTEh6WE55MExVU29uTC04QlJwSU5wME4xYzJWVTJxQXBZa0dGeUtIdExMb05DOUxCU21TbjB1UUlob3BWY053NmRJRzZDV29HTlUwZEhiVGlFa0g0TmV3ZWxvNW0yanBJZkU4aTFzU25KVy1MQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Wagner Tomáš / Wagnerová Natálie | 16 Mikuláš Rally Slušovice 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T12:18:24+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmdmNG16QWN3dzRaRFgyTDhLTEh6WE55MExVU29uTC04QlJwSU5wME4xYzJWVTJxQXBZa0dGeUtIdExMb05DOUxCU21TbjB1UUlob3BWY053NmRJRzZDV29HTlUwZEhiVGlFa0g0TmV3ZWxvNW0yanBJZkU4aTFzU25KVy1MQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T12:18:24+00:00",
+          "title": "Wagner Tomáš / Wagnerová Natálie | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c13ff4831de4877a073bc2af",
+      "topic": "WRC",
+      "title": "Desenfans | 1 Rallye Automobile Monte-Carlo 1911 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3V6UUdXa2kwN2hYVDdtYnRoeXgyX0RTc0hraDZ3NHA5YWs4VDN5aGVqWHBmUTN0T3JnYnFrUW1jSTQzbWliNDdSZDc5bzdndGxLYkpKNmZjSndQRDVLQVdfWFNJOTBVdFJYVHlaOVZTb2hCaFFISWZ5Y0laUkV0dGdsRWVOVWVneFQyRGlR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Desenfans | 1 Rallye Automobile Monte-Carlo 1911 eWRC-results.com",
+      "published_utc": "2026-12-04T15:59:07+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3V6UUdXa2kwN2hYVDdtYnRoeXgyX0RTc0hraDZ3NHA5YWs4VDN5aGVqWHBmUTN0T3JnYnFrUW1jSTQzbWliNDdSZDc5bzdndGxLYkpKNmZjSndQRDVLQVdfWFNJOTBVdFJYVHlaOVZTb2hCaFFISWZ5Y0laUkV0dGdsRWVOVWVneFQyRGlR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T15:59:07+00:00",
+          "title": "Desenfans | 1 Rallye Automobile Monte-Carlo 1911 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9a221f6c8cd8b455476e87a1",
+      "topic": "WRC",
+      "title": "Dvořák Jan / Kalkus Jiří | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ19JcWZlbnNwYzhsTEhXN0ttWHpyXzE1UWhnb0FNZ1poRlNxTDU4QWZZMkQyU0dvcVlGc3NFaG9KV01PVDFGdUpJbU1kTkdLWVpCenRpSTQzX3dIUUQxQ253RHB6U3Z2RU01UVhTbmNXeU8ta05nTHZaUkowelU4QXdubVJCdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dvořák Jan / Kalkus Jiří | 16 Mikuláš Rally Slušovice 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T09:16:49+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ19JcWZlbnNwYzhsTEhXN0ttWHpyXzE1UWhnb0FNZ1poRlNxTDU4QWZZMkQyU0dvcVlGc3NFaG9KV01PVDFGdUpJbU1kTkdLWVpCenRpSTQzX3dIUUQxQ253RHB6U3Z2RU01UVhTbmNXeU8ta05nTHZaUkowelU4QXdubVJCdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T09:16:49+00:00",
+          "title": "Dvořák Jan / Kalkus Jiří | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5649434b0ecc6cbf5904788f",
+      "topic": "WRC",
+      "title": "Holý Jaroslav ml. / Gargulák Daniel | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMER5T2Vya3owdl9LY3BaUTgxbnIxaUFEYWpYYlVjTExfMHdKaWcyaEpzekllWFEtcWRlOWY3R2J3THlIclNmZVhvSXBnZUJ4a2dPWGI2LWxYckhNckJtQnFwNkU0MHJGQ3FwbzZtbzZXSW5XeVdZUmZJWks2SmRKc3FRUVpzQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Holý Jaroslav ml. / Gargulák Daniel | 16 Mikuláš Rally Slušovice 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T14:16:05+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMER5T2Vya3owdl9LY3BaUTgxbnIxaUFEYWpYYlVjTExfMHdKaWcyaEpzekllWFEtcWRlOWY3R2J3THlIclNmZVhvSXBnZUJ4a2dPWGI2LWxYckhNckJtQnFwNkU0MHJGQ3FwbzZtbzZXSW5XeVdZUmZJWks2SmRKc3FRUVpzQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:16:05+00:00",
+          "title": "Holý Jaroslav ml. / Gargulák Daniel | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a424875d32a1b87f06c4a461",
+      "topic": "WRC",
+      "title": "Kdér Patrik / Jindra Petr jun. | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUG16cmR5dHkwdS1kZTlILVp5VTN3ME1DS3hBSFJIOFJxYnlZaWRTbGhUd3ptRVZSV0dXY3JUdW1VT2t4V1Z1bVFBUlo3V1BReVJXT2xmb2hmTGktMGhfajl4Q3p3Nk4tZERlSTVxbkpRZmk4TEJ0NVBNTTQ4dHp0Tk1uWVZkdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Kdér Patrik / Jindra Petr jun. | 16 Mikuláš Rally Slušovice 2026 eWRC-results.com",
+      "published_utc": "2026-12-05T14:35:28+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUG16cmR5dHkwdS1kZTlILVp5VTN3ME1DS3hBSFJIOFJxYnlZaWRTbGhUd3ptRVZSV0dXY3JUdW1VT2t4V1Z1bVFBUlo3V1BReVJXT2xmb2hmTGktMGhfajl4Q3p3Nk4tZERlSTVxbkpRZmk4TEJ0NVBNTTQ4dHp0Tk1uWVZkdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:35:28+00:00",
+          "title": "Kdér Patrik / Jindra Petr jun. | 16 Mikuláš Rally Slušovice 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6b698bde1782a1271ab2944e",
+      "topic": "WRC",
+      "title": "Fritz J. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lOE9Ha2NQazJVOXlFZ0V6dFd1TEJva0dyUkdYdk1WZ0tuT1NldzktZFo2eUxpWmNSaE51OXRaYXViTnRaZUxfM0tuTUMtQ2l2ZVdVX1lPSC1kekE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Fritz J. eWRC-results.com",
+      "published_utc": "2026-12-05T07:17:21+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lOE9Ha2NQazJVOXlFZ0V6dFd1TEJva0dyUkdYdk1WZ0tuT1NldzktZFo2eUxpWmNSaE51OXRaYXViTnRaZUxfM0tuTUMtQ2l2ZVdVX1lPSC1kekE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T07:17:21+00:00",
+          "title": "Fritz J. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "304f524b63e47f56ef427753",
+      "topic": "WRC",
+      "title": "Schrammel Oliver - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZlNqX2JZNUdZNi02Z0wyVlk0TEhOTlZzRnl5SjVsSWwteXZtaElkU0hCazdJNzlTazdkX2tvVmFqNnZsNzdLV0VtSmVtSWNkemQ2SjluUDhBa3VmVkJIM0RMZHVyN28?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Schrammel Oliver eWRC-results.com",
+      "published_utc": "2026-12-05T13:17:29+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZlNqX2JZNUdZNi02Z0wyVlk0TEhOTlZzRnl5SjVsSWwteXZtaElkU0hCazdJNzlTazdkX2tvVmFqNnZsNzdLV0VtSmVtSWNkemQ2SjluUDhBa3VmVkJIM0RMZHVyN28?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:17:29+00:00",
+          "title": "Schrammel Oliver - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "346cb68219b8522ae24c5ff0",
+      "topic": "WRC",
+      "title": "Würcher André - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81OFpZYmVoSUNqLXhvdzhNaGIzaG9XUEtmc29FenhwWWkycmxVTW01R1A5LW5KNXlVazdNQnZXaWVpbHZIUkQ1VlpuNFo3NGVxY0lYUTdTYjFjejJzV013TDJWaw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Würcher André eWRC-results.com",
+      "published_utc": "2026-12-05T11:31:26+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81OFpZYmVoSUNqLXhvdzhNaGIzaG9XUEtmc29FenhwWWkycmxVTW01R1A5LW5KNXlVazdNQnZXaWVpbHZIUkQ1VlpuNFo3NGVxY0lYUTdTYjFjejJzV013TDJWaw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T11:31:26+00:00",
+          "title": "Würcher André - eWRC-results.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],

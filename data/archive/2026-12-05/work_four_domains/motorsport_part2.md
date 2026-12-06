@@ -1,6 +1,8 @@
-# motorsport | 2026-12-05 JST | 2026-12-05T21:57:43+00:00 | 候補のみ
+# motorsport | 2026-12-05 JST | 2026-12-06T01:30:00+00:00 | 候補のみ
 ## discovery (217)
 ### F1
+C0456 Abu Dhabi GP: How Lance Stroll's meltdown caused near-miss with Oscar Piastri | Sky Sports | 12/05 19:30 discovery_index | 見出し検索・詳細JSON参照
+C0305 Abu Dhabi GP: Lando Norris stays fastest in final practice but Mercedes back in mix despite George Russell spin | Sky Sports | 12/05 20:55 discovery_index | 見出し検索・詳細JSON参照
 C0471 Abu Dhabi GP: Lewis Hamilton reveals why he set up annual Formula 1 drivers' dinner! | Sky Sports | 12/05 00:29 discovery_index | 見出し検索・詳細JSON参照
 C0397 Alexander Albon’s special helmet for the 2026 Abu Dhabi Grand Prix | RaceFans | 12/05 23:04 discovery_index | 見出し検索・詳細JSON参照
 C0116 Are you more likely to follow the Rolex 24 At Daytona now that Max Verstappen is in the field? | RACER - Racing News | 12/05 02:57 discovery_index | 見出し検索・詳細JSON参照
@@ -203,10 +205,11 @@ C0149 グレーテッドドライバー ニュース | autosport web | 12/05 06:
 C0211 ホンダF1「4人のドライバーが集めたデータを活用し、PU設定の最適化を進める」前戦発生したバッテリー問題のテストも実施 | autosport web | 12/05 07:57 discovery_index | 見出し検索・詳細JSON参照
 C0408 菊池音羽 | autosport web | 12/05 23:53 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (87)
+## audit (99)
 ### WRC
 C0155 "Chips Minor" | eWRC-results.com | 12/05 06:05 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0417 6 Rally Storico del Brunello 2026 | eWRC-results.com | 12/05 22:42 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0474 Alejandro Martins - Manuel Navarro Domínguez - Baja de Lagos - FPAK 2026 | eWRC-results.com | 12/05 23:42 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0436 Almodóvar Miguel A. | eWRC-results.com | 12/05 21:25 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0427 Baez Emiliano | eWRC-results.com | 12/05 16:00 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0169 Belluffi A. | eWRC-results.com | 12/05 01:41 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -217,12 +220,15 @@ C0416 Carlos Verza - null null - SARR Series - Motos 2026 | eWRC-results.com | 1
 C0247 Charlier Guillaume | eWRC-results.com | 12/05 14:11 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0470 Chervier Jean-Claude | eWRC-results.com | 12/05 16:41 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0432 Codecà Lorenzo / Ferro Fabio | 3 Raid Centro Italia 2007 | eWRC-results.com | 12/05 23:59 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0475 Conceição 1 (13.78km) - 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/05 21:43 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0414 Conceição 3 (13.78km) - 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/05 13:39 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0415 Corleone (2.45km) - 1 Rally Città di Corleone 2026 | eWRC-results.com | 12/05 22:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0131 Dalghi Cristian | eWRC-results.com | 12/05 00:03 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0430 Darsouze Mathieu | eWRC-results.com | 12/05 17:07 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0429 de La Cruz Juan Carlos / Hernández Ávila Jonathan | 10 Rally Villa de Teguise 2026 | eWRC-results.com | 12/05 22:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0478 Desenfans | 1 Rallye Automobile Monte-Carlo 1911 | eWRC-results.com | 12/05 00:59 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0245 Domingues Dominique | eWRC-results.com | 12/05 12:37 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0479 Dvořák Jan / Kalkus Jiří | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 18:16 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0437 Etchart Charly | eWRC-results.com | 12/05 16:39 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0167 Event Group Baja Appennino Centrale | eWRC-results.com | 12/05 09:09 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0164 Event Group Baja Jiboia - UTV | eWRC-results.com | 12/05 09:09 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -238,6 +244,7 @@ C0172 Event Group Tsabong Khawa Rally | eWRC-results.com | 12/05 09:09 discovery
 C0160 Final Results Baja Uralskiy Rubezh 2026 | eWRC-results.com | 12/05 06:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0159 Final Results Baja Velikaya Step 2026 | eWRC-results.com | 12/05 06:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0158 Final Results Baja Vvedenskiye Prostory 2026 | eWRC-results.com | 12/05 06:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0482 Fritz J. | eWRC-results.com | 12/05 16:17 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0441 Gallione Massimo | eWRC-results.com | 12/05 16:42 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0468 Gauthier Philippe | eWRC-results.com | 12/05 22:15 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0462 Genelle Alexis / Leclerc Edouard | 1 Rallye National des Côteaux de l'Aa 2026 | eWRC-results.com | 12/05 23:08 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -246,8 +253,11 @@ C0439 Gramaglia | eWRC-results.com | 12/05 04:36 discovery_index | 見出し検�
 C0249 Grisard Etienne | eWRC-results.com | 12/05 12:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0420 Gropengiesser Chris / Lerch Jennifer | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 22:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0421 Hanuš Vladimír / Hasajová Miriam | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 22:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0480 Holý Jaroslav ml. / Gargulák Daniel | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 23:16 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0241 Hugelshofer H. | eWRC-results.com | 12/05 10:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0254 Jefferson Alena | eWRC-results.com | 12/05 14:16 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0481 Kdér Patrik / Jindra Petr jun. | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 23:35 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0473 La Bachassette 1 (24.413km) - 11 Rallye National Hivernal du Dévoluy 2026 | eWRC-results.com | 12/05 04:06 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0240 Lacroix Didier | eWRC-results.com | 12/05 09:55 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0418 Lapdavský Lukáš / Horniaček Emil | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 22:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0253 Lappo | eWRC-results.com | 12/05 01:07 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -279,6 +289,8 @@ C0233 Saint-Etienne 1 (7.066km) - 11 Rallye National Hivernal du Dévoluy 2026 |
 C0244 Sallagoity Gérard | eWRC-results.com | 12/05 14:58 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0431 Salomon Pascal | eWRC-results.com | 12/05 15:48 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0246 Santos Márcio | eWRC-results.com | 12/05 01:44 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0483 Schrammel Oliver | eWRC-results.com | 12/05 22:17 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0476 Sfakianakis Minas / Zacharioudakis Zacharias | 1 Rally Sprint Arkadi 2026 | eWRC-results.com | 12/05 18:46 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0428 Sportity | 3. Rally Valle del Belice - Trofeo della Legalità 2026 | eWRC-results.com | 12/05 16:10 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0234 Stage Results - Rally Poeira - Motos 2026 | eWRC-results.com | 12/05 19:11 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0461 Super Especial Águeda A/B (4.56km) - ÁGUEDA rali travocar 2026 | eWRC-results.com | 12/05 05:59 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -288,6 +300,8 @@ C0250 Uustalu Eero | eWRC-results.com | 12/05 15:31 discovery_index | 見出し�
 C0236 Valoušek Pavel jun. / Seidlová Natálie | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 19:55 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0252 Veldi Krisztián | eWRC-results.com | 12/05 18:22 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0242 Verrier Jean-Marie | eWRC-results.com | 12/05 17:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0477 Wagner Tomáš / Wagnerová Natálie | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 21:18 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0484 Würcher André | eWRC-results.com | 12/05 20:31 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0255 Yuxiang Liang | eWRC-results.com | 12/05 10:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0256 Zepciuc S. | eWRC-results.com | 12/05 13:55 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0232 Černý Jan / Chervonenko Yevgen | 16 Mikuláš Rally Slušovice 2026 | eWRC-results.com | 12/05 19:35 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

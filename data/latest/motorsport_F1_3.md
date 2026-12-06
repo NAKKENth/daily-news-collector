@@ -1,10 +1,10 @@
 # F1 / 2026-12-05 / 候補 101–150
 
 - [Verstappen reveals who he fears most in battle for final pole of 2026](https://www.gpblog.com/en/news/verstappen-reveals-who-he-fears-most-in-battle-for-final-pole-of-2026) — GPblog｜要確認｜2026-12-04T18:01:00+00:00 UTC｜feed_published
-- [Verstappen spaventa le McLaren, Ferrari senza cavalli né grip](https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-max-spaventa-mclaren-ferrari-senza-cavalli-ne-grip) — FormulaPassion｜要確認｜2026-12-04T15:23:21+00:00 UTC｜feed_published
+- [Verstappen spaventa le McLaren, Ferrari senza cavalli né grip](https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-max-spaventa-mclaren-ferrari-senza-cavalli-ne-grip) — FormulaPassion｜要確認｜2026-12-04T15:23:21+00:00 UTC｜article_metadata
 - [Verstappen tipped for starring role in Abu Dhabi: 'Max has looked very quick'](https://www.gpblog.com/en/news/verstappen-tipped-for-starring-role-in-abu-dhabi-max-has-looked-very-quick) — GPblog｜要確認｜2026-12-04T16:00:00+00:00 UTC｜feed_published
 - [Verstappen: “Molto meglio rispetto al Qatar, ma anche McLaren è veloce”](https://www.formulapassion.it/f1/f1-news/verstappen-molto-meglio-rispetto-al-qatar-ma-anche-mclaren-e-veloce) — FormulaPassion｜要確認｜2026-12-04T16:25:17+00:00 UTC｜feed_published
-- [Volkswagen sfida i sindacati. Allarme nuovi scioperi](https://www.formulapassion.it/auto/auto-news/volkswagen-intesa-sindacati-slitta-nuovi-scioperi) — FormulaPassion｜要確認｜2026-12-05T11:45:00+00:00 UTC｜feed_published
+- [Volkswagen sfida i sindacati. Allarme nuovi scioperi](https://www.formulapassion.it/auto/auto-news/volkswagen-intesa-sindacati-slitta-nuovi-scioperi) — FormulaPassion｜要確認｜2026-12-05T11:45:00+00:00 UTC｜article_metadata
 - [What happened in final F1 practice session of 2026](https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest) — The Race｜要確認｜2026-12-05T11:48:11+00:00 UTC｜feed_published
 - [Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc](https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601) — Autosport F1｜要確認｜2026-12-05T09:11:00+00:00 UTC｜feed_published
 - [Wolff admits he may have gone too far with 'harsh' Cadillac comments](https://www.gpblog.com/en/news/wolff-admits-he-may-have-gone-too-far-with-harsh-cadillac-comments) — GPblog｜要確認｜2026-12-05T02:30:00+00:00 UTC｜feed_published

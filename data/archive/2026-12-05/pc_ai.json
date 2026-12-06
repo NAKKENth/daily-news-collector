@@ -1284,6 +1284,32 @@
       ]
     },
     {
+      "id": "c5af620bdd030c883b0b69c3",
+      "topic": "ai",
+      "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlNZZ09jeTNCdXNaeDNSUGNZZkh1NjRZOVkyXzhaSEFlMDVGSVFQeFdxcmU2XzN0Q0c5Ym94WklDQzdWVVNSUXduVTdrSTVLUkNIMktpUk9tSHVMSElRVmtBclZRX3RQbzAxRzhrZC1sbUozV1pDajdzcVBiWDlKalA3eFEtVkJFb1JLS1FGZURCaW1EV3c?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Unified Claude Coverage for HIPAA customers Claude Help Center",
+      "published_utc": "2026-12-04T20:03:23+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlNZZ09jeTNCdXNaeDNSUGNZZkh1NjRZOVkyXzhaSEFlMDVGSVFQeFdxcmU2XzN0Q0c5Ym94WklDQzdWVVNSUXduVTdrSTVLUkNIMktpUk9tSHVMSElRVmtBclZRX3RQbzAxRzhrZC1sbUozV1pDajdzcVBiWDlKalA3eFEtVkJFb1JLS1FGZURCaW1EV3c?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T20:03:23+00:00",
+          "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "4e802967155778cd4568dc37",
       "topic": "pc",
       "title": "Release Notes - Nvidia Download - NVIDIA",
@@ -1358,32 +1384,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T16:06:12+00:00",
           "title": "Using OneNote in ChatGPT and Codex - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "2be67f5cc2deecbdb15ed595",
-      "topic": "pc",
-      "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
-      "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging applications in military modeling, simulation and training, defe",
-      "published_utc": "2026-12-05T08:04:01+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-05T08:04:01+00:00",
-          "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026"
         }
       ]
     },
@@ -1550,12 +1550,12 @@
       "url": "https://www.computerbase.de/news/gaming/blind-descent-sci-fi-survivalspiel-schickt-spieler-in-den-mars.100681",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Blind Descent ist auf Steam, auf GOG und im Epic Games Store in den Early Access gestartet. Das Sci-Fi-Survival-Spiel des türkischen Entwicklers Pokuch lässt sich allein oder mit bis zu drei Freunden im Online-Koop bestreiten. Die PC-Version unterstützt Crossplay zwischen den drei Plattformen. Zum Release gibt es Rabatt.",
+      "description": "In Blind Descent verschlägt es bis zu vier Spieler im Koop unter die Marsoberfläche. Dort warten ein buntes Ökosystem und Survival-Gameplay.",
       "published_utc": "2026-12-04T18:13:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1563,11 +1563,15 @@
           "url": "https://www.computerbase.de/news/gaming/blind-descent-sci-fi-survivalspiel-schickt-spieler-in-den-mars.100681",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T18:13:00+00:00",
           "title": "Blind Descent: Sci-Fi-Survivalspiel schickt Spieler in den Mars"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T19:13:00+01:00",
+      "article_modified_raw": "2026-12-04T19:13:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c5abea03496ae493d3629ea2",
@@ -1602,12 +1606,12 @@
       "url": "https://www.computerbase.de/news/gaming/rimworld-abkehr-von-unity-multipliziert-fps-und-kuerzt-ladezeiten.100678",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Mit Update 1.7 hat Ludeon Studios sein Kolonie-Aufbauspiel RimWorld auf eine eigene Engine umgestellt. Die Waylith Engine ersetzt Unity und soll laut Entwickler in zahlreichen Bereichen deutliche Leistungs­verbesserungen ermöglichen. In eigenen Tests habe sich die Performance je nach Szenario um den Faktor zwei bis vier erhöht.",
+      "description": "Die Sci-Fi-Koloniesimulation Rimworld wechselt mit der Spielversion 1.7 von Unity zu einer eigenen Engine. FPS und Ladezeiten profitieren.",
       "published_utc": "2026-12-04T16:53:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1615,11 +1619,15 @@
           "url": "https://www.computerbase.de/news/gaming/rimworld-abkehr-von-unity-multipliziert-fps-und-kuerzt-ladezeiten.100678",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T16:53:00+00:00",
           "title": "Rimworld: Abkehr von Unity multipliziert FPS und kürzt Ladezeiten"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:53:00+01:00",
+      "article_modified_raw": "2026-12-04T17:53:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f68b3ce6533ddfc07f977606",
@@ -2346,12 +2354,12 @@
       "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program",
       "source": "Ars Technica",
       "publisher": "Ars Technica",
-      "description": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "description": "There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
       "published_utc": "2026-12-04T18:27:06+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2359,11 +2367,15 @@
           "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T18:27:06+00:00",
           "title": "The European Space Agency is seeking its own human spaceflight program"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T18:27:06+00:00",
+      "article_modified_raw": "2026-12-04T18:41:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ddc81b3d7df12e676706c287",
@@ -2786,16 +2798,16 @@
     {
       "id": "b9220689665911f7cd9882e0",
       "topic": "pc",
-      "title": "New Big Marvel’s Wolverine Update Improves Combat, Adds 4 New Techniques, 2 Adaptations and 4 Nightmare Trials for Players Who Finished Logan’s Story",
+      "title": "New Big Marvel&#8217;s Wolverine Update Improves Combat, Adds 4 New Techniques, 2 Adaptations and 4 Nightmare Trials for Players Who Finished Logan&#8217;s Story",
       "url": "https://wccftech.com/marvels-wolverine-update-combat-techniques-nightmare-trials",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Insomniac Games has released a major new update for its most recent game, Marvel's Wolverine. To begin with, the combat system has been expanded thanks to the following four new Techniques (skills) and two new Adaptations (talents): Techniques Adaptations There were other improvements to the combat, too. There's a new Perfect Dodge animation; dodgi",
+      "description": "Insomniac Games has released a substantial free update for Marvel's Wolverine, improving combat and adding four new Nightmare Trials.",
       "published_utc": "2026-12-04T17:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2803,11 +2815,15 @@
           "url": "https://wccftech.com/marvels-wolverine-update-combat-techniques-nightmare-trials",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T17:30:00+00:00",
-          "title": "New Big Marvel’s Wolverine Update Improves Combat, Adds 4 New Techniques, 2 Adaptations and 4 Nightmare Trials for Players Who Finished Logan’s Story"
+          "title": "New Big Marvel&#8217;s Wolverine Update Improves Combat, Adds 4 New Techniques, 2 Adaptations and 4 Nightmare Trials for Players Who Finished Logan&#8217;s Story"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T17:30:00+00:00",
+      "article_modified_raw": "2026-12-04T19:07:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aae7f53dd3bef11feffb2fbc",
@@ -3608,12 +3624,12 @@
       "url": "https://www.computerbase.de/news/prozessoren/nova-lake-intels-52-kern-flaggschiff-soll-4990x-bfc-heissen.100682",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Gestaffelt wird Intel Nova Lake nächstes Jahr an den Start gehen. Das Startaufgebot ist nahezu schon bekannt, doch zu den später folgenden Flaggschiffen mit bis zu 52 Kernen fehlten noch die Namen. Aus treffsicherer Quelle werden die mutmaßlichen Bezeichnungen jetzt genannt: 4990X BFC soll die Speerspitze heißen.",
+      "description": "Intels Nova-Lake-Flaggschiffe sollen 4990X BFC und 4980X BFC heißen. Das behauptet zumindest eine früher gut informierte Quelle.",
       "published_utc": "2026-12-04T20:02:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3621,11 +3637,15 @@
           "url": "https://www.computerbase.de/news/prozessoren/nova-lake-intels-52-kern-flaggschiff-soll-4990x-bfc-heissen.100682",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T20:02:00+00:00",
           "title": "Nova Lake: Intels 52-Kern-Flaggschiff soll 4990X BFC heißen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T21:02:00+01:00",
+      "article_modified_raw": "2026-12-04T21:02:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d335b6b783a6790573e12896",
@@ -4480,12 +4500,12 @@
       "url": "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Vor gut einer Woche ließ Take-Two im Rahmen einer Urheberrechtsbeschwerde gegen die inoffizielle PC-Portierung Leonida gut 3.000 Repositories auf GitHub sperren. Inzwischen hat sich die Zahl mehr als vervierfacht. Der Publisher geht nun auch gegen Projekte vor, die sich nicht allein mit GTA 6 beschäftigen.",
+      "description": "Take-Two verschärft sein Vorgehen gegen inoffizielle PC-Portierungen von GTA 6. Inzwischen trifft es auch allgemeine Xbox-Projekte.",
       "published_utc": "2026-12-05T05:30:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4493,11 +4513,15 @@
           "url": "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T05:30:00+00:00",
           "title": "Die Bann-Lawine rollt: Take-Two lässt binnen neun Tagen fast 14.000 Repos sperren"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T06:30:00+01:00",
+      "article_modified_raw": "2026-12-05T06:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fb4f7a17370f201cad5abbf8",
@@ -4532,12 +4556,12 @@
       "url": "https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Die Fortschritte künstlicher Intelligenz in der Kryptoanalyse beschäftigen auch WireGuard-Entwickler Jason A. Donenfeld. Er untersucht bereits, wie sich das weitverbreitete VPN-Protokoll in einer zweiten Version auf Post-Quanten-Kryptografie umstellen lässt.",
+      "description": "Die Fortschritte der KI in der Kryptoanalyse haben Konsequenzen für WireGuard. Der Entwickler arbeitet an einer neuen Protokollversion.",
       "published_utc": "2026-12-05T11:57:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4545,11 +4569,15 @@
           "url": "https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:57:00+00:00",
           "title": "WireGuard v2: KI-Fortschritte läuten das Ende der bisherigen Kryptografie ein"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:57:00+01:00",
+      "article_modified_raw": "2026-12-05T12:57:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5f0c1980e1922e13fa2e1bee",
@@ -4558,12 +4586,12 @@
       "url": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Alte Filmaufnahmen, Videos von einfachen Kameras und selbst die Ergebnisse generativer KI sollen sich künftig leichter in moderne Filmproduktionen integrieren lassen. Netflix hat mit GlowNet ein KI-Modell entwickelt, das minderwertiges Bildmaterial auf 4K hochskaliert und dessen Dynamikumfang und Farbtiefe erhöht.",
+      "description": "Netflix hat eine KI entwickelt, die komprimierte SDR-Videos in 4K-HDR-Material mit 16 Bit Farbtiefe für Filmproduktionen umwandelt.",
       "published_utc": "2026-12-05T09:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4571,11 +4599,15 @@
           "url": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T09:00:00+00:00",
           "title": "Netflix GlowNet: KI macht aus 8-Bit-Videos 4K-HDR-Material mit 16 Bit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T10:00:00+01:00",
+      "article_modified_raw": "2026-12-05T10:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7a8575c8c6f225965b7e098a",
@@ -6005,9 +6037,9 @@
       "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "published_utc": "2026-12-05T12:00:40+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6015,11 +6047,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T12:00:40+00:00",
           "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T12:00:40+00:00",
+      "article_modified_raw": "2026-12-05T17:46:55+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ec65dbddcd724fad6b08a682",
@@ -6031,9 +6067,9 @@
       "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "published_utc": "2026-12-04T22:52:03+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6041,11 +6077,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T22:52:03+00:00",
           "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T22:52:03+00:00",
+      "article_modified_raw": "2026-12-04T22:52:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d697fe8502522949fa7ed29a",
@@ -6057,9 +6097,9 @@
       "description": "LA used 100+ people and 2 helicopters in search for man.",
       "published_utc": "2026-12-04T22:14:15+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6067,11 +6107,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T22:14:15+00:00",
           "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T22:14:15+00:00",
+      "article_modified_raw": "2026-12-04T22:53:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b7e7190baa3dbc5458c7a1b8",
@@ -6083,9 +6127,9 @@
       "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
       "published_utc": "2026-12-04T21:12:07+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6093,11 +6137,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T21:12:07+00:00",
           "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T21:12:07+00:00",
+      "article_modified_raw": "2026-12-04T21:29:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f35beb96b2a4cb310de9c8b4",
@@ -6169,9 +6217,9 @@
       "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "published_utc": "2026-12-04T19:48:39+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6179,11 +6227,15 @@
           "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T19:48:39+00:00",
           "title": "Ars Live: How to make sure AI benefits society"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T19:48:39+00:00",
+      "article_modified_raw": "2026-12-04T19:51:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "287479a2c8ebcf75fb767fc9",
@@ -6218,16 +6270,16 @@
     {
       "id": "099289257f08e34a74c2eea5",
       "topic": "pc",
-      "title": "暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう USBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし",
+      "title": "暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう",
       "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2162213.html",
       "source": "AKIBA PC Hotline",
       "publisher": "AKIBA PC Hotline",
       "description": "今年の冬は暖冬という予測も出ているようですが、ここのところ東北・北海道を中心に吹雪いたところもあるようですし、関東でも氷点下を記録したところがあるとか。そんな「話が違うぞ」と言いたくなる寒さを吹き飛ばすべく、サンコーの頼もしいあたたかグッズを集めてみました。",
       "published_utc": "2026-12-05T01:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6235,11 +6287,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2162213.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T01:00:00+00:00",
-          "title": "暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう USBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし"
+          "title": "暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T10:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "44b42931dbcac23f9daf7171",
@@ -7242,16 +7298,16 @@
     {
       "id": "9179363a6504d1095d6d71c1",
       "topic": "pc",
-      "title": "New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night",
+      "title": "New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night",
       "url": "https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "To say that AI datacenters have turned out to be an encumbrance for residents is a gross understatement, but people living around Vineland, New Jersey, have reached the end of their patience as they have filed a federal class action lawsuit against Microsoft, Dutch cloud provider Nebius, and campus operator DataOne over relentless noise and vibrati",
+      "description": "New Jersey residents are suing Microsoft, Nebius, and DataOne after an AI datacenter running 62 gas generators all day caused home walls to shake at night",
       "published_utc": "2026-12-05T14:53:48+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7259,11 +7315,15 @@
           "url": "https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T14:53:48+00:00",
-          "title": "New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night"
+          "title": "New Jersey Residents Sue Microsoft After AI Datacenter With Over 62 Gas Generators Operating The Entire Day Causes Their Home Walls To Shake At Night"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T14:53:48+00:00",
+      "article_modified_raw": "2026-12-05T15:00:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1bce208ba3a471049bdf72a9",
@@ -7298,16 +7358,16 @@
     {
       "id": "327089f1f840dfaebc634040",
       "topic": "pc",
-      "title": "Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage",
+      "title": "Netflix&#8217;s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage",
       "url": "https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Netflix is taking AI-powered video upscaling and restoration to the next level with GlowNet, a machine learning model capable of transforming low-quality, compressed 8-bit footage into uncompressed 16-bit 4K HDR material suitable for professional movie and television production. Initially developed in late 2024 and subsequently refined using feedba",
+      "description": "Netflix GlowNet uses AI to transform low-quality 8-bit videos into 16-bit 4K HDR footage, removing compression artifacts and expanding dynamic range.",
       "published_utc": "2026-12-05T14:15:41+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7315,11 +7375,15 @@
           "url": "https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T14:15:41+00:00",
-          "title": "Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage"
+          "title": "Netflix&#8217;s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T14:15:41+00:00",
+      "article_modified_raw": "2026-12-05T14:15:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "89c1c1f10b79a1b2695a7ef0",
@@ -7418,12 +7482,12 @@
       "url": "https://wccftech.com/nintendo-zelda-ocarina-of-time-remake-expansion-dlc-sheik-zelda-playable",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The Legend of Zelda: Ocarina of Time remake was only released last month, yet all those who have completed this stunning reimagining of one of the best games of all time are wondering what's next for both the game and the series as a whole, especially now that it has been fully revitalized since the days of Skyward Sword. While the game's files hin",
+      "description": "The Legend of Zelda: Ocarina of Time remake gets its first unofficial DLC mod with a new temple and playable Zelda and Sheik",
       "published_utc": "2026-12-05T11:41:04+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7431,25 +7495,29 @@
           "url": "https://wccftech.com/nintendo-zelda-ocarina-of-time-remake-expansion-dlc-sheik-zelda-playable",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T11:41:04+00:00",
           "title": "Nintendo Stays Quiet on Zelda: Ocarina of Time Remake Expansion Plans, but a Fan-Made DLC Already Makes Sheik and Zelda Playable"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T11:41:04+00:00",
+      "article_modified_raw": "2026-12-05T13:14:28+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "703d113d3e8b4395ef0cba5b",
       "topic": "pc",
-      "title": "Quantic Dream’s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026",
+      "title": "Quantic Dream&#8217;s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026",
       "url": "https://wccftech.com/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Multiple Star Wars games are believed to be scheduled for a reveal at The Game Awards 2026, according to Insider Gaming, but Star Wars Eclipse is not among them. In the latest episode of Insider Gaming Weekly, Mike Straw said: That game is as development hell as development hell can be. The only game that is in more development hell is Beyond Good ",
+      "description": "According to Insider Gaming, Star Wars Eclipse remains in development hell, but TGA 2026 should feature Jedi Part 3 and the KOTOR remake.",
       "published_utc": "2026-12-05T10:00:00+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7457,11 +7525,15 @@
           "url": "https://wccftech.com/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T10:00:00+00:00",
-          "title": "Quantic Dream’s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026"
+          "title": "Quantic Dream&#8217;s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T10:00:00+00:00",
+      "article_modified_raw": "2026-12-05T09:59:45+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d3b9b6f6dfb928b9f3d60299",
@@ -7530,12 +7602,12 @@
       "url": "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The Taiwan Semiconductor Manufacturing Company (TSMC)'s CEO C.C. Wei joked that every time he meets with President Donald Trump, he has to add another $100 billion to his investment plans in the US. Wei made the remarks during an event at TSMC's Arizona site, which was also attended by the President. During his speech, Trump shared that the US woul",
+      "description": "Trump used the Arizona event to say Fab 5 will make the world's first 1.4nm chips, and TSMC targets A14 volume production in 2028.",
       "published_utc": "2026-12-04T22:27:53+00:00",
       "date_jst": "2026-12-05",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7543,11 +7615,15 @@
           "url": "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-04T22:27:53+00:00",
           "title": "TSMC CEO C.C. Wei Jokes Every Meeting With Trump Costs Another $100 Billion, As Trump Says First Advanced 1.4-nanometer Chips Will Be Made In US"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-04T22:27:53+00:00",
+      "article_modified_raw": "2026-12-04T22:27:59+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5f0b1f040071b01efd97d5e4",

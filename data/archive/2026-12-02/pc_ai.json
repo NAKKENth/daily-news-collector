@@ -15023,6 +15023,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0393b88e5be1",
       "sources": [
         {
           "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -15137,6 +15138,37 @@
           "title": "Get started with Claude | Claude Help Center - Claude Help Center"
         }
       ]
+    },
+    {
+      "id": "6792c667fab5a42354e418a8",
+      "topic": "ai",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic",
+      "publisher": "Anthropic",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "published_utc": "2026-12-02T00:00:00+00:00",
+      "date_jst": "2026-12-02",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0393b88e5be1",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "source": "Anthropic",
+          "publisher": "Anthropic",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-02T00:00:00+00:00",
+          "title": "Joint statement on transition to post-quantum cryptography"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-02T00:00:00.000Z",
+      "article_modified_raw": "2026-12-03T23:14:46.823Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b61489bbca66ab0f8432c0c7",
