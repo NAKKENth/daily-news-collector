@@ -1,0 +1,11 @@
+# WEC / 2026-12-07 / 候補 1–9
+
+- [Martins Joins Aston Martin THOR Team For 2027 WEC](https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html) — DailySportscar｜優先｜2026-12-07T09:01:15+00:00 UTC｜article_metadata
+- [Martins Secures Aston Martin Hypercar Seat After Alpine Exit](https://sportscar365.com/lemans/wec/martins-secures-aston-martin-hypercar-seat-after-alpine-exit) — Sportscar365｜優先｜2026-12-07T09:00:56+00:00 UTC｜feed_published
+- [Martins joins Aston Martin WEC Hypercar team for 2027 - RACER - Racing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2N6amdUWFppVjA5M2xuS0M2MWJEa3piTzVpTjFTQVh5RU82c0hBZ1pLWHlKTkRwM05JeGJHcVlYV1h2X2dBU0ZnNENjOEIwM0N5NzI4cDh2QzFWX3pLM0d3Mmt5LUt5NDhpNWtRYjZGeXg4Wi10by1uOEV2NnFXdmRrcUtEVVVOT2c?oc=5) — RACER｜優先｜2026-12-07T09:00:00+00:00 UTC｜discovery_index
+- [Porsche Night Of Champions Notebook](https://www.dailysportscar.com/2026/12/07/porsche-night-of-champions-notebook.html) — DailySportscar｜要確認｜2026-12-07T14:56:12+00:00 UTC｜feed_published
+- [QUEEN: Belonging on the Other Side](https://sportscar365.com/features/commentary/queen-belonging-on-the-other-side) — Sportscar365｜要確認｜2026-12-07T13:32:12+00:00 UTC｜feed_published
+- [Targett: SRO Academy Spa 24H Prize Vindicates GT3 Move](https://sportscar365.com/sro/world-challenge-europe/targett-sro-academy-spa-24h-prize-vindicates-gt3-move) — Sportscar365｜要確認｜2026-12-07T07:00:18+00:00 UTC｜feed_published
+- [Watch the Most Dramatic Moments from IGTC Season](https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season) — Sportscar365｜要確認｜2026-12-07T05:01:04+00:00 UTC｜feed_published
+- [2024 hours of le mans - RACER - Racing News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MVXVLU0pDNUo4b0Zvc2lMOVpvODZhWmZnaHVJS18yRTBpM2hDVVYzdUJQOVRZTHlUZDJLVEV2QmFxSWg2VkJwZXNicnVYOXBpMDlYOGVvTW1YZEFHR0lsOHR3?oc=5) — RACER｜要確認｜2026-12-06T15:02:18+00:00 UTC｜discovery_index
+- [Page 12 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWx3ZXJlZzR0V0pmUDZUeDhkeXRFS3g3ckNyWDdRNnZhVFVyTDYtV3BiYmlMcHdoMnJfTFFlMWFZRExXUlJ6YkdXeHFmUXNra0c4cy1ndGtlWEFaV1NXMXpTTE1QSDZ5bE1wMWZsWG9feFlQeERmM2ZsQldkTV9mOEdqeVJoTUc2YWZhZXVqeTBFQVRXT1E?oc=5) — RaceFans｜要確認｜2026-12-06T20:38:07+00:00 UTC｜discovery_index

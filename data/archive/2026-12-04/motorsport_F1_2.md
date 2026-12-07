@@ -1,5 +1,6 @@
 # F1 / 2026-12-04 / 候補 51–100
 
+- [F1 LIVE | Verstappen battles McLaren for top spot in Abu Dhabi GP FP2](https://www.gpblog.com/en/live/f1-live-follow-fp2-of-the-abu-dhabi-gp-here) — GPblog｜要確認｜2026-12-04T12:00:00+00:00 UTC｜feed_published
 - [F1 driver dinner in Abu Dhabi held with three figures absent](https://racingnews365.com/f1-driver-dinner-in-abu-dhabi-held-with-three-figures-absent) — RacingNews365｜要確認｜2026-12-04T07:10:00+00:00 UTC｜article_metadata
 - [F1 drivers react after freak marshal incident: ‘You cannot go right’](https://racingnews365.com/f1-drivers-react-after-freak-marshal-incident-you-cannot-go-right) — RacingNews365｜要確認｜2026-12-03T19:00:00+00:00 UTC｜article_metadata
 - [F1 stewards forced into fresh investigation after second close call](https://racingnews365.com/f1-stewards-forced-into-fresh-investigation-after-second-close-call) — RacingNews365｜要確認｜2026-12-04T14:07:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Mercedes to run two different cars in crucial Abu Dhabi F1 experiment](https://racingnews365.com/mercedes-to-run-split-abu-dhabi-gp-programme-in-crucial-f1-experiment) — RacingNews365｜要確認｜2026-12-04T09:00:00+00:00 UTC｜article_metadata
 - [Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot](https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322) — Motorsport EN F1｜要確認｜2026-12-04T11:35:41+00:00 UTC｜feed_published
 - [Mike Krack expected to move on from Aston Martin](https://www.gpblog.com/en/breaking-news/aston-martin-parts-ways-with-former-team-principal-mike-krack) — GPblog｜要確認｜2026-12-03T15:42:00+00:00 UTC｜feed_published
-- [Norris beats Verstappen to top spot in Abu Dhabi FP2](https://www.gpblog.com/en/breaking-news/norris-strikes-back-to-beat-verstappen-in-abu-dhabi-fp2) — GPblog｜要確認｜2026-12-04T14:00:00+00:00 UTC｜feed_published｜同一話題候補 065bd53fde8a

@@ -1,6 +1,5 @@
 # F1 / 2026-12-03 / 候補 51–100
 
-- [Antonelli: &#8220;Sarebbe bello avere più lotta nel 2027&#8221;. Ma non cita la Ferrari&#8230;](https://www.formulapassion.it/f1/f1-news/antonelli-bello-avere-lotta-2027-verstappen-mclaren-russell-ferrari) — FormulaPassion｜要確認｜2026-12-03T12:02:05+00:00 UTC｜article_metadata
 - [Aston Martin has experienced driver on standby in case of Stroll’s absence](https://www.gpblog.com/en/news/aston-martin-has-experienced-driver-on-standby-in-case-of-strolls-absence) — GPblog｜要確認｜2026-12-02T19:00:00+00:00 UTC｜article_metadata
 - [Aston Martin remains cautious about Stroll’s participation in Abu Dhabi](https://www.gpblog.com/en/exclusive-news/aston-martin-remains-cautious-about-strolls-participation-in-abu-dhabi) — GPblog｜要確認｜2026-12-02T17:00:00+00:00 UTC｜article_metadata
 - [Aston Martin replace BOTH drivers in Abu Dhabi GP](https://www.gpblog.com/en/breaking-news/aston-martin-replace-both-drivers-in-abu-dhabi-gp) — GPblog｜要確認｜2026-12-03T07:39:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Max Verstappen's touching tribute to Marc Marquez says it all](https://www.gpblog.com/en/motogp/max-verstappen-marc-marquez-retirement-tribute-motogp) — GPblog｜要確認｜2026-12-03T13:25:00+00:00 UTC｜article_metadata
 - [Max Verstapppen confirms Daytona news and teammates - F1 Today](https://www.gpblog.com/en/news/verstappen-confirms-24-hour-race-participation-with-teammates-revealed-f1-today) — GPblog｜要確認｜2026-12-02T20:15:00+00:00 UTC｜feed_published
 - [McLaren air 'elements of concern' as Mercedes finally unleash hidden performance](https://racingnews365.com/mclaren-air-elements-of-concern-as-mercedes-finally-unleash-hidden-performance) — RacingNews365｜要確認｜2026-12-03T06:20:00+00:00 UTC｜article_metadata
+- [Mercedes proverà l’ala ‘Macarena’ nelle prove libere del GP di Abu Dhabi](https://www.formulapassion.it/f1/f1-news/sorpresa-mercedes-adu-dhabi-ala-macarena-ferrari-gp-abu-dhabi-configurazioni-diverse-antonelli-russell) — FormulaPassion｜要確認｜2026-12-03T11:00:00+00:00 UTC｜feed_published

@@ -1,0 +1,6 @@
+# Dakar / 2026-12-07 / 候補 1–4
+
+- [48 Dakar - Trucks 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZZ2JHRjFZQ1FRLVNnaUFTLU5tMm9HYzJuVjBuZzAxZHVISU1VOTB1SHN3NVRTQllaTUpBbmVVVW5CNVRpbVphTDZkNlRBdVJWUFFEd292RnRfbElEN29UVzJRdlpPYkNiVVZ5ZUJhUnFSNDFYbmFV?oc=5) — eWRC results｜優先｜2026-12-06T21:32:37+00:00 UTC｜discovery_index
+- [48 Dakar - Trucks 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMid0FVX3lxTFBuY1NiM3EtTXRqSWpCN3RXUFNwTkhZSGZsMl94TURaYmxya09kRm82ZkRHUlNFN3NxUmNWMVpROERGbHdpWlQ2bFNkaENWNy00M29oTWFuTkoydHRhTmVyMXNVbW1obWQxVW1yeWo3S2RCcjJFNTJr?oc=5) — eWRC results｜優先｜2026-12-06T18:15:12+00:00 UTC｜discovery_index
+- [48 Dakar - Trucks 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE4wYUZxcUNEV1o1dDAwSE1qZElJMDVuX1NSejk3RVdBNG1GT2hIWWZmUE5JYkZ1OFhoVm5rcmhMYkxCZGkxQXFpZGlYdHJDczhFX3lZaHdmUVhPZHZOMzlqZFVabVhaTHZqdWd5Vi1ydmhidy1qUkIw?oc=5) — eWRC results｜優先｜2026-12-07T05:49:41+00:00 UTC｜discovery_index
+- [Macík Martin jun. / Tomášek František / Švanda David | 48 Dakar - Trucks 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqTTRiMzdsR2tsWktVd2xvR3pqcGdHX2tIdEliYWo3RHQ3QVh0eWJmVXpZanJHcUd1RGh2dFdrYmJDNzN6ZVNDSEEyWXV1bXhUVVZwdGJEdXNvSGJud2ZXVjA2QS00VkRUZkU2bnhpbG1oX2prWDhZ?oc=5) — eWRC results｜優先｜2026-12-06T15:12:13+00:00 UTC｜discovery_index

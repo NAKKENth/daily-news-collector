@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-04T08:55:10+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T08:55:10+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
       "id": "252b5abe2c9613a724ec12f4",
       "topic": "pc",
       "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel",
@@ -54,32 +28,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T22:52:28+00:00",
           "title": "Congratulations to Intel AI Global Impact Festival Winners - Intel"
-        }
-      ]
-    },
-    {
-      "id": "1b5e0407568a1686dcbf0050",
-      "topic": "ai",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T12:59:45+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T12:59:45+00:00",
-          "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -214,32 +162,6 @@
       ]
     },
     {
-      "id": "efcbe4f0fc778b9a07afe8f2",
-      "topic": "pc",
-      "title": "Community Forums - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "Community Forums AMD",
-      "published_utc": "2026-12-04T13:14:21+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T13:14:21+00:00",
-          "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
       "id": "3c20943867b765933830d790",
       "topic": "pc",
       "title": "download the Global IME - Microsoft - Microsoft",
@@ -273,7 +195,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Managing dots in ChatGPT workspaces | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T05:10:21+00:00",
+      "published_utc": "2026-12-04T13:03:49+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -286,7 +208,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T05:10:21+00:00",
+          "published_utc": "2026-12-04T13:03:49+00:00",
           "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -340,32 +262,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T19:19:38+00:00",
           "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "14e6f908be60c5a38c8b8e76",
-      "topic": "ai",
-      "title": "Prism to Codex migration guide - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnZKNkxrd01HNU9oUng1VHJ4QnRST3Jka3ZnTktaQnBzOVVjWllfbzlKdXZvSHI5R0h4cFRlVnBXY0dFR0pza0x6NGlFMlVaeUtjOFdkSWxGNU02d3FUalBCZU9zX2pLZWRnUFhpTC1KNEN2LWpVUXNBSnZOdEJqbA?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "Prism to Codex migration guide OpenAI Help Center",
-      "published_utc": "2026-12-04T09:11:37+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnZKNkxrd01HNU9oUng1VHJ4QnRST3Jka3ZnTktaQnBzOVVjWllfbzlKdXZvSHI5R0h4cFRlVnBXY0dFR0pza0x6NGlFMlVaeUtjOFdkSWxGNU02d3FUalBCZU9zX2pLZWRnUFhpTC1KNEN2LWpVUXNBSnZOdEJqbA?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T09:11:37+00:00",
-          "title": "Prism to Codex migration guide - OpenAI Help Center"
         }
       ]
     },
@@ -838,32 +734,6 @@
       ]
     },
     {
-      "id": "74d45de7141844543355f160",
-      "topic": "ai",
-      "title": "Using your ChatGPT balance - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEMTdrQWtVZ3ZVREp2QXR4N2xJck9aM0Z6d2tFbmU4UGZYTEdYdEExalZqOUtfSEFnVUVNcm0tQjZ4REhFRXltaUFfWWM4VjNJQUdiNDdSdnZVMUVCeGhiTFVQSVowYVVER1d1ZlNyc2FQbUNDZGJldUVCWQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using your ChatGPT balance OpenAI Help Center",
-      "published_utc": "2026-12-04T04:17:54+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEMTdrQWtVZ3ZVREp2QXR4N2xJck9aM0Z6d2tFbmU4UGZYTEdYdEExalZqOUtfSEFnVUVNcm0tQjZ4REhFRXltaUFfWWM4VjNJQUdiNDdSdnZVMUVCeGhiTFVQSVowYVVER1d1ZlNyc2FQbUNDZGJldUVCWQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T04:17:54+00:00",
-          "title": "Using your ChatGPT balance - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "66df48bb1b9c8fd13ab85247",
       "topic": "ai",
       "title": "Manage groups and group spend limits on Enterprise plans | Claude Help Center - Claude Help Center",
@@ -897,7 +767,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Gifting credits in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T09:12:46+00:00",
+      "published_utc": "2026-12-04T12:33:36+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -910,34 +780,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T09:12:46+00:00",
+          "published_utc": "2026-12-04T12:33:36+00:00",
           "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "6d7a0d7fc55fac911b8fdcb4",
-      "topic": "ai",
-      "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using OpenAI models in Cursor | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-04T02:00:48+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T02:00:48+00:00",
-          "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -10330,32 +10174,6 @@
       ]
     },
     {
-      "id": "78e5ba6d99e234449d1e7cfb",
-      "topic": "pc",
-      "title": "The Game Awards 2026: Where To Watch, All Nominees, What to Expect",
-      "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect",
-      "source": "Wccftech",
-      "publisher": "Wccftech",
-      "description": "Closing one of the most intense years for video games, The Game Awards 2026 returns next week to celebrate the biggest releases of 2026 while delivering new world premieres, gameplay reveals, and release date announcements just like it did in 2025. Hosted by Geoff Keighley live from the Peacock Theater in Los Angeles, this year's ceremony promises ",
-      "published_utc": "2026-12-04T12:28:37+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect",
-          "source": "Wccftech",
-          "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-04T12:28:37+00:00",
-          "title": "The Game Awards 2026: Where To Watch, All Nominees, What to Expect"
-        }
-      ]
-    },
-    {
       "id": "510a46eead52e8961d9d5c88",
       "topic": "pc",
       "title": "ASRock Teases Z990 Nova WiFi While Maxsun Readies Terminator Z990 Motherboard For Core Ultra Series 4",
@@ -10758,6 +10576,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T20:02:50+00:00",
           "title": "Process Integration Conversion Coordinator - Micron"
+        }
+      ]
+    },
+    {
+      "id": "46d73d8b7a82658e5a19c6e1",
+      "topic": "pc",
+      "title": "Probe Equipment Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YanljTFUycDkzT0dyYlF3ak9zbmJ3a0pWSmR3NnB2OEVYdkkyUktYejA2YjBSTXc5bmR5SVR1SFl0SmttQWlTN1M1WXpjQTgzRGYtVWdNc19PSWRZSkNNRlRHd1otUEVxdm1DT19ITXNReG8?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Probe Equipment Engineer Micron",
+      "published_utc": "2026-12-04T00:10:49+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YanljTFUycDkzT0dyYlF3ak9zbmJ3a0pWSmR3NnB2OEVYdkkyUktYejA2YjBSTXc5bmR5SVR1SFl0SmttQWlTN1M1WXpjQTgzRGYtVWdNc19PSWRZSkNNRlRHd1otUEVxdm1DT19ITXNReG8?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:10:49+00:00",
+          "title": "Probe Equipment Engineer - Micron"
         }
       ]
     },
@@ -16488,6 +16332,578 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T18:09:00+00:00",
           "title": "India's JSW launches own-brand car leveraging Chinese technology - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "df260d227330c0fa70524482",
+      "topic": "pc",
+      "title": "Semiconductor Change Management Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWpPOHhpRE1RZkNuTjhrRkhMeUY2d2l1TzN6MndtWFVFbnRldXRZWlVUYzZUd3AyVy05NjlPTnl1NjhkQmJqRUxNZTZaNFNXSnFTWVZUNWgzeldZS1YyWTdFRkJHSnl4OXBSUWdqeU5WbDZTQ1BIa2Z6Nk1CZTlURE9LWnFVWElOckhwWkM0Qy13dUdS?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Semiconductor Change Management Engineer Micron",
+      "published_utc": "2026-12-04T00:14:57+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWpPOHhpRE1RZkNuTjhrRkhMeUY2d2l1TzN6MndtWFVFbnRldXRZWlVUYzZUd3AyVy05NjlPTnl1NjhkQmJqRUxNZTZaNFNXSnFTWVZUNWgzeldZS1YyWTdFRkJHSnl4OXBSUWdqeU5WbDZTQ1BIa2Z6Nk1CZTlURE9LWnFVWElOckhwWkM0Qy13dUdS?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T00:14:57+00:00",
+          "title": "Semiconductor Change Management Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "55be0c8af689f11c7b04d6c7",
+      "topic": "pc",
+      "title": "Intern – Manufacturing Technician (Production Analysis) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbUxXVkJnemFJckVRTUdyQUJrM1BRYVpEaDktdGRRMGFXNVFnbUE4MkdJdXN5UzFXTWppR2l4RVdBN3Y2TTlJN0JUXy1uMFhkLW8ybW0yOC11Y0w2Y3lDS2V0SVRFQ2pGTUZ6TUdDMUlyalI2VHA3em5WRG1QWkxGbVF3VjQwTG5GUUNFQTRMUk1ycXh3OVhvZ3JWN05WUTIyd0Q1YWZuYU1TVkZCSS1lZlg5M1dGX3N5UHB3NmE5YWxLc091RnRpOHpFa3RicUozVzBZM3dtREdaMUxtdTMtZEdR?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern – Manufacturing Technician (Production Analysis) Micron",
+      "published_utc": "2026-12-04T03:59:51+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbUxXVkJnemFJckVRTUdyQUJrM1BRYVpEaDktdGRRMGFXNVFnbUE4MkdJdXN5UzFXTWppR2l4RVdBN3Y2TTlJN0JUXy1uMFhkLW8ybW0yOC11Y0w2Y3lDS2V0SVRFQ2pGTUZ6TUdDMUlyalI2VHA3em5WRG1QWkxGbVF3VjQwTG5GUUNFQTRMUk1ycXh3OVhvZ3JWN05WUTIyd0Q1YWZuYU1TVkZCSS1lZlg5M1dGX3N5UHB3NmE5YWxLc091RnRpOHpFa3RicUozVzBZM3dtREdaMUxtdTMtZEdR?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T03:59:51+00:00",
+          "title": "Intern – Manufacturing Technician (Production Analysis) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "ecab4c4ae6f291b2c3734907",
+      "topic": "pc",
+      "title": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmEwWHdzVlpCQzhDVExnTFJ5QVFucWRkUlJJZU5HMkVXdGN1VFF1SFVEREVURzJnQ3lMVTZLVkxDOFhoVXRtUDcxazhkbWtpNGtROGtXeFF0TzIzZHRmb182LUNyUUN2UjBjR1ZkSUFHV3JvcEotaUNhQXJmYkMzZXFMU0J2OW5hSEcxWlBwTTVFd1JVYW1N?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID Microsoft Learn",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmEwWHdzVlpCQzhDVExnTFJ5QVFucWRkUlJJZU5HMkVXdGN1VFF1SFVEREVURzJnQ3lMVTZLVkxDOFhoVXRtUDcxazhkbWtpNGtROGtXeFF0TzIzZHRmb182LUNyUUN2UjBjR1ZkSUFHV3JvcEotaUNhQXJmYkMzZXFMU0J2OW5hSEcxWlBwTTVFd1JVYW1N?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "e0b9ec5f7c7fb43bce7d256a",
+      "topic": "ai",
+      "title": "ChatGPT - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14VWt4Mm1HSktCZjExRHI2UU9Tbm9jdUVuSmZJT0RHc0NwV2M2cU5Sb0FPa0NCTDRLNlB6N3k1WW9QamNMR2lMdlNIVXhIWDNoUzAwY1VkaXZCOGk0VzlfQXhfSWlsRnN1TmI5ZzNR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ChatGPT - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14VWt4Mm1HSktCZjExRHI2UU9Tbm9jdUVuSmZJT0RHc0NwV2M2cU5Sb0FPa0NCTDRLNlB6N3k1WW9QamNMR2lMdlNIVXhIWDNoUzAwY1VkaXZCOGk0VzlfQXhfSWlsRnN1TmI5ZzNR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "ChatGPT - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "1f49777fd66d17f8f4f2ee7a",
+      "topic": "pc",
+      "title": "December 2026 announcements - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "December 2026 announcements Microsoft Learn",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "December 2026 announcements - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "54f4f4b6a07e0cafeb53caf3",
+      "topic": "ai",
+      "title": "Claude: descarga e instalación gratuitas en Windows - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84NzFYMW5pQnlUQlZLanlfZlBEWG1iTXp1blpwZS02alBadnhGaG1nS3MxcDlrSUlTX3VuTkQ3ME9BbEdMc1p6Q0VkaFpUNlRhaG9FRF9Ra3VRdWRyOTJrbnhlcw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Claude: descarga e instalación gratuitas en Windows Microsoft",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84NzFYMW5pQnlUQlZLanlfZlBEWG1iTXp1blpwZS02alBadnhGaG1nS3MxcDlrSUlTX3VuTkQ3ME9BbEdMc1p6Q0VkaFpUNlRhaG9FRF9Ra3VRdWRyOTJrbnhlcw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Claude: descarga e instalación gratuitas en Windows - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "66cbd54e4ede9a265a13eea5",
+      "topic": "ai",
+      "title": "When should users switch from Copilot Chat to Copilot Cowork? The analogy that's worked for me - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObnZtMkFjZTkyamlTNkQzVnFpNndTS0RfQXpNLVpsaDRuMGxOY21FRURrV2xqUmlVVWZvS1UzdkxQNzBzRXJqd3hlVWZLbmJMWTNjRDdBM2NjZ0JkVDdpUnNOV2JoRGlSVmk0dkFWeUFEMC11LXZFWVNCRk1HSlVCVlBGVmpKRjU4bW15NkctSXFESENCYWQ3cFVoN05BdWxUZ3RrdWFlSWdZU0NEZm9kYVFfckNSWFBMbjgwT0JWaWMwRWRnMUoxZFBpN1JYNnQ5VWdDMG1FbDZhbU5nTTNHMmFJczhXd2lSUFE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "When should users switch from Copilot Chat to Copilot Cowork? The analogy that's worked for me Microsoft Community Hub",
+      "published_utc": "2026-12-04T06:09:21+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObnZtMkFjZTkyamlTNkQzVnFpNndTS0RfQXpNLVpsaDRuMGxOY21FRURrV2xqUmlVVWZvS1UzdkxQNzBzRXJqd3hlVWZLbmJMWTNjRDdBM2NjZ0JkVDdpUnNOV2JoRGlSVmk0dkFWeUFEMC11LXZFWVNCRk1HSlVCVlBGVmpKRjU4bW15NkctSXFESENCYWQ3cFVoN05BdWxUZ3RrdWFlSWdZU0NEZm9kYVFfckNSWFBMbjgwT0JWaWMwRWRnMUoxZFBpN1JYNnQ5VWdDMG1FbDZhbU5nTTNHMmFJczhXd2lSUFE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T06:09:21+00:00",
+          "title": "When should users switch from Copilot Chat to Copilot Cowork? The analogy that's worked for me - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "ac4400794afd6faa31259d30",
+      "topic": "pc",
+      "title": "Retrieve a value based on its ranking (DAX Function RANKX) - Microsoft Fabric Community",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHpDZVBlUGJjMTI4R1ZxRVBPVkRtUzBSWmhETW1OaS1WakQ5bVRab3E1UHMzYUtvdjRTbnozU0FoN1Q5QkUyM0kwVEY3OEJvblNiRGlyZ3ktSzQ3T3AyR0ljMXNKZ0hkZ3VPbUhWTnYybV9vSlp4SXhReUZnb3c1Ykc4UWRtLUQ5UmVPbGJjUHRubmN4NUxWaWZmZy1aUmY3VnJHYVlZYzdZeFlicEVOLTc2WU9GYzZCX20xdl80OGtaRnFELWNUbm9ySmE4YmdUd0VfeVlRbWlIZzJNS3FtTDRuRQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Fabric Community",
+      "description": "Retrieve a value based on its ranking (DAX Function RANKX) Microsoft Fabric Community",
+      "published_utc": "2026-12-03T22:39:45+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHpDZVBlUGJjMTI4R1ZxRVBPVkRtUzBSWmhETW1OaS1WakQ5bVRab3E1UHMzYUtvdjRTbnozU0FoN1Q5QkUyM0kwVEY3OEJvblNiRGlyZ3ktSzQ3T3AyR0ljMXNKZ0hkZ3VPbUhWTnYybV9vSlp4SXhReUZnb3c1Ykc4UWRtLUQ5UmVPbGJjUHRubmN4NUxWaWZmZy1aUmY3VnJHYVlZYzdZeFlicEVOLTc2WU9GYzZCX20xdl80OGtaRnFELWNUbm9ySmE4YmdUd0VfeVlRbWlIZzJNS3FtTDRuRQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Fabric Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:39:45+00:00",
+          "title": "Retrieve a value based on its ranking (DAX Function RANKX) - Microsoft Fabric Community"
+        }
+      ]
+    },
+    {
+      "id": "3386a2954ad76d6737e4abd6",
+      "topic": "pc",
+      "title": "SUTech Airfoil Studio - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSHN5X0kxT1E1Z3JpQlFscVBCejE0U05mN2FVeWRpR1FueHJoU1NXY0Zha3NiOFd1b0dWdm1iY2pXZW0tWHc1TlFkR2VXeG5mMmRZTy1LdkRZdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "SUTech Airfoil Studio Microsoft Store",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSHN5X0kxT1E1Z3JpQlFscVBCejE0U05mN2FVeWRpR1FueHJoU1NXY0Zha3NiOFd1b0dWdm1iY2pXZW0tWHc1TlFkR2VXeG5mMmRZTy1LdkRZdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "SUTech Airfoil Studio - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "7a88ff6b0672195ef43b8f50",
+      "topic": "pc",
+      "title": "Workflow Examples - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjRyaU1Na01xak0yQ3JlVjdzTGxTaExjVUFXU01seU5PSmVHQmZUdnBtaFQ2bG5IbmpCRmJTOXNfYVMyek5hMks4djR5Q25kc3F1cWE4VWZFdnhaMFoxNXhFbFNfU0dyMmJHVFZqUmdPdF9JTFdoU3RpX3M0UVFaZg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Workflow Examples NVIDIA Docs",
+      "published_utc": "2026-12-04T11:07:56+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjRyaU1Na01xak0yQ3JlVjdzTGxTaExjVUFXU01seU5PSmVHQmZUdnBtaFQ2bG5IbmpCRmJTOXNfYVMyek5hMks4djR5Q25kc3F1cWE4VWZFdnhaMFoxNXhFbFNfU0dyMmJHVFZqUmdPdF9JTFdoU3RpX3M0UVFaZg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T11:07:56+00:00",
+          "title": "Workflow Examples - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "16a4a56d9f65e9117ab3aec2",
+      "topic": "pc",
+      "title": "DeepSeek-V4.1-Flash-1017 Overview - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGl1Z0V1UFdTUlRYd0FpcUs0R2tnVG1jV2FXc21LQWtJYjRJLW15cFJlVGRwOWhCX0JrZDF3Y2FIdWplUTFzRmgyWjZZVGhHY2lSTDRHNElacDQtaEpCLW1MXzVfb2lyNFhkcGFUam45OG1NNnN1XzNTT1ZHWjlxNVQxUDZILTFaZUVuOA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "DeepSeek-V4.1-Flash-1017 Overview NVIDIA",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGl1Z0V1UFdTUlRYd0FpcUs0R2tnVG1jV2FXc21LQWtJYjRJLW15cFJlVGRwOWhCX0JrZDF3Y2FIdWplUTFzRmgyWjZZVGhHY2lSTDRHNElacDQtaEpCLW1MXzVfb2lyNFhkcGFUam45OG1NNnN1XzNTT1ZHWjlxNVQxUDZILTFaZUVuOA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "DeepSeek-V4.1-Flash-1017 Overview - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "811c283cba9587b4e6cca3ea",
+      "topic": "pc",
+      "title": "Model Profiles and Selection - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGJqMzJGbWNEcU8xZ0ZCaTZhVk05MS0yRWw4MVRKSFRKZUI2VGdpc2dkU0w3YThGVWlkRkM0VW5IbzJsSS1vSnlXY0phd1lZNWo3c3NOZWFYLUpfN09lVElpVndTMFdROEhGMm15Z3M5dXRkZF9vdGxJdldONVZOYmozTVFuVXR0VkRNcWlSMkxRUV9qSkpQSElIc00?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Model Profiles and Selection NVIDIA Docs",
+      "published_utc": "2026-12-04T10:36:31+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGJqMzJGbWNEcU8xZ0ZCaTZhVk05MS0yRWw4MVRKSFRKZUI2VGdpc2dkU0w3YThGVWlkRkM0VW5IbzJsSS1vSnlXY0phd1lZNWo3c3NOZWFYLUpfN09lVElpVndTMFdROEhGMm15Z3M5dXRkZF9vdGxJdldONVZOYmozTVFuVXR0VkRNcWlSMkxRUV9qSkpQSElIc00?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:36:31+00:00",
+          "title": "Model Profiles and Selection - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "05f0a9440fbf8221e699b6e6",
+      "topic": "pc",
+      "title": "FP8 Row Quantization Decode Step (SM100-class) - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jd0xqRng0clJHVm1GODMyQjdxUDdJU2MxSEt5Qy1mUVlTelRqMFg5NmFSeU9HSmpEOGthOHZpblVPYWdyNG9lR3RHWDV0Q0dRSmJ0Yi1qQk1hU0lRQUhoVHllSTlTRl9EN3BXczBKb0xUN0JuYW1UN0ZGSGFuQVU?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "FP8 Row Quantization Decode Step (SM100-class) NVIDIA Docs",
+      "published_utc": "2026-12-04T07:06:21+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jd0xqRng0clJHVm1GODMyQjdxUDdJU2MxSEt5Qy1mUVlTelRqMFg5NmFSeU9HSmpEOGthOHZpblVPYWdyNG9lR3RHWDV0Q0dRSmJ0Yi1qQk1hU0lRQUhoVHllSTlTRl9EN3BXczBKb0xUN0JuYW1UN0ZGSGFuQVU?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T07:06:21+00:00",
+          "title": "FP8 Row Quantization Decode Step (SM100-class) - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "e678dcb1ee50e564dcba032f",
+      "topic": "pc",
+      "title": "FP4 Row Quantization Decode Step (SM100-class) - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzI1cEszd3EzSDNEV1F6SEk2OGhCSTFuZC1WbUxJZlpYOHNmZHhZXzV1ZXZheXhfbmVHRUQ5S0xKTDFxNEFUbzVsb0FBNFlEVGtDTTJkZE9GYXhHM0FUdFNDTjdESEt4Y2g2dENPZzNaSFdzTW5KaFNCY2xRazNIalZQUQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "FP4 Row Quantization Decode Step (SM100-class) NVIDIA Docs",
+      "published_utc": "2026-12-04T07:06:21+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzI1cEszd3EzSDNEV1F6SEk2OGhCSTFuZC1WbUxJZlpYOHNmZHhZXzV1ZXZheXhfbmVHRUQ5S0xKTDFxNEFUbzVsb0FBNFlEVGtDTTJkZE9GYXhHM0FUdFNDTjdESEt4Y2g2dENPZzNaSFdzTW5KaFNCY2xRazNIalZQUQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T07:06:21+00:00",
+          "title": "FP4 Row Quantization Decode Step (SM100-class) - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "0b03a391d4b4f2bc0f49fdcd",
+      "topic": "pc",
+      "title": "Differences between Microsoft RTX Spark Dev Box & Other Spark RTX PCs? - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUE0YzhsLVhaQUhvek90QzFRQnpCUVdaMi1neUU2a1pteEFLYUFvcUJ4VV9YWTlVYmI2SDVYR3FMSUpaOFVtWUZzcUwxdFBNa0RrdXdIMmdjTmd1MDVxWFhra19kTFM1aWc4U1Z4SzBEYUo0dVBPWlVtTXB4UlFRVXFWTUpOWkVSWUI4YjdXT2IwdUs2elpybzJhUHlrM1FoTlN0NFlFWGxuZGgwNjFtR2VB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Differences between Microsoft RTX Spark Dev Box & Other Spark RTX PCs? NVIDIA Developer Forums",
+      "published_utc": "2026-12-03T23:27:03+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUE0YzhsLVhaQUhvek90QzFRQnpCUVdaMi1neUU2a1pteEFLYUFvcUJ4VV9YWTlVYmI2SDVYR3FMSUpaOFVtWUZzcUwxdFBNa0RrdXdIMmdjTmd1MDVxWFhra19kTFM1aWc4U1Z4SzBEYUo0dVBPWlVtTXB4UlFRVXFWTUpOWkVSWUI4YjdXT2IwdUs2elpybzJhUHlrM1FoTlN0NFlFWGxuZGgwNjFtR2VB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T23:27:03+00:00",
+          "title": "Differences between Microsoft RTX Spark Dev Box & Other Spark RTX PCs? - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "92f7d711b3bd93ebf5803d7c",
+      "topic": "pc",
+      "title": "Module event - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEZyU0dPM01Fd01JYno2a0hsQ3VtU2FlVC13dmZOWDBLYVNnSVhSaHV1YmNvUHJZcVhXTHl0WUJySVBWU3otQkZNUEJKbS0tbGFVQThOdEVrQ3ZLLXB3ZFBKQnhjRTQ5VHdsRUdsLXZvXzJJLW5PamlMYTgxVFctSkZ5UXF4Zks4NWF2SG4wU3FheTM5TUhv?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Module event NVIDIA Docs",
+      "published_utc": "2026-12-04T10:39:31+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEZyU0dPM01Fd01JYno2a0hsQ3VtU2FlVC13dmZOWDBLYVNnSVhSaHV1YmNvUHJZcVhXTHl0WUJySVBWU3otQkZNUEJKbS0tbGFVQThOdEVrQ3ZLLXB3ZFBKQnhjRTQ5VHdsRUdsLXZvXzJJLW5PamlMYTgxVFctSkZ5UXF4Zks4NWF2SG4wU3FheTM5TUhv?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T10:39:31+00:00",
+          "title": "Module event - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "b0623b6bdbb73682f9eeeaec",
+      "topic": "pc",
+      "title": "runai-support-entitled - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWZYQk9fZVVvWW81bklqM2pwMEtNTktrX2hKWGcyTEFXVkdISlE4OEVwOU5yZ0NZQ0R1WEhpOXBDcmhOLVBJd0pQMXNXSjZTMW1ZYVYwaGo1ZmhXSWQySTBfT29LVDdKb29EZjRLR04zUXB6Mmg2bUlVU1R4b0dISTAycnpCZkhRWC1v?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "runai-support-entitled NVIDIA",
+      "published_utc": "2026-12-04T04:56:55+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWZYQk9fZVVvWW81bklqM2pwMEtNTktrX2hKWGcyTEFXVkdISlE4OEVwOU5yZ0NZQ0R1WEhpOXBDcmhOLVBJd0pQMXNXSjZTMW1ZYVYwaGo1ZmhXSWQySTBfT29LVDdKb29EZjRLR04zUXB6Mmg2bUlVU1R4b0dISTAycnpCZkhRWC1v?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T04:56:55+00:00",
+          "title": "runai-support-entitled - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e2127d610dad7aecdb19bab6",
+      "topic": "pc",
+      "title": "Struct Sandbox Software Report - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNWNFNnF3U3A1Ym1ocDdXWHc2RHhTd2MxQzhFM3FmeEQ0VHlPVnB0RHM4aFdOelZnemk1b3F6MU9PQTBWM3R3YS1pTUJ3YmxWUFQzQ05UMmZEWkozSjJmeWRxSG1uRzgzSVpiS2QzY0ZqcFk0RHVfQTZucHhsZmlvV0V2RVVpVW41VlFHdzdJNDFXM0dLcW9Va1dqbjZIZFpSQ2FOMzZQWFBMNjdkLVp3QmhKNjJybm1BRFFrOFhOOWFMMmkzOFBJOUhpSW5qMjFtUHc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Struct Sandbox Software Report NVIDIA Docs",
+      "published_utc": "2026-12-04T08:39:11+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNWNFNnF3U3A1Ym1ocDdXWHc2RHhTd2MxQzhFM3FmeEQ0VHlPVnB0RHM4aFdOelZnemk1b3F6MU9PQTBWM3R3YS1pTUJ3YmxWUFQzQ05UMmZEWkozSjJmeWRxSG1uRzgzSVpiS2QzY0ZqcFk0RHVfQTZucHhsZmlvV0V2RVVpVW41VlFHdzdJNDFXM0dLcW9Va1dqbjZIZFpSQ2FOMzZQWFBMNjdkLVp3QmhKNjJybm1BRFFrOFhOOWFMMmkzOFBJOUhpSW5qMjFtUHc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:39:11+00:00",
+          "title": "Struct Sandbox Software Report - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "a8940b35bb3be3e9a44b3452",
+      "topic": "pc",
+      "title": "Blog — Cosmos Lab - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNVV5WlQyUnBoa0V0R2JUWEVKbFNEYmRtZ0RYNkgzc1B4T0w2OGpJYnZkZENyUTVBSnlGVnlmTG0zcDJ3b1U2MUV2MmpZTkZzdjBiQl9Ga0JLeGNCMkE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Blog — Cosmos Lab NVIDIA",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNVV5WlQyUnBoa0V0R2JUWEVKbFNEYmRtZ0RYNkgzc1B4T0w2OGpJYnZkZENyUTVBSnlGVnlmTG0zcDJ3b1U2MUV2MmpZTkZzdjBiQl9Ga0JLeGNCMkE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Blog — Cosmos Lab - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e306fe2f060d5241d4d6b158",
+      "topic": "pc",
+      "title": "Investors - Taiwan Semiconductor Manufacturing Company Limited - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tNy1XaDVwYWt4TjcySF9aVGgyMlRXUVdpZkJZbkVSa2l1UUQ3al9MTzNjM0kyUnB0RG1lck5yT0QwRndweGpJcw?oc=5",
+      "source": "TSMC",
+      "publisher": "TSMC",
+      "description": "Investors - Taiwan Semiconductor Manufacturing Company Limited TSMC",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tNy1XaDVwYWt4TjcySF9aVGgyMlRXUVdpZkJZbkVSa2l1UUQ3al9MTzNjM0kyUnB0RG1lck5yT0QwRndweGpJcw?oc=5",
+          "source": "TSMC",
+          "publisher": "TSMC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Investors - Taiwan Semiconductor Manufacturing Company Limited - TSMC"
+        }
+      ]
+    },
+    {
+      "id": "fd922305c0e8b1e88648574c",
+      "topic": "pc",
+      "title": "Opening an Implemented Design - Opening an Implemented Design - 2026.2 English - UG892 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ05lN3VMcG5WeExuVEZSN3dBRzhqSDlvTjNFS2wxamUxLV9aTmdNZHROLU05bjR0X3dienJOazRQZVFmZjBDcXg2RndaRE1EYmlOaGRRTWd3N2FNNXQydmlZOW9PYl9UWUlTNHRJZWxsNjBTbFVMNUZuTDBFZTE4eG1tRVNRNUFZWk9YVS11R0hiS2xGektYOA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Opening an Implemented Design - Opening an Implemented Design - 2026.2 English - UG892 AMD Technical Information Portal",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ05lN3VMcG5WeExuVEZSN3dBRzhqSDlvTjNFS2wxamUxLV9aTmdNZHROLU05bjR0X3dienJOazRQZVFmZjBDcXg2RndaRE1EYmlOaGRRTWd3N2FNNXQydmlZOW9PYl9UWUlTNHRJZWxsNjBTbFVMNUZuTDBFZTE4eG1tRVNRNUFZWk9YVS11R0hiS2xGektYOA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Opening an Implemented Design - Opening an Implemented Design - 2026.2 English - UG892 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "9c93587c3af15d41c294e9b6",
+      "topic": "pc",
+      "title": "Creating IP Subsystems with IP Integrator - Creating IP Subsystems with IP Integrator - 2026.2 English - UG892 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNy04LU1OdXdfeEJ6djh3SXQ4Q1hlVUdjalo3Z3h0dUs2ZkNZYzJCWEVJLVk5dHRsYjVlQ0xxQjQzc01qaS1CQklIUWgtdnNkSUIxRkxZV3Q5RV8yOVF0TTNHVjRYb2ZrOV9vMVNkQmJZRG5NaXplZGUzZXJpa2ZVVDhXQUlHWlZYU1pyVGtYQWNnZGRJdElGNjdzenowTVloSTEwRUZhWmo?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Creating IP Subsystems with IP Integrator - Creating IP Subsystems with IP Integrator - 2026.2 English - UG892 AMD Technical Information Portal",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNy04LU1OdXdfeEJ6djh3SXQ4Q1hlVUdjalo3Z3h0dUs2ZkNZYzJCWEVJLVk5dHRsYjVlQ0xxQjQzc01qaS1CQklIUWgtdnNkSUIxRkxZV3Q5RV8yOVF0TTNHVjRYb2ZrOV9vMVNkQmJZRG5NaXplZGUzZXJpa2ZVVDhXQUlHWlZYU1pyVGtYQWNnZGRJdElGNjdzenowTVloSTEwRUZhWmo?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Creating IP Subsystems with IP Integrator - Creating IP Subsystems with IP Integrator - 2026.2 English - UG892 - AMD Technical Information Portal"
         }
       ]
     }

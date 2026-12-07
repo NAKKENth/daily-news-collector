@@ -1,3 +1,6 @@
-# racing_games / 2026-12-05 / 候補 101–101
+# racing_games / 2026-12-05 / 候補 101–104
 
+- [This AI & Livery Manager for Automobilista 2 is a Must Have App! - overtake.gg](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXdXT1U2Z3g3aFIxRmZGRE96QjAzZkRZV2l4Y3N0ZXBMeFdnRHNoalN5bVY0RC1zVlpaT1AyTEFtMVRiOFFpRFJ2X05Eam1BUHF5RDA4eWg5a19nQ1NtNGUzMXIzRWhWS0d1dEtSLW1pY2lrVXhNRldIZTVfMnNKY1A1aDFCa1R3ODRPS1dsRWtia3k3cUpRZTc1em8xNWVWcGlkUm1XSnlVTHgxUENXREZBRGFVazg?oc=5) — OverTake｜要確認｜2026-12-05T09:00:11+00:00 UTC｜discovery_index
+- [Trackmania - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jS1EwMEQ5dlF6dVJZZkNzSVlSd2doMlNjTUFyN1Z4bU5SOUZ5cUVtVDl6ZEFjU0NJaWFhTjRYWU5WZFktZUdOY2ZTSjg0WFdHU2ItT0JzRUk1RmNGTWVtVWxrck4?oc=5) — Steam racing updates｜要確認｜2026-12-04T17:08:29+00:00 UTC｜discovery_index
+- [pure planner - overtake.gg](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIeHJNX1YzOXAxYVBhNVdyZEtTNUFWdEd0QTg4Y1JGcUVwWFpmTVpnS2VoV0hQcVdTS3Z6TmFWaEEzY21jYlJvTzZsWmdTc0paVV82QQ?oc=5) — OverTake｜要確認｜2026-12-05T12:58:56+00:00 UTC｜discovery_index
 - [weather planner - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JRHlJQldjSDY5NTBBbXlPSm1JcmRGVVBHWUwtV3hhYjUwemc4RkpTbGladDBoT2pjTXNxZUpJNDFGRU12M3dXLWFPc2libjhFNHlpRnNqN0Y?oc=5) — OverTake｜要確認｜2026-12-05T12:58:55+00:00 UTC｜discovery_index

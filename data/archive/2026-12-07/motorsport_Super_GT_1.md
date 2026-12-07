@@ -1,0 +1,4 @@
+# Super GT / 2026-12-07 / 候補 1–2
+
+- [スバル、2027年のスーパーGT参戦体制を早くも発表！ 井口卓人、山内英輝のコンビは13年目に突入](https://jp.motorsport.com/supergt/news/subaru-2027-gt300-lineup/10881217) — Motorsport JP｜優先｜2026-12-07T10:15:25+00:00 UTC｜feed_published
+- [【SUPER GT HEROES】 Sponsors and drivers honored for reaching 100 SUPER GT race appearances - Super GT](https://news.google.com/rss/articles/CBMiygJBVV95cUxQRmwwX1lUV0RPUlNWeHR4RU5vUlZEMUVTcjlPLW5rNU4xaGVQdXg3MUZFalpNU05qYnFvbXJPQ1dURHdhV3d6Tkh4V0ZVQU16Y1dpeGdMaGQ4WHBXbTdwZFQ1TXNmN1FhRllEbkNvNnFMNGt6SUVvYkI4TEc1ZGpSSWZKc3BVZXhRSnYyd3JnU3dmaXdTbVhISHAzQWFjOTVjTlUtWHVXdUhHakJ3T0FHUTEycWJPbzlYUW5vWHBOUVJpQTBpUUtoX0hJMTVTLUFlOUZJVzA4SUVtaWRreHV3UTFudUhRTkNveWtjMHk3RnpCZlplam1INGw2U2dEc3RGOEhXSmM3dnJqaFNjX1VaTUl1ZzFuSzF3ZHlxN28yS01xX3hqdFdydHptMDBPeFlLUTBMUWx4UXRxMi1RTVZSaTJsSG96UHR5S3c?oc=5) — Super GT Official｜要確認｜2026-12-07T04:34:32+00:00 UTC｜discovery_index

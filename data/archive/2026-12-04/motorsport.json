@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "a2a3c1f6b5e977d9ce519fdb",
-      "topic": "IndyCar",
-      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
-      "published_utc": "2026-12-04T01:20:55+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T01:20:55+00:00",
-          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
-        }
-      ]
-    },
-    {
       "id": "d426940256d98cdfad84c081",
       "topic": "F1",
       "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
@@ -158,32 +132,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T14:25:55+00:00",
           "title": "What do the different colored tires mean in F1? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "9e5ccda56c29f7b00a284cca",
-      "topic": "IndyCar",
-      "title": "How does stage racing work? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjJiRW9qdE5lM3JxSUkwdG5SOE5hZUhya19kQ181aTg0XzlSTHFjbVdIT2xZME5jSXY3REwzZGlNcUZkanI1MzAtVTM2dFhlZG1ibnZRTGpaSzdGZm1QQjFCSURld3ZRYTdIYk10V1c5ZlRrQ0JNc09hbm5iQ1RyZmxn?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "How does stage racing work? RACER - Racing News",
-      "published_utc": "2026-12-03T18:19:22+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjJiRW9qdE5lM3JxSUkwdG5SOE5hZUhya19kQ181aTg0XzlSTHFjbVdIT2xZME5jSXY3REwzZGlNcUZkanI1MzAtVTM2dFhlZG1ibnZRTGpaSzdGZm1QQjFCSURld3ZRYTdIYk10V1c5ZlRrQ0JNc09hbm5iQ1RyZmxn?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T18:19:22+00:00",
-          "title": "How does stage racing work? - RACER - Racing News"
         }
       ]
     },
@@ -318,32 +266,6 @@
       ]
     },
     {
-      "id": "4ba01a6d500e73a8402ccb26",
-      "topic": "IndyCar",
-      "title": "What is a green-white-checker? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "What is a green-white-checker? RACER - Racing News",
-      "published_utc": "2026-12-03T22:48:33+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T22:48:33+00:00",
-          "title": "What is a green-white-checker? - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "abd3d4cd37920d1c82194324",
       "topic": "NASCAR",
       "title": "Rick Ware Racing Archives - NASCAR.com",
@@ -470,32 +392,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T02:25:48+00:00",
           "title": "Williams News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "61e767ab6db470688e78385d",
-      "topic": "F1",
-      "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYTFNV25qVFFoZXZBeXF3X3JjY2lPWnpHeW8yQU9GM3RrdHB5M1RCdlQ5NmppelAyVDdKV01aWGtzdkFsR1pPalRkcnREVUNESUtKeEpBZw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lando Norris News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-03T20:45:06+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYTFNV25qVFFoZXZBeXF3X3JjY2lPWnpHeW8yQU9GM3RrdHB5M1RCdlQ5NmppelAyVDdKV01aWGtzdkFsR1pPalRkcnREVUNESUtKeEpBZw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T20:45:06+00:00",
-          "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
     },
@@ -704,6 +600,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:32:46+00:00",
           "title": "Nach EU-Importbegrenzung: Omoda und Jaecoo passen Hybridstrategie an - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "cf56017d115f74ed92f98df9",
+      "topic": "F1",
+      "title": "F1 Abu Dhabi GP LIVE: Friday Practice updates, results, stream, highlights from final 2026 Formula 1 race weekend at Yas Marina Circuit - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUUVNVmxVRVNLMnc5cHNUdFlVanROMW1DcFdPd28tT1RROEZiRVhhci1KQVJKcjBlT3M2RUNIMEdwNmNVMlI3T2VNLXB2SFVJLVZFTmRwbndzMXdERi1jUXphZDdxQzl2dXBMcjBBa3hIUDRNYUg2a1FiQ0ZxSjZCRmNPSW1UY2N2Y0E0UUVncjBvNk5sOG9UTnZDbkRkWGo1LWpUVmJnSUhBakVBQzlqaDg0aFo5UGREUGdxT3RxeUVzVEF2OG5faWhEX3QwMkRsdEljSEFZV05NZDFjYzJxaV9td2I1dFpDTzAxMHkzUXY1djFNaGVmTGVzaDVZUnR5ZkMyYks2anFzQ3M?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 Abu Dhabi GP LIVE: Friday Practice updates, results, stream, highlights from final 2026 Formula 1 race weekend at Yas Marina Circuit Sky Sports",
+      "published_utc": "2026-12-04T14:32:51+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUUVNVmxVRVNLMnc5cHNUdFlVanROMW1DcFdPd28tT1RROEZiRVhhci1KQVJKcjBlT3M2RUNIMEdwNmNVMlI3T2VNLXB2SFVJLVZFTmRwbndzMXdERi1jUXphZDdxQzl2dXBMcjBBa3hIUDRNYUg2a1FiQ0ZxSjZCRmNPSW1UY2N2Y0E0UUVncjBvNk5sOG9UTnZDbkRkWGo1LWpUVmJnSUhBakVBQzlqaDg0aFo5UGREUGdxT3RxeUVzVEF2OG5faWhEX3QwMkRsdEljSEFZV05NZDFjYzJxaV9td2I1dFpDTzAxMHkzUXY1djFNaGVmTGVzaDVZUnR5ZkMyYks2anFzQ3M?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T14:32:51+00:00",
+          "title": "F1 Abu Dhabi GP LIVE: Friday Practice updates, results, stream, highlights from final 2026 Formula 1 race weekend at Yas Marina Circuit - Sky Sports"
         }
       ]
     },
@@ -3591,6 +3513,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T17:28:51+00:00",
           "title": "Jack Jeffers Wants Texas Connection After First INDY NXT Test - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "4fb7a9cc8090bb2a9fda8143",
+      "topic": "IndyCar",
+      "title": "INDYCAR Drivers Get REALLY Honest About Each Other - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkhoLU1YUXNib3V1c09UUEhJVC1pOURQd21uMU1RVm1hSmhpbEhrVlR1QmtYVlkyTFMxOWp5MVRVSGZHRTA4c2hGZlU1ZTAtZnFfQzNBNlJPZzlqRGc2Z2EwZWQ1dXI2ckRnRUlYTXFfZkhXMDdjNkxfel9pZTFrcmNGQW85cWo3LWdkZlVMRzlnY3RneXpSejlaUQ?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Drivers Get REALLY Honest About Each Other INDYCAR.com",
+      "published_utc": "2026-12-03T22:50:33+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkhoLU1YUXNib3V1c09UUEhJVC1pOURQd21uMU1RVm1hSmhpbEhrVlR1QmtYVlkyTFMxOWp5MVRVSGZHRTA4c2hGZlU1ZTAtZnFfQzNBNlJPZzlqRGc2Z2EwZWQ1dXI2ckRnRUlYTXFfZkhXMDdjNkxfel9pZTFrcmNGQW85cWo3LWdkZlVMRzlnY3RneXpSejlaUQ?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T22:50:33+00:00",
+          "title": "INDYCAR Drivers Get REALLY Honest About Each Other - INDYCAR.com"
         }
       ]
     },
@@ -15758,6 +15706,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T09:43:40+00:00",
           "title": "Porziņģis’ neuer Koenig-Specials ist fertig – und gilt als Original - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "57243314492a54db58e539e1",
+      "topic": "Super Formula",
+      "title": "12/9(⽔)･10(⽊)･11(⾦) 合同・ルーキーテストin鈴⿅ 『SFgo』「J SPORTS」「FOD」での配信決定！早くも2027シーズンに向けた熱い戦いが始まります！是⾮、お⾒逃しなく！ - スーパーフォーミュラ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVFdkSkJtaXdITnNGdTh4SHY1QkNMZ1lGZXFCOTY5OEVodFBtVnZxWGtNeDM3dGVmVDFhejVsSzdoaU1jVzJYUExQMzVtbXM2a21LS053?oc=5",
+      "source": "Super Formula Official",
+      "publisher": "スーパーフォーミュラ",
+      "description": "12/9(⽔)･10(⽊)･11(⾦) 合同・ルーキーテストin鈴⿅ 『SFgo』「J SPORTS」「FOD」での配信決定！早くも2027シーズンに向けた熱い戦いが始まります！是⾮、お⾒逃しなく！ スーパーフォーミュラ",
+      "published_utc": "2026-12-04T09:13:37+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVFdkSkJtaXdITnNGdTh4SHY1QkNMZ1lGZXFCOTY5OEVodFBtVnZxWGtNeDM3dGVmVDFhejVsSzdoaU1jVzJYUExQMzVtbXM2a21LS053?oc=5",
+          "source": "Super Formula Official",
+          "publisher": "スーパーフォーミュラ",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T09:13:37+00:00",
+          "title": "12/9(⽔)･10(⽊)･11(⾦) 合同・ルーキーテストin鈴⿅ 『SFgo』「J SPORTS」「FOD」での配信決定！早くも2027シーズンに向けた熱い戦いが始まります！是⾮、お⾒逃しなく！ - スーパーフォーミュラ"
+        }
+      ]
+    },
+    {
+      "id": "b0e26110795d1755e2922345",
+      "topic": "Super GT",
+      "title": "コラム - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tRk5UN0JyUmNxaExfRS1qRDZfSkhVbEdFRGU1ZFpSTU5Kamo1OWNpOS1LOEFfQVBudzhVR21CRmgxZjdIUURGanZTSmlINVQ2eG9XeDNIWjdBYzNoQlE?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "コラム Super GT",
+      "published_utc": "2026-12-04T02:39:10+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tRk5UN0JyUmNxaExfRS1qRDZfSkhVbEdFRGU1ZFpSTU5Kamo1OWNpOS1LOEFfQVBudzhVR21CRmgxZjdIUURGanZTSmlINVQ2eG9XeDNIWjdBYzNoQlE?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T02:39:10+00:00",
+          "title": "コラム - Super GT"
         }
       ]
     }

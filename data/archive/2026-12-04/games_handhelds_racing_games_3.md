@@ -1,7 +1,5 @@
-# racing_games / 2026-12-04 / 候補 101–116
+# racing_games / 2026-12-04 / 候補 101–114
 
-- [Wreckfest - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5) — Steam racing updates｜要確認｜2026-12-04T05:29:10+00:00 UTC｜discovery_index
-- [\[AMS2\] F1 2021 Season - Reviews - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTFBWN25aaDN0NnBiOHZVdXpFTnFJdE9WbkZINDZfUnd5enZ0T3hEaXhGYm5PMlh3c2JxYWxDc3VmeFBpd3p2cE90eXhDbnZRMldPWkdGRXM4cktKendpX1FIcVNsRVlCYlE0RXhTSzFVX01MdWo3SGc?oc=5) — OverTake｜要確認｜2026-12-03T19:27:36+00:00 UTC｜discovery_index
 - [\[AMS2\] F1 2021 Season 1.00 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE9uSlZMYUdlZGdfeTFKU2lpMWltOThjS3MzOFJoU3hjeHNzZWZGQkpSUFV4MmdGVTFjcW5qcnFTcFp6Zm1WeWJWVk90QW96dE1UbUVFcVVFbnYwODhxSUpDQ0dkWXVSWTNDTk9OWA?oc=5) — OverTake｜要確認｜2026-12-03T19:27:36+00:00 UTC｜discovery_index
 - [base livery - overtake.gg](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LTGx2YzU4S0JodTZoMnp0OEJRWXVQQnAwdmwyS3hoQ2VFb2p4RnVmMDZnY0g0eE9IZEh3WHZYSU9IVko1VTQ4T3JZVlhyZEhhekNJ?oc=5) — OverTake｜要確認｜2026-12-03T20:04:43+00:00 UTC｜discovery_index
 - [big sur - overtake.gg](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2N3A5UlZvd3p5MmZGa1Q4LVBmTm50UnYtU3BGbnc0WUxITkVSRUFRak9GZ2VKcTVyTHFZUVV3TDhUNWxQTlp6b3BfXzl3dw?oc=5) — OverTake｜要確認｜2026-12-03T20:02:44+00:00 UTC｜discovery_index

@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-06 / 候補 1–43
+# other_motorsport / 2026-12-06 / 候補 1–44
 
 - [Dunne wins F2 title after Tsolov taken out of decider](https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900) — Autosport all｜要確認｜2026-12-06T10:01:05+00:00 UTC｜feed_published
 - [2027 TGR GR86/BRZ Cup ニュース - autosport web](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbHd0SU1UVV96ZGswM0dibWg3NlBfX0pNLVdmODdpZ1RjTGZNYXdxTkR6SURDZUVDenVyZGVYQXFONGVFMlE0Q0hkekJZNFZ4Q3dpNzFvUGRDRVk?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T04:03:30+00:00 UTC｜discovery_index
@@ -22,6 +22,7 @@
 - [【写真3】マックス・フェルスタッペン（レッドブル） - autosport web](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmN2RBdE5ZTkZSN0tnMmZwWlpWZHJqbHZ3MHMxYkFKVDNldjJnc3VIbUJsaFhyblVWcHl2ek56UGV0bC1pc002M3M0ZHQzcWNxM1FlN0JmWEdCRHl1LUFidk9PMVk5SEdZd2NleU15bGhFbzM0?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T00:11:00+00:00 UTC｜discovery_index
 - [【写真4】アイザック・ハジャー（レッドブル） - autosport web](https://news.google.com/rss/articles/CBMid0FVX3lxTE5kdmdHQld2dFF3OV9sVXNNeVBTZGt0SF8zYlczMUMySDFoSW1yVzZGTzFmSEMtYjRJTlo3VS0xSjJNNGNsTEdmZ0psY3Q2c2lYeDV6M19uMHJFTGJaU0NkSmI2YWthVlhVaVNMU2pjamlrdUJYdFNB?oc=5) — AUTOSPORT web｜要確認｜2026-12-05T22:31:00+00:00 UTC｜discovery_index
 - [【写真4】ジョージ・ラッセル（メルセデス） - autosport web](https://news.google.com/rss/articles/CBMid0FVX3lxTFBteks3UlRaU1hiMmx4NHRENGZiSDZFSUpzTE14eFMza3FXOEtfald4TmRlUTJPWlZiVXJTTDdmb21sdXJpOE9tZFRUVTljVkVUeUVmNEJMeHhVTWVzbFcwV1dxRGFXNENLX1NIeGgzbDFoZktQRzJR?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T06:23:00+00:00 UTC｜discovery_index
+- [【写真4】セルジオ・ペレス（キャデラック） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIeHUzZUlqcWlKZ3NjNDhCOGVYX0tjM0RRaHJkRFJmUkRaaXBhVDFtQ1ptRWlmeEtMMFBvNVFaSF9YU1gtd0E4cFQzN0NyNDA5NmZucWZLQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T14:45:06+00:00 UTC｜discovery_index
 - [【写真4】ランス・ストロール（アストンマーティン） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqOVpMdmRRX3FjWURaVDd1dVlhY05ZUEVnN1huYzNXeWZsQW1rWlFDcU4zRmNsZjBVX2ZOS0kzMDQtLURzV2k2X2pYak5SNnFQSFZicS1rZw?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T03:34:00+00:00 UTC｜discovery_index
 - [【写真4】ランド・ノリス（マクラーレン） - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTE9iOHU1WWdmRURyV2JveXE0MERsYVJ0RExVczk5eUtoTEFlNnhjOFFXXy1qQWRHRzNzVnhMTldVZnBHZ281Zy13THBhYlZuM3BnYm90NzdQYWtCVDNUX0NmSmpaSmk2ODdSRnpzazRR?oc=5) — AUTOSPORT web｜要確認｜2026-12-05T16:59:00+00:00 UTC｜discovery_index
 - [【写真4】現場写真日記 - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xMW5HdF9IVlZlR3hTMU1vRzZNTlZCZ0NwUm9BdGs5MFVqWWM1UFdKbW03UF9vbzNmVm1nMElVVmI4SU9rNVBkZ2I0RkU3dm5HOFNBYmp1OWlJbzk1WFp5WUt3?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T03:51:00+00:00 UTC｜discovery_index

@@ -65,7 +65,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "Latest News INDYCAR.com",
-      "published_utc": "2026-12-05T03:50:55+00:00",
+      "published_utc": "2026-12-05T08:58:51+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,8 +78,34 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T03:50:55+00:00",
+          "published_utc": "2026-12-05T08:58:51+00:00",
           "title": "Latest News - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-05T01:20:55+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T01:20:55+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
         }
       ]
     },
@@ -262,32 +288,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T19:32:32+00:00",
           "title": "What is dirty air? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "1108fdd74f08bfe444bb182c",
-      "topic": "IndyCar",
-      "title": "How do wings on race cars work? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG1zYThqZlJuN3czUHpRVlBBU1dsVXRxa0c2V29ZVlpHTHFZT3NRZ1NaNXVUUm9CUHdZOW5jLUMzQk9RT0NfT05KUmtNb2RWNUdRWlVOaW5lMEJNb3NJb09LUlRpWXhCRmZId1BYdURwWi1PMWJJakp2V3hLVkNfNHlrc0Y4OEE?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "How do wings on race cars work? RACER - Racing News",
-      "published_utc": "2026-12-04T20:28:57+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG1zYThqZlJuN3czUHpRVlBBU1dsVXRxa0c2V29ZVlpHTHFZT3NRZ1NaNXVUUm9CUHdZOW5jLUMzQk9RT0NfT05KUmtNb2RWNUdRWlVOaW5lMEJNb3NJb09LUlRpWXhCRmZId1BYdURwWi1PMWJJakp2V3hLVkNfNHlrc0Y4OEE?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T20:28:57+00:00",
-          "title": "How do wings on race cars work? - RACER - Racing News"
         }
       ]
     },
@@ -522,6 +522,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T06:26:44+00:00",
           "title": "Red Bull: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "07787ec1543ca6a122351edf",
+      "topic": "F1",
+      "title": "F1 2026: Head-to-head qualifying statistics between teammates - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0ZQajFRRkQ4ZHlYYnBNejJ4QVdETF9FS0g5U3lpdFhHVFctRXQ5NUxXUzJqaDNmazFKaHlnazZnV2l2SGVpbDhGLWJTME9Vc1lkdzgzdi1WbXJTVW9ER2RnUVIzdlNxWTFyQ2dlTjRKRXV6cTYwcjBpdjJiUnY3dEV5bDQ5Qklwd3c?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "F1 2026: Head-to-head qualifying statistics between teammates PlanetF1",
+      "published_utc": "2026-12-05T08:00:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0ZQajFRRkQ4ZHlYYnBNejJ4QVdETF9FS0g5U3lpdFhHVFctRXQ5NUxXUzJqaDNmazFKaHlnazZnV2l2SGVpbDhGLWJTME9Vc1lkdzgzdi1WbXJTVW9ER2RnUVIzdlNxWTFyQ2dlTjRKRXV6cTYwcjBpdjJiUnY3dEV5bDQ5Qklwd3c?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T08:00:00+00:00",
+          "title": "F1 2026: Head-to-head qualifying statistics between teammates - PlanetF1"
         }
       ]
     },
@@ -8178,32 +8204,6 @@
       ]
     },
     {
-      "id": "10a6c30ce8f64bf23aeeaf48",
-      "topic": "F1",
-      "title": "F1 Abu Dhabi GP: Qualifying and final practice updates, results, stream and highlights from final Formula 1 round of 2026 at Yas Marina Circuit - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPaTJyX0dRaldieWlwWnVLRVh5aXBNRUppdDhCTjJBWG5fRVVaV0NJUUJIV21OZm8wdmhyNFpnd2YxZGZtU00yczdJUFMyaDlya2U0NkVoX05QRDJPS01yakR5UkdKRS1zbWdabkpyQ3JGclhpSE40bnNMdXE3bDVLaU82SEZfMzg0ZFBsUlZoZFRrM0EzdkhqN0liLUpTNHJqMndiYU9ETE56TWFhQWFpc3pON2FOMUZMcWZ5Vkp2YjAzOUJETHlZd01UdW9pekNxa1Y3eUR0RmhoS09mRE1GUnY0QzJhLVNkU0dVejBobEgtVVA2YWxnR0MyU0pBdDVSVHA0RDljdjVDTjFrTzJvNFVZek5DZ2s?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "F1 Abu Dhabi GP: Qualifying and final practice updates, results, stream and highlights from final Formula 1 round of 2026 at Yas Marina Circuit Sky Sports",
-      "published_utc": "2026-12-05T10:04:08+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPaTJyX0dRaldieWlwWnVLRVh5aXBNRUppdDhCTjJBWG5fRVVaV0NJUUJIV21OZm8wdmhyNFpnd2YxZGZtU00yczdJUFMyaDlya2U0NkVoX05QRDJPS01yakR5UkdKRS1zbWdabkpyQ3JGclhpSE40bnNMdXE3bDVLaU82SEZfMzg0ZFBsUlZoZFRrM0EzdkhqN0liLUpTNHJqMndiYU9ETE56TWFhQWFpc3pON2FOMUZMcWZ5Vkp2YjAzOUJETHlZd01UdW9pekNxa1Y3eUR0RmhoS09mRE1GUnY0QzJhLVNkU0dVejBobEgtVVA2YWxnR0MyU0pBdDVSVHA0RDljdjVDTjFrTzJvNFVZek5DZ2s?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T10:04:08+00:00",
-          "title": "F1 Abu Dhabi GP: Qualifying and final practice updates, results, stream and highlights from final Formula 1 round of 2026 at Yas Marina Circuit - Sky Sports"
-        }
-      ]
-    },
-    {
       "id": "f1cea70cdb81a6f7b96bc506",
       "topic": "F1",
       "title": "Abu Dhabi GP: End of an era! Sky Sports F1 reflect on GP's time with Max Verstappen at Red Bull - Sky Sports",
@@ -10779,11 +10779,11 @@
     {
       "id": "981b19f3e6ac5cb63d302178",
       "topic": "IndyCar",
-      "title": "Dodge makes its Cup Series comeback with new Charger SRT - RACER - Racing News",
+      "title": "Dodge makes its Cup Series comeback with new Charger SRT - Racer",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcmVhVHJ0RU5xeDl1SGVDUWpfcHAtOEY1VV9RZjhtS21sdkpOYXRiT0dZaVVmNDA0dVdEcU9ObUUtX3Bham12MnlGVXpUTHdyaF9rYXN6Qktud3JpTDc2SS1CdFhxQ1Z0UVhpWGVBbUFXcjRWMWlGREdRdGtjc2lENnloeHRGdWVRbXR1MFZ3?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Dodge makes its Cup Series comeback with new Charger SRT RACER - Racing News",
+      "description": "Dodge makes its Cup Series comeback with new Charger SRT Racer",
       "published_utc": "2026-12-05T02:30:00+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
@@ -10798,7 +10798,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T02:30:00+00:00",
-          "title": "Dodge makes its Cup Series comeback with new Charger SRT - RACER - Racing News"
+          "title": "Dodge makes its Cup Series comeback with new Charger SRT - Racer"
         }
       ]
     },
@@ -13469,6 +13469,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T11:43:54+00:00",
           "title": "Raoul Fenestraz - Ricardo Torlaschi - SARR Series - Motos 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "66e62ee7a300473d1dbd030e",
+      "topic": "IndyCar",
+      "title": "Dodge charger srt - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWb0pjcWNvZ1A1cVFscFpKMjZER0NBUEN3b2pSWXZFR2Z0VjVMaG5GNFFJczBOVExIdmRUZkRnNndwazY0WXpVdWhfUl9kb3FGekEtMktpMA?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Dodge charger srt RACER - Racing News",
+      "published_utc": "2026-12-05T03:38:01+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWb0pjcWNvZ1A1cVFscFpKMjZER0NBUEN3b2pSWXZFR2Z0VjVMaG5GNFFJczBOVExIdmRUZkRnNndwazY0WXpVdWhfUl9kb3FGekEtMktpMA?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T03:38:01+00:00",
+          "title": "Dodge charger srt - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "4650e4b3dc9af4d20e8de3d8",
+      "topic": "IndyCar",
+      "title": "Fusion formula e - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hZXVqc0g0bl9jdW14UUd6SEVXVVRBQV9XYjJITHRxLXBFUVluMnVOSXNQTF9XOGZtN2RxNmpCRjZvdHJ4VmtBTG9xaFVlbVNwQnZocA?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Fusion formula e RACER - Racing News",
+      "published_utc": "2026-12-05T11:43:36+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hZXVqc0g0bl9jdW14UUd6SEVXVVRBQV9XYjJITHRxLXBFUVluMnVOSXNQTF9XOGZtN2RxNmpCRjZvdHJ4VmtBTG9xaFVlbVNwQnZocA?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T11:43:36+00:00",
+          "title": "Fusion formula e - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "dc21b530bfd45f41919551be",
+      "topic": "other_motorsport",
+      "title": "【写真5】岩佐歩夢（レッドブル） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SVkpZcDNZMkNQWDFTRUlPNzNKSEk4eG5KMFNIY0RoRFRCdXZXbW1VUVYycjNCZzFiY2ZIUmZkNjJ2SjVLa2w2anlIal9hSzZBbGNDd2kwVDRiVUpDdWtQaU9YbHlYeDFCUnhfTXBR?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真5】岩佐歩夢（レッドブル） autosport web",
+      "published_utc": "2026-12-05T00:34:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SVkpZcDNZMkNQWDFTRUlPNzNKSEk4eG5KMFNIY0RoRFRCdXZXbW1VUVYycjNCZzFiY2ZIUmZkNjJ2SjVLa2w2anlIal9hSzZBbGNDd2kwVDRiVUpDdWtQaU9YbHlYeDFCUnhfTXBR?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T00:34:00+00:00",
+          "title": "【写真5】岩佐歩夢（レッドブル） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "4ebef97e18edc7e9a5defc00",
+      "topic": "F1",
+      "title": "Revealed: The top 10 drivers with the most F1 points without winning a race - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xRi1MYUJCdkdJQlJWQWNBS0cyQzNfNUdLSGoyOXpUeUxVeHBQbFlyQk5pWUtnbW1fY3dwYU5pWE9OeWZvQ1JNeHFrT1FVS0dUM2tNcncxdDhscW1ZYUpUMTdQY3lBdjN1V1hWc3Zwd1k3a2Y5aWNQeHNn?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Revealed: The top 10 drivers with the most F1 points without winning a race PlanetF1",
+      "published_utc": "2026-12-05T08:00:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xRi1MYUJCdkdJQlJWQWNBS0cyQzNfNUdLSGoyOXpUeUxVeHBQbFlyQk5pWUtnbW1fY3dwYU5pWE9OeWZvQ1JNeHFrT1FVS0dUM2tNcncxdDhscW1ZYUpUMTdQY3lBdjN1V1hWc3Zwd1k3a2Y5aWNQeHNn?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T08:00:00+00:00",
+          "title": "Revealed: The top 10 drivers with the most F1 points without winning a race - PlanetF1"
         }
       ]
     }
