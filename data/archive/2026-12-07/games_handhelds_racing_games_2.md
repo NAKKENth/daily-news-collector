@@ -1,5 +1,7 @@
-# racing_games / 2026-12-07 / 候補 51–61
+# racing_games / 2026-12-07 / 候補 51–63
 
+- [Truck-kun is Supporting Me from Another World?! - Steam](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTdmaXBfY3JRNmx4X0xGNFVBalZwd3N4ZC1GQloxaW5od3ZYVVpKeEloMnhjU05xYlpBd0p4MGtER1o2TkRfRDdmU3c3emNNY3F3SG9USWxFcFBPZzg3N1BpU1pEQk1WdzdBeVFwN2E5RVFsZjNSdmpDYVE4OEZJNXhwUFhENTdEa29QOG1paVA0Zw?oc=5) — Steam racing updates｜要確認｜2026-12-06T16:41:14+00:00 UTC｜discovery_index
+- [YoDude! 3.3 - overtake.gg](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSU9aS3JpWmx5cUI2N2ZPcl8xcWpNLXNRNGNXMjl5SE56NjJsR082MTh0QVd5aE9nOGRJXzhjcWhCVnZDbWdlUzVRVDlBTWZwMThlTUZ1Q0ZMUFE?oc=5) — OverTake｜要確認｜2026-12-06T21:24:15+00:00 UTC｜discovery_index
 - [asking for help - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpVEhwREFDSTJUa29aOTBzc1FDV2d4SDBvOTZkMy1EbEt6WVcxLVlQVTNibFJDN1hlX1BXbUFZbDYxcmlHQmhXSk9OMG9KMGdydTFqaDY3bWI?oc=5) — OverTake｜要確認｜2026-12-07T05:52:30+00:00 UTC｜discovery_index
 - [catch up - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wd2hjVmk3SU9QcEtHUlNFSVZrbm9LRkYtQmxINU9IZnVUN2NDOWtvQ0xnc2VmTDFscnJUWjZpWk4xMExQTmNfRjZGLVc4WUE?oc=5) — OverTake｜要確認｜2026-12-07T05:52:32+00:00 UTC｜discovery_index
 - [countdown - overtake.gg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sd3AyQ2pIR2p4MW5IVHQzMzFzQm4tTTVWQkplcXl6YTNNeE4wa3NHTlE5OEszOUJHdlR5MDRjV3pYcEJrTmt2WnZYdlVtbFBp?oc=5) — OverTake｜要確認｜2026-12-07T05:52:32+00:00 UTC｜discovery_index

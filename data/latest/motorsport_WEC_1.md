@@ -1,4 +1,4 @@
-# WEC / 2026-12-07 / 候補 1–9
+# WEC / 2026-12-07 / 候補 1–10
 
 - [Martins Joins Aston Martin THOR Team For 2027 WEC](https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html) — DailySportscar｜優先｜2026-12-07T09:01:15+00:00 UTC｜article_metadata
 - [Martins Secures Aston Martin Hypercar Seat After Alpine Exit](https://sportscar365.com/lemans/wec/martins-secures-aston-martin-hypercar-seat-after-alpine-exit) — Sportscar365｜優先｜2026-12-07T09:00:56+00:00 UTC｜feed_published
@@ -8,4 +8,5 @@
 - [Targett: SRO Academy Spa 24H Prize Vindicates GT3 Move](https://sportscar365.com/sro/world-challenge-europe/targett-sro-academy-spa-24h-prize-vindicates-gt3-move) — Sportscar365｜要確認｜2026-12-07T07:00:18+00:00 UTC｜feed_published
 - [Watch the Most Dramatic Moments from IGTC Season](https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season) — Sportscar365｜要確認｜2026-12-07T05:01:04+00:00 UTC｜feed_published
 - [2024 hours of le mans - RACER - Racing News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MVXVLU0pDNUo4b0Zvc2lMOVpvODZhWmZnaHVJS18yRTBpM2hDVVYzdUJQOVRZTHlUZDJLVEV2QmFxSWg2VkJwZXNicnVYOXBpMDlYOGVvTW1YZEFHR0lsOHR3?oc=5) — RACER｜要確認｜2026-12-06T15:02:18+00:00 UTC｜discovery_index
+- [Martins outlines ‘big hopes’ for 2027 after signing with Aston Martin - FIA WEC](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUks1UWlfT0x4S3dhejZzYUMyc3c0eE1HUThqR3NwaU5EeE53Mnd2SnNBR3VWWDV4bmZaRzF2SGMwbm0xRkMzQ05QR1Z4eEluVEFvUnFVV0ZyOWI5NU5mS18zMUhLcnFxOUFhaU9RNUFvWXdvbktfWFZjQkRqMGFvU3RFVl9WeldSOGN0RGpHeEdUWkNFb0RQb0hJb28weUttbEZWSEJ3?oc=5) — FIA WEC｜要確認｜2026-12-07T09:00:00+00:00 UTC｜discovery_index
 - [Page 12 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWx3ZXJlZzR0V0pmUDZUeDhkeXRFS3g3ckNyWDdRNnZhVFVyTDYtV3BiYmlMcHdoMnJfTFFlMWFZRExXUlJ6YkdXeHFmUXNra0c4cy1ndGtlWEFaV1NXMXpTTE1QSDZ5bE1wMWZsWG9feFlQeERmM2ZsQldkTV9mOEdqeVJoTUc2YWZhZXVqeTBFQVRXT1E?oc=5) — RaceFans｜要確認｜2026-12-06T20:38:07+00:00 UTC｜discovery_index

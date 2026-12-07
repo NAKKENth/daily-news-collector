@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-05 / 候補 1–28
+# IndyCar / 2026-12-05 / 候補 1–27
 
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-05T01:20:55+00:00 UTC｜discovery_index
 - [2027 imsa gtp season - RACER - Racing News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZ0MyalZnTlNwRWxhY3VJN0dHc1VaaG9VOWp1ZVptZ1UzYmV1djJvbGktcWhXS05falFrcUVOZ3lYQk03Tl9BR3BSRk11STgzakVIU2pCYm1KZ2xwMnc?oc=5) — RACER｜要確認｜2026-12-04T18:17:01+00:00 UTC｜discovery_index
@@ -27,4 +27,3 @@
 - [What are oversteer and understeer? - RACER - Racing News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CVk5KaVloak1kQWR0c2poSTRmeU9sU2JFYlZkQk5uSzZOMEwwTmZaeGN6Qm96MEVSU0ZLWS1sZ1JBYlBZOEpVOGRUV2V5Y2syUjY4dXNHcUxsMUxGZGNLcjJCZDItM2RLUjJlX3FLcllCN3lqNHJuLVIxVExMdw?oc=5) — RACER｜要確認｜2026-12-05T02:31:15+00:00 UTC｜discovery_index
 - [What is dirty air? - RACER - Racing News](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZ1o0a0pnZkNleXlUa1hzQW1NSFNJSXo0LWVLOUduVklleU1PY25QaGgyWmxwYmRaRFhFeXF2V1hlbjdYZ3ZLMUd3UkxWVHlydzR3Wjh3OFVQUm1rd0lxckZSWEZ4bFNC?oc=5) — RACER｜要確認｜2026-12-04T19:32:32+00:00 UTC｜discovery_index
 - [What is downforce? - RACER - Racing News](https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUmFoWURMdzdTZm9KOENsbV9HWW9BVHJfbUM1amk1SDhfM1NtTTlVeFpyRkRkM3ZObGZ1VlZCc3VTUFY1THdfRjhfSWdEZmhJaEFpRTU2OEpFODFNRlZVMkFzTGFIV0V4M3BLYXpLR3ZMQ0RpcUE?oc=5) — RACER｜要確認｜2026-12-04T19:43:46+00:00 UTC｜discovery_index
-- [Why can some series race in the wet and others can’t? - RACER - Racing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTm9qREZIckpzdjZKUE1JU0VEamJ3N2JDZHgwajlfQi1zQlM0aFd5Q2Z6el93Mll1SnpXeU8wemNHX1hJOHpmNEdadzYwUE02dDFadjM5RzBsUDd2bGJNTF81R0xpLVFBN1JqS0tYWFZnbEQ0VFMxam1raG5GN0YtclVhV0ZQdFYxRDZ0S25ES1o5SlRfbkE?oc=5) — RACER｜要確認｜2026-12-05T02:31:16+00:00 UTC｜discovery_index

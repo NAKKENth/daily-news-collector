@@ -632,32 +632,6 @@
       ]
     },
     {
-      "id": "f13d316db353ed9d2e39ada1",
-      "topic": "racing_games",
-      "title": "Nomad Drive on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QNkJRRXlIdHkwR3Axc2x6SmRMOXVnN25maVJab0thUTZSUVVKRE9saGREUlBvdzBGc29KdmJ6bS1KbTktME81MDhmOEptUlBDUUFWOWItYlJvSjJVTmM1MzNLUVFBdw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Nomad Drive on Steam Steam",
-      "published_utc": "2026-12-04T19:55:32+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QNkJRRXlIdHkwR3Axc2x6SmRMOXVnN25maVJab0thUTZSUVVKRE9saGREUlBvdzBGc29KdmJ6bS1KbTktME81MDhmOEptUlBDUUFWOWItYlJvSjJVTmM1MzNLUVFBdw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T19:55:32+00:00",
-          "title": "Nomad Drive on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "95d6a74faaffff707d019395",
       "topic": "racing_games",
       "title": "STAR WARS: Galactic Racer™ - Steam",
@@ -3760,6 +3734,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T16:21:14+00:00",
           "title": "Papa's Pizzeria Deluxe - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8c49ad299bbf2bda4c6f1fce",
+      "topic": "racing_games",
+      "title": "Type For Speed Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TVp1QUtseF9Eam40ZzkxZmFDNlFHdl9kM0JnNnVmOF9KMmZTcWZRdHFJa3ZXYlE0NUplUHZrbm1hTlJnY3ZRMjgwVV9ZTnBMbWh2cm5BQVN1MTRmTUZyeG96dmZyV2Z4LUZKQVJfUlk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Type For Speed Demo Steam",
+      "published_utc": "2026-12-05T08:00:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TVp1QUtseF9Eam40ZzkxZmFDNlFHdl9kM0JnNnVmOF9KMmZTcWZRdHFJa3ZXYlE0NUplUHZrbm1hTlJnY3ZRMjgwVV9ZTnBMbWh2cm5BQVN1MTRmTUZyeG96dmZyV2Z4LUZKQVJfUlk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T08:00:00+00:00",
+          "title": "Type For Speed Demo - Steam"
         }
       ]
     },

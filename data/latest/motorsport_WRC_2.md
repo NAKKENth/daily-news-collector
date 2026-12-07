@@ -1,5 +1,6 @@
-# WRC / 2026-12-07 / 候補 51–67
+# WRC / 2026-12-07 / 候補 51–68
 
+- [Nicolas Rodriguez - null null - Rally Serra Azul - Motos 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxONldUdjdCVTZhSm1ZZ1lZb19UTFhhcXpFSmdIaGpYWE1mNGpUUkQ5ZnNGU2tlb3ZPdFl1SEVyajQ1M3psZjVLVmxCUzlxYzdOUlBZR3FCaWY5Xzl6SGhvd0pJUkpSSnByZ3FlWVNlYTh5Mzczb0M0YTBDMF83dG4telV6WDBwUQ?oc=5) — eWRC results｜要確認｜2026-12-07T00:55:38+00:00 UTC｜discovery_index
 - [Paolo Sforza - null null - Rally Serra Azul - Motos 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzZ1bTlJU3hkTHBSeHRPTXExYnhRV1hQbEtHckhSZDdPMGo4alNZX1ExX1pWWU56ZFFnTTliRzFrSElWTFcyVEctLUdhSFdwcW53ckRudjl3ZzRZZ3hLQ2Q4a0hYRThhdmNGdlJScklWNTQyTmFwbW1WZlVBLW9wa0pPNUJ3QQ?oc=5) — eWRC results｜要確認｜2026-12-07T00:12:34+00:00 UTC｜discovery_index
 - [Penalties Baja Astrakhan 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE5ON1pTM3QyWDdDdFZJQkdpdXA1bzhGaFgwN29zOUFEZEJmOG5obWNmanlJbmFVVU1LdUFWUkxreDJPNV9rd0NHek1YUDg0cWp1NUlMRlVvZU05ejZQNkkxWWxKQmNNQ2lVTzVoUXl6QTNYbk0?oc=5) — eWRC results｜要確認｜2026-12-07T02:31:58+00:00 UTC｜discovery_index
 - [Penalties Rally Serra Azul - Motos 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LOXlPZkRNQ1B2WTFXbU84ODR6Z2FpZjZMUHZxSFVqOUU0OHI0M180Nm55YmFMNTVXcjNFVmgzdlZiWVRJUm5nSzdnbGxWdVFlXzk0cGVnUlFjdHAxNHhlWktJb3dENVc5TDA3b3NzT21nemxyLVRETEFtdFhvUQ?oc=5) — eWRC results｜要確認｜2026-12-07T00:31:37+00:00 UTC｜discovery_index

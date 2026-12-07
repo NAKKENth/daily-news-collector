@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-02 / 候補 1–13
+# NASCAR / 2026-12-02 / 候補 1–12
 
 - [Austin Cindric - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaU1rek1lWlFERmNabDBvYTkwcktjbkI2cTNuODZIcWNWRUFVOW9MeVRPUWllbVNmNk9pQkVsN0w5SjViYzVwdWt5TFhLdjNpbS1hVWNmdXJBdw?oc=5) — NASCAR Official｜要確認｜2026-12-02T01:02:15+00:00 UTC｜discovery_index
 - [Bubba Wallace - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kMkFIQy1leFNvR00tMENGMmJEQnJQUUJZY0NQSTdDaVUwbzFqY2RjaUJTZm9CZXg0QWdDTlp6dUhPV3M2ODNnRkE1RG9vOFEtNUxVelo3dmY?oc=5) — NASCAR Official｜要確認｜2026-12-02T14:32:35+00:00 UTC｜discovery_index
@@ -12,4 +12,3 @@
 - [Ty Gibbs - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5) — NASCAR Official｜要確認｜2026-12-01T15:21:01+00:00 UTC｜discovery_index
 - [Ty Gibbs 2026 season in review - NASCAR.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDhsNFAxU0owV3c4Tk5kWHM4RnQ3cjhlWUtDUV9KSWV6WENoMVFDQXlkVkZESWdXZV9abF9uLVRZa0E3MW9lSW1jR21LSi1LT0sydl9JRWtrTFVwRW9Qa05SanBRZVk3VnpHMXk3eHR5RGJmM0pqWXdBZ0RGZWFySlF3?oc=5) — NASCAR Official｜要確認｜2026-12-02T14:02:36+00:00 UTC｜discovery_index
 - [Ty Majeski - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUDhOdlNFbWk1QnJ5aXFxcHlYUktROUQ1U3lQVGNEM3N4bjBOM0hhRUpuaUxKN0VvWHQtRkRQVGUtc3FMVkVhTV81MHFLSkVtYUgteA?oc=5) — NASCAR Official｜要確認｜2026-12-01T22:29:45+00:00 UTC｜discovery_index
-- [nascar-competition Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sN0Y5UllQY012WlcwMS1iSTNaRFYxaDAydUNkYm5IRXJaRG0tTFk2R1l0TldOWU5HdnJnVGNOQmh6RGRINTRIV1U2WldqVDB3RnlURjVZTzAxX1htdGJHTWJsQnBUOWg4M2NUQXhqSGpycml0ZUE?oc=5) — NASCAR Official｜要確認｜2026-12-02T05:02:39+00:00 UTC｜discovery_index

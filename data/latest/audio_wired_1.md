@@ -1,4 +1,4 @@
-# wired / 2026-12-07 / 候補 1–44
+# wired / 2026-12-07 / 候補 1–45
 
 - [final、USB-Cイヤホン「E1000 USB-C」。税込4280円前後](https://www.phileweb.com/news/d-av/202612/07/66557.html) — PHILE WEB｜優先｜2026-12-07T01:46:57+00:00 UTC｜article_metadata
 - [Maestraudio、ステージ用イヤモニを音楽鑑賞向けに再チューニングした限定生産モデル「CLOWN」「WISTAIR」](https://www.phileweb.com/news/d-av/202612/07/66556.html) — PHILE WEB｜要確認｜2026-12-07T02:00:00+00:00 UTC｜article_metadata
@@ -29,6 +29,7 @@
 - [IEM, high price vs cheap good - Head-Fi.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUNkWkxtTVRmdXdDaGNDMjFpcWNDOWRnN1pxdGtmR0tFQWNZVXNKMjhTSjBxbVhIUEg4dFBZbFJvV05fVERkUlBSTEwwcUJLYWN5MnZfVThZYXM2bmpReDVOdDNOZ3hqSE9uaWQ1bkgzQUZQSy14TEc0YU5kR1RPY0pxcXA4Vnkw?oc=5) — Head-Fi｜要確認｜2026-12-06T19:18:18+00:00 UTC｜discovery_index
 - [Intime Yozakura - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE9LendiQ2QyRWtiaVNnZjNoX2ljd3hMaldzOW9WNFkwc0NNYVI5OTgxal82U3RDUU5tUnBlRjdMMDJRR0RkMkFIdHdMaUFJbEwtcXpYUjJ4eE92X3NkLWJUZXpWU2lkZTY0WmZ3?oc=5) — Head-Fi｜要確認｜2026-12-07T05:51:04+00:00 UTC｜discovery_index
 - [Kiwi Ears Ember - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hVU1LNS1NUlFoV2dfOTNRTDNGS0E2bnRRN1ZycExBZU0waU41U0ctaE84Rk1ISXNPZTV5dnliZFdwdG1kdWhxdUdkOS1qZmhLTUpVR3NhSVltazBVaXhrTmdDVkp6NUVqaTNB?oc=5) — Head-Fi｜要確認｜2026-12-07T13:54:08+00:00 UTC｜discovery_index
+- [MOONDROP Gravity Position Review - Headfonics](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wdzFmelM2WHBLRlo4M1V1S3NiNDViaDdldkx1WmRnM25lNmhXMlZ6TVljZDQtV1VoeWRXa0s1RGQ5azdUWVZDeUNBNVVTM0N3VDVhUVJxUDZMWnB6bWs3dEU5OThCOEU?oc=5) — Headfonics｜要確認｜2026-12-07T11:02:55+00:00 UTC｜discovery_index
 - [Meze Audio Silver-Plated Upgrade Cable – Dual 3.5mm to 4.4mm Balanced (1.2m) - Head-Fi.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNW4wUkI3dnc1YXUyaUZKR3o1QTdzUmprWEhqMndCRE1MNy11ZEczMktxeVFwbkNzYmpiSUFsZklDcUt6VjVKeEpTUlBFLXQ5eXZfX0xHajhRdnE3aHpKRjlwM3RrMFE3Y1lWTFgxYWNGZFYtX0ZDX3lvTzBXRjYxS3N1ZkxwTEJLNlY1WDlOR21pR3hSTXNUbFluT1dUWUhmYk1VRDhHbkRDb1hzZnROR2JIUktxTm1HUmhXRTk4ZTVlS1l6?oc=5) — Head-Fi｜要確認｜2026-12-06T15:08:52+00:00 UTC｜discovery_index
 - [Mysticraft HEX Final PD - Head-Fi.org](https://news.google.com/rss/articles/CBMidkFVX3lxTE5jOFRQRkZTbTU0M2ZVT0lsM0tYWm1EQVJ2RUM0b1JzbEVUQjdvbW1uWGxOTlFiVUdURUlRWHFYWkNYT1RmZVBPVk9yOEh3V3FVTWdIQS1aeUNRbzNNcjRXTlh6dGJDYXFBQnh4U3F1V3pXamRjQ3c?oc=5) — Head-Fi｜要確認｜2026-12-07T13:47:33+00:00 UTC｜discovery_index
 - [New Guy Seeking Help - Head-Fi.org](https://news.google.com/rss/articles/CBMifkFVX3lxTE9CamR6bHVIUXpCQ2laM0dOZ29CWUhkWmNENEViWmhmNlVZelJTdlEwcVc1alViT08yN3hrOXZybnVmU3FVN1NzcjQzWEtXZUR0US1YNGpMZ0N3RDNxaGlFdXZWWHp3U2ZHQzY4YmdtazltRXVWLWRXZVNsUGZrUQ?oc=5) — Head-Fi｜要確認｜2026-12-07T14:49:35+00:00 UTC｜discovery_index

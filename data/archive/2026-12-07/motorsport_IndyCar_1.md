@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-07 / 候補 1–11
+# IndyCar / 2026-12-07 / 候補 1–12
 
 - [975 rse - RACER - Racing News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE85S2tjVFN2dkRhbWJTWlBBSmVCMk1QV1ZLZmdLR3RfQWp3YW50UE04OUc3dHpmWE5Tc3dLdkxYQVlSNHBsS2Zr?oc=5) — RACER｜要確認｜2026-12-06T15:04:09+00:00 UTC｜discovery_index
 - [Dunne’s F2 title-clinching day keeps getting better - RACER - Racing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQV20ydFlUQm5WWnNiaXR0UlBXN1FMQ0dXZGpKZ28zMXpualBWQWFlR05QeUVTc01BM0tPeG9TWlFsTGJSZFN3dW5XRmZxbEh4aXdUTzVaQkF3YUFuRTFCQnpQdTBsejNLQWMwTFNhWER2QjRYT3o4a2gtT2dZRTFyRDhlLThSQ0E?oc=5) — RACER｜要確認｜2026-12-06T18:05:00+00:00 UTC｜discovery_index
@@ -11,3 +11,4 @@
 - [UPDATED: America’s Ugochukwu loses F2 win to Dunne after post-race penalty - RACER - Racing News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUGpoSVN5TzhhQm0xZ3VKY2pGUHA1Wml1WHM0eFFwNHJCYVNoN1Bma3VmQjA5NmpnQUtrMllFdFd5d3Y5bV9qUHAtUXFyU3NPZGZobl9IQ2hZUXVKN3YxV3R2eDJzbmFNdk5uNmpDcnFES20zMFl0VWFBczFLVkpNcVk4TGkwcWVZNVFuYmlwUmVSa1U?oc=5) — RACER｜要確認｜2026-12-06T17:12:00+00:00 UTC｜discovery_index
 - [What is a green-white-checker? - RACER - Racing News](https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5) — RACER｜要確認｜2026-12-06T20:40:40+00:00 UTC｜discovery_index
 - [What is clipping and super clipping? - RACER - Racing News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0NZVnpPay1Oc1BYUUs0SE4tTWpPRzFneVhhU3dEYzAxNThQQklXem9QeWhOLTFPd1M3YWd5M3hxbWdGSWYxd1pwUGgwT1pIMFE4S1pUOVFZM0IyQVp1d2hEdzN6YXhubUhydS1FTWpCOWsyMnpHWVJMSDg1eTNYWi1ERHVXMXJkdnZBODdKeWJiZw?oc=5) — RACER｜要確認｜2026-12-06T20:56:15+00:00 UTC｜discovery_index
+- [Why can some series race in the wet and others can’t? - RACER - Racing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTm9qREZIckpzdjZKUE1JU0VEamJ3N2JDZHgwajlfQi1zQlM0aFd5Q2Z6el93Mll1SnpXeU8wemNHX1hJOHpmNEdadzYwUE02dDFadjM5RzBsUDd2bGJNTF81R0xpLVFBN1JqS0tYWFZnbEQ0VFMxam1raG5GN0YtclVhV0ZQdFYxRDZ0S25ES1o5SlRfbkE?oc=5) — RACER｜要確認｜2026-12-06T20:39:28+00:00 UTC｜discovery_index

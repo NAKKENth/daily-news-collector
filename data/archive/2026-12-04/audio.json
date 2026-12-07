@@ -453,32 +453,6 @@
       ]
     },
     {
-      "id": "d6e75db5283ab90ad16ea559",
-      "topic": "tws",
-      "title": "Earbuds - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Md09wX2h3LVl3QVEzYlA5MXlFdE1aUG9zMkZnRWlFQnNZUGhyNWxCelZlRzg0cGpPbVk1M2RKZWpsdzMtZlRGazN5OG5sOGxuV3lVSzdqTHladXVQWFh1TkV3?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Earbuds Android Authority",
-      "published_utc": "2026-12-03T16:24:24+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Md09wX2h3LVl3QVEzYlA5MXlFdE1aUG9zMkZnRWlFQnNZUGhyNWxCelZlRzg0cGpPbVk1M2RKZWpsdzMtZlRGazN5OG5sOGxuV3lVSzdqTHladXVQWFh1TkV3?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-03T16:24:24+00:00",
-          "title": "Earbuds - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "94e388db88fd33c75354bd30",
       "topic": "wired",
       "title": "Bose QuietComfort Ultra Headphones (2nd Gen) are $100 off in Driftwood Sand - Android Authority",
@@ -4712,11 +4686,11 @@
     {
       "id": "7a51789083782a26348d87e2",
       "topic": "portable_dac",
-      "title": "New Purifi DAC - Audio Science Review (ASR) Forum",
+      "title": "New Purifi DAC | Page 13 - Audio Science Review (ASR) Forum",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnAyMUFzelhXZmNROXZfYjRBNG15OU9uY1ZpUDJLSE9oVW0tOGRUd0hwUmcyYU5Mellta1hhTlZxQ2xSYWxGSnN6S3dzNUVoOURWckVDVWVxU21XV0l5OEdhQXYyOEVrN3JhaG9XRW5BNjZQNHBGY3Y5bEkwanNobU9MZFpZMzFQQ2x5cU5WTks?oc=5",
       "source": "Audio Science Review",
       "publisher": "Audio Science Review (ASR) Forum",
-      "description": "New Purifi DAC Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 13 Audio Science Review (ASR) Forum",
       "published_utc": "2026-12-04T13:53:18+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
@@ -4731,7 +4705,7 @@
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T13:53:18+00:00",
-          "title": "New Purifi DAC - Audio Science Review (ASR) Forum"
+          "title": "New Purifi DAC | Page 13 - Audio Science Review (ASR) Forum"
         }
       ]
     },
@@ -4758,6 +4732,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T06:06:07+00:00",
           "title": "Headphones extender with no quality losses - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c2db5e77e18652a5b2775909",
+      "topic": "tws",
+      "title": "How to make touch command on Galaxy Buds Live - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1M4NlRjZndtQ01vMVI0b1Nhdk5fcmZZdG9KUlcxRmw3MzBYMk03WWJrSkVUOUw0RENuWFV5VnNscWR0ekQ5UkhXaDkxM1NLMmJ3alFVbzJIaVdSNjRaRmJyeWZfXzdNRmJBS3ZnQ3BnMWl2U0pTT3ViMlFNOFFYdmpLN0JpTzVwdWltLW1vbzR1S2Jjckx5dUR2cUI?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "How to make touch command on Galaxy Buds Live samsung.com",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1M4NlRjZndtQ01vMVI0b1Nhdk5fcmZZdG9KUlcxRmw3MzBYMk03WWJrSkVUOUw0RENuWFV5VnNscWR0ekQ5UkhXaDkxM1NLMmJ3alFVbzJIaVdSNjRaRmJyeWZfXzdNRmJBS3ZnQ3BnMWl2U0pTT3ViMlFNOFFYdmpLN0JpTzVwdWltLW1vbzR1S2Jjckx5dUR2cUI?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "How to make touch command on Galaxy Buds Live - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "385994c27bc03d7051c9a797",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC | Page 14 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlhFN0NoUXpqLU5QeUZ4VzViZ1J1eVFxMVU4dHh5WWJ0OFFhTnBtQVpxTzdLUUliSG10YzZGV1EzbzdhTk9Vc2laRFNkdjM5R0pMWTluT0RHZ2lNS21vOHh2cFVZT3NQUVMzbUdRMUdBdUFPYnRla04xRlRMcTBXc3dvTjhHTDVOZmhhcWU5WXM?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC | Page 14 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlhFN0NoUXpqLU5QeUZ4VzViZ1J1eVFxMVU4dHh5WWJ0OFFhTnBtQVpxTzdLUUliSG10YzZGV1EzbzdhTk9Vc2laRFNkdjM5R0pMWTluT0RHZ2lNS21vOHh2cFVZT3NQUVMzbUdRMUdBdUFPYnRla04xRlRMcTBXc3dvTjhHTDVOZmhhcWU5WXM?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC | Page 14 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "649b1084049381f2809eaaa5",
+      "topic": "portable_dac",
+      "title": "New Purifi DAC - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmxpVmt5LUZpMEZqcXh5V01zY1FFWWJuWnM2aVNHWi1pQUdDSkRzU25uMDRRZ09xLWpRQTRZR216V3FwUlk3ZEtURUJvNG9tZjE4c1J4d3haVDVSOVFjNmVjTnUySU11NUVldXlyTUNYNTJab1I0aU4yeDFrRFZaLWkzZjZKVG1wVzk5OEVsRjQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "New Purifi DAC Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-04T13:53:18+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmxpVmt5LUZpMEZqcXh5V01zY1FFWWJuWnM2aVNHWi1pQUdDSkRzU25uMDRRZ09xLWpRQTRZR216V3FwUlk3ZEtURUJvNG9tZjE4c1J4d3haVDVSOVFjNmVjTnUySU11NUVldXlyTUNYNTJab1I0aU4yeDFrRFZaLWkzZjZKVG1wVzk5OEVsRjQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T13:53:18+00:00",
+          "title": "New Purifi DAC - Audio Science Review (ASR) Forum"
         }
       ]
     }
