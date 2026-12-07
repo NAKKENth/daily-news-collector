@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f47f8f78452362a4f41b757a",
-      "topic": "NASCAR",
-      "title": "NASCAR Local Racing Series Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkxHTnlZNUJZUmtwbGpVOUZ6Y3pGd0QtQl9NRlhCakJpUzExQTRyUFhsNWlQeUM5Q3ZfUUlCS180bGsybDVCOEs4ci1lMnVtbzRNejFtTnh1WlpTNldEek5oeXQxVmc4UUc0cy11SVM2NTNvZS11VlRJLS1hR3dKYVBMYw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "NASCAR Local Racing Series Archives NASCAR.com",
-      "published_utc": "2026-12-06T01:35:33+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkxHTnlZNUJZUmtwbGpVOUZ6Y3pGd0QtQl9NRlhCakJpUzExQTRyUFhsNWlQeUM5Q3ZfUUlCS180bGsybDVCOEs4ci1lMnVtbzRNejFtTnh1WlpTNldEek5oeXQxVmc4UUc0cy11SVM2NTNvZS11VlRJLS1hR3dKYVBMYw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T01:35:33+00:00",
-          "title": "NASCAR Local Racing Series Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "1aa098b937169650ba239d84",
       "topic": "F1",
       "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
@@ -849,7 +823,9 @@
           "published_utc": "2026-12-05T16:45:04+00:00",
           "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f93a5e0883198be17a7fa112",
@@ -927,7 +903,9 @@
           "published_utc": "2026-12-05T16:26:34+00:00",
           "title": "\"On my side, again, it didn't work out\" – Max Verstappen puzzled by persistent balance issues"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7e06533899653b3f8d5601dc",
@@ -1035,7 +1013,9 @@
           "published_utc": "2026-12-05T15:26:57+00:00",
           "title": "2026 F1 Abu Dhabi Grand Prix starting grid"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724"
     },
     {
       "id": "676b00b8a6d193facf69566b",
@@ -1488,12 +1468,12 @@
       "url": "https://www.gpblog.com/en/motogp/raul-fernandez-ducati-marc-marquez-replacement",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Raul Fernandez is the leading candidate to replace Marc Marquez at Ducati. Sky Italia report that negotiations have continued between the Italian brand and Fernandez’s team Trackhouse despite the latter earlier ruling out a departure. Fernandez won the season finale in Valencia ahead of Marquez for...",
+      "description": "Raul Fernandez is the leading candidate to replace Marc Marquez at Ducati. Sky Italia report that negotiations have continued between the Italian brand and Fernandez’s team Trackhouse despite the latt...",
       "published_utc": "2026-12-05T16:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1501,11 +1481,15 @@
           "url": "https://www.gpblog.com/en/motogp/raul-fernandez-ducati-marc-marquez-replacement",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:30:00+00:00",
           "title": "Ducati close in on their preferred Marc Marquez replacement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:30:00.000Z",
+      "article_modified_raw": "2026-12-05T16:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5fd601d0332e1d4a50881bd2",
@@ -1656,12 +1640,12 @@
       "url": "https://www.gpblog.com/en/breaking-news/hadjar-takes-stunning-first-career-pole-and-defeats-the-mercedes-in-abu-dhabi",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Isack Hadjar claimed pole position for the Abu Dhabi Grand Prix. Kimi Antonelli finished in second place, while George Russell rounded off the top three on this occasion. Hadjar was on provisional pole position after the first flying laps in Q3, and ultimately finished more than two tenths of a seco...",
+      "description": "Isack Hadjar claimed pole position for the Abu Dhabi Grand Prix. Kimi Antonelli finished in second place, while George Russell rounded off the top three on this occasion. Hadjar was on provisional pol...",
       "published_utc": "2026-12-05T15:09:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1669,11 +1653,15 @@
           "url": "https://www.gpblog.com/en/breaking-news/hadjar-takes-stunning-first-career-pole-and-defeats-the-mercedes-in-abu-dhabi",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:09:00+00:00",
           "title": "Hadjar takes stunning first career pole and defeats the Mercedes in Abu Dhabi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:09:00.000Z",
+      "article_modified_raw": "2026-12-05T15:09:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "184ae6207dcee4197ec49480",
@@ -1712,12 +1700,12 @@
       "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-hadjar-fa-una-gran-pole-ferrari-piu-vicina-delle-aspettative",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il francese sfrutta una Red Bull pensata anche per la gara, Kimi sfiora un altro colpo alla Austin. Hamilton a tre millesimi dalla McLaren",
+      "description": "I segreti delle qualifiche di Abu Dhabi: l'analisi della telemetria di Federico Albano svela dove Hadjar ha fatto la pole",
       "published_utc": "2026-12-05T18:21:41+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1725,11 +1713,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-hadjar-fa-una-gran-pole-ferrari-piu-vicina-delle-aspettative",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T18:21:41+00:00",
           "title": "Abu Dhabi, Hadjar fa una gran pole. Ferrari più vicina delle aspettative"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T18:21:41+00:00",
+      "article_modified_raw": "2026-12-05T18:21:45+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "42928b5be728e32219fb5f73",
@@ -1838,16 +1830,16 @@
     {
       "id": "dcbd0e35d6f5fa6e03ca3b6d",
       "topic": "F1",
-      "title": "Antonelli: “Contento della prestazione. Domani si decide in curva-1”",
+      "title": "Antonelli: &#8220;Contento della prestazione. Domani si decide in curva-1&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/antonelli-contento-della-prestazione-domani-si-decide-in-curva-1-qualifiche-abu-dhabi-hadjar",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Kimi Antonelli commenta il secondo posto nelle Qualifiche di Abu Dhabi alle spalle di Isack Hadjar, alla prima pole in F1",
       "published_utc": "2026-12-05T16:31:14+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1855,25 +1847,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/antonelli-contento-della-prestazione-domani-si-decide-in-curva-1-qualifiche-abu-dhabi-hadjar",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:31:14+00:00",
-          "title": "Antonelli: “Contento della prestazione. Domani si decide in curva-1”"
+          "title": "Antonelli: &#8220;Contento della prestazione. Domani si decide in curva-1&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:31:14+00:00",
+      "article_modified_raw": "2026-12-05T16:31:18+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "af0238dd5a28c2ebb80a73b7",
       "topic": "F1",
-      "title": "Hamilton risponde a Vasseur: “Mi sento incompreso, ma non mi fermerò. Non so se Fred lo sa…”",
+      "title": "Hamilton risponde a Vasseur: &#8220;Mi sento incompreso, ma non mi fermerò. Non so se Fred lo sa&#8230;&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/ferrari-f1-hamilton-risponde-vasseur-mi-sento-incompreso-non-mi-fermero-non-so-se-fred-lo-sa",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Duro scambio a mezzo stampa tra il pilota inglese e il team principal della Ferrari",
+      "description": "Duro botta e risposta tra Lewis Hamilton e il team principal Ferrari Fred Vasseur che aveva bacchettato il pilota inglese in conferenza stampa",
       "published_utc": "2026-12-05T16:21:33+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1881,11 +1877,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/ferrari-f1-hamilton-risponde-vasseur-mi-sento-incompreso-non-mi-fermero-non-so-se-fred-lo-sa",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:21:33+00:00",
-          "title": "Hamilton risponde a Vasseur: “Mi sento incompreso, ma non mi fermerò. Non so se Fred lo sa…”"
+          "title": "Hamilton risponde a Vasseur: &#8220;Mi sento incompreso, ma non mi fermerò. Non so se Fred lo sa&#8230;&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:21:33+00:00",
+      "article_modified_raw": "2026-12-05T16:24:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a8a5dbbd621e8c12e90144b3",
@@ -1942,16 +1942,16 @@
     {
       "id": "9fc9ce7f621fdd1ec4ecde21",
       "topic": "F1",
-      "title": "Ioverno (Ferrari): “Difficile infastidire gli altri per il podio, proveremo a cogliere le occasioni se ci saranno stravolgimenti”",
+      "title": "Ioverno (Ferrari): &#8220;Difficile infastidire gli altri per il podio, proveremo a cogliere le occasioni se ci saranno stravolgimenti&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/ferrari-non-si-illude-gp-abu-dhabi-podio-difficile-terza-fila-hamilton-quarta-leclerc",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La Scuderia di Maranello non incappa in un disastro come in Qatar, ma la top-3 sembra un miraggio",
+      "description": "La Ferrari ha concluso le Qualifiche del GP di Abu Dhabi in terza fila con Lewis Hamilton e in quarta con Charles Leclerc",
       "published_utc": "2026-12-05T15:50:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1959,11 +1959,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/ferrari-non-si-illude-gp-abu-dhabi-podio-difficile-terza-fila-hamilton-quarta-leclerc",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:50:00+00:00",
-          "title": "Ioverno (Ferrari): “Difficile infastidire gli altri per il podio, proveremo a cogliere le occasioni se ci saranno stravolgimenti”"
+          "title": "Ioverno (Ferrari): &#8220;Difficile infastidire gli altri per il podio, proveremo a cogliere le occasioni se ci saranno stravolgimenti&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:50:00+00:00",
+      "article_modified_raw": "2026-12-05T15:51:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b20350a336ef913e8b082ff6",
@@ -2020,16 +2024,16 @@
     {
       "id": "7fee590c54f9626484c2a7f4",
       "topic": "F1",
-      "title": "Capolavoro Hadjar: è la prima pole ‘vera’ per un compagno di Verstappen da Gedda 2022",
+      "title": "Capolavoro Hadjar: è la prima pole &#8216;vera&#8217; per un compagno di Verstappen da Gedda 2022",
       "url": "https://www.formulapassion.it/f1/f1-news/capolavoro-hadjar-e-la-prima-pole-vera-per-un-compagno-di-verstappen-da-gedda-2022",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il francese ha conquistato a sorpresa ad Abu Dhabi la sua prima pole position della carriera; Verstappen è solo quarto",
       "published_utc": "2026-12-05T15:26:59+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2037,11 +2041,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/capolavoro-hadjar-e-la-prima-pole-vera-per-un-compagno-di-verstappen-da-gedda-2022",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:26:59+00:00",
-          "title": "Capolavoro Hadjar: è la prima pole ‘vera’ per un compagno di Verstappen da Gedda 2022"
+          "title": "Capolavoro Hadjar: è la prima pole &#8216;vera&#8217; per un compagno di Verstappen da Gedda 2022"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:26:59+00:00",
+      "article_modified_raw": "2026-12-05T15:33:10+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2b00216f998bf06eec6f5604",
@@ -2106,12 +2114,12 @@
       "url": "https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-abu-dhabi-2026-yas-marina-qualifiche-q1-q2-q3-pole-aggiornamenti-ferrari-leclerc-hamilton",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La cronaca live minuto per minuto delle prove ufficiali che decidono la griglia di partenza del fine settimana a Yas Marina",
+      "description": "Segui la cronaca minuto per minuto in diretta delle qualifiche del GP Abu Dhabi F1, LIVE dalle 14.45 di sabato 5 dicembre 2026",
       "published_utc": "2026-12-05T15:10:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2119,11 +2127,15 @@
           "url": "https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-abu-dhabi-2026-yas-marina-qualifiche-q1-q2-q3-pole-aggiornamenti-ferrari-leclerc-hamilton",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:10:00+00:00",
           "title": "F1 GP Abu Dhabi 2026, Yas Marina: la cronaca delle qualifiche, minuto per minuto"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:10:00+00:00",
+      "article_modified_raw": "2026-12-05T15:44:10+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ec983ddfa18fe5856c2be06b",
@@ -2135,9 +2147,9 @@
       "description": "Liam Lawson and Racing Bulls had to overcome a difficult start to the Abu Dhabi Grand Prix weekend to reach Q3, and he has now explained the causes of that \"very tough\" situation.",
       "published_utc": "2026-12-05T19:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2145,11 +2157,15 @@
           "url": "https://racingnews365.com/liam-lawson-reveals-very-tough-racing-bulls-situation-after-bleak-escape",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T19:00:00+00:00",
           "title": "Liam Lawson reveals 'very tough' Racing Bulls situation after 'bleak' escape"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T20:00:00+01:00",
+      "article_modified_raw": "2026-12-06T08:21:49+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1d8d67125e54ec64b172f8ea",
@@ -2307,9 +2323,9 @@
       "description": "Red Bull secured Abu Dhabi pole, but not through Max Verstappen.",
       "published_utc": "2026-12-05T16:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2317,11 +2333,15 @@
           "url": "https://racingnews365.com/max-verstappen-bemoans-weird-feeling-as-red-bull-change-hinted",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:30:00+00:00",
           "title": "Max Verstappen bemoans ‘weird’ feeling as Red Bull change hinted"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T17:30:00+01:00",
+      "article_modified_raw": "2026-12-05T19:31:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bd71b98f218e64cc447fa5e7",
@@ -2333,9 +2353,9 @@
       "description": "Max Verstappen could only qualify in fourth place for the Abu Dhabi Grand Prix, while team-mate Isack Hadjar bagged his maiden pole position.",
       "published_utc": "2026-12-05T16:05:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2343,11 +2363,15 @@
           "url": "https://racingnews365.com/max-verstappen-labelled-rattled-over-superior-isack-hadjar-pace",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T16:05:00+00:00",
           "title": "Max Verstappen labelled 'rattled' over superior Isack Hadjar pace"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T17:05:00+01:00",
+      "article_modified_raw": "2026-12-05T19:30:37+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ca4009b526986a23c5ad0a39",
@@ -2449,9 +2473,9 @@
       "description": "Follow all the action live from qualifying ahead of the 2026 F1 Abu Dhabi Grand Prix at the Yas Marina Circuit.",
       "published_utc": "2026-12-05T15:11:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2459,11 +2483,15 @@
           "url": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-qualifying",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:11:00+00:00",
           "title": "LIVE: Reaction as Isack Hadjar stuns for maiden pole; McLaren pace evaporates"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:11:00+01:00",
+      "article_modified_raw": "2026-12-05T19:28:27+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2ef3bd11f0bef92be4507c4a",
@@ -4616,32 +4644,6 @@
       ]
     },
     {
-      "id": "df0fbd9e9e4b8a9bf1a04144",
-      "topic": "F1",
-      "title": "What To Watch For in the Abu Dhabi Grand Prix - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUZQZDYwNUM1ZndIR2R1cVFLMXhuQ0dPd3k0TmlCNGpWNjFSNFYzNExWck5raW1DVUNZUy1RT3pYdExLc285YjlkX20wdXdQNDZ4cG5MeGJxTHczSUwtN2hlRHpleVNyZ0syS2doQTVEVUNiREpNNDl3YlFpWGMwcG82SENpRGpYRHRWVDNjU253VXRYMGI3b2lNZFJacmt4Q2tHb2s1Q05Xd1ZlekloXw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "What To Watch For in the Abu Dhabi Grand Prix Formula 1",
-      "published_utc": "2026-12-05T18:47:14+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUZQZDYwNUM1ZndIR2R1cVFLMXhuQ0dPd3k0TmlCNGpWNjFSNFYzNExWck5raW1DVUNZUy1RT3pYdExLc285YjlkX20wdXdQNDZ4cG5MeGJxTHczSUwtN2hlRHpleVNyZ0syS2doQTVEVUNiREpNNDl3YlFpWGMwcG82SENpRGpYRHRWVDNjU253VXRYMGI3b2lNZFJacmt4Q2tHb2s1Q05Xd1ZlekloXw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T18:47:14+00:00",
-          "title": "What To Watch For in the Abu Dhabi Grand Prix - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "a4a2ffe93ca1ebdf012f8c80",
       "topic": "F1",
       "title": "‘I want a bit more of that’ – Hadjar reacts to securing maiden pole in Abu Dhabi - Formula 1",
@@ -4727,7 +4729,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "What are the tyre strategy options for the Abu Dhabi GP? Formula 1",
-      "published_utc": "2026-12-05T19:15:12+00:00",
+      "published_utc": "2026-12-05T19:15:06+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4740,7 +4742,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T19:15:12+00:00",
+          "published_utc": "2026-12-05T19:15:06+00:00",
           "title": "What are the tyre strategy options for the Abu Dhabi GP? - Formula 1"
         }
       ]
@@ -8484,7 +8486,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Formula 1 to race in Abu Dhabi through 2040 Formula 1",
-      "published_utc": "2026-12-06T10:19:21+00:00",
+      "published_utc": "2026-12-06T10:00:00+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8498,7 +8500,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T10:19:21+00:00",
+          "published_utc": "2026-12-06T10:00:00+00:00",
           "title": "Formula 1 to race in Abu Dhabi through 2040 - Formula 1"
         }
       ]
@@ -10874,7 +10876,9 @@
           "published_utc": "2026-12-06T14:49:01+00:00",
           "title": "Five quick takeaways from spectacular Abu Dhabi GP"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6336bed5199e221d2c3912df",
@@ -11036,7 +11040,9 @@
           "published_utc": "2026-12-06T14:25:45+00:00",
           "title": "WRT, Random Vandals Honored at BMW M Night of Trophies"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies"
     },
     {
       "id": "7245d584d4808ffc9a17ad22",
@@ -11374,7 +11380,9 @@
           "published_utc": "2026-12-06T07:26:13+00:00",
           "title": "NISMOフェスティバルが2年ぶりに開催。フィナーレには“あの新型車？”と噂されるカモフラージュ車両登場のサプライズも！"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6bc229121efa73ee8cc64e5d",
@@ -11484,7 +11492,9 @@
           "published_utc": "2026-12-06T03:41:06+00:00",
           "title": "NISMOフェスで世界初公開だ！ 日産フォーミュラE、“GEN4”の2027年シーズン仕様カラーリングをお披露目"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/general/news/nismo-fes-2026-fe-unveil/10880855"
     },
     {
       "id": "475da71b8c95c5aa9ff42fce",
@@ -11895,12 +11905,12 @@
       "url": "https://www.gpblog.com/en/breaking-news/norris-to-face-stewards-as-mclaren-and-red-bull-battle-hangs-in-balance",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Lando Norris is under investigation following the Abu Dhabi Grand Prix, with McLaren’s third place in the constructors’ championship at risk. McLaren sealed P3 by just one point despite Max Verstappen's victory in the season finale. McLaren took 30 points with a P2 for Oscar Piastri and P4 for Norri...",
+      "description": "Lando Norris is under investigation following the Abu Dhabi Grand Prix, with McLaren’s third place in the constructors’ championship at risk. McLaren sealed P3 by just one point despite Max Verstappen...",
       "published_utc": "2026-12-06T14:59:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -11908,11 +11918,15 @@
           "url": "https://www.gpblog.com/en/breaking-news/norris-to-face-stewards-as-mclaren-and-red-bull-battle-hangs-in-balance",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T14:59:00+00:00",
           "title": "Norris to face stewards as McLaren and Red Bull battle hangs in balance"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T14:59:00.000Z",
+      "article_modified_raw": "2026-12-06T14:59:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a31d2532ac79053dcc754298",
@@ -12127,12 +12141,12 @@
       "url": "https://www.gpblog.com/en/live/f1-live-follow-the-2026-f1-abu-dhabi-grand-prix-here",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "It's time for the final race of the 2026 Formula 1 season. Follow everything that happens on and off the track at the Abu Dhabi Grand Prix here! Isack Hadjar will start today's race from pole position at the Yas Marina Circuit. The young Frenchman put in a stunning lap and was around two tenths of a...",
-      "published_utc": "2026-12-06T12:01:00+00:00",
+      "description": "It's time for the final race of the 2026 Formula 1 season. Follow everything that happens on and off the track at the Abu Dhabi Grand Prix here! Isack Hadjar will start today's race from pole position...",
+      "published_utc": "2026-12-06T13:19:37+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -12140,11 +12154,15 @@
           "url": "https://www.gpblog.com/en/live/f1-live-follow-the-2026-f1-abu-dhabi-grand-prix-here",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T12:01:00+00:00",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-06T13:19:37+00:00",
           "title": "F1 LIVE | Max Verstappen beats Oscar Piastri to Abu Dhabi GP victory"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T13:19:37.000Z",
+      "article_modified_raw": "2026-12-06T15:03:39.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "25002e82338fb97a1de8547d",
@@ -12261,16 +12279,16 @@
     {
       "id": "7f8bac850bb601d43043ccc5",
       "topic": "F1",
-      "title": "F2 title battle ends after Turn 1 crash involving future Red Bull driver",
+      "title": "Future Red Bull driver's F2 title hopes end after Turn 1 crash",
       "url": "https://www.gpblog.com/en/breaking-news/f2-title-battle-ends-after-turn-1-crash-involving-future-red-bull-driver",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Red Bull Racing junior Nikola Tsolov will not win the Formula 2 title at the Abu Dhabi Grand Prix. The Bulgarian was involved in an incident on Lap 1 and had to stop his car. Entering today's feature race at the Yas Marina Circuit, only three points separated Tsolov and Alex Dunne in the drivers' st...",
+      "description": "Red Bull Racing junior Nikola Tsolov will not win the Formula 2 title at the Abu Dhabi Grand Prix. The Bulgarian was involved in an incident on Lap 1 and had to stop his car. Entering today's feature...",
       "published_utc": "2026-12-06T09:25:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -12278,11 +12296,15 @@
           "url": "https://www.gpblog.com/en/breaking-news/f2-title-battle-ends-after-turn-1-crash-involving-future-red-bull-driver",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T09:25:00+00:00",
-          "title": "F2 title battle ends after Turn 1 crash involving future Red Bull driver"
+          "title": "Future Red Bull driver's F2 title hopes end after Turn 1 crash"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T09:25:00.000Z",
+      "article_modified_raw": "2026-12-06T09:40:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f1ba03a1d1964879ca34d731",
@@ -12343,12 +12365,12 @@
       "url": "https://www.gpblog.com/en/news/f1-starting-grid-red-bull-has-the-upper-hand-in-final-showdown-of-2026",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "After a stunning lap on Saturday, Red Bull Racing's Isack Hadjar has claimed his first-ever Formula 1 pole position. This is what the grid looks like behind the Frenchman at the upcoming Abu Dhabi Grand Prix. Today, the Formula 1 season comes to an end. The final chapter of the 23-race season ends a...",
+      "description": "After a stunning lap on Saturday, Red Bull Racing's Isack Hadjar has claimed his first-ever Formula 1 pole position. This is what the grid looks like behind the Frenchman at the upcoming Abu Dhabi Gra...",
       "published_utc": "2026-12-06T07:55:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -12356,11 +12378,15 @@
           "url": "https://www.gpblog.com/en/news/f1-starting-grid-red-bull-has-the-upper-hand-in-final-showdown-of-2026",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T07:55:00+00:00",
           "title": "Red Bull has upper hand in constructors' battle in Abu Dhabi - Starting Grid"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T07:55:00.000Z",
+      "article_modified_raw": "2026-12-06T07:55:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a5f43df9ae621dd3581a5739",
@@ -13202,9 +13228,9 @@
       "description": "Lewis Hamilton is locked in a three-way final race shootout with George Russell and Lando Norris at the Abu Dhabi Grand Prix.",
       "published_utc": "2026-12-06T05:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -13212,11 +13238,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-makes-rather-not-claim-ahead-of-f1-finale-showdown",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T05:30:00+00:00",
           "title": "Lewis Hamilton makes 'rather not' claim ahead of F1 finale showdown"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T06:30:00+01:00",
+      "article_modified_raw": "2026-12-06T10:16:40+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f4ac951708b007b716ec5344",
@@ -13314,9 +13344,9 @@
       "description": "Check out all the biggest stories from qualifying day at the F1-season-ending Abu Dhabi Grand Prix, with the latest edition of the RacingNews365 Review!",
       "published_utc": "2026-12-05T21:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -13324,11 +13354,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-pokes-fun-at-old-rival-after-facing-unexpected-criticism-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T21:00:00+00:00",
           "title": "Lewis Hamilton pokes fun at old rival after facing unexpected criticism - RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T22:00:00+01:00",
+      "article_modified_raw": "2026-12-06T08:22:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a6ff0e42738be4778a521e6c",
@@ -14222,19 +14256,18 @@
     {
       "id": "b0175f9be036916b65d5f2a3",
       "topic": "F1",
-      "title": "F1 Grand Prix of Abu Dhabi - RaceFans",
+      "title": "Oscar Piastri, McLaren, Yas Marina, 2026 - RaceFans",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1REcEdyRVg4UHk0eG1MT1lfc2E3RVY5LVNvTUZwZk9MUHowblNTd24yTWpTajN0R25OVXFSMVgtX1V6SW13RGUwaGZYR1pZQ1RiVklqLVBxcHVzV0VITTRnNVFoVGJ5ME5nbkN6ZG85S3NHeEFzRUxMOXNUaG42Z2t3R3pBUG5KQjlJNk50elJnbjZDSGM0Qko3NXljNTNoaGtvSzkyMGU?oc=5",
       "source": "RaceFans",
       "publisher": "RaceFans",
-      "description": "F1 Grand Prix of Abu Dhabi RaceFans",
+      "description": "Oscar Piastri, McLaren, Yas Marina, 2026 RaceFans",
       "published_utc": "2026-12-06T14:15:14+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "309e35d74617",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1REcEdyRVg4UHk0eG1MT1lfc2E3RVY5LVNvTUZwZk9MUHowblNTd24yTWpTajN0R25OVXFSMVgtX1V6SW13RGUwaGZYR1pZQ1RiVklqLVBxcHVzV0VITTRnNVFoVGJ5ME5nbkN6ZG85S3NHeEFzRUxMOXNUaG42Z2t3R3pBUG5KQjlJNk50elJnbjZDSGM0Qko3NXljNTNoaGtvSzkyMGU?oc=5",
@@ -14242,7 +14275,7 @@
           "publisher": "RaceFans",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T14:15:14+00:00",
-          "title": "F1 Grand Prix of Abu Dhabi - RaceFans"
+          "title": "Oscar Piastri, McLaren, Yas Marina, 2026 - RaceFans"
         }
       ]
     },
@@ -15574,6 +15607,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T18:09:31+00:00",
           "title": "Wittenauer E. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a092fa5d1d8db788b31aa6e9",
+      "topic": "F1",
+      "title": "Hulkenberg calls on Audi to ‘be sharp with strategy’ in Abu Dhabi Grand Prix - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWRmMklKUFFWWUpUWHJNaW51anRmb1I1bmY1aGw4SmU1S2M3ZFRtUHRDWVBsWUU2RnJ0d2s1eXVwZ0FXMW5FSkFJYlFHWHhwSjdTNGc5cHI5dzBBdGxjSHBHRV9JNUE2Q3MyUURSeTNLTG5IQkFUc0Ryc2IwNlpIV1ZCQlRFM2dNek00WE1JdWdmX05FbmZ5VnprN0VtOEc2cE9aSzF0TFBNQThGSnNIZ2ViVHRCX1BfTDVWT2NzS0Fpb3lJczh3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Hulkenberg calls on Audi to ‘be sharp with strategy’ in Abu Dhabi Grand Prix Formula 1",
+      "published_utc": "2026-12-05T15:27:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWRmMklKUFFWWUpUWHJNaW51anRmb1I1bmY1aGw4SmU1S2M3ZFRtUHRDWVBsWUU2RnJ0d2s1eXVwZ0FXMW5FSkFJYlFHWHhwSjdTNGc5cHI5dzBBdGxjSHBHRV9JNUE2Q3MyUURSeTNLTG5IQkFUc0Ryc2IwNlpIV1ZCQlRFM2dNek00WE1JdWdmX05FbmZ5VnprN0VtOEc2cE9aSzF0TFBNQThGSnNIZ2ViVHRCX1BfTDVWT2NzS0Fpb3lJczh3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:27:00+00:00",
+          "title": "Hulkenberg calls on Audi to ‘be sharp with strategy’ in Abu Dhabi Grand Prix - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "ab4e6de06a607ddc66a20397",
+      "topic": "F1",
+      "title": "Bottas reveals what forced him to retire from the season finale in Abu Dhabi - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejUwU1FYMXhSSklZRTBQWk5scDdMdEhTazB0czNjMzBSN3lrNVZQUXRLS2tYQ2tuVGFwZE1pWGRqQU1DakVtVHNRdmwxZ1RuaW1JZmZXMGdDUFlUd1M0b2RRWXU1ZFlJWldTLTgxY2U3V2JsOE5jVV9lOENZWGR5UV9Ka0R0Q2dkUnduSlpFdXl5bGRtSEdBdVJkVG04NS1vRG5KLUVpZXU0X3hzSTBkWnBJb2t5b0RJN0w0TmcwbFl3cmFWNHFaV2hR?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Bottas reveals what forced him to retire from the season finale in Abu Dhabi Formula 1",
+      "published_utc": "2026-12-06T14:58:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejUwU1FYMXhSSklZRTBQWk5scDdMdEhTazB0czNjMzBSN3lrNVZQUXRLS2tYQ2tuVGFwZE1pWGRqQU1DakVtVHNRdmwxZ1RuaW1JZmZXMGdDUFlUd1M0b2RRWXU1ZFlJWldTLTgxY2U3V2JsOE5jVV9lOENZWGR5UV9Ka0R0Q2dkUnduSlpFdXl5bGRtSEdBdVJkVG04NS1vRG5KLUVpZXU0X3hzSTBkWnBJb2t5b0RJN0w0TmcwbFl3cmFWNHFaV2hR?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T14:58:00+00:00",
+          "title": "Bottas reveals what forced him to retire from the season finale in Abu Dhabi - Formula 1"
         }
       ]
     }

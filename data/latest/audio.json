@@ -499,7 +499,8 @@
           "published_utc": "2026-12-06T07:00:00+00:00",
           "title": "【鬼買取】12月7日(月)～12月13日(日) 対象機種を高額買取いたします！"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "110185e20bd0c2bf2b823683",
@@ -594,6 +595,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4b66d80e4e1a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYkp6aGkyOHBZYTZEdExHdzltOGJoamdfTENkOVF4S29IeTBHeDROeW1JaGJndUw5OVB6NndibzFIOHQzT0RfLTBjZXRXNURPc2x2Q1JLeEZVT1NMSEg1bVFaSVlCY21BNmNJNm1uS1BiTS1uV2l5R3A0cG9jRXVQX2ZOZmY0XzhIQlBwYk1vbHo3MVBrU1JKSmx5WDRnMVNxWDhUbXpqQXBzTGVsZnZDVko4YjE2dzRNV21BSU1pMFhTTlBmMUlTdmM5N0t2MlZvM21BTUJiSWpPWHBhTVBsNmFxOGJFUlRMYmc5SW9pUDU?oc=5",
@@ -1394,6 +1396,59 @@
           "title": "Evoaria evo one ti - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "f61b6467f1104925d34eb3ef",
+      "topic": "portable_dac",
+      "title": "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVTZxRExyaXVIdU9lNXBMdGZVa1hnZ0ktcU9vNnlDQ0pmZU10anlVWDE0Ni16VFdYWUF3cGRMSWVJN0t5dTYxa1RUM194dDJxY1Vzd3VLdFA1UVhSbmpuMzN2UWxWT2hIRnlGRklNUWJuLTNJN2JuTXdQYzVXZDlUUTBWdnZoemc3VXdJc2l0X3ZzTVNoRWJjTmw1Z2daYjNOTU4ybWxQNXVrb0txWnJEakhZbnJweDNXRUYtRzFlRzhTX181U25BbDRDcFR4bjllQmttMlpVYkRQTlJ3RmhlMHlSQ3JwQk5m?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-06T01:34:16+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4b66d80e4e1a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVTZxRExyaXVIdU9lNXBMdGZVa1hnZ0ktcU9vNnlDQ0pmZU10anlVWDE0Ni16VFdYWUF3cGRMSWVJN0t5dTYxa1RUM194dDJxY1Vzd3VLdFA1UVhSbmpuMzN2UWxWT2hIRnlGRklNUWJuLTNJN2JuTXdQYzVXZDlUUTBWdnZoemc3VXdJc2l0X3ZzTVNoRWJjTmw1Z2daYjNOTU4ybWxQNXVrb0txWnJEakhZbnJweDNXRUYtRzFlRzhTX181U25BbDRDcFR4bjllQmttMlpVYkRQTlJ3RmhlMHlSQ3JwQk5m?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T01:34:16+00:00",
+          "title": "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "5257d063632e71562a403626",
+      "topic": "portable_dac",
+      "title": "Are Audiophiles Delusional? | Page 2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlVaUlFKanhYUlRyYVFpdmhISV9yeXRZcW5IMmEwMGFJTXBJNDZKbGZlOVBydUJjWWd5aG9jSXlZdGNYb3RReTlPa09YRHdrWVEwUktIbHc4VHRyai16RFlLNHVNZTh0QmhGTU5zY3lHZlZNQlIwa21BN2ljQWl1ZGJzSlRQTUR0ZDhoMi13N2V5OXJuT0ZqRHRNeTVmWlU?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Are Audiophiles Delusional? | Page 2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-05T18:12:04+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlVaUlFKanhYUlRyYVFpdmhISV9yeXRZcW5IMmEwMGFJTXBJNDZKbGZlOVBydUJjWWd5aG9jSXlZdGNYb3RReTlPa09YRHdrWVEwUktIbHc4VHRyai16RFlLNHVNZTh0QmhGTU5zY3lHZlZNQlIwa21BN2ljQWl1ZGJzSlRQTUR0ZDhoMi13N2V5OXJuT0ZqRHRNeTVmWlU?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T18:12:04+00:00",
+          "title": "Are Audiophiles Delusional? | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -1404,11 +1459,11 @@
       "url": "https://hifigo.com/products/fiio-m25-m25-r2r",
       "source": "HiFiGo",
       "publisher": "HiFiGo",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "Buy FiiO M25/ M25 R2R Hi-Res Portable Music Player on HiFiGo, and you can enjoy a year warranty and the best after-sales service.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -1421,7 +1476,11 @@
           "published_utc": null,
           "title": "FiiO M25/ M25 R2R Hi-Res Portable Music Player"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0e43cb49f9c452ed92fc0558",
@@ -3259,10 +3318,11 @@
     }
   ],
   "health": {
-    "partial": 16,
-    "ok": 9,
+    "partial": 17,
+    "ok": 7,
     "deferred": 12,
     "empty": 1,
+    "failed": 1,
     "skipped": 4,
     "manual": 2
   }

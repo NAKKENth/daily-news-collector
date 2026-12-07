@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "0192cfcd3c80c7da52aafaf9",
+      "topic": "NASCAR",
+      "title": "Ryan Blaney - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU1pJLUh0OGNJSlpFd3h2LVB4VHpQUTd4WGFzMjl6WlFJRDRJOW9qWVd6VGxoUmliV1JfZlNUU2pTT3pzRENuS2tDaWJTSGRaV0lSLUhB?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ryan Blaney NASCAR.com",
+      "published_utc": "2026-12-04T01:19:05+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU1pJLUh0OGNJSlpFd3h2LVB4VHpQUTd4WGFzMjl6WlFJRDRJOW9qWVd6VGxoUmliV1JfZlNUU2pTT3pzRENuS2tDaWJTSGRaV0lSLUhB?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T01:19:05+00:00",
+          "title": "Ryan Blaney - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "e61cb6c6c63e90ae55b2b572",
       "topic": "F1",
       "title": "How Formula 1 cars have evolved - RACER - Racing News",
@@ -2313,6 +2339,32 @@
       ]
     },
     {
+      "id": "1083975baa176d34337caf43",
+      "topic": "F1",
+      "title": "Our early Bet Builder for the Abu Dhabi Grand Prix - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1ZCU2tXaFppRW9Yc09wUWZjOU5yQ1A2SUFCZG44bkdLQ0Y4aG12a1c3Smk2N2V3Nzk3TV9HTXhoTTc4M2JQbXQtaDlTTmktdUkweVZMaWp3aUdqbU1wdWplWm9PVHZJZG1PN1U2Y2JGWFNzM3lMaUthaVR2RHZPZXYybmgtdU41VmstbjdYOUdEa1M3X0xwSGdZXzF0TWMwcDRBd0FtWGV3dl83SURwM1UxMU1LV05JbUp2a1NzcmlPSU5BMHc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Our early Bet Builder for the Abu Dhabi Grand Prix Formula 1",
+      "published_utc": "2026-12-04T08:00:00+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1ZCU2tXaFppRW9Yc09wUWZjOU5yQ1A2SUFCZG44bkdLQ0Y4aG12a1c3Smk2N2V3Nzk3TV9HTXhoTTc4M2JQbXQtaDlTTmktdUkweVZMaWp3aUdqbU1wdWplWm9PVHZJZG1PN1U2Y2JGWFNzM3lMaUthaVR2RHZPZXYybmgtdU41VmstbjdYOUdEa1M3X0xwSGdZXzF0TWMwcDRBd0FtWGV3dl83SURwM1UxMU1LV05JbUp2a1NzcmlPSU5BMHc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T08:00:00+00:00",
+          "title": "Our early Bet Builder for the Abu Dhabi Grand Prix - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "e735aea5cd0c0bd5528e912c",
       "topic": "F1",
       "title": "'It's been a very good year' - Lawson 'happy' Racing Bulls 'in a good position' - Formula 1",
@@ -2723,6 +2775,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "fe1131fa8dbb",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalFiM0Q5WjMtTWJaeW9wbVRDcmZvUWZ1aHhzazNhR1Q5Qnp3TmRrNFUtN25vWGdtVEJwbXpfS2VubF9lYkJTbkp6U3JlQ2c0ZGJMVG5vaENfUjdVYjVIWHloY1JOS3lLNzFUcGVoM18zQ2h6bHdfZHdmc01iNnAzbENqZnROeU9fd0Q4dkt2Z29FajRzcXNqM3BlZUVRWjVz?oc=5",
@@ -3905,6 +3958,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-03T22:57:45+00:00",
           "title": "Qualifying Session Maximum Speeds - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "1e52b2fdc698445565fd8601",
+      "topic": "NASCAR",
+      "title": "Tyler Ankrum on O’Reilly move in 2027: ‘I love what Viking has going on’ - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQk1yWVRwSktiRDZMaW1vRGFUazdpdENMWm01Qkp6MFlzZXZTWjhfdGFDRVJqOHlmVW1FbFFrTWUzaWRNdmtLczRoM3dtSVc5cTFHMG9ULUZTRnAzaktOYW9Vc0R3d184MnhXdG9FcFdZU1R0bXllVW9CeUJLWXNvYUFacnBGUHdreEhsYVEyOVo0V2J6NFdraW42d0ExSFltdEJnLXhzaF8xV3l6dGhBZzU4dzBhRUdoUHR6Rw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Tyler Ankrum on O’Reilly move in 2027: ‘I love what Viking has going on’ NASCAR.com",
+      "published_utc": "2026-12-03T17:24:52+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "fe1131fa8dbb",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQk1yWVRwSktiRDZMaW1vRGFUazdpdENMWm01Qkp6MFlzZXZTWjhfdGFDRVJqOHlmVW1FbFFrTWUzaWRNdmtLczRoM3dtSVc5cTFHMG9ULUZTRnAzaktOYW9Vc0R3d184MnhXdG9FcFdZU1R0bXllVW9CeUJLWXNvYUFacnBGUHdreEhsYVEyOVo0V2J6NFdraW42d0ExSFltdEJnLXhzaF8xV3l6dGhBZzU4dzBhRUdoUHR6Rw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-03T17:24:52+00:00",
+          "title": "Tyler Ankrum on O’Reilly move in 2027: ‘I love what Viking has going on’ - NASCAR.com"
         }
       ]
     },
@@ -6041,32 +6121,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T10:44:00+00:00",
           "title": "Verstappen tops FP1 in Abu Dhabi from Leclerc and Hamilton - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "63cebefd50a65bb01e515240",
-      "topic": "F1",
-      "title": "'It's been a wild journey' – Gasly honours Prost as he prepares for 200th Grand Prix start - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2JnS0dnSUNvcFQzSzZSWW0xRlphZWNZSGVkN3JwRktfSDB5bXRpdl83amtYQVVtT3VVU2h6dFp4QXV4TDYtZzFOVEl5TDRIMnl3RmpuZVZhVDV5djVJRGo4bHVsVmttM2VMc2IxalpTWHozdU5iWU1ZNWNnTVE4TnRVT3BuMWZ0OFlrVm53RGdqOFZ0dVZiLXdLWUJydTRTd19xc0lwQzd5ZlI1SE9RbkJRQmZNTDVlNDJkczRCZERMb1RzWWhZWnJ5MjEybnM1ZHFablNIcTRQak10TmNQd2hNTmI?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "'It's been a wild journey' – Gasly honours Prost as he prepares for 200th Grand Prix start Formula 1",
-      "published_utc": "2026-12-04T11:33:00+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2JnS0dnSUNvcFQzSzZSWW0xRlphZWNZSGVkN3JwRktfSDB5bXRpdl83amtYQVVtT3VVU2h6dFp4QXV4TDYtZzFOVEl5TDRIMnl3RmpuZVZhVDV5djVJRGo4bHVsVmttM2VMc2IxalpTWHozdU5iWU1ZNWNnTVE4TnRVT3BuMWZ0OFlrVm53RGdqOFZ0dVZiLXdLWUJydTRTd19xc0lwQzd5ZlI1SE9RbkJRQmZNTDVlNDJkczRCZERMb1RzWWhZWnJ5MjEybnM1ZHFablNIcTRQak10TmNQd2hNTmI?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T11:33:00+00:00",
-          "title": "'It's been a wild journey' – Gasly honours Prost as he prepares for 200th Grand Prix start - Formula 1"
         }
       ]
     },
@@ -14215,32 +14269,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T04:44:24+00:00",
           "title": "Page 55 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
-        }
-      ]
-    },
-    {
-      "id": "2b387c06c026b72b583f3540",
-      "topic": "WEC",
-      "title": "Page 12 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWx3ZXJlZzR0V0pmUDZUeDhkeXRFS3g3ckNyWDdRNnZhVFVyTDYtV3BiYmlMcHdoMnJfTFFlMWFZRExXUlJ6YkdXeHFmUXNra0c4cy1ndGtlWEFaV1NXMXpTTE1QSDZ5bE1wMWZsWG9feFlQeERmM2ZsQldkTV9mOEdqeVJoTUc2YWZhZXVqeTBFQVRXT1E?oc=5",
-      "source": "RaceFans",
-      "publisher": "RaceFans",
-      "description": "Page 12 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage RaceFans",
-      "published_utc": "2026-12-04T04:13:57+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWx3ZXJlZzR0V0pmUDZUeDhkeXRFS3g3ckNyWDdRNnZhVFVyTDYtV3BiYmlMcHdoMnJfTFFlMWFZRExXUlJ6YkdXeHFmUXNra0c4cy1ndGtlWEFaV1NXMXpTTE1QSDZ5bE1wMWZsWG9feFlQeERmM2ZsQldkTV9mOEdqeVJoTUc2YWZhZXVqeTBFQVRXT1E?oc=5",
-          "source": "RaceFans",
-          "publisher": "RaceFans",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T04:13:57+00:00",
-          "title": "Page 12 – Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
         }
       ]
     },

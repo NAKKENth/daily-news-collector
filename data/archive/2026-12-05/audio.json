@@ -6,33 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f139943ba66bc0dc4388b18d",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-05T04:36:07+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "ea713170a74d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T04:36:07+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "5db7f7e63c8a769351e8470d",
       "topic": "tws",
       "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -83,32 +56,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T09:53:54+00:00",
           "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "344cfbb9203b18829db4c472",
-      "topic": "tws",
-      "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Working Group events calendar - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-04T18:25:10+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T18:25:10+00:00",
-          "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website"
         }
       ]
     },

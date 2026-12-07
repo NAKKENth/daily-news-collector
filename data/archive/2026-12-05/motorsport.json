@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "f47f8f78452362a4f41b757a",
+      "topic": "NASCAR",
+      "title": "NASCAR Local Racing Series Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkxHTnlZNUJZUmtwbGpVOUZ6Y3pGd0QtQl9NRlhCakJpUzExQTRyUFhsNWlQeUM5Q3ZfUUlCS180bGsybDVCOEs4ci1lMnVtbzRNejFtTnh1WlpTNldEek5oeXQxVmc4UUc0cy11SVM2NTNvZS11VlRJLS1hR3dKYVBMYw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Local Racing Series Archives NASCAR.com",
+      "published_utc": "2026-12-05T02:20:33+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkxHTnlZNUJZUmtwbGpVOUZ6Y3pGd0QtQl9NRlhCakJpUzExQTRyUFhsNWlQeUM5Q3ZfUUlCS180bGsybDVCOEs4ci1lMnVtbzRNejFtTnh1WlpTNldEek5oeXQxVmc4UUc0cy11SVM2NTNvZS11VlRJLS1hR3dKYVBMYw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T02:20:33+00:00",
+          "title": "NASCAR Local Racing Series Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d8477827bf68e38dc07e8afd",
       "topic": "IndyCar",
       "title": "Latest News - INDYCAR.com",
@@ -4773,7 +4799,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Best Qualifying bets for the Abu Dhabi Grand Prix Formula 1",
-      "published_utc": "2026-12-04T20:41:23+00:00",
+      "published_utc": "2026-12-04T20:41:19+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4786,7 +4812,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T20:41:23+00:00",
+          "published_utc": "2026-12-04T20:41:19+00:00",
           "title": "Best Qualifying bets for the Abu Dhabi Grand Prix - Formula 1"
         }
       ]

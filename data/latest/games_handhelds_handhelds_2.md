@@ -1,4 +1,4 @@
-# handhelds / 2026-12-06 / 候補 51–66
+# handhelds / 2026-12-06 / 候補 51–68
 
 - [SILENT HILL 2 - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aMmRGVTZlT2VIdHJaR1RmWXROTk1FMUswWHhRSnZWeTRudFNmV21FQ2RRbGFJeGQ3OHMzRW81c0NkS3NOaWJSNWczdFF0Q0VoZVB0M1V5emRTTko0VUxUSElWLThicmY4?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T18:35:56+00:00 UTC｜discovery_index
 - [Save 20% on Dispatch on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjZ1ZYYzdOS28ybEZtVjlkQ3hQY1lhTzZFZDdWVlNubTRXcTd1RkFMakRjMkw4N001U3V3b1VRXzNGZFNmbWVNR0VQQkZmdkxNNnpadWVCelpQdm1pRVFGZDhB?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T16:08:53+00:00 UTC｜discovery_index
@@ -16,3 +16,5 @@
 - [Vampire Survivors - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T17:02:54+00:00 UTC｜discovery_index
 - [Yu-Gi-Oh! Master Duel - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTDJ3S0ZXVjVkOFJxdWpWMzhsVUZWN0pLWkJjM2w5RGZaS0F4cFJSTzhHc0pWd01Hc2N0c2N5VGpBVjM4Qk82QTBTemlub2ctODF3bUF3R2pZc0dxa2RYbHVqODdhOGVBN3pkZXBrOA?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T18:31:46+00:00 UTC｜discovery_index
 - [inZOI: Spotlight - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEOUFETTNPaEhlRkoyZ0pqM21HR2tyWHdxXzkyeHpIZXE1a3pEYjdHY3dzZXpSU3FaSzViYVZlT3VCRDgzcHhkTnlsUkp4S0FtMnZIYTZqdDJ0aHdvQ3VqX21acnVDbjJJVnpN?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T19:08:06+00:00 UTC｜discovery_index
+- [Duo Small Hat Joystick](https://www.goretroid.com/collections/all/products/duo-small-hat-joystick) — Retroid｜要確認｜日時不明 UTC｜unknown
+- [Duo Small Hat Joystick](https://www.goretroid.com/products/duo-small-hat-joystick) — Retroid｜要確認｜日時不明 UTC｜unknown

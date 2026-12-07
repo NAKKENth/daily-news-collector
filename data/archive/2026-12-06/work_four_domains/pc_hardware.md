@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-06 JST | 対象日と日時不明
-生成 2026-12-07T07:54:16+00:00 / 候補 103件
+生成 2026-12-07T13:39:38+00:00 / 候補 105件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-tftcentral:empty, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-tftcentral:empty, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (13)
 ### processors
@@ -25,7 +25,7 @@ C0011 621.24 release notes - Nvidia Download | NVIDIA | 12/06 01:30 discovery_in
 C0019 Intel Lists a Hyper-Threading Erratum for Raptor Lake, With “No Fix” on Every Affected Chip | Hardware Busters | 12/06 01:09 article_metadata | https://hwbusters.com/news/intel-lists-a-hyper-threading-erratum-for-raptor-lake-with-no-fix-on-every-affected-chip
 C0034 NVIDIA RTX 30-Series Cards Get Faster DLSS Ray Reconstruction Through a Free INT8 Mod | TechPowerUp | 12/06 07:15 feed_published | https://www.techpowerup.com/355519/nvidia-rtx-30-series-cards-get-faster-dlss-ray-reconstruction-through-a-free-int8-mod
 
-## direct (49)
+## direct (50)
 ### processors
 C0069 China’s Moore Threads Delivers 20,000 MTT S5000 GPUs For A Single AI Cluster, Marking Its Largest Deployment Yet And Another Step Towards Replacing NVIDIA Hardware | Wccftech | 12/06 21:30 article_metadata | https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster
 C0041 Enthusiast showcases their lavish 100+ graphics card collection — shelves of GPUs span every era with 3dfx, ATi, AMD, Intel, and Nvidia samples | Tom’s Hardware | 12/06 21:44 article_metadata | https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples
@@ -55,6 +55,7 @@ C0065 FreeBSD 15.2 Slips a Week as RC2 Adds Nine Security Fixes, Taking 2026 to 
 C0047 Fuga mostra HMD 102 4G com câmara ao estilo Google Pixel e ecrã ainda mais pequeno | TugaTech | VideoCardz | 12/06 20:42 feed_published | https://tugatech.com.pt/t95681-fuga-mostra-hmd-102-4g-com-camara-ao-estilo-google-pixel-e-ecra-ainda-mais-pequeno
 C0036 G.Skill gehackt: Offizielle Software-Downloads verteilen Schadsoftware | ComputerBase | 12/06 15:00 article_metadata | https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690
 C0026 G.Skill Pulls RGB Software After Download Links Pointed to Malware | TechPowerUp | 12/06 05:35 feed_published | https://www.techpowerup.com/355517/g-skill-pulls-rgb-software-after-download-links-pointed-to-malware
+C0104 G.Skill Website Hacked, RGB Software Download Links Pointed to Malware | TechPowerUp | 12/06 05:35 feed_published | https://www.techpowerup.com/355517/g-skill-website-hacked-rgb-software-download-links-pointed-to-malware
 C0027 Geoff Keighley Teases Mysterious "Soul" Technology for The Game Awards 2026 | TechPowerUp | 12/06 05:00 feed_published | https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026
 C0057 Jogar com o portátil na tomada estraga a bateria? Os erros de carregamento a evitar | TugaTech | VideoCardz | 12/06 22:42 feed_published | https://tugatech.com.pt/t95688-jogar-com-o-portatil-na-tomada-estraga-a-bateria-os-erros-de-carregamento-a-evitar
 C0016 Kundendaten in Gefahr: Hoster webgo meldet Cyberangriff und rät zum Passwortwechsel | ComputerBase | 12/06 00:30 article_metadata | https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687
@@ -80,7 +81,7 @@ C0060 サンコーの「2つの泡が作れるミルクフォーマーマグ」�
 C0058 ホットスワップ対応バッテリー設計のワイヤレスヘッドセット「GHS Wireless InfinitePlay」がGloriousから | AKIBA PC Hotline | 12/06 11:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/2161390.html
 C0061 実売2,000円の「ハイパワードローンTwin-Eye3」があきばお～に入荷、カラーは2色 | AKIBA PC Hotline | 12/06 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162116.html
 
-## discovery (41)
+## discovery (42)
 ### processors
 C0094 Request for GPU Cloud Resources to Support Aerial Development – NVIDIA 6G Developer Program Member | NVIDIA Developer Forums | 12/06 21:48 discovery_index | 見出し検索・詳細JSON参照
 C0090 Request for GPU Support – Bilingual (Arabic/English) AI Tutor Project by a Teacher in Kuwait | NVIDIA Developer Forums | 12/06 20:19 discovery_index | 見出し検索・詳細JSON参照
@@ -89,6 +90,7 @@ C0001 Agentic Coding - NVIDIA Build | NVIDIA Build | 12/06 21:42 discovery_index
 C0099 AI Performance Modeling Engineer in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/06 13:36 discovery_index | 見出し検索・詳細JSON参照
 C0006 Artificial Intelligence | Intel | 12/06 10:22 discovery_index | 見出し検索・詳細JSON参照
 C0010 Azure - Microsoft Q&A | Microsoft Learn | 12/06 14:43 discovery_index | 見出し検索・詳細JSON参照
+C0105 Blanche says US is investigating Nvidia 'because of who they are' | Reuters | 12/06 23:48 discovery_index | 見出し検索・詳細JSON参照
 C0007 Client - Intel | Intel | 12/06 10:22 discovery_index | 見出し検索・詳細JSON参照
 C0008 Cloud - Intel | Intel | 12/06 10:22 discovery_index | 見出し検索・詳細JSON参照
 C0101 Configuring IP Cache - Configuring IP Cache - 2026.2 English - UG892 | AMD Technical Information Portal | 12/06 07:43 discovery_index | 見出し検索・詳細JSON参照

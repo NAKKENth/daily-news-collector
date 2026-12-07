@@ -58,33 +58,6 @@
       ]
     },
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3213 - nv2a: Round rcc/rcp towards zero to match HW (@abaire) * #3207 - nv2a: Reclaim framebuffer before parking CPU for renderer switch (@mborgerson) * #3189 - nv2a/gl: Download dirty surfaces before vertex fetch (@abaire) * #3192 - nv2a: Clear sync_pending on early return (@abaire) * #3201 - docs: Extend notes on testing (@aba",
-      "published_utc": "2026-12-04T08:10:00+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-04T08:10:00+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "c9fc5dc37fc391985f98bd0a",
       "topic": "handhelds",
       "title": "Path of Exile 2 - Steam",
@@ -4149,11 +4122,11 @@
     {
       "id": "fb18927ce51885e5f6543d64",
       "topic": "racing_games",
-      "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 1.0 - overtake.gg",
+      "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Updates - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnlzRWFNYXM3UVhsVElKd2xxdGNBc2dNUFdrT0ZFamNvNnFmT2ozX0h5WFZ5OHpSQmdzNW1VUHl2Z0ZBT3hjcFdtU1hMZVVEX0xYWExWeFlWNFN2cmJUX2pJcUdlNV9MOFJZTmpCb28ycVZGanFQQjBHYzF1YlFua0c3NEt4STdyTnM3TFpEQWZFZw?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 1.0 overtake.gg",
+      "description": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Updates overtake.gg",
       "published_utc": "2026-12-04T14:12:32+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
@@ -4168,7 +4141,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T14:12:32+00:00",
-          "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 1.0 - overtake.gg"
+          "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Updates - overtake.gg"
         }
       ]
     },
@@ -4911,7 +4884,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews overtake.gg",
-      "published_utc": "2026-12-04T14:31:35+00:00",
+      "published_utc": "2026-12-04T14:12:32+00:00",
       "date_jst": "2026-12-04",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4924,7 +4897,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T14:31:35+00:00",
+          "published_utc": "2026-12-04T14:12:32+00:00",
           "title": "ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews - overtake.gg"
         }
       ]
