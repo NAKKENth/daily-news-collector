@@ -1,4 +1,4 @@
-# wired / 2026-12-06 / 候補 51–70
+# wired / 2026-12-06 / 候補 51–74
 
 - [Mark Levinson No.39 CD player - Head-Fi.org](https://news.google.com/rss/articles/CBMifkFVX3lxTE53TWlGSGdQeW9vYjRIWkY3QUxJSDlKdHRKa1p6Rlc4UEl4dUZtUVBoVjlfZ3pnSndUS3VWcU5Dd3VuNWxHM1UtWG51SnJyaTJjNndMNDVnZVF5bjhwSFIyNEJySEJWQkRNSkE3R2Y1alZEc05FbXRKbXN0dm54QQ?oc=5) — Head-Fi｜要確認｜2026-12-06T08:41:38+00:00 UTC｜discovery_index
 - [Meze empyrean 2 - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE05c0ZMcmtiX3JxSDdsRG5HbkVjNS1rVXlZdjlkcmQ1c3N1Znl2bGRXMGpxMW01UUFzX3hFSUxBNVdkN2F2MVJ0dzFERUQxSW9Oc29TZzl2WWJJSjlfa09VcUpxTFZrM0E0TEpr?oc=5) — Head-Fi｜要確認｜2026-12-06T02:12:27+00:00 UTC｜discovery_index
@@ -11,10 +11,14 @@
 - [Tubulus Concentus RCA 0.75m - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UbW5tbjBZaVlmOTVTZ0dJN29aR0FVdUlucy1scW15TlJ3cHNiRHVmZ2RsTmhBNkh1aXBtWHRsR1JRM1JjOGFUQVVVdTZEbXJOeXBwQjFhTHJCSERRbWdLZ3pxRFVtX09pSFlnc1oxa0VpRUVvTGxSYjdIRQ?oc=5) — Head-Fi｜要確認｜2026-12-06T14:44:45+00:00 UTC｜discovery_index
 - [USB Interface - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-06T07:18:50+00:00 UTC｜discovery_index
 - [ZiiGaat x B_Media Jade 1DD+2BA+2MP+1MEMS - Head-Fi.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3pVWEV3a1k3QzYyaTcwekdIU3BtUFpCLWtqUnNNOU5IN2NtaE5VQTV6NXpRd3JfQ0pHSmd6YzRWNWFSMW9Sc3NOOHBQY1RqUmZ1MVdfUHlsWnlTQWdaM2lJWkJwZFRxVDVQalFfYTVSZWt2SnhmeE91ZTBST2NPY3N1UUdXa1ZoVEcySA?oc=5) — Head-Fi｜要確認｜2026-12-05T23:37:50+00:00 UTC｜discovery_index
+- [Be the First to Review](https://www.linsoul.com/products/hiby-fc6ii) — Linsoul｜要確認｜日時不明 UTC｜unknown
+- [D&A Omega T PRO Portable CD Player](https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-portable-cd-player) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown
 - [FiiO M25/ M25 R2R Hi-Res Portable Music Player](https://hifigo.com/products/fiio-m25-m25-r2r) — HiFiGo｜要確認｜日時不明 UTC｜unknown
 - [HE CHANGHEYIN Sonic Eartips XUAN YING Edition \[PRE ORDER\]](https://shenzhenaudio.com/collections/new-arrivals/products/he-changheyin-sonic-eartips-xuan-ying-edition) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown
+- [HiBy FC6 II](https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [Ice Lab Spectrumica](https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [LITTLEDOT MKII Headphone Amplifier & Preamplifier](https://shenzhenaudio.com/products/little-dot-mkii-mk2-6j1x2-6n6-x2-tube-headphone-amplifier-pre-ampli) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 eb876599bee9
+- [MOONDROP EVO II: The Wireless Evolution Is Finally Complete](https://shenzhenaudio.com/blogs/news/moondrop-evo-ii-the-wireless-evolution-is-finally-complete) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown
 - [SINGXER SA1 Headphone Amplifier & Preamplifier](https://shenzhenaudio.com/products/singxer-sa-1-fully-balanced-class-a-pre-amplifier-headphone-amplifier) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown
 - [TOPPING A30 PRO Headphone Amplifier](https://shenzhenaudio.com/products/topping-a30-pro-hi-res-audio-class-a-incredible-power-nfca-headphone-amplifier) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 fc682578fe1e
 - [TOPPING A90 Discrete Headphone Amplifier](https://shenzhenaudio.com/products/topping-a90-discrete-fully-dirscrete-balanced-headphone-amplifier-nfca-2-gain-settings-4pin-xlr-4-4-balanced-6-35mm-se-output-pre-amplifier) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 5d7a9c8d02f3

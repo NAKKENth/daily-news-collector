@@ -1,8 +1,9 @@
-# other_motorsport / 2026-12-04 / 候補 51–58
+# other_motorsport / 2026-12-04 / 候補 51–59
 
 - [ポルシェから移籍のキャンベル、フォードでの初レースはデイトナに。マスタングGT3で出場決定 - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xeDBNaFA0dXdXSXE4X2J3VkdVdU5FbmFUODZRazM3YmFRTGlkMEpJd1F6UEVhRnFIa3hKOEwxc25DQzhNTkwwYnpuTWxOTm1Vbnc?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T03:10:00+00:00 UTC｜discovery_index
 - [ミディアムタイヤのフェルスタッペンが最速、岩佐が0.3秒差で5番手に。フェラーリ勢が続く／F1アブダビGP FP1 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DZGJvSEFpak5qUTBHT0lxTXRDLS1DZlJCa2s1bmRRV3ZJdzAwOURNLVZMZU5rS2hVVHJseEpPZmVpNFVKcFlz?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T10:42:00+00:00 UTC｜discovery_index
 - [メルセデス、アブダビGPを2027年用テストとして活用。2種類のマシンで走行、マカレナウイングでのテストも実施へ - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RSVM2YTB2MkRQSHM4a1Z5UEk1eTJHeDVZQi1ZckJYM2ZySUhOdXE5bzA2ZmtkcDZMZDlEUTF3TFkybzhTcFlN?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T07:58:00+00:00 UTC｜discovery_index
+- [ランボルギーニとグラッサーが13年間の共闘に終止符。通算36勝、スパやデイトナなどで歴史的勝利 - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBN3Y0NTN4b2I1YWZtTlRwRnBXS2lOeDZIS2lMQm9pdW1qWHgzTjFZa0pCXzRkSG94Q05IbDVpTUNrTFhLV3AtTTlMMDR3N2VWN0E?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T08:36:00+00:00 UTC｜discovery_index
 - [ロールス・ロイス、ブランド初の完全電動クーペ『スペクター』を進化させた“シリーズⅡ”を発表 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YZ3ZkZzctVVB4RVQyLVVEMjZaTVdTRXhJS3V6dGR5Tk45TG9CeWRZX3ozbXljTzg0NnBGZjAxb1htV2F6eHI0eg?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T00:27:00+00:00 UTC｜discovery_index
 - [同点で3位を争うレッドブルとマクラーレン。19億円をかけた戦いと、来季に向けた検証に臨む - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqRWdQR2dKSnNkbHg2U1FaSmZscnpRNi01TTRtRDVLLU9QR2I3ZjNad1YtV01iWU5ubEhOVWs3WWR0aXdQWVV3?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T09:03:00+00:00 UTC｜discovery_index
 - [新人躍進。FIA F2デビュー2戦目のスレイターがPP獲得。ウゴチュクウが2番手／第14戦予選 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RZUY0bVR2SC05ME00UUg0T040TDRZY3hZU1BuZ2xQQ3Zud0t0MlpxdW56YzVyZ0hpb2RUV1ZHNHEwdXhuVzlQLWFtTVZtWWs?oc=5) — AUTOSPORT web｜要確認｜2026-12-04T11:49:00+00:00 UTC｜discovery_index

@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-06 JST
-生成: 2026-12-07T01:36:12+00:00
-候補 117行 / 見出しグループ 110 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-07T07:54:16+00:00
+候補 123行 / 見出しグループ 116 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (62)
+## priority (64)
 ### wired
 C0115 TOPPING L30 Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-l30-nfca-modules-uhgf-technology-0-3uv-ultra-low-noise-cost-effective-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:4bae7c7a7858
 C0103 TOPPING A90 Discrete Headphone Amplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-a90-discrete-fully-dirscrete-balanced-headphone-amplifier-nfca-2-gain-settings-4pin-xlr-4-4-balanced-6-35mm-se-output-pre-amplifier | 別候補はaudit参照 | 調査束 v03:5d7a9c8d02f3
@@ -46,11 +46,13 @@ C0042 ZiiGaat x B_Media Jade 1DD+2BA+2MP+1MEMS | Head-Fi.org | 12/06 08:37 disco
 ### portable_dac
 C0097 SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac | 別候補はaudit参照 | 調査束 v03:035ce72368cb
 C0087 7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz
+C0119 FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155094.html
 C0085 MOONDROP CLICK Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-click-mini-portable-usb-dac-amp-support-line-control-cnc-carved-shell-headphone-amplifier
 C0086 MOONDROP DAWN PRO 2 Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-2-dual-cs43198-portable-usb-dac-amp
 C0084 MOONDROP DAWN PRO Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-dawn-pro-dual-cs43131-portable-usb-dac-amp
 C0093 MOONDROP ECHO A Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-echo-a-portable-usb-dac-amp
 C0089 MOONDROP MOONRIVER 2:TI Portable DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-moon-river-2-portable-dac-amp
+C0121 SMSL PL500 R2R DAC & CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/smsl-pl500-r2r-dac-cd-player
 C0094 SMSL SU1 AK4493S Digital to Analog Convertor (DAC) | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/smsl-su-1-akm-ak4493s-chip-xu316-dsd512-pcm768khz-32bit-usb-mqa-audio-decoder
 C0090 TANCHJIM LUNA Dual CS43198 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-luna-dual-cs43198-portable-usb-dac-amp
 C0088 TANCHJIM SPACE Dual CS43131 Portable USB DAC/AMP | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-space-dual-cs43131-portable-usb-dac-amp
@@ -74,10 +76,14 @@ C0002 Wireless Headphone - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery
 ### bluetooth_dac
 C0055 FiiO BTR19 ESS ES9027SPRO Bluetooth Portable DAC & Headphone Amplifier | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-btr19
 
-## direct (11)
+## direct (15)
 ### wired
+C0118 Be the First to Review | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/hiby-fc6ii
+C0122 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-portable-cd-player
 C0054 FiiO M25/ M25 R2R Hi-Res Portable Music Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-m25-m25-r2r
+C0120 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii
 C0117 Ice Lab Spectrumica | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/ice-lab-spectrumica
+C0123 MOONDROP EVO II: The Wireless Evolution Is Finally Complete | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/blogs/news/moondrop-evo-ii-the-wireless-evolution-is-finally-complete
 C0101 TOPPING PRE90 Preamplifier & EXT90 Extender | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/best-sellers-for-amps/products/topping-pre90-preamplifier-ext90-input-extender-hi-res-audio-nfca-modules-2-rca-4-xlr-combination
 C0060 XDUOO MX-02 PRO Bluetooth Audio Transmitter | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/xduoo-mx-02-pro-bluetooth-audio-transmitter
 C0019 【鬼買取】12月7日(月)～12月13日(日) 対象機種を高額買取いたします！ | e earphone | 12/06 16:00 feed_published | https://e-earphone.blog/?p=1563757

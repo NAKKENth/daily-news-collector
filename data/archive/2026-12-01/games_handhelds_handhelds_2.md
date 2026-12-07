@@ -1,8 +1,7 @@
-# handhelds / 2026-12-01 / 候補 51–65
+# handhelds / 2026-12-01 / 候補 51–64
 
 - [Save 30% on Capote on Steam - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOWEdFMFdGNUZTd3pBSmRDSmpGZ0plVjdjXzVZcU1oWHp5eXRmYWRJajVQOXEtQkN6LWx3dUx3ZHQ2TGo4VDNuRFJ5anl5TlZTOGg5Mk1WQ0tRcDhYUm04?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T18:15:21+00:00 UTC｜discovery_index
 - [Save 30% on Microsoft Flight Simulator 2024 on Steam - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDU3c2d0d09tQUp1OGR4UTFqMWNqV0xTVEVDMXljclNQcThweU9ISWowdkVuVEFLR3MyT1R2RW5vMDRoR2ljVTMtY3JGRlc2WE1fOXFHQzdnX2JZUmNkUzdMckc1MlVVVlF0OUtxbnd4WkVTSUV0dDl0UVUzYzZGag?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T22:08:07+00:00 UTC｜discovery_index
-- [Save 40% on Super Battle Golf on Steam - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVzJDczlDUUwzYmJjYUpUdkFsakZSS215eUE1MkZYT19PYWtIb2x2VmJHaFMyQzl2UmtNV09xNlQ1VGxsRWwxcE83Y2lBNkhvdzRWS3c1d0ZZenhJSlB2YjZyOTZLSVEydGhqelZR?oc=5) — Valve Steam Deck｜要確認｜2026-12-01T10:12:52+00:00 UTC｜discovery_index
 - [Shady job - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6TTlIZmZVVFJMVFZKbDN0THlfMzRpMkJuM3QzeFBBRVd2QkQ0T25BTWNIOVhhSzF3UG9PWmtWbVIwUHA1a2NWSEJ0X0ZTTFZ2RWlUeEIwYXRkaXplWG0waVR0TQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T19:37:57+00:00 UTC｜discovery_index
 - [Squad - Steam](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KeDAyTm9wM3ZHMUpaQ3lzNnBqbi1vRFdFWlR4cmM4X1c0S2ZFQk1JNTl5dDk5eG80QTRwTVE5ZHp5Mm5xUjdEX0lkVDBHQVJOSDhNMlNXYTJwbktK?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T18:04:16+00:00 UTC｜discovery_index
 - [Starfield - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE94NWszR1RXQ3o5ZWZfamNEeGM5dWszejVTZ1k2cjFzN0ZpdWxuVk4xdXZITGtCYS1ZN0FKNGRVaGstNkxZSHRsY0pfcmtMSHV5S0pockNFb0RFd0wwWjd2b2wxVQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-30T20:33:52+00:00 UTC｜discovery_index

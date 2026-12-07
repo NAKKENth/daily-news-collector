@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-06 / 候補 1–26
+# portable_dac / 2026-12-06 / 候補 1–28
 
 - [7HZ 71 Type-C AK4377 TYPE-C Portable DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/7hz-71-mobile-dac-dongle-ak4377-chipset-type-c-decoder-amplifier-supports-dsd-native-128-and-pcm-32bit-384khz) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [MOONDROP CLICK Portable USB DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-click-mini-portable-usb-dac-amp-support-line-control-cnc-carved-shell-headphone-amplifier) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
@@ -7,6 +7,7 @@
 - [MOONDROP ECHO A Portable USB DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-echo-a-portable-usb-dac-amp) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [MOONDROP MOONRIVER 2:TI Portable DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/moondrop-moon-river-2-portable-dac-amp) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC)](https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown｜同一話題候補 035ce72368cb
+- [SMSL PL500 R2R DAC & CD Player](https://shenzhenaudio.com/collections/new-arrivals/products/smsl-pl500-r2r-dac-cd-player) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [SMSL SU1 AK4493S Digital to Analog Convertor (DAC)](https://shenzhenaudio.com/collections/best-sellers-for-dacs/products/smsl-su-1-akm-ak4493s-chip-xu316-dsd512-pcm768khz-32bit-usb-mqa-audio-decoder) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [TANCHJIM LUNA Dual CS43198 Portable USB DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-luna-dual-cs43198-portable-usb-dac-amp) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
 - [TANCHJIM SPACE Dual CS43131 Portable USB DAC/AMP](https://shenzhenaudio.com/collections/best-sellers-for-portable-dacs/products/tanchjim-space-dual-cs43131-portable-usb-dac-amp) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown
@@ -22,6 +23,7 @@
 - [Looking. for a decent table top heating plate to buy? Need advice Please. - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS05GRmtaQ01ycG5JUXRQak5DbzMtbmd5dUhlMlZsVnlab0cxN3U3aWY1RUdpcXE2WWpxZndzN1hHY3VNSkpHZzdrbGJJMlpyNVIwTHBsZi14TDZVdkkwd3F3MDRhYnhmTFlYa3RhYXpIQVlZX2RJRDQ4RFBlYzJwOGEtVURka0JtY3EyVzMzTUZ3ZU9xSmhSZERXbzFqVWdPNU1wdnFFRlgzcGJlV0pGUVlTXzZZeldsQjIyNXhqNng4N005OW9DSktUUk1jaS1QdWc?oc=5) — Audio Science Review｜要確認｜2026-12-06T13:10:35+00:00 UTC｜discovery_index
 - [Metrum/Sonnet Hex R2R dac - Head-Fi.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE95dndyRHFPc3J2bFdBUl9PbEFILVNUbW82WTl5NEZQUTdFVTBqMUgzVlJlWGtURGJNOWxoaUQ2ZE5xOFN4LVp2LTQ3akRnRDRzU3NibkV3a3pURXNnRTlpM1NvNXRPVHIwVklqamRQaWEtMHdONnZmNw?oc=5) — Head-Fi｜要確認｜2026-12-06T08:41:38+00:00 UTC｜discovery_index
 - [\[EU-IT\] iBasso Nunchaku Tube/Class AB Dongle DAC/Amp + CB19B Cable - Head-Fi.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTFFQmNyVjZvMkRNci1ObWpHSDFIakFFNkxsd2pza2R4X0I4RG94VlcyYk9lREdXNnhQOG1UX0JPbjJoeXVkNVA1cEhqSE5MQjNYamVaS3NIM2VHN1c3MVNoekVydUpBbmdUaVBjOFpIUFRXUXdReWxKZm1BdWxFTGlXN1l4N2ZtOFdzSUJJRWZHTXZIYTJfTnhXMWtwUGNsOWMtX0RvRHBWUQ?oc=5) — Head-Fi｜要確認｜2026-12-06T06:01:17+00:00 UTC｜discovery_index
+- [FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07](https://www.fiio.com/newsinfo/1155094.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [SMSL D6S ES9039Q2M Digital to Analog Convertor (DAC)](https://shenzhenaudio.com/products/s-m-s-l-d-6s-es9039q2m-digital-to-analog-convertor-dac) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 035ce72368cb
 - [The new firmware V3.0.0 for SNOWSKY ECHO NANO is now available! 2026-12-04](https://www.fiio.com/newsinfo/1154991.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [The new firmware V3.0.0 for SNOWSKY ECHO is now available! 2026-12-04](https://www.fiio.com/newsinfo/1154990.html) — FiiO｜要確認｜日時不明 UTC｜unknown

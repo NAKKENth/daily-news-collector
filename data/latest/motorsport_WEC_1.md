@@ -1,15 +1,15 @@
 # WEC / 2026-12-06 / 候補 1–20
 
-- [2027 Porsche Factory Drivers Confirmed](https://www.dailysportscar.com/2026/12/05/2027-porsche-factory-drivers-confirmed.html) — DailySportscar｜要確認｜2026-12-05T22:02:17+00:00 UTC｜feed_published
+- [2027 Porsche Factory Drivers Confirmed](https://www.dailysportscar.com/2026/12/05/2027-porsche-factory-drivers-confirmed.html) — DailySportscar｜要確認｜2026-12-05T22:02:17+00:00 UTC｜article_metadata
 - [Al-Khelaifi, Boguslavskiy Join Iron Lynx Mercedes-AMG Ranks](https://sportscar365.com/lemans/wec/al-khelaifi-boguslavskiy-join-iron-lynx-mercedes-amg-ranks) — Sportscar365｜要確認｜2026-12-06T09:21:27+00:00 UTC｜feed_published
 - [BMW Confirms EVO2 Versions of M4 GT3, GT4 Models for 2028](https://sportscar365.com/lemans/wec/bmw-confirms-evo2-versions-of-m4-gt3-gt4-models-for-2028) — Sportscar365｜要確認｜2026-12-06T14:36:15+00:00 UTC｜feed_published
 - [Delli Guanti Named New Porsche Junior](https://sportscar365.com/industry/delli-guanti-named-new-porsche-junior) — Sportscar365｜要確認｜2026-12-05T22:00:58+00:00 UTC｜feed_published
-- [Hartog’s Heroics Recognised At Porsche Night Of Champions](https://www.dailysportscar.com/2026/12/05/loek-hartog-recognized-at-porsche-night-of-champions.html) — DailySportscar｜要確認｜2026-12-05T22:00:38+00:00 UTC｜feed_published
-- [McIntosh & Thompson To Return To WRT BMW In 2027](https://www.dailysportscar.com/2026/12/05/mcintosh-thompson-to-return-to-wrt-bmw-in-2027.html) — DailySportscar｜要確認｜2026-12-05T15:50:14+00:00 UTC｜feed_published
+- [Hartog&#8217;s Heroics Recognised At Porsche Night Of Champions](https://www.dailysportscar.com/2026/12/05/loek-hartog-recognized-at-porsche-night-of-champions.html) — DailySportscar｜要確認｜2026-12-05T22:00:38+00:00 UTC｜article_metadata
+- [McIntosh &#038; Thompson To Return To WRT BMW In 2027](https://www.dailysportscar.com/2026/12/05/mcintosh-thompson-to-return-to-wrt-bmw-in-2027.html) — DailySportscar｜要確認｜2026-12-05T15:50:14+00:00 UTC｜article_metadata
 - [McIntosh, Thompson to Continue in WRT BMW for Second Season](https://sportscar365.com/lemans/wec/mcintosh-thompson-to-continue-in-wrt-bmw) — Sportscar365｜要確認｜2026-12-06T09:43:55+00:00 UTC｜feed_published
-- [Pera Wins Porsche Cup For 2027](https://www.dailysportscar.com/2026/12/05/pera-wins-porsche-cup-for-2027.html) — DailySportscar｜要確認｜2026-12-05T22:00:24+00:00 UTC｜feed_published
+- [Pera Wins Porsche Cup For 2027](https://www.dailysportscar.com/2026/12/05/pera-wins-porsche-cup-for-2027.html) — DailySportscar｜要確認｜2026-12-05T22:00:24+00:00 UTC｜article_metadata
 - [Pera Wins Porsche Cup; Hartog Honored](https://sportscar365.com/lemans/wec/pera-wins-porsche-cup-hartog-honored) — Sportscar365｜要確認｜2026-12-05T22:01:28+00:00 UTC｜feed_published
-- [Pietro Delli Guanti Named 2027 Porsche Junior](https://www.dailysportscar.com/2026/12/05/pietro-delli-guanti-named-2027-porsche-junior.html) — DailySportscar｜要確認｜2026-12-05T22:00:41+00:00 UTC｜feed_published
+- [Pietro Delli Guanti Named 2027 Porsche Junior](https://www.dailysportscar.com/2026/12/05/pietro-delli-guanti-named-2027-porsche-junior.html) — DailySportscar｜要確認｜2026-12-05T22:00:41+00:00 UTC｜article_metadata
 - [Porsche Penske Driver Pairings Finalized for 2027](https://sportscar365.com/imsa/iwsc/porsche-penske-driver-pairings-set-for-2027) — Sportscar365｜要確認｜2026-12-05T21:59:24+00:00 UTC｜feed_published
 - [Team Qatar Steps Up To FIA WEC With Iron Lynx](https://www.dailysportscar.com/2026/12/06/team-qatar-steps-up-to-fia-wec-with-iron-lynx.html) — DailySportscar｜要確認｜2026-12-06T10:25:34+00:00 UTC｜article_metadata
 - [WRT, Random Vandals Honored at BMW M Night of Trophies](https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies) — Sportscar365｜要確認｜2026-12-06T14:25:45+00:00 UTC｜feed_published
