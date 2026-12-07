@@ -3440,9 +3440,11 @@
     }
   ],
   "health": {
-    "partial": 8,
-    "ok": 14,
+    "deferred": 7,
+    "partial": 2,
     "empty": 10,
+    "ok": 12,
+    "failed": 1,
     "skipped": 9,
     "manual": 4
   }

@@ -1,19 +1,19 @@
 # WRC / 2026-12-07 / 候補 1–50
 
-- [The Hyundai i20 N Rally2 EVO 2027](https://www.wrcwings.tech/2026/12/07/the-hyundai-i20-n-rally2-evo-2027) — WRCWings｜優先｜2026-12-07T14:24:59+00:00 UTC｜feed_published
+- [The Hyundai i20 N Rally2 EVO 2027](https://www.wrcwings.tech/2026/12/07/the-hyundai-i20-n-rally2-evo-2027) — WRCWings｜優先｜2026-12-07T14:24:59+00:00 UTC｜article_metadata
 - [Aston Martinin vaikea kausi sai synkän päätöksen – avainhenkilö jättää tallin](https://www.rallit.fi/aston-martinin-vaikea-kausi-sai-synkan-paatoksen-avainhenkilo-jattaa-tallin) — Rallit｜要確認｜2026-12-07T14:15:00+00:00 UTC｜feed_published
-- [From party balloons to beating rallying’s giants](https://dirtfish.com/rally/erc/from-party-balloons-to-beating-rallyings-giants) — DirtFish｜要確認｜2026-12-07T09:17:22+00:00 UTC｜feed_published
-- [Impressions of Rallycross’ first World Cup](https://dirtfish.com/rallycross/impressions-of-rallycross-first-world-cup) — DirtFish｜要確認｜2026-12-07T14:58:33+00:00 UTC｜feed_published
-- [Kalle Rovanperä puts on a stunning display – but his next stop is the doctor’s](https://rallyjournal.com/kalle-rovanpera-puts-on-a-stunning-display-but-his-next-stop-is-the-doctors) — RallyJournal｜要確認｜2026-12-07T09:46:25+00:00 UTC｜feed_published
-- [Kalle Rovanperä storms to dominant victory on rally return](https://rallyjournal.com/kalle-rovanpera-storms-to-dominant-victory-on-rally-return) — RallyJournal｜要確認｜2026-12-06T17:20:23+00:00 UTC｜feed_published
+- [From party balloons to beating rallying&#8217;s giants](https://dirtfish.com/rally/erc/from-party-balloons-to-beating-rallyings-giants) — DirtFish｜要確認｜2026-12-07T09:17:22+00:00 UTC｜article_metadata
+- [Impressions of Rallycross&#8217; first World Cup](https://dirtfish.com/rallycross/impressions-of-rallycross-first-world-cup) — DirtFish｜要確認｜2026-12-07T14:58:33+00:00 UTC｜article_metadata
+- [Kalle Rovanperä puts on a stunning display – but his next stop is the doctor’s](https://rallyjournal.com/kalle-rovanpera-puts-on-a-stunning-display-but-his-next-stop-is-the-doctors) — RallyJournal｜要確認｜2026-12-07T09:46:25+00:00 UTC｜article_metadata
+- [Kalle Rovanperä storms to dominant victory on rally return](https://rallyjournal.com/kalle-rovanpera-storms-to-dominant-victory-on-rally-return) — RallyJournal｜要確認｜2026-12-06T17:20:23+00:00 UTC｜article_metadata
 - [Kalle Rovanperä ylivoimaiseen voittoon paluukisassaan – virolaislupaus kukisti Sami Pajarin](https://www.rallit.fi/kalle-rovanpera-ylivoimaiseen-voittoon-paluukisassaan-virolaislupaus-kukisti-sami-pajarin) — Rallit｜要確認｜2026-12-06T17:20:00+00:00 UTC｜feed_published
 - [Kalle Rovanperältä huikea esitys – mutta sitten tuli lähtö lääkäriin](https://www.rallit.fi/kalle-rovanperalta-huikea-esitys-mutta-sitten-tuli-lahto-laakariin) — Rallit｜要確認｜2026-12-07T09:46:00+00:00 UTC｜feed_published
 - [MM-sarjan tulokkaan kuskipeli kuumenee – tuore mestari mukaan kuvioihin](https://www.rallit.fi/mm-sarjan-tulokkaan-kuskipeli-kuumenee-tuore-mestari-mukaan-kuvioihin) — Rallit｜要確認｜2026-12-07T06:24:00+00:00 UTC｜feed_published
-- [New contender emerges in race for Project Rally One seats](https://rallyjournal.com/new-contender-emerges-in-race-for-project-rally-one-seats) — RallyJournal｜要確認｜2026-12-07T06:25:00+00:00 UTC｜feed_published
+- [New contender emerges in race for Project Rally One seats](https://rallyjournal.com/new-contender-emerges-in-race-for-project-rally-one-seats) — RallyJournal｜要確認｜2026-12-07T06:25:00+00:00 UTC｜article_metadata
 - [Oliver Solbergin hurja temppu puhutti Hyundain leirissä – pomolta räävitön kuitti](https://www.rallit.fi/oliver-solbergin-hurja-temppu-puhutti-hyundain-leirissa-pomolta-raaviton-kuitti) — Rallit｜要確認｜2026-12-07T13:35:00+00:00 UTC｜feed_published
-- [Oliver Solberg’s lucky escape leaves Hyundai boss swearing](https://rallyjournal.com/oliver-solbergs-lucky-escape-leaves-hyundai-boss-swearing) — RallyJournal｜要確認｜2026-12-07T13:35:00+00:00 UTC｜feed_published
+- [Oliver Solberg’s lucky escape leaves Hyundai boss swearing](https://rallyjournal.com/oliver-solbergs-lucky-escape-leaves-hyundai-boss-swearing) — RallyJournal｜要確認｜2026-12-07T13:35:00+00:00 UTC｜article_metadata
 - [Red Bull -kuskin unelmalähtökohta vaihtui painajaiseen – armotonta itsekritiikkiä](https://www.rallit.fi/red-bull-kuskin-unelmalahtokohta-vaihtui-painajaiseen-armotonta-itsekritiikkia) — Rallit｜要確認｜2026-12-06T17:55:00+00:00 UTC｜feed_published
-- [Rovanperä makes winning comeback to rallying](https://dirtfish.com/rally/wrc/rovanpera-makes-winning-comeback-to-rallying) — DirtFish｜要確認｜2026-12-06T15:03:09+00:00 UTC｜feed_published
+- [Rovanperä makes winning comeback to rallying](https://dirtfish.com/rally/wrc/rovanpera-makes-winning-comeback-to-rallying) — DirtFish｜要確認｜2026-12-06T15:03:09+00:00 UTC｜article_metadata
 - [アドリアン・フルモーとアレックス・コリアがコンビ解消](https://www.rallyplus.net/130145) — RALLY PLUS｜要確認｜2026-12-07T08:15:19+00:00 UTC｜feed_published
 - [2. Leg - 11 Rallye National Hivernal du Dévoluy 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnlCbnVTTUlaX0ViMS1XeTdNVEpUS2VUT09JM2NGR21pWHY1WUV3cEQxbVBPU1ZIVkdIMjU5NEE2MnhwNkdvQ3RxZm9mckI1eWxUODZsYTFfUnlua2pQdEZKWEVpak9PaUhIOHdjRW50b09USXVaWXp5VmNtNW1Bd2hBcF9Qc1cyM3dWcw?oc=5) — eWRC results｜要確認｜2026-12-06T17:50:07+00:00 UTC｜discovery_index
 - [Al-Mdahkah Ibrahim - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MR2lCVk1vRlpGT3N6bUNkWHpVeTE5bllybnF0ekdZX3o4UFpLb3JXUjQ3b0YycG1JaXZHaDhqZFVKNnpQQzlyZHRzUnJpTjZuSXhIMHJ1YjNrZVBCczFkOHVSVnRfNEc3?oc=5) — eWRC results｜要確認｜2026-12-06T16:45:07+00:00 UTC｜discovery_index

@@ -1,11 +1,11 @@
 # games_mobile_audio | 2026-12-07 JST | 対象日と日時不明
-生成 2026-12-07T21:25:09+00:00 / 候補 231件
+生成 2026-12-07T22:15:38+00:00 / 候補 234件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:empty, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-tftcentral:empty, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:failed, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-tftcentral:empty, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (39)
+## priority (40)
 ### racing_games
 C0057 Assetto Corsa Competizione | Steam | 12/07 01:12 discovery_index | 見出し検索・詳細JSON参照
 C0044 Assetto Corsa EVO | Steam | 12/07 02:22 discovery_index | 見出し検索・詳細JSON参照
@@ -22,10 +22,11 @@ C0096 Star Wars: Galactic Racer adds free podracers and paid DLC vehicles | Trax
 C0026 Latest Development Build | xemu-project/xemu | 12/07 18:40 github_event | https://github.com/xemu-project/xemu/releases/tag/pre-release
 C0120 Merged PR #20176: Update llvm to 23.1.6 | RPCS3/rpcs3 | 12/07 16:57 github_event | https://github.com/RPCS3/rpcs3/pull/20176
 ### smartphones
-C0019 Google’s Android 18 Beta Is Already Here, And It Could Be The Perfect Antidote To The Ongoing RAMageddon | Wccftech | 12/07 20:32 feed_published | https://wccftech.com/googles-android-18-beta-is-already-here-and-it-could-be-the-perfect-antidote-to-the-ongoing-ramageddon
+C0019 Google’s Android 18 Beta Is Already Here, And It Could Be The Perfect Antidote To The Ongoing RAMageddon | Wccftech | 12/07 20:32 article_metadata | https://wccftech.com/googles-android-18-beta-is-already-here-and-it-could-be-the-perfect-antidote-to-the-ongoing-ramageddon
 C0221 OnePlus 12R gets its stable Android 17 update over a week ahead of schedule | Android Authority | 12/07 23:31 discovery_index | 見出し検索・詳細JSON参照
 C0020 OnePlus 13 after updating oxygenOs 16 to colorOs 17 can't sh | OnePlus Community | 12/07 18:34 discovery_index | 見出し検索・詳細JSON参照
 C0004 「iPhone Duo」って電子書籍にどうよ？発売から約1カ月の状況をチェックしてみた | PC Watch | 12/07 06:09 article_metadata | https://pc.watch.impress.co.jp/docs/column/ebook/2162120.html
+C0025 『必ず貰える』キャンペーン実施中。スマホにちょい足しで高音質＆便利、ゼンハイザー「BTD 700」レビュー | PHILE WEB | 12/07 09:50 feed_published | http://www.phileweb.com/review/article/202612/08/6751.html
 ### game_peripherals
 C0095 Simagic’s KTM X-Bow GT2 steering wheel replica set for pre-Christmas release | Traxion | 12/07 22:05 article_metadata | https://traxion.gg/simagics-ktm-x-bow-gt2-steering-wheel-replica-set-for-pre-christmas-release
 C0076 XBOX Nano Controller Review: Whelming | Retro Handhelds | 12/07 00:00 article_metadata | https://retrohandhelds.gg/xbox-nano-controller-review
@@ -43,17 +44,17 @@ C0167 Sendy Audio 6N OCC Balanced Cable – Dual 2.5mm to 4.4mm Pentaconn (3m) |
 C0174 【#ポタフェス 2026冬 秋葉原】e☆イヤホン・ラボ出展情報！【開催まであと5日】 | e earphone | 12/07 11:16 feed_published | https://e-earphone.blog/?p=1563784
 ### portable_dac
 C0189 A new DAC, designed by Bruno Putzeys! | Audio Science Review (ASR) Forum | 12/07 18:09 discovery_index | 見出し検索・詳細JSON参照
-C0225 FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155094.html
+C0228 FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155094.html
 C0184 FIIO Portable Stereo CD Player DM11 is Now Officially Launched!-FIIO---BORN FOR MUSIC | FiiO | 12/07 10:56 discovery_index | 見出し検索・詳細JSON参照
-C0224 HiBy FC6II | Portable HiFi USB DAC & AMP | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/hiby-fc6ii
-C0227 SMSL PL500 R2R DAC & CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/smsl-pl500-r2r-dac-cd-player | 調査束 v03:e68e34de943c
+C0227 HiBy FC6II | Portable HiFi USB DAC & AMP | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/hiby-fc6ii
+C0230 SMSL PL500 R2R DAC & CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/smsl-pl500-r2r-dac-cd-player | 調査束 v03:e68e34de943c
 ### tws
 C0170 ADC interface/DDCs with BT - LDAC and/or aptX HD | Audio Science Review (ASR) Forum | 12/07 01:22 discovery_index | 見出し検索・詳細JSON参照
 C0182 Galaxy Buds3 Pro – Left Earbud Detected but Not Charging (Possible Firmware Bug? | samsung.com | 12/07 14:34 discovery_index | 見出し検索・詳細JSON参照
 C0194 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/07 17:33 discovery_index | 見出し検索・詳細JSON参照
 C0181 Trouble pairing bluetooth headphones with Samsung Galaxy 26 Ultra | samsung.com | 12/07 05:24 discovery_index | 見出し検索・詳細JSON参照
 
-## direct (39)
+## direct (41)
 ### racing_games
 C0119 AfterZero: The Last Drive is a survival driving game from the creators of Formula Legends | Traxion | 12/07 23:00 article_metadata | https://traxion.gg/afterzero-the-last-drive-is-a-survival-driving-game-from-the-creators-of-formula-legends
 C0099 Over the Hill coming to mobiles in 2027 | Traxion | 12/07 20:10 article_metadata | https://traxion.gg/over-the-hill-coming-to-mobiles-in-2027
@@ -87,18 +88,20 @@ C0018 音のデザインのその後 〜柳の下にいつもドジョウがい�
 ### game_peripherals
 C0011 4枚刺しで120Bモデルも動くIntel Arc Pro B70、NAS向けSSD「SANDISK NAS 800」発売、ASUSの12ボタン搭載ゲーミングマウス、電池不要の「6色E Inkスマートキーホルダー」 ほか | AKIBA PC Hotline | 12/07 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162247.html
 ### wired
-C0228 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-portable-cd-player | 調査束 v03:5d06dd41355a
-C0230 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player | 調査束 v03:5d06dd41355a
-C0226 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii
-C0231 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hiby-fc6-ii
+C0231 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-portable-cd-player | 調査束 v03:5d06dd41355a
+C0233 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player | 調査束 v03:5d06dd41355a
+C0229 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii
+C0234 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hiby-fc6-ii
 C0176 Maestraudio、ステージ用イヤモニを音楽鑑賞向けに再チューニングした限定生産モデル「CLOWN」「WISTAIR」 | PHILE WEB | 12/07 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/07/66556.html
 C0183 RME、さらなる音質の高みを目指したAD/DAコンバーターの次世代フラグシップモデル「ADI-2/4 Pro EX」 | PHILE WEB | 12/07 18:26 article_metadata | https://www.phileweb.com/news/audio/202612/07/28498.html
 C0180 アイオーデータ、Android版「CDレコミュージック」のApple Music連携機能を12/29で提供終了 | PHILE WEB | 12/07 16:04 article_metadata | https://www.phileweb.com/news/d-av/202612/07/66561.html
+C0224 オーディオは、記憶と時間を巡る旅。世界のハイエンドオーディオが集結する「マラソン試聴会」徹底レポート | PHILE WEB | 12/07 23:37 feed_published | http://www.phileweb.com/news/audio/202612/08/28502.html
 C0179 オーロラサウンド、2027/2/1より価格改定を実施 | PHILE WEB | 12/07 12:46 article_metadata | https://www.phileweb.com/news/audio/202612/07/28495.html
 C0178 ディスクユニオン、レコード／CDの収納ラックが10％OFFになる「CD・レコードラックフェア」開催中 | PHILE WEB | 12/07 16:50 article_metadata | https://www.phileweb.com/news/audio/202612/07/28497.html
+C0225 リビングに120型＆7.1.4ch！ 専用ラックと埋め込みスピーカーでかなえた大画面シアター | PHILE WEB | 12/07 11:50 feed_published | http://www.phileweb.com/review/column/202612/08/3243.html
 C0173 往年の銘機を蘇らせるマイスター、ティーエス・プロ。寺島靖国氏、柴崎 功氏、炭山アキラ氏が訪ねた | PHILE WEB | 12/07 06:30 article_metadata | https://www.phileweb.com/review/article/202612/07/6747.html
 ### portable_dac
-C0229 SMSL PL500 R2R DAC & CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/smsl-pl500-r2r-dac-cd-player | 調査束 v03:e68e34de943c
+C0232 SMSL PL500 R2R DAC & CD Player | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/smsl-pl500-r2r-dac-cd-player | 調査束 v03:e68e34de943c
 ### tws
 C0163 AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89 | MacRumors | 12/07 10:25 article_metadata | https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock
 
@@ -213,12 +216,11 @@ C0129 TROLLHEIM: GNOMES Demo | Steam | 12/07 23:09 discovery_index | 見出し�
 C0145 ULTRAKILL | Steam | 12/07 04:22 discovery_index | 見出し検索・詳細JSON参照
 C0054 Yu-Gi-Oh! Master Duel | Steam | 12/07 03:51 discovery_index | 見出し検索・詳細JSON参照
 ### smartphones
-C0021 [Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] | OnePlus Community | 12/07 19:47 discovery_index | 見出し検索・詳細JSON参照
 C0192 Consider a mobile phone is stolen; the perpetrator can easil | OnePlus Community | 12/07 16:24 discovery_index | 見出し検索・詳細JSON参照
-C0024 From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December | Android Authority | 12/07 17:19 discovery_index | 見出し検索・詳細JSON参照
-C0022 Galaxy S27 series price leak suggests good news for base and Plus, bad news for Pro and Ultra | Android Authority | 12/07 17:05 discovery_index | 見出し検索・詳細JSON参照
-C0023 Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion | Android Authority | 12/07 14:49 discovery_index | 見出し検索・詳細JSON参照
-C0025 One UI 9.5 could let you schedule voice recordings on Galaxy phones | Android Authority | 12/07 21:12 discovery_index | 見出し検索・詳細JSON参照
+C0023 From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December | Android Authority | 12/07 17:19 discovery_index | 見出し検索・詳細JSON参照
+C0021 Galaxy S27 series price leak suggests good news for base and Plus, bad news for Pro and Ultra | Android Authority | 12/07 17:05 discovery_index | 見出し検索・詳細JSON参照
+C0022 Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion | Android Authority | 12/07 14:49 discovery_index | 見出し検索・詳細JSON参照
+C0024 One UI 9.5 could let you schedule voice recordings on Galaxy phones | Android Authority | 12/07 21:12 discovery_index | 見出し検索・詳細JSON参照
 C0193 Oneplus 12r battery test and bug Oxygen OS 16 | OnePlus Community | 12/07 11:48 discovery_index | 見出し検索・詳細JSON参照
 ### wired
 C0169 2 x SanDisk Ultra microSD - 1TB each | Head-Fi.org | 12/07 00:08 discovery_index | 見出し検索・詳細JSON参照
@@ -259,6 +261,7 @@ C0220 Google Health 5.14 rolls out with customizable Today tab and sleep upgrade
 C0159 Healthcare & wellness blueprint - Bluetooth | Bluetooth® Technology Website | 12/07 21:45 discovery_index | 見出し検索・詳細JSON参照
 C0162 Hillary Keverenge | Android Authority | 12/07 18:01 discovery_index | 見出し検索・詳細JSON参照
 C0190 How to Use the JBL Moment Button for the Ultimate Home Audio Experience | JBL | 12/07 20:28 discovery_index | 見出し検索・詳細JSON参照
+C0226 JBL Xtreme 4 | JBL UK | 12/07 01:35 discovery_index | 見出し検索・詳細JSON参照
 C0186 LG halts global battery production after cyberattack, suspects a wider breach | Android Authority | 12/07 17:42 discovery_index | 見出し検索・詳細JSON参照
 C0187 Readers are split on Starlink Mobile, and Elon Musk is part of the problem | Android Authority | 12/07 18:07 discovery_index | 見出し検索・詳細JSON参照
 C0223 Sites-Bose_US-Site | Bose | 12/07 05:50 discovery_index | 見出し検索・詳細JSON参照

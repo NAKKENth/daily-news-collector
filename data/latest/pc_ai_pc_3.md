@@ -1,16 +1,16 @@
 # pc / 2026-12-07 / 候補 101–150
 
+- [UPE素材採用の汎用ドットマウスソール「Frost Edge」がAIMPADから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162165.html) — AKIBA PC Hotline｜要確認｜2026-12-07T04:05:00+00:00 UTC｜article_metadata
+- [Windows 11 Will Finally Tell You Which App Is Preventing You From Deleting A Folder, Putting An End To Years Of Guesswork](https://wccftech.com/windows-11-will-finally-tell-you-which-app-is-preventing-you-from-deleting-a-folder-putting-an-end-to-years-of-guesswork) — Wccftech｜要確認｜2026-12-07T11:02:52+00:00 UTC｜feed_published
+- [ZeroHook para Windows 11 promete poupar gigabytes de RAM e dar mais fôlego aos jogos](https://tugatech.com.pt/t95697-zerohook-para-windows-11-promete-poupar-gigabytes-de-ram-e-dar-mais-folego-aos-jogos) — VideoCardz｜要確認｜2026-12-06T19:29:13+00:00 UTC｜feed_published
 - [「AMD FAN FES Team AMD 集結祭 2026 in UENO」が12日に上野で開催](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162030.html) — AKIBA PC Hotline｜要確認｜2026-12-07T00:05:00+00:00 UTC｜article_metadata
-- [【本日みつけたお買い得品】120Hz有機ELのCore Ultra 7 356H搭載2in1が約3万円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2162341.html) — PC Watch｜要確認｜2026-12-07T00:29:33+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】7万円オフ！ASUSのRTX 5060ゲーミングノートがお買い得](https://pc.watch.impress.co.jp/docs/news/todays_sales/2162344.html) — PC Watch｜要確認｜2026-12-07T01:16:38+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】Type-C/A両搭載！バッファローのスティック型SSD 1TBが約1万1千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2162357.html) — PC Watch｜要確認｜2026-12-07T01:17:12+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】ソニーのワイヤレスイヤフォンが4千円引きに。ゼンハイザーは約1万9千円オフ！](https://pc.watch.impress.co.jp/docs/news/todays_sales/2162371.html) — PC Watch｜要確認｜2026-12-07T01:40:54+00:00 UTC｜feed_published
 - [カーボンナノチューブ採用で“CPUより長持ち”な熱伝導パッド「NT-CP1 AM5/4」がNoctuaから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161249.html) — AKIBA PC Hotline｜要確認｜2026-12-07T05:30:00+00:00 UTC｜article_metadata
-- [サーバー10台分が1台に!? 富士通がLLMの長文推論を10倍高速化する技術](https://pc.watch.impress.co.jp/docs/news/2162601.html) — PC Watch｜要確認｜2026-12-07T09:56:28+00:00 UTC｜feed_published
+- [サーバー10台分が1台に!? 富士通がLLMの長文推論を10倍高速化する技術](https://pc.watch.impress.co.jp/docs/news/2162601.html) — PC Watch｜要確認｜2026-12-07T09:56:28+00:00 UTC｜article_metadata
 - [ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Core i3-N300やWindows 11 Pro搭載](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162271.html) — AKIBA PC Hotline｜要確認｜2026-12-06T15:05:00+00:00 UTC｜article_metadata
 - [ワンボタンでHDMI出力がオン/オフできる、エアリアのマルチポートドック「COMMANDER」が2製品](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161652.html) — AKIBA PC Hotline｜要確認｜2026-12-07T01:30:00+00:00 UTC｜article_metadata
 - [撃とうと思ったときにはもう撃っていた。「PRO X3 SUPERSTRIKE」が変えるゲーム体験](https://pc.watch.impress.co.jp/docs/column/gamingdevice/2162121.html) — PC Watch｜要確認｜2026-12-06T21:14:00+00:00 UTC｜article_metadata
-- [既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ](https://pc.watch.impress.co.jp/docs/news/2162542.html) — PC Watch｜要確認｜2026-12-07T07:33:57+00:00 UTC｜feed_published
+- [既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ](https://pc.watch.impress.co.jp/docs/news/2162542.html) — PC Watch｜要確認｜2026-12-07T07:33:57+00:00 UTC｜article_metadata
 - [最新RyzenやRadeonを遊び倒せ！上野でAMDファンイベントが12月12日開催](https://pc.watch.impress.co.jp/docs/news/2162504.html) — PC Watch｜要確認｜2026-12-07T05:39:22+00:00 UTC｜article_metadata
 - [秋葉原中央通り沿いに「ゲーミングコンフル秋葉原店」が12月9日にオープン！](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162246.html) — AKIBA PC Hotline｜要確認｜2026-12-07T01:05:00+00:00 UTC｜article_metadata
 - [約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) — PC Watch｜要確認｜2026-12-06T21:27:00+00:00 UTC｜article_metadata

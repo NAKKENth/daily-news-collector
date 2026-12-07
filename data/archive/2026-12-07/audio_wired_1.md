@@ -1,4 +1,4 @@
-# wired / 2026-12-07 / 候補 1–41
+# wired / 2026-12-07 / 候補 1–43
 
 - [final、USB-Cイヤホン「E1000 USB-C」。税込4280円前後](https://www.phileweb.com/news/d-av/202612/07/66557.html) — PHILE WEB｜優先｜2026-12-07T01:46:57+00:00 UTC｜article_metadata
 - [Maestraudio、ステージ用イヤモニを音楽鑑賞向けに再チューニングした限定生産モデル「CLOWN」「WISTAIR」](https://www.phileweb.com/news/d-av/202612/07/66556.html) — PHILE WEB｜要確認｜2026-12-07T02:00:00+00:00 UTC｜article_metadata
@@ -6,8 +6,10 @@
 - [RME、さらなる音質の高みを目指したAD/DAコンバーターの次世代フラグシップモデル「ADI-2/4 Pro EX」](https://www.phileweb.com/news/audio/202612/07/28498.html) — PHILE WEB｜要確認｜2026-12-07T09:26:13+00:00 UTC｜article_metadata
 - [【#ポタフェス 2026冬 秋葉原】e☆イヤホン・ラボ出展情報！【開催まであと5日】](https://e-earphone.blog/?p=1563784) — e earphone｜要確認｜2026-12-07T02:16:18+00:00 UTC｜feed_published
 - [アイオーデータ、Android版「CDレコミュージック」のApple Music連携機能を12/29で提供終了](https://www.phileweb.com/news/d-av/202612/07/66561.html) — PHILE WEB｜要確認｜2026-12-07T07:04:57+00:00 UTC｜article_metadata
+- [オーディオは、記憶と時間を巡る旅。世界のハイエンドオーディオが集結する「マラソン試聴会」徹底レポート](http://www.phileweb.com/news/audio/202612/08/28502.html) — PHILE WEB｜要確認｜2026-12-07T14:37:32+00:00 UTC｜feed_published
 - [オーロラサウンド、2027/2/1より価格改定を実施](https://www.phileweb.com/news/audio/202612/07/28495.html) — PHILE WEB｜要確認｜2026-12-07T03:46:39+00:00 UTC｜article_metadata
 - [ディスクユニオン、レコード／CDの収納ラックが10％OFFになる「CD・レコードラックフェア」開催中](https://www.phileweb.com/news/audio/202612/07/28497.html) — PHILE WEB｜要確認｜2026-12-07T07:50:33+00:00 UTC｜article_metadata
+- [リビングに120型＆7.1.4ch！ 専用ラックと埋め込みスピーカーでかなえた大画面シアター](http://www.phileweb.com/review/column/202612/08/3243.html) — PHILE WEB｜要確認｜2026-12-07T02:50:53+00:00 UTC｜feed_published
 - [往年の銘機を蘇らせるマイスター、ティーエス・プロ。寺島靖国氏、柴崎 功氏、炭山アキラ氏が訪ねた](https://www.phileweb.com/review/article/202612/07/6747.html) — PHILE WEB｜要確認｜2026-12-06T21:30:00+00:00 UTC｜article_metadata
 - [2 x SanDisk Ultra microSD - 1TB each - Head-Fi.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQUlOekJBcmo2ekpFZldjVHFjcmctZXdsS3BjSVZiSlhzNktmbkd5azZvM2M4LU1mWmFkMm5UTlJtR2FmbXBpY0JzQXB3WmZyZ29xeC16Y3ItMldfdkpmUEh2Z2drSV96cE5lTzMtTllyc2NwY0ZrUGhNY0NrM1hSRlpGNW8?oc=5) — Head-Fi｜要確認｜2026-12-06T15:08:51+00:00 UTC｜discovery_index
 - [7N Single Crystal Copper Silver-Plated Flat Ribbon RCA Cable 3M 10 Ft - Head-Fi.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVk9MZ09mNXUtY29VOHUzd3B4OEdPRWM3N29vSHNOZ2psVnpuMzV5WFhGYkJuMUZZSGI3VkRDbC12Zk9jRHdUNEJMME1hRldoMGJGT0o3Rl9WSW9NTmdTb3lMVWlueVAwVUZsQUNuZUZDUXVKQmZBREpvRnVGazdEWHFoajlEQjdnNi0yaE1qWDdXSG9qX3AyY0JnODFPaWdIUTh3N0dGTDZPdFJpQmE1X19Edw?oc=5) — Head-Fi｜要確認｜2026-12-07T02:39:00+00:00 UTC｜discovery_index

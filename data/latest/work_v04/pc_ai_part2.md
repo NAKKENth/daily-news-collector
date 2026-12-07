@@ -1,30 +1,35 @@
-# pc_ai | 2026-12-07 JST | 2026-12-07T21:25:09+00:00 | 候補のみ
+# pc_ai | 2026-12-07 JST | 2026-12-07T22:15:38+00:00 | 候補のみ
 ## direct (136)
+### pc
+C0232 ワンボタンでHDMI出力がオン/オフできる、エアリアのマルチポートドック「COMMANDER」が2製品 | AKIBA PC Hotline | 12/07 10:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161652.html
+C0081 撃とうと思ったときにはもう撃っていた。「PRO X3 SUPERSTRIKE」が変えるゲーム体験 | PC Watch | 12/07 06:14 article_metadata | https://pc.watch.impress.co.jp/docs/column/gamingdevice/2162121.html
+C0233 秋葉原中央通り沿いに「ゲーミングコンフル秋葉原店」が12月9日にオープン！ | AKIBA PC Hotline | 12/07 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162246.html
+C0226 超高速ガラスマウスパッド「SEVENTIMES MIRA」が入荷、星空とチェスをモチーフにしたデザイン | AKIBA PC Hotline | 12/07 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160098.html
 ### ai
 C0236 A love letter to arcades: How I helped make Arcade Dreams | Ars Technica | 12/07 23:37 article_metadata | https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades
 C0058 Apple could build an App Store for AI agents | The Verge | 12/07 04:11 feed_published | https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
 C0225 Apple has discussed creating an ‘App Store for AI agents,’ per new report | 9to5Mac | 12/07 22:28 feed_published | https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report
 C0259 Cohere updates its open source transcription model, launches a nano version | TechCrunch | 12/07 23:00 feed_published | https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version
-C0057 Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch | 12/07 01:00 feed_published | https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats
+C0057 Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch | 12/07 01:00 article_metadata | https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats
 C0256 DoorDash data breach leaks over 273M users’ addresses | TechCrunch | 12/07 23:33 feed_published | https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses
 C0088 Google is working on PixelBots, new AI agents for Antigravity | TestingCatalog | 12/07 08:30 feed_published | https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity
 C0245 Google、デスクトップ版 Chrome の 3 点メニューを刷新。大型ボタンと 2 セクション構成の新デザインに | HelenTech | 12/07 13:51 article_metadata | https://helentech.jp/news-chrome-redesigns-desktop-three-dot-menu-94553
 C0239 It's been a long wait, but here's the Beyond the Spider-Verse trailer | Ars Technica | 12/07 21:18 article_metadata | https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer
 C0257 LG’s battery business resumes partial production after cyberattack | TechCrunch | 12/07 23:18 feed_published | https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack
-C0056 Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch | 12/07 01:32 feed_published | https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible
+C0056 Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch | 12/07 01:32 article_metadata | https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible
 C0048 Prime Video drops Vought Rising trailer at CCXP Brazil | Ars Technica | 12/07 02:29 article_metadata | https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil
 C0260 QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety | TechCrunch | 12/07 22:00 feed_published | https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety
-C0262 SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing | TechCrunch | 12/07 06:03 feed_published | https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing
 C0238 SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth | Ars Technica | 12/07 22:20 article_metadata | https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth
-C0055 TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis | TechCrunch | 12/07 02:05 feed_published | https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis
+C0055 TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis | TechCrunch | 12/07 02:05 article_metadata | https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis
 C0258 Tesla, SpaceX call off merger over disagreements on valuation | TechCrunch | 12/07 23:09 feed_published | https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation
 C0255 The New York Times is acquiring Letterboxd for $330M | TechCrunch | 12/07 23:35 feed_published | https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m
 C0264 The New York Times is buying Letterboxd for $330 million | The Verge | 12/07 22:38 feed_published | https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition
 C0059 The uncredited father of the CD has died | The Verge | 12/07 03:25 feed_published | https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
 C0237 Tidal is getting rid of 29 million AI songs nobody asked for | Ars Technica | 12/07 23:27 article_metadata | https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service
-C0261 Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation | TechCrunch | 12/07 06:42 feed_published | https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation
+C0261 Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation | TechCrunch | 12/07 06:42 article_metadata | https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation
 C0265 Wing and DoorDash are expanding drone delivery to seven new cities in 2027 | The Verge | 12/07 22:36 feed_published | https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities
 C0060 YouTube is demonetizing AI music | The Verge | 12/07 01:21 feed_published | https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+C0262 ‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing | TechCrunch | 12/07 06:03 article_metadata | https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing
 C0246 「Google Pixel Tag」実機レビュー。薄型の純正紛失防止タグ、手軽だが荷物への取り付けにはケースが必要 | HelenTech | 12/07 13:22 article_metadata | https://helentech.jp/review-google-pixel-tag-and-bellroy-leather-case-94536
 C0100 国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル | PC Watch | 12/07 10:54 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162361.html
 ### smartphones
@@ -45,22 +50,22 @@ C0250 建設業の「根拠が見える」AI文書作成、日立ソリューシ
 C0050 英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請 | ITmedia Mobile | 12/07 00:38 article_metadata | https://www.itmedia.co.jp/news/article/2612/06/2000003754
 C0253 音のデザインのその後 〜柳の下にいつもドジョウがいるわけではない〜：ものづくりをもっと良いものへ（11）（1/2 ページ） | ITmedia Mobile | 12/07 16:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/07/news007.html
 
-## discovery (162)
+## discovery (163)
 ### pc
 C0304 0X80042444 - 4002F | Microsoft Learn | 12/07 16:23 discovery_index | 見出し検索
 C0193 [Insights] Early December Panel Prices: TV, MNT, NB Prices Hold Steady; NB Demand May Remain Weak into Early 2027 | TrendForce | 12/07 19:01 discovery_index | 見出し検索
 C0107 [News] AWS, NVIDIA’s SRAM Push Could Favor Samsung 4nm Amid High Foundry Costs, TSMC Capacity Constraints | TrendForce | 12/07 09:55 discovery_index | 見出し検索
-C0333 [News] Hang Seng Tech Adds Innoscience, Capping Four Index Inclusions in Under a Month | TrendForce | 12/07 16:11 discovery_index | 見出し検索
+C0332 [News] Hang Seng Tech Adds Innoscience, Capping Four Index Inclusions in Under a Month | TrendForce | 12/07 16:11 discovery_index | 見出し検索
 C0105 [News] Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology | TrendForce | 12/07 12:57 discovery_index | 見出し検索
 C0103 [News] MediaTek Patent Combines TSMC CoWoS-L, Intel EMIB; Google Reportedly Eyes EMIB-Like Tech for 2028–29 | TrendForce | 12/07 12:57 discovery_index | 見出し検索
 C0104 [News] NVIDIA Probes Taiwan Shipments: AI Server Reportedly Freeze in 5 Markets, Foxconn, Wistron Largely Shielded | TrendForce | 12/07 12:57 discovery_index | 見出し検索
 C0106 [News] STMicroelectronics to Acquire Portuguese Silicon Photonics Company PICadvanced | TrendForce | 12/07 09:55 discovery_index | 見出し検索
 C0313 API Access Unavailable - Request for Account Verification (rojectsur) | NVIDIA Developer Forums | 12/07 22:43 discovery_index | 見出し検索
-C0328 Articles by Vignesh Balasubramanian | AMD | 12/07 05:50 discovery_index | 見出し検索
+C0327 Articles by Vignesh Balasubramanian | AMD | 12/07 05:50 discovery_index | 見出し検索
 C0289 Artifact Signing organization identity validation In Progress since 17 November 2026 — SMRC | Microsoft Learn | 12/07 19:39 discovery_index | 見出し検索
 C0016 Azure - Microsoft Q&A | Microsoft Learn | 12/07 19:53 discovery_index | 見出し検索
 C0300 Bing Wallpaper launches Chrome | Microsoft Learn | 12/07 22:37 discovery_index | 見出し検索
-C0332 Boxed i7-13700K warranty request stuck in Draft | Intel Community | 12/07 12:25 discovery_index | 見出し検索
+C0331 Boxed i7-13700K warranty request stuck in Draft | Intel Community | 12/07 12:25 discovery_index | 見出し検索
 C0301 CircuitBreach TD | Microsoft Store | 12/07 05:33 discovery_index | 見出し検索
 C0008 Community Forums | AMD | 12/07 04:38 discovery_index | 見出し検索
 C0325 Cosmos3 Nano API Returns HTTP 404 Despite Successful API Authentication | NVIDIA Developer Forums | 12/07 03:29 discovery_index | 見出し検索
@@ -100,10 +105,10 @@ C0291 Official Windows 11 IoT Enterprise LTSC 2024 ARM64 Evaluation ISO — SHA-
 C0317 RTX 5070 + Sonnet 850T5 on an AMD USB4 laptop (Ubuntu 24.04): held on high-power sockets, dropped on regular ones, still resets | NVIDIA Developer Forums | 12/07 18:58 discovery_index | 見出し検索
 C0315 RTX 5090 FE falls off the bus (Xid 79/154) under 3D loads, 64-bit shader math repros in seconds, 4 hosts | NVIDIA Developer Forums | 12/07 07:33 discovery_index | 見出し検索
 C0312 RTX 5090 FE — Severe Frametime Spikes in Rainbow Six Siege Despite High FPS and Low GPU Utilization | NVIDIA | 12/07 18:42 discovery_index | 見出し検索
-C0329 Senior Manager, Product Management DCGPU in Santa Clara, California | Advanced Micro Devices, Inc | AMD | 12/07 07:00 discovery_index | 見出し検索
+C0328 Senior Manager, Product Management DCGPU in Santa Clara, California | Advanced Micro Devices, Inc | AMD | 12/07 07:00 discovery_index | 見出し検索
 C0308 Senior Product Manager, Accelerated Physics Libraries | NVIDIA | 12/07 07:00 discovery_index | 見出し検索
 C0063 SetIcon function | Microsoft Support | 12/07 21:32 discovery_index | 見出し検索
-C0330 Staff Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/07 04:19 discovery_index | 見出し検索
+C0329 Staff Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/07 04:19 discovery_index | 見出し検索
 C0002 T - http ://go.microsoft.com | Microsoft | 12/07 03:41 discovery_index | 見出し検索
 C0305 Talk to a real person | Microsoft Learn | 12/07 23:37 discovery_index | 見出し検索
 C0288 Trending apps | Microsoft | 12/07 13:27 discovery_index | 見出し検索
@@ -112,7 +117,7 @@ C0324 Unable to receive OTP on a +86 number used from the US — "This phone num
 C0285 URGENT: Sole Global Administrator Locked Out – Error AADSTS500121 – MFA Reset Required | Microsoft Learn | 12/07 18:40 discovery_index | 見出し検索
 C0302 Use a screen reader to share a video in Microsoft Clipchamp | Microsoft Support | 12/07 04:06 discovery_index | 見出し検索
 C0192 Weekly Radar 013: Lead Times Shorten Across Four Key Components | TrendForce | 12/07 19:06 discovery_index | 見出し検索
-C0331 Widget | AMD | 12/07 03:42 discovery_index | 見出し検索
+C0330 Widget | AMD | 12/07 03:42 discovery_index | 見出し検索
 C0284 Windows 11 Clipboard History Stops Working After Restart | Microsoft Community Hub | 12/07 19:22 discovery_index | 見出し検索
 C0297 Windows 11 Microsoft Account Login Fails – “Your Device Is Offline” and Windows Hello PIN Setup Failure (0x80860006, 0xC000023C) | Microsoft Learn | 12/07 16:23 discovery_index | 見出し検索
 C0298 word keeps saying that it unablke to start and needs to repair the issue but hasnt worked since | Microsoft Learn | 12/07 20:40 discovery_index | 見出し検索
@@ -120,15 +125,15 @@ C0298 word keeps saying that it unablke to start and needs to repair the issue b
 C0194 AI data startup Datology raises $100 million at $1 billion valuation | Reuters | 12/07 19:23 discovery_index | 見出し検索
 C0197 AI market selloff 'healthy development', central bank body BIS says | Reuters | 12/07 23:20 discovery_index | 見出し検索
 C0108 Bitcoin steadies above near-3-year low, but worries over AI risks persist | Reuters | 12/07 21:45 discovery_index | 見出し検索
-C0337 CD Projekt RED plans to boost developer workforce to over 1,300 by end-2027 | Reuters | 12/07 17:14 discovery_index | 見出し検索
-C0335 China taps vice premier to lead Shanghai after shock purge of party chief | Reuters | 12/07 23:49 discovery_index | 見出し検索
-C0336 COMMENTARY: Asian equities are priced for disaster | Reuters | 12/07 08:03 discovery_index | 見出し検索
+C0336 CD Projekt RED plans to boost developer workforce to over 1,300 by end-2027 | Reuters | 12/07 17:14 discovery_index | 見出し検索
+C0334 China taps vice premier to lead Shanghai after shock purge of party chief | Reuters | 12/07 23:49 discovery_index | 見出し検索
+C0335 COMMENTARY: Asian equities are priced for disaster | Reuters | 12/07 08:03 discovery_index | 見出し検索
 C0111 Cyberattacks hit global companies from factory floors to IPO | Reuters | 12/07 19:06 discovery_index | 見出し検索
 C0079 EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work | Reuters | 12/07 05:02 discovery_index | 見出し検索
-C0341 German industrial orders fall unexpectedly in October | Reuters | 12/07 18:25 discovery_index | 見出し検索
+C0340 German industrial orders fall unexpectedly in October | Reuters | 12/07 18:25 discovery_index | 見出し検索
 C0147 GLM-5.4 vs DeepSeek V4 Pro 0813 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0138 GLM-5.4 vs ERNIE 5.5 Flash Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:19 discovery_index | 見出し検索
-C0345 GLM-5.4 vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:35 discovery_index | 見出し検索
+C0344 GLM-5.4 vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:35 discovery_index | 見出し検索
 C0118 GLM-5.4 vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0125 GLM-5.4 vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0129 GLM-5.4 vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:21 discovery_index | 見出し検索
@@ -141,24 +146,24 @@ C0135 GLM-5.4 vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Pri
 C0142 GLM-5.4 vs Qwen3.5 397B A17B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0119 GLM-5.4 vs Qwen3.6 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0133 GLM-5.4 vs Step 5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
-C0379 GLM-5.4 vs. ERNIE 5.5 Flash Preview：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:38 discovery_index | 見出し検索
-C0356 GLM-5.4 vs. Gemma 4 12B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:49 discovery_index | 見出し検索
+C0378 GLM-5.4 vs. ERNIE 5.5 Flash Preview：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:38 discovery_index | 見出し検索
+C0355 GLM-5.4 vs. Gemma 4 12B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:49 discovery_index | 見出し検索
 C0217 GLM-5.4 vs. Gemma 4 31B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/07 15:38 discovery_index | 見出し検索
-C0348 GLM-5.4 vs. Gemma 4 31B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:34 discovery_index | 見出し検索
-C0361 GLM-5.4 vs. Hermes 4 - Llama-3.1 405B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:43 discovery_index | 見出し検索
+C0347 GLM-5.4 vs. Gemma 4 31B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:34 discovery_index | 見出し検索
+C0360 GLM-5.4 vs. Hermes 4 - Llama-3.1 405B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:43 discovery_index | 見出し検索
 C0214 GLM-5.4 vs. Inkling: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/07 15:33 discovery_index | 見出し検索
-C0373 GLM-5.4 vs. K2 Horizon 375B A23B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:46 discovery_index | 見出し検索
-C0366 GLM-5.4 vs. Mistral Small 4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:48 discovery_index | 見出し検索
+C0372 GLM-5.4 vs. K2 Horizon 375B A23B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:46 discovery_index | 見出し検索
+C0365 GLM-5.4 vs. Mistral Small 4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:48 discovery_index | 見出し検索
 C0213 GLM-5.4 vs. Muse Wonder: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/07 15:41 discovery_index | 見出し検索
-C0358 GLM-5.4 vs. Muse Wonder：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:31 discovery_index | 見出し検索
-C0364 GLM-5.4 vs. Nemotron 3.5 Super VL：发布智能、性能与价格对比 | Artificial Analysis | 12/07 16:18 discovery_index | 見出し検索
-C0372 GLM-5.4 vs. Nova 2.0 Omni：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:40 discovery_index | 見出し検索
-C0347 GLM-5.4 vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:31 discovery_index | 見出し検索
+C0357 GLM-5.4 vs. Muse Wonder：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:31 discovery_index | 見出し検索
+C0363 GLM-5.4 vs. Nemotron 3.5 Super VL：发布智能、性能与价格对比 | Artificial Analysis | 12/07 16:18 discovery_index | 見出し検索
+C0371 GLM-5.4 vs. Nova 2.0 Omni：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:40 discovery_index | 見出し検索
+C0346 GLM-5.4 vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:31 discovery_index | 見出し検索
 C0207 GLM-5.4 vs. Qwen3.5 4B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:37 discovery_index | 見出し検索
 C0206 GLM-5.4 vs. Qwen3.5 9B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:32 discovery_index | 見出し検索
-C0360 GLM-5.4 vs. Step 5：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:28 discovery_index | 見出し検索
+C0359 GLM-5.4 vs. Step 5：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:28 discovery_index | 見出し検索
 C0188 Helping 1,900+ Dublin Docklands residents build everyday AI skills | blog.google | 12/07 21:12 discovery_index | 見出し検索
-C0338 India's ONGC appoints Sunil Kumar as chairman | Reuters | 12/07 14:32 discovery_index | 見出し検索
+C0337 India's ONGC appoints Sunil Kumar as chairman | Reuters | 12/07 14:32 discovery_index | 見出し検索
 C0199 Indian stocks set for modest 2027 gains as macro support fades, Nomura says | Reuters | 12/07 16:25 discovery_index | 見出し検索
 C0112 IT helps Indian shares eke out gains contrasting Asia slide | Reuters | 12/07 19:22 discovery_index | 見出し検索
 C0028 Managing Admin keys in Admin Console | OpenAI Help Center | 12/07 02:47 discovery_index | 見出し検索
@@ -170,27 +175,28 @@ C0128 MiniMax-M4 vs GPT-6.1 Terra - Release Intelligence, Performance & Price Co
 C0127 MiniMax-M4 vs GPT-6.2 Astra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:19 discovery_index | 見出し検索
 C0117 MiniMax-M4 vs Inkling - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0131 MiniMax-M4 vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:19 discovery_index | 見出し検索
+C0388 MiniMax-M4 vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0123 MiniMax-M4 vs Muse Ember - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0141 MiniMax-M4 vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:19 discovery_index | 見出し検索
 C0115 MiniMax-M4 vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:21 discovery_index | 見出し検索
-C0367 MiniMax-M4 vs. Beam 1.0：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:38 discovery_index | 見出し検索
+C0366 MiniMax-M4 vs. Beam 1.0：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:38 discovery_index | 見出し検索
 C0216 MiniMax-M4 vs. EXAONE 4.5 33B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/07 15:35 discovery_index | 見出し検索
-C0354 MiniMax-M4 vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:40 discovery_index | 見出し検索
-C0353 MiniMax-M4 vs. Gemma 4 E2B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:37 discovery_index | 見出し検索
-C0378 MiniMax-M4 vs. GLM-5.4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:33 discovery_index | 見出し検索
+C0353 MiniMax-M4 vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:40 discovery_index | 見出し検索
+C0352 MiniMax-M4 vs. Gemma 4 E2B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:37 discovery_index | 見出し検索
+C0377 MiniMax-M4 vs. GLM-5.4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:33 discovery_index | 見出し検索
 C0203 MiniMax-M4 vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:40 discovery_index | 見出し検索
 C0205 MiniMax-M4 vs. gpt-oss-20b：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:44 discovery_index | 見出し検索
-C0350 MiniMax-M4 vs. Hermes 4 - Llama-3.1 405B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:44 discovery_index | 見出し検索
+C0349 MiniMax-M4 vs. Hermes 4 - Llama-3.1 405B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:44 discovery_index | 見出し検索
 C0211 MiniMax-M4 vs. Kimi K3.1 Pro: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/07 15:34 discovery_index | 見出し検索
-C0357 MiniMax-M4 vs. Kimi K3.1 Pro：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:35 discovery_index | 見出し検索
-C0365 MiniMax-M4 vs. MiniCPM5-1B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:48 discovery_index | 見出し検索
+C0356 MiniMax-M4 vs. Kimi K3.1 Pro：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:35 discovery_index | 見出し検索
+C0364 MiniMax-M4 vs. MiniCPM5-1B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:48 discovery_index | 見出し検索
 C0215 MiniMax-M4 vs. Mistral Small 4: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/07 15:36 discovery_index | 見出し検索
-C0346 MiniMax-M4 vs. Mistral Small 4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:41 discovery_index | 見出し検索
-C0363 MiniMax-M4 vs. Nova 2.0 Pro Preview：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:41 discovery_index | 見出し検索
-C0369 MiniMax-M4 vs. Qwen3.5 397B A17B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:32 discovery_index | 見出し検索
-C0371 MiniMax-M4 vs. Tencent Hy4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:34 discovery_index | 見出し検索
-C0342 Next ECB boss De Cos sees inflation being pulled in opposite directions | Reuters | 12/07 23:05 discovery_index | 見出し検索
-C0339 Nigeria declared Ebola-free after no new cases found | Reuters | 12/07 21:13 discovery_index | 見出し検索
+C0345 MiniMax-M4 vs. Mistral Small 4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:41 discovery_index | 見出し検索
+C0362 MiniMax-M4 vs. Nova 2.0 Pro Preview：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:41 discovery_index | 見出し検索
+C0368 MiniMax-M4 vs. Qwen3.5 397B A17B：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:32 discovery_index | 見出し検索
+C0370 MiniMax-M4 vs. Tencent Hy4：发布智能、性能与价格对比 | Artificial Analysis | 12/07 15:34 discovery_index | 見出し検索
+C0341 Next ECB boss De Cos sees inflation being pulled in opposite directions | Reuters | 12/07 23:05 discovery_index | 見出し検索
+C0338 Nigeria declared Ebola-free after no new cases found | Reuters | 12/07 21:13 discovery_index | 見出し検索
 C0152 Pearl TTS v2 Flash API Provider Benchmarking and Analysis | Artificial Analysis | 12/07 15:24 discovery_index | 見出し検索
 C0154 Qwen-Audio-3.1-TTS-Flash API Provider Benchmarking and Analysis | Artificial Analysis | 12/07 14:15 discovery_index | 見出し検索
 C0113 Qwen4 35B A3B vs DeepSeek V4.1 Flash 1017 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:27 discovery_index | 見出し検索
@@ -202,14 +208,14 @@ C0144 Qwen4 35B A3B vs Nemotron 3.5 Super VL - Release Intelligence, Performance
 C0153 Qwen4 35B A3B vs Qwen4 Max - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:21 discovery_index | 見出し検索
 C0151 Qwen4 35B A3B vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/07 15:20 discovery_index | 見出し検索
 C0198 Rupee rises on softer dollar, Indian stocks shrug off AI jitters | Reuters | 12/07 19:03 discovery_index | 見出し検索
-C0340 Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand | Reuters | 12/07 15:17 discovery_index | 見出し検索
+C0339 Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand | Reuters | 12/07 15:17 discovery_index | 見出し検索
 C0109 Taiwan working with US to investigate transshipment of AI servers to China | Reuters | 12/07 20:03 discovery_index | 見出し検索
 C0196 US banks face pushback on efforts to shift liability for AI agents to consumers | Reuters | 12/07 19:12 discovery_index | 見出し検索
+C0387 Warship builder TKMS gives sales outlook below expectations, shares fall | Reuters | 12/07 19:56 discovery_index | 見出し検索
 ### smartphones
-C0327 [Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] | OnePlus Community | 12/07 19:47 discovery_index | 見出し検索
-C0385 From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December | Android Authority | 12/07 17:19 discovery_index | 見出し検索
-C0383 Galaxy S27 series price leak suggests good news for base and Plus, bad news for Pro and Ultra | Android Authority | 12/07 17:05 discovery_index | 見出し検索
-C0384 Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion | Android Authority | 12/07 14:49 discovery_index | 見出し検索
-C0386 One UI 9.5 could let you schedule voice recordings on Galaxy phones | Android Authority | 12/07 21:12 discovery_index | 見出し検索
+C0384 From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December | Android Authority | 12/07 17:19 discovery_index | 見出し検索
+C0382 Galaxy S27 series price leak suggests good news for base and Plus, bad news for Pro and Ultra | Android Authority | 12/07 17:05 discovery_index | 見出し検索
+C0383 Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion | Android Authority | 12/07 14:49 discovery_index | 見出し検索
+C0385 One UI 9.5 could let you schedule voice recordings on Galaxy phones | Android Authority | 12/07 21:12 discovery_index | 見出し検索
 
 ## audit (0)

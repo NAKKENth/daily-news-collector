@@ -1881,6 +1881,84 @@
           "title": "Sites-Bose_US-Site - Bose"
         }
       ]
+    },
+    {
+      "id": "b551dfe26b08cbb6eea8253b",
+      "topic": "wired",
+      "title": "オーディオは、記憶と時間を巡る旅。世界のハイエンドオーディオが集結する「マラソン試聴会」徹底レポート",
+      "url": "http://www.phileweb.com/news/audio/202612/08/28502.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ダイナミックオーディオが主催する“劇場型”試聴会「第46回マラソン試聴会」が、11月7日（土）と8日（日）に、KANDA SQUAREにて開催された。8日（日）に丸1日取材に回ることができたので、このユニークなオーディオの旅の模様をレポートしよう。",
+      "published_utc": "2026-12-07T14:37:32+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/08/28502.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-07T14:37:32+00:00",
+          "title": "オーディオは、記憶と時間を巡る旅。世界のハイエンドオーディオが集結する「マラソン試聴会」徹底レポート"
+        }
+      ]
+    },
+    {
+      "id": "52d23c8e0248a64806f332da",
+      "topic": "wired",
+      "title": "リビングに120型＆7.1.4ch！ 専用ラックと埋め込みスピーカーでかなえた大画面シアター",
+      "url": "http://www.phileweb.com/review/column/202612/08/3243.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ホームシアターの設計から機器選び、施工までをサポートするアバック。この連載では、各店が手がけた施工例から、住まいに大画面とサラウンドを取り入れる工夫を紹介する。今回はアバック名古屋店が手がけた、愛知県稲沢市のI様邸をお届けする。",
+      "published_utc": "2026-12-07T02:50:53+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/08/3243.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-07T02:50:53+00:00",
+          "title": "リビングに120型＆7.1.4ch！ 専用ラックと埋め込みスピーカーでかなえた大画面シアター"
+        }
+      ]
+    },
+    {
+      "id": "b03e7c2ab0f530f606ca8447",
+      "topic": "tws",
+      "title": "JBL Xtreme 4 - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LRTE0VjlqMzBiWUdCZ1RIaDhEazVIUE1ybGlwM3p3UWtZX0d3azlSRncxLWdkNzlNWlVLcERfeXY5d1I1aFMyQUN5N3VKYkhYQm1WLTIzUl80MDVhZWZaODY3SnVpVTFneUxxY2h3enFfZVhf?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "JBL Xtreme 4 JBL UK",
+      "published_utc": "2026-12-06T16:35:16+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LRTE0VjlqMzBiWUdCZ1RIaDhEazVIUE1ybGlwM3p3UWtZX0d3azlSRncxLWdkNzlNWlVLcERfeXY5d1I1aFMyQUN5N3VKYkhYQm1WLTIzUl80MDVhZWZaODY3SnVpVTFneUxxY2h3enFfZVhf?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T16:35:16+00:00",
+          "title": "JBL Xtreme 4 - JBL UK"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2118,11 +2196,11 @@
     }
   ],
   "health": {
-    "partial": 21,
-    "ok": 9,
-    "deferred": 6,
-    "empty": 2,
-    "skipped": 4,
+    "partial": 17,
+    "ok": 7,
+    "deferred": 12,
+    "empty": 1,
+    "skipped": 5,
     "manual": 2
   }
 }

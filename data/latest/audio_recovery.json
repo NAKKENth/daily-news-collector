@@ -217,7 +217,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-07T19:47:22+00:00",
+      "last_seen_utc": "2026-12-07T22:15:38+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -233,6 +233,39 @@
         }
       ],
       "recovered_at_utc": "2026-12-07T19:47:22+00:00"
+    },
+    {
+      "id": "f73918f0c0ae8acc31ff234d",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "JBL Charge 6 - JBL",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBockZSNlNhYU9JNGg0NlU5bjhIWGxKWXRCSUxHQW85eW5Dc2JHZ09VZWowRGc0bWoyRGlnLW93Q1A2YVlyYTkwV25EckRUREFRcHJIcFpiN1p2ZHd1c01LLWI0bml0WG5XaVBSVUwtYVJSOUFNTGFUbl9qRQ?oc=5",
+      "publisher": "JBL",
+      "description": "JBL Charge 6 JBL",
+      "published_utc": "2026-12-04T20:09:01+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-07T22:15:38+00:00",
+      "last_seen_utc": "2026-12-07T22:15:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBockZSNlNhYU9JNGg0NlU5bjhIWGxKWXRCSUxHQW85eW5Dc2JHZ09VZWowRGc0bWoyRGlnLW93Q1A2YVlyYTkwV25EckRUREFRcHJIcFpiN1p2ZHd1c01LLWI0bml0WG5XaVBSVUwtYVJSOUFNTGFUbl9qRQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T20:09:01+00:00",
+          "title": "JBL Charge 6 - JBL"
+        }
+      ],
+      "recovered_at_utc": "2026-12-07T22:15:38+00:00"
     },
     {
       "id": "2d45a54d90aada8d48707905",
@@ -730,6 +763,39 @@
       "recovered_at_utc": "2026-12-06T19:15:43+00:00"
     },
     {
+      "id": "7f12de659f92e8cfdc84f53b",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-phile-web",
+      "source": "PHILE WEB",
+      "source_role": "specialist",
+      "title": "4K UHD BD『ノッティングヒルの恋人』、J・ロバーツと西ロンドンの輝きを焼きつけた名作！ 大画面で見るべき4K盤",
+      "url": "http://www.phileweb.com/review/column/202612/08/3252.html",
+      "publisher": "PHILE WEB",
+      "description": "4K Ultra HD Blu-rayの注目タイトルをプロの評論家が画質と音質の評価チャート付きで紹介する連載企画。今回のタイトルは現在発売中の『ノッティングヒルの恋人』。画質と音質の見どころを、大橋伸太郎氏が自宅のホームシアターで徹底的にチェックした。",
+      "published_utc": "2026-12-04T11:42:44+00:00",
+      "date_jst": "2026-12-04",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-07T22:15:38+00:00",
+      "last_seen_utc": "2026-12-07T22:15:38+00:00",
+      "group": "audio",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/08/3252.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-04T11:42:44+00:00",
+          "title": "4K UHD BD『ノッティングヒルの恋人』、J・ロバーツと西ロンドンの輝きを焼きつけた名作！ 大画面で見るべき4K盤"
+        }
+      ],
+      "recovered_at_utc": "2026-12-07T22:15:38+00:00"
+    },
+    {
       "id": "c2db5e77e18652a5b2775909",
       "group_name": "audio",
       "topic": "tws",
@@ -1010,7 +1076,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-06T21:58:41+00:00",
-      "last_seen_utc": "2026-12-07T21:25:09+00:00",
+      "last_seen_utc": "2026-12-07T22:15:38+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",

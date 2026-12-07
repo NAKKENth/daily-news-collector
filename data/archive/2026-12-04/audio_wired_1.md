@@ -14,6 +14,7 @@
 - [米イヤホンブランド「VOLK AUDIO」が「SAINT XIII」へ改名。国内代理店業務はアユートが継続](https://www.phileweb.com/news/d-av/202612/04/66547.html) — PHILE WEB｜優先｜2026-12-04T04:10:54+00:00 UTC｜article_metadata
 - [10万円台「LSX II LT」から、次世代「LS LUXE」まで。KEFが全力で開発ワイヤレスHi-Fiスピーカー3機種を聴く\[Sponsored\]](https://av.watch.impress.co.jp/docs/topic/special/2156622.html) — AV Watch Audio｜要確認｜2026-12-03T23:00:00+00:00 UTC｜feed_published
 - [2026年の「音の日」式典が開催。「音の匠」受賞のTOAが語る安心・安全を支える音づくり](http://www.phileweb.com/news/audio/202612/04/28492.html) — PHILE WEB｜要確認｜2026-12-04T11:48:59+00:00 UTC｜feed_published
+- [4K UHD BD『ノッティングヒルの恋人』、J・ロバーツと西ロンドンの輝きを焼きつけた名作！ 大画面で見るべき4K盤](http://www.phileweb.com/review/column/202612/08/3252.html) — PHILE WEB｜要確認｜2026-12-04T11:42:44+00:00 UTC｜feed_published
 - [B&W、広島で「800 D5」フルラインナップ試聴会。12/5に「エディオン広島本店オーディオフェア」内にて開催](http://www.phileweb.com/news/audio/202612/04/28493.html) — PHILE WEB｜要確認｜2026-12-04T11:31:49+00:00 UTC｜feed_published
 - [Bose’s best noise canceling headphones drop to a record-low $349](https://www.soundguys.com/bose-quietcomfort-ultra-headphones-2nd-gen-sand-deal-167261) — SoundGuys｜要確認｜2026-12-03T16:10:48+00:00 UTC｜feed_published
 - [Kiwi Ears、コンパクトで4.4mmバランス2系統同時出力できるDACアンプ「Allegro BAL」](https://av.watch.impress.co.jp/docs/news/2161948.html) — AV Watch Audio｜要確認｜2026-12-04T03:30:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [編集後記2026年12月4日](https://av.watch.impress.co.jp/docs/common/kouki/2162187.html) — AV Watch Audio｜要確認｜2026-12-04T12:00:00+00:00 UTC｜feed_published
 - [飯田ピアノ、平面磁界ヘッドホンブランドABYSSの取り扱いを開始](http://www.phileweb.com/news/audio/202612/04/28488.html) — PHILE WEB｜要確認｜2026-12-04T00:56:42+00:00 UTC｜feed_published
 - [*Pending* Shanling M8T w/ carry case - Head-Fi.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTV90M1VfLUVlTjhwOHBOOTRkTTNES1c0VDBoZ2w0QnUzS05ram5DcFFEWW9Ma3BBNUs4U1VJMTRmOXBlT3JkWDQ0cmdwbHhHaF9sVkJvdVhPeWlCZ0VxNkU1aHlEdW5RVU83R0ZSLUt6OWFfNFhkM0Jtd2M4ZVNVdV9Baw?oc=5) — Head-Fi｜要確認｜2026-12-04T04:20:58+00:00 UTC｜discovery_index
-- [2- Seagate IronWolf Pro -18TB HDD - Recertified - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzMwcXRTWXJBcXNLcEE0dHcza3FVYzVSNkI1VlRiNHkybDNyM1VUUUt3Wm9VZHIwNEVyWktqYmRQX1A1bWdmRnRXN2JkUTF6elY2ZEk5UlpHT2gxbTBCRm5vM1I1b3VlX3NTSGxrS3g0Vl9yRUNhYWtDdmh0cS1TY2VaT3lkbXZsRGJ0OWh5V2Q?oc=5) — Head-Fi｜要確認｜2026-12-04T07:38:11+00:00 UTC｜discovery_index

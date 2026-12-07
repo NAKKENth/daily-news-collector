@@ -136,6 +136,32 @@
       ]
     },
     {
+      "id": "b44ddfb7a024762ef8f0543a",
+      "topic": "F1",
+      "title": "Oscar Piastri News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nV01MY3pmdExydXlXcy1XaDdJaHpRUl9UaG9rWXN6Tm8taWlfLXlSbVNOYmdqcFN5dWNFQ2VRRlV4QVFDUk01Rk9NOWJCX1duSmo3d2hpblI?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Oscar Piastri News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-07T14:33:30+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nV01MY3pmdExydXlXcy1XaDdJaHpRUl9UaG9rWXN6Tm8taWlfLXlSbVNOYmdqcFN5dWNFQ2VRRlV4QVFDUk01Rk9NOWJCX1duSmo3d2hpblI?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T14:33:30+00:00",
+          "title": "Oscar Piastri News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "ecc13ac771d0c5058646ef47",
       "topic": "NASCAR",
       "title": "Richard Childress Racing Archives - NASCAR.com",
@@ -429,7 +455,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Max Verstappen News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-07T06:13:17+00:00",
+      "published_utc": "2026-12-07T13:44:24+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -442,7 +468,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T06:13:17+00:00",
+          "published_utc": "2026-12-07T13:44:24+00:00",
           "title": "Max Verstappen News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
@@ -663,7 +689,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-06T19:13:16+00:00",
+      "published_utc": "2026-12-07T03:25:52+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -676,7 +702,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T19:13:16+00:00",
+          "published_utc": "2026-12-07T03:25:52+00:00",
           "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
@@ -1033,12 +1059,12 @@
       "url": "https://dirtfish.com/rally/wrc/rovanpera-makes-winning-comeback-to-rallying",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Kalle Rovanperä made the best possible comeback to rallying by winning Rallye National Hivernal du Dévoluy in a Toyota GR Yaris Rally2. The two-time world champion,... Read more The post Rovanperä makes winning comeback to rallying appeared first on DirtFish .",
+      "description": "WRC – Kalle Rovanperä won nine of Rallye National Hivernal du Dévoluy's 10 stages in a dominant display",
       "published_utc": "2026-12-06T15:03:09+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1046,11 +1072,15 @@
           "url": "https://dirtfish.com/rally/wrc/rovanpera-makes-winning-comeback-to-rallying",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T15:03:09+00:00",
           "title": "Rovanperä makes winning comeback to rallying"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T15:03:09+00:00",
+      "article_modified_raw": "2026-12-06T15:03:09+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "58d8aca0b78638aaf175a11a",
@@ -1102,7 +1132,9 @@
           "published_utc": "2026-12-06T17:50:53+00:00",
           "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "de496878d0afa5e7394440c2",
@@ -1234,7 +1266,9 @@
           "published_utc": "2026-12-06T16:02:04+00:00",
           "title": "Max Verstappen reflects on emotional Abu Dhabi win: \"I thought GP was being sarcastic!\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5e884d9c546131fa5a15e987",
@@ -1312,7 +1346,9 @@
           "published_utc": "2026-12-06T15:03:52+00:00",
           "title": "Lando Norris investigation threatens McLaren's P3 in F1 constructors' championship"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/1088100"
     },
     {
       "id": "7065ba40e8255ef87aad6369",
@@ -1399,12 +1435,12 @@
       "url": "https://rallyjournal.com/kalle-rovanpera-storms-to-dominant-victory-on-rally-return",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Kalle Rovanperä celebrated victory in France's Dévoluy Winter Rally by an impressive margin of more than half a minute. Artikkeli Kalle Rovanperä storms to dominant victory on rally return julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Kalle Rovanperä celebrated victory in France's Dévoluy Winter Rally by an impressive margin of more than half a minute.",
       "published_utc": "2026-12-06T17:20:23+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1412,11 +1448,15 @@
           "url": "https://rallyjournal.com/kalle-rovanpera-storms-to-dominant-victory-on-rally-return",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T17:20:23+00:00",
           "title": "Kalle Rovanperä storms to dominant victory on rally return"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T17:20:23+00:00",
+      "article_modified_raw": "2026-12-06T17:20:44+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d82b2c6dae383d8653a1d367",
@@ -1428,9 +1468,9 @@
       "description": "From a hero-to-zero drive to the TV direction, here's our biggest winners and losers from F1's season-ending Abu Dhabi GP",
       "published_utc": "2026-12-06T19:06:29+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1438,11 +1478,15 @@
           "url": "https://www.the-race.com/formula-1/winners-losers-f1-2026-abu-dhabi-grand-prix",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T19:06:29+00:00",
           "title": "Winners and losers from F1's 2026 Abu Dhabi Grand Prix"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T19:06:29.000Z",
+      "article_modified_raw": "2026-12-06T19:13:13.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e2c59e8ef0fc05d06878855b",
@@ -1454,9 +1498,9 @@
       "description": "McLaren has lost third place in the F1 constructors' championship to Red Bull after the Abu Dhabi Grand Prix stewards penalised Lando Norris post-race",
       "published_utc": "2026-12-06T17:48:28+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1464,11 +1508,15 @@
           "url": "https://www.the-race.com/formula-1/mclaren-loses-third-in-f1-constructors-battle-after-norris-penalty",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T17:48:28+00:00",
           "title": "McLaren loses third in F1 constructors' battle after Norris penalty"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T17:48:28.000Z",
+      "article_modified_raw": "2026-12-06T19:05:45.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6b15d245ebbf0fbd0650309e",
@@ -1532,9 +1580,9 @@
       "description": "The Red Bull driver revealed he had promised his family he would win in his late uncle's memory his sudden death earlier this week.",
       "published_utc": "2026-12-06T16:01:47+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1542,11 +1590,15 @@
           "url": "https://www.the-race.com/extra/max-verstappen-dedicates-abu-dhabi-gp-f1-win-late-uncle",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T16:01:47+00:00",
           "title": "Verstappen dedicates Abu Dhabi GP victory to his late uncle"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:01:47.000Z",
+      "article_modified_raw": "2026-12-06T16:01:47.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "66328cfbee33a8e14b44c7b1",
@@ -1598,7 +1650,9 @@
           "published_utc": "2026-12-06T18:10:32+00:00",
           "title": "マクラーレン痛恨！ ノリス5秒加算ペナルティでコンストラクターズランキング4位に後退……僅か1ポイントの差で約16億円を失う"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5f6ccbba4717c07b7e81c1bc",
@@ -2049,12 +2103,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-makes-telling-admission-i-almost-wanted-to-retire-the-car",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen has revealed that he almost wanted to retire his car during the Abu Dhabi Grand Prix, before going on to claim a remarkable fifth victory of the 2026 season. Things were far from straightforward for Verstappen on Sunday. The Dutchman reported several issues with his RB22 over the cour...",
+      "description": "Max Verstappen has revealed that he almost wanted to retire his car during the Abu Dhabi Grand Prix, before going on to claim a remarkable fifth victory of the 2026 season. Things were far from straig...",
       "published_utc": "2026-12-06T19:01:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2062,11 +2116,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-makes-telling-admission-i-almost-wanted-to-retire-the-car",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T19:01:00+00:00",
           "title": "Verstappen makes telling admission: 'I almost wanted to retire the car'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T19:01:00.000Z",
+      "article_modified_raw": "2026-12-06T19:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3a38d4c05b7acd42bef14dc6",
@@ -2466,9 +2524,9 @@
       "description": "The F1 stewards handed a five-second time penalty to Lando Norris post-race in Abu Dhabi, which had big consequences for the constructors' championship.",
       "published_utc": "2026-12-06T18:57:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2476,11 +2534,15 @@
           "url": "https://racingnews365.com/red-bull-issue-response-as-stewards-make-huge-f1-championship-decision",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T18:57:00+00:00",
           "title": "Red Bull issue response as stewards make huge F1 championship decision"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T19:57:00+01:00",
+      "article_modified_raw": "2026-12-07T11:12:21+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "593936b8d5663542379ac9e6",
@@ -2750,9 +2812,9 @@
       "description": "Check out the adjusted results from the feature race for the 2026 FIA Formula 2 round at the Abu Dhabi Grand Prix.",
       "published_utc": "2026-12-06T15:56:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2760,11 +2822,15 @@
           "url": "https://racingnews365.com/adjusted-formula-2-abu-dhabi-feature-race-results-after-winner-disqualified",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T15:56:00+00:00",
           "title": "Adjusted Formula 2 Abu Dhabi Feature Race results after winner disqualified"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:56:00+01:00",
+      "article_modified_raw": "2026-12-07T08:14:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ba3479894b8a305a6aff9e10",
@@ -2960,7 +3026,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton responds to Ferrari team orders ‘experiment’ at Abu Dhabi GP PlanetF1",
-      "published_utc": "2026-12-07T14:42:17+00:00",
+      "published_utc": "2026-12-06T17:23:25+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2973,7 +3039,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T14:42:17+00:00",
+          "published_utc": "2026-12-06T17:23:25+00:00",
           "title": "Lewis Hamilton responds to Ferrari team orders ‘experiment’ at Abu Dhabi GP - PlanetF1"
         }
       ]
@@ -4075,16 +4141,16 @@
     {
       "id": "fd451a1ffd084846b8dbab84",
       "topic": "F1",
-      "title": "Piastri: “Sperato che la gara finisse due giri prima. Avrei dovuto difendere meglio, ma sarei stato spacciato lo stesso”",
+      "title": "Piastri: &#8220;Sperato che la gara finisse due giri prima. Avrei dovuto difendere meglio, ma sarei stato spacciato lo stesso&#8221;",
       "url": "https://autoracer.it/piastri-gp-abu-dhabi-2026-mclaren",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Oscar Piastri ha concluso l’ultimo gran premio stagionale di Abu Dhabi in seconda posizione, mettendo così a segno il suo terzo podio nelle ultime tre gare disputate. Dopo un’annata molto complicata, il pilota australiano è riuscito nell’ultima parte di stagione a risalire. Nella parte centrale della gara odierna, Piastri sembrava poter avere la po",
+      "description": "Oscar Piastri ha concluso l'ultimo gran premio stagionale di Abu Dhabi in seconda posizione, mettendo così a segno il suo terzo podio...",
       "published_utc": "2026-12-06T17:56:24+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4092,25 +4158,29 @@
           "url": "https://autoracer.it/piastri-gp-abu-dhabi-2026-mclaren",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T17:56:24+00:00",
-          "title": "Piastri: “Sperato che la gara finisse due giri prima. Avrei dovuto difendere meglio, ma sarei stato spacciato lo stesso”"
+          "title": "Piastri: &#8220;Sperato che la gara finisse due giri prima. Avrei dovuto difendere meglio, ma sarei stato spacciato lo stesso&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T17:56:24+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ff7a8ceac7e48b2dfdcb7f43",
       "topic": "F1",
-      "title": "Ferrari, Hamilton: “Sono ottimista: il prossimo anno potremo giocarcela meglio”",
+      "title": "Ferrari, Hamilton: &#8220;Sono ottimista: il prossimo anno potremo giocarcela meglio&#8221;",
       "url": "https://autoracer.it/f1-hamilton-gara-gp-abu-dhabi-bilancio-ferrari-2026-speranze-2027",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Dopo un avvio incoraggiante, Lewis Hamilton ha visto progressivamente svanire le speranze di lottare con gli altri piloti dei top team per una posizione sul podio del GP Abu Dhabi. Troppo inferiore la Ferrari anche in quest’ultimo weekend della stagione, con la SF-26 che ha confermato il trend negativo iniziato a Las Vegas. Il sette […] L'articolo ",
+      "description": "Hamilton spiega perché non è deluso dal risultato del GP Abu Dhabi, prima di esprimere ottimismo in vista del 2027 della Ferrari.",
       "published_utc": "2026-12-06T16:44:35+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4118,11 +4188,15 @@
           "url": "https://autoracer.it/f1-hamilton-gara-gp-abu-dhabi-bilancio-ferrari-2026-speranze-2027",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T16:44:35+00:00",
-          "title": "Ferrari, Hamilton: “Sono ottimista: il prossimo anno potremo giocarcela meglio”"
+          "title": "Ferrari, Hamilton: &#8220;Sono ottimista: il prossimo anno potremo giocarcela meglio&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:44:35+00:00",
+      "article_modified_raw": "2026-12-06T17:05:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "01d4ed2d28266f39fd31e0a2",
@@ -4131,12 +4205,12 @@
       "url": "https://autoracer.it/kallenius-celebra-doppietta-mercedes-questa-luce-illumina-tutta-mercedes-nel-mondo",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Nel giorno del GP di Abu Dhabi, Ola Källenius ha ringraziato nel box tutto la squadra per la doppietta iridata del 2026. Il CEO di Mercedes-Benz ha ricordato quanto sia raro mettere insieme una stagione da titolo. Per riuscirci, ogni parte dell’organizzazione deve lavorare in sintonia con le altre, con l’esperienza, le capacità e la […] L'articolo ",
+      "description": "Il CEO Mercedes Källenius, presente ad Abu Dhabi, ha tenuto un discorso per celebrare i successi 2026 e ringraziare tutto il team.",
       "published_utc": "2026-12-06T16:24:36+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4144,25 +4218,29 @@
           "url": "https://autoracer.it/kallenius-celebra-doppietta-mercedes-questa-luce-illumina-tutta-mercedes-nel-mondo",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T16:24:36+00:00",
           "title": "Källenius celebra la doppietta Mercedes: «Questa luce illumina tutta Mercedes nel mondo»"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:24:36+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6d431487e6200ce54f24e535",
       "topic": "F1",
-      "title": "Vasseur sul futuro: “P2 accettabile ma l’obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte”",
+      "title": "Vasseur sul futuro: &#8220;P2 accettabile ma l&#8217;obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte&#8221;",
       "url": "https://autoracer.it/vasseur-gara-abu-dhabi-bilancio-stagione-f1-2026-ferrari-obiettivi-2027",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Il Mondiale 2026 della Ferrari si chiude con il secondo posto nel mondiale costruttori, ma con entrambe le rosse fuori dal podio ad Abu Dhabi e una gara da quarta forza. Fred Vasseur riconosce i progressi compiuti rispetto alla stagione precedente ma non nasconde la delusione per un risultato diverso da quello che la squadra […] L'articolo Vasseur ",
+      "description": "Frederic Vasseur analizza l'ultima gara ad Abu Dhabi, ma fa anche un bilancio del 2026 e gli obiettivi Ferrari verso il 2027.",
       "published_utc": "2026-12-06T15:59:42+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4170,25 +4248,29 @@
           "url": "https://autoracer.it/vasseur-gara-abu-dhabi-bilancio-stagione-f1-2026-ferrari-obiettivi-2027",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T15:59:42+00:00",
-          "title": "Vasseur sul futuro: “P2 accettabile ma l’obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte”"
+          "title": "Vasseur sul futuro: &#8220;P2 accettabile ma l&#8217;obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T15:59:42+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b540ea544814fd007889f9ec",
       "topic": "F1",
-      "title": "Leclerc: “Stagione complessa, con tanto clamore mediatico attorno al team”",
+      "title": "Leclerc: &#8220;Stagione complessa, con tanto clamore mediatico attorno al team&#8221;",
       "url": "https://autoracer.it/f1-leclerc-gp-abu-dhabi-bilancio-2026-ferrari",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Il 2026 di Charles Leclerc si chiude con il settimo posto di Yas Marina, piazzamento ottenuto al termine di una gara che ha confermato la minor competitività della Ferrari rispetto ai rivali di alta classifica. Il monegasco è stato sfortunato nel primo giro, quando ha leggermente danneggiato l’ala anteriore in un contatto con Lando Norris, […] L'ar",
+      "description": "Leclerc commenta il settimo posto nel GP Abu Dhabi e poi traccia il suo bilancio sul 2026, una stagione complessa per tanti motivi.",
       "published_utc": "2026-12-06T15:55:32+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4196,11 +4278,15 @@
           "url": "https://autoracer.it/f1-leclerc-gp-abu-dhabi-bilancio-2026-ferrari",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T15:55:32+00:00",
-          "title": "Leclerc: “Stagione complessa, con tanto clamore mediatico attorno al team”"
+          "title": "Leclerc: &#8220;Stagione complessa, con tanto clamore mediatico attorno al team&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T15:55:32+00:00",
+      "article_modified_raw": "2026-12-06T17:07:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "481c634414d45959e29dfe17",
@@ -4252,7 +4338,9 @@
           "published_utc": "2026-12-06T20:15:32+00:00",
           "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e338416cf8a7b135372035ad",
@@ -5528,7 +5616,9 @@
           "published_utc": "2026-12-07T05:01:04+00:00",
           "title": "Watch the Most Dramatic Moments from IGTC Season"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "221ccc71a28bc81eeecaf017",
@@ -5537,12 +5627,12 @@
       "url": "https://rallyjournal.com/new-contender-emerges-in-race-for-project-rally-one-seats",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Italian rally champion Roberto Daprà will test Project Rally One's car next week alongside Raphaël Astier. Artikkeli New contender emerges in race for Project Rally One seats julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Italian rally champion Roberto Daprà will test Project Rally One's car next week alongside Raphaël Astier.",
       "published_utc": "2026-12-07T06:25:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5550,11 +5640,15 @@
           "url": "https://rallyjournal.com/new-contender-emerges-in-race-for-project-rally-one-seats",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T06:25:00+00:00",
           "title": "New contender emerges in race for Project Rally One seats"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T06:25:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2327d468405b80a44420b224",
@@ -7278,16 +7372,16 @@
     {
       "id": "8d46c03ad0d9b6ab6db4aede",
       "topic": "WRC",
-      "title": "From party balloons to beating rallying’s giants",
+      "title": "From party balloons to beating rallying&#8217;s giants",
       "url": "https://dirtfish.com/rally/erc/from-party-balloons-to-beating-rallyings-giants",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Vivek Ponnusamy is known to be a passionate guy. But for half an hour, he just couldn’t stop crying. A grown man had become a... Read more The post From party balloons to beating rallying’s giants appeared first on DirtFish .",
+      "description": "ERC – MRF Tyres' backstory isn't perhaps what you'd expect",
       "published_utc": "2026-12-07T09:17:22+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7295,11 +7389,15 @@
           "url": "https://dirtfish.com/rally/erc/from-party-balloons-to-beating-rallyings-giants",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:17:22+00:00",
-          "title": "From party balloons to beating rallying’s giants"
+          "title": "From party balloons to beating rallying&#8217;s giants"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T09:17:22+00:00",
+      "article_modified_raw": "2026-12-07T09:17:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "92565d0263e6dbd64fbb5570",
@@ -7351,7 +7449,9 @@
           "published_utc": "2026-12-07T12:22:00+00:00",
           "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "905af1174635f8e4498c20b2",
@@ -7429,7 +7529,9 @@
           "published_utc": "2026-12-07T10:53:02+00:00",
           "title": "Max Verstappen hailed after \"very emotional\" Abu Dhabi win: \"Lump in my throat\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "62b750102a53ddb24a27d2c3",
@@ -7611,7 +7713,9 @@
           "published_utc": "2026-12-07T13:32:12+00:00",
           "title": "QUEEN: Belonging on the Other Side"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/features/commentary/queen-belonging-on-the-other-side"
     },
     {
       "id": "7de521b870332095766fffe1",
@@ -7648,12 +7752,12 @@
       "url": "https://rallyjournal.com/kalle-rovanpera-puts-on-a-stunning-display-but-his-next-stop-is-the-doctors",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Kalle Rovanperä made a winning return to the wheel of a rally car at the weekend. Artikkeli Kalle Rovanperä puts on a stunning display – but his next stop is the doctor’s julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Kalle Rovanperä made a winning return to the wheel of a rally car at the weekend.",
       "published_utc": "2026-12-07T09:46:25+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7661,11 +7765,15 @@
           "url": "https://rallyjournal.com/kalle-rovanpera-puts-on-a-stunning-display-but-his-next-stop-is-the-doctors",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:46:25+00:00",
           "title": "Kalle Rovanperä puts on a stunning display – but his next stop is the doctor’s"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T09:46:25+00:00",
+      "article_modified_raw": "2026-12-07T09:46:26+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "853c159597b6d44291f31b1e",
@@ -8538,12 +8646,12 @@
       "url": "https://autoracer.it/ferrari-vasseur-bilancio-2026-probabilmente-spinto-un-po-troppo-direzione-telaio",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "La Ferrari chiude il Mondiale al secondo posto tra i costruttori, ma con una domanda aperta in vista del 2027. Perché la SF-26, a tratti la macchina più veloce, ha faticato a ripetere quelle prestazioni da un circuito all’altro? Nel bilancio di fine stagione ad Abu Dhabi, Fred Vasseur è tornato anche sulle scelte fatte […] L'articolo Ferrari, Vasse",
+      "description": "Fred Vasseur fa il bilancio della Ferrari 2026: le scelte tra telaio e motore, i progressi di Hamilton e le priorità del progetto 679 per il 2027.",
       "published_utc": "2026-12-07T08:08:56+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8551,25 +8659,29 @@
           "url": "https://autoracer.it/ferrari-vasseur-bilancio-2026-probabilmente-spinto-un-po-troppo-direzione-telaio",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T08:08:56+00:00",
           "title": "Ferrari, Vasseur fa il bilancio del 2026: «Probabilmente abbiamo spinto un po’ troppo nella direzione del telaio»"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T08:08:56+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c184888c96bb846544054ab3",
       "topic": "WRC",
-      "title": "Impressions of Rallycross’ first World Cup",
+      "title": "Impressions of Rallycross&#8217; first World Cup",
       "url": "https://dirtfish.com/rallycross/impressions-of-rallycross-first-world-cup",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "It was worth the wait. The first ever Rallycross World Cup delivered an absolute masterclass from Johan Kristoffersson but, arguably, the even bigger winners were... Read more The post Impressions of Rallycross’ first World Cup appeared first on DirtFish .",
+      "description": "Rallycross – Johan Kristoffersson, Kevin Hansen and Sébastien Loeb were all deeply impressed by the event",
       "published_utc": "2026-12-07T14:58:33+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8577,11 +8689,15 @@
           "url": "https://dirtfish.com/rallycross/impressions-of-rallycross-first-world-cup",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:58:33+00:00",
-          "title": "Impressions of Rallycross’ first World Cup"
+          "title": "Impressions of Rallycross&#8217; first World Cup"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:58:33+00:00",
+      "article_modified_raw": "2026-12-07T14:58:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7562d287b946198df6b68bc1",
@@ -8670,12 +8786,12 @@
       "url": "https://rallyjournal.com/oliver-solbergs-lucky-escape-leaves-hyundai-boss-swearing",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Oliver Solberg is the star of the opening episode of the third season of More than Machine, the documentary series following the WRC. Artikkeli Oliver Solberg’s lucky escape leaves Hyundai boss swearing julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Oliver Solberg is the star of the opening episode of the third season of More than Machine, the documentary series following the WRC.",
       "published_utc": "2026-12-07T13:35:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8683,11 +8799,15 @@
           "url": "https://rallyjournal.com/oliver-solbergs-lucky-escape-leaves-hyundai-boss-swearing",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T13:35:00+00:00",
           "title": "Oliver Solberg’s lucky escape leaves Hyundai boss swearing"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T13:35:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8c836dd772beaa3a75dd10ae",
@@ -8776,12 +8896,12 @@
       "url": "https://www.wrcwings.tech/2026/12/07/the-hyundai-i20-n-rally2-evo-2027",
       "source": "WRCWings",
       "publisher": "WRCWings",
-      "description": "The Hyundai i20 N Rally2 EVO was announced by Hyundai last week, while development testing was still underway. Although based",
+      "description": "The Hyundai i20 N Rally2 EVO was announced by Hyundai last week, while development testing was still underway. Although based on the i20 N Rally2 platform, it i",
       "published_utc": "2026-12-07T14:24:59+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8789,11 +8909,15 @@
           "url": "https://www.wrcwings.tech/2026/12/07/the-hyundai-i20-n-rally2-evo-2027",
           "source": "WRCWings",
           "publisher": "WRCWings",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:24:59+00:00",
           "title": "The Hyundai i20 N Rally2 EVO 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:24:59+00:00",
+      "article_modified_raw": "2026-12-07T14:24:59+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7800f6e4b81dcfa97d6e70cb",
@@ -8901,7 +9025,9 @@
           "published_utc": "2026-12-07T10:49:15+00:00",
           "title": "F1分析｜マクラーレン勢が採用した1ストップ戦略が大正解！ 前が開けた後、性能劣化がゼロに。フェルスタッペンのオーバーテイクセンスもデータでわかる"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a30077b09fafce0947f7bc4c",
@@ -8981,7 +9107,9 @@
           "published_utc": "2026-12-07T09:03:08+00:00",
           "title": "マクラーレン、残り2周で優勝逃すもピット戦略に悔いなし「反省点があるとすれば決勝ではなく予選」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "249d6d2eabd557660a65a19c",
@@ -9007,7 +9135,9 @@
           "published_utc": "2026-12-07T08:20:17+00:00",
           "title": "フェルスタッペンの勝利を完璧なチームプレイで後押し？ メルセデス「レッドブルは、ハジャーを使ってうまく立ち回った……でもフェアプレイだ」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "28f71304c7907dfc15a04d30",
@@ -9139,7 +9269,9 @@
           "published_utc": "2026-12-07T03:25:16+00:00",
           "title": "ピアストリ、最終戦で今季初優勝のチャンス到来……しかしフェルスタッペンの前に散る。1ストップ作戦成功も「もう1周早くピットインしていれば」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/2026-f1-abu-dhabi-piastri-postrace-presser/10881152"
     },
     {
       "id": "a0195f82ae4ebeec00967018",
@@ -9217,7 +9349,9 @@
           "published_utc": "2026-12-07T00:39:11+00:00",
           "title": "時には50〜60km/hも遅いこともあった……フェルナンド・アロンソ、AMR26での最終戦を終え安堵「この学びを活かし、来季の開幕までに問題を解決したい」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "03983d795f07c41f6623339f",
@@ -10171,9 +10305,9 @@
       "description": "Check out the driver ratings from the 2026 F1 Abu Dhabi Grand Prix - the final round of the season.",
       "published_utc": "2026-12-07T12:15:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10181,11 +10315,15 @@
           "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-driver-ratings-who-starred-to-end-the-season-on-a-high",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T12:15:00+00:00",
           "title": "2026 F1 Abu Dhabi Grand Prix - Driver Ratings: Who starred to end the season on a high?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T13:15:00+01:00",
+      "article_modified_raw": "2026-12-07T18:32:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2d828f03a9df27a578bf5e44",
@@ -10257,9 +10395,9 @@
       "description": "McLaren is considering a Right of Review following a painful Abu Dhabi penalty, costing the team $10 million.",
       "published_utc": "2026-12-07T09:40:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10267,11 +10405,15 @@
           "url": "https://racingnews365.com/why-mclaren-f1-right-of-review-would-be-logical-after-penalty-pain",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:40:00+00:00",
           "title": "Why McLaren F1 Right of Review would be logical after penalty pain"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T10:40:00+01:00",
+      "article_modified_raw": "2026-12-07T18:31:40+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7adf3aca66de7345c41641a7",
@@ -10283,9 +10425,9 @@
       "description": "McLaren lost out on third in the constructors' after a decision was handed down by the Abu Dhabi Grand Prix stewards.",
       "published_utc": "2026-12-07T08:50:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10293,11 +10435,15 @@
           "url": "https://racingnews365.com/zak-brown-issues-statement-after-mclaren-stripped-of-third-in-f1-championship",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T08:50:00+00:00",
           "title": "Zak Brown issues statement after McLaren stripped of third in F1 championship"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T09:50:00+01:00",
+      "article_modified_raw": "2026-12-07T10:55:04+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "892c1013fce11f0f8d6709ae",
@@ -10361,9 +10507,9 @@
       "description": "Charles Leclerc and Lewis Hamilton were engaged in good sportsmanship at the final round in Abu Dhabi.",
       "published_utc": "2026-12-07T07:10:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10371,11 +10517,15 @@
           "url": "https://racingnews365.com/charles-leclerc-voices-lewis-hamilton-relief-it-would-have-been-a-pain",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T07:10:00+00:00",
           "title": "Charles Leclerc voices Lewis Hamilton relief: 'It would have been a pain'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T08:10:00+01:00",
+      "article_modified_raw": "2026-12-07T08:15:27+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "85db87946f4e6a898c3dbadf",
@@ -11872,7 +12022,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Full F1 2027 entry fees revealed PlanetF1",
-      "published_utc": "2026-12-07T07:48:25+00:00",
+      "published_utc": "2026-12-07T13:41:15+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11885,7 +12035,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T07:48:25+00:00",
+          "published_utc": "2026-12-07T13:41:15+00:00",
           "title": "Full F1 2027 entry fees revealed - PlanetF1"
         }
       ]
@@ -11924,7 +12074,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Charles Leclerc raises worrying aspect to Ferrari’s ‘underwhelming’ end to F1 2026 PlanetF1",
-      "published_utc": "2026-12-07T13:29:41+00:00",
+      "published_utc": "2026-12-07T14:41:16+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11937,7 +12087,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T13:29:41+00:00",
+          "published_utc": "2026-12-07T14:41:16+00:00",
           "title": "Charles Leclerc raises worrying aspect to Ferrari’s ‘underwhelming’ end to F1 2026 - PlanetF1"
         }
       ]
@@ -12002,7 +12152,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "FIA reaches final Abu Dhabi Grand Prix decision after investigation PlanetF1",
-      "published_utc": "2026-12-07T08:24:56+00:00",
+      "published_utc": "2026-12-07T08:41:18+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12015,7 +12165,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T08:24:56+00:00",
+          "published_utc": "2026-12-07T08:41:18+00:00",
           "title": "FIA reaches final Abu Dhabi Grand Prix decision after investigation - PlanetF1"
         }
       ]
@@ -12054,7 +12204,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Liam Lawson makes ‘stupid’ admission after Abu Dhabi GP penalty PlanetF1",
-      "published_utc": "2026-12-07T01:12:14+00:00",
+      "published_utc": "2026-12-07T02:41:16+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12067,7 +12217,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T01:12:14+00:00",
+          "published_utc": "2026-12-07T02:41:16+00:00",
           "title": "Liam Lawson makes ‘stupid’ admission after Abu Dhabi GP penalty - PlanetF1"
         }
       ]
@@ -12106,7 +12256,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neuer Honda-SUV bekommt ungewöhnlichen Hybrid-Antrieb Auto Motor und Sport",
-      "published_utc": "2026-12-07T14:01:41+00:00",
+      "published_utc": "2026-12-07T06:13:22+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12119,7 +12269,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T14:01:41+00:00",
+          "published_utc": "2026-12-07T06:13:22+00:00",
           "title": "Neuer Honda-SUV bekommt ungewöhnlichen Hybrid-Antrieb - Auto Motor und Sport"
         }
       ]
@@ -12158,7 +12308,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Mercedes C 63 AMG elektrisch: Strom-Klatsche für den elektrischen M3 Auto Motor und Sport",
-      "published_utc": "2026-12-07T11:21:24+00:00",
+      "published_utc": "2026-12-07T05:32:08+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12171,34 +12321,8 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T11:21:24+00:00",
+          "published_utc": "2026-12-07T05:32:08+00:00",
           "title": "Mercedes C 63 AMG elektrisch: Strom-Klatsche für den elektrischen M3 - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "f2d43c64cfc35c79bfeb02b1",
-      "topic": "F1",
-      "title": "VW prüft für ID Golf Einsatz von China-Elektronik - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR21rU3JDc1lQOXJFOFBkU0VOSXpyTjZxdVY1T2dLU2N1OFlfRVdEWDJvUkVwTWJNeG5VanFVU083QlY0V0U2V05mTzBKNkxKdXZDSE5hOXZJelFYTHVYNTNmaXR6N1RNcE1LTGJMRDlEdUxmdV81aHNKN2ZFUEVRTmZ6M0lVZDlJSWlBVmRUc2ZZTUk?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "VW prüft für ID Golf Einsatz von China-Elektronik Auto Motor und Sport",
-      "published_utc": "2026-12-07T12:34:09+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR21rU3JDc1lQOXJFOFBkU0VOSXpyTjZxdVY1T2dLU2N1OFlfRVdEWDJvUkVwTWJNeG5VanFVU083QlY0V0U2V05mTzBKNkxKdXZDSE5hOXZJelFYTHVYNTNmaXR6N1RNcE1LTGJMRDlEdUxmdV81aHNKN2ZFUEVRTmZ6M0lVZDlJSWlBVmRUc2ZZTUk?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:34:09+00:00",
-          "title": "VW prüft für ID Golf Einsatz von China-Elektronik - Auto Motor und Sport"
         }
       ]
     },
@@ -12210,7 +12334,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Insolvenzverkauf bei Autohaus König – nicht alles sind Schnäppchen Auto Motor und Sport",
-      "published_utc": "2026-12-07T12:36:38+00:00",
+      "published_utc": "2026-12-07T04:34:09+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12223,7 +12347,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:36:38+00:00",
+          "published_utc": "2026-12-07T04:34:09+00:00",
           "title": "Insolvenzverkauf bei Autohaus König – nicht alles sind Schnäppchen - Auto Motor und Sport"
         }
       ]
@@ -12288,7 +12412,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "MG stoppt Verbrennerproduktion: Dieser große Markt ist betroffen Auto Motor und Sport",
-      "published_utc": "2026-12-07T14:34:09+00:00",
+      "published_utc": "2026-12-07T14:21:42+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12301,7 +12425,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T14:34:09+00:00",
+          "published_utc": "2026-12-07T14:21:42+00:00",
           "title": "MG stoppt Verbrennerproduktion: Dieser große Markt ist betroffen - Auto Motor und Sport"
         }
       ]
@@ -12314,7 +12438,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Spähpanzer Ajax: Irre Mängel-Liste beim Pannen-Panzer Auto Motor und Sport",
-      "published_utc": "2026-12-07T12:06:31+00:00",
+      "published_utc": "2026-12-07T08:36:42+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -12327,7 +12451,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:06:31+00:00",
+          "published_utc": "2026-12-07T08:36:42+00:00",
           "title": "Spähpanzer Ajax: Irre Mängel-Liste beim Pannen-Panzer - Auto Motor und Sport"
         }
       ]
@@ -12355,6 +12479,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T00:20:43+00:00",
           "title": "Dacia Bigster 4 WD mit H&R Höherlegungsfedern - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "20f9fa9d1822be0d2885c827",
+      "topic": "F1",
+      "title": "Formel 1: Mike Krack verlässt Aston Martin: Wird ein Ex-Audi-Mann sein Nachfolger? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVAzZE14RUpTblQ5eVBNQldpVkFISVdlbmIyM1ZzWkVIOU9ZX1ZjdldUX3FRX201MV9kRGd6MVNrY093ejJjVVIya2dTUXpVNWRpYkpBV1BpbUdybGx3RXdYUzVZMlZkSnQ4V3BQekxHWk45eXVaMkVwc2tyRUd1bHR2Si0wUQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Formel 1: Mike Krack verlässt Aston Martin: Wird ein Ex-Audi-Mann sein Nachfolger? Auto Motor und Sport",
+      "published_utc": "2026-12-07T04:41:51+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVAzZE14RUpTblQ5eVBNQldpVkFISVdlbmIyM1ZzWkVIOU9ZX1ZjdldUX3FRX201MV9kRGd6MVNrY093ejJjVVIya2dTUXpVNWRpYkpBV1BpbUdybGx3RXdYUzVZMlZkSnQ4V3BQekxHWk45eXVaMkVwc2tyRUd1bHR2Si0wUQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T04:41:51+00:00",
+          "title": "Formel 1: Mike Krack verlässt Aston Martin: Wird ein Ex-Audi-Mann sein Nachfolger? - Auto Motor und Sport"
         }
       ]
     },
@@ -12797,6 +12947,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T09:00:00+00:00",
           "title": "Martins outlines ‘big hopes’ for 2027 after signing with Aston Martin - FIA WEC"
+        }
+      ]
+    },
+    {
+      "id": "8463c0cb0086b2aba8d1d365",
+      "topic": "F1",
+      "title": "‘Absolutely not’ – Max Verstappen to miss post-season test after 2026 rules rant - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVJhN0w5bWd4Rnh3N2lUQlBXRkhJS1Bmc2dSeElNZWpyeHA2YXRMXzR1UnNVa2tfTUM5YmUweGk5NjVhclhGRGZZNTNfbTY4bHl2cDNTTHpKUG5DeVBjYjU2X3BxbjRBeEs3RDl2UEhZV2YwZ2JFOENnM1pGSVNMOQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "‘Absolutely not’ – Max Verstappen to miss post-season test after 2026 rules rant PlanetF1",
+      "published_utc": "2026-12-07T13:06:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVJhN0w5bWd4Rnh3N2lUQlBXRkhJS1Bmc2dSeElNZWpyeHA2YXRMXzR1UnNVa2tfTUM5YmUweGk5NjVhclhGRGZZNTNfbTY4bHl2cDNTTHpKUG5DeVBjYjU2X3BxbjRBeEs3RDl2UEhZV2YwZ2JFOENnM1pGSVNMOQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:06:13+00:00",
+          "title": "‘Absolutely not’ – Max Verstappen to miss post-season test after 2026 rules rant - PlanetF1"
         }
       ]
     }

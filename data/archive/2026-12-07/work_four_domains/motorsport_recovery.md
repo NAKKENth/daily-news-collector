@@ -1,5 +1,5 @@
 # motorsport | 2026-12-07 JST | 見逃し回収
-生成 2026-12-07T21:25:09+00:00 / 候補 275件
+生成 2026-12-07T22:15:38+00:00 / 候補 275件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -13,7 +13,7 @@ R0074 Ayumu Iwasa, Red Bull, Yas Marina, 2026 | RaceFans | 12/04 22:35 discovery
 R0050 Red Bull and McLaren locked in $95 million championship battle | PlanetF1 | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0023 Revealed: The top 10 drivers with the most F1 points without winning a race | PlanetF1 | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 R0033 「サーキットから直接行ったし……」ひとりチームウェアで恒例ディナーへ／記念撮影は岩佐がセンター【F1 SNSまとめ】 | autosport web | 12/05 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
-R0020 Abu Dhabi GP: Max Verstappen shares emotional farewell to race engineer as he wins Abu Dhabi GP | Sky Sports | 12/06 23:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0019 Abu Dhabi GP: Max Verstappen shares emotional farewell to race engineer as he wins Abu Dhabi GP | Sky Sports | 12/06 23:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0010 F1 Abu Dhabi GP: Qualifying and final practice updates, results, stream and highlights from final Formula 1 round of 2026 at Yas Marina Circuit | Sky Sports | 12/06 00:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 ### IndyCar
 R0193 2026 nhra championship | RACER - Racing News | 12/01 08:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
@@ -127,6 +127,7 @@ R0031 Charles Leclerc, Ferrari, Yas Marina, 2026 | RaceFans | 12/05 01:38 discov
 R0022 F1 2026: Head-to-head qualifying statistics between teammates | PlanetF1 | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 R0021 Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage | Formula 1 | 12/05 21:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 R0030 George Russell, Mercedes, Yas Marina, 2026 | RaceFans | 12/05 00:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0020 McLaren News & Rumours | PlanetF1 | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 R0005 2026 ABU DHABI GRAND PRIX | Federation Internationale de l'Automobile | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06 | 調査束 v03:c99762429b14
 R0001 2026 YAS MARINA EVENT | Federation Internationale de l'Automobile | 12/06 23:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0006 Abu Dhabi Grand Prix - Race highlights | Sky Sports | 12/06 23:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
@@ -134,7 +135,6 @@ R0002 Betting mistakes to avoid at the Abu Dhabi Grand Prix | Formula 1 | 12/06 
 R0009 F1: Ted Kravitz's lowdown on what to get excited about in 2027! | Sky Sports | 12/06 21:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0008 Formula One: Stefano Domenicali on what to look forward to next season | Sky Sports | 12/06 20:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0003 Ladies Footwear | F1 Store | 12/06 15:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
-R0018 McLaren News & Rumours | PlanetF1 | 12/06 22:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0011 Pep Guardiola makes appearance at Abu Dhabi GP | Sky Sports | 12/06 23:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0004 Start, Yas Marina, 2026 | RaceFans | 12/06 23:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 ### WEC
@@ -242,7 +242,7 @@ R0045 【写真2】メルセデスW17通常のリヤウイング | autosport web
 R0047 ファナテックがグランツーリスモ公式ステアリングを継続。ポリフォニー・デジタルとのパートナーシップ更新 | autosport web | 12/04 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0041 ランボルギーニとグラッサーが13年間の共闘に終止符。通算36勝、スパやデイトナなどで歴史的勝利 | autosport web | 12/04 17:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0048 選手権3位を争うマクラーレンのノリスが初日トップ、レッドブルは僅差でフェルスタッペン2番手／F1アブダビGP FP2 | autosport web | 12/04 23:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0019 【写真4】セルジオ・ペレス（キャデラック） | autosport web | 12/06 23:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0018 【写真4】セルジオ・ペレス（キャデラック） | autosport web | 12/06 23:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 
 ## audit (53)
 ### WRC

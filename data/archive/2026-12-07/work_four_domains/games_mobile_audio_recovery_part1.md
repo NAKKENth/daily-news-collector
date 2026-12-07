@@ -1,5 +1,5 @@
 # games_mobile_audio | 2026-12-07 JST | 見逃し回収
-生成 2026-12-07T21:25:09+00:00 / 候補 394件
+生成 2026-12-07T22:15:38+00:00 / 候補 396件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -22,74 +22,75 @@ R0063 Retro UI - complete retro HUD suite for Assetto Corsa - Updates | overtake
 ### handhelds
 R0103 ANBERNIC's RG DDS unboxing shows a second screen that’s actually useful | Android Authority | 12/03 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 ### smartphones
-R0312 Android 17 now lets you customize Advanced Protection and pause it for three hours | Android Authority | 12/02 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0314 Android 17 now lets you customize Advanced Protection and pause it for three hours | Android Authority | 12/02 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
 R0007 Use Claude with iOS apps | Claude Help Center | Claude Help Center | 12/02 04:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
 R0005 Carrier-locked Galaxy A25 5G models are now getting Android 17-based One UI 9 in the US | Android Authority | 12/03 17:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 R0006 Will the Galaxy S27 Pro have a 10MP or 12MP zoom camera? New leak says both | Android Authority | 12/03 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
 ### azur_lane
 R0138 アズールレーン | azurlane.jp | 12/02 03:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
 ### wired
-R0369 Grado HP100 SE Headphones w/ Extra cushions! | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0380 HiFi & Headphone Audio Meetup of Silicon Valley, Jan 22, 2027 | Head-Fi.org | 11/30 01:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0391 iBasso AMP18 Balanced Amp Card for DX340(DX300,DX320) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0368 Lampizator Golden Atlantic TRP Balanced E11P | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0350 Crinear Nightfall IEM | Head-Fi.org | 12/01 03:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0361 How useful are IEM graphs if you have not tried the fit? | Head-Fi.org | 12/01 08:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0354 Putting a pair of speakers inside your headphones with EffectDeck, IR Reverb and BRIR! | Audio Science Review (ASR) Forum | 12/01 20:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01 | 調査束 v03:55fe9f1be235
-R0355 The BEST Sound of Your LIFE! 6 TOTAL Audiophile Headphones to Buy NOW in 2026 | Head-Fi.org | 12/01 05:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0330 Cayin iHA-8 - Class A Discrete Headphone Amplifier | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0295 Shop ear cushions for QuietComfort Headphones (2nd Gen). Restore comfort and fit with this replacement kit. Order now and get free shipping. | Bose | 12/03 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03 | 調査束 v03:53706ed47c49
-R0255 Headphones extender with no quality losses | Head-Fi.org | 12/04 15:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0249 Woo Audio WA24 Headphone Amp | Head-Fi.org | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0371 Grado HP100 SE Headphones w/ Extra cushions! | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0382 HiFi & Headphone Audio Meetup of Silicon Valley, Jan 22, 2027 | Head-Fi.org | 11/30 01:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0393 iBasso AMP18 Balanced Amp Card for DX340(DX300,DX320) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0370 Lampizator Golden Atlantic TRP Balanced E11P | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0352 Crinear Nightfall IEM | Head-Fi.org | 12/01 03:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0363 How useful are IEM graphs if you have not tried the fit? | Head-Fi.org | 12/01 08:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0356 Putting a pair of speakers inside your headphones with EffectDeck, IR Reverb and BRIR! | Audio Science Review (ASR) Forum | 12/01 20:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01 | 調査束 v03:55fe9f1be235
+R0357 The BEST Sound of Your LIFE! 6 TOTAL Audiophile Headphones to Buy NOW in 2026 | Head-Fi.org | 12/01 05:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0332 Cayin iHA-8 - Class A Discrete Headphone Amplifier | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0297 Shop ear cushions for QuietComfort Headphones (2nd Gen). Restore comfort and fit with this replacement kit. Order now and get free shipping. | Bose | 12/03 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03 | 調査束 v03:53706ed47c49
+R0257 Headphones extender with no quality losses | Head-Fi.org | 12/04 15:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0250 Woo Audio WA24 Headphone Amp | Head-Fi.org | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 R0235 Dunu DN142 IEMs 1DD+4BA+2MP | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0232 Sennheiser HD 560S – Open-Back Headphones for Accurate Sound | eu.sennheiser-hearing.com | 12/06 12:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 ### portable_dac
-R0379 DAC Advice Please | Audio Science Review (ASR) Forum | 11/30 19:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0374 DAC Advice Please | Page 2 | Audio Science Review (ASR) Forum | 11/30 19:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0373 DAC Advice Please | Page 3 | Audio Science Review (ASR) Forum | 11/30 19:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0364 dac-amp | Audio Science Review (ASR) Forum | 12/01 03:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0307 XDUOO XQ-60 DAC & FM/AM-radio with Bluetooth: measurements and review | Audio Science Review (ASR) Forum | 12/02 23:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0286 FiiO Presents M25 and M25 R2R Flagship-Tier AKM & R2R DAC Android Hi-Res Audio Players | HiFiGo | 12/04 17:48 article_metadata | https://hifigo.com/blogs/news/fiio-presents-m25-and-m25-r2r-flagship-tier-akm-r2r-dac-android-hi-res-audio-players | 元の日付 2026-12-04
-R0253 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0257 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0281 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0266 New Purifi DAC | Page 10 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0265 New Purifi DAC | Page 11 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0259 New Purifi DAC | Page 12 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0258 New Purifi DAC | Page 13 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0254 New Purifi DAC | Page 14 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0268 New Purifi DAC | Page 5 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0270 New Purifi DAC | Page 6 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0269 New Purifi DAC | Page 7 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0267 New Purifi DAC | Page 8 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0271 New Purifi DAC | Page 9 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0237 Purifi dac coming | Audio Science Review (ASR) Forum | 12/05 00:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0381 DAC Advice Please | Audio Science Review (ASR) Forum | 11/30 19:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0376 DAC Advice Please | Page 2 | Audio Science Review (ASR) Forum | 11/30 19:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0375 DAC Advice Please | Page 3 | Audio Science Review (ASR) Forum | 11/30 19:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0366 dac-amp | Audio Science Review (ASR) Forum | 12/01 03:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0309 XDUOO XQ-60 DAC & FM/AM-radio with Bluetooth: measurements and review | Audio Science Review (ASR) Forum | 12/02 23:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0288 FiiO Presents M25 and M25 R2R Flagship-Tier AKM & R2R DAC Android Hi-Res Audio Players | HiFiGo | 12/04 17:48 article_metadata | https://hifigo.com/blogs/news/fiio-presents-m25-and-m25-r2r-flagship-tier-akm-r2r-dac-android-hi-res-audio-players | 元の日付 2026-12-04
+R0255 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0259 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0283 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0268 New Purifi DAC | Page 10 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0267 New Purifi DAC | Page 11 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0261 New Purifi DAC | Page 12 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0260 New Purifi DAC | Page 13 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0256 New Purifi DAC | Page 14 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0270 New Purifi DAC | Page 5 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0272 New Purifi DAC | Page 6 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0271 New Purifi DAC | Page 7 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0269 New Purifi DAC | Page 8 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0273 New Purifi DAC | Page 9 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0238 Purifi dac coming | Audio Science Review (ASR) Forum | 12/05 00:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 ### tws
-R0371 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 08:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
-R0378 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
-R0387 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
-R0360 Noble Audio Noble 4 Universal IEMs (Acrylic Classic) – Complete Full Set | Head-Fi.org | 12/01 07:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0348 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/01 18:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0311 Adaptive noise cancelling with Smart Ambient | JBL UK | 12/02 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0309 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/02 04:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0329 Sennheiser MOMENTUM 4 Wireless – Pride Edition Headphones | eu.sennheiser-hearing.com | 12/02 03:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0323 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/02 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0291 Adaptive noise cancelling with Smart Ambient | JBL | 12/03 01:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0293 It’s official: Xiaomi 18 launches later this month with two 200MP cameras | Android Authority | 12/03 20:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
-R0285 Bowers & Wilkins Pi8 Earbuds | Head-Fi.org | 12/04 20:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0284 JBL Live 780NC | Wireless over-ear Noise Cancelling headphones | JBL | 12/04 22:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:65182d3cf2e4
-R0278 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/04 03:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
-R0263 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/04 21:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:f046bfd904f7
-R0243 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/05 16:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
-R0242 Sennheiser MOMENTUM True Wireless 5 – ANC-Ohrhörer | eu.sennheiser-hearing.com | 12/05 18:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0373 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 08:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
+R0380 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
+R0389 Adaptive Noise Cancelling with Smart Ambient | JBL | 11/30 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30 | 調査束 v03:7c55d31d4905
+R0362 Noble Audio Noble 4 Universal IEMs (Acrylic Classic) – Complete Full Set | Head-Fi.org | 12/01 07:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0350 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/01 18:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0313 Adaptive noise cancelling with Smart Ambient | JBL UK | 12/02 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0311 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/02 04:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0331 Sennheiser MOMENTUM 4 Wireless – Pride Edition Headphones | eu.sennheiser-hearing.com | 12/02 03:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0325 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/02 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0293 Adaptive noise cancelling with Smart Ambient | JBL | 12/03 01:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0295 It’s official: Xiaomi 18 launches later this month with two 200MP cameras | Android Authority | 12/03 20:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0287 Bowers & Wilkins Pi8 Earbuds | Head-Fi.org | 12/04 20:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0286 JBL Live 780NC | Wireless over-ear Noise Cancelling headphones | JBL | 12/04 22:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:65182d3cf2e4
+R0280 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/04 03:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0265 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/04 21:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:f046bfd904f7
+R0244 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/05 16:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0243 Sennheiser MOMENTUM True Wireless 5 – ANC-Ohrhörer | eu.sennheiser-hearing.com | 12/05 18:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
 R0230 [Webtoon] Your Galaxy Buds3(Pro), let's locate the missing earbuds | samsung.com | 12/06 21:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0233 Sennheiser ACCENTUM True Wireless – Hybrid ANC Earbuds | uk.sennheiser-hearing.com | 12/06 03:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 
-## direct (1)
+## direct (2)
 ### wired
-R0260 【ミニレビュー】仮想アースの小さな巨人。光城精工のスティック型「Crystal Ep-B」の驚きの効果 | PHILE WEB | 12/04 18:12 feed_published | http://www.phileweb.com/review/article/202612/07/6766.html | 元の日付 2026-12-04
+R0253 4K UHD BD『ノッティングヒルの恋人』、J・ロバーツと西ロンドンの輝きを焼きつけた名作！ 大画面で見るべき4K盤 | PHILE WEB | 12/04 20:42 feed_published | http://www.phileweb.com/review/column/202612/08/3252.html | 元の日付 2026-12-04
+R0262 【ミニレビュー】仮想アースの小さな巨人。光城精工のスティック型「Crystal Ep-B」の驚きの効果 | PHILE WEB | 12/04 18:12 feed_published | http://www.phileweb.com/review/article/202612/07/6766.html | 元の日付 2026-12-04
 
-## discovery (322)
+## discovery (323)
 ### racing_games
 R0186 #55 Ferrari 250 LM - BOAC 500 1967 1.1 | overtake.gg | 11/30 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
 R0220 2026 F4 Brazilian Championship skins for Formula RSS 4 2024 0.4 | overtake.gg | 11/30 13:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
@@ -234,7 +235,7 @@ R0012 Race Sound — Immersive Race Audio & GT4-Inspired Starting Presentation -
 R0010 Road Rash™: 30th Anniversary Edition | Steam | 12/06 07:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 R0019 Zero To South | Steam | 12/06 15:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
 ### emulators
-R0363 One of the best PS2 emulators on Android just copied the PS2's UI | Android Authority | 12/01 15:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0365 One of the best PS2 emulators on Android just copied the PS2's UI | Android Authority | 12/01 15:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
 R0001 BoxTiva STB Emulator | Microsoft Store | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 ### handhelds
 R0187 Acheris : Bell of the Forsaken | Steam | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
@@ -308,41 +309,39 @@ R0002 Galaxy S27 prices may have leaked, and the Pro looks dangerously close to 
 R0004 How do I change my audio output to my iPhone? | Microsoft Learn | 12/04 03:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 R0003 Pixel 11 buyers are receiving empty boxes and struggling to get refunds | Android Authority | 12/04 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
 ### wired
-R0367 [EU] Blue Hawaii SE RK50 new Tung Sol EL34B tubes | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0390 Audioquest NRG Y3 power cord (2m / 6'7") (purchased: Aug 2026) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0381 Cayin N6III with all 4 Boards and two cases | Head-Fi.org | 11/30 19:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0392 Closed: 🍇 xDuoo XD-05 + Plus AK4493EQ + 🍑 | Head-Fi.org | 11/30 05:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0382 EpicAudio Apocalypse - Limited to 33 units | Head-Fi.org | 11/30 23:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0365 Ice Lab Lumira | MusicTeck | 11/30 12:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0377 Intro post | Head-Fi.org | 11/30 15:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0370 Reviews by Ethan Green | Head-Fi.org | 11/30 12:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0372 RFT ECC81 12AT7 | Head-Fi.org | 11/30 19:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0386 TeddyPardo, linear power supply with very low noise, DC 15V (AC 220 - 240V, EU version) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0394 Unique Melody Multiverse Mentor | Head-Fi.org | 11/30 12:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0389 WireWorld Supernova 7 Toslink Optical Digital Cable (STO) 1m (3'4") | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0366 Xduoo ta 20 plus tube amp with psave 274b treasure and linlai tubes | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
-R0347 [PENDING] ZMF Atrium closed Maple wood | Head-Fi.org | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0338 Audma Brioso PHPA1 | Head-Fi.org | 12/01 04:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0340 Bushidokan | Head-Fi.org | 12/01 04:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0345 CanJam New York 2027 (March 13-14, 2027) | Head-Fi.org | 12/01 17:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0362 Chord mojo 2 bundle | Head-Fi.org | 12/01 09:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0336 Closed: 64 Audio u12t (pre 2025 version) | Head-Fi.org | 12/01 16:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0337 Closed: Fostex TH910 **SOLD** | Head-Fi.org | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0343 Feedback | Head-Fi.org | 12/01 21:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0339 Fiio M33 R2R | Head-Fi.org | 12/01 01:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0349 Kinera Loki - China Tuning | Head-Fi.org | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0341 MickeK | Head-Fi.org | 12/01 01:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0342 Steivia | Head-Fi.org | 12/01 18:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
-R0333 Audeze LCD 2.2 | Head-Fi.org | 12/02 09:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0316 Audeze LCD-XC | Head-Fi.org | 12/02 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0324 Bylundomy23 | Head-Fi.org | 12/02 06:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0321 Closed: HiFiMan HE 1000 Stealth, MINT | Head-Fi.org | 12/02 02:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0331 Closed: Schiit Valhalla 3 Silver w/ Extra Tubes | Head-Fi.org | 12/02 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0319 COPPER !! HIDIZS AP80 PRO MAX. Special Edition | Head-Fi.org | 12/02 13:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0326 CoryTSQ | Head-Fi.org | 12/02 02:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0322 Hidizs ap80 pro max grey | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0318 HIFIMAN SVANAR Wireless II Review | Headfonics | 12/02 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0334 Meze Strada | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0320 Reviews by VampireAudiophile | Head-Fi.org | 12/02 04:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0315 Rossi & Wing : Four Winds - Reviews | Head-Fi.org | 12/02 00:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
-R0325 s01us | Head-Fi.org | 12/02 11:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0369 [EU] Blue Hawaii SE RK50 new Tung Sol EL34B tubes | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0392 Audioquest NRG Y3 power cord (2m / 6'7") (purchased: Aug 2026) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0383 Cayin N6III with all 4 Boards and two cases | Head-Fi.org | 11/30 19:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0394 Closed: 🍇 xDuoo XD-05 + Plus AK4493EQ + 🍑 | Head-Fi.org | 11/30 05:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0384 EpicAudio Apocalypse - Limited to 33 units | Head-Fi.org | 11/30 23:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0367 Ice Lab Lumira | MusicTeck | 11/30 12:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0379 Intro post | Head-Fi.org | 11/30 15:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0372 Reviews by Ethan Green | Head-Fi.org | 11/30 12:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0374 RFT ECC81 12AT7 | Head-Fi.org | 11/30 19:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0388 TeddyPardo, linear power supply with very low noise, DC 15V (AC 220 - 240V, EU version) | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0396 Unique Melody Multiverse Mentor | Head-Fi.org | 11/30 12:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0391 WireWorld Supernova 7 Toslink Optical Digital Cable (STO) 1m (3'4") | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0368 Xduoo ta 20 plus tube amp with psave 274b treasure and linlai tubes | Head-Fi.org | 11/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-11-30
+R0349 [PENDING] ZMF Atrium closed Maple wood | Head-Fi.org | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0340 Audma Brioso PHPA1 | Head-Fi.org | 12/01 04:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0342 Bushidokan | Head-Fi.org | 12/01 04:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0347 CanJam New York 2027 (March 13-14, 2027) | Head-Fi.org | 12/01 17:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0364 Chord mojo 2 bundle | Head-Fi.org | 12/01 09:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0338 Closed: 64 Audio u12t (pre 2025 version) | Head-Fi.org | 12/01 16:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0339 Closed: Fostex TH910 **SOLD** | Head-Fi.org | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0345 Feedback | Head-Fi.org | 12/01 21:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0341 Fiio M33 R2R | Head-Fi.org | 12/01 01:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0351 Kinera Loki - China Tuning | Head-Fi.org | 12/01 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0343 MickeK | Head-Fi.org | 12/01 01:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0344 Steivia | Head-Fi.org | 12/01 18:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-01
+R0335 Audeze LCD 2.2 | Head-Fi.org | 12/02 09:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0318 Audeze LCD-XC | Head-Fi.org | 12/02 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0326 Bylundomy23 | Head-Fi.org | 12/02 06:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0323 Closed: HiFiMan HE 1000 Stealth, MINT | Head-Fi.org | 12/02 02:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0333 Closed: Schiit Valhalla 3 Silver w/ Extra Tubes | Head-Fi.org | 12/02 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0321 COPPER !! HIDIZS AP80 PRO MAX. Special Edition | Head-Fi.org | 12/02 13:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0328 CoryTSQ | Head-Fi.org | 12/02 02:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0324 Hidizs ap80 pro max grey | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0320 HIFIMAN SVANAR Wireless II Review | Headfonics | 12/02 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0336 Meze Strada | Head-Fi.org | 12/02 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02
+R0322 Reviews by VampireAudiophile | Head-Fi.org | 12/02 04:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-02

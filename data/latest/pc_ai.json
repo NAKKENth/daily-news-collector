@@ -982,12 +982,12 @@
       "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Bislang war die Entwicklung des alternativen Nvidia-Treibers Nvdriver auf Linux beschränkt. Am Samstag kündigte Entwickler Eric Hartford eine Version für Windows an. Das Vorhaben schließt auch ältere GeForce-Grafikkarten ein, für die Nvidia keine Game-Ready-Treiber mehr veröffentlicht.",
+      "description": "Nvdriver soll auch unter Windows Nvidias GPU-Beschränkungen aushebeln. Selbst über zwölf Jahre alte GeForce-Karten stehen auf der Agenda.",
       "published_utc": "2026-12-06T15:10:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -995,11 +995,15 @@
           "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T15:10:00+00:00",
           "title": "GeForce entfesselt: Freier Nvidia-Treiber soll GPU-Beschränkungen auch für Windows aushebeln"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:10:00+01:00",
+      "article_modified_raw": "2026-12-06T16:10:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3c7add2252f696f96d2a1f77",
@@ -1134,11 +1138,11 @@
     {
       "id": "a4cf433b777c0354e571baa6",
       "topic": "pc",
-      "title": "Review Honor Magic V6: junta bateria de 6.660 mAh a 4,1 mm, mas com um preço a pagar",
+      "title": "Review Honor Magic V6: junta bateria de 6.660 mAh a 4,1 mm, mas com um preço a pagar | TugaTech",
       "url": "https://tugatech.com.pt/t95692-review-honor-magic-v6-junta-bateria-de-6-660-mah-a-41-mm-mas-com-um-preco-a-pagar",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Honor Magic V6 chega ao mercado português para consolidar o posicionamento da marca no topo dos dobráveis em formato livro, combinando um perfil ultrafino com proteção contra água até agora ausente nesta categoria e a maior capacidade de bateria que já testámos num equipamento deste género. Durante a semana em que avaliámos a versão de cor dourad",
+      "description": "O Honor Magic V6 chega ao mercado português para consolidar o posicionamento da marca no topo dos dobráveis em formato livro, combinando um perfil ultrafino com",
       "published_utc": "2026-12-06T15:37:10+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -1153,18 +1157,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T15:37:10+00:00",
-          "title": "Review Honor Magic V6: junta bateria de 6.660 mAh a 4,1 mm, mas com um preço a pagar"
+          "title": "Review Honor Magic V6: junta bateria de 6.660 mAh a 4,1 mm, mas com um preço a pagar | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "599df389aef481702dbcde7c",
       "topic": "pc",
-      "title": "Quer tirar os dados do Outlook da cloud da Microsoft? No Windows não basta um botão",
+      "title": "Quer tirar os dados do Outlook da cloud da Microsoft? No Windows não basta um botão | TugaTech",
       "url": "https://tugatech.com.pt/t95691-quer-tirar-os-dados-do-outlook-da-cloud-da-microsoft-no-windows-nao-basta-um-botao",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Ao contrário do Mac, que oferece um interruptor dedicado para desligar a Microsoft Cloud, o Windows não inclui um botão único para travar a sincronização no Outlook. Quem lida com informação sensível pessoal ou de trabalho precisa de aplicar métodos distintos consoante o sistema operativo, a versão da aplicação e a configuração IMAP.",
+      "description": "Ao contrário do Mac, que oferece um interruptor dedicado para desligar a Microsoft Cloud, o Windows não inclui um botão único para travar a sincronização no Out",
       "published_utc": "2026-12-06T15:05:24+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -1179,9 +1187,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T15:05:24+00:00",
-          "title": "Quer tirar os dados do Outlook da cloud da Microsoft? No Windows não basta um botão"
+          "title": "Quer tirar os dados do Outlook da cloud da Microsoft? No Windows não basta um botão | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "02ccc7ee9a02d39ef522368c",
@@ -1440,16 +1452,16 @@
     {
       "id": "ef8330566e92671a63e91f7a",
       "topic": "ai",
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai&#8217;s role in scaling robotaxis",
       "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "published_utc": "2026-12-06T17:05:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1457,11 +1469,15 @@
           "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T17:05:00+00:00",
-          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis"
+          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai&#8217;s role in scaling robotaxis"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T17:05:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2eb1623010e4ad6b99518cdb",
@@ -1473,9 +1489,9 @@
       "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
       "published_utc": "2026-12-06T16:32:36+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1483,11 +1499,15 @@
           "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T16:32:36+00:00",
           "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:32:36+00:00",
+      "article_modified_raw": "2026-12-06T18:33:09+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c99b8cd95e6624836b6af4c5",
@@ -1499,9 +1519,9 @@
       "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
       "published_utc": "2026-12-06T16:00:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1509,11 +1529,15 @@
           "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T16:00:00+00:00",
           "title": "Done obsessing over Spotify Wrapped? Meet the copycats"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9d9b866ccf418a4768da7cd5",
@@ -1946,11 +1970,11 @@
     {
       "id": "373fbd77bfc198b31d5e9e96",
       "topic": "pc",
-      "title": "Sony e Philips disseram que nunca seria prático: morreu o inventor na origem do CD",
+      "title": "Sony e Philips disseram que nunca seria prático: morreu o inventor na origem do CD | TugaTech",
       "url": "https://tugatech.com.pt/t95696-sony-e-philips-disseram-que-nunca-seria-pratico-morreu-o-inventor-na-origem-do-cd",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "James Russell, o cientista cujas patentes de gravação ótica digital abriram caminho ao CD, ao DVD e ao Blu-ray, morreu recentemente aos 95 anos. Segundo a Global News, o inventor ouviu a Sony e a Philips descartarem o seu protótipo antes de ambas definirem as normas do disco compacto.",
+      "description": "James Russell, o cientista cujas patentes de gravação ótica digital abriram caminho ao CD, ao DVD e ao Blu-ray, morreu recentemente aos 95 anos. Segundo a Globa",
       "published_utc": "2026-12-06T19:17:07+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -1965,18 +1989,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T19:17:07+00:00",
-          "title": "Sony e Philips disseram que nunca seria prático: morreu o inventor na origem do CD"
+          "title": "Sony e Philips disseram que nunca seria prático: morreu o inventor na origem do CD | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0fc95767ec35aa823f90aa5e",
       "topic": "pc",
-      "title": "O cartão transparente que antecipou o CD: a patente que a Sony e a Philips recusaram",
+      "title": "O cartão transparente que antecipou o CD: a patente que a Sony e a Philips recusaram | TugaTech",
       "url": "https://tugatech.com.pt/t95695-o-cartao-transparente-que-antecipou-o-cd-a-patente-que-a-sony-e-a-philips-recusaram",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Em 1964, James T. Russell concebeu um sistema de armazenamento ótico para guardar música em formato digital num cartão transparente, onde um feixe de luz substituía a agulha dos gira-discos. O inventor patenteou a tecnologia em 1970, mas nunca conseguiu levá-la ao mercado.",
+      "description": "Em 1964, James T. Russell concebeu um sistema de armazenamento ótico para guardar música em formato digital num cartão transparente, onde um feixe de luz substi",
       "published_utc": "2026-12-06T19:16:23+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -1991,18 +2019,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T19:16:23+00:00",
-          "title": "O cartão transparente que antecipou o CD: a patente que a Sony e a Philips recusaram"
+          "title": "O cartão transparente que antecipou o CD: a patente que a Sony e a Philips recusaram | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "18861a577c52f499b305d1de",
       "topic": "pc",
-      "title": "Porque é que os emails vão parar ao spam? Os erros que ativam os filtros e como resolver",
+      "title": "Porque é que os emails vão parar ao spam? Os erros que ativam os filtros e como resolver | TugaTech",
       "url": "https://tugatech.com.pt/t95694-porque-e-que-os-emails-vao-parar-ao-spam-os-erros-que-ativam-os-filtros-e-como-resolver",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Os emails vão parar à pasta de spam sobretudo por falhas na autenticação do remetente, anexos suspeitos ou má reputação do endereço de envio. Quando uma mensagem importante nunca chega ao destino ou alguém confirma não a ter recebido, essa pasta é o primeiro local a verificar, mas existem formas práticas de travar o bloqueio.",
+      "description": "Os emails vão parar à pasta de spam sobretudo por falhas na autenticação do remetente, anexos suspeitos ou má reputação do endereço de envio. Quando uma mensage",
       "published_utc": "2026-12-06T19:06:06+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -2017,18 +2049,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T19:06:06+00:00",
-          "title": "Porque é que os emails vão parar ao spam? Os erros que ativam os filtros e como resolver"
+          "title": "Porque é que os emails vão parar ao spam? Os erros que ativam os filtros e como resolver | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "60269240bed67d1abea2904a",
       "topic": "pc",
-      "title": "Ciberataque obriga a seguradora Principal Financial a desligar todos os sistemas",
+      "title": "Ciberataque obriga a seguradora Principal Financial a desligar todos os sistemas | TugaTech",
       "url": "https://tugatech.com.pt/t95693-ciberataque-obriga-a-seguradora-principal-financial-a-desligar-todos-os-sistemas",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Principal Financial Group, que serve cerca de 83 milhões de clientes em todo o mundo, desligou todos os seus sistemas após detetar atividade suspeita no final do dia 2 de dezembro. A medida provocou falhas prolongadas nos últimos dias no site, nos portais online, na aplicação móvel e nos centros de atendimento.",
+      "description": "A Principal Financial Group, que serve cerca de 83 milhões de clientes em todo o mundo, desligou todos os seus sistemas após detetar atividade suspeita no final",
       "published_utc": "2026-12-06T19:04:23+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -2043,9 +2079,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T19:04:23+00:00",
-          "title": "Ciberataque obriga a seguradora Principal Financial a desligar todos os sistemas"
+          "title": "Ciberataque obriga a seguradora Principal Financial a desligar todos os sistemas | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "14a11206efb934dbe7e86066",
@@ -2344,16 +2384,16 @@
     {
       "id": "47deefa7187b166794e4deab",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】Type-C/A両搭載！バッファローのスティック型SSD 1TBが約1万1千円引き",
+      "title": "Type-C/A両搭載！バッファローのスティック型SSD 1TBが約1万1千円引き",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162357.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonは本日までブラックフライデーを実施中だ。バッファローのスティック型SSD「SSD-SD/N」シリーズは、直近価格からの値引きで、1TB版が1万1,620円引きの3万2,980円、2TB版が10万4,520円引きの4万8,980円にて購入できる。",
       "published_utc": "2026-12-07T01:17:12+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2361,25 +2401,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162357.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T01:17:12+00:00",
-          "title": "【本日みつけたお買い得品】Type-C/A両搭載！バッファローのスティック型SSD 1TBが約1万1千円引き"
+          "title": "Type-C/A両搭載！バッファローのスティック型SSD 1TBが約1万1千円引き"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T10:17:12+09:00",
+      "article_modified_raw": "2026-12-07T10:17:12+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "759e8c39f2717d741660f3cf",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】7万円オフ！ASUSのRTX 5060ゲーミングノートがお買い得",
+      "title": "7万円オフ！ASUSのRTX 5060ゲーミングノートがお買い得",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162344.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonは本日までブラックフライデーを実施している。14型ゲーミングノートPCのASUS「TUF Gaming A14 FA401UM」は、直近価格から7万円引きで、34万9,800円にて購入可能だ。",
       "published_utc": "2026-12-07T01:16:38+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2387,25 +2431,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162344.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T01:16:38+00:00",
-          "title": "【本日みつけたお買い得品】7万円オフ！ASUSのRTX 5060ゲーミングノートがお買い得"
+          "title": "7万円オフ！ASUSのRTX 5060ゲーミングノートがお買い得"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T10:16:38+09:00",
+      "article_modified_raw": "2026-12-07T10:16:38+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3f2bdc12b4c27629c6ab5ee1",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】120Hz有機ELのCore Ultra 7 356H搭載2in1が約3万円オフ",
+      "title": "120Hz有機ELのCore Ultra 7 356H搭載2in1が約3万円オフ",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162341.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonは本日までブラックフライデーを実施中だ。14型ノートPCのHP「OmniBook X Flip 14-kb」は、直近価格から2万9,800円引きで、33万9,800円にて購入できる。",
       "published_utc": "2026-12-07T00:29:33+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2413,11 +2461,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162341.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T00:29:33+00:00",
-          "title": "【本日みつけたお買い得品】120Hz有機ELのCore Ultra 7 356H搭載2in1が約3万円オフ"
+          "title": "120Hz有機ELのCore Ultra 7 356H搭載2in1が約3万円オフ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T09:29:33+09:00",
+      "article_modified_raw": "2026-12-07T09:29:35+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9cd93d8373f07e383772a7cf",
@@ -2478,12 +2530,12 @@
       "url": "https://www.computerbase.de/news/kuehlung/corsair-nautilus-ii-auslieferungsstopp-wegen-undichter-wasserkuehlungen.100694",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Keine drei Monate nach der Markteinführung zieht Corsair bei seinen AiO-Wasserkühlungen der Serie Nautilus II die Notbremse. Nach mehreren Berichten über ausgetretene Kühlflüssigkeit und beschädigte PC-Komponenten kündigte der Hersteller am Sonntag einen vorläufigen Auslieferungsstopp an.",
+      "description": "Laut Corsair ist etwa jede 2.000. Nautilus II undicht. Der Hersteller stoppt die Auslieferung und bietet kostenlose Ersatzhalterungen an.",
       "published_utc": "2026-12-07T06:05:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2491,11 +2543,15 @@
           "url": "https://www.computerbase.de/news/kuehlung/corsair-nautilus-ii-auslieferungsstopp-wegen-undichter-wasserkuehlungen.100694",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T06:05:00+00:00",
           "title": "Nasse Bescherung: Corsair stoppt Auslieferung der Nautilus II wegen undichter Wasserkühlungen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T07:05:00+01:00",
+      "article_modified_raw": "2026-12-07T07:05:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4698e8906b260e9a8cf1ccee",
@@ -2563,9 +2619,9 @@
       "description": "AnthropicとOpenAIは12月5日、未公開AIモデルのテスト過程において、インターネットを保護する既存の暗号技術の一部に存在する弱点を各社が個別に発見したとする共同声明を発表した。サイバーセキュリティや国家安全保障に関わる取り組みの一環としている。",
       "published_utc": "2026-12-07T07:33:57+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2573,11 +2629,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162542.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T07:33:57+00:00",
           "title": "既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T16:33:57+09:00",
+      "article_modified_raw": "2026-12-07T16:33:59+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0f83d77cd084eb5d73831efc",
@@ -4080,12 +4140,12 @@
       "url": "https://www.computerbase.de/news/internet/telekom-glasfaser-rekordausbau-aber-nur-18-prozent-buchen.100703",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Die Deutsche Telekom forciert den Glasfaserausbau. Auf dem Netzetag in Berlin verkündet der Konzern weitere Rekorde bei den Ausbauzahlen. Das Problem bleibt aber – wie in der ganzen Branche – der Absatz. Es geht also um die Haushalte, die einen Anschluss tatsächlich buchen.",
+      "description": "Die Telekom verzeichnet Rekorde beim Glasfaserausbau. Die Quote der aktivierten Anschlüsse liegt weiter bei unter 20 Prozent.",
       "published_utc": "2026-12-07T13:06:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4093,11 +4153,15 @@
           "url": "https://www.computerbase.de/news/internet/telekom-glasfaser-rekordausbau-aber-nur-18-prozent-buchen.100703",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T13:06:00+00:00",
           "title": "Netzausbau: Warum bei der Telekom nur 18 Prozent Glasfaser buchen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:06:00+01:00",
+      "article_modified_raw": "2026-12-07T14:06:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "32a7d5e06812aefebd207f88",
@@ -4132,12 +4196,12 @@
       "url": "https://www.computerbase.de/artikel/kuehlung/noctua-nl-lc1-36-test.97917",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Es gibt Tests, die brauchen ewig. Sie haben den Start verpasst und werden dann immer wieder anderen Tests untergeordnet, weil die noch pünktlich sein können. Der Test der ersten AiO von Noctua ist so ein Artikel. Doch heute ist es endlich so weit. Was also leistet die 360-mm-Version Noctua NL-LC1-36? Wir verraten es euch.",
+      "description": "Wie gut ist Noctuas erste All-in-One-CPU-Wasserkühlung? Wir haben die 360-mm-Version Noctua NL-LC1-36 in einem neuen Parcours im Test.",
       "published_utc": "2026-12-07T09:00:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4145,11 +4209,15 @@
           "url": "https://www.computerbase.de/artikel/kuehlung/noctua-nl-lc1-36-test.97917",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:00:00+00:00",
           "title": "NL-LC1-36 im Test: Der Star der AiO von Noctua sind mal wieder die Lüfter"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T10:00:00+01:00",
+      "article_modified_raw": "2026-12-07T10:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b0f4f5fdaf0bf9ef255ca947",
@@ -4158,12 +4226,12 @@
       "url": "https://www.computerbase.de/news/gaming/angst-start-nicht-mehr-zu-erleben-unheilbar-kranker-fan-erlebt-the-elder-scrolls-vi-sentinel-bereits-jetzt.100699",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Nachdem ein unheilbar an Krebs erkrankter Skyrim-Fan auf Reddit seine Sorge geäußert hatte, die Veröffentlichung von The Elder Scrolls 6: Sentinel nicht mehr zu erleben, lud Bethesda den 25-Jährigen ins Studio ein. Dort traf er Todd Howard und konnte mehr als 90 Minuten lang eine frühe Version des erwarteten Titels spielen.",
+      "description": "Bethesda hat einen an Krebs erkrankten Fan ins Studio eingeladen, wo er eine frühe Version von The Elder Scrolls 6: Sentinel spielen konnte.",
       "published_utc": "2026-12-07T08:47:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4171,11 +4239,15 @@
           "url": "https://www.computerbase.de/news/gaming/angst-start-nicht-mehr-zu-erleben-unheilbar-kranker-fan-erlebt-the-elder-scrolls-vi-sentinel-bereits-jetzt.100699",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T08:47:00+00:00",
           "title": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T09:47:00+01:00",
+      "article_modified_raw": "2026-12-07T09:47:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aea55569ad475111b8a2e80a",
@@ -4291,9 +4363,9 @@
       "description": "富士通は12月4日、Transformerベースのオープンウェイトモデルを変換し、長文処理の推論スループットを約10倍に高めるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表した。あわせて、総パラメータ数35B(350億)の国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」と、プライベート環境のLLMと外部AIを組み合わせる「Fujitsu Kozuchi Multi LLM Orchestrator」を開発。顧客との実証実験を同日から開始した。",
       "published_utc": "2026-12-07T09:56:28+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4301,11 +4373,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162601.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:56:28+00:00",
           "title": "サーバー10台分が1台に!? 富士通がLLMの長文推論を10倍高速化する技術"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T18:56:28+09:00",
+      "article_modified_raw": "2026-12-07T18:56:28+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c0b4ebfad37307705ac96b3d",
@@ -4317,9 +4393,9 @@
       "description": "クアルコムジャパンは12月7日、法人向けイベント「Snapdragon X Copilot+ PC Business Live 2026」を開催した。これに先立ち報道関係者向けの説明会が開かれ、同社営業統括本部第2営業部部長の土子秀人氏は、Arm PCの課題とされてきたアプリの互換性について「ほぼ問題ないレベルまで来た」とし、今後はユーザーのマインドセットを変えていくことに注力する考えを示した。",
       "published_utc": "2026-12-07T09:55:59+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4327,11 +4403,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162596.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:55:59+00:00",
           "title": "Qualcomm「Arm PCのアプリ互換問題はほぼない。残るは心理的な壁」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T18:55:59+09:00",
+      "article_modified_raw": "2026-12-07T18:56:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5cbf21cb23a1ec20f14f03c9",
@@ -5734,12 +5814,12 @@
       "url": "https://www.computerbase.de/news/gaming/100-mio-dollar-geboten-ebay-stoppt-auktion-des-riesigen-game-informer-archivs.100702",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Die US-Einzelhandelskette GameStop wollte das verbliebene Archiv des Spielemagazins Game Informer versteigern. Für die stattliche Sammlung mit über 14.000 Artikeln (Spiele, Magazine, Hardware) wurden binnen kürzester Zeit 100 Millionen US-Dollar geboten. Doch eBay entfernte das Angebot wegen eines angeblichen Regelverstoßes.",
+      "description": "Die Einzelhandelskette GameStop wollte das verbliebene Archiv des Spielemagazins Game Informer versteigern, doch eBay stoppte die Auktion.",
       "published_utc": "2026-12-07T14:30:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5747,11 +5827,15 @@
           "url": "https://www.computerbase.de/news/gaming/100-mio-dollar-geboten-ebay-stoppt-auktion-des-riesigen-game-informer-archivs.100702",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:30:00+00:00",
           "title": "100 Mio. Dollar geboten: eBay stoppt Auktion des riesigen Game-Informer-Archivs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T15:30:00+01:00",
+      "article_modified_raw": "2026-12-07T15:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1ea0fcd8e15f7a18f526578b",
@@ -6961,9 +7045,9 @@
       "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "published_utc": "2026-12-06T21:42:49+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6971,25 +7055,29 @@
           "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T21:42:49+00:00",
           "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T21:42:49+00:00",
+      "article_modified_raw": "2026-12-07T20:56:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e66dbd8f341f5cc283f9c9a4",
       "topic": "ai",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "&#8216;SNL&#8217; lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "This was probably inevitable.",
       "published_utc": "2026-12-06T21:03:40+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6997,25 +7085,29 @@
           "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T21:03:40+00:00",
-          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+          "title": "&#8216;SNL&#8217; lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T21:03:40+00:00",
+      "article_modified_raw": "2026-12-07T21:05:17+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2a03232e1dd86a513355cc73",
       "topic": "pc",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
       "published_utc": "2026-12-06T20:29:22+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7023,11 +7115,15 @@
           "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T20:29:22+00:00",
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+          "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T20:29:22+00:00",
+      "article_modified_raw": "2026-12-07T21:50:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ccd416fb18e9b2c126c0fd9a",
@@ -7114,16 +7210,16 @@
     {
       "id": "6e8e78b65b5f3799bdf32f81",
       "topic": "pc",
-      "title": "Rockstar’s Grand Theft Auto VI Has Sold Around 58.5 Million Units and Grossed $5 Billion by November’s End, GameDiscoverCo Data Shows",
+      "title": "Rockstar&#8217;s Grand Theft Auto VI Has Sold Around 58.5 Million Units and Grossed $5 Billion by November&#8217;s End, GameDiscoverCo Data Shows",
       "url": "https://wccftech.com/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "It's time for yet another Grand Theft Auto VI sales update, even if it isn't an official one. According to Simon Carless, his GameDiscoverCo data shows that Rockstar's game has sold around 58.5 million units by the end of November, generating around $5 billion in gross revenue. That's around 50% higher sales than Carless admits he was modeling pre-",
+      "description": "According to GameDiscoverCo data, Rockstar's Grand Theft Auto VI has sold over 58.5 million units in November, grossing over $5 billion.",
       "published_utc": "2026-12-07T14:30:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7131,11 +7227,15 @@
           "url": "https://wccftech.com/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:30:00+00:00",
-          "title": "Rockstar’s Grand Theft Auto VI Has Sold Around 58.5 Million Units and Grossed $5 Billion by November’s End, GameDiscoverCo Data Shows"
+          "title": "Rockstar&#8217;s Grand Theft Auto VI Has Sold Around 58.5 Million Units and Grossed $5 Billion by November&#8217;s End, GameDiscoverCo Data Shows"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:30:00+00:00",
+      "article_modified_raw": "2026-12-07T14:07:25+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5f6807f1091a62526265f0dd",
@@ -7170,12 +7270,12 @@
       "url": "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Another Intel partner launched its own Arc Pro B65 Super design, which features higher clock and TDP rating than the non-Super variant. GUNNIR Debuts Custom Arc Pro B65 Super TF-S 32G, Featuring a Blower-Style Cooler, 2.75 GHz Boost Clock, and 260W Power Limit Now GUNNIR joined as well and launched its Arc Pro B65 Super TF-S 32G GPU for workstation",
+      "description": "GUNNIR launches Arc Pro B65 Super GPU with 2.75 GHz boost clock, 260W TDP, and 32GB GDDR6 memory, outperforming non-Super version.",
       "published_utc": "2026-12-07T13:37:16+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7183,25 +7283,29 @@
           "url": "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T13:37:16+00:00",
           "title": "GUNNIR Launches Arc Pro B65 Super Card With 32 GB Memory, 260W Board Power, And A Blower-Style Cooler"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T13:37:16+00:00",
+      "article_modified_raw": "2026-12-07T13:37:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "064230d0d3154452e544e272",
       "topic": "pc",
-      "title": "A $30 GTX 970 Gets Modded With 8GB VRAM, Up From 3.5GB, Using Nothing But A Household Clothes Iron; No Custom VBIOS Was Flashed Either",
+      "title": "A $30 GTX 970 Gets Modded With 8GB VRAM, Up From 3.5GB, Using Nothing But A Household Clothes Iron; No Custom VBIOS Was Flashed Either",
       "url": "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "A hardware enthusiast has breathed new life into one of NVIDIA’s most famous graphics cards, successfully upgrading a stock 4GB ASUS Strix GeForce GTX 970 to a full 8GB of GDDR5 memory using a household clothes iron as a board pre-heater and zero custom firmware modifications. Shared alongside GPU-Z validation screenshots and step-by-step teardown ",
+      "description": "A hardware modder upgraded a $30 ASUS Strix NVIDIA GTX 970 from 4GB to 8GB of GDDR5 VRAM using a household clothes iron, eight 1GB Samsung chips, and no BIOS mod",
       "published_utc": "2026-12-07T13:26:24+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7209,11 +7313,15 @@
           "url": "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T13:26:24+00:00",
-          "title": "A $30 GTX 970 Gets Modded With 8GB VRAM, Up From 3.5GB, Using Nothing But A Household Clothes Iron; No Custom VBIOS Was Flashed Either"
+          "title": "A $30 GTX 970 Gets Modded With 8GB VRAM, Up From 3.5GB, Using Nothing But A Household Clothes Iron; No Custom VBIOS Was Flashed Either"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T13:26:24+00:00",
+      "article_modified_raw": "2026-12-07T13:26:30+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7c7e52f65ab089abd7459a1b",
@@ -7248,12 +7356,12 @@
       "url": "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "We have one of the first Nova Lake-H appearances at a major retailer, and this laptop carries probably the most basic configuration. ASUS Zenbook 14 Goes Live at Amazon Italy for 1,699 Euros; Features Intel Nova Lake-H Ultra 7 CPU, Paired With 16 GB RAM and 512 GB SSD As we approach the release of Intel's Nova Lake or Core Ultra Series 4, Intel's p",
+      "description": "ASUS Zenbook 14 with Intel Nova Lake-H Ultra 7 CPU, 16 GB RAM, and 512 GB SSD listed at 1,699 Euros on Amazon Italy",
       "published_utc": "2026-12-07T12:36:21+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7261,11 +7369,15 @@
           "url": "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T12:36:21+00:00",
           "title": "ASUS Lists Nova Lake-H Zenbook 14 Laptop, Featuring 45 TOPS NPU At A Price Tag Of $1846"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T12:36:21+00:00",
+      "article_modified_raw": "2026-12-07T12:36:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ea6183798b90448b2d04c688",
@@ -7274,12 +7386,12 @@
       "url": "https://wccftech.com/over-220000-android-devices-infected-with-preinstalled-malware-that-even-a-factory-reset-cannot-remove",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Imagine purchasing a brand-new Android smartphone only to discover that it was compromised before you even took it out of the box. Cybersecurity researchers at Kaspersky have uncovered an alarming surge in preinstalled Android malware, with one particularly sophisticated backdoor, dubbed Keenadu, detected on more than 220,000 devices between Januar",
+      "description": "Kaspersky has detected Keenadu on over 220,000 Android devices as preinstalled Android malware surges. Even a factory reset cannot remove firmware infections.",
       "published_utc": "2026-12-07T12:20:48+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7287,11 +7399,15 @@
           "url": "https://wccftech.com/over-220000-android-devices-infected-with-preinstalled-malware-that-even-a-factory-reset-cannot-remove",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T12:20:48+00:00",
           "title": "Over 220,000 Android Devices Infected With Preinstalled Malware That Even A Factory Reset Cannot Remove"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T12:20:48+00:00",
+      "article_modified_raw": "2026-12-07T12:20:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8fd42abc8ae04b00d627abac",
@@ -7352,12 +7468,12 @@
       "url": "https://wccftech.com/googles-android-18-beta-is-already-here-and-it-could-be-the-perfect-antidote-to-the-ongoing-ramageddon",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "With the AI-driven memory crisis showing little sign of abating, software optimization is becoming increasingly important. Google appears to be well aware of this reality, having officially announced Android 18 Beta 1 with a particular emphasis on memory efficiency, multitasking, and overall system responsiveness. The upcoming operating system coul",
+      "description": "Google's Android 18 Beta introduces smarter memory management, fewer app reloads and smoother performance amid the ongoing global RAM shortage.",
       "published_utc": "2026-12-07T11:32:59+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7365,11 +7481,15 @@
           "url": "https://wccftech.com/googles-android-18-beta-is-already-here-and-it-could-be-the-perfect-antidote-to-the-ongoing-ramageddon",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T11:32:59+00:00",
           "title": "Google’s Android 18 Beta Is Already Here, And It Could Be The Perfect Antidote To The Ongoing RAMageddon"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T11:32:59+00:00",
+      "article_modified_raw": "2026-12-07T11:33:05+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cdfb6b21a8927e7e593cbddb",
@@ -8668,32 +8788,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T09:34:38+00:00",
           "title": "OnePlus 13 after updating oxygenOs 16 to colorOs 17 can't sh - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "7e3801f90136394fafdf16b7",
-      "topic": "smartphones",
-      "title": "[Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMkZUOVk2b2hKZkJBX1lwdlo3NHk2ZFRQT2U5Q01JQjRsNldLUW5xNmZYTlllQ3llbjFrWW0xWWhlV3pJQzd5bHFsTGpHWHc0QjBrWFRYem55RHF6VHhwbUEyZEhlWDQ?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "[Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] OnePlus Community",
-      "published_utc": "2026-12-07T10:47:57+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMkZUOVk2b2hKZkJBX1lwdlo3NHk2ZFRQT2U5Q01JQjRsNldLUW5xNmZYTlllQ3llbjFrWW0xWWhlV3pJQzd5bHFsTGpHWHc0QjBrWFRYem55RHF6VHhwbUEyZEhlWDQ?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T10:47:57+00:00",
-          "title": "[Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] - OnePlus Community"
         }
       ]
     },
@@ -10230,6 +10324,162 @@
           "title": "One UI 9.5 could let you schedule voice recordings on Galaxy phones - Android Authority"
         }
       ]
+    },
+    {
+      "id": "5c891e6e17c823ed84aa06f2",
+      "topic": "smartphones",
+      "title": "『必ず貰える』キャンペーン実施中。スマホにちょい足しで高音質＆便利、ゼンハイザー「BTD 700」レビュー",
+      "url": "http://www.phileweb.com/review/article/202612/08/6751.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ワイヤレスイヤホンやヘッドホンは音楽を聴いたり、通話やオンライン会議にも活用できる日常の様々な場面で使えるツールとして定着した。その使い勝手を左右するのが、音声の送り出し側となるスマホやPCとの接続の安定性だ。ゼンハイザーの「BTD 700」は、接続の安定性をはじめ、ワイヤレスオーディオにつきまとう様々な不便を解消してくれる。",
+      "published_utc": "2026-12-07T00:50:33+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/08/6751.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-07T00:50:33+00:00",
+          "title": "『必ず貰える』キャンペーン実施中。スマホにちょい足しで高音質＆便利、ゼンハイザー「BTD 700」レビュー"
+        }
+      ]
+    },
+    {
+      "id": "b57582f4ccc0d0aafaa0df09",
+      "topic": "ai",
+      "title": "Warship builder TKMS gives sales outlook below expectations, shares fall - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUNiQVo2V1hJTTNWc19uWnZ2TW5tT1o3anB0eDZ0b1lOd0t4YmZOQnNTLV9TSTJwNGllRWpmZ00tYmo2b3NzVzZnNzlXN055WC1oUWRjV3QzUVcxSzI1OXJoNzdvS2Niam1HU0JIbm9DV0VTbDc2Zm41QURITmJldjVqUWFuMmhSRHBMZzlZV3hNSmthc00xb2J5SUVOTGIzWkpwRnB3WlFsNlJCZ3hjUXItXzNNRWwyY25BX2plWnFHbEswaXc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Warship builder TKMS gives sales outlook below expectations, shares fall Reuters",
+      "published_utc": "2026-12-07T10:56:52+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUNiQVo2V1hJTTNWc19uWnZ2TW5tT1o3anB0eDZ0b1lOd0t4YmZOQnNTLV9TSTJwNGllRWpmZ00tYmo2b3NzVzZnNzlXN055WC1oUWRjV3QzUVcxSzI1OXJoNzdvS2Niam1HU0JIbm9DV0VTbDc2Zm41QURITmJldjVqUWFuMmhSRHBMZzlZV3hNSmthc00xb2J5SUVOTGIzWkpwRnB3WlFsNlJCZ3hjUXItXzNNRWwyY25BX2plWnFHbEswaXc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:56:52+00:00",
+          "title": "Warship builder TKMS gives sales outlook below expectations, shares fall - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "8b35158b528a23ffb39f563c",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1Q3QXMxTDRqTi1JNUFIM3BqUVZGUThsaWkxUXhEYXpoNFZYUVVLUEhIM1pkZU42cENIcjF5elJFaEczY3JXMlI5eVB6TS1XYXhBNnF2VG9jcDBkeWJYUGQzSlgzd1BheHVIejA2S0h5UDNfMmxKRGRJLTRFRDlXTzBxcUE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-07T06:20:30+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1Q3QXMxTDRqTi1JNUFIM3BqUVZGUThsaWkxUXhEYXpoNFZYUVVLUEhIM1pkZU42cENIcjF5elJFaEczY3JXMlI5eVB6TS1XYXhBNnF2VG9jcDBkeWJYUGQzSlgzd1BheHVIejA2S0h5UDNfMmxKRGRJLTRFRDlXTzBxcUE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:20:30+00:00",
+          "title": "MiniMax-M4 vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "d20a2f9346cdf34c248d970d",
+      "topic": "ai",
+      "title": "Qwen4 35B A3B vs. Gemini 4 Neon：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUZtcmZoay16R3BwR21TbkRrS1hKZnpzMVcySFYxVXQyWHdLcFJ4cjNsVkllUEdjcXNyMnE2TTZ1NFMwd3VGbEVNLXFkcUx3RThuRlZHOHU3Tld4Z29tV08zbTdMZ2JrRHB3QlA0dFRJR3RYUzVPRUxDTnlvUmQ3S19CNDB5aGVZa3c?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 35B A3B vs. Gemini 4 Neon：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-07T06:33:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUZtcmZoay16R3BwR21TbkRrS1hKZnpzMVcySFYxVXQyWHdLcFJ4cjNsVkllUEdjcXNyMnE2TTZ1NFMwd3VGbEVNLXFkcUx3RThuRlZHOHU3Tld4Z29tV08zbTdMZ2JrRHB3QlA0dFRJR3RYUzVPRUxDTnlvUmQ3S19CNDB5aGVZa3c?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:33:13+00:00",
+          "title": "Qwen4 35B A3B vs. Gemini 4 Neon：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "539eeb7c0f63bfad70c6860a",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Neon：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9pVVlJMFhxcUVYS3VDaEpnOXZiajl5bEpwQXJPSzlmeFAybG5pZ0trYlZHR1FKMmtlRkRqTGJUamlIQWQ4a3JMR2U1SE44cEtPdV83c3BnOU5vbng2NWpfWTFqTWczYnI3NUh6d3FiUE1zZnBGRS11VDFETDJDT3VR?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Neon：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-07T06:46:48+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9pVVlJMFhxcUVYS3VDaEpnOXZiajl5bEpwQXJPSzlmeFAybG5pZ0trYlZHR1FKMmtlRkRqTGJUamlIQWQ4a3JMR2U1SE44cEtPdV83c3BnOU5vbng2NWpfWTFqTWczYnI3NUh6d3FiUE1zZnBGRS11VDFETDJDT3VR?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:46:48+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Neon：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "f4ec411586d411c8f3e20803",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemini 4 Carbon：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHVjN1NycnlUTDlJeVFtMlJ2ZUhCbEczNkJzLVJhZ2k3a2ZEM3J5SjhoTXVneVhkVkl1Ykx2ZDhCdDdJZTNNRjR0WVQwR1JRQTFaN3F5YmVPQUMyaDlZaXQtSjdJUmQ3YmZmNXZoRGZkV1FMWXc0SFZMaFZ0b3hlRnh4OW0wZ2ZH?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemini 4 Carbon：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-07T06:32:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHVjN1NycnlUTDlJeVFtMlJ2ZUhCbEczNkJzLVJhZ2k3a2ZEM3J5SjhoTXVneVhkVkl1Ykx2ZDhCdDdJZTNNRjR0WVQwR1JRQTFaN3F5YmVPQUMyaDlZaXQtSjdJUmQ3YmZmNXZoRGZkV1FMWXc0SFZMaFZ0b3hlRnh4OW0wZ2ZH?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:32:13+00:00",
+          "title": "MiniMax-M4 vs. Gemini 4 Carbon：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -10748,8 +10998,9 @@
     }
   ],
   "health": {
-    "ok": 12,
-    "partial": 6,
+    "ok": 10,
+    "deferred": 3,
+    "partial": 5,
     "empty": 1,
     "skipped": 24,
     "manual": 3

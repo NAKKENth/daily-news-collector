@@ -9560,7 +9560,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters",
-      "published_utc": "2026-12-05T12:34:09+00:00",
+      "published_utc": "2026-12-05T12:33:00+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9573,7 +9573,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:34:09+00:00",
+          "published_utc": "2026-12-05T12:33:00+00:00",
           "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters"
         }
       ]
@@ -13976,6 +13976,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T17:12:16+00:00",
           "title": "German econ minister rejects further power grid nationalisation - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "a12a3f0645358dc10d83d6f4",
+      "topic": "ai",
+      "title": "EXCLUSIVE: Bank of England urged lenders to upgrade quantum security as soon as possible, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: Bank of England urged lenders to upgrade quantum security as soon as possible, sources say Reuters",
+      "published_utc": "2026-12-04T18:52:27+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T18:52:27+00:00",
+          "title": "EXCLUSIVE: Bank of England urged lenders to upgrade quantum security as soon as possible, sources say - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "dbdb43a705f91a3851d171a0",
+      "topic": "ai",
+      "title": "Trump touts US industrial revival at defense forum - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Trump touts US industrial revival at defense forum Reuters",
+      "published_utc": "2026-12-05T02:19:43+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T02:19:43+00:00",
+          "title": "Trump touts US industrial revival at defense forum - Reuters"
         }
       ]
     }
