@@ -1,10 +1,10 @@
 # WRC / 2026-12-06 / 候補 1–50
 
 - [スバルが2027年の全日本ラリー参戦を発表。新井敏弘／安藤裕一組で「SUBARU Boxer Rally spec.Zをさらにアップデートしてポディウムを目指す」](https://www.rallyplus.net/130139) — RALLY PLUS｜優先｜2026-12-06T03:16:52+00:00 UTC｜article_metadata
-- [Daniel Elena fears for WRC’s future – but one rally still stands out](https://rallyjournal.com/daniel-elena-fears-for-wrcs-future-but-one-rally-still-stands-out) — RallyJournal｜要確認｜2026-12-06T11:13:00+00:00 UTC｜feed_published
+- [Daniel Elena fears for WRC’s future – but one rally still stands out](https://rallyjournal.com/daniel-elena-fears-for-wrcs-future-but-one-rally-still-stands-out) — RallyJournal｜要確認｜2026-12-06T11:13:00+00:00 UTC｜article_metadata
 - [Hyundai löi jäitä hattuun uuden WRC-kilpurin suhteen – ”Ei ole ajankohtainen asia”](https://www.rallit.fi/hyundai-loi-jaita-hattuun-uuden-wrc-kilpurin-suhteen-ei-ole-ajankohtainen-asia) — Rallit｜要確認｜2026-12-06T09:40:00+00:00 UTC｜feed_published
-- [Hyundai plays down new WRC car talk: “Not currently on the agenda”](https://rallyjournal.com/hyundai-plays-down-new-wrc-car-talk-not-currently-on-the-agenda) — RallyJournal｜要確認｜2026-12-06T09:40:00+00:00 UTC｜feed_published
-- [Johan Kristoffersson storms to historic Rallycross World Cup victory](https://rallyjournal.com/johan-kristoffersson-storms-to-historic-rallycross-world-cup-victory) — RallyJournal｜要確認｜2026-12-06T12:15:00+00:00 UTC｜feed_published
+- [Hyundai plays down new WRC car talk: &#8220;Not currently on the agenda&#8221;](https://rallyjournal.com/hyundai-plays-down-new-wrc-car-talk-not-currently-on-the-agenda) — RallyJournal｜要確認｜2026-12-06T09:40:00+00:00 UTC｜article_metadata
+- [Johan Kristoffersson storms to historic Rallycross World Cup victory](https://rallyjournal.com/johan-kristoffersson-storms-to-historic-rallycross-world-cup-victory) — RallyJournal｜要確認｜2026-12-06T12:15:00+00:00 UTC｜article_metadata
 - [Kalle Rovanperä jyrää Ranskassa – Toyotan kuskit käyvät tiukkaa keskinäistä taistoa](https://www.rallit.fi/kalle-rovanpera-jyraa-ranskassa-toyotan-kuskit-kayvat-tiukkaa-keskinaista-taistoa) — Rallit｜要確認｜2026-12-06T13:56:29+00:00 UTC｜feed_published
 - [Kalle Rovanperä sets dominant pace in France](https://rallyjournal.com/kalle-rovanpera-sets-dominant-pace-in-france) — RallyJournal｜要確認｜2026-12-05T20:32:39+00:00 UTC｜feed_published
 - [Kalle Rovanperä ylivoimaisessa vauhdissa](https://www.rallit.fi/kalle-rovanpera-ylivoimaisessa-vauhdissa) — Rallit｜要確認｜2026-12-05T20:25:05+00:00 UTC｜feed_published

@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-06 JST | 2026-12-07T01:36:12+00:00 | 候補のみ
 ## discovery (424)
 ### pc_technology
 R0189 Physical AI Product Manager | NVIDIA | 12/03 04:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03

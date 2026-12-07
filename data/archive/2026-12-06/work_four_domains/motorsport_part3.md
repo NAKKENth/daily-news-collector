@@ -1,4 +1,4 @@
-# motorsport | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
+# motorsport | 2026-12-06 JST | 2026-12-07T01:36:12+00:00 | 候補のみ
 ## discovery (237)
 ### other_motorsport
 C0370 【写真2】マックス・フェルスタッペン（レッドブル） | autosport web | 12/06 09:11 discovery_index | 見出し検索・詳細JSON参照

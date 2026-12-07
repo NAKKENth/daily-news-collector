@@ -1279,7 +1279,9 @@
           "published_utc": "2026-12-05T17:20:51+00:00",
           "title": "開幕時からポジションを上げられなかったのは悔しい……ホンダF1折原エンジニア「最終戦、ひとつでも順位を上げるべく準備を進める」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5fd64770b62033f5b29f7985",
@@ -1305,7 +1307,9 @@
           "published_utc": "2026-12-05T16:49:14+00:00",
           "title": "ハジャー、フェルスタッペンも退け自身初のポールポジション獲得「岩佐がドライブしたFP1から、マシンは良い感じに見えた」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-hadjar-comments-1/10880790"
     },
     {
       "id": "9abf1d3d3862c939267f9e14",
@@ -1359,7 +1363,9 @@
           "published_utc": "2026-12-05T15:10:42+00:00",
           "title": "F1アブダビGP予選速報｜アイザック・ハジャーが初ポールポジションを獲得。絶対エースのフェルスタッペン、メルセデスらを下す"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "1e18f67f71c26647b151cfdd",
@@ -2361,9 +2367,9 @@
       "description": "George Russell will start the Abu Dhabi season finale from third on the grid.",
       "published_utc": "2026-12-05T15:25:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2371,11 +2377,15 @@
           "url": "https://racingnews365.com/george-russell-reveals-pole-costing-mistake-in-impossible-to-predict-qualifying",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:25:00+00:00",
           "title": "George Russell reveals pole-costing mistake in impossible-to-predict qualifying"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:25:00+01:00",
+      "article_modified_raw": "2026-12-05T19:30:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "48771128366583a7aff07e2a",
@@ -3506,12 +3516,12 @@
       "url": "https://autoracer.it/qualifiche-abu-dhabi-analisi-pole-hadjar-mercedes-confronto-w17-prestazione-ferrari-mclaren",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Hadjar sfrutta una RB22 che Verstappen fatica a interpretare. Mercedes raccoglie indicazioni importanti dalle due configurazioni della W17, mentre Ferrari ritrova competitività nelle zone grip limited. A Hamilton mancano 117 millesimi nell’ultima accelerazione: abbastanza per compromettere la seconda fila. L’ultima qualifica del mondiale 2026 ha pr",
+      "description": "Hadjar sfrutta il potenziale Red Bull, Mercedes raccoglie informazioni dal confronto tra le due W17. Ferrari: è lo specchio della stagione. McLaren si perde sul finale.",
       "published_utc": "2026-12-05T18:20:53+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3519,11 +3529,15 @@
           "url": "https://autoracer.it/qualifiche-abu-dhabi-analisi-pole-hadjar-mercedes-confronto-w17-prestazione-ferrari-mclaren",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T18:20:53+00:00",
           "title": "Analisi qualifiche Abu Dhabi: Hadjar esalta la Red Bull, Ferrari tradita dalla potenza nel finale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T18:20:53+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d3da0ff007a2cb0553737adb",
@@ -3652,12 +3666,12 @@
       "url": "https://autoracer.it/qualifiche-abu-dhabi-f1-2026-hadjar",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Le qualifiche valide per il GP di Abu Dhabi si sono concluse con la pole position ottenuta da Isack Hadjar, la prima in carriera per il pilota francese della Red Bull. Dopo di lui troviamo il nuovo campione del mondo Kimi Antonelli, seguito da George Russell. In quarta abbiamo poi il battuto di giornata, Max […] L'articolo Qualifiche Abu Dhabi: Pri",
+      "description": "Le qualifiche valide per il GP di Abu Dhabi si sono concluse con la pole position ottenuta da Isack Hadjar, la prima in carriera...",
       "published_utc": "2026-12-05T15:17:58+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3665,11 +3679,15 @@
           "url": "https://autoracer.it/qualifiche-abu-dhabi-f1-2026-hadjar",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:17:58+00:00",
           "title": "Qualifiche Abu Dhabi: Prima pole position in carriera per Hadjar. Antonelli 2°. Ferrari in sesta con Hamilton ed in ottava con Leclerc"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T15:17:58+00:00",
+      "article_modified_raw": "2026-12-05T15:19:34+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6f4c9da2de5cf846addb9ed5",
@@ -6442,16 +6460,16 @@
     {
       "id": "f774dd55d93e1a0f607747af",
       "topic": "F1",
-      "title": "Red Bull, Hadjar ‘inarrestabile’ secondo Verstappen. Il francese dopo la pole: “Pensavo di non riuscirci più quest’anno”",
+      "title": "Red Bull, Hadjar &#8216;inarrestabile&#8217; secondo Verstappen. Il francese dopo la pole: &#8220;Pensavo di non riuscirci più quest&#8217;anno&#8221;",
       "url": "https://autoracer.it/red-bull-pole-position-hadjar-verstappen-gp-abu-dhabi",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Red Bull ad Abu Dhabi ha messo a segno la quarta pole position stagionale, la prima con Isack Hadjar. Per il francese si tratta della prima pole position in carriera, ed ottenerla all’ultima gara e dopo un infortunio che lo ha tenuto fermo a metà stagione, è un qualcosa di veramente bello ed emozionante. Il […] L'articolo Red Bull, Hadjar ‘inarrest",
+      "description": "Red Bull ad Abu Dhabi ha messo a segno la quarta pole position stagionale, la prima con Isack Hadjar; mentre invece Verstappen...",
       "published_utc": "2026-12-06T07:08:23+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6459,11 +6477,15 @@
           "url": "https://autoracer.it/red-bull-pole-position-hadjar-verstappen-gp-abu-dhabi",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T07:08:23+00:00",
-          "title": "Red Bull, Hadjar ‘inarrestabile’ secondo Verstappen. Il francese dopo la pole: “Pensavo di non riuscirci più quest’anno”"
+          "title": "Red Bull, Hadjar &#8216;inarrestabile&#8217; secondo Verstappen. Il francese dopo la pole: &#8220;Pensavo di non riuscirci più quest&#8217;anno&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T07:08:23+00:00",
+      "article_modified_raw": "2026-12-06T10:03:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "66b5ad3b98fcdeea6c2b3492",
@@ -6692,16 +6714,16 @@
     {
       "id": "47771f5b171a0d87a52b18c7",
       "topic": "F1",
-      "title": "McLaren: “l’obiettivo è massimizzare i punti, ma Red Bull è più veloce”",
+      "title": "McLaren: &#8220;l&#8217;obiettivo è massimizzare i punti, ma Red Bull è più veloce&#8221;",
       "url": "https://autoracer.it/mclaren-lobiettivo-e-massimizzare-i-punti-ma-red-bull-e-piu-veloce",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Dopo un avvio di weekend in cui si era candidata per la pole position, la McLaren ha mancato il colpo in qualifica e prenderà il via dell’ultimo GP della stagione dalla quinta casella in griglia con Oscar Piastri e dalla settima con Lando Norris. Un risultato che complica la questione terzo posto nei costruttori, alla […] L'articolo McLaren: “l’obi",
+      "description": "GP Abu Dhabi, qualifica complicata per la McLaren: le prospettive di Lando Norris e Oscar Piastri in vista dell'ultima gara del 2026.",
       "published_utc": "2026-12-06T08:54:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6709,11 +6731,15 @@
           "url": "https://autoracer.it/mclaren-lobiettivo-e-massimizzare-i-punti-ma-red-bull-e-piu-veloce",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T08:54:00+00:00",
-          "title": "McLaren: “l’obiettivo è massimizzare i punti, ma Red Bull è più veloce”"
+          "title": "McLaren: &#8220;l&#8217;obiettivo è massimizzare i punti, ma Red Bull è più veloce&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T08:54:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c4867084b8542b7cc126d563",
@@ -6722,12 +6748,12 @@
       "url": "https://autoracer.it/pirelli-strategie-possibili-gara-abu-dhabi-hard-medium-soft-marrafuschi",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "I dati raccolti nel corso dei due giorni di prove libere e delle Qualifiche hanno confermato un quadro un po’ diverso rispetto alle previsioni, secondi i dati Pirelli. L’analisi infatti consegna una differenza minore alle attese per le possibili strategie in gara. Dario Marrafuschi indica comunque qual’è l’opzione preferita e spiega le mescoli migl",
+      "description": "I dati Pirelli suggeriscono due strategie molto vicine tra di loro mentre non vedono vantaggi nell'utilizzo dell'Hard in gara ad Abu Dhabi.",
       "published_utc": "2026-12-06T07:34:55+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6735,11 +6761,15 @@
           "url": "https://autoracer.it/pirelli-strategie-possibili-gara-abu-dhabi-hard-medium-soft-marrafuschi",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T07:34:55+00:00",
           "title": "Pirelli: due strategie possibili per la gara ad Abu Dhabi, media e soft le mescole da gara"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T07:34:55+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "202890a67a66bb2719da4efc",
@@ -7178,12 +7208,12 @@
       "url": "https://rallyjournal.com/johan-kristoffersson-storms-to-historic-rallycross-world-cup-victory",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Johan Kristoffersson won the first rallycross World Cup event in history. Artikkeli Johan Kristoffersson storms to historic Rallycross World Cup victory julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Johan Kristoffersson won the first rallycross World Cup event in history.",
       "published_utc": "2026-12-06T12:15:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7191,11 +7221,15 @@
           "url": "https://rallyjournal.com/johan-kristoffersson-storms-to-historic-rallycross-world-cup-victory",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T12:15:00+00:00",
           "title": "Johan Kristoffersson storms to historic Rallycross World Cup victory"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T12:15:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "578dac8eb3f8fdb4982a25c3",
@@ -7204,12 +7238,12 @@
       "url": "https://rallyjournal.com/daniel-elena-fears-for-wrcs-future-but-one-rally-still-stands-out",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Daniel Elena, who won nine world titles alongside Sébastien Loeb, laments the fact that long stages are no longer part of the WRC. Artikkeli Daniel Elena fears for WRC’s future – but one rally still stands out julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Daniel Elena, who won nine world titles alongside Sébastien Loeb, laments the fact that long stages are no longer part of the WRC.",
       "published_utc": "2026-12-06T11:13:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7217,25 +7251,29 @@
           "url": "https://rallyjournal.com/daniel-elena-fears-for-wrcs-future-but-one-rally-still-stands-out",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T11:13:00+00:00",
           "title": "Daniel Elena fears for WRC’s future – but one rally still stands out"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T11:13:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0a3a1963563a8793793ac0cd",
       "topic": "WRC",
-      "title": "Hyundai plays down new WRC car talk: “Not currently on the agenda”",
+      "title": "Hyundai plays down new WRC car talk: &#8220;Not currently on the agenda&#8221;",
       "url": "https://rallyjournal.com/hyundai-plays-down-new-wrc-car-talk-not-currently-on-the-agenda",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "WRC manufacturer Hyundai unveiled an updated version of its i20 N Rally2 car this week. Artikkeli Hyundai plays down new WRC car talk: “Not currently on the agenda” julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "WRC manufacturer Hyundai unveiled an updated version of its i20 N Rally2 car this week.",
       "published_utc": "2026-12-06T09:40:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7243,11 +7281,15 @@
           "url": "https://rallyjournal.com/hyundai-plays-down-new-wrc-car-talk-not-currently-on-the-agenda",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T09:40:00+00:00",
-          "title": "Hyundai plays down new WRC car talk: “Not currently on the agenda”"
+          "title": "Hyundai plays down new WRC car talk: &#8220;Not currently on the agenda&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T09:40:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aa40836f2ed9c4a0ce6b838e",
@@ -11096,7 +11138,9 @@
           "published_utc": "2026-12-06T14:35:10+00:00",
           "title": "F1アブダビGP決勝速報｜フェルスタッペンが凄すぎる。”戦友”ランビアーゼとの最終戦を勝利で飾る。手に汗握る激戦"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7d07271a1602d923b6ead578",
@@ -11202,7 +11246,9 @@
           "published_utc": "2026-12-06T10:07:17+00:00",
           "title": "世にも奇妙な週末……日によって変わる勢力図、ラッセル”有終の美”に向けて挑発発言「レッドブルよりも、僕らの方がアグレッシブな戦略がとれるよ」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5fb09431afc5acc394271fd3",
@@ -11228,7 +11274,9 @@
           "published_utc": "2026-12-06T09:31:27+00:00",
           "title": "ボルトレト、マシントラブルで予選Q2敗退にガッカリ「いっつもこう。本当にフラストレーションが溜まる」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ce62125d41a1a10126178a45",
@@ -12672,9 +12720,9 @@
       "description": "FIA president Mohammed Ben Sulayem drew some criticism after a remark made to George Russell and Lando Norris in Qatar.",
       "published_utc": "2026-12-06T12:54:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -12682,11 +12730,15 @@
           "url": "https://racingnews365.com/fia-president-clarifies-mexico-brazil-comment-meaning-after-controversy",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T12:54:00+00:00",
           "title": "FIA president clarifies Mexico-Brazil comment meaning after controversy"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T13:54:00+01:00",
+      "article_modified_raw": "2026-12-06T16:37:50+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "209d895c68965ff9cd77ac33",
@@ -12814,9 +12866,9 @@
       "description": "Check out the final championship standings for the 2026 FIA Formula 2 season.",
       "published_utc": "2026-12-06T10:43:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -12824,11 +12876,15 @@
           "url": "https://racingnews365.com/final-2026-fia-formula-2-championship-standings-after-abu-dhabi-title-decider",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T10:43:00+00:00",
           "title": "Final 2026 FIA Formula 2 championship standings after Abu Dhabi title decider"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T11:43:00+01:00",
+      "article_modified_raw": "2026-12-06T11:57:01+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eee96f4acc13379765094a73",
@@ -12900,9 +12956,9 @@
       "description": "McLaren CEO Zak Brown has shown solidarity with Mercedes counterpart Toto Wolff.",
       "published_utc": "2026-12-06T10:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -12910,11 +12966,15 @@
           "url": "https://racingnews365.com/brown-on-cadillac",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T10:00:00+00:00",
           "title": "McLaren join forces with Mercedes in slating Cadillac sale speculation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T11:00:00+01:00",
+      "article_modified_raw": "2026-12-06T12:28:11+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bc005667f8493605ec8bfafe",
@@ -13112,9 +13172,9 @@
       "description": "Check out the full title permutations for the 2026 FIA Formula 2 championship between Alex Dunne and Nikola Tsolov.",
       "published_utc": "2026-12-06T05:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -13122,11 +13182,15 @@
           "url": "https://racingnews365.com/f2-final-race-title-permutations-for-alex-dunne-and-nikola-tsolov",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T05:00:00+00:00",
           "title": "F2 final race title permutations for Alex Dunne and Nikola Tsolov"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T06:00:00+01:00",
+      "article_modified_raw": "2026-12-06T10:36:10+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "452514eb768675ac6b81a15f",
@@ -13220,9 +13284,9 @@
       "description": "Check out the full starting grid for the 2026 F1 Abu Dhabi Grand Prix.",
       "published_utc": "2026-12-05T19:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -13230,11 +13294,15 @@
           "url": "https://racingnews365.com/full-starting-grid-for-2026-f1-abu-dhabi-grand-prix",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T19:30:00+00:00",
           "title": "Full starting grid for 2026 F1 Abu Dhabi Grand Prix"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T20:30:00+01:00",
+      "article_modified_raw": "2026-12-06T12:29:31+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d23561b3ae5a77d2c7e461d1",
@@ -15274,9 +15342,9 @@
   ],
   "date_unknown": [],
   "health": {
-    "deferred": 13,
     "ok": 8,
-    "partial": 4,
+    "deferred": 16,
+    "failed": 1,
     "empty": 1,
     "skipped": 7
   }

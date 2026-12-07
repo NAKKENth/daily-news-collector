@@ -1,6 +1,5 @@
-# pc / 2026-12-06 / 候補 101–110
+# pc / 2026-12-06 / 候補 101–109
 
-- [Request for GPU Support – Bilingual (Arabic/English) AI Tutor Project by a Teacher in Kuwait - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXd5Nk1yUHJoRVJPanY5R3k4VVNrU3RFWXFCbTd5OFgwLXVGcUdRS3JHTkUzZlVvMlYtSXlkZk0yU29Mc0k5WXVNakczNHVRQXJ5Rm9vVWNCYlhmMVpGbHBzbWU4czQ1bnppcjJnOHZLMURySDNBbkpKOWlJRWVEYV9EcnA0Y1l3Q3pTMG1hUWpBYnM0ako0RU1lbWhZM3VZcDZQZ1FIQUlaNHA5bkFSbEtIRUJUWFZlR3ZZREZLMkczdFQ0SGZ2SWFwd3hQQQ?oc=5) — NVIDIA｜要確認｜2026-12-06T11:19:33+00:00 UTC｜discovery_index
 - [Retail Partner Solutions - Intel - Intel](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHlTVVdlWnBsSkctdzBEYVNQTlNNVHFhQVdkSVJZbXZNVzE5Wm1iMjRvNl9tWXd1eUVoME5FVDVSNUJBWjZ3WlVTY1Exa2dxTmtXVTBGLUZqU2JUWWZuUTMxbjFXdzdySlNaTEJ4U0lRRl91Z1J5Yy1WYTljZC1JZmxEQ1hjNGJPa0tfdVhtU2xJMTFrRmt4eGNB?oc=5) — Intel｜要確認｜2026-12-05T22:44:12+00:00 UTC｜discovery_index
 - [RiftMind Draft - Windows官方下载 | 微软应用商店 - Microsoft](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wcjBiWWcxSkRGaDZpZXFWRnJZdjB3TXpXUFNIbHJkTEFkakdyWDFpY01ya18yaGQ5cERFQUg1STBwbEdlbFVIeHJzOEJnTVltWEtoX3l1WDNCQnlMaHZrcW5pYkhGMkxwenI2TjF3?oc=5) — Microsoft Windows｜要確認｜2026-12-06T10:56:11+00:00 UTC｜discovery_index
 - [Senior HBM Architecture & Circuit Design Engineer - Micron](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UVmo0Ni1VNVVaY0dsd2ZwRV9vUVBYWkcyeVdhQ0V1bVN4ajhzSnVzUVpnckw0YVhXcEVvRjRhbXdHUGdBdmx3aWhUWm9XaS1pSVJzb2NQQ1BQYms?oc=5) — Micron｜要確認｜2026-12-05T16:31:53+00:00 UTC｜discovery_index

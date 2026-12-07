@@ -1124,36 +1124,6 @@
       ]
     },
     {
-      "id": "2be67f5cc2deecbdb15ed595",
-      "topic": "pc",
-      "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
-      "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging...",
-      "published_utc": "2026-12-06T01:09:48+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T01:09:48+00:00",
-          "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
       "id": "87fea6cc907daa840a3e579d",
       "topic": "ai",
       "title": "Codex workload identity federation - OpenAI Help Center",
@@ -1238,12 +1208,12 @@
       "url": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Nvidia hat die Frist zum Einreichen des Formulars 10-Q an die US-Börsenaufsicht gerissen. Bei der Untersuchung von Beziehungen von CEO Huang und eines früheren Managers stellte der Konzern wesentliche Schwächen in der internen Finanzkontrolle fest. Zudem prüft Nvidia bestimmte Lieferungen in Taiwan auf mögliche Exportverstöße.",
+      "description": "Nvidia hat die Frist zur Einreichung des Formulars 10-Q an die US-Börsenaufsicht gerissen. Im Antrag um Aufschub gibt es erste Details.",
       "published_utc": "2026-12-05T18:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -1251,11 +1221,15 @@
           "url": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T18:00:00+00:00",
           "title": "Nvidia in Erklärungsnot: Chefetage räumt erhebliche Mängel bei Finanzkontrollen ein"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T19:00:00+01:00",
+      "article_modified_raw": "2026-12-05T19:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bbf27c94f97c8105433fb18d",
@@ -1324,12 +1298,12 @@
       "url": "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Unbefugte haben sich bei einem Cyberangriff auf webgo womöglich Zugriff auf Kunden- und Vertragsverwaltung verschafft. Neben Kontaktdaten können auch Bankverbindungen, Rechnungsdaten und einzelne Domain-Transfercodes betroffen sein. Der Anbieter hat die Service-PINs zurückgesetzt und warnt vor gefälschten Zahlungsaufforderungen.",
+      "description": "Unbefugte haben sich bei einem Cyberangriff auf webgo womöglich Zugriff auf Kunden- und Vertragsverwaltung verschafft.",
       "published_utc": "2026-12-05T15:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1337,11 +1311,15 @@
           "url": "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T15:30:00+00:00",
           "title": "Kundendaten in Gefahr: Hoster webgo meldet Cyberangriff und rät zum Passwortwechsel"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T16:30:00+01:00",
+      "article_modified_raw": "2026-12-05T16:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ff9c61b5deb772e63e3c3aac",
@@ -2024,7 +2002,7 @@
       "url": "https://www.techpowerup.com/355517/g-skill-pulls-rgb-software-after-download-links-pointed-to-malware",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Readers who installed G.Skill's RGB lighting software from its website recently should probably run their PCs through a malware scan. Apparently, G.Skill's website was compromised, and attackers changed the download links on it to point to gskill.cfd instead of gskill.com. That is a lookalike...",
+      "description": "Readers who installed G.Skill's RGB lighting software from its website recently should probably run their PCs through a malware scan. Apparently, G.Skill's website was compromised, and attackers changed the download links on it to point to gskill.cfd instead of gskill.com. That is a lookalike domain recently registered on December 1, and probably o",
       "published_utc": "2026-12-05T20:35:30+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2054,7 +2032,7 @@
       "url": "https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Geoff Keighley is making a pretty big promise for this year's Game Awards. In a post on X, the show's host and producer said that the ceremony will premiere a new technology live on stage, claiming that it \"will literally change your future.\" That's a really lofty claim, and Keighley also added...",
+      "description": "Geoff Keighley is making a pretty big promise for this year's Game Awards. In a post on X , the show's host and producer said that the ceremony will premiere a new technology live on stage, claiming that it \"will literally change your future.\" That's a really lofty claim, and Keighley also added that it is a rare opportunity and a first for the sho",
       "published_utc": "2026-12-05T20:00:01+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2084,7 +2062,7 @@
       "url": "https://www.techpowerup.com/355514/intels-iron-rapids-xeon-gets-outside-help-unified-core-comes-later",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Intel revealed some more details about its Xeon plans beyond 2028. At the UBS Global Technology and AI Conference on December 1, CFO Dave Zinsner revealed that Iron Rapids, the server family slated to follow Coral Rapids, is getting architecture help from a group that sits partly outside the...",
+      "description": "Intel revealed some more details about its Xeon plans beyond 2028. At the UBS Global Technology and AI Conference on December 1, CFO Dave Zinsner revealed that Iron Rapids, the server family slated to follow Coral Rapids, is getting architecture help from a group that sits partly outside the company. He also called it the first Xeon fully shaped by",
       "published_utc": "2026-12-05T19:15:43+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2290,7 +2268,7 @@
       "url": "https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Valve seems to be having a rough time with leaks lately. The source code for Portal 2 leaked less than a week ago, and now the source code for Left 4 Dead 2 has leaked online as well. The information was relayed by Valve dataminer Gabe Follower on X , who noted that the leak also carries files from the earliest Terror Strike prototype. The archive ",
+      "description": "Valve seems to be having a rough time with leaks lately. The source code for Portal 2 leaked less than a week ago, and now the source code for Left 4 Dead 2 has leaked online as well. The information was relayed by Valve dataminer Gabe Follower on X, who noted that the leak also carries files...",
       "published_utc": "2026-12-06T01:23:36+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2308,7 +2286,10 @@
           "title": "Valve's Leak Streak Continues as Left 4 Dead 2 Source Code Surfaces"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces"
     },
     {
@@ -2318,7 +2299,7 @@
       "url": "https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "NVIDIA has reportedly told its server suppliers and manufacturing partners to halt all server shipments immediately. The report comes from Nikkei Asia, citing documents and emails, and apparently the instructions came late last month, shortly after Jensen Huang was reinstated as CEO. With that in...",
+      "description": "NVIDIA has reportedly told its server suppliers and manufacturing partners to halt all server shipments immediately. The report comes from Nikkei Asia , citing documents and emails, and apparently the instructions came late last month, shortly after Jensen Huang was reinstated as CEO. With that in effect, getting an NVIDIA server delivered has repo",
       "published_utc": "2026-12-06T00:55:59+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2736,7 +2717,7 @@
       "url": "https://www.techpowerup.com/355527/this-week-in-gaming-week-50",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Welcome to Lucia week, which will be a bit slower than last week, but still not short of new releases. We kick off the week with this week's major release which is a Western set in an alternative universe full of unexpected enemies. As for the regular releases this week, we start off with some gnomes inspired by Nordic folklore and then four games ",
+      "description": "Welcome to Lucia week, which will be a bit slower than last week, but still not short of new releases. We kick off the week with this week's major release which is a Western set in an alternative universe full of unexpected enemies. As for the regular releases this week, we start off with some...",
       "published_utc": "2026-12-06T10:06:35+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -2753,7 +2734,11 @@
           "published_utc": "2026-12-06T10:06:35+00:00",
           "title": "This Week in Gaming (Week 50)"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "7a30ba5f27fab0204e38cbd7",
@@ -2878,16 +2863,16 @@
     {
       "id": "2d57a9a2fe13a55d0f18e2a1",
       "topic": "pc",
-      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV — even with Personalized Ads disabled, units send 72-bit audio codes and permanent device IDs to Nexxen",
       "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "It only needs a few seconds of audio to figure out what's on your screen.",
+      "description": "Turning off personalized ads will not stop tracking.",
       "published_utc": "2026-12-06T11:30:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2895,25 +2880,29 @@
           "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T11:30:00+00:00",
-          "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV"
+          "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV — even with Personalized Ads disabled, units send 72-bit audio codes and permanent device IDs to Nexxen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T11:30:00+00:00",
+      "article_modified_raw": "2026-12-06T11:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0cf9107af6ba13ead15e8432",
       "topic": "pc",
-      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China",
       "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
+      "description": "LOL",
       "published_utc": "2026-12-06T11:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2921,11 +2910,15 @@
           "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T11:00:00+00:00",
-          "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers"
+          "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T11:00:00+00:00",
+      "article_modified_raw": "2026-12-06T11:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3fa3c43ddcc7a08cf91670b4",
@@ -3624,16 +3617,16 @@
     {
       "id": "0fc02353d2b3e9fd22824197",
       "topic": "pc",
-      "title": "Steam game lets you build your own GPU from scratch",
+      "title": "Steam game lets you build your own GPU from scratch — title turns engineering problems into a factory simulation while teaching you about logic",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+      "description": "No RTX 5090? No problem!",
       "published_utc": "2026-12-06T14:20:41+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3641,20 +3634,24 @@
           "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T14:20:41+00:00",
-          "title": "Steam game lets you build your own GPU from scratch"
+          "title": "Steam game lets you build your own GPU from scratch — title turns engineering problems into a factory simulation while teaching you about logic"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T14:20:41+00:00",
+      "article_modified_raw": "2026-12-06T14:20:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "744bc7ab8a4dffb9c6f70109",
       "topic": "pc",
-      "title": "Netflix cria IA GlowNet que passa vídeos antigos para 4K HDR sem aspeto artificial",
+      "title": "Netflix cria IA GlowNet que passa vídeos antigos para 4K HDR sem aspeto artificial | TugaTech",
       "url": "https://tugatech.com.pt/t95690-netflix-cria-ia-glownet-que-passa-videos-antigos-para-4k-hdr-sem-aspeto-artificial",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Netflix desenvolveu o GlowNet, um modelo de inteligência artificial capaz de converter vídeos comprimidos de 8 bits SDR em conteúdo 4K HDR de 16 bits sem compressão. Segundo avança o Wccftech, o sistema visa a pós-produção profissional e preserva o aspeto cinematográfico sem cair no excesso de nitidez artificial.",
+      "description": "A Netflix desenvolveu o GlowNet, um modelo de inteligência artificial capaz de converter vídeos comprimidos de 8 bits SDR em conteúdo 4K HDR de 16 bits sem comp",
       "published_utc": "2026-12-06T13:52:24+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "source_feed_published",
@@ -3669,9 +3666,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T13:52:24+00:00",
-          "title": "Netflix cria IA GlowNet que passa vídeos antigos para 4K HDR sem aspeto artificial"
+          "title": "Netflix cria IA GlowNet que passa vídeos antigos para 4K HDR sem aspeto artificial | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "bbb0b56aa403be6f5d6a5a3e",
@@ -4430,12 +4431,12 @@
       "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]",
+      "description": "The Framework Laptop 12 remains a great laptop for kids or as a secondary Linux computer. But it has less power and polish than a MacBook Neo and costs more.",
       "published_utc": "2026-12-06T14:00:00+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4443,11 +4444,15 @@
           "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T14:00:00+00:00",
           "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T14:00:00+00:00",
+      "article_modified_raw": "2026-12-06T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6308dedf8052d7af4169dd24",
@@ -4516,12 +4521,12 @@
       "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
+      "description": "The social app that let you say ‘yo’ to your friends, and nothing else, has returned.",
       "published_utc": "2026-12-05T20:55:57+00:00",
       "date_jst": "2026-12-06",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4529,11 +4534,15 @@
           "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-05T20:55:57+00:00",
           "title": "Yo, one of the most pointless apps ever, is back"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-05T20:55:57+00:00",
+      "article_modified_raw": "2026-12-05T20:55:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "31cfca84d025233702328c21",
@@ -6552,8 +6561,9 @@
     }
   ],
   "health": {
-    "ok": 12,
-    "partial": 6,
+    "ok": 10,
+    "deferred": 6,
+    "partial": 2,
     "empty": 1,
     "skipped": 24,
     "manual": 3

@@ -1,4 +1,4 @@
-# motorsport | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
+# motorsport | 2026-12-06 JST | 2026-12-07T01:36:12+00:00 | 候補のみ
 ## direct (135)
 ### F1
 C0489 Sunday morning Yas Marina weather forecast for 2026 F1 Abu Dhabi Grand Prix | RacingNews365 | 12/06 18:20 feed_published | https://racingnews365.com/sunday-morning-yas-marina-weather-forecast-for-2026-f1-abu-dhabi-grand-prix
@@ -24,10 +24,10 @@ C0425 世にも奇妙な週末……日によって変わる勢力図、ラッ�
 C0427 超豪華なF1アブダビGP観戦のススメ……貸切ヨットで海上からF1の激戦を楽しむ……チャーター代は1週間で約2800万円以上！ 来年いかが？ | Motorsport JP | 12/06 17:59 feed_published | https://jp.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880877
 C0048 開幕時からポジションを上げられなかったのは悔しい……ホンダF1折原エンジニア「最終戦、ひとつでも順位を上げるべく準備を進める」 | Motorsport JP | 12/06 02:20 feed_published | https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-honda-orihara-comments/10880811
 ### WRC
-C0273 Daniel Elena fears for WRC’s future – but one rally still stands out | RallyJournal | 12/06 20:13 feed_published | https://rallyjournal.com/daniel-elena-fears-for-wrcs-future-but-one-rally-still-stands-out
+C0273 Daniel Elena fears for WRC’s future – but one rally still stands out | RallyJournal | 12/06 20:13 article_metadata | https://rallyjournal.com/daniel-elena-fears-for-wrcs-future-but-one-rally-still-stands-out
 C0268 Hyundai löi jäitä hattuun uuden WRC-kilpurin suhteen – ”Ei ole ajankohtainen asia” | Rallit | 12/06 18:40 feed_published | https://www.rallit.fi/hyundai-loi-jaita-hattuun-uuden-wrc-kilpurin-suhteen-ei-ole-ajankohtainen-asia
-C0274 Hyundai plays down new WRC car talk: “Not currently on the agenda” | RallyJournal | 12/06 18:40 feed_published | https://rallyjournal.com/hyundai-plays-down-new-wrc-car-talk-not-currently-on-the-agenda
-C0272 Johan Kristoffersson storms to historic Rallycross World Cup victory | RallyJournal | 12/06 21:15 feed_published | https://rallyjournal.com/johan-kristoffersson-storms-to-historic-rallycross-world-cup-victory
+C0274 Hyundai plays down new WRC car talk: “Not currently on the agenda” | RallyJournal | 12/06 18:40 article_metadata | https://rallyjournal.com/hyundai-plays-down-new-wrc-car-talk-not-currently-on-the-agenda
+C0272 Johan Kristoffersson storms to historic Rallycross World Cup victory | RallyJournal | 12/06 21:15 article_metadata | https://rallyjournal.com/johan-kristoffersson-storms-to-historic-rallycross-world-cup-victory
 C0415 Kalle Rovanperä jyrää Ranskassa – Toyotan kuskit käyvät tiukkaa keskinäistä taistoa | Rallit | 12/06 22:56 feed_published | https://www.rallit.fi/kalle-rovanpera-jyraa-ranskassa-toyotan-kuskit-kayvat-tiukkaa-keskinaista-taistoa
 C0140 Kalle Rovanperä sets dominant pace in France | RallyJournal | 12/06 05:32 feed_published | https://rallyjournal.com/kalle-rovanpera-sets-dominant-pace-in-france
 C0139 Kalle Rovanperä ylivoimaisessa vauhdissa | Rallit | 12/06 05:25 feed_published | https://www.rallit.fi/kalle-rovanpera-ylivoimaisessa-vauhdissa

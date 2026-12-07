@@ -1,6 +1,7 @@
-# games_mobile_audio | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-06 JST | 2026-12-07T01:36:12+00:00 | 候補のみ
 ## discovery (160)
 ### smartphones
+C0223 Finally got my hands on the OnePlus 27W Freezing Point Magne | OnePlus Community | 12/06 08:25 discovery_index | 見出し検索・詳細JSON参照
 C0012 I have a dozen Pixel 11 series cases, and these are the ones I ended up using | Android Authority | 12/06 19:00 discovery_index | 見出し検索・詳細JSON参照
 ### wired
 C0176 Account - shenzhenaudio | shenzhenaudio | 12/06 16:18 discovery_index | 見出し検索・詳細JSON参照

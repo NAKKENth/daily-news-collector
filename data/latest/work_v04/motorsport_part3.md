@@ -1,6 +1,7 @@
-# motorsport | 2026-12-06 JST | 2026-12-06T21:58:41+00:00 | 候補のみ
+# motorsport | 2026-12-06 JST | 2026-12-07T01:36:12+00:00 | 候補のみ
 ## audit (111)
 ### WRC
+C0239 Chavez Angheline | eWRC-results.com | 12/06 01:36 discovery_index | 見出し検索
 C0405 Chiariglione Pierre-Joseph | eWRC-results.com | 12/06 11:53 discovery_index | 見出し検索
 C0392 De Bonis Umberto / Fusina Roberto | 30 Rallye Automobile Monte-Carlo 1961 | eWRC-results.com | 12/06 09:17 discovery_index | 見出し検索
 C0233 Demitris Pieri - null null - FMSC Rally Sprint 2018 | eWRC-results.com | 12/06 08:31 discovery_index | 見出し検索
