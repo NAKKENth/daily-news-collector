@@ -1,6 +1,5 @@
 # racing_games / 2026-12-02 / 候補 51–100
 
-- [Keikaku Demo - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nR3F5UldWRUg3bXZMbXFicW5qT2lFeGc0YkpRZzg2QThia1BJZUFqTlNvRkdoc29pbmpWNG5BZHhqZGlnd2hMZFc4TWprbWg5RndacjZ1TXpiQVI4dVpUZjZWdms4ZmM?oc=5) — Steam racing updates｜要確認｜2026-12-02T07:07:29+00:00 UTC｜discovery_index
 - [Legacy Era Manager 1.1.1 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INExvRkN3Q1RXSkx5c0dMbW54aDhQY24xNjBINXRMcDlqS2NaX1NnQ2RjNmJWSkpaelNHajVWSVp1UWlKdUVGUVQyQ0dRdndPUzEyLUk1YUNLaUhRZFc1NHpBSEVXZ0ZobHNN?oc=5) — OverTake｜要確認｜2026-12-01T15:11:16+00:00 UTC｜discovery_index
 - [Lowside Is A Bike Racing Game Tribute To 1992's No Second Prize - overtake.gg](https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2NzbmlTRmVHczdBWTNZOXF0UE5jZ0lLa2Y2aEUtYktKN3FTYW9zdVhNdFB3TTU0amwycVJqVlNnSHhNNWNJYTU0bV91ZHhxdkI5d3F5VDNsTmc1eU8xSzZlUjI5QU1JeHZnaVF3cnRMb3BPNnFMbGZobWJROHBpQmhaZHMzUmZkblNwTlAyTzFYR0NlbDhTbmQ5cmtQM09VMEFWNXNoUDJHZDNYME1xWHpRRUFjVHVnb0E?oc=5) — OverTake｜要確認｜2026-12-01T17:00:06+00:00 UTC｜discovery_index
 - [MAVRIX by Matt Jones - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTE80cEhQTzlURGxtR2twdXl5YVUxZUxDeTNUM2FWaEtZdXdsZFZkNkYzYWNJSzZRdDdmemlNR1J0RFktT0RMWGhKY2FBY2pOTkxuSzl2WEdEczhDcHBZaGZDWG53aWdTRWpHbnk3Y2FLZ1ZWQQ?oc=5) — Steam racing updates｜要確認｜2026-12-01T23:39:55+00:00 UTC｜discovery_index
@@ -50,3 +49,4 @@
 - [nebo - overtake.gg](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PaVVxajNoclkxRUpBY1RpX2lWeFF5WEtUWXNlREZxWmRMWllRd1prQ0hUQjE2UmFEX2x1eUI4a3lPRmpGWmU0QWlR?oc=5) — OverTake｜要確認｜2026-12-01T21:15:18+00:00 UTC｜discovery_index
 - [olivella - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WUzU3RlhpRnVUMnY0LWRXOWZ1R0lxODRIQWsyTmdHMkVqZDhzV3BLdkI5Ykt5U0lOcWg3eUFCczdPQ1BLLWJRSmczbmtrWE0?oc=5) — OverTake｜要確認｜2026-12-01T21:15:17+00:00 UTC｜discovery_index
 - [pirineo - overtake.gg](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PaXVWdko0LU1SVHRsX1U2Q1FuZUFoWmR3Q3U5ei1XME53NnRISFYwc3hZTlR2ZFdzQVU0NHpCM1dlVnplTVZuNWlWa2k3QQ?oc=5) — OverTake｜要確認｜2026-12-01T21:15:18+00:00 UTC｜discovery_index
+- [savall - overtake.gg](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ScHVtZmRjNUhSSUZRc2YyaTNONkRMejI2Rkp2MGktZWFHeGRLdlRNNVQ2ZHJ6UUE3Z0xlaHdMdzhOcmlDRFVlaGpsWHI?oc=5) — OverTake｜要確認｜2026-12-01T21:15:19+00:00 UTC｜discovery_index

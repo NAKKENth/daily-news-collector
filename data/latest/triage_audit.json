@@ -45,15 +45,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "e8cdbefddeb2390ce779953b",
     "group": "motorsport",
     "topic": "NASCAR",
@@ -817,5 +808,14 @@
     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNWmtCSjFYelNVT19zdVpYN3ZqNzBpa0cyQWZRSFpISkhoOWdxOTVlZDJtTURfVUFWU2dfQlpqbjFtZ0UxTjB4TndiS2U0N1dKV1JDVGNmM3h2VjNuOFZqaDlESXVWNThIa1M3ek1FdktVemRvUUhmVlBYWW1ZbDdHWXNaSDg5dzBtUGFta3RNdkw0YmRfR0xKN3dnOHZsN2pmSFlZR21TMlRkYnRNZ2hrN1lHTTItdlJ6b2tiUXBvcFktNWU3V3dyWVpVeTg3cHM0dlZydFV4MXNxMTZ3TFI0QUpqOTFSdTNGWWowb05FNXo4eHA0b0s5Z0xUazZFejQyNWZxTmt6OGJSOVo3VU1jQzZBZFNZcF9mWkJXMHV4U2gxUlpZc085YS1hbDUtWXlxa04xaXZtbUtFeXVSYjNvUHVBMnVTWkw5aHhpYkhYc2l6eG1rdm5YUFpzNkRtcjlMWmNzc1J3?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "11f4188bb879d542c5e120f6",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Exclusive: Android Auto's long-awaited widgets are almost ready, and here's how they work - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVBhME9mcGgyWVBpTU5kTUtLR19WNWxWWlFqcXNuMHJQZ0NkUllNZzA3NzZiamh1NTBnWEw1NUwydzhDcVFpZVRIbU5jZUpGMjc1blRVR21ubDlwbEhuWHBxcnpFTFluQVd2aFNNTnhPdEs2UzczeTdIM19wNmJ5X0gwd3k3RUJN?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

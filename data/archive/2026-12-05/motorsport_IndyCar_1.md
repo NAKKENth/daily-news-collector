@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-05 / 候補 1–27
+# IndyCar / 2026-12-05 / 候補 1–26
 
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-05T01:20:55+00:00 UTC｜discovery_index
 - [2027 imsa gtp season - RACER - Racing News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZ0MyalZnTlNwRWxhY3VJN0dHc1VaaG9VOWp1ZVptZ1UzYmV1djJvbGktcWhXS05falFrcUVOZ3lYQk03Tl9BR3BSRk11STgzakVIU2pCYm1KZ2xwMnc?oc=5) — RACER｜要確認｜2026-12-04T18:17:01+00:00 UTC｜discovery_index
@@ -16,7 +16,6 @@
 - [Hanley motorsports international - RACER - Racing News](https://news.google.com/rss/articles/CBMiakFVX3lxTE91MWxTY1BnSlI4dHpNeEhMYmp5a2sxcnN1WHZWTF9tZzFxa0xDLW1FNmVGM3dWZW9CSlJCYnVGRk5QOUZMSWgyMExOMDhyd01YVjRnNXN5eXgxb2RyOXZWQmpXVVRrMTdGN0E?oc=5) — RACER｜要確認｜2026-12-04T18:32:11+00:00 UTC｜discovery_index
 - [How Indy cars have evolved - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTG01NmhtRGF0TXhFcUpnR2NUSXZHN0RkSXkxT09rd1RmM3U4eE1pYUhYRjkwcUdubVhDOGVPN3ZSS25KcjFobVd0U25JMU1vUEE4d1Jhd0dHNWJSem52azB5d21Sa3FzYUZ6VUYyZjRXQkJsVUFtblRDa1gwMFE4bWNsWQ?oc=5) — RACER｜要確認｜2026-12-04T20:16:15+00:00 UTC｜discovery_index
 - [IMSA class guide - RACER - Racing News](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWlPMmVzX25WYnJGbVNBTTZidHlDQ1g1bk5Hbi1kTGlWelYzQTVaUDREOERucnhaOTRocDRhTGs5R2duWUd1ZllGNTZKTlJjQkllWmJfT0Z2ZDIxeUNSaTc4dXl4dFRuSkpYdW1yQ2s1M0YwSmRkV3Bn?oc=5) — RACER｜要確認｜2026-12-04T19:52:40+00:00 UTC｜discovery_index
-- [Latest News - INDYCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBITTNpazZWWUFqd01CVjc0cFl5T0ZfMlB3QWpRaDRqSU5aV3JJdzdPU3FHQ0lwcURzbGhLTGhsZmp5OWRfNWdweXR1bUx4RkRUSC12QQ?oc=5) — IndyCar Official｜要確認｜2026-12-05T08:58:51+00:00 UTC｜discovery_index
 - [Norris tops final practice session in Abu Dhabi - RACER - Racing News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQazFpaGJRQTh1NEhpN1FRUVpkQnlCLWQ2cG81R2puNDVvNVZlN3Z4WWdHNW02VmFjbUJnZE12ai1WWjJHRGFwczBpWnczSk5uMVdMUjdOQWNYcnBnUkZwOG96aEF1cVJqTkpFOWJGc2pMQ1hBY0tjZVluME0xblBsZC13?oc=5) — RACER｜要確認｜2026-12-05T12:13:00+00:00 UTC｜discovery_index
 - [Porsche 975 rse - RACER - Racing News](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YZHpyTE1oRkY2cUxTUlF1NFVwdU9hd2liRkZJc1BPSjZ2djN6OHNVY3hxWUMzdXE3WXRBWDNnRjMwaDgtQ2lqYlE5dGF5cGNJY2k2NQ?oc=5) — RACER｜要確認｜2026-12-05T11:42:12+00:00 UTC｜discovery_index
 - [Question of the week - RACER - Racing News](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pR1dXVnl5eHBCTkFzYkdQLWpjYlNsTUxfTWtqUkdLeXFuSDdwUXhxZWV4b0E4NGpqN1FRdnNaeXFIYzBjVEl3bm11N3lNQThoTm9ucGg5ejJydWM?oc=5) — RACER｜要確認｜2026-12-04T17:57:00+00:00 UTC｜discovery_index

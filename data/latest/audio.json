@@ -388,6 +388,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "6be53a54cf68",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUxELWNlVnpodDJmYTFuV1AwS3NBd3lCdFA3dlFpbVFwUmpzQUU3akgtQloxSFJkVjM2a2pHMTlNT2NILUNQRGI2RXFYVURVZE9wQlB5YUZfMXFobEM2cmNiSk1ORDlHczlzUmFJWlFWLUxwdGtQMFdrYlpTQVNhX2tiVFVwTWFUQVV4YlNhcW1oMVp3MG10RmFmdVFHV0JlNlpScy1IR1MzQmxyOTN0YnRsRUszOEFkUmxGd1Q4V05fZw?oc=5",
@@ -2063,6 +2064,189 @@
           "title": "Meze Empyrean II - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "ef8cbece895d38759881b75b",
+      "topic": "wired",
+      "title": "1年間の視聴履歴から“隠れた推し”も発掘。「わたしのTVerログ2026」の進化とこだわりを担当者に聞く",
+      "url": "http://www.phileweb.com/news/d-av/202612/08/66560.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "（株）TVerは12月8日、民放公式テレビ配信サービス「TVer」における1年間の視聴履歴を振り返る企画「わたしのTVerログ2026」を公開した。公開に先立ち、本施策を担当した松村優衣氏へ開発背景などを訊くとともに、デモ機による実機体験を行った。",
+      "published_utc": "2026-12-07T07:22:16+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/08/66560.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-07T07:22:16+00:00",
+          "title": "1年間の視聴履歴から“隠れた推し”も発掘。「わたしのTVerログ2026」の進化とこだわりを担当者に聞く"
+        }
+      ]
+    },
+    {
+      "id": "90ff4aca6525054b66307553",
+      "topic": "wired",
+      "title": "Hi-Unit、24bit DAC搭載のUSB-C変換アダプター「HSE-AD02」。2,200円",
+      "url": "http://www.phileweb.com/news/d-av/202612/08/66563.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "Hi-Unit branding.は、同社ブランドHi-Unit（ハイユニット）から、24bit DACを搭載したUSB Type-C接続のイヤホン変換アダプター「HSE-AD02」を12月12日（土）に発売する。市場想定価格は2,200円（税込）。Hi-Unit公式オンラインストアおよび同ブランド製品取扱店舗で順次販売を開始する。",
+      "published_utc": "2026-12-07T13:07:21+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/08/66563.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-07T13:07:21+00:00",
+          "title": "Hi-Unit、24bit DAC搭載のUSB-C変換アダプター「HSE-AD02」。2,200円"
+        }
+      ]
+    },
+    {
+      "id": "8c768ad5061471ad899e0a7e",
+      "topic": "wired",
+      "title": "e☆イヤホン、新鋭国産ゲーミングブランドとコラボしたゲーミングイヤホン「DETECT e☆イヤホン エディション」",
+      "url": "http://www.phileweb.com/news/d-av/202612/08/66562.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "タイムマシンは、同社運営のイヤホン・ヘッドホン専門店e☆イヤホンと、日本のゲーミングデバイスブランド「HID-Labs（エイチアイディーラブズ）」とコラボレーションしたゲーミングイヤホン「DETECT e☆イヤホン エディション」を12月18日に発売する。",
+      "published_utc": "2026-12-07T12:58:42+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/08/66562.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-07T12:58:42+00:00",
+          "title": "e☆イヤホン、新鋭国産ゲーミングブランドとコラボしたゲーミングイヤホン「DETECT e☆イヤホン エディション」"
+        }
+      ]
+    },
+    {
+      "id": "17889bc194546a8403bf664d",
+      "topic": "tws",
+      "title": "Google Voice RCS upgrade takes shape as Google tests typing indicators, read receipts, and more - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFKTUtZdW5lMVJxTDZFTm5jNjZWSmdzcjVFeS1CM2xmSjQ1LUVIZHloaUpDbkFJMHpLUW9zcGYtVTZZUVBjdTdyRllCZTBWbVlOR3JxYkhBWUpLbXo3MHBjazBFVE5xNVo3a2RJS3QzME9tc1ZNX29pT1BLV1ZrNURubkRyQVBXOTdER2V0bVNkYWIwU21B?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Voice RCS upgrade takes shape as Google tests typing indicators, read receipts, and more Android Authority",
+      "published_utc": "2026-12-07T08:11:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFKTUtZdW5lMVJxTDZFTm5jNjZWSmdzcjVFeS1CM2xmSjQ1LUVIZHloaUpDbkFJMHpLUW9zcGYtVTZZUVBjdTdyRllCZTBWbVlOR3JxYkhBWUpLbXo3MHBjazBFVE5xNVo3a2RJS3QzME9tc1ZNX29pT1BLV1ZrNURubkRyQVBXOTdER2V0bVNkYWIwU21B?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:11:00+00:00",
+          "title": "Google Voice RCS upgrade takes shape as Google tests typing indicators, read receipts, and more - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "3fdd9c9a8de6f69fffcbdba4",
+      "topic": "tws",
+      "title": "Vote for our Reader's Choice Award for the best phone of 2026! (Elimination Round) - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2hRa2Z3S2IzTEFRTFUwZVU1UVZPQWIxV3dSWHpzdngxZXo5ZjI5REN5N0t0anF0amV2OTBFdlItRlozS2JBVWpKellWQ05GNF9LVHZyVENWMUlMSElURkVEOVZYbEs5dUdCY0RSVUt3LXA0cmtsTzJNOS1rN0FZaGptY2VSUQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Vote for our Reader's Choice Award for the best phone of 2026! (Elimination Round) Android Authority",
+      "published_utc": "2026-12-07T11:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2hRa2Z3S2IzTEFRTFUwZVU1UVZPQWIxV3dSWHpzdngxZXo5ZjI5REN5N0t0anF0amV2OTBFdlItRlozS2JBVWpKellWQ05GNF9LVHZyVENWMUlMSElURkVEOVZYbEs5dUdCY0RSVUt3LXA0cmtsTzJNOS1rN0FZaGptY2VSUQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:00:00+00:00",
+          "title": "Vote for our Reader's Choice Award for the best phone of 2026! (Elimination Round) - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "79af04a195cd64e8ca5fb732",
+      "topic": "tws",
+      "title": "Here's what happens to your Google account when you die - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hUExhS1N5UmtybE41VTU2OWI3cmw0RGplYmdzYzQ2YUxLdkVUdlh0UWNWb0I0ZkNWNGFIMDN0RjFveXBwMXpsVFFwcnMtYzcydV9ZTkdPYTYtVHVWNmo3VDBMalp0dVV0YllBamx6cTBFU1hJbVJv?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Here's what happens to your Google account when you die Android Authority",
+      "published_utc": "2026-12-07T11:46:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hUExhS1N5UmtybE41VTU2OWI3cmw0RGplYmdzYzQ2YUxLdkVUdlh0UWNWb0I0ZkNWNGFIMDN0RjFveXBwMXpsVFFwcnMtYzcydV9ZTkdPYTYtVHVWNmo3VDBMalp0dVV0YllBamx6cTBFU1hJbVJv?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:46:00+00:00",
+          "title": "Here's what happens to your Google account when you die - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "966ca6c700b8ae6267a743d1",
+      "topic": "tws",
+      "title": "ADC interface/DDCs with BT - LDAC and/or aptX HD - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEhhOEdQeURiMG4yZmE1dWxBVDd4b1VQMEhJLW1PLWE4XzB4c2twUE5Bdjc0ZUJZcFB4QW1YUjVweUozSzI0X3pON0xaNEt0YVJ5YUdkRWhfRkxVempKNmZqSXVGOUU5TkNJWFlSLVQ0WkFIUnNHQmVhdzhzSElJWUFCQ0E5MU1PMVdJanEtVkFZMXZ1VkVzRWtxX1I0RkRQc0FhalMyd05QQmQ3c3VXVy1n?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "ADC interface/DDCs with BT - LDAC and/or aptX HD Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-06T16:22:03+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "6be53a54cf68",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEhhOEdQeURiMG4yZmE1dWxBVDd4b1VQMEhJLW1PLWE4XzB4c2twUE5Bdjc0ZUJZcFB4QW1YUjVweUozSzI0X3pON0xaNEt0YVJ5YUdkRWhfRkxVempKNmZqSXVGOUU5TkNJWFlSLVQ0WkFIUnNHQmVhdzhzSElJWUFCQ0E5MU1PMVdJanEtVkFZMXZ1VkVzRWtxX1I0RkRQc0FhalMyd05QQmQ3c3VXVy1n?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T16:22:03+00:00",
+          "title": "ADC interface/DDCs with BT - LDAC and/or aptX HD - Audio Science Review (ASR) Forum"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2387,8 +2571,8 @@
     }
   ],
   "health": {
-    "partial": 16,
-    "ok": 11,
+    "partial": 20,
+    "ok": 7,
     "deferred": 9,
     "empty": 1,
     "skipped": 5,

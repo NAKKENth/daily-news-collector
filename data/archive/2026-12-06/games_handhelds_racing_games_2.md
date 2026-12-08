@@ -1,6 +1,5 @@
-# racing_games / 2026-12-06 / 候補 51–93
+# racing_games / 2026-12-06 / 候補 51–92
 
-- [Karting Villafranca 2026-12-06 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ON1diQTc2T2V1RGVmOGhoM2VnUlA3cXMyOVdIN05SYllwenpJdlRud29KYUFWSkVlLUNVcUlUaWZTMzQxQmVscXVROUpPODI4Z3d4V1BhSzdHbzJ0bWtJdHloOTNWV0JlM2ZOag?oc=5) — OverTake｜要確認｜2026-12-06T09:48:40+00:00 UTC｜discovery_index｜同一話題候補 932caccb7879
 - [LIMP MODE - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nQlBEVGRMZnh2cXhDWW81aUZKSVU4U2FCREluOGZpR0JKTmhGVnZkZ0E5ZlpCMjdXQ294NDNOcFBycGlxd082RG5rVnlOUXRsNXl5N1NTUHF5UWJxY3c3YVJWRQ?oc=5) — Steam racing updates｜要確認｜2026-12-05T19:13:32+00:00 UTC｜discovery_index
 - [Lancia Delta S4 MOMO - overtake.gg](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mRXhaazIzaDl2cF9MWnp4eW9ZQnhpWkhBRWQyajZNX29wbEZMVlVtQ1gtR0dEZF9ucW8tWEc4RnhjS194UmlzbzBkWU5hSnBuVkJPUGxpX0RGZ2RoTUxZd2hNc3RJS2RsWXpkcWtB?oc=5) — OverTake｜要確認｜2026-12-06T08:48:58+00:00 UTC｜discovery_index
 - [MXGP 26 - The Official Game - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTFBxYUpfclFqV0hqdGl4R054NGM1Q3RDQ0xDazMwbUplMWQ3eHd0dWEtQVo0V3ozaGUycHcxR1JxbE9FRl9oM19yVTdoeVdKaEkyWklvaVZ5QTNzQzNpbk02RHJrYzlIUU5vVVc0WHRPRWpMQ01GQVJjUg?oc=5) — Steam racing updates｜要確認｜2026-12-06T05:59:09+00:00 UTC｜discovery_index

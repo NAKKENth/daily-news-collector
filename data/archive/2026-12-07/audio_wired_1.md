@@ -1,6 +1,9 @@
-# wired / 2026-12-07 / 候補 1–47
+# wired / 2026-12-07 / 候補 1–50
 
+- [e☆イヤホン、新鋭国産ゲーミングブランドとコラボしたゲーミングイヤホン「DETECT e☆イヤホン エディション」](http://www.phileweb.com/news/d-av/202612/08/66562.html) — PHILE WEB｜優先｜2026-12-07T12:58:42+00:00 UTC｜feed_published
 - [final、USB-Cイヤホン「E1000 USB-C」。税込4280円前後](https://www.phileweb.com/news/d-av/202612/07/66557.html) — PHILE WEB｜優先｜2026-12-07T01:46:57+00:00 UTC｜article_metadata
+- [1年間の視聴履歴から“隠れた推し”も発掘。「わたしのTVerログ2026」の進化とこだわりを担当者に聞く](http://www.phileweb.com/news/d-av/202612/08/66560.html) — PHILE WEB｜要確認｜2026-12-07T07:22:16+00:00 UTC｜feed_published
+- [Hi-Unit、24bit DAC搭載のUSB-C変換アダプター「HSE-AD02」。2,200円](http://www.phileweb.com/news/d-av/202612/08/66563.html) — PHILE WEB｜要確認｜2026-12-07T13:07:21+00:00 UTC｜feed_published
 - [Maestraudio、ステージ用イヤモニを音楽鑑賞向けに再チューニングした限定生産モデル「CLOWN」「WISTAIR」](https://www.phileweb.com/news/d-av/202612/07/66556.html) — PHILE WEB｜要確認｜2026-12-07T02:00:00+00:00 UTC｜article_metadata
 - [MaestraudioからFitEar 2pin コネクターと2in1マルチプラグ採用リスニングチューン限定生産IEM『WISTAIR』『CLOWN』が12/12登場！](https://e-earphone.blog/?p=1563721) — e earphone｜要確認｜2026-12-07T02:00:00+00:00 UTC｜feed_published
 - [RME、さらなる音質の高みを目指したAD/DAコンバーターの次世代フラグシップモデル「ADI-2/4 Pro EX」](https://www.phileweb.com/news/audio/202612/07/28498.html) — PHILE WEB｜要確認｜2026-12-07T09:26:13+00:00 UTC｜article_metadata

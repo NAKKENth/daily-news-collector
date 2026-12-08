@@ -944,32 +944,6 @@
       ]
     },
     {
-      "id": "e8abbe6d6f41d7b2e785e292",
-      "topic": "racing_games",
-      "title": "REVLINE - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "REVLINE Steam",
-      "published_utc": "2026-12-05T08:00:00+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T08:00:00+00:00",
-          "title": "REVLINE - Steam"
-        }
-      ]
-    },
-    {
       "id": "ad2d35c40df50d94e89a241c",
       "topic": "handhelds",
       "title": "Dead Cells - Steam",
@@ -2737,32 +2711,6 @@
       ]
     },
     {
-      "id": "8d85f1c5d2848c5d420a2b36",
-      "topic": "racing_games",
-      "title": "Beat Saber - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tUkVVWUFqSW1PdmJ3MW1meEZoa0N4SXhvRm0ydjZBOHBGZm5TSDctdEk0eEZlcFRWVjJFd2VoczVmZFlxeVF4M3VXaURQSEZrUmxza0RZRk4zejF4Ri0yRnFDOA?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Beat Saber Steam",
-      "published_utc": "2026-12-05T07:14:54+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tUkVVWUFqSW1PdmJ3MW1meEZoa0N4SXhvRm0ydjZBOHBGZm5TSDctdEk0eEZlcFRWVjJFd2VoczVmZFlxeVF4M3VXaURQSEZrUmxza0RZRk4zejF4Ri0yRnFDOA?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T07:14:54+00:00",
-          "title": "Beat Saber - Steam"
-        }
-      ]
-    },
-    {
       "id": "e2938f48ee33c52914b081f6",
       "topic": "racing_games",
       "title": "Ghostrunner 2 - Steam",
@@ -4385,6 +4333,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T01:33:59+00:00",
           "title": "Blender Tools | KN5, KSANIM, Track, Car & Mixamo - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "7873ecd62292287d5aae89c2",
+      "topic": "racing_games",
+      "title": "Out Of Hours - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VZXZHRDdia2lrNG05bVAzNnBTUFBnVDRQbklYRDN1MDNOSXQyb1dPRUh4YUd5YzN6WTZaaFZHTG1zRml4bVNRNGVlYnIwSWNKRkE3bVA3WEtlTVVzZWcycWNDYVBvVE0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Out Of Hours Steam",
+      "published_utc": "2026-12-05T08:00:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VZXZHRDdia2lrNG05bVAzNnBTUFBnVDRQbklYRDN1MDNOSXQyb1dPRUh4YUd5YzN6WTZaaFZHTG1zRml4bVNRNGVlYnIwSWNKRkE3bVA3WEtlTVVzZWcycWNDYVBvVE0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T08:00:00+00:00",
+          "title": "Out Of Hours - Steam"
         }
       ]
     }

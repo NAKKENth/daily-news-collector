@@ -6,31 +6,30 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3224 - meson: Bump glslang to 16.7.0 (@xemu-robot) * #3225 - meson: Bump sdl3 to release-3.4.22 (@xemu-robot) **Full Changelog**: https://github.com/xemu-project/xemu/compare/v0.8.140...a82c597051e991d67f746e107dde72e341a8cd76",
-      "published_utc": "2026-12-07T09:40:38+00:00",
+      "id": "447569fcae71824683cba255",
+      "topic": "racing_games",
+      "title": "9 Kings - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "9 Kings Steam",
+      "published_utc": "2026-12-07T06:08:13+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-07T09:40:38+00:00",
-          "title": "Latest Development Build"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:08:13+00:00",
+          "title": "9 Kings - Steam"
         }
-      ],
-      "prerelease": true
+      ]
     },
     {
       "id": "c9fc5dc37fc391985f98bd0a",
@@ -274,7 +273,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Forza Horizon 5 Steam",
-      "published_utc": "2026-12-06T18:50:15+00:00",
+      "published_utc": "2026-12-07T03:54:52+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -287,7 +286,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T18:50:15+00:00",
+          "published_utc": "2026-12-07T03:54:52+00:00",
           "title": "Forza Horizon 5 - Steam"
         }
       ]
@@ -393,6 +392,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T18:12:58+00:00",
           "title": "Hood Warfare 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4e33542e179278efaaf9a6c2",
+      "topic": "racing_games",
+      "title": "Horsey Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Horsey Game Steam",
+      "published_utc": "2026-12-07T05:12:50+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWGh4clYwOE5vLVlPc0x3ZTNlNnB0b0FUVzJvaUlXUWktUUc2UU9NNWd3a0ZBR2s1YkpkX1ZaWmFuc3diUmNIX0RobkltRDRyQjhBUlpHQW5jallVS0NURWIyQnp6UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T05:12:50+00:00",
+          "title": "Horsey Game - Steam"
         }
       ]
     },
@@ -527,6 +552,32 @@
       ]
     },
     {
+      "id": "c26c8aeb77736e77958b2ec0",
+      "topic": "racing_games",
+      "title": "ASUKA x Redline Reverie Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRjRDTU9YZlEzdmdaVDVTWno2OW95Y0ZycFZYVEhZdFR0SjhfcWxXTWJudFowdE0zNWdFTThXRjFhSEVIc21IZ091dF9LVERBbzVUUWx3STdXbWllSk9ZX0FMdTRrZWUwQmNoeHdJdnRoUHAzbl9oa3Y0Uzg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "ASUKA x Redline Reverie Demo Steam",
+      "published_utc": "2026-12-07T03:01:28+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByRjRDTU9YZlEzdmdaVDVTWno2OW95Y0ZycFZYVEhZdFR0SjhfcWxXTWJudFowdE0zNWdFTThXRjFhSEVIc21IZ091dF9LVERBbzVUUWx3STdXbWllSk9ZX0FMdTRrZWUwQmNoeHdJdnRoUHAzbl9oa3Y0Uzg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T03:01:28+00:00",
+          "title": "ASUKA x Redline Reverie Demo - Steam"
+        }
+      ]
+    },
+    {
       "id": "bec8fbdde5e0ee0ba51b2fad",
       "topic": "racing_games",
       "title": "F1® 25: 2026 Season Pack - Steam",
@@ -612,7 +663,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "The Crew Motorfest Steam",
-      "published_utc": "2026-12-06T23:28:07+00:00",
+      "published_utc": "2026-12-07T05:38:19+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -625,7 +676,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T23:28:07+00:00",
+          "published_utc": "2026-12-07T05:38:19+00:00",
           "title": "The Crew Motorfest - Steam"
         }
       ]
@@ -731,6 +782,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T11:38:32+00:00",
           "title": "Contraband Police - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7ee78cb6a3ba618b0603bd9e",
+      "topic": "racing_games",
+      "title": "DEATH STRANDING DIRECTOR'S CUT - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlT2ZGSGdpd0hOS2FjVkozS3lXd0lDT1RPczhYV3ZIOUxqSUlmYzE4TnphOUZOX3Z2NFdQTWlaMW8yQU52eE4yVEFteEZmRUtDcjg0Z2I2MEFvZ0RqVkdEaF9VYmlGN1ROLXhxcjMxVURJWHVnYlR0Ykk3LUVSZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "DEATH STRANDING DIRECTOR'S CUT Steam",
+      "published_utc": "2026-12-07T03:26:03+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlT2ZGSGdpd0hOS2FjVkozS3lXd0lDT1RPczhYV3ZIOUxqSUlmYzE4TnphOUZOX3Z2NFdQTWlaMW8yQU52eE4yVEFteEZmRUtDcjg0Z2I2MEFvZ0RqVkdEaF9VYmlGN1ROLXhxcjMxVURJWHVnYlR0Ykk3LUVSZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T03:26:03+00:00",
+          "title": "DEATH STRANDING DIRECTOR'S CUT - Steam"
         }
       ]
     },
@@ -872,7 +949,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Nomad Drive on Steam Steam",
-      "published_utc": "2026-12-06T20:29:21+00:00",
+      "published_utc": "2026-12-07T05:38:19+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -885,7 +962,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T20:29:21+00:00",
+          "published_utc": "2026-12-07T05:38:19+00:00",
           "title": "Nomad Drive on Steam - Steam"
         }
       ]
@@ -950,7 +1027,7 @@
       "source": "Android Authority Handheld",
       "publisher": "Android Authority",
       "description": "Hadlee Simons Android Authority",
-      "published_utc": "2026-12-07T12:06:49+00:00",
+      "published_utc": "2026-12-07T11:57:47+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -963,7 +1040,7 @@
           "source": "Android Authority Handheld",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:06:49+00:00",
+          "published_utc": "2026-12-07T11:57:47+00:00",
           "title": "Hadlee Simons - Android Authority"
         }
       ]
@@ -1017,6 +1094,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T18:37:55+00:00",
           "title": "Dune: Awakening - Steam"
+        }
+      ]
+    },
+    {
+      "id": "70f8f3f90a5beed53f9dedb1",
+      "topic": "racing_games",
+      "title": "iRacing® Studios NASCAR 26 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "iRacing® Studios NASCAR 26 Steam",
+      "published_utc": "2026-12-07T02:57:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T02:57:13+00:00",
+          "title": "iRacing® Studios NASCAR 26 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e8abbe6d6f41d7b2e785e292",
+      "topic": "racing_games",
+      "title": "REVLINE - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "REVLINE Steam",
+      "published_utc": "2026-12-07T01:19:45+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T01:19:45+00:00",
+          "title": "REVLINE - Steam"
         }
       ]
     },
@@ -1158,7 +1287,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "American Truck Simulator Steam",
-      "published_utc": "2026-12-07T00:56:25+00:00",
+      "published_utc": "2026-12-07T06:52:49+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1171,7 +1300,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T00:56:25+00:00",
+          "published_utc": "2026-12-07T06:52:49+00:00",
           "title": "American Truck Simulator - Steam"
         }
       ]
@@ -1333,6 +1462,32 @@
       ]
     },
     {
+      "id": "8d85f1c5d2848c5d420a2b36",
+      "topic": "racing_games",
+      "title": "Beat Saber - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tUkVVWUFqSW1PdmJ3MW1meEZoa0N4SXhvRm0ydjZBOHBGZm5TSDctdEk0eEZlcFRWVjJFd2VoczVmZFlxeVF4M3VXaURQSEZrUmxza0RZRk4zejF4Ri0yRnFDOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Beat Saber Steam",
+      "published_utc": "2026-12-07T03:06:07+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tUkVVWUFqSW1PdmJ3MW1meEZoa0N4SXhvRm0ydjZBOHBGZm5TSDctdEk0eEZlcFRWVjJFd2VoczVmZFlxeVF4M3VXaURQSEZrUmxza0RZRk4zejF4Ri0yRnFDOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T03:06:07+00:00",
+          "title": "Beat Saber - Steam"
+        }
+      ]
+    },
+    {
       "id": "d3829e681f9920ade706ff5e",
       "topic": "handhelds",
       "title": "Clair Obscur: Expedition 33 - Steam",
@@ -1407,6 +1562,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T00:27:50+00:00",
           "title": "Test Drive Unlimited Solar Crown - Steam"
+        }
+      ]
+    },
+    {
+      "id": "19663013b20bae9c2866bf81",
+      "topic": "racing_games",
+      "title": "BlazBlue Centralfiction - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IRW9kZ1VINTg4T2JQcXE0OFRmUjFXVnJrVl9zU2lmd1I5YTlHc1hMbjUzWVJYR1hUR2NOdVEyVDRJODRNempiU3BCZHkzelNMU2tHblFhVXJSUFBiNzVzSHh6NDczR0lVQTNKcEZiU0NFekRx?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "BlazBlue Centralfiction Steam",
+      "published_utc": "2026-12-07T00:14:35+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IRW9kZ1VINTg4T2JQcXE0OFRmUjFXVnJrVl9zU2lmd1I5YTlHc1hMbjUzWVJYR1hUR2NOdVEyVDRJODRNempiU3BCZHkzelNMU2tHblFhVXJSUFBiNzVzSHh6NDczR0lVQTNKcEZiU0NFekRx?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T00:14:35+00:00",
+          "title": "BlazBlue Centralfiction - Steam"
         }
       ]
     },
@@ -3492,7 +3673,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Need for Speed™ Hot Pursuit Remastered Steam",
-      "published_utc": "2026-12-06T22:58:06+00:00",
+      "published_utc": "2026-12-07T01:38:10+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3505,7 +3686,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T22:58:06+00:00",
+          "published_utc": "2026-12-07T01:38:10+00:00",
           "title": "Need for Speed™ Hot Pursuit Remastered - Steam"
         }
       ]
@@ -3559,6 +3740,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T23:49:50+00:00",
           "title": "Marshlands RX-track 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "af9187d90834c728611f07e7",
+      "topic": "racing_games",
+      "title": "CarX Street on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Street on Steam Steam",
+      "published_utc": "2026-12-07T07:37:41+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T07:37:41+00:00",
+          "title": "CarX Street on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e47473b91274c6f7e279bf01",
+      "topic": "racing_games",
+      "title": "Backseat Champions - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HY1dEOGNkQXBhMkg3MUVUUURQXzFkNE9mN052RXp1a3NYUVdKVURsNnhnRFFpTjF4dElpbHFoLVdnc1hiaHFuWkNaX25FS2xoM3RNS3E2NmFVd0UyMFg0MWhjRlNuN002MWFwdjljOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Backseat Champions Steam",
+      "published_utc": "2026-12-07T01:09:59+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HY1dEOGNkQXBhMkg3MUVUUURQXzFkNE9mN052RXp1a3NYUVdKVURsNnhnRFFpTjF4dElpbHFoLVdnc1hiaHFuWkNaX25FS2xoM3RNS3E2NmFVd0UyMFg0MWhjRlNuN002MWFwdjljOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T01:09:59+00:00",
+          "title": "Backseat Champions - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3cdbe406421f2aed8b0138a8",
+      "topic": "racing_games",
+      "title": "Wreckfest 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12alZpcU9LcWxub0lLeGUzaHFhRDNjb0VNeHgzXzIwY2Y3UlFxSDJaME1mVmV2aklSeTVfMkFfX3A4dm9ZYXh0V0pFNkZPcmZUb185d1VOdGdvWDU1RmFkMktGR0ZqZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Wreckfest 2 Steam",
+      "published_utc": "2026-12-07T03:20:07+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12alZpcU9LcWxub0lLeGUzaHFhRDNjb0VNeHgzXzIwY2Y3UlFxSDJaME1mVmV2aklSeTVfMkFfX3A4dm9ZYXh0V0pFNkZPcmZUb185d1VOdGdvWDU1RmFkMktGR0ZqZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T03:20:07+00:00",
+          "title": "Wreckfest 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "80e69bbba1e495690018009d",
+      "topic": "racing_games",
+      "title": "Rally Shift - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13VXB5cjZDUnhSUDQyWDA4SVBuOVZFSTA0NmFUTG9fNXNhc3luRUJBemVDTVFLb2o1RUtYNXZ0Ry1KY0tTeWx6NEVLb1Q0ZElWLWNERDcySE9oc2c5RU9rbVE1U3BoZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rally Shift Steam",
+      "published_utc": "2026-12-07T03:33:19+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13VXB5cjZDUnhSUDQyWDA4SVBuOVZFSTA0NmFUTG9fNXNhc3luRUJBemVDTVFLb2o1RUtYNXZ0Ry1KY0tTeWx6NEVLb1Q0ZElWLWNERDcySE9oc2c5RU9rbVE1U3BoZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T03:33:19+00:00",
+          "title": "Rally Shift - Steam"
         }
       ]
     }
