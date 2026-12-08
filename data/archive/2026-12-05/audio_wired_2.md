@@ -1,5 +1,6 @@
-# wired / 2026-12-05 / 候補 51–59
+# wired / 2026-12-05 / 候補 51–60
 
+- [Woo Audio WA24 Headphone Amp - Head-Fi.org](https://news.google.com/rss/articles/CBMifEFVX3lxTFBmSk0wSUpZYXRlaDA2MlppUEZZZWJBS2txZ2V0QTh0NHVvUk5pWnhnTUdWSTdjbzhTVVdaX19UV2Y5d1NkaW9RM1lXeXFGQmlnR3lmWTFXSnpIaXl5TVRxd0wtdTNPSVlwWThNR3NZSHpjRExERUF4bi1CT1Q?oc=5) — Head-Fi｜要確認｜2026-12-04T17:29:32+00:00 UTC｜discovery_index
 - [ZMF Burl storage box - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE0zZDhKYnB6c3IxeWw4OF9fV1RSVHpxOVdMRmpkNFc2VHh0ekpBRVpPLVY0TzU1ZUxJTUQxMjdqUHQzVEI4OFUxWHA5akVpVVRZY2RuWmhfLUFnM0Z4MlVfR0Vlb3NuaXc0MWxjNlFNVHBxdw?oc=5) — Head-Fi｜要確認｜2026-12-05T08:26:54+00:00 UTC｜discovery_index
 - [\[PD2\] Lotoo Paw Gold Touch 2 (LPGT2) + LTTP WT1 + 2 cases - Head-Fi.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxON1JqUHNJMmhwRy1xSDkwdlMta0RBNHUwNS1fVWNON2NhWmI2b3hSaURwVWxmMlJ6SjhISENscnNRWVJFTjFlUjNFV2d6SmFxQktkQ1RwN1NaLUJtLXJobDg1dHNsXzBTZ01GTVpzYWpYMDl5bGFTbDRwOVZyeENmSWFUT3BoSnlsclNZc3ZBbklXZzY4T1ZXYQ?oc=5) — Head-Fi｜要確認｜2026-12-04T17:29:32+00:00 UTC｜discovery_index
 - [iBasso AMP18 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43MkdoYVhnOGRoTFJtLU1TVXpWQUdjTDhISG1aYVJoakU3T3BqcV9TaHJ1SS1OTFRPWjVRdnA0SS1IUk9mTEdFNThnYWxlQXgzTk1KOHlFZzRzUHRWZzVvWlFHYlNiZWc?oc=5) — Head-Fi｜要確認｜2026-12-04T23:35:44+00:00 UTC｜discovery_index

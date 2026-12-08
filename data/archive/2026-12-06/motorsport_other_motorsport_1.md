@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-06 / 候補 1–44
+# other_motorsport / 2026-12-06 / 候補 1–45
 
 - [Dunne wins F2 title after Tsolov taken out of decider](https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900) — Autosport all｜要確認｜2026-12-06T10:01:05+00:00 UTC｜feed_published
 - [2027 TGR GR86/BRZ Cup ニュース - autosport web](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbHd0SU1UVV96ZGswM0dibWg3NlBfX0pNLVdmODdpZ1RjTGZNYXdxTkR6SURDZUVDenVyZGVYQXFONGVFMlE0Q0hkekJZNFZ4Q3dpNzFvUGRDRVk?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T04:03:30+00:00 UTC｜discovery_index
@@ -30,6 +30,7 @@
 - [【写真5】現場写真日記 - autosport web](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ITTFVRWZUeThJZmRvcDZOSUx1T05NMkdnc1cyS2dDMmZoSXdkeG1kT2ZOTUFOb0RucEtnMExPZE00UHl5TTZxbjFoajhKaTNUY3FWY0lwdnNma1BtbTl4NWdHZHo?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T03:51:00+00:00 UTC｜discovery_index
 - [【写真9】現場写真日記 - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfdHVULWloM0VzU0pvUXNYQ1JobUNWeGhkZ0xSWWFDcmFzQTk5b0hNRldrU3J1b2NkdkdydlplREhieVo3Z01qQ3YxeHRaWEVoM0JpUW5wQXVxWkJYNm8wVDVB?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T03:51:00+00:00 UTC｜discovery_index
 - [【正式結果】2026年F1第23戦アブダビGP 予選 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uMC1YS1lwNHktTVZ2NlBpam1oZEN6YzRoMUxPUk5GNlZDWFZ3elRqdW8ycV9ORUhGa1pDYnI4VFJKTXpWTTEw?oc=5) — AUTOSPORT web｜要確認｜2026-12-05T15:08:00+00:00 UTC｜discovery_index
+- [【正式結果】2026年F1第23戦アブダビGP 決勝 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNjRTd2RkRXdMQlI5MjA4eVFpUFJaYmJIcXFFblQzdU9yWDc1VlJQVnRObHJaNUpkS1p4SUVjNHZ4dXhweTdN?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T14:32:00+00:00 UTC｜discovery_index
 - [【追記】アルピーヌ育成ダンがFIA F2チャンピオンに輝く。ツォロフは接触でリタイア／第14戦レース2 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzeUhSU1R2WjRGMlNHaEEzZlVDOXpGLXVDcHp0VXhPdG01RzFnWEYyc0kzQlRhQUNoX2RwLWNDVUQyWkNGMWVXd0lXWU55TnM?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T10:44:00+00:00 UTC｜discovery_index
 - [カルロ・ヴァンダム ニュース - autosport web](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORTZuUXlLampsMXpLd1JSekdSUWh2TlpmSTBKc0tBLUEtdFhzbFJDQ0x5TzFON255OUttakRBYjF6eDZkZjE2NlpTY3lyVXdPX29LY04tdGg2a1hCTjhaREJEOE5UY0FwZDhNM3puMHA1S1VPSExadmVucFE1Qi12b1diZ3l0TzNPSnZwRTZPeEZOOEFtR0xmbU9GZmtUeTB6R3M5aUxDdEhicW8?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T01:35:04+00:00 UTC｜discovery_index
 - [スバルBoxer Rally Spec.Z ニュース - autosport web](https://news.google.com/rss/articles/CBMie0FVX3lxTE1COWlXNWRqUWR5OXpLZmdXZ2ZhQUNLMnJxaFNhWHB5T1pHSF9UQ2JlQlVJUFU4cm9vRmNXeFdwcTZPWmNxME1qZUwwbW9hejdCSjk0YWU3cDg3dk5xeXpOdFNSYzl6TW1oUDI3Y0VCMkxvMlA1NVFtR2t0cw?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T03:39:26+00:00 UTC｜discovery_index

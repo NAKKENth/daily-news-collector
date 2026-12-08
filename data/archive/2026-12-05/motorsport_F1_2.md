@@ -1,6 +1,5 @@
 # F1 / 2026-12-05 / 候補 51–100
 
-- [Ferrari e il piano di Hamilton, Vasseur ci scherza su: “Risparmieremmo budget”](https://autoracer.it/vasseur-piano-hamilton-gestione-piloti-wolff-abu-dhabi-2026) — AutoRacer｜要確認｜2026-12-04T15:04:56+00:00 UTC｜feed_published
 - [Ferrari, 104 giri a Yas Marina tra test e simulazioni: “C’è della prestazione da trovare”](https://autoracer.it/gp-abu-dhabi-f1-2026-ferrari-prove-libere-leclerc-hamilton-fp1-fp2) — AutoRacer｜要確認｜2026-12-04T16:17:37+00:00 UTC｜feed_published
 - [Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli](https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463) — Motorsport EN F1｜要確認｜2026-12-04T22:46:36+00:00 UTC｜feed_published
 - [Gary Anderson's verdict on Mercedes flip-flop wing](https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict) — The Race｜要確認｜2026-12-05T10:15:36+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Verstappen faces McLaren threat as mystery over F1 dinner bill solved - F1 Today](https://www.gpblog.com/en/news/verstappen-faces-mclaren-threat-as-bortoleto-reveals-who-paid-for-f1-dinner-f1-today) — GPblog｜要確認｜2026-12-04T20:15:00+00:00 UTC｜feed_published
 - [Verstappen rages over the radio as balance issues with the RB22 continue](https://www.gpblog.com/en/news/verstappen-rages-over-the-radio-in-abu-dhabi-terrible-balance) — GPblog｜要確認｜2026-12-05T12:05:00+00:00 UTC｜feed_published
 - [Verstappen reveals who he fears most in battle for final pole of 2026](https://www.gpblog.com/en/news/verstappen-reveals-who-he-fears-most-in-battle-for-final-pole-of-2026) — GPblog｜要確認｜2026-12-04T18:01:00+00:00 UTC｜feed_published
+- [Verstappen spaventa le McLaren, Ferrari senza cavalli né grip](https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-max-spaventa-mclaren-ferrari-senza-cavalli-ne-grip) — FormulaPassion｜要確認｜2026-12-04T15:23:21+00:00 UTC｜article_metadata

@@ -6,34 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "9004383be61a562482fe7ce7",
-      "topic": "F1",
-      "title": "Max Verstappen News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News & Rumours PlanetF1",
-      "published_utc": "2026-12-06T06:32:21+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T06:32:21+00:00",
-          "title": "Max Verstappen News & Rumours - PlanetF1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "1ea106ee938d5d69d1a631ce",
       "topic": "F1",
       "title": "What is ADUO in F1? - RACER - Racing News",
@@ -190,32 +162,6 @@
       ]
     },
     {
-      "id": "21263410766cbbd877553367",
-      "topic": "F1",
-      "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mercedes News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-06T09:58:57+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T09:58:57+00:00",
-          "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "20bad5944ad43351a069e297",
       "topic": "IndyCar",
       "title": "What is the difference between a battery and a supercapacitor? - RACER - Racing News",
@@ -242,6 +188,32 @@
       ]
     },
     {
+      "id": "87d1e2fd6621f9de37f24cfb",
+      "topic": "F1",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
+      "published_utc": "2026-12-06T10:04:04+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T10:04:04+00:00",
+          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
+        }
+      ]
+    },
+    {
       "id": "2025f1eb25cd2d95dd376d93",
       "topic": "F1",
       "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
@@ -264,32 +236,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T08:32:46+00:00",
           "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "8c7d0dbc7fc880c3ca5af5c6",
-      "topic": "F1",
-      "title": "Lewis Hamilton News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton News & Rumours PlanetF1",
-      "published_utc": "2026-12-06T14:03:59+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T14:03:59+00:00",
-          "title": "Lewis Hamilton News & Rumours - PlanetF1"
         }
       ]
     },
@@ -3312,7 +3258,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Mercedes theory presented by Kimi Antonelli as Qatar advantage lost PlanetF1",
-      "published_utc": "2026-12-06T04:52:34+00:00",
+      "published_utc": "2026-12-05T17:31:07+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3325,7 +3271,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T04:52:34+00:00",
+          "published_utc": "2026-12-05T17:31:07+00:00",
           "title": "Mercedes theory presented by Kimi Antonelli as Qatar advantage lost - PlanetF1"
         }
       ]
@@ -15892,6 +15838,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T08:21:59+00:00",
           "title": "Doucet C. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3b718de2aeeb234734073038",
+      "topic": "F1",
+      "title": "Abu Dhabi Grand Prix - Qualifying Highlights - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3AwVW5wS3h1eGpORnkwbXFzemEtV2dUQjNsZVFCNFdQeU55YnFsQU91RnBHMXJLc3lRUlppVW5KUnJKNGc1OWk4and2dUUybndsS212WDR1TEM3TGcyLWlnVkxpSkZQcnNOVm1oUFFBQ3V6bmFRNzJ5b05mSm1EMDR4MS1TcEhBT1FORWt1NA?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Abu Dhabi Grand Prix - Qualifying Highlights Sky Sports",
+      "published_utc": "2026-12-05T15:27:47+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3AwVW5wS3h1eGpORnkwbXFzemEtV2dUQjNsZVFCNFdQeU55YnFsQU91RnBHMXJLc3lRUlppVW5KUnJKNGc1OWk4and2dUUybndsS212WDR1TEM3TGcyLWlnVkxpSkZQcnNOVm1oUFFBQ3V6bmFRNzJ5b05mSm1EMDR4MS1TcEhBT1FORWt1NA?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:27:47+00:00",
+          "title": "Abu Dhabi Grand Prix - Qualifying Highlights - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "8011488f343360e945cd2a91",
+      "topic": "other_motorsport",
+      "title": "【正式結果】2026年F1第23戦アブダビGP 決勝 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNjRTd2RkRXdMQlI5MjA4eVFpUFJaYmJIcXFFblQzdU9yWDc1VlJQVnRObHJaNUpkS1p4SUVjNHZ4dXhweTdN?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【正式結果】2026年F1第23戦アブダビGP 決勝 autosport web",
+      "published_utc": "2026-12-06T14:32:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xNjRTd2RkRXdMQlI5MjA4eVFpUFJaYmJIcXFFblQzdU9yWDc1VlJQVnRObHJaNUpkS1p4SUVjNHZ4dXhweTdN?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T14:32:00+00:00",
+          "title": "【正式結果】2026年F1第23戦アブダビGP 決勝 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "5d709e1356f8c583e11de678",
+      "topic": "WRC",
+      "title": "SUBARU TEAM ARAI、2027年もAWD化BRZを全日本ラリーに継続投入。表彰台目指す - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13WFc0dFppeGdGWl9BVXRxZ2lTYnRjeTJFSzVleHFxdGxGVzFQVURZdkQ4UDUyb1VzVzUteGpTcC1qMXZHbml4eU9vcw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "SUBARU TEAM ARAI、2027年もAWD化BRZを全日本ラリーに継続投入。表彰台目指す autosport web",
+      "published_utc": "2026-12-06T03:37:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13WFc0dFppeGdGWl9BVXRxZ2lTYnRjeTJFSzVleHFxdGxGVzFQVURZdkQ4UDUyb1VzVzUteGpTcC1qMXZHbml4eU9vcw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T03:37:00+00:00",
+          "title": "SUBARU TEAM ARAI、2027年もAWD化BRZを全日本ラリーに継続投入。表彰台目指す - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "bd2b8b549650bc7f9bb633f8",
+      "topic": "WRC",
+      "title": "Ramon T. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXTzVFMWdtNE9UZGhCYzJxZ3lNcWVOdjdyZEFrZms5N21DMU5lVmlIbGhnMW10azdiNElXN3BMdnFtNi11WDJRdXFaZENjMGlLOGYtZzZFb1pJeFE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ramon T. eWRC-results.com",
+      "published_utc": "2026-12-06T06:55:07+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXTzVFMWdtNE9UZGhCYzJxZ3lNcWVOdjdyZEFrZms5N21DMU5lVmlIbGhnMW10azdiNElXN3BMdnFtNi11WDJRdXFaZENjMGlLOGYtZzZFb1pJeFE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T06:55:07+00:00",
+          "title": "Ramon T. - eWRC-results.com"
         }
       ]
     }
