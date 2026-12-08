@@ -424,6 +424,33 @@
       ]
     },
     {
+      "id": "868c644a9ab97671ef593626",
+      "topic": "F1",
+      "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMlBNWkJFNHYzRS1CQnpqLVBmRldSUDVKSFpGQ3JKZHF0bTZMNEZVUExyQk11N0g0bllzTmFGM3oxbFdjeFpWM0xtX0g0NWd5bHljQXRnUzB1THpvTFZHZ0ptSHJCTndLTmVMSTdqMXljbHBaOVJOa2xpLVRCUHczbkpBU1EwNlk3REN6TzUtZFJUX2ZsX0hsZlRTQkIzSUlKWlQ4RGxsM2l4RnFxS1FvcnVURjY4VlBsVEZKWjQwcE5QS3JhN0JCY3VDSHZDT3BTX2FlUWt1U2ZodDl5S2JaS0YyY0ZPUU50SXR1QnAtRzJRUEtBbDBN?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T08:00:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "c99762429b14",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMlBNWkJFNHYzRS1CQnpqLVBmRldSUDVKSFpGQ3JKZHF0bTZMNEZVUExyQk11N0g0bllzTmFGM3oxbFdjeFpWM0xtX0g0NWd5bHljQXRnUzB1THpvTFZHZ0ptSHJCTndLTmVMSTdqMXljbHBaOVJOa2xpLVRCUHczbkpBU1EwNlk3REN6TzUtZFJUX2ZsX0hsZlRTQkIzSUlKWlQ4RGxsM2l4RnFxS1FvcnVURjY4VlBsVEZKWjQwcE5QS3JhN0JCY3VDSHZDT3BTX2FlUWt1U2ZodDl5S2JaS0YyY0ZPUU50SXR1QnAtRzJRUEtBbDBN?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T08:00:00+00:00",
+          "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
       "id": "ee2cb2501c0befa407d02540",
       "topic": "NASCAR",
       "title": "Kaden Honeycutt Archives - NASCAR.com",
@@ -16852,6 +16879,188 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T12:48:58+00:00",
           "title": "Abu Dhabi GP: Legends Ronaldo and Shubman Gill show their support at F1 season finale - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "fc3c7c44d085480609762fb5",
+      "topic": "WRC",
+      "title": "Brouwers Mike - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDdWN0ZjZiMWpaS0ZLelgyVE5ZNUl6U2FKUzZlRkNld1ZrLVJHc3ZYRW95dDV3eDhrTXlVcVVKS0RlalBqNmZqeDBna05UdTd4U3RRMlFoLW1WeUctS1kyUHhsTQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Brouwers Mike eWRC-results.com",
+      "published_utc": "2026-12-05T17:06:44+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDdWN0ZjZiMWpaS0ZLelgyVE5ZNUl6U2FKUzZlRkNld1ZrLVJHc3ZYRW95dDV3eDhrTXlVcVVKS0RlalBqNmZqeDBna05UdTd4U3RRMlFoLW1WeUctS1kyUHhsTQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T17:06:44+00:00",
+          "title": "Brouwers Mike - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ba195a3bb30a11ec1b4a5ad9",
+      "topic": "WRC",
+      "title": "Leppälä Antero - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBubjRmOVlpMDgtWTA2UG9USXU0c2s1ZXpCbU1wUTJCY1M1N2VFdnk3WTlHWVRCNk1NaHA2azZyMV9oNXFjNEJfUjdHU25zNUFxUlhGZ2Z2UmpxTVk0LTN2Y0RPT00?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Leppälä Antero eWRC-results.com",
+      "published_utc": "2026-12-05T16:21:04+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBubjRmOVlpMDgtWTA2UG9USXU0c2s1ZXpCbU1wUTJCY1M1N2VFdnk3WTlHWVRCNk1NaHA2azZyMV9oNXFjNEJfUjdHU25zNUFxUlhGZ2Z2UmpxTVk0LTN2Y0RPT00?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T16:21:04+00:00",
+          "title": "Leppälä Antero - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b0ff083eedfa696a543ad1ee",
+      "topic": "F1",
+      "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Third Practice Session Classification - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGRnMVc2UWk1cDNjMDNpMGk5UXNXV3BBYmR2a2pjdmlTQy0zV3hGMmtfbWpLemVXQmlxYWpjdHRySTVCbE5lelJ3QVl2OV9kWkRBVkZtWlZ1eEE2ZXIyMHduUGV0bkRLWWlKVGE2Tk9YaTlvNzFwdnBqTHBXMTFZM01VVVNpZktNak55WWNTRzFCbmNNcXM2MEF5QU9xZVBnY2dsNzNfdmNrSDg?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Third Practice Session Classification Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-05T21:28:24+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGRnMVc2UWk1cDNjMDNpMGk5UXNXV3BBYmR2a2pjdmlTQy0zV3hGMmtfbWpLemVXQmlxYWpjdHRySTVCbE5lelJ3QVl2OV9kWkRBVkZtWlZ1eEE2ZXIyMHduUGV0bkRLWWlKVGE2Tk9YaTlvNzFwdnBqTHBXMTFZM01VVVNpZktNak55WWNTRzFCbmNNcXM2MEF5QU9xZVBnY2dsNzNfdmNrSDg?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T21:28:24+00:00",
+          "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Third Practice Session Classification - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "c8197721850c4c0293c5678c",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Second Practice Session Classification - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb09jM0VtZjhMdDdMSGxELWZVZ1hxblQxN2lXV3VWaTVTQ1hqaGtDalpIR1gtbVFEdzFyWWZqOFlwMjl4N3BsSUdKQ3kwMmotR3hqNnVSYlYtcFJ6R0VaS3Y3ZVk1WUtLdVZEQTZvVmJ5UUdBYXFpcXlwNi1QcExRTTZLV1J1SktIZDkwVEpQallUVVYzQXhldVJDbEhLOGJHYVF0ZmNWdjRtNHdW?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Second Practice Session Classification Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-05T18:34:44+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb09jM0VtZjhMdDdMSGxELWZVZ1hxblQxN2lXV3VWaTVTQ1hqaGtDalpIR1gtbVFEdzFyWWZqOFlwMjl4N3BsSUdKQ3kwMmotR3hqNnVSYlYtcFJ6R0VaS3Y3ZVk1WUtLdVZEQTZvVmJ5UUdBYXFpcXlwNi1QcExRTTZLV1J1SktIZDkwVEpQallUVVYzQXhldVJDbEhLOGJHYVF0ZmNWdjRtNHdW?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T18:34:44+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Second Practice Session Classification - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "4a466ee899f85b93b4e430af",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Third Practice Session Classification - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWp5cElMOW9uSGZyX0V5NmV2bldYcmplcXlMWU9rZzVTNzhRQmZ1X1ZfQkdMUzNsbGFWaFhJUGIyZnZ2YVN4Sm9UY05EeGZnTnRDTDZoV0pZaUlES1kyRzUzVjZfcGpsUExqajdjZnVsSjJMR0x4cG9lbFlBWDlFN3BDRFhsZ0xPQVFjM2VqWlFjeXFKdkY5SW9oNU9qeFljMlhVZk9odW04OUk?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Third Practice Session Classification Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-05T18:34:45+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWp5cElMOW9uSGZyX0V5NmV2bldYcmplcXlMWU9rZzVTNzhRQmZ1X1ZfQkdMUzNsbGFWaFhJUGIyZnZ2YVN4Sm9UY05EeGZnTnRDTDZoV0pZaUlES1kyRzUzVjZfcGpsUExqajdjZnVsSjJMR0x4cG9lbFlBWDlFN3BDRFhsZ0xPQVFjM2VqWlFjeXFKdkY5SW9oNU9qeFljMlhVZk9odW04OUk?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T18:34:45+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Third Practice Session Classification - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "46994da7d8dd75fbcf89718c",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Qualifying Session Best Sector Times - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnZnRndWU1JzSFUxbjhJckx4RXgyN0ZGbURsLVZHd1RmYmwxRG9tRWNDZWViQlVScFByUjZnaU5pbWFlZUVCUGlPQ1dnUUgyOUFmQjc1MnYzNllmR0c4T3dwc3ZDTWhiZnIxQ25lUlZnMThyaVNkbkotcXNqWFI2N1k1dHowampzeW9KNzdua2lrc1FCbThROC14clZqM3VTaUs1MHpjZ1g?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Qualifying Session Best Sector Times Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-05T18:34:48+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnZnRndWU1JzSFUxbjhJckx4RXgyN0ZGbURsLVZHd1RmYmwxRG9tRWNDZWViQlVScFByUjZnaU5pbWFlZUVCUGlPQ1dnUUgyOUFmQjc1MnYzNllmR0c4T3dwc3ZDTWhiZnIxQ25lUlZnMThyaVNkbkotcXNqWFI2N1k1dHowampzeW9KNzdua2lrc1FCbThROC14clZqM3VTaUs1MHpjZ1g?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T18:34:48+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Qualifying Session Best Sector Times - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "7545653c6fddf40d017abf06",
+      "topic": "F1",
+      "title": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026 - Madrid Race Maximum Speeds - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR0NDMVQ3eUNOekJQVW1lM1JfakwzUGh1dWlVeEY0cUdzMEF5a3BRQXgzR0wyTVBOVlJPWl9GQV9vMTBxTFZsYmhaZmNVQ2VRczBLM25haVo2aE9SQUgtLW9FdDltQ2pmTm5VZTRhM0t5aVVYM3RMX2pyVmRubkE3RTRhem5NVHJ1MmJaV2NBR0dsc0Fy?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026 - Madrid Race Maximum Speeds Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T07:20:13+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR0NDMVQ3eUNOekJQVW1lM1JfakwzUGh1dWlVeEY0cUdzMEF5a3BRQXgzR0wyTVBOVlJPWl9GQV9vMTBxTFZsYmhaZmNVQ2VRczBLM25haVo2aE9SQUgtLW9FdDltQ2pmTm5VZTRhM0t5aVVYM3RMX2pyVmRubkE3RTRhem5NVHJ1MmJaV2NBR0dsc0Fy?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:20:13+00:00",
+          "title": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026 - Madrid Race Maximum Speeds - Federation Internationale de l'Automobile"
         }
       ]
     }

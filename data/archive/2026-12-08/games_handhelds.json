@@ -112,6 +112,60 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
+      "id": "bd28146c69eaf87f3396cfe6",
+      "topic": "handhelds",
+      "title": "CPM 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "CPM 2 Steam",
+      "published_utc": "2026-12-07T20:55:40+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T20:55:40+00:00",
+          "title": "CPM 2 - Steam"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
+    },
+    {
+      "id": "72fbf00df6718e0521136db8",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-07T21:43:01+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T21:43:01+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
       "id": "a4e63b958972e9da08f8f8e7",
       "topic": "handhelds",
       "title": "Save 80% on Fallout 76 on Steam - Steam",
@@ -223,7 +277,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa Rally Steam",
-      "published_utc": "2026-12-07T19:25:10+00:00",
+      "published_utc": "2026-12-07T19:30:39+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -236,7 +290,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T19:25:10+00:00",
+          "published_utc": "2026-12-07T19:30:39+00:00",
           "title": "Assetto Corsa Rally - Steam"
         }
       ]
@@ -400,12 +454,12 @@
     {
       "id": "bafb56bf781d2952599e3a65",
       "topic": "racing_games",
-      "title": "Happy Wheels on Steam - Steam",
+      "title": "Happy Wheels - Steam",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-07T17:06:28+00:00",
+      "description": "Happy Wheels Steam",
+      "published_utc": "2026-12-07T20:12:28+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -418,8 +472,8 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T17:06:28+00:00",
-          "title": "Happy Wheels on Steam - Steam"
+          "published_utc": "2026-12-07T20:12:28+00:00",
+          "title": "Happy Wheels - Steam"
         }
       ]
     },
@@ -587,7 +641,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "NGL Biathlon 2027 Steam",
-      "published_utc": "2026-12-07T16:29:39+00:00",
+      "published_utc": "2026-12-07T19:32:02+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -600,7 +654,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T16:29:39+00:00",
+          "published_utc": "2026-12-07T19:32:02+00:00",
           "title": "NGL Biathlon 2027 - Steam"
         }
       ]
@@ -762,6 +816,32 @@
       ]
     },
     {
+      "id": "f13d316db353ed9d2e39ada1",
+      "topic": "racing_games",
+      "title": "Nomad Drive on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QNkJRRXlIdHkwR3Axc2x6SmRMOXVnN25maVJab0thUTZSUVVKRE9saGREUlBvdzBGc29KdmJ6bS1KbTktME81MDhmOEptUlBDUUFWOWItYlJvSjJVTmM1MzNLUVFBdw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Nomad Drive on Steam Steam",
+      "published_utc": "2026-12-07T18:39:22+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QNkJRRXlIdHkwR3Axc2x6SmRMOXVnN25maVJab0thUTZSUVVKRE9saGREUlBvdzBGc29KdmJ6bS1KbTktME81MDhmOEptUlBDUUFWOWItYlJvSjJVTmM1MzNLUVFBdw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T18:39:22+00:00",
+          "title": "Nomad Drive on Steam - Steam"
+        }
+      ]
+    },
+    {
       "id": "7fc0528843f04eec2e3ffd3b",
       "topic": "racing_games",
       "title": "over the hill - Steam",
@@ -873,7 +953,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Wreckfest Steam",
-      "published_utc": "2026-12-07T15:31:58+00:00",
+      "published_utc": "2026-12-07T19:08:18+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -886,7 +966,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T15:31:58+00:00",
+          "published_utc": "2026-12-07T19:08:18+00:00",
           "title": "Wreckfest - Steam"
         }
       ]
@@ -1022,6 +1102,32 @@
       ]
     },
     {
+      "id": "8ba237c3fdfd49756bee4efd",
+      "topic": "racing_games",
+      "title": "Need for Speed™ Unbound - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMm41VXBPdEI5Y0R1bTl1YWE1MDRRa1VNZjloVVlwakszVXhnaHpHU2RBRXVVUkNkOE5ISm8wcjh2eWM4YXNfRzktM1pnUWkzd1FrR1ZrTE5rM0V0TWRSTmlyM3VETEtRUVduXzVCOEN5NjRC?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Need for Speed™ Unbound Steam",
+      "published_utc": "2026-12-07T20:22:29+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMm41VXBPdEI5Y0R1bTl1YWE1MDRRa1VNZjloVVlwakszVXhnaHpHU2RBRXVVUkNkOE5ISm8wcjh2eWM4YXNfRzktM1pnUWkzd1FrR1ZrTE5rM0V0TWRSTmlyM3VETEtRUVduXzVCOEN5NjRC?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T20:22:29+00:00",
+          "title": "Need for Speed™ Unbound - Steam"
+        }
+      ]
+    },
+    {
       "id": "48312ab2e2728957947ffe67",
       "topic": "racing_games",
       "title": "American Truck Simulator - Steam",
@@ -1029,7 +1135,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "American Truck Simulator Steam",
-      "published_utc": "2026-12-07T15:58:05+00:00",
+      "published_utc": "2026-12-07T19:10:40+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1042,7 +1148,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T15:58:05+00:00",
+          "published_utc": "2026-12-07T19:10:40+00:00",
           "title": "American Truck Simulator - Steam"
         }
       ]
@@ -3117,11 +3223,11 @@
     {
       "id": "48939ab2bb927d4e0ba2104d",
       "topic": "racing_games",
-      "title": "Rally is out now! - Steam",
+      "title": "Teardown - Rally is out now! - Steam",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5Y0tsblBuZU1Jc2U4TkJadUZTSGJUWHFLRUUydWFwbFk3NUUwWkNlNUR2U285ZHMwTVZkTmpvR0JnblBKVUZPYlZFSGlVX25qZDFvcW9XSVZkMXNqU3pjOFgybEoyTUJwa0JYQ0c2SkthWjBacmE0WjNHTQ?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Rally is out now! Steam",
+      "description": "Teardown - Rally is out now! Steam",
       "published_utc": "2026-12-08T13:24:12+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
@@ -3129,6 +3235,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "89428df445b9",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5Y0tsblBuZU1Jc2U4TkJadUZTSGJUWHFLRUUydWFwbFk3NUUwWkNlNUR2U285ZHMwTVZkTmpvR0JnblBKVUZPYlZFSGlVX25qZDFvcW9XSVZkMXNqU3pjOFgybEoyTUJwa0JYQ0c2SkthWjBacmE0WjNHTQ?oc=5",
@@ -3136,7 +3243,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T13:24:12+00:00",
-          "title": "Rally is out now! - Steam"
+          "title": "Teardown - Rally is out now! - Steam"
         }
       ]
     },
@@ -3148,7 +3255,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Dirt Town Steam",
-      "published_utc": "2026-12-07T19:04:46+00:00",
+      "published_utc": "2026-12-07T21:11:12+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3161,7 +3268,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T19:04:46+00:00",
+          "published_utc": "2026-12-07T21:11:12+00:00",
           "title": "Dirt Town - Steam"
         }
       ]
@@ -4077,6 +4184,163 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T19:28:52+00:00",
           "title": "Adaptive Pace AI - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "08d28db8a6c22f7a4c65b53e",
+      "topic": "racing_games",
+      "title": "Super Woden: Rally Edge - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ240Mm1OOVdJZHhyUGFuaFZPcnVqWjNPZ0NqbUM3ZlozYUR3aVRvTjM2WnBMY3RuemM5X2xqOG9WbHZFcWFkS2ExbWIyZTRfR0ExVkt4X0JNc2FVMTJnaG9uOVpCVjZjQ1U0dGVkaW5udU1nZUNNSXBTcHNQZHpFcGxpWGEwR09WVk9XUDdGSF96Mkk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Super Woden: Rally Edge Steam",
+      "published_utc": "2026-12-08T08:11:32+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ240Mm1OOVdJZHhyUGFuaFZPcnVqWjNPZ0NqbUM3ZlozYUR3aVRvTjM2WnBMY3RuemM5X2xqOG9WbHZFcWFkS2ExbWIyZTRfR0ExVkt4X0JNc2FVMTJnaG9uOVpCVjZjQ1U0dGVkaW5udU1nZUNNSXBTcHNQZHpFcGxpWGEwR09WVk9XUDdGSF96Mkk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:11:32+00:00",
+          "title": "Super Woden: Rally Edge - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f01f60a9de2a6b22e12c7fd9",
+      "topic": "racing_games",
+      "title": "Rally is out now! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFZjR2RqYlVwUjd3SlpnUDRiYWFVUDdGalczYnJNam1Qb0NYWmdjd0h0T3FkUFVNam9JTndFcW5sNEJrd1A1RGdNWEsyUGx3UnFtcjhyNFJ2TTFKM3BxZU9YSENRX0pXRG0tM3lLN2Q1Uzd2bUE1S3p0SmFta2Q2RXNGVG4wcV9HaFNB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rally is out now! Steam",
+      "published_utc": "2026-12-08T13:24:12+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFZjR2RqYlVwUjd3SlpnUDRiYWFVUDdGalczYnJNam1Qb0NYWmdjd0h0T3FkUFVNam9JTndFcW5sNEJrd1A1RGdNWEsyUGx3UnFtcjhyNFJ2TTFKM3BxZU9YSENRX0pXRG0tM3lLN2Q1Uzd2bUE1S3p0SmFta2Q2RXNGVG4wcV9HaFNB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:24:12+00:00",
+          "title": "Rally is out now! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "dabf2155d1a229e1900c9f72",
+      "topic": "racing_games",
+      "title": "Rally is out now! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0tubXBHaEFkMHNrTWMyOGQ5QVRCYVpmd0tUWXBQOFFQLUZxd1MzRTNOcXN2TGx6TjhYanhFY2hkb0xuamZ2NVBzbTJPTzhqLTNrSWllQ25ELUkxRU01SDdpWEhQYnctYmFqMTF6cGpSYlFCX2lvaHRuLUctbWwtUkNjclpQbzRDaF9v?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rally is out now! Steam",
+      "published_utc": "2026-12-08T13:24:12+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0tubXBHaEFkMHNrTWMyOGQ5QVRCYVpmd0tUWXBQOFFQLUZxd1MzRTNOcXN2TGx6TjhYanhFY2hkb0xuamZ2NVBzbTJPTzhqLTNrSWllQ25ELUkxRU01SDdpWEhQYnctYmFqMTF6cGpSYlFCX2lvaHRuLUctbWwtUkNjclpQbzRDaF9v?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:24:12+00:00",
+          "title": "Rally is out now! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "31b7a2ba8212744e8b74fe87",
+      "topic": "racing_games",
+      "title": "Rally is out now! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHNfYmhfRTFqc0VtNUVKZXczeVVfd0pvcnZnRWhBSFZXem55YUFVVHFYZTAxMGphRnNzWTRfMnByY1kwYndWTVI3S3lVaUNuVnUwa0wzWmlOaUZNN0ZFZHZ0eklrR0V2WWNsVkRPdC1Pc042TTUtWldjeENiamE5dmVZVkFjYk5PSkl1Sw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rally is out now! Steam",
+      "published_utc": "2026-12-08T13:24:12+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHNfYmhfRTFqc0VtNUVKZXczeVVfd0pvcnZnRWhBSFZXem55YUFVVHFYZTAxMGphRnNzWTRfMnByY1kwYndWTVI3S3lVaUNuVnUwa0wzWmlOaUZNN0ZFZHZ0eklrR0V2WWNsVkRPdC1Pc042TTUtWldjeENiamE5dmVZVkFjYk5PSkl1Sw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:24:12+00:00",
+          "title": "Rally is out now! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "933837b2c42af4a69802483d",
+      "topic": "racing_games",
+      "title": "Teardown - Rally is out now! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXUwVmttQUVrekNlLTZYX2JLZVFMQl85Tm8ydXcxTjBlbC1wTDhISnhTMHlsNVl1aHpvZmxreTlIdm1tbkZnUTlHdGtyRGlja00zQ3REZWtzdzhEaUxBcVpIQ2JQb1JwazlhZnQyTGtkWS1OODZMbkhHX2pjdHlPRlJxSlFJd1NsNmc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Teardown - Rally is out now! Steam",
+      "published_utc": "2026-12-08T13:24:12+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "89428df445b9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXUwVmttQUVrekNlLTZYX2JLZVFMQl85Tm8ydXcxTjBlbC1wTDhISnhTMHlsNVl1aHpvZmxreTlIdm1tbkZnUTlHdGtyRGlja00zQ3REZWtzdzhEaUxBcVpIQ2JQb1JwazlhZnQyTGtkWS1OODZMbkhHX2pjdHlPRlJxSlFJd1NsNmc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:24:12+00:00",
+          "title": "Teardown - Rally is out now! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bee09718ef9e51cb1ff4f7b9",
+      "topic": "racing_games",
+      "title": "S4 EVO2 ROCKSTAR by SKOON 2026-12-07 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuX0x4X3p3a183NGNYT21DWTRQMXY3c01lMGdEdlo0NVBsQ1ozbUFVNjgyelBtWE5WOW1OM2pHUlhmWFdVSHNzN0lRSktsN1RpSGRLbllpbUxhdEN0RFpNNWJCcV9ia2ZuRWxlV1NlQzI3dXV1?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "S4 EVO2 ROCKSTAR by SKOON 2026-12-07 overtake.gg",
+      "published_utc": "2026-12-07T16:32:58+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuX0x4X3p3a183NGNYT21DWTRQMXY3c01lMGdEdlo0NVBsQ1ozbUFVNjgyelBtWE5WOW1OM2pHUlhmWFdVSHNzN0lRSktsN1RpSGRLbllpbUxhdEN0RFpNNWJCcV9ia2ZuRWxlV1NlQzI3dXV1?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T16:32:58+00:00",
+          "title": "S4 EVO2 ROCKSTAR by SKOON 2026-12-07 - overtake.gg"
         }
       ]
     }

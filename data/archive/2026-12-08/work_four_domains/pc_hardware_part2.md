@@ -1,5 +1,5 @@
-# pc_hardware | 2026-12-08 JST | 2026-12-08T21:15:38+00:00 | 候補のみ
-## discovery (126)
+# pc_hardware | 2026-12-08 JST | 2026-12-08T22:07:46+00:00 | 候補のみ
+## discovery (127)
 ### pc_technology
 C0185 Microsoft Ignite 2026: Modernization, context, and data are where Azure partners will win | partner.microsoft.com | 12/08 03:57 discovery_index | 見出し検索・詳細JSON参照
 C0189 Microsoft not fixing my Surface, after sending it back in Warranty period | Microsoft Learn | 12/08 23:45 discovery_index | 見出し検索・詳細JSON参照
@@ -59,6 +59,7 @@ C0179 TicTacBee - تنزيل وتثبيت على Windows | Microsoft Store مج�
 C0195 Title: NVIDIA API works in PowerShell but returns 401 in Cline IDE | NVIDIA Developer Forums | 12/08 16:11 discovery_index | 見出し検索・詳細JSON参照
 C0192 Unable to receive OTP for Vietnam (+84) phone verification on build.nvidia.com | NVIDIA Developer Forums | 12/08 18:49 discovery_index | 見出し検索・詳細JSON参照
 C0041 URGENT: Outlook Email Delivery Issues - Request for Phone Support | Microsoft Learn | 12/08 02:41 discovery_index | 見出し検索・詳細JSON参照
+C0251 US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' | Reuters | 12/08 14:28 discovery_index | 見出し検索・詳細JSON参照
 C0048 Use iGPU with dGPU | NVIDIA Docs | 12/08 02:58 discovery_index | 見出し検索・詳細JSON参照
 C0174 USMLEX – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/08 20:28 discovery_index | 見出し検索・詳細JSON参照
 C0080 Vance says US told Nvidia's Jensen Huang he is not under investigation | Reuters | 12/08 09:44 discovery_index | 見出し検索・詳細JSON参照

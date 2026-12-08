@@ -1,6 +1,5 @@
-# handhelds / 2026-12-04 / 候補 51–65
+# handhelds / 2026-12-04 / 候補 51–64
 
-- [SNAILSHOCK GRAND SUPREME TOURNAMENT - Steam](https://news.google.com/rss/articles/CBMihgFBVV95cUxORDZRSEs3N2pZU1dZYjRETnZmZ29QT18yNTloaEs2ek5UT3ZESi0teEh5b2RvSFhxc0JKQjZJQWhSRURmdmh2QzU1Qnk0ckdmaUpzVWtUMmRfSWduX0tocUxsb2xkS0JzOFFIWjNNYzlzYTRJUndtbWhKM2xGQXVZUGROMHZRZw?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T22:36:56+00:00 UTC｜discovery_index
 - [Save 20% on SILENT HILL: Townfall on Steam - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTFBFTkFkRHVmV3RYQWk1eUdYYWI5aURKUENXZmVWcTNjcHplUVlFekpReDFrWXZ5YWJYcTUxdlhtdF9TVTBTTzlKR1JmOXlxS09BVGlwa0k1Ymo2Y2lraXlsUXNPbnRYcVhKYndNU09UcG9Hdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T16:41:39+00:00 UTC｜discovery_index
 - [Save 30% on C.L.T. on Steam - Steam](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84b2lSbnBsQW9BaHlZTmdDemIzWWxzTjVSRzNkUFdpVWpuSXhlU1YzYXB2TTh3SVYzSlVFalRnV2doZFBDZjlHSW5jSnh0YUpsTnphY1BMTGItV2s?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:45:39+00:00 UTC｜discovery_index
 - [Save 80% on SOMA on Steam - Steam](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aU05DVVdWc3czRkZ3OE5pQnl1WTFJaU9jVU1qY0Q4a0NpY1YxZ1BqZjQtTGZwNnd2M0g4dmt3OUlZTmVMVkRWbVhOMTgxNVYzU0RyTkhDUmxnRHc?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:06:46+00:00 UTC｜discovery_index

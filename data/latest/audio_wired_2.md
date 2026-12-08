@@ -1,8 +1,11 @@
-# wired / 2026-12-08 / 候補 51–70
+# wired / 2026-12-08 / 候補 51–75
 
+- [Kiwi Ears Aether - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE1WWC1KMU5EUUg1UTNPR3hqenJVbHIxYWdpZ2tNd1hMUEJZWmtVSG54T2NyczdtNUxWc2UxQjkzQXljOWE2VXZoV2NEZGVCdERhM2dhOWVMVllWamxTck92UWRlcmJKUkMtZzF1TA?oc=5) — Head-Fi｜要確認｜2026-12-08T03:23:00+00:00 UTC｜discovery_index
+- [Mjolnir & SRD7-SBmk2 - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cb2ZmMW81R3FFSXYzNTlHbGJ0bGFUdWJLeEp2eTBYeG51YlRQUFgzSDBlNTRRS2lraGZSZnBrbVFVczlLdi1mc2lMdFhpVVMzWTRoOVA2UkhPZFQwNW5pbTFGQmd2X1pncjdZRkRkNA?oc=5) — Head-Fi｜要確認｜2026-12-08T00:13:40+00:00 UTC｜discovery_index
 - [Moondrop Illustrious - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE1GeGlpWTRVMEpHWlY0dGhpRHlwQWdTWnd6QVdER05XdUlqa2VtZmQyUUhvSzdsR3NnVndfV0tENE9VYUpXZmtHSmxjNmN3d2M2Q3pCelYyOG05bkpGN3BwN3BBT3I3SVpINDhBTEx1VDJDZw?oc=5) — Head-Fi｜要確認｜2026-12-07T19:36:58+00:00 UTC｜discovery_index
 - [Noble KRONOS - MusicTeck](https://news.google.com/rss/articles/CBMidEFVX3lxTE8xYVZrSFVqRlJ4cmRrbE1sNC04RnRqTmFHeE41QWRQUEQwUjY1amtDZDFCMDI3TFJaYTZsUld1V3pSNTVBcm1RcjQ5cDVzbFc3d0ZYZzg1T2tNZVdPRW1XSFVlR0tUczJFZW5CbjR3RlRuZU9m?oc=5) — MusicTeck｜要確認｜2026-12-08T01:13:13+00:00 UTC｜discovery_index
 - [Open Audio - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hUUZRYmFwbXFWbGw2TkxMZjl5YndLTWNhdzZiZnNIbm1SMjBBekl3cWhoQjVBdEtZYW1oZFpRTW5YdklBQ1p0ODFsRVFJMTRPMU1PRlR2Vy1OV1hEM3QzdjVueFo2V1U?oc=5) — Linsoul｜要確認｜2026-12-08T01:38:30+00:00 UTC｜discovery_index
+- [Phone does not ring through the headset | QuietComfort® 20 Acoustic Noise Cancelling® headphones— Apple devices - Bose](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNnNwX28tT0FpcWd6b2NVM2sxMEFKUjhMcW1ablhDR213a0p6a3NsT1B4RkNYd0JqTW1VNEo0UXlfTmdCY2Vablk5ZE1MVkozMGdmeVFSM2xkS3JKNmpLZklyWEpZd1djUU1uS1I1bGM2SHBoM2hDeXdjdWJtM3VhdEhCUjNGeHNxcTZBdW4ycVpBTDI1VjJIRTl6X2FaVXl0ZWd2NWRFRDJpaDZ1YnhtaHowOA?oc=5) — Bose｜要確認｜2026-12-08T11:23:31+00:00 UTC｜discovery_index
 - [Punch Audio Patada - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSZjNmaV9HVlg0aDFxbGJCMTdraVNoUk4wbnd1aThZWDlIZ2VfdllsOVpINGhsNnpsZmFJY2U0NEszQmZ0YXFaT3ZmQ3R2U1NtVGtfRmpuaGo2THFFNldyNWtuOVlGT1ltWVNaNzY2WQ?oc=5) — Head-Fi｜要確認｜2026-12-08T01:26:37+00:00 UTC｜discovery_index
 - [Schiit Happened - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWR1OE5xcDNuWk9JNy1yeTUzVEU3NGxRRGxaRzI3M0JhZ1VYNS1uRThqQmZJN3dYLTczaDBvZ0ZzT01qTDNVSVhod2ItbEJ6SjA5RjRUOWVPd0ljV3BndFQzTXBlVmxfckNrcVlIY05ORjRCSkJzelppSWc5ZEU4OThlYzhudk1sSmtETDlYM05NU3BGT2IwVVpQUDZRWEFfVXBLMXZZT3RkUFBuaTBvZF9JQ2pKdXJ6?oc=5) — Head-Fi｜要確認｜2026-12-08T02:59:56+00:00 UTC｜discovery_index
 - [Seas Dynaco A26 Spekers - Pair - Head-Fi.org](https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUG5IY2RfUXJTeC1ncjE1MkM5NzZWWGpvREhKSXJGTzFySmtmYnIwM3NGbndhdGlGMVpoUFg5Si1qWm9QNkVxQjdjd3VrSzRPdVdSR0gweDRjT25Ubk1oSk1DRTk2VGpPbEhsdnU2blFiX2RMTDhKTjV6VC0?oc=5) — Head-Fi｜要確認｜2026-12-08T01:12:36+00:00 UTC｜discovery_index
@@ -16,7 +19,9 @@
 - [D&A Omega T PRO Portable CD Player](https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 5d06dd41355a
 - [HiBy FC6 II](https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [HiBy FC6 II](https://shop.musicteck.com/products/hiby-fc6-ii) — MusicTeck｜要確認｜日時不明 UTC｜unknown
-- [Meze Audio EMPYREAN II MARMURA EDITION](https://shop.musicteck.com/collections/new-arrivals/products/meze-audio-empyrean-ii-marmura-edition) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [Meze Audio EMPYREAN II MARMURA EDITION](https://shop.musicteck.com/collections/new-arrivals/products/meze-audio-empyrean-ii-marmura-edition) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 608488c488d4
+- [Meze Audio EMPYREAN II MARMURA EDITION](https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 608488c488d4
 - [Noble KRONOS](https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [Noble KRONOS](https://shop.musicteck.com/products/noble-kronos) — MusicTeck｜要確認｜日時不明 UTC｜unknown
-- [THIEAUDIO Clairvoyance MKII](https://shop.musicteck.com/collections/new-arrivals/products/thieaudio-clairvoyance-mkii) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [THIEAUDIO Clairvoyance MKII](https://shop.musicteck.com/collections/new-arrivals/products/thieaudio-clairvoyance-mkii) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 6a0122bb5e2e
+- [THIEAUDIO Clairvoyance MKII](https://shop.musicteck.com/products/thieaudio-clairvoyance-mkii) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 6a0122bb5e2e

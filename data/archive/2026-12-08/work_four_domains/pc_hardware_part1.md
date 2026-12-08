@@ -1,15 +1,15 @@
 # pc_hardware | 2026-12-08 JST | 対象日と日時不明
-生成 2026-12-08T21:15:38+00:00 / 候補 250件
+生成 2026-12-08T22:07:46+00:00 / 候補 251件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:failed, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (25)
 ### processors
 C0075 Apple iMac 2026 Review - Efficient M6 processor, but outdated 60 Hz panel | Notebookcheck mobile | 12/08 08:58 article_metadata | https://www.notebookcheck.net/Apple-iMac-2026-Review-Efficient-M6-processor-but-outdated-60-Hz-panel.1466618.0.html
 C0029 GeForce RTX 5000シリーズ卸価格、下げ止まり継続 | NichePCGamer | 12/08 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134648.html
-C0135 GeForce RTX 5090が2枚入るFSPのPCケース「U500」がTSUKUMOで展示中 | AKIBA PC Hotline | 12/08 09:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160930.html
+C0135 GeForce RTX 5090が2枚入るFSPのPCケース「U500」がTSUKUMOで展示中 | AKIBA PC Hotline | 12/08 09:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160930.html
 C0124 Intel "Hammer Lake" to Bring Hyper-Threading to Consumer CPUs Again | TechPowerUp | 12/08 23:03 feed_published | https://www.techpowerup.com/355576/intel-hammer-lake-to-bring-hyper-threading-to-consumer-cpus-again
 C0111 Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron | Tom’s Hardware | 12/08 20:15 feed_published | https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile
 C0208 Topic: NVIDIA Surround: Mixed-Reso on NVIDIA #GeForce Forums | NVIDIA | 12/08 06:33 discovery_index | 見出し検索・詳細JSON参照
@@ -42,7 +42,7 @@ C0112 Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks | To
 ### memory_storage
 C0106 Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM | Tom’s Hardware | 12/08 22:30 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware
 C0068 Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips | Tom’s Hardware | 12/08 06:30 feed_published | https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips
-C0139 MiniMax Says M4 Matches GB300 Decode Speeds on Huawei Ascend 950DT by Moving Its KV Cache to SSDs | Hardware Busters | 12/08 22:10 feed_published | https://hwbusters.com/news/minimax-says-m4-matches-gb300-decode-speeds-on-huawei-ascend-950dt-by-moving-its-kv-cache-to-ssds
+C0139 MiniMax Says M4 Matches GB300 Decode Speeds on Huawei Ascend 950DT by Moving Its KV Cache to SSDs | Hardware Busters | 12/08 22:10 article_metadata | https://hwbusters.com/news/minimax-says-m4-matches-gb300-decode-speeds-on-huawei-ascend-950dt-by-moving-its-kv-cache-to-ssds
 ### semiconductors
 C0033 Google & MediaTek Rumored To Be Interested In Using TSMC’s Packaging Along With Intel’s EMIB-T Due To Several Factors, Says Report | Wccftech | 12/08 00:35 feed_published | https://wccftech.com/google-mediatek-rumored-to-be-interested-in-using-tsmcs-packaging-along-with-intels-emib-t-due-to-several-factors-says-report
 ### ai_hardware
@@ -54,10 +54,10 @@ C0140 Windows 11 File Explorer Will Finally Tell You Which App Is Locking Your F
 C0145 GIGABYTE Brings 720p Back To Gaming Monitors With Its G27Q26MT, Trading Resolution For 400 Hz But Keeping 1440p At 260 Hz | Wccftech | 12/08 22:39 feed_published | https://wccftech.com/gigabyte-silently-readies-triple-mode-monitor-hitting-400-hz
 ### pc_peripherals
 C0123 (PR) Other World Computing Launches OWC USB4 Portable Dock | TechPowerUp | 12/08 23:23 feed_published | https://www.techpowerup.com/355577/other-world-computing-launches-owc-usb4-portable-dock
-C0128 “病みカワ”デザインのコントロールバランス系マウスパッド「Nemvira Yero」 | AKIBA PC Hotline | 12/08 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160114.html
-C0134 ドットディスプレイも備えた98%メカニカルキーボード「VGN V98 Pro V4」 | AKIBA PC Hotline | 12/08 10:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161270.html
-C0131 ラピトリ切替ボタン搭載の75%キーボード「TUF Gaming K4 Magnetic」のホワイトがソフマップで展示スタート | AKIBA PC Hotline | 12/08 14:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161661.html
-C0129 国内ブランドのオリジナルガラス製マウスパッド「AIMPAD1.5 Glass」通常版が入荷、サイズは2種類 | AKIBA PC Hotline | 12/08 15:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162145.html
+C0128 “病みカワ”デザインのコントロールバランス系マウスパッド「Nemvira Yero」 | AKIBA PC Hotline | 12/08 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160114.html
+C0134 ドットディスプレイも備えた98%メカニカルキーボード「VGN V98 Pro V4」 | AKIBA PC Hotline | 12/08 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161270.html
+C0131 ラピトリ切替ボタン搭載の75%キーボード「TUF Gaming K4 Magnetic」のホワイトがソフマップで展示スタート | AKIBA PC Hotline | 12/08 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161661.html
+C0129 国内ブランドのオリジナルガラス製マウスパッド「AIMPAD1.5 Glass」通常版が入荷、サイズは2種類 | AKIBA PC Hotline | 12/08 15:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162145.html
 C0130 高いグリップ力と耐久性を実現した高機能マウス用グリップテープ「AIMPAD 薄刃」 | AKIBA PC Hotline | 12/08 15:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162168.html
 ### pc_technology
 C0127 AI data centers will add an average of $300 to the cost of new cars next year | Tom’s Hardware | 12/08 22:57 feed_published | https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram
@@ -107,16 +107,16 @@ C0108 Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13
 C0023 Malware no Android resiste à reposição de fábrica: ameaça pré-instalada dispara em 2026 | VideoCardz | 12/08 00:55 feed_published | https://tugatech.com.pt/t95725-malware-no-android-resiste-a-reposicao-de-fabrica-ameaca-pre-instalada-dispara-em-2026
 C0017 Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall | Tom’s Hardware | 12/08 00:58 feed_published | https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers
 C0018 MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip | Tom’s Hardware | 12/08 00:00 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits
-C0142 NASA’s Roman Telescope Shows Its First Images, Including a 10-Gigapixel Milky Way Core | Hardware Busters | 12/08 16:09 feed_published | https://hwbusters.com/news/nasas-roman-telescope-shows-its-first-images-including-a-10-gigapixel-milky-way-core
+C0142 NASA’s Roman Telescope Shows Its First Images, Including a 10-Gigapixel Milky Way Core | Hardware Busters | 12/08 16:09 article_metadata | https://hwbusters.com/news/nasas-roman-telescope-shows-its-first-images-including-a-10-gigapixel-milky-way-core
 C0103 OBS Studio最新ベータ版、VST3フィルタとASIOに対応 | PC Watch | 12/08 18:14 feed_published | https://pc.watch.impress.co.jp/docs/news/2162963.html
 C0032 Pearl Abyss Takes A Page From CAPCOM’s Book, As Crimson Desert 7 Million Copies Sold Celebration May Hide Future DLC Hints | Wccftech | 12/08 01:02 feed_published | https://wccftech.com/pearl-abyss-capcom-crimson-desert-7-million-copies-sold-future-dlc-hints
 C0022 Portáteis ASUS com Intel Nova Lake aparecem na Amazon e podem chegar sem carregador | VideoCardz | 12/08 01:46 feed_published | https://tugatech.com.pt/t95728-portateis-asus-com-intel-nova-lake-aparecem-na-amazon-e-podem-chegar-sem-carregador
 C0153 Quake II RTX Overdrive Breathes New Life Into Multiple Legendary Shooters With Path Tracing and DLSS 5, Including DOOM 3 | Wccftech | 12/08 20:30 feed_published | https://wccftech.com/quake-ii-rtx-overdrive-breathes-new-life-into-multiple-legendary-shooters-with-path-tracing-and-dlss-5-including-doom-3
 C0055 Raptor Lake Next: Nur der Core 5 2400(F) ist ein richtiges Upgrade | ComputerBase | 12/08 05:10 feed_published | https://www.computerbase.de/news/prozessoren/raptor-lake-next-nur-der-core-5-2400-f-ist-ein-richtiges-upgrade.100704
-C0027 Raspberry Pi 5 Suspend to RAM Arrives in Preview, Sleeping on Under Half a Watt | Hardware Busters | 12/08 01:08 feed_published | https://hwbusters.com/news/raspberry-pi-5-suspend-to-ram-arrives-in-preview-sleeping-on-under-half-a-watt
+C0027 Raspberry Pi 5 Suspend to RAM Arrives in Preview, Sleeping on Under Half a Watt | Hardware Busters | 12/08 01:08 article_metadata | https://hwbusters.com/news/raspberry-pi-5-suspend-to-ram-arrives-in-preview-sleeping-on-under-half-a-watt
 C0020 Relógios da Amazfit vão ganhar Strava Live Segments e perfis de brilho: veja os modelos | VideoCardz | 12/08 02:01 feed_published | https://tugatech.com.pt/t95731-relogios-da-amazfit-vao-ganhar-strava-live-segments-e-perfis-de-brilho-veja-os-modelos
 C0119 Roubo de credenciais no Microsoft Azure leva CISA a dar prazo curto às agências dos EUA | VideoCardz | 12/08 19:08 feed_published | https://tugatech.com.pt/t95751-roubo-de-credenciais-no-microsoft-azure-leva-cisa-a-dar-prazo-curto-as-agencias-dos-eua
-C0026 Samsung and SK hynix May Need a Chinese License to Use YMTC Xtacking Know-How | Hardware Busters | 12/08 04:09 feed_published | https://hwbusters.com/news/samsung-and-sk-hynix-may-need-a-chinese-license-to-use-ymtc-xtacking-know-how
+C0026 Samsung and SK hynix May Need a Chinese License to Use YMTC Xtacking Know-How | Hardware Busters | 12/08 04:09 article_metadata | https://hwbusters.com/news/samsung-and-sk-hynix-may-need-a-chinese-license-to-use-ymtc-xtacking-know-how
 C0100 Scam Alert: WhatsApp führt Betrugs­warnungen ein | ComputerBase | 12/08 19:45 feed_published | https://www.computerbase.de/news/apps/scam-alert-whatsapp-erkennt-betrugsversuche-in-chats-automatisch.100719
 C0077 Sites do Governo português invadidos em ciberataque com imagem de Luís Montenegro | VideoCardz | 12/08 07:21 feed_published | https://tugatech.com.pt/t95736-sites-do-governo-portugues-invadidos-em-ciberataque-com-imagem-de-luis-montenegro
 C0083 SNESMaker: Eigene SNES-Spiele per visuellem Skripting erstellen | ComputerBase | 12/08 14:00 feed_published | https://www.computerbase.de/news/apps/snesmaker-eigene-snes-spiele-per-visuellem-skripting-erstellen.100710
@@ -143,9 +143,9 @@ C0028 フォルダーの削除ができない際、原因のアプリ名が表�
 C0085 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2162789.html
 C0138 秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設 | AKIBA PC Hotline | 12/08 07:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html
 C0105 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 feed_published | https://pc.watch.impress.co.jp/docs/news/2162908.html
-C0136 見た目はポップな高難易度アクションアドベンチャー『うっでいぽこ』 | AKIBA PC Hotline | 12/08 09:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156357.html
+C0136 見た目はポップな高難易度アクションアドベンチャー『うっでいぽこ』 | AKIBA PC Hotline | 12/08 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156357.html
 
-## discovery (126)
+## discovery (127)
 ### processors
 C0227 CPU Performance Modelling Lead in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/08 05:15 discovery_index | 見出し検索・詳細JSON参照
 C0003 PC Processor and Graphics Community | AMD | 12/08 09:36 discovery_index | 見出し検索・詳細JSON参照

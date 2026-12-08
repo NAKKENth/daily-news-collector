@@ -1,5 +1,6 @@
-# handhelds / 2026-12-08 / 候補 51–76
+# handhelds / 2026-12-08 / 候補 51–77
 
+- [Resident Evil 2 - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWUFUZnRxVWFkZTRpUzJNV1Q2Z1ZsZnY4T0ZmQTllM2ZCaWU1UV9kbWFFRnQxd0lpOFpkZ1o4c2s0em5EaVRqNXhDSUppRktqTnVONUVtZkRwLTdfSnNtcTgyRGZzUktiYXc?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T16:43:48+00:00 UTC｜discovery_index
 - [Resident Evil 4 - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE5UUjFNc2tTaGtaN3NwV2Y1akNMc3VNblUwM3RUem5GYkxZLWlzbmJCd1FXaEpjNk9mM3QyY0FKN2VpZElNMUtCLWpRamdYTFJnN0hoZGRILU5BeXc2dmp3RWhTT0N2dzlJWlBZ?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T16:17:07+00:00 UTC｜discovery_index
 - [Resident Evil 5 - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXRWt3ckRJN3BXekx5UG4wclloZlRoQ05IYnlsZlBRX1JEbmlrQlk0Qy1yZms1aW94dzdzWEFwYk1aTFFSU29SY2RTWjZSS1Rwczd4YUNvT2QzaV9QRHRiYWtxM1h6aGto?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T16:48:50+00:00 UTC｜discovery_index
 - [Resident Evil 7 Biohazard - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pT2Y5XzE4YTZGR1dUX3MzMFdDOWV5c0FFUlhkdGd3MGZRa1pGTjYxdW40MjFzWGw5SE1ENHhsYTNjV05ZYTdXdHYtb2VJY1ZvRlpUUGdiNmJ6d2pJaTBwa0pDMFB2SUgxQXBSNXpabTJydTMtczZB?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T15:41:59+00:00 UTC｜discovery_index

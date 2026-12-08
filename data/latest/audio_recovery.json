@@ -4,6 +4,39 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "6965cbe1be0f729097c38193",
+      "group_name": "audio",
+      "topic": "portable_dac",
+      "source_id": "audio-audio-science-review",
+      "source": "Audio Science Review",
+      "source_role": "specialist",
+      "title": "Aurallis Core (v1.0.1) — Open-source (GPLv3) FP64 real-time DSD512 & 768 kHz PCM upsampler / Trellis modulator for Windows - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPY1lmZThoQ2luTkxCamFCbTJJOHdjdThVRDlXa3ljcHUwb3dscmx0Ty1aTEJ2X1AxdlNjNW1uV2xETGJUMjRZMG5tdWFkQXluNnQxbUQyaDdjd0lUQmkzbVFmU1RxakQyb282OE40cUs0NllJWGd5bXozUk14bG0tOG15WTVaTGh3NDAwUkQxUHZWYkU5YmdaaThNTlRQZzRkbGlST2pPdHhZYUN1ZkxvTi1UUERxbFd3aVppLVRzM3NrUWp5WHJYeEJLbjl0dWR5M2YwVlRaeG04N2VhR1VXbGJ1ZGg1ZmNsNkdhVXZxRlRMNkFMVmJYdm1zTkFsZDRlMUFBcTdtcGdSTXNmYldoaEVWVmxfLWc?oc=5",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Aurallis Core (v1.0.1) — Open-source (GPLv3) FP64 real-time DSD512 & 768 kHz PCM upsampler / Trellis modulator for Windows Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-07T08:08:16+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-08T22:07:46+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPY1lmZThoQ2luTkxCamFCbTJJOHdjdThVRDlXa3ljcHUwb3dscmx0Ty1aTEJ2X1AxdlNjNW1uV2xETGJUMjRZMG5tdWFkQXluNnQxbUQyaDdjd0lUQmkzbVFmU1RxakQyb282OE40cUs0NllJWGd5bXozUk14bG0tOG15WTVaTGh3NDAwUkQxUHZWYkU5YmdaaThNTlRQZzRkbGlST2pPdHhZYUN1ZkxvTi1UUERxbFd3aVppLVRzM3NrUWp5WHJYeEJLbjl0dWR5M2YwVlRaeG04N2VhR1VXbGJ1ZGg1ZmNsNkdhVXZxRlRMNkFMVmJYdm1zTkFsZDRlMUFBcTdtcGdSTXNmYldoaEVWVmxfLWc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:08:16+00:00",
+          "title": "Aurallis Core (v1.0.1) — Open-source (GPLv3) FP64 real-time DSD512 & 768 kHz PCM upsampler / Trellis modulator for Windows - Audio Science Review (ASR) Forum"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T22:07:46+00:00"
+    },
+    {
       "id": "32ec2c8b7031df32e3746ff5",
       "group_name": "audio",
       "topic": "wired",
@@ -118,7 +151,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-08T19:24:02+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -266,6 +299,72 @@
         }
       ],
       "recovered_at_utc": "2026-12-08T19:24:02+00:00"
+    },
+    {
+      "id": "52a1f6e361482e77166d5394",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
+      "publisher": "JBL",
+      "description": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones JBL",
+      "published_utc": "2026-12-05T19:57:55+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-27T01:38:59+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iOGNPcHBCeGxsby04dU94Xy01ZEp5QThEM0U4ZXRDUXp4MXNicDBwLWZOOFFyNkVGZXMwOEhmTGh0c19KdVBnajNyRUhDRmFJWU11TFIxZk1YYXhXeGRaWm8wdldsaFY2WUdJY2hYX2lQUDZDM1JOT2FaNGI3NW8?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T19:57:55+00:00",
+          "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T22:07:46+00:00"
+    },
+    {
+      "id": "abacf3131429da4539c94445",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "Audio Cable for JBL Tour One M2 - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NZmVKTkpWMTBkM25FZU9ud0pQTFNTb1JkbWZhLXhIZXVYSkpodGRBb0NESjZTNXkxM3lsemFCTDVUNHUzYUh0cmY1djFaNVFB?oc=5",
+      "publisher": "JBL UK",
+      "description": "Audio Cable for JBL Tour One M2 JBL UK",
+      "published_utc": "2026-12-06T07:54:23+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-08T22:07:46+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NZmVKTkpWMTBkM25FZU9ud0pQTFNTb1JkbWZhLXhIZXVYSkpodGRBb0NESjZTNXkxM3lsemFCTDVUNHUzYUh0cmY1djFaNVFB?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T07:54:23+00:00",
+          "title": "Audio Cable for JBL Tour One M2 - JBL UK"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T22:07:46+00:00"
     },
     {
       "id": "215d70ed7862041dafc27eb0",
@@ -547,7 +646,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -646,7 +745,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -778,7 +877,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -794,6 +893,39 @@
         }
       ],
       "recovered_at_utc": "2026-12-07T19:47:22+00:00"
+    },
+    {
+      "id": "bdeea5bde1163ece67aac06a",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "JBL Calibration mic cable for JBL Quantum 910P - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tMGhtbEJSbzJFbGQ3c3ZtSV9hLVZaOUtLekRmd3l5d0k2S2RqTVVOTG13YTBWN1pKenR3NlBaYVJ6clpSenZJbWFUV25vZ0RQQ09mRDVQRQ?oc=5",
+      "publisher": "JBL UK",
+      "description": "JBL Calibration mic cable for JBL Quantum 910P JBL UK",
+      "published_utc": "2026-12-05T07:53:55+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-08T22:07:46+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tMGhtbEJSbzJFbGQ3c3ZtSV9hLVZaOUtLekRmd3l5d0k2S2RqTVVOTG13YTBWN1pKenR3NlBaYVJ6clpSenZJbWFUV25vZ0RQQ09mRDVQRQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T07:53:55+00:00",
+          "title": "JBL Calibration mic cable for JBL Quantum 910P - JBL UK"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T22:07:46+00:00"
     },
     {
       "id": "87521de80f06ce15e871a248",
@@ -1636,7 +1768,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-07T22:15:38+00:00",
-      "last_seen_utc": "2026-12-08T21:15:38+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",
@@ -1934,7 +2066,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-06T21:58:41+00:00",
-      "last_seen_utc": "2026-12-08T21:15:38+00:00",
+      "last_seen_utc": "2026-12-08T22:07:46+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",
@@ -2746,7 +2878,6 @@
           "title": "JBL Live 780NC | Wireless over-ear Noise Cancelling headphones - JBL"
         }
       ],
-      "possible_event_id": "65182d3cf2e4",
       "recovered_at_utc": "2026-12-05T19:15:33+00:00"
     },
     {
@@ -4006,39 +4137,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-02T08:00:00+00:00",
           "title": "Hidizs ap80 pro max grey - Head-Fi.org"
-        }
-      ],
-      "recovered_at_utc": "2026-12-04T13:38:04+00:00"
-    },
-    {
-      "id": "0695ec8d086052e0967558c0",
-      "group_name": "audio",
-      "topic": "tws",
-      "source_id": "audio-jbl",
-      "source": "JBL",
-      "source_role": "official",
-      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
-      "publisher": "JBL",
-      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
-      "published_utc": "2026-12-02T06:47:18+00:00",
-      "date_jst": "2026-12-02",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-29T19:13:35+00:00",
-      "last_seen_utc": "2026-12-04T21:14:29+00:00",
-      "group": "audio",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-02T06:47:18+00:00",
-          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
         }
       ],
       "recovered_at_utc": "2026-12-04T13:38:04+00:00"
