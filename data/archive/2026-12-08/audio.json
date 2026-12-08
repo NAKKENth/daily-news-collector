@@ -1340,7 +1340,8 @@
           "published_utc": "2026-12-08T02:34:58+00:00",
           "title": "【2026年～2027年】年末年始の営業時間のお知らせ"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "379d33b583ef4d5447f69321",
@@ -1430,12 +1431,12 @@
       "url": "https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback",
       "source": "SHENZHENAUDIO",
       "publisher": "SHENZHENAUDIO",
-      "description": "D&A has consistently pursued precision engineering and refined audio performance across its product lineup, bringing thoughtful design and meticulous craftsmanship to every component. Now, the brand is turning its attention to the source of digital music playback with the introduction of the Omega T PRO CD Transport . It features: Top-Loading CD Me",
-      "published_utc": "2026-12-08T03:47:43+00:00",
+      "description": "D&A has consistently pursued precision engineering and refined audio performance across its product lineup, bringing thoughtful design and meticulous craftsmanship to every component. Now, the brand is turning its attention to the source of digital music playback with the introduction of the Omega T PRO CD Transpor",
+      "published_utc": "2026-12-08T11:47:43+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1443,11 +1444,15 @@
           "url": "https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback",
           "source": "SHENZHENAUDIO",
           "publisher": "SHENZHENAUDIO",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-08T03:47:43+00:00",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-08T11:47:43+00:00",
           "title": "D&A Omega T PRO: A New Chapter in Precision CD Playback"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T11:47:43Z",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a0e818f1f9bec205959d013d",
@@ -1937,7 +1942,8 @@
           "published_utc": "2026-12-08T09:07:03+00:00",
           "title": "【#ポタフェス 2026冬 秋葉原】買取受付時間変更のお知らせ！！【12/12(土).12/13(日)】"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "aca317ee0e1fa6ae586dae19",
@@ -2808,6 +2814,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T01:13:13+00:00",
           "title": "Noble KRONOS - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "196f2327bcfad9995298ccf4",
+      "topic": "tws",
+      "title": "Galaxy Buds 3, Buds 4 get new updates - SamMobile",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pQm1rWkRneWxsVnBuSGIydU4wQjNHSkN1R0dPNFVrQWUySExLZjgxajhwTkZTUTFscEFuWDk4M0ZHeFFidE5rX000anhDWHhWM2lHTWpQNTVzcnNUa052UXlkZklTbUhvYXpCZEJyT2Q0WEZDUjRz?oc=5",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "Galaxy Buds 3, Buds 4 get new updates SamMobile",
+      "published_utc": "2026-12-08T13:28:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pQm1rWkRneWxsVnBuSGIydU4wQjNHSkN1R0dPNFVrQWUySExLZjgxajhwTkZTUTFscEFuWDk4M0ZHeFFidE5rX000anhDWHhWM2lHTWpQNTVzcnNUa052UXlkZklTbUhvYXpCZEJyT2Q0WEZDUjRz?oc=5",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:28:00+00:00",
+          "title": "Galaxy Buds 3, Buds 4 get new updates - SamMobile"
+        }
+      ]
+    },
+    {
+      "id": "80a0a90143ddae848f59687e",
+      "topic": "tws",
+      "title": "Samsung Galaxy Buds4 unboxing - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1JYRWtPZVJibk0zNlM2dnJCeFpBVW1pZzFxakg2QUR6NHFDWU1DZHZvd3owZjhuYWNlLTNQNnVzanlHdjQ5WDRDT0h1bFpJQklTR1JMSGc3bU41bTRJakZvZDhGTGcySThfbHpBVEVSeDgtSEpJVFlXOWh0amtwdHU4Ti0yTWRuWFcwbml2VUk5ODVadVZjVVRlMVJnek9oamVnZzFfSll1MmhOZWRweQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Samsung Galaxy Buds4 unboxing samsung.com",
+      "published_utc": "2026-12-08T08:11:07+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1JYRWtPZVJibk0zNlM2dnJCeFpBVW1pZzFxakg2QUR6NHFDWU1DZHZvd3owZjhuYWNlLTNQNnVzanlHdjQ5WDRDT0h1bFpJQklTR1JMSGc3bU41bTRJakZvZDhGTGcySThfbHpBVEVSeDgtSEpJVFlXOWh0amtwdHU4Ti0yTWRuWFcwbml2VUk5ODVadVZjVVRlMVJnek9oamVnZzFfSll1MmhOZWRweQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:11:07+00:00",
+          "title": "Samsung Galaxy Buds4 unboxing - samsung.com"
         }
       ]
     }

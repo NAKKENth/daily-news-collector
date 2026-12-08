@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "8c273ccddc02602ecfa078d5",
+      "topic": "racing_games",
+      "title": "Game Over Assetto Corsa 2.1.3 (update 2) - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Game Over Assetto Corsa 2.1.3 (update 2) overtake.gg",
+      "published_utc": "2026-12-07T01:52:34+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCSkZtcmpTdmpvV0U2dnhCc2F6bmszODhKUC1XVzB0TGlLWFVWaG10QzhDazRUa00temlaNnFyejg5eWNCdGEtczhPT3Z3MnVvUFdDbEFEN2F2c1NiSGtQTnBDZ3ZQVUxZczM5TzJYUmdUdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T01:52:34+00:00",
+          "title": "Game Over Assetto Corsa 2.1.3 (update 2) - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "447569fcae71824683cba255",
       "topic": "racing_games",
       "title": "9 Kings - Steam",
@@ -678,6 +704,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T17:15:12+00:00",
           "title": "The Crew™ 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "597dfdcbbc5ec8934bc4538f",
+      "topic": "racing_games",
+      "title": "Pannonia-Ring 2026 1.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdmgta1hlYmI3YXFXT3hTTW5vdk9SVGdmaFhwdlg5b1BUNXQtSEZmbnU4RFE2RDVnOEJJMHpIUk0wZVB1NkJBS2I5VXJ0bWJuSmlFRi1pandlY3BPS1RmcVBmVzhVT1JXd0xJ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Pannonia-Ring 2026 1.3 overtake.gg",
+      "published_utc": "2026-12-06T19:18:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdmgta1hlYmI3YXFXT3hTTW5vdk9SVGdmaFhwdlg5b1BUNXQtSEZmbnU4RFE2RDVnOEJJMHpIUk0wZVB1NkJBS2I5VXJ0bWJuSmlFRi1pandlY3BPS1RmcVBmVzhVT1JXd0xJ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T19:18:13+00:00",
+          "title": "Pannonia-Ring 2026 1.3 - overtake.gg"
         }
       ]
     },

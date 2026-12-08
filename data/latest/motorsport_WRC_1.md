@@ -1,6 +1,6 @@
 # WRC / 2026-12-08 / 候補 1–39
 
-- [A drivers’ impression of Hyundai’s updated Rally2 car](https://dirtfish.com/rally/wrc/a-drivers-impression-of-hyundais-updated-rally2-car) — DirtFish｜要確認｜2026-12-08T09:29:43+00:00 UTC｜feed_published
+- [A drivers&#8217; impression of Hyundai&#8217;s updated Rally2 car](https://dirtfish.com/rally/wrc/a-drivers-impression-of-hyundais-updated-rally2-car) — DirtFish｜要確認｜2026-12-08T09:29:43+00:00 UTC｜article_metadata
 - [Dani Sordo eyes new WRC project but keeps his options open](https://rallyjournal.com/dani-sordo-eyes-new-wrc-project-but-keeps-his-options-open) — RallyJournal｜要確認｜2026-12-08T13:17:00+00:00 UTC｜feed_published
 - [Fernando Alonso tyrmistyi toimittajan kysymyksestä – ”Kenelle? Minulleko?”](https://www.rallit.fi/fernando-alonso-tyrmistyi-toimittajan-kysymyksesta-kenelle-minulleko) — Rallit｜要確認｜2026-12-08T07:40:00+00:00 UTC｜feed_published
 - [Fordin MM-ralliuutuudesta lupaava viesti – ”Saimme sen, mitä haimme”](https://www.rallit.fi/fordin-mm-ralliuutuudesta-lupaava-viesti-saimme-sen-mita-haimme) — Rallit｜要確認｜2026-12-07T15:05:00+00:00 UTC｜feed_published

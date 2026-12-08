@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-08 JST
-生成: 2026-12-08T19:24:02+00:00
-候補 117行 / 見出しグループ 114 / 同一見出し整理 3行。候補のみ。
+生成: 2026-12-08T21:15:38+00:00
+候補 119行 / 見出しグループ 116 / 同一見出し整理 3行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonics:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (32)
+## priority (33)
 ### wired
 C0081 3 headphones I’d buy instead of the $450 Sonos Ace Ultra | SoundGuys | 12/08 18:00 feed_published | https://www.soundguys.com/sonos-ace-ultra-alternatives-167282
 C0035 3 IEM Bundle – TANGZU Amethyst Dragon, Truthear Pure White & Crinear Project Monolith | Head-Fi.org | 12/08 08:29 discovery_index | 見出し検索
@@ -18,7 +18,7 @@ C0036 Help me use with BT headphones with D50/A50III stack | Head-Fi.org | 12/08
 C0047 Hi-Unit、約2200円のUSB DACケーブル「HSE-AD02」 | AV Watch Audio | 12/08 11:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2162585.html
 C0092 iBasso Kunlun GaN headphone amp | Head-Fi.org | 12/08 11:35 discovery_index | 見出し検索
 C0016 JBL Tune 730BT (2026) headphones are half off at a new low | Android Authority | 12/08 02:22 discovery_index | 見出し検索
-C0116 THIEAUDIO Clairvoyance MKII | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/thieaudio-clairvoyance-mkii
+C0118 THIEAUDIO Clairvoyance MKII | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/thieaudio-clairvoyance-mkii
 C0080 YouTube audio samples can’t tell you how headphones or speakers sound | SoundGuys | 12/08 19:00 feed_published | https://www.soundguys.com/youtube-audio-samples-cant-tell-you-how-headphones-or-speakers-sound-167243
 C0053 【#ポタフェス 2026冬 秋葉原】オーダーメイドイヤホン情報まとめ！【開催まであと4日】 | e earphone | 12/08 11:00 feed_published | https://e-earphone.blog/?p=1563735
 C0051 【12/12発売】Hi-Unitからいつものイヤホンを、ワンランク上の音にする変換アダプター USB Type-C to 3.5mm DACアダプター が登場！ | e earphone | 12/08 11:00 feed_published | https://e-earphone.blog/?p=1563871
@@ -27,10 +27,10 @@ C0058 スティーヴン・スピルバーグ監督作『ディスクロージ�
 C0077 ＜ポタフェス事前情報＞B&W、「Px8 S2」「Px7 S3」全色展示＆Auracast体験 | PHILE WEB | 12/08 18:21 feed_published | http://www.phileweb.com/news/d-av/202612/08/66570.html
 C0076 ＜ポタフェス事前情報＞デノン、リアルウッド・ヘッドホンでアナログレコード体験イベント実施 | PHILE WEB | 12/08 18:19 article_metadata | https://www.phileweb.com/news/d-av/202612/08/66569.html
 ### portable_dac
-C0112 SMSL PL500 R2R DAC & CD Player | HiFiGo, SHENZHENAUDIO | 日時不明 unknown | 3候補・直接URL 3本 | https://hifigo.com/products/smsl-pl500 | 別候補はaudit参照 | 調査束 v03:e68e34de943c
+C0114 SMSL PL500 R2R DAC & CD Player | HiFiGo, SHENZHENAUDIO | 日時不明 unknown | 3候補・直接URL 3本 | https://hifigo.com/products/smsl-pl500 | 別候補はaudit参照 | 調査束 v03:e68e34de943c
 C0069 Fiio K13 R2R DAC and headphone amplifier: measurements and review | Audio Science Review (ASR) Forum | 12/08 11:57 discovery_index | 見出し検索
-C0105 FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155094.html
-C0104 HiBy FC6II | Portable HiFi USB DAC & AMP | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/hiby-fc6ii
+C0107 FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155094.html
+C0106 HiBy FC6II | Portable HiFi USB DAC & AMP | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/hiby-fc6ii
 C0057 MSB、上位モデルの技術を2筐体に集約したDAコンバーター「Palisade DAC」。税込1210万円 | PHILE WEB | 12/08 15:39 article_metadata | https://www.phileweb.com/news/audio/202612/08/28503.html
 C0040 Muse HiFi M7 Player Review Roundup: Quad-Tube Mighty DAC/AMP with 3,500mW Strong Output!! | HiFiGo | 12/08 08:59 discovery_index | 見出し検索
 ### tws
@@ -38,6 +38,7 @@ C0056 Anker、新完全ワイヤレス“寝ホン”「Sleep Earbuds 4」発売
 C0010 Apple and Sony’s latest noise-canceling earbuds have never been cheaper | The Verge | 12/08 00:20 feed_published | https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale
 C0072 Apple Announced AirPods Max Six Years Ago Today | MacRumors | 12/08 18:00 article_metadata | https://www.macrumors.com/2026/12/08/apple-announced-airpods-max-six-years-ago
 C0006 Earbuds | Android Authority | 12/08 02:56 discovery_index | 見出し検索
+C0104 Galaxy Buds 3, Buds 4 get new updates | SamMobile | 12/08 22:28 discovery_index | 見出し検索
 C0055 RODE、ブランド初のワイヤレスヘッドホン「NTH-50 Wireless」。有線モデルの音響設計を継承 | PHILE WEB | 12/08 15:25 article_metadata | https://www.phileweb.com/news/d-av/202612/08/66565.html
 C0086 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/08 10:37 discovery_index | 見出し検索
 C0011 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/08 14:57 discovery_index | 見出し検索
@@ -45,14 +46,14 @@ C0049 【12/12発売】RØDE Microphonesから優れた音響設計とプロ仕�
 
 ## direct (26)
 ### wired
-C0110 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player | 別候補はaudit参照 | 調査束 v03:5d06dd41355a
-C0054 D&A Omega T PRO: A New Chapter in Precision CD Playback | SHENZHENAUDIO | 12/08 12:47 feed_published | https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback
-C0106 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii
-C0111 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hiby-fc6-ii
+C0112 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player | 別候補はaudit参照 | 調査束 v03:5d06dd41355a
+C0054 D&A Omega T PRO: A New Chapter in Precision CD Playback | SHENZHENAUDIO | 12/08 20:47 article_metadata | https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback
+C0108 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii
+C0113 HiBy FC6 II | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hiby-fc6-ii
 C0024 IsoAcousticsのインシュレーター、B&W「D4シリーズ」に装着したらD5に近づけるか!? 実地検証してみた！ | PHILE WEB | 12/08 02:28 feed_published | http://www.phileweb.com/review/article/202612/08/6756.html
-C0117 Meze Audio EMPYREAN II MARMURA EDITION | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/meze-audio-empyrean-ii-marmura-edition
-C0113 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos
-C0114 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/noble-kronos
+C0119 Meze Audio EMPYREAN II MARMURA EDITION | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/meze-audio-empyrean-ii-marmura-edition
+C0115 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos
+C0116 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/noble-kronos
 C0074 ROKSAN「Caspian Series 4G」からセパレートアンプが登場。ストリーミング・プリ／パワーの2機種 | PHILE WEB | 12/08 17:59 article_metadata | https://www.phileweb.com/news/audio/202612/08/28500.html
 C0044 VISION EARS、「VE ONE/PRO/PURE/XCON」にユニバーサルモデル | AV Watch Audio | 12/08 15:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2162678.html
 C0075 「レコードシティ 札幌買取センター」12/26に移転オープン。専用駐車場を新設 | PHILE WEB | 12/08 18:11 article_metadata | https://www.phileweb.com/news/audio/202612/08/28504.html
@@ -71,10 +72,10 @@ C0048 Analogue Pocket: Firmware 3.0 bringt DAC-Aus­ga­be auf Röhrenbild­schi
 C0009 Analogue’s gorgeous DAC finally puts Game Boy on your CRT | The Verge | 12/08 03:27 feed_published | https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video
 C0084 Headfonia Best of Year – 2026 Awards – Pt. 1 | Headfonia | 12/08 07:30 feed_published | https://www.headfonia.com/headfonia-best-of-year-2026-awards-pt-1
 ### tws
-C0115 Discover | Nothing | 日時不明 unknown | https://nothing.tech/products/ear-note
+C0117 Ear (note) + Essential | Nothing | 日時不明 unknown | https://nothing.tech/products/ear-note
 C0008 Open-fit fans can grab Apple’s AirPods 5 for a record-low $89 | SoundGuys | 12/08 00:18 article_metadata | https://www.soundguys.com/airpods-5-amazon-deal-167304
 
-## discovery (56)
+## discovery (57)
 ### wired
 C0005 Account - HiFiGo | HiFiGo | 12/08 23:39 discovery_index | 見出し検索
 C0098 AFUL Performer8 | Head-Fi.org | 12/08 12:23 discovery_index | 見出し検索
@@ -131,6 +132,7 @@ C0019 Microsoft Teams, Outlook, and other Intune-managed apps are crashing on An
 C0065 Pixel Watch 2 users report broken heart rate tracking after end of support | Android Authority | 12/08 03:38 discovery_index | 見出し検索
 C0062 Poll: Has Google's December Pixel update fixed your Wi-Fi issues? | Android Authority | 12/08 14:16 discovery_index | 見出し検索
 C0060 Reddit’s teen crackdown expands to users everywhere | Android Authority | 12/08 05:52 discovery_index | 見出し検索
+C0105 Samsung Galaxy Buds4 unboxing | samsung.com | 12/08 17:11 discovery_index | 見出し検索
 C0085 Sennheiser Momentum True Wireless 5 - Ahead of time, just in time | OnePlus Community | 12/08 11:45 discovery_index | 見出し検索
 C0041 Solution Found! No More Spotify Music Drops on Galaxy Buds! | samsung.com | 12/08 09:41 discovery_index | 見出し検索
 C0061 The minimalist Light Phone now has its own version of an app store | Android Authority | 12/08 14:52 discovery_index | 見出し検索

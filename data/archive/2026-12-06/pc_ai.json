@@ -7473,6 +7473,58 @@
           "title": "CVE-2026-108991 - samsung.com"
         }
       ]
+    },
+    {
+      "id": "4a16532827d0c460ff99a50a",
+      "topic": "ai",
+      "title": "Log in to your Console account | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmVRMHdnbWlkRVNYanFXMnZKZ3FuSjZmNHhNTDVtSS1sdHdrU2REZ2xscDN1UjNkbm0yTzlfZ3Brd3JnQkhidXlteDUtYkN1WGFwc1BMUEVSRFJEOGtuU0ZqVXoxekRJV1pLcEFWT3UyX2o5elYxX2lFaVZVNVFfaVEtVk4?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Log in to your Console account | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-06T02:32:52+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmVRMHdnbWlkRVNYanFXMnZKZ3FuSjZmNHhNTDVtSS1sdHdrU2REZ2xscDN1UjNkbm0yTzlfZ3Brd3JnQkhidXlteDUtYkN1WGFwc1BMUEVSRFJEOGtuU0ZqVXoxekRJV1pLcEFWT3UyX2o5elYxX2lFaVZVNVFfaVEtVk4?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T02:32:52+00:00",
+          "title": "Log in to your Console account | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f80ec117207fdf0dd25b0a19",
+      "topic": "ai",
+      "title": "Create and manage Workspaces in the Claude Console | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3hoX2w3MnRBUHdVZzN3LUdudUlxLWNqd1NrZHc5bzJFMVZJQTBTeTlsSE1FenRYV1Y0NFd4RjZMX1pkTjkybTlYOTRaX3BFMms0LXgwLUdvOFBCRlFBa2xXc3hqUzIzSWNaS0RSaXNJVEEtS0NYN1dIUXgySmdORDlSbUstMnRfYzlYM1ZsQUNTZVcxVlVDWmJYd21kQQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Create and manage Workspaces in the Claude Console | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-06T02:31:26+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3hoX2w3MnRBUHdVZzN3LUdudUlxLWNqd1NrZHc5bzJFMVZJQTBTeTlsSE1FenRYV1Y0NFd4RjZMX1pkTjkybTlYOTRaX3BFMms0LXgwLUdvOFBCRlFBa2xXc3hqUzIzSWNaS0RSaXNJVEEtS0NYN1dIUXgySmdORDlSbUstMnRfYzlYM1ZsQUNTZVcxVlVDWmJYd21kQQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T02:31:26+00:00",
+          "title": "Create and manage Workspaces in the Claude Console | Claude Help Center - Claude Help Center"
+        }
+      ]
     }
   ],
   "date_unknown": [],

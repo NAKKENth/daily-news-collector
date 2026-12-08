@@ -136,58 +136,6 @@
       ]
     },
     {
-      "id": "99b1f5c933a5203be01d89b1",
-      "topic": "IndyCar",
-      "title": "What do the different colored flags mean? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUG45YW5wdVhKQmdPaUswOVF4UzN6V3dwcnR5UzFWOHd1TnFUeHJNLTFzQVh4Ym50dVJUMExfLWtCcGFOTzdid205UV9lU1RRWGpiSDlvVjExRXJEaHVkNE5MRW53ZWRIcEROT2Zmakx6YW1SVTJVSWRjaGtQdE42YXpPVURIZVU?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "What do the different colored flags mean? RACER - Racing News",
-      "published_utc": "2026-12-06T13:21:38+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUG45YW5wdVhKQmdPaUswOVF4UzN6V3dwcnR5UzFWOHd1TnFUeHJNLTFzQVh4Ym50dVJUMExfLWtCcGFOTzdid205UV9lU1RRWGpiSDlvVjExRXJEaHVkNE5MRW53ZWRIcEROT2Zmakx6YW1SVTJVSWRjaGtQdE42YXpPVURIZVU?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T13:21:38+00:00",
-          "title": "What do the different colored flags mean? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "69ec9c26dfc9d0787482e5f6",
-      "topic": "IndyCar",
-      "title": "What are sidepods for? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nbUlJZmlwNENqZXA2bkxRWUFncThVMC1kNFY5YThKZmQ2RllGMmZ6Q213WTgzVnR6Mjc5V2doUzFibG1oYjdMYkY0WEhDX0UtOTR0V1VZN3oyeks3d2pwQ3VFV0QxeDkwSjU5ckEzU3M2MzBQckQwNE9WOA?oc=5",
-      "source": "RACER",
-      "publisher": "Racer",
-      "description": "What are sidepods for? RACER - Racing News",
-      "published_utc": "2026-12-05T17:23:32+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nbUlJZmlwNENqZXA2bkxRWUFncThVMC1kNFY5YThKZmQ2RllGMmZ6Q213WTgzVnR6Mjc5V2doUzFibG1oYjdMYkY0WEhDX0UtOTR0V1VZN3oyeks3d2pwQ3VFV0QxeDkwSjU5ckEzU3M2MzBQckQwNE9WOA?oc=5",
-          "source": "RACER",
-          "publisher": "Racer",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T17:23:32+00:00",
-          "title": "What are sidepods for? - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "9f24991db542e660ab0fa0f2",
       "topic": "IndyCar",
       "title": "What is the difference between Virtual Safety Car and a Full Course Yellow? - RACER - Racing News",
@@ -472,6 +420,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T08:00:00+00:00",
           "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "ee2cb2501c0befa407d02540",
+      "topic": "NASCAR",
+      "title": "Kaden Honeycutt Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DamhscmlWbDJaem5id3YtWGo2dGRyNVBqZktjNGdpUWZWQkJOTEJnWWh2WVNsaXA2dnlJclBReUZ1SUZWc25Qcmx5LWl3SThSQWpiVkZuQ0F1Z2pQb1B0Yi1NYmgxdlIwYTBULTVBaWlfSU5JSEE?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Kaden Honeycutt Archives NASCAR.com",
+      "published_utc": "2026-12-05T16:00:26+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DamhscmlWbDJaem5id3YtWGo2dGRyNVBqZktjNGdpUWZWQkJOTEJnWWh2WVNsaXA2dnlJclBReUZ1SUZWc25Qcmx5LWl3SThSQWpiVkZuQ0F1Z2pQb1B0Yi1NYmgxdlIwYTBULTVBaWlfSU5JSEE?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T16:00:26+00:00",
+          "title": "Kaden Honeycutt Archives - NASCAR.com"
         }
       ]
     },
@@ -8747,7 +8721,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit Sky Sports",
-      "published_utc": "2026-12-06T11:28:08+00:00",
+      "published_utc": "2026-12-06T11:25:11+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8760,7 +8734,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T11:28:08+00:00",
+          "published_utc": "2026-12-06T11:25:11+00:00",
           "title": "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit - Sky Sports"
         }
       ]
@@ -14188,7 +14162,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "309e35d74617",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd2FqLWxxeFdtY092N05OSzQzTDJFOTlva2dUeWt6aHBob3AtOFdDZ0FiREhwbVlreUExVkg5ZlZWbGczbG9mWGQyMUJ6MVA0a2Frd1VReHYtWUFzaElVS3lmMnZZQXVRcFdFLUtKMHpYX1B1NXhjS01jVThLWC0yVzZQdUR1MUNyb3pVV3Z1T2stMkZFX0ozYkRhNXJ2d3JZN1JCVlRfby0xX3ZEaXBxRTk5bU5DU0c2R002SzFnazVhS0wzVm9iWQ?oc=5",
@@ -14281,19 +14254,18 @@
     {
       "id": "3fb1198467abd2009c892166",
       "topic": "F1",
-      "title": "F1 Grand Prix of Abu Dhabi - RaceFans",
+      "title": "Start, Yas Marina, 2026 - RaceFans",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTJoU29rRFdXTEFsOGphQzlZQWp1ZHY5ZzZubmFFVVBtQllRWW9RU191TFVqcHd5WHhTY1F1Y1pVWll0cnN6bV9ENmxmTkxFWHFXeGhVMjRBUkx5ajhXRHAyQ1ZEdGlZM0Z1ZDRTNmhwSWpJQzl5THdFNUtJV01QWEdnMGhxWXdRdjhVbjMzQi01OVY4b21ONlpFeDltbGlobUNTRWtOeUY?oc=5",
       "source": "RaceFans",
       "publisher": "RaceFans",
-      "description": "F1 Grand Prix of Abu Dhabi RaceFans",
+      "description": "Start, Yas Marina, 2026 RaceFans",
       "published_utc": "2026-12-06T14:15:21+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "309e35d74617",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTJoU29rRFdXTEFsOGphQzlZQWp1ZHY5ZzZubmFFVVBtQllRWW9RU191TFVqcHd5WHhTY1F1Y1pVWll0cnN6bV9ENmxmTkxFWHFXeGhVMjRBUkx5ajhXRHAyQ1ZEdGlZM0Z1ZDRTNmhwSWpJQzl5THdFNUtJV01QWEdnMGhxWXdRdjhVbjMzQi01OVY4b21ONlpFeDltbGlobUNTRWtOeUY?oc=5",
@@ -14301,7 +14273,7 @@
           "publisher": "RaceFans",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T14:15:21+00:00",
-          "title": "F1 Grand Prix of Abu Dhabi - RaceFans"
+          "title": "Start, Yas Marina, 2026 - RaceFans"
         }
       ]
     },
@@ -14416,11 +14388,11 @@
     {
       "id": "d875b206eb4e322a70eaf488",
       "topic": "WEC",
-      "title": "Team Qatar by Iron Lynx to move up to WEC in 2027 - RACER - Racing News",
+      "title": "Team Qatar by Iron Lynx to move up to WEC in 2027 - Racer",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1lVQUphLVhRVW00ZFhENlZlbkhGdzlVX2VuaUE4LUpvMjh5dDlkWUx6NTNXUUdBOG5XWFktdXZNR3JxNUVReldDb1k2UF9wVU1ia2JNTHNtQmFOaDNjcTdQUEtHTWpkUHlPUlFFaWhZYUVnUWN2cjNZenNNZWxUMzhVTVU?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Team Qatar by Iron Lynx to move up to WEC in 2027 RACER - Racing News",
+      "description": "Team Qatar by Iron Lynx to move up to WEC in 2027 Racer",
       "published_utc": "2026-12-06T13:21:00+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
@@ -14435,7 +14407,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T13:21:00+00:00",
-          "title": "Team Qatar by Iron Lynx to move up to WEC in 2027 - RACER - Racing News"
+          "title": "Team Qatar by Iron Lynx to move up to WEC in 2027 - Racer"
         }
       ]
     },
@@ -15584,6 +15556,32 @@
       ]
     },
     {
+      "id": "dde15501e1c4a72bac362a55",
+      "topic": "NASCAR",
+      "title": "AJ Allmendinger - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vR2tPRnFQNVlMbGhiNTVMTTlTaFdWWW85SUwyYjFsNzFwTi02M2ZZY2JSdVF0Y29DZG5lZVFPRUdJb2tyYjY2T1YzZG9ybU90VHo4Y3NGZGh0b1U?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "AJ Allmendinger NASCAR.com",
+      "published_utc": "2026-12-06T08:39:18+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vR2tPRnFQNVlMbGhiNTVMTTlTaFdWWW85SUwyYjFsNzFwTi02M2ZZY2JSdVF0Y29DZG5lZVFPRUdJb2tyYjY2T1YzZG9ybU90VHo4Y3NGZGh0b1U?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T08:39:18+00:00",
+          "title": "AJ Allmendinger - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "ff31f4d6f72c7f1fc623ced2",
       "topic": "F1",
       "title": "Pep Guardiola makes appearance at Abu Dhabi GP - Sky Sports",
@@ -16620,6 +16618,240 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T18:34:46+00:00",
           "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Second Practice Session Best Sector Times - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "2a1bef19828f59b613ef46a9",
+      "topic": "F1",
+      "title": "Sainz ‘proud of my performances this year in Qualifying’ after taking P15 in Abu Dhabi - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjhJZmk0UnZITkdqQ0IwMEZWelo5OGk4Yk0xOHBnR3p5bWdTQzFVZ0dNcXMtaWx2cFJkeVowMkpZbnViOWE3cUxVcjEyNDBxclhyTklkdTlsZ0RoS1VMVWJLYV8tdHFJM0xkUWVzZW9SSXF6cXlHV2laazNOVGctSmhZTlVId2RGVV9mQzBVSkZ0ejJ6QVFRNzhrSGFLS05tOFExaXdUTVFSVU1OSmU0T0lwdEZoNENVMEZvVDdwdEJpRGFpRUJJQ041WFEwN2dvcHBQag?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Sainz ‘proud of my performances this year in Qualifying’ after taking P15 in Abu Dhabi Formula 1",
+      "published_utc": "2026-12-05T15:20:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjhJZmk0UnZITkdqQ0IwMEZWelo5OGk4Yk0xOHBnR3p5bWdTQzFVZ0dNcXMtaWx2cFJkeVowMkpZbnViOWE3cUxVcjEyNDBxclhyTklkdTlsZ0RoS1VMVWJLYV8tdHFJM0xkUWVzZW9SSXF6cXlHV2laazNOVGctSmhZTlVId2RGVV9mQzBVSkZ0ejJ6QVFRNzhrSGFLS05tOFExaXdUTVFSVU1OSmU0T0lwdEZoNENVMEZvVDdwdEJpRGFpRUJJQ041WFEwN2dvcHBQag?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:20:00+00:00",
+          "title": "Sainz ‘proud of my performances this year in Qualifying’ after taking P15 in Abu Dhabi - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "8b90b875d9211dd03be1fd88",
+      "topic": "F1",
+      "title": "Formula 2 Highlights: 2026 Yas Marina Sprint Race - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2RrV2tUamc0ZzhwczcxVm1HZ1V2ZUV2Z0tDTkFQU09xdnJDX0dJdG0zcVVvNm9lMUZjLUtOaWpSbV9QR1JzcXZWRVd3bjhoekhYMkgyVlJHb2ZpanhpZnZHRWVoRk1HcXVndVhSVnJzZXp2OHFmSWNwSzktUkRfb2lhM2lGRW5JVU91eWxoY0RnSDNURllCRGlpeVFUZWlKMmQ0MA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Formula 2 Highlights: 2026 Yas Marina Sprint Race Formula 1",
+      "published_utc": "2026-12-05T15:17:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2RrV2tUamc0ZzhwczcxVm1HZ1V2ZUV2Z0tDTkFQU09xdnJDX0dJdG0zcVVvNm9lMUZjLUtOaWpSbV9QR1JzcXZWRVd3bjhoekhYMkgyVlJHb2ZpanhpZnZHRWVoRk1HcXVndVhSVnJzZXp2OHFmSWNwSzktUkRfb2lhM2lGRW5JVU91eWxoY0RnSDNURllCRGlpeVFUZWlKMmQ0MA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:17:00+00:00",
+          "title": "Formula 2 Highlights: 2026 Yas Marina Sprint Race - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "28c56c4801cc09c12228ec4e",
+      "topic": "F1",
+      "title": "Lindblad pleased with ‘pretty perfect day’ after claiming P9 in Abu Dhabi Qualifying - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNendZdFJoWFR6Q2pJY0lwVkRpWm9oN2hwRmMyeGc3WVdqTXR5UjdkT2YzSnA4RDN6S2lRNmNHVFVjbXZISC1Cczd2LURLUTNXTjJ1cHZVTzJyaWlVQU04cXFuYzNhaW9ocFJiNWJCRE9RM3Fja2lGc3Rod2JseXQtQm9BbEhPc2ZWMkFZWkdOSGhGV0ZHazVqYWt1cEh1SE9ZdkpBQlhHRXBDY3RqRVFJRjAzY2d0QVZ4dkdmMmIwUklraUpOdVg4NUN3SEhHZ3B6MVE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Lindblad pleased with ‘pretty perfect day’ after claiming P9 in Abu Dhabi Qualifying Formula 1",
+      "published_utc": "2026-12-05T15:39:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNendZdFJoWFR6Q2pJY0lwVkRpWm9oN2hwRmMyeGc3WVdqTXR5UjdkT2YzSnA4RDN6S2lRNmNHVFVjbXZISC1Cczd2LURLUTNXTjJ1cHZVTzJyaWlVQU04cXFuYzNhaW9ocFJiNWJCRE9RM3Fja2lGc3Rod2JseXQtQm9BbEhPc2ZWMkFZWkdOSGhGV0ZHazVqYWt1cEh1SE9ZdkpBQlhHRXBDY3RqRVFJRjAzY2d0QVZ4dkdmMmIwUklraUpOdVg4NUN3SEhHZ3B6MVE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:39:00+00:00",
+          "title": "Lindblad pleased with ‘pretty perfect day’ after claiming P9 in Abu Dhabi Qualifying - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "451f97d72ce56dbe39ac5103",
+      "topic": "F1",
+      "title": "2026 Abu Dhabi GP Qualifying: Bortoleto distraught after stopping on track in Q2 - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN1R5REQtbXNOd3R4N3JtZWdKckRxUzRaejJteGw2SVN0dmxBQ1U0T042RGZ1cm5pX2M2ZVV3U28za1NvSkhpdkpuUHI2dHZ6d3htTHp1cExoSzN5Z3I1ZHNHTl9fS3BRaTVLWHZrWndKV0pQQm1iYk5VNFBjZGFlMjUzVExra1AtU3pCSHlId2RrZy1kZGpYOFpvUzREbnpZTk8xTWNITVdtTGFIZ0g0TU9Sak1uQ085MmI2YWRfOVFWYU9YWFhwaDZBeFFhQQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "2026 Abu Dhabi GP Qualifying: Bortoleto distraught after stopping on track in Q2 Formula 1",
+      "published_utc": "2026-12-05T15:21:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN1R5REQtbXNOd3R4N3JtZWdKckRxUzRaejJteGw2SVN0dmxBQ1U0T042RGZ1cm5pX2M2ZVV3U28za1NvSkhpdkpuUHI2dHZ6d3htTHp1cExoSzN5Z3I1ZHNHTl9fS3BRaTVLWHZrWndKV0pQQm1iYk5VNFBjZGFlMjUzVExra1AtU3pCSHlId2RrZy1kZGpYOFpvUzREbnpZTk8xTWNITVdtTGFIZ0g0TU9Sak1uQ085MmI2YWRfOVFWYU9YWFhwaDZBeFFhQQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T15:21:00+00:00",
+          "title": "2026 Abu Dhabi GP Qualifying: Bortoleto distraught after stopping on track in Q2 - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "7ebecdca0b92ff4097c6b12a",
+      "topic": "F1",
+      "title": "F1 Gifting Season , Formula 1 Gifting Season - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbC0yUTFGZllVV2paMVB4eVdOc2Z1MWpucE5BNzBPT09mQnAxdkNmcWdVbHJkN3NheVc0RERheEpDZFRyMHJMMTV5eHkybzlFal82SEdhRmFwS3RNS2ZaN1RaeU4tbm42T2RJVzdZWHpIaUdxdURZVklBdVVNLTZwemctWFgteHRIbTRvWEkySEFtaUZpVlhnaQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Gifting Season , Formula 1 Gifting Season F1 Store",
+      "published_utc": "2026-12-06T13:17:48+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbC0yUTFGZllVV2paMVB4eVdOc2Z1MWpucE5BNzBPT09mQnAxdkNmcWdVbHJkN3NheVc0RERheEpDZFRyMHJMMTV5eHkybzlFal82SEdhRmFwS3RNS2ZaN1RaeU4tbm42T2RJVzdZWHpIaUdxdURZVklBdVVNLTZwemctWFgteHRIbTRvWEkySEFtaUZpVlhnaQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T13:17:48+00:00",
+          "title": "F1 Gifting Season , Formula 1 Gifting Season - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "3c389b1e2c4ffd926362099a",
+      "topic": "F1",
+      "title": "F1 Charles Leclerc Kids T-Shirts, Formula 1 Shirt - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXZFeE9PbkFkYUQyMzhVNzFVUERLUEhGOFg0V1RNajhMR1Rxc21uVkxhUnp2UXByanBObGNoRG5jWTNZbFFkTDdMMktrMHNUZnJ2dHpGWmp5R2dyWkRsbnViT05WVFk4dnN2RFgtT29icE5qbmNsaFlQWmdXWFhCT3lwTVIyY3hvaUdoSUd2c0pnYWwtc2tYQ0hJYllPenRZc0lNNDAzWkVlUDdJQ19wLTZxdFVDWFBoTVVLTUpRQVNYX0NVc2tsSW52VQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Charles Leclerc Kids T-Shirts, Formula 1 Shirt F1 Store",
+      "published_utc": "2026-12-06T02:24:19+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXZFeE9PbkFkYUQyMzhVNzFVUERLUEhGOFg0V1RNajhMR1Rxc21uVkxhUnp2UXByanBObGNoRG5jWTNZbFFkTDdMMktrMHNUZnJ2dHpGWmp5R2dyWkRsbnViT05WVFk4dnN2RFgtT29icE5qbmNsaFlQWmdXWFhCT3lwTVIyY3hvaUdoSUd2c0pnYWwtc2tYQ0hJYllPenRZc0lNNDAzWkVlUDdJQ19wLTZxdFVDWFBoTVVLTUpRQVNYX0NVc2tsSW52VQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T02:24:19+00:00",
+          "title": "F1 Charles Leclerc Kids T-Shirts, Formula 1 Shirt - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "656eff587b39e8b97931cb3a",
+      "topic": "F1",
+      "title": "Hot New Arrivals - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORktOQkRNV0N2eVBZdUpZUWNrQkFJSjNLMXQ2R1lodDc4R0lGWHdlOEN2SUpldzZxTWY4Y0tidVdjRjBLSGt1aTFlREpLMG1TMDdTdDk1bmdZLTF1RGcwVTFLSXI3TEd6eFV6eTI5SDd0dnFUci02NV9LOGNlUWtTcXhJaUxzQ0ctc2t4cmNXQ2V2MTJPZlotV09jbHV5N0JIeEk3dkJBNE1LSVVJTTF1NkhUMWxEVm5IVHlWT2Z5WDlSbG5XUUF5M1RJUVNtdkNIOURIVHU5eGo4cEV1dUFqcXRHY1E1blhaOFJuclV3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Hot New Arrivals F1 Store",
+      "published_utc": "2026-12-06T14:42:40+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORktOQkRNV0N2eVBZdUpZUWNrQkFJSjNLMXQ2R1lodDc4R0lGWHdlOEN2SUpldzZxTWY4Y0tidVdjRjBLSGt1aTFlREpLMG1TMDdTdDk1bmdZLTF1RGcwVTFLSXI3TEd6eFV6eTI5SDd0dnFUci02NV9LOGNlUWtTcXhJaUxzQ0ctc2t4cmNXQ2V2MTJPZlotV09jbHV5N0JIeEk3dkJBNE1LSVVJTTF1NkhUMWxEVm5IVHlWT2Z5WDlSbG5XUUF5M1RJUVNtdkNIOURIVHU5eGo4cEV1dUFqcXRHY1E1blhaOFJuclV3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T14:42:40+00:00",
+          "title": "Hot New Arrivals - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "c47221c22c79b0dc76b86ee3",
+      "topic": "F1",
+      "title": "Max Verstappen, Red Bull, Yas Marina, 2026 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1FTVEtEeGgtVjh3RDdfX3NJSm1NdVJpQU5vRmZtRzd4U3Q5R3FkMTRYZVc4SkNZT3R5bnVEMG1xTDlJNlJPNjlYbHEwdDNmWnNqaWJYSmlWWmQzMWVIaTBLYXdscGQtT1pjNEFCUHVjRTQwenVOamxlVF9oc25OUV9JVFRpenJ4Y1FhN2lJUWdlVndkUmwxbGE4VVBqT2VqLWxkbDF6WEE2Rk4tRVFwc2swS3dzZkFaYl85UG9zWHp5dndPMll1MWktWHY3ajFDaFE?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Max Verstappen, Red Bull, Yas Marina, 2026 RaceFans",
+      "published_utc": "2026-12-05T16:05:05+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1FTVEtEeGgtVjh3RDdfX3NJSm1NdVJpQU5vRmZtRzd4U3Q5R3FkMTRYZVc4SkNZT3R5bnVEMG1xTDlJNlJPNjlYbHEwdDNmWnNqaWJYSmlWWmQzMWVIaTBLYXdscGQtT1pjNEFCUHVjRTQwenVOamxlVF9oc25OUV9JVFRpenJ4Y1FhN2lJUWdlVndkUmwxbGE4VVBqT2VqLWxkbDF6WEE2Rk4tRVFwc2swS3dzZkFaYl85UG9zWHp5dndPMll1MWktWHY3ajFDaFE?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T16:05:05+00:00",
+          "title": "Max Verstappen, Red Bull, Yas Marina, 2026 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "771df5421d4f42bc7b1eb9fd",
+      "topic": "F1",
+      "title": "Abu Dhabi GP: Legends Ronaldo and Shubman Gill show their support at F1 season finale - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVENFejZpOG45aWVIOVA2dXZKOVJPM2w1VTBKUnZSRTF3Z3R4Y1ltZnhYWlhnaHdMSkxOWlBncGRRN1JWRVV2M0JOZW9INmMtS0FDX3gzdVpjeFlaNDJGY0VoNjBoRVR3VTE5WHU4QlJ4LWkyX2RjRWVsbkE4cy04TnVublR2NWU5QXhxR2pIVXk3Tk90Q0ZScVNPLUtQeXZ6M1Qta2tGTEpmcjJGaklhT3VBUW4wQ0dqY0g2NkphbWdPLVduUjJN?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Abu Dhabi GP: Legends Ronaldo and Shubman Gill show their support at F1 season finale Sky Sports",
+      "published_utc": "2026-12-06T12:48:58+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVENFejZpOG45aWVIOVA2dXZKOVJPM2w1VTBKUnZSRTF3Z3R4Y1ltZnhYWlhnaHdMSkxOWlBncGRRN1JWRVV2M0JOZW9INmMtS0FDX3gzdVpjeFlaNDJGY0VoNjBoRVR3VTE5WHU4QlJ4LWkyX2RjRWVsbkE4cy04TnVublR2NWU5QXhxR2pIVXk3Tk90Q0ZScVNPLUtQeXZ6M1Qta2tGTEpmcjJGaklhT3VBUW4wQ0dqY0g2NkphbWdPLVduUjJN?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T12:48:58+00:00",
+          "title": "Abu Dhabi GP: Legends Ronaldo and Shubman Gill show their support at F1 season finale - Sky Sports"
         }
       ]
     }

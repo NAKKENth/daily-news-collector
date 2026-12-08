@@ -1,90 +1,57 @@
-# pc_ai | 2026-12-04 JST | 2026-12-05T13:23:41+00:00 | 候補のみ
-## discovery (187)
+# pc_ai | 2026-12-08 JST | 2026-12-08T21:15:38+00:00 | 候補のみ
+## discovery (178)
 ### ai
-C0190 Amazon Ergo vs. Gemma 4 26B A4B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0118 Amazon Ergo vs. GLM-5.3: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:31 discovery_index | 見出し検索
-C0117 Amazon Ergo vs. GPT-6 Luna: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索
-C0114 Amazon Ergo vs. GPT-6.1 Terra: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:36 discovery_index | 見出し検索
-C0115 Amazon Ergo vs. GPT-6.2 Astra: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:36 discovery_index | 見出し検索
-C0247 Amazon Ergo vs. GPT-6.2 Astra：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索
-C0116 Amazon Ergo vs. GPT-6.2 Sol: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索
-C0288 Amazon Ergo vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0120 Amazon Ergo vs. gpt-oss-120b: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索
-C0106 Amazon Ergo vs. gpt-oss-120b：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索
-C0107 Amazon Ergo vs. gpt-oss-20b：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索
-C0124 Amazon Ergo vs. Inkling 2 Small: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索
-C0137 Amazon Ergo vs. K2 Horizon 375B A23B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索
-C0188 Amazon Ergo vs. Kimi K3.1 Pro：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索
-C0134 Amazon Ergo vs. MiMo-V2.6-Pro：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0126 Amazon Ergo vs. MiniCPM5-1B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0291 Amazon Ergo vs. Mistral Large 4: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索
-C0138 Amazon Ergo vs. Mistral Large 4：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0125 Amazon Ergo vs. Nemotron 3.5 Super VL: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:47 discovery_index | 見出し検索
-C0123 Amazon Ergo vs. Nemotron 3.5 Super VL：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:15 discovery_index | 見出し検索
-C0131 Amazon Ergo vs. Nova 2.0 Lite：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0130 Amazon Ergo vs. Nova 2.0 Omni：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0127 Amazon Ergo vs. Nova 2.0 Pro Preview：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0195 Amazon Ergo vs. Qwen3.5 0.8B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:38 discovery_index | 見出し検索
-C0128 Amazon Ergo vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:19 discovery_index | 見出し検索
-C0133 Amazon Ergo vs. Qwen3.5 2B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:15 discovery_index | 見出し検索
-C0191 Amazon Ergo vs. Qwen3.5 397B A17B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0132 Amazon Ergo vs. Qwen3.5 4B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:15 discovery_index | 見出し検索
-C0121 Amazon Ergo vs. Qwen3.5 9B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 00:38 discovery_index | 見出し検索
-C0193 Amazon Ergo vs. Qwen3.6 35B A3B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0196 Amazon Ergo vs. Qwen3.8 27B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0194 Amazon Ergo vs. Qwen4 Max：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0135 Amazon Ergo vs. Step 5：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0192 Amazon Ergo vs. Tencent Hy4：发布智能、性能与价格对比 | Artificial Analysis | 12/04 02:20 discovery_index | 見出し検索
-C0249 Análise de inteligência, desempenho e preço do MiniCPM5-15B-A2.5B | Artificial Analysis | 12/04 13:59 discovery_index | 見出し検索
-C0248 Análise de inteligência, desempenho e preço do Qwen4 35B A3B | Artificial Analysis | 12/04 11:56 discovery_index | 見出し検索
-C0286 Análisis de inteligencia, rendimiento y precio de MiniCPM5-15B-A2.5B | Artificial Analysis | 12/04 02:43 discovery_index | 見出し検索
-C0289 Análisis de inteligencia, rendimiento y precio de Qwen4 35B A3B | Artificial Analysis | 12/04 11:57 discovery_index | 見出し検索
-C0102 Britain urges firms to take action on AI encryption threat | Reuters | 12/04 04:42 discovery_index | 見出し検索
-C0034 China's central bank to assess AI impact, keep policy supportive | Reuters | 12/04 10:44 discovery_index | 見出し検索
-C0099 China's DeepSeek sets limits on open-source models as global AI safety fears mount | Reuters | 12/04 00:24 discovery_index | 見出し検索
-C0180 Chinese AI models help find encryption flaws as global security fears mount | Reuters | 12/04 02:02 discovery_index | 見出し検索
-C0211 COMMENTARY: Trading Day: AI, tech doubts swirl | Reuters | 12/04 20:44 discovery_index | 見出し検索
-C0281 Dollar drops after jobs report but set for weekly gain | Reuters | 12/04 11:15 discovery_index | 見出し検索
-C0210 DoorDash says AI-powered attack exposed user contact information | Reuters | 12/04 08:11 discovery_index | 見出し検索
-C0186 EXCLUSIVE: Struggling Trump-linked crypto venture files share consolidation plans under threat of delisting | Reuters | 12/04 04:20 discovery_index | 見出し検索
-C0246 GLM-5.4: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/04 15:10 discovery_index | 見出し検索
-C0101 Governments, central banks push for encryption upgrade plans as AI risks mount | Reuters | 12/04 02:06 discovery_index | 見出し検索
-C0456 GPT-6.2 Astra vs. DeepSeek V4 Pro 0813: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 16:08 discovery_index | 見出し検索
-C0240 Hong Kong court finds three guilty of model's gruesome murder | Reuters | 12/04 16:32 discovery_index | 見出し検索
-C0452 Kimi K3.1 Pro vs. Qwen3.5 9B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 22:01 discovery_index | 見出し検索
-C0185 Meta starts selling $299 Muse Charm AI device | Reuters | 12/04 00:06 discovery_index | 見出し検索
-C0113 MiniCPM5-15B-A2.5B - 지능, 성능 및 가격 분석 | Artificial Analysis | 12/04 00:38 discovery_index | 見出し検索
-C0280 Morning Bid: From AI jitters to crypto nerves | Reuters | 12/04 14:56 discovery_index | 見出し検索
-C0465 Nemotron 3.5 Super VL vs. Gemma 4 26B A4B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 17:53 discovery_index | 見出し検索
-C0453 Nemotron 3.5 Super VL vs. Qwen3.5 122B A10B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 14:01 discovery_index | 見出し検索
-C0464 Nemotron 3.5 Super VL vs. Qwen3.6 35B A3B：发布智能、性能与价格对比 | Artificial Analysis | 12/04 21:54 discovery_index | 見出し検索
-C0213 News Corp, Brave end US copyright dispute over news article scraping for AI | Reuters | 12/04 08:01 discovery_index | 見出し検索
-C0214 NEWSLETTER: AI’s reality check | Reuters | 12/04 02:03 discovery_index | 見出し検索
-C0212 NEWSLETTER: Jensen Huang's hearing offers early glimpse of a 2028 issue: AI | Reuters | 12/04 04:00 discovery_index | 見出し検索
-C0105 OpenBMB: Models Intelligence, Performance & Price | Artificial Analysis | 12/04 00:08 discovery_index | 見出し検索
-C0217 Qwen4 35B A3B - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/04 11:23 discovery_index | 見出し検索
-C0448 Qwen4 35B A3B – Analyse von Intelligenz, Leistung und Preis | Artificial Analysis | 12/04 12:31 discovery_index | 見出し検索
-C0219 Qwen4 35B A3B: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/04 11:27 discovery_index | 見出し検索
-C0218 Qwen4 35B A3B：智能、性能与价格分析 | Artificial Analysis | 12/04 11:36 discovery_index | 見出し検索
-C0463 Qwen4 Max vs. GPT-6 Luna: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/04 23:46 discovery_index | 見出し検索
-C0447 Qwen4 Max vs. gpt-oss-120b: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/04 16:59 discovery_index | 見出し検索
-C0451 Qwen4 Max vs. Muse Ember: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/04 19:10 discovery_index | 見出し検索
-C0449 Qwen4 Max vs. Nova 2.0 Pro Preview: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 19:56 discovery_index | 見出し検索
-C0462 Qwen4 Max vs. Qwen3.5 4B: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/04 16:21 discovery_index | 見出し検索
-C0104 Russia expands its rival satellite network to Musk's Starlink with an eye on Ukraine | Reuters | 12/04 03:55 discovery_index | 見出し検索
-C0103 Salesforce tumbles on gloomy outlook, drags down software stocks | Reuters | 12/04 00:41 discovery_index | 見出し検索
-C0245 SILMA TTS v2 API Provider Benchmarking and Analysis | Artificial Analysis | 12/04 09:53 discovery_index | 見出し検索
-C0181 Tesla could owe millions after judge tentatively finds it discriminated against Black workers | Reuters | 12/04 07:38 discovery_index | 見出し検索
-C0182 The latest AI news we announced in November 2026 | blog.google | 12/04 07:02 discovery_index | 見出し検索
-C0021 Turn on the new version of projects for your Team or Enterprise organization | Claude Help Center | 12/04 03:41 discovery_index | 見出し検索
-C0239 US administration officials met with signers of AI accord on Thursday | Reuters | 12/04 12:05 discovery_index | 見出し検索
-C0241 US bar associations disable websites amid cyberattacks | Reuters | 12/04 02:53 discovery_index | 見出し検索
-C0460 US FERC grants Delfin LNG extension until 2030 for Louisiana onshore facilities | Reuters | 12/04 06:25 discovery_index | 見出し検索
-C0100 Why the race is on to protect encryption from AI and quantum computers | Reuters | 12/04 06:44 discovery_index | 見出し検索
-C0110 안전성 평가 | Artificial Analysis | 12/04 00:37 discovery_index | 見出し検索
+C0139 Accenture fires Americas CEO over undisclosed employee relationship | Reuters | 12/08 04:35 discovery_index | 見出し検索
+C0443 AI Research Scientist, Reinforcement Learning (LLM) and Post-Training | AMD | 12/08 07:17 discovery_index | 見出し検索
+C0169 Amazon expected to build UK data center, ITV News reports | Reuters | 12/08 08:49 discovery_index | 見出し検索
+C0354 Australia's Megaport halts share trading after security incident at cloud computing platform | Reuters | 12/08 13:34 discovery_index | 見出し検索
+C0356 Australian man accused of spying for China charged with foreign interference | Reuters | 12/08 16:37 discovery_index | 見出し検索
+C0203 Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation | Reuters | 12/08 03:22 discovery_index | 見出し検索
+C0152 Bond investors brace for Fed hike, but some wonder if it's warranted | Reuters | 12/08 03:23 discovery_index | 見出し検索
+C0361 Browser-based office work for AI agents is solved | Artificial Analysis | 12/08 18:35 discovery_index | 見出し検索
+C0357 Canadian cyber agency warned Thomson Reuters of possible hack by China in 2024 | Reuters | 12/08 07:08 discovery_index | 見出し検索
+C0200 China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit | Reuters | 12/08 16:25 discovery_index | 見出し検索
+C0107 COPILOT CUSTOM AGENTS KEEP DISAPPEARING | Microsoft Learn | 12/08 01:41 discovery_index | 見出し検索
+C0137 DoorDash linked to breach involving 274 million email addresses, notification service says | Reuters | 12/08 07:05 discovery_index | 見出し検索
+C0135 ECB reviewing banks' plans to tackle cyber threats from frontier AI models | Reuters | 12/08 01:44 discovery_index | 見出し検索
+C0347 Ferrari CEO admits wrong colour used for launch of Luce EV model | Reuters | 12/08 16:55 discovery_index | 見出し検索
+C0140 French billionaire Bollore slapped on entering court as corruption trial begins | Reuters | 12/08 05:01 discovery_index | 見出し検索
+C0136 German financial watchdog urges financial firms to prepare for quantum computing risks | Reuters | 12/08 03:49 discovery_index | 見出し検索
+C0035 Healthcare stocks prove an antidote to tech tremors | Reuters | 12/08 00:39 discovery_index | 見出し検索
+C0351 India markets regulator partners with WhatsApp on investment scam alerts | Reuters | 12/08 15:46 discovery_index | 見出し検索
+C0425 Intern: Contamination Detection for LLM Evaluation in Helsinki, Finland | Advanced Micro Devices, Inc | AMD | 12/08 07:33 discovery_index | 見出し検索
+C0350 Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan | Reuters | 12/08 18:48 discovery_index | 見出し検索
+C0205 Japan's Q3 GDP contraction widens on weak exports, inventories | Reuters | 12/08 14:05 discovery_index | 見出し検索
+C0120 Join Google and Kaggle’s new AI Evaluation Intensive | blog.google | 12/08 03:49 discovery_index | 見出し検索
+C0142 MiniMax-M4 vs. Gemma 4 12B：发布智能、性能与价格对比 | Artificial Analysis | 12/08 02:26 discovery_index | 見出し検索
+C0171 Munich Re bringing services online after cyberattack | Reuters | 12/08 03:20 discovery_index | 見出し検索
+C0359 Nestle probes possible cyberattack, says operations unaffected | Reuters | 12/08 04:26 discovery_index | 見出し検索
+C0198 New York Times sues Musk's SpaceXSI for copyright infringement over AI training | Reuters | 12/08 19:54 discovery_index | 見出し検索
+C0360 Pakistan says more than three dozen 'terrorists' killed in airstrikes on Afghanistan | Reuters | 12/08 18:15 discovery_index | 見出し検索
+C0345 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | 12/08 09:44 discovery_index | 見出し検索
+C0342 Set up and use your dot’s email | OpenAI Help Center | 12/08 09:03 discovery_index | 見出し検索
+C0353 Singapore's DayOne joins Portugal's data centre boom with $5.4 billion project | Reuters | 12/08 22:25 discovery_index | 見出し検索
+C0349 South Korea says US asked for $7.6 billion second payment for Texas AI power plant | Reuters | 12/08 16:16 discovery_index | 見出し検索
+C0199 Stocks bounce as tech selloff eases ahead of key central bank decisions | Reuters | 12/08 21:12 discovery_index | 見出し検索
+C0175 SubQ Snap 1.3 scores 77 on the Decision Index v2.1 | Artificial Analysis | 12/08 06:47 discovery_index | 見出し検索
+C0174 SubQ Snap 1.3: Release, Decision Index Score, Performance & Price | Artificial Analysis | 12/08 06:26 discovery_index | 見出し検索
+C0358 Tesla, SpaceX end merger talks: mapping Musk's vast business empire | Reuters | 12/08 03:22 discovery_index | 見出し検索
+C0134 Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented | Reuters | 12/08 05:40 discovery_index | 見出し検索
+C0151 Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock | Reuters | 12/08 21:17 discovery_index | 見出し検索
+C0355 Thales CEO says European defence sector consolidation is almost impossible | Reuters | 12/08 20:15 discovery_index | 見出し検索
+C0102 Unable to find OneNote in SharePoint when adding Knowledge to Copilot Studio | Microsoft Learn | 12/08 00:38 discovery_index | 見出し検索
+C0352 Unusually warm winter in South Korea, Japan disrupts holiday plans, businesses as slopes close | Reuters | 12/08 19:49 discovery_index | 見出し検索
+C0204 US defense tech boom heads for shakeout as startups fight for Pentagon dollars | Reuters | 12/08 07:11 discovery_index | 見出し検索
+C0460 Use artifacts with a keyboard or screen reader | Claude Help Center | 12/08 02:56 discovery_index | 見出し検索
+C0138 Volkswagen's Audi offers German plant lifeline in return for US factory backing | Reuters | 12/08 02:14 discovery_index | 見出し検索
+C0037 Wall Street drops as AI growth worries mount, Tesla tumbles | Reuters | 12/08 10:17 discovery_index | 見出し検索
+C0153 Wall Street extends the day, faces test of overnight liquidity | Reuters | 12/08 02:45 discovery_index | 見出し検索
 ### smartphones
-C0284 [Stable] ColorOS 17 is rolling out for the OnePlus Pad 2 [IN] | OnePlus Community | 12/04 19:16 discovery_index | 見出し検索
-C0439 Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera? | Android Authority | 12/04 20:00 discovery_index | 見出し検索
-C0197 Razr Flex 27 leak displays Motorola’s wide foldable from every angle | Android Authority | 12/04 01:24 discovery_index | 見出し検索
+C0114 [Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] | OnePlus Community | 12/08 23:32 discovery_index | 見出し検索
+C0341 Bug Report: Metallic / Distorted Bluetooth Call Audio on OnePlus 15 (Build 17.0.1.201) | OnePlus Community | 12/08 08:22 discovery_index | 見出し検索
+C0146 Google's Pixel 11 is $200 off and close to its record low | Android Authority | 12/08 01:06 discovery_index | 見出し検索
+C0243 Smartphone for AC — Your phone, your drive. - History | overtake.gg | 12/08 16:41 discovery_index | 見出し検索
+C0242 Smartphone for AC — Your phone, your drive. 1.0 | overtake.gg | 12/08 15:07 discovery_index | 見出し検索
+C0461 Smartphone for AC — Your phone, your drive. 1.5 | overtake.gg | 12/08 23:55 discovery_index | 見出し検索
 
 ## audit (0)

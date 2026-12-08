@@ -7,7 +7,7 @@
 - [＜ポタフェス事前情報＞デノン、リアルウッド・ヘッドホンでアナログレコード体験イベント実施](https://www.phileweb.com/news/d-av/202612/08/66569.html) — PHILE WEB｜優先｜2026-12-08T09:19:11+00:00 UTC｜article_metadata
 - [JBL Tune 730BT (2026) headphones are half off at a new low - Android Authority](https://news.google.com/rss/articles/CBMidEFVX3lxTFBJc1ZSMl9aVFpzY1dJbjFFNm4zdW9BOVktZW9RU2xYcFZJdWFSWWlSclRsSDJodFVWRmdKeTZSbElodC04VlBDZHFOalNWblRKOUNaNnpFSjlTWGY1c2tKT1hCOGhlbkxxWWV0M2JLV2Z2ZXlQ?oc=5) — Android Authority TWS｜優先｜2026-12-07T17:22:00+00:00 UTC｜discovery_index
 - [3 headphones I’d buy instead of the $450 Sonos Ace Ultra](https://www.soundguys.com/sonos-ace-ultra-alternatives-167282) — SoundGuys｜要確認｜2026-12-08T09:00:45+00:00 UTC｜feed_published
-- [D&A Omega T PRO: A New Chapter in Precision CD Playback](https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback) — SHENZHENAUDIO｜要確認｜2026-12-08T03:47:43+00:00 UTC｜feed_published
+- [D&A Omega T PRO: A New Chapter in Precision CD Playback](https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback) — SHENZHENAUDIO｜要確認｜2026-12-08T11:47:43+00:00 UTC｜article_metadata
 - [Hi-Unit、約2200円のUSB DACケーブル「HSE-AD02」](https://av.watch.impress.co.jp/docs/news/2162585.html) — AV Watch Audio｜要確認｜2026-12-08T02:00:00+00:00 UTC｜article_metadata
 - [IsoAcousticsのインシュレーター、B&W「D4シリーズ」に装着したらD5に近づけるか!? 実地検証してみた！](http://www.phileweb.com/review/article/202612/08/6756.html) — PHILE WEB｜要確認｜2026-12-07T17:28:49+00:00 UTC｜feed_published
 - [ROKSAN「Caspian Series 4G」からセパレートアンプが登場。ストリーミング・プリ／パワーの2機種](https://www.phileweb.com/news/audio/202612/08/28500.html) — PHILE WEB｜要確認｜2026-12-08T08:59:11+00:00 UTC｜article_metadata

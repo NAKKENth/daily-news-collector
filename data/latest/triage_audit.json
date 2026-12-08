@@ -9,6 +9,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "c1ad7655e6e14a2ec1ca2553",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "10ad9e4d58319a96f5c3d23b",
     "group": "pc_ai",
     "topic": "pc",
@@ -36,6 +45,24 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "d55602f656d8ef2dc8078f2a",
+    "group": "motorsport",
+    "topic": "NASCAR",
+    "title": "- NASCAR.com",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11WlFlNkZMTFBKZFBCU016U1NVWFRtRDR2WjVfMXJnQjlLNjVFUUp3ZnZ4T0hVdFVUbDVFZG1HNmh5OXkyLTVheU9qSGZmNU9ERWFUQVpTTQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "5759694f8a1b0d7e4ff61150",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85YmlZZWdCZ0dUbDJvT0k5VVp1TVp4c2NRMHJ3dUxzdmZNWWVYRkppT0R6UzJ6Z0E3dThuQkgtTHo3dkVkZzJVcGdjNmpSdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "8f1649bb537db63d04b0acc1",
     "group": "pc_ai",
     "topic": "pc",
@@ -50,6 +77,15 @@
     "topic": "ai",
     "title": "- Claude Help Center",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVc1R0hTOTBtSV9fYXpXNFZHM3lfTkpza05MRjJEeUt6a2VlSGpzbkphR1d0LXBJSkIzTkYtMlBYNExtRVVqbkhSMU9mVVJST2FuVVlydzFVTVJpWVdaaGNGS2llRk9IZ0R4MGxSWGNNaU5GMlhqVW02MlE2TFg3SXVYc3JzUG1oa21tNVJhREc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7b171bee6d57bba4aca526e6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDNKLVpNamlYekR3WE1CRl91cndRcTdNamlfeWQ3cDV4YTZoZmY1SzJld0pRRkhiUlJxM2RVNHROWVRTbnB0RVowd0YxV0lI?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -1510,5 +1546,32 @@
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWI4NXVIbTN0SUxBSl9aRHlCaEc0R3VEaTBDYlJWZVVIOHN1QVRvYlpPaGhuMng2S3N2ak9fcXkzWWQ0VHZXazdmMEVwNXI1VlY4QXpvNkZWN2Q1TjBWR0F1Ti1YdzJHWnFVdnV0M1FBLXJQRDVrWXdQM2d1cVlTNnZESWxhMWpvMWlhM0pDdzRSZw?oc=5",
     "triage": "exclude",
     "reason": "競技ゲーム"
+  },
+  {
+    "id": "d62c08b94450e39f51acd18b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Senior Physical Design Engineer in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dFFQaXg5Wncxbl9CdmVhZWxUWW9abllRc0ZNZ25XYkd1SklhWjVaLU5LblJ0TmNzMk9QbzBtajJQRTcwMW5FcmgydS1rb2JaVEtlNUUxUmRsRGoydVdlXzNjWWR6djl6ams4?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
+  },
+  {
+    "id": "b552d81a91816c2035d9e09a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Senior Virtual Platform Modeling Engineer in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFYThSbGRiWENNTjh1VEN2SHRadFA1NjBaLWJMLXNqamIyc2JxOENySUpoUXZfbEUtUm9TSVFjUUx4dnNpZ3NIVV9xRThsUEJkOHQ0N0xnWV95QQ?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
+  },
+  {
+    "id": "d5ed352088c15623c625ce01",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Senior SLT Equipment Engineer in Penang, Malaysia | Advanced Micro Devices, Inc - AMD",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLc0RkQzFSVEdmbGVCeDdNNEV1bjVzX3hrTVFDYTBKLTN5OWVNZFE5R044UFRkZHVSWHZQRkN4UHBNV2VUdjFhMERJamhQR01XODR5Q1VFWGRXUQ?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
   }
 ]

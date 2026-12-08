@@ -1,5 +1,6 @@
 # pc / 2026-12-08 / 候補 51–100
 
+- [G.SKILL公式ページのダウンロードファイルに改ざん、11月30日以降のDLが対象](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162826.html) — AKIBA PC Hotline｜要確認｜2026-12-08T05:05:00+00:00 UTC｜feed_published
 - [GALAX RTX 5080 HOF Price Drops By 12.3% In China As Multiple RTX 5080 And RTX 5060 Models See Wholesale Price Cuts](https://wccftech.com/galax-rtx-5080-hof-pro-black-soul-oc-price-drops-by-12-3-in-china) — Wccftech｜要確認｜2026-12-08T11:51:00+00:00 UTC｜feed_published
 - [GIGABYTE Brings 720p Back To Gaming Monitors With Its G27Q26MT, Trading Resolution For 400 Hz But Keeping 1440p At 260 Hz](https://wccftech.com/gigabyte-silently-readies-triple-mode-monitor-hitting-400-hz) — Wccftech｜要確認｜2026-12-08T13:39:29+00:00 UTC｜feed_published
 - [GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour](https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism) — Tom’s Hardware｜要確認｜2026-12-08T12:10:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [VRAMが足りなくても動く、StrataとMayaがQwen4-35B-A3B対応](https://pc.watch.impress.co.jp/docs/news/2162685.html) — PC Watch｜要確認｜2026-12-08T01:19:12+00:00 UTC｜feed_published
 - [Vídeos de Roblox no YouTube espalham extensões do Chrome que roubam até contas de IA](https://tugatech.com.pt/t95748-videos-de-roblox-no-youtube-espalham-extensoes-do-chrome-que-roubam-ate-contas-de-ia) — VideoCardz｜要確認｜2026-12-08T09:40:20+00:00 UTC｜feed_published
 - [Warhammer 40,000: Darktide’s €11.99 Sisters Novitiate Is Its Fourth Paid Class and the First Support One, but the Long-Awaited Meltagun Arrives Free Alongside It](https://wccftech.com/warhammer-40000-darktide-sisters-novitiate-class-free-meltagun) — Wccftech｜要確認｜2026-12-07T19:00:00+00:00 UTC｜feed_published
-- [Windows 11 File Explorer Will Finally Tell You Which App Is Locking Your Folder](https://hwbusters.com/news/windows-11-file-explorer-will-finally-tell-you-which-app-is-locking-your-folder) — Hardware Busters｜要確認｜2026-12-08T10:09:58+00:00 UTC｜feed_published

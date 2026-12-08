@@ -1,5 +1,6 @@
-# handhelds / 2026-12-08 / 候補 51–73
+# handhelds / 2026-12-08 / 候補 51–74
 
+- [Resident Evil 4 - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE5UUjFNc2tTaGtaN3NwV2Y1akNMc3VNblUwM3RUem5GYkxZLWlzbmJCd1FXaEpjNk9mM3QyY0FKN2VpZElNMUtCLWpRamdYTFJnN0hoZGRILU5BeXc2dmp3RWhTT0N2dzlJWlBZ?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T16:17:07+00:00 UTC｜discovery_index
 - [Resident Evil 5 - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXRWt3ckRJN3BXekx5UG4wclloZlRoQ05IYnlsZlBRX1JEbmlrQlk0Qy1yZms1aW94dzdzWEFwYk1aTFFSU29SY2RTWjZSS1Rwczd4YUNvT2QzaV9QRHRiYWtxM1h6aGto?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T16:48:50+00:00 UTC｜discovery_index
 - [Resident Evil 7 Biohazard - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pT2Y5XzE4YTZGR1dUX3MzMFdDOWV5c0FFUlhkdGd3MGZRa1pGTjYxdW40MjFzWGw5SE1ENHhsYTNjV05ZYTdXdHYtb2VJY1ZvRlpUUGdiNmJ6d2pJaTBwa0pDMFB2SUgxQXBSNXpabTJydTMtczZB?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T15:41:59+00:00 UTC｜discovery_index
 - [Rewinding Cadence - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE5JbmlCa291MmJSMEVOUWtqRzcxVWQ5QVRKUTNxcHhtNWlRNDhEVkxQVzdMLWlGMXdxR3F1SUxXM2pPTjlnRHM1T0tOUktsVmhvYXpxejFyTXpmWk5OS2kweVpwcDZZUzNiQk9lelpB?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T13:17:02+00:00 UTC｜discovery_index

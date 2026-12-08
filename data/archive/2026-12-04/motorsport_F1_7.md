@@ -1,6 +1,5 @@
-# F1 / 2026-12-04 / 候補 301–335
+# F1 / 2026-12-04 / 候補 301–334
 
-- [Sternzeichen Krebs: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXI1eDJQMXdKUFlEakxWNW5JM0tHRzB2UHNjZ240YWNiamMwZU1HcURSU3AyUW5vakpjaHZlcjZScDlxVU05M3FmcDdOcEdfUEpBYzVoNDFPaEh6VlAyVWd3WmtVMmZramdBYkQ2T0E3UGVNcWVpWEFMN0ItLVBoNFpBYw?oc=5) — AMuS｜要確認｜2026-12-04T05:40:52+00:00 UTC｜discovery_index
 - [Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMigwFBVV95cUxQY3E0T0dOMnZMYkV3cHE4Tkg4Q29EeUlZcEhCTU9ZZGJ6TTRuVUo4UFNHREdrXzlTSXo1bGRUOW5KUVlCa3hKbnZqVmVYbzJKOTRuLVhwU3NlS2RBVVVpTE9aTEw4d0lQdmI2QTZnTmVNZnVlWWREOS0zdGttR0o4TEg5UQ?oc=5) — AMuS｜要確認｜2026-12-04T05:40:52+00:00 UTC｜discovery_index
 - [Sternzeichen Schütze: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1FBTGQ5TVVIZV8talhSbHRHQTRzcnlNT19BU18yV2ZKMWRfYVdqVW16eWRPUHZmX0FnYkVBT2NmQkZwdlpoaG8xUG53X0tDWkdWTWRtVGl0UF9qV050VzdBMnF3NzlTTXFDdkZmLW1Ed2J1VUZaQUxEYzd2eGxDQktkaHBEYmc?oc=5) — AMuS｜要確認｜2026-12-04T05:40:52+00:00 UTC｜discovery_index
 - [Sternzeichen Skorpion: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQk9lRWlxZFMxTk9tdVkxbm1RalFLVGVaUE9MQ1ZUazNtQWRDOFFVLTJ6bTFQbDNnRVVJRXNwSFZQRklqSmdENzFoX1ZrOGZPVEhyV1lRZVpYSy1iTGtrU05CcEM5MjdEQi1YbW41bDRmajFDV0VjOFpmZzFrQkY0NGFTSzA4akk?oc=5) — AMuS｜要確認｜2026-12-04T05:40:51+00:00 UTC｜discovery_index

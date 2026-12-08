@@ -788,6 +788,58 @@
       ]
     },
     {
+      "id": "1a012fed4187ccaa5a698c53",
+      "topic": "racing_games",
+      "title": "Dallara Sprint - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYmNjZjlrek05bVJFakhCazVXdTkweGxUZ0c2YXpTbzNPR24xbXFfTVVlb19MWXhHUm9SdldmQ2h3Z2lqOURzQm5OVFF3TWxzTFlEZlp1VHNXQUZ4WW1FNmR3U0k?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Dallara Sprint overtake.gg",
+      "published_utc": "2026-12-08T13:01:17+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYmNjZjlrek05bVJFakhCazVXdTkweGxUZ0c2YXpTbzNPR24xbXFfTVVlb19MWXhHUm9SdldmQ2h3Z2lqOURzQm5OVFF3TWxzTFlEZlp1VHNXQUZ4WW1FNmR3U0k?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:01:17+00:00",
+          "title": "Dallara Sprint - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "606e72b163f46eb531ceda6e",
+      "topic": "racing_games",
+      "title": "BLACK LINE DREAMS - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVzhOSkxNNkRVZXRnU2JQZTdPQ2x4T0VTamQtaXpaY054ZkhHekN5LUNWd2k1S2JXWlVSZHRYLWdJSGViNWdxaVZOYnlhbE9YS2hxQ2N2TVVfZ25TSjljYmRPUDJ5RTloTHc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "BLACK LINE DREAMS overtake.gg",
+      "published_utc": "2026-12-07T22:58:52+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVzhOSkxNNkRVZXRnU2JQZTdPQ2x4T0VTamQtaXpaY054ZkhHekN5LUNWd2k1S2JXWlVSZHRYLWdJSGViNWdxaVZOYnlhbE9YS2hxQ2N2TVVfZ25TSjljYmRPUDJ5RTloTHc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T22:58:52+00:00",
+          "title": "BLACK LINE DREAMS - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "9c887eaf6360447a6bc15dc1",
       "topic": "racing_games",
       "title": "Persistent Drive 1.05 - overtake.gg",
@@ -1442,12 +1494,12 @@
       "url": "https://traxion.gg/revosim-rs-lite-direct-drive-wheel-available-for-xbox-and-pc",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "At €279.90, Nacon claims the RS Lite is one of the most affordable direct drive wheels for Xbox and PC. The post Revosim RS Lite direct drive wheel available for Xbox and PC appeared first on Traxion.GG .",
+      "description": "At €279.90, Nacon claims the RS Lite is one of the most affordable direct drive wheels for Xbox and PC.",
       "published_utc": "2026-12-07T15:08:03+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1455,11 +1507,15 @@
           "url": "https://traxion.gg/revosim-rs-lite-direct-drive-wheel-available-for-xbox-and-pc",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T15:08:03+00:00",
           "title": "Revosim RS Lite direct drive wheel available for Xbox and PC"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T15:08:03+00:00",
+      "article_modified_raw": "2026-12-07T15:12:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "29498a04ab2960e4bd4326e0",
@@ -2141,11 +2197,11 @@
     {
       "id": "17d73cb5cda8e74f0bad674c",
       "topic": "racing_games",
-      "title": "E-Stadium for F1 26 (BETA) 2026-12-07 - overtake.gg",
+      "title": "E-Stadium for F1 26 (BETA) 1.0.0 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tYlRTU3lEaFBlalkyQlNua2NCYU5QdE5TbUVUZ1pTNzh1OENIREk0QmtBNmZXUmItMmYyclNhUUxwTFJBd3FOVFpNeUwxSWJPazRVN1RjZzkxNmMwZENqdnVLbUFVcGpRQm9hSFV3UXhlQ0E?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "E-Stadium for F1 26 (BETA) 2026-12-07 overtake.gg",
+      "description": "E-Stadium for F1 26 (BETA) 1.0.0 overtake.gg",
       "published_utc": "2026-12-07T20:47:28+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
@@ -2160,7 +2216,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T20:47:28+00:00",
-          "title": "E-Stadium for F1 26 (BETA) 2026-12-07 - overtake.gg"
+          "title": "E-Stadium for F1 26 (BETA) 1.0.0 - overtake.gg"
         }
       ]
     },
@@ -2443,12 +2499,12 @@
       "url": "https://traxion.gg/teardown-adds-destructive-rally-racing-mode-in-free-update",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "Up to 12 players can race and crash online in Teardown's new rally mode. The post Teardown adds destructive rally racing mode in free update appeared first on Traxion.GG .",
+      "description": "Up to 12 players can race and crash online in Teardown's new rally mode.",
       "published_utc": "2026-12-08T13:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2456,11 +2512,15 @@
           "url": "https://traxion.gg/teardown-adds-destructive-rally-racing-mode-in-free-update",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T13:00:00+00:00",
           "title": "Teardown adds destructive rally racing mode in free update"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T13:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e3618a9fca20ba58e9b28c69",
@@ -3831,6 +3891,192 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T03:02:55+00:00",
           "title": "URL https://shop.yostar.co.jp/ https://shop.starfolio.co.jp/ - Yostar OFFICIAL SHOP"
+        }
+      ]
+    },
+    {
+      "id": "038bb68946a17517767b571f",
+      "topic": "handhelds",
+      "title": "RetroAchievements Now Available for Recomps and Decomps",
+      "url": "https://retrohandhelds.gg/retroachievements-now-available-for-recomps-and-decomps",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "RetroAchievements announced that they would be supporting recomp and decomp projects, with developers using existing achievement sets for the games.",
+      "published_utc": "2026-12-08T14:36:46+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/retroachievements-now-available-for-recomps-and-decomps",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-08T14:36:46+00:00",
+          "title": "RetroAchievements Now Available for Recomps and Decomps"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T09:36:46-05:00",
+      "article_modified_raw": "2026-12-08T09:36:56-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "e0199cf730a1c81f56aca8aa",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO Open World: Sim Racing Wheels For Road Cars Guide - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFZlZVcwdkdoY3hKY19ReW8xbXNQQlpwRHdZa1gxam1QRi1aZW42RUZyREN4OXZhNUVHOXZkMDRCZGJkbmN2c2lTV28yaXFSa2psU2Rqam5VcGhmZExnVGNLMVR4RWctbVBvbTdLV1dtSmk4SHpZSXZBQlRMUTZoc2V0al9xUkMyX0pZV3ZoYkRsSE5qcFFzRzNZcWkwbDdsOTJxWHFyblBoVlU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa EVO Open World: Sim Racing Wheels For Road Cars Guide overtake.gg",
+      "published_utc": "2026-12-08T13:01:17+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFZlZVcwdkdoY3hKY19ReW8xbXNQQlpwRHdZa1gxam1QRi1aZW42RUZyREN4OXZhNUVHOXZkMDRCZGJkbmN2c2lTV28yaXFSa2psU2Rqam5VcGhmZExnVGNLMVR4RWctbVBvbTdLV1dtSmk4SHpZSXZBQlRMUTZoc2V0al9xUkMyX0pZV3ZoYkRsSE5qcFFzRzNZcWkwbDdsOTJxWHFyblBoVlU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:01:17+00:00",
+          "title": "Assetto Corsa EVO Open World: Sim Racing Wheels For Road Cars Guide - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "86ab8efbebb812b5dceca7a1",
+      "topic": "racing_games",
+      "title": "404 NOT FOUND 0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORUE0WGZYU3diNllDallJOUlmMkZyRDlYSDRNSjl2TFh1QzdFSDhoM01pS2dIcElPSXlOV2FhOEJOVHVkdzJnci0xWmlscmdoOVBsMk5EdDluTnJlanE0dExNYUg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "404 NOT FOUND 0.0 overtake.gg",
+      "published_utc": "2026-12-07T15:31:54+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORUE0WGZYU3diNllDallJOUlmMkZyRDlYSDRNSjl2TFh1QzdFSDhoM01pS2dIcElPSXlOV2FhOEJOVHVkdzJnci0xWmlscmdoOVBsMk5EdDluTnJlanE0dExNYUg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T15:31:54+00:00",
+          "title": "404 NOT FOUND 0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "823dcbb0fd21d7e9146a31dd",
+      "topic": "racing_games",
+      "title": "VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUFKTExnRWh2TFlPOEJGX1psNGs3Ny1rXzBfMzhJQkt2aGtRbG9nVWk3R1F0NUloUXRXNmM2Um1BeUJfUW51Q2doME1aN1JBUF9GMEJfbGdKeDEwTXZROHZSZzh4Q0JlT2RZM2NuR05CMWxtUnFvQnVVVXpMTWhSVjRPNjdpOEYycVdrbWZ1N0FPUXdnaGtJTXhfdUJvcVJaM2k5NFZMY25GQlJWaUE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 1 overtake.gg",
+      "published_utc": "2026-12-08T02:19:04+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUFKTExnRWh2TFlPOEJGX1psNGs3Ny1rXzBfMzhJQkt2aGtRbG9nVWk3R1F0NUloUXRXNmM2Um1BeUJfUW51Q2doME1aN1JBUF9GMEJfbGdKeDEwTXZROHZSZzh4Q0JlT2RZM2NuR05CMWxtUnFvQnVVVXpMTWhSVjRPNjdpOEYycVdrbWZ1N0FPUXdnaGtJTXhfdUJvcVJaM2k5NFZMY25GQlJWaUE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T02:19:04+00:00",
+          "title": "VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cb745d38ff48138c18562fb9",
+      "topic": "peripherals",
+      "title": "MOZA R16S on PS5: Better Than Fanatec & Thrustmaster? - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd3lYa3pXWnNCT29mTlZuSlhRdHo5bUZ3bmxjM3lwd0YxMzlGalRrekVpS1JwdUpBb1lPcUhoTXI2clFQRk5NSnB5RElSa3V6eEV6bDJOZWZVcUZJNDF6VGlxbUd1dTRndldSM3R3dTlxU2tNY3hOdm9EcWZYY3pDcmM2cW5rYml1QjNqOV9n?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "MOZA R16S on PS5: Better Than Fanatec & Thrustmaster? overtake.gg",
+      "published_utc": "2026-12-08T10:34:25+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd3lYa3pXWnNCT29mTlZuSlhRdHo5bUZ3bmxjM3lwd0YxMzlGalRrekVpS1JwdUpBb1lPcUhoTXI2clFQRk5NSnB5RElSa3V6eEV6bDJOZWZVcUZJNDF6VGlxbUd1dTRndldSM3R3dTlxU2tNY3hOdm9EcWZYY3pDcmM2cW5rYml1QjNqOV9n?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T10:34:25+00:00",
+          "title": "MOZA R16S on PS5: Better Than Fanatec & Thrustmaster? - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e254b5b9ceb109f714cf6b46",
+      "topic": "racing_games",
+      "title": "2 Seconds Faster In Under 20 Laps? I Tested RaceData.AI Telemetry - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZS1vcEZhZG8yLTVJQ0wyMWhSUl9yVnZLc3JXZVZBakplUnMtQTNUTmhkZzVSREpMcGg0c19LWVgzeFFjUTRIcnJHM3YxMzFmbk5aQW5VcDhFdUloSXh0djlHRlNmN01iQXg4TUZCSTBsVE1IeVFUV2owQ3MtalphaHMwS3hrMVNuLVNwWTJvREtLWXBjOXoxQ2pzSWpJN2pjZ0E?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "2 Seconds Faster In Under 20 Laps? I Tested RaceData.AI Telemetry overtake.gg",
+      "published_utc": "2026-12-08T10:33:33+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZS1vcEZhZG8yLTVJQ0wyMWhSUl9yVnZLc3JXZVZBakplUnMtQTNUTmhkZzVSREpMcGg0c19LWVgzeFFjUTRIcnJHM3YxMzFmbk5aQW5VcDhFdUloSXh0djlHRlNmN01iQXg4TUZCSTBsVE1IeVFUV2owQ3MtalphaHMwS3hrMVNuLVNwWTJvREtLWXBjOXoxQ2pzSWpJN2pjZ0E?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T10:33:33+00:00",
+          "title": "2 Seconds Faster In Under 20 Laps? I Tested RaceData.AI Telemetry - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4a53a19e37213e3597fa41af",
+      "topic": "racing_games",
+      "title": "Adaptive Pace AI - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KdzBFdl9JeFdaUzBOUDRzVzhKNkNOWW5GVENoYWVRVXdwNTZpbGppSVctclhFaDBMclVfalp2SVIzZmIzSUF1dVpmSFAxRmlHTjVQZW9VNkZ1OFktZVZENXFteENDajhWdkc4YlQtbVRVQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Adaptive Pace AI overtake.gg",
+      "published_utc": "2026-12-07T19:28:52+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KdzBFdl9JeFdaUzBOUDRzVzhKNkNOWW5GVENoYWVRVXdwNTZpbGppSVctclhFaDBMclVfalp2SVIzZmIzSUF1dVpmSFAxRmlHTjVQZW9VNkZ1OFktZVZENXFteENDajhWdkc4YlQtbVRVQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T19:28:52+00:00",
+          "title": "Adaptive Pace AI - overtake.gg"
         }
       ]
     }
