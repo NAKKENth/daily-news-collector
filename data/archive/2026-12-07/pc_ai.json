@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "63edffaa0faf08706e91fde4",
-      "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft",
-      "published_utc": "2026-12-07T09:36:38+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T09:36:38+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "be67ea9fc3f668a6515000be",
       "topic": "pc",
       "title": "T - http ://go.microsoft.com - Microsoft",
@@ -58,28 +32,28 @@
       ]
     },
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-07T07:38:02+00:00",
+      "id": "6be95d95447ab72f48538241",
+      "topic": "ai",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-06T19:10:01+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T07:38:02+00:00",
-          "title": "TSMC Online - TSMC"
+          "published_utc": "2026-12-06T19:10:01+00:00",
+          "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -162,66 +136,6 @@
       ]
     },
     {
-      "id": "6ca1d2cb5abda58bbdfcaa57",
-      "topic": "pc",
-      "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
-      "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、1億曲以上が聴ける定額制音楽ストリーミングサービス『Amazon Music Unlimited』の長期無料キャンペーンが開催されています。通常、Amazon Music Unlimitedは月額1,1 […]",
-      "published_utc": "2026-12-07T05:37:30+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-07T05:37:30+00:00",
-          "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/11/24",
-      "article_modified_raw": "2026/11/24",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "cf3d2803cf1a2cfad345cae7",
-      "topic": "pc",
-      "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き",
-      "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに...",
-      "published_utc": "2026-12-06T15:48:27+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T15:48:27+00:00",
-          "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/07",
-      "article_modified_raw": "2026/12/07",
-      "enrichment": "url_only"
-    },
-    {
       "id": "cb1a998b169f5a15f88b6325",
       "topic": "ai",
       "title": "Launch Campaigns | OpenAI Help Center - OpenAI Help Center",
@@ -274,66 +188,14 @@
       ]
     },
     {
-      "id": "3bc47abb7978f3ebe0a4752d",
-      "topic": "pc",
-      "title": "Developer technologies - Microsoft Q&A - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Developer technologies - Microsoft Q&A Microsoft",
-      "published_utc": "2026-12-07T07:46:05+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T07:46:05+00:00",
-          "title": "Developer technologies - Microsoft Q&A - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-07T10:53:38+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T10:53:38+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
-    },
-    {
-      "id": "812a6846222f5c1cc7b405be",
+      "id": "d91b2418ae600e9cf902811b",
       "topic": "ai",
-      "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
+      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Creating and managing team tasks in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T05:49:41+00:00",
+      "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-06T15:34:47+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -342,12 +204,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:49:41+00:00",
-          "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-06T15:34:47+00:00",
+          "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -359,7 +221,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T06:55:00+00:00",
+      "published_utc": "2026-12-06T16:07:09+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -372,34 +234,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T06:55:00+00:00",
+          "published_utc": "2026-12-06T16:07:09+00:00",
           "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "21a41b58f122d936178a64dd",
-      "topic": "ai",
-      "title": "ChatGPT Agents App in Slack | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kUHdKdzVrc0RXRWJWb0RjUzhvZXlQSE5BVHZjMWVrdVJuWE1fOHpfaGNKdktrTkxvVXlvOFNtY1dPcncyQktMQ1QyR0FPSFBQMVdsQkVRdl8xWXY5TnYtZDR3X0xaOUVLemhrV0Zrdy12cWFHZ0wwVWJTMjg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Agents App in Slack | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T02:09:30+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kUHdKdzVrc0RXRWJWb0RjUzhvZXlQSE5BVHZjMWVrdVJuWE1fOHpfaGNKdktrTkxvVXlvOFNtY1dPcncyQktMQ1QyR0FPSFBQMVdsQkVRdl8xWXY5TnYtZDR3X0xaOUVLemhrV0Zrdy12cWFHZ0wwVWJTMjg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T02:09:30+00:00",
-          "title": "ChatGPT Agents App in Slack | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -463,7 +299,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T05:17:03+00:00",
+      "published_utc": "2026-12-06T17:28:53+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -476,20 +312,20 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:17:03+00:00",
+          "published_utc": "2026-12-06T17:28:53+00:00",
           "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
     {
-      "id": "de3c4141c810e4f0a6c2123f",
+      "id": "54094cdad12ed663bddfe1c7",
       "topic": "ai",
-      "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMDNlUURtOHBPVFFEeEM4M3dkNjdGZTFuZE5FSFdRWi1XeFRianJnQXQ0dlAwX0JYZXFWMUJSdTBfY0JISDI3eksxSUhYQUdDb3JGOFMyYm8zbnhZOTZYQU9XY1FmQktwSnNSbg?oc=5",
+      "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Billing & Payment | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T06:50:59+00:00",
+      "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-06T16:15:37+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -498,12 +334,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMDNlUURtOHBPVFFEeEM4M3dkNjdGZTFuZE5FSFdRWi1XeFRianJnQXQ0dlAwX0JYZXFWMUJSdTBfY0JISDI3eksxSUhYQUdDb3JGOFMyYm8zbnhZOTZYQU9XY1FmQktwSnNSbg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T06:50:59+00:00",
-          "title": "Billing & Payment | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-06T16:15:37+00:00",
+          "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -515,7 +351,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Buying and redeeming OpenAI gift cards | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T06:44:52+00:00",
+      "published_utc": "2026-12-06T18:55:28+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -528,34 +364,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T06:44:52+00:00",
+          "published_utc": "2026-12-06T18:55:28+00:00",
           "title": "Buying and redeeming OpenAI gift cards | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "76de39f686693bdaf74a859a",
-      "topic": "ai",
-      "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T07:58:46+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T07:58:46+00:00",
-          "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -567,7 +377,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T05:11:05+00:00",
+      "published_utc": "2026-12-06T17:16:47+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -580,7 +390,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:11:05+00:00",
+          "published_utc": "2026-12-06T17:16:47+00:00",
           "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -608,32 +418,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T17:47:13+00:00",
           "title": "Managing Admin keys in Admin Console - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "00f6870664ba589351870471",
-      "topic": "ai",
-      "title": "Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZvOWZPdjl5b3hrdW0xSkRBUWJob1pYTjRVc2ZuWk9GdHdubFJwdG9SRWgtUk1EQU41Q3BseEJfS0l1aFRYdC12U2JWTFVELUd6SVJXYkQyakg5UzN1THNpb25oRmlXczV1ZjFoTlBtM2ptRGtoU1lKWUFwRkR5Y09ETW9ucUFzdW1N?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T06:01:16+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZvOWZPdjl5b3hrdW0xSkRBUWJob1pYTjRVc2ZuWk9GdHdubFJwdG9SRWgtUk1EQU41Q3BseEJfS0l1aFRYdC12U2JWTFVELUd6SVJXYkQyakg5UzN1THNpb25oRmlXczV1ZjFoTlBtM2ptRGtoU1lKWUFwRkR5Y09ETW9ucUFzdW1N?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T06:01:16+00:00",
-          "title": "Luna Reserve in Codex and ChatGPT Work | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -716,13 +500,39 @@
       ]
     },
     {
+      "id": "662da95a8140ee9e81006a06",
+      "topic": "ai",
+      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-07T12:19:54+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T12:19:54+00:00",
+          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "4e802967155778cd4568dc37",
       "topic": "pc",
-      "title": "Release Notes - Nvidia Download - NVIDIA",
+      "title": "621.47 release notes - Nvidia Download - NVIDIA",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
       "source": "NVIDIA",
       "publisher": "NVIDIA",
-      "description": "Release Notes - Nvidia Download NVIDIA",
+      "description": "621.47 release notes - Nvidia Download NVIDIA",
       "published_utc": "2026-12-07T14:01:06+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
@@ -737,7 +547,7 @@
           "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T14:01:06+00:00",
-          "title": "Release Notes - Nvidia Download - NVIDIA"
+          "title": "621.47 release notes - Nvidia Download - NVIDIA"
         }
       ]
     },
@@ -749,7 +559,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T05:42:40+00:00",
+      "published_utc": "2026-12-07T11:31:39+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -762,7 +572,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:42:40+00:00",
+          "published_utc": "2026-12-07T11:31:39+00:00",
           "title": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1448,32 +1258,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-06T16:21:15+00:00",
           "title": "YouTube is demonetizing AI music"
-        }
-      ]
-    },
-    {
-      "id": "89e8728f0e1dbd84031114ac",
-      "topic": "pc",
-      "title": "ENTITY function - Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GUkEtWnEwUWNoSDlZT2xsY2pSNEhPY2JHVFhTdkhHVFd3RlFaRTVwa3phWG9XUmZWNjRYSWg0MWRzUWx3eTMtOHpYZHBlZFhLUnZDbHVlZmRoSDVjcmVCZFNTRmRybExvbzFIVEItdnIyWWQ5b0E?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Support",
-      "description": "ENTITY function Microsoft Support",
-      "published_utc": "2026-12-07T10:42:29+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GUkEtWnEwUWNoSDlZT2xsY2pSNEhPY2JHVFhTdkhHVFd3RlFaRTVwa3phWG9XUmZWNjRYSWg0MWRzUWx3eTMtOHpYZHBlZFhLUnZDbHVlZmRoSDVjcmVCZFNTRmRybExvbzFIVEItdnIyWWQ5b0E?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Support",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T10:42:29+00:00",
-          "title": "ENTITY function - Microsoft Support"
         }
       ]
     },
@@ -2778,32 +2562,6 @@
       ]
     },
     {
-      "id": "a17ace0fa5dd2ff6ffab0bc4",
-      "topic": "ai",
-      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Bitcoin steadies above near-3-year low, but worries over AI risks persist Reuters",
-      "published_utc": "2026-12-07T12:45:02+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:45:02+00:00",
-          "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters"
-        }
-      ]
-    },
-    {
       "id": "3b7065fca75e1047eb8a80c6",
       "topic": "ai",
       "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
@@ -2826,32 +2584,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T23:25:00+00:00",
           "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "b11e05c300a0ecfe984069a5",
-      "topic": "pc",
-      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed Reuters",
-      "published_utc": "2026-12-07T01:12:00+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T01:12:00+00:00",
-          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters"
         }
       ]
     },
@@ -5934,7 +5666,7 @@
       "url": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report",
       "source": "9to5Mac",
       "publisher": "9to5Mac",
-      "description": "Apple has explored a new App Store strategy in the world of AI, according to a new report. In the latest edition of his Power On newsletter , Mark Gurman says that Apple has discussed “building an App Store for AI agents.” more…",
+      "description": "Apple has explored a new App Store strategy in the world of AI, according to a new report. In the latest edition of his Power On newsletter , Mark Gurman says that Apple has discussed “building an App Store for AI agents.” 9to5Mac is supported by Sony : Save over $100 on the Sony WH-1000XM4C, which offer premium sound quality, a foldable design, 27",
       "published_utc": "2026-12-07T13:28:40+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -10505,7 +10237,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Honda shares gain 2.3% after report veteran engineer Shikama to become president Reuters",
-      "published_utc": "2026-12-07T08:31:19+00:00",
+      "published_utc": "2026-12-07T01:47:13+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10518,7 +10250,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T08:31:19+00:00",
+          "published_utc": "2026-12-07T01:47:13+00:00",
           "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president - Reuters"
         }
       ]
@@ -11196,6 +10928,1462 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T20:21:49+00:00",
           "title": "Export your organization's data | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "e8db6dcf4fb54d4dae31b51c",
+      "topic": "ai",
+      "title": "Thousands flood Mexico streets in protest over election rules - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Thousands flood Mexico streets in protest over election rules Reuters",
+      "published_utc": "2026-12-06T18:53:58+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T18:53:58+00:00",
+          "title": "Thousands flood Mexico streets in protest over election rules - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "f3b97ab0a4a6283b09fc3805",
+      "topic": "ai",
+      "title": "China's exports seen extending solid momentum in November: Reuters poll - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDQwLTBJUEFSaXYycF9FTGxwU0JaU3plTm9pV21Ia2ZWVTVnLVNMN1N6bmdSUWU2bXc5SXY4eDdEQVQxZHdEbkxldEZRY3NNVU1JckhCVWQzcmtxVE5qbFE5NUxRMHl2LXNXTDVuN09aeUs1Y3JjaE9aMHdSTmk2SS1nRzZjVmR3RHl3c1dXelltR1NJaXNsMm10eG5Pcy16bEpyTA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China's exports seen extending solid momentum in November: Reuters poll Reuters",
+      "published_utc": "2026-12-07T06:51:41+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDQwLTBJUEFSaXYycF9FTGxwU0JaU3plTm9pV21Ia2ZWVTVnLVNMN1N6bmdSUWU2bXc5SXY4eDdEQVQxZHdEbkxldEZRY3NNVU1JckhCVWQzcmtxVE5qbFE5NUxRMHl2LXNXTDVuN09aeUs1Y3JjaE9aMHdSTmk2SS1nRzZjVmR3RHl3c1dXelltR1NJaXNsMm10eG5Pcy16bEpyTA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:51:41+00:00",
+          "title": "China's exports seen extending solid momentum in November: Reuters poll - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "c73c391cb5d689f6da43b702",
+      "topic": "ai",
+      "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmV5d2F4N3hOT2ZVYXdjZU94ZmpDY2piTFZwcnlfcHNSanNpZkEteldYMmI0OTZiWm80RlJOVTJYaS0xSlVVSnV5aHM4eUY0YzM0SEZVOHlnSXpQek1QdV9wX19WMkJmRnRRX1RFSXBnVzlhYi02bFY0NGtmZkZxRkZ0QjlTa0xWUWtrXzVkREJhdTJBekZpVFFscVZzMzRSX01aeHU5aEtpaVRfMVdkUXNCdzNzRm8?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "FBI investigating Alice Huang for foreign agent violations, CBS News reports Reuters",
+      "published_utc": "2026-12-07T02:11:44+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmV5d2F4N3hOT2ZVYXdjZU94ZmpDY2piTFZwcnlfcHNSanNpZkEteldYMmI0OTZiWm80RlJOVTJYaS0xSlVVSnV5aHM4eUY0YzM0SEZVOHlnSXpQek1QdV9wX19WMkJmRnRRX1RFSXBnVzlhYi02bFY0NGtmZkZxRkZ0QjlTa0xWUWtrXzVkREJhdTJBekZpVFFscVZzMzRSX01aeHU5aEtpaVRfMVdkUXNCdzNzRm8?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T02:11:44+00:00",
+          "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "ee4a9004825c91324d3f2b55",
+      "topic": "ai",
+      "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China pledges to modernise factories as US trade truce nears expiry Reuters",
+      "published_utc": "2026-12-07T06:27:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:27:00+00:00",
+          "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "b9bdde07bb27269c70d218df",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Argon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObElTQy1fV1FLWFg2bmR3azI3ekt3ZGh2TUstMUdxbHU0UXgtMWY3bmNkR2lMdXJzY3VKQnNRdzQtRVhZSDV5VG9jd0lEdTRPNzh0Zno3NkV3eFJaekxCY2o2RTREWkt6MUpwX3pxRDdiel9ScWpCTjJQVmJHS1hEeklpcw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Argon: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:40:32+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObElTQy1fV1FLWFg2bmR3azI3ekt3ZGh2TUstMUdxbHU0UXgtMWY3bmNkR2lMdXJzY3VKQnNRdzQtRVhZSDV5VG9jd0lEdTRPNzh0Zno3NkV3eFJaekxCY2o2RTREWkt6MUpwX3pxRDdiel9ScWpCTjJQVmJHS1hEeklpcw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:40:32+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Argon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "aa0ac5e5dab2a70721b65576",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMZzVuX0xaZWFzZnE4QnVzc2NsMGN3T0RCWnprbGtUemNnd0FuZFR0U2RfMU1lT0hEV3JaSjVYWF9wQXUwdjZ4WmpnenJWTkUzOXFaOWRBY0lNUVdqN3NJMlNYUEJsa1V3OEV5NTdfYjU1Q1JNSnFBUzFsNkk?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:29:47+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMZzVuX0xaZWFzZnE4QnVzc2NsMGN3T0RCWnprbGtUemNnd0FuZFR0U2RfMU1lT0hEV3JaSjVYWF9wQXUwdjZ4WmpnenJWTkUzOXFaOWRBY0lNUVdqN3NJMlNYUEJsa1V3OEV5NTdfYjU1Q1JNSnFBUzFsNkk?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:29:47+00:00",
+          "title": "MiniMax-M4 vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "903f9cb66249a6f7b9ce5f08",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Carbon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFlUZ2tEOUxfWWJvdUR0a09EQnhpam9GYU5keXUwM2ZLY0FhMkw5WDN4d2NGdjZGT3BlNDZpaDZjcTEwZ3dFMElqWkxpQUo2bVBTN0FQdXRibmlNQWRCZVhHMVZ6U3FscTYwakZza0JtMlN1WmllUVdFU1FvWDItYW9keGo?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Carbon: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:35:06+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFlUZ2tEOUxfWWJvdUR0a09EQnhpam9GYU5keXUwM2ZLY0FhMkw5WDN4d2NGdjZGT3BlNDZpaDZjcTEwZ3dFMElqWkxpQUo2bVBTN0FQdXRibmlNQWRCZVhHMVZ6U3FscTYwakZza0JtMlN1WmllUVdFU1FvWDItYW9keGo?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:35:06+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Carbon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "88358254b6cc0a661edb6729",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemini 4 Argon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYU0xN1NPMXY0d1UzNWN3ZTkzelBDM2NEVHJ1MXVNbGl6RFBQT0FUc0JBQWhGZU9udXc4N196SzhrXy1HVnY4aDE5LVRFZTl3OC1WZE5idEU1OHhxT1ozd2N4UHc0OTg3TWxkR3lkQ1RpcWpWRjhnQmlyYnB4QXFhcU11MDRVT0U?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemini 4 Argon: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:32:21+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYU0xN1NPMXY0d1UzNWN3ZTkzelBDM2NEVHJ1MXVNbGl6RFBQT0FUc0JBQWhGZU9udXc4N196SzhrXy1HVnY4aDE5LVRFZTl3OC1WZE5idEU1OHhxT1ozd2N4UHc0OTg3TWxkR3lkQ1RpcWpWRjhnQmlyYnB4QXFhcU11MDRVT0U?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:32:21+00:00",
+          "title": "MiniMax-M4 vs. Gemini 4 Argon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "d267e5f804bc7a4bb49df03e",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Claude Opus 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ0RuRkNLbXRrZWtUc0d5Y09TMmZoUENGclNJR3dlNjZlUjJsQUtOa1EwU0dzb0FkN2RUWUtMOFFEUWVRU1NtelhaSElCbThKTXo1OVBBVGJ4ODlCSjYtRXppZExNeEhHN2NZTjVqVWFJeWYyMWFBeWNSby1ZQV9MZzZVX1dUVVRq?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Claude Opus 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:54:30+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ0RuRkNLbXRrZWtUc0d5Y09TMmZoUENGclNJR3dlNjZlUjJsQUtOa1EwU0dzb0FkN2RUWUtMOFFEUWVRU1NtelhaSElCbThKTXo1OVBBVGJ4ODlCSjYtRXppZExNeEhHN2NZTjVqVWFJeWYyMWFBeWNSby1ZQV9MZzZVX1dUVVRq?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:54:30+00:00",
+          "title": "MiniMax-M4 vs. Claude Opus 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "0c53f97cdb90ba5a7b108fe9",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemma 4 E2B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLWEwWDh0clEzRjFOWVF3X0hTS2Zac0ctZXdYQXBQZ3ZOYW9PLW9aV0hoMUtZNDM1ZG5MQnYyYUNGODhDN0VKTUh4ZGtUandCR3VyMTRyQWliSWhQRmZicWV4VkpObE9mdUFqWm1JbWFYYnZUOFhvVFVXMVhWaGtNcUl4RQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemma 4 E2B: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:40:51+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLWEwWDh0clEzRjFOWVF3X0hTS2Zac0ctZXdYQXBQZ3ZOYW9PLW9aV0hoMUtZNDM1ZG5MQnYyYUNGODhDN0VKTUh4ZGtUandCR3VyMTRyQWliSWhQRmZicWV4VkpObE9mdUFqWm1JbWFYYnZUOFhvVFVXMVhWaGtNcUl4RQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:40:51+00:00",
+          "title": "MiniMax-M4 vs. Gemma 4 E2B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "b1e876079e8aabaee988b13f",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Claude Opus 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnZyTmNTcXlpV0I2dFJsNndnSWpkUlNHTmtqendSZ1BTdDZJS3FZRkdZMnEzSm12MTFyNnRBckEtRlQ4elRScGk2YTd2NWNuWU9ub01sS3NBN0trVE16NmdZdDJHVTFlUnRoaERoc2xDc0xWZU5GYVgyZ1l1cGN1YXNKbGk?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Claude Opus 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:48:14+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnZyTmNTcXlpV0I2dFJsNndnSWpkUlNHTmtqendSZ1BTdDZJS3FZRkdZMnEzSm12MTFyNnRBckEtRlQ4elRScGk2YTd2NWNuWU9ub01sS3NBN0trVE16NmdZdDJHVTFlUnRoaERoc2xDc0xWZU5GYVgyZ1l1cGN1YXNKbGk?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:48:14+00:00",
+          "title": "GLM-5.4 vs. Claude Opus 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "708fdddab5d01b787e306642",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Hydrogen: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmVyTTdFOWEycGRpcTVxcFgyQ3IzeTNhMUdEeWQ2NW5qZlQ3OFBBbTNqZjhUQVdqUUlFMWs0T2hHNjlzaktSQmhPbmdKTUdXRVpYcDA2MnNSX1Bwc29sNzBoS2ZhNkllcFlFZ204ektrV093TTNza3dPcklVTXlsc3gyTXJqNFU?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Hydrogen: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:36:31+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmVyTTdFOWEycGRpcTVxcFgyQ3IzeTNhMUdEeWQ2NW5qZlQ3OFBBbTNqZjhUQVdqUUlFMWs0T2hHNjlzaktSQmhPbmdKTUdXRVpYcDA2MnNSX1Bwc29sNzBoS2ZhNkllcFlFZ204ektrV093TTNza3dPcklVTXlsc3gyTXJqNFU?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:36:31+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Hydrogen: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "76284cd4222a40e083c6166f",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Neon: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFWZ2xteHl3WTAzSkZWaDZodFc5dElVQmtoSTcwM2Jabk4ybnlnS2tuVkwtLW1oNmI3TTBWUTBYM1Q1clJsYnhwNzFSdFdIajhCMm9sUG5mMkRiQl92ckRHNkZIZ3YwMFNTY3NHb2R1RkhBSFU0Ym5OaHBEWlY0VWNn?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Neon: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:28:59+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFWZ2xteHl3WTAzSkZWaDZodFc5dElVQmtoSTcwM2Jabk4ybnlnS2tuVkwtLW1oNmI3TTBWUTBYM1Q1clJsYnhwNzFSdFdIajhCMm9sUG5mMkRiQl92ckRHNkZIZ3YwMFNTY3NHb2R1RkhBSFU0Ym5OaHBEWlY0VWNn?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:28:59+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Neon: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "56598a14bd001ada4b326697",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Claude Opus 5.5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0gzYmhwX21CSDh3cHVVVko2Y3lsTnEyOXhMQmhBRUQ1MDJ2UzJQbzFCaEF6ZS1TSmJwOEk0SDZRekJIbjZKR0hNN2NtdVhkWDZLU0k0WjdKMEh4QzEyRmtoYWVGanNuaUl2aXAzUnl0MkJBVWVWLWZIWmJvQjhmSVhFNHFEaHJq?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Claude Opus 5.5: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:46:20+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0gzYmhwX21CSDh3cHVVVko2Y3lsTnEyOXhMQmhBRUQ1MDJ2UzJQbzFCaEF6ZS1TSmJwOEk0SDZRekJIbjZKR0hNN2NtdVhkWDZLU0k0WjdKMEh4QzEyRmtoYWVGanNuaUl2aXAzUnl0MkJBVWVWLWZIWmJvQjhmSVhFNHFEaHJq?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:46:20+00:00",
+          "title": "MiniMax-M4 vs. Claude Opus 5.5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "8c3fd28b7bc528b0116e6e29",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemma 4 12B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHlWTEM1UVN0b3FNTFJfVzB1eml0anBqLVJCSGFNbnRxbUpYY0wxQzlONzhYY1JjbFd6WlEwenFub3dLUDRYWmdrWl9kS0lpeS1NdlhzVlRJcHVvUDQ4UEZKTFZadjZMMElmNDZRcDNHc3M1YUEtS25IWTZ6bVY4eGZOTQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemma 4 12B: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:47:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHlWTEM1UVN0b3FNTFJfVzB1eml0anBqLVJCSGFNbnRxbUpYY0wxQzlONzhYY1JjbFd6WlEwenFub3dLUDRYWmdrWl9kS0lpeS1NdlhzVlRJcHVvUDQ4UEZKTFZadjZMMElmNDZRcDNHc3M1YUEtS25IWTZ6bVY4eGZOTQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:47:13+00:00",
+          "title": "MiniMax-M4 vs. Gemma 4 12B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "35e1c6f84a2b1709f0f75f2d",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Inkling 2 Small: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDJadGlMamZmdmdLN3hMQ0ZoVTJqQjkxV1RVQjRtVEpQNnY5UFRrc3lfeDU5TWJYeWlQR3oyd1FQSDJpOUhuMklBd2txclB1MTIxQ3dTS2ttZTBSSTZmSW1WaUw3YUV1eTlZcFp3ZjVrOEo0RjI2dlY3WDZmbmVLWWwzVUdmU0VD?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Inkling 2 Small: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:39:04+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDJadGlMamZmdmdLN3hMQ0ZoVTJqQjkxV1RVQjRtVEpQNnY5UFRrc3lfeDU5TWJYeWlQR3oyd1FQSDJpOUhuMklBd2txclB1MTIxQ3dTS2ttZTBSSTZmSW1WaUw3YUV1eTlZcFp3ZjVrOEo0RjI2dlY3WDZmbmVLWWwzVUdmU0VD?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:39:04+00:00",
+          "title": "MiniMax-M4 vs. Inkling 2 Small: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "f67878a7591fd2c55fbbdf91",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Claude Haiku 5.5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSGJzUHFFWlgtUmtKVHFLdVhLZ1pOOFNpMlo5OXpzTGR5QnlSSUdNWUprdFZsb2ZZUm5LdWVlT0I4NGNvcWVaMTNySnRMY09EaHV4R1ZlcHQzUWFNUnZMSmhuMDFUMDJLU3gxanZfeGVSWWhfQVJjUEVsQ2ZVeW0zNnczUGtPUQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Claude Haiku 5.5: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:34:22+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSGJzUHFFWlgtUmtKVHFLdVhLZ1pOOFNpMlo5OXpzTGR5QnlSSUdNWUprdFZsb2ZZUm5LdWVlT0I4NGNvcWVaMTNySnRMY09EaHV4R1ZlcHQzUWFNUnZMSmhuMDFUMDJLU3gxanZfeGVSWWhfQVJjUEVsQ2ZVeW0zNnczUGtPUQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:34:22+00:00",
+          "title": "GLM-5.4 vs. Claude Haiku 5.5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "b7a02b8483241265b5bfc2d6",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Claude Haiku 5.5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcHFkcXRCSV9zNUo2NUxwQUVnblh2YVRWRjNMbnlHem9BN3FELVBQZGR3RTQwbE5ZZV9melU3aDJsOXdYOElyb1p5M09TcEJXdUcwVUFPd1gzMFEySHdsUFNFUVBxTFRMb24tcWtWQzh5RHRyWGRUNFV0Ml9iNmZkZnotd3dhbVZpQlE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Claude Haiku 5.5: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:34:55+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcHFkcXRCSV9zNUo2NUxwQUVnblh2YVRWRjNMbnlHem9BN3FELVBQZGR3RTQwbE5ZZV9melU3aDJsOXdYOElyb1p5M09TcEJXdUcwVUFPd1gzMFEySHdsUFNFUVBxTFRMb24tcWtWQzh5RHRyWGRUNFV0Ml9iNmZkZnotd3dhbVZpQlE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:34:55+00:00",
+          "title": "MiniMax-M4 vs. Claude Haiku 5.5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "d63570d71b8fbe6d39758fc1",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemini 4 Carbon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTM2aExLcXRvQTl0RzlaOWoxcXhvVUNkNkx2aDRMYVRMSllHRzZOU0U0eHJjelZONU5WVl9rdUNxZktwWktWZEhDaHpZazBoaVh0V0lsXzdGUHJSalYxOGJmQVdiSGx1eWR6ekRwc29oVjNqZXV2aWVBcUpFTXF1UVR0S0NfVVlh?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemini 4 Carbon: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:34:47+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTM2aExLcXRvQTl0RzlaOWoxcXhvVUNkNkx2aDRMYVRMSllHRzZOU0U0eHJjelZONU5WVl9rdUNxZktwWktWZEhDaHpZazBoaVh0V0lsXzdGUHJSalYxOGJmQVdiSGx1eWR6ekRwc29oVjNqZXV2aWVBcUpFTXF1UVR0S0NfVVlh?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:34:47+00:00",
+          "title": "MiniMax-M4 vs. Gemini 4 Carbon: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "0d35817da98afb3d938eff74",
+      "topic": "ai",
+      "title": "GLM-5.4 vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kUnppNnVod01NVVNoVFFLcFJySEh1cmUwQU1XUEdPN2YxNXlYc3hHN0dZMVZsTW9rRGlscUplRVctbXRnSk9vREpIRG1aYlVQTG02eVNfOUNjZUl1NXJYN1V0UzFYaDhDOHRyMC1SXy1wdV96by1oQnFlUEpydw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-07T06:41:10+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kUnppNnVod01NVVNoVFFLcFJySEh1cmUwQU1XUEdPN2YxNXlYc3hHN0dZMVZsTW9rRGlscUplRVctbXRnSk9vREpIRG1aYlVQTG02eVNfOUNjZUl1NXJYN1V0UzFYaDhDOHRyMC1SXy1wdV96by1oQnFlUEpydw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:41:10+00:00",
+          "title": "GLM-5.4 vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2eac74e69da2c2de947a09dc",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Carbon: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3d2RnpWSDJYYVo0T3E2a1R4WWZ6T0E5Tnd5ZnExckRHbnBDcnI1X1BaSEwzZ1Y0eVJLeTB1cG5NTXJ4akR1Y2RGUExlMGpMSWRfTGx1VWdwdFlLTWZtNTF2cmlYaGlFdEZ2RmhGaEF0cThobHZ4RExjRDczTExxLWFjSF8?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Carbon: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:44:58+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3d2RnpWSDJYYVo0T3E2a1R4WWZ6T0E5Tnd5ZnExckRHbnBDcnI1X1BaSEwzZ1Y0eVJLeTB1cG5NTXJ4akR1Y2RGUExlMGpMSWRfTGx1VWdwdFlLTWZtNTF2cmlYaGlFdEZ2RmhGaEF0cThobHZ4RExjRDczTExxLWFjSF8?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:44:58+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Carbon: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "57e102efe35354686bcc0c66",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2V2MmJUWmlkRXloMGFwZi1raGpMbzFvRVdSUzlTSGY5eXM2QXJDZWYyQnZDcklxa3Y2b042VXJ0VHp4aS1xNzJBSGc5am14d0RaMUZmbThyX0dxUnZQa2NSN3F6X1JRWk1qaXlqS3Z4WEJnYjhBdnYxcVlPUmQ3dXpNSmo5SGc?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:34:01+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2V2MmJUWmlkRXloMGFwZi1raGpMbzFvRVdSUzlTSGY5eXM2QXJDZWYyQnZDcklxa3Y2b042VXJ0VHp4aS1xNzJBSGc5am14d0RaMUZmbThyX0dxUnZQa2NSN3F6X1JRWk1qaXlqS3Z4WEJnYjhBdnYxcVlPUmQ3dXpNSmo5SGc?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:34:01+00:00",
+          "title": "MiniMax-M4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "1aa45360e48c8544705caf14",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemini 4 Hydrogen: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDlJczJjVFNBV3Q2aURaQkRWaXozYnV3dmJ4R1JCSXpaNE1SODNhcFdKR3JtYVFCckFQUzRHTlhOeldJSmhVQkl5R0pZMHV2bzN2NV93aWliNFk1bDFBRkRSV2pvV2tubE1KVlp6NVVTS29YcEMyU0hOek95RlVaQk9ZaUtaTzE3TGJB?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemini 4 Hydrogen: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:38:36+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDlJczJjVFNBV3Q2aURaQkRWaXozYnV3dmJ4R1JCSXpaNE1SODNhcFdKR3JtYVFCckFQUzRHTlhOeldJSmhVQkl5R0pZMHV2bzN2NV93aWliNFk1bDFBRkRSV2pvV2tubE1KVlp6NVVTS29YcEMyU0hOek95RlVaQk9ZaUtaTzE3TGJB?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:38:36+00:00",
+          "title": "MiniMax-M4 vs. Gemini 4 Hydrogen: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "66b1d7a8fb62198f4f5491d6",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Claude Fable 5.2：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLXJvT2MwVGZpQ2ZfNFVEeVB6YndWUkxNM2ZuWWhfcU5SRUY1QjR6SXM5OE9abkRzSWtmTHUxRHNyNmFSaENlT1hBa2kwdExraFh3QnZYS2ZGaVRyZEJsY3JlclBNam0yV3B5YUdlZDFNbVRocGhZNDN2VTEzZGhSUHZscUdxZw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Claude Fable 5.2：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-07T06:39:06+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLXJvT2MwVGZpQ2ZfNFVEeVB6YndWUkxNM2ZuWWhfcU5SRUY1QjR6SXM5OE9abkRzSWtmTHUxRHNyNmFSaENlT1hBa2kwdExraFh3QnZYS2ZGaVRyZEJsY3JlclBNam0yV3B5YUdlZDFNbVRocGhZNDN2VTEzZGhSUHZscUdxZw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:39:06+00:00",
+          "title": "GLM-5.4 vs. Claude Fable 5.2：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6d1d0c704dc4593240eb9dea",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Gemini 4 Argon: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmt2aDlsVzd1YXAtSzFtc0FtTjdvZ3JsYVpJUGdUTjU0ZmUxZW5HUkNqZzRYX1ViakRPM0FCbVFfRGRYR2tGY1RiLTljR3NWUlRJUVE5aFVRcWRhRXBJWnptSmhPb3JiSVhTaVBoVVAwa050bmR3dkNpdXFlckZoQktzTUZSX2s?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Gemini 4 Argon: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:44:18+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmt2aDlsVzd1YXAtSzFtc0FtTjdvZ3JsYVpJUGdUTjU0ZmUxZW5HUkNqZzRYX1ViakRPM0FCbVFfRGRYR2tGY1RiLTljR3NWUlRJUVE5aFVRcWRhRXBJWnptSmhPb3JiSVhTaVBoVVAwa050bmR3dkNpdXFlckZoQktzTUZSX2s?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:44:18+00:00",
+          "title": "MiniMax-M4 vs. Gemini 4 Argon: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6d518846e03239b582eff2ee",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Gemini 4 Hydrogen：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVW0wSXlHLVdJdEdySzY3b1BuTE1QYmdDQUlkTEtSQTFwZ015TWNQalE3amVMZG9xMDNGSDk2R0hkZW5oZ3JuZURwdVB3YmRabDdUaFdWQ1c2WkxpR0dRVnAybUVDZFVKZUVKTnY4RHI3RG10NFdhRmZKTmFLYlRsbnozVjBWRnM?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Gemini 4 Hydrogen：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-07T06:37:38+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVW0wSXlHLVdJdEdySzY3b1BuTE1QYmdDQUlkTEtSQTFwZ015TWNQalE3amVMZG9xMDNGSDk2R0hkZW5oZ3JuZURwdVB3YmRabDdUaFdWQ1c2WkxpR0dRVnAybUVDZFVKZUVKTnY4RHI3RG10NFdhRmZKTmFLYlRsbnozVjBWRnM?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:37:38+00:00",
+          "title": "GLM-5.4 vs. Gemini 4 Hydrogen：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "766cd0368cb58f329d78caa8",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenJaQURVNzJnM0c4eWhkeXdXM2xncC1veU9TOVNsdDgtbFZEbUN0VlVWejlDQUR2ZTJ2Nzk4RXZNYzZyaW9tby12LXA1Y2N6cU05VzN5ZUtKWXdGTlJuMjZVYkRfdl9sVE5paW5SMXBMUFlyY0NIbDUyWGdlTDFwZWt6aDBDMHAyaWc?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:32:08+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenJaQURVNzJnM0c4eWhkeXdXM2xncC1veU9TOVNsdDgtbFZEbUN0VlVWejlDQUR2ZTJ2Nzk4RXZNYzZyaW9tby12LXA1Y2N6cU05VzN5ZUtKWXdGTlJuMjZVYkRfdl9sVE5paW5SMXBMUFlyY0NIbDUyWGdlTDFwZWt6aDBDMHAyaWc?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:32:08+00:00",
+          "title": "MiniMax-M4 vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "38d55abc8d4e0598acaf11b2",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGpxUFFIMWtGZmpiQ3VHN3FFQVlUNjBwOXNpeHZoLUo0MUZ4a0pLMmE5X0dncGVZYlItR25rZS1JeGkwRi1UR283OWk5RkJ2Yy1TRlVFQ2ZzbUJ1T3VOdzEwLVdQTkZPSU1pcXJtZmY5TkhvRXEwOWl2S2h3WXJNUmNMcw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:40:13+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGpxUFFIMWtGZmpiQ3VHN3FFQVlUNjBwOXNpeHZoLUo0MUZ4a0pLMmE5X0dncGVZYlItR25rZS1JeGkwRi1UR283OWk5RkJ2Yy1TRlVFQ2ZzbUJ1T3VOdzEwLVdQTkZPSU1pcXJtZmY5TkhvRXEwOWl2S2h3WXJNUmNMcw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:40:13+00:00",
+          "title": "GLM-5.4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6a4fd5b83f2d0f383daedb72",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Claude Sonnet 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVo0SG1jUVhHOFFNUURvNFFDUk5yTGlfeVJvTWxmaWlScVA2VGE1aUVjOFNLdmNPbHU0MDNFRkhSRUNmajdBT3FRcTVzZ3lSUWtwelBtd2tSNEZpN0Q5Nk9SVGNKbnAtYUt4VllJNkRoV2tGcUhYWjNKY1FuTDQwUGhSdFlyT3A4aVMw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Claude Sonnet 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:30:22+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVo0SG1jUVhHOFFNUURvNFFDUk5yTGlfeVJvTWxmaWlScVA2VGE1aUVjOFNLdmNPbHU0MDNFRkhSRUNmajdBT3FRcTVzZ3lSUWtwelBtd2tSNEZpN0Q5Nk9SVGNKbnAtYUt4VllJNkRoV2tGcUhYWjNKY1FuTDQwUGhSdFlyT3A4aVMw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:30:22+00:00",
+          "title": "MiniMax-M4 vs. Claude Sonnet 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "0c6c88416aa3dd674df40bf9",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. Qwen4 Max: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BblNrdkRTM2h0NFAwSzFtbklucG9zR19nM0w4S0IyWWRGMXFlanFTTzJvYXhsQ2EwSk1GdlRvMXY0V3E5NW4xeGlQSnh0dE1tTjl5RGJRLWJPODNoTEpXRGdVSWszOTJDRjhlUnB4M2tmLUNFdFp5NFZIby0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. Qwen4 Max: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:44:51+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BblNrdkRTM2h0NFAwSzFtbklucG9zR19nM0w4S0IyWWRGMXFlanFTTzJvYXhsQ2EwSk1GdlRvMXY0V3E5NW4xeGlQSnh0dE1tTjl5RGJRLWJPODNoTEpXRGdVSWszOTJDRjhlUnB4M2tmLUNFdFp5NFZIby0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:44:51+00:00",
+          "title": "GLM-5.4 vs. Qwen4 Max: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2e7d13317bf803599b852292",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Muse Ember: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdGQtRW96d1hPdFE4NlBOemZhZElBLVJiZXZ0TkF0bzBtcVNaSW5iTmsyYUVGd0owMDhtYmUwRlZUS2ZTSjRBQXNPdkd6ZjJpU1ZXRlY3N0l2VWpRS0hXaHRVek50bEZiQjBpbWtkLU1NWG5mNTFkRkt6TkEtcnFKd2pn?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Muse Ember: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:37:27+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdGQtRW96d1hPdFE4NlBOemZhZElBLVJiZXZ0TkF0bzBtcVNaSW5iTmsyYUVGd0owMDhtYmUwRlZUS2ZTSjRBQXNPdkd6ZjJpU1ZXRlY3N0l2VWpRS0hXaHRVek50bEZiQjBpbWtkLU1NWG5mNTFkRkt6TkEtcnFKd2pn?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:37:27+00:00",
+          "title": "MiniMax-M4 vs. Muse Ember: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "cefef78ff84da227304729d5",
+      "topic": "ai",
+      "title": "GLM-5.4 vs. GPT-6.2 Astra: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWE1XVERxazUxRG1qazNQc2VWekZMZTVhZ2FEa1Uwa0ZQbzYxU2NuTlNkeGppaE5nUmFHanFiRWhMYmhVaG5odFRyT1FZc3NUbE5hTktCdUxZY0wzdGtGV3hia2kwYzNHb2I4c1FBcEw1VlZVZVNvdm55VWRlSGVGZ093?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs. GPT-6.2 Astra: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-07T06:31:22+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWE1XVERxazUxRG1qazNQc2VWekZMZTVhZ2FEa1Uwa0ZQbzYxU2NuTlNkeGppaE5nUmFHanFiRWhMYmhVaG5odFRyT1FZc3NUbE5hTktCdUxZY0wzdGtGV3hia2kwYzNHb2I4c1FBcEw1VlZVZVNvdm55VWRlSGVGZ093?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:31:22+00:00",
+          "title": "GLM-5.4 vs. GPT-6.2 Astra: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "772d4a9ac760118c5fd1e244",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Mistral Small 4: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXprN2Y4eVh4bmtBT1lBYzltUmZ6Zkt6eEJPNDR5enFURVNna1V3dXo5SlJnU3RlbWpaTUJnNnkwbzE4UWRXQ241QzUxMUpsV0FFaXJHZzYweE1TMTJCbFphbHdaTmRMTWphMkhnNkRrZ1dJRHdmWF9UVGNDeWxYbUN5T3pOeWFv?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Mistral Small 4: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:34:54+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXprN2Y4eVh4bmtBT1lBYzltUmZ6Zkt6eEJPNDR5enFURVNna1V3dXo5SlJnU3RlbWpaTUJnNnkwbzE4UWRXQ241QzUxMUpsV0FFaXJHZzYweE1TMTJCbFphbHdaTmRMTWphMkhnNkRrZ1dJRHdmWF9UVGNDeWxYbUN5T3pOeWFv?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:34:54+00:00",
+          "title": "MiniMax-M4 vs. Mistral Small 4: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "41cfafc0cfec4304c9335f3c",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs. Tencent Hy4: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQampzc2JEQndoeGtYcENQckttY1BjUldPMEtwdHlPRGpvTlZhcEVJYkt0ejhaZXlwSURyUDFwa2NSRno5X29XeUhXeXNaUG5XQ0xZc1AzRGZ4OUoxOXczb19CdE1RZzdMMm9tT1hORFRBbTYtOTdpU0xBb1gybmlyWkpjRQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs. Tencent Hy4: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2026-12-07T06:40:16+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQampzc2JEQndoeGtYcENQckttY1BjUldPMEtwdHlPRGpvTlZhcEVJYkt0ejhaZXlwSURyUDFwa2NSRno5X29XeUhXeXNaUG5XQ0xZc1AzRGZ4OUoxOXczb19CdE1RZzdMMm9tT1hORFRBbTYtOTdpU0xBb1gybmlyWkpjRQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:40:16+00:00",
+          "title": "MiniMax-M4 vs. Tencent Hy4: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "267051e21f41c990f08fb3f1",
+      "topic": "pc",
+      "title": "Senior / Staff Engineer - Firmware Development (SSD) - Micron",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLVY2NENzWFRqcTB3LTQ0clJUSkZwMXY1NlBZWjRDWGtMV3VzMWk1c0dMeWthdmRVTExKZTNDOE9IdTVtcUd1Q1JNR2Jld1psano0QkozdkJiZHpCNGZIOHl6T1JzZFJDdHprYU9uWFdRMnV4bDNlSTdDRHh3VElqUA?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Senior / Staff Engineer - Firmware Development (SSD) Micron",
+      "published_utc": "2026-12-07T11:53:12+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLVY2NENzWFRqcTB3LTQ0clJUSkZwMXY1NlBZWjRDWGtMV3VzMWk1c0dMeWthdmRVTExKZTNDOE9IdTVtcUd1Q1JNR2Jld1psano0QkozdkJiZHpCNGZIOHl6T1JzZFJDdHprYU9uWFdRMnV4bDNlSTdDRHh3VElqUA?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:53:12+00:00",
+          "title": "Senior / Staff Engineer - Firmware Development (SSD) - Micron"
+        }
+      ]
+    },
+    {
+      "id": "7eb1dfdb3018942ce045b865",
+      "topic": "pc",
+      "title": "Dinoctor - Video Maker - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWnNqb1A1QWxJdExnTWZoTlpvcmYzVDFvRC1VMGVra1Itd2tBZjNiZWVzLVNhUFRKRUNzdDJ5ZE1HWGFJaUtiYWJKcGdxM1B0ZmhsT3VfVnhOdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Dinoctor - Video Maker Microsoft Store",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWnNqb1A1QWxJdExnTWZoTlpvcmYzVDFvRC1VMGVra1Itd2tBZjNiZWVzLVNhUFRKRUNzdDJ5ZE1HWGFJaUtiYWJKcGdxM1B0ZmhsT3VfVnhOdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Dinoctor - Video Maker - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9f403a6e77b9c75e171f1394",
+      "topic": "pc",
+      "title": "GAPVelocity AI VELO App Modernization for Microsoft Azure - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNFR4bDRoU2dSbEFqUkpQOGEtTE41enAtUjhTbmFhWWFzTGFaZXBZZWFNZlN4S1BCMlJwMUFCSW84UjNXZ0daRmZfMDFDTFlkMWFiUUUyU05zZTlxaWhrMmhFbGV5b0Q0b04yUWE0eWJtcXZ2UnRjOVE5aHhQYkhTQ0gzdEc4c1lON1pJQk1rYVFkU1lhb1VNY283SHJaWlFfb21lS2lWeDFSVGJxZFlNZ0xpVkRMZ19UOUwwTDNHSDY3eU1va19Rb3pNOWNOd0FTUFpaRzBGenVvT1MxSzR6aGRCN0ozdExhWi0wYkVTVVB4d3RwaFE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "GAPVelocity AI VELO App Modernization for Microsoft Azure Microsoft Marketplace",
+      "published_utc": "2026-12-07T05:49:25+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNFR4bDRoU2dSbEFqUkpQOGEtTE41enAtUjhTbmFhWWFzTGFaZXBZZWFNZlN4S1BCMlJwMUFCSW84UjNXZ0daRmZfMDFDTFlkMWFiUUUyU05zZTlxaWhrMmhFbGV5b0Q0b04yUWE0eWJtcXZ2UnRjOVE5aHhQYkhTQ0gzdEc4c1lON1pJQk1rYVFkU1lhb1VNY283SHJaWlFfb21lS2lWeDFSVGJxZFlNZ0xpVkRMZ19UOUwwTDNHSDY3eU1va19Rb3pNOWNOd0FTUFpaRzBGenVvT1MxSzR6aGRCN0ozdExhWi0wYkVTVVB4d3RwaFE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T05:49:25+00:00",
+          "title": "GAPVelocity AI VELO App Modernization for Microsoft Azure - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "2257339539a6f8582dcb04fd",
+      "topic": "pc",
+      "title": "Before the Gust - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tek5yS0QwdFJXcGNka19XRTRNY3BOQWlLRE9sQUpkZ0xOdklUWE5wRGpMdmRGNTBqMi15SVM0TmVPWGxvb2lVT184MnNhZnJOc1JjNl9yOHdfcTEya3FxNTltdjNxM09KcFFGT2lR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Before the Gust Microsoft Store",
+      "published_utc": "2026-12-07T13:26:55+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tek5yS0QwdFJXcGNka19XRTRNY3BOQWlLRE9sQUpkZ0xOdklUWE5wRGpMdmRGNTBqMi15SVM0TmVPWGxvb2lVT184MnNhZnJOc1JjNl9yOHdfcTEya3FxNTltdjNxM09KcFFGT2lR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:26:55+00:00",
+          "title": "Before the Gust - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "2ed98db92f7f98741f94421d",
+      "topic": "pc",
+      "title": "Hardware-enforced Stack Protection grayed out: AntiCheatExpert sguardsvc64.exe conflict - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObG1fdFh1S3lLTEV6alJrTk9abVVTdUlyOTlFLTMwcUhXUFJkbkhYWW95Sk5RUDVmRktJWGhCOGh4SHRaeWZ5XzI2SmtfNmxVdDdBbFptc2w3M0dIekFRZHdPcWdBVXJQNGdVYzZNMXFlTkpjeXQxSU8xTkxiS3MybmlPQVpBM1pEdzNzSzdhdHpUU1BlOUFxNUhuTWtNenBKQVRUcGl2TDc2bk9DcVhCNzBUX1E3RGlYQ29TbldGMTQ0WlJidko2a0l1MzVEcThOQ2pVR3FCRGtUZUVTN21v?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Hardware-enforced Stack Protection grayed out: AntiCheatExpert sguardsvc64.exe conflict Microsoft Community Hub",
+      "published_utc": "2026-12-07T14:00:59+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObG1fdFh1S3lLTEV6alJrTk9abVVTdUlyOTlFLTMwcUhXUFJkbkhYWW95Sk5RUDVmRktJWGhCOGh4SHRaeWZ5XzI2SmtfNmxVdDdBbFptc2w3M0dIekFRZHdPcWdBVXJQNGdVYzZNMXFlTkpjeXQxSU8xTkxiS3MybmlPQVpBM1pEdzNzSzdhdHpUU1BlOUFxNUhuTWtNenBKQVRUcGl2TDc2bk9DcVhCNzBUX1E3RGlYQ29TbldGMTQ0WlJidko2a0l1MzVEcThOQ2pVR3FCRGtUZUVTN21v?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T14:00:59+00:00",
+          "title": "Hardware-enforced Stack Protection grayed out: AntiCheatExpert sguardsvc64.exe conflict - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "5a7525eea20ff11465ff2f6b",
+      "topic": "pc",
+      "title": "Ignite 2026 延展季 · 第一夜：杀鸡何必用牛刀？聊聊 Token 经济学与混合模型路由 - Microsoft Developer",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SZGltMGpqMG1ZQmRDSDc2cVZ4YXBDd1Z3eW5HWGFGenFIZnhFbTNWcmpZUVV4eG1PbUFDbnZYUkNZdDNiRXdUQ3Jfd2hkZG56V0t1VWZLZTQ0ekQybVB0YTVRQjU4OXhkM1hV?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Developer",
+      "description": "Ignite 2026 延展季 · 第一夜：杀鸡何必用牛刀？聊聊 Token 经济学与混合模型路由 Microsoft Developer",
+      "published_utc": "2026-12-07T14:31:50+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SZGltMGpqMG1ZQmRDSDc2cVZ4YXBDd1Z3eW5HWGFGenFIZnhFbTNWcmpZUVV4eG1PbUFDbnZYUkNZdDNiRXdUQ3Jfd2hkZG56V0t1VWZLZTQ0ekQybVB0YTVRQjU4OXhkM1hV?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Developer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T14:31:50+00:00",
+          "title": "Ignite 2026 延展季 · 第一夜：杀鸡何必用牛刀？聊聊 Token 经济学与混合模型路由 - Microsoft Developer"
+        }
+      ]
+    },
+    {
+      "id": "219dc568e90ad1f529b0bb6a",
+      "topic": "pc",
+      "title": "Sudoku - Killer - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYzcxdWxkNlBzMzZXU2g4S0xfSHZwZlRXREVTanRSODdFeTYyXzZ2anBkUlBqRVYzSFhzbkk5SHV5b1NDdDVJeFRfblhhcE44eThwdElxNGloT3FmLUtZZloycXBsQ2ZFbGtNUUpn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Sudoku - Killer Microsoft Store",
+      "published_utc": "2026-12-06T20:16:50+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYzcxdWxkNlBzMzZXU2g4S0xfSHZwZlRXREVTanRSODdFeTYyXzZ2anBkUlBqRVYzSFhzbkk5SHV5b1NDdDVJeFRfblhhcE44eThwdElxNGloT3FmLUtZZloycXBsQ2ZFbGtNUUpn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T20:16:50+00:00",
+          "title": "Sudoku - Killer - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "2345c6bb82a42180da6c2181",
+      "topic": "pc",
+      "title": "TCPI (task field) - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sS2YyNzhFUV9iTk0wdVh5QTNBU3l2ZEM3N2ppNGxDZkh4bzZORFRWMXJLRm1NLTJCREpRX3VrVV9ILTNqcE8xelNlMEU3UjQxSm5BY2hBenF4T3Y0TGpsRDJ1T21rQnBxUDc0?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "TCPI (task field) Microsoft Support",
+      "published_utc": "2026-12-07T11:36:42+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sS2YyNzhFUV9iTk0wdVh5QTNBU3l2ZEM3N2ppNGxDZkh4bzZORFRWMXJLRm1NLTJCREpRX3VrVV9ILTNqcE8xelNlMEU3UjQxSm5BY2hBenF4T3Y0TGpsRDJ1T21rQnBxUDc0?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:36:42+00:00",
+          "title": "TCPI (task field) - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "32a2163b4a6f924a6019ea72",
+      "topic": "pc",
+      "title": "Puppy Escape Plan - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2a2tDYmV6M0oyOHVMODhXR2xDanVLWVRSREd2MjdPMm1HanV4azhfUV84RXE1b2J4el9tcjJHS0hEUWJwNWlqZWdjZDNfRlU3cmZpVUJEVi1nVHEtR19MUVFwR1JORG9nMlpRd19n?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Puppy Escape Plan Microsoft Store",
+      "published_utc": "2026-12-07T10:31:18+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2a2tDYmV6M0oyOHVMODhXR2xDanVLWVRSREd2MjdPMm1HanV4azhfUV84RXE1b2J4el9tcjJHS0hEUWJwNWlqZWdjZDNfRlU3cmZpVUJEVi1nVHEtR19MUVFwR1JORG9nMlpRd19n?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:31:18+00:00",
+          "title": "Puppy Escape Plan - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "17128438f1622f54e01a2d03",
+      "topic": "pc",
+      "title": "Azure Batch: Ongoing billing for 3 Spot VMs after leaving pool — Investigation and resolution needed - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVfZ1pyblVhaGNsMmVJd2k4dm1jRjNGYnVmSVhRSkJvTnFtRGRTblNpcE9tU1k0ekxWYlQxUndPZV90SDdUa0pIUE1YTTVIZFZTZm9LY1lKSTZ3NTJiaFVKQTUwR1F2cE9mMVp1S0pqYlBKbDRmMHBrY0E1UU1oMW4weFRJT0kwQzRwQ1UtUTZaa0diTFJZb29CRGxlZnVqZmo5dFIxMnlJWWZYclcw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Azure Batch: Ongoing billing for 3 Spot VMs after leaving pool — Investigation and resolution needed Microsoft Learn",
+      "published_utc": "2026-12-07T09:59:30+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVfZ1pyblVhaGNsMmVJd2k4dm1jRjNGYnVmSVhRSkJvTnFtRGRTblNpcE9tU1k0ekxWYlQxUndPZV90SDdUa0pIUE1YTTVIZFZTZm9LY1lKSTZ3NTJiaFVKQTUwR1F2cE9mMVp1S0pqYlBKbDRmMHBrY0E1UU1oMW4weFRJT0kwQzRwQ1UtUTZaa0diTFJZb29CRGxlZnVqZmo5dFIxMnlJWWZYclcw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T09:59:30+00:00",
+          "title": "Azure Batch: Ongoing billing for 3 Spot VMs after leaving pool — Investigation and resolution needed - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "9ccedc731163a47ad352b097",
+      "topic": "pc",
+      "title": "Model Context Protocol (MCP): 30-minute introduction and demonstration - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWROOENJX3pYQW4yd2ZEVmFrUklRTHk3WV91TUFfQ0dSZE9FdTQwY3hXS1FXV1RicFFnR0ZsWnExcGNFcm1mVGdlWHlIOTlHS2RydDlqU0ZaZko0RnlLcDA1LVNoNXlaWUlMVDhPVDdjUGN2SG42OUlzS2hLRll0b0dsano2Rk9lZkRNdXVGek45UWJwR2xrSmdjLVV5ZDg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Model Context Protocol (MCP): 30-minute introduction and demonstration Microsoft Marketplace",
+      "published_utc": "2026-12-07T09:36:08+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWROOENJX3pYQW4yd2ZEVmFrUklRTHk3WV91TUFfQ0dSZE9FdTQwY3hXS1FXV1RicFFnR0ZsWnExcGNFcm1mVGdlWHlIOTlHS2RydDlqU0ZaZko0RnlLcDA1LVNoNXlaWUlMVDhPVDdjUGN2SG42OUlzS2hLRll0b0dsano2Rk9lZkRNdXVGek45UWJwR2xrSmdjLVV5ZDg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T09:36:08+00:00",
+          "title": "Model Context Protocol (MCP): 30-minute introduction and demonstration - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "f614191c199e28f702cbf506",
+      "topic": "pc",
+      "title": "nemo_automodel.components.models.inkling2.triton_convolution - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMU1NY3J1Qkk5dnNPNEJuZGRfWTFFMGhCU3JqOHJmTWswQkU3a3NTbzJZcVVrcXg5MWh4ODN3eGF0VE56VkZNTWYwVUlxbW12djRuSGNWcklWM3VFcDVZOWd4MmU4QzQ4cUVxMXZlc3Z0UlpYeWNYdldiQ1d4SWRzN0xzRHBIenpFcURHUU8wcVVRRGJydDBaeGZyZnloTGU3NWlBRUhyc3hIQUdKNVdDU05Fc0U?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "nemo_automodel.components.models.inkling2.triton_convolution NVIDIA Docs",
+      "published_utc": "2026-12-07T04:22:36+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMU1NY3J1Qkk5dnNPNEJuZGRfWTFFMGhCU3JqOHJmTWswQkU3a3NTbzJZcVVrcXg5MWh4ODN3eGF0VE56VkZNTWYwVUlxbW12djRuSGNWcklWM3VFcDVZOWd4MmU4QzQ4cUVxMXZlc3Z0UlpYeWNYdldiQ1d4SWRzN0xzRHBIenpFcURHUU8wcVVRRGJydDBaeGZyZnloTGU3NWlBRUhyc3hIQUdKNVdDU05Fc0U?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T04:22:36+00:00",
+          "title": "nemo_automodel.components.models.inkling2.triton_convolution - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "995a21d4df6bcfaa752da788",
+      "topic": "pc",
+      "title": "nemo_automodel.components.models.inkling2.triton_activation - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGZhNFB1Ty03cGpPS2FkRmZuX2tpaUZmbkJKU0tYem1sdkpFVmJqbHlEUVIxcEt0RERSdGxpSk1YWjd1Sjg4WHRQQ1BoOVVFV1V1VEJ6Mm9SVDRwZE1VX1R6bjBWTlFObTVZSmdidlpfQkFTejZmektJTmtfNXlqVTZWOVBBODRNZWpzS1NQVTdjanZNd2VWSWxLZW1PV3R2SHQ5OTFhS29RcHFYaW5mM1pLWQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "nemo_automodel.components.models.inkling2.triton_activation NVIDIA Docs",
+      "published_utc": "2026-12-07T04:20:19+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGZhNFB1Ty03cGpPS2FkRmZuX2tpaUZmbkJKU0tYem1sdkpFVmJqbHlEUVIxcEt0RERSdGxpSk1YWjd1Sjg4WHRQQ1BoOVVFV1V1VEJ6Mm9SVDRwZE1VX1R6bjBWTlFObTVZSmdidlpfQkFTejZmektJTmtfNXlqVTZWOVBBODRNZWpzS1NQVTdjanZNd2VWSWxLZW1PV3R2SHQ5OTFhS29RcHFYaW5mM1pLWQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T04:20:19+00:00",
+          "title": "nemo_automodel.components.models.inkling2.triton_activation - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "cc367c65322d238ad92b4496",
+      "topic": "pc",
+      "title": "Nvida Build nvidia/cosmos3-nano Playground Invalid file type: mp4 - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWF2VFQzei03LWRjZUhHN0NLN21tVXFwaFZ0NWxId2lqN2oxQUlTZVlKOXRtTDBrT1BwVkVsRXFINk83STZ5Q1BwVndVQl9HOVMzSjl4c1l2dV9RNVVESnlsQll5NWozV0wwNEZja1RZdktGNzE1Y0tOZTRhek9WWktueGEwb1lrUkNVTEFCdDc5MVBwa2RrSGZnNnNrTUNjLTliYkMzS2dKeFJwZ3c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Nvida Build nvidia/cosmos3-nano Playground Invalid file type: mp4 NVIDIA Developer Forums",
+      "published_utc": "2026-12-07T13:07:44+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWF2VFQzei03LWRjZUhHN0NLN21tVXFwaFZ0NWxId2lqN2oxQUlTZVlKOXRtTDBrT1BwVkVsRXFINk83STZ5Q1BwVndVQl9HOVMzSjl4c1l2dV9RNVVESnlsQll5NWozV0wwNEZja1RZdktGNzE1Y0tOZTRhek9WWktueGEwb1lrUkNVTEFCdDc5MVBwa2RrSGZnNnNrTUNjLTliYkMzS2dKeFJwZ3c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:07:44+00:00",
+          "title": "Nvida Build nvidia/cosmos3-nano Playground Invalid file type: mp4 - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "54f19bd45c85b4663d3ac9c1",
+      "topic": "pc",
+      "title": "Startups - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CVXp3M21objJvdVRJQzdHOWJLQWVEX1poeENsY3NYdnAwYlF4LU1SZ0h5T0hYWjh6S09JQWNpS0IxTUlhN1poeER2dFpxODNDSVJPdUFxZ29teThOOG1RTno2VjgxaUE5SE5vbHBsbVg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Startups - NVIDIA NVIDIA",
+      "published_utc": "2026-12-07T06:58:57+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CVXp3M21objJvdVRJQzdHOWJLQWVEX1poeENsY3NYdnAwYlF4LU1SZ0h5T0hYWjh6S09JQWNpS0IxTUlhN1poeER2dFpxODNDSVJPdUFxZ29teThOOG1RTno2VjgxaUE5SE5vbHBsbVg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:58:57+00:00",
+          "title": "Startups - NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "e2af853bfd9f479f6d403074",
+      "topic": "pc",
+      "title": "Manual Account Verification Request - Syria (+963) not supported - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDMxODB3dWM2cUpYM2V2S1VieGdWVzNjXzJnTDBwSUtqQkttSXNUTVdvZDJJS1R2LTZBczBBUExORWNLTVlJNUVwYUxhXzVkdG1NSWNxTVZWR2ZaNVlkdERReXU2WWhyeU41Q2tLNEloQlNUWDFuUEw4Y3F1N0V6dEVLSTRaLVN6eV8yNkxJSHlCTW9ZWjNkTWdvUkU1aHpsSDRkc1RxQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request - Syria (+963) not supported NVIDIA Developer Forums",
+      "published_utc": "2026-12-07T10:44:49+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDMxODB3dWM2cUpYM2V2S1VieGdWVzNjXzJnTDBwSUtqQkttSXNUTVdvZDJJS1R2LTZBczBBUExORWNLTVlJNUVwYUxhXzVkdG1NSWNxTVZWR2ZaNVlkdERReXU2WWhyeU41Q2tLNEloQlNUWDFuUEw4Y3F1N0V6dEVLSTRaLVN6eV8yNkxJSHlCTW9ZWjNkTWdvUkU1aHpsSDRkc1RxQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:44:49+00:00",
+          "title": "Manual Account Verification Request - Syria (+963) not supported - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "bb4ed14fa702e19fba30da7f",
+      "topic": "pc",
+      "title": "620 release feedback & discussion - #148 by Blesker - Linux - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVEp6dDJSaC1mWVVReC05S3FZU0tWVThxTWRRZTI0NjAxeDNsaDZkVVkya2FYSDZyUko4Q3cwUHdDazdUN3V2V2NpR0xSZjZ1NS1XZFRhekpidlExUDljV194cEZTM0ExTmpjOWc3aWtzVnZRZ2xWTTlJSGxjQm5qWGxjbUEtNzA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "620 release feedback & discussion - #148 by Blesker - Linux NVIDIA Developer Forums",
+      "published_utc": "2026-12-06T23:58:46+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVEp6dDJSaC1mWVVReC05S3FZU0tWVThxTWRRZTI0NjAxeDNsaDZkVVkya2FYSDZyUko4Q3cwUHdDazdUN3V2V2NpR0xSZjZ1NS1XZFRhekpidlExUDljV194cEZTM0ExTmpjOWc3aWtzVnZRZ2xWTTlJSGxjQm5qWGxjbUEtNzA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T23:58:46+00:00",
+          "title": "620 release feedback & discussion - #148 by Blesker - Linux - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "25f97151c4e1ca62acd6f731",
+      "topic": "pc",
+      "title": "Please check Public API Endpoints access for my personal account - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ28zUF9NLWRNeXBPcnNWaEFxNWlqRXRGcXBGNEMtZGZOSXpxOTVidkRPYjh4WEpra1liUzRVeEhoQ0Y0TFN5dnRMSmxydGpETW01RHRqRk81RGlXLVhPTklvcWd3eXlwX1diZUtUOGdZMXRSdlJEeU1yYnUyOVVwa0xTQ0RPMVB1YXlEUEJKNGNNQ1RZYWdjMXdZR3R1ekplNWJlRUtEd09GTnZob1E?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Please check Public API Endpoints access for my personal account NVIDIA Developer Forums",
+      "published_utc": "2026-12-07T09:45:29+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ28zUF9NLWRNeXBPcnNWaEFxNWlqRXRGcXBGNEMtZGZOSXpxOTVidkRPYjh4WEpra1liUzRVeEhoQ0Y0TFN5dnRMSmxydGpETW01RHRqRk81RGlXLVhPTklvcWd3eXlwX1diZUtUOGdZMXRSdlJEeU1yYnUyOVVwa0xTQ0RPMVB1YXlEUEJKNGNNQ1RZYWdjMXdZR3R1ekplNWJlRUtEd09GTnZob1E?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T09:45:29+00:00",
+          "title": "Please check Public API Endpoints access for my personal account - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "50348177353d4bc835318754",
+      "topic": "pc",
+      "title": "TTS En FastPitch - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU9PbEJuRjFfekV0bWpBSWVCNk9aVTlFcTdSQmwza1pSUlg1YTdVTy1YRjduZEhJOFFneXFBWWZkSVhtZF9RSllWWi1kektUQjFYR054QkUxNnRpNDd5dWhZb2RDRzRVSVJ2aFNBZlJaREs0Z1hGdnNlWmxRd1IzTF9Dd1otTDUyY2VYZy03Y1VMVmFySTVNSENjdEwtNUZU?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "TTS En FastPitch NVIDIA",
+      "published_utc": "2026-12-06T17:59:57+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU9PbEJuRjFfekV0bWpBSWVCNk9aVTlFcTdSQmwza1pSUlg1YTdVTy1YRjduZEhJOFFneXFBWWZkSVhtZF9RSllWWi1kektUQjFYR054QkUxNnRpNDd5dWhZb2RDRzRVSVJ2aFNBZlJaREs0Z1hGdnNlWmxRd1IzTF9Dd1otTDUyY2VYZy03Y1VMVmFySTVNSENjdEwtNUZU?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:59:57+00:00",
+          "title": "TTS En FastPitch - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "f639b1172fdce87311c01b7a",
+      "topic": "pc",
+      "title": "How to Upgrade Existing $2,000 Google Cloud Credits via NVIDIA Inception? - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkZ2ODJxMUowaENydGYtTHFyVWxGODdiOXdKcUNsc2NzRFhwR1g5SEVZNEExbmJDNklMTS1DQllxNmI4MEdhWlR2S0d6RWVUTDYyRkZjOTJxbF9JcV9idDhaMVJrYmlseUdOenJLN2t0WG0tclBheXVMVkZxSWcwYzhkOERFOUtYaEdzSUw5TE12aURxT3BIV0xfVE5SQ250RUFqSHlSaEFjYWJ2MUlZZmtuZUhka2s?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "How to Upgrade Existing $2,000 Google Cloud Credits via NVIDIA Inception? NVIDIA Developer Forums",
+      "published_utc": "2026-12-07T13:35:03+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkZ2ODJxMUowaENydGYtTHFyVWxGODdiOXdKcUNsc2NzRFhwR1g5SEVZNEExbmJDNklMTS1DQllxNmI4MEdhWlR2S0d6RWVUTDYyRkZjOTJxbF9JcV9idDhaMVJrYmlseUdOenJLN2t0WG0tclBheXVMVkZxSWcwYzhkOERFOUtYaEdzSUw5TE12aURxT3BIV0xfVE5SQ250RUFqSHlSaEFjYWJ2MUlZZmtuZUhka2s?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:35:03+00:00",
+          "title": "How to Upgrade Existing $2,000 Google Cloud Credits via NVIDIA Inception? - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "2de909b6daaa94f5c22893a5",
+      "topic": "pc",
+      "title": "How I increased my digital company's outcome productivity 3.72× on a single DGX Spark - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdllqNHNkYzc1QUlyLXZCOURybDJnQWxYLUZCb29wdTRzc044aWtWTW9zUWRsVElqVXlpaVRUcDBoSU1ycXRPaFNEcFRJWHU4eTI5NkdIaWZrU3hnemxIcFFrT3BBckVsb3FNbzhZUVY1NF82X1paOHNGV1hxRVlJN2Z2YkxPWlVLMkFmRjV4WmZWemFhVVFvbDc0SkY0eUd2b1VaSkRzVWI1eUJTeUo0OWhDZUVWQUFDWXdNS1JNUGtyS3g3TTVUY01vbw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "How I increased my digital company's outcome productivity 3.72× on a single DGX Spark NVIDIA Developer Forums",
+      "published_utc": "2026-12-07T04:53:12+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdllqNHNkYzc1QUlyLXZCOURybDJnQWxYLUZCb29wdTRzc044aWtWTW9zUWRsVElqVXlpaVRUcDBoSU1ycXRPaFNEcFRJWHU4eTI5NkdIaWZrU3hnemxIcFFrT3BBckVsb3FNbzhZUVY1NF82X1paOHNGV1hxRVlJN2Z2YkxPWlVLMkFmRjV4WmZWemFhVVFvbDc0SkY0eUd2b1VaSkRzVWI1eUJTeUo0OWhDZUVWQUFDWXdNS1JNUGtyS3g3TTVUY01vbw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T04:53:12+00:00",
+          "title": "How I increased my digital company's outcome productivity 3.72× on a single DGX Spark - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "bec5c96a398b238cf7295620",
+      "topic": "pc",
+      "title": "AWS Activate declined because Inception hasn't confirmed our membership (Rarilabs Inc.) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT1loaXBGUl8yNzdCTW5YX2dSODFrODItcU82VXJkR0hiV2xibjA5UW5FMlhBWGFrVzJyVzJWSlA2REYtd1h0amRWT1psdVVlVm13Uno4X0NTT194N0g5VzhELUl2XzRucFA4R0JKZ3YwRmx5NFRGUkJMTF82QWZSVGRMSUtZTElWaFVqOFJGcDVvWXhOUjY4NkpsMmR2dEFEdWVUX29YYUxhODk2TnZfOTgzT2JFaTFPUUo1SVdfQjVzZlhNYm9J?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "AWS Activate declined because Inception hasn't confirmed our membership (Rarilabs Inc.) NVIDIA Developer Forums",
+      "published_utc": "2026-12-07T10:27:36+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT1loaXBGUl8yNzdCTW5YX2dSODFrODItcU82VXJkR0hiV2xibjA5UW5FMlhBWGFrVzJyVzJWSlA2REYtd1h0amRWT1psdVVlVm13Uno4X0NTT194N0g5VzhELUl2XzRucFA4R0JKZ3YwRmx5NFRGUkJMTF82QWZSVGRMSUtZTElWaFVqOFJGcDVvWXhOUjY4NkpsMmR2dEFEdWVUX29YYUxhODk2TnZfOTgzT2JFaTFPUUo1SVdfQjVzZlhNYm9J?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:27:36+00:00",
+          "title": "AWS Activate declined because Inception hasn't confirmed our membership (Rarilabs Inc.) - NVIDIA Developer Forums"
         }
       ]
     }

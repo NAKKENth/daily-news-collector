@@ -1,6 +1,5 @@
 # pc / 2026-12-07 / 候補 51–100
 
-- [ESGAMING MeshRing 120mm ARGB Fans Wrap the Frame in 360° Metal Mesh](https://hwbusters.com/news/esgaming-meshring-120mm-argb-fans-metal-mesh-frame) — Hardware Busters｜要確認｜2026-12-07T08:59:17+00:00 UTC｜article_metadata
 - [Ecrã amarelo ou rosado no Windows 11? Nem sempre é sinal de que o monitor avariou | TugaTech](https://tugatech.com.pt/t95707-ecra-amarelo-ou-rosado-no-windows-11-nem-sempre-e-sinal-de-que-o-monitor-avariou) — VideoCardz｜要確認｜2026-12-07T08:31:00+00:00 UTC｜feed_published
 - [Edifier Hecate G5 Max review: Battery for weeks](https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review) — Tom’s Hardware｜要確認｜2026-12-06T16:00:00+00:00 UTC｜feed_published
 - [Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen](https://www.computerbase.de/news/gaming/angst-start-nicht-mehr-zu-erleben-unheilbar-kranker-fan-erlebt-the-elder-scrolls-vi-sentinel-bereits-jetzt.100699) — ComputerBase｜要確認｜2026-12-07T08:47:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [The Game Awards 2026: Where To Watch, All Nominees, What to Expect](https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect) — Wccftech｜要確認｜2026-12-07T12:02:42+00:00 UTC｜article_metadata
 - [This Free, Rust-Based Windows 11 File Explorer Alternative Sends 20,000 Files to the Recycle Bin in Just 0.2 Seconds, Over 200x Faster Than Microsoft&#8217;s Own](https://wccftech.com/this-free-rust-based-windows-11-file-explorer-alternative-sends-20000-files-to-the-recycle-bin-in-just-0-2-seconds-over-200x-faster-than-microsofts-own) — Wccftech｜要確認｜2026-12-07T14:00:00+00:00 UTC｜article_metadata
 - [Tim Sweeney Says Epic Is &#8220;All-In on AI&#8221; and Is Not Reconsidering Its Use in Fortnite After the Battle Pass Backlash Against Infinite&#8217;s Presumed AI Assets](https://wccftech.com/tim-sweeney-epic-games-all-in-on-ai-fortnite-battle-pass-backlash) — Wccftech｜要確認｜2026-12-07T12:00:00+00:00 UTC｜article_metadata
+- [Type-C/A両搭載！バッファローのスティック型SSD 1TBが約1万1千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2162357.html) — PC Watch｜要確認｜2026-12-07T01:17:12+00:00 UTC｜article_metadata

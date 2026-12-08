@@ -1,4 +1,4 @@
-# smartphones / 2026-12-06 / 候補 1–13
+# smartphones / 2026-12-06 / 候補 1–14
 
 - [A top-tier smartphone with a best-in-class Zeiss camera & incredible battery life: Vivo X500 Pro Max reviewed](https://www.notebookcheck.net/A-top-tier-smartphone-with-a-best-in-class-Zeiss-camera-incredible-battery-life-Vivo-X500-Pro-Max-reviewed.1469094.0.html) — Notebookcheck Handheld｜優先｜2026-12-05T19:55:00+00:00 UTC｜article_metadata
 - [Here&#039;s the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme](https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php) — GSMArena｜優先｜2026-12-06T06:07:02+00:00 UTC｜article_metadata
@@ -13,3 +13,4 @@
 - [WhatsApp third-party group chats announced in Europe by Meta](https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php) — GSMArena｜要確認｜2026-12-05T15:07:02+00:00 UTC｜article_metadata
 - [Xiaomi Clip unboxing and hands-on](https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php) — GSMArena｜要確認｜2026-12-06T03:07:02+00:00 UTC｜article_metadata
 - [I have a dozen Pixel 11 series cases, and these are the ones I ended up using - Android Authority](https://news.google.com/rss/articles/CBMie0FVX3lxTE9NUWUtUUwtaU1RbGlaeDdIUFdac1FUaC0yQXk5ZGJ4UU5TcmRmNk5Eb1NLZndqNTYwWlltbHZKY2dmSVJpSjJPcF9KV1VEWDZ4ZXU3clMtRmFTTjJRa2NuQXlDX2hua01wQ2cwMW01c3p6ei1RRTNZSFA3RQ?oc=5) — Android Authority TWS｜要確認｜2026-12-06T10:00:00+00:00 UTC｜discovery_index
+- [iTunes won't see my iPhone - Microsoft Learn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlExcW9pRUhFXzhfdHltUlNTTE5lcXQyOXFtMTg4eDNxNjFtQngyNjFOWTE2d0F2Mm5SRExpeFk5a1UtWjg5SzRiVXh5bUVkZmxEVXZFLWNDeHBtQlZmX0d2MG9ERU1VYlphRW96TWxhQW1hc2V5b1NDQk1SSWtUdWZIQlI4YmktY2F3Q0Vn?oc=5) — Microsoft Windows｜要確認｜2026-12-05T22:47:22+00:00 UTC｜discovery_index

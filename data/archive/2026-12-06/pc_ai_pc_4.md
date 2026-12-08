@@ -1,0 +1,3 @@
+# pc / 2026-12-06 / 候補 151–151
+
+- [nemo_automodel.components.models.qwen3_8_flash_next.vision - NVIDIA Docs](https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2tvVy1JblNoeFpqeHYtQVg5a1BNQ093THcta3NWdHJvdzJlQUJxM3pMS1h5aV9PR2YwOXo2X0dvaGFlNTBLRnlSWFg1MC04WUM0UHhHVjNtNXI2TWRuQlRURWw0aWliTGlZZ1BUTWZ2NHIySlFfaC1XRnJDb2RHOURjSEhQSG1QRHRfTDNHMXNOTUNRMHMwYU9BdWFUa05LMWg3NEJ2SlVjNS1sUXN0dFJ3?oc=5) — NVIDIA｜要確認｜2026-12-05T22:21:58+00:00 UTC｜discovery_index

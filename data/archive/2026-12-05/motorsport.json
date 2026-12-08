@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "fffe0a3bec60ba0ef12ff712",
-      "topic": "F1",
-      "title": "F1 Race News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 Race News PlanetF1",
-      "published_utc": "2026-12-05T09:33:41+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T09:33:41+00:00",
-          "title": "F1 Race News - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "dbd91a229fa20c1db1c30950",
       "topic": "F1",
       "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1",
@@ -4571,6 +4545,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "5c3cdb381500",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yZjlUeHZUeDBrS1NTd1hJY1NpaXgyWXJpeVJhc2g5cWN1eW94dWk1WlZfVGRGV2lMQk94U0lUSHNtU1pQRjRReUMyNU5NMjNZa0ZfRE9UQm1MYjBpdGVYVnFLVFZ6SFZJemc?oc=5",
@@ -7870,7 +7845,7 @@
       "source": "FIA",
       "publisher": "Federation Internationale de l'Automobile",
       "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
-      "published_utc": "2026-12-05T13:40:04+00:00",
+      "published_utc": "2026-12-05T08:58:45+00:00",
       "date_jst": "2026-12-05",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7884,7 +7859,7 @@
           "source": "FIA",
           "publisher": "Federation Internationale de l'Automobile",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T13:40:04+00:00",
+          "published_utc": "2026-12-05T08:58:45+00:00",
           "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
         }
       ]
@@ -13520,6 +13495,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T14:42:23+00:00",
           "title": "Abu Dhabi GP: Gabriel Bortoleto rages as he red flags Q2! - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "9ac04747df2cf186a9ae66e2",
+      "topic": "other_motorsport",
+      "title": "「素晴らしい経験だった」アコーディスASP代表ポリカンが振り返るレクサスRC F GT3との日々 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRdjhyY1BLeVJZdUZ6UUlWQTZ2R3BXcXlGX2VXX1ltWXhQVzFOQ19LeENGYWtTazQ3eVpWbmxMLW1xaTdyVDg0ZnlJd2EwSDBuOGc?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "「素晴らしい経験だった」アコーディスASP代表ポリカンが振り返るレクサスRC F GT3との日々 autosport web",
+      "published_utc": "2026-12-05T09:30:00+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRdjhyY1BLeVJZdUZ6UUlWQTZ2R3BXcXlGX2VXX1ltWXhQVzFOQ19LeENGYWtTazQ3eVpWbmxMLW1xaTdyVDg0ZnlJd2EwSDBuOGc?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T09:30:00+00:00",
+          "title": "「素晴らしい経験だった」アコーディスASP代表ポリカンが振り返るレクサスRC F GT3との日々 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "3813766d3afa28f61fde0199",
+      "topic": "WRC",
+      "title": "Pain Marc - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53anRHOEhmNlZUZlR4LVpJWlBPWFBjaUxEa0pWam1MNXU2X2I5dVpJMS1nYWNYaDhUb0NGaE4weGI5ak5fVXdtTk44dDI4RW5zcU5ob1UybDlRcFZMMHc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pain Marc eWRC-results.com",
+      "published_utc": "2026-12-05T13:20:24+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53anRHOEhmNlZUZlR4LVpJWlBPWFBjaUxEa0pWam1MNXU2X2I5dVpJMS1nYWNYaDhUb0NGaE4weGI5ak5fVXdtTk44dDI4RW5zcU5ob1UybDlRcFZMMHc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T13:20:24+00:00",
+          "title": "Pain Marc - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6c9e9fb88b3bac6432178d5a",
+      "topic": "IndyCar",
+      "title": "Felix Rosenqvist Savors Happy Homecoming With Borg in Sweden - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NDJfZ3YzVkkzQkdPRWlyRFFic0tad2lha0Y3aEt2aXhIRmo3d0hfVVJodHNZbllNenBsQks0Tk5icWgtNFdFZjJqZUNzZ0JUcUFTeXlsVHRId3I0WWRYTzVmRUg3Qlp6?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Felix Rosenqvist Savors Happy Homecoming With Borg in Sweden INDYCAR.com",
+      "published_utc": "2026-12-04T23:01:03+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "5c3cdb381500",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NDJfZ3YzVkkzQkdPRWlyRFFic0tad2lha0Y3aEt2aXhIRmo3d0hfVVJodHNZbllNenBsQks0Tk5icWgtNFdFZjJqZUNzZ0JUcUFTeXlsVHRId3I0WWRYTzVmRUg3Qlp6?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-04T23:01:03+00:00",
+          "title": "Felix Rosenqvist Savors Happy Homecoming With Borg in Sweden - INDYCAR.com"
         }
       ]
     }

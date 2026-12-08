@@ -1,6 +1,5 @@
-# racing_games / 2026-12-03 / 候補 51–81
+# racing_games / 2026-12-03 / 候補 51–80
 
-- [Need for Speed™ Rivals - Steam](https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0Vab2Z1QUcxTjFoeWdoRnFFdFk5SG9NM08yWTN6d2diVXlQNkc2a25BVEZNLU9Fa0Izc0hhYlZNZ25yaFl4eFlvQ0Y0bHVEZWVPZzB1ejY4YlhmQzF4VUVjUEdIcGw0bHhfLWRSMzFMSU02cm8yeEVVeG5kVkFPeFRXVHl1RUxiVmVQcHlKOHMyclptU25PNlV4N1IxWVFNa0tuaFZkWWpQMzlBVFdhRA?oc=5) — Steam racing updates｜要確認｜2026-12-03T05:54:37+00:00 UTC｜discovery_index
 - [PITWALL ONE - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QTXE5Ti1vNk9sckhDOWZoVi1XQUlqeUhzSVNxSnZrOWxKaWNZS2stcWJYOHNTWWx5c0tQaXVRVC1kbjFSSmppc1RoVE95dkhLZ3lpUDV5VjRTS3NyakhLXzVhYW9ldw?oc=5) — Steam racing updates｜要確認｜2026-12-03T08:00:00+00:00 UTC｜discovery_index
 - [Persistent Drive - Extra info - overtake.gg](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUwxalF6UG9sVUxsS2g4UjZhZ0M2R0V4Y2RVYjQzZFJXZDdOSFpObFVYdEJfSDk0WVM3MC1tcDFQak9nLWNKbFpLQ0p1Snh0SHNvNl95dEhMVG0zNGdHTXdpTS02TzdtSTFHeHRTTU9WdzdoQUdDMDhqTTBwckQ5c1luU01MZw?oc=5) — OverTake｜要確認｜2026-12-03T01:25:44+00:00 UTC｜discovery_index
 - [Pista Viva G – Dynamic Rubber Marbles 1.1 - overtake.gg](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjdVbFowYTlHSEJUUXNmVnNJTDNjZXF5Wi15c2tMRnFVVEwyaUhJdVlnUkxuQkpwZDdIa1dDYV9KWlFRMFNiQWNzbE4tUDhzOWg5aGtQRk9fckdoVjlwbFRTdkc4TFFNMW1saXphOE1ldVlFT1NGNGE5WDJzc01SWXBYR01CS2ZPcEc2UGlEbw?oc=5) — OverTake｜要確認｜2026-12-03T03:37:43+00:00 UTC｜discovery_index
