@@ -1,5 +1,6 @@
 # F1 / 2026-12-06 / 候補 101–150
 
+- [Hadjar reveals key personal breakthrough after beating Verstappen for pole](https://www.gpblog.com/en/news/hadjar-explains-an-important-personal-step-after-beating-verstappen) — GPblog｜要確認｜2026-12-05T15:35:00+00:00 UTC｜feed_published
 - [Hadjar stuns Verstappen and Mercedes with maiden F1 pole in Abu Dhabi - F1 Today](https://www.gpblog.com/en/news/hadjar-steals-verstappens-thunder-with-sensational-maiden-f1-pole-f1-today) — GPblog｜要確認｜2026-12-05T20:15:00+00:00 UTC｜feed_published
 - [Hadjar takes commanding first F1 pole in Abu Dhabi GP qualifying](https://www.the-race.com/formula-1/isack-hadjar-first-f1-pole-position-abu-dhabi-gp) — The Race｜要確認｜2026-12-05T15:24:40+00:00 UTC｜feed_published
 - [Hadjar takes stunning first career pole and defeats the Mercedes in Abu Dhabi](https://www.gpblog.com/en/breaking-news/hadjar-takes-stunning-first-career-pole-and-defeats-the-mercedes-in-abu-dhabi) — GPblog｜要確認｜2026-12-05T15:09:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Red Bull explain how Isack Hadjar thumped Max Verstappen in stunning upset](https://racingnews365.com/red-bull-explain-how-isack-hadjar-thumped-max-verstappen-in-stunning-upset) — RacingNews365｜要確認｜2026-12-06T06:20:00+00:00 UTC｜feed_published
 - [Red Bull has upper hand in constructors' battle in Abu Dhabi - Starting Grid](https://www.gpblog.com/en/news/f1-starting-grid-red-bull-has-the-upper-hand-in-final-showdown-of-2026) — GPblog｜要確認｜2026-12-06T07:55:00+00:00 UTC｜article_metadata
 - [Red Bull sheds light on why Hadjar had the upper hand over Verstappen](https://www.gpblog.com/en/news/red-bull-breaks-down-why-verstappen-was-left-trailing-in-hadjars-wake) — GPblog｜要確認｜2026-12-05T19:01:00+00:00 UTC｜feed_published
-- [Red Bull, Hadjar &#8216;inarrestabile&#8217; secondo Verstappen. Il francese dopo la pole: &#8220;Pensavo di non riuscirci più quest&#8217;anno&#8221;](https://autoracer.it/red-bull-pole-position-hadjar-verstappen-gp-abu-dhabi) — AutoRacer｜要確認｜2026-12-06T07:08:23+00:00 UTC｜article_metadata

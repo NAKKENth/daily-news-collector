@@ -1,6 +1,7 @@
-# motorsport | 2026-12-07 JST | 2026-12-08T07:39:07+00:00 | 候補のみ
+# motorsport | 2026-12-07 JST | 2026-12-08T13:36:14+00:00 | 候補のみ
 ## direct (119)
 ### F1
+C0381 Ufficiale: Mike Krack lascia l’Aston Martin dopo cinque anni | FormulaPassion | 12/07 21:25 feed_published | https://www.formulapassion.it/f1/f1-news/ufficiale-mike-krack-lascia-aston-martin-dopo-cinque-anni
 C0161 Vasseur sul futuro: “P2 accettabile ma l’obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte” | AutoRacer | 12/07 00:59 article_metadata | https://autoracer.it/vasseur-gara-abu-dhabi-bilancio-stagione-f1-2026-ferrari-obiettivi-2027
 C0078 Vasseur: “Secondo posto non è sufficiente, ma abbiamo fatto il 40% di punti in più. Io mi sento forte” | FormulaPassion | 12/07 00:49 feed_published | https://www.formulapassion.it/f1/f1-news/vasseur-secondo-posto-non-e-sufficiente-ma-abbiamo-fatto-il-40-di-punti-in-piu-io-mi-sento-forte
 C0077 Verstappen e le lacrime: “Settimana troppo intensa, Piastri o si spostava o finiva nel muro” | FormulaPassion | 12/07 01:00 feed_published | https://www.formulapassion.it/f1/f1-news/verstappen-piastri-o-si-spostava-o-finiva-nel-muro-lacrime-gp-abu-dhabi
@@ -330,5 +331,3 @@ C0444 48 Dakar - Trucks 2026 | eWRC-results.com | 12/07 03:15 discovery_index | 
 C0256 48 Dakar - Trucks 2026 | eWRC-results.com | 12/07 06:32 discovery_index | 見出し検索
 C0501 48 Dakar - Trucks 2026 | eWRC-results.com | 12/07 14:41 discovery_index | 見出し検索
 C0445 48 Dakar - Trucks 2026 | eWRC-results.com | 12/07 14:49 discovery_index | 見出し検索
-C0253 Macík Martin jun. / Tomášek František / Švanda David | 48 Dakar - Trucks 2026 | eWRC-results.com | 12/07 00:12 discovery_index | 見出し検索
-C0489 Riva Mattia | 48 Dakar - Bikes 2026 | eWRC-results.com | 12/07 10:37 discovery_index | 見出し検索

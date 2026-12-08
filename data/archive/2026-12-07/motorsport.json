@@ -1832,9 +1832,9 @@
       "description": "Ferrari ancora quarta forza ad Abu Dhabi: il difficile sarà distinguere i problemi del motore da quelli del telaio",
       "published_utc": "2026-12-06T17:34:12+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1842,11 +1842,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-ferrari-quando-motore-sacrifica-telaio",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T17:34:12+00:00",
           "title": "Ferrari: quando il motore sacrifica il telaio"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T17:34:12+00:00",
+      "article_modified_raw": "2026-12-06T17:34:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ab608b0f4e58c201998344e8",
@@ -1962,9 +1966,9 @@
       "description": "Verstappen e la Red Bull vincono una gara di guida e strategia, mentre Antonelli conclude una stagione da antologia",
       "published_utc": "2026-12-06T16:50:24+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1972,11 +1976,15 @@
           "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-due-capolavori-verstappen-antonelli",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T16:50:24+00:00",
           "title": "I due capolavori di Verstappen e Antonelli"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:50:24+00:00",
+      "article_modified_raw": "2026-12-06T16:59:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5fa394797a69281079794755",
@@ -9042,12 +9050,12 @@
       "url": "https://www.dailysportscar.com/2026/12/07/porsche-night-of-champions-notebook.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "The two ‘Hero’ cars posed for the guests to enjoy at Weissach on Saturday night were an incoming ‘Gen 4’ Porsche 975 RSE Formula E car and the 2026 Crowdstrike 24 Hours of Spa-winning Porsche 911 GT3R from Lionspeed, preserved in all of it’s post 24 hour race filthiness! Behind the two posed cars was […] The post Porsche Night Of Champions Notebook",
+      "description": "Porsche Night Of Champions Notebook | The most emotional moments from the evening, though, came with the special recognition of 2025 winner Loek Hartog",
       "published_utc": "2026-12-07T14:56:12+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9055,11 +9063,15 @@
           "url": "https://www.dailysportscar.com/2026/12/07/porsche-night-of-champions-notebook.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:56:12+00:00",
           "title": "Porsche Night Of Champions Notebook"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T15:56:12+01:00",
+      "article_modified_raw": "2026-12-08T09:02:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "08129f93b6be86b64a1dc508",
@@ -9990,12 +10002,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/tesla-spacex-fusione-mancato-accordo-musk",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Le due aziende non sono riuscite a trovare un accordo sui termini, inclusa la valutazione. Sfumano quindi i piani di Musk",
+      "description": "Tesla e SpaceX hanno interrotto le trattative dopo che non sono riuscite a trovare un accordo sui termini, inclusa la valutazione",
       "published_utc": "2026-12-07T14:45:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10003,11 +10015,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/tesla-spacex-fusione-mancato-accordo-musk",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:45:00+00:00",
           "title": "Tesla e SpaceX interrompono le trattative per una fusione"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:45:00+00:00",
+      "article_modified_raw": "2026-12-07T14:45:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "98de0c22d57aede2ddcb929d",
@@ -10120,12 +10136,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/mirafiori-produzione-stellantis-cassa-integrazione",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "I sindacati: \"Gli annunci fatti dai vertici sulle fantomatiche 90.000 vetture per il nuovo anno sono uno scherzo di cattivo gusto\"",
+      "description": "Da inizio gennaio la produzione a Mirafiori sarà organizzata su un solo turno e che non saranno confermati i contratti degli interinali",
       "published_utc": "2026-12-07T12:45:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10133,11 +10149,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/mirafiori-produzione-stellantis-cassa-integrazione",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T12:45:00+00:00",
           "title": "Cassa integrazione a volontà: Mirafiori non si sblocca"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T12:45:00+00:00",
+      "article_modified_raw": "2026-12-07T12:47:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3d79e625cefe3419628f77ab",
@@ -10227,9 +10247,9 @@
       "description": "Un volume essenziale per gli appassionati del Cavallino, mantiene lo spirito del catalogo e del documento della collana storica di Acerbi, ma con una nuova impostazione più agile e ricca di immagini",
       "published_utc": "2026-12-07T11:25:11+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10237,11 +10257,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/tutto-ferrari-si-sdoppia-il-nuovo-volume-dedicato-alle-sole-vetture-stradali",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T11:25:11+00:00",
           "title": "Tutto Ferrari si sdoppia: nuovo libro dedicato alle sole vetture stradali"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T11:25:11+00:00",
+      "article_modified_raw": "2026-12-07T11:25:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8c1e450ad733088449f9a11b",
@@ -10276,12 +10300,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/stellantis-enel-tariffa-agevolata-ricarica-elettrica-costi",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Enel e Stellantis hanno presentato una nuova offerta per i clienti che scelgono uno dei veicoli dei marchi Stellantis aderenti. Attivando tramite l’app Enel On Your Way un abbonamento mensile da 4,99 euro, si può infatti ricaricare a 0,47 euro per kWh. Secondo quanto comunicato dal gruppo italo-francese, si può arrivare fino al 40% di...",
+      "description": "L'accordo tra Stellantis ed Enel prevede un nuovo abbonamento mensile da 4,99 euro per ricaricare a soli 0,47 €/kWh",
       "published_utc": "2026-12-07T10:45:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10289,11 +10313,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/stellantis-enel-tariffa-agevolata-ricarica-elettrica-costi",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T10:45:00+00:00",
           "title": "Ricarica elettrica, tariffa agevolata da Enel e Stellantis"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T10:45:00+00:00",
+      "article_modified_raw": "2026-12-07T10:45:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3833bc55b423e1b5f201ccbc",
@@ -10417,9 +10445,9 @@
       "description": "Red Bull's strategy meant Mercedes could not release Kimi Antonelli immediately after his first pit-stop was completed at the Abu Dhabi Grand Prix.",
       "published_utc": "2026-12-07T13:00:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10427,11 +10455,15 @@
           "url": "https://racingnews365.com/red-bull-remain-coy-over-true-intentions-as-mercedes-suffer-costly-delay",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T13:00:00+00:00",
           "title": "Red Bull remain coy over true intentions as Mercedes suffer costly delay"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:00:00+01:00",
+      "article_modified_raw": "2026-12-07T18:32:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b4b8e6a0d0f62f8728d37b96",
@@ -10623,9 +10655,9 @@
       "description": "Ayumu Iwasa was the face of the Honda driving programme in Japanese motorsport - but is set to move to Toyota in 2027.",
       "published_utc": "2026-12-07T07:33:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10633,11 +10665,15 @@
           "url": "https://racingnews365.com/red-bull-backed-champion-driver-makes-surprise-defection-to-major-rivals",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T07:33:00+00:00",
           "title": "Red Bull-backed champion driver makes shock defection to major rival"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T08:33:00+01:00",
+      "article_modified_raw": "2026-12-07T11:12:55+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e014f3440ab6eb77841ac8a1",
@@ -13388,6 +13424,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T10:26:23+00:00",
           "title": "Godart Joël - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "99b0da3bd626d9b8e07426db",
+      "topic": "F1",
+      "title": "McLaren boss Andrea Stella reveals how Gianpiero Lambiase's 'championship experience' will be used following Red Bull exit - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTllYNmgzVGRmcHVhV1hCMVc3V1k1bTJ6TVoydU9SYWNjVkZwby1FclZPaWhyd0NZVE13emtfb1ROai14NXRfa0pSeDhpNkd6OEZDdE43OGpaNkpTTVUtcDhrdll3b2EzeTdDSWtHS3pfTnd0TkhqU0QySWhlRnFnbWxJb1ZrMGZyMWVvVG9US1ljdDBteEZBdGZnZXhSbWhXY3dPdW13b2Q4b3FFb0hHdl9qaS1LX25vWjZUQmVISjlyNlZQeHJ3dmdlUnN5TkUyb2N3TmFuYi12bnZ2aXRPdEZZbkxRSW9BTldTSUtLSUdVWkhv?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "McLaren boss Andrea Stella reveals how Gianpiero Lambiase's 'championship experience' will be used following Red Bull exit Sky Sports",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTllYNmgzVGRmcHVhV1hCMVc3V1k1bTJ6TVoydU9SYWNjVkZwby1FclZPaWhyd0NZVE13emtfb1ROai14NXRfa0pSeDhpNkd6OEZDdE43OGpaNkpTTVUtcDhrdll3b2EzeTdDSWtHS3pfTnd0TkhqU0QySWhlRnFnbWxJb1ZrMGZyMWVvVG9US1ljdDBteEZBdGZnZXhSbWhXY3dPdW13b2Q4b3FFb0hHdl9qaS1LX25vWjZUQmVISjlyNlZQeHJ3dmdlUnN5TkUyb2N3TmFuYi12bnZ2aXRPdEZZbkxRSW9BTldTSUtLSUdVWkhv?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "McLaren boss Andrea Stella reveals how Gianpiero Lambiase's 'championship experience' will be used following Red Bull exit - Sky Sports"
         }
       ]
     }

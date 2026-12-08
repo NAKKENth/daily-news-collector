@@ -4,6 +4,72 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "01333c533ef1a86cf3b8a795",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-sky-sports-f1",
+      "source": "Sky Sports F1",
+      "source_role": "specialist",
+      "title": "Watch Sky Sports F1's funniest moments of 2026! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2o2SldNWi03V0dIaXYyRzBxMC1fdnp4RnF3Ym9GclJvM3dPWHFQUTQ4NVA3V2hXWlR3cFpLcVRVZnJjWVhGNVVvVDNlTWh2YklmUkNmTC1nTlNETk9HVXVUUnJnU05yYnExdFk2Tk90eXExSGlfR3hEYjBLcC1id2NwcjRNRG96UEdj?oc=5",
+      "publisher": "Sky Sports",
+      "description": "Watch Sky Sports F1's funniest moments of 2026! Sky Sports",
+      "published_utc": "2026-12-06T08:00:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-08T13:36:14+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2o2SldNWi03V0dIaXYyRzBxMC1fdnp4RnF3Ym9GclJvM3dPWHFQUTQ4NVA3V2hXWlR3cFpLcVRVZnJjWVhGNVVvVDNlTWh2YklmUkNmTC1nTlNETk9HVXVUUnJnU05yYnExdFk2Tk90eXExSGlfR3hEYjBLcC1id2NwcjRNRG96UEdj?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T08:00:00+00:00",
+          "title": "Watch Sky Sports F1's funniest moments of 2026! - Sky Sports"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T13:36:14+00:00"
+    },
+    {
+      "id": "ed75bd233cd54c51b57fb462",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-sky-sports-f1",
+      "source": "Sky Sports F1",
+      "source_role": "specialist",
+      "title": "F1 Championship Standings Drivers & Teams - 2026 Season - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SRjc2NE8tZ0xlSk1JMUkyTHFlM0dHRlN6NGNJQ1JwS2xsQTNsQWJFd05NdkVxMUhfLVBSMlFVVG9PQVNvS3dBNVByUFVMaFk?oc=5",
+      "publisher": "Sky Sports",
+      "description": "F1 Championship Standings Drivers & Teams - 2026 Season Sky Sports",
+      "published_utc": "2026-12-06T08:00:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-02T14:33:23+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SRjc2NE8tZ0xlSk1JMUkyTHFlM0dHRlN6NGNJQ1JwS2xsQTNsQWJFd05NdkVxMUhfLVBSMlFVVG9PQVNvS3dBNVByUFVMaFk?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T08:00:00+00:00",
+          "title": "F1 Championship Standings Drivers & Teams - 2026 Season - Sky Sports"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T13:36:14+00:00"
+    },
+    {
       "id": "3b718de2aeeb234734073038",
       "group_name": "motorsport",
       "topic": "F1",
@@ -383,7 +449,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T01:36:07+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -416,7 +482,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T01:36:07+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -449,7 +515,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-05T13:23:41+00:00",
-      "last_seen_utc": "2026-12-08T01:36:07+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "priority",
@@ -746,7 +812,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T01:36:07+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "priority",
@@ -762,6 +828,39 @@
         }
       ],
       "recovered_at_utc": "2026-12-07T19:47:22+00:00"
+    },
+    {
+      "id": "c339d50a3b93ac39c5996281",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-sky-sports-f1",
+      "source": "Sky Sports F1",
+      "source_role": "specialist",
+      "title": "Abu Dhabi GP: Gabriel Bortoleto rages as he red flags Q2! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUl5Z0hGN09JVk01LWpQa3NldHVUVGo4bENBaF9YbjlOVXB2ZkRmRzhvejd4MnJ6Z2FyMEM3Z2Z4QnE0Y3YwUC01a1lmVC1VX1lVZkhLX2t1cXJheUN4NkVTVkVSMTMxSDVKclI4WkxFamVBcXJrRnE0ci1CRi1oTkFDa0diS3VPMU81ZXUxdXZYc0ZvOGVEbzFoeEV6am1P?oc=5",
+      "publisher": "Sky Sports",
+      "description": "Abu Dhabi GP: Gabriel Bortoleto rages as he red flags Q2! Sky Sports",
+      "published_utc": "2026-12-05T14:42:23+00:00",
+      "date_jst": "2026-12-05",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-08T13:36:14+00:00",
+      "last_seen_utc": "2026-12-08T13:36:14+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUl5Z0hGN09JVk01LWpQa3NldHVUVGo4bENBaF9YbjlOVXB2ZkRmRzhvejd4MnJ6Z2FyMEM3Z2Z4QnE0Y3YwUC01a1lmVC1VX1lVZkhLX2t1cXJheUN4NkVTVkVSMTMxSDVKclI4WkxFamVBcXJrRnE0ci1CRi1oTkFDa0diS3VPMU81ZXUxdXZYc0ZvOGVEbzFoeEV6am1P?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T14:42:23+00:00",
+          "title": "Abu Dhabi GP: Gabriel Bortoleto rages as he red flags Q2! - Sky Sports"
+        }
+      ],
+      "recovered_at_utc": "2026-12-08T13:36:14+00:00"
     },
     {
       "id": "85e748c23a4a33a6dfcb02eb",
@@ -8315,39 +8414,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-11-30T03:15:00+00:00",
           "title": "【写真4】ファビオ・クアルタラロ - autosport web"
-        }
-      ],
-      "recovered_at_utc": "2026-12-02T14:33:23+00:00"
-    },
-    {
-      "id": "ed75bd233cd54c51b57fb462",
-      "group_name": "motorsport",
-      "topic": "F1",
-      "source_id": "motorsport-sky-sports-f1",
-      "source": "Sky Sports F1",
-      "source_role": "specialist",
-      "title": "F1 Championship Standings Drivers & Teams - 2026 Season - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SRjc2NE8tZ0xlSk1JMUkyTHFlM0dHRlN6NGNJQ1JwS2xsQTNsQWJFd05NdkVxMUhfLVBSMlFVVG9PQVNvS3dBNVByUFVMaFk?oc=5",
-      "publisher": "Sky Sports",
-      "description": "F1 Championship Standings Drivers & Teams - 2026 Season Sky Sports",
-      "published_utc": "2026-11-30T08:00:00+00:00",
-      "date_jst": "2026-11-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-02T14:33:23+00:00",
-      "last_seen_utc": "2026-12-04T02:36:51+00:00",
-      "group": "motorsport",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SRjc2NE8tZ0xlSk1JMUkyTHFlM0dHRlN6NGNJQ1JwS2xsQTNsQWJFd05NdkVxMUhfLVBSMlFVVG9PQVNvS3dBNVByUFVMaFk?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-11-30T08:00:00+00:00",
-          "title": "F1 Championship Standings Drivers & Teams - 2026 Season - Sky Sports"
         }
       ],
       "recovered_at_utc": "2026-12-02T14:33:23+00:00"

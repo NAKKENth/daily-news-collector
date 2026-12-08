@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "9322a265e25e254a248cb5ea",
+      "topic": "ai",
+      "title": "Export your Claude data | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVUQ5c3NaWnRjQWFtQ0ZiemFRbExjN1lieDl1X1cwZDAyNWN6cnM0Rm5NZzViTXdKMHEtcml4WkNxZWhzVVkwejFaanFVUHJTZEVqcldaU3RXby1mZGY1TDdPU010bTg5MzAta0RnVzBkVUpVY2lVblFR?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Export your Claude data | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-06T20:20:35+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVUQ5c3NaWnRjQWFtQ0ZiemFRbExjN1lieDl1X1cwZDAyNWN6cnM0Rm5NZzViTXdKMHEtcml4WkNxZWhzVVkwejFaanFVUHJTZEVqcldaU3RXby1mZGY1TDdPU010bTg5MzAta0RnVzBkVUpVY2lVblFR?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T20:20:35+00:00",
+          "title": "Export your Claude data | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "efcbe4f0fc778b9a07afe8f2",
       "topic": "pc",
       "title": "Community Forums - AMD",
@@ -172,7 +198,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134114.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに申し込むと、500円分 […]",
+      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに...",
       "published_utc": "2026-12-06T15:48:27+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -189,7 +215,11 @@
           "published_utc": "2026-12-06T15:48:27+00:00",
           "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/07",
+      "article_modified_raw": "2026/12/07",
+      "enrichment": "url_only"
     },
     {
       "id": "cb1a998b169f5a15f88b6325",
@@ -804,12 +834,12 @@
       "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last week, we set out to find the fan-favorite phones of 2026 in three categories: flagship, foldable and compact. Round 1 of voting is complete and we have the Top 3 models for each category – now you have to vote one more time to determine the ultimate winners. Here are the three hopefuls for each category – vote for the one that you think is the",
+      "description": "We asked you to pick the three best phones of the year in three categories: flagship, foldable and compact. Now it's time to vote for the ultimate winners.",
       "published_utc": "2026-12-06T18:21:02+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -817,11 +847,15 @@
           "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T18:21:02+00:00",
           "title": "Vote on your favorite phone of 2026: final round"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T19:21:02+01:00",
+      "article_modified_raw": "2026-12-06T19:21:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c35787b0caeec33b197b509e",
@@ -830,12 +864,12 @@
       "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed. The phone is said to be launching globally in Blue, Black, and Silver. As usual, color availability may vary b",
+      "description": "One of the names doesn't quite match the 4G version. Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed...",
       "published_utc": "2026-12-06T15:16:03+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -843,11 +877,15 @@
           "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-06T15:16:03+00:00",
           "title": "Samsung Galaxy A18 5G to launch in three familiar colors"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-06T16:16:03+01:00",
+      "article_modified_raw": "2026-12-06T16:16:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4de7c5ea2ff6a28345a0c7a5",
@@ -1170,7 +1208,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-133160.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Epic Games Storeにて、『Strange Antiquities』が無料配布されています。 [shudoxxx] Strange Antiquities 『Strange Antiquities』はオカルト […]",
+      "description": "Epic Games Storeにて、『Strange Antiquities』が無料配布されています。 Strange Antiquities 『Strange Antiquities』はオカルト...",
       "published_utc": "2026-12-06T15:03:44+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -1187,7 +1225,11 @@
           "published_utc": "2026-12-06T15:03:44+00:00",
           "title": "Epic Games Storeにて『Strange Antiquities』が無料配布中。2026年12月11日AM1時まで"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/07",
+      "article_modified_raw": "2026/12/07",
+      "enrichment": "url_only"
     },
     {
       "id": "973983c35cce33d0ed256d94",
@@ -2320,12 +2362,12 @@
       "url": "https://www.computerbase.de/news/tablets/kindle-scribe-firmware-5-20-3-organisiert-dokumente-und-glaettet-markierengen.100697",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Mit Firmware 5.20.3 glättet der Kindle Scribe handgezeichnete Markierungen in PDFs. Auf den Scribe-Modellen von 2022 und 2024 lassen sich zudem Bücher, Dokumente und Notizbücher nun in einem gemeinsamen Arbeitsbereich organisieren. Zugleich kündigt Amazon für seine E-Notes eine Diktierfunktion an, die auch offline arbeitet.",
+      "description": "Der Kindle Scribe glättet ab sofort händische Markierungen in PDFs und Inhalte lassen sich in einem gemeinsamen Arbeitsbereich organisieren.",
       "published_utc": "2026-12-07T06:25:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2333,11 +2375,15 @@
           "url": "https://www.computerbase.de/news/tablets/kindle-scribe-firmware-5-20-3-organisiert-dokumente-und-glaettet-markierengen.100697",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T06:25:00+00:00",
           "title": "Kindle Scribe: Neue Firmware orga­ni­siert besser und glättet Markierun­gen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T07:25:00+01:00",
+      "article_modified_raw": "2026-12-07T07:25:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cf83006e35980ce2c13166c1",
@@ -4016,12 +4062,12 @@
       "url": "https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stunden-lahm.100700",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "LG Energy Solution hat nach einem Cyberangriff seine Netzwerksysteme abgeschaltet und die Batterieproduktion weltweit gestoppt. Nach Sicherheitsprüfungen arbeiten einige Werke wieder, andere sollen schrittweise folgen. Der IT-Dienstleister LG CNS untersucht Hinweise auf Eindringversuche bei mehreren Unternehmen der LG-Gruppe.",
+      "description": "LG Energy Solution hat nach einem Cyberangriff seine Netzwerksysteme abgeschaltet und die Batterieproduktion weltweit gestoppt.",
       "published_utc": "2026-12-07T10:45:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4029,11 +4075,15 @@
           "url": "https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stunden-lahm.100700",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T10:45:00+00:00",
           "title": "LG Energy Solution: Cyberangriff legt Batteriepro­duk­tion weltweit für Stunden lahm"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T11:45:00+01:00",
+      "article_modified_raw": "2026-12-07T11:45:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c4645dc4964171e07eccb31d",
@@ -4102,12 +4152,12 @@
       "url": "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Oppo's latest flagship smartphones are the Find X10 and the Find X10 Pro Max, which launched back in September. The company is obviously already working on their successors, and a tipster over on Weibo has some interesting information about the upcoming lineup's name. You may have been expecting the Find X11, but apparently it will be the Find X20 ",
+      "description": "That is if a new rumor on the matter turns out to be correct. Oppo's latest flagship smartphones are the Find X10 and the Find X10 Pro Max, which launched...",
       "published_utc": "2026-12-07T13:02:02+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4115,25 +4165,29 @@
           "url": "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T13:02:02+00:00",
           "title": "Oppo tipped to bring a surprise with next flagship lineup naming"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T14:02:02+01:00",
+      "article_modified_raw": "2026-12-07T14:02:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6c5d5d942a4f6701949ad98b",
       "topic": "smartphones",
-      "title": "Motorola Razr Flex 27 leaks in new set of images",
+      "title": "Motorola Razr Flex 27 leaks in new set of images ",
       "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "The Razr Flex is Motorola’s upcoming wide-foldable and it’s been the subject of plenty of leaks over the past month. We now have additional official-looking images of the device shared by Evan Blass which give us a detailed 360 look of the device. Motorola Razr Flex 27 (source: Evan Blass) According to Blass, the device will launch as the Razr Flex",
+      "description": "It's expected to launch in early January. The Razr Flex is Motorola’s upcoming wide-foldable and it’s been the subject of plenty of leaks over the past...",
       "published_utc": "2026-12-07T12:00:02+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4141,11 +4195,15 @@
           "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T12:00:02+00:00",
-          "title": "Motorola Razr Flex 27 leaks in new set of images"
+          "title": "Motorola Razr Flex 27 leaks in new set of images "
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T13:00:02+01:00",
+      "article_modified_raw": "2026-12-07T13:00:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d538fd718bbe7bd57f4ccf96",
@@ -4176,16 +4234,16 @@
     {
       "id": "ec2f65dda8a9d219b9b6d422",
       "topic": "smartphones",
-      "title": "Here's your first look at the upcoming vivo S70 lineup",
+      "title": "Here&#039;s your first look at the upcoming vivo S70 lineup",
       "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last week, vivo confirmed that it would unveil the S70 series in China on December 14, but didn't show the phones' designs. Now, the company has shared the first official look at the lineup. vivo shared a video and a few images on Weibo, offering a first look at one of the models in the lineup. The S70 series is also available for pre-order through",
+      "description": "The lineup will include the base vivo S70 and a S70 Flagship edition. Last week, vivo confirmed that it would unveil the S70 series in China on December...",
       "published_utc": "2026-12-07T09:05:02+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4193,11 +4251,15 @@
           "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:05:02+00:00",
-          "title": "Here's your first look at the upcoming vivo S70 lineup"
+          "title": "Here&#039;s your first look at the upcoming vivo S70 lineup"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T10:05:02+01:00",
+      "article_modified_raw": "2026-12-07T10:05:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "09659f8e7a32106707ba214c",
@@ -4616,11 +4678,11 @@
     {
       "id": "9a56c4dd8339f80270a5248c",
       "topic": "pc",
-      "title": "Pirataria ajuda filmes na estreia? Estudo propõe a Hollywood publicar torrents falsos",
+      "title": "Pirataria ajuda filmes na estreia? Estudo propõe a Hollywood publicar torrents falsos | TugaTech",
       "url": "https://tugatech.com.pt/t95716-pirataria-ajuda-filmes-na-estreia-estudo-propoe-a-hollywood-publicar-torrents-falsos",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Cópias pirata de alta qualidade surgem associadas a maiores receitas de bilheteira na semana de estreia de um filme, mas o efeito inverte-se logo nas semanas seguintes. O estudo académico revisto por pares, noticiado pelo TorrentFreak, propõe mesmo que os estúdios publiquem torrents falsos para proteger as vendas.",
+      "description": "Cópias pirata de alta qualidade surgem associadas a maiores receitas de bilheteira na semana de estreia de um filme, mas o efeito inverte-se logo nas semanas se",
       "published_utc": "2026-12-07T09:31:09+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -4635,18 +4697,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-07T09:31:09+00:00",
-          "title": "Pirataria ajuda filmes na estreia? Estudo propõe a Hollywood publicar torrents falsos"
+          "title": "Pirataria ajuda filmes na estreia? Estudo propõe a Hollywood publicar torrents falsos | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "8c52dfc125444d4f2227c8a1",
       "topic": "pc",
-      "title": "O PC reinicia sozinho? Como confirmar se a fonte de alimentação está a falhar",
+      "title": "O PC reinicia sozinho? Como confirmar se a fonte de alimentação está a falhar | TugaTech",
       "url": "https://tugatech.com.pt/t95715-o-pc-reinicia-sozinho-como-confirmar-se-a-fonte-de-alimentacao-esta-a-falhar",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Existem quatro métodos práticos para confirmar se a fonte de alimentação do computador está a falhar, desde um simples clipe de papel até um multímetro ou testador dedicado. Como o componente alimenta todo o sistema, reinícios aleatórios ou falhas de arranque confundem-se facilmente com memória RAM avariada ou sobreaquecimento do processador e da p",
+      "description": "Existem quatro métodos práticos para confirmar se a fonte de alimentação do computador está a falhar, desde um simples clipe de papel até um multímetro ou testa",
       "published_utc": "2026-12-07T09:12:06+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -4661,18 +4727,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-07T09:12:06+00:00",
-          "title": "O PC reinicia sozinho? Como confirmar se a fonte de alimentação está a falhar"
+          "title": "O PC reinicia sozinho? Como confirmar se a fonte de alimentação está a falhar | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "a2f8ed16006b12b5aa86dc8e",
       "topic": "pc",
-      "title": "Honeypot ArtexPot vira o feitiço contra a IA ARTEX e invade o ambiente dos atacantes",
+      "title": "Honeypot ArtexPot vira o feitiço contra a IA ARTEX e invade o ambiente dos atacantes | TugaTech",
       "url": "https://tugatech.com.pt/t95714-honeypot-artexpot-vira-o-feitico-contra-a-ia-artex-e-invade-o-ambiente-dos-atacantes",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O honeypot open-source ArtexPot contra-ataca a plataforma ARTEX 0.3.15 e executa código remoto com privilégios de root em menos de três minutos em média, com o caso mais rápido nos 27 segundos. A NebuSec criou o sistema após descobrir três falhas que comprometem o ambiente atacante sem os agentes detetarem a intrusão.",
+      "description": "O honeypot open-source ArtexPot contra-ataca a plataforma ARTEX 0.3.15 e executa código remoto com privilégios de root em menos de três minutos em média, com o",
       "published_utc": "2026-12-07T09:10:10+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "source_feed_published",
@@ -4687,9 +4757,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-07T09:10:10+00:00",
-          "title": "Honeypot ArtexPot vira o feitiço contra a IA ARTEX e invade o ambiente dos atacantes"
+          "title": "Honeypot ArtexPot vira o feitiço contra a IA ARTEX e invade o ambiente dos atacantes | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0a0921f3cb7333d1a262304c",
@@ -5692,12 +5766,12 @@
       "url": "https://www.gsmarena.com/the_budget_itel_a300_offers_dual_screens_and_a_7000mah_battery-news-75800.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "itel unveiled the A300C in September and is now expanding the lineup with the introduction of the A300+ in India. The budget smartphone features dual displays and packs a 7,000mAh battery. The itel A300+ is priced at INR 12,999 and is available for purchase via offline retailers in the country. It is offered in Cherry Red and Midnight Black colorwa",
+      "description": "It’s powered by the MediaTek Helio G81 chipset. itel unveiled the A300C in September and is now expanding the lineup with the introduction of the A300+ in...",
       "published_utc": "2026-12-07T14:03:02+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5705,11 +5779,15 @@
           "url": "https://www.gsmarena.com/the_budget_itel_a300_offers_dual_screens_and_a_7000mah_battery-news-75800.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T14:03:02+00:00",
           "title": "The budget itel A300+ offers dual screens and a 7,000mAh battery"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T15:03:02+01:00",
+      "article_modified_raw": "2026-12-07T15:03:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "832670a90e3117ed23d89c29",
@@ -6510,16 +6588,16 @@
     {
       "id": "6f806b29b2897771ead170d5",
       "topic": "smartphones",
-      "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
+      "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に　モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "JR東日本が「Suicaのペンギン」の卒業に伴う特別なグリーティングイベントと、イベントに合わせた旅行列車を運行する。その影で、Suicaカードからペンギンがいなくなる日が近づいている。",
       "published_utc": "2026-12-07T09:15:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6527,25 +6605,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T09:15:00+00:00",
-          "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か"
+          "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に　モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T18:15:00+09:00",
+      "article_modified_raw": "2026-12-07T18:16:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0d267e1e05dbf3bf022f52e2",
       "topic": "smartphones",
-      "title": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」 変わる自作PCのトレンドと100万円切りGB10スパコン登場",
+      "title": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」　変わる自作PCのトレンドと100万円切りGB10スパコン登場：古田雄介の「アキバPickUp！」（1/4 ページ）",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "長らく続くPCパーツの値上がりと供給不安は、自作PCのトレンドにも影響を与えたようだ。新製品では、スケルトン＆ウェーブなゲーミングキーボードや10年以上使えるポテンシャルを持つサーマルパッド、「NVIDIA GB10」搭載の100万円切りスパコンなどが登場している。",
       "published_utc": "2026-12-07T07:00:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6553,25 +6635,29 @@
           "url": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T07:00:00+00:00",
-          "title": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」 変わる自作PCのトレンドと100万円切りGB10スパコン登場"
+          "title": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」　変わる自作PCのトレンドと100万円切りGB10スパコン登場：古田雄介の「アキバPickUp！」（1/4 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T16:00:00+09:00",
+      "article_modified_raw": "2026-12-07T16:01:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e21a90e265ca0c0663b58128",
       "topic": "smartphones",
-      "title": "「Galaxy Z Flip8」を試して分かった“閉じたまま”の実力 Fold8ユーザーが感じた小ささの魅力と意外な弱点",
+      "title": "「Galaxy Z Flip8」を試して分かった“閉じたまま”の実力　Fold8ユーザーが感じた小ささの魅力と意外な弱点（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news049.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "サムスン電子の縦折りスマートフォン「Galaxy Z Flip8」を、横折りの「Galaxy Z Fold8」を使っている筆者が1週間ほど試した。閉じたまま使えるアプリが増えたカバーディスプレイの使い勝手と、Fold8との違いを中心にチェックする。",
       "published_utc": "2026-12-07T03:30:00+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6579,11 +6665,15 @@
           "url": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news049.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T03:30:00+00:00",
-          "title": "「Galaxy Z Flip8」を試して分かった“閉じたまま”の実力 Fold8ユーザーが感じた小ささの魅力と意外な弱点"
+          "title": "「Galaxy Z Flip8」を試して分かった“閉じたまま”の実力　Fold8ユーザーが感じた小ささの魅力と意外な弱点（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T12:30:00+09:00",
+      "article_modified_raw": "2026-12-07T12:35:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dead14b5f1c20e01cc7e7580",
@@ -6648,16 +6738,16 @@
     {
       "id": "4e7a1455c6355f6aa25493e6",
       "topic": "smartphones",
-      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
       "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "GoogleとMozillaは、AIによる暗号解析研究の進展を受け、Webブラウザ「Chrome」と「Firefox」の耐量子暗号（PQC）への移行を加速する方針を発表した。Googleは2027年3月15日以降、暗号規格「P-256」を使う認証局（CA）の証明書をChromeで信頼しない方針で、両社とも新証明書「MTC」の導入を進める。",
-      "published_utc": "2026-12-06T22:56:00+00:00",
+      "published_utc": "2026-12-06T22:56:22+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6665,11 +6755,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-06T22:56:00+00:00",
-          "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-06T22:56:22+00:00",
+          "title": "GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T07:56:22+09:00",
+      "article_modified_raw": "2026-12-07T07:56:22+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80d14eafc0a578f53b540a47",
@@ -7386,12 +7480,12 @@
       "url": "https://wccftech.com/windows-11-will-finally-tell-you-which-app-is-preventing-you-from-deleting-a-folder-putting-an-end-to-years-of-guesswork",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Microsoft is finally addressing yet another longstanding annoyance in Windows 11. The operating system's File Explorer will soon be able to identify which application is preventing users from deleting, moving, or renaming a folder, potentially saving them from having to restart their PCs to perform an otherwise trivial operation. Windows 11's File ",
+      "description": "Windows 11 File Explorer will finally identify which app is preventing users from deleting, moving, or renaming a folder, addressing a longstanding annoyance.",
       "published_utc": "2026-12-07T11:02:52+00:00",
       "date_jst": "2026-12-07",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7399,11 +7493,15 @@
           "url": "https://wccftech.com/windows-11-will-finally-tell-you-which-app-is-preventing-you-from-deleting-a-folder-putting-an-end-to-years-of-guesswork",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T11:02:52+00:00",
           "title": "Windows 11 Will Finally Tell You Which App Is Preventing You From Deleting A Folder, Putting An End To Years Of Guesswork"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T11:02:52+00:00",
+      "article_modified_raw": "2026-12-07T11:02:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fc21c76ead40199671f07f4e",
@@ -11072,6 +11170,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T06:33:53+00:00",
           "title": "MiniMax-M4 vs Nova 2.0 Pro Preview - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2f9ab75d31edd735ff3075fe",
+      "topic": "ai",
+      "title": "Export your organization's data | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ0thNTVpTlM0TGp2TnRoS3A0VnkzYXRjVkF0bmwzMldtcnA3OUlYcXd6dEdsMkZnWXRCT3VRMVoweWh6NHFpWW1JRl96UWZaT1JIUVJUU3VxV09RaXYtUFhteXBaalFzSnkwaWxlTF8zcEw3WXZXNUhocW1XeDNWQ0NfZm1xZw?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Export your organization's data | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-06T20:21:49+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ0thNTVpTlM0TGp2TnRoS3A0VnkzYXRjVkF0bmwzMldtcnA3OUlYcXd6dEdsMkZnWXRCT3VRMVoweWh6NHFpWW1JRl96UWZaT1JIUVJUU3VxV09RaXYtUFhteXBaalFzSnkwaWxlTF8zcEw3WXZXNUhocW1XeDNWQ0NfZm1xZw?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T20:21:49+00:00",
+          "title": "Export your organization's data | Claude Help Center - Claude Help Center"
         }
       ]
     }

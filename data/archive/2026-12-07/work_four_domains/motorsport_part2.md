@@ -1,6 +1,7 @@
-# motorsport | 2026-12-07 JST | 2026-12-08T07:39:07+00:00 | 候補のみ
+# motorsport | 2026-12-07 JST | 2026-12-08T13:36:14+00:00 | 候補のみ
 ## direct (120)
 ### F1
+C0383 Tutto Ferrari si sdoppia: nuovo libro dedicato alle sole vetture stradali | FormulaPassion | 12/07 20:25 article_metadata | https://www.formulapassion.it/auto/auto-news/tutto-ferrari-si-sdoppia-il-nuovo-volume-dedicato-alle-sole-vetture-stradali
 C0068 Ufficiale, Norris penalizzato: McLaren perde il podio nei Costruttori | FormulaPassion | 12/07 03:07 feed_published | https://www.formulapassion.it/f1/f1-news/ufficiale-norris-penalizzato-mclaren-perde-il-podio-nei-costruttori-abu-dhabi
 C0381 Ufficiale: Mike Krack lascia l’Aston Martin dopo cinque anni | FormulaPassion | 12/07 21:25 feed_published | https://www.formulapassion.it/f1/f1-news/ufficiale-mike-krack-lascia-aston-martin-dopo-cinque-anni
 C0161 Vasseur sul futuro: “P2 accettabile ma l’obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte” | AutoRacer | 12/07 00:59 article_metadata | https://autoracer.it/vasseur-gara-abu-dhabi-bilancio-stagione-f1-2026-ferrari-obiettivi-2027
@@ -299,5 +300,3 @@ C0255 Carvalheiro Paulo / El Maaroufi Sakina | 7 Leiria Festival Rallye 2026 | e
 C0261 Christophe Gérard | eWRC-results.com | 12/07 01:41 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0246 Deikin Maksim / Izotov Kirill | Baja Astrakhan 2026 | eWRC-results.com | 12/07 13:26 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0257 Denis José / Ferreira Jorge | 7 Leiria Festival Rallye 2026 | eWRC-results.com | 12/07 14:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
-C0231 Diego Silva Gomes - null null - Rally Serra Azul - Motos 2026 | eWRC-results.com | 12/07 08:57 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
-C0186 Event Group Baja Grozny | eWRC-results.com | 12/07 05:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

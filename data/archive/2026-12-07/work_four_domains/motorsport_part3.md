@@ -1,6 +1,8 @@
-# motorsport | 2026-12-07 JST | 2026-12-08T07:39:07+00:00 | 候補のみ
+# motorsport | 2026-12-07 JST | 2026-12-08T13:36:14+00:00 | 候補のみ
 ## audit (60)
 ### WRC
+C0231 Diego Silva Gomes - null null - Rally Serra Azul - Motos 2026 | eWRC-results.com | 12/07 08:57 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0186 Event Group Baja Grozny | eWRC-results.com | 12/07 05:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0188 Event Group Baja Uralskiy Rubezh | eWRC-results.com | 12/07 05:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0187 Event Group Baja Vvedenskiye Prostory | eWRC-results.com | 12/07 05:37 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0185 Event Group Rally dei Nebrodi Historic - Classiche | eWRC-results.com | 12/07 05:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

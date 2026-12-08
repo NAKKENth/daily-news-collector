@@ -1,12 +1,12 @@
 # motorsport preflight v0.4 | 2026-12-07 JST
-生成: 2026-12-08T07:39:07+00:00
-候補 502行 / 見出しグループ 495 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-08T13:36:14+00:00
+候補 503行 / 見出しグループ 496 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred, motorsport-racefans:failed, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:failed, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
 
-## priority (100)
+## priority (101)
 ### F1
 C0313 2026 Abu Dhabi Grand Prix: GP signs off after ‘fairytale’ in last race with Verstappen | Formula 1 | 12/07 11:40 discovery_index | 見出し検索
 C0311 2026 Abu Dhabi Grand Prix: The key moment that earned Norris and McLaren a costly penalty | Formula 1 | 12/07 02:51 discovery_index | 見出し検索
@@ -44,6 +44,7 @@ C0018 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 1
 C0050 Max Verstappen reflects on emotional Abu Dhabi win: "I thought GP was being sarcastic!" | Motorsport EN F1 | 12/07 01:02 feed_published | https://www.motorsport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881042
 C0393 Max Verstappen reveals sarcastic thoughts during vital Red Bull intervention | RacingNews365 | 12/07 19:30 article_metadata | https://racingnews365.com/max-verstappen-reveals-sarcastic-thoughts-during-vital-red-bull-intervention
 C0284 Max Verstappen: "I'm not touching this car ever again, maybe only to clean it" | Motorsport EN F1 | 12/07 21:22 feed_published | https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211
+C0503 McLaren boss Andrea Stella reveals how Gianpiero Lambiase's 'championship experience' will be used following Red Bull exit | Sky Sports | 12/07 17:00 discovery_index | 見出し検索
 C0323 McLaren considering review request as Norris penalty costs team third in championship | RaceFans | 12/07 00:34 discovery_index | 見出し検索
 C0096 McLaren considering right of review over Abu Dhabi Grand Prix result | RacingNews365 | 12/07 04:10 article_metadata | https://racingnews365.com/mclaren-considering-protest-over-abu-dhabi-gp-result
 C0141 McLaren lose third in 2026 F1 Constructors' Championship to Red Bull after Lando Norris given post-Abu Dhabi GP time penalty | Sky Sports | 12/07 05:26 discovery_index | 見出し検索
@@ -60,7 +61,7 @@ C0042 Norris investigation threatens McLaren's third place in F1 constructors' c
 C0399 Oscar Piastri issues F1 rule change joke: ‘I could have done with that!’ | RacingNews365 | 12/07 15:20 article_metadata | https://racingnews365.com/oscar-piastri-makes-f1-rule-change-joke-after-late-max-verstappen-defeat
 C0165 Our verdict on McLaren's $10million-losing penalty | The Race | 12/07 05:43 feed_published | https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty
 C0097 Red Bull issue response as stewards make huge F1 championship decision | RacingNews365 | 12/07 03:57 article_metadata | https://racingnews365.com/red-bull-issue-response-as-stewards-make-huge-f1-championship-decision
-C0397 Red Bull-backed champion driver makes shock defection to major rival | RacingNews365 | 12/07 16:33 feed_published | https://racingnews365.com/red-bull-backed-champion-driver-makes-surprise-defection-to-major-rivals
+C0397 Red Bull-backed champion driver makes shock defection to major rival | RacingNews365 | 12/07 16:33 article_metadata | https://racingnews365.com/red-bull-backed-champion-driver-makes-surprise-defection-to-major-rivals
 C0088 Russell gives verdict on Norris' controversial last-lap move in Abu Dhabi | GPblog | 12/07 01:12 feed_published | https://www.gpblog.com/en/news/russell-makes-his-feelings-clear-over-last-lap-clash-with-norris
 C0048 Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP | Motorsport EN F1 | 12/07 01:21 feed_published | https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067
 C0113 UPDATED – Final F1 2026 championship standings after $95m Norris penalty | PlanetF1 | 12/07 05:41 discovery_index | 見出し検索
@@ -95,7 +96,7 @@ C0339 The Hyundai i20 N Rally2 EVO 2027 | WRCWings | 12/07 23:24 article_metadat
 C0341 Martins Joins Aston Martin THOR Team For 2027 WEC | DailySportscar | 12/07 18:01 article_metadata | https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html
 C0412 Martins joins Aston Martin WEC Hypercar team for 2027 | RACER - Racing News | 12/07 18:00 discovery_index | 見出し検索
 C0295 Martins Secures Aston Martin Hypercar Seat After Alpine Exit | Sportscar365 | 12/07 18:00 feed_published | https://sportscar365.com/lemans/wec/martins-secures-aston-martin-hypercar-seat-after-alpine-exit
-C0340 Porsche Night Of Champions Notebook | DailySportscar | 12/07 23:56 feed_published | https://www.dailysportscar.com/2026/12/07/porsche-night-of-champions-notebook.html
+C0340 Porsche Night Of Champions Notebook | DailySportscar | 12/07 23:56 article_metadata | https://www.dailysportscar.com/2026/12/07/porsche-night-of-champions-notebook.html
 ### Super GT
 C0486 Hochi Shimbun joins SUPER GT as a new series sponsor from 2027! Bringing the appeal of SUPER GT to readers through Sports Hochi | SUPER GT オフィシャルサイト | Super GT | 12/07 14:31 discovery_index | 見出し検索
 C0487 The 2026 awards ceremony Part 1: “SUPER GT HEROES 2026” was held! Gathered for the event were this seasons’ champions and related persons | SUPER GT オフィシャルサイト | Super GT | 12/07 15:01 discovery_index | 見出し検索
@@ -131,7 +132,7 @@ C0380 Antonelli: “Grazie Toto per aver creduto in me e avermi lasciato sbaglia
 C0079 Antonelli: “Se Alonso non mi avesse fatto perdere tutto quel tempo potevo giocarmi la vittoria” | FormulaPassion | 12/07 00:35 feed_published | https://www.formulapassion.it/f1/f1-news/antonelli-contro-alonso-mi-ha-fatto-perdere-vittoria-doppiaggio-gp-abu-dhabi
 C0073 Arrivabene: “Ordine di scuderia McLaren abbastanza imbarazzante” | FormulaPassion | 12/07 01:55 feed_published | https://www.formulapassion.it/f1/f1-news/arrivabene-stronca-mclaren-team-radio-imbarazzante-norris-piastri-gp-abudhabi
 C0361 Aston Martin confirms departure of former team principal Krack | GPblog | 12/07 21:14 feed_published | https://www.gpblog.com/en/news/aston-martin-confirms-departure-of-former-team-principal-krack
-C0379 Cassa integrazione a volontà: Mirafiori non si sblocca | FormulaPassion | 12/07 21:45 feed_published | https://www.formulapassion.it/auto/auto-news/mirafiori-produzione-stellantis-cassa-integrazione
+C0379 Cassa integrazione a volontà: Mirafiori non si sblocca | FormulaPassion | 12/07 21:45 article_metadata | https://www.formulapassion.it/auto/auto-news/mirafiori-produzione-stellantis-cassa-integrazione
 C0398 Charles Leclerc voices Lewis Hamilton relief: 'It would have been a pain' | RacingNews365 | 12/07 16:10 article_metadata | https://racingnews365.com/charles-leclerc-voices-lewis-hamilton-relief-it-would-have-been-a-pain
 C0104 Dejected Isack Hadjar offers brutal self-criticism: ‘I was slowing down the team’ | RacingNews365 | 12/07 01:50 article_metadata | https://racingnews365.com/dejected-isack-hadjar-offers-brutal-self-criticism-i-was-slowing-down-the-team
 C0298 Did McLaren really blow Abu Dhabi victory shot? | The Race | 12/07 21:47 feed_published | https://www.the-race.com/formula-1/the-real-reasons-mclaren-lost-in-abu-dhabi
@@ -146,7 +147,7 @@ C0389 Fernando Alonso makes shocking 'borderline unsafe' Aston Martin declaratio
 C0373 Ferrari team orders trigger priceless Leclerc response: 'I think I'll disconnect the radio' | GPblog | 12/07 04:31 article_metadata | https://www.gpblog.com/en/news/leclercs-patience-wears-thin-in-abu-dhabi-i-think-ill-disconnect-the-radio
 C0159 Ferrari, Hamilton: “Sono ottimista: il prossimo anno potremo giocarcela meglio” | AutoRacer | 12/07 01:44 article_metadata | https://autoracer.it/f1-hamilton-gara-gp-abu-dhabi-bilancio-ferrari-2026-speranze-2027
 C0330 Ferrari, Vasseur fa il bilancio del 2026: «Probabilmente abbiamo spinto un po’ troppo nella direzione del telaio» | AutoRacer | 12/07 17:08 article_metadata | https://autoracer.it/ferrari-vasseur-bilancio-2026-probabilmente-spinto-un-po-troppo-direzione-telaio
-C0069 Ferrari: quando il motore sacrifica il telaio | FormulaPassion | 12/07 02:34 feed_published | https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-ferrari-quando-motore-sacrifica-telaio
+C0069 Ferrari: quando il motore sacrifica il telaio | FormulaPassion | 12/07 02:34 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-ferrari-quando-motore-sacrifica-telaio
 C0358 FIA lays out the reasoning behind Norris' costly Abu Dhabi GP penalty | GPblog | 12/07 23:30 feed_published | https://www.gpblog.com/en/news/fia-lays-out-the-reasoning-behind-norris-costly-abu-dhabi-gp-penalty
 C0087 FIA strips Abu Dhabi race winner of victory after technical infringement | GPblog | 12/07 01:51 feed_published | https://www.gpblog.com/en/breaking-news/newly-crowned-champion-inherits-abu-dhabi-victory-following-disqualification
 C0362 Footage emerges of Perez coming to Russell's aid in parc ferme | GPblog | 12/07 21:01 feed_published | https://www.gpblog.com/en/news/perez-rushes-to-steady-dizzy-russell-in-abu-dhabi-parc-ferme
@@ -157,7 +158,7 @@ C0105 George Russell suffers dizzy moment as Sergio Perez rushes to help | Racin
 C0089 Hadjar struggles for words after dropping from pole to P8 in Abu Dhabi | GPblog | 12/07 00:45 feed_published | https://www.gpblog.com/en/news/hadjar-at-a-loss-for-words-after-painful-abu-dhabi-gp-from-maiden-pole
 C0364 Hamilton at odds with Leclerc over Ferrari's Abu Dhabi team orders | GPblog | 12/07 18:45 article_metadata | https://www.gpblog.com/en/news/hamilton-offers-contrasting-view-to-leclerc-on-ferraris-team-orders
 C0076 Hamilton guarda al 2027: “La Ferrari è unita. Se riusciremo a prendere gli altri in rettilineo, saremo in corsa” | FormulaPassion | 12/07 01:29 feed_published | https://www.formulapassion.it/f1/f1-news/hamilton-guarda-al-2027-la-ferrari-e-unita-se-riusciremo-a-prendere-gli-altri-in-rettilineo-saremo-in-corsa
-C0074 I due capolavori di Verstappen e Antonelli | FormulaPassion | 12/07 01:50 feed_published | https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-due-capolavori-verstappen-antonelli
+C0074 I due capolavori di Verstappen e Antonelli | FormulaPassion | 12/07 01:50 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-due-capolavori-verstappen-antonelli
 C0396 Kimi Antonelli shares Max Verstappen 'surprise' after highly-anticipated duel | RacingNews365 | 12/07 17:00 article_metadata | https://racingnews365.com/kimi-antonelli-shares-max-verstappen-surprise-after-highly-anticipated-duel
 C0299 Krack leaves Aston Martin, Wheatley expected to join | The Race | 12/07 20:34 feed_published | https://www.the-race.com/formula-1/krack-leaves-aston-martin-wheatley-expected-to-join
 C0160 Källenius celebra la doppietta Mercedes: «Questa luce illumina tutta Mercedes nel mondo» | AutoRacer | 12/07 01:24 article_metadata | https://autoracer.it/kallenius-celebra-doppietta-mercedes-questa-luce-illumina-tutta-mercedes-nel-mondo
@@ -192,12 +193,12 @@ C0158 Piastri: “Sperato che la gara finisse due giri prima. Avrei dovuto difen
 C0061 Racing in Aston Martin 'borderline unsafe' this year - Alonso | The Race | 12/07 01:08 feed_published | https://www.the-race.com/formula-1/alonso-says-racing-in-aston-martin-borderline-unsafe-in-2026
 C0288 Red Bull and McLaren "have a plan" for Gianpiero Lambiase switch | Motorsport EN F1 | 12/07 19:05 feed_published | https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189
 C0281 Red Bull and McLaren "have a plan" for Lambiase switch | Autosport F1 | 12/07 18:26 feed_published | https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197
-C0390 Red Bull remain coy over true intentions as Mercedes suffer costly delay | RacingNews365 | 12/07 22:00 feed_published | https://racingnews365.com/red-bull-remain-coy-over-true-intentions-as-mercedes-suffer-costly-delay
-C0385 Ricarica elettrica, tariffa agevolata da Enel e Stellantis | FormulaPassion | 12/07 19:45 feed_published | https://www.formulapassion.it/auto/auto-news/stellantis-enel-tariffa-agevolata-ricarica-elettrica-costi
+C0390 Red Bull remain coy over true intentions as Mercedes suffer costly delay | RacingNews365 | 12/07 22:00 article_metadata | https://racingnews365.com/red-bull-remain-coy-over-true-intentions-as-mercedes-suffer-costly-delay
+C0385 Ricarica elettrica, tariffa agevolata da Enel e Stellantis | FormulaPassion | 12/07 19:45 article_metadata | https://www.formulapassion.it/auto/auto-news/stellantis-enel-tariffa-agevolata-ricarica-elettrica-costi
 C0376 Rossi: “La cena con Marquez? Ad Agostini dico ‘fatti i cazzi tuoi'” | FormulaPassion | 12/07 22:56 feed_published | https://www.formulapassion.it/motogp/motogp-news/rossi-la-cena-con-marquez-ad-agostini-dico-fatti-i-cazzi-tuoi
 C0075 Russell scagiona Norris: “Il suo sorpasso è corretto, con i muri vicini non ha senso avere track limits” | FormulaPassion | 12/07 01:47 feed_published | https://www.formulapassion.it/f1/f1-news/russell-scagiona-norris-il-suo-sorpasso-e-corretto-con-i-muri-vicini-non-ha-senso-avere-track-limits
-C0374 Tesla e SpaceX interrompono le trattative per una fusione | FormulaPassion | 12/07 23:45 feed_published | https://www.formulapassion.it/auto/auto-news/tesla-spacex-fusione-mancato-accordo-musk
-C0383 Tutto Ferrari si sdoppia: nuovo libro dedicato alle sole vetture stradali | FormulaPassion | 12/07 20:25 feed_published | https://www.formulapassion.it/auto/auto-news/tutto-ferrari-si-sdoppia-il-nuovo-volume-dedicato-alle-sole-vetture-stradali
+C0374 Tesla e SpaceX interrompono le trattative per una fusione | FormulaPassion | 12/07 23:45 article_metadata | https://www.formulapassion.it/auto/auto-news/tesla-spacex-fusione-mancato-accordo-musk
+C0383 Tutto Ferrari si sdoppia: nuovo libro dedicato alle sole vetture stradali | FormulaPassion | 12/07 20:25 article_metadata | https://www.formulapassion.it/auto/auto-news/tutto-ferrari-si-sdoppia-il-nuovo-volume-dedicato-alle-sole-vetture-stradali
 C0068 Ufficiale, Norris penalizzato: McLaren perde il podio nei Costruttori | FormulaPassion | 12/07 03:07 feed_published | https://www.formulapassion.it/f1/f1-news/ufficiale-norris-penalizzato-mclaren-perde-il-podio-nei-costruttori-abu-dhabi
 C0381 Ufficiale: Mike Krack lascia l’Aston Martin dopo cinque anni | FormulaPassion | 12/07 21:25 feed_published | https://www.formulapassion.it/f1/f1-news/ufficiale-mike-krack-lascia-aston-martin-dopo-cinque-anni
 C0161 Vasseur sul futuro: “P2 accettabile ma l’obiettivo Ferrari è vincere. In media ci sono mancati 3 decimi. La mia posizione? Mi sento forte” | AutoRacer | 12/07 00:59 article_metadata | https://autoracer.it/vasseur-gara-abu-dhabi-bilancio-stagione-f1-2026-ferrari-obiettivi-2027
