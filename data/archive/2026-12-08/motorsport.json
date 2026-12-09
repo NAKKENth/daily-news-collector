@@ -65,7 +65,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Ryan Preece Archives NASCAR.com",
-      "published_utc": "2026-12-08T08:08:51+00:00",
+      "published_utc": "2026-12-08T00:47:51+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +78,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T08:08:51+00:00",
+          "published_utc": "2026-12-08T00:47:51+00:00",
           "title": "Ryan Preece Archives - NASCAR.com"
         }
       ]
@@ -117,7 +117,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Joey Logano Archives NASCAR.com",
-      "published_utc": "2026-12-08T04:18:51+00:00",
+      "published_utc": "2026-12-08T05:18:51+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,7 +130,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T04:18:51+00:00",
+          "published_utc": "2026-12-08T05:18:51+00:00",
           "title": "Joey Logano Archives - NASCAR.com"
         }
       ]
@@ -372,6 +372,32 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
+      "id": "25f781dfbcbf6cee17987c7d",
+      "topic": "NASCAR",
+      "title": "William Byron Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "William Byron Archives NASCAR.com",
+      "published_utc": "2026-12-08T09:07:54+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T09:07:54+00:00",
+          "title": "William Byron Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "5c578c4d40771b711dcea5e6",
       "topic": "NASCAR",
       "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
@@ -450,6 +476,32 @@
       ]
     },
     {
+      "id": "1108fdd74f08bfe444bb182c",
+      "topic": "IndyCar",
+      "title": "How do wings on race cars work? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG1zYThqZlJuN3czUHpRVlBBU1dsVXRxa0c2V29ZVlpHTHFZT3NRZ1NaNXVUUm9CUHdZOW5jLUMzQk9RT0NfT05KUmtNb2RWNUdRWlVOaW5lMEJNb3NJb09LUlRpWXhCRmZId1BYdURwWi1PMWJJakp2V3hLVkNfNHlrc0Y4OEE?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "How do wings on race cars work? RACER - Racing News",
+      "published_utc": "2026-12-08T13:46:36+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG1zYThqZlJuN3czUHpRVlBBU1dsVXRxa0c2V29ZVlpHTHFZT3NRZ1NaNXVUUm9CUHdZOW5jLUMzQk9RT0NfT05KUmtNb2RWNUdRWlVOaW5lMEJNb3NJb09LUlRpWXhCRmZId1BYdURwWi1PMWJJakp2V3hLVkNfNHlrc0Y4OEE?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:46:36+00:00",
+          "title": "How do wings on race cars work? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "99b1f5c933a5203be01d89b1",
       "topic": "IndyCar",
       "title": "What do the different colored flags mean? - RACER - Racing News",
@@ -498,6 +550,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T17:25:59+00:00",
           "title": "What are sidepods for? - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "ffa4d15a35ca55c842c8de93",
+      "topic": "IndyCar",
+      "title": "What is clipping and super clipping? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0NZVnpPay1Oc1BYUUs0SE4tTWpPRzFneVhhU3dEYzAxNThQQklXem9QeWhOLTFPd1M3YWd5M3hxbWdGSWYxd1pwUGgwT1pIMFE4S1pUOVFZM0IyQVp1d2hEdzN6YXhubUhydS1FTWpCOWsyMnpHWVJMSDg1eTNYWi1ERHVXMXJkdnZBODdKeWJiZw?oc=5",
+      "source": "RACER",
+      "publisher": "Racer",
+      "description": "What is clipping and super clipping? RACER - Racing News",
+      "published_utc": "2026-12-08T13:49:12+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0NZVnpPay1Oc1BYUUs0SE4tTWpPRzFneVhhU3dEYzAxNThQQklXem9QeWhOLTFPd1M3YWd5M3hxbWdGSWYxd1pwUGgwT1pIMFE4S1pUOVFZM0IyQVp1d2hEdzN6YXhubUhydS1FTWpCOWsyMnpHWVJMSDg1eTNYWi1ERHVXMXJkdnZBODdKeWJiZw?oc=5",
+          "source": "RACER",
+          "publisher": "Racer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:49:12+00:00",
+          "title": "What is clipping and super clipping? - RACER - Racing News"
         }
       ]
     },
@@ -951,7 +1029,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Staff Report NASCAR.com",
-      "published_utc": "2026-12-08T07:56:50+00:00",
+      "published_utc": "2026-12-08T00:35:50+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -964,7 +1042,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T07:56:50+00:00",
+          "published_utc": "2026-12-08T00:35:50+00:00",
           "title": "Staff Report - NASCAR.com"
         }
       ]
@@ -1096,32 +1174,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T15:35:11+00:00",
           "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "0b8d7eb8572d1c30bbd257ca",
-      "topic": "F1",
-      "title": "MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dhabi? - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzZOSGRiWV9IMUhlWHc0R2dmeUNYLXNYbDVKdjRnNjBMQ3J4bFpVaHJwNk5FYndPbVczYWRkTE4xbk9hZzV4U2xzVjV4UF9DNzAtNG1oQ3diOGlTMkFJdlpXNHNHZG9xNUY1SklsdGJ5QW1mdzZpVkctZ01pbmZNU0paT3ZFR0UtOS04ZkpHWUxXOExhaHVfcHVQaHJaNm14V3hBUlBGRTdoclNvZW5RckozU1laYXZHVVFV?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dhabi? Formula 1",
-      "published_utc": "2026-12-08T06:33:00+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzZOSGRiWV9IMUhlWHc0R2dmeUNYLXNYbDVKdjRnNjBMQ3J4bFpVaHJwNk5FYndPbVczYWRkTE4xbk9hZzV4U2xzVjV4UF9DNzAtNG1oQ3diOGlTMkFJdlpXNHNHZG9xNUY1SklsdGJ5QW1mdzZpVkctZ01pbmZNU0paT3ZFR0UtOS04ZkpHWUxXOExhaHVfcHVQaHJaNm14V3hBUlBGRTdoclNvZW5RckozU1laYXZHVVFV?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T06:33:00+00:00",
-          "title": "MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dhabi? - Formula 1"
         }
       ]
     },
@@ -3290,6 +3342,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T19:24:21+00:00",
           "title": "The Numbers Game: Teams Target Impressive Digits in 2027 - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "75fa10d5f1c11853a786b123",
+      "topic": "F1",
+      "title": "4 Winners and 5 Losers from Abu Dhabi - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWh1MFdoeFNLZDhqLXNkRFBvX1BzTVQyekJ0bGlfRFVibGhLSkVWeVpoZmRnT0hQXy1CWlk3QzdGWl8zVnFpNHJZNEZJY2lTV3VuQ2h5aFRBWVlBc1otTVQ2U0t0dWZnZzZGelB5SFlGeXU4MFpBMGRZQkNWQTRsaEZablR2Z3EwSTItT0N0V1J4OGpQMTZCc1hFWi1xNkpobVhuclhtTmdUS0h5?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "4 Winners and 5 Losers from Abu Dhabi Formula 1",
+      "published_utc": "2026-12-07T17:01:07+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWh1MFdoeFNLZDhqLXNkRFBvX1BzTVQyekJ0bGlfRFVibGhLSkVWeVpoZmRnT0hQXy1CWlk3QzdGWl8zVnFpNHJZNEZJY2lTV3VuQ2h5aFRBWVlBc1otTVQ2U0t0dWZnZzZGelB5SFlGeXU4MFpBMGRZQkNWQTRsaEZablR2Z3EwSTItT0N0V1J4OGpQMTZCc1hFWi1xNkpobVhuclhtTmdUS0h5?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T17:01:07+00:00",
+          "title": "4 Winners and 5 Losers from Abu Dhabi - Formula 1"
         }
       ]
     },
@@ -6676,7 +6754,7 @@
     {
       "id": "7457f9b99bfe020e9673edec",
       "topic": "F1",
-      "title": "'Hamilton has got to be the most insufferable hypocrite going in the celebrity market'",
+      "title": "Hamilton branded 'most insufferable hypocrite' in brutal on-air attack",
       "url": "https://www.gpblog.com/en/news/hamilton-has-got-to-be-the-most-insufferable-hypocrite-going-in-the-celebrity-market",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -6695,7 +6773,7 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T12:00:00+00:00",
-          "title": "'Hamilton has got to be the most insufferable hypocrite going in the celebrity market'"
+          "title": "Hamilton branded 'most insufferable hypocrite' in brutal on-air attack"
         }
       ]
     },
@@ -10658,6 +10736,292 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T14:11:40+00:00",
           "title": "Race Maximum Speeds - All Cars - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "1771605ca814a1675ee51da2",
+      "topic": "F1",
+      "title": "Home Decor, Office Accessories - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE9DbENUeEVTREUyeU5xcE5qelU4VVhtN1VaOVFrcnNmV2dmdk9KRDlDMHlmdHFiM01CcTd6V3lIb2MxYWNiMDlBZHRhVGNzVHMyRjYtY0N6dndrakNtWlhpa1gxeWxSOHpjN0dnajJKcXBvV1ZmS2tQQUxjamROQUx3enBwSjVsMXZVN0xNZU9QZzUtcWhzWW1GOUxYbVZWd3JMQVZlLU4taFZMR2hneQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Home Decor, Office Accessories F1 Store",
+      "published_utc": "2026-12-08T14:23:23+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE9DbENUeEVTREUyeU5xcE5qelU4VVhtN1VaOVFrcnNmV2dmdk9KRDlDMHlmdHFiM01CcTd6V3lIb2MxYWNiMDlBZHRhVGNzVHMyRjYtY0N6dndrakNtWlhpa1gxeWxSOHpjN0dnajJKcXBvV1ZmS2tQQUxjamROQUx3enBwSjVsMXZVN0xNZU9QZzUtcWhzWW1GOUxYbVZWd3JMQVZlLU4taFZMR2hneQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:23:23+00:00",
+          "title": "Home Decor, Office Accessories - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "7443964d089bceaad92c8a66",
+      "topic": "F1",
+      "title": "Hot New Arrivals - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQelFtRUNMWF9LcWlneWZnZl9pOXdyUWpfT3VDZFFQTTU3NUxDRjc3NGtZTGpkOFFNUUdFZ2pRMkNwdzE4NTVGYldwZFF0ZzRwMlZ4Yi1fcnFPeHh6Q2N0MkJUOGNXT190b01mQi1Mc1BXYW5yTkFGTFllN1FxVDlnUFdDR0l0R1JoTkFtUjhNaTlTLThNM1lyZWRKblNORldQLVVQSVRWUEpPUmFxS0ktdGRQbE5GVkN4dmpheHVNMUxQSDdQcS1EWQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Hot New Arrivals F1 Store",
+      "published_utc": "2026-12-07T23:33:36+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQelFtRUNMWF9LcWlneWZnZl9pOXdyUWpfT3VDZFFQTTU3NUxDRjc3NGtZTGpkOFFNUUdFZ2pRMkNwdzE4NTVGYldwZFF0ZzRwMlZ4Yi1fcnFPeHh6Q2N0MkJUOGNXT190b01mQi1Mc1BXYW5yTkFGTFllN1FxVDlnUFdDR0l0R1JoTkFtUjhNaTlTLThNM1lyZWRKblNORldQLVVQSVRWUEpPUmFxS0ktdGRQbE5GVkN4dmpheHVNMUxQSDdQcS1EWQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T23:33:36+00:00",
+          "title": "Hot New Arrivals - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "866acb49a58b0b26580d5c5a",
+      "topic": "F1",
+      "title": "Max Verstappen T-Shirts, Shirt - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdE1reXlPZ3Q4V0hld1IwSlZjQl9VQ2E3eUVLNEhsbkpmazhxZXV0R2ZrSWJuUllEbENGME8xWmRsUXJTZ0g1V0R3M0RpQW5xam5sanFkU0JfeHJTbUI5SmFaZ2lwcUhmM2lnSHNOTXlPTFowVGY5b0JUQ3VMUzJBTEtpOXp3MEFNakwtclRTbllrLUtGeE4tb0N3X0FVdVU0QXBwLUtyVnB6eDFXNHN0cjlfb0JsZGhfTnNIa0pqdzF6Z0hDZUJtOW9vSnFuOUxtTHVESkpZejhqMHpJd2Itc1JBSXpoWXg5YUZGTTVpTkJ0bXVoWkE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Max Verstappen T-Shirts, Shirt F1 Store",
+      "published_utc": "2026-12-08T11:22:09+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdE1reXlPZ3Q4V0hld1IwSlZjQl9VQ2E3eUVLNEhsbkpmazhxZXV0R2ZrSWJuUllEbENGME8xWmRsUXJTZ0g1V0R3M0RpQW5xam5sanFkU0JfeHJTbUI5SmFaZ2lwcUhmM2lnSHNOTXlPTFowVGY5b0JUQ3VMUzJBTEtpOXp3MEFNakwtclRTbllrLUtGeE4tb0N3X0FVdVU0QXBwLUtyVnB6eDFXNHN0cjlfb0JsZGhfTnNIa0pqdzF6Z0hDZUJtOW9vSnFuOUxtTHVESkpZejhqMHpJd2Itc1JBSXpoWXg5YUZGTTVpTkJ0bXVoWkE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:22:09+00:00",
+          "title": "Max Verstappen T-Shirts, Shirt - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "877edc23ecab34879eb56cf9",
+      "topic": "F1",
+      "title": "Red Bull Racing Tank Tops Vintage - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1RPNVU5b3J2eU0xYlBiQlFSMm4tRjZsOTM3Z3MzRVpiZFFrYjRKWVhERHpiOHMtZi0teDNsNURKSUZLa3BQZFlPRUpvQUNWaUZmYXpXZDVDSm8xbExfdzE2b0RUM041bzB3QXU4X1ZoMHhGclpqdjM2eFFTd19acFJiRW5uaEFpNVUtYzVWY2NJeUE1bzRkdVp5Uk5iRVFEOFNjVkpyR01EOWJtTExreXgzQUVIVWpoUnBQTw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Red Bull Racing Tank Tops Vintage F1 Store",
+      "published_utc": "2026-12-08T14:42:14+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1RPNVU5b3J2eU0xYlBiQlFSMm4tRjZsOTM3Z3MzRVpiZFFrYjRKWVhERHpiOHMtZi0teDNsNURKSUZLa3BQZFlPRUpvQUNWaUZmYXpXZDVDSm8xbExfdzE2b0RUM041bzB3QXU4X1ZoMHhGclpqdjM2eFFTd19acFJiRW5uaEFpNVUtYzVWY2NJeUE1bzRkdVp5Uk5iRVFEOFNjVkpyR01EOWJtTExreXgzQUVIVWpoUnBQTw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:42:14+00:00",
+          "title": "Red Bull Racing Tank Tops Vintage - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "43fff1081654259591f7c2e2",
+      "topic": "F1",
+      "title": "Gifting Season - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjlkUHktTGhWbi1QSUo4MUJ0dThES2xmdGZCSE9aeENDQXNHd0EzdEw2Ni1PaXI3Q0VXV3ZSRV9sdk1RUXVNX1V2QzVxVlo2RnAzOFBxVmcwcWxJNUhiVWhIQzBuVVEwTEhYeExhRFh1MzJGZzdIdVlxelVsQlQ1SUd0YWVNbVRNdWJwNXhhMzJmd0ZHcDRzaGVTeUMzNlF4RThJYlRJZ2NBbk12Q3ptWnhjWQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Gifting Season F1 Store",
+      "published_utc": "2026-12-08T04:45:52+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjlkUHktTGhWbi1QSUo4MUJ0dThES2xmdGZCSE9aeENDQXNHd0EzdEw2Ni1PaXI3Q0VXV3ZSRV9sdk1RUXVNX1V2QzVxVlo2RnAzOFBxVmcwcWxJNUhiVWhIQzBuVVEwTEhYeExhRFh1MzJGZzdIdVlxelVsQlQ1SUd0YWVNbVRNdWJwNXhhMzJmd0ZHcDRzaGVTeUMzNlF4RThJYlRJZ2NBbk12Q3ptWnhjWQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T04:45:52+00:00",
+          "title": "Gifting Season - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "fa851f49c6e592a3e07c70b1",
+      "topic": "F1",
+      "title": "F1 Max Verstappen Mens Accessories, Formula 1 Gifts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaDZ0SjIyWWZOS2ZXTjNKejVId0FhbUJuV0w5dUZjV1RoeGVrV1p4QTVIUVZySVd1YXg1LUtDNWpjRzhjWDJPUHl5cjIyZThEM2JUblZSbm1SQ3lSLWZoRDI1RFg1M25STzNJYnRHNjFYcDRjRnBqRlhUSWJFajhqWXpOR29FSU5XSWpFVGpBSEZUZ3ZIeW5YaDBKcWZ0SjFwQVBuSW9IaVh1U3BNeXBPQzV5MHk2Nkc5UVdHbnhNejJQcDQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Max Verstappen Mens Accessories, Formula 1 Gifts F1 Store",
+      "published_utc": "2026-12-07T20:51:59+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaDZ0SjIyWWZOS2ZXTjNKejVId0FhbUJuV0w5dUZjV1RoeGVrV1p4QTVIUVZySVd1YXg1LUtDNWpjRzhjWDJPUHl5cjIyZThEM2JUblZSbm1SQ3lSLWZoRDI1RFg1M25STzNJYnRHNjFYcDRjRnBqRlhUSWJFajhqWXpOR29FSU5XSWpFVGpBSEZUZ3ZIeW5YaDBKcWZ0SjFwQVBuSW9IaVh1U3BNeXBPQzV5MHk2Nkc5UVdHbnhNejJQcDQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T20:51:59+00:00",
+          "title": "F1 Max Verstappen Mens Accessories, Formula 1 Gifts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "9d65e18069e2389403eb83af",
+      "topic": "Super Formula",
+      "title": "Sho Tsuboi, Japanese Super Formula, Fuji, 2025 - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcjBmMFZ6SlBZa0loNFFVd3VNS18xR05yTEdxNjg1SjRlUVplMi1DOEx2dURLWFJRWEhmcnpOejR2T2Q0NjV4dkljN24yWi1SS2N0RzBVbFhiMWNsaEFXNFF6LWtmRm9jbmZkWWtULV91VkFjRDZhOTZyZTRLODhla0E4blI0Wm1wRUY4aGlYMU0zeW9Jd1gwTVpDQ0k4Y21pZl9CRnpweGZSSGRYcUFrYnpQVWRZN3lkV2JQUTdHY1MtX1NtMmJaazNMcVlKbVVzaUR4bHBubGUtTVQ0R3p1WU93Zw?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Sho Tsuboi, Japanese Super Formula, Fuji, 2025 RaceFans",
+      "published_utc": "2026-12-08T09:30:34+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcjBmMFZ6SlBZa0loNFFVd3VNS18xR05yTEdxNjg1SjRlUVplMi1DOEx2dURLWFJRWEhmcnpOejR2T2Q0NjV4dkljN24yWi1SS2N0RzBVbFhiMWNsaEFXNFF6LWtmRm9jbmZkWWtULV91VkFjRDZhOTZyZTRLODhla0E4blI0Wm1wRUY4aGlYMU0zeW9Jd1gwTVpDQ0k4Y21pZl9CRnpweGZSSGRYcUFrYnpQVWRZN3lkV2JQUTdHY1MtX1NtMmJaazNMcVlKbVVzaUR4bHBubGUtTVQ0R3p1WU93Zw?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T09:30:34+00:00",
+          "title": "Sho Tsuboi, Japanese Super Formula, Fuji, 2025 - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "ada702e809ecbc9ff940035e",
+      "topic": "IndyCar",
+      "title": "2026 formula - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nak9nS1NyYkhTM1NiUWR5LS0zb291X1FjTHZZTG1XckREWG9TMUc5UXVLNDZWVUVZVE4wckJuenBCRElhSXNzQWhaQXQ?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "2026 formula RACER - Racing News",
+      "published_utc": "2026-12-07T17:59:48+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nak9nS1NyYkhTM1NiUWR5LS0zb291X1FjTHZZTG1XckREWG9TMUc5UXVLNDZWVUVZVE4wckJuenBCRElhSXNzQWhaQXQ?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T17:59:48+00:00",
+          "title": "2026 formula - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "eef7255c9271d30cb65d61a3",
+      "topic": "other_motorsport",
+      "title": "【写真3】アイルトン・セナ（マクラーレン・ホンダ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RdW4wTHdlT3BSZVVHUV9oWWdnbm0wSGREemFoZ3M3NHRlbmMyLVlqWGt1azdaeHBsTnRUenJlSy1BOWxwOEoyUjIxX1JpS2x2dk5ubmFNdlhLMG1GMWR3Q3I4ajRqSmd4T2tKNVln?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】アイルトン・セナ（マクラーレン・ホンダ） autosport web",
+      "published_utc": "2026-12-08T09:08:15+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RdW4wTHdlT3BSZVVHUV9oWWdnbm0wSGREemFoZ3M3NHRlbmMyLVlqWGt1azdaeHBsTnRUenJlSy1BOWxwOEoyUjIxX1JpS2x2dk5ubmFNdlhLMG1GMWR3Q3I4ajRqSmd4T2tKNVln?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T09:08:15+00:00",
+          "title": "【写真3】アイルトン・セナ（マクラーレン・ホンダ） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "a3f48562794c793af48779d1",
+      "topic": "WRC",
+      "title": "Rally Vuelta de la Manzana Regional 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFMwQUNmUmVyOUpfUkVuY0h1RmZLWmdVbWxFUnhHZF9SZ25nblZGUVE3TVVMOHhUVEdrY2RnbTNZa2FLTHB6akt2dWVpQXBJU3RYX1Q1RHZ5cmloaGl1aWlzNERFWUFkVDZFSGsyaHBSNHhKbmtMMGJOLTlIVHRJVzNDZ3F3UXNRdWl4V0NDRE5jdUNTYjdV?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Rally Vuelta de la Manzana Regional 2026 eWRC-results.com",
+      "published_utc": "2026-12-08T13:29:42+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFMwQUNmUmVyOUpfUkVuY0h1RmZLWmdVbWxFUnhHZF9SZ25nblZGUVE3TVVMOHhUVEdrY2RnbTNZa2FLTHB6akt2dWVpQXBJU3RYX1Q1RHZ5cmloaGl1aWlzNERFWUFkVDZFSGsyaHBSNHhKbmtMMGJOLTlIVHRJVzNDZ3F3UXNRdWl4V0NDRE5jdUNTYjdV?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:29:42+00:00",
+          "title": "Rally Vuelta de la Manzana Regional 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5d8b43f06a74ea1b41974ce9",
+      "topic": "WRC",
+      "title": "Les Plantiers 1 (11.9km) - 43 Rallye National Cigalois 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNelh4V1ZBRW5BSmpVczM0dktUbWtYdmlOZW1LVjJSRFJfYlNvVVUyRU9XRlJNaUk5TjllYUV1cF9lQ2pKdHlEVnRZb29WclR0T1FLbTdIR3lnZGdLdDB2dlY5ZFAzeUpIZ2E1Wks4Q3lnc2UxQWUtNHRHbXF5NjJlVTJudWRsTlBtbmc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Les Plantiers 1 (11.9km) - 43 Rallye National Cigalois 2026 eWRC-results.com",
+      "published_utc": "2026-12-08T13:29:42+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNelh4V1ZBRW5BSmpVczM0dktUbWtYdmlOZW1LVjJSRFJfYlNvVVUyRU9XRlJNaUk5TjllYUV1cF9lQ2pKdHlEVnRZb29WclR0T1FLbTdIR3lnZGdLdDB2dlY5ZFAzeUpIZ2E1Wks4Q3lnc2UxQWUtNHRHbXF5NjJlVTJudWRsTlBtbmc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:29:42+00:00",
+          "title": "Les Plantiers 1 (11.9km) - 43 Rallye National Cigalois 2026 - eWRC-results.com"
         }
       ]
     }

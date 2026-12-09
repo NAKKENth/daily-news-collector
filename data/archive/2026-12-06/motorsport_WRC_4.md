@@ -1,0 +1,4 @@
+# WRC / 2026-12-06 / 候補 151–152
+
+- [lg_itinerary | 37. Rally Cangas del Narcea - Contratas Souto 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmhEbTdVMWV1SlVsMWdFelQxSUFpRi1pX1ZuN0REcmxxYXg3N0JXX1g3aVFOZkhXeWhnb3lOMmJjdGhDV1g3Vno2RGdKZmJIcHhnZWQ2Qlg4UW1mNnR3cmNpN25FNlNuMTdxejhKNUhwLXkxT1c3U0s0UG00dVIxVHYwZE5XdzlTcGFnaWtjQVVyOEp1cWRn?oc=5) — eWRC results｜要確認｜2026-12-06T08:23:55+00:00 UTC｜discovery_index
+- [Çukurova Burak / Akcay Burak | 47 Rally della Fettunta 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQkJvelg4b2w3WnBrYVdGa3BJbTJKd1BvYklhSmMyYkt0Q3hOc2l5WTFLUlhUODMwNWRkcGdrWFUzOWVDWmU3QXd0U1UzZG14OVhreFM4aE5kX3BSeER0cGl4djJjT25IZXVfeC01dWp0QUdYWWo3ZXRkcUpUR19uanplRQ?oc=5) — eWRC results｜要確認｜2026-12-05T21:34:22+00:00 UTC｜discovery_index

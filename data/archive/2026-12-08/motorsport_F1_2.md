@@ -1,6 +1,5 @@
 # F1 / 2026-12-08 / 候補 51–100
 
-- [F1 in Italia: a Milano la presentazione 2027, il programma dell’evento](https://autoracer.it/f1-presentazione-show-milano-programma-biglietti-info) — AutoRacer｜要確認｜2026-12-08T09:37:03+00:00 UTC｜article_metadata
 - [F1 reveals vital fan details ahead of major 2027 spectacle](https://racingnews365.com/f1-reveals-vital-fan-details-ahead-of-major-2027-spectacle) — RacingNews365｜要確認｜2026-12-08T12:15:00+00:00 UTC｜article_metadata
 - [F1 season finally ends after Abu Dhabi test as Ferrari suffer problems](https://racingnews365.com/f1-season-finally-ends-after-abu-dhabi-test-as-ferrari-suffer-problems) — RacingNews365｜要確認｜2026-12-08T14:25:00+00:00 UTC｜article_metadata
 - [F1-legenda tylyttää entistä tallikaveriaan – ”Täysi paskiainen”](https://www.rallit.fi/f1-legenda-tylyttaa-entista-tallikaveriaan-taysi-paskiainen) — Rallit｜要確認｜2026-12-08T13:50:00+00:00 UTC｜feed_published
@@ -11,6 +10,7 @@
 - [Ferrari, il 2° posto Costruttori è vera gloria? Dal Belgio in poi le Rosse sono nettamente quarta forza](https://www.formulapassion.it/f1/f1-news/ferrari-2-posto-costruttori-vera-gloria-belgio-in-poi-rosse-nettamente-quarta-forza) — FormulaPassion｜要確認｜2026-12-07T17:00:00+00:00 UTC｜feed_published
 - [Ferrari, power unit al limite nel finale. Motore di Leclerc ko al test Pirelli, problemi anche per Hamilton](https://autoracer.it/ferrari-power-unit-al-limite-finale-motore-leclerc-ko-test-pirelli-problemi-hamilton) — AutoRacer｜要確認｜2026-12-08T14:05:24+00:00 UTC｜article_metadata
 - [Ferrari-kuskit löysivät sovun kauden päätteeksi – Charles Leclerc paljasti, miksi sillä oli väliä](https://www.rallit.fi/ferrari-kuskit-loysivat-sovun-kauden-paatteeksi-charles-leclerc-paljasti-miksi-silla-oli-valia) — Rallit｜要確認｜2026-12-07T15:50:00+00:00 UTC｜feed_published
+- [Hamilton branded 'most insufferable hypocrite' in brutal on-air attack](https://www.gpblog.com/en/news/hamilton-has-got-to-be-the-most-insufferable-hypocrite-going-in-the-celebrity-market) — GPblog｜要確認｜2026-12-08T12:00:00+00:00 UTC｜feed_published
 - [Herbert: “La separazione da Webber ha fatto bene a Piastri”](https://www.formulapassion.it/f1/f1-news/herbert-separazione-webber-fatto-bene-piastri-manager-mclaren) — FormulaPassion｜要確認｜2026-12-08T07:00:00+00:00 UTC｜feed_published
 - [How Verstappen Helped Red Bull Avoid Disaster in Abu Dhabi](https://www.gpblog.com/en/analysis/how-verstappen-helped-red-bull-avoid-disaster-in-abu-dhabi) — GPblog｜要確認｜2026-12-07T23:00:00+00:00 UTC｜article_metadata
 - [How the Miami GP leans into its identity with expanded Hard Rock Beach Club](https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551) — Autosport F1｜要確認｜2026-12-08T14:15:28+00:00 UTC｜feed_published

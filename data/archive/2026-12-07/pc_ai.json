@@ -6,28 +6,80 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "be67ea9fc3f668a6515000be",
+      "id": "05fa10f3c9a2101c70b655d4",
       "topic": "pc",
-      "title": "T - http ://go.microsoft.com - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "T - http ://go.microsoft.com Microsoft",
-      "published_utc": "2026-12-06T18:41:58+00:00",
+      "title": "RTX Remix for Minecraft - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblpXRVpvajVUMy1ZSVRKaVhjSVI3VXhzYW9HWlE4WXRuRVZ0T1lHenMwWUVpYUN3aXJFNlV6ZnRTQUlhVkx3RkRraGduTUtkSEJCaXluRFZYbUFfbHptTFVfc29Rb3lEQm9meGlUY3ZpM09QV043S0xxcnI0Tnh0NE96eXNkRW5hSzFnMC1GYUVrRDVYWmx2dzhEaU1kb2tFc2s5VzYzWFV0NmJIUUs0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "RTX Remix for Minecraft - NVIDIA NVIDIA",
+      "published_utc": "2026-12-07T11:13:57+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblpXRVpvajVUMy1ZSVRKaVhjSVI3VXhzYW9HWlE4WXRuRVZ0T1lHenMwWUVpYUN3aXJFNlV6ZnRTQUlhVkx3RkRraGduTUtkSEJCaXluRFZYbUFfbHptTFVfc29Rb3lEQm9meGlUY3ZpM09QV043S0xxcnI0Tnh0NE96eXNkRW5hSzFnMC1GYUVrRDVYWmx2dzhEaU1kb2tFc2s5VzYzWFV0NmJIUUs0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T18:41:58+00:00",
-          "title": "T - http ://go.microsoft.com - Microsoft"
+          "published_utc": "2026-12-07T11:13:57+00:00",
+          "title": "RTX Remix for Minecraft - NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "0de34794d384bee699d86283",
+      "topic": "pc",
+      "title": "NVIDIA Holiday - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA Holiday NVIDIA",
+      "published_utc": "2026-12-07T11:13:57+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:13:57+00:00",
+          "title": "NVIDIA Holiday - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "6be95d95447ab72f48538241",
+      "topic": "ai",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-06T19:18:49+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T19:18:49+00:00",
+          "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -65,7 +117,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-06T19:56:14+00:00",
+      "published_utc": "2026-12-06T18:30:28+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +130,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T19:56:14+00:00",
+          "published_utc": "2026-12-06T18:30:28+00:00",
           "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -162,6 +214,32 @@
       ]
     },
     {
+      "id": "f1762d4218fb1abf882c4f2d",
+      "topic": "ai",
+      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-06T18:36:32+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T18:36:32+00:00",
+          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "cb1a998b169f5a15f88b6325",
       "topic": "ai",
       "title": "Launch Campaigns | OpenAI Help Center - OpenAI Help Center",
@@ -210,32 +288,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T21:39:01+00:00",
           "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "3feba7f904fcad8d1cb3f5d5",
-      "topic": "ai",
-      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T07:18:02+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T07:18:02+00:00",
-          "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -299,7 +351,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T05:34:38+00:00",
+      "published_utc": "2026-12-06T17:38:15+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -312,7 +364,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:34:38+00:00",
+          "published_utc": "2026-12-06T17:38:15+00:00",
           "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -351,7 +403,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Buying and redeeming OpenAI gift cards | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T07:01:28+00:00",
+      "published_utc": "2026-12-06T19:10:32+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -364,20 +416,20 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T07:01:28+00:00",
+          "published_utc": "2026-12-06T19:10:32+00:00",
           "title": "Buying and redeeming OpenAI gift cards | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
     {
-      "id": "bba2a2d31579c2d898670a70",
+      "id": "76de39f686693bdaf74a859a",
       "topic": "ai",
-      "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
+      "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T05:22:31+00:00",
+      "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-07T14:02:24+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -386,12 +438,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:22:31+00:00",
-          "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-07T14:02:24+00:00",
+          "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -429,7 +481,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T12:19:54+00:00",
+      "published_utc": "2026-12-07T09:04:37+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -442,8 +494,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:19:54+00:00",
+          "published_utc": "2026-12-07T09:04:37+00:00",
           "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "b84c79579231d92ac0bc1ffa",
+      "topic": "ai",
+      "title": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXpMd1lrTEd4UVoyRUs5bmctWTYyMHktakoya29zSTFRSTVJa0ZPMlM4aGpKSUxBTVJoOFBLX1hIOTFROW9nbDd3a1I1UVJZRHY1RHNJTjR5ZHplell1Q3laVkJxb1dBSzFfbUJtLUh0VzBYcXJqMmJkandESDFrU2VrWVlJUnVWcml4MTVaV2tDVGVZR2Z3eFEzNDgzWHFOMW5mNm4wZFRzYmZvemVsLXRBYUVpcDU1T3Jva0U2ZnJSV0ZLNjBHQklNaw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center Reuters",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXpMd1lrTEd4UVoyRUs5bmctWTYyMHktakoya29zSTFRSTVJa0ZPMlM4aGpKSUxBTVJoOFBLX1hIOTFROW9nbDd3a1I1UVJZRHY1RHNJTjR5ZHplell1Q3laVkJxb1dBSzFfbUJtLUh0VzBYcXJqMmJkandESDFrU2VrWVlJUnVWcml4MTVaV2tDVGVZR2Z3eFEzNDgzWHFOMW5mNm4wZFRzYmZvemVsLXRBYUVpcDU1T3Jva0U2ZnJSV0ZLNjBHQklNaw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center - Reuters"
         }
       ]
     },
@@ -554,6 +632,32 @@
       "article_published_raw": "2026-12-07T12:02:42+00:00",
       "article_modified_raw": "2026-12-07T12:02:46+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "6ca6cc47b587213b49dae7ad",
+      "topic": "ai",
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters",
+      "published_utc": "2026-12-07T12:41:22+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T12:41:22+00:00",
+          "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters"
+        }
+      ]
     },
     {
       "id": "f29f1d6b4065e81a711b0039",
@@ -4864,6 +4968,32 @@
       ]
     },
     {
+      "id": "feb523c6eb2d0db08a34ac5d",
+      "topic": "ai",
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Wall Street drops as AI growth worries mount, Tesla tumbles Reuters",
+      "published_utc": "2026-12-07T11:04:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:04:00+00:00",
+          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters"
+        }
+      ]
+    },
+    {
       "id": "63dc0f3a01e8bd18b57757bb",
       "topic": "ai",
       "title": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters - Reuters",
@@ -7214,6 +7344,32 @@
       ]
     },
     {
+      "id": "ecab4c4ae6f291b2c3734907",
+      "topic": "pc",
+      "title": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmEwWHdzVlpCQzhDVExnTFJ5QVFucWRkUlJJZU5HMkVXdGN1VFF1SFVEREVURzJnQ3lMVTZLVkxDOFhoVXRtUDcxazhkbWtpNGtROGtXeFF0TzIzZHRmb182LUNyUUN2UjBjR1ZkSUFHV3JvcEotaUNhQXJmYkMzZXFMU0J2OW5hSEcxWlBwTTVFd1JVYW1N?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID Microsoft Learn",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmEwWHdzVlpCQzhDVExnTFJ5QVFucWRkUlJJZU5HMkVXdGN1VFF1SFVEREVURzJnQ3lMVTZLVkxDOFhoVXRtUDcxazhkbWtpNGtROGtXeFF0TzIzZHRmb182LUNyUUN2UjBjR1ZkSUFHV3JvcEotaUNhQXJmYkMzZXFMU0J2OW5hSEcxWlBwTTVFd1JVYW1N?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID - Microsoft Learn"
+        }
+      ]
+    },
+    {
       "id": "ff2673d7812000140a2a579a",
       "topic": "pc",
       "title": "Office Agent - Microsoft",
@@ -7912,32 +8068,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T10:22:22+00:00",
           "title": "After updating Windows 11, the left Ctrl key stopped working - Microsoft Learn"
-        }
-      ]
-    },
-    {
-      "id": "74507609f3ec8e9384e84dae",
-      "topic": "pc",
-      "title": "Media and Entertainment Product Marketing Intern – Summer 2027 - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Y0lRSXVXMTlYSXloQXBkS2JWUnhDNm1YRlM4QTI4bW1vUnNvWmo1V2lzVWtDdXFnVnVVRGhJSFhsclRjYUNRUmpSMGc4dkZtRnh5ai03VGhsNXkzYWtwZDlKRHNJaWY0VWc0MWVUY0Y4dGo2d0tJVERRS0Y?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "Media and Entertainment Product Marketing Intern – Summer 2027 NVIDIA",
-      "published_utc": "2026-12-06T20:46:01+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Y0lRSXVXMTlYSXloQXBkS2JWUnhDNm1YRlM4QTI4bW1vUnNvWmo1V2lzVWtDdXFnVnVVRGhJSFhsclRjYUNRUmpSMGc4dkZtRnh5ai03VGhsNXkzYWtwZDlKRHNJaWY0VWc0MWVUY0Y4dGo2d0tJVERRS0Y?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T20:46:01+00:00",
-          "title": "Media and Entertainment Product Marketing Intern – Summer 2027 - NVIDIA"
         }
       ]
     },
@@ -10913,7 +11043,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Where your ChatGPT Business content is stored | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T00:37:40+00:00",
+      "published_utc": "2026-12-07T11:08:52+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10926,7 +11056,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T00:37:40+00:00",
+          "published_utc": "2026-12-07T11:08:52+00:00",
           "title": "Where your ChatGPT Business content is stored | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -13138,6 +13268,370 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T06:50:09+00:00",
           "title": "GLM-5.4 vs. Gemma 4 E2B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "9e101ef6a927eb750b860f44",
+      "topic": "ai",
+      "title": "GLM-5.4 vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nT2lianUyM0l6MG5ZZGExYmhwOXhNSllFaU9lWXpTaktSeXhaYTBVYWhEd3B2SWpBWHdKMkpfbVhJcWdibzRiRWNxQXlELUFBRTN3U09QNEhDRm5CTFhUWXdWNmk0cUREQUd1QVF6alhFTzkyLXpYbzEzQUNJU1U?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4 vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-07T06:20:19+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nT2lianUyM0l6MG5ZZGExYmhwOXhNSllFaU9lWXpTaktSeXhaYTBVYWhEd3B2SWpBWHdKMkpfbVhJcWdibzRiRWNxQXlELUFBRTN3U09QNEhDRm5CTFhUWXdWNmk0cUREQUd1QVF6alhFTzkyLXpYbzEzQUNJU1U?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:20:19+00:00",
+          "title": "GLM-5.4 vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "a0160e6bce5f820af1c882ed",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWVZuQTBxelMxYW1xaWw2UDM4RnFIQjRXNkdiallNbE5scWwzQXlueFBVbmxMcUozeS1NQ0VHZGZRVkUtSGFkT0hneFlfV2x4UU9qdnJKZWV1YXRWMy1INEpvd21pUDhPeXlPR2FhYmtuVkt3M2E0UmVfa19TUzZ5R2xlbzRXZw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-07T06:21:41+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWVZuQTBxelMxYW1xaWw2UDM4RnFIQjRXNkdiallNbE5scWwzQXlueFBVbmxMcUozeS1NQ0VHZGZRVkUtSGFkT0hneFlfV2x4UU9qdnJKZWV1YXRWMy1INEpvd21pUDhPeXlPR2FhYmtuVkt3M2E0UmVfa19TUzZ5R2xlbzRXZw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:21:41+00:00",
+          "title": "MiniMax-M4 vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "564026df064ec28e5f153f8b",
+      "topic": "ai",
+      "title": "MiniMax-M4 vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjUzM3U0TUNZWkw2N3E2WW0yTDhOUHQ2b0hycFA3STl0UEN2OFhtTkRZLURrU2NrS1YtWjVfcDhqZnpnQzJKY1dKNUVmcFpRRk1pdnZsaG5pLXZlcjN4eTVtV2duR0FXd1ZlSzgzeXI0ajI1b2M0aHZ5VmF2M3BJY0lR?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4 vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-07T06:31:41+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjUzM3U0TUNZWkw2N3E2WW0yTDhOUHQ2b0hycFA3STl0UEN2OFhtTkRZLURrU2NrS1YtWjVfcDhqZnpnQzJKY1dKNUVmcFpRRk1pdnZsaG5pLXZlcjN4eTVtV2duR0FXd1ZlSzgzeXI0ajI1b2M0aHZ5VmF2M3BJY0lR?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:31:41+00:00",
+          "title": "MiniMax-M4 vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "de1b595e90cc91b367694347",
+      "topic": "ai",
+      "title": "Reviewing API usage and costs | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZU2hVSnlmOE45SzFDYV9fVnc1dG9KeVBOYkhBdl8zTXBQVDlrQndvbmdPRzBRUWhWeUVOOEI3V2NUcXc5QjJ1UzB5ZzdNUzJJZlAwaFZZZFhRQ1piN0phVWEwMjBENjdENWZNZkZ1c2tYWTF5UXhTY21OMmhtOTQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Reviewing API usage and costs | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-07T05:35:21+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZU2hVSnlmOE45SzFDYV9fVnc1dG9KeVBOYkhBdl8zTXBQVDlrQndvbmdPRzBRUWhWeUVOOEI3V2NUcXc5QjJ1UzB5ZzdNUzJJZlAwaFZZZFhRQ1piN0phVWEwMjBENjdENWZNZkZ1c2tYWTF5UXhTY21OMmhtOTQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T05:35:21+00:00",
+          "title": "Reviewing API usage and costs | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "4f9d7cdf6ea062f3b8c2ac54",
+      "topic": "ai",
+      "title": "Setting up ChatGPT for Intune - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVEVQakJhaUhDUGRCMng1bHFpV24wNUtuYWFOUVlJQUlibC1zcmN1ZUJXVHZ6cDJtbE9GbUJzLUQwLVgwaGNxdVNzVzlFb1ZQN0NVOVZqeHBMTnM2WjE4RWNZeWN1c25TMFZ4N1F5QWVoYmVQb2RwNHFZWWlBWmc?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Setting up ChatGPT for Intune OpenAI Help Center",
+      "published_utc": "2026-12-07T11:09:07+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVEVQakJhaUhDUGRCMng1bHFpV24wNUtuYWFOUVlJQUlibC1zcmN1ZUJXVHZ6cDJtbE9GbUJzLUQwLVgwaGNxdVNzVzlFb1ZQN0NVOVZqeHBMTnM2WjE4RWNZeWN1c25TMFZ4N1F5QWVoYmVQb2RwNHFZWWlBWmc?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:09:07+00:00",
+          "title": "Setting up ChatGPT for Intune - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "c13bc1a6f5ab9a013ff8344e",
+      "topic": "pc",
+      "title": "Security Update Guide - Microsoft Security Research",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IN3d0S3Voc0xmazk2WjlhOW42LVNKZlgwODFPcmxPY1lsRmExRzkxV24zZEtWS01KTnVJLU5NNFpEbV84RUFZR3IwVng0SlRPU2oyWEdsVjlZYUxIbVdhR2U4ejU1bGJsRi1qaEQwak5aeklPUzJKRg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Security Research",
+      "description": "Security Update Guide Microsoft Security Research",
+      "published_utc": "2026-12-07T03:18:09+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IN3d0S3Voc0xmazk2WjlhOW42LVNKZlgwODFPcmxPY1lsRmExRzkxV24zZEtWS01KTnVJLU5NNFpEbV84RUFZR3IwVng0SlRPU2oyWEdsVjlZYUxIbVdhR2U4ejU1bGJsRi1qaEQwak5aeklPUzJKRg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Security Research",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T03:18:09+00:00",
+          "title": "Security Update Guide - Microsoft Security Research"
+        }
+      ]
+    },
+    {
+      "id": "d89a44b8acfe5dd8b158af65",
+      "topic": "pc",
+      "title": "X++ language reference - Finance & Operations | Dynamics 365 - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXBmdklBOUtaOVVSVkY3dlRicUxpcVFqUnBKUTdBaXJkWDJ1NWYtZVI1clZxRzNCak56YW53alZxeFItTHE0TFg4Q2VYRHdqdEptSUQxdFdwLTBvb1dVNlVhbGpKTjYydFFkOEZzZVNHT0g4R0NuQndUMVlMeGJNSHduZ1k0OWhxSmZYX1F5RnNKUXlwY3p3V09DZHFjM3ZP?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "X++ language reference - Finance & Operations | Dynamics 365 Microsoft Learn",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXBmdklBOUtaOVVSVkY3dlRicUxpcVFqUnBKUTdBaXJkWDJ1NWYtZVI1clZxRzNCak56YW53alZxeFItTHE0TFg4Q2VYRHdqdEptSUQxdFdwLTBvb1dVNlVhbGpKTjYydFFkOEZzZVNHT0g4R0NuQndUMVlMeGJNSHduZ1k0OWhxSmZYX1F5RnNKUXlwY3p3V09DZHFjM3ZP?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "X++ language reference - Finance & Operations | Dynamics 365 - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "3afebb616e1f833637fa919e",
+      "topic": "pc",
+      "title": "Snipping Tool - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ha3NRTFh4NXRweUV0NG9ZNlpzY1ZoTlpPYnEtMmtoamVjbzNCbWJJYkxwbWREZE9RQWlEYlJ6bG5Db1EwTU1xc1ZVRXV6M0ZyNHl6T0tlYk1EdzJQMldRLXNoZm11a2JIckN0aVZn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Snipping Tool - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ha3NRTFh4NXRweUV0NG9ZNlpzY1ZoTlpPYnEtMmtoamVjbzNCbWJJYkxwbWREZE9RQWlEYlJ6bG5Db1EwTU1xc1ZVRXV6M0ZyNHl6T0tlYk1EdzJQMldRLXNoZm11a2JIckN0aVZn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Snipping Tool - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "cd53cca29d85c76cacb7a59e",
+      "topic": "pc",
+      "title": "Security Update Guide - Microsoft Security Research",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScC1peFVyRFlfRDcyYjJydFlzem9KaFlaTDlVb1RMbnVHZlVlMkE2R253TU9CanRTSmFMVFZxQ1N4SWdjdmVnekk2X01XQkZxbTA5blBrWGg2Vjlwb01SM0NJdS01RFFmcmYzYWFvMjVOV2swWWszWHpYdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Security Research",
+      "description": "Security Update Guide Microsoft Security Research",
+      "published_utc": "2026-12-06T17:08:21+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScC1peFVyRFlfRDcyYjJydFlzem9KaFlaTDlVb1RMbnVHZlVlMkE2R253TU9CanRTSmFMVFZxQ1N4SWdjdmVnekk2X01XQkZxbTA5blBrWGg2Vjlwb01SM0NJdS01RFFmcmYzYWFvMjVOV2swWWszWHpYdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Security Research",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:08:21+00:00",
+          "title": "Security Update Guide - Microsoft Security Research"
+        }
+      ]
+    },
+    {
+      "id": "0fc4b64155ca868d0863d3e5",
+      "topic": "pc",
+      "title": "FORMATNUMBER function - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaktCWUczVm9FRW1zVFBGd01fQnFvYkphZ0JsVG15UGVzYnJ4a05EcU9mMUpQQnctclFDRXh3eVNyYU1OMWVWdDBsaUNMbmZ0UjduejJ2bU9KNjNTQjBGN3VQdTFNa0ZhNjlOeVB5ZXY3SktwaDZJZXcxbnBFQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "FORMATNUMBER function Microsoft Support",
+      "published_utc": "2026-12-07T12:32:01+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaktCWUczVm9FRW1zVFBGd01fQnFvYkphZ0JsVG15UGVzYnJ4a05EcU9mMUpQQnctclFDRXh3eVNyYU1OMWVWdDBsaUNMbmZ0UjduejJ2bU9KNjNTQjBGN3VQdTFNa0ZhNjlOeVB5ZXY3SktwaDZJZXcxbnBFQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T12:32:01+00:00",
+          "title": "FORMATNUMBER function - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "0fb5f170c8f8645d48f71a4f",
+      "topic": "pc",
+      "title": "New games - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXNxUHQwb1RJTFBhV1hkODJSSzA3V0JqZGVSMlNXWTBBVWV3enhGTEJsQVZWQkZFQXRJZmRURU13N0ZFS3JQNnJuTXptTkZlVGM3ZGRzY09TdTg1elRncWdTeW5mZE1HNGFqdGVpazFMWWw2SnBHUkFPWTB5bV9aelV1Y0tjbU9IYXlwcHF3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "New games Microsoft",
+      "published_utc": "2026-12-07T13:29:56+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXNxUHQwb1RJTFBhV1hkODJSSzA3V0JqZGVSMlNXWTBBVWV3enhGTEJsQVZWQkZFQXRJZmRURU13N0ZFS3JQNnJuTXptTkZlVGM3ZGRzY09TdTg1elRncWdTeW5mZE1HNGFqdGVpazFMWWw2SnBHUkFPWTB5bV9aelV1Y0tjbU9IYXlwcHF3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:29:56+00:00",
+          "title": "New games - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "58916ffb5869fea60e29f152",
+      "topic": "pc",
+      "title": "Security Update for Microsoft SharePoint Server Subscription Edition (KB5002953) - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CanRMMk1KUEc2aWdnS2M5aW11T29MelcxOVVIUlAycTdoVktSa2RsTm5TczQ4TmltUThDVWNzbjgydkdoeVdjVnpoVVJnSHdMYjZBUjdMQW8zOG1HeC1GQldyVzhyS2JWZjVyVFJBNXI?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Security Update for Microsoft SharePoint Server Subscription Edition (KB5002953) Microsoft",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CanRMMk1KUEc2aWdnS2M5aW11T29MelcxOVVIUlAycTdoVktSa2RsTm5TczQ4TmltUThDVWNzbjgydkdoeVdjVnpoVVJnSHdMYjZBUjdMQW8zOG1HeC1GQldyVzhyS2JWZjVyVFJBNXI?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Security Update for Microsoft SharePoint Server Subscription Edition (KB5002953) - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "a56c7ad7478bf17ea178e991",
+      "topic": "pc",
+      "title": "Qwen4-35B-A3B-NVFP4 Rust Engine Prefill (128k / 261k): 4,015 / 3,814 tok/s Hidden State Mixer baked support - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUEZteHMwLXpodEpMVlktTVpISldqakRUZkpoZ1JaX2VlTkZmOEdpQjdaNHJnMkFTR0V6TVZiXzRoN0NFQmI1ZG9acng2OUd4ZnI0VTZJRmh2MmlMbXhTQUJid1Q5S0R5cm5EVkVfTmtfdGtPLXR0YWpFcXdHbGUyMDJnMUZMbEpNNFRIa0lESVNJVjdnejdmOTBHQUtQNW90RVpaTXF1Z3ZIRnhlSXlQS1lrd0NkcnVmdzczQUcyMUkybjJPV0tCZGU0NGxGckFNUXBHeW51b3Q2QW9jckE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Qwen4-35B-A3B-NVFP4 Rust Engine Prefill (128k / 261k): 4,015 / 3,814 tok/s Hidden State Mixer baked support NVIDIA Developer Forums",
+      "published_utc": "2026-12-06T23:18:58+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUEZteHMwLXpodEpMVlktTVpISldqakRUZkpoZ1JaX2VlTkZmOEdpQjdaNHJnMkFTR0V6TVZiXzRoN0NFQmI1ZG9acng2OUd4ZnI0VTZJRmh2MmlMbXhTQUJid1Q5S0R5cm5EVkVfTmtfdGtPLXR0YWpFcXdHbGUyMDJnMUZMbEpNNFRIa0lESVNJVjdnejdmOTBHQUtQNW90RVpaTXF1Z3ZIRnhlSXlQS1lrd0NkcnVmdzczQUcyMUkybjJPV0tCZGU0NGxGckFNUXBHeW51b3Q2QW9jckE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T23:18:58+00:00",
+          "title": "Qwen4-35B-A3B-NVFP4 Rust Engine Prefill (128k / 261k): 4,015 / 3,814 tok/s Hidden State Mixer baked support - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "fa3a14e487bf17e9445e3580",
+      "topic": "pc",
+      "title": "NVIDIA ConnectX-8 SuperNIC Firmware Release Notes v40.51.2014 (2026 LTS U1) - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SXNUNnlTTkswY0xmSWVoMXlPWG04MUxDZndvbkZnRjVnVzFOZ2pkb3B4dXp5UUw5dG1PRnV5Y3FhTEF0RmhIb3VZN2pxTnhadWVmSmJBMGY2b1dodUpMM3d0ZFhLVTVRdGY1a0xJVQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NVIDIA ConnectX-8 SuperNIC Firmware Release Notes v40.51.2014 (2026 LTS U1) NVIDIA",
+      "published_utc": "2026-12-07T11:15:09+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SXNUNnlTTkswY0xmSWVoMXlPWG04MUxDZndvbkZnRjVnVzFOZ2pkb3B4dXp5UUw5dG1PRnV5Y3FhTEF0RmhIb3VZN2pxTnhadWVmSmJBMGY2b1dodUpMM3d0ZFhLVTVRdGY1a0xJVQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:15:09+00:00",
+          "title": "NVIDIA ConnectX-8 SuperNIC Firmware Release Notes v40.51.2014 (2026 LTS U1) - NVIDIA"
         }
       ]
     }

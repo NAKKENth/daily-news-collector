@@ -1,6 +1,5 @@
-# tws / 2026-12-08 / 候補 51–73
+# tws / 2026-12-08 / 候補 51–72
 
-- [Product Detail - Bose](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUVicWFVMGxQNThWbTBqN2hfZmswU3RCeUJEM05Ib2xzOXZYSjdhYW1lTHktMFlUa1ZnY3dCMjVkWTFaZy02ZzctWWQ0Q1ZNY1RaWW5WdXAxWk1lRkVSUEdQa20yeGw1dVJOU3ltZ0J6OEhqNFdTZXU0ZlkwV3ZJd1MyQmwxU0U1bThxTzhMME5hMjM5OTFoMmNoekdIaExic0NxbWEwd1pOUQ?oc=5) — Bose｜要確認｜2026-12-08T11:39:36+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVVhjUDNMQXVUV1lCSU9ZVU9CRkxvYW9oVVJvVFREcE1MZmppNkhveUlPai12emtPVm9yM0JJRm15eTlGQ1Jtd2Rac2sza0Q3RzBFbnhGSENJMVFXeVZDZE9LMTl6RnFYQjBIVGNMbTNTUlZkclZZbjZ1M05ZQm1HeQ?oc=5) — Bose｜要確認｜2026-12-08T11:17:26+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHZHSmRGV2lOWXRUaExFYWJhQjZlUGhLSVpjdlhqSGpxTmwyU3hWUF96ZHdsdGR2RzJBZFBENVdrUmRMakQ1MFY4UmdlSEtZYkJBYTBoaWtMN1VEWEZxSzVac000YkJGVVlQNTdudFozek9BMWVvdHdYcEtQX3dVbzA1VzZ0X1BPcl9kR1lveHdzU05ITnNObTlkSlRVQXpVUFhZbQ?oc=5) — Bose｜要確認｜2026-12-08T11:43:34+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDNPdlAzWlVuRXA2aGxkSWtPRlU4RXB5SmRPU19sMHhCcmsxdWFRcThpT1A1Tl9fVERPTlF3cU9HZ0lMUFJ0cGxWQ3g3ZG5rQW5xNmRWN2FQOW1BYlY3YXZodWVjODBwSU5fSmVyWk8xUXY3RkZBaFZHanNwbkJFeDduSHlzUQ?oc=5) — Bose｜要確認｜2026-12-08T11:43:33+00:00 UTC｜discovery_index

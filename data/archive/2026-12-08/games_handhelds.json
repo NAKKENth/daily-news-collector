@@ -138,34 +138,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "bd28146c69eaf87f3396cfe6",
-      "topic": "handhelds",
-      "title": "CPM 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "CPM 2 Steam",
-      "published_utc": "2026-12-08T06:06:50+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T06:06:50+00:00",
-          "title": "CPM 2 - Steam"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "72fbf00df6718e0521136db8",
       "topic": "racing_games",
       "title": "Sonic Racing: CrossWorlds - Steam",
@@ -563,7 +535,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-08T05:17:18+00:00",
+      "published_utc": "2026-12-08T14:38:00+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -576,7 +548,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T05:17:18+00:00",
+          "published_utc": "2026-12-08T14:38:00+00:00",
           "title": "Happy Wheels on Steam - Steam"
         }
       ]
@@ -682,58 +654,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T16:24:05+00:00",
           "title": "Uncrashed : FPV Drone Simulator - Steam"
-        }
-      ]
-    },
-    {
-      "id": "bec8fbdde5e0ee0ba51b2fad",
-      "topic": "racing_games",
-      "title": "F1® 25: 2026 Season Pack - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpN0hjV2x6MDl6eU5uY2RDSXZrNnd0NFd5aE8zZTU1MlRXWEFBcjByVUVzN0prOE1HREVvSDVTMzZTbEZXMUdMZ3hrMFVZbjBOdjQ2V0JCMDFDLUdGOVVIalktM0dxeFd0czd6RE51TmNpMWww?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "F1® 25: 2026 Season Pack Steam",
-      "published_utc": "2026-12-08T03:46:29+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpN0hjV2x6MDl6eU5uY2RDSXZrNnd0NFd5aE8zZTU1MlRXWEFBcjByVUVzN0prOE1HREVvSDVTMzZTbEZXMUdMZ3hrMFVZbjBOdjQ2V0JCMDFDLUdGOVVIalktM0dxeFd0czd6RE51TmNpMWww?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T03:46:29+00:00",
-          "title": "F1® 25: 2026 Season Pack - Steam"
-        }
-      ]
-    },
-    {
-      "id": "6918de02963aa1b5beb6c7be",
-      "topic": "racing_games",
-      "title": "Desk Top Racer - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1McU95X3o5aEtkSGtxTE1pbFFVSzRlcjRqZldDOGx6WHFYeDZaeElUY3dobXNRQk5OYjJQaTdoeHU4aF9DaV9LU3pMbmEzWElTZEZoTnl0U2hqdzlPYkdremFtMmV5VXpFeEE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Desk Top Racer Steam",
-      "published_utc": "2026-12-08T08:12:30+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1McU95X3o5aEtkSGtxTE1pbFFVSzRlcjRqZldDOGx6WHFYeDZaeElUY3dobXNRQk5OYjJQaTdoeHU4aF9DaV9LU3pMbmEzWElTZEZoTnl0U2hqdzlPYkdremFtMmV5VXpFeEE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T08:12:30+00:00",
-          "title": "Desk Top Racer - Steam"
         }
       ]
     },
@@ -1128,6 +1048,32 @@
       ]
     },
     {
+      "id": "19fabe149b660087e3ace676",
+      "topic": "racing_games",
+      "title": "IRIS 20/20 - Ultra Realistic PPFilter 4.2-patch - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3o4bzk1UGNPbWtRNmlRSTJVZ0cyM1l0cUpaSjdoaEdOcGFaRzVRRTdsVjdwalpyVGNvUnZDMzh3T0Q4MzVuWjN0dWY1d2g0ODlmTkVGYXQ4UHJrRFdOOTJQRlZqWS1RNFMxb2VsVW9Cd3BfdlVRak5qSEpZRm9mZXln?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "IRIS 20/20 - Ultra Realistic PPFilter 4.2-patch overtake.gg",
+      "published_utc": "2026-12-07T20:23:17+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3o4bzk1UGNPbWtRNmlRSTJVZ0cyM1l0cUpaSjdoaEdOcGFaRzVRRTdsVjdwalpyVGNvUnZDMzh3T0Q4MzVuWjN0dWY1d2g0ODlmTkVGYXQ4UHJrRFdOOTJQRlZqWS1RNFMxb2VsVW9Cd3BfdlVRak5qSEpZRm9mZXln?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T20:23:17+00:00",
+          "title": "IRIS 20/20 - Ultra Realistic PPFilter 4.2-patch - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "9c887eaf6360447a6bc15dc1",
       "topic": "racing_games",
       "title": "Persistent Drive 1.05 - overtake.gg",
@@ -1150,32 +1096,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T17:54:17+00:00",
           "title": "Persistent Drive 1.05 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "1722cd6740a0df6ec6c7d28b",
-      "topic": "racing_games",
-      "title": "Wreckfest - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Wreckfest Steam",
-      "published_utc": "2026-12-07T19:08:18+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T19:08:18+00:00",
-          "title": "Wreckfest - Steam"
         }
       ]
     },
@@ -1395,7 +1315,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Car Flipper Steam",
-      "published_utc": "2026-12-08T02:38:44+00:00",
+      "published_utc": "2026-12-08T13:07:44+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1408,7 +1328,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T02:38:44+00:00",
+          "published_utc": "2026-12-08T13:07:44+00:00",
           "title": "Car Flipper - Steam"
         }
       ]
@@ -2352,32 +2272,6 @@
       ]
     },
     {
-      "id": "322010dfff6ca9ceed7fb283",
-      "topic": "racing_games",
-      "title": "Adaptive Pace AI - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lMTNSZ21XSXhZeDdYc2E0RHF4LWJJRWhxVU9fWHhRMmNiVDR6Y1hQMXg5UUtQMl9QU3dlLXdSNFZ4N1VNQWZCXzRUaTRiRkZiWGMzR0hsdEZvbXNuRDl2S0ZkdjdTX3Jr?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Adaptive Pace AI overtake.gg",
-      "published_utc": "2026-12-07T19:28:52+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lMTNSZ21XSXhZeDdYc2E0RHF4LWJJRWhxVU9fWHhRMmNiVDR6Y1hQMXg5UUtQMl9QU3dlLXdSNFZ4N1VNQWZCXzRUaTRiRkZiWGMzR0hsdEZvbXNuRDl2S0ZkdjdTX3Jr?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T19:28:52+00:00",
-          "title": "Adaptive Pace AI - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "47556844dee257992f02e488",
       "topic": "racing_games",
       "title": "GrogTV Pink Time Attack thing for Abarth 593 (GCTeam) what a moment v0.1 - overtake.gg",
@@ -2507,32 +2401,6 @@
         }
       ],
       "prerelease": false
-    },
-    {
-      "id": "401c0f5eb6aa2b888ed50ae3",
-      "topic": "racing_games",
-      "title": "Need for Speed™ Hot Pursuit Remastered - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjVHcExOMkRjNDVMaU5RQTNPQmxIQzNSQmg5cUxueUdhUTNHcHMybVF4MW9BajJlREVTWGFzNmN3aFZfbEhnQ2lmejBKNkZ0UlljYS1obFFBV0hhbVB5SGRDNUNVNllJbHlOTU5aNVNtdzdLVVgxRUlEUnZRX3BGOFBRbEp6Z1B2?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Need for Speed™ Hot Pursuit Remastered Steam",
-      "published_utc": "2026-12-07T16:17:06+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjVHcExOMkRjNDVMaU5RQTNPQmxIQzNSQmg5cUxueUdhUTNHcHMybVF4MW9BajJlREVTWGFzNmN3aFZfbEhnQ2lmejBKNkZ0UlljYS1obFFBV0hhbVB5SGRDNUNVNllJbHlOTU5aNVNtdzdLVVgxRUlEUnZRX3BGOFBRbEp6Z1B2?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T16:17:06+00:00",
-          "title": "Need for Speed™ Hot Pursuit Remastered - Steam"
-        }
-      ]
     },
     {
       "id": "d39590283d0e6d7d656b8dac",
@@ -4603,32 +4471,6 @@
       ]
     },
     {
-      "id": "bab15516c94b1b280cb80c00",
-      "topic": "racing_games",
-      "title": "Drive Beyond Horizons - Steam",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q1lnV2l4ZzBHMU5mNzBTbEw3VnBvUUxQbmhfREdQMFBhajkzOW1GX01YaTktVW53LXJISURXWS1BS3M5clVQX2hVeDcwYU93NXR5V2J2d0thdjFxSDNXM3o3aDlRa1FGVEFtdGRkR2dGN1U?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Drive Beyond Horizons Steam",
-      "published_utc": "2026-12-08T07:07:17+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q1lnV2l4ZzBHMU5mNzBTbEw3VnBvUUxQbmhfREdQMFBhajkzOW1GX01YaTktVW53LXJISURXWS1BS3M5clVQX2hVeDcwYU93NXR5V2J2d0thdjFxSDNXM3o3aDlRa1FGVEFtdGRkR2dGN1U?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T07:07:17+00:00",
-          "title": "Drive Beyond Horizons - Steam"
-        }
-      ]
-    },
-    {
       "id": "f49f66e4fce2d6414af800d0",
       "topic": "racing_games",
       "title": "Save 50% on Teardown on Steam - Steam",
@@ -4636,7 +4478,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Save 50% on Teardown on Steam Steam",
-      "published_utc": "2026-12-08T05:29:35+00:00",
+      "published_utc": "2026-12-08T14:39:02+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4649,7 +4491,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T05:29:35+00:00",
+          "published_utc": "2026-12-08T14:39:02+00:00",
           "title": "Save 50% on Teardown on Steam - Steam"
         }
       ]
@@ -4781,6 +4623,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T04:27:34+00:00",
           "title": "Normal Golf Game - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d5f02077e0d055b65a6380bf",
+      "topic": "racing_games",
+      "title": "FlatOut: Ultimate Carnage Collector's Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMklsVk9HOFNRUEx6TldRQ0JiTWRZMlEwVElRSWNNOEdiT2NOWWdJbjNXdF9UekNycHB6YmlVM3RmdVk5UlVZWVMtUEFQNVpJdVR6WVdEc19mbmF6WXYyRFVrZ3hmTWw4ZGxwM2RrX3BTZUZBZGF3M2xKdWF4RVZ5SUpJbFNzdWpZWTdFbnpB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FlatOut: Ultimate Carnage Collector's Edition Steam",
+      "published_utc": "2026-12-08T14:57:13+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMklsVk9HOFNRUEx6TldRQ0JiTWRZMlEwVElRSWNNOEdiT2NOWWdJbjNXdF9UekNycHB6YmlVM3RmdVk5UlVZWVMtUEFQNVpJdVR6WVdEc19mbmF6WXYyRFVrZ3hmTWw4ZGxwM2RrX3BTZUZBZGF3M2xKdWF4RVZ5SUpJbFNzdWpZWTdFbnpB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:57:13+00:00",
+          "title": "FlatOut: Ultimate Carnage Collector's Edition - Steam"
+        }
+      ]
+    },
+    {
+      "id": "28c89e006b8f3baa85a5cb35",
+      "topic": "racing_games",
+      "title": "CarX Drift Racing Online 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV01hQXZTT01hN2RON0JSbjRodjgzUmJ6Tldtay1STW9jRzVkdkgyNThFZ0t3UnVXelhVUjdzWFZlZGtxRWF2RHRSdzlDaDJxNktLVDNLSDhMTnd6dWtuYjk0VTc1b2w5VzNUVUhUSjBrMHpqMGdEbm9PYTlvSHNQUjVtNTk2S3dWMnc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Drift Racing Online 2 Steam",
+      "published_utc": "2026-12-08T14:28:20+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV01hQXZTT01hN2RON0JSbjRodjgzUmJ6Tldtay1STW9jRzVkdkgyNThFZ0t3UnVXelhVUjdzWFZlZGtxRWF2RHRSdzlDaDJxNktLVDNLSDhMTnd6dWtuYjk0VTc1b2w5VzNUVUhUSjBrMHpqMGdEbm9PYTlvSHNQUjVtNTk2S3dWMnc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:28:20+00:00",
+          "title": "CarX Drift Racing Online 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "55c744a07628fb0625e2163c",
+      "topic": "racing_games",
+      "title": "Normal Golf Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTVrVDdocF9LNjY3V08wbWZSMDF0bDZOVG5kR3hOVEcwLTFjazZqMTRmenJZOXJmaFIzOXpZWlZXRlJUQW5kVHlGeHlBS2liX2tWRTJnWGlEcS0xSm1nSjJ6RDdNZkV1MEw0cXNsSzM3Vk5DTHhnaTBab1dkbXp3a0x4Qk1MYTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Normal Golf Game Steam",
+      "published_utc": "2026-12-07T23:59:51+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTVrVDdocF9LNjY3V08wbWZSMDF0bDZOVG5kR3hOVEcwLTFjazZqMTRmenJZOXJmaFIzOXpZWlZXRlJUQW5kVHlGeHlBS2liX2tWRTJnWGlEcS0xSm1nSjJ6RDdNZkV1MEw0cXNsSzM3Vk5DTHhnaTBab1dkbXp3a0x4Qk1MYTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T23:59:51+00:00",
+          "title": "Normal Golf Game - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3469f29bb75f71de41b65352",
+      "topic": "racing_games",
+      "title": "Peugeot 306 Maxi - J.P. Manzagol - Tour de Corse 1998 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0NoMXMxelpGeWlxVkctdl9mQXdKV2NXSGxhSXZyYldzVGVudndpSEhBNVdxTXIzSjFDTUFoTmxZWE9KRnNRLXl2TW5kTEl6QWs1Y2Fwc2R1Uy14ZGVlZmtZMDhoUk9CQ3UxWEJGQWRRQXZUalJHbDdOSFp4LW52amY1MGVpNUlxcXV0TEx0bHJOcHc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Peugeot 306 Maxi - J.P. Manzagol - Tour de Corse 1998 overtake.gg",
+      "published_utc": "2026-12-08T06:01:01+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0NoMXMxelpGeWlxVkctdl9mQXdKV2NXSGxhSXZyYldzVGVudndpSEhBNVdxTXIzSjFDTUFoTmxZWE9KRnNRLXl2TW5kTEl6QWs1Y2Fwc2R1Uy14ZGVlZmtZMDhoUk9CQ3UxWEJGQWRRQXZUalJHbDdOSFp4LW52amY1MGVpNUlxcXV0TEx0bHJOcHc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T06:01:01+00:00",
+          "title": "Peugeot 306 Maxi - J.P. Manzagol - Tour de Corse 1998 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a1cb47dfeee55fda535cf1dd",
+      "topic": "racing_games",
+      "title": "404 NOT FOUND - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hTEVfUUczdXlNQTZLdUlYQ0FBSnBUMTJGTGJvYUlfdnJVYXJ0cndJaDl1TFpqbG84ZVpSS0I1R2VJZlBlMU9BblU3UE03Wnc2OHU3X2VOeUQwVTNnUmZNaFBtbzYweFBXdEE0RFJB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "404 NOT FOUND - Updates overtake.gg",
+      "published_utc": "2026-12-07T15:36:34+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hTEVfUUczdXlNQTZLdUlYQ0FBSnBUMTJGTGJvYUlfdnJVYXJ0cndJaDl1TFpqbG84ZVpSS0I1R2VJZlBlMU9BblU3UE03Wnc2OHU3X2VOeUQwVTNnUmZNaFBtbzYweFBXdEE0RFJB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T15:36:34+00:00",
+          "title": "404 NOT FOUND - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "409b512e41e74eea52bb802b",
+      "topic": "racing_games",
+      "title": "VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDVtRXhDTVJIU0NjREJGZUw5TUp6WURscGZ0dS1oQVB2bGpYUVg1M0dzZ3c2SU9HYVUyWVFJUEJpTC10a05VRXRibVRpMlNHeGtiMF9GajdlenN6TTZsaXJEel9rUmE0ckFfUk93WFQwMnlzTmxSb29LaWVZVjVPckdiT1JQbW55WDYtNllIMjR3cGxMVE0xWk44Q0NGNzl6b1FGNVFrcnZ3X0daWjE5el9sSmFkSTA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 - Updates overtake.gg",
+      "published_utc": "2026-12-08T02:23:44+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDVtRXhDTVJIU0NjREJGZUw5TUp6WURscGZ0dS1oQVB2bGpYUVg1M0dzZ3c2SU9HYVUyWVFJUEJpTC10a05VRXRibVRpMlNHeGtiMF9GajdlenN6TTZsaXJEel9rUmE0ckFfUk93WFQwMnlzTmxSb29LaWVZVjVPckdiT1JQbW55WDYtNllIMjR3cGxMVE0xWk44Q0NGNzl6b1FGNVFrcnZ3X0daWjE5el9sSmFkSTA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T02:23:44+00:00",
+          "title": "VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e8d5566f67550c59419af124",
+      "topic": "racing_games",
+      "title": "Team Replacer [Swofty Add-On] - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUxMU1dFdE56ZXFrdlM3ZGc0NDN5bHJ3Nmh0ZDliZkowaXA2R2xoUmZDSU0tUEJzQkdKWXl0M3JlTGFIYmt2Z2ZFd0VCS09RSFRfbjRJNk4xY2VsdnhVbWZKd1c3RkVSOXo4ZU9vRkhQaGpreUFOUFhSS0s2Wmlocw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Team Replacer [Swofty Add-On] - Updates overtake.gg",
+      "published_utc": "2026-12-08T02:35:41+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUxMU1dFdE56ZXFrdlM3ZGc0NDN5bHJ3Nmh0ZDliZkowaXA2R2xoUmZDSU0tUEJzQkdKWXl0M3JlTGFIYmt2Z2ZFd0VCS09RSFRfbjRJNk4xY2VsdnhVbWZKd1c3RkVSOXo4ZU9vRkhQaGpreUFOUFhSS0s2Wmlocw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T02:35:41+00:00",
+          "title": "Team Replacer [Swofty Add-On] - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d2144a1756a547f002ded61f",
+      "topic": "racing_games",
+      "title": "Custom Wheel Dash Texture 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSlJFc29tdmQxRlFZbVV4XzhEUUg4UWNsbktQOWpuTG9QZkoxbUpnWEdWanhrQ1RSRzRGWm5XSmRic1gtREJKVF9WRUxZUXVxd21xNVk3ZlRPVWZNNEtCSHlldDVHTFBBLUpoUS04YWEtZld2?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Custom Wheel Dash Texture 1.0 overtake.gg",
+      "published_utc": "2026-12-08T12:37:20+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSlJFc29tdmQxRlFZbVV4XzhEUUg4UWNsbktQOWpuTG9QZkoxbUpnWEdWanhrQ1RSRzRGWm5XSmRic1gtREJKVF9WRUxZUXVxd21xNVk3ZlRPVWZNNEtCSHlldDVHTFBBLUpoUS04YWEtZld2?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:37:20+00:00",
+          "title": "Custom Wheel Dash Texture 1.0 - overtake.gg"
         }
       ]
     }

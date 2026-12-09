@@ -1,3 +1,4 @@
-# pc / 2026-12-06 / 候補 151–151
+# pc / 2026-12-06 / 候補 151–152
 
+- [nemo_automodel.components.models.gs1 - NVIDIA Docs](https://news.google.com/rss/articles/CBMilAFBVV95cUxObXI4eDVhY29RLWt3VU9WM1RzRWNrSTFBNkJOUTE2TF9WNEllM0pZbVhYLXBBclpMd2h6SjFjNVdSd05PM3pVMW94dDI0R1ZjZkIzWXd5MTJpdTlHUGtpdjFSdDBtWmRERlgzX1N3bTdwTGRpYTY3bFRhenV4bUdlQ2RzZjZ5MGQ3ci1LUnk0MVI5ejRP?oc=5) — NVIDIA｜要確認｜2026-12-06T01:12:03+00:00 UTC｜discovery_index
 - [nemo_automodel.components.models.qwen3_8_flash_next.vision - NVIDIA Docs](https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2tvVy1JblNoeFpqeHYtQVg5a1BNQ093THcta3NWdHJvdzJlQUJxM3pMS1h5aV9PR2YwOXo2X0dvaGFlNTBLRnlSWFg1MC04WUM0UHhHVjNtNXI2TWRuQlRURWw0aWliTGlZZ1BUTWZ2NHIySlFfaC1XRnJDb2RHOURjSEhQSG1QRHRfTDNHMXNOTUNRMHMwYU9BdWFUa05LMWg3NEJ2SlVjNS1sUXN0dFJ3?oc=5) — NVIDIA｜要確認｜2026-12-05T22:21:58+00:00 UTC｜discovery_index

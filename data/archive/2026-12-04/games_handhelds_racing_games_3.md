@@ -1,6 +1,5 @@
-# racing_games / 2026-12-04 / 候補 101–109
+# racing_games / 2026-12-04 / 候補 101–108
 
-- [ca-2 - overtake.gg](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hU21wdjdUc0tTdktuMi1NdjRDT0NnVmRIMkU5aVZWa2xvemIyWVhJSjdkd3dnZHJvTWY3dWljOENCOHZ4RDN0cDN3?oc=5) — OverTake｜要確認｜2026-12-03T19:56:49+00:00 UTC｜discovery_index
 - [gt4_ford_mustang - overtake.gg](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01X01NVVgzQWI3end4YjV6VFRUdEtaYVVqbUdPVXVSaFhNT3Z4SENGc1pGODBRZWlIZUYwcDNQQnNBYzNpZkpaXzNlRWZDMjZmRXdheTE1dndBQQ?oc=5) — OverTake｜要確認｜2026-12-03T19:56:45+00:00 UTC｜discovery_index
 - [hrc honda - overtake.gg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LcXNDM0pQanJxdHF3eFRLYjdzdnZSREZ4Z004RHJpa0lRbXk4OGRDVk1ESkc3VEgtTWRnWjQ5TVVGMG5LV29KWDVvcVpKRjhI?oc=5) — OverTake｜要確認｜2026-12-03T19:56:50+00:00 UTC｜discovery_index
 - [no sponsors - overtake.gg](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Wbk8yU1N2dElwY05LR0t3cmJsZm1tZnhxMVdxWml6VEtEdWczMWw1ZHptWkd5clBIWHhuZXJXMTBsRjlvY3ZVZHZpMDZqRDFEWDRr?oc=5) — OverTake｜要確認｜2026-12-03T19:56:50+00:00 UTC｜discovery_index
