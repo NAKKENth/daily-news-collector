@@ -138,6 +138,32 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
+      "id": "72fbf00df6718e0521136db8",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-08T19:50:52+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOEZmU3FudTNkOVFXRldHS1R5UEhyOEMyMlBTUFFOYlgwV1ZUWEc0dTZna0p6UGhxZHlMSDM5S252d1N4VXF2RXRuZ3RScml4MmFkeVc4dnNRWGhtVFNTTVQ0dktnZ3MxMlRJQTFINUw0R1UtU1Zv?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:50:52+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
       "id": "60ee9fc80ce4a32b6bc68640",
       "topic": "handhelds",
       "title": "Red Dead Redemption - Steam",
@@ -684,6 +710,32 @@
       ]
     },
     {
+      "id": "7fc0528843f04eec2e3ffd3b",
+      "topic": "racing_games",
+      "title": "over the hill - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "over the hill Steam",
+      "published_utc": "2026-12-08T21:41:59+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:41:59+00:00",
+          "title": "over the hill - Steam"
+        }
+      ]
+    },
+    {
       "id": "84363edf91677fe1faf90636",
       "topic": "handhelds",
       "title": "Stray - Steam",
@@ -873,7 +925,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Wreckfest Steam",
-      "published_utc": "2026-12-08T18:21:31+00:00",
+      "published_utc": "2026-12-08T20:07:50+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -886,7 +938,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T18:21:31+00:00",
+          "published_utc": "2026-12-08T20:07:50+00:00",
           "title": "Wreckfest - Steam"
         }
       ]
@@ -1382,6 +1434,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T10:29:18+00:00",
           "title": "Need for Speed™ Hot Pursuit Remastered - Steam"
+        }
+      ]
+    },
+    {
+      "id": "af9187d90834c728611f07e7",
+      "topic": "racing_games",
+      "title": "CarX Street on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Street on Steam Steam",
+      "published_utc": "2026-12-08T20:45:19+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:45:19+00:00",
+          "title": "CarX Street on Steam - Steam"
         }
       ]
     },
@@ -2902,6 +2980,32 @@
       ]
     },
     {
+      "id": "d5f02077e0d055b65a6380bf",
+      "topic": "racing_games",
+      "title": "FlatOut: Ultimate Carnage Collector's Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMklsVk9HOFNRUEx6TldRQ0JiTWRZMlEwVElRSWNNOEdiT2NOWWdJbjNXdF9UekNycHB6YmlVM3RmdVk5UlVZWVMtUEFQNVpJdVR6WVdEc19mbmF6WXYyRFVrZ3hmTWw4ZGxwM2RrX3BTZUZBZGF3M2xKdWF4RVZ5SUpJbFNzdWpZWTdFbnpB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FlatOut: Ultimate Carnage Collector's Edition Steam",
+      "published_utc": "2026-12-08T19:54:45+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMklsVk9HOFNRUEx6TldRQ0JiTWRZMlEwVElRSWNNOEdiT2NOWWdJbjNXdF9UekNycHB6YmlVM3RmdVk5UlVZWVMtUEFQNVpJdVR6WVdEc19mbmF6WXYyRFVrZ3hmTWw4ZGxwM2RrX3BTZUZBZGF3M2xKdWF4RVZ5SUpJbFNzdWpZWTdFbnpB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:54:45+00:00",
+          "title": "FlatOut: Ultimate Carnage Collector's Edition - Steam"
+        }
+      ]
+    },
+    {
       "id": "ee0d3edcd3ffa3acb202c42d",
       "topic": "racing_games",
       "title": "Assetto Corsa EVO Freeroam: Fun First Open World Steps, But With Rough Edges - overtake.gg",
@@ -3707,6 +3811,188 @@
           "title": "Counter-Strike 2 - Steam"
         }
       ]
+    },
+    {
+      "id": "2e135fa74a4efa7cbba8a229",
+      "topic": "racing_games",
+      "title": "Motor Town: Behind The Wheel - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sSTNiSkJlMVVDYUpPVm5pemJMVWNmMy1HU19FOFUxdGVTWlJCUTBfUXFHeVRVTGV2Q3J3Wmt0akMwTWJNV1RMRUtEY3FPbUdkbVNaSXlueGlJczJmNzBpOUdjVGJZNW9XZThRaFhPLVJ3a082Z1Y3a1BPdw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Motor Town: Behind The Wheel Steam",
+      "published_utc": "2026-12-08T20:52:42+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sSTNiSkJlMVVDYUpPVm5pemJMVWNmMy1HU19FOFUxdGVTWlJCUTBfUXFHeVRVTGV2Q3J3Wmt0akMwTWJNV1RMRUtEY3FPbUdkbVNaSXlueGlJczJmNzBpOUdjVGJZNW9XZThRaFhPLVJ3a082Z1Y3a1BPdw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:52:42+00:00",
+          "title": "Motor Town: Behind The Wheel - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8848ef33e6bea52d3954c405",
+      "topic": "racing_games",
+      "title": "BMW M4 GT3 - Fracture - Community Edition 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFFiYWlaZ1RaSDg5TGVDV3RpbEgzWm96MjR3OHdnalpRQXlVaEg5Um5jaDdBMm9MTXNmYWRrX1RLXzNtVGdHMllWRFF3SXpmMHd4VTRlalFzNmxJTllDOUYxeVQtVkZVZUR3QUVtYU56dTc5V01YUDR2SjVpVkZ1dTUtOWI?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "BMW M4 GT3 - Fracture - Community Edition 1.0 overtake.gg",
+      "published_utc": "2026-12-08T19:28:24+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFFiYWlaZ1RaSDg5TGVDV3RpbEgzWm96MjR3OHdnalpRQXlVaEg5Um5jaDdBMm9MTXNmYWRrX1RLXzNtVGdHMllWRFF3SXpmMHd4VTRlalFzNmxJTllDOUYxeVQtVkZVZUR3QUVtYU56dTc5V01YUDR2SjVpVkZ1dTUtOWI?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:28:24+00:00",
+          "title": "BMW M4 GT3 - Fracture - Community Edition 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8409b6525177e4ef440676fc",
+      "topic": "racing_games",
+      "title": "Corvette Z06 GT3.R EVO Livery 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XeFZXTEpWQmdwQVpZaEJxNWVxeDFCeHB5WDRudm1xSTFLMUUxamtYa1I1ZUxPV09Va3Y1NG5HOHZLd1JYeUZheUlRYmlWdGVybVowSm84d1JvTkZIV3RhMm9RSVFKSGZjeElxNGZYY09nOE1SalNoVTZn?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Corvette Z06 GT3.R EVO Livery 1.0 overtake.gg",
+      "published_utc": "2026-12-08T21:46:48+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XeFZXTEpWQmdwQVpZaEJxNWVxeDFCeHB5WDRudm1xSTFLMUUxamtYa1I1ZUxPV09Va3Y1NG5HOHZLd1JYeUZheUlRYmlWdGVybVowSm84d1JvTkZIV3RhMm9RSVFKSGZjeElxNGZYY09nOE1SalNoVTZn?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:46:48+00:00",
+          "title": "Corvette Z06 GT3.R EVO Livery 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "34594b0ce7b44759a4d4694e",
+      "topic": "racing_games",
+      "title": "Super V8 HSV TOLL V.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQko5Wi1GcVZ3eE1rQnJ4azh5aUFaQnFhc3Ftd1hTcmFGT1pxQnRyS0dwYzh0c1lFcGtpN3B6RWU1enI2OTBqZWktU1ZrY0xkTkpMRU1BX0ZCYl9GT2h0TGhCLVliOWtuUnc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Super V8 HSV TOLL V.1 overtake.gg",
+      "published_utc": "2026-12-09T05:00:33+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQko5Wi1GcVZ3eE1rQnJ4azh5aUFaQnFhc3Ftd1hTcmFGT1pxQnRyS0dwYzh0c1lFcGtpN3B6RWU1enI2OTBqZWktU1ZrY0xkTkpMRU1BX0ZCYl9GT2h0TGhCLVliOWtuUnc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:00:33+00:00",
+          "title": "Super V8 HSV TOLL V.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b74a9a82b90ca68339fe502f",
+      "topic": "racing_games",
+      "title": "Ford Maverick GT V8 straight pipe sound mod - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHJXaW5kclAzN1BzdWFQc0RkWlVUanN6bXg3M0VjTVNFdlM4UVlkZFFKZDRJR2xfX2hTWmdTeHdCMXpRNGhSM3BUZG42RFloUzkxVE9VTmhWV3dFSWl6UmhIWVl5Wmc2UjlaaXNJUmVFb1hSNzVGanJsZDBoaW9tY29qQldiRlRPZUNKaEF2b0lwWld1N2c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Ford Maverick GT V8 straight pipe sound mod - Reviews overtake.gg",
+      "published_utc": "2026-12-08T19:00:05+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHJXaW5kclAzN1BzdWFQc0RkWlVUanN6bXg3M0VjTVNFdlM4UVlkZFFKZDRJR2xfX2hTWmdTeHdCMXpRNGhSM3BUZG42RFloUzkxVE9VTmhWV3dFSWl6UmhIWVl5Wmc2UjlaaXNJUmVFb1hSNzVGanJsZDBoaW9tY29qQldiRlRPZUNKaEF2b0lwWld1N2c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:00:05+00:00",
+          "title": "Ford Maverick GT V8 straight pipe sound mod - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b4028ddb3dee854ee043d1af",
+      "topic": "racing_games",
+      "title": "ai coaching - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUVRJdW5lU180OE9RcUN6Q3FBTkhrdjNxdGtXTEZWejl4ZXg4eG5IMzF1RndtV3ptM2psNDJtbDcwMzJnamJjUG9UQWtNeTlHX18w?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ai coaching overtake.gg",
+      "published_utc": "2026-12-09T05:54:55+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUVRJdW5lU180OE9RcUN6Q3FBTkhrdjNxdGtXTEZWejl4ZXg4eG5IMzF1RndtV3ptM2psNDJtbDcwMzJnamJjUG9UQWtNeTlHX18w?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:54:55+00:00",
+          "title": "ai coaching - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d29c7d2c0965216cf02634b1",
+      "topic": "racing_games",
+      "title": "manzagol - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGd3BVNWdrdTl3dEw4ajVOOGFXNUVERjl4M2FJODFoMWFxVTlFc0tJdmFLMngwMEh3M3NRSlRGRFJ2WmNZa081bnVoYW0xRFk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "manzagol overtake.gg",
+      "published_utc": "2026-12-09T05:52:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGd3BVNWdrdTl3dEw4ajVOOGFXNUVERjl4M2FJODFoMWFxVTlFc0tJdmFLMngwMEh3M3NRSlRGRFJ2WmNZa081bnVoYW0xRFk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:52:41+00:00",
+          "title": "manzagol - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3768,12 +4054,11 @@
     }
   ],
   "health": {
-    "deferred": 9,
-    "partial": 4,
-    "empty": 10,
-    "ok": 11,
-    "failed": 1,
-    "skipped": 6,
+    "partial": 8,
+    "ok": 14,
+    "empty": 11,
+    "deferred": 1,
+    "skipped": 7,
     "manual": 4
   }
 }

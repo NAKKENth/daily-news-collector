@@ -1,5 +1,6 @@
 # F1 / 2026-12-08 / 候補 51–100
 
+- [F1 in Italia: a Milano la presentazione 2027, il programma dell’evento](https://autoracer.it/f1-presentazione-show-milano-programma-biglietti-info) — AutoRacer｜要確認｜2026-12-08T09:37:03+00:00 UTC｜article_metadata
 - [F1 reveals vital fan details ahead of major 2027 spectacle](https://racingnews365.com/f1-reveals-vital-fan-details-ahead-of-major-2027-spectacle) — RacingNews365｜要確認｜2026-12-08T12:15:00+00:00 UTC｜article_metadata
 - [F1 season finally ends after Abu Dhabi test as Ferrari suffer problems](https://racingnews365.com/f1-season-finally-ends-after-abu-dhabi-test-as-ferrari-suffer-problems) — RacingNews365｜要確認｜2026-12-08T14:25:00+00:00 UTC｜article_metadata
 - [F1-legenda tylyttää entistä tallikaveriaan – ”Täysi paskiainen”](https://www.rallit.fi/f1-legenda-tylyttaa-entista-tallikaveriaan-taysi-paskiainen) — Rallit｜要確認｜2026-12-08T13:50:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [The 'elbows out' risk that helped decide F1's 'other' constructors' showdown](https://racingnews365.com/the-elbows-out-risk-that-helped-decide-f1s-other-constructors-showdown) — RacingNews365｜要確認｜2026-12-07T15:30:00+00:00 UTC｜article_metadata
 - [The Oscar Piastri question haunting McLaren after constructors' heartbreak](https://racingnews365.com/the-oscar-piastri-question-haunting-mclaren-after-constructors-heartbreak) — RacingNews365｜要確認｜2026-12-07T19:00:00+00:00 UTC｜article_metadata
 - [Unhappy Hadjar sparks concern as Perez comes to Russell's aid | F1 Today](https://www.gpblog.com/en/news/unhappy-hadjar-sparks-concern-as-perez-comes-to-russells-aid-f1-today) — GPblog｜要確認｜2026-12-07T20:15:00+00:00 UTC｜feed_published
-- [Valentino Rossi makes explosive claims after Marquez retirement](https://www.gpblog.com/en/motogp/valentino-rossi-marc-marquez-retirement-feud-agostini) — GPblog｜要確認｜2026-12-07T18:05:00+00:00 UTC｜feed_published

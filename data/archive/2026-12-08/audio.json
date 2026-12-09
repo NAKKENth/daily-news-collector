@@ -898,6 +898,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5d72ace2d72a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUJWWFZyS2ZxamFuLWhyUEp0YndMek55OEVqQVR4RnVJQlBnZFBDcHc3WG5PQm85TldVdTA3YUNkYnkzRmxiZ05pUEFzZExvOVRVeGVYcHNBSktvNzZyWGstTVJLSGJXVlR2d0NsSTEzWW9hUkFvSzRFLTZic0hDZ3M5V09jQVpFTmlHaGN5TnVrVGROM0x2MUNFQTlrdTRoem1wVQ?oc=5",
@@ -4406,32 +4407,6 @@
       ]
     },
     {
-      "id": "7efbb4fdcc7545d50a25052c",
-      "topic": "tws",
-      "title": "Wireless on-ear Noise Cancelling headphones - JBL UK",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQnVLOWNzTmNhbnJNUEQ2elFJRmdEZmJiZk5rMU1YRWhZZmdBYVlYWklLcC1aajB4UkRydV8wV0JaN3RQVkF6SS1pdFJFbHRY?oc=5",
-      "source": "JBL",
-      "publisher": "JBL UK",
-      "description": "Wireless on-ear Noise Cancelling headphones JBL UK",
-      "published_utc": "2026-12-08T05:39:44+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQnVLOWNzTmNhbnJNUEQ2elFJRmdEZmJiZk5rMU1YRWhZZmdBYVlYWklLcC1aajB4UkRydV8wV0JaN3RQVkF6SS1pdFJFbHRY?oc=5",
-          "source": "JBL",
-          "publisher": "JBL UK",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T05:39:44+00:00",
-          "title": "Wireless on-ear Noise Cancelling headphones - JBL UK"
-        }
-      ]
-    },
-    {
       "id": "2b2e3d5b7a6401fd27e5b26d",
       "topic": "wired",
       "title": "IEM, high price vs cheap good - Head-Fi - Head-Fi.org",
@@ -4532,6 +4507,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T02:06:56+00:00",
           "title": "Can a power cord reduce hum? | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "2bb1eabdaff8e163fbf574b3",
+      "topic": "tws",
+      "title": "Bose QuietComfort Ultra Earbuds (2nd Gen) - Bose",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXVqUVRscEJrcjJhVWYtNWY0ZGVTTHI5UzRFY3daQ2E4S3lTeXpiMTBzQ3UzNXJjMUN5RXljLVdlZG1GelF3X2Z3TjUzck50YjN3X25BTDNiN19pbk0xQXhpdDA5ZzYtRTh5OEs0bEt5RTlsdlppMTcxVTdZQzI4TzNPUWFKYk5ldXRBVTloelBaVWpmUG9rSHJCbHZNb1RyekRHRzcxbnZVV0JOVFVBb1VSRTE?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Bose QuietComfort Ultra Earbuds (2nd Gen) Bose",
+      "published_utc": "2026-12-07T19:21:44+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXVqUVRscEJrcjJhVWYtNWY0ZGVTTHI5UzRFY3daQ2E4S3lTeXpiMTBzQ3UzNXJjMUN5RXljLVdlZG1GelF3X2Z3TjUzck50YjN3X25BTDNiN19pbk0xQXhpdDA5ZzYtRTh5OEs0bEt5RTlsdlppMTcxVTdZQzI4TzNPUWFKYk5ldXRBVTloelBaVWpmUG9rSHJCbHZNb1RyekRHRzcxbnZVV0JOVFVBb1VSRTE?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T19:21:44+00:00",
+          "title": "Bose QuietComfort Ultra Earbuds (2nd Gen) - Bose"
+        }
+      ]
+    },
+    {
+      "id": "18c33bc8046406d410e82910",
+      "topic": "tws",
+      "title": "JBL Cove P1 - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yZkt6M2VpM0lsbllUMW04UndYaXRvODRTWDlUaGctN2pjbW1ab2JXT3ZHa0J0bENTRWJqMGxCU1kyRHdaRVFUMHFYaVZmYmNxRl9rUXc1SFJ0eUk0?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Cove P1 JBL",
+      "published_utc": "2026-12-07T15:11:38+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yZkt6M2VpM0lsbllUMW04UndYaXRvODRTWDlUaGctN2pjbW1ab2JXT3ZHa0J0bENTRWJqMGxCU1kyRHdaRVFUMHFYaVZmYmNxRl9rUXc1SFJ0eUk0?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T15:11:38+00:00",
+          "title": "JBL Cove P1 - JBL"
+        }
+      ]
+    },
+    {
+      "id": "61fe747e5080ad3b51aa7b18",
+      "topic": "wired",
+      "title": "Audeze LCD-5 — Excellent Condition - Original Case & Cable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEliOU14RE1QVV9vZ0F5UVdHMlBVSjNYOUNDdTFVckpFQjdmU2d2amNsRzlkZGRUWkFhMHVMeWtRTGxTVFJ5QV90eVVMejEzVG9wQUU3Z0hHcFJWQ0xZblRYZlVkZm5JLWJwcTEybkhjejRZc18yQlBvbmV3S1Mxa3JRenBsVmI1dlh6ay1mVW5HWEV5eGJnU0JvajFiaXMxVWs0OEZDRTJLNUNZM1E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Audeze LCD-5 — Excellent Condition - Original Case & Cable Head-Fi.org",
+      "published_utc": "2026-12-07T20:28:25+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5d72ace2d72a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEliOU14RE1QVV9vZ0F5UVdHMlBVSjNYOUNDdTFVckpFQjdmU2d2amNsRzlkZGRUWkFhMHVMeWtRTGxTVFJ5QV90eVVMejEzVG9wQUU3Z0hHcFJWQ0xZblRYZlVkZm5JLWJwcTEybkhjejRZc18yQlBvbmV3S1Mxa3JRenBsVmI1dlh6ay1mVW5HWEV5eGJnU0JvajFiaXMxVWs0OEZDRTJLNUNZM1E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T20:28:25+00:00",
+          "title": "Audeze LCD-5 — Excellent Condition - Original Case & Cable - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c0c143488e3fe917f2700644",
+      "topic": "wired",
+      "title": "Meze Audio Empyrean II MARMURA EDITION - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR191TVRBMDJtU2hVdkc3ZkhqQ1RXV0NKVEdIVE1oS2lNWUdHRXNPbDI2QzdTQjNRdzllNTJDTURlSlczT0N6RFg4N195c05uVTVpZHN2YXpVQVFPeGp5VXlQb2ozVXFfMnRJU25YWjR4OXUxYVpUV3pLWHBUa1htTXd4ZUU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Meze Audio Empyrean II MARMURA EDITION Head-Fi.org",
+      "published_utc": "2026-12-08T12:00:07+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR191TVRBMDJtU2hVdkc3ZkhqQ1RXV0NKVEdIVE1oS2lNWUdHRXNPbDI2QzdTQjNRdzllNTJDTURlSlczT0N6RFg4N195c05uVTVpZHN2YXpVQVFPeGp5VXlQb2ozVXFfMnRJU25YWjR4OXUxYVpUV3pLWHBUa1htTXd4ZUU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:00:07+00:00",
+          "title": "Meze Audio Empyrean II MARMURA EDITION - Head-Fi.org"
         }
       ]
     }

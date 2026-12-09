@@ -58,6 +58,32 @@
       ]
     },
     {
+      "id": "1aa098b937169650ba239d84",
+      "topic": "F1",
+      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
+      "published_utc": "2026-12-09T08:54:36+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:54:36+00:00",
+          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "522f75783b6b4cb28f3c8a89",
       "topic": "F1",
       "title": "Charles Leclerc News, Results, Career, Biography & Standings - PlanetF1",
@@ -162,6 +188,58 @@
       ]
     },
     {
+      "id": "7d7edaf1734c057c37b2dbbd",
+      "topic": "F1",
+      "title": "McLaren: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Mb09wM3ZSU2VZdVRLQ2V3aVZkZHdlRFA2dGlDMTllM0RjWG54cVZWT3hfdC12M0ZGOUMyTlYtNC1BRXB5TDgw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "McLaren: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-09T05:24:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Mb09wM3ZSU2VZdVRLQ2V3aVZkZHdlRFA2dGlDMTllM0RjWG54cVZWT3hfdC12M0ZGOUMyTlYtNC1BRXB5TDgw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:24:06+00:00",
+          "title": "McLaren: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "861eeb29f88878d61ae01448",
+      "topic": "F1",
+      "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Mclaren News, Results, Standings, Schedule & History PlanetF1",
+      "published_utc": "2026-12-09T09:14:46+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:14:46+00:00",
+          "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "24e5c15450489845f20dee73",
       "topic": "F1",
       "title": "Max Verstappen News, Results, Career, Biography & Standings - PlanetF1",
@@ -184,6 +262,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T17:24:16+00:00",
           "title": "Max Verstappen News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "0528051713f9f614a8f91698",
+      "topic": "F1",
+      "title": "Ferrari News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari News & Rumours PlanetF1",
+      "published_utc": "2026-12-09T14:40:16+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:40:16+00:00",
+          "title": "Ferrari News & Rumours - PlanetF1"
         }
       ]
     },
@@ -292,28 +396,28 @@
       ]
     },
     {
-      "id": "1e5dabeeb1a12b9953ab3596",
+      "id": "15702bf2cb7b060df188239e",
       "topic": "F1",
-      "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
+      "title": "Red Bull News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
       "source": "PlanetF1",
       "publisher": "PlanetF1",
-      "description": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com PlanetF1",
-      "published_utc": "2026-12-09T01:07:09+00:00",
+      "description": "Red Bull News & Rumours PlanetF1",
+      "published_utc": "2026-12-09T12:35:41+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T01:07:09+00:00",
-          "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1"
+          "published_utc": "2026-12-09T12:35:41+00:00",
+          "title": "Red Bull News & Rumours - PlanetF1"
         }
       ]
     },
@@ -354,12 +458,12 @@
       "url": "https://autoracer.it/verstappen-extraterrestre-mentre-ferrari-da-prima-inseguitrice-a-quarta-forza-ma-era-prevedibile",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "A chiudere la stagione di Formula 1 è la vittoria di Max Verstappen, in un Gran Premio di Abu Dhabi molto particolare per certi versi, Sul podio insieme a lui Oscar Piastri, che termina in netta ripresa il 2026, ed Andrea Kimi Antonelli, a cui la Formula 1 ha riservato un’altra celebrazione particolare per la […] L'articolo VERSTAPPEN extraterrestr",
+      "description": "Nuova live AutoRacer: Verstappen vince l'ultima gara del 2026 e Red Bull conserva la P3 nel Mondiale. Ferrari: un finale che rispecchia la stagione.",
       "published_utc": "2026-12-08T16:20:50+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -367,25 +471,29 @@
           "url": "https://autoracer.it/verstappen-extraterrestre-mentre-ferrari-da-prima-inseguitrice-a-quarta-forza-ma-era-prevedibile",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:20:50+00:00",
           "title": "VERSTAPPEN extraterrestre mentre FERRARI da prima inseguitrice a quarta forza: ma era prevedibile?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:20:50+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "162a013d2f34cdae1ccaa02c",
       "topic": "WEC",
-      "title": "WEC: pubblicata l’entry list 2027, ecco cosa cambia in Hypercar e LMGT3",
+      "title": "WEC: pubblicata l&#8217;entry list 2027, ecco cosa cambia in Hypercar e LMGT3",
       "url": "https://autoracer.it/wec-pubblicata-lentry-list-2027-ecco-cosa-cambia-in-hypercar-e-lmgt3",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Con la pubblicazione della entry list aggiornata, il WEC si prepara ad affrontare un 2027 di importanti cambiamenti, tra nuovi costruttori, programmi rinnovati e diversi movimenti sul mercato piloti. Estre rinfresca la formazione Toyota, mentre Ferrari conta sulle nuove 499 P2. McLaren e Ford le principali novità nella classe Hypercar, mentre in LM",
+      "description": "Il WEC ha pubblicato l'entry list 2027: Ford e McLaren al debutto, la nuova Ferrari 499 P2, la Toyota GR GT3 e tanto altro. Ecco le novità",
       "published_utc": "2026-12-08T16:04:16+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -393,25 +501,29 @@
           "url": "https://autoracer.it/wec-pubblicata-lentry-list-2027-ecco-cosa-cambia-in-hypercar-e-lmgt3",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:04:16+00:00",
-          "title": "WEC: pubblicata l’entry list 2027, ecco cosa cambia in Hypercar e LMGT3"
+          "title": "WEC: pubblicata l&#8217;entry list 2027, ecco cosa cambia in Hypercar e LMGT3"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:04:16+00:00",
+      "article_modified_raw": "2026-12-08T16:34:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dbbcc873db16d0c0399770fd",
       "topic": "WRC",
-      "title": "Remembering Martin Sharp: One of WRC’s best journalists",
+      "title": "Remembering Martin Sharp: One of WRC&#8217;s best journalists",
       "url": "https://dirtfish.com/rally/wrc/remembering-martin-sharp-one-of-wrcs-best-journalists",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Tallard airfield in the dark, in January. It was beyond freezing, nobody was in the best of moods. Certainly not Colin McRae. A handful of... Read more The post Remembering Martin Sharp: One of WRC’s best journalists appeared first on DirtFish .",
+      "description": "WRC – David Evans pays tribute to the late Martin Sharp",
       "published_utc": "2026-12-08T15:01:18+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -419,11 +531,15 @@
           "url": "https://dirtfish.com/rally/wrc/remembering-martin-sharp-one-of-wrcs-best-journalists",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T15:01:18+00:00",
-          "title": "Remembering Martin Sharp: One of WRC’s best journalists"
+          "title": "Remembering Martin Sharp: One of WRC&#8217;s best journalists"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T15:01:18+00:00",
+      "article_modified_raw": "2026-12-08T15:07:23+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "966c1651af66079e99059616",
@@ -611,7 +727,9 @@
           "published_utc": "2026-12-08T18:00:57+00:00",
           "title": "Telitz, Koch Confirmed in Riley Toyota GR Supra GT4 EVO2"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c8f20e87823fa3eb80822af1",
@@ -663,7 +781,9 @@
           "published_utc": "2026-12-08T16:30:02+00:00",
           "title": "Bourdais Joins Fittipaldi in New-Look JDC-Miller Porsche Lineup"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6cafcc202cdea857ab044080",
@@ -689,21 +809,23 @@
           "published_utc": "2026-12-08T15:00:16+00:00",
           "title": "Houk to Join Ellahi in No. 2 CSM Aston Martin Vantage GT4 Evo"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/impc/houk-to-join-ellahi-in-no-2-csm-aston-martin-vantage-gt4"
     },
     {
       "id": "6be97a2e2fe32e53fbab0bf3",
       "topic": "WRC",
-      "title": "Toyota rally prospect beats Sami Pajari – gives candid verdict on Kalle Rovanperä’s pace",
+      "title": "Toyota rally prospect beats Sami Pajari – gives candid verdict on Kalle Rovanperä&#8217;s pace",
       "url": "https://rallyjournal.com/toyota-rally-prospect-beats-sami-pajari-gives-candid-verdict-on-kalle-rovanperas-pace",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Toyota's Estonian rally prospect Jaspar Vaher had the chance to measure his pace against the very best in the rallying world last weekend. Artikkeli Toyota rally prospect beats Sami Pajari – gives candid verdict on Kalle Rovanperä’s pace julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Toyota's Estonian rally prospect Jaspar Vaher had the chance to measure his pace against the very best in the rallying world last weekend.",
       "published_utc": "2026-12-08T16:19:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -711,11 +833,15 @@
           "url": "https://rallyjournal.com/toyota-rally-prospect-beats-sami-pajari-gives-candid-verdict-on-kalle-rovanperas-pace",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:19:00+00:00",
-          "title": "Toyota rally prospect beats Sami Pajari – gives candid verdict on Kalle Rovanperä’s pace"
+          "title": "Toyota rally prospect beats Sami Pajari – gives candid verdict on Kalle Rovanperä&#8217;s pace"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:19:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0bfd0dca6dc1b4a53b5bc951",
@@ -1250,6 +1376,32 @@
       ]
     },
     {
+      "id": "89e7bb7cd8b711c675f74730",
+      "topic": "F1",
+      "title": "Lewis Hamilton responds to eye-opening Vasseur comments over Ferrari impact - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTZqUlRmY3ZRUWd6VjBuUG1sOExDMDlHM2VBV09IQnBKRUQ4bEFtU3pQcjlWQl9NWmRkYldFek9tUjVidGZvVElXOEtSbV9GQ2x1eEM3NkFVcG1Id2hmV0k3Y0E2OWU1UUJBd2d0T25XaFFEdWJpSWlJNVlkR1FIejlzY2NCcVVNXzlKYXpn?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton responds to eye-opening Vasseur comments over Ferrari impact PlanetF1",
+      "published_utc": "2026-12-09T05:43:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTZqUlRmY3ZRUWd6VjBuUG1sOExDMDlHM2VBV09IQnBKRUQ4bEFtU3pQcjlWQl9NWmRkYldFek9tUjVidGZvVElXOEtSbV9GQ2x1eEM3NkFVcG1Id2hmV0k3Y0E2OWU1UUJBd2d0T25XaFFEdWJpSWlJNVlkR1FIejlzY2NCcVVNXzlKYXpn?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:43:20+00:00",
+          "title": "Lewis Hamilton responds to eye-opening Vasseur comments over Ferrari impact - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "b73478a35992ed336160ad85",
       "topic": "F1",
       "title": "Mika Hakkinen daughter at centre of new announcement - PlanetF1",
@@ -1272,32 +1424,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T15:11:39+00:00",
           "title": "Mika Hakkinen daughter at centre of new announcement - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "b4f737e71ee46d391633dd00",
-      "topic": "F1",
-      "title": "Martin Brundle delivers verdict on Lando Norris’ controversial Abu Dhabi penalty - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUJfRmtXLXFlYVhveElTcG0ycDZjTmJrUjMwMW1ZdnMwcEZWdmNMVU9NaEM5cmQ1X29rWkxWQ2NON0dONU9GT1diRlliUzM3U2w0U0VYRUZWLVdtdG5sZE4wU01EWDR1bVRESU52SC1OWkExQjVHaGw3WXltUVgxbkN6MmVGNkpSc2c0?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Martin Brundle delivers verdict on Lando Norris’ controversial Abu Dhabi penalty PlanetF1",
-      "published_utc": "2026-12-09T02:11:18+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUJfRmtXLXFlYVhveElTcG0ycDZjTmJrUjMwMW1ZdnMwcEZWdmNMVU9NaEM5cmQ1X29rWkxWQ2NON0dONU9GT1diRlliUzM3U2w0U0VYRUZWLVdtdG5sZE4wU01EWDR1bVRESU52SC1OWkExQjVHaGw3WXltUVgxbkN6MmVGNkpSc2c0?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T02:11:18+00:00",
-          "title": "Martin Brundle delivers verdict on Lando Norris’ controversial Abu Dhabi penalty - PlanetF1"
         }
       ]
     },
@@ -1328,28 +1454,28 @@
       ]
     },
     {
-      "id": "5f64414c3586ee06db3a666e",
+      "id": "a100b2896b97fad652eae175",
       "topic": "F1",
-      "title": "George Russell leads tributes as major F1 2027 broadcast change confirmed - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PZnpMYWRSYXNFWFVPLXR2T1FYQ1FOOUZBa2dHMnYwSElmY3ZaWWQybnhINTVVXzlaSnExRVd6RzZMQ2ZTY0FnUkFjblU2SFFxQkRCa3BZV21iaHl0SXFsR242cjJCdUZVNVR5SjJWaC1pa3hUcnBzTFMyWQ?oc=5",
+      "title": "‘What the hell?’ – Untelevised Lewis Hamilton team radio after Abu Dhabi Grand Prix - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkZBUkhzVGh6cDc1Q3FoVXk2b05Xb1lxUnh4cE1hU3pmR1dOYWpyeGFwX0lLUFVGZlBPY2hnVWxHTW9vZnh3VU4xaDhpaWlLMFQ3anZUWnp6akM3M2RtaVlDemxrcWRYXzdON3JiOFlhN0dSTi1UOUJlRDFnM19PR2V0RGpHWG93?oc=5",
       "source": "PlanetF1",
       "publisher": "PlanetF1",
-      "description": "George Russell leads tributes as major F1 2027 broadcast change confirmed PlanetF1",
-      "published_utc": "2026-12-09T04:54:05+00:00",
+      "description": "‘What the hell?’ – Untelevised Lewis Hamilton team radio after Abu Dhabi Grand Prix PlanetF1",
+      "published_utc": "2026-12-08T17:18:46+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
+      "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PZnpMYWRSYXNFWFVPLXR2T1FYQ1FOOUZBa2dHMnYwSElmY3ZaWWQybnhINTVVXzlaSnExRVd6RzZMQ2ZTY0FnUkFjblU2SFFxQkRCa3BZV21iaHl0SXFsR242cjJCdUZVNVR5SjJWaC1pa3hUcnBzTFMyWQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkZBUkhzVGh6cDc1Q3FoVXk2b05Xb1lxUnh4cE1hU3pmR1dOYWpyeGFwX0lLUFVGZlBPY2hnVWxHTW9vZnh3VU4xaDhpaWlLMFQ3anZUWnp6akM3M2RtaVlDemxrcWRYXzdON3JiOFlhN0dSTi1UOUJlRDFnM19PR2V0RGpHWG93?oc=5",
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T04:54:05+00:00",
-          "title": "George Russell leads tributes as major F1 2027 broadcast change confirmed - PlanetF1"
+          "published_utc": "2026-12-08T17:18:46+00:00",
+          "title": "‘What the hell?’ – Untelevised Lewis Hamilton team radio after Abu Dhabi Grand Prix - PlanetF1"
         }
       ]
     },
@@ -1361,7 +1487,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Red Bull hail ‘very ballsy’ McLaren call in F1 battle PlanetF1",
-      "published_utc": "2026-12-08T16:06:39+00:00",
+      "published_utc": "2026-12-09T07:50:21+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1374,7 +1500,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T16:06:39+00:00",
+          "published_utc": "2026-12-09T07:50:21+00:00",
           "title": "Red Bull hail ‘very ballsy’ McLaren call in F1 battle - PlanetF1"
         }
       ]
@@ -1413,7 +1539,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Mark Webber sends message after major F1 broadcast announcement PlanetF1",
-      "published_utc": "2026-12-09T04:31:58+00:00",
+      "published_utc": "2026-12-09T09:36:44+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1426,7 +1552,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T04:31:58+00:00",
+          "published_utc": "2026-12-09T09:36:44+00:00",
           "title": "Mark Webber sends message after major F1 broadcast announcement - PlanetF1"
         }
       ]
@@ -1696,7 +1822,9 @@
           "published_utc": "2026-12-08T20:15:35+00:00",
           "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/1"
     },
     {
       "id": "925a96d90bc67aae0bcc62ff",
@@ -1758,7 +1886,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Who impressed our Power Rankings judges in Abu Dhabi? Formula 1",
-      "published_utc": "2026-12-08T17:00:00+00:00",
+      "published_utc": "2026-12-09T10:27:45+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1771,7 +1899,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T17:00:00+00:00",
+          "published_utc": "2026-12-09T10:27:45+00:00",
           "title": "Who impressed our Power Rankings judges in Abu Dhabi? - Formula 1"
         }
       ]
@@ -2687,7 +2815,9 @@
           "published_utc": "2026-12-08T21:17:37+00:00",
           "title": "Triarsi Confirms Dual Class Ferrari Effort for Daytona"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c56b7bb1a583044a2e2a9cd9",
@@ -2697,7 +2827,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "McLaren reaches decision after FIA issues $95million Lando Norris penalty PlanetF1",
-      "published_utc": "2026-12-08T22:47:32+00:00",
+      "published_utc": "2026-12-09T02:03:21+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2710,7 +2840,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T22:47:32+00:00",
+          "published_utc": "2026-12-09T02:03:21+00:00",
           "title": "McLaren reaches decision after FIA issues $95million Lando Norris penalty - PlanetF1"
         }
       ]
@@ -2723,7 +2853,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "‘Stop telling me useless s**t’ – Untelevised Oscar Piastri team radio after Abu Dhabi GP PlanetF1",
-      "published_utc": "2026-12-08T20:06:39+00:00",
+      "published_utc": "2026-12-09T07:48:26+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2736,7 +2866,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T20:06:39+00:00",
+          "published_utc": "2026-12-09T07:48:26+00:00",
           "title": "‘Stop telling me useless s**t’ – Untelevised Oscar Piastri team radio after Abu Dhabi GP - PlanetF1"
         }
       ]
@@ -4159,7 +4289,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Elon Musk takes another swipe at Lewis Hamilton over hunger comments PlanetF1",
-      "published_utc": "2026-12-09T04:38:26+00:00",
+      "published_utc": "2026-12-09T04:15:01+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4172,7 +4302,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T04:38:26+00:00",
+          "published_utc": "2026-12-09T04:15:01+00:00",
           "title": "Elon Musk takes another swipe at Lewis Hamilton over hunger comments - PlanetF1"
         }
       ]
@@ -4211,7 +4341,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Why Max Verstappen was crying in Abu Dhabi PlanetF1",
-      "published_utc": "2026-12-09T06:08:26+00:00",
+      "published_utc": "2026-12-09T05:08:07+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4224,7 +4354,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T06:08:26+00:00",
+          "published_utc": "2026-12-09T05:08:07+00:00",
           "title": "Why Max Verstappen was crying in Abu Dhabi - PlanetF1"
         }
       ]
@@ -4252,6 +4382,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T01:36:34+00:00",
           "title": "F1 Driver Overview - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "3c618c93f8a65655a7dd03be",
+      "topic": "F1",
+      "title": "Kimi Antonelli sends Toto Wolff message as title-winning season concludes - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlVHYkQwbFNENmh2Ym5wQW9lWVcwempseGlwQ2taOXN6a2dRU3RmSV9aQ1F2SGFTZjlhdWxRWUdfeVYtMmk4R3g4bEw0aHpMWkdiX3lKLW5oTzFMcXR5UEQwTGxmd3hhMm40RkVIVFMxcGFaa2xDdHB6TVlsYWZ2NEZ4YjE?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Kimi Antonelli sends Toto Wolff message as title-winning season concludes PlanetF1",
+      "published_utc": "2026-12-09T09:25:13+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlVHYkQwbFNENmh2Ym5wQW9lWVcwempseGlwQ2taOXN6a2dRU3RmSV9aQ1F2SGFTZjlhdWxRWUdfeVYtMmk4R3g4bEw0aHpMWkdiX3lKLW5oTzFMcXR5UEQwTGxmd3hhMm40RkVIVFMxcGFaa2xDdHB6TVlsYWZ2NEZ4YjE?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:25:13+00:00",
+          "title": "Kimi Antonelli sends Toto Wolff message as title-winning season concludes - PlanetF1"
         }
       ]
     },
@@ -4497,7 +4653,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Suzuki Ignis Elektro im Test: Alles fein, nur beim Laden wird's zäh Auto Motor und Sport",
-      "published_utc": "2026-12-09T07:14:57+00:00",
+      "published_utc": "2026-12-09T07:13:51+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4510,7 +4666,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T07:14:57+00:00",
+          "published_utc": "2026-12-09T07:13:51+00:00",
           "title": "Suzuki Ignis Elektro im Test: Alles fein, nur beim Laden wird's zäh - Auto Motor und Sport"
         }
       ]
@@ -4523,7 +4679,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Power-Pick-up im Rallyefieber: Ford Ranger Raptor Special Edition Auto Motor und Sport",
-      "published_utc": "2026-12-09T06:10:46+00:00",
+      "published_utc": "2026-12-09T06:48:50+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4536,7 +4692,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T06:10:46+00:00",
+          "published_utc": "2026-12-09T06:48:50+00:00",
           "title": "Power-Pick-up im Rallyefieber: Ford Ranger Raptor Special Edition - Auto Motor und Sport"
         }
       ]
@@ -4714,12 +4870,12 @@
       "url": "https://dirtfish.com/rally/wrc/the-woman-whos-seen-rallying-from-every-angle",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Pernilla Solberg’s story is one of the sport’s more incredible ones. She’s done everything, won everything and been everywhere. But earlier this year, there was... Read more The post The woman who’s seen rallying from every angle appeared first on DirtFish .",
+      "description": "WRC – Pernilla Solberg is this week's guest on SPIN, The Rally Pod",
       "published_utc": "2026-12-09T09:26:02+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4727,11 +4883,15 @@
           "url": "https://dirtfish.com/rally/wrc/the-woman-whos-seen-rallying-from-every-angle",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T09:26:02+00:00",
           "title": "The woman who’s seen rallying from every angle"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T09:26:02+00:00",
+      "article_modified_raw": "2026-12-09T09:26:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "daaef6ad16adcfabb57a8e44",
@@ -5004,12 +5164,12 @@
       "url": "https://rallyjournal.com/major-croatia-rally-change-as-event-returns-to-zagreb",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Croatia Rally will return to the Zagreb region in 2027. The event will take place from 8–11 April and feature 21 special stages. Artikkeli Major Croatia Rally change as event returns to Zagreb julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Croatia Rally will return to the Zagreb region in 2027. The event will take place from 8–11 April and feature 21 special stages.",
       "published_utc": "2026-12-09T12:15:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5017,11 +5177,15 @@
           "url": "https://rallyjournal.com/major-croatia-rally-change-as-event-returns-to-zagreb",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T12:15:00+00:00",
           "title": "Major Croatia Rally change as event returns to Zagreb"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T12:15:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "07b0d450015d0981bafa53da",
@@ -5056,16 +5220,16 @@
     {
       "id": "7ff8c3dd24842a673d155d36",
       "topic": "WRC",
-      "title": "Much at stake for Hyundai’s new rally car as boss reveals key target",
+      "title": "Much at stake for Hyundai&#8217;s new rally car as boss reveals key target",
       "url": "https://rallyjournal.com/much-at-stake-for-hyundais-new-rally-car-as-boss-reveals-key-target",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Hyundai Customer Racing manager Benoit Nogier admits the success of the new i20 N Rally2 Evo is hugely important to the Korean manufacturer. Artikkeli Much at stake for Hyundai’s new rally car as boss reveals key target julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Hyundai Customer Racing manager Benoit Nogier admits the success of the new i20 N Rally2 Evo is hugely important to the Korean manufacturer.",
       "published_utc": "2026-12-09T09:35:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5073,11 +5237,15 @@
           "url": "https://rallyjournal.com/much-at-stake-for-hyundais-new-rally-car-as-boss-reveals-key-target",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T09:35:00+00:00",
-          "title": "Much at stake for Hyundai’s new rally car as boss reveals key target"
+          "title": "Much at stake for Hyundai&#8217;s new rally car as boss reveals key target"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T09:35:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5bd4b14c795f2be116caa0bd",
@@ -5103,7 +5271,9 @@
           "published_utc": "2026-12-09T13:50:01+00:00",
           "title": "Risi Competizione to Sit Out Season, Ending 14-Year Run"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "2901766c7d9098503b579593",
@@ -5129,7 +5299,9 @@
           "published_utc": "2026-12-09T13:30:01+00:00",
           "title": "Check Out First Photos as Teams Unload for IMSA Sanctioned Test"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "da3b75c3fb89056c3b598e3b",
@@ -5242,12 +5414,12 @@
       "url": "https://rallyjournal.com/hyundai-chief-opens-up-on-the-pressure-to-deliver-results",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Andrew Wheatley, who took over as sporting director of Hyundai's WRC team late last year, has discussed the difficult situation he inherited and the pressures that came with the role. Artikkeli Hyundai chief opens up on the pressure to deliver results julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Andrew Wheatley, who took over as sporting director of Hyundai's WRC team late last year, has discussed the difficult situation he inherited and the pressures that came with the role.",
       "published_utc": "2026-12-09T14:15:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5255,11 +5427,15 @@
           "url": "https://rallyjournal.com/hyundai-chief-opens-up-on-the-pressure-to-deliver-results",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T14:15:00+00:00",
           "title": "Hyundai chief opens up on the pressure to deliver results"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T14:15:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "170dfb239c80d859e5ba0150",
@@ -5269,7 +5445,7 @@
       "source": "Sportscar365",
       "publisher": "Sportscar365",
       "description": "Check out a season review from the IMSA LMP2 championship-winning squad...",
-      "published_utc": "2026-12-09T05:01:16+00:00",
+      "published_utc": "2026-12-09T12:00:16+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -5282,7 +5458,7 @@
           "source": "Sportscar365",
           "publisher": "Sportscar365",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-09T05:01:16+00:00",
+          "published_utc": "2026-12-09T12:00:16+00:00",
           "title": "IMSA Endurance Hour Podcast: Ep. 45: Kurtz, Quinn & More"
         }
       ]
@@ -5965,7 +6141,9 @@
           "published_utc": "2026-12-09T11:58:40+00:00",
           "title": "2027年F1全グランプリの決勝／予選開始時刻が発表。日本GPは15時スタート"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d3f04f1bd98829fdd13431dc",
@@ -6017,7 +6195,9 @@
           "published_utc": "2026-12-09T11:17:49+00:00",
           "title": "次はメルセデスの番？ フェラーリ代表、来季は「ラッセルがアントネッリの後ろで我慢することはないだろう」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "60219b760524ef00b8716584",
@@ -6097,7 +6277,9 @@
           "published_utc": "2026-12-09T09:00:35+00:00",
           "title": "F1で培った技術知見が活きている……ホンダがロケット開発に挑む理由"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "801c4d56cff73f1b43bc9cee",
@@ -6281,7 +6463,9 @@
           "published_utc": "2026-12-09T02:39:01+00:00",
           "title": "元レッドブルのマルコ博士、ハミルトンの”批判”に反撃「もっと心配することがあるだろう？」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e11127bbbec780b4664c900c",
@@ -6335,7 +6519,9 @@
           "published_utc": "2026-12-09T01:57:17+00:00",
           "title": "岩佐歩夢、アブダビF1テストをレッドブルRB22で104周走破「今年はドライバーとして大きく成長できた」 この後一路鈴鹿へ……"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "82077cc02a96a389ffb8e8c8",
@@ -6415,7 +6601,9 @@
           "published_utc": "2026-12-08T23:04:08+00:00",
           "title": "ルクレール、2027年シーズンに向けて本気！ オフ期間は妻子といっしょにイタリア住み込み、準備に注力"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/"
     },
     {
       "id": "32509d5070f989b880f9dd91",
@@ -6847,9 +7035,9 @@
       "description": "It was a tough season for Aston Martin drivers Fernando Alonso and Lance Stroll.",
       "published_utc": "2026-12-09T12:55:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6857,25 +7045,29 @@
           "url": "https://racingnews365.com/aston-martin-respond-to-fernando-alonso-borderline-unsafe-remark",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T12:55:00+00:00",
           "title": "Aston Martin respond to Fernando Alonso 'borderline unsafe' remark"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T13:55:00+01:00",
+      "article_modified_raw": "2026-12-09T17:25:20+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "343df9cd7c267779d4f14b2e",
       "topic": "F1",
-      "title": "FIA confirm start times for record number of Sprints in F1 2027",
+      "title": "FIA confirm start times for record-number of Sprints in F1 2027",
       "url": "https://racingnews365.com/fia-confirm-start-times-for-record-number-of-sprints-in-f1-2027",
       "source": "RacingNews365",
       "publisher": "RacingNews365",
       "description": "Check out the full start times for the record-number of Sprints on the 2027 F1 calendar.",
       "published_utc": "2026-12-09T12:00:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6883,11 +7075,15 @@
           "url": "https://racingnews365.com/fia-confirm-start-times-for-record-number-of-sprints-in-f1-2027",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T12:00:00+00:00",
-          "title": "FIA confirm start times for record number of Sprints in F1 2027"
+          "title": "FIA confirm start times for record-number of Sprints in F1 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T13:00:00+01:00",
+      "article_modified_raw": "2026-12-09T17:25:06+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ec21b82b14af5938439ec4a",
@@ -6959,9 +7155,9 @@
       "description": "Formula E has announced the launch of its Women's Driver Programme to address the main barriers to entry for women looking to progress their motorsports careers.",
       "published_utc": "2026-12-09T10:30:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6969,11 +7165,15 @@
           "url": "https://racingnews365.com/formula-e-to-challenge-the-status-quo-with-new-womens-driver-programme",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T10:30:00+00:00",
           "title": "Formula E to 'challenge the status quo' with new Women's Driver Programme"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T11:30:00+01:00",
+      "article_modified_raw": "2026-12-09T12:23:57+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9f4e4f1eae0a296d376b90f6",
@@ -6985,9 +7185,9 @@
       "description": "It's a bold step by the German manufacturing giant. Will it work?",
       "published_utc": "2026-12-09T10:05:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6995,11 +7195,15 @@
           "url": "https://racingnews365.com/audi-reveal-f1-sacrifice-ahead-of-delivering-brand-new-concept",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T10:05:00+00:00",
           "title": "Audi reveal F1 'sacrifice' ahead of delivering 'brand new concept'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T11:05:00+01:00",
+      "article_modified_raw": "2026-12-09T17:24:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "75e9f45ad1fcdb51d7b5cdaf",
@@ -7089,9 +7293,9 @@
       "description": "Charles Leclerc and Ferrari limped over the line to finish second in the constructors', but there is a key question he wants solved.",
       "published_utc": "2026-12-09T07:21:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7099,11 +7303,15 @@
           "url": "https://racingnews365.com/charles-leclerc-seeking-investigation-to-solve-puzzling-ferrari-problem",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T07:21:00+00:00",
           "title": "Charles Leclerc seeking investigation to solve puzzling Ferrari problem"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T08:21:00+01:00",
+      "article_modified_raw": "2026-12-09T11:35:22+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7bef83b15dfb40b1c52f6674",
@@ -7201,9 +7409,9 @@
       "description": "McLaren has lodged a right of review over the results of the Abu Dhabi Grand Prix and the stewards' decision to hand Lando Norris a five-second time penalty.",
       "published_utc": "2026-12-08T20:05:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7211,11 +7419,15 @@
           "url": "https://racingnews365.com/-mclaren-lodge-right-of-review-after-costly-lando-norris-abu-dhabi-gp-penalty",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T20:05:00+00:00",
           "title": "McLaren lodge right of review after costly Lando Norris Abu Dhabi penalty"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T21:05:00+01:00",
+      "article_modified_raw": "2026-12-09T12:22:31+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7963c5c6bccc0ec0ee5784db",
@@ -7901,7 +8113,7 @@
       "source": "RACER",
       "publisher": "RACER - Racing News",
       "description": "The RACER Mailbag, December 9 RACER - Racing News",
-      "published_utc": "2026-12-08T20:19:01+00:00",
+      "published_utc": "2026-12-09T10:00:00+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7914,7 +8126,7 @@
           "source": "RACER",
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T20:19:01+00:00",
+          "published_utc": "2026-12-09T10:00:00+00:00",
           "title": "The RACER Mailbag, December 9 - RACER - Racing News"
         }
       ]
@@ -8462,6 +8674,1072 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T03:29:45+00:00",
           "title": "Times - Rally Coronacion Ciudad de Bariloche 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9f9f68e64a627838588a3f81",
+      "topic": "F1",
+      "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWhmNDBNOXA1UEs5QkQzRGJDRkdrejhEdkZnb2w3VE5MOWJNN2VpcVdUWTUtYWV6eEg2WHY1TFZhMEthRkhCUVViY0xWZTRpM2JZN0hMYUt3N3YtTTlxeldCVWxEX3pkYkV0TjZfV0NhQldueE1sZTR5clZ4Z2dFdVQxNUFKV2QwQ1NNc1ZvNA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty PlanetF1",
+      "published_utc": "2026-12-09T12:11:08+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWhmNDBNOXA1UEs5QkQzRGJDRkdrejhEdkZnb2w3VE5MOWJNN2VpcVdUWTUtYWV6eEg2WHY1TFZhMEthRkhCUVViY0xWZTRpM2JZN0hMYUt3N3YtTTlxeldCVWxEX3pkYkV0TjZfV0NhQldueE1sZTR5clZ4Z2dFdVQxNUFKV2QwQ1NNc1ZvNA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:11:08+00:00",
+          "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "a72430323786e4cb01452c83",
+      "topic": "F1",
+      "title": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2tVSWFrZWpHUzhNaUx3UGNJaUtRV0pGcFZub1V2Yi0tN0xQcXBEV3ZRYzVLdnN3aXFJMDdMVWFrYjh6c1UyXzRaakJUbGMyMklrTHQzZjczMjlfZ0IxQXhyNTlHck1DejFfTEpndTQyLVZqb2ZLNVdlSWp4MkVVMG13?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future PlanetF1",
+      "published_utc": "2026-12-09T11:01:10+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2tVSWFrZWpHUzhNaUx3UGNJaUtRV0pGcFZub1V2Yi0tN0xQcXBEV3ZRYzVLdnN3aXFJMDdMVWFrYjh6c1UyXzRaakJUbGMyMklrTHQzZjczMjlfZ0IxQXhyNTlHck1DejFfTEpndTQyLVZqb2ZLNVdlSWp4MkVVMG13?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:01:10+00:00",
+          "title": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "c6343a7ee7b58eee0c4a3278",
+      "topic": "F1",
+      "title": "Popular F1 presenter makes shock exit announcement after Abu Dhabi GP - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwYkp1ZGFRdjNlRXlZY1B0TVZOU0xxdDhGR05KR0V6MVR2ZDV2QWRMZUJLVlpLdmdaYlJlQURnOEdMdlhobGJ0czJOSXdhV21KeXd6SkJ4TFVCZmgzdy14OTd1UDlHaEFUcGk4THJXVkRva1NweXJrS0FGR2V0UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Popular F1 presenter makes shock exit announcement after Abu Dhabi GP PlanetF1",
+      "published_utc": "2026-12-09T09:58:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwYkp1ZGFRdjNlRXlZY1B0TVZOU0xxdDhGR05KR0V6MVR2ZDV2QWRMZUJLVlpLdmdaYlJlQURnOEdMdlhobGJ0czJOSXdhV21KeXd6SkJ4TFVCZmgzdy14OTd1UDlHaEFUcGk4THJXVkRva1NweXJrS0FGR2V0UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:58:51+00:00",
+          "title": "Popular F1 presenter makes shock exit announcement after Abu Dhabi GP - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "5586187bc04ce259801523d4",
+      "topic": "F1",
+      "title": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQME9naEhuVXZvQXJDS0tBeGRIcUxJT19KVU1jYTI0Z0lPSVl6XzluMW92bzhvV0dURlJNWkZGWFRJZWZObGhad05icWNhYy12ZTJMd2NzbGR4cFA2OGFNQjFLaHR3dVJrVDI4dmVOVTdvcDNYTXZOTWpWZjFkTm5qVkYzU2U4QmJGTWJjbFIyTnVCOTRP?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack PlanetF1",
+      "published_utc": "2026-12-09T14:04:49+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQME9naEhuVXZvQXJDS0tBeGRIcUxJT19KVU1jYTI0Z0lPSVl6XzluMW92bzhvV0dURlJNWkZGWFRJZWZObGhad05icWNhYy12ZTJMd2NzbGR4cFA2OGFNQjFLaHR3dVJrVDI4dmVOVTdvcDNYTXZOTWpWZjFkTm5qVkYzU2U4QmJGTWJjbFIyTnVCOTRP?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:04:49+00:00",
+          "title": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "2fd4883ec735a12b5be4ba81",
+      "topic": "F1",
+      "title": "Colton Herta has next step revealed after Cadillac F1 snub - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qcVNNMmZnVnJpQXUzSlk2NmtBSGI0a2FSbGdlR2w4d2kxRDZpYzVkSFEzLTA5dk05MlhyOWlleHlzdlZjYktmVWpPOWlFTHNndG9iVkNLMEQxMHhuNV8wVFhjclZfRnh6b2lhRUw4a3VGYVo4cWc2T1FHcw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Colton Herta has next step revealed after Cadillac F1 snub PlanetF1",
+      "published_utc": "2026-12-09T11:51:39+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qcVNNMmZnVnJpQXUzSlk2NmtBSGI0a2FSbGdlR2w4d2kxRDZpYzVkSFEzLTA5dk05MlhyOWlleHlzdlZjYktmVWpPOWlFTHNndG9iVkNLMEQxMHhuNV8wVFhjclZfRnh6b2lhRUw4a3VGYVo4cWc2T1FHcw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:51:39+00:00",
+          "title": "Colton Herta has next step revealed after Cadillac F1 snub - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "6b052f69545a63187425e4bc",
+      "topic": "F1",
+      "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGNFX3JKMm9obmx1Q2dBSTVkUU1sSTVMUkxOTG5McHo2Tm9Vdko1eWlObjhXRi1vZUVXVEsxUUduZF80WUJacEplMEI1YWlEeHh5anJwcDJQYnhJd0JEXzhVVGJlWElBUkxBR20xdWNLM3dDUlUwZmZFRXUtLUZRUmhsb3JzcWNibUs1Sk5iNmpHcG8?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness PlanetF1",
+      "published_utc": "2026-12-09T10:56:48+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGNFX3JKMm9obmx1Q2dBSTVkUU1sSTVMUkxOTG5McHo2Tm9Vdko1eWlObjhXRi1vZUVXVEsxUUduZF80WUJacEplMEI1YWlEeHh5anJwcDJQYnhJd0JEXzhVVGJlWElBUkxBR20xdWNLM3dDUlUwZmZFRXUtLUZRUmhsb3JzcWNibUs1Sk5iNmpHcG8?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:56:48+00:00",
+          "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "18a7a23c93608cda4800f82d",
+      "topic": "F1",
+      "title": "Aston Martin explains unexpected Lance Stroll test inclusion - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUExXaW1pcW9fU0JIaGZiSVVoald2RTA4RVlKRHJCMWNwRENrTk1xX20yRy0yemNKRXR5ejNxc0FzZTJhQ2hVcHl6MF8yRHlxSnVILU1hR1FfbmRNME1pbDZFa3h4Y2Q1ZlU5WElDS0wtUHEtXzFFS0ZqNnJRM1VjbkVQbUtSXzA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Aston Martin explains unexpected Lance Stroll test inclusion PlanetF1",
+      "published_utc": "2026-12-09T14:06:39+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUExXaW1pcW9fU0JIaGZiSVVoald2RTA4RVlKRHJCMWNwRENrTk1xX20yRy0yemNKRXR5ejNxc0FzZTJhQ2hVcHl6MF8yRHlxSnVILU1hR1FfbmRNME1pbDZFa3h4Y2Q1ZlU5WElDS0wtUHEtXzFFS0ZqNnJRM1VjbkVQbUtSXzA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:06:39+00:00",
+          "title": "Aston Martin explains unexpected Lance Stroll test inclusion - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "6b9ece73abe868c6b239693b",
+      "topic": "F1",
+      "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMExjMnNBVWpQcDkwbGstcGUzV2ktRmNvcEFhcXBFbGJIQktjOEZUSV90a1cwU0tVQldQRkxrRVBmVzJoZGdUMXk0WHRKT3hLb2g4UWlCNHRsWm9adnBOSWdNU0NpdmI2Tjk1MFNseXZycEQ1cno4?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lando Norris explains bizarre McLaren strategy after $95m penalty PlanetF1",
+      "published_utc": "2026-12-09T11:06:39+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMExjMnNBVWpQcDkwbGstcGUzV2ktRmNvcEFhcXBFbGJIQktjOEZUSV90a1cwU0tVQldQRkxrRVBmVzJoZGdUMXk0WHRKT3hLb2g4UWlCNHRsWm9adnBOSWdNU0NpdmI2Tjk1MFNseXZycEQ1cno4?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:06:39+00:00",
+          "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "e0b896ca09bc32aad46fe2aa",
+      "topic": "F1",
+      "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxODBJU1VZOUVSc1FyUlhYeEdoMGcwN1dFZ1E0eE96d2syNnFZWlNTOTgwUDFFSGN4dDdDRFZTQlRzY3VpOWpnRXVHVjdHR2lTOG9kTFBEQkw2SldQTkQ4ODd4VUJGQ3ZEbzNB?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover PlanetF1",
+      "published_utc": "2026-12-09T08:23:13+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxODBJU1VZOUVSc1FyUlhYeEdoMGcwN1dFZ1E0eE96d2syNnFZWlNTOTgwUDFFSGN4dDdDRFZTQlRzY3VpOWpnRXVHVjdHR2lTOG9kTFBEQkw2SldQTkQ4ODd4VUJGQ3ZEbzNB?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:23:13+00:00",
+          "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "1a43fff982f6cab19fe35bec",
+      "topic": "F1",
+      "title": "Red Bull responds to 'very embarrassing' Isack Hadjar comment - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFVMNk9RSG9CMGJLZFFjbGhGdVFaTWtiZGRERXE5NHBWcE1janlOeWl6ZXR2VmJKZ1RROGJhY0o4T3RTU2dZQXJiUlRYbW5ucHloU1h3bE1NVzRiOEhtQnlGNUhlVlBYcl8tRjlWUzBvZDNGN1REWjBzVDNyRVFWR05neVdNVmx4cHhhME91UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Red Bull responds to 'very embarrassing' Isack Hadjar comment PlanetF1",
+      "published_utc": "2026-12-09T11:13:09+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFVMNk9RSG9CMGJLZFFjbGhGdVFaTWtiZGRERXE5NHBWcE1janlOeWl6ZXR2VmJKZ1RROGJhY0o4T3RTU2dZQXJiUlRYbW5ucHloU1h3bE1NVzRiOEhtQnlGNUhlVlBYcl8tRjlWUzBvZDNGN1REWjBzVDNyRVFWR05neVdNVmx4cHhhME91UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:13:09+00:00",
+          "title": "Red Bull responds to 'very embarrassing' Isack Hadjar comment - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "872c31c8fd25f8c955d9a367",
+      "topic": "F1",
+      "title": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczlHLTZER2Y5ZzU5bVV1VTQ5Vlppa3FLaHhMVEg5SzRNMzQ3QWlEOUN6NENlZFNOZDJiQjJoSHlKQkV5VGlZbkF5c0E5NDViSER0Rm9wbnBpQURxX0wySkxUVG5QbGQxYTZfZUN6T2NoaVp6cFFNRzhNNUx1TlJfMmo2M3V3WVJ2Q21V?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls PlanetF1",
+      "published_utc": "2026-12-09T13:18:32+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczlHLTZER2Y5ZzU5bVV1VTQ5Vlppa3FLaHhMVEg5SzRNMzQ3QWlEOUN6NENlZFNOZDJiQjJoSHlKQkV5VGlZbkF5c0E5NDViSER0Rm9wbnBpQURxX0wySkxUVG5QbGQxYTZfZUN6T2NoaVp6cFFNRzhNNUx1TlJfMmo2M3V3WVJ2Q21V?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:18:32+00:00",
+          "title": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "4b7437ba97814b3dcbd44250",
+      "topic": "F1",
+      "title": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeElwRXFNV2NzMVhwMVRwYnBqWHBESDFPLWZ2TkhRR0R6cGpicTk1YWVvMkN4ZldxLVVUbkYzdHJwZ1hBOHdmZ01EajFYRFJNaUE2dUVnYVpsd0tVU1MxQmdOQ09Oa0V0UFVDWl9MbC1wWVgzUkFNVUhnM1RKbFQzNE95U0loSTBwdlZoZVRjQU82ZWl4Mm5KWVBncDFkQzU2V2phNG1KOXg5eUpldks4Y2RwclpQMFlJLTVTMg?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus Auto Motor und Sport",
+      "published_utc": "2026-12-09T04:59:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeElwRXFNV2NzMVhwMVRwYnBqWHBESDFPLWZ2TkhRR0R6cGpicTk1YWVvMkN4ZldxLVVUbkYzdHJwZ1hBOHdmZ01EajFYRFJNaUE2dUVnYVpsd0tVU1MxQmdOQ09Oa0V0UFVDWl9MbC1wWVgzUkFNVUhnM1RKbFQzNE95U0loSTBwdlZoZVRjQU82ZWl4Mm5KWVBncDFkQzU2V2phNG1KOXg5eUpldks4Y2RwclpQMFlJLTVTMg?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:59:41+00:00",
+          "title": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "0d87f3506269439d47e24b9b",
+      "topic": "F1",
+      "title": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlBUcWVEZ3ZoZzVsSHp4ckpmV1QzWVlwbHNiM3hJUE5RQ1ZrY3VBV25CMndNbVhPc3JkSVNBUjZlRjVxSDBPVlhDS040djJRWl96TFRtSFcwTTctanlqTmNuT1pMeWtNSDQtSzBrWVlQVUFaa3BIb0N1cXh5WkdlT1VjWmd1aFFtbUZYc2lhNDNWVkR2MkJ1bkJ2T21BZ0ZQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen Auto Motor und Sport",
+      "published_utc": "2026-12-09T12:56:28+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlBUcWVEZ3ZoZzVsSHp4ckpmV1QzWVlwbHNiM3hJUE5RQ1ZrY3VBV25CMndNbVhPc3JkSVNBUjZlRjVxSDBPVlhDS040djJRWl96TFRtSFcwTTctanlqTmNuT1pMeWtNSDQtSzBrWVlQVUFaa3BIb0N1cXh5WkdlT1VjWmd1aFFtbUZYc2lhNDNWVkR2MkJ1bkJ2T21BZ0ZQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:56:28+00:00",
+          "title": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "831c91914e1595af1d665786",
+      "topic": "F1",
+      "title": "Sportec Porsche Boxster (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOU1JRmM2UV9aMkdrdDRFYmdEV29RQVRBQjZ4VUFvdVZhU1c4dkF0T2JtQjQwOFNpcjE5U2dHSXpweUw4WkM2dlZvS1RaVE9CMnMyaEN2TU9NSkRyZFRwZEs5UVBsRnR2bk5NMS13Y0ZoZ1R4eDNpOW4yb0oxVzdtRktrdWd2WDNlTlBGaEhoWQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sportec Porsche Boxster (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-09T14:04:07+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOU1JRmM2UV9aMkdrdDRFYmdEV29RQVRBQjZ4VUFvdVZhU1c4dkF0T2JtQjQwOFNpcjE5U2dHSXpweUw4WkM2dlZvS1RaVE9CMnMyaEN2TU9NSkRyZFRwZEs5UVBsRnR2bk5NMS13Y0ZoZ1R4eDNpOW4yb0oxVzdtRktrdWd2WDNlTlBGaEhoWQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:04:07+00:00",
+          "title": "Sportec Porsche Boxster (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "6a63d532676385e5d8e25112",
+      "topic": "F1",
+      "title": "Events & Reisen: Oldtimer-Rallyes, Traumstraßen & Treffen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDcmFYV0ZHbld2c283eUNLOUJOSWxNMERaN0JRc2tTb3FjdVRBN3NNRXJQSjFwQ01DcHA5ekdzZTF0b0p6YlZnLU56T2JMQ0hhYjBSTm96Q2pxNlFsczd4YnFpLXM?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Events & Reisen: Oldtimer-Rallyes, Traumstraßen & Treffen Auto Motor und Sport",
+      "published_utc": "2026-12-09T12:27:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDcmFYV0ZHbld2c283eUNLOUJOSWxNMERaN0JRc2tTb3FjdVRBN3NNRXJQSjFwQ01DcHA5ekdzZTF0b0p6YlZnLU56T2JMQ0hhYjBSTm96Q2pxNlFsczd4YnFpLXM?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:27:41+00:00",
+          "title": "Events & Reisen: Oldtimer-Rallyes, Traumstraßen & Treffen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "739e28e3a50f722fbe0e4d94",
+      "topic": "F1",
+      "title": "Im Video: Toyota Highlander 9X Teaser - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjdZX0c0NXJ0N0p3MDRGd284UUpYa0VNZmV6WWZ5ZjRSUWhSMTRsRmtudDBteFdtQzhrX01hajlxYTM2b3laNThYMWMzTXRvM2RCRlRqTjVySjFOZC1mYmpobU8zbHpELWtLbjByM1dkRE5kWnhmWFJJVWdaMkgwZ1Qtd0JKdw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Im Video: Toyota Highlander 9X Teaser Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:29:26+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjdZX0c0NXJ0N0p3MDRGd284UUpYa0VNZmV6WWZ5ZjRSUWhSMTRsRmtudDBteFdtQzhrX01hajlxYTM2b3laNThYMWMzTXRvM2RCRlRqTjVySjFOZC1mYmpobU8zbHpELWtLbjByM1dkRE5kWnhmWFJJVWdaMkgwZ1Qtd0JKdw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:29:26+00:00",
+          "title": "Im Video: Toyota Highlander 9X Teaser - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "5f2fca5245b2b3f036c5a158",
+      "topic": "F1",
+      "title": "Mercedes C 53 AMG elektrisch: Mit V8-Power und Sechszylinder-Sound - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWpPRHJROHZ3Z19rS0VBZENkem8yaEdURlRvLVpyTmlieGlOSmxteXpycDNfd3VzaV9fSlEtVFo2cWtIdHM3YW5YSUwwNjJyOFFKRExDTDVBUUpMYU80SFNJRUJWQ1JmM0ZVMTdSVW83Y3VQNk8yczQ3OEttcVJjSndoMkhSSnR0SGxqaUFNdnRiREZmTlRtLWpveVBMVVlBNzJPT1JvZE1HSFpyendpSQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Mercedes C 53 AMG elektrisch: Mit V8-Power und Sechszylinder-Sound Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:10:39+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWpPRHJROHZ3Z19rS0VBZENkem8yaEdURlRvLVpyTmlieGlOSmxteXpycDNfd3VzaV9fSlEtVFo2cWtIdHM3YW5YSUwwNjJyOFFKRExDTDVBUUpMYU80SFNJRUJWQ1JmM0ZVMTdSVW83Y3VQNk8yczQ3OEttcVJjSndoMkhSSnR0SGxqaUFNdnRiREZmTlRtLWpveVBMVVlBNzJPT1JvZE1HSFpyendpSQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:10:39+00:00",
+          "title": "Mercedes C 53 AMG elektrisch: Mit V8-Power und Sechszylinder-Sound - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "b14df5d95aad4eb62d5017db",
+      "topic": "F1",
+      "title": "Hier tankst du jetzt besonders günstig Strom - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVBNeUNDdmZZYVBINHh1NExVTlozYlVsWENmd3RZM080c28tTC03SF9uQ2VwUllCbHg0dmE0M2RZZTB5MlhlZDhjY0o4WHE5SmNfV29zY1JieHZUTDZ6ZHJ6XzRWb0REVFBFR180dDFxeThsM2prT2RobEFxbXg3MlNlNG9yQmJ1T2xZeGlYOTZDV0FyOVUwSjd0STQtaEtHMmxwUjVhWGVKZUduUE1TYmFfOA?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Hier tankst du jetzt besonders günstig Strom Auto Motor und Sport",
+      "published_utc": "2026-12-09T09:09:59+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVBNeUNDdmZZYVBINHh1NExVTlozYlVsWENmd3RZM080c28tTC03SF9uQ2VwUllCbHg0dmE0M2RZZTB5MlhlZDhjY0o4WHE5SmNfV29zY1JieHZUTDZ6ZHJ6XzRWb0REVFBFR180dDFxeThsM2prT2RobEFxbXg3MlNlNG9yQmJ1T2xZeGlYOTZDV0FyOVUwSjd0STQtaEtHMmxwUjVhWGVKZUduUE1TYmFfOA?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:09:59+00:00",
+          "title": "Hier tankst du jetzt besonders günstig Strom - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "e149c3ee9afa8d5974d55374",
+      "topic": "F1",
+      "title": "VW ID. Cross Kaufberatung: Welche Ausstattung passt am Besten? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQkU3RTNrMmJ6UG9nUkNSdVFaY3RocUpVbWNWamxVVE9CSUNtZkVxc0Z2MEw5RE82TjBVeGJyNmtzRk9Xc3dhRDI4Y3JyZmFlUEtxV056RjdlbXo1ZzNZS25oRm82WGZET1ZlMXc2VmsyOEN2LXV3QzdvNXo5dw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "VW ID. Cross Kaufberatung: Welche Ausstattung passt am Besten? Auto Motor und Sport",
+      "published_utc": "2026-12-09T10:44:33+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQkU3RTNrMmJ6UG9nUkNSdVFaY3RocUpVbWNWamxVVE9CSUNtZkVxc0Z2MEw5RE82TjBVeGJyNmtzRk9Xc3dhRDI4Y3JyZmFlUEtxV056RjdlbXo1ZzNZS25oRm82WGZET1ZlMXc2VmsyOEN2LXV3QzdvNXo5dw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:44:33+00:00",
+          "title": "VW ID. Cross Kaufberatung: Welche Ausstattung passt am Besten? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "0e872ec1a582e9f734aeca8d",
+      "topic": "F1",
+      "title": "Fake-Sounds in Elektroautos: Wie Stromer den Verbrenner imitieren - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlF5ZS05RUpVQWt5Q09DZUZDVmRrbV95aEpDX3dxLTZoVGtpTDJoTENJV2R1LUdwVG9mdEZfZjdFUnR4ZC1DSnR1NzVMdFBJckF3LXpUM2ZfaXlRUHNnWTJLeG5mNmFjcFpRcC1uZEcweC1kV01TcTdtV0tXSFI0Ujc2dWVEWTZXTW44cGVGZWc4MDRQdlVrVTNGczR0OXBJVk5rODIzVjB2cUdWMHFjVmZRSTk?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Fake-Sounds in Elektroautos: Wie Stromer den Verbrenner imitieren Auto Motor und Sport",
+      "published_utc": "2026-12-09T08:33:59+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlF5ZS05RUpVQWt5Q09DZUZDVmRrbV95aEpDX3dxLTZoVGtpTDJoTENJV2R1LUdwVG9mdEZfZjdFUnR4ZC1DSnR1NzVMdFBJckF3LXpUM2ZfaXlRUHNnWTJLeG5mNmFjcFpRcC1uZEcweC1kV01TcTdtV0tXSFI0Ujc2dWVEWTZXTW44cGVGZWc4MDRQdlVrVTNGczR0OXBJVk5rODIzVjB2cUdWMHFjVmZRSTk?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:33:59+00:00",
+          "title": "Fake-Sounds in Elektroautos: Wie Stromer den Verbrenner imitieren - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "f7dde60d78330f4f46d35913",
+      "topic": "F1",
+      "title": "Mercedes Zetros für Polen: Der zieht künftig den US-Panzer Abrams weg - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDJ5c3NtRXBOLWRxSnUxZVdTemVCZUI5RDEwbmhwcjk0dXlCbnFkSzYzektiRnVxWDIxeVJ4MlJvXzVkdm1jT3F0Y3JsZUhzT2gzendRVWJkOG5aeHNrcXBhWTFJRTBJZWIzOUhVOTFRRVd6WlYzQUJvRWhlRWNMV2JvN1dWYm1KVWVkRUFhSjc1eFJlR05DdXA0ZzZBNV9zU2JNeS1GTHpRQzRQRXFLekJuZ2F1Zw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Mercedes Zetros für Polen: Der zieht künftig den US-Panzer Abrams weg Auto Motor und Sport",
+      "published_utc": "2026-12-09T09:38:54+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDJ5c3NtRXBOLWRxSnUxZVdTemVCZUI5RDEwbmhwcjk0dXlCbnFkSzYzektiRnVxWDIxeVJ4MlJvXzVkdm1jT3F0Y3JsZUhzT2gzendRVWJkOG5aeHNrcXBhWTFJRTBJZWIzOUhVOTFRRVd6WlYzQUJvRWhlRWNMV2JvN1dWYm1KVWVkRUFhSjc1eFJlR05DdXA0ZzZBNV9zU2JNeS1GTHpRQzRQRXFLekJuZ2F1Zw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:38:54+00:00",
+          "title": "Mercedes Zetros für Polen: Der zieht künftig den US-Panzer Abrams weg - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "00b15148796bc16df8eb47fb",
+      "topic": "F1",
+      "title": "Neue EU-Vorschriften für vernetzte Autos: Brüssel plant Zwangs-Flugmodus für Autos - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDJtVkJuc2FmYWVkaEQ3QUtxVnYwWVJjSFY5NUszTThWQ2ZneGJfN3JmSFJPdGRYSmZ5UXdmUzY5M09RMzVKTXVQQ3pjOHdLcjI1a2pMUG9FMXkzOTE2eDNPLWhFZ1liVHNXTnUyWmNINGtzYzRYQTVDaTR0TXAyblhjQXFOM0hkUDFjVzVLUEdTalFyb3FFeVJfU2YteXM5WW93SmR3WmZIZ3pUUHdLY0FocTMya0h1a2J2Qm5uemFKYks2dF91MQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Neue EU-Vorschriften für vernetzte Autos: Brüssel plant Zwangs-Flugmodus für Autos Auto Motor und Sport",
+      "published_utc": "2026-12-09T05:30:01+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDJtVkJuc2FmYWVkaEQ3QUtxVnYwWVJjSFY5NUszTThWQ2ZneGJfN3JmSFJPdGRYSmZ5UXdmUzY5M09RMzVKTXVQQ3pjOHdLcjI1a2pMUG9FMXkzOTE2eDNPLWhFZ1liVHNXTnUyWmNINGtzYzRYQTVDaTR0TXAyblhjQXFOM0hkUDFjVzVLUEdTalFyb3FFeVJfU2YteXM5WW93SmR3WmZIZ3pUUHdLY0FocTMya0h1a2J2Qm5uemFKYks2dF91MQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:30:01+00:00",
+          "title": "Neue EU-Vorschriften für vernetzte Autos: Brüssel plant Zwangs-Flugmodus für Autos - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "1d18e0e5afb564c57b586d68",
+      "topic": "F1",
+      "title": "Cyberangriff legt weltweite Batterie-Zellproduktion von LG lahm. Ein Problem für Autobauer? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGZtUjBwWlJxSDhSZ1FaVWlrSl95TEtjUi1EU21zYXIweHh5R3d2X1YzaFZYWWpaWVNpaDRBTjBGeVlfNVA2cHdRdi1UZFlHeHQ5VkRrUXRJTlJhZW02Y3RQWWFrSTdWTUtNei10cHAzX1BoZG9HUGs2TWJUMEFPNXpZdmE4SFc2eXJGdXNRRFk1RE15WkMzUngweWtqM25qTXV6Tk1uT0M0aWRXRkJnQ1JiNTlzSFVt?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Cyberangriff legt weltweite Batterie-Zellproduktion von LG lahm. Ein Problem für Autobauer? Auto Motor und Sport",
+      "published_utc": "2026-12-09T09:08:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGZtUjBwWlJxSDhSZ1FaVWlrSl95TEtjUi1EU21zYXIweHh5R3d2X1YzaFZYWWpaWVNpaDRBTjBGeVlfNVA2cHdRdi1UZFlHeHQ5VkRrUXRJTlJhZW02Y3RQWWFrSTdWTUtNei10cHAzX1BoZG9HUGs2TWJUMEFPNXpZdmE4SFc2eXJGdXNRRFk1RE15WkMzUngweWtqM25qTXV6Tk1uT0M0aWRXRkJnQ1JiNTlzSFVt?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:08:51+00:00",
+          "title": "Cyberangriff legt weltweite Batterie-Zellproduktion von LG lahm. Ein Problem für Autobauer? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "bf50251b8233b6387f033674",
+      "topic": "F1",
+      "title": "130-Prozent-Regel beim Totalschaden: Warum sechs Monate Weiternutzung zählen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0xHdE81Ti0yUjNfOVR1WXdVZGNzZHh0NGlxU19rNFRRTGVoYkJVVW1oYUZaSDVsZ01xeEc1WEZaRVNoajliOWlXUzhXSmNxTFU5c2t4RTlRYVlNN251YjNCUkR1M2J1VmNHQm11ZjNBQk5wSV9nNm5YcDlvckxiOXZZRWdDUW1IRzQ0cFRzb2NhT3diUlM1S1FmWHYtZGY3M3N5OEp2WTl3ME43X2JR?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "130-Prozent-Regel beim Totalschaden: Warum sechs Monate Weiternutzung zählen Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:49:07+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0xHdE81Ti0yUjNfOVR1WXdVZGNzZHh0NGlxU19rNFRRTGVoYkJVVW1oYUZaSDVsZ01xeEc1WEZaRVNoajliOWlXUzhXSmNxTFU5c2t4RTlRYVlNN251YjNCUkR1M2J1VmNHQm11ZjNBQk5wSV9nNm5YcDlvckxiOXZZRWdDUW1IRzQ0cFRzb2NhT3diUlM1S1FmWHYtZGY3M3N5OEp2WTl3ME43X2JR?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:49:07+00:00",
+          "title": "130-Prozent-Regel beim Totalschaden: Warum sechs Monate Weiternutzung zählen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "c527d43f37f66ef8983da7cf",
+      "topic": "F1",
+      "title": "GWM Haval Jolion Max HEV: Neuer Kompakt-SUV mit Hybridantrieb - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3Rvc3FIdlFZbjliM1FGbTA2SVl1c24yZE0xdWRTT3RTekNNbDlEUVNRTUhvTFdCV3JPYV9fdm1DTl9adlZTUTF2WXBDaW0xUXJCb2lHdXdUTmZ2bGZjMTlhSWtVWk9aSjFJT0htQWd6S0hJLTZxNGdYTjFjZXFVaVY4NWJPbW5HMmdGZW9TQ1dVYlVrRS00NGEwTXlMWURWNWJTQmpsTQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "GWM Haval Jolion Max HEV: Neuer Kompakt-SUV mit Hybridantrieb Auto Motor und Sport",
+      "published_utc": "2026-12-09T14:10:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3Rvc3FIdlFZbjliM1FGbTA2SVl1c24yZE0xdWRTT3RTekNNbDlEUVNRTUhvTFdCV3JPYV9fdm1DTl9adlZTUTF2WXBDaW0xUXJCb2lHdXdUTmZ2bGZjMTlhSWtVWk9aSjFJT0htQWd6S0hJLTZxNGdYTjFjZXFVaVY4NWJPbW5HMmdGZW9TQ1dVYlVrRS00NGEwTXlMWURWNWJTQmpsTQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:10:51+00:00",
+          "title": "GWM Haval Jolion Max HEV: Neuer Kompakt-SUV mit Hybridantrieb - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "6fa03ca27d674ccb15435831",
+      "topic": "F1",
+      "title": "Öl am Insignia B – muss gleich ein neuer Turbo her? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0JGVjhTRjZCZTZfeWlncUstZEdLbE1LSFV1dkNRVlNlSDZGcElzNXN2cEVmOGRUbXp3OXRaUWEzbmozVGd4QWFBaHVRVk5jUERXNFdoRUY2czN2RTZyZF9XYUpYb3RFV2UxRFFXeUZGSElvOG0wSmRjaU9waXpXZW1NeF9pczA1WU5YUkl3ZlJYYno0MGl2Y293SDdmU2xSRE9QZWdPVHM1RS15X0F5N0VxdE5hVEdmVm5NVktOdWJ3MjdM?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Öl am Insignia B – muss gleich ein neuer Turbo her? Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:18:57+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0JGVjhTRjZCZTZfeWlncUstZEdLbE1LSFV1dkNRVlNlSDZGcElzNXN2cEVmOGRUbXp3OXRaUWEzbmozVGd4QWFBaHVRVk5jUERXNFdoRUY2czN2RTZyZF9XYUpYb3RFV2UxRFFXeUZGSElvOG0wSmRjaU9waXpXZW1NeF9pczA1WU5YUkl3ZlJYYno0MGl2Y293SDdmU2xSRE9QZWdPVHM1RS15X0F5N0VxdE5hVEdmVm5NVktOdWJ3MjdM?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:18:57+00:00",
+          "title": "Öl am Insignia B – muss gleich ein neuer Turbo her? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "4b09195646ee014c5eb9909c",
+      "topic": "F1",
+      "title": "110-mm-Endrohre und regelbarer Klang für Novitecs Ferrari 296 Speciale - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOHR5MGlIZWVpdEgtRGNYVGxpN0pZOVUzSFRwdHhVZzY5VExlakxYUVdwMlhPRi1ma0ZxVEdRS2RfZk1QSENDX3JnVGd3T3ZtTkdKakVIaXc4T0VpVkpXLVZJUTVwZDcxVS00NHB5NVM1VXpGbzBQdzR3RV9xYTNvSER4SWZxaTA1eXhTN2hiYmNHSEZLUmd3THdIaDA?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "110-mm-Endrohre und regelbarer Klang für Novitecs Ferrari 296 Speciale Auto Motor und Sport",
+      "published_utc": "2026-12-09T13:50:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOHR5MGlIZWVpdEgtRGNYVGxpN0pZOVUzSFRwdHhVZzY5VExlakxYUVdwMlhPRi1ma0ZxVEdRS2RfZk1QSENDX3JnVGd3T3ZtTkdKakVIaXc4T0VpVkpXLVZJUTVwZDcxVS00NHB5NVM1VXpGbzBQdzR3RV9xYTNvSER4SWZxaTA1eXhTN2hiYmNHSEZLUmd3THdIaDA?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:50:51+00:00",
+          "title": "110-mm-Endrohre und regelbarer Klang für Novitecs Ferrari 296 Speciale - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "1f6802793351fc945412e01d",
+      "topic": "F1",
+      "title": "BMW M3 als Prototyp: Sechs virtuelle Stufen, aber kein Zwang zum Schalten - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVVTNm42d1B3S1pCMVpLSGVnWlpZZWl2amVMWGw4U2NMSU14VVJxUi1aZW4yTU1TZHU2enBBMUVEWFBOZXFuR1VCc2Q1ZWoyQ0hfX3M4X0ZCbm1NN3dMNHF2T0Q3T1ZDbGpEWm9oRFJCLXpyVHJtSGg2ZEpJR05sOGlrVS1Jc0g1UUdGT2dpbHRQTkJfZUFsSEJiY1dETUF3T1JlUUJUV21ZZw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "BMW M3 als Prototyp: Sechs virtuelle Stufen, aber kein Zwang zum Schalten Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:39:45+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVVTNm42d1B3S1pCMVpLSGVnWlpZZWl2amVMWGw4U2NMSU14VVJxUi1aZW4yTU1TZHU2enBBMUVEWFBOZXFuR1VCc2Q1ZWoyQ0hfX3M4X0ZCbm1NN3dMNHF2T0Q3T1ZDbGpEWm9oRFJCLXpyVHJtSGg2ZEpJR05sOGlrVS1Jc0g1UUdGT2dpbHRQTkJfZUFsSEJiY1dETUF3T1JlUUJUV21ZZw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:39:45+00:00",
+          "title": "BMW M3 als Prototyp: Sechs virtuelle Stufen, aber kein Zwang zum Schalten - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "fc20b1e4c47c0a4250c24c98",
+      "topic": "F1",
+      "title": "Ist der Golf 8 als Gebrauchter wirklich eine Enttäuschung? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDFTRUE2ZnFNWEVQc1ZuWTBNSm15UWtCWkhkR3dPVFhoY0RYUFZpZlBUT0M5Q3h3bUdOcWNjT3pLUFpuUk5fbU1NaVQxczdxTmxqTVAydkdSTVpiWDRHbXBtN2tCeHZxa1lsUWpWM1JUX2x4ZUR5UjJ5SEE4ODhVd2YyVzN5aTB6N3FsVlk5WVJ2cklreUdKRVZzRENOVVhpWEMyNktIZGU4am9sREJTaVkxdkxnZzl6TEVJb2lDMA?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Ist der Golf 8 als Gebrauchter wirklich eine Enttäuschung? Auto Motor und Sport",
+      "published_utc": "2026-12-09T08:13:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDFTRUE2ZnFNWEVQc1ZuWTBNSm15UWtCWkhkR3dPVFhoY0RYUFZpZlBUT0M5Q3h3bUdOcWNjT3pLUFpuUk5fbU1NaVQxczdxTmxqTVAydkdSTVpiWDRHbXBtN2tCeHZxa1lsUWpWM1JUX2x4ZUR5UjJ5SEE4ODhVd2YyVzN5aTB6N3FsVlk5WVJ2cklreUdKRVZzRENOVVhpWEMyNktIZGU4am9sREJTaVkxdkxnZzl6TEVJb2lDMA?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:13:51+00:00",
+          "title": "Ist der Golf 8 als Gebrauchter wirklich eine Enttäuschung? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "51d6ebf65edb483df9a4677c",
+      "topic": "F1",
+      "title": "Tesla-Fail, TÜV-Beschluss, Ferrari-Fehleinschätzung - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kT1V2bWc4TExHeFkyMnB0NDgyeHc5aXdhRnpjbjF2TkFfR1AtVDh5Uk5adjI0TUZ5eVJrZDMtLTJjOFBhVnFDTlQ4a3Q3SFA1QVBxanZwS1VFaGZ5T3J2VzRwTFdkT05lUUNjcVgxMG1zLW9ERWc?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Tesla-Fail, TÜV-Beschluss, Ferrari-Fehleinschätzung Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:52:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kT1V2bWc4TExHeFkyMnB0NDgyeHc5aXdhRnpjbjF2TkFfR1AtVDh5Uk5adjI0TUZ5eVJrZDMtLTJjOFBhVnFDTlQ4a3Q3SFA1QVBxanZwS1VFaGZ5T3J2VzRwTFdkT05lUUNjcVgxMG1zLW9ERWc?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:52:47+00:00",
+          "title": "Tesla-Fail, TÜV-Beschluss, Ferrari-Fehleinschätzung - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "48d94e2b056609b1e3ee31cb",
+      "topic": "F1",
+      "title": "Formel-1-Gehälter 2026: Das sind die Top-Verdiener der Königsklasse - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjk5LURKallZQ2hfMUx1SW9lX09tVzNUek00cG1VTHNkcldDbVZOdElmdmJ0eHJUSlBLdTNFa1pUYVFwV3psN3Q4UFk0T1dDX0c2LUh6TGhRcWw0cEZidU9YTF9IMjVrWjdiY1V0TGktbkZVWk5qOWE2aUR2aFFDWDEtQ1FEdmtveTk5SDktODFubG8?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Formel-1-Gehälter 2026: Das sind die Top-Verdiener der Königsklasse Auto Motor und Sport",
+      "published_utc": "2026-12-09T05:43:45+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjk5LURKallZQ2hfMUx1SW9lX09tVzNUek00cG1VTHNkcldDbVZOdElmdmJ0eHJUSlBLdTNFa1pUYVFwV3psN3Q4UFk0T1dDX0c2LUh6TGhRcWw0cEZidU9YTF9IMjVrWjdiY1V0TGktbkZVWk5qOWE2aUR2aFFDWDEtQ1FEdmtveTk5SDktODFubG8?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:43:45+00:00",
+          "title": "Formel-1-Gehälter 2026: Das sind die Top-Verdiener der Königsklasse - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "3c67a420bfe74d0735d7a304",
+      "topic": "F1",
+      "title": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdm9FUndQODR1OFZKLXhXMGZiOUJTX0FGM29rMDh4a3JEQlRmLTEzWDNIb0RqcWU3dHBQTzZkdmZlWUl0M0xfaWZZcGNwZ3JPOHZucnpzdzAwcDhIdnU0U2RFS09Ia2NpRHY4X0pVSFRmamp1QlhiYTBUeDhJT0lBYTNwUWpFWktqX3lYc2toYVBuREFHbHZFUkh5aHgzX09na3Fib05n?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt Auto Motor und Sport",
+      "published_utc": "2026-12-09T11:55:46+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdm9FUndQODR1OFZKLXhXMGZiOUJTX0FGM29rMDh4a3JEQlRmLTEzWDNIb0RqcWU3dHBQTzZkdmZlWUl0M0xfaWZZcGNwZ3JPOHZucnpzdzAwcDhIdnU0U2RFS09Ia2NpRHY4X0pVSFRmamp1QlhiYTBUeDhJT0lBYTNwUWpFWktqX3lYc2toYVBuREFHbHZFUkh5aHgzX09na3Fib05n?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:55:46+00:00",
+          "title": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "d742ac3b76cbf827bc678e1a",
+      "topic": "F1",
+      "title": "Formel 1: Neue McLaren-Beweise: Wird das Abu-Dhabi-Ergebnis geändert? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2w4NEo0NFVfbkdmUnRRTUtkMFRGSk51UkhsRHhkaFFSYk5XYS1kTl85WjJYV2NCLXhEZkdsZVRiM25wVVQ5clhBSldkVlJSZm5fR2I3LW9DOFZ6Q2VKUEFHRWIwSVVqTXp4b0RCZGhlbWlPbEtZMEJRNHFMNXBnX3F2a1puQ3Nid05MODZxSm9hVVlFaUo5LTVfQTJuaWc?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Formel 1: Neue McLaren-Beweise: Wird das Abu-Dhabi-Ergebnis geändert? Auto Motor und Sport",
+      "published_utc": "2026-12-09T06:10:19+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2w4NEo0NFVfbkdmUnRRTUtkMFRGSk51UkhsRHhkaFFSYk5XYS1kTl85WjJYV2NCLXhEZkdsZVRiM25wVVQ5clhBSldkVlJSZm5fR2I3LW9DOFZ6Q2VKUEFHRWIwSVVqTXp4b0RCZGhlbWlPbEtZMEJRNHFMNXBnX3F2a1puQ3Nid05MODZxSm9hVVlFaUo5LTVfQTJuaWc?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T06:10:19+00:00",
+          "title": "Formel 1: Neue McLaren-Beweise: Wird das Abu-Dhabi-Ergebnis geändert? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "2ccf7f252a05c0b92afb7bc2",
+      "topic": "F1",
+      "title": "2027 FIA FORMULA 1 START TIMES - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUYtS0JoSW1maHhjQkN3RWhCQVNNbVUxNWZUSFFCZXI5eWlGNUd1THhKRkt1M3JUcUtsaHdpYlEwelZzeDZqTlVfVVR2OVlVRlFadTFKc0JJQTJiUTNQYkJwX205M3lSNjZLeUliMENHUU5IV2ZvLW1LRU5TVlllQUhTSElfLXZCV0NMUFduZnRPWXROekliamFMckxFeWJvbWtSeHlBSQ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2027 FIA FORMULA 1 START TIMES Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-09T12:02:55+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUYtS0JoSW1maHhjQkN3RWhCQVNNbVUxNWZUSFFCZXI5eWlGNUd1THhKRkt1M3JUcUtsaHdpYlEwelZzeDZqTlVfVVR2OVlVRlFadTFKc0JJQTJiUTNQYkJwX205M3lSNjZLeUliMENHUU5IV2ZvLW1LRU5TVlllQUhTSElfLXZCV0NMUFduZnRPWXROekliamFMckxFeWJvbWtSeHlBSQ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:02:55+00:00",
+          "title": "2027 FIA FORMULA 1 START TIMES - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "907422cbc96dd9edd8c0f9cd",
+      "topic": "F1",
+      "title": "F1 Madrid GP , Formula 1 Madrid GP - F1 US Store",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0VoTnF3bEdtNFhzTU9vTk9QWlhuWUpFNjlVcHZEYzhrU3FEdXFrQkdRQmVkeXZnZGJWbFpmbHVtdXlSVHFGWHlsSmN6V0NrM3RpMHpKS1I0Q3IzWUl2b3pHWUJHUWtudGRIRi1kN1QzckFxa3hTRWFscFBCbnozWHVtYnNnY194cUNfV2VFcC1GNUVwZXBnVjNndFFTbkpiS0t4Yi1KbE5nWTdXS1lRNGlULUNseFMtNlllbUU5SkU?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 US Store",
+      "description": "F1 Madrid GP , Formula 1 Madrid GP F1 US Store",
+      "published_utc": "2026-12-08T20:48:28+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0VoTnF3bEdtNFhzTU9vTk9QWlhuWUpFNjlVcHZEYzhrU3FEdXFrQkdRQmVkeXZnZGJWbFpmbHVtdXlSVHFGWHlsSmN6V0NrM3RpMHpKS1I0Q3IzWUl2b3pHWUJHUWtudGRIRi1kN1QzckFxa3hTRWFscFBCbnozWHVtYnNnY194cUNfV2VFcC1GNUVwZXBnVjNndFFTbkpiS0t4Yi1KbE5nWTdXS1lRNGlULUNseFMtNlllbUU5SkU?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 US Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:48:28+00:00",
+          "title": "F1 Madrid GP , Formula 1 Madrid GP - F1 US Store"
+        }
+      ]
+    },
+    {
+      "id": "efe04b1015fe321df64bc119",
+      "topic": "F1",
+      "title": "Max Verstappen Ladies Shorts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXJYU3F2bTdOZ0tzVExRaFJOcGl4clZBTEJjT0R3S3E1cmx2TzVqajJhcVpMcTkzeGhDa0htTVBFRU9TWWFZOUtQckVGT3Y0N3RuR1dmN29LbV9qTHZ1a282TXNndFN6eW9STGtSZTZhb2g4QkNLU2djRnBsMzlGRDE1LW53OHV4RnJSUkZPNUNSM3ZDbkNkMnJEMTZXczZBLXlqYk9fYUI0MEZqRXB5RTZDU1Q0RzRsSkVpcVc0dw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Max Verstappen Ladies Shorts F1 Store",
+      "published_utc": "2026-12-09T04:49:14+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXJYU3F2bTdOZ0tzVExRaFJOcGl4clZBTEJjT0R3S3E1cmx2TzVqajJhcVpMcTkzeGhDa0htTVBFRU9TWWFZOUtQckVGT3Y0N3RuR1dmN29LbV9qTHZ1a282TXNndFN6eW9STGtSZTZhb2g4QkNLU2djRnBsMzlGRDE1LW53OHV4RnJSUkZPNUNSM3ZDbkNkMnJEMTZXczZBLXlqYk9fYUI0MEZqRXB5RTZDU1Q0RzRsSkVpcVc0dw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:49:14+00:00",
+          "title": "Max Verstappen Ladies Shorts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "5e002aeda0593b30d18e1241",
+      "topic": "F1",
+      "title": "F1 Tommy Hilfiger Hats, Formula 1 Cap - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa29MbXhRLVZjQV9MRjcycUxGcWQ1YlNLWWFJUWRCV2wtWEF3cHZpR0NCbUdNN2tkYUd1NGJtSEdmZVhtN0FZR05jcnpQS1RfaU1FWTRNNFBTbVJmLUp3cG5ISTlqcnZyLUVzc3llb0VzeXJhWU5qQUFtVXNpM2wyVg?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Tommy Hilfiger Hats, Formula 1 Cap F1 Store",
+      "published_utc": "2026-12-09T10:01:14+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa29MbXhRLVZjQV9MRjcycUxGcWQ1YlNLWWFJUWRCV2wtWEF3cHZpR0NCbUdNN2tkYUd1NGJtSEdmZVhtN0FZR05jcnpQS1RfaU1FWTRNNFBTbVJmLUp3cG5ISTlqcnZyLUVzc3llb0VzeXJhWU5qQUFtVXNpM2wyVg?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:01:14+00:00",
+          "title": "F1 Tommy Hilfiger Hats, Formula 1 Cap - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "116edfc0927c0e3b80397094",
+      "topic": "F1",
+      "title": "F1 Moments - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOenJkMVZPaTlzSWZldEdqMzhCY0JGejNQM29ycVI4Y2hwY2dHQnU1N1N5bnRlQVFXSUplZTdoSWtVNFR3WTM4Q3hBcGFHNDFxOU5wU1ctWVg0dE1jYmxXd1pFVVJQV1MzRndIQ1JNeER4YnV3UE5XM2lTaHZkZjlvSFZKVElwclZYaUpkanFJd0RFNmlyOHpwdGkyMVlaLUdaWGM2Q1VoMEhoZDQ3NDVnWXg3MDBhYldDUmNtRFJrSFliTXdKamI4aU1B?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Moments F1 Store",
+      "published_utc": "2026-12-09T06:11:46+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOenJkMVZPaTlzSWZldEdqMzhCY0JGejNQM29ycVI4Y2hwY2dHQnU1N1N5bnRlQVFXSUplZTdoSWtVNFR3WTM4Q3hBcGFHNDFxOU5wU1ctWVg0dE1jYmxXd1pFVVJQV1MzRndIQ1JNeER4YnV3UE5XM2lTaHZkZjlvSFZKVElwclZYaUpkanFJd0RFNmlyOHpwdGkyMVlaLUdaWGM2Q1VoMEhoZDQ3NDVnWXg3MDBhYldDUmNtRFJrSFliTXdKamI4aU1B?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T06:11:46+00:00",
+          "title": "F1 Moments - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "50c9916cc0747b7ddd90cd20",
+      "topic": "F1",
+      "title": "F1 Auto Accessories, F1 Key Chains - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSDAxM0g0NXVIN2UzcEdpMVpIT0NJaXhLRGE0R25SSmp1cmlfLVZtUHdzeW02ODVRcE5EandldXBzaUwtYjhzVVhoVHdhRFoyeFVrTjdFUkZqRFk4dzdVaFByZS1QWW9kdEVwMXpwalBuTEpqSUtYdXhhZEZDYmlJSG03LWZwOHBzRXloQ2tGOWxEN1NOTXo0dXZOSmM1NW5xazhxeFBaZTBMU0tqdG1pS2FteFhFaHpXc2lGN3N5RndxYURrWkljVjNyU2lBY20yb1dacFFBQWFxUQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Auto Accessories, F1 Key Chains F1 Store",
+      "published_utc": "2026-12-09T05:37:13+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSDAxM0g0NXVIN2UzcEdpMVpIT0NJaXhLRGE0R25SSmp1cmlfLVZtUHdzeW02ODVRcE5EandldXBzaUwtYjhzVVhoVHdhRFoyeFVrTjdFUkZqRFk4dzdVaFByZS1QWW9kdEVwMXpwalBuTEpqSUtYdXhhZEZDYmlJSG03LWZwOHBzRXloQ2tGOWxEN1NOTXo0dXZOSmM1NW5xazhxeFBaZTBMU0tqdG1pS2FteFhFaHpXc2lGN3N5RndxYURrWkljVjNyU2lBY20yb1dacFFBQWFxUQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:37:13+00:00",
+          "title": "F1 Auto Accessories, F1 Key Chains - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "4e3594eb93a56affbf87962d",
+      "topic": "F1",
+      "title": "Pirelli Tailgate & Party - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUxuQlJLRlZhdUt4aXR5UF9lRy1aOC13TF84cHl3Mng1RV9SMUJHZW5qZjRuay1jN3FFcHQzSEZqZks0cUc1Y042c1Y2RDRLQ0tvbFJRWXoxc1JhRWgwbDdsdVI1NXV4bE80Zm01X21INnFMcFpieUhtdldudGlXWEVRdkw1MmdNSGlYbGZvUVRPVkxNQ1Rvd2I4bGFXTE1mb2F3REVkMFF4cEJPbkFOSXN5cmxSc2FaRDRkSUkzcHVQc0V1cUJScGEtWmVjSVVldWtReWphVU81R3NBUkxRaG5hLWdyZDQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Pirelli Tailgate & Party F1 Store",
+      "published_utc": "2026-12-08T15:35:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUxuQlJLRlZhdUt4aXR5UF9lRy1aOC13TF84cHl3Mng1RV9SMUJHZW5qZjRuay1jN3FFcHQzSEZqZks0cUc1Y042c1Y2RDRLQ0tvbFJRWXoxc1JhRWgwbDdsdVI1NXV4bE80Zm01X21INnFMcFpieUhtdldudGlXWEVRdkw1MmdNSGlYbGZvUVRPVkxNQ1Rvd2I4bGFXTE1mb2F3REVkMFF4cEJPbkFOSXN5cmxSc2FaRDRkSUkzcHVQc0V1cUJScGEtWmVjSVVldWtReWphVU81R3NBUkxRaG5hLWdyZDQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T15:35:06+00:00",
+          "title": "Pirelli Tailgate & Party - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "baf472ec3e8edb37699fb5dd",
+      "topic": "WEC",
+      "title": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNblgxU29RVjFZLUNQNzYxa2ZzV2hhc21OOWkwZnFmelpMSDJKQlZ2c25sdndCMnpUdkl2ZG1LY3RwOXhUVUtIT1NWSzMtcmNOUzB5aXhQYkdsdlprN3JWTGVQMVRfUk5ad0V4WXVWU3U1aXd1VHlqOGZfRTcwckVaTGFIMVAwOWJSeTE0?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage RaceFans",
+      "published_utc": "2026-12-09T07:46:18+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNblgxU29RVjFZLUNQNzYxa2ZzV2hhc21OOWkwZnFmelpMSDJKQlZ2c25sdndCMnpUdkl2ZG1LY3RwOXhUVUtIT1NWSzMtcmNOUzB5aXhQYkdsdlprN3JWTGVQMVRfUk5ad0V4WXVWU3U1aXd1VHlqOGZfRTcwckVaTGFIMVAwOWJSeTE0?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:46:18+00:00",
+          "title": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
         }
       ]
     }

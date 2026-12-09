@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-08T17:17:05+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T17:17:05+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
       "id": "1b5e0407568a1686dcbf0050",
       "topic": "ai",
       "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -65,7 +39,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-09T06:48:26+00:00",
+      "published_utc": "2026-12-09T06:49:37+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +52,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T06:48:26+00:00",
+          "published_utc": "2026-12-09T06:49:37+00:00",
           "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -240,6 +214,58 @@
       ]
     },
     {
+      "id": "efcbe4f0fc778b9a07afe8f2",
+      "topic": "pc",
+      "title": "Community Forums - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Community Forums AMD",
+      "published_utc": "2026-12-09T08:20:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:20:41+00:00",
+          "title": "Community Forums - AMD"
+        }
+      ]
+    },
+    {
+      "id": "77ea168110302a36986e6971",
+      "topic": "pc",
+      "title": "export-compliance-review - AMD - AMD",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "export-compliance-review - AMD AMD",
+      "published_utc": "2026-12-09T00:11:35+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T00:11:35+00:00",
+          "title": "export-compliance-review - AMD - AMD"
+        }
+      ]
+    },
+    {
       "id": "6ca1d2cb5abda58bbdfcaa57",
       "topic": "pc",
       "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
@@ -326,6 +352,32 @@
       ]
     },
     {
+      "id": "010a6dd34611b61a95d04692",
+      "topic": "pc",
+      "title": "社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "社区论坛 AMD",
+      "published_utc": "2026-12-09T09:12:59+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:12:59+00:00",
+          "title": "社区论坛 - AMD"
+        }
+      ]
+    },
+    {
       "id": "f2aae80c0f1cb0bf764c688a",
       "topic": "ai",
       "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center",
@@ -333,7 +385,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-08T23:07:07+00:00",
+      "published_utc": "2026-12-08T23:08:01+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -346,34 +398,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T23:07:07+00:00",
+          "published_utc": "2026-12-08T23:08:01+00:00",
           "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "50ba6faabdade67805abbd22",
-      "topic": "ai",
-      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-08T23:50:30+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T23:50:30+00:00",
-          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -400,6 +426,58 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T16:54:01+00:00",
           "title": "Endgame Gear Reveals EL1: Peculiar Asymmetrical Gaming Mouse with 48 g Weight"
+        }
+      ]
+    },
+    {
+      "id": "8f37cc3c1d62fc300e380ea2",
+      "topic": "ai",
+      "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeDlKNVRweTU4WVVHUlBNM0JNQTJ3TEs0Zi1QcWNUSTBzSXlKSnlEd1dsUTI2bUNqc1ZFV2ZTYzV3bVY4SmdOMnZqRTQxR1hUVGp4d3Z3TkpNSWhRQ0FUUlM0WVVsY1lkenFoNkpHczFZUQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Finances in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-08T20:00:52+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeDlKNVRweTU4WVVHUlBNM0JNQTJ3TEs0Zi1QcWNUSTBzSXlKSnlEd1dsUTI2bUNqc1ZFV2ZTYzV3bVY4SmdOMnZqRTQxR1hUVGp4d3Z3TkpNSWhRQ0FUUlM0WVVsY1lkenFoNkpHczFZUQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:00:52+00:00",
+          "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "33a51612b6e2af3b6356ca6c",
+      "topic": "ai",
+      "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2FyWWNPeFVEemtaVVZ2d3JIX3M0NG1wQ2h0ZGJjWEh6RWFweGJNRHFMZkNfajNJREFrY3FybW1DZHQtX2RrdHAxSGRvUUdGTmJKcDJSeUdpOFp5cHltcThhYnU0UVE3Q2ptdWZnaHRSX096YUtidDRneXNITWt5cS11UDQ1blVSWXc?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Dots privacy, security, and safety FAQs | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-08T19:52:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2FyWWNPeFVEemtaVVZ2d3JIX3M0NG1wQ2h0ZGJjWEh6RWFweGJNRHFMZkNfajNJREFrY3FybW1DZHQtX2RrdHAxSGRvUUdGTmJKcDJSeUdpOFp5cHltcThhYnU0UVE3Q2ptdWZnaHRSX096YUtidDRneXNITWt5cS11UDQ1blVSWXc?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:52:41+00:00",
+          "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -452,6 +530,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T20:02:41+00:00",
           "title": "Get started with Claude Docs | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f81a57a70de401d283fedf9b",
+      "topic": "ai",
+      "title": "Creating campaigns for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNay1xeWpVS0xmbUE0cWhOalBzMk41SEVDNUVoTm9DbDFtaTlTY0FiS2ZuY2UyTFNvNi14ZTRQWDBSVkh2ZDRQc2xWLW1OWElUZ1pkelJySGJBSVZmMkxUdW1iUC01cmtULWRMaVN1SjR2QnBLTzhDVW1CcG5QTkZGRGx3ajJvUQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating campaigns for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-08T19:57:11+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNay1xeWpVS0xmbUE0cWhOalBzMk41SEVDNUVoTm9DbDFtaTlTY0FiS2ZuY2UyTFNvNi14ZTRQWDBSVkh2ZDRQc2xWLW1OWElUZ1pkelJySGJBSVZmMkxUdW1iUC01cmtULWRMaVN1SjR2QnBLTzhDVW1CcG5QTkZGRGx3ajJvUQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:57:11+00:00",
+          "title": "Creating campaigns for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -586,6 +690,32 @@
       ]
     },
     {
+      "id": "14a11206efb934dbe7e86066",
+      "topic": "ai",
+      "title": "HIPAA eligible products and functionality | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3RuUDdxMWpLLTUwSVNCcUI1YXNlX1lWRy1sdjlDb1NjVTRFSjRsMWQxbGRtU2ZxcnZ2Q202QW12b1RxVWoxam42MjJMZmF0TVh0anZCdXA5bnRHd2xQRjNNLUp4WEdlN2hLYU1YTWxZRXh1cW1kS2h0UTBqblF4VHBkQlBxWTlJaWhrdXBBSQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "HIPAA eligible products and functionality | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-08T19:56:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3RuUDdxMWpLLTUwSVNCcUI1YXNlX1lWRy1sdjlDb1NjVTRFSjRsMWQxbGRtU2ZxcnZ2Q202QW12b1RxVWoxam42MjJMZmF0TVh0anZCdXA5bnRHd2xQRjNNLUp4WEdlN2hLYU1YTWxZRXh1cW1kS2h0UTBqblF4VHBkQlBxWTlJaWhrdXBBSQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:56:06+00:00",
+          "title": "HIPAA eligible products and functionality | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "74507609f3ec8e9384e84dae",
       "topic": "pc",
       "title": "Media and Entertainment Product Marketing Intern – Summer 2027 - NVIDIA",
@@ -608,32 +738,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T04:15:19+00:00",
           "title": "Media and Entertainment Product Marketing Intern – Summer 2027 - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "7e3801f90136394fafdf16b7",
-      "topic": "smartphones",
-      "title": "[Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMkZUOVk2b2hKZkJBX1lwdlo3NHk2ZFRQT2U5Q01JQjRsNldLUW5xNmZYTlllQ3llbjFrWW0xWWhlV3pJQzd5bHFsTGpHWHc0QjBrWFRYem55RHF6VHhwbUEyZEhlWDQ?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "[Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] OnePlus Community",
-      "published_utc": "2026-12-09T02:41:49+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMkZUOVk2b2hKZkJBX1lwdlo3NHk2ZFRQT2U5Q01JQjRsNldLUW5xNmZYTlllQ3llbjFrWW0xWWhlV3pJQzd5bHFsTGpHWHc0QjBrWFRYem55RHF6VHhwbUEyZEhlWDQ?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T02:41:49+00:00",
-          "title": "[Stable] ColorOS 17 is rolling out for the OnePlus 12R [IN] - OnePlus Community"
         }
       ]
     },
@@ -664,32 +768,6 @@
       ]
     },
     {
-      "id": "b8fc3836a666a7cf52b98754",
-      "topic": "pc",
-      "title": "Nvidia investor sues board for damage caused by rehiring Huang - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Nvidia investor sues board for damage caused by rehiring Huang Reuters",
-      "published_utc": "2026-12-08T15:12:21+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T15:12:21+00:00",
-          "title": "Nvidia investor sues board for damage caused by rehiring Huang - Reuters"
-        }
-      ]
-    },
-    {
       "id": "cd0b9092f16f525f2c979bdb",
       "topic": "ai",
       "title": "Stocks rise along with tech shares; US dollar up before Fed decision - Reuters",
@@ -712,6 +790,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T22:24:33+00:00",
           "title": "Stocks rise along with tech shares; US dollar up before Fed decision - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "de6640704b798fb38afb25e9",
+      "topic": "pc",
+      "title": "Nvidia directors mull further delay in filing earnings report, Semafor says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Nvidia directors mull further delay in filing earnings report, Semafor says Reuters",
+      "published_utc": "2026-12-08T18:31:17+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T18:31:17+00:00",
+          "title": "Nvidia directors mull further delay in filing earnings report, Semafor says - Reuters"
         }
       ]
     },
@@ -1697,7 +1801,9 @@
           "published_utc": "2026-12-08T18:00:00+00:00",
           "title": "Canva introduces Cora, its next-generation AI design agent"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e404d8859d33dd31dee78087",
@@ -1777,7 +1883,9 @@
           "published_utc": "2026-12-08T15:24:17+00:00",
           "title": "Apple TV’s award-winning medical drama is coming back soon"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a9d24ed34cf0b4b9c514d3e6",
@@ -1819,9 +1927,9 @@
       "description": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
       "published_utc": "2026-12-08T17:53:05+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1829,11 +1937,15 @@
           "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T17:53:05+00:00",
           "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T17:53:05+00:00",
+      "article_modified_raw": "2026-12-08T18:08:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7bacbfc02d0af1d597ca23bd",
@@ -1845,9 +1957,9 @@
       "description": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
       "published_utc": "2026-12-08T17:42:47+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1855,11 +1967,15 @@
           "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T17:42:47+00:00",
           "title": "A tale of two production designs: Ramayana and Whalefall"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T17:42:47+00:00",
+      "article_modified_raw": "2026-12-08T18:03:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3f31fa45c49b683eac89ba50",
@@ -1897,9 +2013,9 @@
       "description": "The new model rolls out across Google's Gemini ecosystem today.",
       "published_utc": "2026-12-08T17:14:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1907,11 +2023,15 @@
           "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T17:14:00+00:00",
           "title": "Google unveils Nano Banana 3 image model supporting transparency and layers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T17:14:00+00:00",
+      "article_modified_raw": "2026-12-08T17:27:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "730f3b8898e84cbc96746c3c",
@@ -1949,9 +2069,9 @@
       "description": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
       "published_utc": "2026-12-08T15:00:12+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1959,11 +2079,15 @@
           "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T15:00:12+00:00",
           "title": "The EV market isn't getting a fair shake in America"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T15:00:12+00:00",
+      "article_modified_raw": "2026-12-08T16:57:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d26f92b7c61a681d9ddad530",
@@ -1998,12 +2122,12 @@
       "url": "https://hwbusters.com/news/linus-torvalds-ends-years-of-flaky-wi-fi-on-his-dell-xps-13-with-a-one-line-ath10k-fix",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Linus Torvalds has tracked down why the Qualcomm QCA6174 Wi-Fi in his old Dell XPS 13 kept dying for years, and the fix that just The post Linus Torvalds Ends Years of Flaky Wi-Fi on His Dell XPS 13 With a One-Line ath10k Fix appeared first on Hardware Busters .",
+      "description": "Linus Torvalds fixed years of Wi-Fi dropouts on his Dell XPS 13 with a one-line ath10k change for the Qualcomm QCA6174, merged for Linux 7.4.",
       "published_utc": "2026-12-08T16:13:45+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2011,11 +2135,15 @@
           "url": "https://hwbusters.com/news/linus-torvalds-ends-years-of-flaky-wi-fi-on-his-dell-xps-13-with-a-one-line-ath10k-fix",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:13:45+00:00",
           "title": "Linus Torvalds Ends Years of Flaky Wi-Fi on His Dell XPS 13 With a One-Line ath10k Fix"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:13:45+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "89dbb2a253e4e7a7118b58ab",
@@ -2903,7 +3031,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-09T00:14:36+00:00",
+      "published_utc": "2026-12-09T00:45:25+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2916,7 +3044,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T00:14:36+00:00",
+          "published_utc": "2026-12-09T00:45:25+00:00",
           "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3048,6 +3176,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T19:25:22+00:00",
           "title": "UK plans to extend online safety law to standalone AI chatbots - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "3256dfb5a12f1aa5c75a4c06",
+      "topic": "ai",
+      "title": "Anthropic bars Claude use for new methods to break encryption - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Anthropic bars Claude use for new methods to break encryption Reuters",
+      "published_utc": "2026-12-08T18:16:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T18:16:00+00:00",
+          "title": "Anthropic bars Claude use for new methods to break encryption - Reuters"
         }
       ]
     },
@@ -3668,6 +3822,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e0201aa6ef20",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQblJNRjRxaGlQc3hMLWFlTnJxLWd3UGFINWMtQ3o2d0Z6Q3NUbFl1NUJvMU5GYnpQcHpVQ1FSNFM5d1VDYnNjRDhwUU1ZbmxjRHpwWkpkMXI0aEdCTS1Jc1o5VjBLc3ByWDF5UlE4eXhpb0lJd0RGdkkxNWJVMF9SY3lJdTJkMm4tMGVycEpFU2hCX25EcUF2VnVHTXJjRkV1M2daZGtRWFdKYXNjOF9neVVvV1ExUzRlTE5RUlBUZllBYVpUYWRjWUpTOHEwdU1EY3MwOTcxNDFSalprdTZ4dEhYTDlIaFZH?oc=5",
@@ -4217,7 +4372,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Ads and privacy controls in ChatGPT OpenAI Help Center",
-      "published_utc": "2026-12-09T08:52:01+00:00",
+      "published_utc": "2026-12-09T14:52:47+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4230,8 +4385,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T08:52:01+00:00",
+          "published_utc": "2026-12-09T14:52:47+00:00",
           "title": "Ads and privacy controls in ChatGPT - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "655522fe52860498f682f9f9",
+      "topic": "ai",
+      "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-09T12:55:16+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:55:16+00:00",
+          "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -7704,7 +7885,9 @@
           "published_utc": "2026-12-09T01:06:39+00:00",
           "title": "9to5Mac Daily: December 8, 2026 – iOS 27.3 RC, HomeView update"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "90d51008d98ebafb744cdae7",
@@ -7730,7 +7913,9 @@
           "published_utc": "2026-12-09T00:28:49+00:00",
           "title": "Apple TV lands 32 Emmy nominations for its kids and family programming"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming"
     },
     {
       "id": "c8e46a37d5b9ce137e9ef5e9",
@@ -7756,7 +7941,9 @@
           "published_utc": "2026-12-08T23:39:04+00:00",
           "title": "Apple’s experimental AI model lets users interact with video as it is generated"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d4b5074b28e83ebe37626073",
@@ -7810,7 +7997,9 @@
           "published_utc": "2026-12-08T21:45:48+00:00",
           "title": "Firefox expands its free built-in VPN to iOS, no account required"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c1e9c8d067135b3b869ae9c3",
@@ -7926,9 +8115,9 @@
       "description": "MechanicのUSB Type-C給電ポータブルはんだこて「MINI 153」が、Shigezoneに入荷。",
       "published_utc": "2026-12-09T05:30:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7936,11 +8125,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162209.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T05:30:00+00:00",
           "title": "200～500℃対応のUSB-C駆動ポータブルはんだこてが2,200円"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T14:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d7cc8a8f1b6855a2f5796f27",
@@ -7952,9 +8145,9 @@
       "description": "高さを抑えたローグリップ設計が特徴の軽量ゲーミングマウス「Soultake TYPE33 EVO」がソフマップAKIBA パソコン・デジタル館に入荷。カラーはホワイト&パープルとホワイト&ブルーの2色。",
       "published_utc": "2026-12-09T04:30:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7962,11 +8155,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162899.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T04:30:00+00:00",
           "title": "ローグリップ設計の軽量ゲーミングマウス「Soultake TYPE33 EVO」、8Kポーリングレート対応"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T13:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f625060fa19003ce5f93686f",
@@ -7978,9 +8175,9 @@
       "description": "ハーフスケルトンのデザインが特徴のラピッドトリガー対応ゲーミングキーボード「VELOTA Nothing68」が、ソフマップAKIBA パソコン・デジタル館に入荷。",
       "published_utc": "2026-12-09T04:05:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7988,11 +8185,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162943.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T04:05:00+00:00",
           "title": "ハーフスケルトンな外観のラピトリキーボード「VELOTA Nothing68」が入荷、実機展示もあり"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T13:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6a166bbeabf18bab15ff4869",
@@ -8004,9 +8205,9 @@
       "description": "Kingstonのエンタープライズ向けSATA 6Gbps接続2.5インチSSD「DC600M」シリーズがオリオスペックに入荷。",
       "published_utc": "2026-12-09T03:05:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8014,11 +8215,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162947.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T03:05:00+00:00",
           "title": "Kingstonのエンタープライズ向け2.5インチSSD「DC600M」がオリオスペックで取り扱い開始"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T12:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e77f533e282090e0a221cad7",
@@ -8030,9 +8235,9 @@
       "description": "18台のHDDを搭載できるFSPのPCケース「U660」が、TSUKUMO eX.で展示中。",
       "published_utc": "2026-12-09T02:30:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8040,11 +8245,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2161615.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T02:30:00+00:00",
           "title": "最大18台のHDDを搭載できるFSPのPCケース「U660」がTSUKUMOで展示スタート"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T11:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2b1f168869c7dc5578b4438c",
@@ -8082,9 +8291,9 @@
       "description": "サンコーは、「2027年サンコー福箱」の予約販売を公式オンラインストアにて開始した。",
       "published_utc": "2026-12-09T00:05:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8092,11 +8301,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162960.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T00:05:00+00:00",
           "title": "「2027年サンコー福箱」の予約販売がスタート、返品不可の“鬱袋”も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T09:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eeb12c3b9add92adf2f98d35",
@@ -8212,9 +8425,9 @@
       "description": "Microsoft hands migration control to IT administrators.",
       "published_utc": "2026-12-08T23:09:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8222,11 +8435,15 @@
           "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T23:09:00+00:00",
           "title": "Outlook classic users will dodge a 2027 forced migration bullet"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T23:09:00+00:00",
+      "article_modified_raw": "2026-12-09T13:20:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b058b90238cbb4d7a9015ba0",
@@ -8290,9 +8507,9 @@
       "description": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
       "published_utc": "2026-12-08T19:53:50+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8300,11 +8517,15 @@
           "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T19:53:50+00:00",
           "title": "Amazon rolls out delivery robots again for deliveries to Texas customers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T19:53:50+00:00",
+      "article_modified_raw": "2026-12-08T19:58:17+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1f8feea4fb84aafa7eb58133",
@@ -8365,12 +8586,12 @@
       "url": "https://hwbusters.com/news/colorful-z990-motherboards-intel-core-ultra-series-4",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "COLORFUL has teased its upcoming COLORFUL Z990 motherboard lineup for Intel Core Ultra Series 4 desktop processors on the LGA1954 socket, offering an early look The post COLORFUL Z990 Motherboards Teased for Intel Core Ultra Series 4 on LGA1954 appeared first on Hardware Busters .",
+      "description": "COLORFUL Z990 motherboards for Intel Core Ultra Series 4 (LGA1954) break cover, previewing iGame ULTRA, iGame VULCAN, BATTLE-AX, and a redesigned BIOS.",
       "published_utc": "2026-12-09T11:01:01+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -8378,11 +8599,15 @@
           "url": "https://hwbusters.com/news/colorful-z990-motherboards-intel-core-ultra-series-4",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T11:01:01+00:00",
           "title": "COLORFUL Z990 Motherboards Teased for Intel Core Ultra Series 4 on LGA1954"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T11:01:01+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "653dc533f3c4008c9d3402cb",
@@ -8391,12 +8616,12 @@
       "url": "https://hwbusters.com/news/a-compiler-turned-a-real-risc-v-core-into-572659-blocks-of-minecraft-redstone",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Pure Engineering didn’t hand-build a RISC-V CPU in Minecraft. It pushed a real open-source core through a Yosys-based chip flow that emits redstone instead of The post A Compiler Turned a Real RISC-V Core Into 572,659 Blocks of Minecraft Redstone appeared first on Hardware Busters .",
+      "description": "Pure Engineering compiled the SERV RISC-V CPU in Minecraft straight from Verilog: 572,659 redstone blocks, no hand wiring and no command blocks.",
       "published_utc": "2026-12-09T10:09:37+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8404,11 +8629,15 @@
           "url": "https://hwbusters.com/news/a-compiler-turned-a-real-risc-v-core-into-572659-blocks-of-minecraft-redstone",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T10:09:37+00:00",
           "title": "A Compiler Turned a Real RISC-V Core Into 572,659 Blocks of Minecraft Redstone"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T10:09:37+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d39edbe2611db2b08ade5a58",
@@ -8477,12 +8706,12 @@
       "url": "https://helentech.jp/news-chrome-160-release-notes-for-admin-94636",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は、2026 年 12 月 9 日 (現地時間) 付けで、Chrome 160 に関する企業および教育機関の管理者向けのリリースノートを公開しました。 今回のアップデートでは、バージョン 1809 より前の […]",
+      "description": "Chrome 160 の管理者向けリリースノートが公開。旧 Windows 10 の対応終了や DLP コピー防止トリガー、EV 拡張機能不要の CAA 評価などの変更が含まれます。",
       "published_utc": "2026-12-09T14:36:19+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -8490,11 +8719,15 @@
           "url": "https://helentech.jp/news-chrome-160-release-notes-for-admin-94636",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T14:36:19+00:00",
           "title": "Google、Chrome 160 の管理者向けリリースノートを公開。旧 Windows 10 対応終了や DLP コピー保護を追加"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T23:36:19+0900",
+      "article_modified_raw": "2026-12-09T23:36:22+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d29edfb1599b49d34d3d7883",
@@ -8503,12 +8736,12 @@
       "url": "https://helentech.jp/news-fitbit-edge-air-no-reminders-to-move-94632",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は、最新のフィットネストラッカーである Fitbit Edge と Fitbit Air が「運動リマインダー」機能に対応していないことを認めました。 これは Android Authority によるもの […]",
+      "description": "Google は Fitbit Edge と Fitbit Air の運動リマインダー非対応を認めました。活動量は記録されますが、振動通知はなく追加予定も未定です。",
       "published_utc": "2026-12-09T11:41:07+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8516,11 +8749,15 @@
           "url": "https://helentech.jp/news-fitbit-edge-air-no-reminders-to-move-94632",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T11:41:07+00:00",
           "title": "Google、Fitbit Edge と Fitbit Air が「運動リマインダー」に非対応と認める。今後の追加は未定"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T20:41:07+0900",
+      "article_modified_raw": "2026-12-09T20:41:09+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "23db10ab31346a8b2a117fd6",
@@ -8529,12 +8766,12 @@
       "url": "https://helentech.jp/news-googlebook-labs-apps-lab-apk-94627",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google が Googlebook 向けに、実験的な機能を試せる「Googlebook Labs」と、より多くのデスクトップアプリを実行する「Apps Lab」を準備している可能性が報告されました。 これは Chro […]",
+      "description": "Google が Googlebook 向けに実験機能「Googlebook Labs」を準備している可能性があります。12 月アップデートのシステムアプリ内から、より多くのデスクトップアプリを実行する「Apps Lab」の記述が見つかりました。",
       "published_utc": "2026-12-09T09:01:12+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8542,11 +8779,15 @@
           "url": "https://helentech.jp/news-googlebook-labs-apps-lab-apk-94627",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T09:01:12+00:00",
           "title": "Google、実験機能「Googlebook Labs」を準備中か。より多くのデスクトップアプリを動かす「Apps Lab」が確認"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T18:01:12+0900",
+      "article_modified_raw": "2026-12-09T18:01:15+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "372749fd22490c1f941ea4c6",
@@ -8555,12 +8796,12 @@
       "url": "https://helentech.jp/news-gemini-4-neon-model-comparison-guide-94613",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google が 2026 年 11 月に展開した Gemini 4 シリーズは、最上位の Gemini 4 Carbon、高速な Gemini 4 Hydrogen、両モデルの中間に位置する Gemini 4 Neon […]",
+      "description": "Gemini 4 Carbon と Hydrogen の中間に位置する Gemini 4 Neon の特徴、思考レベル、API 料金、ベンチマークの違いを比較。Google AI Pro や Ultra、Google Workspace での利用条件と 3 モデルの使い分け。",
       "published_utc": "2026-12-09T04:09:23+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -8568,11 +8809,15 @@
           "url": "https://helentech.jp/news-gemini-4-neon-model-comparison-guide-94613",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T04:09:23+00:00",
           "title": "Gemini 4 Neon、Carbon、Hydrogen の違いを比較。料金や対象プラン、用途の使い分け"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T13:09:23+0900",
+      "article_modified_raw": "2026-12-09T13:09:25+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "73831090a562e12c22af5c5a",
@@ -9851,32 +10096,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T13:23:58+00:00",
           "title": "Three portfolio plays for investors looking beyond the AI whiplash - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "a9ce493d84a89bac5eba9f38",
-      "topic": "ai",
-      "title": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzRsUG0xZ0xPbVBSUWRIZFNtMGpBOV9ESDZGU1gxZWVkY2dVUENCQm9hYVhIb2pxcjJ1dE42a3QtdXBjYUhHZGNhSUZaYVhkWDZqajBWZGtPSldJaEJPU29pR0pLcjhCblNPNUdxa21mTEpIYnhSYjhYazRUbU02b1BGeFFYd1pvT29wRVAydWxxN0gzaXRNSTctLWlBSTBCVEVMR0xIelZCcG54TTRWeVNiS2N3djI5VGJn?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports Reuters",
-      "published_utc": "2026-12-09T11:10:54+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzRsUG0xZ0xPbVBSUWRIZFNtMGpBOV9ESDZGU1gxZWVkY2dVUENCQm9hYVhIb2pxcjJ1dE42a3QtdXBjYUhHZGNhSUZaYVhkWDZqajBWZGtPSldJaEJPU29pR0pLcjhCblNPNUdxa21mTEpIYnhSYjhYazRUbU02b1BGeFFYd1pvT29wRVAydWxxN0gzaXRNSTctLWlBSTBCVEVMR0xIelZCcG54TTRWeVNiS2N3djI5VGJn?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T11:10:54+00:00",
-          "title": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports - Reuters"
         }
       ]
     },
@@ -11177,6 +11396,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T19:27:41+00:00",
           "title": "ChatGPT Ads overview for advertisers - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "c48028800def0ab1ab35991f",
+      "topic": "ai",
+      "title": "ChatGPT Ads FAQ for advertisers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTlNYNVJnUWFtcm1Vd2lPdEtyUzBTallqRS0zUjdjeGZOdUxSTkZJa0FrclNlRXNyUjlWQXRrdHhaWl9kcXNEQ1pvWlFaT0xkTU5aUDE2eTl3elZCdThzNzBQeDJvQWxxeEItd09CMVg2eHUyTzdWN0tiQlZtbHRlWFZ3?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Ads FAQ for advertisers | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-09T13:54:56+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTlNYNVJnUWFtcm1Vd2lPdEtyUzBTallqRS0zUjdjeGZOdUxSTkZJa0FrclNlRXNyUjlWQXRrdHhaWl9kcXNEQ1pvWlFaT0xkTU5aUDE2eTl3elZCdThzNzBQeDJvQWxxeEItd09CMVg2eHUyTzdWN0tiQlZtbHRlWFZ3?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:54:56+00:00",
+          "title": "ChatGPT Ads FAQ for advertisers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -13700,6 +13945,553 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-09T09:00:00+00:00",
           "title": "How much water and electricity does AI use?"
+        }
+      ]
+    },
+    {
+      "id": "7384d12c174bdacde2c61780",
+      "topic": "pc",
+      "title": "Compiler Optimization Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOFRQejA5VkJTRXBYSmRTbjJMbUQ4bXVXX3B1RktjMTBiMGtjcjBxZXhBOXl4WmVDWXNUNlhiVUotWFkxUjlLT1FYSXQ3Y2ZQTnJjc1NGTHdXdFZDQ2NvLXRucVo4cjBxM3c?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Compiler Optimization Engineer in Bangalore, India | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-08T18:36:37+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOFRQejA5VkJTRXBYSmRTbjJMbUQ4bXVXX3B1RktjMTBiMGtjcjBxZXhBOXl4WmVDWXNUNlhiVUotWFkxUjlLT1FYSXQ3Y2ZQTnJjc1NGTHdXdFZDQ2NvLXRucVo4cjBxM3c?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T18:36:37+00:00",
+          "title": "Compiler Optimization Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "880c625f5d398f662f8c4d80",
+      "topic": "pc",
+      "title": "AMD Radeon Firmware Updater for Windows (PUB) (68427pub) - 68427pub - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaXl4eEpXV3k4RWpIdVZMMGhKdnhKQ3FiV3V5Q29MZEJwbG5VVkd1SktWeVlKaFBEcU02Nk9KM2U1Y1JOa3hsQzR3UHF5dUhQbnV3NWhIdXJZS25qMXlOMkEwMl9qaWo2NEtNeUV2R3hWYm5yMXJOeDRjYUlMdi04c2dR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "AMD Radeon Firmware Updater for Windows (PUB) (68427pub) - 68427pub AMD Technical Information Portal",
+      "published_utc": "2026-12-09T04:04:28+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaXl4eEpXV3k4RWpIdVZMMGhKdnhKQ3FiV3V5Q29MZEJwbG5VVkd1SktWeVlKaFBEcU02Nk9KM2U1Y1JOa3hsQzR3UHF5dUhQbnV3NWhIdXJZS25qMXlOMkEwMl9qaWo2NEtNeUV2R3hWYm5yMXJOeDRjYUlMdi04c2dR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:04:28+00:00",
+          "title": "AMD Radeon Firmware Updater for Windows (PUB) (68427pub) - 68427pub - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "78948028879f530f7cdfff5f",
+      "topic": "pc",
+      "title": "FinTech KYC Onboarding - AMD Enterprise AI Documentation",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV21vUHFLYUFFWmhyTkxleVlHb3NpRmJBS05uZDljZ2E4TlFxYlM1bmh4alpWLTRmVEhzRG15SjlhdHRBSDExQVpFaWJBMC1MUDVnSXVRSjJsY1NXclhEWDRYUy1GeXZmRWpOemxwU055bU5ydVVSSXBDRjJnOEdwaFI2V3NIOVJiM29xVWIxWHBsRWswWi1Uak1yUDRVWEd4?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Enterprise AI Documentation",
+      "description": "FinTech KYC Onboarding AMD Enterprise AI Documentation",
+      "published_utc": "2026-12-09T13:38:40+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV21vUHFLYUFFWmhyTkxleVlHb3NpRmJBS05uZDljZ2E4TlFxYlM1bmh4alpWLTRmVEhzRG15SjlhdHRBSDExQVpFaWJBMC1MUDVnSXVRSjJsY1NXclhEWDRYUy1GeXZmRWpOemxwU055bU5ydVVSSXBDRjJnOEdwaFI2V3NIOVJiM29xVWIxWHBsRWswWi1Uak1yUDRVWEd4?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Enterprise AI Documentation",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:38:40+00:00",
+          "title": "FinTech KYC Onboarding - AMD Enterprise AI Documentation"
+        }
+      ]
+    },
+    {
+      "id": "82f934e273500b7c7b268076",
+      "topic": "pc",
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth - AMD",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUlNldEdYWXAyQXZVNFFWejQ3SW4xTmFEYy1Od3RFSWp5RDNab1BfcE9XRDEtUzFtMVRtdFdJVWtXWmZuNno0QTUzN3BWZklmUGpIZnVjVjlwMTlqWmlJRmdDMTBLajc5akd2R1hEM0tWcHlhSGhpT2pqdWxfUjNad3U0TFBJSHM?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth AMD",
+      "published_utc": "2026-12-08T21:05:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e0201aa6ef20",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUlNldEdYWXAyQXZVNFFWejQ3SW4xTmFEYy1Od3RFSWp5RDNab1BfcE9XRDEtUzFtMVRtdFdJVWtXWmZuNno0QTUzN3BWZklmUGpIZnVjVjlwMTlqWmlJRmdDMTBLajc5akd2R1hEM0tWcHlhSGhpT2pqdWxfUjNad3U0TFBJSHM?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:05:00+00:00",
+          "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth - AMD"
+        }
+      ]
+    },
+    {
+      "id": "df1e10a3f406bfc2cd057998",
+      "topic": "pc",
+      "title": "The Gears Behind AI on CPUs: Meet AOCL-DLP - AMD",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHpUT0hSSldBQ0NxajVmNU80dTRrSXJSZWNYM0hJbGMwaHlSRGRRWUhrY1ViSHhRaExnUUwwZFdfU3N1MzdXTXRTYUJlZUcycU9jWHhydkFKdXFWZlUzS2hYQWROSHUzZXEwRFAxVlA3RGJqVFhWbXF0Z3VZNkxhWHl1OC1yQkxGakhfTzZB?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "The Gears Behind AI on CPUs: Meet AOCL-DLP AMD",
+      "published_utc": "2026-12-08T15:44:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHpUT0hSSldBQ0NxajVmNU80dTRrSXJSZWNYM0hJbGMwaHlSRGRRWUhrY1ViSHhRaExnUUwwZFdfU3N1MzdXTXRTYUJlZUcycU9jWHhydkFKdXFWZlUzS2hYQWROSHUzZXEwRFAxVlA3RGJqVFhWbXF0Z3VZNkxhWHl1OC1yQkxGakhfTzZB?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T15:44:00+00:00",
+          "title": "The Gears Behind AI on CPUs: Meet AOCL-DLP - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d8465f067efa3602a4fa0ce6",
+      "topic": "pc",
+      "title": "AMD Radeon Firmware Updater for Linux (PUB) (68366pub) - 68366pub - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01OTVCaDdMeUhOQm1pSWpaTVRCMFpWUHpwTmRWOHVaV1ZjZFl4Vm9STjU5ME9NN0k3cEVkakxmR2hVVlNUNVEwNEJhODgxVHBZSlN1Zl8wUkUzb2tzQWl5djBWWmM1UXZmTEt5M0tvX2NQeTR3bVkzaklNMzdVNGc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "AMD Radeon Firmware Updater for Linux (PUB) (68366pub) - 68366pub AMD Technical Information Portal",
+      "published_utc": "2026-12-09T04:04:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01OTVCaDdMeUhOQm1pSWpaTVRCMFpWUHpwTmRWOHVaV1ZjZFl4Vm9STjU5ME9NN0k3cEVkakxmR2hVVlNUNVEwNEJhODgxVHBZSlN1Zl8wUkUzb2tzQWl5djBWWmM1UXZmTEt5M0tvX2NQeTR3bVkzaklNMzdVNGc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:04:25+00:00",
+          "title": "AMD Radeon Firmware Updater for Linux (PUB) (68366pub) - 68366pub - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "585c2d09dd21278fe4466769",
+      "topic": "pc",
+      "title": "Versal Gen 2: Fixing GEM lockups with coherency routing. Applies to all PMC/LPD DMA masters. - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakFnLWtGcWRablM2dFV6MlM2anRFajhXTlZILUlORkJtX2Z6VEVLandaQU4tWmc1X2dhamozbEx6ek0tUFg2RGlDc3ZLbkFQVUVRc3Z0d203b25yQk1tZm0zWXQ5U3F3UFFIZHZ5eWxUMXRzSWlfVHpELWM1WUdacDdUdnc4VlJnWEdrMXpoakVBNHZnbDFqal9kMlk4Vjh4NjkxWDFrSURqeFF4NVFqRzNpMkFUcXVpa19GbHdJSEFtbkVFOEd6a2xTeTJqUnZhNHlaV1RfczlxUDdZTGlpVGtJaTQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Versal Gen 2: Fixing GEM lockups with coherency routing. Applies to all PMC/LPD DMA masters. AMD",
+      "published_utc": "2026-12-09T01:13:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakFnLWtGcWRablM2dFV6MlM2anRFajhXTlZILUlORkJtX2Z6VEVLandaQU4tWmc1X2dhamozbEx6ek0tUFg2RGlDc3ZLbkFQVUVRc3Z0d203b25yQk1tZm0zWXQ5U3F3UFFIZHZ5eWxUMXRzSWlfVHpELWM1WUdacDdUdnc4VlJnWEdrMXpoakVBNHZnbDFqal9kMlk4Vjh4NjkxWDFrSURqeFF4NVFqRzNpMkFUcXVpa19GbHdJSEFtbkVFOEd6a2xTeTJqUnZhNHlaV1RfczlxUDdZTGlpVGtJaTQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T01:13:25+00:00",
+          "title": "Versal Gen 2: Fixing GEM lockups with coherency routing. Applies to all PMC/LPD DMA masters. - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d6cb91d9a988b2d7b0de7afd",
+      "topic": "pc",
+      "title": "Sitehop Brings Network Encryption to the Edge with AMD - AMD",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMmRkNExvdGhTenBZQjFrTS1uQW93dG1uLVJBeFZLWkFOTndMLWhQTmt2bS1YMzI0bmY4cjU4U0o4WUVOSmpuZFo2anZQRGR2Rk9hODZoVGgwemlyakcxRVBuV3d2YVpyWHJpX3NqalJ1N25TQWVoXzV5YTJpNDZpa1FDYw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Sitehop Brings Network Encryption to the Edge with AMD AMD",
+      "published_utc": "2026-12-09T02:09:36+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMmRkNExvdGhTenBZQjFrTS1uQW93dG1uLVJBeFZLWkFOTndMLWhQTmt2bS1YMzI0bmY4cjU4U0o4WUVOSmpuZFo2anZQRGR2Rk9hODZoVGgwemlyakcxRVBuV3d2YVpyWHJpX3NqalJ1N25TQWVoXzV5YTJpNDZpa1FDYw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:09:36+00:00",
+          "title": "Sitehop Brings Network Encryption to the Edge with AMD - AMD"
+        }
+      ]
+    },
+    {
+      "id": "27387bef5217e4c2ad606b11",
+      "topic": "pc",
+      "title": "EPYC System Lead Power & Performance Engineer / Post Silicon in Bangalore, India | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80RzVvX1FRNldzWFcyejJvQ2JtazZ3N0pHbzVwZ0hidHF2WEZxTVhPbVYxU3JVTTZaQm14b2xSaktkcDRnVFZUMTZVNUg1VnhlY1Q2S0F6eDJMbHRBQ2tRWUNSenpHN3BTa2xV?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "EPYC System Lead Power & Performance Engineer / Post Silicon in Bangalore, India | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-09T03:23:12+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80RzVvX1FRNldzWFcyejJvQ2JtazZ3N0pHbzVwZ0hidHF2WEZxTVhPbVYxU3JVTTZaQm14b2xSaktkcDRnVFZUMTZVNUg1VnhlY1Q2S0F6eDJMbHRBQ2tRWUNSenpHN3BTa2xV?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T03:23:12+00:00",
+          "title": "EPYC System Lead Power & Performance Engineer / Post Silicon in Bangalore, India | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "50ad9ca1055492376f0966ea",
+      "topic": "pc",
+      "title": "Talent Acquisition Executive Interview Scheduler – Contract in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GY2dSTTN3NTNGSTdBbHJfUXpMYi1QNzNzcWJvVjBtNXRPM053UkcySXktYUJIMHdTUXZCVWJKbWdsLWxJTTZmMzltbjJPUDl5QlZxYVNfejdwT3ZKMlZQaHNtVU0tNy05amxr?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Talent Acquisition Executive Interview Scheduler – Contract in Austin, Texas | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-08T18:23:24+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GY2dSTTN3NTNGSTdBbHJfUXpMYi1QNzNzcWJvVjBtNXRPM053UkcySXktYUJIMHdTUXZCVWJKbWdsLWxJTTZmMzltbjJPUDl5QlZxYVNfejdwT3ZKMlZQaHNtVU0tNy05amxr?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T18:23:24+00:00",
+          "title": "Talent Acquisition Executive Interview Scheduler – Contract in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "4dba61d44046d7110623cc55",
+      "topic": "pc",
+      "title": "Principal Staff Silicon Photonics Design Engineer in Singapore, Singapore | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzVkJGcHBSSVFVZ1dGSjNrbm5zWHRkM3k0YThYbDlwN3djSVMxT3hZaUZRYUhuNEZ0NE51NGhSLWE1MGZhMnFQQm5kNVFobFdmYmZiVDBLQjZ1aTY0?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Principal Staff Silicon Photonics Design Engineer in Singapore, Singapore | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-09T09:12:33+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzVkJGcHBSSVFVZ1dGSjNrbm5zWHRkM3k0YThYbDlwN3djSVMxT3hZaUZRYUhuNEZ0NE51NGhSLWE1MGZhMnFQQm5kNVFobFdmYmZiVDBLQjZ1aTY0?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:12:33+00:00",
+          "title": "Principal Staff Silicon Photonics Design Engineer in Singapore, Singapore | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "b872031d383d4ce783b10a21",
+      "topic": "pc",
+      "title": "Financial Accountant (Travel and Expense Reimbursement) in Penang, Malaysia | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sWFF3Z1Z6YkFaSFlUaFpGNXlBYTUzVmpQOGxoTlpXelozcUM5TVJoV1ZfakhOWHBXYkNDYm5nT1ZGT0FrMlZTMjV4V1hha1pVeTFPVm1yVDBodmty?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Financial Accountant (Travel and Expense Reimbursement) in Penang, Malaysia | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-09T06:01:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sWFF3Z1Z6YkFaSFlUaFpGNXlBYTUzVmpQOGxoTlpXelozcUM5TVJoV1ZfakhOWHBXYkNDYm5nT1ZGT0FrMlZTMjV4V1hha1pVeTFPVm1yVDBodmty?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T06:01:47+00:00",
+          "title": "Financial Accountant (Travel and Expense Reimbursement) in Penang, Malaysia | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "024a5545c20566e59b2df6b1",
+      "topic": "pc",
+      "title": "Request for official STEP model - AMD",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT016VlY5VUlvU1REVWJxUVlEMVhrM2xGU1BMVVlCc3pGdmJpdFpMX01VUERvYkk3bkoyNTRBNEFuTkxVekFacGlsQU5MNkplYUZsY1hsLWM4a2szVTB1YVBRbGRRVFNKOEFEdWdHYVp6eTFTcWlaN3NodUVzVzJ4SG1Mc0J5RGwtLU9IaUo2RmJLV0N0elhjSQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Request for official STEP model AMD",
+      "published_utc": "2026-12-09T01:13:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT016VlY5VUlvU1REVWJxUVlEMVhrM2xGU1BMVVlCc3pGdmJpdFpMX01VUERvYkk3bkoyNTRBNEFuTkxVekFacGlsQU5MNkplYUZsY1hsLWM4a2szVTB1YVBRbGRRVFNKOEFEdWdHYVp6eTFTcWlaN3NodUVzVzJ4SG1Mc0J5RGwtLU9IaUo2RmJLV0N0elhjSQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T01:13:25+00:00",
+          "title": "Request for official STEP model - AMD"
+        }
+      ]
+    },
+    {
+      "id": "cadf97802eaf55f00f572427",
+      "topic": "pc",
+      "title": "000037836 - LPDDRMC Integrated Memory Controller - IP Release Notes and Known Issues - AMD",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13eVBBaml2enNVQm5uTm1DdHVPM0dkMEJtUGU2S1M5MXpOc2N1WlltT0RGeUYtMlpzcUM4NUFpdUQ4a2Z2SkZCa2thZVMyeVQxdUY3ajNUdk5CYkFxd2NxMWNMbkFjSlNQY09UdktnQnpwWDNW?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "000037836 - LPDDRMC Integrated Memory Controller - IP Release Notes and Known Issues AMD",
+      "published_utc": "2026-12-09T05:42:08+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13eVBBaml2enNVQm5uTm1DdHVPM0dkMEJtUGU2S1M5MXpOc2N1WlltT0RGeUYtMlpzcUM4NUFpdUQ4a2Z2SkZCa2thZVMyeVQxdUY3ajNUdk5CYkFxd2NxMWNMbkFjSlNQY09UdktnQnpwWDNW?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:42:08+00:00",
+          "title": "000037836 - LPDDRMC Integrated Memory Controller - IP Release Notes and Known Issues - AMD"
+        }
+      ]
+    },
+    {
+      "id": "f0dc5c8b753a80906c53f7c0",
+      "topic": "pc",
+      "title": "Posts by Alexander Weinrauch - ROCm™ Blogs",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yWXU1TmlUeFhCTnlaa0c1Mjhvb3lidzdQOFd4cXhKaGkxV0NDMDRCa3ZZT3VYaGdsWDB2X1dzVFplT1ZYQWJyQmc5U3J3WkRYUVNENVhGVk56NjJyODBlckM1TEFIcjBYZ0lwdHNVQVM?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm™ Blogs",
+      "description": "Posts by Alexander Weinrauch ROCm™ Blogs",
+      "published_utc": "2026-12-08T19:32:37+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yWXU1TmlUeFhCTnlaa0c1Mjhvb3lidzdQOFd4cXhKaGkxV0NDMDRCa3ZZT3VYaGdsWDB2X1dzVFplT1ZYQWJyQmc5U3J3WkRYUVNENVhGVk56NjJyODBlckM1TEFIcjBYZ0lwdHNVQVM?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm™ Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:32:37+00:00",
+          "title": "Posts by Alexander Weinrauch - ROCm™ Blogs"
+        }
+      ]
+    },
+    {
+      "id": "bdc0762c9d8860138bb7adb1",
+      "topic": "pc",
+      "title": "could you please help me for licensing for VIVADO design suite while restarting my laptop physical address changed that why my vivado is not find the license file i unable to get another license file - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOQkF6cURzUWN5RTBwekFVdHlUdjZFT242bThaU2lMbXE0TzdzSUFYekpROHI5cl9PTVdlSW1BSXR4UzBobU15VS1HcDRvbDhQSFBad3BoM01vM19wZG1IbjEzVWhvbEJiRW1BSWg5MWxQRURJRWtkRVQ2b2U5bDBOQzFjTUI3R3RMeXY5NnFtNm55VU0zS2tYVzdIc3RBeVc2ZTY2dHI3aVdjVlZ2aGZNNHVhQXpkeU92MEtFUUozT1kyUGx0bm1vU3BiOTBDZ25EdVRud2M3NlY1WjdUU21Kb1BCMks2Y0tLRzBqa2R1Rk4tZG5XVzhwQmU3ak4zZWFSQVNxazJvOV80WVRmanpJWUJwdFY2YWhzRXdDSXo3SGhhaWhNTFFuZHFPMlZicmcwMjF5czJ3YXdYWjl5X0x4c1VtSDNVRnp2eE8zaThyZkdXeTJZMENWZk9JZzhuZ2JOcl8xZTZ0SFhUaEk5QVk2Y1draFIxcUE?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "could you please help me for licensing for VIVADO design suite while restarting my laptop physical address changed that why my vivado is not find the license file i unable to get another license file AMD",
+      "published_utc": "2026-12-09T01:13:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOQkF6cURzUWN5RTBwekFVdHlUdjZFT242bThaU2lMbXE0TzdzSUFYekpROHI5cl9PTVdlSW1BSXR4UzBobU15VS1HcDRvbDhQSFBad3BoM01vM19wZG1IbjEzVWhvbEJiRW1BSWg5MWxQRURJRWtkRVQ2b2U5bDBOQzFjTUI3R3RMeXY5NnFtNm55VU0zS2tYVzdIc3RBeVc2ZTY2dHI3aVdjVlZ2aGZNNHVhQXpkeU92MEtFUUozT1kyUGx0bm1vU3BiOTBDZ25EdVRud2M3NlY1WjdUU21Kb1BCMks2Y0tLRzBqa2R1Rk4tZG5XVzhwQmU3ak4zZWFSQVNxazJvOV80WVRmanpJWUJwdFY2YWhzRXdDSXo3SGhhaWhNTFFuZHFPMlZicmcwMjF5czJ3YXdYWjl5X0x4c1VtSDNVRnp2eE8zaThyZkdXeTJZMENWZk9JZzhuZ2JOcl8xZTZ0SFhUaEk5QVk2Y1draFIxcUE?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T01:13:25+00:00",
+          "title": "could you please help me for licensing for VIVADO design suite while restarting my laptop physical address changed that why my vivado is not find the license file i unable to get another license file - AMD"
+        }
+      ]
+    },
+    {
+      "id": "b06c8abdcd951a8b42961ce0",
+      "topic": "pc",
+      "title": "INT31 Employee Spotlight: Fahimeh Rezaei - Intel",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlJVNkV6N0tKazhvekxxMnBlNDQwQk04RmVsakxiZndUMjRKZW1aRHZZc0FFdlE3YVEzNExQdS1MYkpIVVY4VWhRZ2RaTER1QlhoUW5VcnpieDFQeGMzaHUwc3FiRzJrUWJCMUxHdndaRXNWMmhfTENWVHRfcFRGU3JMbUY3ZUlENFVPdWtacnl6WHFFeUo4RHZDajF2LXJzb21zTFRB?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "INT31 Employee Spotlight: Fahimeh Rezaei Intel",
+      "published_utc": "2026-12-08T20:13:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlJVNkV6N0tKazhvekxxMnBlNDQwQk04RmVsakxiZndUMjRKZW1aRHZZc0FFdlE3YVEzNExQdS1MYkpIVVY4VWhRZ2RaTER1QlhoUW5VcnpieDFQeGMzaHUwc3FiRzJrUWJCMUxHdndaRXNWMmhfTENWVHRfcFRGU3JMbUY3ZUlENFVPdWtacnl6WHFFeUo4RHZDajF2LXJzb21zTFRB?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:13:25+00:00",
+          "title": "INT31 Employee Spotlight: Fahimeh Rezaei - Intel"
+        }
+      ]
+    },
+    {
+      "id": "fc469cc964e942f221f4768a",
+      "topic": "pc",
+      "title": "ASSERT Pipeline: Agentic Security Review - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWW56N25xdWEyNDA0Y0pCZkNWM012UjBIRjRZOU5odk9nd0Z3c1JyQjh6OGVrdHRNUGhoNDVzbWc5R2tIelBOUlYyal83ZjRFMEluVkV3V3dWcTFtSDJUVTcyRUMzODlvczd1eGY0a1ZVRjlEWV9tVWlKd21fVzcxbXVhUmloOXRKUEJyWHI0TTl2c1pwMFVoVGlHQlBZTGFNNm80S3U4Q0t2UTlnTm1KMXVkNDdkeHdMaXc?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "ASSERT Pipeline: Agentic Security Review Intel",
+      "published_utc": "2026-12-08T20:13:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWW56N25xdWEyNDA0Y0pCZkNWM012UjBIRjRZOU5odk9nd0Z3c1JyQjh6OGVrdHRNUGhoNDVzbWc5R2tIelBOUlYyal83ZjRFMEluVkV3V3dWcTFtSDJUVTcyRUMzODlvczd1eGY0a1ZVRjlEWV9tVWlKd21fVzcxbXVhUmloOXRKUEJyWHI0TTl2c1pwMFVoVGlHQlBZTGFNNm80S3U4Q0t2UTlnTm1KMXVkNDdkeHdMaXc?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:13:25+00:00",
+          "title": "ASSERT Pipeline: Agentic Security Review - Intel"
+        }
+      ]
+    },
+    {
+      "id": "63e16adb3f42173f425f583d",
+      "topic": "pc",
+      "title": "Latest Graphics & Gaming topics - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjRGcmF6QXk2TGFVQnBFd1JQTkl3QmwydEN6Q183WU85aWZpdG04ZWpDdURHMkQ5cUFieTA0NkI5VndMNEJlVkdSQU1GcUl6MUdkbloxUmVHUGdiV1A5Wm52X1RiLXI5ak5pbUo5SnI1UzJrNDJnUjVOdGxCcU5GZmdLRkV2Z2NXVS1j?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Latest Graphics & Gaming topics Intel",
+      "published_utc": "2026-12-09T03:02:53+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjRGcmF6QXk2TGFVQnBFd1JQTkl3QmwydEN6Q183WU85aWZpdG04ZWpDdURHMkQ5cUFieTA0NkI5VndMNEJlVkdSQU1GcUl6MUdkbloxUmVHUGdiV1A5Wm52X1RiLXI5ak5pbUo5SnI1UzJrNDJnUjVOdGxCcU5GZmdLRkV2Z2NXVS1j?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T03:02:53+00:00",
+          "title": "Latest Graphics & Gaming topics - Intel"
+        }
+      ]
+    },
+    {
+      "id": "b772b5d0116632002929157a",
+      "topic": "ai",
+      "title": "China displays swarm and strike drones at air show as rivals assess capabilities - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSNnFQLXA2QWFQQVpaOWFkblU0N3hQdU55R2M0VEFpSXljRjRTeGl4MWthLXo1QVBWbkNJMHpzNE0zbnFJOGZMZWJUYnZUTmhvaHV3dzNFelk1dnZFZGl5TkplZGJscVgtb29TbW1vb190QzZDMXZVSjh5MlBoYkoxd2RBV0pucXMzcjQ0YkVScjBSazY3LUtlU1VrVjF5S01uYkJQUGpfZ0VTcjdhNE5IUUg2dw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China displays swarm and strike drones at air show as rivals assess capabilities Reuters",
+      "published_utc": "2026-12-09T09:35:07+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSNnFQLXA2QWFQQVpaOWFkblU0N3hQdU55R2M0VEFpSXljRjRTeGl4MWthLXo1QVBWbkNJMHpzNE0zbnFJOGZMZWJUYnZUTmhvaHV3dzNFelk1dnZFZGl5TkplZGJscVgtb29TbW1vb190QzZDMXZVSjh5MlBoYkoxd2RBV0pucXMzcjQ0YkVScjBSazY3LUtlU1VrVjF5S01uYkJQUGpfZ0VTcjdhNE5IUUg2dw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:35:07+00:00",
+          "title": "China displays swarm and strike drones at air show as rivals assess capabilities - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "b956cc19b63ee95987458a9a",
+      "topic": "ai",
+      "title": "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Wall Street sees the Fed walking a tightrope on rates after hikes Reuters",
+      "published_utc": "2026-12-09T08:48:09+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:48:09+00:00",
+          "title": "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters"
         }
       ]
     }

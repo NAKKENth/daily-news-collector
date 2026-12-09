@@ -58,6 +58,32 @@
       ]
     },
     {
+      "id": "4bb09f4e438ada7b39e1ceb6",
+      "topic": "tws",
+      "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Bluetooth® High Data Throughput communications guide Bluetooth® Technology Website",
+      "published_utc": "2026-12-09T12:43:05+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:43:05+00:00",
+          "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
       "id": "5db7f7e63c8a769351e8470d",
       "topic": "tws",
       "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -214,6 +240,32 @@
       ]
     },
     {
+      "id": "8f8f380df6d995bad751141f",
+      "topic": "tws",
+      "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "SDO collaboration - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-09T07:48:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:48:20+00:00",
+          "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
       "id": "d6e75db5283ab90ad16ea559",
       "topic": "tws",
       "title": "Earbuds - Android Authority",
@@ -278,7 +330,7 @@
     {
       "id": "a415a3ac547742f8a7dc5527",
       "topic": "tws",
-      "title": "Nikon COOLPIX P1100 Camera Review",
+      "title": "Nikon COOLPIX P1100 Review",
       "url": "https://www.rtings.com/camera/reviews/nikon/coolpix-p1100",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -297,7 +349,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T15:36:27+00:00",
-          "title": "Nikon COOLPIX P1100 Camera Review"
+          "title": "Nikon COOLPIX P1100 Review"
         },
         {
           "url": "https://www.rtings.com/camera/reviews/nikon/coolpix-p1100",
@@ -307,7 +359,11 @@
           "published_utc": "2026-12-08T15:36:27+00:00",
           "title": "Nikon COOLPIX P1100 Camera Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-08T10:36:27-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "8d02964436354f28fdb6b6e3",
@@ -339,7 +395,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T15:19:35+00:00",
-          "title": "Sony WH-1000XM4C Headphones Review"
+          "title": "Sony WH-1000XM4C Review"
         }
       ],
       "discovery_url": null,
@@ -354,12 +410,12 @@
       "url": "https://www.soundguys.com/soundpeats-air-6-pro-amazon-deal-167352",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "The SoundPEATS Air 6 Pro are 45% off on Amazon, with 58dB adaptive ANC, LDAC, and no coupon needed.",
+      "description": "The SoundPEATS Air 6 Pro are a record-low $71.99 on Amazon, bringing 58dB adaptive ANC, LDAC, and up to 52 hours of battery.",
       "published_utc": "2026-12-08T19:10:31+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -367,11 +423,15 @@
           "url": "https://www.soundguys.com/soundpeats-air-6-pro-amazon-deal-167352",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T19:10:31+00:00",
           "title": "SoundPEATS Air 6 Pro hit a record low with $58 off"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T19:10:31+00:00",
+      "article_modified_raw": "2026-12-08T19:10:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "859e7d20d72a06ed7c2d2876",
@@ -406,12 +466,12 @@
       "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+      "description": "Recording and summarizing your meetings is a winning AI use case — and Nothing thinks it has a better way to pull it off.",
       "published_utc": "2026-12-08T16:00:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "オーディオへ再分類",
       "sources": [
@@ -419,11 +479,15 @@
           "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:00:00+00:00",
           "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:00:00+00:00",
+      "article_modified_raw": "2026-12-08T16:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a1bc1d81c2c7cc802270b657",
@@ -480,7 +544,7 @@
     {
       "id": "4306d479379d69aff5f2d0cf",
       "topic": "tws",
-      "title": "XGIMI HORIZON 30 Ultra Max Projector Review",
+      "title": "XGIMI HORIZON 30 Ultra Max Review",
       "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-ultra-max",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -499,7 +563,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T19:43:51+00:00",
-          "title": "XGIMI HORIZON 30 Ultra Max Projector Review"
+          "title": "XGIMI HORIZON 30 Ultra Max Review"
         },
         {
           "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-ultra-max",
@@ -509,7 +573,11 @@
           "published_utc": "2026-12-08T19:43:51+00:00",
           "title": "XGIMI HORIZON 30 Ultra Max Projector Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-08T14:43:51-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "7efa238c3f7e9997945b8446",
@@ -868,6 +936,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "00037112ddf9",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeUd2SWlkRE5RR0djc1VXYWdWQ0UzZjlqc3U5QmRIbDFpMlVjeGc1VTZrZlNDSkpoZHh5b3JweXZXRUZnUmlJQ2RiaEFfNjNQRlNfX2pocUNYaUNPSnVyMVZ6NmlYWnBZOUxvS0FqVmtFa2l6Z0trNTU5dzM5djRLWTJYZzRVNXdJaFE?oc=5",
@@ -920,6 +989,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "faddf7843815",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2FTeFBidU9kNkZYTlZfNkFFNld3UVBvRTdiWXZiNlVTY1ZIMFhXcXRlRFVCcUlheGRvUTA1dEl2dE85T3RGb3JPd3ZoTURLX2lObm9RanQtTHJMdXpWZ2ZUNkVETG42SUJEZlRpcWVkWXBiTkQzYi1GeU0xNVJIUlh4MHFMUTFJWEF6d2tR?oc=5",
@@ -1292,16 +1362,16 @@
     {
       "id": "b173e18c86f05c23ccef1784",
       "topic": "tws",
-      "title": "Nothing's Ear (note) earbuds turn conversations into notes and tasks",
+      "title": "Nothing&#039;s Ear (note) earbuds turn conversations into notes and tasks",
       "url": "https://www.gsmarena.com/nothing_launches_ear_note_recording_earbuds_with_the_essential_ai_app-news-75820.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Nothing has been teasing its first AI-native device for a few weeks, and it turned out to be a pair of earbuds called the Ear (note). The company has officially launched the Ear (note) alongside Essential, an AI-powered app for iOS, Android, Mac, and web that turns recordings into searchable transcripts, summaries, and tasks. Think of these as ampe",
+      "description": "The charging case doubles as a recorder you can leave on the table. Nothing has been teasing its first AI-native device for a few weeks, and it turned out...",
       "published_utc": "2026-12-09T06:45:02+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "オーディオへ再分類",
       "sources": [
@@ -1309,11 +1379,15 @@
           "url": "https://www.gsmarena.com/nothing_launches_ear_note_recording_earbuds_with_the_essential_ai_app-news-75820.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T06:45:02+00:00",
-          "title": "Nothing's Ear (note) earbuds turn conversations into notes and tasks"
+          "title": "Nothing&#039;s Ear (note) earbuds turn conversations into notes and tasks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T07:45:02+01:00",
+      "article_modified_raw": "2026-12-09T07:45:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4d0d19e6efddf0927c13fcaf",
@@ -1580,6 +1654,32 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-09T04:27:37+00:00",
           "title": "水ダウ『名探偵津田』第5話、本日12/9 22時放送。TVerでもリアルタイム配信"
+        }
+      ]
+    },
+    {
+      "id": "7efbb4fdcc7545d50a25052c",
+      "topic": "tws",
+      "title": "Wireless on-ear Noise Cancelling headphones - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQnVLOWNzTmNhbnJNUEQ2elFJRmdEZmJiZk5rMU1YRWhZZmdBYVlYWklLcC1aajB4UkRydV8wV0JaN3RQVkF6SS1pdFJFbHRY?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Wireless on-ear Noise Cancelling headphones JBL UK",
+      "published_utc": "2026-12-09T05:32:33+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQnVLOWNzTmNhbnJNUEQ2elFJRmdEZmJiZk5rMU1YRWhZZmdBYVlYWklLcC1aajB4UkRydV8wV0JaN3RQVkF6SS1pdFJFbHRY?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:32:33+00:00",
+          "title": "Wireless on-ear Noise Cancelling headphones - JBL UK"
         }
       ]
     },
@@ -1864,16 +1964,16 @@
     {
       "id": "ad715813fb4895c45547be30",
       "topic": "wired",
-      "title": "The Race to Make AI Invisible: What We’ll Be Watching at CES 2027",
+      "title": "The Race to Make AI Invisible: What We&#8217;ll Be Watching at CES 2027",
       "url": "https://xmems.com/blog/the-race-to-make-ai-invisible-what-well-be-watching-at-ces-2027",
       "source": "xMEMS",
       "publisher": "xMEMS",
-      "description": "Every year, CES gives us a glimpse of what the technology industry wants us to notice. This year, I think the most important trend will be the opposite. The companies that matter most at CES 2027 won’t be the ones drawing attention to AI. They’ll be the ones quietly making it disappear. That may sound […]",
+      "description": "Why invisible AI will define the next era of innovation.",
       "published_utc": "2026-12-08T19:35:35+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1881,11 +1981,15 @@
           "url": "https://xmems.com/blog/the-race-to-make-ai-invisible-what-well-be-watching-at-ces-2027",
           "source": "xMEMS",
           "publisher": "xMEMS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T19:35:35+00:00",
-          "title": "The Race to Make AI Invisible: What We’ll Be Watching at CES 2027"
+          "title": "The Race to Make AI Invisible: What We&#8217;ll Be Watching at CES 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T19:35:35+00:00",
+      "article_modified_raw": "2026-12-08T19:35:38+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4d900fd6733b04de2909cd94",
@@ -2329,6 +2433,324 @@
           "title": "Sennheiser HD660s2 Bass extension question - Audio Science Review (ASR) Forum"
         }
       ]
+    },
+    {
+      "id": "d279adc7e05a52aa2d3a3f70",
+      "topic": "wired",
+      "title": "【特別インタビュー】新世代Constellation Audioが切り拓く新たなユニバース。その進化の本質を尋ねる",
+      "url": "http://www.phileweb.com/interview/article/202612/10/1148.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "伝説的エンジニアが結集し、2008年に設立されたハイエンドオーディオブランド・Constellation Audio。同社のセールス担当バイスプレジデントのアーヴ・グロス氏が、2026東京インターナショナルオーディオショウに合わせて来日。長年Constellation Audioを愛用してきた安田脩理氏が、その最新サウンドの狙いを尋ねるとともに、その唯一無二のサウンドの魅力を解きほぐす。",
+      "published_utc": "2026-12-09T14:58:15+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/interview/article/202612/10/1148.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-09T14:58:15+00:00",
+          "title": "【特別インタビュー】新世代Constellation Audioが切り拓く新たなユニバース。その進化の本質を尋ねる"
+        }
+      ]
+    },
+    {
+      "id": "a4560940d29966181f536653",
+      "topic": "tws",
+      "title": "The future of Bluetooth® High Data Throughput - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSC1aR1RuTGpaaEVpREZHbjdiSGo1X0dVZElqeHU3QlY0NzZ1Q1dsaWtKOENQUHlQbVFrcmhqVXI3YnYwOEdjRXB5cXNyTFNzQTJsdUtyYVBlV3lod1phVlNCT3hLNlZndzduV1VlUU0wODRrbjVUdkR4aEJBZlUxbFhR?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "The future of Bluetooth® High Data Throughput Bluetooth® Technology Website",
+      "published_utc": "2026-12-09T07:19:02+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "00037112ddf9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSC1aR1RuTGpaaEVpREZHbjdiSGo1X0dVZElqeHU3QlY0NzZ1Q1dsaWtKOENQUHlQbVFrcmhqVXI3YnYwOEdjRXB5cXNyTFNzQTJsdUtyYVBlV3lod1phVlNCT3hLNlZndzduV1VlUU0wODRrbjVUdkR4aEJBZlUxbFhR?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:19:02+00:00",
+          "title": "The future of Bluetooth® High Data Throughput - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "0c824da8f062111955d00e7f",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EWTFaV0hqOFVqYU5rREFxT0xkSnB2MUJSOGRqZlkySEtaMFRKVmlsbTlsUXlpcXhIdTd4eTRjMlhOdW1wYWhMMnhTWS1vZ2licHFhamlQaTFBdGtPUElMVFFTd1VIUXdvSHZpbzFkWHp3Mlp5a3dqVkZreDQ?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-09T14:43:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EWTFaV0hqOFVqYU5rREFxT0xkSnB2MUJSOGRqZlkySEtaMFRKVmlsbTlsUXlpcXhIdTd4eTRjMlhOdW1wYWhMMnhTWS1vZ2licHFhamlQaTFBdGtPUElMVFFTd1VIUXdvSHZpbzFkWHp3Mlp5a3dqVkZreDQ?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:43:41+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "a6da075e0f4a1927a8f19612",
+      "topic": "tws",
+      "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FV1RqeUFPYWR1Z04wSE9GNFpOejM2SDBuVVBPWG9IY1FhTHY5Zjg0ZV9uTHBPMWlnX0FQZmpBTHNwcU1yZVpabUZ3SE1NNElkZ3FKdmlrNTM1b3hfaW8ybkVXbFh2c3BpdXlJaHByRm5wOWxZdUtIVGtpQzBQTVk?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones JBL",
+      "published_utc": "2026-12-09T07:44:09+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FV1RqeUFPYWR1Z04wSE9GNFpOejM2SDBuVVBPWG9IY1FhTHY5Zjg0ZV9uTHBPMWlnX0FQZmpBTHNwcU1yZVpabUZ3SE1NNElkZ3FKdmlrNTM1b3hfaW8ybkVXbFh2c3BpdXlJaHByRm5wOWxZdUtIVGtpQzBQTVk?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:44:09+00:00",
+          "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "a0c1cca4bf71f4b4ea530a38",
+      "topic": "tws",
+      "title": "Ear Pads for JBL Quantum 350 Wireless - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OYWNXVzIwVXhYOUdROEg2YmszRmN2M1dCWmpGMkI0cW9uZ1VXX2NObkptMWV3VF9mQ3FST1FyVGdKZ1o2R1N2YXlVaUpzOUU?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Ear Pads for JBL Quantum 350 Wireless JBL UK",
+      "published_utc": "2026-12-09T09:00:28+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OYWNXVzIwVXhYOUdROEg2YmszRmN2M1dCWmpGMkI0cW9uZ1VXX2NObkptMWV3VF9mQ3FST1FyVGdKZ1o2R1N2YXlVaUpzOUU?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:00:28+00:00",
+          "title": "Ear Pads for JBL Quantum 350 Wireless - JBL UK"
+        }
+      ]
+    },
+    {
+      "id": "50fe592608f5f04b689eaf02",
+      "topic": "tws",
+      "title": "JBL Exclusive Festive Offers - JBL",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemZsQWtwMmZOYnRnRm1qaTAtc3RvX2J1V2xLQTY4MW5IWm9UQW8wVTI5UUc2Znc1VDdKaGI4Z0tWel8teTlreG13cjYxck9zZ1FKS2VCdU91ZFpwUFJzOHlmcUJiSUptSktqM3BqRjRzY0VnMENEd0FDWTB2blN6a2pCNmdBeVlpSWdvM3Vka1ZNRjlLLXJ6eEo4QjAwOW9Zbm1NclFqd3ZZYkxl?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Exclusive Festive Offers JBL",
+      "published_utc": "2026-12-09T04:55:28+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemZsQWtwMmZOYnRnRm1qaTAtc3RvX2J1V2xLQTY4MW5IWm9UQW8wVTI5UUc2Znc1VDdKaGI4Z0tWel8teTlreG13cjYxck9zZ1FKS2VCdU91ZFpwUFJzOHlmcUJiSUptSktqM3BqRjRzY0VnMENEd0FDWTB2blN6a2pCNmdBeVlpSWdvM3Vka1ZNRjlLLXJ6eEo4QjAwOW9Zbm1NclFqd3ZZYkxl?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:55:28+00:00",
+          "title": "JBL Exclusive Festive Offers - JBL"
+        }
+      ]
+    },
+    {
+      "id": "40c17d9f181422f7352fed1e",
+      "topic": "wired",
+      "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVlYQmg2c0tZTjc4enB4cFRZUGFaak9PY1BHVHI4UzVZTC1vVF8ybkltUFJtVGJIa2VKbTlmbzlkeUV3Skp5Q3UxWE0wOV82Wkl2YWdfN2dUQU9zOTNaNUUyUEhtRHNBM3hsMFBhVE9lR3FJbmZQQWhJakJLSXFoLVhTSlZGVkdjamhhakpR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit (HappenedStammtisch) Thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-09T10:16:56+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "faddf7843815",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVlYQmg2c0tZTjc4enB4cFRZUGFaak9PY1BHVHI4UzVZTC1vVF8ybkltUFJtVGJIa2VKbTlmbzlkeUV3Skp5Q3UxWE0wOV82Wkl2YWdfN2dUQU9zOTNaNUUyUEhtRHNBM3hsMFBhVE9lR3FJbmZQQWhJakJLSXFoLVhTSlZGVkdjamhhakpR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:16:56+00:00",
+          "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "02fe5fb3f14b0238c095618d",
+      "topic": "wired",
+      "title": "Schiit Bifrost 3 - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91MWFpNG8xNklKSnh5bldPbVZweExic0EzRVpRU1pSbWx2VEh3X1J2Q0xRaDhDZ3Mxa2E0WkZZQjR1YmxfUEJBV0VrLWRTdkdOekFoQzVreGtLWnExeUVCcURmQXl2d3F1QjdZN0VFOFlMaHBjV2hLMA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Bifrost 3 - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-09T10:16:56+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91MWFpNG8xNklKSnh5bldPbVZweExic0EzRVpRU1pSbWx2VEh3X1J2Q0xRaDhDZ3Mxa2E0WkZZQjR1YmxfUEJBV0VrLWRTdkdOekFoQzVreGtLWnExeUVCcURmQXl2d3F1QjdZN0VFOFlMaHBjV2hLMA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:16:56+00:00",
+          "title": "Schiit Bifrost 3 - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "88f41439fa88f5311f01b98d",
+      "topic": "wired",
+      "title": "iBasso DX-series OS Rooting & S/W Level Optimization Guides and Discussion - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQThrY0tyUF9kYlRIc01ya3RudFg1a1QzcldaTnVUMHhONVNqdmVwVDRXR3JEUkFoam1KLWFzSTg3d1NmeFkyVzMtVHplOXY0V3FweGdiRDRsVmhDX29VTFNzaktnQ0hDT0lIYXE1cG1rTzNDZ3FMM3RkaVMyOFlJNFJzWWJnNm1QUnNoektqNHVobFE5TGM2TEwyN015ZDVOT3Rsa0JBbWJTOXVmNC0wZkZydlZodU8zTzBpMTJLd0tFVjQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "iBasso DX-series OS Rooting & S/W Level Optimization Guides and Discussion - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-09T10:16:56+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQThrY0tyUF9kYlRIc01ya3RudFg1a1QzcldaTnVUMHhONVNqdmVwVDRXR3JEUkFoam1KLWFzSTg3d1NmeFkyVzMtVHplOXY0V3FweGdiRDRsVmhDX29VTFNzaktnQ0hDT0lIYXE1cG1rTzNDZ3FMM3RkaVMyOFlJNFJzWWJnNm1QUnNoektqNHVobFE5TGM2TEwyN015ZDVOT3Rsa0JBbWJTOXVmNC0wZkZydlZodU8zTzBpMTJLd0tFVjQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:16:56+00:00",
+          "title": "iBasso DX-series OS Rooting & S/W Level Optimization Guides and Discussion - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4ae4f1528fc93da37411bb66",
+      "topic": "wired",
+      "title": "Unable to hear a difference (Pietus Maximus help) - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHhHSTA4Z1NIMjBEM2lQcFh6VXVabVRPRWhKZi1ibDVxRWhXdUNjdF9WNUtRa25UcXhWTDhKekprdm9hWHNPNVFLajlPMXB1V3V2NEozWnIwZXljMWpRV2VmM3AwMTVEZUJIenVVWFJBNl96RFh0TklISjJrdmJxWjJHbG4xOXNmTUNRcWZVQ3c1bUxtV3dGNE1Hck1CVkRIZmc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Unable to hear a difference (Pietus Maximus help) - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-09T10:16:56+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHhHSTA4Z1NIMjBEM2lQcFh6VXVabVRPRWhKZi1ibDVxRWhXdUNjdF9WNUtRa25UcXhWTDhKekprdm9hWHNPNVFLajlPMXB1V3V2NEozWnIwZXljMWpRV2VmM3AwMTVEZUJIenVVWFJBNl96RFh0TklISjJrdmJxWjJHbG4xOXNmTUNRcWZVQ3c1bUxtV3dGNE1Hck1CVkRIZmc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:16:56+00:00",
+          "title": "Unable to hear a difference (Pietus Maximus help) - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "54b05faf3a7aeba5c63b707f",
+      "topic": "wired",
+      "title": "What Are You Listening To Right Now? - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0ZHLVZ3T21DdDRTaWFmSlJBX1dqemZxR2xmMU5mdlVFdmJobGJKUkJjY0hTaWs4WWRNdmgwNUEtOWFsQVFWZkFCZGljdUZfeEJpWFlTdy1FdDI3TUFrbkNwRERkbWFxTkpjb3YyNWdsaUNNaDhhRTZGMW5LZG9uQ0VNZ3AwalVGYk53NkZ2anBfQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "What Are You Listening To Right Now? - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-09T12:58:31+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0ZHLVZ3T21DdDRTaWFmSlJBX1dqemZxR2xmMU5mdlVFdmJobGJKUkJjY0hTaWs4WWRNdmgwNUEtOWFsQVFWZkFCZGljdUZfeEJpWFlTdy1FdDI3TUFrbkNwRERkbWFxTkpjb3YyNWdsaUNNaDhhRTZGMW5LZG9uQ0VNZ3AwalVGYk53NkZ2anBfQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:58:31+00:00",
+          "title": "What Are You Listening To Right Now? - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "40144f622e4a3faec0f7f14d",
+      "topic": "tws",
+      "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "published_utc": "2026-12-08T16:00:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+          "source": "TechCrunch",
+          "publisher": "TechCrunch",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-08T16:00:00+00:00",
+          "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:00:00+00:00",
+      "article_modified_raw": "2026-12-09T00:59:38+00:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [
@@ -2831,15 +3253,15 @@
     {
       "id": "83e56c9ad325cb68f1d1e351",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "SMSL PL500",
       "url": "https://www.linsoul.com/products/smsl-pl500",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "SMSL PL500 R-2R CD player: dual AD1861-J DACs, web PEQ presets, -160dB FIR, 768kHz/32bit USB DAC, 4.4/6.35mm headphone outs, slim aluminum chassis.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -2850,9 +3272,13 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "SMSL PL500"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d8db8e95f2895cefdad171da",
@@ -2887,15 +3313,15 @@
     {
       "id": "5c763ca6007a3170a7713131",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "DUNU PRS 5",
       "url": "https://www.linsoul.com/products/dunu-prs-5",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "Pro Response Sound The DUNU Pro Response Sound (PRS) series is a new generation of high-performance in-ear monitors created for young players and gaming users, built around DUNU's hi-fi acoustic technology. It combines professional audio tuning principles with the demands of gaming scenarios, bringing high-resolution s",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -2906,9 +3332,13 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "DUNU PRS 5"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "467b4bf01a5a411a8393127f",
@@ -2942,9 +3372,9 @@
     }
   ],
   "health": {
-    "partial": 15,
-    "ok": 7,
-    "deferred": 15,
+    "partial": 21,
+    "ok": 9,
+    "deferred": 7,
     "empty": 1,
     "skipped": 4,
     "manual": 2

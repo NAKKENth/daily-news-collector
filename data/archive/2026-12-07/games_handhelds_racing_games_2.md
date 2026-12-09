@@ -1,5 +1,6 @@
-# racing_games / 2026-12-07 / 候補 51–77
+# racing_games / 2026-12-07 / 候補 51–78
 
+- [RaceRoom Racing Experience - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5) — Steam racing updates｜要確認｜2026-12-06T19:07:10+00:00 UTC｜discovery_index
 - [Russian Fishing 4 - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYjN3Nzhzd1haekt3ZVhuSllNRUhaQWlmR3pDUlplcEN3TUQ3TVF6NXNlbkZRdmdSbUNvcEs4YWp0Z1BiRU1MUTJGbkQwY1dER3U2UER4dkdpLWY1MzRoYW1scHZ5enRUNHhVeg?oc=5) — Steam racing updates｜要確認｜2026-12-07T00:02:48+00:00 UTC｜discovery_index
 - [Save 15% on Corner Cutters on Steam - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1NU0NIX3EyaU1pRVlhazRlSnpZUGFCUXJNemszNDE3eDdGZFZ5RzlFeVU4Tnk2UUpFVV9tR2swRndEbzlscHhSRlVFSlRVNHlmMy0yaWhpNC1uTDQ1ZmpZSDhZcGFCVTZZZ1E?oc=5) — Steam racing updates｜要確認｜2026-12-07T08:00:00+00:00 UTC｜discovery_index
 - [Skin Swapper 3.1 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE5rbGlfbDZtTlU3RnZSbEpIbzVIN29PYVV1VlFZbWo4NlBqYjlUYWJFTmtTY2plUUFyVnFmMzJfOFY1ZnAtOGtpbkhiZEJ0Uy01TWljVGlWRGZOTFFsRUJFX1QxUjZqd0lqUk1sTQ?oc=5) — OverTake｜要確認｜2026-12-06T21:15:54+00:00 UTC｜discovery_index

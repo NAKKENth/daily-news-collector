@@ -1,5 +1,7 @@
 # F1 / 2026-12-07 / 候補 101–150
 
+- [George Russell defends Lando Norris pass as Abu Dhabi stewards investigation continues](https://www.motorsport.com/f1/news/russell-defends-norris-pass-and-says-abu-dhabi-track-limits-line-should-not-decide-title-fight/10881040) — Motorsport EN F1｜要確認｜2026-12-06T16:12:39+00:00 UTC｜feed_published
+- [George Russell rallies against 'very harsh' potential Lando Norris penalty](https://racingnews365.com/george-russell-rallies-against-very-harsh-potential-lando-norris-penalty) — RacingNews365｜要確認｜2026-12-06T15:40:00+00:00 UTC｜article_metadata
 - [George Russell suffers dizzy moment as Sergio Perez rushes to help](https://racingnews365.com/george-russell-suffers-dizzy-moment-as-sergio-perez-rushes-to-help) — RacingNews365｜要確認｜2026-12-06T16:26:00+00:00 UTC｜article_metadata
 - [Hadjar struggles for words after dropping from pole to P8 in Abu Dhabi](https://www.gpblog.com/en/news/hadjar-at-a-loss-for-words-after-painful-abu-dhabi-gp-from-maiden-pole) — GPblog｜要確認｜2026-12-06T15:45:00+00:00 UTC｜feed_published
 - [Hamilton at odds with Leclerc over Ferrari's Abu Dhabi team orders](https://www.gpblog.com/en/news/hamilton-offers-contrasting-view-to-leclerc-on-ferraris-team-orders) — GPblog｜要確認｜2026-12-07T09:45:00+00:00 UTC｜article_metadata
@@ -48,5 +50,3 @@
 - [Rossi: “La cena con Marquez? Ad Agostini dico ‘fatti i cazzi tuoi'”](https://www.formulapassion.it/motogp/motogp-news/rossi-la-cena-con-marquez-ad-agostini-dico-fatti-i-cazzi-tuoi) — FormulaPassion｜要確認｜2026-12-07T13:56:33+00:00 UTC｜feed_published
 - [Russell gives verdict on Norris' controversial last-lap move in Abu Dhabi](https://www.gpblog.com/en/news/russell-makes-his-feelings-clear-over-last-lap-clash-with-norris) — GPblog｜要確認｜2026-12-06T16:12:00+00:00 UTC｜feed_published
 - [Russell scagiona Norris: “Il suo sorpasso è corretto, con i muri vicini non ha senso avere track limits”](https://www.formulapassion.it/f1/f1-news/russell-scagiona-norris-il-suo-sorpasso-e-corretto-con-i-muri-vicini-non-ha-senso-avere-track-limits) — FormulaPassion｜要確認｜2026-12-06T16:47:05+00:00 UTC｜feed_published
-- [Tesla e SpaceX interrompono le trattative per una fusione](https://www.formulapassion.it/auto/auto-news/tesla-spacex-fusione-mancato-accordo-musk) — FormulaPassion｜要確認｜2026-12-07T14:45:00+00:00 UTC｜article_metadata
-- [Tutto Ferrari si sdoppia: nuovo libro dedicato alle sole vetture stradali](https://www.formulapassion.it/auto/auto-news/tutto-ferrari-si-sdoppia-il-nuovo-volume-dedicato-alle-sole-vetture-stradali) — FormulaPassion｜要確認｜2026-12-07T11:25:11+00:00 UTC｜article_metadata

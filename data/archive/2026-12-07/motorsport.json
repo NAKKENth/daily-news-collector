@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-07T12:22:25+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:22:25+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1a578f68abb53522fa7e9bbb",
       "topic": "NASCAR",
       "title": "All about NASCAR’s Next Gen car - RACER - Racing News",
@@ -254,6 +228,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "2baf9f2e35d8",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
@@ -262,6 +237,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T11:44:23+00:00",
           "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "cfa27e13aa118d733722357a",
+      "topic": "F1",
+      "title": "Keith Collantine - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Keith Collantine RaceFans",
+      "published_utc": "2026-12-07T11:49:50+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:49:50+00:00",
+          "title": "Keith Collantine - RaceFans"
         }
       ]
     },
@@ -288,32 +289,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T13:10:51+00:00",
           "title": "Red Bull: News, Results, Standings, Schedule - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-12-06T17:58:13+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T17:58:13+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
         }
       ]
     },
@@ -367,32 +342,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T15:37:01+00:00",
           "title": "The Official Home of Formula 1® Racing - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "15702bf2cb7b060df188239e",
-      "topic": "F1",
-      "title": "Red Bull News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull News & Rumours PlanetF1",
-      "published_utc": "2026-12-07T08:41:30+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T08:41:30+00:00",
-          "title": "Red Bull News & Rumours - PlanetF1"
         }
       ]
     },
@@ -14464,6 +14413,215 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T19:07:30+00:00",
           "title": "Etourneaud Christine - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f27c0ff4d9447943bffe76eb",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Constructors' Championship - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0ZsOGFVeDd2MXJQWGlndUk2YktjRFZGRXVZT09sclhpclNfSFhkMnZXdHY2TEJiM1VkTm1lejVSWFhIZU5ueUo3d2ZPRC00YzZTRDZKMlBtRWNpakFQOExieWRjNTRqWk9RRjNRNHFWRDhDVW1QWi1FZWFKcnEtZUw2NjkzYmVGNXZFTTY3eVVyX1RBb0lrZEgyY2tEUQ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Constructors' Championship Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T17:02:59+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0ZsOGFVeDd2MXJQWGlndUk2YktjRFZGRXVZT09sclhpclNfSFhkMnZXdHY2TEJiM1VkTm1lejVSWFhIZU5ueUo3d2ZPRC00YzZTRDZKMlBtRWNpakFQOExieWRjNTRqWk9RRjNRNHFWRDhDVW1QWi1FZWFKcnEtZUw2NjkzYmVGNXZFTTY3eVVyX1RBb0lrZEgyY2tEUQ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:02:59+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Constructors' Championship - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "7ec877ab6aaee4bd6263c494",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Drivers' Championship - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0R1cDc3eThtVUNOMUdhN0RBNFlCbzlEY1ZnNE81Q1NITXZRS3J0MlEtdlczVGNzVXQwc3FfbjhmbXNVdVVHQWtsb2QwalZuZ29BQXNBN3VxQ04zNlUtVGdweXhFcHc5YXh3eHdYczUwWXFJelJ4VXlfSWtYYzlwN1dZRk1nLXljemUwdmljVzlaTTl6cWdZ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Drivers' Championship Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T17:02:55+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0R1cDc3eThtVUNOMUdhN0RBNFlCbzlEY1ZnNE81Q1NITXZRS3J0MlEtdlczVGNzVXQwc3FfbjhmbXNVdVVHQWtsb2QwalZuZ29BQXNBN3VxQ04zNlUtVGdweXhFcHc5YXh3eHdYczUwWXFJelJ4VXlfSWtYYzlwN1dZRk1nLXljemUwdmljVzlaTTl6cWdZ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:02:55+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Drivers' Championship - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "5e04af57aa8ccd38a69e925d",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Provisional Classification after 58 Laps - 306.188 km - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFBVZ0N4WU1aaEpxancxUzMyd0VIdXF3V2hiQjI5T1NPYWhJMmg2YzgtaFNlUGlYZ0tzUnY0LWVFc05kZ1JqaE0tZjM3Y09ENFdJV3dZRTZjT0hubFl6RlVHblhsbHFWSVR0TVBSN1ZBTVRqZDlwUnhuVXJFMVhCazVBSmUtRjZ0N081WDVGUktHNmxSVFYtcXBaWnQtVHdodmllTg?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Provisional Classification after 58 Laps - 306.188 km Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T17:02:56+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFBVZ0N4WU1aaEpxancxUzMyd0VIdXF3V2hiQjI5T1NPYWhJMmg2YzgtaFNlUGlYZ0tzUnY0LWVFc05kZ1JqaE0tZjM3Y09ENFdJV3dZRTZjT0hubFl6RlVHblhsbHFWSVR0TVBSN1ZBTVRqZDlwUnhuVXJFMVhCazVBSmUtRjZ0N081WDVGUktHNmxSVFYtcXBaWnQtVHdodmllTg?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:02:56+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Provisional Classification after 58 Laps - 306.188 km - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "2b186d1a9b7115bdaccb71c2",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Sector Analysis - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGRkZFJxeTdKbktPYkp2bm15WUlwa0NVcEIwSjBTWXJNS3BBWWlnZ0U0ZVRxa0phNTREVnRaOWhEWVBkelhFZUlSTnhsOXN4OHFMclAxX2hPR0daNUhuTzNnNFV0LVJqeWJ3eEZCNUVVN1RaQzRLcWZPSE9jdGYyRDNmS1EwNjExbWRvVWlIXzMteEZNNHc?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Sector Analysis Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T17:03:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGRkZFJxeTdKbktPYkp2bm15WUlwa0NVcEIwSjBTWXJNS3BBWWlnZ0U0ZVRxa0phNTREVnRaOWhEWVBkelhFZUlSTnhsOXN4OHFMclAxX2hPR0daNUhuTzNnNFV0LVJqeWJ3eEZCNUVVN1RaQzRLcWZPSE9jdGYyRDNmS1EwNjExbWRvVWlIXzMteEZNNHc?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:03:00+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Sector Analysis - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "30f2dd3b073884c4d091d117",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Lap Chart - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDZYRVdldVlDbWsxc3JGdV9qVmlrb292ejQwdjJUdVFpZVFOUGdpTHB1UDZXWHMzWGNWa2RyQUh1SElHSkRIYW4ycDJ4enN4cnpzVzJGZzB4dGlyZzJISzdFWTA1SG56THRBSDAwSHlrYnRyTW1vU0VsNnk2VlNEVlV3cGZnNkZSOHFHaTBn?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Lap Chart Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T17:02:57+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDZYRVdldVlDbWsxc3JGdV9qVmlrb292ejQwdjJUdVFpZVFOUGdpTHB1UDZXWHMzWGNWa2RyQUh1SElHSkRIYW4ycDJ4enN4cnpzVzJGZzB4dGlyZzJISzdFWTA1SG56THRBSDAwSHlrYnRyTW1vU0VsNnk2VlNEVlV3cGZnNkZSOHFHaTBn?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:02:57+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Lap Chart - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "26016172f493be16bd5d5f20",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Pit Stop Summary - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRU9lQmJneHFDWnJ0bVNSMDFrdnN1VmwzQUFGeWZya3ZrOFMxb0Y1RjhSUG9VTnRCWVhYTVh0Y0o5UEEtT1l1alUzNU84SzJaaGNfZVZxQW5qNDkzWW1ER0pmYlJ3bUZxSkpEMTBDblhtdV9vME5BdThOV2FXWjdseDFjVll3dDBSbGpDZndXWjdsNVpwVlE?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Pit Stop Summary Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T17:02:57+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRU9lQmJneHFDWnJ0bVNSMDFrdnN1VmwzQUFGeWZya3ZrOFMxb0Y1RjhSUG9VTnRCWVhYTVh0Y0o5UEEtT1l1alUzNU84SzJaaGNfZVZxQW5qNDkzWW1ER0pmYlJ3bUZxSkpEMTBDblhtdV9vME5BdThOV2FXWjdseDFjVll3dDBSbGpDZndXWjdsNVpwVlE?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:02:57+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Yas Island Race Pit Stop Summary - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "70beb113314d5cf95457374e",
+      "topic": "F1",
+      "title": "2026 YAS MARINA EVENT - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2o1RlRVZGp6RFZDNkZ2bE5KNXBOZmJUMmExU0o3cm1xa2JTbGlwanV0WTJBNDZaRGZzQTYyTl9tMVFWSF9EbFhSc1d1LWhfcE5DemUya21udEEyaW1sX2JiMW96M0JSX0V5ZHQzdXNwWUNkQjkxaEY5MHA4R0Z6c1dEZlRZa3NOaDZJTjBfeFhWRFJ6dGNVRFRGUFdGbWdxVC1KOTFpMXZ0dURLS2R4V1dQYll4T3Zx?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 YAS MARINA EVENT Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T16:15:36+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2o1RlRVZGp6RFZDNkZ2bE5KNXBOZmJUMmExU0o3cm1xa2JTbGlwanV0WTJBNDZaRGZzQTYyTl9tMVFWSF9EbFhSc1d1LWhfcE5DemUya21udEEyaW1sX2JiMW96M0JSX0V5ZHQzdXNwWUNkQjkxaEY5MHA4R0Z6c1dEZlRZa3NOaDZJTjBfeFhWRFJ6dGNVRFRGUFdGbWdxVC1KOTFpMXZ0dURLS2R4V1dQYll4T3Zx?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T16:15:36+00:00",
+          "title": "2026 YAS MARINA EVENT - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "8a9b82080d2faecec09e4cca",
+      "topic": "F1",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44dE9vYlVSaUxHZmlLcG1SRjdsRnBrU0Ita2ZfT0dlUjR1dExhTXprajZUMHdoUHpYYUktb2kzdm5JWGR1VGZxY0FHSQ?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "2baf9f2e35d8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44dE9vYlVSaUxHZmlLcG1SRjdsRnBrU0Ita2ZfT0dlUjR1dExhTXprajZUMHdoUHpYYUktb2kzdm5JWGR1VGZxY0FHSQ?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
         }
       ]
     }

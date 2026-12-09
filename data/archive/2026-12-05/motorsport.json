@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "dbd91a229fa20c1db1c30950",
-      "topic": "F1",
-      "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XODlpdEJrZDNHVUVPMVVlaUlXcWFXdlJCVGUtV2kwczkyY3p2bjRmZWRaeDgyVHhyQ2Jxek1sWnM3TmJPUGRicW5JdGVMREo4N0phNFkzYw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lance Stroll News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-05T12:52:46+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XODlpdEJrZDNHVUVPMVVlaUlXcWFXdlJCVGUtV2kwczkyY3p2bjRmZWRaeDgyVHhyQ2Jxek1sWnM3TmJPUGRicW5JdGVMREo4N0phNFkzYw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T12:52:46+00:00",
-          "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "20d2388fb9d396c2c95e0a5c",
       "topic": "NASCAR",
       "title": "Front Row Motorsports Archives - NASCAR.com",
@@ -4389,7 +4363,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
-      "possible_event_id": "5c3cdb381500",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yZjlUeHZUeDBrS1NTd1hJY1NpaXgyWXJpeVJhc2g5cWN1eW94dWk1WlZfVGRGV2lMQk94U0lUSHNtU1pQRjRReUMyNU5NMjNZa0ZfRE9UQm1MYjBpdGVYVnFLVFZ6SFZJemc?oc=5",
@@ -13392,33 +13365,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T13:20:24+00:00",
           "title": "Pain Marc - eWRC-results.com"
-        }
-      ]
-    },
-    {
-      "id": "6c9e9fb88b3bac6432178d5a",
-      "topic": "IndyCar",
-      "title": "Felix Rosenqvist Savors Happy Homecoming With Borg in Sweden - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NDJfZ3YzVkkzQkdPRWlyRFFic0tad2lha0Y3aEt2aXhIRmo3d0hfVVJodHNZbllNenBsQks0Tk5icWgtNFdFZjJqZUNzZ0JUcUFTeXlsVHRId3I0WWRYTzVmRUg3Qlp6?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Felix Rosenqvist Savors Happy Homecoming With Borg in Sweden INDYCAR.com",
-      "published_utc": "2026-12-04T23:01:03+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "possible_event_id": "5c3cdb381500",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NDJfZ3YzVkkzQkdPRWlyRFFic0tad2lha0Y3aEt2aXhIRmo3d0hfVVJodHNZbllNenBsQks0Tk5icWgtNFdFZjJqZUNzZ0JUcUFTeXlsVHRId3I0WWRYTzVmRUg3Qlp6?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:01:03+00:00",
-          "title": "Felix Rosenqvist Savors Happy Homecoming With Borg in Sweden - INDYCAR.com"
         }
       ]
     },
