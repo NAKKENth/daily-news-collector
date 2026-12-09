@@ -1,4 +1,4 @@
-# WRC / 2026-12-08 / 候補 1–39
+# WRC / 2026-12-08 / 候補 1–40
 
 - [A drivers&#8217; impression of Hyundai&#8217;s updated Rally2 car](https://dirtfish.com/rally/wrc/a-drivers-impression-of-hyundais-updated-rally2-car) — DirtFish｜要確認｜2026-12-08T09:29:43+00:00 UTC｜article_metadata
 - [Dani Sordo eyes new WRC project but keeps his options open](https://rallyjournal.com/dani-sordo-eyes-new-wrc-project-but-keeps-his-options-open) — RallyJournal｜要確認｜2026-12-08T13:17:00+00:00 UTC｜article_metadata
@@ -24,6 +24,7 @@
 - [Final Results Rally Coronacion Ciudad de Bariloche 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0xYS1dkWVdYcTRzNmhhaGhaSmdMRGdxT1NIYmdHSjdhMmpMbUxFUlRjYmdLZGJOb0VuRDZpZG9qNGVhYlFrUm55OFJOQ1NhZjFzaGdSMEhCb3ZGZ0lGZ1M0dmpsZWw4ME0yb1ZVVmFDTkY2UzlkclpLSjZyN0h6d2NYb3VLVzhDSlY3Xzh2UmoyeFlQTlNhZw?oc=5) — eWRC results｜要確認｜2026-12-07T21:32:47+00:00 UTC｜discovery_index
 - [Gilles Théo - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE91YXYyNW5UcWd0aDFGVngxVWd3ckEtUVRTZ3ZZX0pHc0hoQmpzbV91MjZIYWxfeG13Ylh0WkFEMUJVWDlxTlJFYU5xaW5yeTBSQ0VmQ1lzZWpwX1dNZnJZSw?oc=5) — eWRC results｜要確認｜2026-12-08T07:01:19+00:00 UTC｜discovery_index
 - [Graf Erik - eWRC-results.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3S2Z0YWdSRkNZNnQ3a3ZPSEY0dTFDenpZWHNfd3NxRHBEd2Y2VHgtdkI1SUt4aGpjU3dGQ1U3UWRoU0pSajRSdU1TdE9HY200TXNpSk1vYkp5aUxsX3c?oc=5) — eWRC results｜要確認｜2026-12-08T06:59:20+00:00 UTC｜discovery_index
+- [Grillo - eWRC-results.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydkthTjZHV0drUkhSMmh1eHlIRGsydzFCQlVCVlNwNXYwR2tqWVM2LUd1S1gzWF9fRFlwUFYwMnFreVYwd25mTnZrYzBKaHpjcDV6TG5hSXoyZw?oc=5) — eWRC results｜要確認｜2026-12-08T07:53:52+00:00 UTC｜discovery_index
 - [Guerra Carlo - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00akFiMVFFOFBkdVBuaWtwclNmaTRJT3Y5RTVGTUo2dE9XLU9qMFUybFFvRW5tXzNoNFhMYnExcFpFNW9QbTdnN1lqZTBYek8tMGlySG1OWWlHejZNbi1DSnF3?oc=5) — eWRC results｜要確認｜2026-12-07T16:59:17+00:00 UTC｜discovery_index
 - [Hanaoka Takumi - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iamNVLTZ4bU9RbTZ0MlFaclNJTVByOGstVm9JUnVlb25mQ2ZHX3dmcjlrYi1oUGl5a09VcFdWN3ZHRXI0bnM3dkZYWm5DUVFBTGRNYnluZ0tyeUhWVU1IUW1LRHY?oc=5) — eWRC results｜要確認｜2026-12-08T06:58:55+00:00 UTC｜discovery_index
 - [Lecordier Hendy - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRnMyYXB5bHFhRlpYYno3YldzWE0yY0xSQzROakJxR2NQN2x1UWpSMUZpdUJQM2NXZmszUVBhOXZqQjNKTXNwUVJHTkFic3BqMzdpY21DcjIxX0F1RVlsZVNpY2pRcWZl?oc=5) — eWRC results｜要確認｜2026-12-07T19:59:57+00:00 UTC｜discovery_index

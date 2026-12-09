@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-08 JST | 対象日と日時不明
-生成 2026-12-08T22:07:46+00:00 / 候補 251件
+生成 2026-12-09T01:37:57+00:00 / 候補 251件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -49,7 +49,7 @@ C0033 Google & MediaTek Rumored To Be Interested In Using TSMC’s Packaging Alo
 C0143 AI半導体の大型化に備えるIntel 新パッケージング技術とマレーシア新工場の進捗を披露 | ITmedia Mobile | 12/08 11:00 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/08/news045.html
 ### windows
 C0149 Microsoft Finally Makes Windows 11 Laptops Wake Up Faster From Sleep Without Unnecessarily Draining Their Batteries | Wccftech | 12/08 21:04 feed_published | https://wccftech.com/microsoft-finally-makes-windows-11-laptops-wake-up-faster-from-sleep-without-unnecessarily-draining-their-batteries
-C0140 Windows 11 File Explorer Will Finally Tell You Which App Is Locking Your Folder | Hardware Busters | 12/08 19:09 feed_published | https://hwbusters.com/news/windows-11-file-explorer-will-finally-tell-you-which-app-is-locking-your-folder
+C0140 Windows 11 File Explorer Will Finally Tell You Which App Is Locking Your Folder | Hardware Busters | 12/08 19:09 article_metadata | https://hwbusters.com/news/windows-11-file-explorer-will-finally-tell-you-which-app-is-locking-your-folder
 ### displays
 C0145 GIGABYTE Brings 720p Back To Gaming Monitors With Its G27Q26MT, Trading Resolution For 400 Hz But Keeping 1440p At 260 Hz | Wccftech | 12/08 22:39 feed_published | https://wccftech.com/gigabyte-silently-readies-triple-mode-monitor-hitting-400-hz
 ### pc_peripherals
@@ -58,7 +58,7 @@ C0128 “病みカワ”デザインのコントロールバランス系マウ�
 C0134 ドットディスプレイも備えた98%メカニカルキーボード「VGN V98 Pro V4」 | AKIBA PC Hotline | 12/08 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161270.html
 C0131 ラピトリ切替ボタン搭載の75%キーボード「TUF Gaming K4 Magnetic」のホワイトがソフマップで展示スタート | AKIBA PC Hotline | 12/08 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161661.html
 C0129 国内ブランドのオリジナルガラス製マウスパッド「AIMPAD1.5 Glass」通常版が入荷、サイズは2種類 | AKIBA PC Hotline | 12/08 15:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162145.html
-C0130 高いグリップ力と耐久性を実現した高機能マウス用グリップテープ「AIMPAD 薄刃」 | AKIBA PC Hotline | 12/08 15:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162168.html
+C0130 高いグリップ力と耐久性を実現した高機能マウス用グリップテープ「AIMPAD 薄刃」 | AKIBA PC Hotline | 12/08 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162168.html
 ### pc_technology
 C0127 AI data centers will add an average of $300 to the cost of new cars next year | Tom’s Hardware | 12/08 22:57 feed_published | https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram
 C0113 AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs | Tom’s Hardware | 12/08 19:00 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire
@@ -91,7 +91,7 @@ C0101 Fernwartungssoftware: Kritische Lücke erfordert sofortiges Update von Tea
 C0072 File Explorer Will Soon Show Which App Is Stopping You From Deleting a Folder | TechPowerUp | 12/08 07:46 feed_published | https://www.techpowerup.com/355563/file-explorer-will-soon-show-which-app-is-stopping-you-from-deleting-a-folder
 C0154 Former Blizzard Chief Creative Officer Rob Pardo Says Bonfire Is Closing and Promises Full Refunds to Arkheron Players: “I Take Responsibility for Where We’ve Ended Up” | Wccftech | 12/08 20:15 feed_published | https://wccftech.com/bonfire-studios-closing-rob-pardo-arkheron-full-refunds
 C0144 FromSoftware’s Elden Ring Remaster Mod “Modernizes” the Game’s Lighting, As Ray-Traced Global Illumination, Reflections And 7 More Features Deliver Significant Improvements | Wccftech | 12/08 22:45 feed_published | https://wccftech.com/fromsoftware-elden-ring-remaster-ray-traced-global-illumination-reflections
-C0132 G.SKILL公式ページのダウンロードファイルに改ざん、11月30日以降のDLが対象 | AKIBA PC Hotline | 12/08 14:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162826.html
+C0132 G.SKILL公式ページのダウンロードファイルに改ざん、11月30日以降のDLが対象 | AKIBA PC Hotline | 12/08 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162826.html
 C0151 GALAX RTX 5080 HOF Price Drops By 12.3% In China As Multiple RTX 5080 And RTX 5060 Models See Wholesale Price Cuts | Wccftech | 12/08 20:51 feed_published | https://wccftech.com/galax-rtx-5080-hof-pro-black-soul-oc-price-drops-by-12-3-in-china
 C0109 GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour | Tom’s Hardware | 12/08 21:10 feed_published | https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism
 C0099 Geheime Auflagen seitens China: Wie sich Exportvorgaben mit Nvidia-Chips umgehen ließen | ComputerBase | 12/08 21:15 feed_published | https://www.computerbase.de/news/wirtschaft/geheime-auflagen-seitens-china-wie-sich-exportvorgaben-mit-nvidia-chips-umgehen-liessen.100716
@@ -101,7 +101,7 @@ C0115 Incidente de segurança atinge parceira da Nvidia na cloud de IA e faz aç
 C0071 Intel Wildcat Lake-R Shows Up in Linux Patch as a "Refresh" | TechPowerUp | 12/08 09:22 feed_published | https://www.techpowerup.com/355567/intel-wildcat-lake-r-shows-up-in-linux-patch-as-a-refresh
 C0067 Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year | Tom’s Hardware | 12/08 07:00 feed_published | https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges
 C0082 Jahrelang genervt: Linus Torvalds repariert sein WLAN mit einer Zeile Code | ComputerBase | 12/08 15:00 feed_published | https://www.computerbase.de/news/betriebssysteme/linux-7-4-torvalds-behebt-jahrelangen-wlan-fehler-mit-einer-zeile-code.100712
-C0133 Lexarの 7in1 USBドック「Lexar H31 7-in-1 USB-C Hub」が入荷、PD 100Wパススルー対応 | AKIBA PC Hotline | 12/08 13:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162258.html
+C0133 Lexarの 7in1 USBドック「Lexar H31 7-in-1 USB-C Hub」が入荷、PD 100Wパススルー対応 | AKIBA PC Hotline | 12/08 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162258.html
 C0024 Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | VideoCardz | 12/08 00:35 feed_published | https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo
 C0108 Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch | Tom’s Hardware | 12/08 21:40 feed_published | https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks
 C0023 Malware no Android resiste à reposição de fábrica: ameaça pré-instalada dispara em 2026 | VideoCardz | 12/08 00:55 feed_published | https://tugatech.com.pt/t95725-malware-no-android-resiste-a-reposicao-de-fabrica-ameaca-pre-instalada-dispara-em-2026
@@ -141,7 +141,7 @@ C0056 【福田昭のセミコン業界最前線】TSVなしで48枚積層!? 東
 C0087 ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」 | PC Watch | 12/08 12:00 feed_published | https://pc.watch.impress.co.jp/docs/news/2162763.html
 C0028 フォルダーの削除ができない際、原因のアプリ名が表示されるよう改善。まずはWindows11 Insider Previewにて実装 | NichePCGamer | 12/08 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134657.html
 C0085 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2162789.html
-C0138 秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設 | AKIBA PC Hotline | 12/08 07:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html
+C0138 秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設 | AKIBA PC Hotline | 12/08 07:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html
 C0105 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 feed_published | https://pc.watch.impress.co.jp/docs/news/2162908.html
 C0136 見た目はポップな高難易度アクションアドベンチャー『うっでいぽこ』 | AKIBA PC Hotline | 12/08 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156357.html
 
@@ -276,7 +276,7 @@ C0041 URGENT: Outlook Email Delivery Issues - Request for Phone Support | Micros
 C0251 US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' | Reuters | 12/08 14:28 discovery_index | 見出し検索・詳細JSON参照
 C0048 Use iGPU with dGPU | NVIDIA Docs | 12/08 02:58 discovery_index | 見出し検索・詳細JSON参照
 C0174 USMLEX – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/08 20:28 discovery_index | 見出し検索・詳細JSON参照
-C0080 Vance says US told Nvidia's Jensen Huang he is not under investigation | Reuters | 12/08 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0080 Vance says US told Nvidia's Jensen Huang he is not under investigation | Reuters | 12/08 04:01 discovery_index | 見出し検索・詳細JSON参照
 C0199 Wall-function k-ω SST PINN (3D periodic dimpled channel) drifts to a low-shear solution — how were the turbulent_channel wall-function examples kept s | NVIDIA Developer Forums | 12/08 11:27 discovery_index | 見出し検索・詳細JSON参照
 C0183 Which Azure VM should you run OpenFOAM on? A benchmark-backed guide | Microsoft Community Hub | 12/08 19:21 discovery_index | 見出し検索・詳細JSON参照
 

@@ -1,5 +1,7 @@
-# WRC / 2026-12-07 / 候補 51–75
+# WRC / 2026-12-07 / 候補 51–77
 
+- [Ioanidi A.N.P. | 13 Rallye Automobile Monte-Carlo 1934 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnp6LVktOEtJcXdkQ2RoYjFYMzVrRzM2czlmNzY0REl3VXpLNmZJenFVbVIyaktnWDZtODFIUXVJblZBU3doZlV1R1EwRURlQ0F5R2VhTXZOMDRBc2tKZFVabXRFaGFvMmFYWlhCX1N1RVBZejN4RlBNbTA4a2NocTB1SFZiSEx5ZWFDT3BB?oc=5) — eWRC results｜要確認｜2026-12-06T18:02:30+00:00 UTC｜discovery_index
+- [Irlacher Wolfgang / Cerny Karin | 47 Rally della Fettunta 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSm9sT3hqMVhfTEdFNlYtMjYtc2JmU3U1M2lCTkEzQkN1X2pRZ0xzWEVjX2JtdnFuVWt1M2ZpZzNDWVV6UlVrNG9OREVUd05tNTBwUzVtbTVSQkVlcElER1FsMEhSM3pocXR2RFlGUEdFNmo0eENsRXRwSkh1TFpVUktZVQ?oc=5) — eWRC results｜要確認｜2026-12-06T16:45:53+00:00 UTC｜discovery_index
 - [Klopf Mario - eWRC-results.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdHU1czVvQ09HZFZYWmtwUlNVZmJBM2lDMmdkeGItcEdQRkFfeFpKaTZiOVg1NW5YOEF1cDBjVUN6dTFIYm12bTNoX1Fjc3pZWktUVFNVR0Z3XzdweFE?oc=5) — eWRC results｜要確認｜2026-12-06T22:54:35+00:00 UTC｜discovery_index
 - [Lemaire Thibault - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxMEJuVkR4RVI2bkYzQjlNeUtWNk9fMDh0X3NSaVBveVpQMm9LZVF5MVBudUlnWHBaLXI2VnVGMHZOOU1BaDM0MldEdVB0emN4N3h4c1dHN1pfRTZROEhZU18tVWlyQ2s?oc=5) — eWRC results｜要確認｜2026-12-07T08:26:56+00:00 UTC｜discovery_index
 - [Loyer R. / Rinen C. | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZC1iTEdadk0zWnVlVXN5V1VYSGlVbjhQMHZfSGIxc2dLNlFRZEZHQ0Z5Ty1POWItTFAtZFpDQUFESTA0M01OS0F0S1VnNkVGMm1UZTF5NmFlZFAxdlVWZmg3TDJ6ODY5VUxJVGljdGhFLXR0bU0tWFpoSko2Yk1yYk9LWnVSaFFMckk4Zk1B?oc=5) — eWRC results｜要確認｜2026-12-07T04:11:31+00:00 UTC｜discovery_index

@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-08 JST | 2026-12-08T22:07:46+00:00 | 候補のみ
+# pc_hardware | 2026-12-08 JST | 2026-12-09T01:37:57+00:00 | 候補のみ
 ## discovery (127)
 ### pc_technology
 C0185 Microsoft Ignite 2026: Modernization, context, and data are where Azure partners will win | partner.microsoft.com | 12/08 03:57 discovery_index | 見出し検索・詳細JSON参照
@@ -62,7 +62,7 @@ C0041 URGENT: Outlook Email Delivery Issues - Request for Phone Support | Micros
 C0251 US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' | Reuters | 12/08 14:28 discovery_index | 見出し検索・詳細JSON参照
 C0048 Use iGPU with dGPU | NVIDIA Docs | 12/08 02:58 discovery_index | 見出し検索・詳細JSON参照
 C0174 USMLEX – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/08 20:28 discovery_index | 見出し検索・詳細JSON参照
-C0080 Vance says US told Nvidia's Jensen Huang he is not under investigation | Reuters | 12/08 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0080 Vance says US told Nvidia's Jensen Huang he is not under investigation | Reuters | 12/08 04:01 discovery_index | 見出し検索・詳細JSON参照
 C0199 Wall-function k-ω SST PINN (3D periodic dimpled channel) drifts to a low-shear solution — how were the turbulent_channel wall-function examples kept s | NVIDIA Developer Forums | 12/08 11:27 discovery_index | 見出し検索・詳細JSON参照
 C0183 Which Azure VM should you run OpenFOAM on? A benchmark-backed guide | Microsoft Community Hub | 12/08 19:21 discovery_index | 見出し検索・詳細JSON参照
 

@@ -1,3 +1,4 @@
-# Super GT / 2026-12-08 / 候補 1–1
+# Super GT / 2026-12-08 / 候補 1–2
 
 - [The 2026 NISMO FESTIVAL is held at Fuji Speedway! The rain that had been falling since morning stopped before noon to help the NISSAN fans make it an exciting day! - Super GT](https://news.google.com/rss/articles/CBMixwJBVV95cUxQU3dYa2ZuZnFKZlZaRWw0QXVtajdRUFlaNlI4MllaNTA3UVQ1cXhsRVNxLUItS3lmUmh4LW1xVU1NZHQyN3NNeVZ5SzBGT3l5UDFhN1RpS0R3Z0luWjVGeV9ydS1iUHg3eDlKQ1hlTjVrTTZhaHpGaGtxNlB0R21LblNWRkNHckRneWcydWN2c3o3czREeENyUWlIajlZd2xMdHVRUXRzdWM5SWUtY0p4RXgwNDE0bkdWZWlScThFTk5zcHF0cW1mUVQ5RWlmaXBwMUZGOWhwcE9aY0JLOWJPejluRzRVanV1VnZvMDhjSWJNR1VJQzd3ZlItYkdCc2Vpa3RrbEVMZFNWdm50U1hIbGRYcm9nUm5aNXpUeWgtcXp1MDh2OG9lSTc0ekkxei1KN3ZLam5sYjhUd2pqUTlrQnhUSHRBYUk?oc=5) — Super GT Official｜要確認｜2026-12-08T01:12:06+00:00 UTC｜discovery_index
+- [沈黙からの咆哮。ホンダHRCプレリュードGTが掴んだ栄光に迫る『スーパーGT公式ガイドブック総集編』12月10日発売 - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE41akgtLW00NnlILVhwaHpOdFY1NWpVdXNHcWVCRWhHUTF0T09jT1prS2FkWUJzdGM0aWtWSVlWQzQ2d091cDFtZkhQclR0QQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-08T09:35:06+00:00 UTC｜discovery_index

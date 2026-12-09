@@ -1,7 +1,8 @@
-# smartphones / 2026-12-07 / 候補 1–23
+# smartphones / 2026-12-07 / 候補 1–24
 
 - [「iPhone Duo」って電子書籍にどうよ？発売から約1カ月の状況をチェックしてみた](https://pc.watch.impress.co.jp/docs/column/ebook/2162120.html) — PC Watch｜優先｜2026-12-06T21:09:00+00:00 UTC｜article_metadata
 - [『必ず貰える』キャンペーン実施中。スマホにちょい足しで高音質＆便利、ゼンハイザー「BTD 700」レビュー](http://www.phileweb.com/review/article/202612/08/6751.html) — PHILE WEB｜優先｜2026-12-07T00:50:33+00:00 UTC｜feed_published
+- [New Galaxy S27 Ultra leak points to welcome brightness upgrade - Android Authority](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGxyTEpNUDV2YmhYRFUwd2dhUVhBMlU0R2tMZmVrNnpaalBYWWRRVUZJSzZMUFd5MUxWanBvQmZnTW1jVkI2RXlaUHdBWm9SOUdPV2VwaXBhSnZ3Y3NLSk10em1zWFFtLTJCMTRmX2J3UUhoTnplcjhRd3JmUHJRM3lHYkZ2bnRSMVViZS1LMUJiRmc?oc=5) — Android Authority TWS｜優先｜2026-12-07T06:03:00+00:00 UTC｜discovery_index
 - [OnePlus 13 after updating oxygenOs 16 to colorOs 17 can't sh - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sR0F6QjBSNDBsVVBpX1VCeF9xSHdOeGxkdUItdi1jQVR2SExYMW8xcGRfLVkyX1pUeUFrN3JNS3dFVjFMd251RlZWQkVxcXpMWGFrVllkTDRnSUxUY0FLMjNTbW9wY1E?oc=5) — OnePlus Audio｜優先｜2026-12-07T09:34:38+00:00 UTC｜discovery_index
 - [GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に](https://www.itmedia.co.jp/news/article/2612/07/2000003755) — ITmedia Mobile｜要確認｜2026-12-06T22:56:22+00:00 UTC｜article_metadata
 - [Here&#039;s your first look at the upcoming vivo S70 lineup](https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php) — GSMArena｜要確認｜2026-12-07T09:05:02+00:00 UTC｜article_metadata

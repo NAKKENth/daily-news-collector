@@ -1,5 +1,7 @@
-# WRC / 2026-12-06 / 候補 101–146
+# WRC / 2026-12-06 / 候補 101–148
 
+- [Ottobrini Noël - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PczRQMkp5eGNKVFhFbzZqUFNtRGhIN1NOVy0zVjFWQzdFMkFmbGNmX0M3dWNETWtRZmNPc2ptcndudDJqUFZtay0zMzVCeXM2aVNyTWlFc1dnSHZxRUJCXy1jMER6cWs?oc=5) — eWRC results｜要確認｜2026-12-05T17:20:57+00:00 UTC｜discovery_index
+- [Pambos Kathitziotis - null null - Kambos Rally Sprint 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDlsX0N2eVNBNzlKQ0NpSS1MMHZ1NnhLdk10N0p5QVhmZTFwNEs2OHF0aUxjbkxsUVN1M2tGeUhBSkJXemh4UE93emFIWVBjY19UeUxkLXpoREtaQXVBUURNUDJPNWFoR2JHNTJsbjVqVHlGaGFuYTIzTTFGNXBPNUl3?oc=5) — eWRC results｜要確認｜2026-12-06T13:46:25+00:00 UTC｜discovery_index
 - [Papaleo Renato / Papaleo Andrea | 6 Pavia Rally Circuit 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUnBPQ3llWDR4OERrNlRQeGhTb1Y2bmN5Rmp4elBobXlhZ3VOV05wU0xQNGxDY3AwanJzWmJIbzZtQ1NsVXBROVJIWTBJdzI0TEgzcDlfQ1FKSl93OVFQeTdDc3lXY0VLNW5qcjllTUYtV0x1ZFlLTWdkLVNIV09OWA?oc=5) — eWRC results｜要確認｜2026-12-05T21:34:23+00:00 UTC｜discovery_index
 - [Parth Thomas - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjU3kyUEl3ak5vMklPYXNDNXo2R2FPQnVzV1ZOQ2hjczI4UWtELTBId2JDNWtIYk1NYnp1V1VHYXJfZzgzaHd5NGUzcDVvUW04WEFnTGZVNWJuQWI5RmJCRDJpcDM?oc=5) — eWRC results｜要確認｜2026-12-06T11:46:44+00:00 UTC｜discovery_index
 - [Passantino Giovanni / Buscarino Gabriele | 1 Rally Città di Corleone 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDNWU0pTblI2SHlMR1ZBM3JKQy1OTC1VNkNHbzR1cFNXOHd3X29PRGIySy1WM1hjWURNV1ZQSkFQZjhqWWJ0RVBPeW1uUS14SF8tS1U4N3FIQnN1bDZNa2h5UFJwZS1fV1dPZlBkelE1cTg0UjB0ZGdieDRTX05kR0RIUUJrdWc?oc=5) — eWRC results｜要確認｜2026-12-05T21:34:22+00:00 UTC｜discovery_index

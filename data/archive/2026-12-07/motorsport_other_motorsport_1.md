@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-07 / 候補 1–42
+# other_motorsport / 2026-12-07 / 候補 1–43
 
 - [Rovanpera victorious on rallying return, Pajari crashes after 'fans' throw snow on road](https://www.autosport.com/wrc/news/kalle-rovanpera-victorious-on-rallying-return-sami-pajari-crashes-after-fans-throw-snow-on-road/10881071) — Autosport all｜要確認｜2026-12-06T16:24:35+00:00 UTC｜feed_published
 - [1ストップで勝利まであと一歩だったピアストリ「あと2周短ければ…」ノリス「ペナルティで選手権3位を逃し、とても悔しい」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9udS1sQjRBYUpLdjZTTDBFYVh2VGlod3JCZnNDUmlKR3JEUlBvdHNhdzNFX3hqdHpyaHJWSjhrcDRiY3E1YTh3?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T07:36:00+00:00 UTC｜discovery_index
@@ -36,6 +36,7 @@
 - [ガスリー、ペナルティ受けるも9位入賞「最後までレースをコントロールする十分なペースがあった」アルピーヌは選手権6位 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GS25FYWhwOVdXeERwcGJlNmUtWV9Neldwc19GX3R6ODRoekRxZmhKR2pmWlJTdTNXQ3AwR2VpWEgyMXVYWnVJ?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T10:24:00+00:00 UTC｜discovery_index
 - [サッシャ・フェネストラズ、2027年にプロトタイプレース初挑戦。ベクターのELMS新人トリオに加わる - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UbU0zd0Znd2RqS1ZJbkVpeGNJWjJudFpmZW15T3F3dHF5SzUzd0NSTHdTUWs1WG12RGM0MGoyRlNYYUFmd2RsQXRqVGptb1N2LUE?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T04:21:00+00:00 UTC｜discovery_index
 - [ニッサン、新型スカイラインを12月14日に先行披露。ニスモフェスで登場した擬装モデルが正式公開へ - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZbzFLNndtVVgwTUZvQ21aRW9SdUhCd3dUb050cU1iTk81MWEyRWZtMlpfb0pxMTJTcWpFWGxrY1lQdy1TVkZycQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T07:21:00+00:00 UTC｜discovery_index
+- [ノリス、ペナルティで5位に後退。マクラーレンが1点差でコンストラクターズ3位を失う - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6OTVtQTFtNFJFR0Y5ajJ6bkJuUHBLdERFcEZSX0JVLTQ4cXlOZUo4dzV2Q3JKLTR4WjhoaGZTcHFDX3hMVWpZ?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T18:45:00+00:00 UTC｜discovery_index
 - [ベントレー、初のBEV『トルカル』が上陸。新アンバサダー就任の藤原ヒロシが手掛けた特別仕様車も - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NcEVOSm1qbzlRU1M4MGRzWHhqR2FSMXNyb18yRjBYWTNBNGQyTEdoZTV1eGlPRmdCWHM0YUE4V2xINFllTU1leQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T03:29:00+00:00 UTC｜discovery_index
 - [ホンダ／HRCの岩佐歩夢がトヨタGR陣営に電撃移籍！「ひとつの大きなチャレンジになる」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1VDFuNUpaWVV4Q0VmYzlNVk9PeHhWdmpsUlIwbXFsWklrZFZ2YkJMVmw0aXYxVTNNbTRZQ3M4Mm40U3JtU1RJ?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T02:55:00+00:00 UTC｜discovery_index
 - [メルセデスが最終戦の目標達成、ラッセルがランキング3位に「来年はタイトルを狙いたい」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HSFU1SVAtOHJpTEhDTnhOdktaZDhlQmRDcXdZdHJobE1KdnRjNmFZblptWEpFU3A0Y1B4LW84LTRrOHFTY25N?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T10:00:00+00:00 UTC｜discovery_index
