@@ -324,12 +324,12 @@
       "url": "https://autoracer.it/test-pirelli-abu-dhabi-chilometri-percorsi-hadjar-il-piu-veloce-con-le-gomme-2027",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Si è conclusa sul circuito di Yas Marina la giornata di test Pirelli con gli pneumatici per il Mondiale di Formula 1 2027. Le undici squadre hanno percorso complessivamente 14.570 chilometri, completando 2.759 giri con le monoposto che hanno disputato l’ultimo Gran Premio dell’anno. Il miglior tempo è stato realizzato da Isack Hadjar con la […] L'a",
+      "description": "I test Pirelli post stagionale di Abu Dhabi chiudono ufficialmente la stagione 2026. Resoconto di tempi e lavoro di team e piloti.",
       "published_utc": "2026-12-08T16:29:29+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -337,11 +337,15 @@
           "url": "https://autoracer.it/test-pirelli-abu-dhabi-chilometri-percorsi-hadjar-il-piu-veloce-con-le-gomme-2027",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:29:29+00:00",
           "title": "Test Pirelli Abu Dhabi: 14.570 chilometri percorsi, Hadjar il più veloce con le gomme 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:29:29+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "31c51c41c36d37b6f58f5879",
@@ -471,7 +475,9 @@
           "published_utc": "2026-12-08T16:54:32+00:00",
           "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f10828d190b989a8ac6684a8",
@@ -497,7 +503,9 @@
           "published_utc": "2026-12-08T16:45:57+00:00",
           "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "cca25aef3376cc640b5b1ce9",
@@ -523,7 +531,9 @@
           "published_utc": "2026-12-08T15:53:12+00:00",
           "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5ff5b28610643a2fdd2fc657",
@@ -948,12 +958,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-shares-emotional-post-dedicated-to-friend-for-life-gp-lambiase",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "The Abu Dhabi Grand Prix was Max Verstappen's final race with Gianpiero Lambiase as his race engineer, at least for the foreseeable future. The Dutchman shared an emotional post on social media dedicated to 'GP'. After Lewis Hamilton and Peter Bonnington 'Bono' parted ways at the end of the 2024 sea...",
+      "description": "The Abu Dhabi Grand Prix was Max Verstappen's final race with Gianpiero Lambiase as his race engineer, at least for the foreseeable future. The Dutchman shared an emotional post on social media dedica...",
       "published_utc": "2026-12-08T18:00:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -961,11 +971,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-shares-emotional-post-dedicated-to-friend-for-life-gp-lambiase",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T18:00:00+00:00",
           "title": "Max Verstappen dedicates emotional post to 'friend for life' GP Lambiase"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T18:00:00.000Z",
+      "article_modified_raw": "2026-12-08T18:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2ff4ba3b414930bdad0093b4",
@@ -1107,9 +1121,9 @@
       "description": "First, Mario Isola, and now, another leading F1 figure is to step down at Pirelli. Is this another bad sign for its long-term involvement?",
       "published_utc": "2026-12-08T16:15:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1117,11 +1131,15 @@
           "url": "https://racingnews365.com/pirelli-suffer-latest-blow-with-upcoming-major-f1-staff-exit",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:15:00+00:00",
           "title": "Pirelli suffer latest blow with upcoming major F1 staff exit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T17:15:00+01:00",
+      "article_modified_raw": "2026-12-09T08:20:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "99f2c43f2ddef37168f3cab1",
@@ -1631,12 +1649,12 @@
       "url": "https://autoracer.it/3-posto-mondiale-costruttori-non-e-finita-mclaren-diritto-di-revisione-penalita-norris",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Potrebbe non essere ancora chiusa del tutto la stagione 2026 di Formula 1, almeno in termini di risultati. McLaren ha infatti comunicato di aver ufficialmente presentato un’istanza per richiedere il diritto alla revisione della penalità data a Lando Norris nel corso del Gran Premio di Abu Dhabi. I 5 secondi dati all’inglese sono stati determinanti ",
+      "description": "McLaren non si arrende e prova ad opporsi alla penalità data a Lando Norris ad Abu Dhabi, risultati decisiva nella sfida con Red Bull nel Mondiale.",
       "published_utc": "2026-12-08T20:23:39+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1644,11 +1662,15 @@
           "url": "https://autoracer.it/3-posto-mondiale-costruttori-non-e-finita-mclaren-diritto-di-revisione-penalita-norris",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T20:23:39+00:00",
           "title": "3° posto nel mondiale Costruttori, non è finita. McLaren chiede il diritto di revisione per la penalità di Norris"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T20:23:39+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "384216e37c050c93190f562d",
@@ -2980,7 +3002,9 @@
           "published_utc": "2026-12-09T00:38:20+00:00",
           "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4f707e838bff1b524124b365",
@@ -4630,12 +4654,12 @@
       "url": "https://autoracer.it/mercedes-bradley-lord-2027-capire-nuove-regole-risposta-mclaren",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Mercedes ha vinto entrambi i Mondiali, ma ad Abu Dhabi ha chiuso la stagione inseguendo Max Verstappen. Il finale ha lasciato alla squadra due questioni per il 2027. Red Bull ha già imparato a sfruttare la sua prima power unit e Mercedes deve capire perché l’aggiornamento introdotto in Malesia abbia reso la W17 più veloce […] L'articolo Mercedes, B",
+      "description": "Bradley Lord, vice team principal Mercedes, guarda alle novità 2027, spiega cosa non ha funzionato nell'aggiornamento della W17 e risponde a McLaren",
       "published_utc": "2026-12-09T13:08:22+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4643,11 +4667,15 @@
           "url": "https://autoracer.it/mercedes-bradley-lord-2027-capire-nuove-regole-risposta-mclaren",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T13:08:22+00:00",
           "title": "Mercedes, Bradley Lord sul 2027: «Il titolo vinto non ti dà alcun vantaggio, capire le nuove regole si»"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T13:08:22+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b0340ef0d99ef7d5e1e3d00b",
@@ -4656,12 +4684,12 @@
       "url": "https://autoracer.it/f1-perche-ferrari-seconda-ma-sembra-sconfitta-2026",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "La Ferrari ha chiuso con 60 punti di vantaggio sulla Red Bull e 61 sulla McLaren, senza riscuotere gli onori del secondo posto. Verstappen ha vinto cinque delle ultime otto gare e ad Abu Dhabi ha salutato Lambiase con un successo. Antonelli sa già che ripetersi sarà più difficile. Ad Abu Dhabi la Red Bull […] L'articolo Paradosso Ferrari: perché é ",
+      "description": "Ci sono motivi per cui la Ferrari non ha riscosso gli onori del secondo posto, altri per cui meriterebbe più credito, mentre la concorrenza sembra aver capito cosa fare",
       "published_utc": "2026-12-09T09:05:50+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4669,11 +4697,15 @@
           "url": "https://autoracer.it/f1-perche-ferrari-seconda-ma-sembra-sconfitta-2026",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T09:05:50+00:00",
           "title": "Paradosso Ferrari: perché é seconda ma sembra la sconfitta del 2026?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T09:05:50+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5cc369358e6ab8cb31e3d207",
@@ -4725,7 +4757,9 @@
           "published_utc": "2026-12-09T13:36:52+00:00",
           "title": "George Russell buoyed by late form in F1 2026 – even if results don't show"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "620f458f663d824b4058a887",
@@ -4803,7 +4837,9 @@
           "published_utc": "2026-12-09T09:55:07+00:00",
           "title": "Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/"
     },
     {
       "id": "b2d269d77470085f7605050d",
@@ -5748,12 +5784,12 @@
       "url": "https://www.gpblog.com/en/news/marko-hits-back-at-hamilton-after-old-guy-claim-in-abu-dhabi",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Helmut Marko has hit back at Lewis Hamilton after the Briton commented on Red Bull getting rid of an 'old guy'. Hamilton was very happy after Isack Hadjar scored his first-ever pole position on Saturday at the Abu Dhabi Grand Prix. \"I'm ecstatic for him. Honestly, he's such a nice lad and got so muc...",
+      "description": "Helmut Marko has hit back at Lewis Hamilton after the Briton commented on Red Bull getting rid of an 'old guy'. Hamilton was very happy after Isack Hadjar scored his first-ever pole position on Saturd...",
       "published_utc": "2026-12-09T06:00:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5761,11 +5797,15 @@
           "url": "https://www.gpblog.com/en/news/marko-hits-back-at-hamilton-after-old-guy-claim-in-abu-dhabi",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T06:00:00+00:00",
           "title": "Helmut Marko takes dig at Hamilton after the champion's 'old guy' claim"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T06:00:00.000Z",
+      "article_modified_raw": "2026-12-09T06:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8f44db3092f2ed9a9af7d27e",

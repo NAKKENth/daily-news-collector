@@ -739,7 +739,9 @@
           "published_utc": "2026-12-08T18:55:49+00:00",
           "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5google.com/2026/12/08/gemini-notebook-redesign"
     },
     {
       "id": "ea12ed231c11c13ae80b9f2c",
@@ -749,7 +751,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "After launching frontier and audio models in recent weeks, Google is now rolling out Gemini Nano Banana 3. This image generation model focuses on boosting precision and providing more user control. more…",
-      "published_utc": "2026-12-08T17:03:15+00:00",
+      "published_utc": "2026-12-08T17:00:00+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -762,7 +764,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-08T17:03:15+00:00",
+          "published_utc": "2026-12-08T17:00:00+00:00",
           "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
         }
       ],
@@ -1083,7 +1085,9 @@
           "published_utc": "2026-12-08T18:00:08+00:00",
           "title": "System76 Launches Meerkat Linux Mini PC with Intel Core Ultra 7, 96 GB of RAM, and Dual 2.5 GbE"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b24667db2b031c038f51a856",
@@ -1213,7 +1217,9 @@
           "published_utc": "2026-12-08T15:34:45+00:00",
           "title": "(PR) COLORFUL Teases New Z990 Series Motherboards for the Intel Core Ultra Series 4 Processors"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6ddf1d27bd79412ec3a07851",
@@ -1239,7 +1245,9 @@
           "published_utc": "2026-12-08T15:27:25+00:00",
           "title": "(PR) TEAMGROUP T-FORCE Unveils Two New DDR5 Memory Kits with AMD EXPO ULL Support"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355582/teamgroup-t-force-unveils-two-new-ddr5-memory-kits-with-amd-expo-ull-support"
     },
     {
       "id": "aac5bde7aecccafc1f1defc7",
@@ -1741,7 +1749,9 @@
           "published_utc": "2026-12-08T15:44:25+00:00",
           "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more"
     },
     {
       "id": "d4b991c826c502596e81aeae",
@@ -2546,12 +2556,12 @@
       "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
+      "description": "Canva is launching Cora, a new AI agent that can handle multistep instructions and generate designs using its swath of tools and templates.",
       "published_utc": "2026-12-08T18:00:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -2559,11 +2569,15 @@
           "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T18:00:00+00:00",
           "title": "Canva’s new AI agent can design across its entire platform"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T18:00:00+00:00",
+      "article_modified_raw": "2026-12-08T18:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2fa02040fa52737c477027b2",
@@ -3557,7 +3571,9 @@
           "published_utc": "2026-12-08T21:10:29+00:00",
           "title": "(PR) Samsung Announces P7 Wanderer Portable SSD with Built-In Magnetic Ring for On-the-Go Video Recording"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "2dec17e16f47e72519d2e00b",
@@ -3921,7 +3937,9 @@
           "published_utc": "2026-12-08T21:17:57+00:00",
           "title": "(PR) CyberPowerPC Unveils MA-01 Create Series With Brick-Compatible Panels for PC Customization"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "8823cd0ae4782029eb632714",
@@ -4612,30 +4630,68 @@
       ]
     },
     {
+      "id": "a0356477efea4306285d1ff2",
+      "topic": "smartphones",
+      "title": "Lenovo IdeaPad Slim 3 17IWC11 review: 8 GB RAM laptop for $600 or less",
+      "url": "https://www.notebookcheck.net/Lenovo-IdeaPad-Slim-3-17IWC11-review-8-GB-RAM-laptop-for-600-or-less.1469435.0.html",
+      "source": "Notebookcheck mobile",
+      "publisher": "Notebookcheck mobile",
+      "description": "Modern and inexpensive. | Can an 8 GB Windows laptop with Intel Core 3 be viable in 2026? For most basic home scenarios, the affordable IdeaPad Slim 3 17 fits the bill if just barely.",
+      "published_utc": "2026-12-09T00:09:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Lenovo-IdeaPad-Slim-3-17IWC11-review-8-GB-RAM-laptop-for-600-or-less.1469435.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-09T00:09:00+00:00",
+          "title": "Lenovo IdeaPad Slim 3 17IWC11 review: 8 GB RAM laptop for $600 or less"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Lenovo-IdeaPad-Slim-3-17IWC11-review-8-GB-RAM-laptop-for-600-or-less.1469435.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-09T00:09:00+00:00",
+          "title": "Lenovo IdeaPad Slim 3 17IWC11 review: 8 GB RAM laptop for $600 or less"
+        }
+      ]
+    },
+    {
       "id": "1dc8d99983ea1a1bd575b393",
       "topic": "smartphones",
       "title": "Samsung is reportedly testing a bigger battery for the Galaxy S28 series",
       "url": "https://www.gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Samsung has kept the batteries in its Galaxy S and Galaxy A phones at 5,000 mAh or less for years, with only a few Galaxy M models going past that. That changes next year, when the Galaxy S27 Ultra and the Galaxy S27 Pro are expected to arrive with bigger batteries. Today, a new report claims Samsung is already testing even larger batteries for the",
+      "description": "It's still unclear which model in the series would get it. Samsung has kept the batteries in its Galaxy S and Galaxy A phones at 5,000 mAh or less for...",
       "published_utc": "2026-12-08T23:31:02+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
         {
           "url": "https://www.gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T23:31:02+00:00",
           "title": "Samsung is reportedly testing a bigger battery for the Galaxy S28 series"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T00:31:02+01:00",
+      "article_modified_raw": "2026-12-09T00:31:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f649a9d5dbf497286dc06db1",
@@ -6851,16 +6907,16 @@
     {
       "id": "ca3ee841a2dab2cd5b3b9fc2",
       "topic": "pc",
-      "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals",
+      "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals — Task Manager creator Dave Plummer explains how Microsoft bundled games to showcase functions and stress-test new features",
       "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Ex-Microsoft developer Dave Plummer explains that games like Solitaire, Hearts Pinball and Minesweeper were secretly used to train users and showcase new features.",
+      "description": "These games weren't just for fun",
       "published_utc": "2026-12-09T12:45:15+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -6868,11 +6924,15 @@
           "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T12:45:15+00:00",
-          "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals"
+          "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals — Task Manager creator Dave Plummer explains how Microsoft bundled games to showcase functions and stress-test new features"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T12:45:15+00:00",
+      "article_modified_raw": "2026-12-09T12:45:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1ca1f7f69a88d90deccebe94",
@@ -7597,12 +7657,12 @@
       "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more",
       "source": "9to5Mac",
       "publisher": "9to5Mac",
-      "description": "Update December 9, 9:04 a.m. ET: Apple says all outages have now been resolved. The original story follows below. Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are affected. Here are the details. more…",
+      "description": "Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are affected.",
       "published_utc": "2026-12-09T01:11:52+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7610,11 +7670,15 @@
           "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more",
           "source": "9to5Mac",
           "publisher": "9to5Mac",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T01:11:52+00:00",
           "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U: Fixed]"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T01:11:52+00:00",
+      "article_modified_raw": "2026-12-09T14:05:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "040b92d411726364d2529698",
@@ -8695,16 +8759,16 @@
     {
       "id": "5a1c38d46e5dbc90cdd3bee0",
       "topic": "ai",
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
       "published_utc": "2026-12-08T23:45:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -8712,11 +8776,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T23:45:00+00:00",
-          "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能"
+          "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T08:45:00+09:00",
+      "article_modified_raw": "2026-12-09T14:33:05+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "04f0ba479e2afb1070ee5133",
@@ -9037,7 +9105,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134706.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "AMDは、Radeon RX 7000シリーズのVideo BIOS (vBIOS)に複数の脆弱性があることを発表しました。 [shudoxxx] 発表された脆弱性のCVE IDは以下。 ▼Radeon RX 7000シ […]",
+      "description": "AMDは、Radeon RX 7000シリーズのVideo BIOS (vBIOS)に複数の脆弱性があることを発表しました。 発表された脆弱性のCVE IDは以下。 ▼Radeon RX 7000シ...",
       "published_utc": "2026-12-08T20:57:29+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "source_feed_published",
@@ -9054,7 +9122,11 @@
           "published_utc": "2026-12-08T20:57:29+00:00",
           "title": "Radeon RX 7000シリーズのvBIOSに複数の脆弱性。ファームウェアアップデートを。Radeon RX 6000 / RX 5000 / RX Vegaは修正予定なし"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/09",
+      "article_modified_raw": "2026/12/09",
+      "enrichment": "url_only"
     },
     {
       "id": "2711a6b80e69d320093d94e1",
@@ -13602,6 +13674,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T12:05:00+00:00",
           "title": "YouTube expands 3D video support with native iPhone and Apple Vision Pro spatial uploads - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "7cbb7c1cb0f67875a9b56da2",
+      "topic": "ai",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published_utc": "2026-12-09T09:00:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "source": "OpenAI",
+          "publisher": "OpenAI",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-09T09:00:00+00:00",
+          "title": "How much water and electricity does AI use?"
         }
       ]
     }

@@ -4,6 +4,139 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "1d7127180a5e6284805f13b5",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Drunken Goddess Reflux SOUNDTRACK - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUZ2bnI4TWJsdGRBQVcyOF92MmZhQzg4NkYza0psa1VudkJURTIzQUJOR0g3a2ZuQVZIaEhGUmRHbTJhUDVTSmlyZnVWeHVkaVJIYmhJbk5aR3ZOMFRiUy1kMS1YTVI0c1hnMVgzMVh5Zkg3SlRUdDFaR1MwXzBxU2FLaw?oc=5",
+      "publisher": "Steam",
+      "description": "Drunken Goddess Reflux SOUNDTRACK Steam",
+      "published_utc": "2026-12-08T12:15:42+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUZ2bnI4TWJsdGRBQVcyOF92MmZhQzg4NkYza0psa1VudkJURTIzQUJOR0g3a2ZuQVZIaEhGUmRHbTJhUDVTSmlyZnVWeHVkaVJIYmhJbk5aR3ZOMFRiUy1kMS1YTVI0c1hnMVgzMVh5Zkg3SlRUdDFaR1MwXzBxU2FLaw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:15:42+00:00",
+          "title": "Drunken Goddess Reflux SOUNDTRACK - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
+      "id": "4915d9c6f175e6e4d6ff8938",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Studio Ephua: Choose Wisely Festival 2026 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX2tsbjk2NmRsV0VaWTBETFkyNXVxYjNLTUU2WDhGdVZCSS1MMnZlLUV4NUxCd1RaNFZJeHMtcFZISl8xSjQzUVFrWTB1VDBpaVB6QmxNY1Q3SGZ0YjdZZGdVTTh5NFBCY0FUVU1uQ3Z2eVhxVjFCMVFXN1ptY2lTQmhB?oc=5",
+      "publisher": "Steam",
+      "description": "Studio Ephua: Choose Wisely Festival 2026 Steam",
+      "published_utc": "2026-12-08T05:20:48+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX2tsbjk2NmRsV0VaWTBETFkyNXVxYjNLTUU2WDhGdVZCSS1MMnZlLUV4NUxCd1RaNFZJeHMtcFZISl8xSjQzUVFrWTB1VDBpaVB6QmxNY1Q3SGZ0YjdZZGdVTTh5NFBCY0FUVU1uQ3Z2eVhxVjFCMVFXN1ptY2lTQmhB?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T05:20:48+00:00",
+          "title": "Studio Ephua: Choose Wisely Festival 2026 - Steam"
+        }
+      ],
+      "possible_event_id": "940ee2088e8e",
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
+      "id": "5911544baa9618903c86ccfd",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "ArcheAge S: Strait of Freedom - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjRGZCaGpZU0N5a0VjZGVYX2M4Mm53SzN4TVdLbUxNc1o3NFBQcGg2ejVIcDBLZGhSbDM4cFhXa1g0cUtDSGk3ck1VZVk2QVgzMHVUX0hyWFQ2dDNRZEtVOXItVTRrSmUyTGN0SUhXcjUwMzFCR3NUTVpVeDA?oc=5",
+      "publisher": "Steam",
+      "description": "ArcheAge S: Strait of Freedom Steam",
+      "published_utc": "2026-12-08T05:27:43+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjRGZCaGpZU0N5a0VjZGVYX2M4Mm53SzN4TVdLbUxNc1o3NFBQcGg2ejVIcDBLZGhSbDM4cFhXa1g0cUtDSGk3ck1VZVk2QVgzMHVUX0hyWFQ2dDNRZEtVOXItVTRrSmUyTGN0SUhXcjUwMzFCR3NUTVpVeDA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T05:27:43+00:00",
+          "title": "ArcheAge S: Strait of Freedom - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
+      "id": "02da92b4b5fc2659ced9de35",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Boogie Business - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oazE5MDJjSFJycDBRcEZRSV9RM2p6Vms3bWFBc3NLZG1ySFZLeTRQRjdxSVNFT0hSMkZhVWljQ05NQ2p0MzZuYlBBMnRka0tJQkk5emxENkNUV0RZb1hnemJkeE40SFBlVklz?oc=5",
+      "publisher": "Steam",
+      "description": "Boogie Business Steam",
+      "published_utc": "2026-12-08T12:20:46+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oazE5MDJjSFJycDBRcEZRSV9RM2p6Vms3bWFBc3NLZG1ySFZLeTRQRjdxSVNFT0hSMkZhVWljQ05NQ2p0MzZuYlBBMnRka0tJQkk5emxENkNUV0RZb1hnemJkeE40SFBlVklz?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:20:46+00:00",
+          "title": "Boogie Business - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
       "id": "409b512e41e74eea52bb802b",
       "group_name": "games_handhelds",
       "topic": "racing_games",
@@ -299,6 +432,138 @@
         }
       ],
       "recovered_at_utc": "2026-12-09T19:28:17+00:00"
+    },
+    {
+      "id": "6d018d469bd1e5c27a397d7e",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Tide Table - A Coastal Sandbox - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOZDNRZWdydFItWVplbURwZW5mUXpoMFJGaXJ3Q0NibGZHMTI2ZzU0UlNoSDJMTlJXZFNlTDZPamNjWGRSRXlrc2g0dllrZUJkU1Yyem9ZcE01Y1ByZTFuQmlxOUM5TF9aQm5qWngwUS1nWXpIcnZrYmdBbHY?oc=5",
+      "publisher": "Steam",
+      "description": "Tide Table - A Coastal Sandbox Steam",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOZDNRZWdydFItWVplbURwZW5mUXpoMFJGaXJ3Q0NibGZHMTI2ZzU0UlNoSDJMTlJXZFNlTDZPamNjWGRSRXlrc2g0dllrZUJkU1Yyem9ZcE01Y1ByZTFuQmlxOUM5TF9aQm5qWngwUS1nWXpIcnZrYmdBbHY?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Tide Table - A Coastal Sandbox - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
+      "id": "07fea00dda36637f99b4b234",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Unrivaled Under The Sun - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XUnhQNUlnbjd1eVBVSG1RT1Fwb0xWT0pRQWIyVlNucDZJV21ORk5OQ05Bd0otT0lpNTRFUmhfSUJwRUdkbVBsa3I4VXNSMTBDUFl0M0lyX2JieERUVlkzeGpzQjA0czNpZDNLMzZBY25LVmplbEE?oc=5",
+      "publisher": "Steam",
+      "description": "Unrivaled Under The Sun Steam",
+      "published_utc": "2026-12-06T21:59:19+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XUnhQNUlnbjd1eVBVSG1RT1Fwb0xWT0pRQWIyVlNucDZJV21ORk5OQ05Bd0otT0lpNTRFUmhfSUJwRUdkbVBsa3I4VXNSMTBDUFl0M0lyX2JieERUVlkzeGpzQjA0czNpZDNLMzZBY25LVmplbEE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T21:59:19+00:00",
+          "title": "Unrivaled Under The Sun - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
+      "id": "2e76ff592d86bd8700e0e5ac",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "D1AL+ogue : Hardwire - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rSFNpZDd6eElJQ2N2VlRnRTU3b3ZsdUJnN3JodEhqN0cteUpQMHh0UV84LTRpa01pYUxDbW92M0tCcTNnMEppeVkzZ29xeVM3TFYxUmNjbTlTYWZ2c0oybHFnbGRWeWhyaVV1Zmhn?oc=5",
+      "publisher": "Steam",
+      "description": "D1AL+ogue : Hardwire Steam",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-02T22:15:50+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rSFNpZDd6eElJQ2N2VlRnRTU3b3ZsdUJnN3JodEhqN0cteUpQMHh0UV84LTRpa01pYUxDbW92M0tCcTNnMEppeVkzZ29xeVM3TFYxUmNjbTlTYWZ2c0oybHFnbGRWeWhyaVV1Zmhn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "D1AL+ogue : Hardwire - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
+    },
+    {
+      "id": "7e8f04e31411fdf01ccaa50d",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Save 15% on SAGWI on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mY2hWWEF2Mm5PV3lCcjNieXFBX2ZETkI0QmNwX0xFeWtrOWJ2bzBXNldLU0V4elBBRkV6eUdWMDhYcXVqNE1pWVlUVmZ3SmpFb2tYT2ROX01lalBaUFE?oc=5",
+      "publisher": "Steam",
+      "description": "Save 15% on SAGWI on Steam Steam",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mY2hWWEF2Mm5PV3lCcjNieXFBX2ZETkI0QmNwX0xFeWtrOWJ2bzBXNldLU0V4elBBRkV6eUdWMDhYcXVqNE1pWVlUVmZ3SmpFb2tYT2ROX01lalBaUFE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Save 15% on SAGWI on Steam - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
     },
     {
       "id": "49338facd945770b4551ddad",
@@ -697,39 +962,6 @@
       "recovered_at_utc": "2026-12-08T19:24:02+00:00"
     },
     {
-      "id": "6026a3612b1e064251431e1e",
-      "group_name": "games_handhelds",
-      "topic": "handhelds",
-      "source_id": "games_handhelds-valve-steam-deck",
-      "source": "Valve Steam Deck",
-      "source_role": "official",
-      "title": "Oxygen Not Included - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Mc1F6QWp5TE8zRk16cVB5Y01idDBfLW9pX3BxMFJRZWtuUHFfRVI0QlRIYUswSDMzZE5NSFdHdTM5eVBMQlpDTHlCbmZGOGxNNy1Qc3NkMlZJR0JuZXdaUjZGLWhtUDJfajhHeFpmcw?oc=5",
-      "publisher": "Steam",
-      "description": "Oxygen Not Included Steam",
-      "published_utc": "2026-12-07T13:59:05+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-08T19:24:02+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Mc1F6QWp5TE8zRk16cVB5Y01idDBfLW9pX3BxMFJRZWtuUHFfRVI0QlRIYUswSDMzZE5NSFdHdTM5eVBMQlpDTHlCbmZGOGxNNy1Qc3NkMlZJR0JuZXdaUjZGLWhtUDJfajhHeFpmcw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T13:59:05+00:00",
-          "title": "Oxygen Not Included - Steam"
-        }
-      ],
-      "recovered_at_utc": "2026-12-08T19:24:02+00:00"
-    },
-    {
       "id": "431fdba05bce4fd494e0bad4",
       "group_name": "games_handhelds",
       "topic": "handhelds",
@@ -778,7 +1010,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-08T19:24:02+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -860,6 +1092,39 @@
         }
       ],
       "recovered_at_utc": "2026-12-08T19:24:02+00:00"
+    },
+    {
+      "id": "68edcf6264e397b2fff78cdc",
+      "group_name": "games_handhelds",
+      "topic": "handhelds",
+      "source_id": "games_handhelds-valve-steam-deck",
+      "source": "Valve Steam Deck",
+      "source_role": "official",
+      "title": "Last Backup: A Digital Legacy Story - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1VXQWhybUo0MWZtQTNXS1NDOW92SVUtZWVHeFF2R3JneGtpYUR5SkZtX1ZsbHZYV0JGUHI0WWNqbmdyOVNEZEllaFk5WTZocHZfSEZ2SmZkcW1HYmdJTjlSTDhFZ25CWEVxV1BxUVpHQWRiWXNHcEdCd3AyaVdodjlQeEg?oc=5",
+      "publisher": "Steam",
+      "description": "Last Backup: A Digital Legacy Story Steam",
+      "published_utc": "2026-12-05T17:47:16+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-09T21:30:37+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1VXQWhybUo0MWZtQTNXS1NDOW92SVUtZWVHeFF2R3JneGtpYUR5SkZtX1ZsbHZYV0JGUHI0WWNqbmdyOVNEZEllaFk5WTZocHZfSEZ2SmZkcW1HYmdJTjlSTDhFZ25CWEVxV1BxUVpHQWRiWXNHcEdCd3AyaVdodjlQeEg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T17:47:16+00:00",
+          "title": "Last Backup: A Digital Legacy Story - Steam"
+        }
+      ],
+      "recovered_at_utc": "2026-12-09T21:30:37+00:00"
     },
     {
       "id": "f479e8b463d5cc6d32d6d04c",
@@ -1240,7 +1505,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-08T19:24:02+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1372,7 +1637,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-08T19:24:02+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1768,7 +2033,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1801,7 +2066,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-06T19:15:43+00:00",
-      "last_seen_utc": "2026-12-08T19:24:02+00:00",
+      "last_seen_utc": "2026-12-09T21:30:37+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1979,39 +2244,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T12:44:42+00:00",
           "title": "Save 40% on Soulmask on Steam - Steam"
-        }
-      ],
-      "recovered_at_utc": "2026-12-07T19:47:22+00:00"
-    },
-    {
-      "id": "f4bb7e0460929ec111391bbb",
-      "group_name": "games_handhelds",
-      "topic": "handhelds",
-      "source_id": "games_handhelds-valve-steam-deck",
-      "source": "Valve Steam Deck",
-      "source_role": "official",
-      "title": "The Isle - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ybmMxcHRxTFZjMnZPdThmOElqYVNBdDFqVEhtaHJSR0o3SUVOU2lNdXdOZU44OTlaQTdoT0Zid0NFWkFSamdVamFHTUZ0NnpOUkcxR0J2eG1DSldrQy15eA?oc=5",
-      "publisher": "Steam",
-      "description": "The Isle Steam",
-      "published_utc": "2026-12-06T14:33:04+00:00",
-      "date_jst": "2026-12-06",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-07T19:47:22+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ybmMxcHRxTFZjMnZPdThmOElqYVNBdDFqVEhtaHJSR0o3SUVOU2lNdXdOZU44OTlaQTdoT0Zid0NFWkFSamdVamFHTUZ0NnpOUkcxR0J2eG1DSldrQy15eA?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T14:33:04+00:00",
-          "title": "The Isle - Steam"
         }
       ],
       "recovered_at_utc": "2026-12-07T19:47:22+00:00"
@@ -4091,72 +4323,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-04T13:02:24+00:00",
           "title": "Save 65% on Boat Together on Steam - Steam"
-        }
-      ],
-      "recovered_at_utc": "2026-12-05T19:15:33+00:00"
-    },
-    {
-      "id": "1a48cbc6f9bc10b0fdf0a103",
-      "group_name": "games_handhelds",
-      "topic": "handhelds",
-      "source_id": "games_handhelds-valve-steam-deck",
-      "source": "Valve Steam Deck",
-      "source_role": "official",
-      "title": "Guild Wars 2® - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMTNxdEFjUEZydXZMYVYxUTJqUlhjOWRMV2w2ampZYVlscGd2MjJFRl9QQU5xTUtEYjZoV1lHWkJ2UkZGSFlSeDZnNVBhM1ZjNmVDeDV5YUJBTW1Oam4zRTdEZE9qbzQ?oc=5",
-      "publisher": "Steam",
-      "description": "Guild Wars 2® Steam",
-      "published_utc": "2026-12-04T13:39:12+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-03T22:10:45+00:00",
-      "last_seen_utc": "2026-12-05T19:15:33+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMTNxdEFjUEZydXZMYVYxUTJqUlhjOWRMV2w2ampZYVlscGd2MjJFRl9QQU5xTUtEYjZoV1lHWkJ2UkZGSFlSeDZnNVBhM1ZjNmVDeDV5YUJBTW1Oam4zRTdEZE9qbzQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T13:39:12+00:00",
-          "title": "Guild Wars 2® - Steam"
-        }
-      ],
-      "recovered_at_utc": "2026-12-05T19:15:33+00:00"
-    },
-    {
-      "id": "39bfba8b7b541d799357dc32",
-      "group_name": "games_handhelds",
-      "topic": "handhelds",
-      "source_id": "games_handhelds-valve-steam-deck",
-      "source": "Valve Steam Deck",
-      "source_role": "official",
-      "title": "GoreBox - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zOVJuZzRnSUdpYXhEY3hYZGRHNTdHeDhXb1dZSzZDZHVtMDU4TEZEaEdXa3Ntd2VZS0h4cldrN3Vhc1kySnBhQlpkWVlMSTN0Uk04cUE3Z2NmRjRMTF9zaA?oc=5",
-      "publisher": "Steam",
-      "description": "GoreBox Steam",
-      "published_utc": "2026-12-04T14:57:19+00:00",
-      "date_jst": "2026-12-04",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-03T22:10:45+00:00",
-      "last_seen_utc": "2026-12-05T19:15:33+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zOVJuZzRnSUdpYXhEY3hYZGRHNTdHeDhXb1dZSzZDZHVtMDU4TEZEaEdXa3Ntd2VZS0h4cldrN3Vhc1kySnBhQlpkWVlMSTN0Uk04cUE3Z2NmRjRMTF9zaA?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T14:57:19+00:00",
-          "title": "GoreBox - Steam"
         }
       ],
       "recovered_at_utc": "2026-12-05T19:15:33+00:00"

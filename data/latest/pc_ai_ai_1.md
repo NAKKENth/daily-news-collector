@@ -1,11 +1,11 @@
 # ai / 2026-12-09 / 候補 1–50
 
 - [CCに入れるだけで作業依頼！ChatGPT「dotmail」登場](https://pc.watch.impress.co.jp/docs/news/2163251.html) — PC Watch｜優先｜2026-12-09T06:22:16+00:00 UTC｜article_metadata
-- [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch) — The Verge｜優先｜2026-12-08T18:00:00+00:00 UTC｜feed_published
+- [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch) — The Verge｜優先｜2026-12-08T18:00:00+00:00 UTC｜article_metadata
 - [Claude Fable 5.2が5時間未満で準惑星候補を発見、公開データを再解析](https://pc.watch.impress.co.jp/docs/news/2163289.html) — PC Watch｜優先｜2026-12-09T07:20:08+00:00 UTC｜article_metadata
 - [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work) — TechCrunch｜優先｜2026-12-09T14:30:00+00:00 UTC｜article_metadata
-- [Google rolling out Nano Banana 3 with precise control, new Gemini app image editor](https://9to5google.com/2026/12/08/nano-banana-3-launch) — 9to5Google｜優先｜2026-12-08T17:03:15+00:00 UTC｜feed_published
-- [Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851) — ITmedia Mobile｜優先｜2026-12-08T23:45:00+00:00 UTC｜feed_published
+- [Google rolling out Nano Banana 3 with precise control, new Gemini app image editor](https://9to5google.com/2026/12/08/nano-banana-3-launch) — 9to5Google｜優先｜2026-12-08T17:00:00+00:00 UTC｜feed_published
+- [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851) — ITmedia Mobile｜優先｜2026-12-08T23:45:00+00:00 UTC｜article_metadata
 - [Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応](https://pc.watch.impress.co.jp/docs/news/2163089.html) — PC Watch｜優先｜2026-12-09T02:18:18+00:00 UTC｜article_metadata
 - [New York Times sues SpaceX to stop Grok from stealing news in real time](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories) — Ars Technica｜優先｜2026-12-08T19:22:29+00:00 UTC｜article_metadata
 - [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives) — TechCrunch｜優先｜2026-12-08T16:00:00+00:00 UTC｜article_metadata
@@ -41,6 +41,8 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -48,5 +50,3 @@
 - [A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem) — TechCrunch｜要確認｜2026-12-08T16:41:00+00:00 UTC｜feed_published
 - [A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards) — The Verge｜要確認｜2026-12-08T18:46:52+00:00 UTC｜feed_published
 - [A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.](https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial) — Ars Technica｜要確認｜2026-12-09T14:58:49+00:00 UTC｜feed_published
-- [A tale of two production designs: Ramayana and Whalefall](https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall) — Ars Technica｜要確認｜2026-12-08T17:42:47+00:00 UTC｜feed_published
-- [AI lab develops generative AI for creating Minecraft worlds at block resolution](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it) — Tom’s Hardware｜要確認｜2026-12-09T10:00:00+00:00 UTC｜feed_published

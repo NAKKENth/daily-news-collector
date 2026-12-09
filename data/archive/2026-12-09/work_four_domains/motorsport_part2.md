@@ -1,6 +1,9 @@
-# motorsport | 2026-12-09 JST | 2026-12-09T19:28:17+00:00 | 候補のみ
+# motorsport | 2026-12-09 JST | 2026-12-09T21:30:37+00:00 | 候補のみ
 ## discovery (152)
 ### F1
+C0008 George Russell News & Rumours | PlanetF1 | 12/09 11:13 discovery_index | 見出し検索・詳細JSON参照
+C0011 Haas News, Results, Standings, Schedule & History | PlanetF1 | 12/09 11:25 discovery_index | 見出し検索・詳細JSON参照
+C0068 Hadjar fastest as F1 season concludes with Abu Dhabi test | Formula 1 | 12/09 00:39 discovery_index | 見出し検索・詳細JSON参照
 C0099 Hadjar tops Abu Dhabi postseason F1 test as Ferrari hits trouble | RACER - Racing News | 12/09 01:14 discovery_index | 見出し検索・詳細JSON参照
 C0072 Hamilton responds after Musk disputes his claim children are starving in Gaza | RaceFans | 12/09 03:58 discovery_index | 見出し検索・詳細JSON参照
 C0297 Hamilton responds after Musk disputes his warning children are starving in Gaza | RaceFans | 12/09 03:58 discovery_index | 見出し検索・詳細JSON参照

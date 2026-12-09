@@ -1,8 +1,5 @@
-# handhelds / 2026-12-04 / 候補 51–64
+# handhelds / 2026-12-04 / 候補 51–61
 
-- [Save 20% on SILENT HILL: Townfall on Steam - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTFBFTkFkRHVmV3RYQWk1eUdYYWI5aURKUENXZmVWcTNjcHplUVlFekpReDFrWXZ5YWJYcTUxdlhtdF9TVTBTTzlKR1JmOXlxS09BVGlwa0k1Ymo2Y2lraXlsUXNPbnRYcVhKYndNU09UcG9Hdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T16:41:39+00:00 UTC｜discovery_index
-- [Save 30% on C.L.T. on Steam - Steam](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84b2lSbnBsQW9BaHlZTmdDemIzWWxzTjVSRzNkUFdpVWpuSXhlU1YzYXB2TTh3SVYzSlVFalRnV2doZFBDZjlHSW5jSnh0YUpsTnphY1BMTGItV2s?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:45:39+00:00 UTC｜discovery_index
-- [Save 80% on SOMA on Steam - Steam](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aU05DVVdWc3czRkZ3OE5pQnl1WTFJaU9jVU1qY0Q4a0NpY1YxZ1BqZjQtTGZwNnd2M0g4dmt3OUlZTmVMVkRWbVhOMTgxNVYzU0RyTkhDUmxnRHc?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:06:46+00:00 UTC｜discovery_index
 - [Save 85% on theHunter: Call of the Wild - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE1oQmlOYUEySXM3WUlFbHRLUWp6VC1vNW5UVHhybEoycGV5Q0dmRXZzQkVHT3lfRjN1dHpxWmNQOGxLQ0dtS0wyeFlMQWJQZEg3Q251dGRLMlhycHdwWFR3Q2hZdV9RVDVzbXBRWlllTHJBdUxrM3ROQQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-04T13:39:12+00:00 UTC｜discovery_index
 - [Seven Nights at the Equator - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwYzEzMnhESEhIejdyMHhHVlNXTUZTSFlHME1reHFFdzUwRnlMaHB4ZnlYVkRJaGc3Zkt1QV80bFc0S0wwVjFnQW1zLV9JNzZwcFRXVHk5R3djRXNqbEZ6dU5nX0NhUzNCQU8yMmlrM3NGYmNMRW55Uk1WWQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-03T18:05:16+00:00 UTC｜discovery_index
 - [Single Idol - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aQXFLMUc0NXFmT1ZXcFdhUm0wWXEybUkyYXN6bXhtcEsxQThaNEpvZ2l4QThRYUo5T1h6c0tSUTBScVllT3hkNmhiZ0hielVwSFlhUDFYcUFyekVkQU1ISUduM29oUQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-04T11:12:35+00:00 UTC｜discovery_index

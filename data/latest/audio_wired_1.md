@@ -4,9 +4,11 @@
 - [AAWから2DD+1BA搭載の有線イヤホン『Z03』が12/18登場！(セミカスタム/Universal Fitも同時登場！)](https://e-earphone.blog/?p=1563975) — e earphone｜優先｜2026-12-09T02:00:00+00:00 UTC｜feed_published
 - [Fender Audio、パーツ交換が容易なモジュラー式ワイヤレスヘッドホン「MIX」。USB-Cトランスミッターが付属](https://www.phileweb.com/news/d-av/202612/09/66573.html) — PHILE WEB｜優先｜2026-12-09T04:33:19+00:00 UTC｜article_metadata
 - [Shokz、イヤホン2台入り「耳に福くる Shokz 福袋 2027」12/16発売。イヤーカフ型「OpenDots ONE」が必ず同梱](https://www.phileweb.com/news/d-av/202612/09/66572.html) — PHILE WEB｜優先｜2026-12-09T04:13:49+00:00 UTC｜article_metadata
+- [Sony WH-1000XM4C Headphones Review](https://www.rtings.com/headphones/reviews/sony/wh-1000xm4c) — RTINGS Headphones｜優先｜2026-12-08T15:19:35+00:00 UTC｜feed_published
 - [ギターのフェンダーからワイヤレスヘッドフォン。最大100時間再生でロスレス対応](https://av.watch.impress.co.jp/docs/news/2163176.html) — AV Watch Audio｜優先｜2026-12-09T06:00:00+00:00 UTC｜article_metadata
 - [＜ポタフェス事前情報＞final、ASMRイヤホン最新作「ZE3000 ASMR for TINGLE」やゲーミング機「VR3000 PRO for Gaming」を出展](https://www.phileweb.com/news/d-av/202612/09/66578.html) — PHILE WEB｜優先｜2026-12-09T09:26:08+00:00 UTC｜article_metadata
 - [AAW、日本限定の3ドライバ搭載有線イヤフォン「Z03」。カスタム/セミカスタム/ユニバーサルの3タイプ](https://av.watch.impress.co.jp/docs/news/2162914.html) — AV Watch Audio｜要確認｜2026-12-09T02:00:00+00:00 UTC｜article_metadata
+- [AirPodsはユーザーの「好みの音」にどう応えたのか？ カスタムEQの設計をアップル開発陣に聞く](http://www.phileweb.com/interview/article/202612/10/1152.html) — PHILE WEB｜要確認｜2026-12-09T07:46:38+00:00 UTC｜feed_published
 - [Bowers &amp; Wilkins、60周年記念SACD『The Reference』本日発売。アナログ盤の制作も決定](https://www.phileweb.com/news/audio/202612/09/28509.html) — PHILE WEB｜要確認｜2026-12-09T06:33:28+00:00 UTC｜article_metadata
 - [EFFECT AUDIOからSignature Seriesのサウンド設計をひとつのケーブルに集約した、特別なクリスマスエディション『ACED Christmas 2026』が12/12より登場！](https://e-earphone.blog/?p=1563996) — e earphone｜要確認｜2026-12-09T02:00:00+00:00 UTC｜feed_published
 - [EvoAria、CDプレーヤー機能搭載DACアンプ「Evo Era」](https://av.watch.impress.co.jp/docs/news/2162990.html) — AV Watch Audio｜要確認｜2026-12-09T03:00:00+00:00 UTC｜article_metadata
@@ -17,6 +19,7 @@
 - [【12月18日(金)発売】EvoAriaから、ハイブリッド真空管アンプ回路採用のオールインワンDACアンプが登場！](https://e-earphone.blog/?p=1564028) — e earphone｜要確認｜2026-12-09T03:00:00+00:00 UTC｜feed_published
 - [【moraアニソンランキング】『ポケモン』30周年を祝うOfficial髭男dism「エバーグリーン」が1位！](http://www.phileweb.com/news/d-av/202612/09/66574.html) — PHILE WEB｜要確認｜2026-12-09T02:59:22+00:00 UTC｜feed_published
 - [【先着100名限定】『季刊・オーディオアクセサリー 203号』付録CDの「HST-BASIC処理盤」がPHILE WEB.shopに入荷！](https://www.phileweb.com/news/audio/202612/09/28508.html) — PHILE WEB｜要確認｜2026-12-09T06:22:29+00:00 UTC｜article_metadata
+- [エソテリックの最高峰SACDプレーヤー「Grandioso K1XE」レビュー。録音空間の空気感まで描き出す](http://www.phileweb.com/review/article/202612/10/6771.html) — PHILE WEB｜要確認｜2026-12-09T10:49:33+00:00 UTC｜feed_published
 - [ソニー、4K業務用“ブラビア”初の115V型モデル「FW-115XZ40P」](http://www.phileweb.com/news/d-av/202612/09/66575.html) — PHILE WEB｜要確認｜2026-12-09T07:01:30+00:00 UTC｜feed_published
 - [ティアック、上位機の技術投入で高音質化図ったターンテーブル「TN-4DX」「TN-3BX」](https://www.phileweb.com/news/audio/202612/09/28507.html) — PHILE WEB｜要確認｜2026-12-09T06:00:00+00:00 UTC｜article_metadata
 - [モジュール交換式DAP、LUXURY&#038;PRECISION「E7 4497 PREMIUM」レビュー。4種のDACを比較試聴](https://headphone.phileweb.com/2026/12/09/luxuryprecision_e7-4497-premium) — PHILE WEB｜要確認｜2026-12-08T22:00:13+00:00 UTC｜article_metadata
@@ -47,6 +50,3 @@
 - [D&A Omega T PRO Portable CD Player](https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 5d06dd41355a
 - [HiBy FC6 II](https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [HiBy FC6 II](https://shop.musicteck.com/products/hiby-fc6-ii) — MusicTeck｜要確認｜日時不明 UTC｜unknown
-- [Meze Audio EMPYREAN II MARMURA EDITION](https://shop.musicteck.com/collections/new-arrivals/products/meze-audio-empyrean-ii-marmura-edition) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 608488c488d4
-- [Meze Audio EMPYREAN II MARMURA EDITION](https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 608488c488d4
-- [Noble KRONOS](https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos) — MusicTeck｜要確認｜日時不明 UTC｜unknown

@@ -1,11 +1,10 @@
-# tws / 2026-12-09 / 候補 1–33
+# tws / 2026-12-09 / 候補 1–32
 
 - [Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2](https://9to5mac.com/2026/12/08/mophie-charging-stand-fixes-my-biggest-frustration-airpods-max-2) — 9to5Mac AirPods｜優先｜2026-12-08T19:00:00+00:00 UTC｜feed_published
 - [Nothing announces its Ear note AI note-taking earbuds for $199 - Android Authority](https://news.google.com/rss/articles/CBMic0FVX3lxTFA0bkVZWFl3SWhDUDBxT25fNWxpRWdGUVNQZGs5SF9OdDd0RllrVEhUNzkxNzc1Z3ozWWFIRmNPQnB6MGdveU43WUJsTDZDTy1haEdsaVhJVGRBNmwtbHhWcUEtMlJpa1FySmdlc2F0QlNubWM?oc=5) — Android Authority TWS｜優先｜2026-12-08T17:33:00+00:00 UTC｜discovery_index
 - [Nikon COOLPIX P1100 Camera Review](https://www.rtings.com/camera/reviews/nikon/coolpix-p1100) — RTINGS Headphones｜要確認｜2026-12-08T15:36:27+00:00 UTC｜feed_published
 - [Nothing's Ear (note) earbuds turn conversations into notes and tasks](https://www.gsmarena.com/nothing_launches_ear_note_recording_earbuds_with_the_essential_ai_app-news-75820.php) — GSMArena｜要確認｜2026-12-09T06:45:02+00:00 UTC｜feed_published
 - [Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity) — TechCrunch｜要確認｜2026-12-08T16:00:00+00:00 UTC｜feed_published
-- [Sony WH-1000XM4C Review](https://www.rtings.com/headphones/reviews/sony/wh-1000xm4c) — RTINGS Headphones｜要確認｜2026-12-08T15:19:35+00:00 UTC｜feed_published
 - [SoundPEATS Air 6 Pro hit a record low with $58 off](https://www.soundguys.com/soundpeats-air-6-pro-amazon-deal-167352) — SoundGuys｜要確認｜2026-12-08T19:10:31+00:00 UTC｜feed_published
 - [XGIMI HORIZON 30 Ultra Max Projector Review](https://www.rtings.com/projector/reviews/xgimi/horizon-30-ultra-max) — RTINGS Headphones｜要確認｜2026-12-08T19:43:51+00:00 UTC｜feed_published
 - [Adamya Sharma - Android Authority](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DWHFmdmZFWTRHTDcycTJWcHNWZ2hQTTA2WHZKa2VHanJ3RWtuM0hDcTQ2Tl9KZ1cwWEF0TGZmR3h3TThZaW1URFE5Tk9tcnROTWt0azhJSTdBaVJkN1ZqMFpoSQ?oc=5) — Android Authority TWS｜要確認｜2026-12-09T08:37:43+00:00 UTC｜discovery_index

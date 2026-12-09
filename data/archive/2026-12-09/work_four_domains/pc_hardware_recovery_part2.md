@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-09 JST | 2026-12-09T19:28:17+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-09 JST | 2026-12-09T21:30:37+00:00 | 候補のみ
 ## discovery (496)
 ### pc_technology
 R0328 FE GLOBAL PLN PRE MOR, SR Engineer | Micron | 12/04 12:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04

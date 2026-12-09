@@ -1,5 +1,6 @@
-# wired / 2026-12-08 / 候補 51–73
+# wired / 2026-12-08 / 候補 51–74
 
+- [Headphone suggestion - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OZkV6UUJhREJuckdhTFAwbTl2OU9DMF90UmttZEtsWEhIZFh5am0wdHJEV1Y4T3NTU0JvbTFPay13YmNmZV9GS1VXaVFQSmNyUDlxamEya2VZYXQ1ZVRXUDRSNWFsN2FOVmdYNg?oc=5) — Head-Fi｜要確認｜2026-12-07T18:27:18+00:00 UTC｜discovery_index
 - [Headphones volume is too loud | QuietComfort® 20i Acoustic Noise Cancelling® headphones - Bose](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFVkS2xpY0pydFhsNzRFMGExckVtRXlIVDV3eGh5ajgxZ1hNQmNUQUFyeG5nSTY2QkRPdHBPS1pRQmlIOTVIZjFKTTd3YmdDTG5hXzhqemFZb2pERFY2eWJfZ3ZnTE5fRF9zVnhFQ2h1ZlQ3Y2c3MlUyWkVrS1BtLUZvV1ZPaW9lSHdyTmxwYmJmUDJNNTJHT2taR3RyVmtwSk9N?oc=5) — Bose｜要確認｜2026-12-08T11:37:31+00:00 UTC｜discovery_index
 - [Hello - Head-Fi.org](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DajBJTzZPeElEQXJHX3pPdjJtQTQ3Z3dPVG85RmFid2JnWTRVZHZXNzJWaVNydDhqXzFkRlZHMW1SZzVLZVc0WmdZR253V2Z5bGd4Um96eHd6UklrcHlEQUhfc3RrWmxoWVE?oc=5) — Head-Fi｜要確認｜2026-12-08T08:11:19+00:00 UTC｜discovery_index
 - [Help me use with BT headphones with D50/A50III stack - Head-Fi.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcm5uWlBFS0tpUkZOZW54UFhiaERZbFppUUgxMVQwc1RDdEtKVUZqTWFCc3dBcEpjOGlqczRILWhkZ0k3dmdZNS05MHQ4Z01GWjkzblk4V0NkRzg2dlZGTXk0amkxbUZvWXVrNEhjaHFGd1hYaFRxclpaWko5Z3ZjZTFTVzZqd0hHeDhBLVQ5QUEzSW1GQ1Z5YjZIQmROM28wak9jbVB0QUs?oc=5) — Head-Fi｜要確認｜2026-12-07T18:33:49+00:00 UTC｜discovery_index

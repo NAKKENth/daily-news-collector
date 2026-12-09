@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-09 JST
-生成: 2026-12-09T19:28:17+00:00
+生成: 2026-12-09T21:30:37+00:00
 候補 321行 / 見出しグループ 316 / 同一見出し整理 5行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-web:partial, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial, motorsport-f1technical:failed, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-gpblog:ok cap, motorsport-indycar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:ok cap, motorsport-sky-sports-f1:partial
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:partial, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
 
 ## priority (59)
 ### F1
@@ -26,13 +26,13 @@ C0051 George Russell leads tributes as major F1 2027 broadcast change confirmed 
 C0213 Hamilton says Ferrari would have won with a rival engine: what the 2026 numbers say | GPblog | 12/09 22:15 article_metadata | https://www.gpblog.com/en/analysis/hamilton-says-ferrari-would-have-won-with-a-rival-engine-what-the-2026-numbers-say
 C0224 Hamilton told to focus on his own role: 'Everyone has to do their own job' | GPblog | 12/09 05:15 article_metadata | https://www.gpblog.com/en/news/hamilton-told-to-focus-on-his-own-role-everyone-has-to-do-their-own-job
 C0177 Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly | Autosport F1 | 12/09 19:06 feed_published | https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721
-C0220 Helmut Marko takes dig at Hamilton after the champion's 'old guy' claim | GPblog | 12/09 15:00 feed_published | https://www.gpblog.com/en/news/marko-hits-back-at-hamilton-after-old-guy-claim-in-abu-dhabi
+C0220 Helmut Marko takes dig at Hamilton after the champion's 'old guy' claim | GPblog | 12/09 15:00 article_metadata | https://www.gpblog.com/en/news/marko-hits-back-at-hamilton-after-old-guy-claim-in-abu-dhabi
 C0018 Lewis Hamilton vows to "keep speaking up" after Elon Musk's "hypocrite" jibe | Motorsport EN F1 | 12/09 01:54 feed_published | https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614
 C0184 Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly | Motorsport EN F1 | 12/09 18:55 feed_published | https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625
 C0017 Liam Lawson to drive in 2027 Race of Champions | Motorsport EN F1 | 12/09 03:06 feed_published | https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628
 C0054 Mark Webber sends message after major F1 broadcast announcement | PlanetF1 | 12/09 13:31 discovery_index | 見出し検索
 C0049 Martin Brundle delivers verdict on Lando Norris’ controversial Abu Dhabi penalty | PlanetF1 | 12/09 11:11 discovery_index | 見出し検索
-C0037 Max Verstappen dedicates emotional post to 'friend for life' GP Lambiase | GPblog | 12/09 03:00 feed_published | https://www.gpblog.com/en/news/verstappen-shares-emotional-post-dedicated-to-friend-for-life-gp-lambiase
+C0037 Max Verstappen dedicates emotional post to 'friend for life' GP Lambiase | GPblog | 12/09 03:00 article_metadata | https://www.gpblog.com/en/news/verstappen-shares-emotional-post-dedicated-to-friend-for-life-gp-lambiase
 C0007 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 12/09 02:24 discovery_index | 見出し検索
 C0020 Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase | Motorsport EN F1 | 12/09 00:53 feed_published | https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462
 C0062 McLaren launches bid to overturn F1 Abu Dhabi GP result | Autosport F1 | 12/09 05:18 feed_published | https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654
@@ -43,7 +43,7 @@ C0090 McLaren submit right of review over Lando Norris penalty that lost third i
 C0050 New Liam Lawson announcement ahead of F1 2027 season | PlanetF1 | 12/09 02:06 discovery_index | 見出し検索
 C0257 New motor-racing series launches as Anthony Hamilton threat dismissed | RacingNews365 | 12/09 23:45 article_metadata | https://racingnews365.com/new-motor-racing-series-launches-as-anthony-hamilton-threat-dismissed
 C0276 Official race start times for 2027 F1 season confirmed | Formula 1 | 12/09 20:11 discovery_index | 見出し検索
-C0043 Pirelli suffer latest blow with upcoming major F1 staff exit | RacingNews365 | 12/09 01:15 feed_published | https://racingnews365.com/pirelli-suffer-latest-blow-with-upcoming-major-f1-staff-exit
+C0043 Pirelli suffer latest blow with upcoming major F1 staff exit | RacingNews365 | 12/09 01:15 article_metadata | https://racingnews365.com/pirelli-suffer-latest-blow-with-upcoming-major-f1-staff-exit
 C0299 Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar | RaceFans | 12/09 20:46 discovery_index | 見出し検索
 C0274 ‘I didn’t like that it was dragged out’ – Lawson questioned whether ‘they were waiting for me to fail’ amid contract delay | Formula 1 | 12/09 22:38 discovery_index | 見出し検索
 C0241 全チームが集結！ F1、2027年シーズンの合同ローンチイベント『F1 The Show』をミラノで開催 | Motorsport JP | 12/09 10:11 feed_published | https://jp.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881665
@@ -75,7 +75,7 @@ C0147 移籍の岩佐歩夢とは「F1の話はまだ何もしていない」と
 
 ## direct (104)
 ### F1
-C0063 3° posto nel mondiale Costruttori, non è finita. McLaren chiede il diritto di revisione per la penalità di Norris | AutoRacer | 12/09 05:23 feed_published | https://autoracer.it/3-posto-mondiale-costruttori-non-e-finita-mclaren-diritto-di-revisione-penalita-norris
+C0063 3° posto nel mondiale Costruttori, non è finita. McLaren chiede il diritto di revisione per la penalità di Norris | AutoRacer | 12/09 05:23 article_metadata | https://autoracer.it/3-posto-mondiale-costruttori-non-e-finita-mclaren-diritto-di-revisione-penalita-norris
 C0254 5 vittorie negli ultimi 8 GP, ma Verstappen non si sente favorito per il 2027: “Questa macchina è nata malata” | FormulaPassion | 12/09 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/5-vittorie-negli-ultimi-8-gp-ma-verstappen-non-si-sente-favorito-per-il-2027-questa-macchina-e-nata-malata
 C0182 All F1 2027 race start times in full | Motorsport EN F1 | 12/09 21:22 feed_published | https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745
 C0219 Alonso looks back to 2001 to explain just how bad Aston Martin's 2026 was | GPblog | 12/09 16:15 feed_published | https://www.gpblog.com/en/news/alonso-makes-telling-minardi-comparison-after-nightmare-aston-martin-season
@@ -117,17 +117,17 @@ C0253 McLaren-Red Bull, la sfida per il terzo posto prosegue davanti alla FIA: c
 C0250 Melandri: “Rossi-Marquez? Il 2015 sarebbe in prescrizione ovunque. Vedo una persona che soffre. Chi gli è vicino gli dia una mano” | FormulaPassion | 12/09 19:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/melandri-rossi-marquez-il-2015-sarebbe-in-prescrizione-ovunque-vedo-una-persona-che-soffre-chi-gli-e-vicino-gli-dia-una-mano
 C0267 Mercedes to make 2027 F1 car correction after taking 'wrong fork in the road' | RacingNews365 | 12/09 18:10 feed_published | https://racingnews365.com/mercedes-to-make-2027-f1-car-correction-after-taking-wrong-fork-in-the-road
 C0039 Mercedes waves goodbye to the W17: 'I'm already excited about what's next' | GPblog | 12/09 00:45 feed_published | https://www.gpblog.com/en/news/mercedes-says-goodbye-to-dominant-w17-ill-always-have-the-memories-of-it
-C0178 Mercedes, Bradley Lord sul 2027: «Il titolo vinto non ti dà alcun vantaggio, capire le nuove regole si» | AutoRacer | 12/09 22:08 feed_published | https://autoracer.it/mercedes-bradley-lord-2027-capire-nuove-regole-risposta-mclaren
+C0178 Mercedes, Bradley Lord sul 2027: «Il titolo vinto non ti dà alcun vantaggio, capire le nuove regole si» | AutoRacer | 12/09 22:08 article_metadata | https://autoracer.it/mercedes-bradley-lord-2027-capire-nuove-regole-risposta-mclaren
 C0245 Mercedes-AMG C 53 4MATIC, potenza tutta elettrica | FormulaPassion | 12/09 23:45 feed_published | https://www.formulapassion.it/auto/auto-elettriche/mercedes-amg-berlina-elettrica-potenza-autonomia
 C0244 Nuova Mini Paul Smith, l’ottimismo sale a bordo | FormulaPassion | 12/09 23:47 feed_published | https://www.formulapassion.it/auto/auto-news/nuova-mini-paul-smith-lottimismo-sale-a-bordo
-C0179 Paradosso Ferrari: perché é seconda ma sembra la sconfitta del 2026? | AutoRacer | 12/09 18:05 feed_published | https://autoracer.it/f1-perche-ferrari-seconda-ma-sembra-sconfitta-2026
+C0179 Paradosso Ferrari: perché é seconda ma sembra la sconfitta del 2026? | AutoRacer | 12/09 18:05 article_metadata | https://autoracer.it/f1-perche-ferrari-seconda-ma-sembra-sconfitta-2026
 C0034 Perez ottimista per il 2027: “Arriveranno persone di grande valore, speriamo di progredire” | FormulaPassion | 12/09 00:00 feed_published | https://www.formulapassion.it/f1/f1-news/perez-ottimista-per-2027-arriveranno-persone-grande-valore-speriamo-di-progredire
 C0256 Pernat: “Dal 2015 Rossi è cambiato. Per lui è una guerra, o sei con Valentino o sei contro” | FormulaPassion | 12/09 16:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/pernat-dal-2015-rossi-e-cambiato-per-lui-e-una-guerra-o-sei-con-valentino-o-sei-contro
 C0246 Petrucci torna in MotoAmerica: accordo con la Yamaha | FormulaPassion | 12/09 23:38 feed_published | https://www.formulapassion.it/superbike/superbike-news/petrucci-torna-in-motoamerica-accordo-con-la-yamaha
 C0221 Piastri wraps up 2026 testing and now heads off for a winter rest | GPblog | 12/09 11:30 feed_published | https://www.gpblog.com/en/news/piastri-wraps-up-2026-testing-and-now-heads-off-for-a-winter-rest
 C0251 Renault Megane E-Tech Electric, efficace e silenziosa | FormulaPassion | 12/09 18:54 feed_published | https://www.formulapassion.it/auto/prove-strada/renault-megane-etech-electric-consumi-autonomia-prezzi
 C0248 Rossi-Marquez, dice la sua pure Vasco: “Ingiustificabile correre per far perdere un altro”. E spunta il like di Bezzecchi | FormulaPassion | 12/09 20:07 feed_published | https://www.formulapassion.it/motogp/motogp-news/rossi-marquez-dice-la-sua-pure-vasco-ingiustificabile-correre-per-far-perdere-un-altro-e-spunta-il-like-di-bezzecchi
-C0013 Test Pirelli Abu Dhabi: 14.570 chilometri percorsi, Hadjar il più veloce con le gomme 2027 | AutoRacer | 12/09 01:29 feed_published | https://autoracer.it/test-pirelli-abu-dhabi-chilometri-percorsi-hadjar-il-piu-veloce-con-le-gomme-2027
+C0013 Test Pirelli Abu Dhabi: 14.570 chilometri percorsi, Hadjar il più veloce con le gomme 2027 | AutoRacer | 12/09 01:29 article_metadata | https://autoracer.it/test-pirelli-abu-dhabi-chilometri-percorsi-hadjar-il-piu-veloce-con-le-gomme-2027
 C0197 The great irony in Verstappen's F1 2026 hatred | The Race | 12/09 17:36 feed_published | https://www.the-race.com/formula-1/max-verstappen-f1-2026-mastery-irony-hate-red-bull
 C0102 Triarsi Confirms Dual Class Ferrari Effort for Daytona | Sportscar365 | 12/09 06:17 feed_published | https://sportscar365.com/imsa/iwsc/triarsi-confirms-two-car-ferrari-296-gt3-evo-daytona-effort
 C0249 Ultima chiamata per Maserati. Ma senza perdere l’identità | FormulaPassion | 12/09 19:45 feed_published | https://www.formulapassion.it/auto/auto-news/maserati-futuro-strategia-rilancio-gamma-vendite

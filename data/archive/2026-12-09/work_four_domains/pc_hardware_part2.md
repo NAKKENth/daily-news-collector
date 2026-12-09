@@ -1,4 +1,11 @@
-# pc_hardware | 2026-12-09 JST | 2026-12-09T19:28:17+00:00 | 候補のみ
+# pc_hardware | 2026-12-09 JST | 2026-12-09T21:30:37+00:00 | 候補のみ
+## direct (134)
+### pc_technology
+C0148 懐かしのレトロPC「PC-286VF」の紹介記事が注目を集める AKIBA PC Hotline! 先週のアクセスランキング 26年11月30日～26年12月7日 | AKIBA PC Hotline | 12/09 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/rank/access/2163017.html
+C0153 最大18台のHDDを搭載できるFSPのPCケース「U660」がTSUKUMOで展示スタート | AKIBA PC Hotline | 12/09 11:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161615.html
+C0125 自己改善型AIエージェント「Hermes Agent」がUI刷新、Web版も登場 | PC Watch | 12/09 17:26 feed_published | https://pc.watch.impress.co.jp/docs/news/2163331.html
+C0154 電力表示も可能になった物理的に過充電を防ぐアクセサリー「MANTAN DETACHABLE PRO」がエアリアから | AKIBA PC Hotline | 12/09 10:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162986.html
+
 ## discovery (98)
 ### semiconductors
 C0182 [News] Rapidus Teams Up with NVIDIA to Accelerate Chip Production, Eyes Autonomous Fabs with Digital Twins | TrendForce | 12/09 17:10 discovery_index | 見出し検索・詳細JSON参照

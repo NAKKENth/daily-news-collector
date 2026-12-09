@@ -1,4 +1,4 @@
-# ai_recovery | 2026-12-09 JST | 2026-12-09T19:28:17+00:00 | 候補のみ
+# ai_recovery | 2026-12-09 JST | 2026-12-09T21:30:37+00:00 | 候補のみ
 ## discovery (153)
 ### services
 R0076 GLM-5.4 vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/07 15:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07

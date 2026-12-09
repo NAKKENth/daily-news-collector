@@ -162,6 +162,32 @@
       ]
     },
     {
+      "id": "6caed0618a238686e4695c4e",
+      "topic": "portable_dac",
+      "title": "dac - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maUp0ZUpMd3FySWN3ZXhtWmdnbV91NWVGODZ3eWM1Q2JVTUNxcHhGUmdmZ3oxY2FsRjhkN1pvR2Q2ZjR3Um52bTdMTnNfY0dpZ3p0MWgtM0lsTEl0ZXlZT0gyUHlBQmhCaGxnTg?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "dac Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T02:12:30+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maUp0ZUpMd3FySWN3ZXhtWmdnbV91NWVGODZ3eWM1Q2JVTUNxcHhGUmdmZ3oxY2FsRjhkN1pvR2Q2ZjR3Um52bTdMTnNfY0dpZ3p0MWgtM0lsTEl0ZXlZT0gyUHlBQmhCaGxnTg?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:12:30+00:00",
+          "title": "dac - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
       "id": "f301e16cc2ba9c809eb075ca",
       "topic": "wired",
       "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio",
@@ -285,8 +311,8 @@
     },
     {
       "id": "8d02964436354f28fdb6b6e3",
-      "topic": "tws",
-      "title": "Sony WH-1000XM4C Review",
+      "topic": "wired",
+      "title": "Sony WH-1000XM4C Headphones Review",
       "url": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm4c",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -296,8 +322,8 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm4c",
@@ -305,7 +331,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T15:19:35+00:00",
-          "title": "Sony WH-1000XM4C Review"
+          "title": "Sony WH-1000XM4C Headphones Review"
         },
         {
           "url": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm4c",
@@ -2194,6 +2220,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T13:42:00+00:00",
           "title": "Top PS3 emulator ARMSX3 now supports this game-changing driver for non-Snapdragon devices - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "3a9ab27100639e9c9ad403a2",
+      "topic": "wired",
+      "title": "エソテリックの最高峰SACDプレーヤー「Grandioso K1XE」レビュー。録音空間の空気感まで描き出す",
+      "url": "http://www.phileweb.com/review/article/202612/10/6771.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ESOTERIC（エソテリック）の最上級シリーズ、Grandioso（グランディオーソ）。このシリーズに、SACD/CDプレーヤーのフラグシップモデル「Grandioso K1XE」が新たに加わった。その完成度の高さが高く評価され、オーディオ銘機賞2027の「金賞」に選出された。",
+      "published_utc": "2026-12-09T10:49:33+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/10/6771.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-09T10:49:33+00:00",
+          "title": "エソテリックの最高峰SACDプレーヤー「Grandioso K1XE」レビュー。録音空間の空気感まで描き出す"
+        }
+      ]
+    },
+    {
+      "id": "1f99794fb4098a06b0facbc2",
+      "topic": "wired",
+      "title": "AirPodsはユーザーの「好みの音」にどう応えたのか？ カスタムEQの設計をアップル開発陣に聞く",
+      "url": "http://www.phileweb.com/interview/article/202612/10/1152.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "AirPodsのプロダクトマーケティングを担当するAshish Raj Kumarと、オーディオエンジニアのAndy Greenwoodに、評論家・山本 敦がインタビュー。",
+      "published_utc": "2026-12-09T07:46:38+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/interview/article/202612/10/1152.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-09T07:46:38+00:00",
+          "title": "AirPodsはユーザーの「好みの音」にどう応えたのか？ カスタムEQの設計をアップル開発陣に聞く"
+        }
+      ]
+    },
+    {
+      "id": "ab7aa24e61043fd0f60d32b6",
+      "topic": "portable_dac",
+      "title": "NathanB - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pa3JRV1k0V3k0eXktbjFQU0RhRGhFRkVwUDRQV0VKRldMenZ5Vlc2Y0pOMFpIX096ZTYyNHc4ajd6WnR0Y0pTal9jX2MwRzh1TVo2LVVCVVdSbXdHVW9YbTVIX3JtUWJNbDRBZUtnTnQ3OTFsUTktaHdqU1hiWDA?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "NathanB Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T08:17:23+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pa3JRV1k0V3k0eXktbjFQU0RhRGhFRkVwUDRQV0VKRldMenZ5Vlc2Y0pOMFpIX096ZTYyNHc4ajd6WnR0Y0pTal9jX2MwRzh1TVo2LVVCVVdSbXdHVW9YbTVIX3JtUWJNbDRBZUtnTnQ3OTFsUTktaHdqU1hiWDA?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:17:23+00:00",
+          "title": "NathanB - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "2fe313369e665078c39af74c",
+      "topic": "portable_dac",
+      "title": "Sennheiser HD660s2 Bass extension question - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1Qzc1dUc2ZmeVZLUFZKbGtBbkFPT3kxcEpCMFlrcHpXb2lIVnJ4eW41LURoQTdDb2FTY2UyZnd1MjI0Nm9HSnNSX2IteVV4OGdmTXNTMldfMjNkSlE4b2Nmcnd6WWNuQUZWaU5nTUFCSUY5OV9uSDJPbUVWOHM4ZXBEOGhfSk9FbjdLZm9RWHFHc3A3UVIxWTNsWDdmSHlSTHpUU1gwYXJZT25j?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Sennheiser HD660s2 Bass extension question Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T10:41:10+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1Qzc1dUc2ZmeVZLUFZKbGtBbkFPT3kxcEpCMFlrcHpXb2lIVnJ4eW41LURoQTdDb2FTY2UyZnd1MjI0Nm9HSnNSX2IteVV4OGdmTXNTMldfMjNkSlE4b2Nmcnd6WWNuQUZWaU5nTUFCSUY5OV9uSDJPbUVWOHM4ZXBEOGhfSk9FbjdLZm9RWHFHc3A3UVIxWTNsWDdmSHlSTHpUU1gwYXJZT25j?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:41:10+00:00",
+          "title": "Sennheiser HD660s2 Bass extension question - Audio Science Review (ASR) Forum"
         }
       ]
     }

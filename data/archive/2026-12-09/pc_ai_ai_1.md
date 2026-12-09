@@ -1,11 +1,11 @@
 # ai / 2026-12-09 / 候補 1–50
 
 - [CCに入れるだけで作業依頼！ChatGPT「dotmail」登場](https://pc.watch.impress.co.jp/docs/news/2163251.html) — PC Watch｜優先｜2026-12-09T06:22:16+00:00 UTC｜article_metadata
-- [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch) — The Verge｜優先｜2026-12-08T18:00:00+00:00 UTC｜feed_published
+- [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch) — The Verge｜優先｜2026-12-08T18:00:00+00:00 UTC｜article_metadata
 - [Claude Fable 5.2が5時間未満で準惑星候補を発見、公開データを再解析](https://pc.watch.impress.co.jp/docs/news/2163289.html) — PC Watch｜優先｜2026-12-09T07:20:08+00:00 UTC｜article_metadata
 - [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work) — TechCrunch｜優先｜2026-12-09T14:30:00+00:00 UTC｜article_metadata
-- [Google rolling out Nano Banana 3 with precise control, new Gemini app image editor](https://9to5google.com/2026/12/08/nano-banana-3-launch) — 9to5Google｜優先｜2026-12-08T17:03:15+00:00 UTC｜feed_published
-- [Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851) — ITmedia Mobile｜優先｜2026-12-08T23:45:00+00:00 UTC｜feed_published
+- [Google rolling out Nano Banana 3 with precise control, new Gemini app image editor](https://9to5google.com/2026/12/08/nano-banana-3-launch) — 9to5Google｜優先｜2026-12-08T17:00:00+00:00 UTC｜feed_published
+- [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851) — ITmedia Mobile｜優先｜2026-12-08T23:45:00+00:00 UTC｜article_metadata
 - [Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応](https://pc.watch.impress.co.jp/docs/news/2163089.html) — PC Watch｜優先｜2026-12-09T02:18:18+00:00 UTC｜article_metadata
 - [New York Times sues SpaceX to stop Grok from stealing news in real time](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories) — Ars Technica｜優先｜2026-12-08T19:22:29+00:00 UTC｜article_metadata
 - [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives) — TechCrunch｜優先｜2026-12-08T16:00:00+00:00 UTC｜article_metadata
@@ -42,7 +42,7 @@
 - [Apple TV lands 32 Emmy nominations for its kids and family programming](https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming) — 9to5Mac｜要確認｜2026-12-09T00:28:49+00:00 UTC｜feed_published
 - [Apple TV unveils new crime thriller series from creator of Hijack, Lupin](https://9to5mac.com/2026/12/09/apple-tv-unveils-new-crime-thriller-series-from-creator-of-hijack-lupin) — 9to5Mac｜要確認｜2026-12-09T14:26:55+00:00 UTC｜feed_published
 - [Apple TV’s award-winning medical drama is coming back soon](https://9to5mac.com/2026/12/08/apple-tvs-award-winning-medical-drama-is-coming-back-soon) — 9to5Mac｜要確認｜2026-12-08T15:24:17+00:00 UTC｜feed_published
-- [Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more \[U: Fixed\]](https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more) — 9to5Mac｜要確認｜2026-12-09T01:11:52+00:00 UTC｜feed_published
+- [Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more \[U: Fixed\]](https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more) — 9to5Mac｜要確認｜2026-12-09T01:11:52+00:00 UTC｜article_metadata
 - [Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more](https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more) — 9to5Mac｜要確認｜2026-12-08T15:44:25+00:00 UTC｜feed_published
 - [Apple says EU stretched antitrust law ‘beyond breaking point’ in $2B Spotify case](https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case) — 9to5Mac｜要確認｜2026-12-09T13:03:51+00:00 UTC｜feed_published
 - [Apple’s experimental AI model lets users interact with video as it is generated](https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated) — 9to5Mac｜要確認｜2026-12-08T23:39:04+00:00 UTC｜feed_published
