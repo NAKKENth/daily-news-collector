@@ -1,4 +1,4 @@
-# ai_recovery | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
+# ai_recovery | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
 ## discovery (160)
 ### services
 R0067 MiniMax-M4 vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/06 21:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06

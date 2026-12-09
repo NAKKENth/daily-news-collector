@@ -1,6 +1,8 @@
-# pc_ai | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
+# pc_ai | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
 ## discovery (191)
 ### pc
+C0453 Staff Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/08 07:47 discovery_index | 見出し検索
+C0042 Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed | Reuters | 12/08 07:13 discovery_index | 見出し検索
 C0120 Streaming Signal Contract for the MoE Grouped GEMMs | NVIDIA Docs | 12/08 02:58 discovery_index | 見出し検索
 C0386 Tag:"ai innovation" | Microsoft Community Hub | 12/08 19:21 discovery_index | 見出し検索
 C0378 Tag:"clinical personalization" | Microsoft Community Hub | 12/08 19:21 discovery_index | 見出し検索

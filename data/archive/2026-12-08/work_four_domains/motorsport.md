@@ -1,9 +1,9 @@
 # motorsport | 2026-12-08 JST | 対象日と日時不明
-生成 2026-12-09T08:08:31+00:00 / 候補 395件
+生成 2026-12-09T13:58:55+00:00 / 候補 396件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:partial, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial, motorsport-f1technical:partial, motorsport-fia:deferred, motorsport-fia-wec:partial, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
 
 ## priority (59)
 ### F1
@@ -49,7 +49,7 @@ C0226 グランプリPPのハジャーが最速、岩佐歩夢も4番手とレ�
 C0235 マクラーレンとレッドブル、ランビアーゼの移籍時期について合意。ブラウンCEO「公表はまだ早い。代表がメキーズになってから、レッドブルとの関係は良好だ」 | Motorsport JP | 12/08 12:00 feed_published | https://jp.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880961
 C0230 坪井翔のFIA F2参戦が決定。所属チームはプレマ……トヨタとハースF1が強力サポート「初日から全力で！」 | Motorsport JP | 12/08 18:34 feed_published | https://jp.motorsport.com/fia-f2/news/f2-2027-tsuboi-sho-join-to-prema/10881441
 ### WEC
-C0242 New Look 35-Car Field For 2027 FIA World Endurance Championship | DailySportscar | 12/08 19:03 feed_published | https://www.dailysportscar.com/2026/12/08/new-look-35-car-field-for-2027-fia-world-endurance-championship.html
+C0242 New Look 35-Car Field For 2027 FIA World Endurance Championship | DailySportscar | 12/08 19:03 article_metadata | https://www.dailysportscar.com/2026/12/08/new-look-35-car-field-for-2027-fia-world-endurance-championship.html
 C0192 WEC Announces 35-Strong Entry List for 2027 | Sportscar365 | 12/08 19:18 feed_published | https://sportscar365.com/lemans/wec/series-reveals-35-strong-entry-list-for-2027
 C0206 WEC announces entry list for 2027 as Ford and McLaren join Hypercar | Autosport all | 12/08 19:30 feed_published | https://www.autosport.com/wec/news/wec-announces-entry-list-for-2027/10881467
 ### Super Formula
@@ -76,14 +76,14 @@ C0287 坪井翔、F1直下のFIA F2参戦決定。12月9〜10日にはプレマ�
 ### F1
 C0247 'Hamilton has got to be the most insufferable hypocrite going in the celebrity market' | GPblog | 12/08 21:00 feed_published | https://www.gpblog.com/en/news/hamilton-has-got-to-be-the-most-insufferable-hypocrite-going-in-the-celebrity-market
 C0080 Abu Dhabi 2026, l’altro podio | FormulaPassion | 12/08 01:10 feed_published | https://www.formulapassion.it/f1/f1-news/pagelle-abu-dhabi-altro-podio-promossi-bocciati-mclaren-verstappen-ferrari-stroll-antonelli
-C0252 After Krack’s departure, Aston Martin needs one crucial element | GPblog | 12/08 17:30 feed_published | https://www.gpblog.com/en/analysis/after-kracks-departure-aston-martin-needs-one-crucial-element
+C0252 After Krack’s departure, Aston Martin needs one crucial element | GPblog | 12/08 17:30 article_metadata | https://www.gpblog.com/en/analysis/after-kracks-departure-aston-martin-needs-one-crucial-element
 C0222 Alesi: “La Ferrari è riuscita a dividere i tifosi, chi sta al vertice deve porsi qualche domanda e dare risposte adeguate” | FormulaPassion | 12/08 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/ferrari-alesi-inviperito-tifosi-divisi-hamilton-leclerc-vertici-agiscano-domande-risposte
-C0211 Alonso e il 2026 da incubo: “Una stagione estremamente impegnativa” | FormulaPassion | 12/08 22:00 feed_published | https://www.formulapassion.it/f1/f1-news/alonso-e-2026-da-incubo-una-stagione-estremamente-impegnativa
+C0211 Alonso e il 2026 da incubo: “Una stagione estremamente impegnativa” | FormulaPassion | 12/08 22:00 article_metadata | https://www.formulapassion.it/f1/f1-news/alonso-e-2026-da-incubo-una-stagione-estremamente-impegnativa
 C0224 Arrivabene: “Hamilton e Leclerc vanno educati a combattere, la squadra è al di sopra di tutto, anche di loro” | FormulaPassion | 12/08 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/ferrari-arrivabene-hamilton-leclerc-vanno-educati-a-combattere-squadra-sopra-tutto
 C0070 Aston Martin sticks with American driver, who now faces tough Japanese test | GPblog | 12/08 04:00 feed_published | https://www.gpblog.com/en/exclusive-news/aston-martin-sticks-with-talented-driver-but-adventure-beckons
 C0217 Aston Martin ufficializza Victor Martins per il 2027. BMW conferma la sua formazione | FormulaPassion | 12/08 16:41 feed_published | https://www.formulapassion.it/wec/wec-news/aston-martin-ufficializza-martins-per-2027-bmw-conferma-sua-formazione
 C0212 Audi, la produzione a Neckarsulm dipende dagli USA | FormulaPassion | 12/08 21:45 article_metadata | https://www.formulapassion.it/auto/auto-news/audi-produzione-germania-progetto-stati-uniti
-C0082 Bearman torna in zona punti con il 10° posto: “Più di quanto speravamo” | FormulaPassion | 12/08 00:00 feed_published | https://www.formulapassion.it/f1/f1-news/bearman-torna-in-zona-punti-con-10-posto-piu-di-quanto-speravamo
+C0082 Bearman torna in zona punti con il 10° posto: “Più di quanto speravamo” | FormulaPassion | 12/08 00:00 article_metadata | https://www.formulapassion.it/f1/f1-news/bearman-torna-in-zona-punti-con-10-posto-piu-di-quanto-speravamo
 C0254 Being Max Verstappen’s team-mate only ever ends badly as Hadjar will find out | GPblog | 12/08 16:15 article_metadata | https://www.gpblog.com/en/column/being-max-verstappens-team-mate-only-ever-ends-badly-as-hadjar-will-find-out
 C0215 BYD prepara uno stabilimento per le batterie in Brasile | FormulaPassion | 12/08 18:45 article_metadata | https://www.formulapassion.it/auto/auto-news/byd-impianto-produzione-batterie-brasile-accordo
 C0258 Elon Musk’s spiteful Lewis Hamilton jab turns wealth debate personal | GPblog | 12/08 06:30 feed_published | https://www.gpblog.com/en/news/elon-musks-spiteful-lewis-hamilton-jab-turns-wealth-debate-personal
@@ -93,7 +93,7 @@ C0176 F1 in Italia: a Milano la presentazione 2027, il programma dell’evento |
 C0253 F1 LIVE | Abu Dhabi post-season test: Follow the final running of 2026 | GPblog | 12/08 17:24 article_metadata | https://www.gpblog.com/en/live/1-f1-live-abu-dhabi-post-season-test-follow-the-final-running-of-2026
 C0263 F1 reveals vital fan details ahead of major 2027 spectacle | RacingNews365 | 12/08 21:15 article_metadata | https://racingnews365.com/f1-reveals-vital-fan-details-ahead-of-major-2027-spectacle
 C0260 F1 season finally ends after Abu Dhabi test as Ferrari suffer problems | RacingNews365 | 12/08 23:25 article_metadata | https://racingnews365.com/f1-season-finally-ends-after-abu-dhabi-test-as-ferrari-suffer-problems
-C0214 F1 The Show: ecco i biglietti per la serata di presentazione a Milano | FormulaPassion | 12/08 18:52 feed_published | https://www.formulapassion.it/f1/f1-news/f1-the-show-ecco-biglietti-serata-presentazione-milano
+C0214 F1 The Show: ecco i biglietti per la serata di presentazione a Milano | FormulaPassion | 12/08 18:52 article_metadata | https://www.formulapassion.it/f1/f1-news/f1-the-show-ecco-biglietti-serata-presentazione-milano
 C0204 F1-legenda tylyttää entistä tallikaveriaan – ”Täysi paskiainen” | Rallit | 12/08 22:50 feed_published | https://www.rallit.fi/f1-legenda-tylyttaa-entista-tallikaveriaan-taysi-paskiainen
 C0255 F1’s Abu Dhabi tyre test: the full driver line-up and why it matters | GPblog | 12/08 15:00 feed_published | https://www.gpblog.com/en/news/f1s-abu-dhabi-tyre-test-the-full-driver-line-up-and-why-it-matters
 C0178 Ferrari "paid the price" for prioritising chassis development in F1 2026 | Autosport F1 | 12/08 21:11 feed_published | https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516
@@ -103,10 +103,10 @@ C0078 Ferrari, il 2° posto Costruttori è vera gloria? Dal Belgio in poi le Ros
 C0056 Ferrari-kuskit löysivät sovun kauden päätteeksi – Charles Leclerc paljasti, miksi sillä oli väliä | Rallit | 12/08 00:50 feed_published | https://www.rallit.fi/ferrari-kuskit-loysivat-sovun-kauden-paatteeksi-charles-leclerc-paljasti-miksi-silla-oli-valia
 C0220 Herbert: “La separazione da Webber ha fatto bene a Piastri” | FormulaPassion | 12/08 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/herbert-separazione-webber-fatto-bene-piastri-manager-mclaren
 C0201 How the Miami GP leans into its identity with expanded Hard Rock Beach Club | Autosport F1 | 12/08 23:15 feed_published | https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551
-C0257 How Verstappen Helped Red Bull Avoid Disaster in Abu Dhabi | GPblog | 12/08 08:00 feed_published | https://www.gpblog.com/en/analysis/how-verstappen-helped-red-bull-avoid-disaster-in-abu-dhabi
+C0257 How Verstappen Helped Red Bull Avoid Disaster in Abu Dhabi | GPblog | 12/08 08:00 article_metadata | https://www.gpblog.com/en/analysis/how-verstappen-helped-red-bull-avoid-disaster-in-abu-dhabi
 C0081 Hülkenberg 12° e Bortoleto out. Audi non compie il sorpasso sulla Haas nei Costruttori | FormulaPassion | 12/08 01:00 feed_published | https://www.formulapassion.it/f1/f1-news/hulkenberg-12-e-bortoleto-out-audi-non-compie-sorpasso-sulla-haas-nei-costruttori
 C0216 IGTC: Valentino Rossi conferma la partecipazione alla 12h di Bathurst 2027 | FormulaPassion | 12/08 18:27 feed_published | https://www.formulapassion.it/wec/wec-news/igtc-valentino-rossi-conferma-partecipazione-alla-12h-bathurst
-C0077 Il capo di MINI lascia: guiderà le vendite di Porsche | FormulaPassion | 12/08 03:45 feed_published | https://www.formulapassion.it/auto/auto-news/mini-capo-lascia-guida-vendite-porsche
+C0077 Il capo di MINI lascia: guiderà le vendite di Porsche | FormulaPassion | 12/08 03:45 article_metadata | https://www.formulapassion.it/auto/auto-news/mini-capo-lascia-guida-vendite-porsche
 C0076 Infelici e Contenti: l’analisi di Abu Dhabi | “I Doppiati” F1 Podcast | FormulaPassion | 12/08 04:00 feed_published | https://www.formulapassion.it/video/video-f1/infelici-e-contenti-lanalisi-di-abu-dhabi-i-doppiati-f1-podcast
 C0265 Isack Hadjar reveals 'very embarrassing' experience in 'undrivable' Red Bull | RacingNews365 | 12/08 20:30 article_metadata | https://racingnews365.com/isack-hadjar-reveals-very-embarrassing-experience-in-undrivable-red-bull
 C0223 La Ferrari lotterà per il Mondiale 2027? Vasseur: “Stagione con alti e bassi, ma sono ottimista” | FormulaPassion | 12/08 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/ferrari-lotta-mondiale-2027-fred-vasseur-stagione-alti-bassi-ma-sono-ottimista
@@ -125,7 +125,7 @@ C0195 McLaren revamps F1 junior team for 2027 | The Race | 12/08 19:01 feed_publ
 C0274 McLaren voice 'strong disagreement' as Aston Martin lose former team boss - RacingNews365 Review | RacingNews365 | 12/08 06:00 article_metadata | https://racingnews365.com/mclaren-voice-strong-disagreement-as-aston-martin-lose-former-team-boss---racingnews365-review
 C0048 McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer | Motorsport EN F1 | 12/08 02:30 feed_published | https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355
 C0269 Mercedes nominated for prestigious sporting award after F1 title glory | RacingNews365 | 12/08 18:10 article_metadata | https://racingnews365.com/mercedes-nominated-for-prestigious-sporting-award-after-f1-title-glory
-C0079 MG al lavoro su un nuovo SUV ibrido per l’Europa | FormulaPassion | 12/08 01:45 feed_published | https://www.formulapassion.it/auto/auto-news/mg-test-nuovo-suv-ibrido-europa
+C0079 MG al lavoro su un nuovo SUV ibrido per l’Europa | FormulaPassion | 12/08 01:45 article_metadata | https://www.formulapassion.it/auto/auto-news/mg-test-nuovo-suv-ibrido-europa
 C0262 Mika Hakkinen's daughter earns significant McLaren race seat promotion | RacingNews365 | 12/08 22:00 article_metadata | https://racingnews365.com/mika-hakkinens-daughter-earns-significant-mclaren-race-seat-promotion
 C0045 Norris penalizzato e McLaren 4ª nel Costruttori. “Se fossi rimasto in pista ci saremmo toccati e ritirati. Non potevo prendere rischi” | AutoRacer | 12/08 01:50 article_metadata | https://autoracer.it/norris-gp-abu-dhabi-2026-mclaren
 C0256 Oscar Piastri provides timely reminder ahead of a crucial winter rebuilding | GPblog | 12/08 11:30 feed_published | https://www.gpblog.com/en/opinion/oscar-piastri-ends-a-winless-season-with-a-timely-reminder-of-his-quality
@@ -146,7 +146,7 @@ C0210 Vigna: “Da migliorare la capacità di sviluppo e la continuità. Serve d
 C0196 What F1 teams are learning from 'very important' Abu Dhabi test | The Race | 12/08 17:06 feed_published | https://www.the-race.com/formula-1/what-f1-teams-are-learning-from-very-important-abu-dhabi-test
 C0047 What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win? | Motorsport EN F1 | 12/08 02:49 feed_published | https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327
 C0050 Who is driving in F1's post-season Abu Dhabi test? | Motorsport EN F1 | 12/08 02:00 feed_published | https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325
-C0218 Wolff definisce gli azionisti Cadillac “Tutto spettacolo e poca sostanza”, Budkowski non ci sta: “Toto specula su speculazioni” | FormulaPassion | 12/08 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/budkowski-respinge-critiche-wolff-speculazioni-non-necessarie-ne-appropriate
+C0218 Wolff definisce gli azionisti Cadillac “Tutto spettacolo e poca sostanza”, Budkowski non ci sta: “Toto specula su speculazioni” | FormulaPassion | 12/08 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/budkowski-respinge-critiche-wolff-speculazioni-non-necessarie-ne-appropriate
 C0225 【順位結果】F1アブダビ ポストシーズンタイヤテスト／若手ドライバーテスト | Motorsport JP | 12/08 23:50 feed_published | https://jp.motorsport.com/f1/news/f1-2026-postseason-testing-result/10881576
 C0236 あばよ2026年マシン！ 「掃除ならともかく、二度と触らない」フェルスタッペン今季5勝も酷評 | Motorsport JP | 12/08 11:30 feed_published | https://jp.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881384
 C0232 テスト出ないの！？ アブダビから帰国するドライバーにサインツJr.驚き「今は試せる機会もほとんど無いのに」 | Motorsport JP | 12/08 16:09 feed_published | https://jp.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881391
@@ -183,7 +183,7 @@ C0193 McLaren Reveals Driver Pairings for MCL-HY’s Debut Season | Sportscar365
 C0058 Tandy Lands Manthey Porsche GTD Pro Drive for Enduros | Sportscar365 | 12/08 03:03 feed_published | https://sportscar365.com/imsa/iwsc/tandy-lands-manthey-porsche-gtd-pro-drive-for-enduros
 C0059 Thompson, McLaughlin Round Out HMI’s BMW GTD Lineup | Sportscar365 | 12/08 03:00 feed_published | https://sportscar365.com/imsa/iwsc/thompson-mclaughlin-complete-hanleys-bmw-gtd-lineup
 C0191 Toyota Rebrands GR Cup North America to GR86 Cup USA | Sportscar365 | 12/08 21:03 feed_published | https://sportscar365.com/sro/toyota-gr-cup-na/toyota-re-brands-gr-cup-north-america-to-gr86-cup-usa
-C0241 Tresor Attempto Considering DTM Return For 2027 | DailySportscar | 12/08 22:03 feed_published | https://www.dailysportscar.com/2026/12/08/tresor-attempto-considering-dtm-return-for-2027.html
+C0241 Tresor Attempto Considering DTM Return For 2027 | DailySportscar | 12/08 22:03 article_metadata | https://www.dailysportscar.com/2026/12/08/tresor-attempto-considering-dtm-return-for-2027.html
 C0069 Wayne Taylor Racing Continues In GTD With Lamborghini Temerario GT3 | DailySportscar | 12/08 00:16 article_metadata | https://www.dailysportscar.com/2026/12/07/wayne-taylor-racing-continues-in-gtd-with-lamborghini-temerario-gt3.html
 C0068 Wright Motorsports Adds Porsche Quartet For IMSA Endurance Rounds | DailySportscar | 12/08 01:00 article_metadata | https://www.dailysportscar.com/2026/12/07/wright-motorsports-adds-porsche-quartet-for-imsa-endurance-rounds.html
 C0061 Wright Sets Rest of Lineups for Two-Car Porsche GTD Effort | Sportscar365 | 12/08 01:00 feed_published | https://sportscar365.com/imsa/iwsc/wright-confirms-remainder-of-lineups-for-two-car-porsche-effort
@@ -191,7 +191,7 @@ C0061 Wright Sets Rest of Lineups for Two-Car Porsche GTD Effort | Sportscar365 
 C0208 Rossi announces Bathurst 12 Hour return for 2027 | Autosport all | 12/08 17:23 feed_published | https://www.autosport.com/intercontinental-gt-challenge/news/valentino-rossi-announces-bathurst-12-hour-return-for-2027/10881412
 C0064 Rossi takes dig at Agostini and Marquez over 10th title celebration | Autosport all | 12/08 00:28 feed_published | https://www.autosport.com/motogp/news/rossi-takes-dig-at-agostini-and-marquez-over-10th-title-celebration/10881319
 
-## discovery (193)
+## discovery (194)
 ### F1
 C0123 'Too many issues at the end' – Audi drivers review season | Formula 1 | 12/08 01:16 discovery_index | 見出し検索・詳細JSON参照
 C0334 4.499 Euro für den Heckspoiler – Hyundais Zubehör für den Ioniq 6 N | Auto Motor und Sport | 12/08 21:23 discovery_index | 見出し検索・詳細JSON参照
@@ -252,6 +252,7 @@ C0043 MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dh
 C0344 Netto-Aktion macht Schnellladen für 39 Cent pro kWh möglich | Auto Motor und Sport | 12/08 13:20 discovery_index | 見出し検索・詳細JSON参照
 C0013 Oscar Piastri News, Results, Career, Biography & Standings | PlanetF1 | 12/08 06:33 discovery_index | 見出し検索・詳細JSON参照
 C0124 Pierre Gasly keen to make ‘big jump forward’ with Alpine after ‘special’ 200th race | Formula 1 | 12/08 02:28 discovery_index | 見出し検索・詳細JSON参照
+C0396 Race Maximum Speeds - All Cars | Federation Internationale de l'Automobile | 12/08 23:11 discovery_index | 見出し検索・詳細JSON参照
 C0356 Racing Rivals Running Together in the 2027 Double TCS London Marathon | Federation Internationale de l'Automobile | 12/08 20:33 discovery_index | 見出し検索・詳細JSON参照
 C0349 Sechs Sitze bleiben an Bord: Voyah bringt den Taishan als Elektroversion | Auto Motor und Sport | 12/08 20:28 discovery_index | 見出し検索・詳細JSON参照
 C0009 Sergio Perez News, Results, Career, Biography & Standings | PlanetF1 | 12/08 08:37 discovery_index | 見出し検索・詳細JSON参照

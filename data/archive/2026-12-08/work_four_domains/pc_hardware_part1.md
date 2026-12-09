@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-08 JST | 対象日と日時不明
-生成 2026-12-09T08:08:31+00:00 / 候補 251件
+生成 2026-12-09T13:58:55+00:00 / 候補 251件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:failed, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (25)
 ### processors
@@ -27,14 +27,14 @@ C0016 HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of batter
 C0102 LG Readies 40-Inch 5K2K Ultrawide Monitor with 140 W Thunderbolt 5 Charging | TechPowerUp | 12/08 20:30 feed_published | https://www.techpowerup.com/355573/lg-readies-40-inch-5k2k-ultrawide-monitor-with-140-w-thunderbolt-5-charging
 C0015 Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible $400 (36%) off right now | Tom’s Hardware | 12/08 01:30 feed_published | https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-now-an-incredible-usd400-36-percent-off-right-now-upgrade-your-monitor-to-premium-oled
 ### pc_technology
-C0086 2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作 | PC Watch | 12/08 12:33 feed_published | https://pc.watch.impress.co.jp/docs/news/2162765.html
+C0086 2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作 | PC Watch | 12/08 12:33 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162765.html
 C0094 AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce | TrendForce | 12/08 16:17 discovery_index | 見出し検索・詳細JSON参照
 C0088 AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想 | PC Watch | 12/08 11:48 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162716.html
 C0137 Core i5-13420Hや16GBメモリ搭載の小型PC「GMKtec M3 Pro S」が登場、価格は9.8万円 | AKIBA PC Hotline | 12/08 08:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162249.html
 C0078 Nvidia lawyer says Megaspeed raised no 'red flags' during customer review | Reuters | 12/08 06:48 discovery_index | 見出し検索・詳細JSON参照
 C0249 Release Notes Intel® Wireless Bluetooth® 24.90.0 | Intel | 12/08 20:36 discovery_index | 見出し検索・詳細JSON参照
 C0201 Upon disconnect, NVIDIA Sync turns off all active launchers. What about other connected devices? | NVIDIA Developer Forums | 12/08 02:46 discovery_index | 見出し検索・詳細JSON参照
-C0089 全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を | PC Watch | 12/08 11:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2162740.html
+C0089 全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を | PC Watch | 12/08 11:41 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162740.html
 
 ## direct (99)
 ### processors
@@ -77,7 +77,7 @@ C0110 Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that
 C0116 Ciberataque à energética NRG Energy rouba dados de clientes: centrais ficam ilesas | VideoCardz | 12/08 19:23 feed_published | https://tugatech.com.pt/t95752-ciberataque-a-energetica-nrg-energy-rouba-dados-de-clientes-centrais-ficam-ilesas
 C0019 Cloudflare Optics mostra no Firefox se os sites que visita têm encriptação pós-quântica | VideoCardz | 12/08 02:09 feed_published | https://tugatech.com.pt/t95732-cloudflare-optics-mostra-no-firefox-se-os-sites-que-visita-tem-encriptacao-pos-quantica
 C0118 Clínicas de fertilidade alvo de ciberataque com roubo de dados médicos e financeiros | VideoCardz | 12/08 19:12 feed_published | https://tugatech.com.pt/t95749-clinicas-de-fertilidade-alvo-de-ciberataque-com-roubo-de-dados-medicos-e-financeiros
-C0104 Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも | PC Watch | 12/08 17:03 feed_published | https://pc.watch.impress.co.jp/docs/news/2162911.html
+C0104 Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも | PC Watch | 12/08 17:03 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162911.html
 C0147 Corsair Pauses Nautilus II AIO Shipments After Leakage Reports Surface Online; Announces Free Replacement For Mounting Brackets | Wccftech | 12/08 21:54 feed_published | https://wccftech.com/corsair-pauses-nautilus-ii-aio-shipments-after-leakage-reports-surface-online
 C0084 Creality Sermoon P1S Review – When Less Money Suddenly Means More Laser | Igor’sLAB | 12/08 13:30 feed_published | https://www.igorslab.de/en/creality-sermoon-p1s-review-less-money-more-laser
 C0061 Docusign forced to move 300 TB of data to the cloud due to hardware shortages | Tom’s Hardware | 12/08 06:00 feed_published | https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise
@@ -102,7 +102,7 @@ C0071 Intel Wildcat Lake-R Shows Up in Linux Patch as a "Refresh" | TechPowerUp 
 C0067 Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year | Tom’s Hardware | 12/08 07:00 feed_published | https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges
 C0082 Jahrelang genervt: Linus Torvalds repariert sein WLAN mit einer Zeile Code | ComputerBase | 12/08 15:00 feed_published | https://www.computerbase.de/news/betriebssysteme/linux-7-4-torvalds-behebt-jahrelangen-wlan-fehler-mit-einer-zeile-code.100712
 C0133 Lexarの 7in1 USBドック「Lexar H31 7-in-1 USB-C Hub」が入荷、PD 100Wパススルー対応 | AKIBA PC Hotline | 12/08 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162258.html
-C0024 Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | VideoCardz | 12/08 00:35 feed_published | https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo
+C0024 Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | TugaTech | VideoCardz | 12/08 00:35 feed_published | https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo
 C0108 Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch | Tom’s Hardware | 12/08 21:40 feed_published | https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks
 C0057 M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も…… | PC Watch | 12/08 06:08 article_metadata | https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html
 C0023 Malware no Android resiste à reposição de fábrica: ameaça pré-instalada dispara em 2026 | VideoCardz | 12/08 00:55 feed_published | https://tugatech.com.pt/t95725-malware-no-android-resiste-a-reposicao-de-fabrica-ameaca-pre-instalada-dispara-em-2026
@@ -137,12 +137,12 @@ C0070 Xbox 360 Games Get Surprisingly Playable on Android With Xendroid+ | TechP
 C0141 Yestarry Fined for Fake Efficiency Badges: What PSU Certification Really Costs | Hardware Busters | 12/08 18:17 article_metadata | https://hwbusters.com/psus/yestarry-fake-efficiency-badges-psu-certification-costs
 C0011 ZeroHook: Gratis-Tool verspricht bis zu 6 GB weniger RAM-Verbrauch | ComputerBase | 12/08 02:30 feed_published | https://www.computerbase.de/news/gaming/zerohook-gratis-tool-verspricht-bis-zu-6-gb-weniger-ram-verbrauch.100696
 C0058 アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう | PC Watch | 12/08 06:00 article_metadata | https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html
-C0087 ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」 | PC Watch | 12/08 12:00 feed_published | https://pc.watch.impress.co.jp/docs/news/2162763.html
+C0087 ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」 | PC Watch | 12/08 12:00 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162763.html
 C0028 フォルダーの削除ができない際、原因のアプリ名が表示されるよう改善。まずはWindows11 Insider Previewにて実装 | NichePCGamer | 12/08 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134657.html
 C0066 台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔 | PC Watch | 12/08 06:28 article_metadata | https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html
-C0085 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2162789.html
+C0085 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162789.html
 C0138 秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設 | AKIBA PC Hotline | 12/08 07:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html
-C0105 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 feed_published | https://pc.watch.impress.co.jp/docs/news/2162908.html
+C0105 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162908.html
 C0136 見た目はポップな高難易度アクションアドベンチャー『うっでいぽこ』 | AKIBA PC Hotline | 12/08 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156357.html
 
 ## discovery (127)

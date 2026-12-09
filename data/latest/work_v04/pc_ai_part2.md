@@ -1,6 +1,7 @@
-# pc_ai | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
+# pc_ai | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
 ## direct (185)
 ### pc
+C0102 Pearl Abyss Takes A Page From CAPCOM’s Book, As Crimson Desert 7 Million Copies Sold Celebration May Hide Future DLC Hints | Wccftech | 12/08 01:02 feed_published | https://wccftech.com/pearl-abyss-capcom-crimson-desert-7-million-copies-sold-future-dlc-hints
 C0065 Portáteis ASUS com Intel Nova Lake aparecem na Amazon e podem chegar sem carregador | VideoCardz | 12/08 01:46 feed_published | https://tugatech.com.pt/t95728-portateis-asus-com-intel-nova-lake-aparecem-na-amazon-e-podem-chegar-sem-carregador
 C0344 Quake II RTX Overdrive Breathes New Life Into Multiple Legendary Shooters With Path Tracing and DLSS 5, Including DOOM 3 | Wccftech | 12/08 20:30 feed_published | https://wccftech.com/quake-ii-rtx-overdrive-breathes-new-life-into-multiple-legendary-shooters-with-path-tracing-and-dlss-5-including-doom-3
 C0130 Raptor Lake Next: Nur der Core 5 2400(F) ist ein richtiges Upgrade | ComputerBase | 12/08 05:10 feed_published | https://www.computerbase.de/news/prozessoren/raptor-lake-next-nur-der-core-5-2400-f-ist-ein-richtiges-upgrade.100704
@@ -29,28 +30,28 @@ C0299 Yestarry Fined for Fake Efficiency Badges: What PSU Certification Really C
 C0048 ZeroHook: Gratis-Tool verspricht bis zu 6 GB weniger RAM-Verbrauch | ComputerBase | 12/08 02:30 feed_published | https://www.computerbase.de/news/gaming/zerohook-gratis-tool-verspricht-bis-zu-6-gb-weniger-ram-verbrauch.100696
 C0279 “病みカワ”デザインのコントロールバランス系マウスパッド「Nemvira Yero」 | AKIBA PC Hotline | 12/08 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2160114.html
 C0134 アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう | PC Watch | 12/08 06:00 article_metadata | https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html
-C0191 ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」 | PC Watch | 12/08 12:00 feed_published | https://pc.watch.impress.co.jp/docs/news/2162763.html
+C0191 ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」 | PC Watch | 12/08 12:00 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162763.html
 C0285 ドットディスプレイも備えた98%メカニカルキーボード「VGN V98 Pro V4」 | AKIBA PC Hotline | 12/08 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161270.html
 C0084 フォルダーの削除ができない際、原因のアプリ名が表示されるよう改善。まずはWindows11 Insider Previewにて実装 | NichePCGamer | 12/08 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134657.html
 C0282 ラピトリ切替ボタン搭載の75%キーボード「TUF Gaming K4 Magnetic」のホワイトがソフマップで展示スタート | AKIBA PC Hotline | 12/08 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161661.html
 C0156 台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔 | PC Watch | 12/08 06:28 article_metadata | https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html
 C0280 国内ブランドのオリジナルガラス製マウスパッド「AIMPAD1.5 Glass」通常版が入荷、サイズは2種類 | AKIBA PC Hotline | 12/08 15:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162145.html
-C0189 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2162789.html
+C0189 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162789.html
 C0289 秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設 | AKIBA PC Hotline | 12/08 07:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html
-C0224 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 feed_published | https://pc.watch.impress.co.jp/docs/news/2162908.html
+C0224 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162908.html
 C0287 見た目はポップな高難易度アクションアドベンチャー『うっでいぽこ』 | AKIBA PC Hotline | 12/08 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156357.html
 C0281 高いグリップ力と耐久性を実現した高機能マウス用グリップテープ「AIMPAD 薄刃」 | AKIBA PC Hotline | 12/08 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162168.html
 ### ai
 C0079 2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV | Ars Technica | 12/08 00:15 article_metadata | https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv
 C0291 After efficiency and performance, Lucid’s new platform focuses on cost | Ars Technica | 12/08 23:00 article_metadata | https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost
-C0332 Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch | 12/08 06:52 feed_published | https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally
+C0332 Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch | 12/08 06:52 article_metadata | https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally
 C0334 Amazon’s testing delivery robots that will carry packages to your door | The Verge | 12/08 23:30 feed_published | https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr
 C0266 Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT | 9to5Mac | 12/08 20:00 feed_published | https://9to5mac.com/2026/12/08/apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-to-run-it
 C0277 Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints | 9to5Mac | 12/08 05:20 feed_published | https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints
 C0074 Apple Watch keeps getting smarter with six popular app launches | 9to5Mac | 12/08 02:50 feed_published | https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches
 C0264 Apple wins interim victory in Powermat patent claim for Qi wireless charging | 9to5Mac | 12/08 22:15 feed_published | https://9to5mac.com/2026/12/08/apple-wins-interim-victory-in-powermat-patent-claim-for-qi-wireless-charging
 C0296 AWS re:Invent 2026 發布多項 AI Agent 服務、晶片與模型創新 | BenchLife | 12/08 10:58 article_metadata | https://benchlife.info/aws-reinvent-2026
-C0087 Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street | TechCrunch | 12/08 03:37 feed_published | https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street
+C0087 Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street | TechCrunch | 12/08 03:37 article_metadata | https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street
 C0295 California orders wireless carriers to publish accurate signal strength maps | Ars Technica | 12/08 06:41 article_metadata | https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps
 C0275 CarPlay’s growing AI app lineup now includes Muse | 9to5Mac | 12/08 06:25 feed_published | https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse
 C0302 Chrome Enterprise Core の新規提供が 2027 年に終了。上限 300 の Starter へ移行 | HelenTech | 12/08 19:53 article_metadata | https://helentech.jp/news-chrome-enterprise-core-transitions-to-starter-2027-94584
@@ -64,10 +65,10 @@ C0056 Google prepares Neon Banana image generation for Antigravity | TestingCata
 C0304 Google、Quick Share の AirDrop 互換に 35 機種以上を追加。タブレット含め 70 機種超に | HelenTech | 12/08 09:43 article_metadata | https://helentech.jp/news-android-quick-share-airdrop-expands-devices-94578
 C0327 Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million | TechCrunch | 12/08 23:00 feed_published | https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million
 C0329 Inco AI wants to speed up AI inference using, you guessed it, AI agents | TechCrunch | 12/08 20:00 feed_published | https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents
-C0331 Instinct and DoorDash team up for agent-led deliveries | TechCrunch | 12/08 08:21 feed_published | https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries
+C0331 Instinct and DoorDash team up for agent-led deliveries | TechCrunch | 12/08 08:21 article_metadata | https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries
 C0260 iOS 27.3 makes Siri better in three ways, here’s what’s new | 9to5Mac | 12/08 23:53 feed_published | https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new
 C0076 Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz | Ars Technica | 12/08 04:02 article_metadata | https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz
-C0090 Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ | TechCrunch | 12/08 01:46 feed_published | https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes
+C0090 Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ | TechCrunch | 12/08 01:46 article_metadata | https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes
 C0278 MagSafe Monday: ESR teams up with Craig & Karl on artist-designed MagSafe cases and wallets | 9to5Mac | 12/08 04:57 feed_published | https://9to5mac.com/2026/12/07/magsafe-monday-esr-teams-up-with-craig-karl-on-artist-designed-magsafe-cases-and-wallets
 C0167 Marvel's Iron Man Steam Page Says Generative AI "May Have Been Used" | TechPowerUp | 12/08 08:25 feed_published | https://www.techpowerup.com/355565/marvels-iron-man-steam-page-says-generative-ai-may-have-been-used
 C0066 Microsoft Outlook vai gerar resumos de reuniões com o Copilot adaptados a cada convidado | VideoCardz | 12/08 01:37 feed_published | https://tugatech.com.pt/t95727-microsoft-outlook-vai-gerar-resumos-de-reunioes-com-o-copilot-adaptados-a-cada-convidado
@@ -81,7 +82,7 @@ C0276 Raycast can now automate tasks across websites and your Mac | 9to5Mac | 12
 C0293 Recovered files expose years of bar exam tampering in Arkansas | Ars Technica | 12/08 07:30 article_metadata | https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open
 C0262 Reddit expands teen protections and recommends Apple’s age verification | 9to5Mac | 12/08 23:11 feed_published | https://9to5mac.com/2026/12/08/reddit-expands-teen-protections-and-recommends-apples-age-verification
 C0095 Reddit is now using age prediction globally | The Verge | 12/08 02:00 feed_published | https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions
-C0089 Reddit tightens teens’ access to chat, mature content, and more | TechCrunch | 12/08 02:00 feed_published | https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content
+C0089 Reddit tightens teens’ access to chat, mature content, and more | TechCrunch | 12/08 02:00 article_metadata | https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content
 C0333 Suno wants to redefine what counts as AI-generated music with new label | TechCrunch | 12/08 05:00 feed_published | https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label
 C0326 TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices | TechCrunch | 12/08 23:56 feed_published | https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices
 C0097 The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started | The Verge | 12/08 00:44 feed_published | https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict
@@ -236,5 +237,3 @@ C0451 Staff - ABL Firmware Customer Applications Engineer in Bangalore, India | 
 C0456 Staff Manufacturing IT Engineer in Penang, Malaysia | Advanced Micro Devices, Inc | AMD | 12/08 09:59 discovery_index | 見出し検索
 C0127 Staff Researcher - AI Agents & Models in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/08 01:41 discovery_index | 見出し検索
 C0449 Staff Silicon Design Engineer in Cambridge, United Kingdom | Advanced Micro Devices, Inc | AMD | 12/08 07:57 discovery_index | 見出し検索
-C0453 Staff Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/08 07:47 discovery_index | 見出し検索
-C0042 Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed | Reuters | 12/08 07:13 discovery_index | 見出し検索

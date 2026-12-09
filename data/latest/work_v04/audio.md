@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-08 JST
-生成: 2026-12-09T08:08:31+00:00
-候補 186行 / 見出しグループ 179 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-09T13:58:55+00:00
+候補 188行 / 見出しグループ 181 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:deferred, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (45)
+## priority (46)
 ### wired
 C0183 THIEAUDIO Clairvoyance MKII | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/thieaudio-clairvoyance-mkii | 別候補はaudit参照 | 調査束 v03:6a0122bb5e2e
 C0084 3 headphones I’d buy instead of the $450 Sonos Ace Ultra | SoundGuys | 12/08 18:00 article_metadata | https://www.soundguys.com/sonos-ace-ultra-alternatives-167282
@@ -34,6 +34,7 @@ C0079 ＜ポタフェス事前情報＞デノン、リアルウッド・ヘッ�
 ### portable_dac
 C0124 Fosi DA50 Ultra 2.1-Channel DAC and Amplifier is out for preorder | Audio Science Review (ASR) Forum | 12/08 19:23 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:b4700e238074
 C0176 SMSL PL500 R2R DAC & CD Player | HiFiGo, SHENZHENAUDIO | 日時不明 unknown | 3候補・直接URL 3本 | https://hifigo.com/products/smsl-pl500 | 別候補はaudit参照 | 調査束 v03:e68e34de943c
+C0188 09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes | Shanling | 日時不明 unknown | https://en.shanling.com/article/101514
 C0121 DENAFRIPS PONTUS 15TH R2R DAC: measurements and review | Audio Science Review (ASR) Forum | 12/08 20:22 discovery_index | 見出し検索
 C0072 Fiio K13 R2R DAC and headphone amplifier: measurements and review | Audio Science Review (ASR) Forum | 12/08 11:57 discovery_index | 見出し検索
 C0169 FIIO Portable Stereo CD Player DM11 is Now Officially Launched! 2026-12-07 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155094.html
@@ -56,10 +57,11 @@ C0001 Wireless Headphone - shenzhenaudio | shenzhenaudio | 12/08 17:03 discovery
 C0165 Wireless on-ear Noise Cancelling headphones | JBL UK | 12/08 14:39 discovery_index | 見出し検索
 C0051 【12/12発売】RØDE Microphonesから優れた音響設計とプロ仕様の信頼性をそのまま引き継いだ、ブランド初のワイヤレスヘッドホン NTH-50 Wireless が登場！ | e earphone | 12/08 12:00 feed_published | https://e-earphone.blog/?p=1563857
 
-## direct (31)
+## direct (32)
 ### wired
 C0174 D&A Omega T PRO Portable CD Player | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player | 別候補はaudit参照 | 調査束 v03:5d06dd41355a
 C0182 Meze Audio EMPYREAN II MARMURA EDITION | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition | 別候補はaudit参照 | 調査束 v03:608488c488d4
+C0187 Be the First to Review | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-5
 C0185 Be the First to Review | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/smsl-pl500
 C0056 D&A Omega T PRO: A New Chapter in Precision CD Playback | SHENZHENAUDIO | 12/08 20:47 article_metadata | https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback
 C0155 EFFECT AUDIO、世界500本限定のXmasエディションケーブル「ACED Christmas 2026」 | PHILE WEB | 12/08 21:07 feed_published | http://www.phileweb.com/news/d-av/202612/09/66571.html

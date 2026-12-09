@@ -1,6 +1,8 @@
-# motorsport | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
-## discovery (181)
+# motorsport | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
+## discovery (182)
 ### F1
+C0121 Aufsichtsrat gibt grünes Licht: Audi plant USA-Werk, Perspektive für Neckarsulm | Auto Motor und Sport | 12/08 00:11 discovery_index | 見出し検索
+C0111 Aus für den BMW iX: Der Elektro-SUV wird eingestellt | Auto Motor und Sport | 12/08 16:36 discovery_index | 見出し検索
 C0357 Be first in line for F1® The Show tickets with the F1® Unlocked presale | Formula 1 | 12/08 18:30 discovery_index | 見出し検索
 C0348 BMW-Neuheiten: Diese Modelle kommen 2027 auf den Markt | Auto Motor und Sport | 12/08 16:07 discovery_index | 見出し検索
 C0332 Cadillac News, Results, Standings, Schedule & History | PlanetF1 | 12/08 01:02 discovery_index | 見出し検索
@@ -52,6 +54,7 @@ C0043 MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dh
 C0344 Netto-Aktion macht Schnellladen für 39 Cent pro kWh möglich | Auto Motor und Sport | 12/08 13:20 discovery_index | 見出し検索
 C0013 Oscar Piastri News, Results, Career, Biography & Standings | PlanetF1 | 12/08 06:33 discovery_index | 見出し検索
 C0124 Pierre Gasly keen to make ‘big jump forward’ with Alpine after ‘special’ 200th race | Formula 1 | 12/08 02:28 discovery_index | 見出し検索
+C0396 Race Maximum Speeds - All Cars | Federation Internationale de l'Automobile | 12/08 23:11 discovery_index | 見出し検索
 C0356 Racing Rivals Running Together in the 2027 Double TCS London Marathon | Federation Internationale de l'Automobile | 12/08 20:33 discovery_index | 見出し検索
 C0349 Sechs Sitze bleiben an Bord: Voyah bringt den Taishan als Elektroversion | Auto Motor und Sport | 12/08 20:28 discovery_index | 見出し検索
 C0009 Sergio Perez News, Results, Career, Biography & Standings | PlanetF1 | 12/08 08:37 discovery_index | 見出し検索

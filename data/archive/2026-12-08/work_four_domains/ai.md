@@ -1,14 +1,13 @@
 # ai | 2026-12-08 JST | 対象日と日時不明
-生成 2026-12-09T08:08:31+00:00 / 候補 208件
+生成 2026-12-09T13:58:55+00:00 / 候補 209件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:failed, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 failed https://chatgpt.com/pricing/
-ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (100)
+## priority (101)
 ### services
 C0010 Ads in ChatGPT: The Basics | OpenAI Help Center | OpenAI Help Center | 12/08 20:07 discovery_index | 見出し検索・詳細JSON参照
 C0036 Ads Manager Beta Overview | OpenAI Help Center | OpenAI Help Center | 12/08 05:15 discovery_index | 見出し検索・詳細JSON参照
@@ -31,6 +30,7 @@ C0203 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0205 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0206 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0207 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0209 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0061 Claude Can Help Overhaul An Android Smartphone’s UI; One User Shows That Excessive Bloatware Is Removed, Making It More User-Friendly For The Elderly | Wccftech | 12/08 02:30 feed_published | https://wccftech.com/claude-debloat-xiaomi-phone-senior-friendly-android-setup
 C0014 Claude Cowork and chat are one Claude | Claude Help Center | Claude Help Center | 12/08 09:02 discovery_index | 見出し検索・詳細JSON参照
 C0089 Claude Fable 5.2 launch offers | Claude Help Center | Claude Help Center | 12/08 06:01 discovery_index | 見出し検索・詳細JSON参照
@@ -61,7 +61,7 @@ C0021 Managing credits and spend controls in ChatGPT Business | OpenAI Help Cent
 C0162 MiniMax-M4 vs. Gemini 4 Neon: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/08 17:22 discovery_index | 見出し検索・詳細JSON参照
 C0105 Monitor Claude Cowork activity with OpenTelemetry | Claude Help Center | Claude Help Center | 12/08 09:00 discovery_index | 見出し検索・詳細JSON参照
 C0062 Oblivion Remastered’s Claude AI-Powered Performance Fix Is Out of Beta, Boosting 0.1% Lows by 147% in Our Testing | Wccftech | 12/08 01:29 article_metadata | https://wccftech.com/oblivion-remastereds-claude-ai-powered-performance-fix-is-out-of-beta-boosting-0-1-lows-by-147-in-our-testing
-C0054 OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations | TechCrunch | 12/08 00:47 feed_published | https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations
+C0054 OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations | TechCrunch | 12/08 00:47 article_metadata | https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations
 C0133 OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論 | ITmedia Mobile | 12/08 17:39 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835
 C0100 OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」 | PC Watch | 12/08 17:34 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162924.html
 C0084 Political campaigning restrictions | OpenAI Help Center | OpenAI Help Center | 12/08 15:52 discovery_index | 見出し検索・詳細JSON参照
@@ -118,12 +118,12 @@ C0204 Gemini Apps limits & feature availability：ページ変更を観測（要
 ### services
 C0048 2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV | Ars Technica | 12/08 00:15 article_metadata | https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv
 C0124 After efficiency and performance, Lucid’s new platform focuses on cost | Ars Technica | 12/08 23:00 article_metadata | https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost
-C0141 Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch | 12/08 06:52 feed_published | https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally
+C0141 Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch | 12/08 06:52 article_metadata | https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally
 C0143 Amazon’s testing delivery robots that will carry packages to your door | The Verge | 12/08 23:30 feed_published | https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr
 C0121 Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints | 9to5Mac | 12/08 05:20 feed_published | https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints
 C0043 Apple Watch keeps getting smarter with six popular app launches | 9to5Mac | 12/08 02:50 feed_published | https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches
 C0110 Apple wins interim victory in Powermat patent claim for Qi wireless charging | 9to5Mac | 12/08 22:15 feed_published | https://9to5mac.com/2026/12/08/apple-wins-interim-victory-in-powermat-patent-claim-for-qi-wireless-charging
-C0050 Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street | TechCrunch | 12/08 03:37 feed_published | https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street
+C0050 Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street | TechCrunch | 12/08 03:37 article_metadata | https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street
 C0128 California orders wireless carriers to publish accurate signal strength maps | Ars Technica | 12/08 06:41 article_metadata | https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps
 C0119 CarPlay’s growing AI app lineup now includes Muse | 9to5Mac | 12/08 06:25 feed_published | https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse
 C0131 Chrome Enterprise Core の新規提供が 2027 年に終了。上限 300 の Starter へ移行 | HelenTech | 12/08 19:53 article_metadata | https://helentech.jp/news-chrome-enterprise-core-transitions-to-starter-2027-94584
@@ -133,9 +133,9 @@ C0042 Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out | 9
 C0130 Gmail の「AI Inbox」が 2027 年 1 月から日本語に対応。Google Workspace で利用可能に | HelenTech | 12/08 20:31 article_metadata | https://helentech.jp/news-gmail-ai-inbox-expands-japanese-2027-94587
 C0132 Google Play 開発者サービス v26.48 などが公開。Google フォトの「タップして共有」の追加など | HelenTech | 12/08 09:20 article_metadata | https://helentech.jp/news-google-play-services-v26-48-update-94576
 C0136 Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million | TechCrunch | 12/08 23:00 feed_published | https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million
-C0140 Instinct and DoorDash team up for agent-led deliveries | TechCrunch | 12/08 08:21 feed_published | https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries
+C0140 Instinct and DoorDash team up for agent-led deliveries | TechCrunch | 12/08 08:21 article_metadata | https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries
 C0045 Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz | Ars Technica | 12/08 04:02 article_metadata | https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz
-C0053 Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ | TechCrunch | 12/08 01:46 feed_published | https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes
+C0053 Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ | TechCrunch | 12/08 01:46 article_metadata | https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes
 C0122 MagSafe Monday: ESR teams up with Craig & Karl on artist-designed MagSafe cases and wallets | 9to5Mac | 12/08 04:57 feed_published | https://9to5mac.com/2026/12/07/magsafe-monday-esr-teams-up-with-craig-karl-on-artist-designed-magsafe-cases-and-wallets
 C0082 Marvel's Iron Man Steam Page Says Generative AI "May Have Been Used" | TechPowerUp | 12/08 08:25 feed_published | https://www.techpowerup.com/355565/marvels-iron-man-steam-page-says-generative-ai-may-have-been-used
 C0041 Microsoft Outlook vai gerar resumos de reuniões com o Copilot adaptados a cada convidado | VideoCardz | 12/08 01:37 feed_published | https://tugatech.com.pt/t95727-microsoft-outlook-vai-gerar-resumos-de-reunioes-com-o-copilot-adaptados-a-cada-convidado
@@ -148,7 +148,7 @@ C0120 Raycast can now automate tasks across websites and your Mac | 9to5Mac | 12
 C0126 Recovered files expose years of bar exam tampering in Arkansas | Ars Technica | 12/08 07:30 article_metadata | https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open
 C0109 Reddit expands teen protections and recommends Apple’s age verification | 9to5Mac | 12/08 23:11 feed_published | https://9to5mac.com/2026/12/08/reddit-expands-teen-protections-and-recommends-apples-age-verification
 C0058 Reddit is now using age prediction globally | The Verge | 12/08 02:00 feed_published | https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions
-C0052 Reddit tightens teens’ access to chat, mature content, and more | TechCrunch | 12/08 02:00 feed_published | https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content
+C0052 Reddit tightens teens’ access to chat, mature content, and more | TechCrunch | 12/08 02:00 article_metadata | https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content
 C0142 Suno wants to redefine what counts as AI-generated music with new label | TechCrunch | 12/08 05:00 feed_published | https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label
 C0135 TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices | TechCrunch | 12/08 23:56 feed_published | https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices
 C0060 The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started | The Verge | 12/08 00:44 feed_published | https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict

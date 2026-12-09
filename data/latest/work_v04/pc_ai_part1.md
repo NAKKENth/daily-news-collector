@@ -1,18 +1,17 @@
 # pc_ai preflight v0.4 | 2026-12-08 JST
-生成: 2026-12-09T08:08:31+00:00
-候補 513行 / 見出しグループ 512 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-09T13:58:55+00:00
+候補 514行 / 見出しグループ 513 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:failed, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: failed https://chatgpt.com/pricing/（観測は発表日時の証明ではない）
-ページ監視の補完候補: changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus（観測は発表日時の証明ではない）
 
-## priority (136)
+## priority (137)
 ### pc
 C0099 No EUV, No Problem? How CXMT Stacks Periphery Under Array To Push 4F² DRAM Past G5 Density | Wccftech | 12/08 02:49 feed_published | 2候補・直接URL 2本 | https://wccftech.com/no-euv-no-problem-how-cxmt-stacks-periphery-under-array-to-push-4f%c2%b2-dram-past-g5-density | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:7743f6ef7f05
-C0190 2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作 | PC Watch | 12/08 12:33 feed_published | https://pc.watch.impress.co.jp/docs/news/2162765.html
+C0190 2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作 | PC Watch | 12/08 12:33 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162765.html
 C0200 [News] Samsung Reportedly Raises 4Q DRAM Prices by Around 20% QoQ, with HBM and Server DRAM Leading Gains | TrendForce | 12/08 10:43 discovery_index | 見出し検索
 C0203 AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce | TrendForce | 12/08 16:17 discovery_index | 見出し検索
 C0192 AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想 | PC Watch | 12/08 11:48 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162716.html
@@ -34,7 +33,7 @@ C0057 Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible
 C0055 Solidigm Cancel Plans for US$45 Billion NAND Fab in New York | TechPowerUp | 12/08 00:49 feed_published | https://www.techpowerup.com/355553/solidigm-cancel-plans-for-ususd-45-billion-nand-fab-in-new-york
 C0419 Topic: NVIDIA Surround: Mixed-Reso on NVIDIA #GeForce Forums | NVIDIA | 12/08 06:33 discovery_index | 見出し検索
 C0412 Upon disconnect, NVIDIA Sync turns off all active launchers. What about other connected devices? | NVIDIA Developer Forums | 12/08 02:46 discovery_index | 見出し検索
-C0193 全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を | PC Watch | 12/08 11:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2162740.html
+C0193 全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を | PC Watch | 12/08 11:41 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162740.html
 ### ai
 C0500 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0507 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
@@ -50,6 +49,7 @@ C0508 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0510 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0511 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0512 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0514 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0491 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0495 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0503 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -108,7 +108,7 @@ C0246 Monitor Claude Cowork activity with OpenTelemetry | Claude Help Center | C
 C0093 Nvidia, Microsoft, and OpenAI team up to connect AI agents | The Verge | 12/08 03:26 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
 C0141 Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable | Reuters | 12/08 03:39 discovery_index | 見出し検索
 C0101 Oblivion Remastered’s Claude AI-Powered Performance Fix Is Out of Beta, Boosting 0.1% Lows by 147% in Our Testing | Wccftech | 12/08 01:29 article_metadata | https://wccftech.com/oblivion-remastereds-claude-ai-powered-performance-fix-is-out-of-beta-boosting-0-1-lows-by-147-in-our-testing
-C0091 OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations | TechCrunch | 12/08 00:47 feed_published | https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations
+C0091 OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations | TechCrunch | 12/08 00:47 article_metadata | https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations
 C0317 OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように | ITmedia Mobile | 12/08 09:30 article_metadata | https://www.itmedia.co.jp/news/article/2612/08/2000003808
 C0309 OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論 | ITmedia Mobile | 12/08 17:39 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835
 C0222 OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」 | PC Watch | 12/08 17:34 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162924.html
@@ -172,7 +172,7 @@ C0230 Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that
 C0238 Ciberataque à energética NRG Energy rouba dados de clientes: centrais ficam ilesas | VideoCardz | 12/08 19:23 feed_published | https://tugatech.com.pt/t95752-ciberataque-a-energetica-nrg-energy-rouba-dados-de-clientes-centrais-ficam-ilesas
 C0061 Cloudflare Optics mostra no Firefox se os sites que visita têm encriptação pós-quântica | VideoCardz | 12/08 02:09 feed_published | https://tugatech.com.pt/t95732-cloudflare-optics-mostra-no-firefox-se-os-sites-que-visita-tem-encriptacao-pos-quantica
 C0240 Clínicas de fertilidade alvo de ciberataque com roubo de dados médicos e financeiros | VideoCardz | 12/08 19:12 feed_published | https://tugatech.com.pt/t95749-clinicas-de-fertilidade-alvo-de-ciberataque-com-roubo-de-dados-medicos-e-financeiros
-C0223 Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも | PC Watch | 12/08 17:03 feed_published | https://pc.watch.impress.co.jp/docs/news/2162911.html
+C0223 Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも | PC Watch | 12/08 17:03 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162911.html
 C0338 Corsair Pauses Nautilus II AIO Shipments After Leakage Reports Surface Online; Announces Free Replacement For Mounting Brackets | Wccftech | 12/08 21:54 feed_published | https://wccftech.com/corsair-pauses-nautilus-ii-aio-shipments-after-leakage-reports-surface-online
 C0188 Creality Sermoon P1S Review – When Less Money Suddenly Means More Laser | Igor’sLAB | 12/08 13:30 feed_published | https://www.igorslab.de/en/creality-sermoon-p1s-review-less-money-more-laser
 C0137 Docusign forced to move 300 TB of data to the cloud due to hardware shortages | Tom’s Hardware | 12/08 06:00 feed_published | https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise
@@ -202,7 +202,7 @@ C0157 Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claim
 C0069 iOS ou Android: como o spyware na App Store e o travão da Google mudaram a segurança | VideoCardz | 12/08 00:44 feed_published | https://tugatech.com.pt/t95724-ios-ou-android-como-o-spyware-na-app-store-e-o-travao-da-google-mudaram-a-seguranca
 C0184 Jahrelang genervt: Linus Torvalds repariert sein WLAN mit einer Zeile Code | ComputerBase | 12/08 15:00 feed_published | https://www.computerbase.de/news/betriebssysteme/linux-7-4-torvalds-behebt-jahrelangen-wlan-fehler-mit-einer-zeile-code.100712
 C0284 Lexarの 7in1 USBドック「Lexar H31 7-in-1 USB-C Hub」が入荷、PD 100Wパススルー対応 | AKIBA PC Hotline | 12/08 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162258.html
-C0070 Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | VideoCardz | 12/08 00:35 feed_published | https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo
+C0070 Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | TugaTech | VideoCardz | 12/08 00:35 feed_published | https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo
 C0228 Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch | Tom’s Hardware | 12/08 21:40 feed_published | https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks
 C0133 M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も…… | PC Watch | 12/08 06:08 article_metadata | https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html
 C0068 Malware no Android resiste à reposição de fábrica: ameaça pré-instalada dispara em 2026 | VideoCardz | 12/08 00:55 feed_published | https://tugatech.com.pt/t95725-malware-no-android-resiste-a-reposicao-de-fabrica-ameaca-pre-instalada-dispara-em-2026
@@ -212,4 +212,3 @@ C0060 MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvi
 C0297 MiniMax Says M4 Matches GB300 Decode Speeds on Huawei Ascend 950DT by Moving Its KV Cache to SSDs | Hardware Busters | 12/08 22:10 article_metadata | https://hwbusters.com/news/minimax-says-m4-matches-gb300-decode-speeds-on-huawei-ascend-950dt-by-moving-its-kv-cache-to-ssds
 C0300 NASA’s Roman Telescope Shows Its First Images, Including a 10-Gigapixel Milky Way Core | Hardware Busters | 12/08 16:09 article_metadata | https://hwbusters.com/news/nasas-roman-telescope-shows-its-first-images-including-a-10-gigapixel-milky-way-core
 C0221 OBS Studio最新ベータ版、VST3フィルタとASIOに対応 | PC Watch | 12/08 18:14 feed_published | https://pc.watch.impress.co.jp/docs/news/2162963.html
-C0102 Pearl Abyss Takes A Page From CAPCOM’s Book, As Crimson Desert 7 Million Copies Sold Celebration May Hide Future DLC Hints | Wccftech | 12/08 01:02 feed_published | https://wccftech.com/pearl-abyss-capcom-crimson-desert-7-million-copies-sold-future-dlc-hints

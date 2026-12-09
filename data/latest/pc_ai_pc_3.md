@@ -9,16 +9,16 @@
 - [iOS ou Android: como o spyware na App Store e o travão da Google mudaram a segurança](https://tugatech.com.pt/t95724-ios-ou-android-como-o-spyware-na-app-store-e-o-travao-da-google-mudaram-a-seguranca) — VideoCardz｜要確認｜2026-12-07T15:44:06+00:00 UTC｜feed_published
 - [“病みカワ”デザインのコントロールバランス系マウスパッド「Nemvira Yero」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160114.html) — AKIBA PC Hotline｜要確認｜2026-12-08T08:05:00+00:00 UTC｜article_metadata
 - [アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう](https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html) — PC Watch｜要確認｜2026-12-07T21:00:00+00:00 UTC｜article_metadata
-- [ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」](https://pc.watch.impress.co.jp/docs/news/2162763.html) — PC Watch｜要確認｜2026-12-08T03:00:00+00:00 UTC｜feed_published
+- [ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」](https://pc.watch.impress.co.jp/docs/news/2162763.html) — PC Watch｜要確認｜2026-12-08T03:00:00+00:00 UTC｜article_metadata
 - [ドットディスプレイも備えた98%メカニカルキーボード「VGN V98 Pro V4」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161270.html) — AKIBA PC Hotline｜要確認｜2026-12-08T01:05:00+00:00 UTC｜article_metadata
 - [フォルダーの削除ができない際、原因のアプリ名が表示されるよう改善。まずはWindows11 Insider Previewにて実装](https://www.nichepcgamer.com/archives/post-134657.html) — NichePCGamer｜要確認｜2026-12-07T16:00:47+00:00 UTC｜feed_published
 - [ラピトリ切替ボタン搭載の75%キーボード「TUF Gaming K4 Magnetic」のホワイトがソフマップで展示スタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161661.html) — AKIBA PC Hotline｜要確認｜2026-12-08T05:30:00+00:00 UTC｜article_metadata
-- [全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を](https://pc.watch.impress.co.jp/docs/news/2162740.html) — PC Watch｜要確認｜2026-12-08T02:41:55+00:00 UTC｜feed_published
+- [全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を](https://pc.watch.impress.co.jp/docs/news/2162740.html) — PC Watch｜要確認｜2026-12-08T02:41:55+00:00 UTC｜article_metadata
 - [台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔](https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html) — PC Watch｜要確認｜2026-12-07T21:28:00+00:00 UTC｜article_metadata
 - [国内ブランドのオリジナルガラス製マウスパッド「AIMPAD1.5 Glass」通常版が入荷、サイズは2種類](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162145.html) — AKIBA PC Hotline｜要確認｜2026-12-08T06:30:00+00:00 UTC｜article_metadata
-- [消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ](https://pc.watch.impress.co.jp/docs/news/2162789.html) — PC Watch｜要確認｜2026-12-08T04:05:48+00:00 UTC｜feed_published
+- [消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ](https://pc.watch.impress.co.jp/docs/news/2162789.html) — PC Watch｜要確認｜2026-12-08T04:05:48+00:00 UTC｜article_metadata
 - [秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html) — AKIBA PC Hotline｜要確認｜2026-12-07T22:30:00+00:00 UTC｜article_metadata
-- [第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし](https://pc.watch.impress.co.jp/docs/news/2162908.html) — PC Watch｜要確認｜2026-12-08T07:57:00+00:00 UTC｜feed_published
+- [第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし](https://pc.watch.impress.co.jp/docs/news/2162908.html) — PC Watch｜要確認｜2026-12-08T07:57:00+00:00 UTC｜article_metadata
 - [見た目はポップな高難易度アクションアドベンチャー『うっでいぽこ』](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156357.html) — AKIBA PC Hotline｜要確認｜2026-12-08T00:05:00+00:00 UTC｜article_metadata
 - [高いグリップ力と耐久性を実現した高機能マウス用グリップテープ「AIMPAD 薄刃」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162168.html) — AKIBA PC Hotline｜要確認｜2026-12-08T06:05:00+00:00 UTC｜article_metadata
 - [AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEbk5pdUswNEJfX0daWjE3TXNxLTFneUlvemhUQzQ3OVJ5RVhETUZEVVo4LXpKdHBSNmtZZjNlVEE3SV9ncTNfM2tyUUJjTE1uNzFPN3RfMmszUHNoYlJzR0RueDdzTnBBVllMNGhaNkE?oc=5) — TrendForce｜要確認｜2026-12-08T07:17:36+00:00 UTC｜discovery_index

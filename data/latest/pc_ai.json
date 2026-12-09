@@ -1818,7 +1818,7 @@
     {
       "id": "ecf423397a27363fe898019e",
       "topic": "pc",
-      "title": "Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo",
+      "title": "Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | TugaTech",
       "url": "https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
@@ -1837,9 +1837,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-07T15:35:08+00:00",
-          "title": "Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo"
+          "title": "Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "bdcf98da95e33369eda704bf",
@@ -2310,16 +2314,16 @@
     {
       "id": "89b62c2047ac39092495efa1",
       "topic": "ai",
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "title": "Bezos&#8217; Blue Origin raises $10B from a who&#8217;s who of Silicon Valley and Wall Street",
       "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
       "published_utc": "2026-12-07T18:37:57+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2327,11 +2331,15 @@
           "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T18:37:57+00:00",
-          "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street"
+          "title": "Bezos&#8217; Blue Origin raises $10B from a who&#8217;s who of Silicon Valley and Wall Street"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T18:37:57+00:00",
+      "article_modified_raw": "2026-12-07T20:15:23+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1cb37822514dc465b6a73398",
@@ -2362,16 +2370,16 @@
     {
       "id": "eb117f34eeb6b10035267ea2",
       "topic": "ai",
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
+      "title": "Reddit tightens teens&#8217; access to chat, mature content, and more",
       "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
-      "description": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+      "description": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
       "published_utc": "2026-12-07T17:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2379,25 +2387,29 @@
           "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T17:00:00+00:00",
-          "title": "Reddit tightens teens’ access to chat, mature content, and more"
+          "title": "Reddit tightens teens&#8217; access to chat, mature content, and more"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T17:00:00+00:00",
+      "article_modified_raw": "2026-12-07T20:07:43+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0d826d6a79f0e056e4393fa1",
       "topic": "ai",
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "title": "Kindle books are getting their own version of a director’s commentary with &#8216;Author Notes&#8217;",
       "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
       "published_utc": "2026-12-07T16:46:51+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2405,25 +2417,29 @@
           "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T16:46:51+00:00",
-          "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’"
+          "title": "Kindle books are getting their own version of a director’s commentary with &#8216;Author Notes&#8217;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T16:46:51+00:00",
+      "article_modified_raw": "2026-12-07T19:12:07+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "641d56607fc12a1b83cf2bf1",
       "topic": "ai",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "published_utc": "2026-12-07T15:47:33+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -2431,11 +2447,15 @@
           "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T15:47:33+00:00",
-          "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations"
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T15:47:33+00:00",
+      "article_modified_raw": "2026-12-08T14:27:25+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1f6eeccf6862f473555e0d2c",
@@ -5018,9 +5038,9 @@
       "description": "不要になったフォルダーを削除しようとしたら「別のプログラムがこのフォルダーまたはファイルを開いているので、操作を完了できません」といわれ、片っ端からアプリを閉じては削除を試みた……という経験はないだろうか。Microsoftが12月4日(現地時間)に、Experimentalチャネル向けに公開したWindows 11のInsider Previewビルド26340.10147で、ついにこの悩みを解消する改良を加えた。",
       "published_utc": "2026-12-08T04:05:48+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -5028,11 +5048,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162789.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T04:05:48+00:00",
           "title": "消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T13:05:48+09:00",
+      "article_modified_raw": "2026-12-08T13:05:49+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5ec8fbcf3846d308854ead38",
@@ -5044,9 +5068,9 @@
       "description": "HBM容量や演算性能が限られるチップでも高効率な動作が可能な総パラメータ数2.74T(2兆7,400億)のAIモデル「MiniMax M4」が登場した。MiniMaxが12月4日に発表したもので、API料金は100万入力トークンあたり0.8ドル、(日本円で約129円)、キャッシュ済みの場合は0.05ドル(約8円)、100万出力トークンあたり3.1ドル(約499円)。社内および第三者による安全性評価の後、オープンウェイト(モデルの重み)の公開も予定している。",
       "published_utc": "2026-12-08T03:33:48+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5054,11 +5078,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162765.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T03:33:48+00:00",
           "title": "2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T12:33:48+09:00",
+      "article_modified_raw": "2026-12-08T12:33:50+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "34857081fbb930afbd69393c",
@@ -5070,9 +5098,9 @@
       "description": "※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。",
       "published_utc": "2026-12-08T03:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5080,11 +5108,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162763.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T03:00:00+00:00",
           "title": "ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T12:00:00+09:00",
+      "article_modified_raw": "2026-12-08T11:59:50+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "225fb020b356c04577d8a2c7",
@@ -5126,9 +5158,9 @@
       "description": "TeamViewerは12月7日、リモートアクセスソフト「TeamViewer」のクライアントに深刻な脆弱性「CVE-2026-125690」があることを発表した。脆弱性の深刻度を示すCVSS 3.1の基本スコアは最大値の「10.0」。優先度を「Critical(緊急)」としており、ユーザーには早急なアップデートが求められる。",
       "published_utc": "2026-12-08T02:41:55+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5136,11 +5168,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162740.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T02:41:55+00:00",
           "title": "全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T11:41:55+09:00",
+      "article_modified_raw": "2026-12-08T11:41:58+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0a938a41c7ff416ed3f71b4e",
@@ -5918,9 +5954,9 @@
       "description": "Cohereは12月7日、音声認識モデル「Cohere Transcribe 2」と軽量版「Cohere Transcribe 2 Nano」を公開した。いずれもApache 2.0ライセンスのオープンウェイト(モデルの重み)モデルで、Hugging Faceから重みをダウンロードし、ローカル環境や独自クラウドで実行できる。Cohere APIや専用マネージド推論サービス「Cohere Model Vault」などでも利用可能だ。",
       "published_utc": "2026-12-08T08:03:21+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5928,11 +5964,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162911.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T08:03:21+00:00",
           "title": "Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T17:03:21+09:00",
+      "article_modified_raw": "2026-12-08T17:03:23+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "04d23055282d3ce0bcd196a1",
@@ -5944,9 +5984,9 @@
       "description": "第12～14世代Intel Coreなどの一部Intel CPUにおいて、ハイパースレッディングに関する問題があることが分かった。Intelが11月に報告したもので、これにより一部のソフトウェアで予期しない動作が発生する可能性があるという。なお同社では、BIOSで問題を緩和できる場合はあるものの、修正する予定はないとしている。",
       "published_utc": "2026-12-08T07:57:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5954,11 +5994,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2162908.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T07:57:00+00:00",
           "title": "第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:57:00+09:00",
+      "article_modified_raw": "2026-12-08T16:57:01+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1d681b2a06a1ad80dc215f73",
@@ -8896,9 +8940,9 @@
       "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
       "published_utc": "2026-12-07T23:21:34+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8906,11 +8950,15 @@
           "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T23:21:34+00:00",
           "title": "Instinct and DoorDash team up for agent-led deliveries"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T23:21:34+00:00",
+      "article_modified_raw": "2026-12-08T00:01:23+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "041b46b2f6080700d0be5f4e",
@@ -8922,9 +8970,9 @@
       "description": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
       "published_utc": "2026-12-07T21:52:18+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8932,11 +8980,15 @@
           "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T21:52:18+00:00",
           "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T21:52:18+00:00",
+      "article_modified_raw": "2026-12-07T22:54:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bc5e9809fa7cd3023e1feb06",
@@ -13678,11 +13730,40 @@
           "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "9815cf5d348a148696c7f62d",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-09T08:08:31+00:00 → 今回観測 2026-12-09T13:58:55+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 13,
-    "partial": 6,
+    "ok": 11,
+    "deferred": 5,
+    "partial": 2,
+    "failed": 1,
     "skipped": 24,
     "manual": 3
   }

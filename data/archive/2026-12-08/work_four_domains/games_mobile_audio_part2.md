@@ -1,6 +1,12 @@
-# games_mobile_audio | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
 ## discovery (262)
 ### handhelds
+C0068 Hogwarts Legacy | Steam | 12/08 01:34 discovery_index | 見出し検索・詳細JSON参照
+C0069 Hood Warfare 2 | Steam | 12/08 00:30 discovery_index | 見出し検索・詳細JSON参照
+C0115 inZOI | Steam | 12/08 03:31 discovery_index | 見出し検索・詳細JSON参照
+C0063 Librarian: Tidy Up the Arcane Library! | Steam | 12/08 03:25 discovery_index | 見出し検索・詳細JSON参照
+C0201 Lossless Scaling | Steam | 12/08 00:04 discovery_index | 見出し検索・詳細JSON参照
+C0196 Lyyycaena: Psychological Horror Stories | Steam | 12/08 04:24 discovery_index | 見出し検索・詳細JSON参照
 C0208 Manhunt | Steam | 12/08 00:27 discovery_index | 見出し検索・詳細JSON参照
 C0083 Marvel’s Spider-Man Remastered | Steam | 12/08 01:05 discovery_index | 見出し検索・詳細JSON参照
 C0104 Minecraft Dungeons on Steam | Steam | 12/08 04:04 discovery_index | 見出し検索・詳細JSON参照

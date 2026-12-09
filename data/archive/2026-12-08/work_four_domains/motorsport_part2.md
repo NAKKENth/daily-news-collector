@@ -1,6 +1,8 @@
-# motorsport | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
-## discovery (193)
+# motorsport | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
+## discovery (194)
 ### F1
+C0389 F1 Brazilian GP , F1 Racing Brazilian GP | F1 US Store | 12/08 08:09 discovery_index | 見出し検索・詳細JSON参照
+C0034 F1 Features | PlanetF1 | 12/08 10:12 discovery_index | 見出し検索・詳細JSON参照
 C0326 Fernando Alonso dubs Aston Martin season 'borderline unsafe' after struggles | PlanetF1 | 12/08 21:48 discovery_index | 見出し検索・詳細JSON参照
 C0119 Ford plant kleine Stromer für 2028 – deutsche Preise sind noch nicht bekannt | Auto Motor und Sport | 12/08 00:41 discovery_index | 見出し検索・詳細JSON参照
 C0351 Formel 1: Deshalb hat sich Verstappens Renningenieur vor den Rennen entschuldigt | Auto Motor und Sport | 12/08 22:39 discovery_index | 見出し検索・詳細JSON参照
@@ -40,6 +42,7 @@ C0043 MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dh
 C0344 Netto-Aktion macht Schnellladen für 39 Cent pro kWh möglich | Auto Motor und Sport | 12/08 13:20 discovery_index | 見出し検索・詳細JSON参照
 C0013 Oscar Piastri News, Results, Career, Biography & Standings | PlanetF1 | 12/08 06:33 discovery_index | 見出し検索・詳細JSON参照
 C0124 Pierre Gasly keen to make ‘big jump forward’ with Alpine after ‘special’ 200th race | Formula 1 | 12/08 02:28 discovery_index | 見出し検索・詳細JSON参照
+C0396 Race Maximum Speeds - All Cars | Federation Internationale de l'Automobile | 12/08 23:11 discovery_index | 見出し検索・詳細JSON参照
 C0356 Racing Rivals Running Together in the 2027 Double TCS London Marathon | Federation Internationale de l'Automobile | 12/08 20:33 discovery_index | 見出し検索・詳細JSON参照
 C0349 Sechs Sitze bleiben an Bord: Voyah bringt den Taishan als Elektroversion | Auto Motor und Sport | 12/08 20:28 discovery_index | 見出し検索・詳細JSON参照
 C0009 Sergio Perez News, Results, Career, Biography & Standings | PlanetF1 | 12/08 08:37 discovery_index | 見出し検索・詳細JSON参照

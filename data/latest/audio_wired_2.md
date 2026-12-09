@@ -1,4 +1,4 @@
-# wired / 2026-12-08 / 候補 51–84
+# wired / 2026-12-08 / 候補 51–85
 
 - [Headphones volume is too loud | QuietComfort® 20i Acoustic Noise Cancelling® headphones - Bose](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFVkS2xpY0pydFhsNzRFMGExckVtRXlIVDV3eGh5ajgxZ1hNQmNUQUFyeG5nSTY2QkRPdHBPS1pRQmlIOTVIZjFKTTd3YmdDTG5hXzhqemFZb2pERFY2eWJfZ3ZnTE5fRF9zVnhFQ2h1ZlQ3Y2c3MlUyWkVrS1BtLUZvV1ZPaW9lSHdyTmxwYmJmUDJNNTJHT2taR3RyVmtwSk9N?oc=5) — Bose｜要確認｜2026-12-08T11:37:31+00:00 UTC｜discovery_index
 - [Hello - Head-Fi.org](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DajBJTzZPeElEQXJHX3pPdjJtQTQ3Z3dPVG85RmFid2JnWTRVZHZXNzJWaVNydDhqXzFkRlZHMW1SZzVLZVc0WmdZR253V2Z5bGd4Um96eHd6UklrcHlEQUhfc3RrWmxoWVE?oc=5) — Head-Fi｜要確認｜2026-12-08T08:11:19+00:00 UTC｜discovery_index
@@ -24,6 +24,7 @@
 - [cable with mmcx that is around 5mm diameter - Head-Fi.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa1N6Ukx1dHZKTFVxSUJUa0tKR1pZMEswTGs2MFRXY1BKdlptcXZsTHhmWllfY3ZBOGFhT09zblg4dk82SkhhTGxfYXJTXzJZbGl0VUdsQk9nTjFiSVhJQkxSVzVKYVZQTkp2QVpDUGNvd2lQRUx0TEFpQlZXbzhJT1hkYVpMNHBwLVhOcDc3WHUyWlJMYUptWTdja0k?oc=5) — Head-Fi｜要確認｜2026-12-08T14:44:55+00:00 UTC｜discovery_index
 - [iBasso Kunlun GaN headphone amp - Head-Fi.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkgyTG00RUVaN0p5Y24yVVlyYVdTaWJHV2x6al92VERVQTBvYTNpdEplMFRtU0hYS1RLYlZrNFRkbXNJRDBDZXUySFVKNWZPc0Y2b0R6c2QwZXVpTDMyd2RYMkF5MldqNGlURTg4UjUyUmR1Qll3QUZYWEJ3c1M5OQ?oc=5) — Head-Fi｜要確認｜2026-12-08T02:35:14+00:00 UTC｜discovery_index
 - [Be the First to Review](https://www.linsoul.com/products/smsl-pl500) — Linsoul｜要確認｜日時不明 UTC｜unknown
+- [Be the First to Review](https://www.linsoul.com/products/dunu-prs-5) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [D&A Omega T PRO Portable CD Player](https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-portable-cd-player) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 5d06dd41355a
 - [D&A Omega T PRO Portable CD Player](https://shenzhenaudio.com/products/d-a-omega-t-pro-portable-cd-player) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 5d06dd41355a
 - [HiBy FC6 II](https://shop.musicteck.com/collections/new-arrivals/products/hiby-fc6-ii) — MusicTeck｜要確認｜日時不明 UTC｜unknown

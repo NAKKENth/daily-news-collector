@@ -2050,12 +2050,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/mini-capo-lascia-guida-vendite-porsche",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'addio a MINI è effettivo da subito, mentre non sarà immediata la sua nomina per la casa tedesca",
+      "description": "L'addio a MINI è effettivo da subito, mentre la nomina in Porsche diventerà ufficiale nell'ottobre del prossimo anno",
       "published_utc": "2026-12-07T18:45:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2063,11 +2063,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/mini-capo-lascia-guida-vendite-porsche",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T18:45:00+00:00",
           "title": "Il capo di MINI lascia: guiderà le vendite di Porsche"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T18:45:00+00:00",
+      "article_modified_raw": "2026-12-07T18:45:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9edbac6ed4472f49c5043aac",
@@ -2098,16 +2102,16 @@
     {
       "id": "ea2af362b5cead3a62f85431",
       "topic": "F1",
-      "title": "MG al lavoro su un nuovo SUV ibrido per l’Europa",
+      "title": "MG al lavoro su un nuovo SUV ibrido per l&#8217;Europa",
       "url": "https://www.formulapassion.it/auto/auto-news/mg-test-nuovo-suv-ibrido-europa",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La casa cinese potrebbe adottare una delle configurazioni già in commercio sulle varie HS e ZS oppure optare per una soluzione differente",
+      "description": "MG potrebbe adottare una delle configurazioni già in commercio sulle varie HS e ZS oppure optare per una soluzione differente",
       "published_utc": "2026-12-07T16:45:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2115,11 +2119,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/mg-test-nuovo-suv-ibrido-europa",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T16:45:00+00:00",
-          "title": "MG al lavoro su un nuovo SUV ibrido per l’Europa"
+          "title": "MG al lavoro su un nuovo SUV ibrido per l&#8217;Europa"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T16:45:00+00:00",
+      "article_modified_raw": "2026-12-07T16:45:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ee3d509cca086b6b9b8217a0",
@@ -2176,16 +2184,16 @@
     {
       "id": "6ca4881dc07b309364de1ad3",
       "topic": "F1",
-      "title": "Bearman torna in zona punti con il 10° posto: “Più di quanto speravamo”",
+      "title": "Bearman torna in zona punti con il 10° posto: &#8220;Più di quanto speravamo&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/bearman-torna-in-zona-punti-con-10-posto-piu-di-quanto-speravamo",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il britannico della Haas interrompe la sua crisi di risultati proprio nell'ultimo weekend del mondiale 2026, con il team 7° nei Costruttori",
+      "description": "Risultato inatteso per il britannico della Haas nell'ultima gara della stagione, con il team che chiude il campionato al 7° posto nei Costruttori",
       "published_utc": "2026-12-07T15:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2193,11 +2201,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/bearman-torna-in-zona-punti-con-10-posto-piu-di-quanto-speravamo",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T15:00:00+00:00",
-          "title": "Bearman torna in zona punti con il 10° posto: “Più di quanto speravamo”"
+          "title": "Bearman torna in zona punti con il 10° posto: &#8220;Più di quanto speravamo&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T15:00:00+00:00",
+      "article_modified_raw": "2026-12-07T15:00:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dfa32781513350f7d00cecdc",
@@ -5652,16 +5664,16 @@
     {
       "id": "366389c65105fd2cf75e75a5",
       "topic": "F1",
-      "title": "Alonso e il 2026 da incubo: “Una stagione estremamente impegnativa”",
+      "title": "Alonso e il 2026 da incubo: &#8220;Una stagione estremamente impegnativa&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/alonso-e-2026-da-incubo-una-stagione-estremamente-impegnativa",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Lo spagnolo, pronto a disputare la prossima edizione della Dakar, ha espresso un breve commento sul mondiale chiuso dopo tante delusioni",
+      "description": "Poche parole da parte del pilota dell'Aston Martin per descrivere la stagione al termine dell'ultima gara ad Abu Dhabi",
       "published_utc": "2026-12-08T13:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5669,11 +5681,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/alonso-e-2026-da-incubo-una-stagione-estremamente-impegnativa",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T13:00:00+00:00",
-          "title": "Alonso e il 2026 da incubo: “Una stagione estremamente impegnativa”"
+          "title": "Alonso e il 2026 da incubo: &#8220;Una stagione estremamente impegnativa&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T13:00:00+00:00",
+      "article_modified_raw": "2026-12-08T13:00:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "92c37ff3bb551e96d3c46818",
@@ -5741,9 +5757,9 @@
       "description": "I biglietti per la serata di presentazione partono saranno acquistabili a partire dal 10 dicembre, ma non sarà l’unico evento",
       "published_utc": "2026-12-08T09:52:22+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5751,11 +5767,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/f1-the-show-ecco-biglietti-serata-presentazione-milano",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T09:52:22+00:00",
           "title": "F1 The Show: ecco i biglietti per la serata di presentazione a Milano"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T09:52:22+00:00",
+      "article_modified_raw": "2026-12-08T09:52:26+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1a5e3533fa8c808cd65e74b8",
@@ -5842,16 +5862,16 @@
     {
       "id": "02bd2215563725d0d9aaeda4",
       "topic": "F1",
-      "title": "Wolff definisce gli azionisti Cadillac “Tutto spettacolo e poca sostanza”, Budkowski non ci sta: “Toto specula su speculazioni”",
+      "title": "Wolff definisce gli azionisti Cadillac &#8220;Tutto spettacolo e poca sostanza&#8221;, Budkowski non ci sta: &#8220;Toto specula su speculazioni&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/budkowski-respinge-critiche-wolff-speculazioni-non-necessarie-ne-appropriate",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il team principal della Cadillac ha risposto alle accuse del manager austriaco sulla validità del progetto della Casa americana",
+      "description": "Il team principal della Cadillac non ha gradito le critiche del manager austriaco sul progetto della squadra americana",
       "published_utc": "2026-12-08T07:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5859,11 +5879,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/budkowski-respinge-critiche-wolff-speculazioni-non-necessarie-ne-appropriate",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T07:00:00+00:00",
-          "title": "Wolff definisce gli azionisti Cadillac “Tutto spettacolo e poca sostanza”, Budkowski non ci sta: “Toto specula su speculazioni”"
+          "title": "Wolff definisce gli azionisti Cadillac &#8220;Tutto spettacolo e poca sostanza&#8221;, Budkowski non ci sta: &#8220;Toto specula su speculazioni&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T07:00:00+00:00",
+      "article_modified_raw": "2026-12-08T07:03:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "23367880f4092284e2064dd0",
@@ -6480,12 +6504,12 @@
       "url": "https://www.dailysportscar.com/2026/12/08/tresor-attempto-considering-dtm-return-for-2027.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Tresor Attempto Racing is set to continue in GT World Challenge Europe in 2027, with the Audi customer team also considering both the ADAC GT Masters and DTM for potential additions to its racing plans. Tresor Attempto had a stellar 2026 season in GT World Challenge Europe, winning outright at Monza and Barcelona despite not […] The post Tresor Att",
+      "description": "Tresor Attempto Racing is set to continue in GT World Challenge Europe in 2027, with the Audi customer team also considering both the ADAC GT Masters and DTM",
       "published_utc": "2026-12-08T13:03:34+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6493,11 +6517,15 @@
           "url": "https://www.dailysportscar.com/2026/12/08/tresor-attempto-considering-dtm-return-for-2027.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T13:03:34+00:00",
           "title": "Tresor Attempto Considering DTM Return For 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T14:03:34+01:00",
+      "article_modified_raw": "2026-12-09T09:07:42+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "142bbb953e49fbad7cffc65f",
@@ -6506,12 +6534,12 @@
       "url": "https://www.dailysportscar.com/2026/12/08/new-look-35-car-field-for-2027-fia-world-endurance-championship.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "The 2027 FIA World Endurance Championship will welcome a new-look 35 car field for the nine race calendar, due to start in March at Lusail International Circuit in Qatar. The top class, with the return too of the privately-entered #83 Ferrari, retains a 17-car entry despite the departure of Alpine and Peugeot after the 2026 […] The post New Look 35",
+      "description": "The 2027 FIA World Endurance Championship will welcome a new-look 35-car field for the nine-race calendar, due to start in March at Lusail International",
       "published_utc": "2026-12-08T10:03:52+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6519,11 +6547,15 @@
           "url": "https://www.dailysportscar.com/2026/12/08/new-look-35-car-field-for-2027-fia-world-endurance-championship.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T10:03:52+00:00",
           "title": "New Look 35-Car Field For 2027 FIA World Endurance Championship"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T11:03:52+01:00",
+      "article_modified_raw": "2026-12-09T09:04:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e1c989a972aec98b4dd2db6e",
@@ -6790,12 +6822,12 @@
       "url": "https://www.gpblog.com/en/analysis/after-kracks-departure-aston-martin-needs-one-crucial-element",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "With Mike Krack’s departure, Aston Martin is losing another key figure within the organisation. Although the Luxembourger is leaving Formula 1 of his own accord, his departure comes at a time when the British team needs continuity more than ever. First things first: Mike Krack’s departure as Chief...",
+      "description": "Mike Krack is leaving Aston Martin voluntarily after five intense years. The team must find stability under Jonathan Wheatley and improve its results.",
       "published_utc": "2026-12-08T08:30:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6803,11 +6835,15 @@
           "url": "https://www.gpblog.com/en/analysis/after-kracks-departure-aston-martin-needs-one-crucial-element",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T08:30:00+00:00",
           "title": "After Krack’s departure, Aston Martin needs one crucial element"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T08:30:00.000Z",
+      "article_modified_raw": "2026-12-08T08:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "64d0c9ad9ea1c3b98324ca39",
@@ -6928,12 +6964,12 @@
       "url": "https://www.gpblog.com/en/analysis/how-verstappen-helped-red-bull-avoid-disaster-in-abu-dhabi",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "With pole position for Isack Hadjar and a victory for Max Verstappen, Red Bull Racing brought the 2026 Formula 1 season to a superb close. An analysis of the lap times from the Abu Dhabi Grand Prix reveals just how severe the Austrian team’s problems were midway through the race. Hadjar, in particul...",
+      "description": "With pole position for Isack Hadjar and a victory for Max Verstappen, Red Bull Racing brought the 2026 Formula 1 season to a superb close. An analysis of the lap times from the Abu Dhabi Grand Prix re...",
       "published_utc": "2026-12-07T23:00:00+00:00",
       "date_jst": "2026-12-08",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6941,11 +6977,15 @@
           "url": "https://www.gpblog.com/en/analysis/how-verstappen-helped-red-bull-avoid-disaster-in-abu-dhabi",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-07T23:00:00+00:00",
           "title": "How Verstappen Helped Red Bull Avoid Disaster in Abu Dhabi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-07T23:00:00.000Z",
+      "article_modified_raw": "2026-12-07T23:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "17066ec78d948dacfcc0459f",
@@ -10592,6 +10632,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T12:47:42+00:00",
           "title": "Kimi Antonelli sends Toto Wolff message as title-winning season concludes - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "3dc7b11cd55ecee754bd1082",
+      "topic": "F1",
+      "title": "Race Maximum Speeds - All Cars - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSDc2R0xWeE5wVnh4MWFXbDVDTDVSS0F1ZW1hbXFGT0doa01JQUQ1MnZOWElyRnZ3cFRBa0hYWHVBZVRTSFZKWnZoUGtHNWpXZkpnQjdJWDA3UDlRa1dhN1NZRjI0bVZabnZsNldlMk9vTE5tSHJGbnNPcmFVVVBhTzVVcw?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Race Maximum Speeds - All Cars Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-08T14:11:40+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSDc2R0xWeE5wVnh4MWFXbDVDTDVSS0F1ZW1hbXFGT0doa01JQUQ1MnZOWElyRnZ3cFRBa0hYWHVBZVRTSFZKWnZoUGtHNWpXZkpnQjdJWDA3UDlRa1dhN1NZRjI0bVZabnZsNldlMk9vTE5tSHJGbnNPcmFVVVBhTzVVcw?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:11:40+00:00",
+          "title": "Race Maximum Speeds - All Cars - Federation Internationale de l'Automobile"
         }
       ]
     }

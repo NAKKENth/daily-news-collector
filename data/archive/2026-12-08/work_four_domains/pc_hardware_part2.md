@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
+# pc_hardware | 2026-12-08 JST | 2026-12-09T13:58:55+00:00 | 候補のみ
 ## discovery (127)
 ### pc_technology
 C0185 Microsoft Ignite 2026: Modernization, context, and data are where Azure partners will win | partner.microsoft.com | 12/08 03:57 discovery_index | 見出し検索・詳細JSON参照

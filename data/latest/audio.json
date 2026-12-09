@@ -4922,7 +4922,7 @@
       "url": "https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition",
       "source": "MusicTeck",
       "publisher": "MusicTeck",
-      "description": "Meze Audio Empyrean II Marmura Edition – A Legacy in Marble Limited to 100 pieces worldwide. The Empyrean II Marmura Edition marks the next chapter of the Meze Art Gallery, an exclusive collection of limited-edition headphones that transforms Meze Audio's iconic designs into works of art. Following the Empyrean Phoenix",
+      "description": "Meze Audio · The Art Gallery Collection Meze Audio Empyrean II Marmura Edition A Legacy in Marble An iconic headphone reimagined through the timeless beauty of natural marble. The Meze Audio Empyrean II Marmura Edition marks the next chapter of the Meze Art Gallery, bringing together artistic individuality, meticulous",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
@@ -5044,7 +5044,7 @@
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -5057,13 +5057,73 @@
           "published_utc": null,
           "title": "FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09"
         }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "5c763ca6007a3170a7713131",
+      "topic": "wired",
+      "title": "Be the First to Review",
+      "url": "https://www.linsoul.com/products/dunu-prs-5",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/products/dunu-prs-5",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Be the First to Review"
+        }
       ]
+    },
+    {
+      "id": "467b4bf01a5a411a8393127f",
+      "topic": "portable_dac",
+      "title": "09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes",
+      "url": "https://en.shanling.com/article/101514",
+      "source": "Shanling",
+      "publisher": "Shanling",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://en.shanling.com/article/101514",
+          "source": "Shanling",
+          "publisher": "Shanling",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 22,
-    "ok": 9,
-    "deferred": 6,
+    "partial": 14,
+    "ok": 7,
+    "deferred": 16,
     "empty": 1,
     "skipped": 4,
     "manual": 2
