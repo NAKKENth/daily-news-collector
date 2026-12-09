@@ -3325,6 +3325,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "903dbce0cd87",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa3Z3SHk2ZktPTkc1ZlI0aWhILWU3cHFud2l6cmJLaFZVdTdaNFpCRjlnTnFlWXZPeGQ3MzVjWEVqMkY2NlJWRXJvLVNtMHNEMTJjb2ZQeDRWS2xwS3JuTVZLMDVCemQtRVBIM1JyREpqd2pOdWlDel9aSmlIVDZIVWxXMlE2dVp5N2dPX2xJMlBCOVZmV0RPZlhIS2hkdDhBN3BZMllsM3BzS1NQRzMtcXVRVmxNN1pTNnhYeUtrR1hoVUU0MUQ5VjJUUlZSeUtMXzhSa1NmM2tqVGJydFJvNkpKNUFOZUFIZE1yOQ?oc=5",
@@ -3377,6 +3378,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "b4700e238074",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV3RDeTI1N2pBd1NGZFRrUm1KbjYzeWszREx1YldyaFlEUVVRZlhfaEFFaGtYZkRPQXpCbEI2STI1OHRQel9WV3hrTXV3ODFaQlpweWV1dFZFRllHLWRiV1BJQlotM3JTZEo5NU9HQjZTLWllOTBTekExY2RQcnBScTV1QUhlN3BTOENxcHMyT1FBOVRmWXhSX2VuVmxOZTE2dHl0U2pYWllTeGVNR2hvOXZyYXdsQjUtaE5ZTnF3LTVyMUJzWGVDNUNGaUhZMHRCQjFIcDJocHZZM0k?oc=5",
@@ -4115,6 +4117,398 @@
           "title": "WhatsApp is testing an on-device AI tool to clean up your storage, starting with screenshots - Android Authority"
         }
       ]
+    },
+    {
+      "id": "b3a6356d329e35e4fcf0ba3e",
+      "topic": "wired",
+      "title": "EvoAria、CD／USB／Bluetooth再生にDAC＆アンプ切り替えまで対応するオールインワンDACアンプ「Evo Era」",
+      "url": "http://www.phileweb.com/news/audio/202612/09/28506.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "オリオラスジャパンは、同社取り扱いブランドEvoAriaから、ポータブルCDプレーヤー機能と本格的なDAC／アンプ性能を両立したと謳う “オールインワンDACアンプ”「Evo Era」を12月18日（金）に発売する。",
+      "published_utc": "2026-12-08T13:13:38+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/09/28506.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-08T13:13:38+00:00",
+          "title": "EvoAria、CD／USB／Bluetooth再生にDAC＆アンプ切り替えまで対応するオールインワンDACアンプ「Evo Era」"
+        }
+      ]
+    },
+    {
+      "id": "05d1752eb5dd7607839cf7ea",
+      "topic": "wired",
+      "title": "AAW、アイソバリックウーファーとノズルレスBAを搭載する日本限定ハイブリッドイヤホン「Z03」",
+      "url": "http://www.phileweb.com/news/d-av/202612/09/66566.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "タイムマシンは、同社が国内代理店を務めるシンガポールAAWブランドより、日本限定モデルの3ドライバー構成ハイブリッドイヤホン「Z03」を12月18日（金）に発売する。",
+      "published_utc": "2026-12-08T11:27:29+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/09/66566.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-08T11:27:29+00:00",
+          "title": "AAW、アイソバリックウーファーとノズルレスBAを搭載する日本限定ハイブリッドイヤホン「Z03」"
+        }
+      ]
+    },
+    {
+      "id": "8372c2f3d33d82564afe9cdb",
+      "topic": "wired",
+      "title": "EFFECT AUDIO、世界500本限定のXmasエディションケーブル「ACED Christmas 2026」",
+      "url": "http://www.phileweb.com/news/d-av/202612/09/66571.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "タイムマシンは、同社取り扱いブランドEFFECT AUDIOから、クリスマスエディションの500本限定生産ケーブル「ACED Christmas 2026」を、12月12日（土）より発売する。",
+      "published_utc": "2026-12-08T12:07:11+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/09/66571.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-08T12:07:11+00:00",
+          "title": "EFFECT AUDIO、世界500本限定のXmasエディションケーブル「ACED Christmas 2026」"
+        }
+      ]
+    },
+    {
+      "id": "c44078a937e079fc40967ea1",
+      "topic": "portable_dac",
+      "title": "Volume and power output - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGp6WlhuczVORVVPQWU2QjR4S3hnTjFHdUZlX1lhZUQ2cHhMQ2ZlOHpfclpWYlZrVDBoOVl6eF9TVTdFejBmVmRqUFp4RDZRTUY4OVcxelBHMlVKcElGd2xBY2ctMC1FY0FONjUzRFUtdW9BbEx0MHN0MG9mMDd2Qy0xNzg2aG5tN2ZRZUF2eWRvbWdIaE5HNU9KVUljZHg2S3JN?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Volume and power output Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-07T17:48:22+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGp6WlhuczVORVVPQWU2QjR4S3hnTjFHdUZlX1lhZUQ2cHhMQ2ZlOHpfclpWYlZrVDBoOVl6eF9TVTdFejBmVmRqUFp4RDZRTUY4OVcxelBHMlVKcElGd2xBY2ctMC1FY0FONjUzRFUtdW9BbEx0MHN0MG9mMDd2Qy0xNzg2aG5tN2ZRZUF2eWRvbWdIaE5HNU9KVUljZHg2S3JN?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T17:48:22+00:00",
+          "title": "Volume and power output - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "82d522608f9749238cde004d",
+      "topic": "portable_dac",
+      "title": "Fosi DA50 Ultra 2.1-Channel DAC and Amplifier is out for preorder - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEQtSm9lMWxEOUVUcnFnZWtKYWd4UnZsQjhJN2FLRVlYTDdIOF84TzRvWWNtWkw1OVVPVkthcHJvd1hTN05NWjgtRmFrdTVLV3AxVEtQLTlIZzRFcUh4bFI0SGhZVkNKaWFrdlRLeGZzdWhOR0EzbGJOTTVYZ3I1TlJ3dEE1eGVMTHNSd1hSU00wZDFuY3JfWENHZ0tqa182TTYzLUUxN25FS3FJa2stdF9NZW9uS3pTUmppRndUOWFBUDh3NGdyU3B1QQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Fosi DA50 Ultra 2.1-Channel DAC and Amplifier is out for preorder Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-08T10:23:39+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "b4700e238074",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbEQtSm9lMWxEOUVUcnFnZWtKYWd4UnZsQjhJN2FLRVlYTDdIOF84TzRvWWNtWkw1OVVPVkthcHJvd1hTN05NWjgtRmFrdTVLV3AxVEtQLTlIZzRFcUh4bFI0SGhZVkNKaWFrdlRLeGZzdWhOR0EzbGJOTTVYZ3I1TlJ3dEE1eGVMTHNSd1hSU00wZDFuY3JfWENHZ0tqa182TTYzLUUxN25FS3FJa2stdF9NZW9uS3pTUmppRndUOWFBUDh3NGdyU3B1QQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T10:23:39+00:00",
+          "title": "Fosi DA50 Ultra 2.1-Channel DAC and Amplifier is out for preorder - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "28dde2fa700b949a542ea8ff",
+      "topic": "portable_dac",
+      "title": "Introducing the SMSL PL500 – R2R CD Player with Dual ADI AD1861-J DACs - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRVZCWV9IOGtLMnBwQ3hidGY3SWtHSkczbFZTNWd3cFNUSXdndU5XNC1xYjFpTVBQSnlraEhzcWJtX3RFREYyZkVFbTFNSDAxTHM2MFoyeDJsUDZzTHROMWc4WFVfZTJTMDlFVUV4cmNHUGtadWZaZnp1VnhnVExDNGtvV2liby1TblVEQ2VQUnJKTjF5bzZqX2hWMjRySWJmN21WT0d2ZVFaSHpGOW54QU0yX3JUQm1WMTFwYjBrQ1JVS3BKeVNSa3laVHdPcF84cmVLbGdWeExDMFYw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Introducing the SMSL PL500 – R2R CD Player with Dual ADI AD1861-J DACs Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-08T08:19:32+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "903dbce0cd87",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRVZCWV9IOGtLMnBwQ3hidGY3SWtHSkczbFZTNWd3cFNUSXdndU5XNC1xYjFpTVBQSnlraEhzcWJtX3RFREYyZkVFbTFNSDAxTHM2MFoyeDJsUDZzTHROMWc4WFVfZTJTMDlFVUV4cmNHUGtadWZaZnp1VnhnVExDNGtvV2liby1TblVEQ2VQUnJKTjF5bzZqX2hWMjRySWJmN21WT0d2ZVFaSHpGOW54QU0yX3JUQm1WMTFwYjBrQ1JVS3BKeVNSa3laVHdPcF84cmVLbGdWeExDMFYw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:19:32+00:00",
+          "title": "Introducing the SMSL PL500 – R2R CD Player with Dual ADI AD1861-J DACs - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "965930ddd3902984d53abb14",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDNPdlAzWlVuRXA2aGxkSWtPRlU4RXB5SmRPU19sMHhCcmsxdWFRcThpT1A1Tl9fVERPTlF3cU9HZ0lMUFJ0cGxWQ3g3ZG5rQW5xNmRWN2FQOW1BYlY3YXZodWVjODBwSU5fSmVyWk8xUXY3RkZBaFZHanNwbkJFeDduSHlzUQ?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T11:43:33+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDNPdlAzWlVuRXA2aGxkSWtPRlU4RXB5SmRPU19sMHhCcmsxdWFRcThpT1A1Tl9fVERPTlF3cU9HZ0lMUFJ0cGxWQ3g3ZG5rQW5xNmRWN2FQOW1BYlY3YXZodWVjODBwSU5fSmVyWk8xUXY3RkZBaFZHanNwbkJFeDduSHlzUQ?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:43:33+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "83c740b396536072153bad08",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUU1ZGdhRFA2RDdXamhjWkFMd3RnRFFkUC1xb2w5RFJ1SEkxVlp3Nk52bXpIWHF2REZqN2YzU1pyaGMtd255VDhnMnh1RVJmb1lHUTl0WUdIXzZJSjNBaTdScldDWkpVZlhRem5HaWJ4a3pxNzFjN3dGU0dRVnFSZENULTZyY2JwejNiV051dnE?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T11:53:46+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUU1ZGdhRFA2RDdXamhjWkFMd3RnRFFkUC1xb2w5RFJ1SEkxVlp3Nk52bXpIWHF2REZqN2YzU1pyaGMtd255VDhnMnh1RVJmb1lHUTl0WUdIXzZJSjNBaTdScldDWkpVZlhRem5HaWJ4a3pxNzFjN3dGU0dRVnFSZENULTZyY2JwejNiV051dnE?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:53:46+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "f9f8f93489a0b7a1897dc6ae",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWlFSQ3VOZWpCTm9HOFNndHlQMHlEVmFJcXpTcHpaWGJLcEF6clRzZ2JiWFhXU3lMM0xjNTQ3UXVjbjVKaUluTzFKOWVmQ19Tc2dzMlRBdFk3TjdQV05kRnFZNmRpZzZYVV9aZUxQenpubFdvMFBkZ0s0OTlNMzBVdnFaanBDUDY5akNqZkVPUnVQS0IzQXc?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T12:01:38+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWlFSQ3VOZWpCTm9HOFNndHlQMHlEVmFJcXpTcHpaWGJLcEF6clRzZ2JiWFhXU3lMM0xjNTQ3UXVjbjVKaUluTzFKOWVmQ19Tc2dzMlRBdFk3TjdQV05kRnFZNmRpZzZYVV9aZUxQenpubFdvMFBkZ0s0OTlNMzBVdnFaanBDUDY5akNqZkVPUnVQS0IzQXc?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:01:38+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "78efb34647ba6b00b0919985",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IS2p5UU0yRExuZWNDNmtBNnBhdVl4ZktPbHRfVFQtejlrMEVNcmRPcEJFMndlZFp1Q3JVcWZyUzdDd1lBeTBmU3BXRjNJaWFpLV84d05JU1VJaHVKd1k4X1VHMXpKTFBxbmgxTVZ3SXAwV3JrQ1paRWd2Zw?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T11:51:41+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IS2p5UU0yRExuZWNDNmtBNnBhdVl4ZktPbHRfVFQtejlrMEVNcmRPcEJFMndlZFp1Q3JVcWZyUzdDd1lBeTBmU3BXRjNJaWFpLV84d05JU1VJaHVKd1k4X1VHMXpKTFBxbmgxTVZ3SXAwV3JrQ1paRWd2Zw?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:51:41+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "82bb84c3c1559126151103a6",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16TUdCc05yQWtYRmphVDU2ZmhSd2JzYWR5TlZUb3FzREpCeVBWcmhvaTdMdVVLWEl5M1pHaXFQYzE2YmRfT1JmQTZwWkIyWjJLUjJEdmpQbGpVZjhTYTIxaUROclNoMTJVb1FBMVQ1RU5Ra0kzRlZ0Rw?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T11:43:36+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16TUdCc05yQWtYRmphVDU2ZmhSd2JzYWR5TlZUb3FzREpCeVBWcmhvaTdMdVVLWEl5M1pHaXFQYzE2YmRfT1JmQTZwWkIyWjJLUjJEdmpQbGpVZjhTYTIxaUROclNoMTJVb1FBMVQ1RU5Ra0kzRlZ0Rw?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:43:36+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "cf36bc0d24e789cf61e1fa91",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHhWOGttRmNIUFBMMnUzZ2lhZlJ6ekZYR2Q4TG9qOTExVWszUHZ0RVhVUWNmU2xUUGRrM3V0TXFNM185LWJBcWlBZy1uT1dHUlZzYTlteGItYlNFZzgtNUFJNTE1LUszV1JrTmJBZkVoMm1iU1dob08tTnhVWE5Od01WZU1aQWQ3MmtReTB5R2o5UFRpdWhtd2hTUU1LUk1aRnVWWGcyWDhBSW11X3FhMzlxOA?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T11:39:38+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHhWOGttRmNIUFBMMnUzZ2lhZlJ6ekZYR2Q4TG9qOTExVWszUHZ0RVhVUWNmU2xUUGRrM3V0TXFNM185LWJBcWlBZy1uT1dHUlZzYTlteGItYlNFZzgtNUFJNTE1LUszV1JrTmJBZkVoMm1iU1dob08tTnhVWE5Od01WZU1aQWQ3MmtReTB5R2o5UFRpdWhtd2hTUU1LUk1aRnVWWGcyWDhBSW11X3FhMzlxOA?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:39:38+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "7efbb4fdcc7545d50a25052c",
+      "topic": "tws",
+      "title": "Wireless on-ear Noise Cancelling headphones - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQnVLOWNzTmNhbnJNUEQ2elFJRmdEZmJiZk5rMU1YRWhZZmdBYVlYWklLcC1aajB4UkRydV8wV0JaN3RQVkF6SS1pdFJFbHRY?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Wireless on-ear Noise Cancelling headphones JBL UK",
+      "published_utc": "2026-12-08T05:39:44+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rQnVLOWNzTmNhbnJNUEQ2elFJRmdEZmJiZk5rMU1YRWhZZmdBYVlYWklLcC1aajB4UkRydV8wV0JaN3RQVkF6SS1pdFJFbHRY?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T05:39:44+00:00",
+          "title": "Wireless on-ear Noise Cancelling headphones - JBL UK"
+        }
+      ]
+    },
+    {
+      "id": "2b2e3d5b7a6401fd27e5b26d",
+      "topic": "wired",
+      "title": "IEM, high price vs cheap good - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFR1ZFh3d0NrZUVHOFBLY2lBQWJsNWtOQVlOYjExQ0RDQmtnMmpKX3AtWjNPWGJZaUlkTldzMkFqY3I1bW5jNko1ZFVia3hRLXFYQ093VzVxZWN3WU80YndmalhWeG9RYy1BbzJzWnVlbTdFTmVXZ0dEM21MNkR2ZGVNTkt6blo0?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "IEM, high price vs cheap good - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-07T21:02:18+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFR1ZFh3d0NrZUVHOFBLY2lBQWJsNWtOQVlOYjExQ0RDQmtnMmpKX3AtWjNPWGJZaUlkTldzMkFqY3I1bW5jNko1ZFVia3hRLXFYQ093VzVxZWN3WU80YndmalhWeG9RYy1BbzJzWnVlbTdFTmVXZ0dEM21MNkR2ZGVNTkt6blo0?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T21:02:18+00:00",
+          "title": "IEM, high price vs cheap good - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6431d67e54078ad2554d02c6",
+      "topic": "wired",
+      "title": "Fangsound Nereus Brass - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdXBoa3FwSVJUWXBuV0VrQzMzU0gzM0MyYlhrQzFFRy1VYTRqYktpRngzcGthVEp5UTJaNmVZenAtelRxM01CNWg3cWhEQ1dvLXR5NEpndFZHUmdGTnNwdElxdzRSMWVDZHBxYmRZamhqSlZl?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Fangsound Nereus Brass Head-Fi.org",
+      "published_utc": "2026-12-07T15:23:58+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdXBoa3FwSVJUWXBuV0VrQzMzU0gzM0MyYlhrQzFFRy1VYTRqYktpRngzcGthVEp5UTJaNmVZenAtelRxM01CNWg3cWhEQ1dvLXR5NEpndFZHUmdGTnNwdElxdzRSMWVDZHBxYmRZamhqSlZl?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T15:23:58+00:00",
+          "title": "Fangsound Nereus Brass - Head-Fi.org"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -4582,13 +4976,95 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "37e72d2cac4e773c6f8cf037",
+      "topic": "tws",
+      "title": "TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones",
+      "url": "https://hifigo.com/products/tanchjim-rita-at",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "Buy TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones with Free shipping on HiFiGo, you can enjoy a year warranty and the best after-sales service.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://hifigo.com/products/tanchjim-rita-at",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "83e56c9ad325cb68f1d1e351",
+      "topic": "wired",
+      "title": "Be the First to Review",
+      "url": "https://www.linsoul.com/products/smsl-pl500",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/products/smsl-pl500",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Be the First to Review"
+        }
+      ]
+    },
+    {
+      "id": "d8db8e95f2895cefdad171da",
+      "topic": "portable_dac",
+      "title": "FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09",
+      "url": "https://www.fiio.com/newsinfo/1155283.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1155283.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 11,
-    "partial": 17,
+    "partial": 22,
+    "ok": 9,
+    "deferred": 6,
     "empty": 1,
-    "deferred": 9,
     "skipped": 4,
     "manual": 2
   }

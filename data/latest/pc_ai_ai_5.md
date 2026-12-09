@@ -1,5 +1,7 @@
-# ai / 2026-12-08 / 候補 201–209
+# ai / 2026-12-08 / 候補 201–211
 
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b

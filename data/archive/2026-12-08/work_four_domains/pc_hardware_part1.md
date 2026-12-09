@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-08 JST | 対象日と日時不明
-生成 2026-12-09T01:37:57+00:00 / 候補 251件
+生成 2026-12-09T08:08:31+00:00 / 候補 251件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -29,9 +29,9 @@ C0015 Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible
 ### pc_technology
 C0086 2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作 | PC Watch | 12/08 12:33 feed_published | https://pc.watch.impress.co.jp/docs/news/2162765.html
 C0094 AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce | TrendForce | 12/08 16:17 discovery_index | 見出し検索・詳細JSON参照
-C0088 AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想 | PC Watch | 12/08 11:48 feed_published | https://pc.watch.impress.co.jp/docs/news/2162716.html
+C0088 AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想 | PC Watch | 12/08 11:48 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162716.html
 C0137 Core i5-13420Hや16GBメモリ搭載の小型PC「GMKtec M3 Pro S」が登場、価格は9.8万円 | AKIBA PC Hotline | 12/08 08:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162249.html
-C0078 Nvidia lawyer says Megaspeed raised no 'red flags' during customer review | Reuters | 12/08 15:51 discovery_index | 見出し検索・詳細JSON参照
+C0078 Nvidia lawyer says Megaspeed raised no 'red flags' during customer review | Reuters | 12/08 06:48 discovery_index | 見出し検索・詳細JSON参照
 C0249 Release Notes Intel® Wireless Bluetooth® 24.90.0 | Intel | 12/08 20:36 discovery_index | 見出し検索・詳細JSON参照
 C0201 Upon disconnect, NVIDIA Sync turns off all active launchers. What about other connected devices? | NVIDIA Developer Forums | 12/08 02:46 discovery_index | 見出し検索・詳細JSON参照
 C0089 全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を | PC Watch | 12/08 11:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2162740.html
@@ -104,6 +104,7 @@ C0082 Jahrelang genervt: Linus Torvalds repariert sein WLAN mit einer Zeile Code
 C0133 Lexarの 7in1 USBドック「Lexar H31 7-in-1 USB-C Hub」が入荷、PD 100Wパススルー対応 | AKIBA PC Hotline | 12/08 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162258.html
 C0024 Lian Li U100R: vidro curvo e efeito flutuante com mais de 100 LEDs a preço agressivo | VideoCardz | 12/08 00:35 feed_published | https://tugatech.com.pt/t95723-lian-li-u100r-vidro-curvo-e-efeito-flutuante-com-mais-de-100-leds-a-preco-agressivo
 C0108 Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch | Tom’s Hardware | 12/08 21:40 feed_published | https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks
+C0057 M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も…… | PC Watch | 12/08 06:08 article_metadata | https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html
 C0023 Malware no Android resiste à reposição de fábrica: ameaça pré-instalada dispara em 2026 | VideoCardz | 12/08 00:55 feed_published | https://tugatech.com.pt/t95725-malware-no-android-resiste-a-reposicao-de-fabrica-ameaca-pre-instalada-dispara-em-2026
 C0017 Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall | Tom’s Hardware | 12/08 00:58 feed_published | https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers
 C0018 MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip | Tom’s Hardware | 12/08 00:00 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits
@@ -127,19 +128,18 @@ C0117 TeamViewer trava novas ligações após falha crítica que permite executa
 C0081 The Game Awards: Chancen auf Enthüllung des Star Wars: KotOR-Remakes steigen | ComputerBase | 12/08 15:30 feed_published | https://www.computerbase.de/news/gaming/the-game-awards-chancen-auf-enthuellung-des-star-wars-kotor-remakes-steigen.100714
 C0012 The Game Awards: Hype-Trailer heizt die Vorfreude weiter an | ComputerBase | 12/08 01:20 feed_published | https://www.computerbase.de/news/gaming/the-game-awards-hype-trailer-heizt-die-vorfreude-weiter-an.100705
 C0060 Thermalright Launches Levita Vision 360 ARGB V2 AIO Liquid Coolers | TechPowerUp | 12/08 05:37 feed_published | https://www.techpowerup.com/355557/thermalright-launches-levita-vision-360-argb-v2-aio-liquid-coolers
+C0056 TSVなしで48枚積層!? 東大のメモリなどIEDM 2026で日本勢11件 | PC Watch | 12/08 06:11 article_metadata | https://pc.watch.impress.co.jp/docs/column/semicon/2162627.html
 C0125 US data center capacity set to nearly double by 2028 despite bans and moratoriums | Tom’s Hardware | 12/08 23:29 feed_published | https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included
-C0069 VRAMが足りなくても動く、StrataとMayaがQwen4-35B-A3B対応 | PC Watch | 12/08 10:19 feed_published | https://pc.watch.impress.co.jp/docs/news/2162685.html
+C0069 VRAMが足りなくても動く、StrataとMayaがQwen4-35B-A3B対応 | PC Watch | 12/08 10:19 article_metadata | https://pc.watch.impress.co.jp/docs/news/2162685.html
 C0121 Vídeos de Roblox no YouTube espalham extensões do Chrome que roubam até contas de IA | VideoCardz | 12/08 18:40 feed_published | https://tugatech.com.pt/t95748-videos-de-roblox-no-youtube-espalham-extensoes-do-chrome-que-roubam-ate-contas-de-ia
 C0030 Warhammer 40,000: Darktide’s €11.99 Sisters Novitiate Is Its Fourth Paid Class and the First Support One, but the Long-Awaited Meltagun Arrives Free Alongside It | Wccftech | 12/08 04:00 feed_published | https://wccftech.com/warhammer-40000-darktide-sisters-novitiate-class-free-meltagun
 C0070 Xbox 360 Games Get Surprisingly Playable on Android With Xendroid+ | TechPowerUp | 12/08 10:13 feed_published | https://www.techpowerup.com/355568/xbox-360-games-get-surprisingly-playable-on-android-with-xendroid
-C0141 Yestarry Fined for Fake Efficiency Badges: What PSU Certification Really Costs | Hardware Busters | 12/08 18:17 feed_published | https://hwbusters.com/psus/yestarry-fake-efficiency-badges-psu-certification-costs
+C0141 Yestarry Fined for Fake Efficiency Badges: What PSU Certification Really Costs | Hardware Busters | 12/08 18:17 article_metadata | https://hwbusters.com/psus/yestarry-fake-efficiency-badges-psu-certification-costs
 C0011 ZeroHook: Gratis-Tool verspricht bis zu 6 GB weniger RAM-Verbrauch | ComputerBase | 12/08 02:30 feed_published | https://www.computerbase.de/news/gaming/zerohook-gratis-tool-verspricht-bis-zu-6-gb-weniger-ram-verbrauch.100696
-C0057 【Hothotレビュー】M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も…… | PC Watch | 12/08 06:08 feed_published | https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html
-C0058 【Mac Info】アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう | PC Watch | 12/08 06:00 feed_published | https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html
-C0066 【実録! 重役飯】台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔 | PC Watch | 12/08 06:28 feed_published | https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html
-C0056 【福田昭のセミコン業界最前線】TSVなしで48枚積層!? 東大のメモリなどIEDM 2026で日本勢11件 | PC Watch | 12/08 06:11 feed_published | https://pc.watch.impress.co.jp/docs/column/semicon/2162627.html
+C0058 アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう | PC Watch | 12/08 06:00 article_metadata | https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html
 C0087 ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」 | PC Watch | 12/08 12:00 feed_published | https://pc.watch.impress.co.jp/docs/news/2162763.html
 C0028 フォルダーの削除ができない際、原因のアプリ名が表示されるよう改善。まずはWindows11 Insider Previewにて実装 | NichePCGamer | 12/08 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134657.html
+C0066 台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔 | PC Watch | 12/08 06:28 article_metadata | https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html
 C0085 消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ | PC Watch | 12/08 13:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2162789.html
 C0138 秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設 | AKIBA PC Hotline | 12/08 07:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html
 C0105 第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし | PC Watch | 12/08 16:57 feed_published | https://pc.watch.impress.co.jp/docs/news/2162908.html

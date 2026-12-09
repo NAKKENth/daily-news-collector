@@ -415,6 +415,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c761b49dc4c4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMXh1YkFXZUl0bzd1UkJpeUNIZFhidDNMLVVkcDJWLU5YVlhaXzNSQ0dJNm5DQnl1Zy1OZy0tSTh3a3ByTzR6TFdwenFoZFM0eGxMQ29VT3BYVzJXalNSMHpxallNbWp6R3JqbDM5LWdHbGhHeU5EVVZnaFJaZXNiM3RvZXRiYnpqLXJUNl9xam1sNTNjWmkyb1RfdUs3NGZXdVUtYjF1Sjl3WXozNjNRcDdoWmFyVEJ6R3FLRVk2dzJFRUF5Q2R2U0ZZVW5aY1kyWTNqSVc3bjBBS3BRT045cUlLa0dEU0RnSlJDLWFXaVRoRkl2X3M2aW1heGFiR281VHRaNWtXUDZxYjY0dHc?oc=5",
@@ -2530,6 +2531,215 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T11:11:00+00:00",
           "title": "Android Authority Wrapped 2026: How you voted, argued, and read this year - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "95e5178514e284a372602fb2",
+      "topic": "portable_dac",
+      "title": "What should a modern CD player/transport actually do? (Community Spec Sheet & MoSCoW Vote for Manufacturers) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOHg4QVd2aHlkVmszcWVFcWRzTXp6Vm9QWmFYcXZ0RkdpajFGeXdkc3huZ0lHS0hJUUJDZjNxR3RKU0ppaEZWalRKWFJ5cXV1TGdpcjRqVGdyRHdjRmFLN2F5bGwzc0tIM0NTMC1wQkhndnU5WjUzVU1fV3kzMXZKQ25wbUJrNERPeldSUUVtSjYzbjhjWlE4SHZOWkJNTS1xOUV2ZTZ0c3hHX3J4Y3d3WlZST21Ocy1lS2ZTMVBOMUkyWms3MzZKdVFFYlRKa0JycWQwWlZIMjYtOU1tVkZ2RVNYazMyOTlWSDhwLXBrbE5iYUE1WWpPa2FCeVNNZw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "What should a modern CD player/transport actually do? (Community Spec Sheet & MoSCoW Vote for Manufacturers) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-06T19:43:21+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c761b49dc4c4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOHg4QVd2aHlkVmszcWVFcWRzTXp6Vm9QWmFYcXZ0RkdpajFGeXdkc3huZ0lHS0hJUUJDZjNxR3RKU0ppaEZWalRKWFJ5cXV1TGdpcjRqVGdyRHdjRmFLN2F5bGwzc0tIM0NTMC1wQkhndnU5WjUzVU1fV3kzMXZKQ25wbUJrNERPeldSUUVtSjYzbjhjWlE4SHZOWkJNTS1xOUV2ZTZ0c3hHX3J4Y3d3WlZST21Ocy1lS2ZTMVBOMUkyWms3MzZKdVFFYlRKa0JycWQwWlZIMjYtOU1tVkZ2RVNYazMyOTlWSDhwLXBrbE5iYUE1WWpPa2FCeVNNZw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T19:43:21+00:00",
+          "title": "What should a modern CD player/transport actually do? (Community Spec Sheet & MoSCoW Vote for Manufacturers) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "540d3b7dce4914d29ab386ed",
+      "topic": "tws",
+      "title": "Industry experts weigh in on how Bluetooth® technology will help solve the wireless challenges of tomorrow - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGUtNXVVRWU3VUdJaVpKZDlqdFB6YXl5M0wySG1Uc2xRYjFCbDk1LXplYTFJOXZGTkxFVUE3OTZFdXNBZVU3NXI4QlQ2UjZLZmVQQVlkZVUtUUZ0aVF5WHVqci1adVVkVVJBTEpkTy1TUHVpUWxZZjkzT1UtdmU3WDhHNGlPZkJIbkFhTnA4ODAycGkwd05JS0xOaWVHaS0zRUZ2MGJqN21BQkJ5LXZlVjdJazBlc1czczBWbU95cTNqWTZfaVVYcmFfRG1JT1FxY3NHWUxKN0trQTA?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Industry experts weigh in on how Bluetooth® technology will help solve the wireless challenges of tomorrow Bluetooth® Technology Website",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGUtNXVVRWU3VUdJaVpKZDlqdFB6YXl5M0wySG1Uc2xRYjFCbDk1LXplYTFJOXZGTkxFVUE3OTZFdXNBZVU3NXI4QlQ2UjZLZmVQQVlkZVUtUUZ0aVF5WHVqci1adVVkVVJBTEpkTy1TUHVpUWxZZjkzT1UtdmU3WDhHNGlPZkJIbkFhTnA4ODAycGkwd05JS0xOaWVHaS0zRUZ2MGJqN21BQkJ5LXZlVjdJazBlc1czczBWbU95cTNqWTZfaVVYcmFfRG1JT1FxY3NHWUxKN0trQTA?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Industry experts weigh in on how Bluetooth® technology will help solve the wireless challenges of tomorrow - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "1ee1019bae859c89e3e05d8b",
+      "topic": "wired",
+      "title": "FIIO 2026 New Product Schedule-By FIIO James - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDcyYTVIa3k2QjFRVE5reW5wYW84dWk5cHViWmtoZXRwazJPczlxZDFOcjVEYkpzNUdlVko2cTBVVGFRN2E1NnJNQ3ZubVpqam5rckt0WDlDd2dvbkdoVDR5Z0dJTGN1SDRQRnhCM01uYWFPU00tX2V0ZkIyYlhXb216a0c1UXd1ZW9sWjB0NjNGZDllNUdHZ0RqZ0VYUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "FIIO 2026 New Product Schedule-By FIIO James - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-07T09:50:11+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDcyYTVIa3k2QjFRVE5reW5wYW84dWk5cHViWmtoZXRwazJPczlxZDFOcjVEYkpzNUdlVko2cTBVVGFRN2E1NnJNQ3ZubVpqam5rckt0WDlDd2dvbkdoVDR5Z0dJTGN1SDRQRnhCM01uYWFPU00tX2V0ZkIyYlhXb216a0c1UXd1ZW9sWjB0NjNGZDllNUdHZ0RqZ0VYUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T09:50:11+00:00",
+          "title": "FIIO 2026 New Product Schedule-By FIIO James - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "eb4484b5486312e2fea2cfe9",
+      "topic": "wired",
+      "title": "Effect Audio cables thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeXZxZFFaMFJfcG9tM0Jkd0pNX003dl9XbjVKVVVNNkQ0SWd2dXFDZjJNUjZDcXN3THBfcE1BWmR6RkU5bGpYQzVIM2RySW5JOUdZaHNWWENaelZXaDk4OG5fOG5WTTA2cUs0R1d5ZzRWeXNVNmZIaGhDVUROMk9rNnFxZXpDZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Effect Audio cables thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-07T13:03:25+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeXZxZFFaMFJfcG9tM0Jkd0pNX003dl9XbjVKVVVNNkQ0SWd2dXFDZjJNUjZDcXN3THBfcE1BWmR6RkU5bGpYQzVIM2RySW5JOUdZaHNWWENaelZXaDk4OG5fOG5WTTA2cUs0R1d5ZzRWeXNVNmZIaGhDVUROMk9rNnFxZXpDZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:03:25+00:00",
+          "title": "Effect Audio cables thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cec9d52d53da709444e660a2",
+      "topic": "wired",
+      "title": "Vision Ears EXTmk2 Black - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTY250eGctR0Z1Njlkd25neXBvSEdsQmxRSUM4UlRWelhIeU4xZGxRNmowWFNVWWNXaGRNeG1IM0czZlYzNnRtdHYxdk1oWnVOUW5aekthTkx3UGNGR05renVKamkxSGFTcU5fQlJvUGFUSk5QSXBz?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Vision Ears EXTmk2 Black Head-Fi.org",
+      "published_utc": "2026-12-06T17:47:20+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTY250eGctR0Z1Njlkd25neXBvSEdsQmxRSUM4UlRWelhIeU4xZGxRNmowWFNVWWNXaGRNeG1IM0czZlYzNnRtdHYxdk1oWnVOUW5aekthTkx3UGNGR05renVKamkxSGFTcU5fQlJvUGFUSk5QSXBz?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T17:47:20+00:00",
+          "title": "Vision Ears EXTmk2 Black - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cc49498d0cb60c99645479c6",
+      "topic": "wired",
+      "title": "Gustard R30 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndC1xTDd6c3J3ZFVzU1RIbW1Nb0NzY19HczlOTW9hZWhNaFROU3BjeWFnNTB5Y2lSbUVDbHgwSjNxUzJ2Z0ZtMEdXWmxnaTNaNDU0WXdpbFlMWDRrekhUREhlYlpZdw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Gustard R30 Head-Fi.org",
+      "published_utc": "2026-12-06T20:47:39+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndC1xTDd6c3J3ZFVzU1RIbW1Nb0NzY19HczlOTW9hZWhNaFROU3BjeWFnNTB5Y2lSbUVDbHgwSjNxUzJ2Z0ZtMEdXWmxnaTNaNDU0WXdpbFlMWDRrekhUREhlYlpZdw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T20:47:39+00:00",
+          "title": "Gustard R30 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "52215d414b94f647f6907acc",
+      "topic": "wired",
+      "title": "Schiit Freya 2 - initial impressions - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWdVQjhibG5pcDBsVUZUYTh3Q0JMU2ZCNkNNSlc2TkRLb3NuYmlZZ3E2UHVGbHFJQVNqLUR5Zk1Cb0FXU2NhRFJkOXRxTGVaRjdmeXVOcF84YzB4VTVDc3Nva0w2NnA3S2Q4SU1NM085Sml5UlFZTDBIbF8tMkJGSUgyaEtjbzdZR2ZzMG1mMlg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Freya 2 - initial impressions - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-07T10:38:49+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWdVQjhibG5pcDBsVUZUYTh3Q0JMU2ZCNkNNSlc2TkRLb3NuYmlZZ3E2UHVGbHFJQVNqLUR5Zk1Cb0FXU2NhRFJkOXRxTGVaRjdmeXVOcF84YzB4VTVDc3Nva0w2NnA3S2Q4SU1NM085Sml5UlFZTDBIbF8tMkJGSUgyaEtjbzdZR2ZzMG1mMlg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:38:49+00:00",
+          "title": "Schiit Freya 2 - initial impressions - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fe6b4decc357a5b214837966",
+      "topic": "wired",
+      "title": "Rate the video games you're currently playing - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUhUNFdiaGxDSW9NaFlLdVh2SllxNkptZVRwampiSWpfeXl2bjJJNUtoS2I3aTZ3enFUT1FpUmM0RXZHTHowWElIYU5kSlJXLThVNFNPbGc4MVVld04zbXpjY3J0ZEw2V1VPTy12VVAxVERQSTBWZjJoMHowZDNzNmg5QThYdEV4bkVtV0FKYUJVSjJqc0FUalc0czZzUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Rate the video games you're currently playing - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-07T04:57:12+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUhUNFdiaGxDSW9NaFlLdVh2SllxNkptZVRwampiSWpfeXl2bjJJNUtoS2I3aTZ3enFUT1FpUmM0RXZHTHowWElIYU5kSlJXLThVNFNPbGc4MVVld04zbXpjY3J0ZEw2V1VPTy12VVAxVERQSTBWZjJoMHowZDNzNmg5QThYdEV4bkVtV0FKYUJVSjJqc0FUalc0czZzUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T04:57:12+00:00",
+          "title": "Rate the video games you're currently playing - Head-Fi - Head-Fi.org"
         }
       ]
     }

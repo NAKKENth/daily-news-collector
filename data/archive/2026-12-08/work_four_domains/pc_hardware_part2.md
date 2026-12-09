@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-08 JST | 2026-12-09T01:37:57+00:00 | 候補のみ
+# pc_hardware | 2026-12-08 JST | 2026-12-09T08:08:31+00:00 | 候補のみ
 ## discovery (127)
 ### pc_technology
 C0185 Microsoft Ignite 2026: Modernization, context, and data are where Azure partners will win | partner.microsoft.com | 12/08 03:57 discovery_index | 見出し検索・詳細JSON参照
@@ -8,7 +8,7 @@ C0196 nemo_gym.metrics.looping | NVIDIA Docs | 12/08 05:05 discovery_index | 見
 C0200 nemo_gym.rollouts.looping | NVIDIA Docs | 12/08 05:07 discovery_index | 見出し検索・詳細JSON参照
 C0181 Node Storm - Windows官方下载 | 微软应用商店 | Microsoft | 12/08 20:55 discovery_index | 見出し検索・詳細JSON参照
 C0097 Nvidia directors mull further delay in filing earnings report, Semafor says | Reuters | 12/08 20:22 discovery_index | 見出し検索・詳細JSON参照
-C0079 Nvidia investor sues board for damage caused by rehiring Huang | Reuters | 12/08 20:21 discovery_index | 見出し検索・詳細JSON参照
+C0079 Nvidia investor sues board for damage caused by rehiring Huang | Reuters | 12/08 05:18 discovery_index | 見出し検索・詳細JSON参照
 C0202 NVIDIA NIM account verification | NVIDIA Developer Forums | 12/08 03:22 discovery_index | 見出し検索・詳細JSON参照
 C0190 NVIDIA Open Models Invite Researchers to Break Ground Across Fields | NVIDIA Blog | 12/08 07:28 discovery_index | 見出し検索・詳細JSON参照
 C0045 Orin Nano Dev Kit (R39.2): Wake-on-LAN from SC7 – magic packet received, link stays up, but no wake. Which SoC pin carries the onboard Ethernet's wake | NVIDIA Developer Forums | 12/08 02:30 discovery_index | 見出し検索・詳細JSON参照
@@ -46,7 +46,7 @@ C0243 Staff Manufacturing IT Engineer in Penang, Malaysia | Advanced Micro Devic
 C0053 Staff Researcher - AI Agents & Models in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/08 01:41 discovery_index | 見出し検索・詳細JSON参照
 C0236 Staff Silicon Design Engineer in Cambridge, United Kingdom | Advanced Micro Devices, Inc | AMD | 12/08 07:57 discovery_index | 見出し検索・詳細JSON参照
 C0240 Staff Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/08 07:47 discovery_index | 見出し検索・詳細JSON参照
-C0009 Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed | Reuters | 12/08 07:39 discovery_index | 見出し検索・詳細JSON参照
+C0009 Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed | Reuters | 12/08 07:13 discovery_index | 見出し検索・詳細JSON参照
 C0046 Streaming Signal Contract for the MoE Grouped GEMMs | NVIDIA Docs | 12/08 02:58 discovery_index | 見出し検索・詳細JSON参照
 C0175 Tag:"ai innovation" | Microsoft Community Hub | 12/08 19:21 discovery_index | 見出し検索・詳細JSON参照
 C0167 Tag:"clinical personalization" | Microsoft Community Hub | 12/08 19:21 discovery_index | 見出し検索・詳細JSON参照

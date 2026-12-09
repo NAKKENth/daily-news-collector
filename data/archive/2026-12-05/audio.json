@@ -6,33 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "5db7f7e63c8a769351e8470d",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-04T23:38:13+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "8a3eab521609",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-04T23:38:13+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "2396e680a24882f63d7fc827",
       "topic": "tws",
       "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -74,7 +47,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "8a3eab521609",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WTJSOGozbnl5QmZ3SkxzX3ZlNmhXbHV5VVVNZTB1UFdMemc1TUs1Ty00ME8yQWk4b1Q1TTRHOGpaU3dfNDlCcE44dDdtV1hzWWhYUmJfeFo2N2E1UmZlTGJyV2VlWURCOEdLSw?oc=5",

@@ -1,5 +1,7 @@
 # F1 / 2026-12-06 / 候補 101–150
 
+- [Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies](https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802) — Motorsport EN F1｜要確認｜2026-12-05T17:11:35+00:00 UTC｜feed_published
+- [George Russell "nervous" for wedding speech at Alex Albon's upcoming Thailand celebrations](https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711) — Motorsport EN F1｜要確認｜2026-12-05T16:30:02+00:00 UTC｜feed_published
 - [George Russell reveals pole-costing mistake in impossible-to-predict qualifying](https://racingnews365.com/george-russell-reveals-pole-costing-mistake-in-impossible-to-predict-qualifying) — RacingNews365｜要確認｜2026-12-05T15:25:00+00:00 UTC｜article_metadata
 - [Hadjar in pole ad Abu Dhabi: “A un certo punto dell’anno avevo smesso di crederci”](https://www.formulapassion.it/f1/f1-news/hadjar-pole-position-abu-dhabi-avevo-smesso-crederci-redbull-record-prost) — FormulaPassion｜要確認｜2026-12-05T15:30:00+00:00 UTC｜feed_published
 - [Hadjar reveals key personal breakthrough after beating Verstappen for pole](https://www.gpblog.com/en/news/hadjar-explains-an-important-personal-step-after-beating-verstappen) — GPblog｜要確認｜2026-12-05T15:35:00+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [Pirelli: due strategie possibili per la gara ad Abu Dhabi, media e soft le mescole da gara](https://autoracer.it/pirelli-strategie-possibili-gara-abu-dhabi-hard-medium-soft-marrafuschi) — AutoRacer｜要確認｜2026-12-06T07:34:55+00:00 UTC｜article_metadata
 - [Pole Hadjar, Hamilton punge Marko: “Adesso che si sono liberati del vecchio…”](https://www.formulapassion.it/f1/f1-news/pole-hadjar-hamilton-punge-marko-adesso-che-si-sono-liberati-del-vecchio) — FormulaPassion｜要確認｜2026-12-05T17:42:37+00:00 UTC｜feed_published
 - [Qualifiche Abu Dhabi: Prima pole position in carriera per Hadjar. Antonelli 2°. Ferrari in sesta con Hamilton ed in ottava con Leclerc](https://autoracer.it/qualifiche-abu-dhabi-f1-2026-hadjar) — AutoRacer｜要確認｜2026-12-05T15:17:58+00:00 UTC｜article_metadata
-- [Red Bull and Ferrari hold potentially decisive Abu Dhabi GP joker](https://racingnews365.com/red-bull-and-ferrari-hold-potentially-decisive-abu-dhabi-gp-joker) — RacingNews365｜要確認｜2026-12-06T11:00:00+00:00 UTC｜feed_published
-- [Red Bull explain how Isack Hadjar thumped Max Verstappen in stunning upset](https://racingnews365.com/red-bull-explain-how-isack-hadjar-thumped-max-verstappen-in-stunning-upset) — RacingNews365｜要確認｜2026-12-06T06:20:00+00:00 UTC｜feed_published

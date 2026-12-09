@@ -240,6 +240,32 @@
       ]
     },
     {
+      "id": "87d1e2fd6621f9de37f24cfb",
+      "topic": "F1",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
+      "published_utc": "2026-12-06T10:04:04+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T10:04:04+00:00",
+          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
+        }
+      ]
+    },
+    {
       "id": "2025f1eb25cd2d95dd376d93",
       "topic": "F1",
       "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
@@ -262,6 +288,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T08:32:46+00:00",
           "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "61e767ab6db470688e78385d",
+      "topic": "F1",
+      "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYTFNV25qVFFoZXZBeXF3X3JjY2lPWnpHeW8yQU9GM3RrdHB5M1RCdlQ5NmppelAyVDdKV01aWGtzdkFsR1pPalRkcnREVUNESUtKeEpBZw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lando Norris News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-06T13:00:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYTFNV25qVFFoZXZBeXF3X3JjY2lPWnpHeW8yQU9GM3RrdHB5M1RCdlQ5NmppelAyVDdKV01aWGtzdkFsR1pPalRkcnREVUNESUtKeEpBZw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T13:00:00+00:00",
+          "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "f0c6f8353a2c7c9adfe692d5",
+      "topic": "F1",
+      "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuSVdicGJKTC15VW1HU0Y1RmxIbVctRFlPMnA1NkJ6bk9yWW01R2hHcnFZbkg1b05OT0RSTU9QTEd0UFg3UngxNDZ5QkFlUnlVMTJDUHlhRC01UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-06T13:00:00+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuSVdicGJKTC15VW1HU0Y1RmxIbVctRFlPMnA1NkJ6bk9yWW01R2hHcnFZbkg1b05OT0RSTU9QTEd0UFg3UngxNDZ5QkFlUnlVMTJDUHlhRC01UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T13:00:00+00:00",
+          "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
     },
@@ -2538,6 +2616,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "21638b49bf15",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdmFnRGNNb1Q0Q2NNbGlqWmloNGx4LVoyVE5FYlVZX1N4OTZablAtX003R0l2WlJJR0ZvaEROa3ZPTEgxOWtSbWllUUtMS082aGg2cEptTFNEWTA5R255WFZtdlNJUnpVQWRVcWJ1Wlg1N2t2QTBtOEZDMHcyUnI1ZS1XVGY5SVNKT21La3FBS3BDa0I1UmZkUmd4Q0JSSEpFem9uWkJENXZFTDB0R0NPY0xQWFltNVpxQVdlMDVsS05XVGQwNDFhQmFzNk93eWw5UlE?oc=5",
@@ -8717,17 +8796,17 @@
     {
       "id": "9a30f4057922b0964542d242",
       "topic": "F1",
-      "title": "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit - Sky Sports",
+      "title": "Look back and and watch the best video from Sunday's season-ending Abu Dhabi Grand Prix - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkVMVXYwemtYbmtrUEcwbU1iZEJMdHBIOWVVV3I4SHZ3dzgyZW1kVHRyT1lnWkdqOThZbnRRaWF2OHBvd2p3Z2dDcUJadERaN0FWeHF4LU5XVjNNYXNBNHlRY2V3dF9JQXJPbTRHRTdNd04zbW5UbV9jVmExZ1Yza1JCT3Byb2phRnJiX3h6R0pHUE85NF8zanFweWZtTUxwN2dmeHhhdkFJT1MzMUpEYkNlczg0ZEpFckpCRE9rX3ZDaVo4WF95X08zdy05OFRPOVpLTTRsVUFINFI0YWc1OTFCN2prZ18xWXdPcnE2R1dXM1BqVkRaZUFlLVdMbVcxY2h5bHpB?oc=5",
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
-      "description": "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit Sky Sports",
-      "published_utc": "2026-12-06T11:25:11+00:00",
+      "description": "Look back and and watch the best video from Sunday's season-ending Abu Dhabi Grand Prix Sky Sports",
+      "published_utc": "2026-12-06T11:28:08+00:00",
       "date_jst": "2026-12-06",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
+      "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
@@ -8735,8 +8814,8 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T11:25:11+00:00",
-          "title": "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit - Sky Sports"
+          "published_utc": "2026-12-06T11:28:08+00:00",
+          "title": "Look back and and watch the best video from Sunday's season-ending Abu Dhabi Grand Prix - Sky Sports"
         }
       ]
     },
@@ -17140,6 +17219,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-05T18:40:48+00:00",
           "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "d21b46f486a4f0ae9e8bde84",
+      "topic": "NASCAR",
+      "title": "Women's Carson Hocevar Antigua Black Intent Quarter-Zip Pullover - NASCAR Shop",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFZYaTh4LVVybEhWRXdyNUE3MFpPTUU3V19hTzJnQXJmMkhYbHRtbk5BTExwa0Fpak56YXFqWkdaR1dwbWRyTzNRdzdwb2wzaUp5cTVUSTNMM3poNWJvTHBzNDlrUVc0N1BnN3Q5cFZCRmRiTGwwY0RhX252RWNqcTI4QU16U1hIU0ZhTVNtU0s3eHlydmdKTzE1MXRPa0tvdjk4bGNhV25PYjRIQktwTEQ2QjVZWWc4NWU0d21QLVpHMFE?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR Shop",
+      "description": "Women's Carson Hocevar Antigua Black Intent Quarter-Zip Pullover NASCAR Shop",
+      "published_utc": "2026-12-05T17:50:31+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFZYaTh4LVVybEhWRXdyNUE3MFpPTUU3V19hTzJnQXJmMkhYbHRtbk5BTExwa0Fpak56YXFqWkdaR1dwbWRyTzNRdzdwb2wzaUp5cTVUSTNMM3poNWJvTHBzNDlrUVc0N1BnN3Q5cFZCRmRiTGwwY0RhX252RWNqcTI4QU16U1hIU0ZhTVNtU0s3eHlydmdKTzE1MXRPa0tvdjk4bGNhV25PYjRIQktwTEQ2QjVZWWc4NWU0d21QLVpHMFE?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR Shop",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T17:50:31+00:00",
+          "title": "Women's Carson Hocevar Antigua Black Intent Quarter-Zip Pullover - NASCAR Shop"
+        }
+      ]
+    },
+    {
+      "id": "3be382490f3cdad5c050dcfe",
+      "topic": "F1",
+      "title": "F1 Grand Prix of Abu Dhabi – Qualifying - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTU5NMlA2QURPOWtmVXdrNFd5X3Rubm5qX0RhTjNZTDlDRUhXNXRzUGFvb2ZKc1JVbjJ2QXpqTXM5RUlQYXNILUtrWmlEYXd5UnhLdlowZVBFbi1RSFlNdnFTVkRGWVZWblEzUjV0WTJZa2tDYjRhMnNRN3BKVUVkcUYteElxX2ZKMEJJZWpCckxLQTJyVjhjbTZtdncwZWhJSllXcE1OSjdYdmlkUDNQVzJhSmFkU1RRZEtNWVJQVUxUMm5KVGlMY21MRV8ydFF2NlE?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "F1 Grand Prix of Abu Dhabi – Qualifying RaceFans",
+      "published_utc": "2026-12-05T16:05:06+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "21638b49bf15",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTU5NMlA2QURPOWtmVXdrNFd5X3Rubm5qX0RhTjNZTDlDRUhXNXRzUGFvb2ZKc1JVbjJ2QXpqTXM5RUlQYXNILUtrWmlEYXd5UnhLdlowZVBFbi1RSFlNdnFTVkRGWVZWblEzUjV0WTJZa2tDYjRhMnNRN3BKVUVkcUYteElxX2ZKMEJJZWpCckxLQTJyVjhjbTZtdncwZWhJSllXcE1OSjdYdmlkUDNQVzJhSmFkU1RRZEtNWVJQVUxUMm5KVGlMY21MRV8ydFF2NlE?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T16:05:06+00:00",
+          "title": "F1 Grand Prix of Abu Dhabi – Qualifying - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "2a0f8f4f20aa6a4d922ff24f",
+      "topic": "F1",
+      "title": "Isack Hadjar News, Results, Video - F1 Driver - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13UFZSMlJPaEZYQVo5S2R1U2E0RTNzMnhzVjRzMTZRcWFMZTV0cjF0QXVkZ0h2TVNoRzJQOW5JRUZ6Y01CM19MeGJsMXhKRGltLXlXajlZZ1N2RmllLVNqQ2ZlV09xaTA?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "Isack Hadjar News, Results, Video - F1 Driver Sky Sports",
+      "published_utc": "2026-12-05T21:01:46+00:00",
+      "date_jst": "2026-12-06",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13UFZSMlJPaEZYQVo5S2R1U2E0RTNzMnhzVjRzMTZRcWFMZTV0cjF0QXVkZ0h2TVNoRzJQOW5JRUZ6Y01CM19MeGJsMXhKRGltLXlXajlZZ1N2RmllLVNqQ2ZlV09xaTA?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-05T21:01:46+00:00",
+          "title": "Isack Hadjar News, Results, Video - F1 Driver - Sky Sports"
         }
       ]
     }

@@ -1,5 +1,3 @@
-# ai / 2026-12-04 / 候補 251–253
+# ai / 2026-12-04 / 候補 251–251
 
-- [Woolworths says 14 million Australian customers' data exposed in cyber breach - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5) — Reuters AI｜要確認｜2026-12-04T08:43:59+00:00 UTC｜discovery_index
-- [World food prices extend monthly fall in November - Reuters](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUk9FbWgzNmNFZ2hIejVLYlpqa0dZdTdIb2JXaDFfd1ZZNlJtWUtZNDBjaS00MUR0WW9pMmEtNHBzOXJrTzlTa2QxdnZZV29Sb2pNMTM3SHFfMkVCZzdlZkxjYXo4dXBzTVZHSWlNR1RvRkpOQUNVT0xKSmktc09kN1FFdWlnOG1UTDF5TnJnZTBOcF9LdVE?oc=5) — Reuters AI｜要確認｜2026-12-04T09:56:56+00:00 UTC｜discovery_index
 - [안전성 평가 - Artificial Analysis](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1TmlSNC1kSGUwcXc3RW94anR4UU0zVjEzNXE5a2ozMUhjNWFwbFJZd1RVdkdBSzNlX09ZTmtsbmRObEVaazJEX2J4eW1raXlj?oc=5) — Artificial Analysis｜要確認｜2026-12-03T15:37:17+00:00 UTC｜discovery_index

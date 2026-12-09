@@ -1,4 +1,4 @@
-# smartphones / 2026-12-08 / 候補 1–50
+# smartphones / 2026-12-08 / 候補 1–49
 
 - [9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors](https://9to5mac.com/2026/12/07/daily-december-7-2026) — 9to5Mac｜優先｜2026-12-07T23:03:59+00:00 UTC｜feed_published
 - [Apple Watch’s latest app is designed for kids who don’t have an iPhone](https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone) — 9to5Mac｜優先｜2026-12-08T14:39:33+00:00 UTC｜feed_published
@@ -32,9 +32,9 @@
 - [iQOO 16s is official with a 7,650mAh battery, coming to India next month alongside the iQOO 16](https://www.gsmarena.com/iqoo_16s_is_official_with_a_7650mah_battery_coming_to_india_next_month_alongside_the_iqoo_16-news-75810.php) — GSMArena｜要確認｜2026-12-08T10:37:02+00:00 UTC｜feed_published
 - [「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因](https://www.itmedia.co.jp/business/articles/2612/08/news039.html) — ITmedia Mobile｜要確認｜2026-12-07T22:00:00+00:00 UTC｜feed_published
 - [「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法](https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806) — ITmedia Mobile｜要確認｜2026-12-08T00:13:00+00:00 UTC｜feed_published
-- [「進めていいですか」と聞くな 開発着手のGOを引き出す伝え方](https://monoist.itmedia.co.jp/mn/articles/2612/08/news004.html) — ITmedia Mobile｜要確認｜2026-12-07T23:00:00+00:00 UTC｜feed_published
+- [「進めていいですか」と聞くな　開発着手のGOを引き出す伝え方：「直感」と「論理」を使い分ける実践デザイン論（4）（1/3 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/08/news004.html) — ITmedia Mobile｜要確認｜2026-12-07T23:00:00+00:00 UTC｜article_metadata
 - [ポケットに入る約430gの超小型PCにIntel Arc G3 Extreme搭載の8型ゲーミングPCも！ 天空が発表した新製品3モデルを見てきた](https://www.itmedia.co.jp/pcuser/articles/2612/08/news048.html) — ITmedia Mobile｜要確認｜2026-12-08T03:00:00+00:00 UTC｜feed_published
-- [中国の国家戦略から考える、「充電インフラ」を巡る争いの先にあるもの](https://monoist.itmedia.co.jp/mn/articles/2612/08/news010.html) — ITmedia Mobile｜要確認｜2026-12-08T00:00:00+00:00 UTC｜feed_published
+- [中国の国家戦略から考える、「充電インフラ」を巡る争いの先にあるもの：和田憲一郎の電動化新時代！（67）（1/3 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/08/news010.html) — ITmedia Mobile｜要確認｜2026-12-08T00:00:00+00:00 UTC｜article_metadata
 - [数百ページの調査資料を「数分でパワポ化」 矢野経済が「レポート1400冊をAI化」したワケ](https://www.itmedia.co.jp/business/articles/2612/08/news036.html) — ITmedia Mobile｜要確認｜2026-12-07T22:00:00+00:00 UTC｜feed_published
 - [日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術](https://www.itmedia.co.jp/business/articles/2612/08/news021.html) — ITmedia Mobile｜要確認｜2026-12-07T22:00:00+00:00 UTC｜feed_published
 - [楽天グループ、「ダークウェブで会員情報販売」報道に見解 情報の真偽、見極め重要に](https://www.itmedia.co.jp/mobile/articles/2612/08/news071.html) — ITmedia Mobile｜要確認｜2026-12-08T04:37:00+00:00 UTC｜feed_published
@@ -48,5 +48,4 @@
 - [Samsung expects the wide Galaxy Z Fold 9 to be its most popular foldable in 2027 - Android Authority](https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0xmSlFTSDE4R3B5aUVMcE1KWHdHZmdvY0Q4RUxJT3hPRkRrRWc1M2pUaHFHV1pyYy00ZEIyTy1tU1hLV0J3MHpyemZmb0tpQmJIazAxMGNnUlFtLUJqQWk3OWNEMnFHZnFNQ2xYSVhrc1pqRXhMMzMtNXhOdmZtNThRekhWRk05cnFtcUFJT1RHaGV4alBJ?oc=5) — Android Authority TWS｜要確認｜2026-12-08T11:34:00+00:00 UTC｜discovery_index
 - [Smartphone for AC — Your phone, your drive. - History - overtake.gg](https://news.google.com/rss/articles/CBMingFBVV95cUxNcnRkcEw5NWJTU3JrR0MxeFVzVldVUklDcWs5N21sVUNfZUFZYjBFb0lpODYxd0pyTmdOQWR5M0haeVZVakE1UG5lbEhNdi1fSF9zeWg1NnRUODVUMGt2ZWloWU1lYVdnRzIxZks5NExqNklFMVhNTjRWMnZzZmtRdmxuZ1RPWEk2WW5aVGpPbUpXTWlXZmJ6aThWVFlYdw?oc=5) — OverTake｜要確認｜2026-12-08T07:41:20+00:00 UTC｜discovery_index
 - [Smartphone for AC — Your phone, your drive. 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMingFBVV95cUxPd2gxTUo5djVGckZ1QmNCX3FJSUR0VWV4WXJMZEpleERsbTU2aTVvWkJvNnI3b0VpRTQwR3JwZkJweTZ6QUZKVEhaSFFNOF9CdS1FcmRxZXNKRFZYaG9YSXFOcndrS2l6cHFpYzNmM1pUYnM2LU4zNHBKMDJSZHEydGRGZEZhY1B4VXhZM3JTTVZ6a1duUmdYa0NJdjF0QQ?oc=5) — OverTake｜要確認｜2026-12-08T06:07:51+00:00 UTC｜discovery_index
-- [Smartphone for AC — Your phone, your drive. 1.5 - overtake.gg](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjJ5TWFJNTFoYnZ5T1phUmJaWEMtSTZONVB2T3gxMmFDNTNRTVlfNEV0V25TdFI4TGRfdEJqZW9vUVZkMTJLbjdXcHdzZjVMUW9QRWRxZ0tETS0wOEpoSWw4WF9mWUZUZ2d4YlFKdEUxVXlucUcza1FxRHo0cWlvRi1vMWo1WFNObkZvSWFkeEx2bnZv?oc=5) — OverTake｜要確認｜2026-12-08T14:55:35+00:00 UTC｜discovery_index
 - [The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade - Android Authority](https://news.google.com/rss/articles/CBMie0FVX3lxTE10RUdiXy1kdDZqT0xERW5tcDZwY2JFUjlKOW5OTC1mam42QU9RN1ZNVkZUajZCbkdybTVCV0sxNFowcURtenpIaGJqS2VmamY2c2xlbTNnT0wtTk5CbjVscWVjQlAxYVkwaGo4dEJTb2JaM054eUFkQ3NPYw?oc=5) — Android Authority TWS｜要確認｜2026-12-08T07:38:00+00:00 UTC｜discovery_index

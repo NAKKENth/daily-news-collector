@@ -1,20 +1,20 @@
 # pc / 2026-12-08 / 候補 101–150
 
+- [Vídeos de Roblox no YouTube espalham extensões do Chrome que roubam até contas de IA](https://tugatech.com.pt/t95748-videos-de-roblox-no-youtube-espalham-extensoes-do-chrome-que-roubam-ate-contas-de-ia) — VideoCardz｜要確認｜2026-12-08T09:40:20+00:00 UTC｜feed_published
+- [Warhammer 40,000: Darktide’s €11.99 Sisters Novitiate Is Its Fourth Paid Class and the First Support One, but the Long-Awaited Meltagun Arrives Free Alongside It](https://wccftech.com/warhammer-40000-darktide-sisters-novitiate-class-free-meltagun) — Wccftech｜要確認｜2026-12-07T19:00:00+00:00 UTC｜feed_published
 - [Windows 11 File Explorer Will Finally Tell You Which App Is Locking Your Folder](https://hwbusters.com/news/windows-11-file-explorer-will-finally-tell-you-which-app-is-locking-your-folder) — Hardware Busters｜要確認｜2026-12-08T10:09:58+00:00 UTC｜article_metadata
 - [Xbox 360 Games Get Surprisingly Playable on Android With Xendroid+](https://www.techpowerup.com/355568/xbox-360-games-get-surprisingly-playable-on-android-with-xendroid) — TechPowerUp｜要確認｜2026-12-08T01:13:52+00:00 UTC｜feed_published
-- [Yestarry Fined for Fake Efficiency Badges: What PSU Certification Really Costs](https://hwbusters.com/psus/yestarry-fake-efficiency-badges-psu-certification-costs) — Hardware Busters｜要確認｜2026-12-08T09:17:29+00:00 UTC｜feed_published
+- [Yestarry Fined for Fake Efficiency Badges: What PSU Certification Really Costs](https://hwbusters.com/psus/yestarry-fake-efficiency-badges-psu-certification-costs) — Hardware Busters｜要確認｜2026-12-08T09:17:29+00:00 UTC｜article_metadata
 - [ZeroHook: Gratis-Tool verspricht bis zu 6 GB weniger RAM-Verbrauch](https://www.computerbase.de/news/gaming/zerohook-gratis-tool-verspricht-bis-zu-6-gb-weniger-ram-verbrauch.100696) — ComputerBase｜要確認｜2026-12-07T17:30:00+00:00 UTC｜feed_published
 - [iOS ou Android: como o spyware na App Store e o travão da Google mudaram a segurança](https://tugatech.com.pt/t95724-ios-ou-android-como-o-spyware-na-app-store-e-o-travao-da-google-mudaram-a-seguranca) — VideoCardz｜要確認｜2026-12-07T15:44:06+00:00 UTC｜feed_published
 - [“病みカワ”デザインのコントロールバランス系マウスパッド「Nemvira Yero」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160114.html) — AKIBA PC Hotline｜要確認｜2026-12-08T08:05:00+00:00 UTC｜article_metadata
-- [【Hothotレビュー】M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も……](https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html) — PC Watch｜要確認｜2026-12-07T21:08:00+00:00 UTC｜feed_published
-- [【Mac Info】アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう](https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html) — PC Watch｜要確認｜2026-12-07T21:00:00+00:00 UTC｜feed_published
-- [【実録! 重役飯】台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔](https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html) — PC Watch｜要確認｜2026-12-07T21:28:00+00:00 UTC｜feed_published
-- [【福田昭のセミコン業界最前線】TSVなしで48枚積層!? 東大のメモリなどIEDM 2026で日本勢11件](https://pc.watch.impress.co.jp/docs/column/semicon/2162627.html) — PC Watch｜要確認｜2026-12-07T21:11:00+00:00 UTC｜feed_published
+- [アプリをまたいだ操作もお任せ！Macの「Siri AI」を使いこなそう](https://pc.watch.impress.co.jp/docs/column/macinfo/2162577.html) — PC Watch｜要確認｜2026-12-07T21:00:00+00:00 UTC｜article_metadata
 - [ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」](https://pc.watch.impress.co.jp/docs/news/2162763.html) — PC Watch｜要確認｜2026-12-08T03:00:00+00:00 UTC｜feed_published
 - [ドットディスプレイも備えた98%メカニカルキーボード「VGN V98 Pro V4」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161270.html) — AKIBA PC Hotline｜要確認｜2026-12-08T01:05:00+00:00 UTC｜article_metadata
 - [フォルダーの削除ができない際、原因のアプリ名が表示されるよう改善。まずはWindows11 Insider Previewにて実装](https://www.nichepcgamer.com/archives/post-134657.html) — NichePCGamer｜要確認｜2026-12-07T16:00:47+00:00 UTC｜feed_published
 - [ラピトリ切替ボタン搭載の75%キーボード「TUF Gaming K4 Magnetic」のホワイトがソフマップで展示スタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2161661.html) — AKIBA PC Hotline｜要確認｜2026-12-08T05:30:00+00:00 UTC｜article_metadata
 - [全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を](https://pc.watch.impress.co.jp/docs/news/2162740.html) — PC Watch｜要確認｜2026-12-08T02:41:55+00:00 UTC｜feed_published
+- [台湾生まれ、カナダ育ち。80歳までスキーをしたい！GIGA-BYTE副社長Liu氏の素顔](https://pc.watch.impress.co.jp/docs/column/executive_dinner/2157730.html) — PC Watch｜要確認｜2026-12-07T21:28:00+00:00 UTC｜article_metadata
 - [国内ブランドのオリジナルガラス製マウスパッド「AIMPAD1.5 Glass」通常版が入荷、サイズは2種類](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162145.html) — AKIBA PC Hotline｜要確認｜2026-12-08T06:30:00+00:00 UTC｜article_metadata
 - [消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ](https://pc.watch.impress.co.jp/docs/news/2162789.html) — PC Watch｜要確認｜2026-12-08T04:05:48+00:00 UTC｜feed_published
 - [秋葉原UDXの商業ゾーン「UDX DINING＆SHOP」が10日（木）にオープン、計27店舗・テラス席も新設](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162650.html) — AKIBA PC Hotline｜要確認｜2026-12-07T22:30:00+00:00 UTC｜article_metadata
