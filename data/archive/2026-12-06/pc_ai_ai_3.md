@@ -1,4 +1,3 @@
-# ai / 2026-12-06 / 候補 101–102
+# ai / 2026-12-06 / 候補 101–101
 
-- [What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5) — Reuters AI｜要確認｜2026-12-05T18:32:35+00:00 UTC｜discovery_index
 - [Your people are already using AI. Have you told them Copilot Chat has enterprise data protection? - Microsoft Community Hub](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVVJKeWJ2bG9SU2F5TUV2NmRBWFdTQURkSTVRRm5MY3pBQmtfRlVyVlVHMUdsT0h6V0NGaU9MTUhhaEdUQW05a0dJdWxPT0J5aE5nc2tEWWlqMHFXVHpCSldFVWQyVEh3MHFsMFIzeUFzTkFJUlRzUnN3QTN0Q3RVYmUtY1ZDSHFJZldSMHMxUWZFV3RqTDZKdWYwbGptRjdxVlRUNFpfdzFra2pZaHcxYXdvM1FPMElFOV9mRWtoWk04cVJISUxBMzFLVGlSRGlnbVc2eDRtWVN5SlNDWGZRNFhaMV93UG1ldFE?oc=5) — Microsoft Windows｜要確認｜2026-12-05T22:52:49+00:00 UTC｜discovery_index

@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "fffe0a3bec60ba0ef12ff712",
-      "topic": "F1",
-      "title": "F1 Race News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 Race News PlanetF1",
-      "published_utc": "2026-12-08T21:04:45+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QMkx3Y25rRUF2RWh4TWRUTDdPNUNNYTZfWlJRYWJWU253djFPRzNLY3RidTg2cDgzMnFfR3pNZDhzbjR5RV9mYQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T21:04:45+00:00",
-          "title": "F1 Race News - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1aa098b937169650ba239d84",
       "topic": "F1",
       "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
@@ -266,6 +240,32 @@
       ]
     },
     {
+      "id": "e508a4782fde051ef4817ec3",
+      "topic": "F1",
+      "title": "Charles Leclerc News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Zk9LQVFvSGFoSVE3QlVUbW9zRGhtYjNRbzBHLV9PS3Y5b1JHS1o4bWhqZ3VQeFFNb0ZkdWhEV1BFaWhLU3BlNUVIUlRTN0tDRnI3Tmg5M05PeU5qNG5saTNn?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Charles Leclerc News & Rumours PlanetF1",
+      "published_utc": "2026-12-09T02:22:57+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Zk9LQVFvSGFoSVE3QlVUbW9zRGhtYjNRbzBHLV9PS3Y5b1JHS1o4bWhqZ3VQeFFNb0ZkdWhEV1BFaWhLU3BlNUVIUlRTN0tDRnI3Tmg5M05PeU5qNG5saTNn?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:22:57+00:00",
+          "title": "Charles Leclerc News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "0528051713f9f614a8f91698",
       "topic": "F1",
       "title": "Ferrari News & Rumours - PlanetF1",
@@ -392,6 +392,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T02:25:39+00:00",
           "title": "Haas News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "253bd2925a200bc1c0f3e881",
+      "topic": "F1",
+      "title": "Oscar Piastri News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbkluZnVJR195UUg0c3hsUDZQUGU1Q3JMbTljcUpFTklpMWp3SE83V0pNd0pDaDY4WW9XZnJLMVlkamtVNTZFajZmaFRuZTd5bUNHVHNJa2JicDVKNnBF?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Oscar Piastri News & Rumours PlanetF1",
+      "published_utc": "2026-12-09T02:38:53+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbkluZnVJR195UUg0c3hsUDZQUGU1Q3JMbTljcUpFTklpMWp3SE83V0pNd0pDaDY4WW9XZnJLMVlkamtVNTZFajZmaFRuZTd5bUNHVHNJa2JicDVKNnBF?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:38:53+00:00",
+          "title": "Oscar Piastri News & Rumours - PlanetF1"
         }
       ]
     },
@@ -755,7 +781,9 @@
           "published_utc": "2026-12-08T17:01:32+00:00",
           "title": "INSIGHT: A Year In-Demand on the Comeback Trail"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.substack.com/p/insight-a-year-in-demand-on-the-comeback"
     },
     {
       "id": "eb6bc27fc7e6c0b61b552db2",
@@ -893,7 +921,9 @@
           "published_utc": "2026-12-08T15:01:12+00:00",
           "title": "Fan Voting for second wave of new Autosport Awards opens"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/autosport-awards/news/fan-voting-for-second-wave-of-new-autosport-awards-opens/10881331"
     },
     {
       "id": "80d37aa94aa5b79557ecc9a4",
@@ -919,7 +949,9 @@
           "published_utc": "2026-12-08T15:00:44+00:00",
           "title": "Fans to vote on motorsport Moment of the Year presented by Bahrain International Circuit"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "afff39e2507ffa059b979446",
@@ -1032,12 +1064,12 @@
       "url": "https://www.dailysportscar.com/2026/12/08/bourdais-fittipaldi-join-jdc-miller-motorsports-for-2027.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "JDC-Miller MotorSports has announced that Sébastien Bourdais and Pietro Fittipaldi will drive full-time in the 2027 IMSA WeatherTech SportsCar Championship. JDC-Miller’s sole privateer GTP entry, the #5 Porsche 963, will once again carry sponsorship from Mustang Sampling along with the company’s signature black and gold livery. Bourdais returns to ",
+      "description": "Bourdais, Fittipaldi Join JDC-Miller MotorSports For 2027 | Sole privateer Porsche 963 features all-new full season driver pairing......",
       "published_utc": "2026-12-08T16:30:11+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1045,11 +1077,15 @@
           "url": "https://www.dailysportscar.com/2026/12/08/bourdais-fittipaldi-join-jdc-miller-motorsports-for-2027.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T16:30:11+00:00",
           "title": "Bourdais, Fittipaldi Join JDC-Miller MotorSports For 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T17:30:11+01:00",
+      "article_modified_raw": "2026-12-09T09:13:53+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "420d07bdbd4d1fc496cc2352",
@@ -1169,9 +1205,9 @@
       "description": "Liam Lawson has confirmed he will take part in the 2027 Race of Champions, which is being held in his home country, New Zealand, for the first time.",
       "published_utc": "2026-12-08T18:37:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1179,11 +1215,15 @@
           "url": "https://racingnews365.com/liam-lawson-to-race-in-major-international-motorsport-event",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T18:37:00+00:00",
           "title": "Liam Lawson to race in major international motorsport event"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T19:37:00+01:00",
+      "article_modified_raw": "2026-12-09T08:20:50+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b5102407d80710f94072c9ae",
@@ -1195,9 +1235,9 @@
       "description": "Pretty good company for Liam Lawson to be in after an impressive season.",
       "published_utc": "2026-12-08T18:05:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1205,11 +1245,15 @@
           "url": "https://racingnews365.com/liam-lawson-ends-2026-season-as-only-driver-to-match-max-verstappen-achievement",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T18:05:00+00:00",
           "title": "Liam Lawson ends 2026 season as only driver to match Max Verstappen achievement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T19:05:00+01:00",
+      "article_modified_raw": "2026-12-09T12:22:15+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "16bdadf70a183250f17b935b",
@@ -1547,7 +1591,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Mark Webber sends message after major F1 broadcast announcement PlanetF1",
-      "published_utc": "2026-12-09T09:36:44+00:00",
+      "published_utc": "2026-12-08T19:11:39+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1560,7 +1604,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T09:36:44+00:00",
+          "published_utc": "2026-12-08T19:11:39+00:00",
           "title": "Mark Webber sends message after major F1 broadcast announcement - PlanetF1"
         }
       ]
@@ -2835,7 +2879,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "McLaren reaches decision after FIA issues $95million Lando Norris penalty PlanetF1",
-      "published_utc": "2026-12-09T02:03:21+00:00",
+      "published_utc": "2026-12-08T22:47:32+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2848,7 +2892,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T02:03:21+00:00",
+          "published_utc": "2026-12-08T22:47:32+00:00",
           "title": "McLaren reaches decision after FIA issues $95million Lando Norris penalty - PlanetF1"
         }
       ]
@@ -4299,7 +4343,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Elon Musk takes another swipe at Lewis Hamilton over hunger comments PlanetF1",
-      "published_utc": "2026-12-09T04:15:01+00:00",
+      "published_utc": "2026-12-09T07:19:48+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4312,7 +4356,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T04:15:01+00:00",
+          "published_utc": "2026-12-09T07:19:48+00:00",
           "title": "Elon Musk takes another swipe at Lewis Hamilton over hunger comments - PlanetF1"
         }
       ]
@@ -5471,7 +5515,9 @@
           "published_utc": "2026-12-09T12:00:16+00:00",
           "title": "IMSA Endurance Hour Podcast: Ep. 45: Kurtz, Quinn & More"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-45-kurtz-quinn-more"
     },
     {
       "id": "e7f982cfad9cb9cfba40a918",
@@ -5497,7 +5543,9 @@
           "published_utc": "2026-12-09T12:17:52+00:00",
           "title": "Top five roles on Motorsport Jobs this week"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "73b482c53c2e34caee7bbf33",
@@ -5523,7 +5571,9 @@
           "published_utc": "2026-12-09T11:03:18+00:00",
           "title": "Formula E launches new initiative to help female karters"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ba48102f1c9b227d0c431b6e",
@@ -5549,7 +5599,9 @@
           "published_utc": "2026-12-09T09:26:19+00:00",
           "title": "Herta to drive fourth Team Penske entry in Indianapolis 500"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "142689aff22d97e36fdf91cc",
@@ -5575,7 +5627,9 @@
           "published_utc": "2026-12-09T08:28:22+00:00",
           "title": "Agostini responds to Rossi and his \"vulgar remarks\" about Marquez"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a6b31f75fde601f3c4248faf",
@@ -6235,7 +6289,9 @@
           "published_utc": "2026-12-09T10:41:03+00:00",
           "title": "TEAM MUGEN監督、岩佐歩夢のトヨタ行き決断に「少し複雑な気持ちですが、応援しています」。親友・小出は「レースでボコボコにします！」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "9e3746bc53084eccaf81048f",
@@ -6401,7 +6457,9 @@
           "published_utc": "2026-12-09T04:03:48+00:00",
           "title": "トヨタ入りで話題の岩佐歩夢のSF担当、小池エンジニアも今季限りでTEAM MUGENを離脱か。かつてはローソンとも共闘"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/super-formula/news/koike-could-leave-mugen-at-the-end-of-2026-season/10881670"
     },
     {
       "id": "6fdc63e48802d7a332769b2e",
@@ -7275,9 +7333,9 @@
       "description": "Will Mercedes find the answers it is seeking for the start of next season?",
       "published_utc": "2026-12-09T09:10:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7285,11 +7343,15 @@
           "url": "https://racingnews365.com/mercedes-to-make-2027-f1-car-correction-after-taking-wrong-fork-in-the-road",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T09:10:00+00:00",
           "title": "Mercedes to make 2027 F1 car correction after taking 'wrong fork in the road'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T10:10:00+01:00",
+      "article_modified_raw": "2026-12-09T12:23:08+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "254a60c91545786b56bc1191",
@@ -7301,9 +7363,9 @@
       "description": "RacingNews365 takes a look at what the next steps are as McLaren lodge a right of review to try and overturn Lando Norris's penalty and get third in the constructors' championship reinstated.",
       "published_utc": "2026-12-09T08:16:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7311,11 +7373,15 @@
           "url": "https://racingnews365.com/mclaren-submit-lando-norris-penalty-right-of-review-what-happens-now",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T08:16:00+00:00",
           "title": "McLaren submit Lando Norris penalty right of review - what happens now?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T09:16:00+01:00",
+      "article_modified_raw": "2026-12-09T12:22:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2b48d7e4ca9680d89f5e0144",
@@ -8716,32 +8782,6 @@
       ]
     },
     {
-      "id": "9f9f68e64a627838588a3f81",
-      "topic": "F1",
-      "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWhmNDBNOXA1UEs5QkQzRGJDRkdrejhEdkZnb2w3VE5MOWJNN2VpcVdUWTUtYWV6eEg2WHY1TFZhMEthRkhCUVViY0xWZTRpM2JZN0hMYUt3N3YtTTlxeldCVWxEX3pkYkV0TjZfV0NhQldueE1sZTR5clZ4Z2dFdVQxNUFKV2QwQ1NNc1ZvNA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty PlanetF1",
-      "published_utc": "2026-12-09T12:11:08+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWhmNDBNOXA1UEs5QkQzRGJDRkdrejhEdkZnb2w3VE5MOWJNN2VpcVdUWTUtYWV6eEg2WHY1TFZhMEthRkhCUVViY0xWZTRpM2JZN0hMYUt3N3YtTTlxeldCVWxEX3pkYkV0TjZfV0NhQldueE1sZTR5clZ4Z2dFdVQxNUFKV2QwQ1NNc1ZvNA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T12:11:08+00:00",
-          "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "a72430323786e4cb01452c83",
       "topic": "F1",
       "title": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future - PlanetF1",
@@ -8749,7 +8789,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future PlanetF1",
-      "published_utc": "2026-12-09T11:01:10+00:00",
+      "published_utc": "2026-12-09T11:28:26+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8762,34 +8802,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T11:01:10+00:00",
+          "published_utc": "2026-12-09T11:28:26+00:00",
           "title": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "c6343a7ee7b58eee0c4a3278",
-      "topic": "F1",
-      "title": "Popular F1 presenter makes shock exit announcement after Abu Dhabi GP - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwYkp1ZGFRdjNlRXlZY1B0TVZOU0xxdDhGR05KR0V6MVR2ZDV2QWRMZUJLVlpLdmdaYlJlQURnOEdMdlhobGJ0czJOSXdhV21KeXd6SkJ4TFVCZmgzdy14OTd1UDlHaEFUcGk4THJXVkRva1NweXJrS0FGR2V0UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Popular F1 presenter makes shock exit announcement after Abu Dhabi GP PlanetF1",
-      "published_utc": "2026-12-09T09:58:51+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwYkp1ZGFRdjNlRXlZY1B0TVZOU0xxdDhGR05KR0V6MVR2ZDV2QWRMZUJLVlpLdmdaYlJlQURnOEdMdlhobGJ0czJOSXdhV21KeXd6SkJ4TFVCZmgzdy14OTd1UDlHaEFUcGk4THJXVkRva1NweXJrS0FGR2V0UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T09:58:51+00:00",
-          "title": "Popular F1 presenter makes shock exit announcement after Abu Dhabi GP - PlanetF1"
         }
       ]
     },
@@ -8801,7 +8815,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack PlanetF1",
-      "published_utc": "2026-12-09T14:04:49+00:00",
+      "published_utc": "2026-12-09T14:43:57+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8814,7 +8828,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T14:04:49+00:00",
+          "published_utc": "2026-12-09T14:43:57+00:00",
           "title": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack - PlanetF1"
         }
       ]
@@ -8846,32 +8860,6 @@
       ]
     },
     {
-      "id": "6b052f69545a63187425e4bc",
-      "topic": "F1",
-      "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGNFX3JKMm9obmx1Q2dBSTVkUU1sSTVMUkxOTG5McHo2Tm9Vdko1eWlObjhXRi1vZUVXVEsxUUduZF80WUJacEplMEI1YWlEeHh5anJwcDJQYnhJd0JEXzhVVGJlWElBUkxBR20xdWNLM3dDUlUwZmZFRXUtLUZRUmhsb3JzcWNibUs1Sk5iNmpHcG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness PlanetF1",
-      "published_utc": "2026-12-09T10:56:48+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGNFX3JKMm9obmx1Q2dBSTVkUU1sSTVMUkxOTG5McHo2Tm9Vdko1eWlObjhXRi1vZUVXVEsxUUduZF80WUJacEplMEI1YWlEeHh5anJwcDJQYnhJd0JEXzhVVGJlWElBUkxBR20xdWNLM3dDUlUwZmZFRXUtLUZRUmhsb3JzcWNibUs1Sk5iNmpHcG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T10:56:48+00:00",
-          "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "18a7a23c93608cda4800f82d",
       "topic": "F1",
       "title": "Aston Martin explains unexpected Lance Stroll test inclusion - PlanetF1",
@@ -8898,32 +8886,6 @@
       ]
     },
     {
-      "id": "6b9ece73abe868c6b239693b",
-      "topic": "F1",
-      "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMExjMnNBVWpQcDkwbGstcGUzV2ktRmNvcEFhcXBFbGJIQktjOEZUSV90a1cwU0tVQldQRkxrRVBmVzJoZGdUMXk0WHRKT3hLb2g4UWlCNHRsWm9adnBOSWdNU0NpdmI2Tjk1MFNseXZycEQ1cno4?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lando Norris explains bizarre McLaren strategy after $95m penalty PlanetF1",
-      "published_utc": "2026-12-09T11:06:39+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMExjMnNBVWpQcDkwbGstcGUzV2ktRmNvcEFhcXBFbGJIQktjOEZUSV90a1cwU0tVQldQRkxrRVBmVzJoZGdUMXk0WHRKT3hLb2g4UWlCNHRsWm9adnBOSWdNU0NpdmI2Tjk1MFNseXZycEQ1cno4?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T11:06:39+00:00",
-          "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "e0b896ca09bc32aad46fe2aa",
       "topic": "F1",
       "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover - PlanetF1",
@@ -8931,7 +8893,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover PlanetF1",
-      "published_utc": "2026-12-09T08:23:13+00:00",
+      "published_utc": "2026-12-09T13:29:47+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8944,7 +8906,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T08:23:13+00:00",
+          "published_utc": "2026-12-09T13:29:47+00:00",
           "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover - PlanetF1"
         }
       ]
@@ -8957,7 +8919,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Red Bull responds to 'very embarrassing' Isack Hadjar comment PlanetF1",
-      "published_utc": "2026-12-09T11:13:09+00:00",
+      "published_utc": "2026-12-09T14:41:39+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8970,34 +8932,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T11:13:09+00:00",
+          "published_utc": "2026-12-09T14:41:39+00:00",
           "title": "Red Bull responds to 'very embarrassing' Isack Hadjar comment - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "872c31c8fd25f8c955d9a367",
-      "topic": "F1",
-      "title": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczlHLTZER2Y5ZzU5bVV1VTQ5Vlppa3FLaHhMVEg5SzRNMzQ3QWlEOUN6NENlZFNOZDJiQjJoSHlKQkV5VGlZbkF5c0E5NDViSER0Rm9wbnBpQURxX0wySkxUVG5QbGQxYTZfZUN6T2NoaVp6cFFNRzhNNUx1TlJfMmo2M3V3WVJ2Q21V?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls PlanetF1",
-      "published_utc": "2026-12-09T13:18:32+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczlHLTZER2Y5ZzU5bVV1VTQ5Vlppa3FLaHhMVEg5SzRNMzQ3QWlEOUN6NENlZFNOZDJiQjJoSHlKQkV5VGlZbkF5c0E5NDViSER0Rm9wbnBpQURxX0wySkxUVG5QbGQxYTZfZUN6T2NoaVp6cFFNRzhNNUx1TlJfMmo2M3V3WVJ2Q21V?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T13:18:32+00:00",
-          "title": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls - PlanetF1"
         }
       ]
     },
@@ -9837,9 +9773,9 @@
   "date_unknown": [],
   "health": {
     "ok": 9,
-    "deferred": 13,
-    "partial": 3,
+    "deferred": 15,
     "failed": 1,
+    "partial": 1,
     "skipped": 7
   }
 }

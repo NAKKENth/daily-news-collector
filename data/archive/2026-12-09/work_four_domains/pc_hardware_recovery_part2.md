@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-09 JST | 2026-12-10T01:59:57+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-09 JST | 2026-12-10T08:19:53+00:00 | 候補のみ
 ## discovery (505)
 ### pc_technology
 R0252 Enum Agent RunStatus | NVIDIA Docs | 12/04 17:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04

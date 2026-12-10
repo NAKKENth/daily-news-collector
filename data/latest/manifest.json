@@ -1,59 +1,67 @@
 {
   "schema_version": 2,
   "collector_version": "0.4",
-  "search_attempted": 13,
+  "search_attempted": 8,
   "search_budget": 48,
-  "search_deferred": 49,
-  "pending_search_total": 50,
-  "google_retry_after_utc": "2026-12-10T02:31:28.536181+00:00",
+  "search_deferred": 53,
+  "pending_search_total": 54,
+  "google_retry_after_utc": "2026-12-10T08:51:12.692666+00:00",
   "enrichment_errors": [
     {
-      "url": "https://jp.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881674",
-      "error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881674"
+      "url": "https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case",
+      "error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case"
     },
     {
-      "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards",
-      "error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards"
+      "url": "https://jp.motorsport.com/super-formula/news/koike-could-leave-mugen-at-the-end-of-2026-season/10881670",
+      "error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/super-formula/news/koike-could-leave-mugen-at-the-end-of-2026-season/10881670"
     },
     {
-      "url": "https://sportscar365.com/sro/igtc/team-brm-adds-second-audi-to-bathurst-12h-assault",
-      "error": "403 Client Error: Forbidden for url: https://sportscar365.com/sro/igtc/team-brm-adds-second-audi-to-bathurst-12h-assault"
+      "url": "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-45-kurtz-quinn-more",
+      "error": "403 Client Error: Forbidden for url: https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-45-kurtz-quinn-more"
+    },
+    {
+      "url": "https://sportscar365.substack.com/p/insight-a-year-in-demand-on-the-comeback",
+      "error": "403 Client Error: Forbidden for url: https://sportscar365.substack.com/p/insight-a-year-in-demand-on-the-comeback"
+    },
+    {
+      "url": "https://www.autosport.com/autosport-awards/news/fan-voting-for-second-wave-of-new-autosport-awards-opens/10881331",
+      "error": "403 Client Error: Forbidden for url: https://www.autosport.com/autosport-awards/news/fan-voting-for-second-wave-of-new-autosport-awards-opens/10881331"
     }
   ],
-  "generated_at_utc": "2026-12-10T01:59:57+00:00",
+  "generated_at_utc": "2026-12-10T08:19:53+00:00",
   "target_date_jst": "2026-12-09",
   "scope": "core",
   "catalog_sources": 168,
-  "attempted_sources": 116,
+  "attempted_sources": 115,
   "status_counts": {
-    "deferred": 37,
-    "ok": 40,
-    "partial": 26,
-    "empty": 12,
+    "deferred": 41,
+    "ok": 38,
+    "partial": 23,
     "failed": 1,
-    "skipped": 43,
+    "empty": 12,
+    "skipped": 44,
     "manual": 9
   },
-  "new_unique_articles": 77,
+  "new_unique_articles": 74,
   "candidates_per_group": {
-    "motorsport": 369,
-    "pc_ai": 554,
-    "games_handhelds": 150,
+    "motorsport": 365,
+    "pc_ai": 550,
+    "games_handhelds": 151,
     "audio": 100
   },
   "triage_counts": {
     "motorsport": {
-      "exclude": 11,
-      "review": 329,
-      "priority": 40
+      "exclude": 12,
+      "review": 326,
+      "priority": 39
     },
     "pc_ai": {
       "exclude": 19,
       "review": 505,
-      "priority": 77
+      "priority": 75
     },
     "games_handhelds": {
-      "review": 141,
+      "review": 142,
       "priority": 11
     },
     "audio": {
@@ -62,21 +70,21 @@
       "priority": 15
     }
   },
-  "raw_target_rows": 1358,
-  "curated_rows": 1342,
+  "raw_target_rows": 1354,
+  "curated_rows": 1338,
   "enrichment_attempted": 40,
   "enrichment_counts": {
-    "failed": 3,
-    "deferred_host": 10,
-    "url_only": 5,
-    "article_metadata": 22
+    "failed": 5,
+    "deferred_host": 7,
+    "article_metadata": 24,
+    "url_only": 4
   },
   "overall_status": "partial",
   "monitor_health": [
     {
       "source_id": "pc_ai-openai-help",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "source_id": "pc_ai-openai-help",
@@ -87,7 +95,7 @@
     {
       "source_id": "pc_ai-openai-help",
       "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "source_id": "pc_ai-openai-help",
@@ -97,7 +105,7 @@
     {
       "source_id": "pc_ai-openai-help",
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "source_id": "pc_ai-claude-help",
@@ -237,9 +245,9 @@
       "items": 0,
       "method": "news",
       "errors": [
-        "direct RSS: no usable declared feed"
+        "direct RSS: 403 Client Error: Forbidden for url: https://canjamglobal.com/"
       ],
-      "error": "direct RSS: no usable declared feed",
+      "error": "direct RSS: 403 Client Error: Forbidden for url: https://canjamglobal.com/",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
@@ -338,9 +346,9 @@
     {
       "source_id": "audio-headfonics",
       "group": "audio",
-      "status": "partial",
-      "items": 3,
-      "method": "news",
+      "status": "deferred",
+      "items": 0,
+      "method": "rss",
       "errors": [
         "RSS: 403 Client Error: Forbidden for url: https://headfonics.com/feed/"
       ],
@@ -348,7 +356,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "audio-hifigo",
@@ -417,9 +425,9 @@
     {
       "source_id": "audio-linsoul",
       "group": "audio",
-      "status": "ok",
-      "items": 116,
-      "method": "rss_discovered+listing+news",
+      "status": "partial",
+      "items": 106,
+      "method": "rss_discovered+listing",
       "errors": [],
       "error": "",
       "hit_cap": true,
@@ -428,7 +436,7 @@
         "rss_discovered",
         "listing"
       ],
-      "search_status": "ok",
+      "search_status": "deferred_rate_limit",
       "listing_baseline_created": false
     },
     {
@@ -454,7 +462,7 @@
     {
       "source_id": "audio-moondrop",
       "group": "audio",
-      "status": "partial",
+      "status": "deferred",
       "items": 0,
       "method": "news",
       "errors": [
@@ -465,14 +473,14 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "empty"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "audio-musicteck",
       "group": "audio",
       "status": "partial",
-      "items": 58,
-      "method": "rss_discovered+listing",
+      "items": 158,
+      "method": "rss_discovered+listing+news",
       "errors": [
         "listing: https://musicteck.com/: listing selector found no candidate links"
       ],
@@ -483,7 +491,7 @@
         "rss_discovered",
         "listing"
       ],
-      "search_status": "deferred_rate_limit",
+      "search_status": "ok",
       "listing_baseline_created": false
     },
     {
@@ -522,7 +530,7 @@
       "source_id": "audio-phile-web",
       "group": "audio",
       "status": "ok",
-      "items": 61,
+      "items": 70,
       "method": "rss_discovered",
       "errors": [],
       "error": "",
@@ -597,8 +605,8 @@
     {
       "source_id": "audio-sammobile",
       "group": "audio",
-      "status": "deferred",
-      "items": 0,
+      "status": "partial",
+      "items": 1,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://sammobile.com/"
@@ -607,7 +615,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_rate_limit"
+      "search_status": "ok"
     },
     {
       "source_id": "audio-samsung-audio",
@@ -1033,8 +1041,8 @@
     {
       "source_id": "games_handhelds-pcgamingwiki",
       "group": "games_handhelds",
-      "status": "deferred",
-      "items": 0,
+      "status": "partial",
+      "items": 1,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1043,14 +1051,14 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_rate_limit"
+      "search_status": "ok"
     },
     {
       "source_id": "games_handhelds-powkiddy",
       "group": "games_handhelds",
-      "status": "ok",
+      "status": "partial",
       "items": 25,
-      "method": "listing+news",
+      "method": "listing",
       "errors": [],
       "error": "",
       "hit_cap": false,
@@ -1058,7 +1066,7 @@
       "direct_methods": [
         "listing"
       ],
-      "search_status": "empty",
+      "search_status": "deferred_rate_limit",
       "listing_baseline_created": false
     },
     {
@@ -1121,7 +1129,7 @@
       "source_id": "games_handhelds-retro-handhelds",
       "group": "games_handhelds",
       "status": "ok",
-      "items": 7,
+      "items": 10,
       "method": "rss",
       "errors": [],
       "error": "",
@@ -1146,9 +1154,9 @@
     {
       "source_id": "games_handhelds-retroid",
       "group": "games_handhelds",
-      "status": "partial",
+      "status": "ok",
       "items": 18,
-      "method": "rss_discovered+listing",
+      "method": "rss_discovered+listing+news",
       "errors": [],
       "error": "",
       "hit_cap": false,
@@ -1157,7 +1165,7 @@
         "rss_discovered",
         "listing"
       ],
-      "search_status": "deferred_rate_limit",
+      "search_status": "empty",
       "listing_baseline_created": false
     },
     {
@@ -1254,7 +1262,7 @@
     {
       "source_id": "games_handhelds-trimui",
       "group": "games_handhelds",
-      "status": "partial",
+      "status": "deferred",
       "items": 0,
       "method": "news",
       "errors": [
@@ -1265,7 +1273,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "empty"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "games_handhelds-valve-steam-deck",
@@ -1307,30 +1315,25 @@
     {
       "source_id": "games_handhelds-yostar-jp",
       "group": "games_handhelds",
-      "status": "ok",
-      "items": 1,
-      "method": "news",
-      "errors": [],
-      "error": "",
-      "hit_cap": false,
-      "search_needed": true,
-      "direct_methods": [],
-      "search_status": "ok"
+      "status": "skipped",
+      "items": 0,
+      "previous_status": "ok"
     },
     {
       "source_id": "motorsport-amus",
       "group": "motorsport",
-      "status": "deferred",
+      "status": "failed",
       "items": 0,
       "method": "news",
       "errors": [
-        "direct RSS: no usable declared feed"
+        "direct RSS: no usable declared feed",
+        "search: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aauto-motor-und-sport.de+when%3A4d&hl=de&gl=DE&ceid=DE%3Ade"
       ],
-      "error": "direct RSS: no usable declared feed",
+      "error": "direct RSS: no usable declared feed; search: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aauto-motor-und-sport.de+when%3A4d&hl=de&gl=DE&ceid=DE%3Ade",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_rate_limit"
+      "search_status": "failed"
     },
     {
       "source_id": "motorsport-autoracer",
@@ -1357,7 +1360,7 @@
       "source_id": "motorsport-autosport-f1",
       "group": "motorsport",
       "status": "ok",
-      "items": 27,
+      "items": 26,
       "method": "rss",
       "errors": [],
       "error": "",
@@ -1370,8 +1373,8 @@
     {
       "source_id": "motorsport-autosport-web",
       "group": "motorsport",
-      "status": "partial",
-      "items": 100,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1380,7 +1383,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "motorsport-dailysportscar",
@@ -1419,8 +1422,8 @@
     {
       "source_id": "motorsport-ewrc-results",
       "group": "motorsport",
-      "status": "partial",
-      "items": 100,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: 403 Client Error: Forbidden for url: https://ewrc-results.com/"
@@ -1429,12 +1432,12 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "motorsport-f1technical",
       "group": "motorsport",
-      "status": "partial",
+      "status": "deferred",
       "items": 0,
       "method": "news",
       "errors": [
@@ -1444,7 +1447,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "empty"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "motorsport-fia",
@@ -1462,18 +1465,17 @@
     {
       "source_id": "motorsport-fia-wec",
       "group": "motorsport",
-      "status": "failed",
+      "status": "deferred",
       "items": 0,
       "method": "news",
       "errors": [
-        "direct RSS: no usable declared feed",
-        "search: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afiawec.com+when%3A4d&hl=en-US&gl=US&ceid=US%3Aen"
+        "direct RSS: no usable declared feed"
       ],
-      "error": "direct RSS: no usable declared feed; search: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afiawec.com+when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
+      "error": "direct RSS: no usable declared feed",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "failed"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "motorsport-formula-1-official",
@@ -1552,8 +1554,8 @@
     {
       "source_id": "motorsport-planetf1",
       "group": "motorsport",
-      "status": "deferred",
-      "items": 0,
+      "status": "partial",
+      "items": 77,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1562,7 +1564,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_rate_limit"
+      "search_status": "ok"
     },
     {
       "source_id": "motorsport-racefans",
@@ -1792,8 +1794,8 @@
     {
       "source_id": "pc_ai-artificial-analysis",
       "group": "pc_ai",
-      "status": "partial",
-      "items": 99,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed"
@@ -1802,7 +1804,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "pc_ai-assembledebug",
@@ -1826,15 +1828,15 @@
     {
       "source_id": "pc_ai-claude-help",
       "group": "pc_ai",
-      "status": "deferred",
-      "items": 0,
+      "status": "ok",
+      "items": 76,
       "method": "news",
       "errors": [],
       "error": "",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_rate_limit"
+      "search_status": "ok"
     },
     {
       "source_id": "pc_ai-computerbase",
@@ -1860,8 +1862,8 @@
     {
       "source_id": "pc_ai-google-ai",
       "group": "pc_ai",
-      "status": "deferred",
-      "items": 0,
+      "status": "partial",
+      "items": 15,
       "method": "news",
       "errors": [
         "direct RSS: no usable declared feed",
@@ -1871,7 +1873,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "deferred_rate_limit"
+      "search_status": "ok"
     },
     {
       "source_id": "pc_ai-google-deepmind",
@@ -1921,7 +1923,7 @@
       "source_id": "pc_ai-igor’slab",
       "group": "pc_ai",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "method": "rss_discovered",
       "errors": [],
       "error": "",
@@ -2006,15 +2008,15 @@
     {
       "source_id": "pc_ai-openai-help",
       "group": "pc_ai",
-      "status": "ok",
-      "items": 52,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [],
       "error": "",
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "pc_ai-pc-watch",
@@ -2033,8 +2035,8 @@
     {
       "source_id": "pc_ai-reuters-ai",
       "group": "pc_ai",
-      "status": "partial",
-      "items": 100,
+      "status": "deferred",
+      "items": 0,
       "method": "news",
       "errors": [
         "direct RSS: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/"
@@ -2043,7 +2045,7 @@
       "hit_cap": false,
       "search_needed": true,
       "direct_methods": [],
-      "search_status": "ok"
+      "search_status": "deferred_rate_limit"
     },
     {
       "source_id": "pc_ai-rtings-monitor",
@@ -2084,7 +2086,7 @@
       "source_id": "pc_ai-techpowerup",
       "group": "pc_ai",
       "status": "ok",
-      "items": 103,
+      "items": 104,
       "method": "rss",
       "errors": [],
       "error": "",
@@ -2195,8 +2197,8 @@
   ],
   "successful_route_24h": 159,
   "recovery_counts": {
-    "motorsport": 368,
-    "pc_ai": 895,
+    "motorsport": 367,
+    "pc_ai": 894,
     "games_handhelds": 197,
     "audio": 159
   },
@@ -2204,40 +2206,40 @@
     "schema_version": 2,
     "preflight_version": "0.4",
     "date_jst": "2026-12-09",
-    "generated_at_utc": "2026-12-10T01:59:57+00:00",
+    "generated_at_utc": "2026-12-10T08:19:53+00:00",
     "status": "candidate_routing_only",
     "groups": {
       "motorsport": {
         "schema_version": 1,
         "preflight_version": "0.4",
         "date_jst": "2026-12-09",
-        "generated_at_utc": "2026-12-10T01:59:57+00:00",
+        "generated_at_utc": "2026-12-10T08:19:53+00:00",
         "status": "candidate_routing_only",
         "group": "motorsport",
-        "candidate_count": 369,
-        "dated_count": 369,
-        "group_count": 364,
+        "candidate_count": 365,
+        "dated_count": 365,
+        "group_count": 360,
         "lane_counts": {
-          "discovery": 194,
-          "priority": 60,
+          "discovery": 192,
+          "priority": 58,
           "direct": 104,
           "audit": 6
         },
         "direct_candidates": 138,
         "markdown": "motorsport.md",
         "audit": "motorsport_audit.json",
-        "markdown_sha256": "15a7bdad9d4f2e659d3141c0a90897db120f51fe658154b81d7e2714cd03b2ad",
-        "markdown_chars": 58315,
+        "markdown_sha256": "a28893fcce875306f3dc9a67149864ee6973f2d9d89f37c4627b635328fa8bf5",
+        "markdown_chars": 57805,
         "parts": [
           {
             "path": "motorsport_part1.md",
-            "chars": 39979,
-            "sha256": "cb708074f719c46f23d004b943ca73ef02e18087517c24ab33d037852a23661d"
+            "chars": 40000,
+            "sha256": "6344d109b99992eb21bcc5259a4b1a39f1192bdf7c1a4f9057514401cd7192a0"
           },
           {
             "path": "motorsport_part2.md",
-            "chars": 18427,
-            "sha256": "df9afda91cec7d1ba3b1d760da0309f02b9ad6a71ea18c43e2b04aad5bd673bf"
+            "chars": 17896,
+            "sha256": "f917c5276ae62d538814b3ca1b8bb121be5f28e9b6f2fe4e59fcb7f06e614f30"
           }
         ]
       },
@@ -2245,37 +2247,37 @@
         "schema_version": 1,
         "preflight_version": "0.4",
         "date_jst": "2026-12-09",
-        "generated_at_utc": "2026-12-10T01:59:57+00:00",
+        "generated_at_utc": "2026-12-10T08:19:53+00:00",
         "status": "candidate_routing_only",
         "group": "pc_ai",
-        "candidate_count": 582,
-        "dated_count": 554,
-        "group_count": 561,
+        "candidate_count": 580,
+        "dated_count": 550,
+        "group_count": 559,
         "lane_counts": {
           "discovery": 184,
-          "priority": 151,
+          "priority": 149,
           "direct": 226
         },
-        "direct_candidates": 298,
+        "direct_candidates": 300,
         "markdown": "pc_ai.md",
         "audit": "pc_ai_audit.json",
-        "markdown_sha256": "10b91565102a831286fec56fa876512ca569175d46a2a21ad0c3110999d3d6cc",
-        "markdown_chars": 104103,
+        "markdown_sha256": "85046cb579d634cb4c96b756de3abe3354cd0f7de8803d077b14fa864da3ab09",
+        "markdown_chars": 104023,
         "parts": [
           {
             "path": "pc_ai_part1.md",
-            "chars": 39970,
-            "sha256": "fd67edc4a72c60eede559027b31b4cc480db560321fe332ade20a8916344f018"
+            "chars": 39974,
+            "sha256": "f190e7a479d49294963577bc4da5698bc563d1aa5a2cddaf457fc9b5aa734c2d"
           },
           {
             "path": "pc_ai_part2.md",
-            "chars": 39928,
-            "sha256": "f72b8d36187e7f915b23426b1b33afac65c74e226dc0ed9adab2e604ec12edfe"
+            "chars": 39968,
+            "sha256": "baae31df39a4f26054fc315da02e9bf65c6b47269aaab67ace61003004a1394c"
           },
           {
             "path": "pc_ai_part3.md",
-            "chars": 24380,
-            "sha256": "f0c948baee086b2662dedf9e7b06114d8a4dae0b22c52f103329ed47a763fdf5"
+            "chars": 24256,
+            "sha256": "cdb4ca54611a330e7b883047b9c1dbc6ff81db72e0b872a90e50c5aaadec20b7"
           }
         ]
       },
@@ -2283,27 +2285,27 @@
         "schema_version": 1,
         "preflight_version": "0.4",
         "date_jst": "2026-12-09",
-        "generated_at_utc": "2026-12-10T01:59:57+00:00",
+        "generated_at_utc": "2026-12-10T08:19:53+00:00",
         "status": "candidate_routing_only",
         "group": "games_handhelds",
-        "candidate_count": 152,
-        "dated_count": 150,
-        "group_count": 151,
+        "candidate_count": 153,
+        "dated_count": 151,
+        "group_count": 152,
         "lane_counts": {
           "discovery": 115,
-          "direct": 12,
+          "direct": 13,
           "priority": 24
         },
-        "direct_candidates": 29,
+        "direct_candidates": 30,
         "markdown": "games_handhelds.md",
         "audit": "games_handhelds_audit.json",
-        "markdown_sha256": "ad58811734ab6b1987760d2a9b2fcefde6ff33edc3b6577ff765df05a1a5400f",
-        "markdown_chars": 17400,
+        "markdown_sha256": "f8048ed5643646caa8bb3f66d6ef102949f09cb5944bb20c27410fc42f5f5f06",
+        "markdown_chars": 17579,
         "parts": [
           {
             "path": "games_handhelds.md",
-            "chars": 17400,
-            "sha256": "ad58811734ab6b1987760d2a9b2fcefde6ff33edc3b6577ff765df05a1a5400f"
+            "chars": 17579,
+            "sha256": "f8048ed5643646caa8bb3f66d6ef102949f09cb5944bb20c27410fc42f5f5f06"
           }
         ]
       },
@@ -2311,7 +2313,7 @@
         "schema_version": 1,
         "preflight_version": "0.4",
         "date_jst": "2026-12-09",
-        "generated_at_utc": "2026-12-10T01:59:57+00:00",
+        "generated_at_utc": "2026-12-10T08:19:53+00:00",
         "status": "candidate_routing_only",
         "group": "audio",
         "candidate_count": 122,
@@ -2325,13 +2327,13 @@
         "direct_candidates": 56,
         "markdown": "audio.md",
         "audit": "audio_audit.json",
-        "markdown_sha256": "5b8ec74c7b69b524a958d09aa3815503e4e88153e71384870463b546f916f186",
-        "markdown_chars": 16739,
+        "markdown_sha256": "39e9c4e16c77a724edc8205456e518b31e4db083d7da053609495d320c387cf3",
+        "markdown_chars": 16745,
         "parts": [
           {
             "path": "audio.md",
-            "chars": 16739,
-            "sha256": "5b8ec74c7b69b524a958d09aa3815503e4e88153e71384870463b546f916f186"
+            "chars": 16745,
+            "sha256": "39e9c4e16c77a724edc8205456e518b31e4db083d7da053609495d320c387cf3"
           }
         ]
       }
@@ -2341,13 +2343,13 @@
     "format": "work_four_domains",
     "schema_version": 1,
     "date_jst": "2026-12-09",
-    "generated_at_utc": "2026-12-10T01:59:57+00:00",
+    "generated_at_utc": "2026-12-10T08:19:53+00:00",
     "status": "candidate_routing_only",
     "index": {
       "path": "data/archive/2026-12-09/work_four_domains/index.json",
       "chars": 7836,
       "bytes": 7836,
-      "sha256": "ffb4a3e2b9c9a7fc8765e3e69543019870f75dd10c941145e9f08a04f3f26c26"
+      "sha256": "ac10c86fe5da3b7fc5447c039d0fa1969e700a2bfe71f9225a716cf4e4a7f6b5"
     }
   }
 }

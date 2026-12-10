@@ -3473,39 +3473,6 @@
       "recovered_at_utc": "2026-12-08T19:24:02+00:00"
     },
     {
-      "id": "253bd2925a200bc1c0f3e881",
-      "group_name": "motorsport",
-      "topic": "F1",
-      "source_id": "motorsport-planetf1",
-      "source": "PlanetF1",
-      "source_role": "specialist",
-      "title": "Oscar Piastri News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbkluZnVJR195UUg0c3hsUDZQUGU1Q3JMbTljcUpFTklpMWp3SE83V0pNd0pDaDY4WW9XZnJLMVlkamtVNTZFajZmaFRuZTd5bUNHVHNJa2JicDVKNnBF?oc=5",
-      "publisher": "PlanetF1",
-      "description": "Oscar Piastri News & Rumours PlanetF1",
-      "published_utc": "2026-12-07T04:09:34+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-28T19:11:54+00:00",
-      "last_seen_utc": "2026-12-09T22:25:02+00:00",
-      "group": "motorsport",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbkluZnVJR195UUg0c3hsUDZQUGU1Q3JMbTljcUpFTklpMWp3SE83V0pNd0pDaDY4WW9XZnJLMVlkamtVNTZFajZmaFRuZTd5bUNHVHNJa2JicDVKNnBF?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T04:09:34+00:00",
-          "title": "Oscar Piastri News & Rumours - PlanetF1"
-        }
-      ],
-      "recovered_at_utc": "2026-12-08T19:24:02+00:00"
-    },
-    {
       "id": "91026452358045d063d95caf",
       "group_name": "motorsport",
       "topic": "other_motorsport",
@@ -3918,7 +3885,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-25T14:14:41+00:00",
-      "last_seen_utc": "2026-12-09T22:25:02+00:00",
+      "last_seen_utc": "2026-12-10T08:19:53+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",

@@ -1,7 +1,7 @@
 # WEC / 2026-12-09 / 候補 1–16
 
 - [Bourdais Joins Fittipaldi in New-Look JDC-Miller Porsche Lineup](https://sportscar365.com/imsa/iwsc/bourdais-to-join-fittipaldi-in-new-look-jdc-miller-porsche-963-lineup) — Sportscar365｜要確認｜2026-12-08T16:30:02+00:00 UTC｜feed_published
-- [Bourdais, Fittipaldi Join JDC-Miller MotorSports For 2027](https://www.dailysportscar.com/2026/12/08/bourdais-fittipaldi-join-jdc-miller-motorsports-for-2027.html) — DailySportscar｜要確認｜2026-12-08T16:30:11+00:00 UTC｜feed_published
+- [Bourdais, Fittipaldi Join JDC-Miller MotorSports For 2027](https://www.dailysportscar.com/2026/12/08/bourdais-fittipaldi-join-jdc-miller-motorsports-for-2027.html) — DailySportscar｜要確認｜2026-12-08T16:30:11+00:00 UTC｜article_metadata
 - [Check Out First Photos as Teams Unload for IMSA Sanctioned Test](https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test) — Sportscar365｜要確認｜2026-12-09T13:30:01+00:00 UTC｜feed_published
 - [Corvette Z06 GT3.R EVO Set For First Run At Daytona](https://www.dailysportscar.com/2026/12/09/corvette-z06-gt3-r-evo-set-for-first-run-at-daytona.html) — DailySportscar｜要確認｜2026-12-09T13:40:41+00:00 UTC｜feed_published
 - [GR GT3 Appears At IMSA Sanctioned Test](https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html) — DailySportscar｜要確認｜2026-12-09T13:57:58+00:00 UTC｜feed_published

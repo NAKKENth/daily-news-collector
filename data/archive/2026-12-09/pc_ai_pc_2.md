@@ -1,5 +1,6 @@
 # pc / 2026-12-09 / 候補 51–100
 
+- [Ataque a plugins do WordPress envenena notificações e cria contas de administrador](https://tugatech.com.pt/t95784-ataque-a-plugins-do-wordpress-envenena-notificacoes-e-cria-contas-de-administrador) — VideoCardz｜要確認｜2026-12-08T21:37:13+00:00 UTC｜feed_published
 - [Atualização de dezembro do Windows 11 falha na instalação: os erros de novembro voltaram](https://tugatech.com.pt/t95797-atualizacao-de-dezembro-do-windows-11-falha-na-instalacao-os-erros-de-novembro-voltaram) — VideoCardz｜要確認｜2026-12-09T07:54:10+00:00 UTC｜feed_published
 - [Audible 3か月分4500円が297円！さらに500円分のアマギフ付き](https://www.nichepcgamer.com/archives/post-134114.html) — NichePCGamer｜要確認｜2026-12-09T08:58:27+00:00 UTC｜feed_published
 - [Back 4 Blood 2 Closed Beta Shows Up on SteamDB](https://www.techpowerup.com/355607/back-4-blood-2-closed-beta-shows-up-on-steamdb) — TechPowerUp｜要確認｜2026-12-08T23:43:40+00:00 UTC｜feed_published
@@ -37,7 +38,7 @@
 - [Google leva o Nano Banana 3 à Pesquisa e ao Lens: editar imagens não exige subscrição](https://tugatech.com.pt/t95783-google-leva-o-nano-banana-3-a-pesquisa-e-ao-lens-editar-imagens-nao-exige-subscricao) — VideoCardz｜要確認｜2026-12-08T21:28:10+00:00 UTC｜feed_published
 - [Google、Chrome 160 の管理者向けリリースノートを公開。旧 Windows 10 対応終了や DLP コピー保護を追加](https://helentech.jp/news-chrome-160-release-notes-for-admin-94636) — HelenTech｜要確認｜2026-12-09T14:36:19+00:00 UTC｜article_metadata
 - [Guild Wars 3 Rewards Can Be Earned Starting Now in Guild Wars 2, and Some Hall of Monuments Achievements Even Count Retroactively](https://wccftech.com/guild-wars-3-rewards-guild-wars-2-hall-of-monuments) — Wccftech｜要確認｜2026-12-08T17:00:00+00:00 UTC｜feed_published
-- [HDDの記録方式は買ったあとで決めればいい、WDが「TrackFlex」発表](https://pc.watch.impress.co.jp/docs/news/2162999.html) — PC Watch｜要確認｜2026-12-09T00:00:00+00:00 UTC｜feed_published
+- [HDDの記録方式は買ったあとで決めればいい、WDが「TrackFlex」発表](https://pc.watch.impress.co.jp/docs/news/2162999.html) — PC Watch｜要確認｜2026-12-09T00:00:00+00:00 UTC｜article_metadata
 - [HDMIとミニD-Sub15ピン搭載のUSB Type-Cドック、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2163106.html) — PC Watch｜要確認｜2026-12-09T02:25:05+00:00 UTC｜feed_published
 - [HWiNFO Brings Early NVIDIA RTX 60 GPU Support, Hinting At The Next-Gen RTX 60 Series](https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support) — Wccftech｜要確認｜2026-12-09T11:53:50+00:00 UTC｜article_metadata
 - [Huawei Mate 100 Pro e Pro Max podem trocar o formato alongado por ecrãs mais largos](https://tugatech.com.pt/t95771-huawei-mate-100-pro-e-pro-max-podem-trocar-o-formato-alongado-por-ecras-mais-largos) — VideoCardz｜要確認｜2026-12-08T16:36:09+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Já não precisa de ter canal: YouTube abre deteção de deepfakes a todos no telemóvel](https://tugatech.com.pt/t95799-ja-nao-precisa-de-ter-canal-youtube-abre-detecao-de-deepfakes-a-todos-no-telemovel) — VideoCardz｜要確認｜2026-12-09T08:06:15+00:00 UTC｜feed_published
 - [KB5135566をインストールできない・失敗する不具合。一部PCで0x800f0993や0x800f0989などのエラーが発生](https://www.nichepcgamer.com/archives/post-134711.html) — NichePCGamer｜要確認｜2026-12-09T05:51:34+00:00 UTC｜feed_published
 - [KDE Plasma 6.9 To Add More System Tray Customization and Better Shutdown Warnings](https://www.techpowerup.com/355591/kde-plasma-6-9-to-add-more-system-tray-customization-and-better-shutdown-warnings) — TechPowerUp｜要確認｜2026-12-08T19:00:50+00:00 UTC｜feed_published
-- [Kingstonのエンタープライズ向け2.5インチSSD「DC600M」がオリオスペックで取り扱い開始](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162947.html) — AKIBA PC Hotline｜要確認｜2026-12-09T03:05:00+00:00 UTC｜article_metadata

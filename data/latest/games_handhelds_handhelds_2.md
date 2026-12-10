@@ -1,5 +1,6 @@
-# handhelds / 2026-12-09 / 候補 51–74
+# handhelds / 2026-12-09 / 候補 51–75
 
+- [Resident Evil 6 - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTFBNLXdMVjhkNzlnY0hNWEVuU2tmNFpWMF9oMzl1SDJBOXdvQlNjWWxCZTRmOVJQd3BhdV9XckxUUXlwOFFTLUs0SE1zREt5Ym5OVUlfOG8yT0I0dG9JQ2FtaU9rUWxmNFQ4ckE?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T19:53:32+00:00 UTC｜discovery_index
 - [Resident Evil 7 Biohazard - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pT2Y5XzE4YTZGR1dUX3MzMFdDOWV5c0FFUlhkdGd3MGZRa1pGTjYxdW40MjFzWGw5SE1ENHhsYTNjV05ZYTdXdHYtb2VJY1ZvRlpUUGdiNmJ6d2pJaTBwa0pDMFB2SUgxQXBSNXpabTJydTMtczZB?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T19:03:01+00:00 UTC｜discovery_index
 - [RuneScape ® - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJRTdPMmhhVkVhMk80aWlrQ2RlRnZJVzBGOHk1dnFiZEhEYlY1YnNaRjhndUUySU9SOTN1YWdpbW9GeVN0dnVwMVlVdElzazFNQWlocEtyWmhGdnlUQlFDR05nRQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T18:31:23+00:00 UTC｜discovery_index
 - [Save 20% on Jibbers on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE14eTVYUEVqVlRZa05DM0EzeDkxSGdqaTVCcGpfY3BobWxId252NTQxakRXeEl0SVJWRzN1UkNFSk1ReXM5WlU2UTBzUDNsWTlhNWNfZm9leF9yZUJuWFVPeQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T19:08:14+00:00 UTC｜discovery_index

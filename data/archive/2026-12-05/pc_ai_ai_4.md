@@ -1,6 +1,5 @@
-# ai / 2026-12-05 / 候補 151–186
+# ai / 2026-12-05 / 候補 151–185
 
-- [Qwen4 Max vs. Qwen3.5 4B – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen - Artificial Analysis](https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTdUaWpDTzdnRzVVTnlac0JMS21icVY3RVVFc1owMTFnT2RDMlhxQWFPTU44SDU3aHJOZnFKUmdqYVZWbzN3UEFOb3IteXVRdGlnUTVPT0M5ZDBiaEpUeUJwZmVFcWRocHFEeFFobkZYSXZpRnJ4bGI2ZFUxQkpHUg?oc=5) — Artificial Analysis｜要確認｜2026-12-05T14:22:00+00:00 UTC｜discovery_index
 - [Ramalan penggubah dalam Codex - OpenAI Help Center](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hQU8tQlE5YkJybEtGcXc1SnRoaHFlelVzelM5NEt5UTRqUG5STUZFcEYxMlh0X3JnakVJb3MydDJRN3N3QXdudEFXV09OOEEwUHgyTU9sNnhmQmdEb1U2Qmx3S3Uxa0FTaDJZZDJtM2RqclVEbVUw?oc=5) — OpenAI Help｜要確認｜2026-12-05T06:17:28+00:00 UTC｜discovery_index
 - [Request a refund for a paid Claude plan | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWWpTZ3h4QUpiczZYS3V0aFdGYmRVZjk0Z0YySWxyVWtEZWlBcmZ0SEdxR00wUm1KWVBKOHVBU1k3SU5STmI5NHBhM0xqMVE1QWVKZE5zWE5TdXRXM0NMajVqUGdzNHJNdWNsRmFYVGlmeU1veEZyY1oxMUtqaTZfbjBfd1RTcWZpVk13cnJyaHU?oc=5) — Claude Help｜要確認｜2026-12-04T23:10:47+00:00 UTC｜discovery_index
 - [Research Grants for AI Evaluation - Artificial Analysis](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTk9VNERBeVJRdFlxclFjTEIxb3JKUGg0RFhBNzBXd1d3MHNwR1hITjFHMkNPck1FR003S1c5dXlOc2oyMndoRjZEbFZQOVhwNnpjUHFvZjM?oc=5) — Artificial Analysis｜要確認｜2026-12-04T23:39:51+00:00 UTC｜discovery_index

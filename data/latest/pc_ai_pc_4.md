@@ -1,14 +1,14 @@
 # pc / 2026-12-09 / 候補 151–200
 
+- [Windows 10 KB5134642 traz pacote recorde de segurança: atenção às regras do PowerShell](https://tugatech.com.pt/t95785-windows-10-kb5134642-traz-pacote-recorde-de-seguranca-atencao-as-regras-do-powershell) — VideoCardz｜要確認｜2026-12-08T21:39:06+00:00 UTC｜feed_published
 - [X-COM: UFO Defense: Fanprojekt bringt den Spie­le­klas­siker in die 3. Di­men­sion](https://www.computerbase.de/news/gaming/x-com-ufo-defense-fanprojekt-bringt-den-spieleklassiker-in-die-3-dimension.100728) — ComputerBase｜要確認｜2026-12-08T22:12:00+00:00 UTC｜feed_published
 - [Xbox Brings GTA 6 Cloud Streaming to Samsung Smart TVs](https://www.techpowerup.com/355603/xbox-brings-gta-6-cloud-streaming-to-samsung-smart-tvs) — TechPowerUp｜要確認｜2026-12-08T22:16:18+00:00 UTC｜feed_published
 - [Xiaomi 18 apanhado em fotos reais: acabamento roxo brilhante e molduras ultrafinas](https://tugatech.com.pt/t95805-xiaomi-18-apanhado-em-fotos-reais-acabamento-roxo-brilhante-e-molduras-ultrafinas) — VideoCardz｜要確認｜2026-12-09T11:14:13+00:00 UTC｜feed_published
 - [「2027年サンコー福箱」の予約販売がスタート、返品不可の“鬱袋”も](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162960.html) — AKIBA PC Hotline｜要確認｜2026-12-09T00:05:00+00:00 UTC｜article_metadata
 - [「重み」を学習した基盤モデル「Theta」登場。何ができるの？](https://pc.watch.impress.co.jp/docs/news/2163265.html) — PC Watch｜要確認｜2026-12-09T07:06:50+00:00 UTC｜feed_published
 - [【Windows10】 WindowsUpdate 2026年12月 不具合情報 - セキュリティ更新プログラム KB5134642](https://www.nichepcgamer.com/archives/windows10-windows-update-2026-12-kb5134642.html) — NichePCGamer｜要確認｜2026-12-08T19:16:05+00:00 UTC｜feed_published
-- [【やじうまミニレビュー】330円のダイソー「ロール式ガジェットケース」。アリと思ったが意外とクセが……](https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163021.html) — PC Watch｜要確認｜2026-12-08T21:12:00+00:00 UTC｜feed_published
-- [エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC](https://pc.watch.impress.co.jp/docs/news/2163059.html) — PC Watch｜要確認｜2026-12-09T01:47:11+00:00 UTC｜feed_published
-- [サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー](https://pc.watch.impress.co.jp/docs/news/2163086.html) — PC Watch｜要確認｜2026-12-09T02:08:02+00:00 UTC｜feed_published
+- [エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC](https://pc.watch.impress.co.jp/docs/news/2163059.html) — PC Watch｜要確認｜2026-12-09T01:47:11+00:00 UTC｜article_metadata
+- [サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー](https://pc.watch.impress.co.jp/docs/news/2163086.html) — PC Watch｜要確認｜2026-12-09T02:08:02+00:00 UTC｜article_metadata
 - [ハーフスケルトンな外観のラピトリキーボード「VELOTA Nothing68」が入荷、実機展示もあり](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162943.html) — AKIBA PC Hotline｜要確認｜2026-12-09T04:05:00+00:00 UTC｜article_metadata
 - [ローグリップ設計の軽量ゲーミングマウス「Soultake TYPE33 EVO」、8Kポーリングレート対応](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162899.html) — AKIBA PC Hotline｜要確認｜2026-12-09T04:30:00+00:00 UTC｜article_metadata
 - [安くなったのに性能は上。Meta「Muse Ember 1.1」、16日夕方まで無料](https://pc.watch.impress.co.jp/docs/news/2163185.html) — PC Watch｜要確認｜2026-12-09T06:11:35+00:00 UTC｜feed_published

@@ -1,8 +1,8 @@
-# pc_hardware | 2026-12-09 JST | 2026-12-10T01:59:57+00:00 | 候補のみ
+# pc_hardware | 2026-12-09 JST | 2026-12-10T08:19:53+00:00 | 候補のみ
 ## direct (134)
 ### pc_technology
-C0111 エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC | PC Watch | 12/09 10:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2163059.html
-C0110 サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー | PC Watch | 12/09 11:08 feed_published | https://pc.watch.impress.co.jp/docs/news/2163086.html
+C0111 エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC | PC Watch | 12/09 10:47 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163059.html
+C0110 サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー | PC Watch | 12/09 11:08 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163086.html
 C0106 安くなったのに性能は上。Meta「Muse Ember 1.1」、16日夕方まで無料 | PC Watch | 12/09 15:11 feed_published | https://pc.watch.impress.co.jp/docs/news/2163185.html
 C0150 懐かしのレトロPC「PC-286VF」の紹介記事が注目を集める | AKIBA PC Hotline | 12/09 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/rank/access/2163017.html
 C0155 最大18台のHDDを搭載できるFSPのPCケース「U660」がTSUKUMOで展示スタート | AKIBA PC Hotline | 12/09 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161615.html

@@ -1,8 +1,6 @@
 # ai / 2026-12-09 / 候補 51–100
 
-- [A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem) — TechCrunch｜要確認｜2026-12-08T16:41:00+00:00 UTC｜feed_published
-- [A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards) — The Verge｜要確認｜2026-12-08T18:46:52+00:00 UTC｜feed_published
-- [A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.](https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial) — Ars Technica｜要確認｜2026-12-09T14:58:49+00:00 UTC｜feed_published
+- [A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.](https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial) — Ars Technica｜要確認｜2026-12-09T14:58:49+00:00 UTC｜article_metadata
 - [A tale of two production designs: Ramayana and Whalefall](https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall) — Ars Technica｜要確認｜2026-12-08T17:42:47+00:00 UTC｜article_metadata
 - [AI lab develops generative AI for creating Minecraft worlds at block resolution](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it) — Tom’s Hardware｜要確認｜2026-12-09T10:00:00+00:00 UTC｜feed_published
 - [Amazon rolls out delivery robots again for deliveries to Texas customers](https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers) — Ars Technica｜要確認｜2026-12-08T19:53:50+00:00 UTC｜article_metadata
@@ -50,3 +48,5 @@
 - [Report: Apple makes progress on robotic HomeView, eyes 2027 launch](https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch) — 9to5Mac｜要確認｜2026-12-08T21:01:48+00:00 UTC｜feed_published
 - [Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber](https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber) — TechCrunch｜要確認｜2026-12-09T14:00:00+00:00 UTC｜feed_published
 - [Roblox brings its AI game creation tool Build to the US](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us) — TechCrunch｜要確認｜2026-12-08T15:41:08+00:00 UTC｜feed_published
+- [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round) — TechCrunch｜要確認｜2026-12-08T22:54:27+00:00 UTC｜feed_published
+- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI｜要確認｜2026-12-08T18:00:00+00:00 UTC｜feed_published

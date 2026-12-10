@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-09 JST
-生成: 2026-12-10T01:59:57+00:00
-候補 152行 / 見出しグループ 151 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-10T08:19:53+00:00
+候補 153行 / 見出しグループ 152 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:partial, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (24)
 ### racing_games
@@ -34,7 +34,7 @@ C0119 Škoda Fabia RS Rally2 - Andreas Mikkelsen / Torstein Eriksen - Toksport W
 C0108 Merged PR #3737: SM6115: wait for the Duo Lite bridge HPD before link training | ROCKNIX/distribution | 12/09 05:11 github_event | https://github.com/ROCKNIX/distribution/pull/3737
 C0107 Merged PR #3740: x55 rk817 fix and allow disabling lowerdeck | ROCKNIX/distribution | 12/09 15:05 github_event | https://github.com/ROCKNIX/distribution/pull/3740
 
-## direct (12)
+## direct (13)
 ### racing_games
 C0096 Gameplay footage of cancelled IndyCar game surfaces | Traxion | 12/09 22:19 article_metadata | https://traxion.gg/gameplay-footage-of-cancelled-indycar-game-surfaces
 C0080 Nostalgie in 4K: Fan verpasst Need for Speed III eine Generalüberholung | ComputerBase | 12/09 14:00 article_metadata | https://www.computerbase.de/news/gaming/need-for-speed-iii-fan-portierung-bietet-4k-force-feedback-und-lan-rennen.100722
@@ -44,8 +44,9 @@ C0105 Merged PR #14324: ControllerInterface/evdev: Replace a select() call with 
 C0109 Merged PR #19883: cellSysutilAvc2: Implement voice chat over RPCN P2P | RPCS3/rpcs3 | 12/09 22:45 github_event | https://github.com/RPCS3/rpcs3/pull/19883
 ### handhelds
 C0095 "Come On In" CeX Has Officially Opened Up Its Retro-Only UK Store | Retro Dodo | 12/09 18:29 article_metadata | https://retrododo.com/come-on-in-cex-has-officially-opened-up-its-retro-only-uk-store
-C0151 Duo Small Hat Joystick | Retroid | 日時不明 unknown | https://www.goretroid.com/collections/all/products/duo-small-hat-joystick
-C0152 Duo Small Hat Joystick | Retroid | 日時不明 unknown | https://www.goretroid.com/products/duo-small-hat-joystick
+C0152 Duo Small Hat Joystick | Retroid | 日時不明 unknown | https://www.goretroid.com/collections/all/products/duo-small-hat-joystick
+C0153 Duo Small Hat Joystick | Retroid | 日時不明 unknown | https://www.goretroid.com/products/duo-small-hat-joystick
+C0151 Gamesir X5 Lite: The Best Use of $11 | Retro Handhelds | 12/09 23:00 article_metadata | https://retrohandhelds.gg/gamesir-x5-lite-review
 C0106 Merged PR #3741: mesa: make Autotune Report script executable | ROCKNIX/distribution | 12/09 18:04 github_event | https://github.com/ROCKNIX/distribution/pull/3741
 C0074 nightly-20261208 | ROCKNIX/distribution-nightly | 12/09 08:28 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261208
 C0058 PS2 Handheld Uses Chips From PS2 Slim & No Emulation | Retro Dodo | 12/09 01:40 article_metadata | https://retrododo.com/ps2-handheld-uses-chips-from-ps2-slim-no-emulation
