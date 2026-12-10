@@ -1,12 +1,12 @@
 # motorsport preflight v0.4 | 2026-12-09 JST
-生成: 2026-12-09T22:25:02+00:00
-候補 367行 / 見出しグループ 362 / 同一見出し整理 5行。候補のみ。
+生成: 2026-12-10T01:59:57+00:00
+候補 369行 / 見出しグループ 364 / 同一見出し整理 5行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:partial, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial, motorsport-f1technical:partial, motorsport-fia:deferred, motorsport-fia-wec:failed, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
 
-## priority (59)
+## priority (60)
 ### F1
 C0057 Abu Dhabi Grand Prix: Latest news, results, standings and schedules | PlanetF1 | 12/09 10:49 discovery_index | 見出し検索 | 調査束 F1:abu dhabi:standings
 C0068 McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings | Motorsport EN F1 | 12/09 05:15 feed_published | https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648 | 調査束 F1:abu dhabi:standings
@@ -72,6 +72,7 @@ C0322 【写真2】岩佐歩夢（KCMG） | autosport web | 12/09 19:40 discover
 C0320 ブルデーが古巣JDCミラーに復帰。フィッティパルディとポルシェ963でIMSAフル参戦へ | autosport web | 12/09 17:30 discovery_index | 見出し検索
 C0124 レッドブルF1でテスト参加の岩佐歩夢が総合4番手、若手枠で2番手「RB22で1日走れたことは大きな経験」自身の成長も実感 | autosport web | 12/09 05:58 discovery_index | 見出し検索
 C0151 移籍の岩佐歩夢とは「F1の話はまだ何もしていない」とトヨタGR加地氏。レッドブルとの関係性を尊重 | autosport web | 12/09 14:58 discovery_index | 見出し検索
+C0368 鈴鹿入りした岩佐がトヨタGR移籍決断の裏側を明かす。ホンダ以外での活動は「最近までまったく考えていなかった」 | autosport web | 12/09 19:52 discovery_index | 見出し検索
 
 ## direct (104)
 ### F1
@@ -93,20 +94,20 @@ C0201 FIA pushing for General Motors to take Cadillac F1 majority share | The Ra
 C0217 Five F1 reserves, one Japanese test: why Toyota is collecting Formula 1 talent | GPblog | 12/09 23:30 article_metadata | https://www.gpblog.com/en/news/five-f1-reserves-one-japanese-test-why-toyota-is-collecting-formula-1-talent
 C0269 Formula E to 'challenge the status quo' with new Women's Driver Programme | RacingNews365 | 12/09 19:30 article_metadata | https://racingnews365.com/formula-e-to-challenge-the-status-quo-with-new-womens-driver-programme
 C0219 General Motors pressed to take over Cadillac's F1 team amid sale rumours | GPblog | 12/09 21:00 feed_published | https://www.gpblog.com/en/news/general-motors-pressed-to-take-over-cadillacs-f1-team-amid-sale-rumours
-C0049 George Russell makes €1 million impulse buy: 'She's going to be p****d' | RacingNews365 | 12/09 00:10 feed_published | https://racingnews365.com/george-russell-makes-1-million-mercedes-impulse-buy-carmen-is-going-to-be-p-d
+C0049 George Russell makes €1 million impulse buy: 'She's going to be p****d' | RacingNews365 | 12/09 00:10 article_metadata | https://racingnews365.com/george-russell-makes-1-million-mercedes-impulse-buy-carmen-is-going-to-be-p-d
 C0188 Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP | Motorsport EN F1 | 12/09 20:49 feed_published | https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487
 C0223 Hadjar sets himself a brutal 2027 deadline after Abu Dhabi heartbreak | GPblog | 12/09 17:30 feed_published | https://www.gpblog.com/en/news/hadjar-sets-himself-a-brutal-2027-deadline-after-abu-dhabi-heartbreak
 C0040 Hamilton hit with setback during last 2026 outing: 'It did not go to plan' | GPblog | 12/09 04:00 feed_published | https://www.gpblog.com/en/news/hamilton-hit-with-setback-during-last-2026-outing-it-did-not-go-to-plan
 C0036 Hamilton replica a Musk: “Sono ricco e privilegiato, è vero. Ma il privilegio non è una scusa per il silenzio, anzi” | FormulaPassion | 12/09 01:58 feed_published | https://www.formulapassion.it/f1/f1-news/hamilton-replica-a-musk-sono-ricco-privilegiato-ma-privilegio-non-scusa-per-silenzio-anzi
 C0042 Hamilton responds to Musk and online criticism: 'I'll keep speaking up' | GPblog | 12/09 01:57 feed_published | https://www.gpblog.com/en/news/hamilton-makes-his-stance-clear-after-musks-criticism-ill-keep-speaking-up
-C0263 Helmut Marko fires back at Lewis Hamilton: 'He has got far bigger things to worry about' | RacingNews365 | 12/09 22:50 feed_published | https://racingnews365.com/helmut-marko-fires-back-at-lewis-hamilton-he-has-got-far-bigger-things-to-worry-about
+C0263 Helmut Marko fires back at Lewis Hamilton: 'He has got far bigger things to worry about' | RacingNews365 | 12/09 22:50 article_metadata | https://racingnews365.com/helmut-marko-fires-back-at-lewis-hamilton-he-has-got-far-bigger-things-to-worry-about
 C0069 Herta heads back to Indy 500 - but with Penske not TWG | The Race | 12/09 05:57 feed_published | https://www.the-race.com/formula-1/herta-heads-back-to-indy-500-but-with-penske-not-twg
 C0252 Hyundai Tucson entra in una nuova fase della produzione | FormulaPassion | 12/09 21:45 feed_published | https://www.formulapassion.it/auto/auto-news/hyundai-tucson-nuova-fase-produzione-controlli
-C0271 Jake Dennis opens up on bitter Porsche Formula E relationship breakdown | RacingNews365 | 12/09 18:40 feed_published | https://racingnews365.com/jake-dennis-opens-up-on-bitter-porsche-formula-e-relationship-breakdown
+C0271 Jake Dennis opens up on bitter Porsche Formula E relationship breakdown | RacingNews365 | 12/09 18:40 article_metadata | https://racingnews365.com/jake-dennis-opens-up-on-bitter-porsche-formula-e-relationship-breakdown
 C0117 Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence | Motorsport EN F1 | 12/09 09:47 feed_published | https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539
-C0264 Lando Norris justifies major decision which landed huge McLaren penalty | RacingNews365 | 12/09 22:45 feed_published | https://racingnews365.com/lando-norris-justifies-major-decision-which-landed-huge-mclaren-penalty
-C0046 Lewis Hamilton delivers stunning response after Elon Musk criticism | RacingNews365 | 12/09 02:10 feed_published | https://racingnews365.com/lewis-hamilton-delivers-stunning-response-after-elon-musk-criticism
-C0276 Lewis Hamilton expresses 'desire' after receiving Max Verstappen question | RacingNews365 | 12/09 14:30 feed_published | https://racingnews365.com/lewis-hamilton-expresses-desire-after-receiving-max-verstappen-question
+C0264 Lando Norris justifies major decision which landed huge McLaren penalty | RacingNews365 | 12/09 22:45 article_metadata | https://racingnews365.com/lando-norris-justifies-major-decision-which-landed-huge-mclaren-penalty
+C0046 Lewis Hamilton delivers stunning response after Elon Musk criticism | RacingNews365 | 12/09 02:10 article_metadata | https://racingnews365.com/lewis-hamilton-delivers-stunning-response-after-elon-musk-criticism
+C0276 Lewis Hamilton expresses 'desire' after receiving Max Verstappen question | RacingNews365 | 12/09 14:30 article_metadata | https://racingnews365.com/lewis-hamilton-expresses-desire-after-receiving-max-verstappen-question
 C0045 Liam Lawson ends 2026 season as only driver to match Max Verstappen achievement | RacingNews365 | 12/09 03:05 feed_published | https://racingnews365.com/liam-lawson-ends-2026-season-as-only-driver-to-match-max-verstappen-achievement
 C0044 Liam Lawson to race in major international motorsport event | RacingNews365 | 12/09 03:37 feed_published | https://racingnews365.com/liam-lawson-to-race-in-major-international-motorsport-event
 C0070 McLaren launches bid to overturn Norris's costly penalty | The Race | 12/09 05:37 feed_published | https://www.the-race.com/formula-1/mclaren-launches-bid-to-overturn-norriss-costly-penalty
@@ -184,7 +185,7 @@ C0208 Formula E launches new initiative to help female karters | Autosport all |
 C0209 Herta to drive fourth Team Penske entry in Indianapolis 500 | Autosport all | 12/09 18:26 feed_published | https://www.autosport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881703
 C0207 Top five roles on Motorsport Jobs this week | Autosport all | 12/09 21:17 feed_published | https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10881762/10881762
 
-## discovery (193)
+## discovery (194)
 ### F1
 C0084 Nikola Tsolov, Racing Bulls, Yas Marina, 2026 pre-season test | RaceFans | 12/09 01:25 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:befad3e608fa
 C0081 F1 Post Season Testing in Abu Dhabi | RaceFans | 12/09 01:25 discovery_index | 4候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:f0630de84843
@@ -224,6 +225,3 @@ C0292 F1 Max Verstappen Ladies Accessories, Formula 1 Gifts | F1 Store | 12/09 1
 C0364 F1 Moments | F1 Store | 12/09 15:11 discovery_index | 見出し検索
 C0002 F1 Race News | PlanetF1 | 12/09 06:04 discovery_index | 見出し検索
 C0363 F1 Tommy Hilfiger Hats, Formula 1 Cap | F1 Store | 12/09 19:01 discovery_index | 見出し検索
-C0092 F1: Is this the most important off-season of George Russell's career? | Sky Sports | 12/09 04:45 discovery_index | 見出し検索
-C0093 F1: Karun Chandhok blind ranks five drivers of the season! | Sky Sports | 12/09 00:02 discovery_index | 見出し検索
-C0346 Fake-Sounds in Elektroautos: Wie Stromer den Verbrenner imitieren | Auto Motor und Sport | 12/09 17:33 discovery_index | 見出し検索

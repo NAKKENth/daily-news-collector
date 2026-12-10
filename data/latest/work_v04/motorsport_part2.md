@@ -1,6 +1,9 @@
-# motorsport | 2026-12-09 JST | 2026-12-09T22:25:02+00:00 | 候補のみ
-## discovery (193)
+# motorsport | 2026-12-09 JST | 2026-12-10T01:59:57+00:00 | 候補のみ
+## discovery (194)
 ### F1
+C0092 F1: Is this the most important off-season of George Russell's career? | Sky Sports | 12/09 04:45 discovery_index | 見出し検索
+C0093 F1: Karun Chandhok blind ranks five drivers of the season! | Sky Sports | 12/09 00:02 discovery_index | 見出し検索
+C0346 Fake-Sounds in Elektroautos: Wie Stromer den Verbrenner imitieren | Auto Motor und Sport | 12/09 17:33 discovery_index | 見出し検索
 C0284 Fathers Day Collection | F1 Store | 12/09 09:23 discovery_index | 見出し検索
 C0145 Felipe Drugovich, Cadillac, Yas Marina, 2026 pre-season test | RaceFans | 12/09 07:28 discovery_index | 見出し検索
 C0101 Ferrari 499p2 | RACER - Racing News | 12/09 03:49 discovery_index | 見出し検索
@@ -146,6 +149,7 @@ C0313 TRD、50周年記念コンセプトカー“Super Street Concept”を東�
 C0312 「36号車に乗ってダメだったら、見切りをつけられる」とトムスから鈴鹿テスト参加の山下健太 | autosport web | 12/09 20:34 discovery_index | 見出し検索
 C0157 【WEEKLY ROUND UP】Team USAはホセヴァー＆パストラーナ／SVG＆マクラフランは“聖典”での共演に意欲 | autosport web | 12/09 15:54 discovery_index | 見出し検索
 C0314 【タイム結果】2026年FIA F2アブダビ・ポストシーズンテスト1日目／12月9日 | autosport web | 12/09 23:22 discovery_index | 見出し検索
+C0369 【写真1】エラ・ハッキネン＆ミカ・ハッキネン | autosport web | 12/09 19:00 discovery_index | 見出し検索
 C0323 【写真2】ロマン・ビリンスキー（ハイテック） | autosport web | 12/09 18:14 discovery_index | 見出し検索
 C0324 【写真3】宮田莉朋（VANTELIN TEAM TOM’S） | autosport web | 12/09 20:30 discovery_index | 見出し検索
 C0154 シボレーが『コルベットZ06 GT3.Rエボ』の詳細を発表。信頼性と整備性、さらに操縦性も向上 | autosport web | 12/09 11:57 discovery_index | 見出し検索

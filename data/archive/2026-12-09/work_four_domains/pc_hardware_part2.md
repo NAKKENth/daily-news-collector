@@ -1,12 +1,13 @@
-# pc_hardware | 2026-12-09 JST | 2026-12-09T22:25:02+00:00 | 候補のみ
+# pc_hardware | 2026-12-09 JST | 2026-12-10T01:59:57+00:00 | 候補のみ
 ## direct (134)
 ### pc_technology
+C0111 エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC | PC Watch | 12/09 10:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2163059.html
 C0110 サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー | PC Watch | 12/09 11:08 feed_published | https://pc.watch.impress.co.jp/docs/news/2163086.html
 C0106 安くなったのに性能は上。Meta「Muse Ember 1.1」、16日夕方まで無料 | PC Watch | 12/09 15:11 feed_published | https://pc.watch.impress.co.jp/docs/news/2163185.html
-C0150 懐かしのレトロPC「PC-286VF」の紹介記事が注目を集める AKIBA PC Hotline! 先週のアクセスランキング 26年11月30日～26年12月7日 | AKIBA PC Hotline | 12/09 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/rank/access/2163017.html
+C0150 懐かしのレトロPC「PC-286VF」の紹介記事が注目を集める | AKIBA PC Hotline | 12/09 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/rank/access/2163017.html
 C0155 最大18台のHDDを搭載できるFSPのPCケース「U660」がTSUKUMOで展示スタート | AKIBA PC Hotline | 12/09 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161615.html
 C0127 自己改善型AIエージェント「Hermes Agent」がUI刷新、Web版も登場 | PC Watch | 12/09 17:26 feed_published | https://pc.watch.impress.co.jp/docs/news/2163331.html
-C0156 電力表示も可能になった物理的に過充電を防ぐアクセサリー「MANTAN DETACHABLE PRO」がエアリアから | AKIBA PC Hotline | 12/09 10:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162986.html
+C0156 電力表示も可能になった物理的に過充電を防ぐアクセサリー「MANTAN DETACHABLE PRO」がエアリアから | AKIBA PC Hotline | 12/09 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162986.html
 
 ## discovery (117)
 ### processors
@@ -125,7 +126,7 @@ C0273 Talent Acquisition Executive Interview Scheduler – Contract in Austin, T
 C0055 Teams insider, Motywy | Microsoft Community Hub | 12/09 00:16 discovery_index | 見出し検索・詳細JSON参照
 C0246 Unable to change account email – "Email address has been changed too often" | NVIDIA Developer Forums | 12/09 12:57 discovery_index | 見出し検索・詳細JSON参照
 C0225 Update Details | Microsoft Update Catalog | 12/09 09:24 discovery_index | 見出し検索・詳細JSON参照
-C0082 US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China | Reuters | 12/09 23:45 discovery_index | 見出し検索・詳細JSON参照
+C0082 US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China | Reuters | 12/09 01:31 discovery_index | 見出し検索・詳細JSON参照
 C0270 Versal Gen 2: Fixing GEM lockups with coherency routing. Applies to all PMC/LPD DMA masters. | AMD | 12/09 10:13 discovery_index | 見出し検索・詳細JSON参照
 C0232 Viva Planning Workshop | Microsoft Marketplace | 12/09 13:04 discovery_index | 見出し検索・詳細JSON参照
 C0058 Vulkan Video AV1 decode: wrong frames on one stream, and the sequence header read after vkCreateVideoSessionParametersKHR (595.99.02 and 620.73.04) | NVIDIA Developer Forums | 12/09 02:00 discovery_index | 見出し検索・詳細JSON参照

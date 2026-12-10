@@ -1,6 +1,6 @@
 # モータースポーツ｜2026-12-09 JST 候補（v0.3）
 候補のみ。記事の日時・出来事・重要度は要検証。検索索引時刻・更新時刻・観測時刻は正式発表時刻ではない。
-日付付き候補 367件／日時不明 0件。全文はJSON・下記の分割ファイル。
+日付付き候補 369件／日時不明 0件。全文はJSON・下記の分割ファイル。
 
 - [Dakar 1–2件](motorsport_Dakar_1.md)
 - [F1 1–50件](motorsport_F1_1.md)
@@ -14,4 +14,4 @@
 - [Super GT 1–3件](motorsport_Super_GT_1.md)
 - [WEC 1–16件](motorsport_WEC_1.md)
 - [WRC 1–19件](motorsport_WRC_1.md)
-- [other_motorsport 1–31件](motorsport_other_motorsport_1.md)
+- [other_motorsport 1–33件](motorsport_other_motorsport_1.md)

@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "2bce45f67a35ac0b48432102",
+      "topic": "wired",
+      "title": "DACs & amps - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "DACs & amps - Linsoul Audio Linsoul Audio",
+      "published_utc": "2026-12-09T07:56:32+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:56:32+00:00",
+          "title": "DACs & amps - Linsoul Audio - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "b057e5beb64dda9cb998a4d7",
       "topic": "wired",
       "title": "Register - shenzhenaudio - shenzhenaudio",
@@ -330,7 +356,7 @@
     {
       "id": "a415a3ac547742f8a7dc5527",
       "topic": "tws",
-      "title": "Nikon COOLPIX P1100 Review",
+      "title": "Nikon COOLPIX P1100 Camera Review",
       "url": "https://www.rtings.com/camera/reviews/nikon/coolpix-p1100",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -349,7 +375,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T15:36:27+00:00",
-          "title": "Nikon COOLPIX P1100 Review"
+          "title": "Nikon COOLPIX P1100 Camera Review"
         },
         {
           "url": "https://www.rtings.com/camera/reviews/nikon/coolpix-p1100",
@@ -544,7 +570,7 @@
     {
       "id": "4306d479379d69aff5f2d0cf",
       "topic": "tws",
-      "title": "XGIMI HORIZON 30 Ultra Max Review",
+      "title": "XGIMI HORIZON 30 Ultra Max Projector Review",
       "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-ultra-max",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -563,7 +589,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-08T19:43:51+00:00",
-          "title": "XGIMI HORIZON 30 Ultra Max Review"
+          "title": "XGIMI HORIZON 30 Ultra Max Projector Review"
         },
         {
           "url": "https://www.rtings.com/projector/reviews/xgimi/horizon-30-ultra-max",

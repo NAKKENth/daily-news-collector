@@ -1221,9 +1221,9 @@
       "description": "The exchange between Lewis Hamilton and Elon Musk continues. It's raised a lot of questions.",
       "published_utc": "2026-12-08T17:10:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1231,11 +1231,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-delivers-stunning-response-after-elon-musk-criticism",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T17:10:00+00:00",
           "title": "Lewis Hamilton delivers stunning response after Elon Musk criticism"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T18:10:00+01:00",
+      "article_modified_raw": "2026-12-09T11:34:41+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "72e1ead80a04d6d2862b095f",
@@ -1307,9 +1311,9 @@
       "description": "When Mercedes lined up three Mercedes AMG PureSpeed cars in the team’s F1 colours on the grid in Abu Dhabi, few expected George Russell to buy one right away - but it didn't take much to convince him!",
       "published_utc": "2026-12-08T15:10:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1317,11 +1321,15 @@
           "url": "https://racingnews365.com/george-russell-makes-1-million-mercedes-impulse-buy-carmen-is-going-to-be-p-d",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-08T15:10:00+00:00",
           "title": "George Russell makes €1 million impulse buy: 'She's going to be p****d'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-08T16:10:00+01:00",
+      "article_modified_raw": "2026-12-08T16:09:26+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "712e2546e096dc4501506493",
@@ -3472,7 +3480,9 @@
           "published_utc": "2026-12-09T06:07:32+00:00",
           "title": "Team BRM Adds Second Audi to Bathurst 12H Assault"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/sro/igtc/team-brm-adds-second-audi-to-bathurst-12h-assault"
     },
     {
       "id": "93314b443e283fed5ee40b44",
@@ -6169,7 +6179,9 @@
           "published_utc": "2026-12-09T11:33:51+00:00",
           "title": "ついにトムスからSFテスト参加。山下健太、来季はフォーミュラでの進退かけた1年となるのか？「ダメなら自分も見切りを付けられる」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5752c005165ec6008bb3d59e",
@@ -6305,7 +6317,9 @@
           "published_utc": "2026-12-09T08:48:38+00:00",
           "title": "年末恒例のスーパーフォーミュラ合同テストがスタート。最速タイムは福住……マルタンスら注目の外国人も登場"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c010cc2434253631683df990",
@@ -6331,7 +6345,9 @@
           "published_utc": "2026-12-09T07:44:04+00:00",
           "title": "たとえ偽善と言われても……ハミルトン「特権を持つ人の責任として、今後も声を上げ続ける」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881674"
     },
     {
       "id": "ee382b78f87c522e34b9d504",
@@ -6411,7 +6427,9 @@
           "published_utc": "2026-12-09T03:27:01+00:00",
           "title": "マクラーレンのブラウンCEO、キャデラックF1チーム株式売却の噂を批判「TWGはこのスポーツにとって好ましくない」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4348987e7a2c705af0ca9189",
@@ -6437,7 +6455,9 @@
           "published_utc": "2026-12-09T03:03:42+00:00",
           "title": "コルトン・ハータ、インディ500に復帰。チーム・ペンスキーの4台目をドライブへ"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "358c4841af60ae0d9c33ce9a",
@@ -6575,7 +6595,9 @@
           "published_utc": "2026-12-08T23:35:45+00:00",
           "title": "ランキング3位奪還へ。マクラーレン、アブダビGPでのペナルティに再審請求を実施"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "eb8c645622cb0878fd0f8ff9",
@@ -6983,9 +7005,9 @@
       "description": "Lewis Hamilton poked fun at Helmut Marko after Isack Hadjar secured his first pole position in F1. Now the former Red Bull advisor has hit back.",
       "published_utc": "2026-12-09T13:50:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6993,11 +7015,15 @@
           "url": "https://racingnews365.com/helmut-marko-fires-back-at-lewis-hamilton-he-has-got-far-bigger-things-to-worry-about",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T13:50:00+00:00",
           "title": "Helmut Marko fires back at Lewis Hamilton: 'He has got far bigger things to worry about'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T14:50:00+01:00",
+      "article_modified_raw": "2026-12-09T19:56:28+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "99e6831402c4ef63e5010137",
@@ -7009,9 +7035,9 @@
       "description": "There were huge ramifications for both McLaren and Red Bull after Lando Norris's decision.",
       "published_utc": "2026-12-09T13:45:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7019,11 +7045,15 @@
           "url": "https://racingnews365.com/lando-norris-justifies-major-decision-which-landed-huge-mclaren-penalty",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T13:45:00+00:00",
           "title": "Lando Norris justifies major decision which landed huge McLaren penalty"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T14:45:00+01:00",
+      "article_modified_raw": "2026-12-09T16:47:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ffba8d2898c75a9c41f24d1e",
@@ -7215,9 +7245,9 @@
       "description": "Andretti is enjoying a fresh start in Gen4 as a customer team of Nissan, following four turbulent seasons partnered with Porsche in Formula E.",
       "published_utc": "2026-12-09T09:40:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7225,11 +7255,15 @@
           "url": "https://racingnews365.com/jake-dennis-opens-up-on-bitter-porsche-formula-e-relationship-breakdown",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T09:40:00+00:00",
           "title": "Jake Dennis opens up on bitter Porsche Formula E relationship breakdown"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T10:40:00+01:00",
+      "article_modified_raw": "2026-12-09T12:23:40+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c958d0308d4a1516ecc2c1ca",
@@ -7353,9 +7387,9 @@
       "description": "Lewis Hamilton is clear in his mind what he wants to achieve with Ferrari.",
       "published_utc": "2026-12-09T05:30:00+00:00",
       "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7363,11 +7397,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-expresses-desire-after-receiving-max-verstappen-question",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T05:30:00+00:00",
           "title": "Lewis Hamilton expresses 'desire' after receiving Max Verstappen question"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T06:30:00+01:00",
+      "article_modified_raw": "2026-12-09T19:56:13+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "91245a51da14c15b96706b3a",
@@ -9740,6 +9778,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T07:46:18+00:00",
           "title": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "f414af6faf1497d072cf7ff4",
+      "topic": "other_motorsport",
+      "title": "鈴鹿入りした岩佐がトヨタGR移籍決断の裏側を明かす。ホンダ以外での活動は「最近までまったく考えていなかった」 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fRlFNajEtS21WUTZyVUdlTkF5QUd2T21TLWVvZ0dZVTB0OW1vSFBaWE9LcmZuVnlBWk95TDNUakNUR1NKVkxtZ05LbW9lUGhjcjJqQU1R?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "鈴鹿入りした岩佐がトヨタGR移籍決断の裏側を明かす。ホンダ以外での活動は「最近までまったく考えていなかった」 autosport web",
+      "published_utc": "2026-12-09T10:52:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fRlFNajEtS21WUTZyVUdlTkF5QUd2T21TLWVvZ0dZVTB0OW1vSFBaWE9LcmZuVnlBWk95TDNUakNUR1NKVkxtZ05LbW9lUGhjcjJqQU1R?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:52:00+00:00",
+          "title": "鈴鹿入りした岩佐がトヨタGR移籍決断の裏側を明かす。ホンダ以外での活動は「最近までまったく考えていなかった」 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "60bedc357e0b8328b463736b",
+      "topic": "other_motorsport",
+      "title": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン autosport web",
+      "published_utc": "2026-12-09T10:00:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:00:00+00:00",
+          "title": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web"
         }
       ]
     }

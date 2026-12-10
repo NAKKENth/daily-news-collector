@@ -1,6 +1,5 @@
-# wired / 2026-12-07 / 候補 51–63
+# wired / 2026-12-07 / 候補 51–62
 
-- [OG Hifiman Susvara - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE42bHRiRHFLMXVxT1k4enBSTzZNQ1ZsZVNmTUR4RDBzSXd6U3FHaXRaOFhXZ3pTVnFmRTlONDNfdUxBNERSbTJZYndobmFLeG81bnZ1TExFdVFjUUJxVmVla3Q2MUFpS1JqbzFFTTZtNA?oc=5) — Head-Fi｜要確認｜2026-12-07T11:58:59+00:00 UTC｜discovery_index
 - [Rate the video games you're currently playing - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPdUhUNFdiaGxDSW9NaFlLdVh2SllxNkptZVRwampiSWpfeXl2bjJJNUtoS2I3aTZ3enFUT1FpUmM0RXZHTHowWElIYU5kSlJXLThVNFNPbGc4MVVld04zbXpjY3J0ZEw2V1VPTy12VVAxVERQSTBWZjJoMHowZDNzNmg5QThYdEV4bkVtV0FKYUJVSjJqc0FUalc0czZzUQ?oc=5) — Head-Fi｜要確認｜2026-12-07T04:57:12+00:00 UTC｜discovery_index
 - [Reviews by Anshuman - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE1IV1ZhSl80Z2Rnd1lUcGpqTTZQNzM0ZUZMWGYtUlk2QzFpV0p4UzFsa3V0Tmp3NV85NjhNS1dJWjBManFtVmtaZEZfaFdFWFB5Yk1mbngxYVNfWFhfVF9GWVE0SkFVYW5hYmpSdWNIMjg3dw?oc=5) — Head-Fi｜要確認｜2026-12-07T07:48:32+00:00 UTC｜discovery_index
 - [SEALED Crinear Daybreak IEM - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE43OUF0WjY5WVpKZV9UYklIVzRGOEpSMUVwdkxrb1BEdnNhMEtwQVNuUl9HejRFdGR5dDc0YXpMRVdTbnNnSGkwZDdBcnJiV0JEcVF5WXprdGlBOGhwbThWbU9yOEs0T2hjRDlvbWV0M2dzeUpxNnlaRTh2WQ?oc=5) — Head-Fi｜要確認｜2026-12-06T20:47:39+00:00 UTC｜discovery_index

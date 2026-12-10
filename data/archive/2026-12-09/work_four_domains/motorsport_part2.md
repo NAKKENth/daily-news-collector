@@ -1,6 +1,9 @@
-# motorsport | 2026-12-09 JST | 2026-12-09T22:25:02+00:00 | 候補のみ
-## discovery (198)
+# motorsport | 2026-12-09 JST | 2026-12-10T01:59:57+00:00 | 候補のみ
+## discovery (199)
 ### F1
+C0081 F1 Post Season Testing in Abu Dhabi | RaceFans | 12/09 01:25 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:f0630de84843
+C0089 F1 Post Season Testing in Abu Dhabi | RaceFans | 12/09 01:25 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:f0630de84843
+C0114 F1 Post Season Testing in Abu Dhabi | RaceFans | 12/09 01:25 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:f0630de84843
 C0147 F1 Post Season Testing in Abu Dhabi | RaceFans | 12/09 01:25 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:f0630de84843
 C0002 F1 Race News | PlanetF1 | 12/09 06:04 discovery_index | 見出し検索・詳細JSON参照
 C0363 F1 Tommy Hilfiger Hats, Formula 1 Cap | F1 Store | 12/09 19:01 discovery_index | 見出し検索・詳細JSON参照
@@ -155,6 +158,7 @@ C0313 TRD、50周年記念コンセプトカー“Super Street Concept”を東�
 C0312 「36号車に乗ってダメだったら、見切りをつけられる」とトムスから鈴鹿テスト参加の山下健太 | autosport web | 12/09 20:34 discovery_index | 見出し検索・詳細JSON参照
 C0157 【WEEKLY ROUND UP】Team USAはホセヴァー＆パストラーナ／SVG＆マクラフランは“聖典”での共演に意欲 | autosport web | 12/09 15:54 discovery_index | 見出し検索・詳細JSON参照
 C0314 【タイム結果】2026年FIA F2アブダビ・ポストシーズンテスト1日目／12月9日 | autosport web | 12/09 23:22 discovery_index | 見出し検索・詳細JSON参照
+C0369 【写真1】エラ・ハッキネン＆ミカ・ハッキネン | autosport web | 12/09 19:00 discovery_index | 見出し検索・詳細JSON参照
 C0323 【写真2】ロマン・ビリンスキー（ハイテック） | autosport web | 12/09 18:14 discovery_index | 見出し検索・詳細JSON参照
 C0324 【写真3】宮田莉朋（VANTELIN TEAM TOM’S） | autosport web | 12/09 20:30 discovery_index | 見出し検索・詳細JSON参照
 C0154 シボレーが『コルベットZ06 GT3.Rエボ』の詳細を発表。信頼性と整備性、さらに操縦性も向上 | autosport web | 12/09 11:57 discovery_index | 見出し検索・詳細JSON参照

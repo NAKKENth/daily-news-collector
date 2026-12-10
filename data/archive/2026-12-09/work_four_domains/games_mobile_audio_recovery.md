@@ -1,5 +1,5 @@
 # games_mobile_audio | 2026-12-09 JST | 見逃し回収
-生成 2026-12-09T22:25:02+00:00 / 候補 366件
+生成 2026-12-10T01:59:57+00:00 / 候補 366件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。

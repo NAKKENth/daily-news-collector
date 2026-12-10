@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-09 JST | 2026-12-09T22:25:02+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-09 JST | 2026-12-10T01:59:57+00:00 | 候補のみ
 ## discovery (299)
 ### portable_dac
 R0251 When room correction goes rogue | Audio Science Review (ASR) Forum | 12/06 19:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06

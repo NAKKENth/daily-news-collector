@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-09 JST | 対象日と日時不明
-生成 2026-12-09T22:25:02+00:00 / 候補 282件
+生成 2026-12-10T01:59:57+00:00 / 候補 282件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (31)
 ### processors
@@ -153,7 +153,7 @@ C0032 PlayStation 5: rumor aponta prazo final da Sony para os últimos jogos em 
 C0177 PlayStation Disc Orders for New Games Close December 1, 2027, Sony Tells Publishers Ahead of Its January 2028 Production End, But There’s a Small Caveat | Wccftech | 12/09 21:00 feed_published | https://wccftech.com/playstation-discs-ending-january-2028-reorders-caveat
 C0040 Podcast #159: HPE’s Uli Plechschmidt on DAOS, Lustre, and 82,000 Cores per Cray GX5000 Rack | StorageReview | 12/09 01:41 feed_published | https://www.storagereview.com/podcast/podcast-159-hpe-uli-plechschmidt-daos-lustre-cray-gx5000-sc26
 C0122 Rekordbuchungen: Synopsys für die Entwicklung schnellster Chips gefragt wie nie | ComputerBase | 12/09 19:01 feed_published | https://www.computerbase.de/news/wirtschaft/rekordbuchungen-synopsys-fuer-die-entwicklung-schnellster-chips-gefragt-wie-nie.100737
-C0158 Seagate製32TB HDDが8ヶ月ぶりに再入荷、東芝「N300」の大容量モデルが再び値下がり [12月前半のHDD価格] | AKIBA PC Hotline | 12/09 08:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163031.html
+C0158 Seagate製32TB HDDが8ヶ月ぶりに再入荷、東芝「N300」の大容量モデルが再び値下がり [12月前半のHDD価格] | AKIBA PC Hotline | 12/09 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163031.html
 C0015 Sicherheitslücke: Valve deaktiviert Koop-Matchmaking in Portal 2 | ComputerBase | 12/09 00:00 feed_published | https://www.computerbase.de/news/gaming/sicherheitsluecke-valve-deaktiviert-koop-matchmaking-in-portal-2.100724
 C0112 Sony To Close Physical PlayStation Game Submissions in December 2027 | TechPowerUp | 12/09 12:32 feed_published | https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027
 C0079 Spotify Premium dá meses grátis no Brasil até ao fim do ano: como ativar sem perder dias | VideoCardz | 12/09 06:26 feed_published | https://tugatech.com.pt/t95781-spotify-premium-da-meses-gratis-no-brasil-ate-ao-fim-do-ano-como-ativar-sem-perder-dias
@@ -163,7 +163,7 @@ C0179 The Game Awards 2026 Announcements From Square Enix, CAPCOM, Rockstar Game
 C0124 Thunderbird 162 zum Download: Update schließt 121 Lücken und öffnet Graph-Postfächer | ComputerBase | 12/09 17:35 feed_published | https://www.computerbase.de/news/apps/thunderbird-162-zum-download-update-schliesst-121-luecken-und-oeffnet-graph-postfaecher.100734
 C0134 Upgrade how you read Tom’s Hardware with our new free app and ad-free reading experience | Tom’s Hardware | 12/09 20:00 feed_published | https://www.tomshardware.com/tech-industry/upgrade-how-you-read-toms-hardware-with-our-new-free-app-and-ad-free-reading-experience-subscribe-to-premium-to-unlock-a-wider-array-of-features-and-benefits
 C0120 Urteil des OLG Karlsruhe: Foto-Upload in ein KI-Tool kann bereits rechts­widrig sein | ComputerBase | 12/09 22:52 feed_published | https://www.computerbase.de/news/wirtschaft/urteil-des-olg-karlsruhe-foto-upload-in-ein-ki-tool-kann-bereits-rechtswidrig-sein.100740
-C0151 USB 3.2 Gen 2対応のCFexpressカードリーダー「RW515」など、Lexarのカードリーダーが2製品 | AKIBA PC Hotline | 12/09 15:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163034.html
+C0151 USB 3.2 Gen 2対応のCFexpressカードリーダー「RW515」など、Lexarのカードリーダーが2製品 | AKIBA PC Hotline | 12/09 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163034.html
 C0107 USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから | PC Watch | 12/09 12:20 feed_published | https://pc.watch.impress.co.jp/docs/news/2163148.html
 C0126 Valve Takes Down Portal 2's Online Matchmaking as Source Engine Exploits Appear | TechPowerUp | 12/09 17:37 feed_published | https://www.techpowerup.com/355613/valve-takes-down-portal-2s-online-matchmaking-as-source-engine-exploits-appear
 C0093 Vevo fecha portas em definitivo: destino dos videoclipes no YouTube já está traçado | VideoCardz | 12/09 06:59 feed_published | https://tugatech.com.pt/t95788-vevo-fecha-portas-em-definitivo-destino-dos-videoclipes-no-youtube-ja-esta-tracado
@@ -182,10 +182,10 @@ C0073 【やじうまミニレビュー】330円のダイソー「ロール式�
 C0111 エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC | PC Watch | 12/09 10:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2163059.html
 C0110 サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー | PC Watch | 12/09 11:08 feed_published | https://pc.watch.impress.co.jp/docs/news/2163086.html
 C0106 安くなったのに性能は上。Meta「Muse Ember 1.1」、16日夕方まで無料 | PC Watch | 12/09 15:11 feed_published | https://pc.watch.impress.co.jp/docs/news/2163185.html
-C0150 懐かしのレトロPC「PC-286VF」の紹介記事が注目を集める AKIBA PC Hotline! 先週のアクセスランキング 26年11月30日～26年12月7日 | AKIBA PC Hotline | 12/09 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/rank/access/2163017.html
+C0150 懐かしのレトロPC「PC-286VF」の紹介記事が注目を集める | AKIBA PC Hotline | 12/09 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/rank/access/2163017.html
 C0155 最大18台のHDDを搭載できるFSPのPCケース「U660」がTSUKUMOで展示スタート | AKIBA PC Hotline | 12/09 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2161615.html
 C0127 自己改善型AIエージェント「Hermes Agent」がUI刷新、Web版も登場 | PC Watch | 12/09 17:26 feed_published | https://pc.watch.impress.co.jp/docs/news/2163331.html
-C0156 電力表示も可能になった物理的に過充電を防ぐアクセサリー「MANTAN DETACHABLE PRO」がエアリアから | AKIBA PC Hotline | 12/09 10:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162986.html
+C0156 電力表示も可能になった物理的に過充電を防ぐアクセサリー「MANTAN DETACHABLE PRO」がエアリアから | AKIBA PC Hotline | 12/09 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162986.html
 
 ## discovery (117)
 ### processors
@@ -304,7 +304,7 @@ C0273 Talent Acquisition Executive Interview Scheduler – Contract in Austin, T
 C0055 Teams insider, Motywy | Microsoft Community Hub | 12/09 00:16 discovery_index | 見出し検索・詳細JSON参照
 C0246 Unable to change account email – "Email address has been changed too often" | NVIDIA Developer Forums | 12/09 12:57 discovery_index | 見出し検索・詳細JSON参照
 C0225 Update Details | Microsoft Update Catalog | 12/09 09:24 discovery_index | 見出し検索・詳細JSON参照
-C0082 US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China | Reuters | 12/09 23:45 discovery_index | 見出し検索・詳細JSON参照
+C0082 US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China | Reuters | 12/09 01:31 discovery_index | 見出し検索・詳細JSON参照
 C0270 Versal Gen 2: Fixing GEM lockups with coherency routing. Applies to all PMC/LPD DMA masters. | AMD | 12/09 10:13 discovery_index | 見出し検索・詳細JSON参照
 C0232 Viva Planning Workshop | Microsoft Marketplace | 12/09 13:04 discovery_index | 見出し検索・詳細JSON参照
 C0058 Vulkan Video AV1 decode: wrong frames on one stream, and the sequence header read after vkCreateVideoSessionParametersKHR (595.99.02 and 620.73.04) | NVIDIA Developer Forums | 12/09 02:00 discovery_index | 見出し検索・詳細JSON参照

@@ -4054,11 +4054,11 @@
     }
   ],
   "health": {
-    "partial": 8,
-    "ok": 14,
+    "deferred": 7,
+    "partial": 4,
     "empty": 11,
-    "deferred": 1,
-    "skipped": 7,
+    "ok": 11,
+    "skipped": 8,
     "manual": 4
   }
 }
