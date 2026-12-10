@@ -1,5 +1,7 @@
-# handhelds / 2026-12-10 / 候補 51–74
+# handhelds / 2026-12-10 / 候補 51–76
 
+- [Salt and Sacrilege - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4N2NaNEVWZWhTTkR3am5VRC1VS3R5ZExUUmxMdnAyYTJ6VjZKcXhiNjNTLWZ3ajZxYTFvWFluQWFBcFExZ29CODlFb1BtQ184NTd6NVhmOTloR1ZuS2F0ZFdoSGR2bnpacXpCSjFyRQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T17:50:47+00:00 UTC｜discovery_index
+- [Save 20% on Planet Zoo 2 on Steam - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rZ0kyVnlJTl9SZzZjNkVIcDhjLTI3MTYxVXFaVjNlTlUzeHNCUGlXLVdQUFJZSHFoUlNrUUlQNHRIXzhHVXJnMkFlTDhvMkxqZ2RiazQ1bkl4Yi1VUnNXTkRMZDhKTzA?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T17:00:45+00:00 UTC｜discovery_index
 - [Save 25% on Solarpunk - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOTk0SGNkTnNaTlR3Z0RlNXdnaHl5V3hjX0dLUUtRQkhfaHZtaUUzSGdmV2hEZ1VVak9qQTZKS1BiWVgxWXNBYWg0bVVwZVpOM0R2RXIwbTZ1c1c4SkpTdV9EYw?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T16:37:08+00:00 UTC｜discovery_index
 - [Save 35% on Necesse on Steam - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE54RG1STERFa0IzNHYyeTlLcVg5ak43bnIycmVreUR2eHM2aTkxZ0dyLU9xNk5LQkYtUnVjTlZYVjdHUVlGV2RiV0E1Vi1ZUHQ2dzl5WDFkSWp2cmxxaldGcw?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T18:35:40+00:00 UTC｜discovery_index
 - [Save 40% on ROUTINE on Steam - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LY1dCZEx5OXg1OEFKMkM5R0FsWnhjaHkyTE5lVGh1THpuU0ZTV05mcHhaamJ1b3VycF9peHJhWXJfZ05jdno1alJtakd1Y3Q5MWRJV2RCNzlrMXk0VXRN?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T16:53:41+00:00 UTC｜discovery_index

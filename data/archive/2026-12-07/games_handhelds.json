@@ -1074,39 +1074,13 @@
       ]
     },
     {
-      "id": "e91fdf19292a3114801c6250",
-      "topic": "racing_games",
-      "title": "Need for Speed™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Need for Speed™ Steam",
-      "published_utc": "2026-12-06T17:44:23+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T17:44:23+00:00",
-          "title": "Need for Speed™ - Steam"
-        }
-      ]
-    },
-    {
       "id": "bc46532e4b346aa2d0b8887f",
       "topic": "racing_games",
-      "title": "Save 15% on Corner Cutters on Steam - Steam",
+      "title": "Corner Cutters - Steam",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NU0NIX3EyaU1pRVlhazRlSnpZUGFCUXJNemszNDE3eDdGZFZ5RzlFeVU4Tnk2UUpFVV9tR2swRndEbzlscHhSRlVFSlRVNHlmMy0yaWhpNC1uTDQ1ZmpZSDhZcGFCVTZZZ1E?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Save 15% on Corner Cutters on Steam Steam",
+      "description": "Corner Cutters Steam",
       "published_utc": "2026-12-07T08:00:00+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
@@ -1121,7 +1095,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T08:00:00+00:00",
-          "title": "Save 15% on Corner Cutters on Steam - Steam"
+          "title": "Corner Cutters - Steam"
         }
       ]
     },
@@ -2366,32 +2340,6 @@
           "timestamp_basis": "github_pr_merged",
           "published_utc": "2026-12-07T07:57:19+00:00",
           "title": "Merged PR #20176: Update llvm to 23.1.6"
-        }
-      ]
-    },
-    {
-      "id": "4efec6d3c2090f8c1de83b8c",
-      "topic": "racing_games",
-      "title": "Horse Racing Manager - Steam",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R2llR0xGSE9udjJES0FkRGw0UkpPNDN6YVktR1BPaXc3ZUxlUFNmU2RoVTloMmpnenVyWVFlUGwwR0RHdS1tMmxHeDJsdm1KY2g1Y0poaHRIQW9TTFk4MGREN213MG5Tb05WeWNVT1Y1UQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Horse Racing Manager Steam",
-      "published_utc": "2026-12-07T13:49:55+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R2llR0xGSE9udjJES0FkRGw0UkpPNDN6YVktR1BPaXc3ZUxlUFNmU2RoVTloMmpnenVyWVFlUGwwR0RHdS1tMmxHeDJsdm1KY2g1Y0poaHRIQW9TTFk4MGREN213MG5Tb05WeWNVT1Y1UQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T13:49:55+00:00",
-          "title": "Horse Racing Manager - Steam"
         }
       ]
     },

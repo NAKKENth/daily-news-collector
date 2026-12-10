@@ -27,11 +27,20 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "10ad9e4d58319a96f5c3d23b",
+    "id": "e2ce58e22cda740df316c44b",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeDRQek9SM3ZQek9qTHYwSWNmdkRKSTdIbWh2V3VOQjBhRE8wdE1DSk5ZQWR3b3VXU3NlQ29pZklaMG9oTXBrMnJkeFFuQk94TmgwcHZ4QU1VN1RXd2lUcUZYNDRaaDBwSXplVi1uR05ITExpSi1hUmRoR3J6SEQya1pJV3VWb1dTYTk5c3VacHcyR01Fd3FXYjdRdDhfVTlmV190dmlqWDJiQnZzQ2xHVHI4dHA0Q1UwVFN0RURLMlRDakE2T0FSUFhDZ1ZROGh1eTJLU2hWWEtrX1JEU0I4M2V2RlQzWVlISlJtUzAtZV9CTlFQNVE4c0UwTQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c1ad7655e6e14a2ec1ca2553",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhSSVByZXpJSVBJNXd5M3FINmtqemdubjltaE0wUWRnM3NTNkVoajMwb2lEcnJPTjdITVpuZWJOQU9yOXNabjBFUjRXeHRIcVI1eUlZZGpDLWdlWEt6RGk2NTNFTk5hUGFMenNVX3pPZXM5M1FZdDNRR3V1bHFjN3laQmxtOFNPRUU1bkpUWF9zVzNmZDdtamFiNC1Vd3pKd25BZQ?oc=5",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -45,20 +54,20 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "3429130d4dadb2b6b28de734",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Linsoul Audio",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYThLV21tS3E1a2hUUDV3N3BmNU1FX0xicXFrV2xiMGtQRTlqNG5SOTJnSy1HLV9sSUliZzNpTkdZWTdORVBUUzJRaDhUSmdTY0d4cy1Ua2tGUUF3VDNtUUlyX3NPM3hGeEdRaUJKdVZITGZGQndzd0NTTlhwdjF3eA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "c800f40b2bd6fbfc07d933a8",
     "group": "audio",
     "topic": "tws",
     "title": "Member login - Bluetooth - Bluetooth® Technology Website",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "e8cdbefddeb2390ce779953b",
-    "group": "motorsport",
-    "topic": "NASCAR",
-    "title": "- NASCAR.com",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fRThiZDk3eGVlQl8xYU5BRzBiTmFFTEFRRVZmdlNNTnRSNVF3QzJ0eHZkXy1wbDJ0UklkcXROWm5BS0FVd3NOVw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -72,11 +81,47 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "8a044f4de6a6baee9bec8c28",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "1481301ea9e603ca9307e9ae",
     "group": "motorsport",
     "topic": "F1",
     "title": "- RaceFans",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ud0dyYjQtb1BrVjU1LU1RRUhzdEVKSTBabWpndm9rZUl5THZ4SXk4V1dUbmF2WVAyU1hETEh5TWlxWENlTlZCdzlqYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "23b97c58c54fb442b4ceab53",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Linsoul Audio",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuYTRrMHFKZXFucmtpYmNFRDI5NEVmNFpfYjRoNUxCU2FJcmN1SGtqS1o3ZzZEaDdXUlVtZHBjSlVvdmVBVFRubldZWVFGY3RBSXJLRHRkTFpHUkNSY0NnUzRwNDg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "029efe2ab0ca5c776ea1fcf3",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- shenzhenaudio",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2tfZDN5XzZDVWFWTkdDemI4UTl5U0Uyc2RTaXRGTEQ5dFZHOUR1T3VOZHFPVV9yb3FyRGtfSXBab0R1dGh3YVllLVlpQUZtY3didnRLdExMNXB3T2JjNDRpNUVYUm9Fb0VGek00MFR2WXR6Rzc0Skw4VmV1RF9zOEliUQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a30d54edac5a7322e2caf61e",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZWdmRzU0Y2JncHZpUWF2RkNaT0dzbGNnaEJFS01HNFZscTVrbmlscW5EcVdnenlBdEczdzhZeGNjbVBhRjlyRU5Jc3dUanhIMzVaTkc5WUl6bnhLY0tkR0E5NUxjbGRwbkkxRHA3d3g5WjNNTWVyazBhN25IQ1BJLXQwMVRWeGhOd0IxWDVYZEotRUN0SUJ0QUZ4eFM5WjJaZ2pWLVZxQWhMalhESDBQUjBPU0RhMXU1ZW90TG04aDJPeUZiNVU3X3Rod2JEenZJMEloUU1qYjBSNUs2LXBybzEySi1JbDRRQ3hUUU9KZFJ5Q2dVZEMtcXJEd0taSmZTbjV4WEk3dWFyOUJRMmhGdW02cG1raDBfTjd4NlMwOEstVWRESW5HT0l3?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -95,6 +140,15 @@
     "topic": "tws",
     "title": "- JBL",
     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQV0ZoTTQ0dEJVeUFDczl5NDQtMXc0c3dQUjlKbm5kV1lVYjRUanRCN0hxRmFyaHBnUnRIU2MtSW02ZG4wY1l1MTBrWmFIQk1LS1JITFZwVDVieC00RUZlcW56MUZiZkQzOGFIam5DM1ZnSFhjazh0Y2h1Y01OejRPUVBfN29DWU9rRk9WeTF2bEJYM2Nwc3huYXg5T1pROGFFNi1QOUtUc1JONEJ4UFFxYUc0am0yb2VldFJkdlJBQkNqbmZKNjZBVWRqVFlaTmc4cmhlVm1WZXNlblZjWDVjaFFJSHpEdm1jN1dFVjNQck9ickd4NEgxSHlqc01wOVVTTEY1WVdLYzhtZXNKbFctc1ZaRFpoWEZhM3FvTFNtQWRwTEp2TVlPajhOSmZ3c2VyRjU3akptWlk4ckp6WEVoR3pCMzY3X1Y1R1RTSW95eWgyVndTZENzdTBXNEk?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "39accd023e762192e6385daf",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- TSMC",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wdjhUVzZxT0gtZS1yU3BnaWRlbHJHWU55Qld6S0RhckxjaGphZ25pREtLUmQyRVU1dW5HWnZTNnV2UkRucFlfalJRYmpsQ1l4Qm5QWWdOSU1idzRIZVBfSFMxZDZDRTM1MndCVw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -131,6 +185,15 @@
     "topic": "Dakar",
     "title": "- Dakar official website",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTF4eG9Hd1ZTVzJRMTJTOGpKTkhWcXZtcS01SUNLcjdFU2piVy0zS2ZRWFE1amJOTXltU2lseTJFME5pY0hMTE5HeTdSSDMtQzMwQkV3bHhURHlfSVJfMzVMa0FSMkpQQUpxanM3bW8zTk9TZmNic2hTUFF3NHctY05ZRmdEcXhycTJ5UGlXNVA4TFlva1oyS19GLURRTEotVHlOcGF4MF9GZi1VN2hZdHB1cDlSTGJUM3ZkMQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c2b51e0705ae4500207f123d",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnRnYy1PeDYzdWJ0MEEtWl9TVGctelN3VE5ZZmp6czU2aWFkUFJKQ3E5M1JyenhNOUY4aldnVFgtSlBlellWUUdJNTNRaTVpTXV5UmI3UE85Z2dyT0ZyZ3hPb3dPbThpcUphaDVISmc0MEhJMnEzaGJhcHBfOFQ3RXVUMU9ReUpzeVZDRURSTUVvSi1ZM0VwQ1gxVlNLSDZWUEstZGNFVjBZX0R1Z0RiU0kxY3U1UQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -648,15 +711,6 @@
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "3be7a536fc9036cdf11f13b5",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFZZdERHSFEzcXl3MFRpRWZJWUlQRkV5VUowaUdLWlZ3Y0xuUFB5eklaVlVxWUJtUXM1MV9NNkdwNmFhWXVleHR4UUh1bm8tX1owajlkd2pUaGE5OHVpWXNicmlKbDNNVU9mSVlYQ0JYOHdsRV90cHJGNmpqczBpb0laamRGYk5iMmZiSWo4cWJZZmkta25IQVlmNG01RVdJUEVGUms0WFB0MUpVMVhMdC1neDJFSEJwRzRyN3o0S0l0QkhKNkJrRQ?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
     "id": "a413646c35efc685722b05cf",
     "group": "motorsport",
     "topic": "NASCAR",
@@ -916,5 +970,212 @@
     "url": "https://www.formulapassion.it/motogp/motogp-news/fernandez-ducati-posto-marquez-conferma-indiretta-gonzalez-trackhouse",
     "triage": "exclude",
     "reason": "対象外競技"
+  },
+  {
+    "id": "47d38ebcf03df9a98fcbca82",
+    "group": "audio",
+    "topic": "wired",
+    "title": "The Deals DISCUSSION Thread (READ THE FIRST POST!!!) - Head-Fi - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEszeWp5dkFveE8xei1pTkh1XzVzQlE3ZFFTY0ZjNkoxT0Ywby1WS0ZyLTRYQ3lSQ2FqbmUtV0RHb1VMSEhpTGdySDU1TzRJdHRnUDc3TnpqcjlMeEx4Q1RXTXJPUnZkNUhXMkJUS21sNUVtZF9QR2xlaklGUEl5RmJMclZNbkNsTjMtTG80ZzdjWlk5cUl0cVVPekVWRXdGN1E?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9fb59991ea7a1088bbc000f5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNndNMW41UkU2WUhwX0YwbGw5TmxkS2hKV3pxc0tqZTByUUlFRTN1TnJJMnZkaGxGWndsUFNpWFAxbVNDdVkzeDIxNS1iUVA4b1RpQkxLN0NLZHdtVThTV3dvT1ZMejNlV195MHZwT3VfYzZfZ3UtZDFBNU03NkpoNWJkVW5kQWNxNE5XajY5TTIyUzJtSnZDZFhINU8tS2c1S3RQRm15V1Q4Qlh4NzFhZU1QRGJiLWlpUmZvaklXM0RNTGR4dFZjalJ4NmtkZ21LWDYxZXU0eUktRUNJdHJQbElSYnN5QmlGeDlqZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8c9261d347abc84306306153",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1M2YXdDTHJRZjRQajZrVzltVFllX1ZOeXMwNnFQNjNNTDU2clZYa2FqekdBblYxTE01enRodC1vMFV2MVhqVGV3d2Z0WXBUWncxTFhSSzByRC0tZTkyUkNMQ2pvaUdoOFdXamI3cE5vTzhybzRSbkZZZU42d2VjWUNyYms5VnJHcXVwR1h3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "5aebfd4e6dad4d8a1f98099b",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMl9iaUt4WmNzck9xbmx1bm5yZDQ0N3M1LU9VVHdjempBWm5EbHd6LTNrRmV3RHVIclpHRWZYNktGSlZ1U24tSUVrdk1VMTY5YTE1d0Z6R2M3MnNBZFlYUjNkSEl0QmNQNS0yUVRkekF6ZnF3VXNvQTBsdGJsLWVEajI2VVpzOWcwLWt4WUZVUnNuUlZULURNa052djNUeEpGSHdBMUJVUnNJUlZDS0dlbmxjQ25lOXlpMTl3dW1QOFpVczlMTHEzOHFEQXA0Y2lwOFpnNW5XUFJJT0NZTDhqLWxRbVhaXzU4eWROeFZHNG1tdktTOENaU1Zpb2o2cDFYTFNKNFFFQjJCWmVzbXFxcUdNR1U5eWlhdWJKN3dPcl9GSm5zZTU1WWIyUVBreXNXa0x6N2g1VEZtczhqY01aekxNa2M?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f39c3e8ac2cddc0cd09c4272",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd283dXpqcGxRMGdDSnI5NEJfM1Uyb3g5Rk9SQXFKbHNEa19QWUVIeHVfdjFaLVJJTWh3Sk4ySUxLaHFudU1TWDJOcjJxYTVZNF9PSXA5aG5MVUtIT1M5M2gtR0t1ZFhYTGpNNnhxOHNvTDI5eXZiM2pOMXdUTHMxWExkV1pyOGpNd2NzLU52bkpEUmJBalJrUkpGZnVlNnRGSlE?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "6277c1af09a0318beb58262c",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOdXVxSWhZRXJvcjExYnRCYWJaaXRxdFRsckF4YWxFVVZUM2dmUy04eFJfaWRaU241eFZldEVHMTByVEVKcTJwUEVvcmNySHZycGRHdlZXS0xYdDlRSEJOU2R5VUF3M3lsQUQtWGRVNHV2QU9fM2NNcQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7dda32e02ae948faeafead11",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXpONDcxUXREa01aSFliaXh0THdac2lSc1JCaHd3MXBVNzRaMkhUbDRTUE02ajNpQlJOcU9RSkNFU3Y4dHVsLXY5X0sxQ2xnSGJpUHJfX096VW5ZOXo2U2N1QjI4NndnZjF0dHRFc3NpZWdhNnlqRXp5UGNGbTJ5UEVsaUxVdTUybTB2Tm53?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8897bf7fa4df7cffb04c3d8c",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmNxZjdSNXVpLTVoenI0dHhsM0NXX0tXN19HbEJ6ZGE5OUxpaUVZV09sTmxxX0locU84SHpnbUViOU1VUm5hWmY3OUdYaV90SnZhYlhXX0xfT0JMMWk3VHJ2XzZfcml2YTVYMmMxeEozei1yVGZDX09udlc0UUNGZkJManFTRk93VXZYREh1R3BGQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a4399bb016cd2e23493de7cb",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnZ2UjN0anJvWFNhajBjdk9LZHBtajQtelpDN1FCWmVnRzJtVWNVWk9wbVRwbGQ3ZEk4ZldEc3NkTGk1TDltV0s0N2tvVkdvTGVJQ3UzaDE2elU0eF9CMkU5bEpIZXl1OFhDazFKWUlVb1ZrSnRzenFGTHBDZkcxUVo4Zw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "03b522b4f982b6c8cd485d48",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWRjM0ZGRFNZeXN3M211dkpnZVJhN3NOLUt5bGR0amlNU2F2YUFvOGJyYWNlZTc2R1NEcFMzSTliMmZ3cnRhb3dxMlc5d2t4OTVoc09WUmdqbkJ0eEZES21EQVZVQmtGTW90d0ZOZXNYWjVZT3RLOWJnMzJTV1hFaDl6VEx3d0lmQ0RR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7e32f0d6f0ff3521c5e2625b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Senior Rack Scale Virtual Platform Validation Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82NVR6dldxWVBhMi02U0ZubDQ5VG5WZmJKV1BhclJzR08yTERBdHJkY3VMNW1fQjJOQ2gwbnRXeU5wMmZ3cXprMVpPaVpqV2ZrbVBiWUdaX2oweXhpb0FId3ZIM1M5Rld2Snp3?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
+  },
+  {
+    "id": "1bdf4ab117ee63503a89e72f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ2twb192MUhnd0hBVTVqMHVJYUtKc0g2ODAzWTE1Nk5SWV92MS1NbE9ndXlaTDQxUWxrZk9FV0g1cE90OXRReGF5Z3NucGMweXUtcElteDRQWjhLYkl2cWZuMWJ3c2wtRHlUOGs5TkhuMmYxOENQaW9xd3owSkNIRkdsc1RiQWhQdDE2RzBFZl9Ka0dCWkhrSGVidERVVF9pRmlYR2JBdlJUYjY5ZzBRTnE0UERMQmYxUjhfWE5HZHVYM3BremJXRHFZbzJGZUhDQjRUc1p4b3FFaDQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7c0d84d03c25a0bed5645d70",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxORkJOTWgtendFb3A2TTBTc0JkdXVwV0R1SDJ3U3dyTFdZVS1pdExraUJndkt1a1hVMzNVNzFBODV5SU5XQUZvQXI4NmRKZmZmd1JWZFM1TFVqa1lheGlVQkdvVEFJZk5hVC1uTTRJbWZKYWlJYUtyQmNqVUxUTzM5RUxMUklHWWU2T1A5OWdZOXRDRm1WbDVOVXlwdmhYdGFrY2JvdFhsNmppbDFrZnlMWF9TbTFYZS0tRnNDcjF2dkVzMWxzWXBfWm1wbXZ1N2tRZjhSMEFYMU5iTW5NOHJsTl9tTDVDUmVtazF2dG1RMy1xaldySkRwVjBLYjg4V3VnYWN0NDFYMmFqTWFJVjF6c1did0ZlemdHaFhSc0daelRfZFdjbDlqcWxoN1VWdnhITHY5cHk3MlJrR2xTaE1Bc0d2VWFjbWtLVUZEUTZ6MVZhZl9NdlpLX0ZhZzlnU2JpbU95UDBR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "83961002f00ee3f580dc0f7f",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQbG4yZDJiRU9rbFY0aS0xSVVhcFB0TGVWemx1LVFyMVJVblpUVXNrVFJSRE01RWlWZnNSOWNqTWprNG1GOXBQbVFpTzR6QVRwSzBOaGNjSTlIQjVTY015WHc0X0tLc1BLcGVIanNJSWZ2ZTE4M3BDbUFzOXBfZzc1Q0dRdDNtY3JxVlczUURSeTlzenJrOVdHekxJN0l3eWdYMFllVGh3MlJNeWFjZXFHMUZmVGxQczAzbF9SS0JQVzMybm8zQWRuTkVaNWxkSXg3ZWg1QndhcFZlUXdBNkZYMjN4Rk5DY2Q2NXFUUDR0dmVQYmdjZnhDWHVzUjYtMVV3aGZVX0xlZGwyY2VwbjllUmVkM1hZRjRoSUFhUDQ3MXVmWlNNUmJ3Z1VON1RNMFRZTlJrYmwzOS12RTd4S3NveHZGaVdzeUlOMnc1OHdGX1pLWXA2VlpKUHRBR0VlVm9KYTJETQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a4b80d959629b068acade0e8",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQY3RzVVhxdTRUMDJZVFIxQXd6OWx1M2FXVWRnMm5iUHdBUE1mbW1CNi0ycEw5OU5nejJpVDVGV2w4d2otXzFkM1VVSDRjck1LWVkta2FZcXlPcGpiMDZ2TTA1UlpibkM5NFUtTTdUZ1NkMjhPZDNvR21zOG9rcFJtRzhXUGtOWlZHeW55YWdnNEI5dFZxYXhyV1U5cEswRmw5YlNWRDBxaFN0VVFBM0g0cGdmSXNLdnVvdHVNaS1iQWVBbUNrbFhKLUEwRXJxRWFpNXNQcHBtbzljUFMyNlBnNFh3MXJMa0hBQzF6MHU2UlRhQjlWeVRmUlh0RnllSTFNYTBxU3N6OFdBbDRodmc2aTVGVW0xbV9XSTVfbFBUUFllc3dFaDZjc3dzaXFscnBZaVF4MGh1cFJKRHJpWFBZNUQwQi1xdmE1VzNRZXlteGpvYmUybUIxemVBVmtzRnJvTTBOTQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d86f9bde26f90113e63305f5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNanJMQVh4XzFzaHZZdkM5S1laOVFHLUk5TnJ4Y2NqNFdSaEYwRVQzRDF4dFVQWndLTmpaMGV0U1BLamZsRkRSdE41RHJfczJQWEhGX1JLajhpdTljbnpHekhGTHhFdUZpTUdKWlloQ0NYdUkwUkhfUldHcHczeUtCbXV0d1ktcF9zTmNBTGF4Ylc4TXZKNnI0VjFRRVJIYURoM3l3blFOd0FXSW5fdUVNS3gwdGZIanRVWnFDaU1mR0dKNWZ2QXBUdEsySU1jUnV5VjZmb0prZ1NDVm45Sl9ocWUtN2lZeDhXTkJua0RFVUpXRU1xeHNjMVpFQ3dKckRqc25nd21rR2loakxWdmlEaGFYVlFSUEthY0RTVjRmZ3RNd0x2WjJyQVRqR210TzlNbVFWUUdfOG1pR2lvREt1QUZHV01aTXNNNnBsRVEtQTZzS01yNEotUVpQeElfLXRoSmdUQVNB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "30581b374fa1aff63c9070c8",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPMko5ZGhjTjZVZGQtaVB2cEcxLV92bDZyeTh3RTZqeTdKNzlzN3p0VkJON0lSUzVTRi1tY2dBVUxBNERQVXlmN1NlWjEyUmtiQ0pIeThhbmZFWnlVNVlMeTdpbTZsNjdMRTZ0Qkh2NnhmYnA0YTFrT2p0N1ZBM0o2Sm91WUZiQXJGdGZOXzBIVEwyRTllcEdvbWFvRGVkRFVUaGhmWTU1U0pjMV8wM0RmV1ktTFRKaUVTNXp0WGpMZllEd0FMUmlSSzdLNkhqVFRwRVdpQS1ZTjJScWJhX0g1MFotbXpKelkwMkhLUUNUbGN0MHJ3YkhYVmFHRWN3a1NQcVEzVXNDUUNIb1ZLeURjV0FpblM2d0hIWUZnNE82VUJCVUhsUEliMkRpbHFEQnRvTDBJck4xM1VJTFpQZTVPQ1drVGdoUzBjSnJJbGhJeEZERVk2U1QyZ0ZBdnVNZ0o1ZkhHZnpn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9a8ef99a43502c155eca6581",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQenAxbW11cm1TOXZuTVhITUVQRlUtMFJsSGR3WE1RQ0dCSU9iRzA5Nm5TZnFISHZHZHQ1dzdiWTRTWGRMU1NxS0FMaXZXOWFXNjVhbUMzU01mWW82RUhkWmhKbDZkeUQ1c201UkV2LTFtZ0VjaUtuLV9EcHJHOWFNd0I1dE43eWNHWWU4S2RXN3JZbV9pOE1fX1FiQVRBZ1RtMjhobXRFMWhFbzdLNi1semdudFR1ZFhyM2FpbjlEZ21jaDBwV0VQRVJCNEloQlJ1Q1dYc2Q5T242THpmR2pWOFhWdmZ6WW1STjdheks4QXdCRUZYVWlPZFFHMEEyUzlRcm8xaE14SDFzbmh3UTRFMFBqOWg5MFZUemktLTlaOEg5eGl1bXBGRUsxNzNVU0xHR01SeHlwRVpvUXBuQzlPNkZLQjIta1lHUWhEQmlwQUVxV0E5TWlYNDhnaDQxX2JHYnNGWGVB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b74c276b7f81f7492b266b19",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMVBLb1d6WVRjWHhkMmc5aXU2cVp1SzVCNjRvemphVlh0T0tWOGxXWDRsOEFPVUJ4YWx6M0ZfcE9BZXF5eW9LMy1Ic20zZEwzNjZkb0EyYVNzN05HNEZLUXVMMVJMNzVraTJ0WFE4bHQzWHhXeVo5R1hOaWhmUG91UmtkVHpqcTFfemRnak1lUEZselVUUjNtTFZiR1pBQkhta3pLSHVsYThjWDduNi11VDJrVXFDOWVXTW9Scl9rOWtNQWxEWEUyVnd6dTZOcGdTWmM4N250NG1IRUMtUTdSbC1QQ3BVOW5LUmxtZG1uUGs5WFF3N2FfTmFjQWFjN0RrcklyME5SMXZkX085WFBUNjVBRC1VUjdnd1pZVlhNMHpleXdvYnltR0wzZmF5ald3RGM1SDZEUVpLZzFwaE9ja2M1eHJzaDg5SnhCZFpFU29ObXNKZW5ZNUx6elB2MWVDR1lzZ2hn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e82ae7319c56c0af4e8a9eb2",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOeVkzWm1PNGRfRjJ2YTVaOExwZHUtWWNqRHpqXzNacDd5UUJJN05QVWttM3VOX0Jrem1tNWh1RnNnTmpkdXRQcmIxS2N6bWk5NDR6U0FScW4yLXlGTVk0SXl0SGZPWEdNSXVCajZtZ1k5T0h0VlpEWVZwdHlwNU1MMDhsTTZSaFhsNTVwNXBpTV9SdnF2T0dNdFppeXFKeU1iWXR3cXM5cTNYYVdQMjBhVUt4c1N4SWVvTldzS3o1NmZpV1lBWnRoU0hTV0lJejJ3ckdsM1RKX2ZwYVRLeEFmNHZwamdvUy1CV1p1TlphVVFyNFNfTW9GRHc5bVdzTDFqWmZYMVlTUmpVcUM0TG1nUUtSWVFOc0l6alo1VGlpTHlBMk43SjhZTVdmWTRKdE5xNTNrYktzbVRfRDFIRGI4bUs3QV9FT1ZydTBIeTM0NjRFRmVJRTNNMmpyb0FrVzVzY3lhVw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "720ebcc20f80278cca9f2976",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbjByY0kwcjNEdlZJdXRyZjlxREZBaHNQYWRncXJYeERTSFhWYTNWczk2bW5SenhhWmktWmZ2SDlJcERVM2lfRXJVenhfU2NSeC11amFndlhjMlh4S01uclJySG51U01VVVFmck1JbmxJb0lMZEp0Z3VOWEJxcURVdzlGTmNjREFTTHUwVGJ1Q0lSRU5BOVp0Qmh3NjVkbDdhZlA2czZiNHMyRTVzVkp1MksxQkVhX0pITTVJX3FuS1daR0pvQ2pRT2poTVlyU2NfTzNBSXhic2U1ZFhmdGxBSFF0TU05U2FjV3VXSFNDX3BTZ1NsV05GYnc1UE9NQkNFdUhKVVRSbFROblh5U2psUG14WTJiOUg5eUI2T3BZZjY3SmFDckRQTlJGeERnTVp4OGk3RDE0U21tcXc2cU1KOVdsdmc5dmJ6Z3Q1T1VlMnZiWk1pS3VVSFBhZHpZYmRydkFzNQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "3ebb98acb6d6fadf77d605b0",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWtMQnZQV0o4Zk53QlJfSm1jN21pd2loUWxwRUdiNDd4RG44bUdiUThRMTdHaUVHcThmTkdzajkwZEZRLUx3dzdGdERrX0w4TGdxZVRUQlg4cG5CYkNQX1E4YUMydXpYU1FLZFc1QzdKOHZIcEdnVUUtVmkwRzBhWHc5REpVeGEtUmlyODRFUmRsQ3ZNODFLd0xpN3JjLU5DLVBHOHN3Wk9PLXdVUmxJS3FBYmxrZW1hajVUUk9RUi0?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0ace381125c371fe2d203699",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZWJqeWNtd1BfQWxBRXRRdEs5T0I3MUFTT3pza2g1R2Rrc2V4NVlkTndkeG9ZZ09IYmVnNDRPVDQ3RzRtLWc5ZzM5Ui1RbjhBSUZ2QjNHNm5mQjR0Yzl5MFQxeEttbWZPOVd0LVZoa2JGOGROVTR1dTVKWjBjNTEtY21Hb3dtOGZLMV9sT1hXNjg1cEFPTTJfTDAxMzhLdjc1cWZzbG83WXd2bDFoSzNyWEh3ak5yTDJuaU00QXk2YlBQUQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

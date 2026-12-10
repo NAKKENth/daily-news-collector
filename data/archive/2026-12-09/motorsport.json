@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "1f2963541f0e21832241fdf1",
+      "topic": "NASCAR",
+      "title": "Chase Elliott Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Chase Elliott Archives NASCAR.com",
+      "published_utc": "2026-12-09T07:32:44+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:32:44+00:00",
+          "title": "Chase Elliott Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "67c67b7342a2872bb652637e",
       "topic": "NASCAR",
       "title": "Tracks Archives - NASCAR.com",
@@ -54,6 +80,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T23:49:38+00:00",
           "title": "Ty Gibbs Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "5e07bc0eb138e51fa3cd4bfe",
+      "topic": "F1",
+      "title": "‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcnJzRUpkX2Jnb0RKX1g3czRNX1NfNllXdWc3TndCSUpqRjM4Q3l6cGRoZlV0d1JKeDRoa0QyZGpJQm1Qa2JMYkUxbW1lOUtWbHlMNGpPMWJYU0VVbmp0Yk1VWTN1QUNzUzJMaW1MRUtZZVRFSFlmMlFHV0RvWGlhdXdDMFFJOHA3WlJZV1NtYXZxUlh3MmpSaExyS1Z5YU9JTmwyR1VvLTF6ZENiRmpWYUZTUG1WY2t4aWxPUmNsbW40cWhNRENMbFNjOEFLU1psUnNBeXM1QkhxSF9sQzVWdWlSM21iQ1dSRzhuUVBtNzlkZEJxbVgzM3htVEk?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix Formula 1",
+      "published_utc": "2026-12-09T10:17:14+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcnJzRUpkX2Jnb0RKX1g3czRNX1NfNllXdWc3TndCSUpqRjM4Q3l6cGRoZlV0d1JKeDRoa0QyZGpJQm1Qa2JMYkUxbW1lOUtWbHlMNGpPMWJYU0VVbmp0Yk1VWTN1QUNzUzJMaW1MRUtZZVRFSFlmMlFHV0RvWGlhdXdDMFFJOHA3WlJZV1NtYXZxUlh3MmpSaExyS1Z5YU9JTmwyR1VvLTF6ZENiRmpWYUZTUG1WY2t4aWxPUmNsbW40cWhNRENMbFNjOEFLU1psUnNBeXM1QkhxSF9sQzVWdWlSM21iQ1dSRzhuUVBtNzlkZEJxbVgzM3htVEk?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:17:14+00:00",
+          "title": "‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix - Formula 1"
         }
       ]
     },
@@ -214,6 +266,32 @@
       ]
     },
     {
+      "id": "ef514fc36c2d4d66aaa10058",
+      "topic": "NASCAR",
+      "title": "NASCAR Cup Series Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16aVR5R0lGSklIRUNMTU03MWpqcE5RRkVWeXRpaFlYRUxqQ3pSV0lCUkhONE9tU2tNc0JVZkNudzhKcVNTYUJkcFU0YThQLS16Y1pDQmVhS2N6SFpaUzV2LVZFVXgtLVhRMnhNNGp3aWVtMXBZclpn?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Cup Series Archives NASCAR.com",
+      "published_utc": "2026-12-09T14:47:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16aVR5R0lGSklIRUNMTU03MWpqcE5RRkVWeXRpaFlYRUxqQ3pSV0lCUkhONE9tU2tNc0JVZkNudzhKcVNTYUJkcFU0YThQLS16Y1pDQmVhS2N6SFpaUzV2LVZFVXgtLVhRMnhNNGp3aWVtMXBZclpn?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:47:25+00:00",
+          "title": "NASCAR Cup Series Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "ad73841af6cde0cec3ff8690",
       "topic": "NASCAR",
       "title": "Nathan Solomon - NASCAR.com",
@@ -288,6 +366,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T05:24:06+00:00",
           "title": "McLaren: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "c590d3b17ef48028b680f548",
+      "topic": "F1",
+      "title": "What makes the Abu Dhabi Grand Prix special – and why you should see it - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVF6cE1zOE1laXlkd3NibEpZWjFic3ZvMm9GUFZjQkdKbGlqM0haMVNEVklfTXEyZzhsczNKdnFyd0dxVTB1OFpCUXR0V25Leno0SU1jTWlLTWJXeE1IYm1TdHRqcGs4d3hXUkRsS3V1RzEwcm84NXJaUGM1Szk5TWIyMUZyTXExMHJDV1QxUDdjYVlBX1pGSlFRbjBaWFZfRThjZnROOEVQdWk4bFJvakZpbDhSSk12b0RHTUx1RWYwTVpoMmpmcUUzRjA5RlNI?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "What makes the Abu Dhabi Grand Prix special – and why you should see it Formula 1",
+      "published_utc": "2026-12-08T17:22:35+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVF6cE1zOE1laXlkd3NibEpZWjFic3ZvMm9GUFZjQkdKbGlqM0haMVNEVklfTXEyZzhsczNKdnFyd0dxVTB1OFpCUXR0V25Leno0SU1jTWlLTWJXeE1IYm1TdHRqcGs4d3hXUkRsS3V1RzEwcm84NXJaUGM1Szk5TWIyMUZyTXExMHJDV1QxUDdjYVlBX1pGSlFRbjBaWFZfRThjZnROOEVQdWk4bFJvakZpbDhSSk12b0RHTUx1RWYwTVpoMmpmcUUzRjA5RlNI?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T17:22:35+00:00",
+          "title": "What makes the Abu Dhabi Grand Prix special – and why you should see it - Formula 1"
         }
       ]
     },
@@ -3630,6 +3734,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "b36291eed054",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE9JWGlIdVVSbDk5eWFoeG5KYVJReGRwWk56dk0zOUlLRktzNEJEQ0tuSXBjeXZQeTVPZUF4R3B2MDJrZmNqMngwdnpRR0puX1pBYVk0VjFCd2FBcjM1THpRb3hkRlNvRG1FSE81ellvaVRTenVHRVFxQmJYWGIxRXcxZGtlOC1mdC0tMGMwUWtUbEYxZFJHNE5HbUs?oc=5",
@@ -10256,6 +10361,683 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T12:16:30+00:00",
           "title": "Formel 1: Streit mit Elon Musk: Hamilton wehrt sich gegen Heuchler-Vorwurf - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "ffe81e9f0ee290fb422bc446",
+      "topic": "F1",
+      "title": "2026 - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNjVaemhDbVA0NkV2YV9tM2tkYUtyY1lUSFhVSjFiQ0QxNVRyVkpZQlh2cE1UNEpoV1dfUW5HeHl5N0hKd3REUGNKcUlJT2hxTDZBck94TEcyTjQxRmVGRG1aMDlrWVRBQjFHZmlQTmVPWGFvUVE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "2026 Formula 1",
+      "published_utc": "2026-12-08T16:10:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNjVaemhDbVA0NkV2YV9tM2tkYUtyY1lUSFhVSjFiQ0QxNVRyVkpZQlh2cE1UNEpoV1dfUW5HeHl5N0hKd3REUGNKcUlJT2hxTDZBck94TEcyTjQxRmVGRG1aMDlrWVRBQjFHZmlQTmVPWGFvUVE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T16:10:06+00:00",
+          "title": "2026 - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "65926e69f051e24494459a18",
+      "topic": "F1",
+      "title": "Gifting Season - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXp1Q0FzeHdTRS1Xal9hUmR1bXM0WGltUmd5ckNrc2E4SXBJSUViWTBIdHdrMndkQWNlcVBsYlV5cW9aZGMzcl8tUXVxVnRYSGxEalBfU3FrQjlwcHZzTTRRQldlV215RXlzNkF6VldrTVY4aEV4X2RFeC0wZldPcHZwZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Gifting Season F1 Store",
+      "published_utc": "2026-12-08T20:22:01+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXp1Q0FzeHdTRS1Xal9hUmR1bXM0WGltUmd5ckNrc2E4SXBJSUViWTBIdHdrMndkQWNlcVBsYlV5cW9aZGMzcl8tUXVxVnRYSGxEalBfU3FrQjlwcHZzTTRRQldlV215RXlzNkF6VldrTVY4aEV4X2RFeC0wZldPcHZwZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:22:01+00:00",
+          "title": "Gifting Season - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "9dce8ff5c0117c251a8f57ef",
+      "topic": "F1",
+      "title": "F1 Max Verstappen Mens Accessories, Formula 1 Gifts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdEwyNGdRMW5ObkNmNVRCa0ZoYVZrS2VyVjJBVmZfM1BoTXJqa0VKTGtJOEdmbWY1YkpCSmZpOW5pSmxQNEJZS2otUHpGblYtbGxfSHlBRExxaW1ob1BGaGhxVkwwOWN0dEtEcHB5ZDExWDR0RFJxMjN1bUQxcXpNd01lYTUwYWhEUVhHNV9HSWkzbG9qRFFFMWpuMU9mNTBpOE9TWDA5VjltYkI3NkMwNzBya2x2SFo3YVhDdEJicGlXR1Nfd0JsNDMxT3FGdWR0YXFHX0pmYXBEaWVrMGppSXRHNzNsRU9FV0FfamdR?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Max Verstappen Mens Accessories, Formula 1 Gifts F1 Store",
+      "published_utc": "2026-12-08T16:38:34+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdEwyNGdRMW5ObkNmNVRCa0ZoYVZrS2VyVjJBVmZfM1BoTXJqa0VKTGtJOEdmbWY1YkpCSmZpOW5pSmxQNEJZS2otUHpGblYtbGxfSHlBRExxaW1ob1BGaGhxVkwwOWN0dEtEcHB5ZDExWDR0RFJxMjN1bUQxcXpNd01lYTUwYWhEUVhHNV9HSWkzbG9qRFFFMWpuMU9mNTBpOE9TWDA5VjltYkI3NkMwNzBya2x2SFo3YVhDdEJicGlXR1Nfd0JsNDMxT3FGdWR0YXFHX0pmYXBEaWVrMGppSXRHNzNsRU9FV0FfamdR?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T16:38:34+00:00",
+          "title": "F1 Max Verstappen Mens Accessories, Formula 1 Gifts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "b19e93eb165c26fb6e45cf47",
+      "topic": "F1",
+      "title": "Max Verstappen Home Decor, Office Accessories - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOMThCbzh1Rm42WnJ2TURUQWs3dXV0bWpQX0MzaHBDTHJzM285LVJiVnFVbUYwRElSVWxuQnJFWklGdXJOWG42TTRuTlZISEFqSGFzZ3RrUWgwYXBmeG1kTzU2eVBsT2dWcklVYVl6TkJjTkprSHVpYi1uQUxrcE9lVGwyX1ppOFROOHlDb3UwZWg0VHZnZi1MUjRLSlg0TEFWdngxcmZMVEhhQWJOOEZ3dlJHMi1zU1h3NE5QMG9IRnROS0wtdDU4OURJWXplb09TLUZuck1xanBSX29FUGQ5SU85a21paHRxcDUyU0dIXzVXS1RDM3BUelQtWkRPSHJvTDFkUGZLc2cteWw0RVFraUZYVGNIX1VjMFczY0FxMkN4NWpaWVUyWUs5NHIxMDFYRHp2NUdCRFNKRVgyYjRmNDNvYWN1djQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Max Verstappen Home Decor, Office Accessories F1 Store",
+      "published_utc": "2026-12-08T16:50:57+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOMThCbzh1Rm42WnJ2TURUQWs3dXV0bWpQX0MzaHBDTHJzM285LVJiVnFVbUYwRElSVWxuQnJFWklGdXJOWG42TTRuTlZISEFqSGFzZ3RrUWgwYXBmeG1kTzU2eVBsT2dWcklVYVl6TkJjTkprSHVpYi1uQUxrcE9lVGwyX1ppOFROOHlDb3UwZWg0VHZnZi1MUjRLSlg0TEFWdngxcmZMVEhhQWJOOEZ3dlJHMi1zU1h3NE5QMG9IRnROS0wtdDU4OURJWXplb09TLUZuck1xanBSX29FUGQ5SU85a21paHRxcDUyU0dIXzVXS1RDM3BUelQtWkRPSHJvTDFkUGZLc2cteWw0RVFraUZYVGNIX1VjMFczY0FxMkN4NWpaWVUyWUs5NHIxMDFYRHp2NUdCRFNKRVgyYjRmNDNvYWN1djQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T16:50:57+00:00",
+          "title": "Max Verstappen Home Decor, Office Accessories - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "dcd9c0358ee511fd13f454d6",
+      "topic": "F1",
+      "title": "BWT Alpine New Era Merchandise, Alpine New Era Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZDVhNzZiRXBUdFdaUFo1VzRzaU5hMWNCQ2V2cy1MdlV2TnFOXzI5d28zaGlnMW94U2o4a25TWkJ0RkFhMHZSdlBHakJ6TlREZGR3Z3NnaU5LeHdOQU9melJCOGg4NmxESVFSWmV2cjh3VTBuRG1tYU90LTd0Y3h3WXMwaFNTUDFyOEhvNmw2QlJ1dUlocmQ4Q0x4QTAxbDU0Y1JYQmZMWWs4b0FucXRERGRudXo4QmRpMmhZMFRGSENzSktYSExCTQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "BWT Alpine New Era Merchandise, Alpine New Era Apparel, Clothing F1 Store",
+      "published_utc": "2026-12-08T17:02:52+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZDVhNzZiRXBUdFdaUFo1VzRzaU5hMWNCQ2V2cy1MdlV2TnFOXzI5d28zaGlnMW94U2o4a25TWkJ0RkFhMHZSdlBHakJ6TlREZGR3Z3NnaU5LeHdOQU9melJCOGg4NmxESVFSWmV2cjh3VTBuRG1tYU90LTd0Y3h3WXMwaFNTUDFyOEhvNmw2QlJ1dUlocmQ4Q0x4QTAxbDU0Y1JYQmZMWWs4b0FucXRERGRudXo4QmRpMmhZMFRGSENzSktYSExCTQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T17:02:52+00:00",
+          "title": "BWT Alpine New Era Merchandise, Alpine New Era Apparel, Clothing - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "96c29cc5eff5cf03d8dac559",
+      "topic": "F1",
+      "title": "F1 Hot Wheels Merchandise, F1 Racing Hot Wheels Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSjVENURBaDlnaWtIV3ptcjJDYmpiR3VJaXdic2NWU283eVA2aHpJTWlyT1BZdDUtaHBRbzVXRktWak4wclNrNGtCNG0zTWVsY3MzbXoxZWZPQkhQR1Jzcl9TMmRTRVdNRUJrb04xYi1UMWNBWGotYTI4bW9GZ0ZKdGhMdVlKc2VFWEJMZGhxdWRDRG42WVRLNVVDU2VoQ2FYbVF1OUx2NS1YVTk1TTFySEg5Q05CUm9RYWRKanhHOWJqaXJmaWlSSXlvWDQ5RjduaThfVA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Hot Wheels Merchandise, F1 Racing Hot Wheels Apparel, Clothing F1 Store",
+      "published_utc": "2026-12-09T00:55:01+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSjVENURBaDlnaWtIV3ptcjJDYmpiR3VJaXdic2NWU283eVA2aHpJTWlyT1BZdDUtaHBRbzVXRktWak4wclNrNGtCNG0zTWVsY3MzbXoxZWZPQkhQR1Jzcl9TMmRTRVdNRUJrb04xYi1UMWNBWGotYTI4bW9GZ0ZKdGhMdVlKc2VFWEJMZGhxdWRDRG42WVRLNVVDU2VoQ2FYbVF1OUx2NS1YVTk1TTFySEg5Q05CUm9RYWRKanhHOWJqaXJmaWlSSXlvWDQ5RjduaThfVA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T00:55:01+00:00",
+          "title": "F1 Hot Wheels Merchandise, F1 Racing Hot Wheels Apparel, Clothing - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "615ff7fb7370c8cd8acfca16",
+      "topic": "F1",
+      "title": "F1 Mens Clothing, Formula 1 Mens Merchandise, Shop - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM21fZF9UTnBtcjdDbFlGTDNra1h5SlVGaUhuMzU3dmFBV2RqOTJMd0xRUWUtRlZWMWd1Ym9qbnM2SVZiWTlxbDBRREtEdTM4dDRMaTJ2ejQwaFRBVWt1RzFqMGt5dmZweEctWXdJVm9mVVZLRWZQQnZ5dTlIRTcxUXMzekhWbWctdGo1V0VxN1FaTEVS?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Mens Clothing, Formula 1 Mens Merchandise, Shop F1 Store",
+      "published_utc": "2026-12-09T05:38:17+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM21fZF9UTnBtcjdDbFlGTDNra1h5SlVGaUhuMzU3dmFBV2RqOTJMd0xRUWUtRlZWMWd1Ym9qbnM2SVZiWTlxbDBRREtEdTM4dDRMaTJ2ejQwaFRBVWt1RzFqMGt5dmZweEctWXdJVm9mVVZLRWZQQnZ5dTlIRTcxUXMzekhWbWctdGo1V0VxN1FaTEVS?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:38:17+00:00",
+          "title": "F1 Mens Clothing, Formula 1 Mens Merchandise, Shop - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "4e89d50c6e956d6299abe516",
+      "topic": "F1",
+      "title": "Gifts & Accessories - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPclpGckFkZVo0NU9uVWxnSFFPOWVBaWlXcVYxSUNYUC0tX3ZxYVh5M2o2UzZvZFlSbnZPZm5INW1OYkN3a0sxTlUxeHRtX24zaUo3UXdvdTFTRzVjc0hNNnY0VUdlVUV0S3hpVWpuMHVLbTRmTzJlWXE1bmQybFJpY0lsYXhmZFU1NEhCZXdsUnZmV0NuTWdUWnFhZWktOV9NMF92WjBrN21rLUJkOExJTURaRVFpNVhRMnQzT2NZTXVqbWtmbmRkbE94VnZHLTVoMkYwdm92X2toTmdLbHdUdGRIZ1lYbV9odldrWWROdnlScTdQTWhkaDhUczhjZ2NTQUNVWU9CeldVOEhT?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Gifts & Accessories F1 Store",
+      "published_utc": "2026-12-09T00:28:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPclpGckFkZVo0NU9uVWxnSFFPOWVBaWlXcVYxSUNYUC0tX3ZxYVh5M2o2UzZvZFlSbnZPZm5INW1OYkN3a0sxTlUxeHRtX24zaUo3UXdvdTFTRzVjc0hNNnY0VUdlVUV0S3hpVWpuMHVLbTRmTzJlWXE1bmQybFJpY0lsYXhmZFU1NEhCZXdsUnZmV0NuTWdUWnFhZWktOV9NMF92WjBrN21rLUJkOExJTURaRVFpNVhRMnQzT2NZTXVqbWtmbmRkbE94VnZHLTVoMkYwdm92X2toTmdLbHdUdGRIZ1lYbV9odldrWWROdnlScTdQTWhkaDhUczhjZ2NTQUNVWU9CeldVOEhT?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T00:28:20+00:00",
+          "title": "Gifts & Accessories - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "bbbf7c1c217ff8fad5dade49",
+      "topic": "F1",
+      "title": "F1 Fernando Alonso Ladies Polos, Formula 1 Polo Shirt - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPR0ZHQlpYXzBLZG11RHlZNTJFSWdKZkVrUHdGLVczRmVUTTlNTko2ODZ4Z2pZcjd1Rmk2WWxLd19tT3hmNUlvcTlqRktYUXIyTWxsb2dpd3hlakpteEhZSTZvVlhRWGlpT1oxX0hROUR2Q0h0cy1FUUhuMFI0TWVtOTl0MGs1Y1VWNWItTzlCWnBIN2lFbjVfMVg1WmI2N19hMjRoM183N0VjSGx3ejdYSkZPZGNvQWJsM3QtVVRHM0tBNWJ0TnNkdmVmRHZfaFhZQmN0WFRCZGU4eGZHRml5S0ZvMmRfbUZ4R3BERk9SdDBqRXBUUUt6aEJWSmFZYWdLZ280WGI1cXBPZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Fernando Alonso Ladies Polos, Formula 1 Polo Shirt F1 Store",
+      "published_utc": "2026-12-09T02:15:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPR0ZHQlpYXzBLZG11RHlZNTJFSWdKZkVrUHdGLVczRmVUTTlNTko2ODZ4Z2pZcjd1Rmk2WWxLd19tT3hmNUlvcTlqRktYUXIyTWxsb2dpd3hlakpteEhZSTZvVlhRWGlpT1oxX0hROUR2Q0h0cy1FUUhuMFI0TWVtOTl0MGs1Y1VWNWItTzlCWnBIN2lFbjVfMVg1WmI2N19hMjRoM183N0VjSGx3ejdYSkZPZGNvQWJsM3QtVVRHM0tBNWJ0TnNkdmVmRHZfaFhZQmN0WFRCZGU4eGZHRml5S0ZvMmRfbUZ4R3BERk9SdDBqRXBUUUt6aEJWSmFZYWdLZ280WGI1cXBPZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:15:47+00:00",
+          "title": "F1 Fernando Alonso Ladies Polos, Formula 1 Polo Shirt - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "2def3d2c3302d7cdc4a8356d",
+      "topic": "F1",
+      "title": "Discover House 44 at F1 Paddock Club at the Abu Dhabi Grand Prix - F1® Ticket Store",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQeDhWSmlYaFVwVnpWeXZ2QTVJb3ZvY1hNVEpaam9VaExyTEdqb3hfcENQTzdPRlM5WWN0MGtkbnUwcWlwcVBtV3E2Qy03ZTE3SlFDbVc5TlFVMzN0QmstY0hJWURGM1hvT1lZbHRyOHZHWTQwSHRjWnp0dUNwZW14b1JrVGJSMEwwZG5ZR1ZLT0ZpUVdpY0daVUVWN0U5R3dtSDdyM2lITnd1dExjQWo1QkJPcUt3elc3QVNJRG5iMGdSU3I5OWY3WDNENEU5YzdYX2NLVldpcy1KNEVLTXZqOE8xbW1aLXpzeVUzUjFsT3duSGlSdkhiOEJZVTltUjBMVnBpX0NCeHRTTlo5eG45blhicmJiNG1Sd1pkTmJpYkNXMi1KRlozaEV0c1U2UEh1a1M4dllPdzVlVDBycGNoaGtDYWpnREtHd0ZzbUc2TnVvWEM4Xy1XbGtfeGVUY2MzTDVR?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1® Ticket Store",
+      "description": "Discover House 44 at F1 Paddock Club at the Abu Dhabi Grand Prix F1® Ticket Store",
+      "published_utc": "2026-12-08T15:01:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQeDhWSmlYaFVwVnpWeXZ2QTVJb3ZvY1hNVEpaam9VaExyTEdqb3hfcENQTzdPRlM5WWN0MGtkbnUwcWlwcVBtV3E2Qy03ZTE3SlFDbVc5TlFVMzN0QmstY0hJWURGM1hvT1lZbHRyOHZHWTQwSHRjWnp0dUNwZW14b1JrVGJSMEwwZG5ZR1ZLT0ZpUVdpY0daVUVWN0U5R3dtSDdyM2lITnd1dExjQWo1QkJPcUt3elc3QVNJRG5iMGdSU3I5OWY3WDNENEU5YzdYX2NLVldpcy1KNEVLTXZqOE8xbW1aLXpzeVUzUjFsT3duSGlSdkhiOEJZVTltUjBMVnBpX0NCeHRTTlo5eG45blhicmJiNG1Sd1pkTmJpYkNXMi1KRlozaEV0c1U2UEh1a1M4dllPdzVlVDBycGNoaGtDYWpnREtHd0ZzbUc2TnVvWEM4Xy1XbGtfeGVUY2MzTDVR?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1® Ticket Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T15:01:00+00:00",
+          "title": "Discover House 44 at F1 Paddock Club at the Abu Dhabi Grand Prix - F1® Ticket Store"
+        }
+      ]
+    },
+    {
+      "id": "d9f0d862911ff3f819b26adc",
+      "topic": "F1",
+      "title": "Cadillac Gifts & Accessories - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmJIeUhfWmZ6djU4aFA5eFZXZi1KVDlZWjhqZm1IMmF3MUJEOWxSd0xRQUVMemZBY19maVhHWGJJbElSNHhTYkUyWlNQa0lhZ3pHUXhJdlRtdGNnR2t0Qko3Ri1IMVdpN08wV1hKc3R1aDk3ejZLLWphU2xud0twY3RZeWx4eVd3OVk4b3pma19EVWhvYWV2TmxIbXg4SjZNMGc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Cadillac Gifts & Accessories F1 Store",
+      "published_utc": "2026-12-09T03:20:54+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmJIeUhfWmZ6djU4aFA5eFZXZi1KVDlZWjhqZm1IMmF3MUJEOWxSd0xRQUVMemZBY19maVhHWGJJbElSNHhTYkUyWlNQa0lhZ3pHUXhJdlRtdGNnR2t0Qko3Ri1IMVdpN08wV1hKc3R1aDk3ejZLLWphU2xud0twY3RZeWx4eVd3OVk4b3pma19EVWhvYWV2TmxIbXg4SjZNMGc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T03:20:54+00:00",
+          "title": "Cadillac Gifts & Accessories - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "2016519e8e027adc6535cc18",
+      "topic": "F1",
+      "title": "Mens T-Shirts, Shirt - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQWlpd0ZiMERIclJ5QW1RamFfQS1aNE9IMkIxU1M3SXVnV3VZMGh3cXg5MDhua2ZnenJJalE0d2Q2ZFdKd29QejZBbm42Mm8tZ3JpNWxOSjhZcGFEY1JfdDNEYURyNFRodlJJQmRKU1hLMGU5UzZkSHBsYTJ6bWQxX00tZ2JDdVNOMnlPNl9fb2ZfNE9ON2p1RkJLbVl2eXdCQzV1R2lEV2ZIUkJrMEY1S2M0YmRNUnc5dWwyZTN2c1o2MGZKTUVBX3lB?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mens T-Shirts, Shirt F1 Store",
+      "published_utc": "2026-12-09T08:45:43+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQWlpd0ZiMERIclJ5QW1RamFfQS1aNE9IMkIxU1M3SXVnV3VZMGh3cXg5MDhua2ZnenJJalE0d2Q2ZFdKd29QejZBbm42Mm8tZ3JpNWxOSjhZcGFEY1JfdDNEYURyNFRodlJJQmRKU1hLMGU5UzZkSHBsYTJ6bWQxX00tZ2JDdVNOMnlPNl9fb2ZfNE9ON2p1RkJLbVl2eXdCQzV1R2lEV2ZIUkJrMEY1S2M0YmRNUnc5dWwyZTN2c1o2MGZKTUVBX3lB?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:45:43+00:00",
+          "title": "Mens T-Shirts, Shirt - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "49604d4d99bfada83195562f",
+      "topic": "F1",
+      "title": "F1 Ladies Hats, F1 Cap - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN2x6elhTTnJwSHBTbEhCemxPLS1pS2tRNHZNR1VvanYxdzR1TVN5cFFiOVczdjJvM1J5c1NKd0FHTndMUkMzQm54akpRVEU1bTBXT0VnREQ5cFczbzBpQzJMenlVU0Y5OUx1eVZ3RWhCaWx6bTY2QThTS0hfTWlURDQ3ZERrX3VYRUtMUkFMWjN3MkE0dUFSTGdJN0lrcUZyNHV0NmdBQzBSLVFTSW90cFdWZWZjV0hzRW52MlBqbF9WRW5FdTY3NldHSG1xQWJha2FKYnl0YS1PRks1ZHlvZVpPZ3BJQ01wWFhHWQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Ladies Hats, F1 Cap F1 Store",
+      "published_utc": "2026-12-09T02:30:53+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN2x6elhTTnJwSHBTbEhCemxPLS1pS2tRNHZNR1VvanYxdzR1TVN5cFFiOVczdjJvM1J5c1NKd0FHTndMUkMzQm54akpRVEU1bTBXT0VnREQ5cFczbzBpQzJMenlVU0Y5OUx1eVZ3RWhCaWx6bTY2QThTS0hfTWlURDQ3ZERrX3VYRUtMUkFMWjN3MkE0dUFSTGdJN0lrcUZyNHV0NmdBQzBSLVFTSW90cFdWZWZjV0hzRW52MlBqbF9WRW5FdTY3NldHSG1xQWJha2FKYnl0YS1PRks1ZHlvZVpPZ3BJQ01wWFhHWQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:30:53+00:00",
+          "title": "F1 Ladies Hats, F1 Cap - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "5250cc709ff00b080357e29c",
+      "topic": "F1",
+      "title": "F1 Ladies Accessories, F1 Gifts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQQThhY2R2VVdjM1dpMUplZFBxSXZSbzRoN0U4Z0YtQ09KWEV2TzltVFloNVpYLWRRNkgxUDZralNpLWt2RXRybkh6Z3BrREx4aklxVS0xZUJ1NjdUaXZNNWF3RlBkWnB1bnBWNkhRaGlrUkVDRkl6ZDUxVGxrc3R3cTNicEptSzNra2tyQTFLSW0yejhWMEJaRzFWWU1DdlgyZ2xGUnFtNG9UZFZ6T3ZZN3pHN0g1bGkxUk1uajZqQUZBVHJoc09Sb1hfc1kyM1RudjlGaVlyekV0RGMtVFFtQWpTWEhJd01zV3VrNXFqOW82aE14ekhicHZKaEt4cVVrUlk4bmlzMENkTmlEdTFJNQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Ladies Accessories, F1 Gifts F1 Store",
+      "published_utc": "2026-12-09T07:29:54+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQQThhY2R2VVdjM1dpMUplZFBxSXZSbzRoN0U4Z0YtQ09KWEV2TzltVFloNVpYLWRRNkgxUDZralNpLWt2RXRybkh6Z3BrREx4aklxVS0xZUJ1NjdUaXZNNWF3RlBkWnB1bnBWNkhRaGlrUkVDRkl6ZDUxVGxrc3R3cTNicEptSzNra2tyQTFLSW0yejhWMEJaRzFWWU1DdlgyZ2xGUnFtNG9UZFZ6T3ZZN3pHN0g1bGkxUk1uajZqQUZBVHJoc09Sb1hfc1kyM1RudjlGaVlyekV0RGMtVFFtQWpTWEhJd01zV3VrNXFqOW82aE14ekhicHZKaEt4cVVrUlk4bmlzMENkTmlEdTFJNQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:29:54+00:00",
+          "title": "F1 Ladies Accessories, F1 Gifts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "ee5174edd1ec952c5d91f8c8",
+      "topic": "F1",
+      "title": "Why the Dutch Grand Prix is special - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmgyYmdKellQR2JiOEdlTUdNTVhIeVFVZl9xRWxOQlBDVkczWEJjeW9KMHgxbDZmWUthNGtqYkhsN0FTUVRyMzhQSTBEMWNHbU40N2E0SjFmMGhXQ2JCdWQ3V1I2ZmR2V0dJS19NWnZtRzUtWVJodDhReTU1VGFiaC1jbk9oVGJUY0E3eV9BMkhmOWo1bXJkZmNIaUdYYUxvNkhxZjI5cFhYdWZtdlo2ZDZ0eHhsYVluRWxjalNYTDY4aUZ4UHExUDhPTQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Why the Dutch Grand Prix is special Formula 1",
+      "published_utc": "2026-12-09T06:47:52+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmgyYmdKellQR2JiOEdlTUdNTVhIeVFVZl9xRWxOQlBDVkczWEJjeW9KMHgxbDZmWUthNGtqYkhsN0FTUVRyMzhQSTBEMWNHbU40N2E0SjFmMGhXQ2JCdWQ3V1I2ZmR2V0dJS19NWnZtRzUtWVJodDhReTU1VGFiaC1jbk9oVGJUY0E3eV9BMkhmOWo1bXJkZmNIaUdYYUxvNkhxZjI5cFhYdWZtdlo2ZDZ0eHhsYVluRWxjalNYTDY4aUZ4UHExUDhPTQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T06:47:52+00:00",
+          "title": "Why the Dutch Grand Prix is special - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "b70632a0c0d0a60a4b7c8cc2",
+      "topic": "F1",
+      "title": "Why the Italian Grand Prix is special - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTRnNUxBMEIxUDFid0RGRFQxNkJPVmE4SzlUbTFTTk42MWtjWUJiYk56UDBPLWZQRzl0S1NZX3ZCa0N5cWl0SG9nTHlSMDlPcHdWTkV4b1JNVlhQdVhYYkRKbFI5OWtaSFZaT1R1MGpBdHhfS3EzTDZFaHdOT1pxUS1uUllRWGx6TTBwT1ZaWGlBWnhLVUdfcG1UUzc1TnNlRGhIajdXNTBBRkNOWnFOZ1FFdjQ5SzFnVm83ZjRBc01sUUxQVjdDM3RJZlE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Why the Italian Grand Prix is special Formula 1",
+      "published_utc": "2026-12-09T04:52:10+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTRnNUxBMEIxUDFid0RGRFQxNkJPVmE4SzlUbTFTTk42MWtjWUJiYk56UDBPLWZQRzl0S1NZX3ZCa0N5cWl0SG9nTHlSMDlPcHdWTkV4b1JNVlhQdVhYYkRKbFI5OWtaSFZaT1R1MGpBdHhfS3EzTDZFaHdOT1pxUS1uUllRWGx6TTBwT1ZaWGlBWnhLVUdfcG1UUzc1TnNlRGhIajdXNTBBRkNOWnFOZ1FFdjQ5SzFnVm83ZjRBc01sUUxQVjdDM3RJZlE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:52:10+00:00",
+          "title": "Why the Italian Grand Prix is special - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "a1c6be21b835e2faecf2c8e3",
+      "topic": "F1",
+      "title": "Red Bull Racing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTgweWI2a3hxV2gySVdCVnVva1B6dkF0YWJIel9Nc3JPRWN2bVlwUnBINVl2SkNsOFN3Z3ZELWZKTEVTZUhmaXZRd1hKTC05d2pMTWxPbHJLdVVjUUdmMXpGV1F1am8yOWN3VDhTMXJOVVRBa3I0MEFCQXA0cUVKNWo0N29pQTh2TjYxdGFTT0ZwWjY0TXZzSFIwZm96aFdTWHRDdHQwMkM4ZzljX2lJd1V6RXl0M3lpeEJFQXNKUHU?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Red Bull Racing F1 Store",
+      "published_utc": "2026-12-09T03:16:32+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTgweWI2a3hxV2gySVdCVnVva1B6dkF0YWJIel9Nc3JPRWN2bVlwUnBINVl2SkNsOFN3Z3ZELWZKTEVTZUhmaXZRd1hKTC05d2pMTWxPbHJLdVVjUUdmMXpGV1F1am8yOWN3VDhTMXJOVVRBa3I0MEFCQXA0cUVKNWo0N29pQTh2TjYxdGFTT0ZwWjY0TXZzSFIwZm96aFdTWHRDdHQwMkM4ZzljX2lJd1V6RXl0M3lpeEJFQXNKUHU?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T03:16:32+00:00",
+          "title": "Red Bull Racing - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "83cd867e10625489504ec0a8",
+      "topic": "F1",
+      "title": "Mens Carlos Sainz F1 T-Shirts, Formula 1 Shirt - F1 US Store",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQalIxSkJxd0lPRFZodm94b0RoOUNGaUNlUVNCQ0tLQ2tXeEtlYV9ITTJEOEVFZVgxcEtJLU1ZR1o1VERNMVVpWTYtdHJJT0lnZ1IxX0JtZW15VklpT3pWMldnSHJwZ1pQZFVyc2xVTy1HZ3ZQMEY0X2w3VWZucW82OWNDTzdwcnoyMG9qVi1TUkxVTlpzRzVlV2x0U3o1RkFRbzl4VWlCOG5CdWhGYV9EeEt0T01kWUNhaDNNZkxzS3VES2J1ZWtTY0VYdHdNSFlHMm9kMXhzelhxTFJKNGFpWFZ3QWo2NnJGS182MEhZX1pIaGRmTnc1ZGhSQ3JHTTk3LWN1TUZ6VHRoa00?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 US Store",
+      "description": "Mens Carlos Sainz F1 T-Shirts, Formula 1 Shirt F1 US Store",
+      "published_utc": "2026-12-09T11:24:40+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQalIxSkJxd0lPRFZodm94b0RoOUNGaUNlUVNCQ0tLQ2tXeEtlYV9ITTJEOEVFZVgxcEtJLU1ZR1o1VERNMVVpWTYtdHJJT0lnZ1IxX0JtZW15VklpT3pWMldnSHJwZ1pQZFVyc2xVTy1HZ3ZQMEY0X2w3VWZucW82OWNDTzdwcnoyMG9qVi1TUkxVTlpzRzVlV2x0U3o1RkFRbzl4VWlCOG5CdWhGYV9EeEt0T01kWUNhaDNNZkxzS3VES2J1ZWtTY0VYdHdNSFlHMm9kMXhzelhxTFJKNGFpWFZ3QWo2NnJGS182MEhZX1pIaGRmTnc1ZGhSQ3JHTTk3LWN1TUZ6VHRoa00?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 US Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:24:40+00:00",
+          "title": "Mens Carlos Sainz F1 T-Shirts, Formula 1 Shirt - F1 US Store"
+        }
+      ]
+    },
+    {
+      "id": "f2d0634fe35775b2334cdd7b",
+      "topic": "F1",
+      "title": "Backpacks Backpacks & Bags - F1 US Store",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZm91YzN0aTVaYlBGbVZqbTFaMjRXa04wZG1rQ0hySlBSOVJIc29xN3ljdmJCeUtaWVRwSVpXZ0R0dG5Kdmk3TDlJYVpmdUxuWFFMdl9WYkJrWEc2Z25wa3ZPV3AydHhfRm9YY3ZhYVVQeUpqOVh0dGxjWkNOdGVyOWNLQ0ZUWkgzdUdnanE1TXRxTXVmLWdaam8tdFhDOE92dkxLeTFHajhkaGUwX0tBZ01hUl9SYm5kMnltSGpTSmRIUi1nNVlmcEtRXzRkSldScGdDblZ3Wm9mNUxHOURDVEJSQjBCNzlsTWF2SE0tNmc3LTRQeG1xWWJ0MGc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 US Store",
+      "description": "Backpacks Backpacks & Bags F1 US Store",
+      "published_utc": "2026-12-09T02:39:31+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZm91YzN0aTVaYlBGbVZqbTFaMjRXa04wZG1rQ0hySlBSOVJIc29xN3ljdmJCeUtaWVRwSVpXZ0R0dG5Kdmk3TDlJYVpmdUxuWFFMdl9WYkJrWEc2Z25wa3ZPV3AydHhfRm9YY3ZhYVVQeUpqOVh0dGxjWkNOdGVyOWNLQ0ZUWkgzdUdnanE1TXRxTXVmLWdaam8tdFhDOE92dkxLeTFHajhkaGUwX0tBZ01hUl9SYm5kMnltSGpTSmRIUi1nNVlmcEtRXzRkSldScGdDblZ3Wm9mNUxHOURDVEJSQjBCNzlsTWF2SE0tNmc3LTRQeG1xWWJ0MGc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 US Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:39:31+00:00",
+          "title": "Backpacks Backpacks & Bags - F1 US Store"
+        }
+      ]
+    },
+    {
+      "id": "82bdf04ce87834eb6bdfbc1e",
+      "topic": "F1",
+      "title": "Valtteri Bottas F1 25 to 50 , Valtteri Bottas Formula 1 25 to 50 - F1 US Store",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNTdpOU9iaFg1Q0Y2WWdYc1h1M29fdXVlYkdQTGFUSWxqUHE0TlhEUzNUd2pjNnlHUkI2Q2x1a1ozWk9fbXhvOGlVdE9yX0ttUERCelJpaFhyeXNvYVc2T3BmaHpfanU5VHI4YVZrYWtzbnRxc0hKS0VuZ2ROWGIzWFFUQWJ2MzYyR3FLd1FWMGdBNzdGY3p2dmNxSFFMUzVkVHNpS0w1cDdJdHJx?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 US Store",
+      "description": "Valtteri Bottas F1 25 to 50 , Valtteri Bottas Formula 1 25 to 50 F1 US Store",
+      "published_utc": "2026-12-09T04:16:23+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNTdpOU9iaFg1Q0Y2WWdYc1h1M29fdXVlYkdQTGFUSWxqUHE0TlhEUzNUd2pjNnlHUkI2Q2x1a1ozWk9fbXhvOGlVdE9yX0ttUERCelJpaFhyeXNvYVc2T3BmaHpfanU5VHI4YVZrYWtzbnRxc0hKS0VuZ2ROWGIzWFFUQWJ2MzYyR3FLd1FWMGdBNzdGY3p2dmNxSFFMUzVkVHNpS0w1cDdJdHJx?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 US Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:16:23+00:00",
+          "title": "Valtteri Bottas F1 25 to 50 , Valtteri Bottas Formula 1 25 to 50 - F1 US Store"
+        }
+      ]
+    },
+    {
+      "id": "3b709b59859b5838173c1e4d",
+      "topic": "NASCAR",
+      "title": "Tyler Reddick Logo Brands 20oz. Flipside Powder Coat Tumbler - NASCAR Shop",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMjg2QjFKNTVXeXJxZ1dFZFRBYlRUWnBPM0htdENQT21hOXZuMDRCT2hWYlpZUFJZSmVuQ191OUFTeDNGam02RW9CcHB6aURHTHFOR2xIbE5faUZiVlVjMVRxU1ZOdGR5ZUNPYTBvRGotazgyQzIxNUdqV3pMVnZmb25Ea1JkSWVoNU5Jb1hUUUNDY0kzOF9hVlB6NGZUQk5kdl9qSFU0dUlPODEzVFRWbGxiaEZoRVNYNHg2Sg?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR Shop",
+      "description": "Tyler Reddick Logo Brands 20oz. Flipside Powder Coat Tumbler NASCAR Shop",
+      "published_utc": "2026-12-09T01:09:11+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "b36291eed054",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMjg2QjFKNTVXeXJxZ1dFZFRBYlRUWnBPM0htdENQT21hOXZuMDRCT2hWYlpZUFJZSmVuQ191OUFTeDNGam02RW9CcHB6aURHTHFOR2xIbE5faUZiVlVjMVRxU1ZOdGR5ZUNPYTBvRGotazgyQzIxNUdqV3pMVnZmb25Ea1JkSWVoNU5Jb1hUUUNDY0kzOF9hVlB6NGZUQk5kdl9qSFU0dUlPODEzVFRWbGxiaEZoRVNYNHg2Sg?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR Shop",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T01:09:11+00:00",
+          "title": "Tyler Reddick Logo Brands 20oz. Flipside Powder Coat Tumbler - NASCAR Shop"
+        }
+      ]
+    },
+    {
+      "id": "d4c3e0b6558225f81effb609",
+      "topic": "other_motorsport",
+      "title": "スバル、米国生産のSUV『アセント』を150台限定で国内導入。購入希望の応募者は予定台数の3倍超に - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90VE1SSkt3eHFlekZBTC1PbDhUeVdnVnY3aVlHblJzMXZzQ1pJZll5VkFna19fY3ctMmd6cHROTFIzbWJWd0dVZQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "スバル、米国生産のSUV『アセント』を150台限定で国内導入。購入希望の応募者は予定台数の3倍超に autosport web",
+      "published_utc": "2026-12-09T09:00:00+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90VE1SSkt3eHFlekZBTC1PbDhUeVdnVnY3aVlHblJzMXZzQ1pJZll5VkFna19fY3ctMmd6cHROTFIzbWJWd0dVZQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:00:00+00:00",
+          "title": "スバル、米国生産のSUV『アセント』を150台限定で国内導入。購入希望の応募者は予定台数の3倍超に - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "295e0b86d0cb74f36bbd85bb",
+      "topic": "WRC",
+      "title": "Final Results Rally de Chabás 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcFFudEl5YVVyRmc0V01MRE9jaTdJa1FkYlJDc094RjVnZ2FMdUF2bXozNVpqY051UTF2MDRoSFdYMm4wUmJkQjdNcktQNXpZUUJwWUE5ZHhnNG1tVS02TFRlWTFzTmVMcWQzLTNFRlZaX1ZWUUdpd1lReTY?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final Results Rally de Chabás 2026 eWRC-results.com",
+      "published_utc": "2026-12-08T21:31:07+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcFFudEl5YVVyRmc0V01MRE9jaTdJa1FkYlJDc094RjVnZ2FMdUF2bXozNVpqY051UTF2MDRoSFdYMm4wUmJkQjdNcktQNXpZUUJwWUE5ZHhnNG1tVS02TFRlWTFzTmVMcWQzLTNFRlZaX1ZWUUdpd1lReTY?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:31:07+00:00",
+          "title": "Final Results Rally de Chabás 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d365c44a0e7573e44182b767",
+      "topic": "WRC",
+      "title": "Claudio Astorga - Martin Olave - Rally Ciudad de Cervantes 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEZPZjV6QmZodEh6RUZnTHJTa2huUzZndlZ6VnZXQzY4UC1ITHpDTml6R21pcWViSlRneU9HbXBuWUs4V191eXBkN3k1c3BJMmtTQWt4dVNnY0FndWZvV3B6bktPMDdQWk1QNzk3a0VjNFFyX29OTHhBNW9Za3VJa3Z6T0ZEVEVwUGc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Claudio Astorga - Martin Olave - Rally Ciudad de Cervantes 2026 eWRC-results.com",
+      "published_utc": "2026-12-09T04:46:05+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEZPZjV6QmZodEh6RUZnTHJTa2huUzZndlZ6VnZXQzY4UC1ITHpDTml6R21pcWViSlRneU9HbXBuWUs4V191eXBkN3k1c3BJMmtTQWt4dVNnY0FndWZvV3B6bktPMDdQWk1QNzk3a0VjNFFyX29OTHhBNW9Za3VJa3Z6T0ZEVEVwUGc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:46:05+00:00",
+          "title": "Claudio Astorga - Martin Olave - Rally Ciudad de Cervantes 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "611c6849057bddf5f50ea5f7",
+      "topic": "WRC",
+      "title": "Garillo Gabriel - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jNHRVWFFoanlXdlA3MWF0MUQyQlQtTkhfeW1CVkxkMTVSTUZLSV8yZVBXZkxHeVRFUWZMcGZySWNjX0Fad0F0VXRnTFpuek1QTy1hcGlVTFNuZ19KeUFBeUJ3WmtMUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Garillo Gabriel eWRC-results.com",
+      "published_utc": "2026-12-09T04:39:59+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jNHRVWFFoanlXdlA3MWF0MUQyQlQtTkhfeW1CVkxkMTVSTUZLSV8yZVBXZkxHeVRFUWZMcGZySWNjX0Fad0F0VXRnTFpuek1QTy1hcGlVTFNuZ19KeUFBeUJ3WmtMUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:39:59+00:00",
+          "title": "Garillo Gabriel - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "40b65c98c7ac9bff3f69f65e",
+      "topic": "WRC",
+      "title": "Nyden Marie - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3LWp4TmxQeDRQQlZELUw2aDFIV2l1WEluRlhFTDBNMklpTU5DUU1KWEx0YjRQVTYxd3Jud3pPTkUxTWZveUNyNDJvRnZhY3hUNlhxbGxQVTVhQnZuU2g2dHJtdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Nyden Marie eWRC-results.com",
+      "published_utc": "2026-12-09T07:46:46+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3LWp4TmxQeDRQQlZELUw2aDFIV2l1WEluRlhFTDBNMklpTU5DUU1KWEx0YjRQVTYxd3Jud3pPTkUxTWZveUNyNDJvRnZhY3hUNlhxbGxQVTVhQnZuU2g2dHJtdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:46:46+00:00",
+          "title": "Nyden Marie - eWRC-results.com"
         }
       ]
     }

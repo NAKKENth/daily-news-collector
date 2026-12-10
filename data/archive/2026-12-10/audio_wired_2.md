@@ -1,0 +1,5 @@
+# wired / 2026-12-10 / 候補 51–53
+
+- [Tonal Signature Map - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxORFNBeE5GWGFrZHVKa0cya0RidExOdmZKcWoyYWdidHV0RHZzT25SSWFVTjZXeF82MXRuNjE0Q3k3ZDlLTnF0aEt4SzNaRWhVYktqYkU3WXBMY19VZFdCdHUxTHJTUWdkOUhvX3FNSFpPTGJETFI3eXBkRFM4S25TUG5MbE1ZUnNma1gyblZBYzhaazFscGpadENWNmR1UXNBUXg3bm15MTZENGszdVpMbnF6THdHRmpOWFY4RFpHMFdCam9r?oc=5) — Head-Fi｜要確認｜2026-12-10T07:33:26+00:00 UTC｜discovery_index
+- [Unable to hear a difference (Pietus Maximus help) - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEtHX1h6dnY1YWg0OTVHdXAyM1haUU1EZnJQcTJMd202bXlGSmViR1pNdzltMDNmLXphU3hfU1lpX0lHQm53cEE1VGVxdklDdDNqNW1tb2hkQnZvdVRTX2dkOTlWUXJSTGJfWXhxMjNqY3c0OHI2OGlXTE91X1BnM2tkWC0yV3VMcmRRdzZjOVN6ajJlTTNSTHlKVDQ0ZVJVdEE?oc=5) — Head-Fi｜要確認｜2026-12-10T01:52:16+00:00 UTC｜discovery_index
+- [Xenns Mangird Top Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TaXZJVkNDTTdfUnZUSzRUcklibUhvTWhMVDRyLUFQU0gzTVRWdWs1SWFLRkpOUUhnUGppN1RDaDJ2X3hzQlhNQjNaRmhfeGlXQ01lRGtlNEFnYmxHT2tOZWJfTUlPMG01d3ZmekJWQTVRNzg?oc=5) — Head-Fi｜要確認｜2026-12-09T23:09:39+00:00 UTC｜discovery_index

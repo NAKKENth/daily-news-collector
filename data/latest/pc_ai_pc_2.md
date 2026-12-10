@@ -1,5 +1,6 @@
 # pc / 2026-12-10 / 候補 51–100
 
+- [Apple Silicon’s Low Power Mode Is Unmatched For Running Qwen4-35B-A3B; M5 Pro Draws Just 5W But Delivers 60 tok/s, Ideal For Running Local AI For Hours](https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks) — Wccftech｜要確認｜2026-12-09T16:02:22+00:00 UTC｜feed_published
 - [Apple gegen EU: Konzern legt Berufung gegen Milliardenstrafe ein](https://www.computerbase.de/news/netzpolitik/spotify-klage-apple-legt-berufung-gegen-eu-strafe-von-1-8-mrd-euro-ein.100750) — ComputerBase｜要確認｜2026-12-09T18:33:00+00:00 UTC｜feed_published
 - [Audible 3か月分4500円が297円！さらに500円分のアマギフ付き](https://www.nichepcgamer.com/archives/post-134114.html) — NichePCGamer｜要確認｜2026-12-10T03:13:27+00:00 UTC｜feed_published
 - [Australiens Social-Media-Verbot: Auch nach einem Jahr bleiben die meisten online](https://www.computerbase.de/news/netzpolitik/australiens-social-media-verbot-auch-nach-einem-jahr-bleiben-die-meisten-online.100738) — ComputerBase｜要確認｜2026-12-09T16:42:00+00:00 UTC｜feed_published
@@ -47,6 +48,5 @@
 - [MSI Member Data May Be Compromised After Suspected Unauthorized Access](https://www.techpowerup.com/355658/msi-member-data-may-be-compromised-after-suspected-unauthorized-access) — TechPowerUp｜要確認｜2026-12-09T23:21:55+00:00 UTC｜feed_published
 - [MSI trava acesso suspeito ao portal de clientes: utilizador denuncia login na Rússia](https://tugatech.com.pt/t95825-msi-trava-acesso-suspeito-ao-portal-de-clientes-utilizador-denuncia-login-na-russia) — VideoCardz｜要確認｜2026-12-09T19:13:07+00:00 UTC｜feed_published
 - [MSIに不正アクセス。MSIアカウントへの不正ログイン通知が届いたとのユーザー報告](https://www.nichepcgamer.com/archives/post-134727.html) — NichePCGamer｜要確認｜2026-12-09T16:00:37+00:00 UTC｜feed_published
-- [MSIのSocket AM4マザー「MAG B550 TOMAHAWK WIFI」が登場、Amazon専売モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163225.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜feed_published
+- [MSIのSocket AM4マザー「MAG B550 TOMAHAWK WIFI」が登場、Amazon専売モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163225.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜article_metadata
 - [Mal nicht für KI: SK Hynix packt in Malaysia vor allem Consumer-RAM](https://www.computerbase.de/news/arbeitsspeicher/fuer-mehr-consumer-speicher-sk-hynix-schafft-weitere-backend-kapazitaet-in-malaysia.100756) — ComputerBase｜要確認｜2026-12-10T08:01:00+00:00 UTC｜feed_published
-- [Marathon Nears All-Time High Player Count With Free Week and PvE Update](https://www.techpowerup.com/355659/marathon-nears-all-time-high-player-count-with-free-week-and-pve-update) — TechPowerUp｜要確認｜2026-12-09T23:33:58+00:00 UTC｜feed_published

@@ -1,5 +1,6 @@
-# wired / 2026-12-08 / 候補 51–76
+# wired / 2026-12-08 / 候補 51–77
 
+- [Fangsound Nereus Brass - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdXBoa3FwSVJUWXBuV0VrQzMzU0gzM0MyYlhrQzFFRy1VYTRqYktpRngzcGthVEp5UTJaNmVZenAtelRxM01CNWg3cWhEQ1dvLXR5NEpndFZHUmdGTnNwdElxdzRSMWVDZHBxYmRZamhqSlZl?oc=5) — Head-Fi｜要確認｜2026-12-07T15:23:58+00:00 UTC｜discovery_index
 - [FiiO FT1 Pro Open-Back Planar Magnetic Wired Hi-Fi Headphone (Black) - Head-Fi.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNW5lU1VtbDhZUGpORmdDZ210U3dLUEtvT1dlenVnRGFHWlI2MkQ5S2puZ1Myd29WbXdHN2dnOG5Ma1ZMTlBaNE5VUU9EcDE5RmVpajBCSUpTMEYycjRqOC1PdEZhek5LUHZPME5odWRzOHlLQVZHeWZQU1hWVWRTNS0tUUhHZVp4MV9mN3Vfc0VONG1ORENhcUdOaHN3SHZ6NXVsRUpqRTlJX19VUkI0?oc=5) — Head-Fi｜要確認｜2026-12-08T04:03:05+00:00 UTC｜discovery_index
 - [Headphone suggestion - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OZkV6UUJhREJuckdhTFAwbTl2OU9DMF90UmttZEtsWEhIZFh5am0wdHJEV1Y4T3NTU0JvbTFPay13YmNmZV9GS1VXaVFQSmNyUDlxamEya2VZYXQ1ZVRXUDRSNWFsN2FOVmdYNg?oc=5) — Head-Fi｜要確認｜2026-12-07T18:27:18+00:00 UTC｜discovery_index
 - [Headphones volume is too loud | QuietComfort® 20i Acoustic Noise Cancelling® headphones - Bose](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFVkS2xpY0pydFhsNzRFMGExckVtRXlIVDV3eGh5ajgxZ1hNQmNUQUFyeG5nSTY2QkRPdHBPS1pRQmlIOTVIZjFKTTd3YmdDTG5hXzhqemFZb2pERFY2eWJfZ3ZnTE5fRF9zVnhFQ2h1ZlQ3Y2c3MlUyWkVrS1BtLUZvV1ZPaW9lSHdyTmxwYmJmUDJNNTJHT2taR3RyVmtwSk9N?oc=5) — Bose｜要確認｜2026-12-08T11:37:31+00:00 UTC｜discovery_index

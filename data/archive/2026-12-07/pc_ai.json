@@ -32,58 +32,6 @@
       ]
     },
     {
-      "id": "0de34794d384bee699d86283",
-      "topic": "pc",
-      "title": "NVIDIA Holiday - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA Holiday NVIDIA",
-      "published_utc": "2026-12-07T11:13:57+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T11:13:57+00:00",
-          "title": "NVIDIA Holiday - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "fbf09d1cd7a58a6f7c157a94",
-      "topic": "ai",
-      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T12:05:57+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:05:57+00:00",
-          "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "6c1b62b4b3d2c74c4873d378",
       "topic": "ai",
       "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center",
@@ -188,32 +136,6 @@
       ]
     },
     {
-      "id": "3feba7f904fcad8d1cb3f5d5",
-      "topic": "ai",
-      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T11:09:45+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T11:09:45+00:00",
-          "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "4510224f49cd30f76abda412",
       "topic": "pc",
       "title": "Future Visions - Microsoft - Microsoft",
@@ -262,32 +184,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T10:07:34+00:00",
           "title": "NVIDIA GeForce - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "3cde8a715aa8fca843fc82df",
-      "topic": "ai",
-      "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-07T11:53:45+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T11:53:45+00:00",
-          "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -444,32 +340,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T08:00:00+00:00",
           "title": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "4e802967155778cd4568dc37",
-      "topic": "pc",
-      "title": "621.47 release notes - Nvidia Download - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "621.47 release notes - Nvidia Download NVIDIA",
-      "published_utc": "2026-12-07T14:01:06+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T14:01:06+00:00",
-          "title": "621.47 release notes - Nvidia Download - NVIDIA"
         }
       ]
     },
@@ -7968,32 +7838,6 @@
       ]
     },
     {
-      "id": "6c7be346f6178ce167bccb43",
-      "topic": "pc",
-      "title": "621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVBRMGQ1ak5XeU4zZE5HamJ1M000MXNiYTFXTGhaNXFqM3k1RGR1OE5LUUk1VENtRmttWVRDek82YVBQWENQM003U3hwQVJERDMxREVvVXdhQ05GZVh0SXRFbk5IdFBVcjgxa2V5N1dfNGQzay15SUUwZW1JX1d0dnFIcGVWZnIxNFJlVg?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download NVIDIA",
-      "published_utc": "2026-12-07T14:13:09+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVBRMGQ1ak5XeU4zZE5HamJ1M000MXNiYTFXTGhaNXFqM3k1RGR1OE5LUUk1VENtRmttWVRDek82YVBQWENQM003U3hwQVJERDMxREVvVXdhQ05GZVh0SXRFbk5IdFBVcjgxa2V5N1dfNGQzay15SUUwZW1JX1d0dnFIcGVWZnIxNFJlVg?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T14:13:09+00:00",
-          "title": "621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "d0ddc3c25b6e9c3004e65b0c",
       "topic": "pc",
       "title": "BF6 - EA Javelin Anticheat Error 115 on GeForce NOW - NVIDIA",
@@ -8614,32 +8458,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T14:29:46+00:00",
           "title": "Meta launches Muse AI agent in EU - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "93153d64477a49251b021f48",
-      "topic": "ai",
-      "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented Reuters",
-      "published_utc": "2026-12-07T12:38:00+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T12:38:00+00:00",
-          "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented - Reuters"
         }
       ]
     },
@@ -13580,6 +13398,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T06:21:41+00:00",
           "title": "GLM-5.4 vs Nova 2.0 Omni - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "c168117335b998f8634fd765",
+      "topic": "pc",
+      "title": "Operations Manager - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXJWUVFpbVFqU3dEUHVsN1AzRm9xeHpoSnZzRnNNU3R0MWliUm1iSTQ5a2JiSGwyMnhxeDk3VlJPTjFDNUJRcF9YMTF2TGVmdUEyZDc0bzQ2T0g3bkZGRkZRZmZhemljS2Z5TnR6ak5SN3daY0pLQ2VfU1RSckRjMTkzTDlkZnJqSjdTTVFOSmF6V1h5dGppcnZSbmV2LTJwUXpB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Operations Manager NVIDIA",
+      "published_utc": "2026-12-07T01:17:48+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXJWUVFpbVFqU3dEUHVsN1AzRm9xeHpoSnZzRnNNU3R0MWliUm1iSTQ5a2JiSGwyMnhxeDk3VlJPTjFDNUJRcF9YMTF2TGVmdUEyZDc0bzQ2T0g3bkZGRkZRZmZhemljS2Z5TnR6ak5SN3daY0pLQ2VfU1RSckRjMTkzTDlkZnJqSjdTTVFOSmF6V1h5dGppcnZSbmV2LTJwUXpB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T01:17:48+00:00",
+          "title": "Operations Manager - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "b6f81ad4f686be23b29bcfd2",
+      "topic": "pc",
+      "title": "nemo_automodel.components.models.inkling2.triton_attention - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEozTERJZnJ1LXV6cFY1elVIVWJWUWRMQS1ERUx1bTgyTXg0N09COUV0QjRBb0VjRjB5RVlkY1Fra2QxS0pJNVZROGUta3VQMEtEYURFbnFnWTBrMDN1NjZ1ekRLQWVkc1AxWC1FOF8wSlBjVlh3T1hXQjVFckJvdE4ySmRDMlNBbVFaQ1lyT3JDS2VsTmxlQnFHdTYtRjVnbFVTWWNUeUxsOEI0TEpmR1J3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "nemo_automodel.components.models.inkling2.triton_attention NVIDIA Docs",
+      "published_utc": "2026-12-07T04:20:52+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEozTERJZnJ1LXV6cFY1elVIVWJWUWRMQS1ERUx1bTgyTXg0N09COUV0QjRBb0VjRjB5RVlkY1Fra2QxS0pJNVZROGUta3VQMEtEYURFbnFnWTBrMDN1NjZ1ekRLQWVkc1AxWC1FOF8wSlBjVlh3T1hXQjVFckJvdE4ySmRDMlNBbVFaQ1lyT3JDS2VsTmxlQnFHdTYtRjVnbFVTWWNUeUxsOEI0TEpmR1J3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T04:20:52+00:00",
+          "title": "nemo_automodel.components.models.inkling2.triton_attention - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "b075881037924799749320bc",
+      "topic": "pc",
+      "title": "2200 Series IPU Adapters (up to 400GbE) Product Specifications - Intel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMHg3N3NqbjZQQjBOX2pKcm16V0F6YmYxSUpNY0VSc3RnaFQzcm9KWmNMQ09IdnA3SGhMTXJGbllYdUhicGY2Q3lEYk9IbDlXc0RJbHRsRktLT296QVdheFllT3Z2a3p6QlVheVRSaVdKenAyc2tKeXBqeUVCRFRKWm1nVWZ1cGpGakhNQk9ad0Nrc0xBcF9RYjVXQk94RV9aQ2xSbDNoamlBbGlyZUE?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "2200 Series IPU Adapters (up to 400GbE) Product Specifications Intel",
+      "published_utc": "2026-12-07T10:27:53+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMHg3N3NqbjZQQjBOX2pKcm16V0F6YmYxSUpNY0VSc3RnaFQzcm9KWmNMQ09IdnA3SGhMTXJGbllYdUhicGY2Q3lEYk9IbDlXc0RJbHRsRktLT296QVdheFllT3Z2a3p6QlVheVRSaVdKenAyc2tKeXBqeUVCRFRKWm1nVWZ1cGpGakhNQk9ad0Nrc0xBcF9RYjVXQk94RV9aQ2xSbDNoamlBbGlyZUE?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:27:53+00:00",
+          "title": "2200 Series IPU Adapters (up to 400GbE) Product Specifications - Intel"
+        }
+      ]
+    },
+    {
+      "id": "007b8500e61e9f05c12cebbd",
+      "topic": "ai",
+      "title": "Qwen4 35B A3B vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWZHQVl2bGZNUU9iQTFzQzlIUjd6TjBORGhqbUNMRkw1YklCRUJIUTBSVGFyaHN2Tjc5TnF4WTZoYmIzQ09temZwbFZZSDRURkNpY0hlcThDVFkxbExKZ3JENWdiSDMxRnRGRDV0M3dQekdhV1c4OGFyQ0hra2pMWWE1SUZXT0Uw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 35B A3B vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison Artificial Analysis",
+      "published_utc": "2026-12-07T06:38:17+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWZHQVl2bGZNUU9iQTFzQzlIUjd6TjBORGhqbUNMRkw1YklCRUJIUTBSVGFyaHN2Tjc5TnF4WTZoYmIzQ09temZwbFZZSDRURkNpY0hlcThDVFkxbExKZ3JENWdiSDMxRnRGRDV0M3dQekdhV1c4OGFyQ0hra2pMWWE1SUZXT0Uw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T06:38:17+00:00",
+          "title": "Qwen4 35B A3B vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
         }
       ]
     }

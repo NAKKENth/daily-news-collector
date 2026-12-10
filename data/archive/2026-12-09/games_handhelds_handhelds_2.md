@@ -1,7 +1,5 @@
-# handhelds / 2026-12-09 / 候補 51–67
+# handhelds / 2026-12-09 / 候補 51–65
 
-- [Save 25% on Machine Party on Steam - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hWE1id0JMMWF4SjM0M19Tb0JvVzFiQ05yQk5wQWtrekpUaHVFVzZxTHMxd085aHc1LXlZazBTUVpzN0phYWVLbmRfVmFkRlNZY2tkeVhIdjJfbzVtS2JiSnRZSkFQbmpG?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T20:45:18+00:00 UTC｜discovery_index
-- [Save 30% on REPLACED on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XMGFVM2VyY0tSSXF3RzdVcEthdGtaY3BWeDVNU1Y2YVlOOXRSUWN3RFUzZ0dVLVVxRXMyT0tBSzhwZXdxNy1RRHpsdm1BYlFTLXotVkZ3cG9yM3BVNDdmZEJn?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T19:55:28+00:00 UTC｜discovery_index
 - [Save 34% on SpaceCraft on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xY1JHdFFDeHlza01Tb1hTWHlmZWdUdXMyakpia0NLNmdmSm1zSS1lbl9vSUY1OTQxY0RWZ0NvblpUSWNtLUs3R0dXbGEyZWJVY1JWMnJnSnhCVndxbWFGRzdiVUc?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T08:41:01+00:00 UTC｜discovery_index
 - [Save 50% on Surviving Mars: Relaunched on Steam - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE1uNGZuY21jcTdweTZock9yTnk1WkhGUXdjT2EwY1FkeVRIaGVhR2Z2M1J4TGpkcE41cjRHUEhmQXZSOUNXRm43WWhObFFnb0RjZmNic2lCWDBxMWVhMDdvYTl4VkdCYVFiU1hteW52QVdJOW9HX1ZqUg?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T18:28:33+00:00 UTC｜discovery_index
 - [Save 60% on EA SPORTS FC™ 27 on Steam - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RaUVXNUlhU0NSYzdwdFhldkFnWng4SFEyYUN1c19MU3dLRjJucWlUOTFJTW4tVVpoSTZGazNmMlJaU04yUHV1MGVmNktLYU9rdzVCcFhXa0cxcTZYN25HeVhyYlQ2MlNPYzI0?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T16:58:21+00:00 UTC｜discovery_index

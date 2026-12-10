@@ -1,0 +1,4 @@
+# bluetooth_dac / 2026-12-10 / 候補 1–2
+
+- [Portable Bluetooth DAC and Headphone Amplifier BTR25 is Now Available! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXJFZ3lOcFhreE0yZU5LNGRhUndqdEpwR0pkTGNQVHUtSk1TZ0pTbzE4Q1J0Wk1HUHBic21FRUd1VklzR3dNTjhRYUwySXhDRUEwT1pZb05mM3JiaGN3UVdRZzdzVlk0aEJGQzZfX0pYZGtQaGpqZDlTWnpqdTBVLWVVYXdGX25GNW9LZW9iWmF3aHdfN3JreGNXeGpUZThESC12SnEtLUkwN3VDbmNUaVVxbmtyd0lXdXB1dm9Pbw?oc=5) — Head-Fi｜優先｜2026-12-10T01:28:19+00:00 UTC｜discovery_index
+- [FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdU5ZQ2lDVzdDeUEzV3UxVkFyMFdyaVFiUnpZYkpjZ21PRFNxSTdWOWRIZTQyWWFfaG13Z3R0VTlzbzViTnFsMTZjOHB6a0ZfTWg5TGVHWlU0OUxBTmlEUnFjaDJZVFhLQTljcTFMVmJHMGNILTJ0bVR6QVVQQU56b29GbGJfaTNuaHlKeG1DU3hpbXRMYWZEYUxLVVNmWFk?oc=5) — Head-Fi｜要確認｜2026-12-10T04:26:13+00:00 UTC｜discovery_index
