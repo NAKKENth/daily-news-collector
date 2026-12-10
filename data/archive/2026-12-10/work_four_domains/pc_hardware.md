@@ -1,28 +1,28 @@
 # pc_hardware | 2026-12-10 JST | 対象日と日時不明
-生成 2026-12-10T19:50:56+00:00 / 候補 211件
+生成 2026-12-10T21:43:28+00:00 / 候補 213件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-amd:deferred, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:empty, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-intel:deferred, pc_ai-jedec:empty, pc_ai-micron:deferred, pc_ai-microsoft-windows:deferred, pc_ai-nvidia:deferred, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-samsung-semiconductor:deferred, pc_ai-sk-hynix:deferred, pc_ai-techpowerup:ok cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:deferred, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:deferred, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-microsoft-windows:failed, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:deferred, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:deferred, pc_ai-sk-hynix:deferred, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred, pc_ai-wccftech:skipped
 
 ## priority (40)
 ### processors
 C0184 AMD Radeon AI PRO R9700 提升 ComfyUI 生成式 AI 效能高達 84% | BenchLife | 12/10 21:12 feed_published | https://benchlife.info/amd-radeon-ai-pro-r9700-comfyui
 C0107 ASRock Z790 Boards Get BIOS Support for "Upcoming Processors" | TechPowerUp | 12/10 10:46 feed_published | https://www.techpowerup.com/355668/asrock-z790-boards-get-bios-support-for-upcoming-processors
 C0097 Day-0 Qwen4-35B-A3B on AMD Ryzen™ AI Max Processor: 109 TPS, ready to run today | AMD | 12/10 01:50 discovery_index | 見出し検索・詳細JSON参照
-C0055 DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks | Wccftech | 12/10 03:00 feed_published | https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks
+C0055 DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks | Wccftech | 12/10 03:00 article_metadata | https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks
 C0192 GeForce RTX 3070 Ti、再販か | NichePCGamer | 12/10 12:14 feed_published | https://www.nichepcgamer.com/archives/post-134754.html
 C0186 GeForce RTX GPU 皆支援，NVIDIA Reflex 2 搭配 Frame Warp 技術正式登場 | BenchLife | 12/10 19:00 article_metadata | https://benchlife.info/the-finals-now-support-nvidia-reflex-2
 C0202 NVIDIA And Its Board Partners Reportedly Restart GeForce RTX 3070 Ti Production For China, Joining The RTX 3060 In The Ampere Comeback | Wccftech | 12/10 20:11 feed_published | https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback
-C0138 Nvidia Reflex 2: Überraschender Release für alle GeForce-RTX-Grafikkarten | ComputerBase | 12/10 19:00 feed_published | https://www.computerbase.de/news/grafikkarten/nvidia-reflex-2-ueberraschender-release-fuer-alle-geforce-rtx-grafikkarten.100757
+C0138 Nvidia Reflex 2: Überraschender Release für alle GeForce-RTX-Grafikkarten | ComputerBase | 12/10 19:00 article_metadata | https://www.computerbase.de/news/grafikkarten/nvidia-reflex-2-ueberraschender-release-fuer-alle-geforce-rtx-grafikkarten.100757
 C0182 NVIDIA 計畫讓特定 AIC 合作夥伴推出 Ampere GPU 架構的 GeForce RTX 3070 Ti 顯示卡 | BenchLife | 12/10 22:44 feed_published | https://benchlife.info/nvidia-plan-geforce-rtx-3070-ti-8gb-gddr6x-with-ga102-gpu
-C0207 “Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down | Wccftech | 12/10 18:52 feed_published | https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon
+C0207 “Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down | Wccftech | 12/10 18:52 article_metadata | https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon
 ### memory_storage
 C0117 Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices | Tom’s Hardware | 12/10 07:30 feed_published | https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out
 C0024 NAND Flash Pricing Starts to Collapse, Down by Up to 20% for 512 Gb TLC Wafers | TechPowerUp | 12/10 02:58 feed_published | https://www.techpowerup.com/355630/nand-flash-pricing-starts-to-collapse-down-by-up-to-20-for-512-gb-tlc-wafers
 C0122 NAND-Flash: Spotmarktpreis für TLC-Mittelklasse-Chips sinkt um 20 Prozent | ComputerBase | 12/10 15:49 feed_published | https://www.computerbase.de/news/storage/nand-flash-spotmarktpreis-fuer-tlc-mittelklasse-chips-sinkt-um-20-prozent.100754
 C0050 Penguin SMART CXL-8F2W-D4 Puts Up to 1TB of Reused DDR4 on an Eight-DIMM CXL 2.0 Card | StorageReview | 12/10 01:03 feed_published | https://www.storagereview.com/news/penguin-smart-cxl-8f2w-d4-ddr4-cxl-add-in-card
-C0046 Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para gravar vídeo 4K | VideoCardz | 12/10 00:02 feed_published | https://tugatech.com.pt/t95816-samsung-p7-wanderer-o-ssd-magnetico-que-se-fixa-no-telemovel-para-gravar-video-4k
+C0046 Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para gravar vídeo 4K | TugaTech | VideoCardz | 12/10 00:02 feed_published | https://tugatech.com.pt/t95816-samsung-p7-wanderer-o-ssd-magnetico-que-se-fixa-no-telemovel-para-gravar-video-4k
 ### semiconductors
 C0031 (PR) Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028 | TechPowerUp | 12/10 00:49 feed_published | https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028
 C0168 [News] Yuanjie Semiconductor Announces Fourth Capacity Expansion This Year with RMB 1.2 Billion Laser Chip Investment | TrendForce | 12/10 10:11 discovery_index | 見出し検索・詳細JSON参照
@@ -31,11 +31,11 @@ C0167 Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 as Advanced-Node Sh
 C0115 HWiNFO Readies NVIDIA Rubin Support Long Before Any RTX 60-Series Confirmation | TechPowerUp | 12/10 07:26 feed_published | https://www.techpowerup.com/355655/hwinfo-readies-nvidia-rubin-support-long-before-any-rtx-60-series-confirmation
 ### windows
 C0083 Windows 11 December Update Brings The New Search and Run Dialog to More PCs | TechPowerUp | 12/10 05:13 feed_published | https://www.techpowerup.com/355610/windows-11-december-update-brings-the-new-search-and-run-dialog-to-more-pcs
-C0058 Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products | Wccftech | 12/10 00:16 feed_published | https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products
+C0058 Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products | Wccftech | 12/10 00:16 article_metadata | https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products
 ### displays
 C0032 (PR) ASRock Expands Its Phantom Gaming Monitor Lineup with 34-Inch Ultrawide Dual Mode and 27-Inch QHD 240Hz Models | TechPowerUp | 12/10 00:42 feed_published | https://www.techpowerup.com/355622/asrock-expands-its-phantom-gaming-monitor-lineup-with-34-inch-ultrawide-dual-mode-and-27-inch-qhd-240hz-models
 C0146 MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター | PC Watch | 12/10 18:31 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163635.html
-C0209 Socket 0.11.0 is Here with OLED Modes, Neo Geo Support and More | Retro Handhelds | 12/10 01:20 article_metadata | https://retrohandhelds.gg/socket-0-11-0-is-here-with-oled-modes-neo-geo-support-and-more
+C0211 Socket 0.11.0 is Here with OLED Modes, Neo Geo Support and More | Retro Handhelds | 12/10 01:20 article_metadata | https://retrohandhelds.gg/socket-0-11-0-is-here-with-oled-modes-neo-geo-support-and-more
 ### pc_technology
 C0144 (PR) ASUS Officially Announces UGen Intel Arc Pro B65 Super 32GB | TechPowerUp | 12/10 17:26 feed_published | https://www.techpowerup.com/355672/asus-officially-announces-ugen-intel-arc-pro-b65-super-32gb
 C0082 (PR) Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to More Windows PC Accessories | TechPowerUp | 12/10 05:30 feed_published | https://www.techpowerup.com/355645/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories
@@ -46,10 +46,10 @@ C0177 GRAPHTのレバーレスアケコン「 Command Trigger for PC」に『ス
 C0020 Intel 3 Node Remains a Bottleneck as Company Continues Converting 18A Capacity | TechPowerUp | 12/10 04:05 feed_published | https://www.techpowerup.com/355637/intel-3-node-remains-a-bottleneck-as-company-continues-converting-18a-capacity
 C0089 Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027 | TechPowerUp | 12/10 07:04 feed_published | https://www.techpowerup.com/355654/microsoft-wants-windows-pcs-to-run-games-faster-without-hardware-upgrades-in-2027
 C0154 Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch | Tom’s Hardware | 12/10 19:00 feed_published | https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories
-C0194 Nvidia has reduced CEO Jensen Huang’s salary to $1 | TechCrunch | 12/10 06:48 feed_published | https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1
-C0193 Nvidia just issued a slew of new warnings about problems with its business | TechCrunch | 12/10 09:38 feed_published | https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business
+C0194 Nvidia has reduced CEO Jensen Huang’s salary to $1 | TechCrunch | 12/10 06:48 article_metadata | https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1
+C0193 Nvidia just issued a slew of new warnings about problems with its business | TechCrunch | 12/10 09:38 article_metadata | https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business
 C0143 NVIDIA Launches Reflex 2 with Frame Warp for up to 74% Lower Latency | TechPowerUp | 12/10 19:00 feed_published | https://www.techpowerup.com/355646/nvidia-launches-reflex-2-with-frame-warp-for-up-to-74-lower-latency
-C0206 NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn’t Work With DLSS Frame Generation Yet | Wccftech | 12/10 19:00 feed_published | https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation
+C0206 NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn’t Work With DLSS Frame Generation Yet | Wccftech | 12/10 19:00 article_metadata | https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation
 C0153 Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals | Tom’s Hardware | 12/10 19:41 feed_published | https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement
 C0130 Windows 11の検索がまた新しくなった。ただし日本語環境は当面古いまま | PC Watch | 12/10 11:01 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163471.html
 C0054 Xbox now lets you create custom Dynamic Backgrounds with a Windows app | The Verge | 12/10 02:48 feed_published | https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows
@@ -77,7 +77,7 @@ C0030 Microsoft Admits Windows 11 Hardware Demands Are Costing Consumers More | 
 C0137 Windows 11: 8-GB-Optimierungen sollen auch Gaming-PCs beschleunigen | ComputerBase | 12/10 19:33 feed_published | https://www.computerbase.de/news/betriebssysteme/linux-konkurrenz-wie-microsoft-windows-11-fuer-spieler-umbaut.100755
 C0157 Windows 11: atualização de dezembro corta chamadas em mãos-livres por Bluetooth | VideoCardz | 12/10 19:32 feed_published | https://tugatech.com.pt/t95847-windows-11-atualizacao-de-dezembro-corta-chamadas-em-maos-livres-por-bluetooth
 ### displays
-C0211 オーディオテクニカのモニターヘッドフォンが3,300円引き | PC Watch | 12/10 10:14 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2163450.html
+C0213 オーディオテクニカのモニターヘッドフォンが3,300円引き | PC Watch | 12/10 10:14 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2163450.html
 ### pc_peripherals
 C0132 Keychron Launches G5 HE 8K: 43 g Carbon Fiber Mouse with Adjustable Actuation | TechPowerUp | 12/10 13:32 feed_published | https://www.techpowerup.com/355662/keychron-launches-g5-he-8k-43-g-carbon-fiber-mouse-with-adjustable-actuation
 C0173 世界1,111枚限定のガラスマウスパッド「1337GEAR SHION」が入荷 | AKIBA PC Hotline | 12/10 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163399.html
@@ -183,12 +183,12 @@ C0185 硬體、遊戲整合創作，2026 GAMFORCE 電競嘉年華熱鬧開幕 | 
 C0129 荒木美鈴さんも驚く小ささ！卓上GALLERIAはRTX 5070 Ti搭載でゲームも配信も快適 [Sponsored] | PC Watch | 12/10 12:00 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2158634.html
 C0126 読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」 | PC Watch | 12/10 14:49 feed_published | https://pc.watch.impress.co.jp/docs/news/2163601.html
 
-## discovery (47)
+## discovery (49)
 ### processors
 C0170 [News] Hygon Reportedly Readies DCU-4G GPU, Supernodes for December; Performance Said to Match Global Flagships | TrendForce | 12/10 09:41 discovery_index | 見出し検索・詳細JSON参照
 C0096 Sr. Fellow -GPU Performance Architecture and Modeling in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/10 04:21 discovery_index | 見出し検索・詳細JSON参照
 ### memory_storage
-C0210 Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet | Android Authority | 12/10 04:26 discovery_index | 見出し検索・詳細JSON参照
+C0212 Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet | Android Authority | 12/10 04:26 discovery_index | 見出し検索・詳細JSON参照
 ### semiconductors
 C0171 TSMC's November revenue jumps 63.5% y/y on AI demand | Reuters | 12/10 14:57 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
@@ -235,7 +235,9 @@ C0102 The Business Case for Local AI: Six Benefits to Consider | AMD | 12/10 02:
 C0077 Unable to auto power-on IGX Thor developer kit mini | NVIDIA Developer Forums | 12/10 00:27 discovery_index | 見出し検索・詳細JSON参照
 C0011 US stocks end flat, yields fall after Fed hikes; Nvidia up after hours | Reuters | 12/10 07:43 discovery_index | 見出し検索・詳細JSON参照
 C0068 Versity S3 Gateway 1.12 on Ubuntu 24.04 LTS | Microsoft Marketplace | 12/10 01:21 discovery_index | 見出し検索・詳細JSON参照
+C0210 Why memory capacity is the real performance bottleneck in agentic AI workstations | Micron | 12/10 06:21 discovery_index | 見出し検索・詳細JSON参照
 C0100 Winning Together: Building on Our 2026 Momentum | AMD | 12/10 02:42 discovery_index | 見出し検索・詳細JSON参照
+C0209 Workforce | Micron | 12/10 03:36 discovery_index | 見出し検索・詳細JSON参照
 C0062 Zenit Managed Security for Microsoft Defender and Microsoft 365 | Microsoft Marketplace | 12/10 01:21 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (5)

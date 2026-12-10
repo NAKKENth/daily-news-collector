@@ -1,6 +1,11 @@
-# pc_ai | 2026-12-10 JST | 2026-12-10T19:50:56+00:00 | 候補のみ
-## direct (206)
+# pc_ai | 2026-12-10 JST | 2026-12-10T21:43:28+00:00 | 候補のみ
+## direct (209)
 ### smartphones
+C0295 Global vivo X500 Ultra bags one more certification | GSMArena | 12/10 22:31 feed_published | https://www.gsmarena.com/global_vivo_x500_ultra_eec_certification-news-75851.php
+C0444 Google、量子コンピュータ初の商用契約をMITと締結 2028年に稼働へ | ITmedia Mobile | 12/10 09:02 feed_published | https://www.itmedia.co.jp/news/article/2612/10/2000003890
+C0426 GrapheneOS、Pixel 11 シリーズ全 4 モデル向けに実験的ビルドを公開。安定版の時期は未定 | HelenTech | 12/10 12:43 feed_published | https://helentech.jp/news-grapheneos-releases-pixel-11-experimental-builds-94658
+C0068 GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming | GSMArena | 12/10 02:49 feed_published | https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php
+C0424 Here are five Messages features I’ve been loving lately on iPhone | 9to5Mac AirPods | 12/10 09:55 feed_published | https://9to5mac.com/2026/12/09/best-messages-features-iphone
 C0069 Here's your first look at the upcoming Infinix Note 70 Pro | GSMArena | 12/10 01:31 feed_published | https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php
 C0296 Huawei Pura X Max review | GSMArena | 12/10 21:43 feed_published | https://www.gsmarena.com/huawei_pura_x_max-review-3016.php
 C0067 iPhone Air 3 might not exist | GSMArena | 12/10 04:11 feed_published | https://www.gsmarena.com/iphone_air_3_might_not_exist-news-75833.php
@@ -11,6 +16,7 @@ C0332 NHK ONE、スマホ／テレビアプリに「チャプター機能」追�
 C0236 Nothing Phone (3) gets AirDrop support through Quick Share | GSMArena | 12/10 09:02 feed_published | https://www.gsmarena.com/nothing_phone_3_gets_airdrop_support_through_quick_share-news-75840.php
 C0443 NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効 | ITmedia Mobile | 12/10 09:37 feed_published | https://www.itmedia.co.jp/news/article/2612/10/2000003891
 C0299 Oppo Pocket key specs revealed | GSMArena | 12/10 20:02 feed_published | https://www.gsmarena.com/oppo_pocket_key_specs_revealed_-news-75848.php
+C0288 Pura X Max: Huawei bringt Wide-Foldable nach dem iPhone Duo international | ComputerBase | 12/10 22:33 article_metadata | https://www.computerbase.de/news/smartphones/pura-x-max-huawei-bringt-wide-foldable-nach-dem-iphone-duo-international.100648
 C0263 Redmi Pad 3 renders leak showing a familiar design and new colors | GSMArena | 12/10 14:05 feed_published | https://www.gsmarena.com/redmi_pad_3_renders_leak_showing_a_familiar_design_and_new_colors-news-75841.php
 C0062 Samsung P7 Wanderer: Dünne USB4-SSD klebt am Smartphone statt im Rucksack | ComputerBase | 12/10 02:25 feed_published | https://www.computerbase.de/news/storage/p7-wanderer-samsung-haftet-duenne-usb4-ssd-ans-creator-smartphone.100743
 C0194 Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers | GSMArena | 12/10 07:07 feed_published | https://www.gsmarena.com/spotify_brings_unlimited_audiobook_listening_to_its_audiobooks_subscribers-news-75838.php
@@ -29,7 +35,7 @@ C0432 経産省「高市政権はフィジカルAIを一丁目一番地に」 �
 C0448 自社にPFASは潜んでいる？ 製品、工程、設備、非製品領域、4つの要チェック領域 | ITmedia Mobile | 12/10 07:00 feed_published | https://monoist.itmedia.co.jp/mn/articles/2612/10/news014.html
 C0434 誕生30周年のHHKB、生みの親と初代開発陣が今だから明かす秘話 33万円記念モデルの裏側と次世代へのバトン継承 | ITmedia Mobile | 12/10 14:00 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/10/news030.html
 
-## discovery (97)
+## discovery (99)
 ### pc
 C0333 [News] Broadcom Lifts FY2027 AI Revenue Outlook to $125B, Eyes 5+ XPUs for Four Customers in FY2028 | TrendForce | 12/10 13:14 discovery_index | 見出し検索
 C0339 [News] Hygon Reportedly Readies DCU-4G GPU, Supernodes for December; Performance Said to Match Global Flagships | TrendForce | 12/10 09:41 discovery_index | 見出し検索
@@ -77,7 +83,9 @@ C0003 TSMC Online | TSMC | 12/10 02:26 discovery_index | 見出し検索
 C0177 Unable to auto power-on IGX Thor developer kit mini | NVIDIA Developer Forums | 12/10 00:27 discovery_index | 見出し検索
 C0058 US stocks end flat, yields fall after Fed hikes; Nvidia up after hours | Reuters | 12/10 07:43 discovery_index | 見出し検索
 C0168 Versity S3 Gateway 1.12 on Ubuntu 24.04 LTS | Microsoft Marketplace | 12/10 01:21 discovery_index | 見出し検索
+C0482 Why memory capacity is the real performance bottleneck in agentic AI workstations | Micron | 12/10 06:21 discovery_index | 見出し検索
 C0207 Winning Together: Building on Our 2026 Momentum | AMD | 12/10 02:42 discovery_index | 見出し検索
+C0481 Workforce | Micron | 12/10 03:36 discovery_index | 見出し検索
 C0162 Zenit Managed Security for Microsoft Defender and Microsoft 365 | Microsoft Marketplace | 12/10 01:21 discovery_index | 見出し検索
 ### ai
 C0159 A year at the Accra AI Community Centre and our first Applied AI Lab Demo Day | blog.google | 12/10 01:26 discovery_index | 見出し検索

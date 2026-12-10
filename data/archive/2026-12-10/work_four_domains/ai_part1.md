@@ -1,17 +1,15 @@
 # ai | 2026-12-10 JST | 対象日と日時不明
-生成 2026-12-10T19:50:56+00:00 / 候補 240件
+生成 2026-12-10T21:43:28+00:00 / 候補 244件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-amd:deferred, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:empty, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-intel:deferred, pc_ai-jedec:empty, pc_ai-micron:deferred, pc_ai-microsoft-windows:deferred, pc_ai-nvidia:deferred, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-samsung-semiconductor:deferred, pc_ai-sk-hynix:deferred, pc_ai-techpowerup:ok cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:deferred, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:deferred, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-microsoft-windows:failed, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:deferred, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:deferred, pc_ai-sk-hynix:deferred, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 failed https://chatgpt.com/pricing/
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
-ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
 
-## priority (149)
+## priority (151)
 ### services
 C0174 $107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI | Tom’s Hardware | 12/10 23:20 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training
 C0088 7 ways to take the stress out of wedding planning with Gemini | blog.google | 12/10 02:09 discovery_index | 見出し検索・詳細JSON参照
@@ -24,32 +22,33 @@ C0032 ChatGPT Business - Single Seat Configuration | OpenAI Help Center | OpenAI
 C0037 ChatGPT Business plugin credit promotions | OpenAI Help Center | OpenAI Help Center | 12/10 08:56 discovery_index | 見出し検索・詳細JSON参照
 C0003 ChatGPT for Academic Researchers | OpenAI Help Center | OpenAI Help Center | 12/10 13:37 discovery_index | 見出し検索・詳細JSON参照
 C0014 ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center | OpenAI Help Center | 12/10 10:39 discovery_index | 見出し検索・詳細JSON参照
-C0208 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0210 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0211 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0212 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0213 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0217 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0215 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0219 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0220 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0221 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0222 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0223 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0224 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0228 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0225 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0226 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0230 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0231 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0234 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0237 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0232 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0233 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0236 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0239 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0243 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0017 ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center | OpenAI Help Center | 12/10 15:57 discovery_index | 見出し検索・詳細JSON参照
 C0191 ChromeOS 158 に 3 回目のマイナーアップデート (158.0.8127.135) が展開。深刻度「High」の脆弱性を修正 | HelenTech | 12/10 12:02 feed_published | https://helentech.jp/news-chromeos-158-3rd-minor-update-94654
 C0121 Claim and migrate accounts on your domain | Claude Help Center | Claude Help Center | 12/10 03:13 discovery_index | 見出し検索・詳細JSON参照
 C0165 Claiming ChatGPT Business winback credits | OpenAI Help Center | 12/10 16:58 discovery_index | 見出し検索・詳細JSON参照
 C0022 Claude Enterprise consumption guide | Claude Help Center | Claude Help Center | 12/10 08:29 discovery_index | 見出し検索・詳細JSON参照
 C0136 Claude launches Explore for sharing and remixing artifacts | TestingCatalog | 12/10 18:29 feed_published | https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts
-C0209 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0216 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0227 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0211 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0218 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0229 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0240 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0231 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0242 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0057 Claude’s new explore page will let you find artifacts created by your colleagues | TechCrunch | 12/10 04:00 article_metadata | https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues
 C0108 Create a Claude profile and choose a username | Claude Help Center | 12/10 06:06 discovery_index | 見出し検索・詳細JSON参照
 C0016 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/10 15:06 discovery_index | 見出し検索・詳細JSON参照
@@ -132,13 +131,13 @@ C0120 What is Claude Tag? | Claude Help Center | Claude Help Center | 12/10 07:2
 C0105 What is the Ultra plan? | Claude Help Center | Claude Help Center | 12/10 03:50 discovery_index | 見出し検索・詳細JSON参照
 C0071 Why A 25% Performance Jump From A0 to B0 Has A Chip Veteran Doubting OpenAI’s Jalapeño Spin | Wccftech | 12/10 01:22 feed_published | https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin
 C0036 Writing context hints for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/10 19:27 discovery_index | 見出し検索・詳細JSON参照
-C0195 マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開 | ITmedia Mobile | 12/10 09:47 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892
+C0195 マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開（1/2 ページ） | ITmedia Mobile | 12/10 09:47 article_metadata | https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892
 ### models
 C0207 Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns | Wccftech | 12/10 21:26 feed_published | https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns
-C0214 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0225 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0232 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0235 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0216 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0227 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0234 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0237 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0134 OpenAI preps GPT-6.3 Astra with persistent reasoning option | TestingCatalog | 12/10 18:36 feed_published | https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option
 C0170 Set a default model for your organization | Claude Help Center | Claude Help Center | 12/10 07:52 discovery_index | 見出し検索・詳細JSON参照
 C0042 Why Claude switched models in your conversation with Fable models | Claude Help Center | Claude Help Center | 12/10 05:40 discovery_index | 見出し検索・詳細JSON参照
@@ -154,21 +153,23 @@ C0167 Your first day in Claude Code | Claude Help Center | Claude Help Center | 
 ### plans_limits
 C0008 API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center | OpenAI Help Center | 12/10 14:31 discovery_index | 見出し検索・詳細JSON参照
 C0045 Billing and payments for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/10 14:37 discovery_index | 見出し検索・詳細JSON参照
-C0212 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0222 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0233 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0236 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0239 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0214 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0224 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0235 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0238 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0241 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0244 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0004 ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center | OpenAI Help Center | 12/10 13:09 discovery_index | 見出し検索・詳細JSON参照
-C0215 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0226 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0238 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0218 Gemini Apps limits & feature availability：ページ変更を観測（要差分確認） | Google AI | 日時不明 observed_change | https://support.google.com/gemini/answer/16275805?hl=en
+C0217 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0228 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0240 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0220 Gemini Apps limits & feature availability：ページ変更を観測（要差分確認） | Google AI | 日時不明 observed_change | https://support.google.com/gemini/answer/16275805?hl=en
 C0021 Paid weekly Work and Codex rate limit resets | OpenAI Help Center | OpenAI Help Center | 12/10 13:32 discovery_index | 見出し検索・詳細JSON参照
 
-## direct (46)
+## direct (48)
 ### services
 C0181 9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3 | 9to5Mac | 12/10 06:49 feed_published | https://9to5mac.com/2026/12/09/daily-december-9-2026
+C0208 Additional privacy information for Australian users | OpenAI | 12/10 21:00 feed_published | https://openai.com/policies/au-privacy-information
 C0203 AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z | TechCrunch | 12/10 07:19 feed_published | https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z
 C0056 AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months | TechCrunch | 12/10 04:11 feed_published | https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months
 C0133 AlphaFold Kinome: Mapping the internal wiring of the cell | Google DeepMind | 12/10 22:59 feed_published | https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell
@@ -196,6 +197,7 @@ C0204 Oura faces U.S. patent setback in smart ring battle with Ultrahuman | Tech
 C0199 Palantir alums hit $1.35B valuation betting on what AI coding tools miss | TechCrunch | 12/10 22:00 feed_published | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss
 C0137 Perplexity launches multiplayer Teammates for Projects | TestingCatalog | 12/10 18:23 feed_published | https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects
 C0066 Polymarket says gambling on anything is a First Amendment right | The Verge | 12/10 03:17 feed_published | https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit
+C0209 Reconstructing molecular structures with AI | OpenAI | 12/10 17:00 feed_published | https://openai.com/index/reconstructing-molecular-structures-with-ai
 C0180 Report: App Store could see nearly 3 million new apps in 2027 | 9to5Mac | 12/10 06:52 feed_published | https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027
 C0206 Senator Hawley introduces a data center moratorium bill, the first from a Republican | TechCrunch | 12/10 05:53 feed_published | https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican
 C0061 Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals | TechCrunch | 12/10 01:33 feed_published | https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals
@@ -245,9 +247,3 @@ C0095 Reuters | Breaking International News & Views | Reuters | 12/10 06:49 disc
 C0124 Review your organization's security posture with the security center | Claude Help Center | 12/10 01:47 discovery_index | 見出し検索・詳細JSON参照
 C0075 Rivian starts limited rollout of Point to Point assisted-driving tech | Reuters | 12/10 14:50 discovery_index | 見出し検索・詳細JSON参照
 C0145 Sequoia-backed AI life-sciences startup Valkai raises $250 million | Reuters | 12/10 04:06 discovery_index | 見出し検索・詳細JSON参照
-C0162 Solar Mini 4.5 vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/10 06:38 discovery_index | 見出し検索・詳細JSON参照
-C0148 SpaceX says Arizona county approves supercomputer campus | Reuters | 12/10 16:58 discovery_index | 見出し検索・詳細JSON参照
-C0109 Switch to a different Identity Provider (IdP) | Claude Help Center | 12/10 03:14 discovery_index | 見出し検索・詳細JSON参照
-C0131 These organizations are applying AI to climate and nature solutions | blog.google | 12/10 11:13 discovery_index | 見出し検索・詳細JSON参照
-C0074 Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports | Reuters | 12/10 03:17 discovery_index | 見出し検索・詳細JSON参照
-C0144 Trump meets with AI advisers, corporate executives about AI-powered hacks | Reuters | 12/10 07:32 discovery_index | 見出し検索・詳細JSON参照

@@ -1,7 +1,10 @@
-# pc_hardware | 2026-12-10 JST | 2026-12-10T19:50:56+00:00 | 候補のみ
-## discovery (47)
+# pc_hardware | 2026-12-10 JST | 2026-12-10T21:43:28+00:00 | 候補のみ
+## discovery (49)
+### processors
+C0170 [News] Hygon Reportedly Readies DCU-4G GPU, Supernodes for December; Performance Said to Match Global Flagships | TrendForce | 12/10 09:41 discovery_index | 見出し検索・詳細JSON参照
+C0096 Sr. Fellow -GPU Performance Architecture and Modeling in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/10 04:21 discovery_index | 見出し検索・詳細JSON参照
 ### memory_storage
-C0210 Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet | Android Authority | 12/10 04:26 discovery_index | 見出し検索・詳細JSON参照
+C0212 Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet | Android Authority | 12/10 04:26 discovery_index | 見出し検索・詳細JSON参照
 ### semiconductors
 C0171 TSMC's November revenue jumps 63.5% y/y on AI demand | Reuters | 12/10 14:57 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
@@ -48,7 +51,9 @@ C0102 The Business Case for Local AI: Six Benefits to Consider | AMD | 12/10 02:
 C0077 Unable to auto power-on IGX Thor developer kit mini | NVIDIA Developer Forums | 12/10 00:27 discovery_index | 見出し検索・詳細JSON参照
 C0011 US stocks end flat, yields fall after Fed hikes; Nvidia up after hours | Reuters | 12/10 07:43 discovery_index | 見出し検索・詳細JSON参照
 C0068 Versity S3 Gateway 1.12 on Ubuntu 24.04 LTS | Microsoft Marketplace | 12/10 01:21 discovery_index | 見出し検索・詳細JSON参照
+C0210 Why memory capacity is the real performance bottleneck in agentic AI workstations | Micron | 12/10 06:21 discovery_index | 見出し検索・詳細JSON参照
 C0100 Winning Together: Building on Our 2026 Momentum | AMD | 12/10 02:42 discovery_index | 見出し検索・詳細JSON参照
+C0209 Workforce | Micron | 12/10 03:36 discovery_index | 見出し検索・詳細JSON参照
 C0062 Zenit Managed Security for Microsoft Defender and Microsoft 365 | Microsoft Marketplace | 12/10 01:21 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (5)

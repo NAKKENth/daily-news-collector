@@ -111,8 +111,8 @@
     },
     {
       "id": "05eda13e84cd739ec18889a5",
-      "topic": "tws",
-      "title": "Anker soundcore Space 2 Pro Review",
+      "topic": "wired",
+      "title": "Anker soundcore Space 2 Pro Headphones Review",
       "url": "https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -122,8 +122,8 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
           "url": "https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro",
@@ -131,7 +131,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-09T18:45:15+00:00",
-          "title": "Anker soundcore Space 2 Pro Review"
+          "title": "Anker soundcore Space 2 Pro Headphones Review"
         },
         {
           "url": "https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro",
@@ -2365,6 +2365,32 @@
       "article_published_raw": "2026-12-10T18:28:27+09:00",
       "article_modified_raw": "2026-12-10T18:28:27+09:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "6f8049d8dfc0fd6582011816",
+      "topic": "wired",
+      "title": "『豊臣兄弟！』の仲野太賀が“ヒモ状態のバンドマン”！ 臼田あさ美と織りなす、共感必至のほろ苦いラブストーリー",
+      "url": "http://www.phileweb.com/review/column/202612/11/3265.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "映画アドバイザーとして活躍するミヤザキタケルが水先案内人となり、選りすぐりの一本をあなたにお届け。今回は2017年公開の『南瓜とマヨネーズ』をご紹介します！",
+      "published_utc": "2026-12-10T10:55:09+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/11/3265.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T10:55:09+00:00",
+          "title": "『豊臣兄弟！』の仲野太賀が“ヒモ状態のバンドマン”！ 臼田あさ美と織りなす、共感必至のほろ苦いラブストーリー"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2839,10 +2865,11 @@
     }
   ],
   "health": {
-    "partial": 15,
-    "ok": 10,
-    "deferred": 15,
-    "empty": 2,
+    "partial": 14,
+    "ok": 7,
+    "deferred": 16,
+    "empty": 1,
+    "skipped": 4,
     "manual": 2
   }
 }

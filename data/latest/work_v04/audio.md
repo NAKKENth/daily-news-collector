@@ -1,18 +1,19 @@
 # audio preflight v0.4 | 2026-12-10 JST
-生成: 2026-12-10T19:50:56+00:00
-候補 102行 / 見出しグループ 94 / 同一見出し整理 8行。候補のみ。
+生成: 2026-12-10T21:43:28+00:00
+候補 103行 / 見出しグループ 95 / 同一見出し整理 8行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (29)
+## priority (30)
 ### wired
 C0018 freqgraph.com: a free platform for headphone frequency response graphs | Audio Science Review (ASR) Forum | 12/10 03:23 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:0b4ba371a45c
 C0069 Closed-back headphones up to €200 (new/used) | Audio Science Review (ASR) Forum | 12/10 18:24 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:435a4a73a151
-C0094 THIEAUDIO Clairvoyance MKII | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/thieaudio-clairvoyance-mkii | 別候補はaudit参照 | 調査束 v03:6a0122bb5e2e
+C0095 THIEAUDIO Clairvoyance MKII | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/thieaudio-clairvoyance-mkii | 別候補はaudit参照 | 調査束 v03:6a0122bb5e2e
+C0005 Anker soundcore Space 2 Pro Headphones Review | RTINGS Headphones | 12/10 03:45 feed_published | https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro
 C0040 cheero、カラビナ付き充電ケースのイヤーカフ型イヤホン「Smart Neo Charm」 | PHILE WEB | 12/10 12:34 article_metadata | https://www.phileweb.com/news/d-av/202612/10/66580.html
-C0100 DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-6
+C0101 DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-6
 C0051 final、フラグシップイヤホン「A10000」に限定カラー「BLACK」。PVDコーティングで深みのある黒に | PHILE WEB | 12/10 19:10 article_metadata | https://www.phileweb.com/news/d-av/202612/10/66593.html
 C0003 Global personal audio device market falls in Q3 2026, but headphones surge | GSMArena | 12/10 00:26 feed_published | https://www.gsmarena.com/global_personal_audio_device_market_falls_in_q3_2026_yearoveryear_but_demand_for_headphones_surges-news-75835.php
 C0082 HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」 | PHILE WEB | 12/10 22:10 feed_published | http://www.phileweb.com/news/d-av/202612/11/66585.html
@@ -27,8 +28,8 @@ C0052 ブリスオーディオ、Grell Audio「OAE2」専用設計のヘッド�
 C0080 ペルソナシリーズ30周年を記念した有線イヤホンがGRAPHTから、専用チューニングを採用 | AKIBA PC Hotline | 12/10 11:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163404.html
 C0083 飯田ピアノ、伊「AUDMA」のヘッドホンアンプ取り扱い開始。スピーカーのような音像を再現する「ELISA」回路搭載 | PHILE WEB | 12/10 22:27 feed_published | http://www.phileweb.com/news/audio/202612/11/28516.html
 ### portable_dac
-C0087 SMSL PL500 R2R DAC & CD Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/smsl-pl500 | 調査束 v03:e68e34de943c
-C0099 09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes | Shanling | 日時不明 unknown | https://en.shanling.com/article/101514
+C0088 SMSL PL500 R2R DAC & CD Player | HiFiGo | 日時不明 unknown | https://hifigo.com/products/smsl-pl500 | 調査束 v03:e68e34de943c
+C0100 09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes | Shanling | 日時不明 unknown | https://en.shanling.com/article/101514
 C0068 DAC-> Actives + Sub (or) DAC -> Amp -> Passives + Sub | Audio Science Review (ASR) Forum | 12/10 07:04 discovery_index | 見出し検索
 ### tws
 C0055 3 open earbuds I’d buy instead of the Samsung Galaxy Buds On | SoundGuys | 12/10 19:00 feed_published | https://www.soundguys.com/samsung-galaxy-buds-on-alternatives-167319
@@ -37,25 +38,26 @@ C0059 HUAWEI launches open-ear FreeBuds 7 with ANC and a 200-meter range | Andro
 C0024 Over the next 5 years, Auracast™ broadcast audio will continue to reshape the way we listen | Bluetooth® Technology Website | 12/10 04:55 discovery_index | 見出し検索
 C0014 Soundcore C50i clip-on earbuds are half off at a record low | Android Authority | 12/10 01:07 discovery_index | 見出し検索
 C0007 Soundcore V20i open-ear earbuds are back to half price | SoundGuys | 12/10 01:51 feed_published | https://www.soundguys.com/soundcore-v20i-open-ear-earbuds-deal-167376
-C0095 TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/tanchjim-rita-at
+C0096 TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/tanchjim-rita-at
 C0004 This Might Be Your Last Chance to Get the AirPods Pro 3 at $149 With Christmas Delivery | MacRumors | 12/10 00:18 feed_published | https://www.macrumors.com/2026/12/09/last-chance-airpods-pro-3
 
 ## direct (35)
 ### wired
-C0093 Meze Audio EMPYREAN II MARMURA EDITION | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition | 別候補はaudit参照 | 調査束 v03:608488c488d4
+C0094 Meze Audio EMPYREAN II MARMURA EDITION | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition | 別候補はaudit参照 | 調査束 v03:608488c488d4
 C0022 AirPodsはユーザーの「好みの音」にどう応えたのか？ カスタムEQの設計をアップル開発陣に聞く | PHILE WEB | 12/10 06:30 article_metadata | https://www.phileweb.com/interview/article/202612/10/1152.html
 C0041 AsciLab、ウーファーにPurifi製低歪ユニットを採用したブックシェルフスピーカー上位モデル「A6B」 | PHILE WEB | 12/10 16:53 feed_published | http://www.phileweb.com/news/audio/202612/10/28515.html
-C0102 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro
-C0098 DUNU PRS 5 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-5
-C0101 HiFiGo Christmas Early Bird Savings Pass | HiFiGo | 日時不明 unknown | https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass
-C0088 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos
-C0089 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/noble-kronos
+C0103 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro
+C0099 DUNU PRS 5 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-5
+C0102 HiFiGo Christmas Early Bird Savings Pass | HiFiGo | 日時不明 unknown | https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass
+C0089 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos
+C0090 Noble KRONOS | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/noble-kronos
 C0038 Nothing、「ブランド史上最高のオーディオ性能」イヤフォン。充電ケースに録音機能 | AV Watch Audio | 12/10 11:45 article_metadata | https://av.watch.impress.co.jp/docs/news/2163503.html
 C0048 QuestyleのPEQ搭載小型DAC「MEX」一般販売へ。25日から | AV Watch Audio | 12/10 19:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2163756.html
-C0096 SMSL PL500 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/smsl-pl500
+C0097 SMSL PL500 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/smsl-pl500
 C0009 SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time | The Verge | 12/10 03:31 feed_published | https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale
 C0010 The Tiny Chips That Could Make AI Glasses Something You Actually Want to Wear | xMEMS | 12/10 02:43 feed_published | https://www.cnet.com/paid-content/the-tiny-chips-that-could-make-ai-glasses-something-you-actually-want-to-wear
 C0054 Turtle Beach、有線ゲーミングヘッドセット「Recon 70」に新色Pacific Skyline | PHILE WEB | 12/10 17:59 feed_published | http://www.phileweb.com/news/d-av/202612/10/66586.html
+C0087 『豊臣兄弟！』の仲野太賀が“ヒモ状態のバンドマン”！ 臼田あさ美と織りなす、共感必至のほろ苦いラブストーリー | PHILE WEB | 12/10 19:55 feed_published | http://www.phileweb.com/review/column/202612/11/3265.html
 C0046 【Qobuzストリーミングランキング】竹内まりや『Expressions』が1位奪還！HIMARIのアルバム『Debut』が再浮上 | PHILE WEB | 12/10 12:36 feed_published | http://www.phileweb.com/news/d-av/202612/10/66582.html
 C0045 【Qobuzダウンロードランキング】今週トップはスティーリー・ダン『Aja』！2位にカシオペア新アルバム『SUNSHINE＆MOONLIGHT』 | PHILE WEB | 12/10 12:37 feed_published | http://www.phileweb.com/news/d-av/202612/10/66581.html
 C0031 【特別インタビュー】新世代Constellation Audioが切り拓く新たなユニバース。その進化の本質を尋ねる | PHILE WEB | 12/10 06:35 article_metadata | https://www.phileweb.com/interview/article/202612/10/1148.html
@@ -68,13 +70,12 @@ C0053 パイオニアのサウンドシステムがレクサス新型「NX」に
 C0086 ブリスオーディオ、Grell Audio「OAE2」専用設計のケーブル「BSHP for OAE2」 | PHILE WEB | 12/10 18:28 article_metadata | https://www.phileweb.com/news/d-av/202612/10/66590.html
 ### portable_dac
 C0049 DX180 Driver,Firmware - iBasso Audio | iBasso | 12/10 17:48 article_metadata | https://ibasso.com/dx180-firmware
-C0097 FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155283.html
+C0098 FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155283.html
 C0085 Headfonia Best of Year – 2026 Awards – Pt. 2 | Headfonia | 12/10 07:30 feed_published | https://www.headfonia.com/headfonia-best-of-year-2026-awards-pt-2
 ### tws
-C0005 Anker soundcore Space 2 Pro Review | RTINGS Headphones | 12/10 03:45 feed_published | https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro
 C0006 Bosch Unlimited 10 Vacuum Review | RTINGS Headphones | 12/10 00:03 feed_published | https://www.rtings.com/vacuum/reviews/bosch/unlimited-10
 C0050 Cuisinart 4-Slice XL-Slot CPT-1800 Toaster Review | RTINGS Headphones | 12/10 22:46 feed_published | https://www.rtings.com/toaster/reviews/cuisinart/4-slice-xl-slot-cpt-1800
-C0090 Ear (note) + Essential | Nothing | 日時不明 unknown | https://nothing.tech/products/ear-note
+C0091 Ear (note) + Essential | Nothing | 日時不明 unknown | https://nothing.tech/products/ear-note
 C0035 EasySMX Releases the E03 Multimode Wireless Gaming Headset | TechPowerUp | 12/10 07:43 feed_published | https://www.techpowerup.com/355653/easysmx-releases-the-e03-multimode-wireless-gaming-headset
 C0079 Epson Home Cinema LS6000 Projector Review | RTINGS Headphones | 12/10 23:44 feed_published | https://www.rtings.com/projector/reviews/epson/home-cinema-ls6000
 C0008 Stay aware on your runs with $35 off the Soundcore C50i | SoundGuys | 12/10 01:09 feed_published | https://www.soundguys.com/soundcore-c50i-clip-on-earbuds-deal-167374

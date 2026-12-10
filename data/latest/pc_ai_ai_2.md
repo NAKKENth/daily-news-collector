@@ -2,10 +2,12 @@
 
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
+- [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI](https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training) — Tom’s Hardware｜要確認｜2026-12-10T14:20:44+00:00 UTC｜feed_published
 - [9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3](https://9to5mac.com/2026/12/09/daily-december-9-2026) — 9to5Mac｜要確認｜2026-12-09T21:49:03+00:00 UTC｜feed_published
 - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z) — TechCrunch｜要確認｜2026-12-09T22:19:32+00:00 UTC｜feed_published
 - [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months) — TechCrunch｜要確認｜2026-12-09T19:11:23+00:00 UTC｜feed_published
+- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) — OpenAI｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published
 - [AgentPhone raises $4.5M to give AI agents their own phone numbers](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers) — TechCrunch｜要確認｜2026-12-09T15:25:26+00:00 UTC｜feed_published
 - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) — Google DeepMind｜要確認｜2026-12-10T13:59:25+00:00 UTC｜feed_published
 - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages) — Ars Technica｜要確認｜2026-12-09T19:11:57+00:00 UTC｜feed_published
@@ -40,6 +42,7 @@
 - [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss) — TechCrunch｜要確認｜2026-12-10T13:00:00+00:00 UTC｜feed_published
 - [Perplexity launches multiplayer Teammates for Projects](https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects) — TestingCatalog｜要確認｜2026-12-10T09:23:09+00:00 UTC｜feed_published
 - [Polymarket says gambling on anything is a First Amendment right](https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit) — The Verge｜要確認｜2026-12-09T18:17:38+00:00 UTC｜feed_published
+- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) — OpenAI｜要確認｜2026-12-10T08:00:00+00:00 UTC｜feed_published
 - [Report: App Store could see nearly 3 million new apps in 2027](https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027) — 9to5Mac｜要確認｜2026-12-09T21:52:43+00:00 UTC｜feed_published
 - [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican) — TechCrunch｜要確認｜2026-12-09T20:53:13+00:00 UTC｜feed_published
 - [Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals) — TechCrunch｜要確認｜2026-12-09T16:33:45+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [Snapdragon 搭載 Googlebook でスリープ中に再起動する不具合が報告。Wi-Fi オフで回避可能](https://helentech.jp/issue-snapdragon-googlebook-sleep-reboot-wifi-workaround-94660) — HelenTech｜要確認｜2026-12-10T06:27:08+00:00 UTC｜feed_published
 - [Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar](https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar) — Ars Technica｜要確認｜2026-12-09T21:29:30+00:00 UTC｜feed_published
 - [Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations](https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms) — Ars Technica｜要確認｜2026-12-09T20:25:04+00:00 UTC｜feed_published
-- [Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers](https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai) — TechCrunch｜要確認｜2026-12-10T14:00:00+00:00 UTC｜feed_published
-- [The 6G hype cycle has just begun](https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle) — The Verge｜要確認｜2026-12-09T16:59:24+00:00 UTC｜feed_published
-- [The Verge’s guide to affordable holiday gifts under $25](https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026) — The Verge｜要確認｜2026-12-09T18:00:00+00:00 UTC｜feed_published

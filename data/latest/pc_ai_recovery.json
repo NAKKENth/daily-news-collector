@@ -4,6 +4,39 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "1e53187fb44f9f7e117a9c37",
+      "group_name": "pc_ai",
+      "topic": "pc",
+      "source_id": "pc_ai-micron",
+      "source": "Micron",
+      "source_role": "official",
+      "title": "FG Shipment Planner - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNnR4UVlQYXdlUFdxV1k2ZWp1YUM2SkJrRVhHR3dCSWNFZU5EU1MzV0szRW9kejduS0E2SUNOMkZvQzBWVWdvOHhDTjhLQjBzQk05TUV0X21FLUU?oc=5",
+      "publisher": "Micron",
+      "description": "FG Shipment Planner Micron",
+      "published_utc": "2026-12-09T12:23:10+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-10T21:43:28+00:00",
+      "last_seen_utc": "2026-12-10T21:43:28+00:00",
+      "group": "pc_ai",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNnR4UVlQYXdlUFdxV1k2ZWp1YUM2SkJrRVhHR3dCSWNFZU5EU1MzV0szRW9kejduS0E2SUNOMkZvQzBWVWdvOHhDTjhLQjBzQk05TUV0X21FLUU?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:23:10+00:00",
+          "title": "FG Shipment Planner - Micron"
+        }
+      ],
+      "recovered_at_utc": "2026-12-10T21:43:28+00:00"
+    },
+    {
       "id": "a17ace0fa5dd2ff6ffab0bc4",
       "group_name": "pc_ai",
       "topic": "ai",
@@ -1177,7 +1210,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-25T12:01:27+00:00",
-      "last_seen_utc": "2026-12-09T19:28:17+00:00",
+      "last_seen_utc": "2026-12-10T21:43:28+00:00",
       "group": "pc_ai",
       "date_quality": "discovery_index",
       "triage": "review",

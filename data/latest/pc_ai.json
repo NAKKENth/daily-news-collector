@@ -2652,11 +2652,11 @@
     {
       "id": "e5a860b7a27ee56415f625d4",
       "topic": "pc",
-      "title": "Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para gravar vídeo 4K",
+      "title": "Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para gravar vídeo 4K | TugaTech",
       "url": "https://tugatech.com.pt/t95816-samsung-p7-wanderer-o-ssd-magnetico-que-se-fixa-no-telemovel-para-gravar-video-4k",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Samsung apresentou a 8 de dezembro de 2026 o P7 Wanderer, um SSD portátil com anel magnético que atinge 4.000 MB/s de leitura via USB4. O acessório destina-se a criadores que filmam com smartphone e grava vídeo diretamente para o disco em formatos como o ProRes 4K a 120 fps.",
+      "description": "A Samsung apresentou a 8 de dezembro de 2026 o P7 Wanderer, um SSD portátil com anel magnético que atinge 4.000 MB/s de leitura via USB4. O acessório destina-se",
       "published_utc": "2026-12-09T15:02:08+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "source_feed_published",
@@ -2671,9 +2671,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-09T15:02:08+00:00",
-          "title": "Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para gravar vídeo 4K"
+          "title": "Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para gravar vídeo 4K | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "67a86caa68adee7d79014631",
@@ -3564,16 +3568,16 @@
     {
       "id": "8eefe3e0a90c4ef0888f78c5",
       "topic": "pc",
-      "title": "DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks",
+      "title": "DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD &#038; Intel GPUs in New Evolve Benchmarks",
       "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Last week, we reported on Microsoft's official release of DirectX 12 Shader Model 6.10, which introduced a unified approach to hardware-accelerated neural rendering through the new Linear Algebra (LinAlg) API. Now, Traverse Research, the developer behind the Evolve GPU benchmark, has published an in-depth analysis showcasing just how transformative",
+      "description": "DirectX 12 neural rendering delivers up to 9.6X faster AI inference in new Evolve benchmarks featuring NVIDIA, AMD, and Intel GPUs.",
       "published_utc": "2026-12-09T18:00:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3581,11 +3585,15 @@
           "url": "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T18:00:00+00:00",
-          "title": "DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks"
+          "title": "DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD &#038; Intel GPUs in New Evolve Benchmarks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T18:00:00+00:00",
+      "article_modified_raw": "2026-12-09T19:00:28+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "784d5dbb334d66e4b098e672",
@@ -3668,16 +3676,16 @@
     {
       "id": "c4fca97e8eded8509cb34d5d",
       "topic": "pc",
-      "title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products",
+      "title": "Windows 11&#8217;s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog &#038; Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products",
       "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Microsoft is wrapping up 2026 with a particularly substantial Windows 11 update. Released on December 8 as part of the company's final Patch Tuesday of the year, the cumulative update KB5135566 brings several long-awaited improvements to the operating system, alongside important bug fixes and an astonishing number of security fixes across Microsoft",
+      "description": "The Windows 11 December 2026 update brings faster Search, a modern Run dialog, gaming improvements, bug fixes, and critical security updates.",
       "published_utc": "2026-12-09T15:16:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3685,11 +3693,15 @@
           "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T15:16:00+00:00",
-          "title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products"
+          "title": "Windows 11&#8217;s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog &#038; Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T15:16:00+00:00",
+      "article_modified_raw": "2026-12-09T15:16:06+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "52c441e29506736a07446c74",
@@ -6916,12 +6928,12 @@
       "url": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were downloaded the most by iPhone and iPad users in 2026. Starting with the top free iPhone apps, ChatGPT is once again in first place, just like in 2025. The rest of the top 10 is comprised of Google Gemini, TikTok, WhatsApp, G",
+      "description": "AI chatbots now hold the top two spots among free iPhone apps. Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has...",
       "published_utc": "2026-12-10T03:35:02+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -6929,11 +6941,15 @@
           "url": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T03:35:02+00:00",
           "title": "These were the most downloaded iPhone and iPad apps and games in 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T04:35:02+01:00",
+      "article_modified_raw": "2026-12-10T04:35:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5fdbefa1f73c67b2e9910055",
@@ -7544,24 +7560,28 @@
       "url": "https://www.computerbase.de/news/smartphones/pura-x-max-huawei-bringt-wide-foldable-nach-dem-iphone-duo-international.100648",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Lange vor dem Apple iPhone Duo (Test) hat Huawei in China schon im März 2025 mit dem Huawei Pura X und im April 2026 mit dem Huawei Pura X Max Wide-Foldables vorgestellt. Nun startet das Huawei Pura X Max auch international, wie Huawei auf dem Launch-Event in Istanbul verkündet. Das dürfte auch dem iPhone Duo geschuldet sein.",
+      "description": "Im April 2026 schon in China gestartet, erscheint das Wide-Foldable Huawei Pura X Max nach dem Start des iPhone Duo nun auch international.",
       "published_utc": "2026-12-10T13:33:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
         {
           "url": "https://www.computerbase.de/news/smartphones/pura-x-max-huawei-bringt-wide-foldable-nach-dem-iphone-duo-international.100648",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T13:33:00+00:00",
           "title": "Pura X Max: Huawei bringt Wide-Foldable nach dem iPhone Duo international"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T14:33:00+01:00",
+      "article_modified_raw": "2026-12-10T14:33:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9be87f6e6d4870fa3095e9cb",
@@ -7648,12 +7668,12 @@
       "url": "https://www.computerbase.de/news/grafikkarten/nvidia-reflex-2-ueberraschender-release-fuer-alle-geforce-rtx-grafikkarten.100757",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Das war so sicherlich nicht geplant: Ursprünglich hätte Reflex 2 kurz nach dem Start der RTX-5000-Generation exklusiv für Blackwell-Grafikkarten erscheinen sollen. Das war Anfang 2025. Seitdem war es jedoch ruhig um die latenzreduzierende Technologie. Nun ändert sich das aber: Reflex 2 erscheint heute in The Finals.",
+      "description": "Nach ordentlich Verspätung ist es endlich so weit: Das Free-2-Play-Spiel The Finals hat offiziell Unterstützung für Reflex 2 erhalten.",
       "published_utc": "2026-12-10T10:00:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7661,11 +7681,15 @@
           "url": "https://www.computerbase.de/news/grafikkarten/nvidia-reflex-2-ueberraschender-release-fuer-alle-geforce-rtx-grafikkarten.100757",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T10:00:00+00:00",
           "title": "Nvidia Reflex 2: Überraschender Release für alle GeForce-RTX-Grafikkarten"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T11:00:00+01:00",
+      "article_modified_raw": "2026-12-10T11:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1dede9177bba8794523a42bd",
@@ -7778,12 +7802,12 @@
       "url": "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "After its launch in China all the way back in April, the Huawei Pura X Max has today made its global debut too. The phone is powered by the Kirin 9030 Pro chipset. It comes with a wide format 7.7-inch 1828x2584 inner folding screen with 120Hz refresh rate, a 5.4\" 1264x1848 cover display with 120Hz refresh rate, a 50MP main camera with OIS, a 50MP p",
+      "description": "It arrives almost eight months after its initial launch in China. After its launch in China all the way back in April, the Huawei Pura X Max has today made...",
       "published_utc": "2026-12-10T12:30:03+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -7791,11 +7815,15 @@
           "url": "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T12:30:03+00:00",
           "title": "Huawei Pura X Max wide foldable makes its global debut"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T13:30:03+01:00",
+      "article_modified_raw": "2026-12-10T13:30:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "02ecd82fd6422faad721e826",
@@ -10077,7 +10105,9 @@
           "published_utc": "2026-12-10T13:06:02+00:00",
           "title": "Supply chain report claims there will be four iPhone Pro models next year"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b23ec8441e8444ec8bd00abd",
@@ -10129,7 +10159,9 @@
           "published_utc": "2026-12-10T12:31:00+00:00",
           "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "8db295c7e80f5d6ff56860dc",
@@ -10155,7 +10187,9 @@
           "published_utc": "2026-12-10T11:53:37+00:00",
           "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "44cd8da02d5dcabc70bb8fcb",
@@ -10233,7 +10267,9 @@
           "published_utc": "2026-12-09T23:13:30+00:00",
           "title": "Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit"
     },
     {
       "id": "40bc1622073d6af954b1ce3e",
@@ -11578,16 +11614,16 @@
     {
       "id": "76c032d27a202d9d19176c96",
       "topic": "ai",
-      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。",
-      "published_utc": "2026-12-10T00:47:00+00:00",
+      "published_utc": "2026-12-10T00:47:46+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -11595,11 +11631,15 @@
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-10T00:47:00+00:00",
-          "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-10T00:47:46+00:00",
+          "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T09:47:46+09:00",
+      "article_modified_raw": "2026-12-10T09:47:46+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "66fb3fdfde2503ce7e084cbe",
@@ -11975,9 +12015,9 @@
       "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
       "published_utc": "2026-12-10T00:38:14+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -11985,11 +12025,15 @@
           "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T00:38:14+00:00",
           "title": "Nvidia just issued a slew of new warnings about problems with its business"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T00:38:14+00:00",
+      "article_modified_raw": "2026-12-10T00:42:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d4aa208b18a92f113651ee3e",
@@ -12046,16 +12090,16 @@
     {
       "id": "16e5aa2afea9e1afa2f2f8ee",
       "topic": "pc",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1",
       "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
       "published_utc": "2026-12-09T21:48:56+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12063,11 +12107,15 @@
           "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T21:48:56+00:00",
-          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+          "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T21:48:56+00:00",
+      "article_modified_raw": "2026-12-09T22:38:30+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bef890c97799989998cc8f6d",
@@ -12462,16 +12510,16 @@
     {
       "id": "268fe4a0f67ccc943059f15d",
       "topic": "pc",
-      "title": "NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn’t Work With DLSS Frame Generation Yet",
+      "title": "NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn&#8217;t Work With DLSS Frame Generation Yet",
       "url": "https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Nearly two years after its initial announcement at CES 2025, NVIDIA Reflex 2 finally got its first official implementation in a game today. It's available in THE FINALS, the free-to-play first-person shooter competitive game from Embark Studios, and NVIDIA says it halves its latency compared to Reflex 1. Explaining how the technology works, the GeF",
+      "description": "NVIDIA Reflex 2 finally debuts in THE FINALS, cutting down Reflex 1's latency in half. However, it doesn't support DLSS Frame Generation yet.",
       "published_utc": "2026-12-10T10:00:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12479,25 +12527,29 @@
           "url": "https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T10:00:00+00:00",
-          "title": "NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn’t Work With DLSS Frame Generation Yet"
+          "title": "NVIDIA Reflex 2 Finally Arrives in THE FINALS Nearly Two Years After Its Announcement, but Doesn&#8217;t Work With DLSS Frame Generation Yet"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T10:00:00+00:00",
+      "article_modified_raw": "2026-12-10T14:53:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cc0144d716ed21abe6d077e3",
       "topic": "pc",
-      "title": "“Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down",
+      "title": "“Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down",
       "url": "https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "One of the more sophisticated scams happening on Amazon involving the insanely popular Ryzen 7 9800X3D has befallen a customer, who has shared images of the crudely modified decoy chip arriving in a legitimate retail package with an intact tamper seal, along with matching serial numbers between the box and the processor’s integrated heat spreader. ",
+      "description": "An Amazon buyer received a tampered AMD Ryzen 7 9800X3D with a blue PCB and an upside-down heat spreader inside a factory-sealed box, sparking fresh return scam warnings",
       "published_utc": "2026-12-10T09:52:02+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12505,11 +12557,15 @@
           "url": "https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T09:52:02+00:00",
-          "title": "“Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down"
+          "title": "“Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T09:52:02+00:00",
+      "article_modified_raw": "2026-12-10T09:52:07+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0446d75a4f84c110bf5e8af9",
@@ -12534,6 +12590,110 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-10T06:30:00+00:00",
           "title": "STAR WARS: Knights of the Old Republic Remake Leaks Ahead of TGA 2026, Will Give the Main Character a Full Voice and Reimagine the Combat System"
+        }
+      ]
+    },
+    {
+      "id": "718af314399cfd32d9513688",
+      "topic": "ai",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "published_utc": "2026-12-10T12:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://openai.com/policies/au-privacy-information",
+          "source": "OpenAI",
+          "publisher": "OpenAI",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T12:00:00+00:00",
+          "title": "Additional privacy information for Australian users"
+        }
+      ]
+    },
+    {
+      "id": "252a4684faa5e0460d0d04bb",
+      "topic": "ai",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "publisher": "OpenAI",
+      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "source": "OpenAI",
+          "publisher": "OpenAI",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Reconstructing molecular structures with AI"
+        }
+      ]
+    },
+    {
+      "id": "e20a25a70124602766eba4ab",
+      "topic": "pc",
+      "title": "Workforce - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYb0o2X0dqSWRlUG1BRnV6cnpYSy1MUERGM2JHMlI2RUJKUGM5c0tiN0RKMzI3cjFubHJKYTJ5Ym8xLWJvTVhkS2hBTml3VW9jcDNkVi1Ea1hHZw?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Workforce Micron",
+      "published_utc": "2026-12-09T18:36:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYb0o2X0dqSWRlUG1BRnV6cnpYSy1MUERGM2JHMlI2RUJKUGM5c0tiN0RKMzI3cjFubHJKYTJ5Ym8xLWJvTVhkS2hBTml3VW9jcDNkVi1Ea1hHZw?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T18:36:52+00:00",
+          "title": "Workforce - Micron"
+        }
+      ]
+    },
+    {
+      "id": "916e5d5b4b304d58e2fcb922",
+      "topic": "pc",
+      "title": "Why memory capacity is the real performance bottleneck in agentic AI workstations - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVQ4UVhHQ2pmOWJSTDlDOUp0dHZXYmE5elJ1a1J2czJVVXc2eUNNNVhmUnJ5RzFEbHh3elFTT1hTQmZQNHVZSG1VNGhqWGR0RlgyVnF4by1zRkRGRjMzWkYxeUpkWXhKY1puak94aExUQTJMbGF6ZDNhTXVRRTRNSGJTYTFxN0lXV3Y3OUpXaWY3UTFqMnpxVG42WlRQVTFUZm1BeEFjQWlCVkRjdkYySHNxSDlQbldELW5mam1WYVJOaVU4d1FsRk5Idw?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Why memory capacity is the real performance bottleneck in agentic AI workstations Micron",
+      "published_utc": "2026-12-09T21:21:14+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVQ4UVhHQ2pmOWJSTDlDOUp0dHZXYmE5elJ1a1J2czJVVXc2eUNNNVhmUnJ5RzFEbHh3elFTT1hTQmZQNHVZSG1VNGhqWGR0RlgyVnF4by1zRkRGRjMzWkYxeUpkWXhKY1puak94aExUQTJMbGF6ZDNhTXVRRTRNSGJTYTFxN0lXV3Y3OUpXaWY3UTFqMnpxVG42WlRQVTFUZm1BeEFjQWlCVkRjdkYySHNxSDlQbldELW5mam1WYVJOaVU4d1FsRk5Idw?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:21:14+00:00",
+          "title": "Why memory capacity is the real performance bottleneck in agentic AI workstations - Micron"
         }
       ]
     }
@@ -13428,13 +13588,68 @@
           "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "1d5e9b683cde224ea11ea877",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-10T19:50:56+00:00 → 今回観測 2026-12-10T21:43:28+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "ae72f30db860e46854578732",
+      "topic": "ai",
+      "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-10T19:50:56+00:00 → 今回観測 2026-12-10T21:43:28+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b0982c6aa970",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 25,
-    "deferred": 14,
+    "ok": 12,
+    "deferred": 12,
     "partial": 2,
-    "empty": 2,
+    "failed": 1,
+    "skipped": 16,
     "manual": 3
   }
 }

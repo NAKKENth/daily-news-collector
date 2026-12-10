@@ -1,21 +1,23 @@
 # games_handhelds preflight v0.4 | 2026-12-10 JST
-生成: 2026-12-10T19:50:56+00:00
-候補 135行 / 見出しグループ 131 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-10T21:43:28+00:00
+候補 140行 / 見出しグループ 136 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:deferred, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-yostar-jp:deferred
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:deferred, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-traxion:partial, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:deferred
 
-## priority (19)
+## priority (21)
 ### racing_games
 C0094 Assetto Corsa EVO Free Roam: Exploring the Points of Interest Around the Nordschleife | overtake.gg | 12/10 08:50 discovery_index | 見出し検索
 C0075 Assetto Corsa EVO Gets Free-Roam Mode and DLSS 5 in Latest Update | TechPowerUp | 12/10 07:27 feed_published | https://www.techpowerup.com/355652/assetto-corsa-evo-gets-free-roam-mode-and-dlss-5-in-latest-update
 C0112 Assetto Corsa EVO Quietly Becomes the Eighth Game With Official NVIDIA DLSS 5 Support, and Developers Have Provided Seven Adjustable Settings for Players | Wccftech | 12/10 23:00 article_metadata | https://wccftech.com/assetto-corsa-evo-official-nvidia-dlss-5-support
 C0063 Assetto Corsa Evo: Update 0.10 öffnet die Nürburgring-Open-World | ComputerBase | 12/10 05:37 article_metadata | https://www.computerbase.de/news/gaming/assetto-corsa-evo-update-0-10-oeffnet-die-nuerburgring-open-world.100706
 C0071 Gran Turismo 30th Anniversary DualSense Hands-On: Better in Person | GTPlanet | 12/10 06:58 article_metadata | https://www.gtplanet.net/gran-turismo-30th-anniversary-dualsense-hands-on-better-in-person-20261209
+C0138 Gran Turismo 7 Archives | Traxion.GG | 12/10 18:16 discovery_index | 見出し検索
 C0084 Gran Turismo 7 Spec IV Part 2 adds 10 new JZ-themed engine swaps | Traxion | 12/10 19:36 article_metadata | https://traxion.gg/gran-turismo-7-spec-iv-part-2-adds-10-new-jz-themed-engine-swaps
 C0095 Gran Turismo 7 Spec IV Part 2 Now Live - Full v1.73 Release Notes | overtake.gg | 12/10 19:45 discovery_index | 見出し検索
 C0051 Gran Turismo 7 Spec IV Part 2: Everything you need to know | Traxion | 12/10 01:35 article_metadata | https://traxion.gg/gran-turismo-7-spec-iv-part-2-everything-you-need-to-know
+C0137 Gran Turismo Women’s Trophy won by Mahiro Shimazu | Traxion.GG | 12/10 05:48 discovery_index | 見出し検索
 C0106 How to complete the Series 8 Week 2 ‘Takashiro Region’ Treasure Hunt in Forza Horizon 6 | Traxion | 12/10 23:52 article_metadata | https://traxion.gg/how-to-complete-the-series-8-week-2-takashiro-region-treasure-hunt-in-forza-horizon-6
 C0074 Races & Time Attacks: All Open World Activities In Assetto Corsa EVO | overtake.gg | 12/10 04:02 discovery_index | 見出し検索
 C0091 Secret Mode - Become a Speed Legend with the Latest STAR WARS: Galactic Racer™ Update | Steam | 12/10 01:21 discovery_index | 見出し検索
@@ -51,7 +53,7 @@ C0077 The MCON Slim is Coming and it Looks Like the One to Beat | Retro Handheld
 C0082 The Simpsons Hit & Run Remake Is Reportedly Being Announced Today After Cancellation Rumours | Retro Dodo | 12/10 20:33 article_metadata | https://retrododo.com/the-simpsons-hit-run-remake-is-reportedly-being-announced-today-after-cancellation-rumours
 C0080 Why CeX Betting A Whole Store On Retro Games Makes Perfect Sense Right Now | Retro Dodo | 12/10 22:38 article_metadata | https://retrododo.com/why-cex-betting-a-whole-store-on-retro-games-makes-perfect-sense-right-now
 
-## discovery (97)
+## discovery (100)
 ### racing_games
 C0089 RaceRoom Racing Experience | Steam | 12/10 13:52 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:2c894fb2abe6
 C0060 Freddie Slater F2 Livery Invicta Racing 2026 - RSS 2 1.0 | overtake.gg | 12/10 02:32 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:413d45575208
@@ -65,6 +67,7 @@ C0056 Belleforet Moto Arena (Korea) - Kart & Technical Circuit (2026-12-10 updat
 C0012 F1® 25 | Steam | 12/10 02:50 discovery_index | 見出し検索
 C0033 Frostpunk | Steam | 12/10 18:09 discovery_index | 見出し検索
 C0092 Grand Theft Auto V Enhanced | Steam | 12/10 08:38 discovery_index | 見出し検索
+C0140 Grand Theft Auto VI: Where to find the Ferrari SF90 Stradale clone | Traxion.GG | 12/10 00:22 discovery_index | 見出し検索
 C0025 Hard Truck 2: King of the Road | Steam | 12/10 18:14 discovery_index | 見出し検索
 C0054 Hard Truck: Road Legends | Steam | 12/10 00:21 discovery_index | 見出し検索
 C0103 HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 | overtake.gg | 12/10 02:24 discovery_index | 見出し検索
@@ -78,11 +81,13 @@ C0020 MXGP 26 - The Official Game | Steam | 12/10 17:50 discovery_index | 見出
 C0021 NGL Biathlon 2027 | Steam | 12/10 19:24 discovery_index | 見出し検索
 C0047 Normal Golf Game | Steam | 12/10 20:00 discovery_index | 見出し検索
 C0062 Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) 1.1 | overtake.gg | 12/10 02:26 discovery_index | 見出し検索
+C0136 oasley | Traxion.GG | 12/10 23:52 discovery_index | 見出し検索
 C0104 Porsche 935 GT2 — Salzburg 20 Skin Pack | overtake.gg | 12/10 04:17 discovery_index | 見出し検索
 C0093 RAMageddon Will Only Get Worse in 2027, According to Samsung | Steam | 12/10 20:29 discovery_index | 見出し検索
 C0046 Save 50% on Teardown on Steam | Steam | 12/10 03:40 discovery_index | 見出し検索
 C0099 Swatow Street Circuit (Shantou, China) - Day & Night Standalone 1.0.0 | overtake.gg | 12/10 14:15 discovery_index | 見出し検索
 C0022 The Crew Motorfest | Steam | 12/10 03:35 discovery_index | 見出し検索
+C0139 Thomas Harrison-Lord | Traxion.GG | 12/10 01:42 discovery_index | 見出し検索
 C0032 Tokyo Xtreme Racer | Steam | 12/10 20:37 discovery_index | 見出し検索
 C0088 Touhou Sukusuku Racing | Steam | 12/10 06:52 discovery_index | 見出し検索
 C0028 Wreckfest | Steam | 12/10 20:27 discovery_index | 見出し検索

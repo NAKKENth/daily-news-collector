@@ -743,7 +743,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "After launching frontier and audio models in recent weeks, Google is now rolling out Gemini Nano Banana 3. This image generation model focuses on boosting precision and providing more user control. more…",
-      "published_utc": "2026-12-08T17:03:15+00:00",
+      "published_utc": "2026-12-08T17:00:00+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -756,7 +756,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-08T17:03:15+00:00",
+          "published_utc": "2026-12-08T17:00:00+00:00",
           "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
         }
       ],
@@ -15058,6 +15058,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T19:05:18+00:00",
           "title": "Access the Compliance API | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "1e53187fb44f9f7e117a9c37",
+      "topic": "pc",
+      "title": "FG Shipment Planner - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNnR4UVlQYXdlUFdxV1k2ZWp1YUM2SkJrRVhHR3dCSWNFZU5EU1MzV0szRW9kejduS0E2SUNOMkZvQzBWVWdvOHhDTjhLQjBzQk05TUV0X21FLUU?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "FG Shipment Planner Micron",
+      "published_utc": "2026-12-09T12:23:10+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNnR4UVlQYXdlUFdxV1k2ZWp1YUM2SkJrRVhHR3dCSWNFZU5EU1MzV0szRW9kejduS0E2SUNOMkZvQzBWVWdvOHhDTjhLQjBzQk05TUV0X21FLUU?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:23:10+00:00",
+          "title": "FG Shipment Planner - Micron"
         }
       ]
     }

@@ -1,5 +1,6 @@
-# wired / 2026-12-10 / 候補 1–35
+# wired / 2026-12-10 / 候補 1–37
 
+- [Anker soundcore Space 2 Pro Headphones Review](https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro) — RTINGS Headphones｜優先｜2026-12-09T18:45:15+00:00 UTC｜feed_published
 - [HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」](http://www.phileweb.com/news/d-av/202612/11/66585.html) — PHILE WEB｜優先｜2026-12-10T13:10:27+00:00 UTC｜feed_published
 - [ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」](http://www.phileweb.com/news/d-av/202612/11/66587.html) — PHILE WEB｜優先｜2026-12-10T13:40:19+00:00 UTC｜feed_published
 - [LUCILLA、リモコンレスUSB-Cイヤホン。本体へのタッチ操作に対応](https://www.phileweb.com/news/d-av/202612/10/66577.html) — PHILE WEB｜優先｜2026-12-10T03:39:38+00:00 UTC｜article_metadata
@@ -20,6 +21,7 @@
 - [SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time](https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale) — The Verge｜要確認｜2026-12-09T18:31:46+00:00 UTC｜feed_published
 - [The Tiny Chips That Could Make AI Glasses Something You Actually Want to Wear](https://www.cnet.com/paid-content/the-tiny-chips-that-could-make-ai-glasses-something-you-actually-want-to-wear) — xMEMS｜要確認｜2026-12-09T17:43:42+00:00 UTC｜feed_published
 - [Turtle Beach、有線ゲーミングヘッドセット「Recon 70」に新色Pacific Skyline](http://www.phileweb.com/news/d-av/202612/10/66586.html) — PHILE WEB｜要確認｜2026-12-10T08:59:48+00:00 UTC｜feed_published
+- [『豊臣兄弟！』の仲野太賀が“ヒモ状態のバンドマン”！ 臼田あさ美と織りなす、共感必至のほろ苦いラブストーリー](http://www.phileweb.com/review/column/202612/11/3265.html) — PHILE WEB｜要確認｜2026-12-10T10:55:09+00:00 UTC｜feed_published
 - [【12/15(火)発売】DreamWaveから、水に浮くスピーカー 『BOLT』 が登場](https://e-earphone.blog/?p=1564087) — e earphone｜要確認｜2026-12-10T01:00:00+00:00 UTC｜feed_published
 - [【Qobuzストリーミングランキング】竹内まりや『Expressions』が1位奪還！HIMARIのアルバム『Debut』が再浮上](http://www.phileweb.com/news/d-av/202612/10/66582.html) — PHILE WEB｜要確認｜2026-12-10T03:36:53+00:00 UTC｜feed_published
 - [【Qobuzダウンロードランキング】今週トップはスティーリー・ダン『Aja』！2位にカシオペア新アルバム『SUNSHINE＆MOONLIGHT』](http://www.phileweb.com/news/d-av/202612/10/66581.html) — PHILE WEB｜要確認｜2026-12-10T03:37:29+00:00 UTC｜feed_published

@@ -1,6 +1,5 @@
 # F1 / 2026-12-10 / 候補 51–100
 
-- [Antonelli chiude la stagione sul podio: “nel 2027 il pilota potrebbe fare la differenza”](https://autoracer.it/antonelli-chiude-la-stagione-sul-podio-nel-2027-il-pilota-potrebbe-fare-la-differenza) — AutoRacer｜要確認｜2026-12-10T14:01:23+00:00 UTC｜feed_published
 - [Arrest warrant issued for British former F1 driver - On This Day](https://racingnews365.com/arrest-warrant-issued-for-british-former-f1-driver-on-this-day) — RacingNews365｜要確認｜2026-12-10T09:10:00+00:00 UTC｜feed_published
 - [Arvid Lindlad would 'cry' if he 'couldn't laugh' at torrid end to rookie season](https://racingnews365.com/arvid-lindlad-would-cry-if-he-couldnt-laugh-at-torrid-end-to-rookie-season) — RacingNews365｜要確認｜2026-12-09T17:30:00+00:00 UTC｜feed_published
 - [Double TT Racing Commits Ferrari To 2027 GT Open Campaign](https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html) — DailySportscar｜要確認｜2026-12-10T10:36:59+00:00 UTC｜feed_published
@@ -43,6 +42,7 @@
 - [Vasseur admits Ferrari ‘paid the bill’ for 2026 car direction](https://www.gpblog.com/en/news/vasseur-reveals-where-ferrari-went-too-far-with-its-2026-f1-car) — GPblog｜要確認｜2026-12-10T13:15:00+00:00 UTC｜feed_published
 - [Verstappen Mercedes-AMG Livery for Rolex 24 Revealed](https://sportscar365.com/imsa/iwsc/verstappen-mercedes-amg-livery-for-rolex-24-revealed) — Sportscar365｜要確認｜2026-12-09T15:31:02+00:00 UTC｜feed_published
 - [Verstappen Racing Livery Revealed At Daytona](https://www.dailysportscar.com/2026/12/09/verstappen-racing-livery-revealed-at-daytona.html) — DailySportscar｜要確認｜2026-12-09T15:55:18+00:00 UTC｜article_metadata
+- [Verstappen Racing heads to Daytona: Here's what's on the schedule](https://www.gpblog.com/en/news/verstappen-racing-in-action-at-daytona-for-the-first-time-heres-whats-on-the-schedule) — GPblog｜要確認｜2026-12-10T12:15:00+00:00 UTC｜article_metadata
 - [Verstappen Racing's special 24 Hours of Daytona livery revealed](https://www.gpblog.com/en/breaking-news/verstappen-racing-reveals-special-livery-for-the-24-hours-of-daytona) — GPblog｜要確認｜2026-12-09T15:24:00+00:00 UTC｜feed_published
 - [Verstappen's teammate reacts to Hamilton-Musk debate on social media](https://www.gpblog.com/en/news/verstappens-teammate-reacts-to-hamilton-musk-debate-on-social-media) — GPblog｜要確認｜2026-12-10T06:00:00+00:00 UTC｜feed_published
 - [Verstappen, ecco la livrea per la 24 Ore Daytona – FOTO](https://www.formulapassion.it/f1/f1-news/verstappen-ecco-la-livrea-per-la-24-ore-daytona-foto) — FormulaPassion｜要確認｜2026-12-09T16:42:37+00:00 UTC｜feed_published

@@ -1,9 +1,8 @@
-# tws / 2026-12-10 / 候補 1–40
+# tws / 2026-12-10 / 候補 1–39
 
 - [HUAWEI launches open-ear FreeBuds 7 with ANC and a 200-meter range - Android Authority](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVE0xampRU0dOYk1tTFpXNXRFNGFEcUE3Z2ZrcXU5UFhpOVhyX01nTEdMWjlMTVBLc1Y4U193TmV5ZzZqOVgtZklZNERUMkE2UUFwSFF2amt1M1FIUGgtNU5LWjFfSmdfSDh6VENrY2hXSS1la1h3LTNod1dXc2t4dkFhNXVZQQ?oc=5) — Android Authority TWS｜優先｜2026-12-10T12:30:00+00:00 UTC｜discovery_index
 - [TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones](https://hifigo.com/products/tanchjim-rita-at) — HiFiGo｜優先｜日時不明 UTC｜unknown
 - [3 open earbuds I’d buy instead of the Samsung Galaxy Buds On](https://www.soundguys.com/samsung-galaxy-buds-on-alternatives-167319) — SoundGuys｜要確認｜2026-12-10T10:00:27+00:00 UTC｜feed_published
-- [Anker soundcore Space 2 Pro Review](https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro) — RTINGS Headphones｜要確認｜2026-12-09T18:45:15+00:00 UTC｜feed_published
 - [Bosch Unlimited 10 Vacuum Review](https://www.rtings.com/vacuum/reviews/bosch/unlimited-10) — RTINGS Headphones｜要確認｜2026-12-09T15:03:45+00:00 UTC｜feed_published
 - [Cuisinart 4-Slice XL-Slot CPT-1800 Toaster Review](https://www.rtings.com/toaster/reviews/cuisinart/4-slice-xl-slot-cpt-1800) — RTINGS Headphones｜要確認｜2026-12-10T13:46:50+00:00 UTC｜feed_published
 - [EasySMX Releases the E03 Multimode Wireless Gaming Headset](https://www.techpowerup.com/355653/easysmx-releases-the-e03-multimode-wireless-gaming-headset) — TechPowerUp｜要確認｜2026-12-09T22:43:59+00:00 UTC｜feed_published

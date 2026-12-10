@@ -1256,6 +1256,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "2e311b3e38a6",
       "sources": [
         {
           "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised",
@@ -1286,6 +1287,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "9c4db08a8344",
       "sources": [
         {
           "url": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate",
@@ -1316,6 +1318,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "563c9582f2a7",
       "sources": [
         {
           "url": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up",
@@ -2303,6 +2306,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "936aed72c662",
       "sources": [
         {
           "url": "https://traxion.gg/complete-rennsport-track-list",
@@ -2333,6 +2337,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fb4471df18e7",
       "sources": [
         {
           "url": "https://traxion.gg/complete-rennsport-car-list",
@@ -2363,6 +2368,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "3f997e2fff60",
       "sources": [
         {
           "url": "https://traxion.gg/rennsport-expansion-adds-three-gt4-cars-and-watkins-glen",
@@ -4523,6 +4529,246 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T08:00:00+00:00",
           "title": "Save 10% on INTERNET4 on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "df1618c24e1f60c744500935",
+      "topic": "racing_games",
+      "title": "Rennsport’s new DLC expansion adds three GT4 cars and Watkins Glen - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGtyb0syZm5tQzFCR3BFR1h5dUhDOTZwWDFncTRPd0hVbTZWYkFiUTM2SU5Db1RoSmNPZUo4QmFlV0V2cG1VUjlwMk9pYXU5ZjNDQ0VZMk1JNWg5bldwQ1RUdmVITS1jZWNzM19HWmZ3Q1RWcEVrWjFhemxIQWNiVmNR?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Rennsport’s new DLC expansion adds three GT4 cars and Watkins Glen Traxion.GG",
+      "published_utc": "2026-12-08T11:50:44+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "3f997e2fff60",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGtyb0syZm5tQzFCR3BFR1h5dUhDOTZwWDFncTRPd0hVbTZWYkFiUTM2SU5Db1RoSmNPZUo4QmFlV0V2cG1VUjlwMk9pYXU5ZjNDQ0VZMk1JNWg5bldwQ1RUdmVITS1jZWNzM19HWmZ3Q1RWcEVrWjFhemxIQWNiVmNR?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:50:44+00:00",
+          "title": "Rennsport’s new DLC expansion adds three GT4 cars and Watkins Glen - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "8158c63c928cb508195e937e",
+      "topic": "racing_games",
+      "title": "Destruction physics sandbox game Teardown gets a rally racing mode in free update - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR2ZObjE5am5pY2lGSkF1MlppR3F6cHl1Q1dITXhoUENZMDc2bktSdmVZMXcwTHpuMEZUNGh0WlZDdlJkWkZsOUhzLWFfLWN6SkJDeDdHYjA1WFdaNjlqNkFFSW5qT1JvNHpicmRrVjZUUVRvSGhPSXppc09DU1AtMHN2TnU?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Destruction physics sandbox game Teardown gets a rally racing mode in free update Traxion.GG",
+      "published_utc": "2026-12-08T13:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR2ZObjE5am5pY2lGSkF1MlppR3F6cHl1Q1dITXhoUENZMDc2bktSdmVZMXcwTHpuMEZUNGh0WlZDdlJkWkZsOUhzLWFfLWN6SkJDeDdHYjA1WFdaNjlqNkFFSW5qT1JvNHpicmRrVjZUUVRvSGhPSXppc09DU1AtMHN2TnU?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:00:00+00:00",
+          "title": "Destruction physics sandbox game Teardown gets a rally racing mode in free update - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "bf82c08c91043945ea203e6a",
+      "topic": "racing_games",
+      "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1peE10TGV3UTRsS0E1d01FVjF0UUVObzBNdzcxMS1PdjZxMDhKU3FBMkxOYXNpQTdBVFAwMWxuQkEtck5iRF8wNUJrbWd6T19JN2dKV2xIc1FtczRRWlFnMTdQT1lqaWx2LThvNXlJZ1Y2TTNwOXdJWWtwaElNdw?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate Traxion.GG",
+      "published_utc": "2026-12-07T18:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "9c4db08a8344",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1peE10TGV3UTRsS0E1d01FVjF0UUVObzBNdzcxMS1PdjZxMDhKU3FBMkxOYXNpQTdBVFAwMWxuQkEtck5iRF8wNUJrbWd6T19JN2dKV2xIc1FtczRRWlFnMTdQT1lqaWx2LThvNXlJZ1Y2TTNwOXdJWWtwaElNdw?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T18:00:00+00:00",
+          "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "e8a8b252f79896fc302810bb",
+      "topic": "racing_games",
+      "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXlzYnhVSHVmdGVudTRXZlNSU1hKalMwUVFveTFUZTBRWEg0YTlPX1RPalpiY0drejJBNDhFcnVZN3hVQ0dwd05qY3hiTDYtUlFtUWZuVlJRY1NlOEJWUHRvenhaWmxxcUROdUg2Wm83RFFTRDVSUjAxNkdBMXlkWnpxVU1RNnJpQXlqMA?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up Traxion.GG",
+      "published_utc": "2026-12-07T15:30:35+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "563c9582f2a7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXlzYnhVSHVmdGVudTRXZlNSU1hKalMwUVFveTFUZTBRWEg0YTlPX1RPalpiY0drejJBNDhFcnVZN3hVQ0dwd05qY3hiTDYtUlFtUWZuVlJRY1NlOEJWUHRvenhaWmxxcUROdUg2Wm83RFFTRDVSUjAxNkdBMXlkWnpxVU1RNnJpQXlqMA?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T15:30:35+00:00",
+          "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "9e7d267cab944aec7c0c9537",
+      "topic": "racing_games",
+      "title": "Le Mans Ultimate V1.5 patch notes: More online improvements promised - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmhWVld6M3VaTFgzZTllbUIybDZLaVBtUTB0U194Ty1LRjFxWlFmVmFzX0I4NC1VbE54OFNBRkFhN3NoR1I4cUNPTk96ZzBKTE5zU29hZnF0bngtRE0xLWFkd2dKVTRuanh3RHRIWk1rdEg5a05IcEJxYVNNWjB6ZFl2WnZ3RkU1TkQ4dEYxOFY?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Le Mans Ultimate V1.5 patch notes: More online improvements promised Traxion.GG",
+      "published_utc": "2026-12-07T18:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "2e311b3e38a6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmhWVld6M3VaTFgzZTllbUIybDZLaVBtUTB0U194Ty1LRjFxWlFmVmFzX0I4NC1VbE54OFNBRkFhN3NoR1I4cUNPTk96ZzBKTE5zU29hZnF0bngtRE0xLWFkd2dKVTRuanh3RHRIWk1rdEg5a05IcEJxYVNNWjB6ZFl2WnZ3RkU1TkQ4dEYxOFY?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T18:00:00+00:00",
+          "title": "Le Mans Ultimate V1.5 patch notes: More online improvements promised - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "5998312b0214a0810369ffac",
+      "topic": "racing_games",
+      "title": "A new affordable direct drive sim racing wheel has launched for Xbox and PC - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNWtwakp6NENpbHpicnFvbHo2Yk40VE1TNkg5d3A0NDdLNkFpZHhEQk9Rd29vR1NteWpWUWV6NDJ1d2dXTW9SSmIyRm4zSGRINnNxQnFQdG9zbzQ5bWlVV3JaQ1lhSTFuaXpLb1hxTmc0d2lyY2JSQ2hzNkVjeFp5c0dFWklGSzg?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "A new affordable direct drive sim racing wheel has launched for Xbox and PC Traxion.GG",
+      "published_utc": "2026-12-07T15:08:03+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNWtwakp6NENpbHpicnFvbHo2Yk40VE1TNkg5d3A0NDdLNkFpZHhEQk9Rd29vR1NteWpWUWV6NDJ1d2dXTW9SSmIyRm4zSGRINnNxQnFQdG9zbzQ5bWlVV3JaQ1lhSTFuaXpLb1hxTmc0d2lyY2JSQ2hzNkVjeFp5c0dFWklGSzg?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T15:08:03+00:00",
+          "title": "A new affordable direct drive sim racing wheel has launched for Xbox and PC - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "aae188f4e93e153c7c1ae591",
+      "topic": "racing_games",
+      "title": "Rennsport complete car list 2026 (updated) - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tbC1zTE42YTZxeXFxNWVBLXE5UFJVemk4VWVqMmZZaTVfRm1PNndKRG5uak04dnFBY2NMUjh4RV90aWYyZ0taeEl5Z2dJTGdzb25IR3FudjQ5S2s?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Rennsport complete car list 2026 (updated) Traxion.GG",
+      "published_utc": "2026-12-08T12:04:10+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fb4471df18e7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tbC1zTE42YTZxeXFxNWVBLXE5UFJVemk4VWVqMmZZaTVfRm1PNndKRG5uak04dnFBY2NMUjh4RV90aWYyZ0taeEl5Z2dJTGdzb25IR3FudjQ5S2s?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:04:10+00:00",
+          "title": "Rennsport complete car list 2026 (updated) - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "e1c50e260b2e1c63bc4e75d8",
+      "topic": "racing_games",
+      "title": "Rennsport complete track list, updated 2026 - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ydkRVM0w1UGdMaF8tTl9TcmczVkNsSzBrUGJTY0hDY21ia1NzX0FzY1J4STZnakFZdW04Q2dLSWJZbWQ5VlBnTEdKTTd4M1RwT1dJZW91Z2ljMXZvRlE?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Rennsport complete track list, updated 2026 Traxion.GG",
+      "published_utc": "2026-12-08T12:06:25+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "936aed72c662",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ydkRVM0w1UGdMaF8tTl9TcmczVkNsSzBrUGJTY0hDY21ia1NzX0FzY1J4STZnakFZdW04Q2dLSWJZbWQ5VlBnTEdKTTd4M1RwT1dJZW91Z2ljMXZvRlE?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:06:25+00:00",
+          "title": "Rennsport complete track list, updated 2026 - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "0f7f3063c980a6e6b279c877",
+      "topic": "racing_games",
+      "title": "Sim Racing News, Reviews and Racing Game Guides - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelVXWWQwZ2lEMkFJM3dhdm1aaTJmSmdITmFpbnJwNVF3YWp2bTkwSHJnQVRkakRaZTFiVENJNTRuazFzMlhXWHdTSXdDVjJjOTRiU29BZ05JSXAxcVZPc3dtV2o1eXBrampQVm5wcG5yQUhkQXhpVmJ1V25FS3gyTW56bk5zSnVFbkZ3MjI0aGVPamZ5RHV1V2tPY0FiMzFFSFN2a3NLclhFbmgtWF92NmtrZlBYdFl1bG9zQg?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Sim Racing News, Reviews and Racing Game Guides Traxion.GG",
+      "published_utc": "2026-12-07T18:12:29+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelVXWWQwZ2lEMkFJM3dhdm1aaTJmSmdITmFpbnJwNVF3YWp2bTkwSHJnQVRkakRaZTFiVENJNTRuazFzMlhXWHdTSXdDVjJjOTRiU29BZ05JSXAxcVZPc3dtV2o1eXBrampQVm5wcG5yQUhkQXhpVmJ1V25FS3gyTW56bk5zSnVFbkZ3MjI0aGVPamZ5RHV1V2tPY0FiMzFFSFN2a3NLclhFbmgtWF92NmtrZlBYdFl1bG9zQg?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T18:12:29+00:00",
+          "title": "Sim Racing News, Reviews and Racing Game Guides - Traxion.GG"
         }
       ]
     }

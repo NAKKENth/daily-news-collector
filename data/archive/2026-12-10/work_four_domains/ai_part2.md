@@ -1,6 +1,12 @@
-# ai | 2026-12-10 JST | 2026-12-10T19:50:56+00:00 | 候補のみ
+# ai | 2026-12-10 JST | 2026-12-10T21:43:28+00:00 | 候補のみ
 ## discovery (45)
 ### services
+C0162 Solar Mini 4.5 vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/10 06:38 discovery_index | 見出し検索・詳細JSON参照
+C0148 SpaceX says Arizona county approves supercomputer campus | Reuters | 12/10 16:58 discovery_index | 見出し検索・詳細JSON参照
+C0109 Switch to a different Identity Provider (IdP) | Claude Help Center | 12/10 03:14 discovery_index | 見出し検索・詳細JSON参照
+C0131 These organizations are applying AI to climate and nature solutions | blog.google | 12/10 11:13 discovery_index | 見出し検索・詳細JSON参照
+C0074 Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports | Reuters | 12/10 03:17 discovery_index | 見出し検索・詳細JSON参照
+C0144 Trump meets with AI advisers, corporate executives about AI-powered hacks | Reuters | 12/10 07:32 discovery_index | 見出し検索・詳細JSON参照
 C0080 UK warns of active exploitation of critical Microsoft software flaw | Reuters | 12/10 02:21 discovery_index | 見出し検索・詳細JSON参照
 C0147 Unemployment insurance websites down in several US states after suspected cyberattack | Reuters | 12/10 19:42 discovery_index | 見出し検索・詳細JSON参照
 C0146 US Democratic lawmaker presses financial regulators to step up AI scrutiny | Reuters | 12/10 01:51 discovery_index | 見出し検索・詳細JSON参照

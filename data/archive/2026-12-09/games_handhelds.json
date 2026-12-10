@@ -6,6 +6,34 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "c10587c975cb50acb13f5034",
+      "topic": "racing_games",
+      "title": "Martin Bigg - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3T2xfcURqNDktZ0tnblBKTlRnd1dvU3lBRDZWZ2xuNmlab3ZpQUhPQW96OVhMTTFZWWNjRm93aGtrVmtFanZaay1USms2eDA?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Martin Bigg Traxion.GG",
+      "published_utc": "2026-12-08T16:40:37+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3T2xfcURqNDktZ0tnblBKTlRnd1dvU3lBRDZWZ2xuNmlab3ZpQUhPQW96OVhMTTFZWWNjRm93aGtrVmtFanZaay1USms2eDA?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T16:40:37+00:00",
+          "title": "Martin Bigg - Traxion.GG"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
+    },
+    {
       "id": "578936c060868d35244bb9cd",
       "topic": "handhelds",
       "title": "Arknights: Endfield - Steam",
@@ -1642,6 +1670,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "d92aed5b3c6d",
       "sources": [
         {
           "url": "https://traxion.gg/mercedes-amg-gt-63-completes-assetto-corsa-evos-free-roam-update-car-list",
@@ -1724,6 +1753,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "24ee742195dc",
       "sources": [
         {
           "url": "https://traxion.gg/bmw-takes-surprise-2026-gran-turismo-world-series-manufacturers-cup-title",
@@ -1888,6 +1918,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "2840ccdeb0ce",
       "sources": [
         {
           "url": "https://traxion.gg/jose-serrano-becomes-three-time-gran-turismo-world-series-nations-cup-champion",
@@ -2568,6 +2599,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1fd40cff3027",
       "sources": [
         {
           "url": "https://traxion.gg/gameplay-footage-of-cancelled-indycar-game-surfaces",
@@ -2598,6 +2630,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "5fced2ed2430",
       "sources": [
         {
           "url": "https://traxion.gg/simrigsupport-is-your-one-stop-sim-racing-technical-troubleshooting-service",
@@ -2628,6 +2661,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "70f0ddc61e45",
       "sources": [
         {
           "url": "https://traxion.gg/a-wild-week-for-sim-racing-traxion-control-podcast",
@@ -2658,6 +2692,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "20ba7c9f614c",
       "sources": [
         {
           "url": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends",
@@ -2688,6 +2723,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "26de8a9df4c3",
       "sources": [
         {
           "url": "https://traxion.gg/assetto-corsa-evo-v0-10-patch-notes-free-roam-is-finally-here",
@@ -2748,6 +2784,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "3a4dd9c9d5a7",
       "sources": [
         {
           "url": "https://traxion.gg/iracing-latest-update-adds-single-player-career-mode-lamborghini-temerario-gt3-and-new-tracks",
@@ -2778,6 +2815,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "fa3a5f0b9ab7",
       "sources": [
         {
           "url": "https://traxion.gg/honda-civic-type-r-fl5-in-assetto-corsa-evo",
@@ -4679,6 +4717,406 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T05:01:39+00:00",
           "title": "Horror In Neverland - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c2327f9edaf289eaa6e0ed00",
+      "topic": "racing_games",
+      "title": "Gameplay footage of cancelled IndyCar game surfaces - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeTVmb1RNSGZXSklWd2RCRDhMZXFPcXhhOVc5VWtaY2pUanZHYmpEcGdya0M4QzRNWDg1NG1talloNjdLcHhwbUtnbjk5LTFPUnlXT2RSM1o2ODhZdFlwck5zWGFIaF83ZklXUmR3dG9JOGNuektXc3BQaw?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Gameplay footage of cancelled IndyCar game surfaces Traxion.GG",
+      "published_utc": "2026-12-09T13:19:17+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1fd40cff3027",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeTVmb1RNSGZXSklWd2RCRDhMZXFPcXhhOVc5VWtaY2pUanZHYmpEcGdya0M4QzRNWDg1NG1talloNjdLcHhwbUtnbjk5LTFPUnlXT2RSM1o2ODhZdFlwck5zWGFIaF83ZklXUmR3dG9JOGNuektXc3BQaw?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:19:17+00:00",
+          "title": "Gameplay footage of cancelled IndyCar game surfaces - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "4553e6877587c28be9bae3a7",
+      "topic": "racing_games",
+      "title": "Honda Civic Type R FL5 in Assetto Corsa EVO - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NkxWb25GYUxKUVVtRDhhVEM0MG9PQXloR2hJRzQzUzJVREw2NlNOdWx6dFVqbHR1MEVEWUZPamdDZklxSVhiNzVuOWk1Uzhhd0J0RzJzREpla1phS1kxQTVFR2x2dm1uaEgyM2N2Mks?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Honda Civic Type R FL5 in Assetto Corsa EVO Traxion.GG",
+      "published_utc": "2026-12-09T14:09:48+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "fa3a5f0b9ab7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NkxWb25GYUxKUVVtRDhhVEM0MG9PQXloR2hJRzQzUzJVREw2NlNOdWx6dFVqbHR1MEVEWUZPamdDZklxSVhiNzVuOWk1Uzhhd0J0RzJzREpla1phS1kxQTVFR2x2dm1uaEgyM2N2Mks?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:09:48+00:00",
+          "title": "Honda Civic Type R FL5 in Assetto Corsa EVO - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "182104579c4305360e935e30",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEp4cE9CV29IVzR0RUU3cEFVVW9mbEhGMEJSTm5xSl9wZVdSaHFNQ1VMV0h1MmpwejM2RlN2WDZuUWxlUldVTndSX1J0T0c0UFhFbGlXemVmUzlTTlUzSlhfb2hJTU9Rc1BrYTQ3Q1RTUjVIcHRHcEtnakRTa3JxNWpGWXc4dHRN?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here Traxion.GG",
+      "published_utc": "2026-12-09T10:01:04+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "26de8a9df4c3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEp4cE9CV29IVzR0RUU3cEFVVW9mbEhGMEJSTm5xSl9wZVdSaHFNQ1VMV0h1MmpwejM2RlN2WDZuUWxlUldVTndSX1J0T0c0UFhFbGlXemVmUzlTTlUzSlhfb2hJTU9Rc1BrYTQ3Q1RTUjVIcHRHcEtnakRTa3JxNWpGWXc4dHRN?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:01:04+00:00",
+          "title": "Assetto Corsa EVO V0.10 patch notes: Free-roam is finally here - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "c90ab61ca81f7a5dd361deb1",
+      "topic": "racing_games",
+      "title": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTRsMUNFZmtJT2RGSGdGNHV2TnZDS2xJT0Zxc1dmN204TEc5dVAyUXo5RHJJYlE5dVhsQWdMZEpKd2Z0QWNzOGN3MzZFT3hnQ043MDlJMXplblhWSF8tRlNaaWl6Z2ZpSDA4UnZnNUgxVVdRM3E1WWUwVVZxTGRwNVhySU14a3NrYmNRcXdTYkRiVVJHd3loSg?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list Traxion.GG",
+      "published_utc": "2026-12-08T16:29:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "d92aed5b3c6d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTRsMUNFZmtJT2RGSGdGNHV2TnZDS2xJT0Zxc1dmN204TEc5dVAyUXo5RHJJYlE5dVhsQWdMZEpKd2Z0QWNzOGN3MzZFT3hnQ043MDlJMXplblhWSF8tRlNaaWl6Z2ZpSDA4UnZnNUgxVVdRM3E1WWUwVVZxTGRwNVhySU14a3NrYmNRcXdTYkRiVVJHd3loSg?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T16:29:20+00:00",
+          "title": "Mercedes-AMG GT 63 completes Assetto Corsa EVO’s free roam update car list - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "48b351d255268be26a304e51",
+      "topic": "racing_games",
+      "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNlJyZDJ6RkhpZzhoRURXS1Jnbkx4VllQc0RvSnNnOF94X1dJUmU0UktadGk5aHlfUk1hQ0xCNzl0QUJqcGtXOU12MThaMGpiNHktTDBwR1lwY0tuWEUzR1lvaFo3Vm9BYzRsbVh4WTZnTlhuVVBpRDFRY1luQXpvUUNmNA?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "WATCH: Assetto Corsa EVO’s free roam is better with friends Traxion.GG",
+      "published_utc": "2026-12-09T10:13:23+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "20ba7c9f614c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNlJyZDJ6RkhpZzhoRURXS1Jnbkx4VllQc0RvSnNnOF94X1dJUmU0UktadGk5aHlfUk1hQ0xCNzl0QUJqcGtXOU12MThaMGpiNHktTDBwR1lwY0tuWEUzR1lvaFo3Vm9BYzRsbVh4WTZnTlhuVVBpRDFRY1luQXpvUUNmNA?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:13:23+00:00",
+          "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "ebd6b49a71f50b0273a6e1d1",
+      "topic": "racing_games",
+      "title": "Jose Serrano becomes three-time Gran Turismo World Series Nations Cup champion - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2ZORXFPNXJ6QVZVaHNQVXpqVHVFcWhRd1NvSlppQ1ExQ3JvOVlUdWY1SkZMcEViTzZSdUYtUExyR0xkeHdZYnRMUXlGMS1DS3U2VGNVZ3I4MEFuOGJSQ00tWU4wdHZ5Wlh1aTU1V1RRUnl4UG5FNWFtdVlLejREdnduZHNOdzk5MHZydjJiLWhneWJNSlJLMUZsYzN2MUU?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Jose Serrano becomes three-time Gran Turismo World Series Nations Cup champion Traxion.GG",
+      "published_utc": "2026-12-08T21:18:53+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "2840ccdeb0ce",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2ZORXFPNXJ6QVZVaHNQVXpqVHVFcWhRd1NvSlppQ1ExQ3JvOVlUdWY1SkZMcEViTzZSdUYtUExyR0xkeHdZYnRMUXlGMS1DS3U2VGNVZ3I4MEFuOGJSQ00tWU4wdHZ5Wlh1aTU1V1RRUnl4UG5FNWFtdVlLejREdnduZHNOdzk5MHZydjJiLWhneWJNSlJLMUZsYzN2MUU?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:18:53+00:00",
+          "title": "Jose Serrano becomes three-time Gran Turismo World Series Nations Cup champion - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "d513dda71f57143f147e8c22",
+      "topic": "racing_games",
+      "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTBEb0d6TDlReEpvQmw3TTFfX2NNek1QaWllV2tXZ2dHb2lzT1ZuVVl1WDQ5ZS1yYU5FeGxhT0d5Mlpxa3RudkNSZFlYeFFscC03VXRHdUZQVlJzc1lLRFFfNnRlSXZBY045RnJobDhTNVdCMzVobVh6X2otTWNaTkhVZlpHS0Zrb01aTC1JR2RSQ0tZRXFkdFR4ekJGSWZHcm02SGs0ejV2VXNYR2ctaXA2NA?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks Traxion.GG",
+      "published_utc": "2026-12-09T14:42:01+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "3a4dd9c9d5a7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTBEb0d6TDlReEpvQmw3TTFfX2NNek1QaWllV2tXZ2dHb2lzT1ZuVVl1WDQ5ZS1yYU5FeGxhT0d5Mlpxa3RudkNSZFlYeFFscC03VXRHdUZQVlJzc1lLRFFfNnRlSXZBY045RnJobDhTNVdCMzVobVh6X2otTWNaTkhVZlpHS0Zrb01aTC1JR2RSQ0tZRXFkdFR4ekJGSWZHcm02SGs0ejV2VXNYR2ctaXA2NA?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:42:01+00:00",
+          "title": "iRacing latest update adds single-player career mode, Lamborghini Temerario GT3 and new tracks - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "df7a0b070f09863cfa8acaf3",
+      "topic": "racing_games",
+      "title": "BMW takes surprise 2026 Gran Turismo World Series Manufacturers Cup title - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1RsWVhWRThIaUczUkhNeFJYYm45Z1dfN19qQmZONVJnQzVSclpRQ2xZaDN0V2N2MkRsUW5iTnFCekVsM2JQdzEtTm5SSXlWU3V3R0tvcldEbG10Wm5ySEdpbTlidnJwOEZmb0J5RDFCQW4zTGJGY1hzWXZkOGN1Sm5OdXlaTU5paFc5bi0yNHRMOVNjOEhqNA?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "BMW takes surprise 2026 Gran Turismo World Series Manufacturers Cup title Traxion.GG",
+      "published_utc": "2026-12-08T19:35:29+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "24ee742195dc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1RsWVhWRThIaUczUkhNeFJYYm45Z1dfN19qQmZONVJnQzVSclpRQ2xZaDN0V2N2MkRsUW5iTnFCekVsM2JQdzEtTm5SSXlWU3V3R0tvcldEbG10Wm5ySEdpbTlidnJwOEZmb0J5RDFCQW4zTGJGY1hzWXZkOGN1Sm5OdXlaTU5paFc5bi0yNHRMOVNjOEhqNA?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:35:29+00:00",
+          "title": "BMW takes surprise 2026 Gran Turismo World Series Manufacturers Cup title - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "bbe4b6c7ae92f4005b7c59e3",
+      "topic": "racing_games",
+      "title": "SimRigSupport is your one-stop sim racing technical troubleshooting service - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1diYUpudWhZelJ0dDZLd1Bqa1dLX3B6YVN2eEo1WEFRckJ5UFk0bDNiMzZNT2dDQ3lvekd6WUNIVWhmM2dzQk5zRk4yNlRIb2F2TUdtWXA3YWtXZkQ1MUFMUFotZWxhR28td2s5MmRKTF9DVFRBRHZiNHZQTWxBR0E2OWVZTmFmalZzRHAyNThiY3pJdGFNX3pYWQ?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "SimRigSupport is your one-stop sim racing technical troubleshooting service Traxion.GG",
+      "published_utc": "2026-12-09T12:06:44+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "5fced2ed2430",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1diYUpudWhZelJ0dDZLd1Bqa1dLX3B6YVN2eEo1WEFRckJ5UFk0bDNiMzZNT2dDQ3lvekd6WUNIVWhmM2dzQk5zRk4yNlRIb2F2TUdtWXA3YWtXZkQ1MUFMUFotZWxhR28td2s5MmRKTF9DVFRBRHZiNHZQTWxBR0E2OWVZTmFmalZzRHAyNThiY3pJdGFNX3pYWQ?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:06:44+00:00",
+          "title": "SimRigSupport is your one-stop sim racing technical troubleshooting service - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "4e1974c6ba1c220a34bbe73d",
+      "topic": "racing_games",
+      "title": "Esports Archives - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HaXEwNV9hLUtTYlB3X1h0Tl9pZ1k1SHZTRzN0S2E4YnZGOURPTDdqMmtWZ0FOUXRRU3Iwei00TzFLLVBmcUxKa3psYXc?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Esports Archives Traxion.GG",
+      "published_utc": "2026-12-09T07:43:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HaXEwNV9hLUtTYlB3X1h0Tl9pZ1k1SHZTRzN0S2E4YnZGOURPTDdqMmtWZ0FOUXRRU3Iwei00TzFLLVBmcUxKa3psYXc?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:43:20+00:00",
+          "title": "Esports Archives - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "87465692835f33b1599b8812",
+      "topic": "racing_games",
+      "title": "Assetto Corsa Evo Archives - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DUGEtQlJ3elBob1FiZ010UjJUTUVvTDJxemR4OXJTRjBPYk85ZEVNUDdiOXJJUjQwTE9mbnZMbW10SVU1WkI0dEk2VGdnZ0pvVEROWEVBeXhEQTZnY3FPRHNR?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Assetto Corsa Evo Archives Traxion.GG",
+      "published_utc": "2026-12-09T14:48:56+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DUGEtQlJ3elBob1FiZ010UjJUTUVvTDJxemR4OXJTRjBPYk85ZEVNUDdiOXJJUjQwTE9mbnZMbW10SVU1WkI0dEk2VGdnZ0pvVEROWEVBeXhEQTZnY3FPRHNR?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:48:56+00:00",
+          "title": "Assetto Corsa Evo Archives - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "8eb950077c95b14f2626b2dc",
+      "topic": "racing_games",
+      "title": "Podcast - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9heVY1ODdWb2ZhekNycktkQnlaczBNNG5JYk1GNVdHZElZZGlDNWVfQUgyZGVXaDRreVhJM3NPNWxsdXM0VFFFNDVUVk8?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Podcast Traxion.GG",
+      "published_utc": "2026-12-09T11:26:19+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9heVY1ODdWb2ZhekNycktkQnlaczBNNG5JYk1GNVdHZElZZGlDNWVfQUgyZGVXaDRreVhJM3NPNWxsdXM0VFFFNDVUVk8?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:26:19+00:00",
+          "title": "Podcast - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "e34962e5a4fb41408ed079ee",
+      "topic": "racing_games",
+      "title": "RENNSPORT news, reviews and guides - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kc0YzdjNhZDE5bF9LMzhUZUdZMG13M1RHLUFUTWhQM0lZcmNicTRSZU5nTHVCZzhwN0x4TUJEdkRYaHVSOEo3RFVIdUVSeFoweUFLRGNPSQ?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "RENNSPORT news, reviews and guides Traxion.GG",
+      "published_utc": "2026-12-09T04:10:15+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kc0YzdjNhZDE5bF9LMzhUZUdZMG13M1RHLUFUTWhQM0lZcmNicTRSZU5nTHVCZzhwN0x4TUJEdkRYaHVSOEo3RFVIdUVSeFoweUFLRGNPSQ?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T04:10:15+00:00",
+          "title": "RENNSPORT news, reviews and guides - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "4d312f37a1e399dcdd8339b3",
+      "topic": "racing_games",
+      "title": "Sim Racing Equipment Reviews and Buying Guides | Traxion - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IS1hFNWd2UnFnVWtRbEFIb0F5eHhFTENkRWtkR19SMjcyc0Zha0k3akUway1tZUVvTjk4czlRMm4tYXNNNlVBVlRLM1YwLVU?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Sim Racing Equipment Reviews and Buying Guides | Traxion Traxion.GG",
+      "published_utc": "2026-12-09T12:33:31+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IS1hFNWd2UnFnVWtRbEFIb0F5eHhFTENkRWtkR19SMjcyc0Zha0k3akUway1tZUVvTjk4czlRMm4tYXNNNlVBVlRLM1YwLVU?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:33:31+00:00",
+          "title": "Sim Racing Equipment Reviews and Buying Guides | Traxion - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "2a1437a699b9a324337df61f",
+      "topic": "racing_games",
+      "title": "A Wild Week for Sim Racing – Traxion Control Podcast - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Xcy03cW9FYjN6dmNMTXdVcXVPMW13QlZheEJMdFI1VGtwc3k0RWg0YTFQU0lDREQyaDhmeFVDUXA2RVZKNHY5UlNSNzVRY2FISDBKbENiSnhISXVXamFqVTZVUXBaNF8yVnV6clVxRTZLRjF2a204UVJ3?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "A Wild Week for Sim Racing – Traxion Control Podcast Traxion.GG",
+      "published_utc": "2026-12-09T11:52:27+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "70f0ddc61e45",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Xcy03cW9FYjN6dmNMTXdVcXVPMW13QlZheEJMdFI1VGtwc3k0RWg0YTFQU0lDREQyaDhmeFVDUXA2RVZKNHY5UlNSNzVRY2FISDBKbENiSnhISXVXamFqVTZVUXBaNF8yVnV6clVxRTZLRjF2a204UVJ3?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:52:27+00:00",
+          "title": "A Wild Week for Sim Racing – Traxion Control Podcast - Traxion.GG"
         }
       ]
     }

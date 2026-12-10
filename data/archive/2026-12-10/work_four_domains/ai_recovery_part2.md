@@ -1,4 +1,4 @@
-# ai_recovery | 2026-12-10 JST | 2026-12-10T19:50:56+00:00 | 候補のみ
+# ai_recovery | 2026-12-10 JST | 2026-12-10T21:43:28+00:00 | 候補のみ
 ## discovery (123)
 ### models
 R0087 GLM-5.4 vs. GPT-6.2 Astra: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/07 15:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07

@@ -1,6 +1,8 @@
-# pc_ai | 2026-12-10 JST | 2026-12-10T19:50:56+00:00 | 候補のみ
-## direct (206)
+# pc_ai | 2026-12-10 JST | 2026-12-10T21:43:28+00:00 | 候補のみ
+## direct (209)
 ### pc
+C0072 (PR) PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership | TechPowerUp | 12/10 04:16 feed_published | https://www.techpowerup.com/355639/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership
+C0082 (PR) Razer Unveils Viper V4 Pro and Gigantus V2 Pro Faker Editions | TechPowerUp | 12/10 01:09 feed_published | https://www.techpowerup.com/355625/razer-unveils-viper-v4-pro-and-gigantus-v2-pro-faker-editions
 C0081 (PR) Synology Launches GridStation GS3400 Scale-Out Storage for Petabyte-Scale Unstructured Data | TechPowerUp | 12/10 01:24 feed_published | https://www.techpowerup.com/355627/synology-launches-gridstation-gs3400-scale-out-storage-for-petabyte-scale-unstructured-data
 C0189 (PR) Warframe: Tau is Now Available for Free on All Platforms | TechPowerUp | 12/10 04:40 feed_published | https://www.techpowerup.com/355641/warframe-tau-is-now-available-for-free-on-all-platforms
 C0097 Agentes de IA no Google Workspace ganham email próprio e entram nas conversas da equipa | VideoCardz | 12/10 02:19 feed_published | https://tugatech.com.pt/t95820-agentes-de-ia-no-google-workspace-ganham-email-proprio-e-entram-nas-conversas-da-equipa
@@ -119,6 +121,7 @@ C0269 荒木美鈴さんも驚く小ささ！卓上GALLERIAはRTX 5070 Ti搭載�
 C0265 読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」 | PC Watch | 12/10 14:49 feed_published | https://pc.watch.impress.co.jp/docs/news/2163601.html
 ### ai
 C0393 9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3 | 9to5Mac | 12/10 06:49 feed_published | https://9to5mac.com/2026/12/09/daily-december-9-2026
+C0479 Additional privacy information for Australian users | OpenAI | 12/10 21:00 feed_published | https://openai.com/policies/au-privacy-information
 C0127 AgentPhone raises $4.5M to give AI agents their own phone numbers | TechCrunch | 12/10 00:25 feed_published | https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers
 C0459 AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z | TechCrunch | 12/10 07:19 feed_published | https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z
 C0119 AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months | TechCrunch | 12/10 04:11 feed_published | https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months
@@ -148,6 +151,7 @@ C0461 Oura faces U.S. patent setback in smart ring battle with Ultrahuman | Tech
 C0454 Palantir alums hit $1.35B valuation betting on what AI coding tools miss | TechCrunch | 12/10 22:00 feed_published | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss
 C0309 Perplexity launches multiplayer Teammates for Projects | TestingCatalog | 12/10 18:23 feed_published | https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects
 C0130 Polymarket says gambling on anything is a First Amendment right | The Verge | 12/10 03:17 feed_published | https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit
+C0480 Reconstructing molecular structures with AI | OpenAI | 12/10 17:00 feed_published | https://openai.com/index/reconstructing-molecular-structures-with-ai
 C0392 Report: App Store could see nearly 3 million new apps in 2027 | 9to5Mac | 12/10 06:52 feed_published | https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027
 C0463 Senator Hawley introduces a data center moratorium bill, the first from a Republican | TechCrunch | 12/10 05:53 feed_published | https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican
 C0125 Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals | TechCrunch | 12/10 01:33 feed_published | https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals
@@ -168,8 +172,3 @@ C0266 繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開
 C0431 2台目に「INFOBAR ZERO」を持つなら月いくら？ auのセカンドナンバー、ケータイプラン、povo2.0で最低維持費を比べてみた | ITmedia Mobile | 12/10 19:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/10/news089.html
 C0190 Amazon Alexa Tablet 12 Pro review: Optimized for Alexa, but a worthy choice even without Prime | Notebookcheck mobile | 12/10 06:02 feed_published | https://www.notebookcheck.net/Amazon-Alexa-Tablet-12-Pro-review-The-top-tablet-now-with-open-Android-a-matte-screen-and-a-stylus.1471653.0.html
 C0406 Androidタブレットや折りたたみスマホなどGalaxy製品が最大20%オフ！楽天スーパーSALE | AKIBA PC Hotline | 12/10 09:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2163397.html
-C0295 Global vivo X500 Ultra bags one more certification | GSMArena | 12/10 22:31 feed_published | https://www.gsmarena.com/global_vivo_x500_ultra_eec_certification-news-75851.php
-C0444 Google、量子コンピュータ初の商用契約をMITと締結 2028年に稼働へ | ITmedia Mobile | 12/10 09:02 feed_published | https://www.itmedia.co.jp/news/article/2612/10/2000003890
-C0426 GrapheneOS、Pixel 11 シリーズ全 4 モデル向けに実験的ビルドを公開。安定版の時期は未定 | HelenTech | 12/10 12:43 feed_published | https://helentech.jp/news-grapheneos-releases-pixel-11-experimental-builds-94658
-C0068 GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming | GSMArena | 12/10 02:49 feed_published | https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php
-C0424 Here are five Messages features I’ve been loving lately on iPhone | 9to5Mac AirPods | 12/10 09:55 feed_published | https://9to5mac.com/2026/12/09/best-messages-features-iphone

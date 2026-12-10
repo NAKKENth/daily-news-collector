@@ -1672,6 +1672,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "周辺機器候補",
+      "possible_event_id": "bc0d2426c36a",
       "sources": [
         {
           "url": "https://traxion.gg/simagics-ktm-x-bow-gt2-steering-wheel-replica-set-for-pre-christmas-release",
@@ -1732,6 +1733,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "1054ef8f0faa",
       "sources": [
         {
           "url": "https://traxion.gg/morgan-super-3-and-mercedes-g-wagen-confirmed-for-next-assetto-corsa-evo-update",
@@ -1762,6 +1764,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "ebacd3e1a5df",
       "sources": [
         {
           "url": "https://traxion.gg/dijon-prenois-and-new-super-tourer-teased-for-racerooms-winter-update",
@@ -3482,6 +3485,191 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T05:07:32+00:00",
           "title": "VRC RHP PACK - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f08b1f9567afffdde660f4da",
+      "topic": "racing_games",
+      "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVlQbXlZUUNhOGFFMDF0Z0xhRjJtSFJXNW5XUDQtVXUyY0xzRGVzSnZXVVZzZzdQX3hid0ttU25heDFKRWRzQlk2UnY1dlJkWDJOVVZwU0FzYzZ3UnZJZlVIY3BaRnkwRHFXajhLaExZaXpQVEtEWFE1Vkl3cENBZWFjamxXODJrcTU3M08wLS1Dckd3QnFfZjFZWEkzMzVm?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update Traxion.GG",
+      "published_utc": "2026-12-07T12:02:29+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "1054ef8f0faa",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVlQbXlZUUNhOGFFMDF0Z0xhRjJtSFJXNW5XUDQtVXUyY0xzRGVzSnZXVVZzZzdQX3hid0ttU25heDFKRWRzQlk2UnY1dlJkWDJOVVZwU0FzYzZ3UnZJZlVIY3BaRnkwRHFXajhLaExZaXpQVEtEWFE1Vkl3cENBZWFjamxXODJrcTU3M08wLS1Dckd3QnFfZjFZWEkzMzVm?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T12:02:29+00:00",
+          "title": "Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "d700b70a6178acab9371a8e3",
+      "topic": "racing_games",
+      "title": "Cosy off-road driving game Over the Hill heading to mobiles in 2027 - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQa3Q0cXdKTUtfVkFQUEFFR3Z2WlhHUTY3UXRjWFFNNTR6UFQ0Z2hsdDI2dlN4ZEQ2VlR4ZF9pS1dUUEFmOHg5cmV0cjdGdHJPUEd0RHN1Rmp6UXc0eTdSYjBfMXk5SWhJVnVJ?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Cosy off-road driving game Over the Hill heading to mobiles in 2027 Traxion.GG",
+      "published_utc": "2026-12-07T11:10:40+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQa3Q0cXdKTUtfVkFQUEFFR3Z2WlhHUTY3UXRjWFFNNTR6UFQ0Z2hsdDI2dlN4ZEQ2VlR4ZF9pS1dUUEFmOHg5cmV0cjdGdHJPUEd0RHN1Rmp6UXc0eTdSYjBfMXk5SWhJVnVJ?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:10:40+00:00",
+          "title": "Cosy off-road driving game Over the Hill heading to mobiles in 2027 - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "b593136556bc07624e5469a4",
+      "topic": "racing_games",
+      "title": "Dijon-Prenois and new Super Tourer teased for RaceRoom’s Winter Update - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2Q0UU81QWRsVHhsaUltOUh2RmNvTDhST2FnV0N4Vzk1NGl5ajkyLUdVM2twT2pYSlFrWlpxbl9odGloeFhFdU1ONmdOQkk3ekwzMnpJZWhOY2hGRnV0VmN4Wmp3bTlQNEhNVF9qZ1dBaExmZ3ZlWTh2d29MZWNuR2NTdHhYWFc3SlR3Q1dwMmRvdkE?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Dijon-Prenois and new Super Tourer teased for RaceRoom’s Winter Update Traxion.GG",
+      "published_utc": "2026-12-07T11:33:57+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "ebacd3e1a5df",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2Q0UU81QWRsVHhsaUltOUh2RmNvTDhST2FnV0N4Vzk1NGl5ajkyLUdVM2twT2pYSlFrWlpxbl9odGloeFhFdU1ONmdOQkk3ekwzMnpJZWhOY2hGRnV0VmN4Wmp3bTlQNEhNVF9qZ1dBaExmZ3ZlWTh2d29MZWNuR2NTdHhYWFc3SlR3Q1dwMmRvdkE?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T11:33:57+00:00",
+          "title": "Dijon-Prenois and new Super Tourer teased for RaceRoom’s Winter Update - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "4bed2b136050f874618df4a7",
+      "topic": "racing_games",
+      "title": "From the creators of Formula Legends, AfterZero looks like an apocalyptic alternative to Over the Hill - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTm5JSVlZZ2VSOERDMWtUN1dBc1VTZXZBbGwwc0c3VGNtaEhfSWl1TENKdFRDTHVtaHBtUnU1eTRJTTdtdDdDbWhPYmVYREtHd1pvSmJkQXhzSmxldVh6Yjgya3VVdzljRWJkelVlVFAteHptQzY1X1I4Nk9TU2EweHl0OVhRU2ktZE9tU2dBNjBYME9tQ1dtLWlKMDd6cTM3R2pyQVdXOWJONWVz?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "From the creators of Formula Legends, AfterZero looks like an apocalyptic alternative to Over the Hill Traxion.GG",
+      "published_utc": "2026-12-07T14:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTm5JSVlZZ2VSOERDMWtUN1dBc1VTZXZBbGwwc0c3VGNtaEhfSWl1TENKdFRDTHVtaHBtUnU1eTRJTTdtdDdDbWhPYmVYREtHd1pvSmJkQXhzSmxldVh6Yjgya3VVdzljRWJkelVlVFAteHptQzY1X1I4Nk9TU2EweHl0OVhRU2ktZE9tU2dBNjBYME9tQ1dtLWlKMDd6cTM3R2pyQVdXOWJONWVz?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T14:00:00+00:00",
+          "title": "From the creators of Formula Legends, AfterZero looks like an apocalyptic alternative to Over the Hill - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "d26d799596c094d0c112a900",
+      "topic": "racing_games",
+      "title": "AfterZero: The Last Drive Archives - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGVDlDemFHM2hRME5UOHFUbkh5aDNqMnc5OWNQeDJnUmxtNlhITV82UkJPWXNqcVpRRDhSQ09QV1BsVU9taC04dE00aWE0S0hLb1ZESllBT01lQXJRLVRVUEFaaU4tR0tzMkRR?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "AfterZero: The Last Drive Archives Traxion.GG",
+      "published_utc": "2026-12-07T14:02:19+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGVDlDemFHM2hRME5UOHFUbkh5aDNqMnc5OWNQeDJnUmxtNlhITV82UkJPWXNqcVpRRDhSQ09QV1BsVU9taC04dE00aWE0S0hLb1ZESllBT01lQXJRLVRVUEFaaU4tR0tzMkRR?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T14:02:19+00:00",
+          "title": "AfterZero: The Last Drive Archives - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "29b52855634e5c85c1839e55",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer adds free podracers and paid DLC inspired by The Mandalorian and Solo: A Star Wars Story - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnhHMzNhaWVMbnFlRFMtQ1VBd1BTbmtYSlZIV3BhbnR0WTJOT3ZGRE1TbFl6TDVMUF9jcmRIUEczUmpBcWx5Z1hxUmxEdk8zRzdFdWRWejl3Q3lzbUUtTGI1SnIwYWFoU1JxaHdicHNlTDh2eDAxeWNfYlN2cXdmNjFGYWlwR1dwcUwyZjNYMA?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Star Wars: Galactic Racer adds free podracers and paid DLC inspired by The Mandalorian and Solo: A Star Wars Story Traxion.GG",
+      "published_utc": "2026-12-07T12:21:42+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnhHMzNhaWVMbnFlRFMtQ1VBd1BTbmtYSlZIV3BhbnR0WTJOT3ZGRE1TbFl6TDVMUF9jcmRIUEczUmpBcWx5Z1hxUmxEdk8zRzdFdWRWejl3Q3lzbUUtTGI1SnIwYWFoU1JxaHdicHNlTDh2eDAxeWNfYlN2cXdmNjFGYWlwR1dwcUwyZjNYMA?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T12:21:42+00:00",
+          "title": "Star Wars: Galactic Racer adds free podracers and paid DLC inspired by The Mandalorian and Solo: A Star Wars Story - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "1c64f0b3a93001960a6999df",
+      "topic": "peripherals",
+      "title": "Simagic’s KTM X-Bow GT2 steering wheel replica set for pre-Christmas release - Traxion.GG",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb093cDZkNjNPRG5ZWTdEVm5MOGRyWGoyNXhzWlBRa1J4c0pwUkF6ZTBpSllmUDVKRVZxNGdLUjZUenFDYW82aGNqR25wYzQ0TWY4djBMM1RoZVVSb21scVROeTFQYy1NV0FuZjhqalRmc21YQ0JKY01KM2FXeWxCN1ByQkJUNC1vUFJ5TEF1cWw2aWhPeGh0ZTVYZw?oc=5",
+      "source": "Traxion",
+      "publisher": "Traxion.GG",
+      "description": "Simagic’s KTM X-Bow GT2 steering wheel replica set for pre-Christmas release Traxion.GG",
+      "published_utc": "2026-12-07T13:05:25+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "周辺機器候補",
+      "possible_event_id": "bc0d2426c36a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb093cDZkNjNPRG5ZWTdEVm5MOGRyWGoyNXhzWlBRa1J4c0pwUkF6ZTBpSllmUDVKRVZxNGdLUjZUenFDYW82aGNqR25wYzQ0TWY4djBMM1RoZVVSb21scVROeTFQYy1NV0FuZjhqalRmc21YQ0JKY01KM2FXeWxCN1ByQkJUNC1vUFJ5TEF1cWw2aWhPeGh0ZTVYZw?oc=5",
+          "source": "Traxion",
+          "publisher": "Traxion.GG",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:05:25+00:00",
+          "title": "Simagic’s KTM X-Bow GT2 steering wheel replica set for pre-Christmas release - Traxion.GG"
         }
       ]
     }
