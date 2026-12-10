@@ -138,6 +138,32 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
+      "id": "b5243d2f0420c4cff645a5e9",
+      "topic": "racing_games",
+      "title": "Slow Roads on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Slow Roads on Steam Steam",
+      "published_utc": "2026-12-09T12:58:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:58:47+00:00",
+          "title": "Slow Roads on Steam - Steam"
+        }
+      ]
+    },
+    {
       "id": "72fbf00df6718e0521136db8",
       "topic": "racing_games",
       "title": "Sonic Racing: CrossWorlds - Steam",
@@ -398,6 +424,32 @@
       ]
     },
     {
+      "id": "1a75b7a2b931bb0d54c036fe",
+      "topic": "racing_games",
+      "title": "Motocross The Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Motocross The Game Steam",
+      "published_utc": "2026-12-09T07:38:52+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:38:52+00:00",
+          "title": "Motocross The Game - Steam"
+        }
+      ]
+    },
+    {
       "id": "bafb56bf781d2952599e3a65",
       "topic": "racing_games",
       "title": "Happy Wheels on Steam - Steam",
@@ -457,7 +509,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "F1® 25: 2026 Season Pack Steam",
-      "published_utc": "2026-12-08T16:36:42+00:00",
+      "published_utc": "2026-12-09T12:04:53+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -470,7 +522,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T16:36:42+00:00",
+          "published_utc": "2026-12-09T12:04:53+00:00",
           "title": "F1® 25: 2026 Season Pack - Steam"
         }
       ]
@@ -502,6 +554,58 @@
       ]
     },
     {
+      "id": "c19c3b673c27616927439823",
+      "topic": "racing_games",
+      "title": "Race Max Pro - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVFVfWGRScVVMX2Vaa2ltMXNtUEZFWkluN3dRcF9vSjFNQW5zZ20yNlVGaTdpUDEwdGMzQzZOMmU4bVJ2VnJBWUx1aE9PUlJRRzlOU2ZpbndMME0zNkd5OUhNZkd6Vkk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Race Max Pro Steam",
+      "published_utc": "2026-12-09T00:40:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVFVfWGRScVVMX2Vaa2ltMXNtUEZFWkluN3dRcF9vSjFNQW5zZ20yNlVGaTdpUDEwdGMzQzZOMmU4bVJ2VnJBWUx1aE9PUlJRRzlOU2ZpbndMME0zNkd5OUhNZkd6Vkk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T00:40:51+00:00",
+          "title": "Race Max Pro - Steam"
+        }
+      ]
+    },
+    {
+      "id": "57161a90a6cfee3a1f888c78",
+      "topic": "racing_games",
+      "title": "The Crew Motorfest - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Crew Motorfest Steam",
+      "published_utc": "2026-12-09T12:06:22+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:06:22+00:00",
+          "title": "The Crew Motorfest - Steam"
+        }
+      ]
+    },
+    {
       "id": "fdedb3278933c712eb2124d0",
       "topic": "racing_games",
       "title": "Road Rash™: 30th Anniversary Edition - Steam",
@@ -509,7 +613,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Road Rash™: 30th Anniversary Edition Steam",
-      "published_utc": "2026-12-09T08:50:53+00:00",
+      "published_utc": "2026-12-09T01:19:25+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -522,7 +626,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T08:50:53+00:00",
+          "published_utc": "2026-12-09T01:19:25+00:00",
           "title": "Road Rash™: 30th Anniversary Edition - Steam"
         }
       ]
@@ -550,6 +654,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T17:12:21+00:00",
           "title": "Rising Storm 2: Vietnam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "81cefd976614ca373d434621",
+      "topic": "racing_games",
+      "title": "F1 Career launcher 2.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xbG1VVnJRMjBHZnFkODA1TmY3NWx2d2FvdkxYNTFvWVJIRDFOS3RnVDNtc3F2RDNhNjIzV3hIT2FzUXFiZW5uZ3JjUkJicU9CLTg2YWF3ZDk5UXpVa3hnV2w4cTgzc29tNEZz?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 Career launcher 2.0 overtake.gg",
+      "published_utc": "2026-12-08T16:46:55+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xbG1VVnJRMjBHZnFkODA1TmY3NWx2d2FvdkxYNTFvWVJIRDFOS3RnVDNtc3F2RDNhNjIzV3hIT2FzUXFiZW5uZ3JjUkJicU9CLTg2YWF3ZDk5UXpVa3hnV2w4cTgzc29tNEZz?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T16:46:55+00:00",
+          "title": "F1 Career launcher 2.0 - overtake.gg"
         }
       ]
     },
@@ -717,7 +847,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "over the hill Steam",
-      "published_utc": "2026-12-08T21:41:59+00:00",
+      "published_utc": "2026-12-09T12:56:21+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -730,7 +860,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T21:41:59+00:00",
+          "published_utc": "2026-12-09T12:56:21+00:00",
           "title": "over the hill - Steam"
         }
       ]
@@ -918,32 +1048,6 @@
       ]
     },
     {
-      "id": "1722cd6740a0df6ec6c7d28b",
-      "topic": "racing_games",
-      "title": "Wreckfest - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Wreckfest Steam",
-      "published_utc": "2026-12-08T20:07:50+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T20:07:50+00:00",
-          "title": "Wreckfest - Steam"
-        }
-      ]
-    },
-    {
       "id": "9822519badf263b8b2409910",
       "topic": "handhelds",
       "title": "Granblue Fantasy: Relink - Steam",
@@ -1100,14 +1204,14 @@
       ]
     },
     {
-      "id": "c68ba0a0240c3bd8591dd832",
+      "id": "ccc9fec4cc1147639718063f",
       "topic": "racing_games",
-      "title": "Frostpunk - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81c0xJZE9paFh6MlVUQmZjWWo4TkoyeWpJYlNINnNudXNVenVNanpVSW9oMWxaR0RjRVdpSHp2T2s1Wnk0RmdNMldoeXpieHY3X1V5TjdJdGJvMXhsWFFadURn?oc=5",
+      "title": "Car Mechanic Simulator 2021 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JRHRUYTg4Ni1LS04zMmxNcDMxUktDOTdxMndidjQ2OHhLSmFTclVzMEYyM0lDN3NZbTJOVWozYkVVNkJZRzVSZXdyQ2t1dnF2dFZxemxTUVV4a0gzVURvZHhLeGVKNEs0cTdWTHpTcExISThJMEMxTWpXSQ?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Frostpunk Steam",
-      "published_utc": "2026-12-08T20:52:42+00:00",
+      "description": "Car Mechanic Simulator 2021 Steam",
+      "published_utc": "2026-12-09T12:01:56+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1116,12 +1220,64 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81c0xJZE9paFh6MlVUQmZjWWo4TkoyeWpJYlNINnNudXNVenVNanpVSW9oMWxaR0RjRVdpSHp2T2s1Wnk0RmdNMldoeXpieHY3X1V5TjdJdGJvMXhsWFFadURn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JRHRUYTg4Ni1LS04zMmxNcDMxUktDOTdxMndidjQ2OHhLSmFTclVzMEYyM0lDN3NZbTJOVWozYkVVNkJZRzVSZXdyQ2t1dnF2dFZxemxTUVV4a0gzVURvZHhLeGVKNEs0cTdWTHpTcExISThJMEMxTWpXSQ?oc=5",
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T20:52:42+00:00",
-          "title": "Frostpunk - Steam"
+          "published_utc": "2026-12-09T12:01:56+00:00",
+          "title": "Car Mechanic Simulator 2021 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7890acca0dc7041466c2edf0",
+      "topic": "racing_games",
+      "title": "Car Flipper - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVzI3Z2ltNXJqZ1VJN2lxdTlja0p5dmJCRE13d2lPaHU2NlY3bjdzT2pMcHlZQjFKcTF4dXlFU3VYMnBvRUx2VWFzWG5RaWg1b3Q4YjVUWGRyd28xRi0zOE95UkF2UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Flipper Steam",
+      "published_utc": "2026-12-09T12:07:45+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVzI3Z2ltNXJqZ1VJN2lxdTlja0p5dmJCRE13d2lPaHU2NlY3bjdzT2pMcHlZQjFKcTF4dXlFU3VYMnBvRUx2VWFzWG5RaWg1b3Q4YjVUWGRyd28xRi0zOE95UkF2UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:07:45+00:00",
+          "title": "Car Flipper - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0d210051d3e1fa864ee90d43",
+      "topic": "racing_games",
+      "title": "Deep Rock Galactic: Rogue Core - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qOWNCcTRnOHIxR1JabWg3TGtlaGNDNFlaSVdzU3YwOHpRXzV1WUltWDN3Z2hUTl90ajFBUm5oSmlQMWVoX2cwN29kQzZwc21qVG1pSGNYWTIxU3g5c05IRnlLcjEyNG92TXlXUG8wcjY0Q0pENHFqTmJxcFd5Zw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Deep Rock Galactic: Rogue Core Steam",
+      "published_utc": "2026-12-09T06:33:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qOWNCcTRnOHIxR1JabWg3TGtlaGNDNFlaSVdzU3YwOHpRXzV1WUltWDN3Z2hUTl90ajFBUm5oSmlQMWVoX2cwN29kQzZwc21qVG1pSGNYWTIxU3g5c05IRnlLcjEyNG92TXlXUG8wcjY0Q0pENHFqTmJxcFd5Zw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T06:33:47+00:00",
+          "title": "Deep Rock Galactic: Rogue Core - Steam"
         }
       ]
     },
@@ -1419,7 +1575,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Need for Speed™ Hot Pursuit Remastered Steam",
-      "published_utc": "2026-12-09T10:29:18+00:00",
+      "published_utc": "2026-12-09T04:06:47+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1432,8 +1588,34 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T10:29:18+00:00",
+          "published_utc": "2026-12-09T04:06:47+00:00",
           "title": "Need for Speed™ Hot Pursuit Remastered - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f1827907582a72ab7f5488ec",
+      "topic": "racing_games",
+      "title": "Russian Fishing 4 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYjN3Nzhzd1haekt3ZVhuSllNRUhaQWlmR3pDUlplcEN3TUQ3TVF6NXNlbkZRdmdSbUNvcEs4YWp0Z1BiRU1MUTJGbkQwY1dER3U2UER4dkdpLWY1MzRoYW1scHZ5enRUNHhVeg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Russian Fishing 4 Steam",
+      "published_utc": "2026-12-09T03:54:45+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYjN3Nzhzd1haekt3ZVhuSllNRUhaQWlmR3pDUlplcEN3TUQ3TVF6NXNlbkZRdmdSbUNvcEs4YWp0Z1BiRU1MUTJGbkQwY1dER3U2UER4dkdpLWY1MzRoYW1scHZ5enRUNHhVeg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T03:54:45+00:00",
+          "title": "Russian Fishing 4 - Steam"
         }
       ]
     },
@@ -1471,7 +1653,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Backseat Champions Steam",
-      "published_utc": "2026-12-08T16:26:35+00:00",
+      "published_utc": "2026-12-09T01:18:14+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1484,8 +1666,34 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T16:26:35+00:00",
+          "published_utc": "2026-12-09T01:18:14+00:00",
           "title": "Backseat Champions - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a45dfe0faffb21fcafb258b3",
+      "topic": "racing_games",
+      "title": "TURBO-HUD 1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "TURBO-HUD 1.1 overtake.gg",
+      "published_utc": "2026-12-09T13:53:23+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:53:23+00:00",
+          "title": "TURBO-HUD 1.1 - overtake.gg"
         }
       ]
     },
@@ -1768,11 +1976,11 @@
     {
       "id": "df1a2919e66a00c2c9038961",
       "topic": "racing_games",
-      "title": "Driver Cockpit Helmet Cam Audio 1 - overtake.gg",
+      "title": "Driver Cockpit Helmet Cam Audio APP in AC - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SdmhNT0Rrbmc1X08xZVhNX2JMUmtXNy1EVE9aNmFIOUxJOF85ZTcyaEVzdHMzYXVOek9udUFTbzdMeXhaRDNKakxlNkxrNmdCRXNNWXc4MUJpSmFGd1lBYlpTT0N0cGtFdW9TT3UyYTU0V2xCaGYwMEt6TFU?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Driver Cockpit Helmet Cam Audio 1 overtake.gg",
+      "description": "Driver Cockpit Helmet Cam Audio APP in AC overtake.gg",
       "published_utc": "2026-12-08T17:35:04+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
@@ -1787,7 +1995,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T17:35:04+00:00",
-          "title": "Driver Cockpit Helmet Cam Audio 1 - overtake.gg"
+          "title": "Driver Cockpit Helmet Cam Audio APP in AC - overtake.gg"
         }
       ]
     },
@@ -2013,6 +2221,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T20:45:18+00:00",
           "title": "Save 50% on Teardown on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b74fe7fa569d912d57fb8371",
+      "topic": "racing_games",
+      "title": "Escape the Walls - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GeC15ZkdJbUhFd29CeVRnUk9OaFZ3MURqOGlkXzlSNmh6UVF1RXB3dzBWcVZPWmtvZkM3VnVfYmV4UEs1OUJrbTBPTWdJaFNFcnUxUHdfRHZSekhjSEh4ZE95cWk4V3pTdDk4cg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Escape the Walls Steam",
+      "published_utc": "2026-12-09T12:55:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GeC15ZkdJbUhFd29CeVRnUk9OaFZ3MURqOGlkXzlSNmh6UVF1RXB3dzBWcVZPWmtvZkM3VnVfYmV4UEs1OUJrbTBPTWdJaFNFcnUxUHdfRHZSekhjSEh4ZE95cWk4V3pTdDk4cg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:55:06+00:00",
+          "title": "Escape the Walls - Steam"
         }
       ]
     },
@@ -3898,7 +4132,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Super V8 HSV TOLL V.1 overtake.gg",
-      "published_utc": "2026-12-09T05:00:33+00:00",
+      "published_utc": "2026-12-09T04:08:34+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3911,7 +4145,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T05:00:33+00:00",
+          "published_utc": "2026-12-09T04:08:34+00:00",
           "title": "Super V8 HSV TOLL V.1 - overtake.gg"
         }
       ]
@@ -4023,6 +4257,638 @@
       "article_published_raw": "2026-12-09T09:00:00-05:00",
       "article_modified_raw": "2026-12-09T09:00:56-05:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "fef86e1f6b124372f5771a33",
+      "topic": "racing_games",
+      "title": "Quickdrive - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Quickdrive Steam",
+      "published_utc": "2026-12-09T11:56:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:56:06+00:00",
+          "title": "Quickdrive - Steam"
+        }
+      ]
+    },
+    {
+      "id": "dad94648b8727cd68d76f259",
+      "topic": "racing_games",
+      "title": "GOALS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNWFKc19TT2VhNXBEdXROTy02YzZGclhfTkdtZl92LTRLNnprMUdIaUJMSTJWbFR6UjVsNjhTaHRnLXdhYTBIRWlhSXBtTDVWV2hUdU41MWxxcWZZTGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GOALS Steam",
+      "published_utc": "2026-12-09T12:23:49+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNWFKc19TT2VhNXBEdXROTy02YzZGclhfTkdtZl92LTRLNnprMUdIaUJMSTJWbFR6UjVsNjhTaHRnLXdhYTBIRWlhSXBtTDVWV2hUdU41MWxxcWZZTGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:23:49+00:00",
+          "title": "GOALS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4d070df9762d87fcf791bcd5",
+      "topic": "racing_games",
+      "title": "Rideshare \"Stimulator\" Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TVTRRNUJTSlZZNGZURjlIaVh4LUFBbExCdUFaZm5OX2dkVWJOTElIejRkUmpjU0VOQU9wX0MtMmlPOEIzNnBTOWJhRm5ucTlGbW9OTmFEMFdLTmlQNEYtMTRQdWdfdWktV25MZC13RC11d012bmlUOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rideshare \"Stimulator\" Demo Steam",
+      "published_utc": "2026-12-09T05:31:39+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TVTRRNUJTSlZZNGZURjlIaVh4LUFBbExCdUFaZm5OX2dkVWJOTElIejRkUmpjU0VOQU9wX0MtMmlPOEIzNnBTOWJhRm5ucTlGbW9OTmFEMFdLTmlQNEYtMTRQdWdfdWktV25MZC13RC11d012bmlUOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T05:31:39+00:00",
+          "title": "Rideshare \"Stimulator\" Demo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "798e2a084d332808d69dcfa2",
+      "topic": "racing_games",
+      "title": "rFactor 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR1pyWXVSTzRVT2ZUXzFGS3lhY085UkVGUWltZk1fd2xWN1o3aVktSGpsbEp5Z1hzQkNlNWRsUXlRZzlDZHdUMGRvQ2p5MDhFRk1tUVZBeHZtNUpZeGlJV2JB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "rFactor 2 Steam",
+      "published_utc": "2026-12-09T00:20:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR1pyWXVSTzRVT2ZUXzFGS3lhY085UkVGUWltZk1fd2xWN1o3aVktSGpsbEp5Z1hzQkNlNWRsUXlRZzlDZHdUMGRvQ2p5MDhFRk1tUVZBeHZtNUpZeGlJV2JB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T00:20:20+00:00",
+          "title": "rFactor 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "80cd648dd5dc39ef6830102f",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObnB2LUlULTRYcEZ6c2t0TU80MzdBOWZENFowaDlfLS1ZT1drb1FaMWRXaGVBeDVDOGFBcHg2ZDVockU2bmJfTktITG82NE5UUDJZMFVmZ05yZDZsMWxUMVlGSGw2dm5qVVd5WTlvdkREVHdvWTN4aHVaTFpFSTk4Zmg4RThEWXFtelB0ZWFfTzBUN2dXbFl2ZEYzSHBjNVNrbDZBUDR5TVozRDZ5dkxwc09aMkhKbTNOc3NUeTRiTXpiRUlwa3JZSFM3WDNkR01wU09GRHA0TzFwNEJ6bVdMZzlEQkE0RENmSlE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T09:43:31+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObnB2LUlULTRYcEZ6c2t0TU80MzdBOWZENFowaDlfLS1ZT1drb1FaMWRXaGVBeDVDOGFBcHg2ZDVockU2bmJfTktITG82NE5UUDJZMFVmZ05yZDZsMWxUMVlGSGw2dm5qVVd5WTlvdkREVHdvWTN4aHVaTFpFSTk4Zmg4RThEWXFtelB0ZWFfTzBUN2dXbFl2ZEYzSHBjNVNrbDZBUDR5TVozRDZ5dkxwc09aMkhKbTNOc3NUeTRiTXpiRUlwa3JZSFM3WDNkR01wU09GRHA0TzFwNEJ6bVdMZzlEQkE0RENmSlE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:43:31+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "87f420f1ddee17da6ba0bddf",
+      "topic": "racing_games",
+      "title": "iRacing - 2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ2RZR29GUk11R3RzVXo0emdnd0dRWlU0ZXU5TWZnQ0NVREJDRU5aMFFWMl9pWHU2S0xRMUp4YlpVZE9DUnJxMERTUVpPRmFoejJfNS1Jd3ViUlVBcm9sZU9pcXpqVkNSTDhBNF8wSTg4ck9tVDdUSjVEMzdNbUk0cUtJMkhmZFg4SVBQcE03bHlhZ1ZDdjZGMjFxWG1CdmotZmRRdmdqV0lldlpoSWF0NkhqdFJiUDdST2JlRUdKWl9uMzg3NGc5WWtZbzdWQWtSM0J6N2JrSmpvUW9uQ1pDZERMWDFzUTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "iRacing - 2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T13:18:31+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ2RZR29GUk11R3RzVXo0emdnd0dRWlU0ZXU5TWZnQ0NVREJDRU5aMFFWMl9pWHU2S0xRMUp4YlpVZE9DUnJxMERTUVpPRmFoejJfNS1Jd3ViUlVBcm9sZU9pcXpqVkNSTDhBNF8wSTg4ck9tVDdUSjVEMzdNbUk0cUtJMkhmZFg4SVBQcE03bHlhZ1ZDdjZGMjFxWG1CdmotZmRRdmdqV0lldlpoSWF0NkhqdFJiUDdST2JlRUdKWl9uMzg3NGc5WWtZbzdWQWtSM0J6N2JrSmpvUW9uQ1pDZERMWDFzUTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:18:31+00:00",
+          "title": "iRacing - 2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b5c1139ae1abfb5efbf5340b",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOEhWU2Fsekp3X1EzOHZMYXdoMU1WYU9UUlJlWnk2N0F4YTR1cjZ4THdPMDRWS0dHbU1LVEFOV1lJOHQtQURyX0Q4Tk5YTThmbWMxczhFN2czWEh2ZkFueVJ3R3d5dE8yZ0NXclFNSlliczVYQ0tVbElsRTdySUZtWWZxdHZGODM4UGhJY3JFR010dERKTENoc0hjT0xhMFVaZmc3RzA3VjJqSTFpVWIwdTBkdWhUOWRRb3pRSEduek53ZHZrRWI4U0t1Y1FHVFpxQnpNR3ZxMklEYzVVOXhvOEpzY18?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-08T19:07:11+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOEhWU2Fsekp3X1EzOHZMYXdoMU1WYU9UUlJlWnk2N0F4YTR1cjZ4THdPMDRWS0dHbU1LVEFOV1lJOHQtQURyX0Q4Tk5YTThmbWMxczhFN2czWEh2ZkFueVJ3R3d5dE8yZ0NXclFNSlliczVYQ0tVbElsRTdySUZtWWZxdHZGODM4UGhJY3JFR010dERKTENoc0hjT0xhMFVaZmc3RzA3VjJqSTFpVWIwdTBkdWhUOWRRb3pRSEduek53ZHZrRWI4U0t1Y1FHVFpxQnpNR3ZxMklEYzVVOXhvOEpzY18?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:07:11+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "233782acb812488a16af857f",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVTBBaUdFNmMxZjlSUXJGeUF0czg1aW5KaEsza3owTjRiaDY2SmJUQWFOczlZbVRvZ2EtZDNhczFqZ2xnRjFXN2Y2enRleGoxZjh2M2FyLUFPRjA1THpHaDlNZ243emt4OUVyR0sxYkpSSWs0R0NKUTU2OWc3RWpyRmY1aE9FQ09RQlJvLUVjTlNBYm1xbTlYbE84eEVWYWhJQ2dSWnc4WGZLMHRxVE9MZnZoNGJFQ1E3RzNtdVdTam9WS3R5Q2NnZHJyaDlrOHR6VUdBRjJBQ2kwV2xHa0pldWlyQm1KWkU?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T09:36:30+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVTBBaUdFNmMxZjlSUXJGeUF0czg1aW5KaEsza3owTjRiaDY2SmJUQWFOczlZbVRvZ2EtZDNhczFqZ2xnRjFXN2Y2enRleGoxZjh2M2FyLUFPRjA1THpHaDlNZ243emt4OUVyR0sxYkpSSWs0R0NKUTU2OWc3RWpyRmY1aE9FQ09RQlJvLUVjTlNBYm1xbTlYbE84eEVWYWhJQ2dSWnc4WGZLMHRxVE9MZnZoNGJFQ1E3RzNtdVdTam9WS3R5Q2NnZHJyaDlrOHR6VUdBRjJBQ2kwV2xHa0pldWlyQm1KWkU?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:36:30+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1c6d88385888a4fa8d847954",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmgzZm4zNTA3N2dCTnhqeG5DNlBsWmFBeXliMGdTTDNQbUxlZ0l5ek44Y2JVRlVPYlo2X2dvLV80TjROM0JxandiTE9rNUc1RVExRlI1Rk9JcU15Zy0xYkgxd2phYXdIc1MtMHNhMjFMd25maVJCUVh3WUxzbVVsY0c0cm50cEtHR1VGWWh5V1J1cnU3V1hHaFBqVUNxUFlvYjBuUXBadXFiYmdjeTFheFZIcmFSbVNTRkpPaDIzREc3aEk5RkV1WS1wZ0RmZWlKOXFfVFhfWWhWZVgwc3F6Ymk2MnJPRlU?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T09:32:30+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmgzZm4zNTA3N2dCTnhqeG5DNlBsWmFBeXliMGdTTDNQbUxlZ0l5ek44Y2JVRlVPYlo2X2dvLV80TjROM0JxandiTE9rNUc1RVExRlI1Rk9JcU15Zy0xYkgxd2phYXdIc1MtMHNhMjFMd25maVJCUVh3WUxzbVVsY0c0cm50cEtHR1VGWWh5V1J1cnU3V1hHaFBqVUNxUFlvYjBuUXBadXFiYmdjeTFheFZIcmFSbVNTRkpPaDIzREc3aEk5RkV1WS1wZ0RmZWlKOXFfVFhfWWhWZVgwc3F6Ymk2MnJPRlU?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:32:30+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d269e670e48497591bd53bdd",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSHhuVEFZTDJtRzJrd1U2M3k5YkJXZUMtSnVwZGw0TEc4S0lMOFlCN3JqMEVMLXk0R2c3ZzZ6WWpZUW4tajhFemQ3bGhieldaTmV6WWRMaG55dVV2T3Z1QTkwTUJYbVc4QkhVRHktbktBQlBWUGRnd3NXNDZjX0IzcnowNlRvd0tvQjZwT2lvZGVmczdXeG50ZksyMjRpbHZBcHF6a3c0U2hBaU1BQmRyRXdBZW9hVlZFZm5aa1lVSVR2d18wOHhsTUo2SW5pSUNZNUNjYlJBRFIxV08zSmlvNV9fdkYzcEFEeWc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T13:38:23+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSHhuVEFZTDJtRzJrd1U2M3k5YkJXZUMtSnVwZGw0TEc4S0lMOFlCN3JqMEVMLXk0R2c3ZzZ6WWpZUW4tajhFemQ3bGhieldaTmV6WWRMaG55dVV2T3Z1QTkwTUJYbVc4QkhVRHktbktBQlBWUGRnd3NXNDZjX0IzcnowNlRvd0tvQjZwT2lvZGVmczdXeG50ZksyMjRpbHZBcHF6a3c0U2hBaU1BQmRyRXdBZW9hVlZFZm5aa1lVSVR2d18wOHhsTUo2SW5pSUNZNUNjYlJBRFIxV08zSmlvNV9fdkYzcEFEeWc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:38:23+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "291714f4c2a67382a089a2f8",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVHZpT0s2cWQ1WkxRakYwWjlCR0Jna3loTEtWLXBCZUxKMEVkbzJnYlQ3dDQ3WVpXREZDajU5eXZVTzBGRDZXdW1xbkh4bkN1ZEZLNDRaaTF1ZFVvZVBTX1VGSklvcnNJWUFYazJaMWdXaXZmcmhqbGFONUUxNXk0UkpvazRHNHUyejVZZEd2cWo5b1NmTjlJSWxYN2xHdHA3M3NaVEpPdXdaT1JJeFdzY1NqUlBoOXFfZmZNaTV2V2JScFM4ckdRVGgtSDlNZ2JjeWt0QnBsOXZqcXVrSFZrOWRxZXdSTDJQLUE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T13:15:29+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVHZpT0s2cWQ1WkxRakYwWjlCR0Jna3loTEtWLXBCZUxKMEVkbzJnYlQ3dDQ3WVpXREZDajU5eXZVTzBGRDZXdW1xbkh4bkN1ZEZLNDRaaTF1ZFVvZVBTX1VGSklvcnNJWUFYazJaMWdXaXZmcmhqbGFONUUxNXk0UkpvazRHNHUyejVZZEd2cWo5b1NmTjlJSWxYN2xHdHA3M3NaVEpPdXdaT1JJeFdzY1NqUlBoOXFfZmZNaTV2V2JScFM4ckdRVGgtSDlNZ2JjeWt0QnBsOXZqcXVrSFZrOWRxZXdSTDJQLUE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T13:15:29+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "931144307dc6e481b96bdf1b",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdXVmcE1hU2g5TlZ2TWpENlRENmU1NHNxSV9HaW56VG9pNExEd0pKRU9Rcm5XLXFXci1rOXI1N3lKVXU1Q0ZwYjR4VEZLbEFMZEwtZ2lQbVQxVlh6RVVWdUFlZmEtRzl1LVpwQThWNkRVT2dFSXpZaHFHNFd5WFF0VWJua1lLWGFGbWtiZE1uMW1UNDVlUGpDOXMzY0Q2dzZpdFdNQndEQkR2dmRRUDdiTGc4eUROcThvMklCbEVnX3pIdVhkbUcyN28xVUxzNkQ2NmZBZnZRT25hM1JVNDJRUU9QbmtRRWthSHc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-08T19:07:11+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdXVmcE1hU2g5TlZ2TWpENlRENmU1NHNxSV9HaW56VG9pNExEd0pKRU9Rcm5XLXFXci1rOXI1N3lKVXU1Q0ZwYjR4VEZLbEFMZEwtZ2lQbVQxVlh6RVVWdUFlZmEtRzl1LVpwQThWNkRVT2dFSXpZaHFHNFd5WFF0VWJua1lLWGFGbWtiZE1uMW1UNDVlUGpDOXMzY0Q2dzZpdFdNQndEQkR2dmRRUDdiTGc4eUROcThvMklCbEVnX3pIdVhkbUcyN28xVUxzNkQ2NmZBZnZRT25hM1JVNDJRUU9QbmtRRWthSHc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:07:11+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4c99a4c0410b950a5205838a",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSWxzdFprM2hUWW9HNWVjUkdBb19wSUZVWDRLcTJ1SkFwckRoQTZXZ1dvWUpMNUsxTlhVYk5aRXhkajZWMTNPTE1tTGpTWFExS3gxamdwNnhBeHdpM0ZqaEtuLTBnNE9BeXVkMU5vYWhwYTVtZ2lodFpMdGlvVm0xSmhJNzk5Z1BHUVo1am5VeWtJNDVTRjZPa0VtVURXVG5iQXZPTUp1QkowQUZuLWVmcTFVUlJfcTRydWhuZmhfTHVnZElHZ0QtYXN5UFJ4dG1NWmlyRUVnR1hmVXM3akFJYjVnUjBEYWs?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-08T19:07:11+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSWxzdFprM2hUWW9HNWVjUkdBb19wSUZVWDRLcTJ1SkFwckRoQTZXZ1dvWUpMNUsxTlhVYk5aRXhkajZWMTNPTE1tTGpTWFExS3gxamdwNnhBeHdpM0ZqaEtuLTBnNE9BeXVkMU5vYWhwYTVtZ2lodFpMdGlvVm0xSmhJNzk5Z1BHUVo1am5VeWtJNDVTRjZPa0VtVURXVG5iQXZPTUp1QkowQUZuLWVmcTFVUlJfcTRydWhuZmhfTHVnZElHZ0QtYXN5UFJ4dG1NWmlyRUVnR1hmVXM3akFJYjVnUjBEYWs?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:07:11+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d973532e0693543d93b9eefe",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91blFNa2ZsYXhESFJtVVBpWDRycjZsSVRGOEEyRWtlTS1fSUg3VlNqcHNLTS10YTJWcmR6UE1Ua19vd1RSekZBS01hZmROR3hiRndtUw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-08T21:12:20+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91blFNa2ZsYXhESFJtVVBpWDRycjZsSVRGOEEyRWtlTS1fSUg3VlNqcHNLTS10YTJWcmR6UE1Ua19vd1RSekZBS01hZmROR3hiRndtUw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:12:20+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ca54b1e79e5cc1028f74b4d9",
+      "topic": "racing_games",
+      "title": "Save 30% on STAR WARS: Galactic Racer - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5dEtDUlVWQ3RKN3hHelVJQmkyQ2h6WDdGejhncDA4THBINDBlZzVxM1hnZ0U4WVhRVDd1UTR2cmdwbkI0ekMxTzhrQXljLTF2LXpzZFZaV1Y?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Save 30% on STAR WARS: Galactic Racer Steam",
+      "published_utc": "2026-12-09T02:27:34+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5dEtDUlVWQ3RKN3hHelVJQmkyQ2h6WDdGejhncDA4THBINDBlZzVxM1hnZ0U4WVhRVDd1UTR2cmdwbkI0ekMxTzhrQXljLTF2LXpzZFZaV1Y?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:27:34+00:00",
+          "title": "Save 30% on STAR WARS: Galactic Racer - Steam"
+        }
+      ]
+    },
+    {
+      "id": "81140e5ea598565b830412dc",
+      "topic": "racing_games",
+      "title": "Winning Post DREAMS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5ZlB0OThESFZRdHNXaWFTM29GZXpUcGZHbVZMT09PTXIzdWpIV1EzbnBDVE9hSVhGemw5bVJwRlFjTGEyV3RudkpKVmxTYWNPLURDTUUya1IzREM0NUJKcU5OVTJ0ZFpTMF9JU2twU3Z4dzhEYUp6Qk9OOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Winning Post DREAMS Steam",
+      "published_utc": "2026-12-08T15:41:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5ZlB0OThESFZRdHNXaWFTM29GZXpUcGZHbVZMT09PTXIzdWpIV1EzbnBDVE9hSVhGemw5bVJwRlFjTGEyV3RudkpKVmxTYWNPLURDTUUya1IzREM0NUJKcU5OVTJ0ZFpTMF9JU2twU3Z4dzhEYUp6Qk9OOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T15:41:06+00:00",
+          "title": "Winning Post DREAMS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7feab2d9cafd2f428028bff9",
+      "topic": "racing_games",
+      "title": "Winning Post DREAMS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02VmRDXzU1aEpjRFpaY0MyRU0tcXZuY1dXOW90MlZudkZnRFZwMGQ1TXZOZDg5TklFajgwRFNKeDBLNkNRVDBKbXU4WkJ1SWhydzFUczVaNXNJQlpCT1paTEY3ZDlNWmFQNDJRT012SXI5SFBPLTdEU29tSWoxUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Winning Post DREAMS Steam",
+      "published_utc": "2026-12-08T15:41:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02VmRDXzU1aEpjRFpaY0MyRU0tcXZuY1dXOW90MlZudkZnRFZwMGQ1TXZOZDg5TklFajgwRFNKeDBLNkNRVDBKbXU4WkJ1SWhydzFUczVaNXNJQlpCT1paTEY3ZDlNWmFQNDJRT012SXI5SFBPLTdEU29tSWoxUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T15:41:06+00:00",
+          "title": "Winning Post DREAMS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a84a758aba1e7e1686966eee",
+      "topic": "racing_games",
+      "title": "Winning Post DREAMS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11RXVHd0VZUnU1RlFwQ0tINnBwVUhGdnQxV1hDNndZaFhuR0FHbkxOLTVCdEJ0RVU1cjlrcnNmVENfX0xMcTBlcFFpWW9Gd1VtT0JUZG5uRDY3Z2s3UVN3WHkzQ3F4S2JFaEo2SVNtWW9rZ2dBRGpfZU11dw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Winning Post DREAMS Steam",
+      "published_utc": "2026-12-08T15:39:59+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11RXVHd0VZUnU1RlFwQ0tINnBwVUhGdnQxV1hDNndZaFhuR0FHbkxOLTVCdEJ0RVU1cjlrcnNmVENfX0xMcTBlcFFpWW9Gd1VtT0JUZG5uRDY3Z2s3UVN3WHkzQ3F4S2JFaEo2SVNtWW9rZ2dBRGpfZU11dw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T15:39:59+00:00",
+          "title": "Winning Post DREAMS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "eeba1b80b443d9ca1b69185d",
+      "topic": "racing_games",
+      "title": "Дорога Жизни - Steam",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWZ0VzhhdTZnNE1GanFKYUp3Mnc2VGRFQzgzaHpVQV9mOWxYQlRBaThNSVBUazNZcDJFcXlKSnh6d3pObnZ5bVdYMXJiRlJ3TE5NbWZLWC1MdnBTa0VBYWlmTzRVX0JHYVFmV1loMldhckk1a3BObTJrai1XWXNNMm80VHJxZW83bXBLa29UelVuRGl2Q2xHYTlQSnh4bXRKbXBpNHFHcVJ6LXhQTU9lbA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Дорога Жизни Steam",
+      "published_utc": "2026-12-09T07:36:45+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWZ0VzhhdTZnNE1GanFKYUp3Mnc2VGRFQzgzaHpVQV9mOWxYQlRBaThNSVBUazNZcDJFcXlKSnh6d3pObnZ5bVdYMXJiRlJ3TE5NbWZLWC1MdnBTa0VBYWlmTzRVX0JHYVFmV1loMldhckk1a3BObTJrai1XWXNNMm80VHJxZW83bXBLa29UelVuRGl2Q2xHYTlQSnh4bXRKbXBpNHFHcVJ6LXhQTU9lbA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T07:36:45+00:00",
+          "title": "Дорога Жизни - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3e5db22f033265200ba548fb",
+      "topic": "racing_games",
+      "title": "Turbo Boost Lab — Tuning Tool for Assetto Corsa V1.3.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEUzSlJ5MWVnNl9OMWF1dmxtaHNFV2FaQXpaRWQ0b2trUXlKSGdYNWJwWXJjUzREdDdVSlVnZmRwZ3liZm1Cc2xxYkdwQkV4MFdVSHNNWldHdTFSaUFUaUJyZXBuaWtITmtmSGhKVHlQNm5mdU5XTUtGckExNjA5Z25LSkZwQWhHRFgtX0Zab3ozaG5iVzBCZXZXQTU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Turbo Boost Lab — Tuning Tool for Assetto Corsa V1.3.2 overtake.gg",
+      "published_utc": "2026-12-08T17:47:57+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEUzSlJ5MWVnNl9OMWF1dmxtaHNFV2FaQXpaRWQ0b2trUXlKSGdYNWJwWXJjUzREdDdVSlVnZmRwZ3liZm1Cc2xxYkdwQkV4MFdVSHNNWldHdTFSaUFUaUJyZXBuaWtITmtmSGhKVHlQNm5mdU5XTUtGckExNjA5Z25LSkZwQWhHRFgtX0Zab3ozaG5iVzBCZXZXQTU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T17:47:57+00:00",
+          "title": "Turbo Boost Lab — Tuning Tool for Assetto Corsa V1.3.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f21b8cb12bc38f6ad64b138f",
+      "topic": "racing_games",
+      "title": "GT3 Gen2 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xalFPUHp3NXVhSTVKeGdZOTZCZ2YyWUdVOXV1ajd4M05LWlotT3k0ZEwxVnZEdzNmVWxNOFN3dGVieGxJNkZyNzUyaDhuNXNIY3hORlJ4bnhzODVkamc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GT3 Gen2 1.0 overtake.gg",
+      "published_utc": "2026-12-08T20:29:38+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xalFPUHp3NXVhSTVKeGdZOTZCZ2YyWUdVOXV1ajd4M05LWlotT3k0ZEwxVnZEdzNmVWxNOFN3dGVieGxJNkZyNzUyaDhuNXNIY3hORlJ4bnhzODVkamc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T20:29:38+00:00",
+          "title": "GT3 Gen2 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e7e88cb1608748d4349b4e80",
+      "topic": "racing_games",
+      "title": "Perez Bmw Helmet V 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PdXRRUkRGWW51Xy1yNjFoUnJ2THNYQktNTnBBVVN1c1l0RWh5MHZlS0VjS2I5dDdzZEFNdHg5eFk0aWpqV1hYWWo4TFdGdzVydmNwSy01aVdxYzM1eWlaU09fZGFDNnBB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Perez Bmw Helmet V 1.0.0 overtake.gg",
+      "published_utc": "2026-12-09T00:42:26+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PdXRRUkRGWW51Xy1yNjFoUnJ2THNYQktNTnBBVVN1c1l0RWh5MHZlS0VjS2I5dDdzZEFNdHg5eFk0aWpqV1hYWWo4TFdGdzVydmNwSy01aVdxYzM1eWlaU09fZGFDNnBB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T00:42:26+00:00",
+          "title": "Perez Bmw Helmet V 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ecbedf3962118353f8ea65dd",
+      "topic": "racing_games",
+      "title": "Skoda ARACNOS 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzU19iSnRieE5zZm9pODFaOFRmMnBLenRCdjVaOGtUdHdiR2s3eXp0Zmw4N3Q4ZlNmajFkb0dwN3llYlZmUlNYamxXWVJ2cUJ2bjUtSEdHZFRhOXZYWG1yakpmbWM?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Skoda ARACNOS 1.0 overtake.gg",
+      "published_utc": "2026-12-09T08:24:27+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzU19iSnRieE5zZm9pODFaOFRmMnBLenRCdjVaOGtUdHdiR2s3eXp0Zmw4N3Q4ZlNmajFkb0dwN3llYlZmUlNYamxXWVJ2cUJ2bjUtSEdHZFRhOXZYWG1yakpmbWM?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T08:24:27+00:00",
+          "title": "Skoda ARACNOS 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1cabad92a2d3937a1439b164",
+      "topic": "racing_games",
+      "title": "HF integrale MOMO ITALY by SKOON 2026-12-08 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hR2luWWp2QW9fajcxVUtLZ0ZnbWRURHJzdFhNbWJObkFUV0ptNlE5WEtZbEVIdjlrOXRJOG1jZ2h5NXYyVHg0ZURjWEFEMDdUT0c5X1NUUmNOc2hZejBYeU9URklieWUzT0N1Y3lmblVqWDhSbnJrbFF2bGc0UQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "HF integrale MOMO ITALY by SKOON 2026-12-08 overtake.gg",
+      "published_utc": "2026-12-08T19:15:41+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hR2luWWp2QW9fajcxVUtLZ0ZnbWRURHJzdFhNbWJObkFUV0ptNlE5WEtZbEVIdjlrOXRJOG1jZ2h5NXYyVHg0ZURjWEFEMDdUT0c5X1NUUmNOc2hZejBYeU9URklieWUzT0N1Y3lmblVqWDhSbnJrbFF2bGc0UQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T19:15:41+00:00",
+          "title": "HF integrale MOMO ITALY by SKOON 2026-12-08 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -4084,10 +4950,9 @@
     }
   ],
   "health": {
-    "deferred": 7,
-    "partial": 4,
+    "partial": 8,
+    "ok": 13,
     "empty": 11,
-    "ok": 10,
     "skipped": 9,
     "manual": 4
   }

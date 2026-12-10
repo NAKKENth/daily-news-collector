@@ -176,6 +176,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f046bfd904f7",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
@@ -311,7 +312,7 @@
       "source": "Sennheiser",
       "publisher": "eu.sennheiser-hearing.com",
       "description": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-08T05:57:54+00:00",
+      "published_utc": "2026-12-08T01:12:42+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -324,7 +325,7 @@
           "source": "Sennheiser",
           "publisher": "eu.sennheiser-hearing.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T05:57:54+00:00",
+          "published_utc": "2026-12-08T01:12:42+00:00",
           "title": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds - eu.sennheiser-hearing.com"
         }
       ]
@@ -514,11 +515,11 @@
     {
       "id": "cfa90ff021196e52e0fb8df7",
       "topic": "tws",
-      "title": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1 - Android Authority",
+      "title": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1 (Updated) - Android Authority",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUVaV3JfLUl3U2Q2cWtfYzV5em5MOWVJMmZBYVhvcFZMMWFDeHhCVU1ycEpTNUVYLVE2bDNxVDNiVS1QTmVjLVhFMVp5VjdVSGl0aWNHcHJNdDBSX0VROUh5SmZWc0w4SHdSRU1tTWp6VDdRZ1cwSjRXYmN1QVZ5RkdrSkRVQWRrM1JRbXE5RkIxUQ?oc=5",
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
-      "description": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1 Android Authority",
+      "description": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1 (Updated) Android Authority",
       "published_utc": "2026-12-07T19:07:00+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
@@ -533,7 +534,7 @@
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T19:07:00+00:00",
-          "title": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1 - Android Authority"
+          "title": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1 (Updated) - Android Authority"
         }
       ]
     },
@@ -1656,32 +1657,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T22:56:00+00:00",
           "title": "Google’s preparing big changes to the web browser in its Android app, with tabs and more - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "3fdd9c9a8de6f69fffcbdba4",
-      "topic": "tws",
-      "title": "Vote for our Reader's Choice Award for the best phone of 2026! (Semi-Final Round) - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2hRa2Z3S2IzTEFRTFUwZVU1UVZPQWIxV3dSWHpzdngxZXo5ZjI5REN5N0t0anF0amV2OTBFdlItRlozS2JBVWpKellWQ05GNF9LVHZyVENWMUlMSElURkVEOVZYbEs5dUdCY0RSVUt3LXA0cmtsTzJNOS1rN0FZaGptY2VSUQ?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Vote for our Reader's Choice Award for the best phone of 2026! (Semi-Final Round) Android Authority",
-      "published_utc": "2026-12-08T11:00:00+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2hRa2Z3S2IzTEFRTFUwZVU1UVZPQWIxV3dSWHpzdngxZXo5ZjI5REN5N0t0anF0amV2OTBFdlItRlozS2JBVWpKellWQ05GNF9LVHZyVENWMUlMSElURkVEOVZYbEs5dUdCY0RSVUt3LXA0cmtsTzJNOS1rN0FZaGptY2VSUQ?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T11:00:00+00:00",
-          "title": "Vote for our Reader's Choice Award for the best phone of 2026! (Semi-Final Round) - Android Authority"
         }
       ]
     },
@@ -4612,6 +4587,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T12:00:07+00:00",
           "title": "Meze Audio Empyrean II MARMURA EDITION - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "f9cae360cc1fb06f2e1eb5d5",
+      "topic": "tws",
+      "title": "Business | Galaxy Buds4 | SM-R540NZWAXME | Samsung Malaysia - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVYybEQ5MXlRYmNQbENySmhPRGYxN0htYTVQUWVMVlFXajBKTVJFdEVfR29UbWU5U3pYX1Y4ajFVSFIwUV9xZldUdEJSd2pic190TW45OVRpOHNWbTI0WmlnOEM0V0l1bkthU2NtSGxTVTFxelJ5S0EtT3VHRk1kY3hvVHo4a3ktcVMwUWpVUnZ6Y0FaT2hVVDNn?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Business | Galaxy Buds4 | SM-R540NZWAXME | Samsung Malaysia samsung.com",
+      "published_utc": "2026-12-08T10:22:15+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVYybEQ5MXlRYmNQbENySmhPRGYxN0htYTVQUWVMVlFXajBKTVJFdEVfR29UbWU5U3pYX1Y4ajFVSFIwUV9xZldUdEJSd2pic190TW45OVRpOHNWbTI0WmlnOEM0V0l1bkthU2NtSGxTVTFxelJ5S0EtT3VHRk1kY3hvVHo4a3ktcVMwUWpVUnZ6Y0FaT2hVVDNn?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T10:22:15+00:00",
+          "title": "Business | Galaxy Buds4 | SM-R540NZWAXME | Samsung Malaysia - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "f1c8d9caae54aa95cfa7ecac",
+      "topic": "tws",
+      "title": "Business | Galaxy Buds4 Pro | SM-R640NZWAXME | Samsung Malaysia - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWk0cjJzbWR4X3NvNk9VWjBBUmxyd0hCSFRMXzVOdHRmNnFIRUtMZ1Q1UEhOUFlMZVRoaGdfVkljVUp3aU5pbTBmYS1JbHYxdTlQMERpdW40eXYwSm5jWGh4ZVNaMHZZcTU1OExZLUVmNTZaM0VOUlJycWotUm1tRUkzelRucEpFRjBLUnlUSE83WUhjaVVrNFR3UWppd0k?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Business | Galaxy Buds4 Pro | SM-R640NZWAXME | Samsung Malaysia samsung.com",
+      "published_utc": "2026-12-08T11:13:53+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWk0cjJzbWR4X3NvNk9VWjBBUmxyd0hCSFRMXzVOdHRmNnFIRUtMZ1Q1UEhOUFlMZVRoaGdfVkljVUp3aU5pbTBmYS1JbHYxdTlQMERpdW40eXYwSm5jWGh4ZVNaMHZZcTU1OExZLUVmNTZaM0VOUlJycWotUm1tRUkzelRucEpFRjBLUnlUSE83WUhjaVVrNFR3UWppd0k?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:13:53+00:00",
+          "title": "Business | Galaxy Buds4 Pro | SM-R640NZWAXME | Samsung Malaysia - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "2e89e81c7c34fd72f781aef2",
+      "topic": "tws",
+      "title": "JBL Cove M1 - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRT1dkNVdTcmp0bXU1QTRHUEp5VlVCcXlndWdKZDlMZGl5RWRHcTRld2pQbXJmMmQ4Qm9LeEhYS1lwNUtqZXc?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "JBL Cove M1 JBL UK",
+      "published_utc": "2026-12-08T11:13:30+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRT1dkNVdTcmp0bXU1QTRHUEp5VlVCcXlndWdKZDlMZGl5RWRHcTRld2pQbXJmMmQ4Qm9LeEhYS1lwNUtqZXc?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:13:30+00:00",
+          "title": "JBL Cove M1 - JBL UK"
+        }
+      ]
+    },
+    {
+      "id": "9312a0ad1453ede4e02cde66",
+      "topic": "tws",
+      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80MnNZbWExN1pvU0NPcVg4c3A1eEJiWWFUam9TZUZCSUpjX2NUOURKOEVUNG0tRTBaNVRnc0JHaFdJaFo0REppYjU2QWx4Q0FR?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
+      "published_utc": "2026-12-08T05:29:57+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f046bfd904f7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80MnNZbWExN1pvU0NPcVg4c3A1eEJiWWFUam9TZUZCSUpjX2NUOURKOEVUNG0tRTBaNVRnc0JHaFdJaFo0REppYjU2QWx4Q0FR?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T05:29:57+00:00",
+          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
         }
       ]
     }

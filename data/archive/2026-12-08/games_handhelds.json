@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "447569fcae71824683cba255",
-      "topic": "racing_games",
-      "title": "9 Kings - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "9 Kings Steam",
-      "published_utc": "2026-12-08T01:24:30+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T01:24:30+00:00",
-          "title": "9 Kings - Steam"
-        }
-      ]
-    },
-    {
       "id": "e6608e162c400b46f933b5ba",
       "topic": "handhelds",
       "title": "Order of the Sinking Star - Steam",
@@ -346,32 +320,6 @@
       ]
     },
     {
-      "id": "1a75b7a2b931bb0d54c036fe",
-      "topic": "racing_games",
-      "title": "Motocross The Game - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Motocross The Game Steam",
-      "published_utc": "2026-12-08T11:56:14+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yMUduaGZpZmQtYUFrS0JvWDJmb3h1cThpREdyNm55YXlqNkx1QnNOMkQ4eEpKUmlha0VicEdjcGdSSDY2T0VzTC1yX1RLZ0JuVXlXOHM0OXZPS014NElmU3E3cFRJUEFSYzA2eTVFbw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T11:56:14+00:00",
-          "title": "Motocross The Game - Steam"
-        }
-      ]
-    },
-    {
       "id": "1b49f28c70f24c237a95ac14",
       "topic": "handhelds",
       "title": "Call of Duty®: Black Ops II - Steam",
@@ -420,6 +368,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T17:17:02+00:00",
           "title": "ArcheAge Chronicles - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5c348113cb9a00e5fa80768e",
+      "topic": "racing_games",
+      "title": "GRASSCUTTERS LUA HUD LITE - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBabnRhcUdFSnVHU3dHQ0MyLWVuVjVIdmZldk5SWnBJUTNNcUpFSDZPT0xmbTlDM3Y0Szd3RFFlR1B0OVprcDNuRXpieVhTbGtGckxDdUREc0RrY0lpS2RrMV83Ti15WmhkMzVwb1N6NnIya0cz?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GRASSCUTTERS LUA HUD LITE overtake.gg",
+      "published_utc": "2026-12-08T00:17:13+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBabnRhcUdFSnVHU3dHQ0MyLWVuVjVIdmZldk5SWnBJUTNNcUpFSDZPT0xmbTlDM3Y0Szd3RFFlR1B0OVprcDNuRXpieVhTbGtGckxDdUREc0RrY0lpS2RrMV83Ti15WmhkMzVwb1N6NnIya0cz?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T00:17:13+00:00",
+          "title": "GRASSCUTTERS LUA HUD LITE - overtake.gg"
         }
       ]
     },
@@ -576,32 +550,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T18:04:16+00:00",
           "title": "Watch_Dogs® 2 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "d684997c77317ca1e2c9a124",
-      "topic": "racing_games",
-      "title": "NGL Biathlon 2027 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYSGFySnBRVGpYSEYxYUFwdmJLSnpuUzdlYmFXVjA3eERYMDFNclF4S3A0ZUtVWmRnQjRPS3NsMVFhWUhTZW9GOE1mek00ODlJWGtBUWtnWXl6Y1JJZC1lZGtvUGFlSXZNeVRfazJ3?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "NGL Biathlon 2027 Steam",
-      "published_utc": "2026-12-07T19:32:02+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYSGFySnBRVGpYSEYxYUFwdmJLSnpuUzdlYmFXVjA3eERYMDFNclF4S3A0ZUtVWmRnQjRPS3NsMVFhWUhTZW9GOE1mek00ODlJWGtBUWtnWXl6Y1JJZC1lZGtvUGFlSXZNeVRfazJ3?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T19:32:02+00:00",
-          "title": "NGL Biathlon 2027 - Steam"
         }
       ]
     },
@@ -892,32 +840,6 @@
       ]
     },
     {
-      "id": "e8abbe6d6f41d7b2e785e292",
-      "topic": "racing_games",
-      "title": "REVLINE - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "REVLINE Steam",
-      "published_utc": "2026-12-08T06:52:52+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T06:52:52+00:00",
-          "title": "REVLINE - Steam"
-        }
-      ]
-    },
-    {
       "id": "8fcf75dcc5141b7d5b9374bc",
       "topic": "handhelds",
       "title": "The Elder Scrolls V: Skyrim Special Edition - Steam",
@@ -1074,32 +996,6 @@
       ]
     },
     {
-      "id": "7890acca0dc7041466c2edf0",
-      "topic": "racing_games",
-      "title": "Car Flipper - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVzI3Z2ltNXJqZ1VJN2lxdTlja0p5dmJCRE13d2lPaHU2NlY3bjdzT2pMcHlZQjFKcTF4dXlFU3VYMnBvRUx2VWFzWG5RaWg1b3Q4YjVUWGRyd28xRi0zOE95UkF2UQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Car Flipper Steam",
-      "published_utc": "2026-12-08T13:07:44+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVzI3Z2ltNXJqZ1VJN2lxdTlja0p5dmJCRE13d2lPaHU2NlY3bjdzT2pMcHlZQjFKcTF4dXlFU3VYMnBvRUx2VWFzWG5RaWg1b3Q4YjVUWGRyd28xRi0zOE95UkF2UQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T13:07:44+00:00",
-          "title": "Car Flipper - Steam"
-        }
-      ]
-    },
-    {
       "id": "aa17b5e2ee6465132e260a9a",
       "topic": "racing_games",
       "title": "JAnVi ACR Stages: Bassacutena - Sardinia / Bessenay - France / Ouninpohja - Finland v1.49b - overtake.gg",
@@ -1122,6 +1018,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T12:23:21+00:00",
           "title": "JAnVi ACR Stages: Bassacutena - Sardinia / Bessenay - France / Ouninpohja - Finland v1.49b - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "46958237a18331856063092d",
+      "topic": "racing_games",
+      "title": "Live Car Swap - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oT0xLT2tRWUN3OGlkNGxQTDlIS1pmcEtRQWRkb1hRcU1aWVhuLVg3eW5ySHo5dk94cVI4Y0hRRnozX3dnN3dRN2NtNGlua0p3Q1E4OXlOeXdpN2FQSWJmbGgzWlAyTG92dE45bjhn?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Live Car Swap - Updates overtake.gg",
+      "published_utc": "2026-12-07T23:52:27+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oT0xLT2tRWUN3OGlkNGxQTDlIS1pmcEtRQWRkb1hRcU1aWVhuLVg3eW5ySHo5dk94cVI4Y0hRRnozX3dnN3dRN2NtNGlua0p3Q1E4OXlOeXdpN2FQSWJmbGgzWlAyTG92dE45bjhn?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T23:52:27+00:00",
+          "title": "Live Car Swap - Updates - overtake.gg"
         }
       ]
     },
@@ -1252,6 +1174,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T18:42:33+00:00",
           "title": "Save 30% on YAPYAP on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d1f504d88e0c5ae46c80ce6d",
+      "topic": "racing_games",
+      "title": "Circuit Paul Ricard - Le Castellet 2.6 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuX0hSajVxWVhlT05Bamk5em0xaUlVNllsZzQtWUVwNlROczU0amlNMnJ1NkJvX2pqVWF3bEYxbnN6d3JhMVhKZEJfQVR5SUVvUzFKZDMtZ1hnT2tkcEhKUDAxYlZCSGNmT25yLXYxT0RKckZkVkZnd0NJQUk3QQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Circuit Paul Ricard - Le Castellet 2.6 overtake.gg",
+      "published_utc": "2026-12-07T17:20:58+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuX0hSajVxWVhlT05Bamk5em0xaUlVNllsZzQtWUVwNlROczU0amlNMnJ1NkJvX2pqVWF3bEYxbnN6d3JhMVhKZEJfQVR5SUVvUzFKZDMtZ1hnT2tkcEhKUDAxYlZCSGNmT25yLXYxT0RKckZkVkZnd0NJQUk3QQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T17:20:58+00:00",
+          "title": "Circuit Paul Ricard - Le Castellet 2.6 - overtake.gg"
         }
       ]
     },
@@ -2124,7 +2072,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "F1 25 – Serbian Language Pack (Srpski prevod)​ overtake.gg",
-      "published_utc": "2026-12-07T23:41:04+00:00",
+      "published_utc": "2026-12-07T23:14:12+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2137,7 +2085,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T23:41:04+00:00",
+          "published_utc": "2026-12-07T23:14:12+00:00",
           "title": "F1 25 – Serbian Language Pack (Srpski prevod)​ - overtake.gg"
         }
       ]
@@ -2639,32 +2587,6 @@
       ]
     },
     {
-      "id": "a45dfe0faffb21fcafb258b3",
-      "topic": "racing_games",
-      "title": "TURBO-HUD 1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "TURBO-HUD 1.0 overtake.gg",
-      "published_utc": "2026-12-07T20:42:37+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T20:42:37+00:00",
-          "title": "TURBO-HUD 1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "d2fd69481a5482f05b1e5725",
       "topic": "racing_games",
       "title": "Team Replacer [Swofty Add-On] v1 - overtake.gg",
@@ -2783,6 +2705,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9f3791c54e62",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXE4Q3puOGVVMm5TTnJXWmNxYVRWbTBBU1JnUTI3bERaUzNfY09xZ1VrNThVeWdkNTZ6QzJtVWU0ZHNfaWpFdkNBTGprV1FQTTUySXk1U28xbVRxT3BwejVrcjRZOFhZeFBJRFV6T3YwVzU5R1JIZkR5MUpXcS12R1NaVDBqQXFmcl9UcElDTmhJc0duSFpoMXpuMFNJY3lxNFRaMA?oc=5",
@@ -4193,7 +4116,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Adaptive Pace AI - Updates overtake.gg",
-      "published_utc": "2026-12-07T19:33:56+00:00",
+      "published_utc": "2026-12-07T19:28:52+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4206,7 +4129,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T19:33:56+00:00",
+          "published_utc": "2026-12-07T19:28:52+00:00",
           "title": "Adaptive Pace AI - Updates - overtake.gg"
         }
       ]
@@ -4234,32 +4157,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T21:38:32+00:00",
           "title": "Sonic Racing: CrossWorlds - Steam"
-        }
-      ]
-    },
-    {
-      "id": "1d87593b5c97bfc981044ab2",
-      "topic": "racing_games",
-      "title": "Normal Golf Game - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54blMwaTRoNGJ5b0R4b3VlMlNtWmVZRHA1VUpfVzU5RGpJbElEQ3ZQZk80TG0xWndHb1cyVVB0UDNDbmhTenAtVGNtb2dIdFZybXQzUFpnblI4WjBuUmJLQ0ZncFVwVURmMDNrdQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Normal Golf Game Steam",
-      "published_utc": "2026-12-08T04:27:34+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54blMwaTRoNGJ5b0R4b3VlMlNtWmVZRHA1VUpfVzU5RGpJbElEQ3ZQZk80TG0xWndHb1cyVVB0UDNDbmhTenAtVGNtb2dIdFZybXQzUFpnblI4WjBuUmJLQ0ZncFVwVURmMDNrdQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T04:27:34+00:00",
-          "title": "Normal Golf Game - Steam"
         }
       ]
     },
@@ -4547,6 +4444,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T12:20:46+00:00",
           "title": "Boogie Business - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b7c8aaa8b83494a2df0a635e",
+      "topic": "racing_games",
+      "title": "Left! Left! LEFT! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLdWZTZk1PNTIzS21mWUkzRkRsbGpEM3hfaFAwSHc2RngxNVdCTHlrVExpVXo1cEhPTDMyVUhtdGJDV09mdDEzUU9ucjluTHpWLXBnbUtGQXJEX2JuNUhXMUtLbkkxVEZVeWc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Left! Left! LEFT! Steam",
+      "published_utc": "2026-12-08T08:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLdWZTZk1PNTIzS21mWUkzRkRsbGpEM3hfaFAwSHc2RngxNVdCTHlrVExpVXo1cEhPTDMyVUhtdGJDV09mdDEzUU9ucjluTHpWLXBnbUtGQXJEX2JuNUhXMUtLbkkxVEZVeWc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:00:00+00:00",
+          "title": "Left! Left! LEFT! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a02c70632d394626726b15d2",
+      "topic": "racing_games",
+      "title": "IRIS 20/20 - Ultra Realistic PPFilter - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2RFSndpZUtLR2RFeTRfc3hPZHdlVVlJQlNhZFJrMGlud2ZrTzVSSC1ZQVZCS3c2eXpuNTVpaXNDdWt3cklJMFhDalNmX2hlSFNHX2xwcWdWYXZFdUVXMU5QSHRXQzliZm9IaEpFNklsdDhhSGN2MzAyU3JHTXEySmttOTBqZEhPc3dB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "IRIS 20/20 - Ultra Realistic PPFilter - Reviews overtake.gg",
+      "published_utc": "2026-12-08T08:00:08+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2RFSndpZUtLR2RFeTRfc3hPZHdlVVlJQlNhZFJrMGlud2ZrTzVSSC1ZQVZCS3c2eXpuNTVpaXNDdWt3cklJMFhDalNmX2hlSFNHX2xwcWdWYXZFdUVXMU5QSHRXQzliZm9IaEpFNklsdDhhSGN2MzAyU3JHTXEySmttOTBqZEhPc3dB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:00:08+00:00",
+          "title": "IRIS 20/20 - Ultra Realistic PPFilter - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "7e0905da2115bb2fb97c3d4a",
+      "topic": "racing_games",
+      "title": "E-Stadium for F1 26 (BETA) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ic01SZGV4bkJDdjdwM0U0TTVMczkza3ZIXzVKRDFyOXhVMzFLZFJGTmF1c0p1aUlkZFVhTkdlZFNaaEtKSzVabGtDOEdPMm5nME45Mk1RalBYd1FXYjJWaVpjVjNaR095b2JlUTZ4ZDgxOTV4dFpsSHBrS2k?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "E-Stadium for F1 26 (BETA) - Reviews overtake.gg",
+      "published_utc": "2026-12-07T20:47:28+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ic01SZGV4bkJDdjdwM0U0TTVMczkza3ZIXzVKRDFyOXhVMzFLZFJGTmF1c0p1aUlkZFVhTkdlZFNaaEtKSzVabGtDOEdPMm5nME45Mk1RalBYd1FXYjJWaVpjVjNaR095b2JlUTZ4ZDgxOTV4dFpsSHBrS2k?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T20:47:28+00:00",
+          "title": "E-Stadium for F1 26 (BETA) - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ed2be3e16d618c5df123720a",
+      "topic": "racing_games",
+      "title": "SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXVQS1RaV3I2MlA1YWFMQnpLS0hLMG1TWld3eWZKZlc2UlFhaWluUW80TDZzdkhBckVETTBiZmNHeVk3OUE4WUtDaHBUREx1Wmx1elpxa05yOEgtWTExckQ5SDhIc2p2X2dWR0lKU2V1OUhVdVdTZmU2SEk2RU5UMTZEVzZ0Y0U1ZDV1YUZpUzczaDYzSzJPOVJWRQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 overtake.gg",
+      "published_utc": "2026-12-08T08:03:30+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9f3791c54e62",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXVQS1RaV3I2MlA1YWFMQnpLS0hLMG1TWld3eWZKZlc2UlFhaWluUW80TDZzdkhBckVETTBiZmNHeVk3OUE4WUtDaHBUREx1Wmx1elpxa05yOEgtWTExckQ5SDhIc2p2X2dWR0lKU2V1OUhVdVdTZmU2SEk2RU5UMTZEVzZ0Y0U1ZDV1YUZpUzczaDYzSzJPOVJWRQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:03:30+00:00",
+          "title": "SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 - overtake.gg"
         }
       ]
     }

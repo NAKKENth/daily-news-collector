@@ -18,6 +18,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "671d7cfecf2907de4da7a1bb",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- FIA World Rally Championship",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1luM1hpYWllQmlyMzB6RjlkLVNxOUZ2MTY2UHpyWUJYanp5VkRBNl8xUE1iSFgzdEpBVFhjNXpOc25iU0k5a3kxMFhjYjR6bFlUSmdKNi1VR3F4djAyR3pnemtaSHM5TzF6YnNBNkplX1JrSkFUNE52V3RuLXlmVXV6ZUs0ZDJSQXNRUGdVNVNaQTg2cld2SzBTNktjdTU4LTh4X2J3MlhzYkN6d0lnOU13?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "c1ad7655e6e14a2ec1ca2553",
     "group": "pc_ai",
     "topic": "pc",
@@ -1060,5 +1069,41 @@
     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPMGJoTUJqUkE4LTVTNjJIMW4xbWpaWXJoRFN4S2otTUJRMUcxMkRoUGFEakFDZ2FuWkpZakJBT1lNVmwxckI1R1NrcFQ1cWdVX0RLTS0tZHBSUEY3alhKeU9EbTdCckdRbGFBUk1JSWJ4SXJUUEQ4d3c5OHFsSmgxYzRqUXdDbEhFY1BMY2VvNFhRN1VfQVJqSEhjLTJMWlRReTBaT2hjOG8zNGlGUEN0TEU2b2F4UGtKSzFDVFFUSkRKbVhvSENrRm40SV9RZVhSNlpnRGc5OWhlLXZOeVhGbXZLQUQ2RUJ6UEFjRHVrRnUwQ1V6ZDBfUERhRTdzOThhZXhVYTdKV3JaRlZBbHEyd1VpRDlUdXJVT25QVVU4QkRuclhma0M1dFdRSS12eWhEbzV1UE5FaXRPeWpBSzg3VUc1eUZjWlhvenNuYWJEMFRjRk0zU2R0WGIwSXlxTWJ4NjllUg?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "70da76ab1180b66af4efefeb",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Google Photos could soon handle your photo cleanup on a schedule - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWwwM1oyck9nREdFYVBUZWQyU1NUUGFPODBZNXE2MzFVOTh1cGFlVmhla01wR1JkY2s3bUZleWtYc3lHc09fMXpYZWREZ3RSTzdkRkdseXpQSTlUV0YwQ1RHcGNWbHN3bjZ0WDc0VEJrc1Brd3I4VUtuQnM5b1RRWnBOeElpbFhFOVE?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "e14828e3e209048def90da4f",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Google Photos could soon suggest Snapseed based on your editing, app, and capture habits - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0VDZDc0aFRpc29EekRCb29FYXdhS1ZpeVBqX19XZjV4cmZCTkwtOHVoQ1BLTmJKaXZyOWs3cU4tQVpTNzE3cmtCMEFaX2JfRmtLVFdpaER3cXJDLVhJYms3ekhUNHBOcnZLNUN5eUFSWGJCN0dTS3QzOUtiUnRlaXNCa29nbld5SGhNenRjbzdZYVU?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "b1408648f0c3e962a00ee741",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Here's your first look at Google Photos' redesigned photo editor with 8 Moods filters - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLThCSXN0eWlJLV8xM3J4emJfSE9ERzFWMzdOem1NNEN0ME1rS0J0U2Jud0ExZURLLVIzVERxUDBDWDFSR1BPcDBmbDA3X3RYU25IVDRqenpKb2gzblFlWC00SWlTN28xdGpfbTdUNElHandJQTVrWkdOd213YWExVU9BYkFuMzVXSUZKbm5Sd0NyVXdMbE05TA?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "5b6a3d6c0d328c96beec727d",
+    "group": "audio",
+    "topic": "tws",
+    "title": "JBL Go 5 | Ultra-portable waterproof and drop-proof speaker with JBL legendary sound and ambient edge lighting - JBL UK",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BYmRRcE0ydTJJQXE4aGZqNUpuN2tZLVpfVU14ODBjZGxMYkxUYUR2T0ZaN1J4YUltMXZBVzZfVmdZZU00OURCTVF0QmZaMHhvME5ST2tWREtZVURDS3BpVFo3T0ItNW0tbjFSbHk3Nm5SZDhJ?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

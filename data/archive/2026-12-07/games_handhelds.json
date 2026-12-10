@@ -32,6 +32,34 @@
       ]
     },
     {
+      "id": "b8ac2f6ce45958076a0167ab",
+      "topic": "racing_games",
+      "title": "Paddock Wire 0.7.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wb0hPU3NJYl9uNktVRUl6eTdyN2N2WnQweFdMYWR3aHdLV2dnSmN2T25pU3J0Yzhjam1Pa2lNUV83SEZXVFpuX1doS1pOemFYbHN1c2FGMFppazl6Y2NVSW5fUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Paddock Wire 0.7.0 overtake.gg",
+      "published_utc": "2026-12-06T19:08:54+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wb0hPU3NJYl9uNktVRUl6eTdyN2N2WnQweFdMYWR3aHdLV2dnSmN2T25pU3J0Yzhjam1Pa2lNUV83SEZXVFpuX1doS1pOemFYbHN1c2FGMFppazl6Y2NVSW5fUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T19:08:54+00:00",
+          "title": "Paddock Wire 0.7.0 - overtake.gg"
+        }
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
+    },
+    {
       "id": "c9fc5dc37fc391985f98bd0a",
       "topic": "handhelds",
       "title": "Path of Exile 2 - Steam",
@@ -158,32 +186,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T23:17:15+00:00",
           "title": "F1 2020 (MODULAR MOD) - 2026 Regulations Mod + Handling Overhaul and Damage Mod 2.3 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "b5243d2f0420c4cff645a5e9",
-      "topic": "racing_games",
-      "title": "Slow Roads - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Slow Roads Steam",
-      "published_utc": "2026-12-06T18:06:40+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T18:06:40+00:00",
-          "title": "Slow Roads - Steam"
         }
       ]
     },
@@ -370,32 +372,6 @@
       ]
     },
     {
-      "id": "5ef61db74c48686792931134",
-      "topic": "racing_games",
-      "title": "Le Mans Ultimate - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iUGtxbHRfOW5tc3lGLVRYeVFSNklzS3VXZ3ZGclRZNy1uR3VIbXNSbE9MUEk1SXBhQ1o0SURyakF0YlVsTUNYeVR1ZGl1Q3VQT3BaemFwd3Y1RjUyUFZ1Q0JEb0l1eFlDS0JKQg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Le Mans Ultimate Steam",
-      "published_utc": "2026-12-06T19:40:36+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iUGtxbHRfOW5tc3lGLVRYeVFSNklzS3VXZ3ZGclRZNy1uR3VIbXNSbE9MUEk1SXBhQ1o0SURyakF0YlVsTUNYeVR1ZGl1Q3VQT3BaemFwd3Y1RjUyUFZ1Q0JEb0l1eFlDS0JKQg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T19:40:36+00:00",
-          "title": "Le Mans Ultimate - Steam"
-        }
-      ]
-    },
-    {
       "id": "5371e0fda8a59b633d7f2202",
       "topic": "handhelds",
       "title": "SHINOBI: Art of Vengeance - Steam",
@@ -522,32 +498,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T19:15:07+00:00",
           "title": "tModLoader - Steam"
-        }
-      ]
-    },
-    {
-      "id": "57161a90a6cfee3a1f888c78",
-      "topic": "racing_games",
-      "title": "The Crew Motorfest - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "The Crew Motorfest Steam",
-      "published_utc": "2026-12-07T05:38:19+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T05:38:19+00:00",
-          "title": "The Crew Motorfest - Steam"
         }
       ]
     },
@@ -812,6 +762,32 @@
       ]
     },
     {
+      "id": "af76beabf16a2341669f15f4",
+      "topic": "racing_games",
+      "title": "Rival Stars Horse Racing: Desktop Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTBKRzRFLUJ2QXJsSHJMcXJuX0FoYXVHeFFPWGlHVHFpWEU4TlFLcHdUbVM1bzBiS2VDekZwU0c2enhGNS1Wa3czcDNRUnUtZ3FJVVZCVzdDWFBkbk15UEE1TnVyWlNzdGE5dWljanpvRzNVMjhlNjdjX0dXd1NXUWhkQUJCbXBsdVk2bg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rival Stars Horse Racing: Desktop Edition Steam",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTBKRzRFLUJ2QXJsSHJMcXJuX0FoYXVHeFFPWGlHVHFpWEU4TlFLcHdUbVM1bzBiS2VDekZwU0c2enhGNS1Wa3czcDNRUnUtZ3FJVVZCVzdDWFBkbk15UEE1TnVyWlNzdGE5dWljanpvRzNVMjhlNjdjX0dXd1NXUWhkQUJCbXBsdVk2bg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Rival Stars Horse Racing: Desktop Edition - Steam"
+        }
+      ]
+    },
+    {
       "id": "f8d2367508fb2c80e98f35f2",
       "topic": "handhelds",
       "title": "Save 20% on Dispatch on Steam - Steam",
@@ -964,6 +940,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T14:52:04+00:00",
           "title": "iRacing® Studios NASCAR 26 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e8abbe6d6f41d7b2e785e292",
+      "topic": "racing_games",
+      "title": "REVLINE - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "REVLINE Steam",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "REVLINE - Steam"
         }
       ]
     },
@@ -3068,32 +3070,6 @@
       ]
     },
     {
-      "id": "f1827907582a72ab7f5488ec",
-      "topic": "racing_games",
-      "title": "Russian Fishing 4 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYjN3Nzhzd1haekt3ZVhuSllNRUhaQWlmR3pDUlplcEN3TUQ3TVF6NXNlbkZRdmdSbUNvcEs4YWp0Z1BiRU1MUTJGbkQwY1dER3U2UER4dkdpLWY1MzRoYW1scHZ5enRUNHhVeg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Russian Fishing 4 Steam",
-      "published_utc": "2026-12-07T00:02:48+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYjN3Nzhzd1haekt3ZVhuSllNRUhaQWlmR3pDUlplcEN3TUQ3TVF6NXNlbkZRdmdSbUNvcEs4YWp0Z1BiRU1MUTJGbkQwY1dER3U2UER4dkdpLWY1MzRoYW1scHZ5enRUNHhVeg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T00:02:48+00:00",
-          "title": "Russian Fishing 4 - Steam"
-        }
-      ]
-    },
-    {
       "id": "f35ffd1b8a5dcaad8ad0b6d4",
       "topic": "racing_games",
       "title": "Marshlands RX-track 1.0 - overtake.gg",
@@ -3610,6 +3586,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T22:19:08+00:00",
           "title": "2000 CBA Fórmula Júnior skins for reg_f4ng2021 0.2.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9541427b0f0a07668d5570f0",
+      "topic": "racing_games",
+      "title": "VRC RHP PACK - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yX1haWTRJMk9HcW5ERzY3T1N1dE5XQi1OTnBQZkk0bzExRFlFR2xFSEx1eWp0cTI4UWMtWU55TDd6by1QZnlPaUtPUWhXWTk3TGFhZnhKN2Q1U0hjNnctTlBwRQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "VRC RHP PACK overtake.gg",
+      "published_utc": "2026-12-07T05:07:32+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yX1haWTRJMk9HcW5ERzY3T1N1dE5XQi1OTnBQZkk0bzExRFlFR2xFSEx1eWp0cTI4UWMtWU55TDd6by1QZnlPaUtPUWhXWTk3TGFhZnhKN2Q1U0hjNnctTlBwRQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T05:07:32+00:00",
+          "title": "VRC RHP PACK - overtake.gg"
         }
       ]
     }

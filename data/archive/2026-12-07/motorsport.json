@@ -136,32 +136,6 @@
       ]
     },
     {
-      "id": "4ba01a6d500e73a8402ccb26",
-      "topic": "IndyCar",
-      "title": "What is a green-white-checker? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "What is a green-white-checker? RACER - Racing News",
-      "published_utc": "2026-12-06T20:40:40+00:00",
-      "date_jst": "2026-12-07",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-06T20:40:40+00:00",
-          "title": "What is a green-white-checker? - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "abd3d4cd37920d1c82194324",
       "topic": "NASCAR",
       "title": "Rick Ware Racing Archives - NASCAR.com",
@@ -446,6 +420,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T18:56:17+00:00",
           "title": "Sieben Sitze, 2,36 Tonnen – wie fährt sich der große Skoda Peaq? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "9a30f4057922b0964542d242",
+      "topic": "F1",
+      "title": "WATCH: Abu Dhabi GP highlights after thrilling battle for 2026's final race win! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkVMVXYwemtYbmtrUEcwbU1iZEJMdHBIOWVVV3I4SHZ3dzgyZW1kVHRyT1lnWkdqOThZbnRRaWF2OHBvd2p3Z2dDcUJadERaN0FWeHF4LU5XVjNNYXNBNHlRY2V3dF9JQXJPbTRHRTdNd04zbW5UbV9jVmExZ1Yza1JCT3Byb2phRnJiX3h6R0pHUE85NF8zanFweWZtTUxwN2dmeHhhdkFJT1MzMUpEYkNlczg0ZEpFckpCRE9rX3ZDaVo4WF95X08zdy05OFRPOVpLTTRsVUFINFI0YWc1OTFCN2prZ18xWXdPcnE2R1dXM1BqVkRaZUFlLVdMbVcxY2h5bHpB?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "WATCH: Abu Dhabi GP highlights after thrilling battle for 2026's final race win! Sky Sports",
+      "published_utc": "2026-12-06T18:20:05+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkVMVXYwemtYbmtrUEcwbU1iZEJMdHBIOWVVV3I4SHZ3dzgyZW1kVHRyT1lnWkdqOThZbnRRaWF2OHBvd2p3Z2dDcUJadERaN0FWeHF4LU5XVjNNYXNBNHlRY2V3dF9JQXJPbTRHRTdNd04zbW5UbV9jVmExZ1Yza1JCT3Byb2phRnJiX3h6R0pHUE85NF8zanFweWZtTUxwN2dmeHhhdkFJT1MzMUpEYkNlczg0ZEpFckpCRE9rX3ZDaVo4WF95X08zdy05OFRPOVpLTTRsVUFINFI0YWc1OTFCN2prZ18xWXdPcnE2R1dXM1BqVkRaZUFlLVdMbVcxY2h5bHpB?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T18:20:05+00:00",
+          "title": "WATCH: Abu Dhabi GP highlights after thrilling battle for 2026's final race win! - Sky Sports"
         }
       ]
     },
@@ -2821,6 +2821,32 @@
       ]
     },
     {
+      "id": "af50b78b9bc658ff30af8049",
+      "topic": "F1",
+      "title": "Document 55 - FIA Document Management System - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNczdOVmgyRHpGTUd5b3Z3UHY4OTZtRC1DaG9FM3BGQWsyLWRwOGYwSG9ZT2pwb0pFSG9fQ2dJR2o4ektQYnJUZlVCVkpEQ0QxZmp1anBvSFZ0YURpX213TEZYMG1qNXhWMUtMSGtIeE5ha2tEMV9MLXg4XzZFTWctcnl6MEpUdkFRb08yV1FSRVgtRVNteFQwX0RBcGJnOGc4ZVA2UWtjUHY4QWxGejltY3NDWHhhTm1kQjNYbFFpb0JFYWh2OU82S1p6MlhNLWp0eXUtNHRmdDNHQWJkUjVTdVdvemI3Tmh6OGJ2azUyc2lSSmRpcklz?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Document 55 - FIA Document Management System Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T15:02:51+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNczdOVmgyRHpGTUd5b3Z3UHY4OTZtRC1DaG9FM3BGQWsyLWRwOGYwSG9ZT2pwb0pFSG9fQ2dJR2o4ektQYnJUZlVCVkpEQ0QxZmp1anBvSFZ0YURpX213TEZYMG1qNXhWMUtMSGtIeE5ha2tEMV9MLXg4XzZFTWctcnl6MEpUdkFRb08yV1FSRVgtRVNteFQwX0RBcGJnOGc4ZVA2UWtjUHY4QWxGejltY3NDWHhhTm1kQjNYbFFpb0JFYWh2OU82S1p6MlhNLWp0eXUtNHRmdDNHQWJkUjVTdVdvemI3Tmh6OGJ2azUyc2lSSmRpcklz?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T15:02:51+00:00",
+          "title": "Document 55 - FIA Document Management System - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
       "id": "04e40abc99d67bec89e94f71",
       "topic": "F1",
       "title": "Document 59 - FIA Document Management System - Federation Internationale de l'Automobile",
@@ -2843,6 +2869,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T16:22:55+00:00",
           "title": "Document 59 - FIA Document Management System - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "20030a411ded10746383663c",
+      "topic": "F1",
+      "title": "Document 52 - FIA Document Management System - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWU9kclFuekVKY2pFZ1c2aFd3MDJibTBVR3lRNDl1Rm5VTk9YS1dDamtmcTJzRzhCTWd5WVRjVGpIaVl2clNLTUEtbWNrNzJZNWdYcXdxM0ZETnlHNkZ3Tl8zNHZNWlZWOXlKYnhEbDRHT1E1RngwUERmUFRHZ2JPcm9JZUJBSGlXYTgxOElQZ0tYXzB0UFF3NmFkUUM3eHVUU2NyWnpOYVhvekRhM1pmRXR0ZjBobk9DZW9ZNEo1eFZ0RjNmSy1rZkhzal9IYThkakdxdTln?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Document 52 - FIA Document Management System Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T15:02:45+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWU9kclFuekVKY2pFZ1c2aFd3MDJibTBVR3lRNDl1Rm5VTk9YS1dDamtmcTJzRzhCTWd5WVRjVGpIaVl2clNLTUEtbWNrNzJZNWdYcXdxM0ZETnlHNkZ3Tl8zNHZNWlZWOXlKYnhEbDRHT1E1RngwUERmUFRHZ2JPcm9JZUJBSGlXYTgxOElQZ0tYXzB0UFF3NmFkUUM3eHVUU2NyWnpOYVhvekRhM1pmRXR0ZjBobk9DZW9ZNEo1eFZ0RjNmSy1rZkhzal9IYThkakdxdTln?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T15:02:45+00:00",
+          "title": "Document 52 - FIA Document Management System - Federation Internationale de l'Automobile"
         }
       ]
     },
@@ -10781,7 +10833,7 @@
       "source": "WRC Official",
       "publisher": "WRC.com",
       "description": "Rovanperä wins Dévoluy as preparations gather pace for 2027 WRC.com",
-      "published_utc": "2026-12-07T10:10:44+00:00",
+      "published_utc": "2026-12-07T10:01:55+00:00",
       "date_jst": "2026-12-07",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10794,7 +10846,7 @@
           "source": "WRC Official",
           "publisher": "WRC.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T10:10:44+00:00",
+          "published_utc": "2026-12-07T10:01:55+00:00",
           "title": "Rovanperä wins Dévoluy as preparations gather pace for 2027 - WRC.com"
         }
       ]
@@ -14934,6 +14986,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-06T18:40:11+00:00",
           "title": "Périsset Norbert - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "055530f7e14d378a1868078c",
+      "topic": "F1",
+      "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamlOR0dmN1VteWp6QVR2OXhDWGZ5TXB4SGxVdEpFSW52VlhUR2pMdklObHhxRGw5cHhNYUhiUWdxLUtrbGloQ3lNRzVCN1dDaklxQnFoTEdlZHllR0o1aXlVd2FVNVVJQm50NDRSODI0NHBGekRpMWdwLVgwamwycjlmMGRKSWZjYUdqRzZUcUlKWTlaVTF5OVR5Q1JYcEFvRXVBNXVOa194VVdy?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "2026 ABU DHABI GRAND PRIX Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-06T18:55:30+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "c99762429b14",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamlOR0dmN1VteWp6QVR2OXhDWGZ5TXB4SGxVdEpFSW52VlhUR2pMdklObHhxRGw5cHhNYUhiUWdxLUtrbGloQ3lNRzVCN1dDaklxQnFoTEdlZHllR0o1aXlVd2FVNVVJQm50NDRSODI0NHBGekRpMWdwLVgwamwycjlmMGRKSWZjYUdqRzZUcUlKWTlaVTF5OVR5Q1JYcEFvRXVBNXVOa194VVdy?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T18:55:30+00:00",
+          "title": "2026 ABU DHABI GRAND PRIX - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "865cc3f47609f9d0bbe0f25d",
+      "topic": "F1",
+      "title": "Gifts For Kids - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdEUwMkowUjA5V0psR2JPb3N1a0JFczB2LVRRd192T1Zyb2pKMzA2UUZuS1FWb1dLaVkzNkNUSHVJRUc1MXIya2w0WGZRb0xuTDlJNmluMXVRMjNObVY1c1FlckFDYkZLdy1LZ1o3S2t2ekxsZ0xqYnJCSjBaWnN6cG5iMzFPeXVvOW1Rd091aFRady0teEZ5aFJRTzhwT09LbTZNSFdydkZRaTdiRm85T1UwbzVQYjNrcWhwb3MxSzIyNXFTc3pwV1lPbVIzcklkRU1aN3dQU0dQdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Gifts For Kids F1 Store",
+      "published_utc": "2026-12-06T18:46:14+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdEUwMkowUjA5V0psR2JPb3N1a0JFczB2LVRRd192T1Zyb2pKMzA2UUZuS1FWb1dLaVkzNkNUSHVJRUc1MXIya2w0WGZRb0xuTDlJNmluMXVRMjNObVY1c1FlckFDYkZLdy1LZ1o3S2t2ekxsZ0xqYnJCSjBaWnN6cG5iMzFPeXVvOW1Rd091aFRady0teEZ5aFJRTzhwT09LbTZNSFdydkZRaTdiRm85T1UwbzVQYjNrcWhwb3MxSzIyNXFTc3pwV1lPbVIzcklkRU1aN3dQU0dQdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-06T18:46:14+00:00",
+          "title": "Gifts For Kids - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "504d65a8ef2a394a3a5c3d82",
+      "topic": "WRC",
+      "title": "Cassola Eduardo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HOEZHSXlaSjh3Y3VKQkhxTUdvb2VQRDdfeWMtZ3NCRllFU3VrVlpnT3JOZDU4a29lUDlFT0RNN0NYSWZ3bXdjV29IY1hSamw1ck5TcEI1QlJTX2NEWExaNVlpZFRxNGlz?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Cassola Eduardo eWRC-results.com",
+      "published_utc": "2026-12-07T08:53:49+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HOEZHSXlaSjh3Y3VKQkhxTUdvb2VQRDdfeWMtZ3NCRllFU3VrVlpnT3JOZDU4a29lUDlFT0RNN0NYSWZ3bXdjV29IY1hSamw1ck5TcEI1QlJTX2NEWExaNVlpZFRxNGlz?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:53:49+00:00",
+          "title": "Cassola Eduardo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "da1d83aa18ab823c59d09a32",
+      "topic": "WRC",
+      "title": "Heinonen Martti - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wc3VtWVVudkdGWUlxX3NsVDNBcTZuQzBGLXlsNU9rNGloNVFYUVJBSjM3RVhQRjZacmszM1FDYlctYVBiUE91VzVwZlJONlM3UmRaR255NTZwc05uZlYtUjQ1dTd6UQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Heinonen Martti eWRC-results.com",
+      "published_utc": "2026-12-07T10:35:14+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wc3VtWVVudkdGWUlxX3NsVDNBcTZuQzBGLXlsNU9rNGloNVFYUVJBSjM3RVhQRjZacmszM1FDYlctYVBiUE91VzVwZlJONlM3UmRaR255NTZwc05uZlYtUjQ1dTd6UQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T10:35:14+00:00",
+          "title": "Heinonen Martti - eWRC-results.com"
         }
       ]
     }

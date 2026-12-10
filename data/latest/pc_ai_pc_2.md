@@ -1,5 +1,6 @@
 # pc / 2026-12-09 / 候補 51–100
 
+- [Assassin’s Creed Black Flag Resynced: Patch repariert Fehler bei Missionen und Siedlungen](https://www.computerbase.de/news/gaming/assassin-s-creed-black-flag-resynced-patch-repariert-fehler-bei-missionen-und-siedlungen.100720) — ComputerBase｜要確認｜2026-12-08T17:41:00+00:00 UTC｜feed_published
 - [Ataque a plugins do WordPress envenena notificações e cria contas de administrador](https://tugatech.com.pt/t95784-ataque-a-plugins-do-wordpress-envenena-notificacoes-e-cria-contas-de-administrador) — VideoCardz｜要確認｜2026-12-08T21:37:13+00:00 UTC｜feed_published
 - [Atualização de dezembro do Windows 11 falha na instalação: os erros de novembro voltaram](https://tugatech.com.pt/t95797-atualizacao-de-dezembro-do-windows-11-falha-na-instalacao-os-erros-de-novembro-voltaram) — VideoCardz｜要確認｜2026-12-09T07:54:10+00:00 UTC｜feed_published
 - [Audible 3か月分4500円が297円！さらに500円分のアマギフ付き](https://www.nichepcgamer.com/archives/post-134114.html) — NichePCGamer｜要確認｜2026-12-09T08:58:27+00:00 UTC｜feed_published
@@ -34,12 +35,12 @@
 - [Fractal Design Torrent 2: Das Airflow-Case hat jetzt 200-mm-Lüfter](https://www.computerbase.de/news/gehaeuse/fractal-design-torrent-2-gleiches-design-mit-rgb-und-groesseren-lueftern.100529) — ComputerBase｜要確認｜2026-12-09T14:14:00+00:00 UTC｜feed_published
 - [GIGABYTE AORUS Z990 Elite Duo X Leaks With Two DIMMs and Seven M.2 SSD Slots](https://www.techpowerup.com/355604/gigabyte-aorus-z990-elite-duo-x-leaks-with-two-dimms-and-seven-m-2-ssd-slots) — TechPowerUp｜要確認｜2026-12-08T22:56:54+00:00 UTC｜feed_published
 - [GTX 970 8GB Mod Taps a Memory Profile Nvidia Left in the VBIOS, With Help From a Clothes Iron](https://hwbusters.com/news/gtx-970-8gb-mod-taps-a-memory-profile-nvidia-left-in-the-vbios-with-help-from-a-clothes-iron) — Hardware Busters｜要確認｜2026-12-09T07:09:09+00:00 UTC｜article_metadata
-- [Game Informer Vault: Auktion ist zurück auf eBay und steht erneut bei 100 Mio. Dollar](https://www.computerbase.de/news/gaming/game-informer-vault-auktion-ist-zurueck-auf-ebay-und-steht-erneut-bei-100-mio-dollar.100732) — ComputerBase｜要確認｜2026-12-09T06:30:00+00:00 UTC｜feed_published
+- [Game Informer Vault: Auktion ist zurück auf eBay und steht erneut bei 100 Mio. Dollar (Update)](https://www.computerbase.de/news/gaming/game-informer-vault-auktion-ist-zurueck-auf-ebay-und-steht-erneut-bei-100-mio-dollar.100732) — ComputerBase｜要確認｜2026-12-09T06:30:00+00:00 UTC｜feed_published
 - [Google leva o Nano Banana 3 à Pesquisa e ao Lens: editar imagens não exige subscrição](https://tugatech.com.pt/t95783-google-leva-o-nano-banana-3-a-pesquisa-e-ao-lens-editar-imagens-nao-exige-subscricao) — VideoCardz｜要確認｜2026-12-08T21:28:10+00:00 UTC｜feed_published
 - [Google、Chrome 160 の管理者向けリリースノートを公開。旧 Windows 10 対応終了や DLP コピー保護を追加](https://helentech.jp/news-chrome-160-release-notes-for-admin-94636) — HelenTech｜要確認｜2026-12-09T14:36:19+00:00 UTC｜article_metadata
 - [Guild Wars 3 Rewards Can Be Earned Starting Now in Guild Wars 2, and Some Hall of Monuments Achievements Even Count Retroactively](https://wccftech.com/guild-wars-3-rewards-guild-wars-2-hall-of-monuments) — Wccftech｜要確認｜2026-12-08T17:00:00+00:00 UTC｜feed_published
 - [HDDの記録方式は買ったあとで決めればいい、WDが「TrackFlex」発表](https://pc.watch.impress.co.jp/docs/news/2162999.html) — PC Watch｜要確認｜2026-12-09T00:00:00+00:00 UTC｜article_metadata
-- [HDMIとミニD-Sub15ピン搭載のUSB Type-Cドック、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2163106.html) — PC Watch｜要確認｜2026-12-09T02:25:05+00:00 UTC｜feed_published
+- [HDMIとミニD-Sub15ピン搭載のUSB Type-Cドック、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2163106.html) — PC Watch｜要確認｜2026-12-09T02:25:05+00:00 UTC｜article_metadata
 - [HWiNFO Brings Early NVIDIA RTX 60 GPU Support, Hinting At The Next-Gen RTX 60 Series](https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support) — Wccftech｜要確認｜2026-12-09T11:53:50+00:00 UTC｜article_metadata
 - [Huawei Mate 100 Pro e Pro Max podem trocar o formato alongado por ecrãs mais largos](https://tugatech.com.pt/t95771-huawei-mate-100-pro-e-pro-max-podem-trocar-o-formato-alongado-por-ecras-mais-largos) — VideoCardz｜要確認｜2026-12-08T16:36:09+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs](https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs) — TechPowerUp｜要確認｜2026-12-09T01:49:53+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [JBL Cove P1 Speaker Review](https://www.rtings.com/speaker/reviews/jbl/cove-p1) — RTINGS Monitor｜要確認｜2026-12-08T21:17:23+00:00 UTC｜feed_published
 - [Já não precisa de ter canal: YouTube abre deteção de deepfakes a todos no telemóvel](https://tugatech.com.pt/t95799-ja-nao-precisa-de-ter-canal-youtube-abre-detecao-de-deepfakes-a-todos-no-telemovel) — VideoCardz｜要確認｜2026-12-09T08:06:15+00:00 UTC｜feed_published
 - [KB5135566をインストールできない・失敗する不具合。一部PCで0x800f0993や0x800f0989などのエラーが発生](https://www.nichepcgamer.com/archives/post-134711.html) — NichePCGamer｜要確認｜2026-12-09T05:51:34+00:00 UTC｜feed_published
-- [KDE Plasma 6.9 To Add More System Tray Customization and Better Shutdown Warnings](https://www.techpowerup.com/355591/kde-plasma-6-9-to-add-more-system-tray-customization-and-better-shutdown-warnings) — TechPowerUp｜要確認｜2026-12-08T19:00:50+00:00 UTC｜feed_published

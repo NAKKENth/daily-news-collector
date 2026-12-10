@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-05 / 候補 1–23
+# IndyCar / 2026-12-05 / 候補 1–22
 
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-05T01:20:55+00:00 UTC｜discovery_index
 - [2027 imsa gtp season - RACER - Racing News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZ0MyalZnTlNwRWxhY3VJN0dHc1VaaG9VOWp1ZVptZ1UzYmV1djJvbGktcWhXS05falFrcUVOZ3lYQk03Tl9BR3BSRk11STgzakVIU2pCYm1KZ2xwMnc?oc=5) — RACER｜要確認｜2026-12-04T18:17:01+00:00 UTC｜discovery_index
@@ -22,4 +22,3 @@
 - [Verhagen and De Phillippi to defend IMSA GTD Pro titles with Hanley Motorsports International BMW - RACER - Racing News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQXJzWE45eW9Ya3YxNWlvZ09tZ0tzZzltakNiN2JYd0JoOEZRbnZvcVJfTE5rTmJTRG9ndzRXaHlKRU5FTDdDbjNCRmp4TGRkVW1MWFc2c19TVDlFMmdLS3J5eElMLWdPczFxeGpTZWVQT183Mi00V3VzRkhiRlhnQmNUdjZ1M1RXU2RkMHlJUEk4MXJ0SDNzeUxEejFjbjY0RFpZSXZPQUpkMmpxM1JtUVVpRTlTQXBKUDJld29GSWhmR3Fi?oc=5) — RACER｜要確認｜2026-12-04T18:00:00+00:00 UTC｜discovery_index
 - [Watch Schedule & Streaming Guide: Week of Nov 30-Dec 6 - RACER - Racing News](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jWEdnNlFGeVlwdk1TWkFRYmhEWlNlUUs4TExxTllKdnpZUUxyZG5XdzRMNjBxc29iWGZKX05pN1VCbDJjTkZHOHJQc1h4eDlfcnFJUGJ2TlVIRy1P?oc=5) — RACER｜要確認｜2026-12-04T19:25:06+00:00 UTC｜discovery_index
 - [What are oversteer and understeer? - RACER - Racing News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CVk5KaVloak1kQWR0c2poSTRmeU9sU2JFYlZkQk5uSzZOMEwwTmZaeGN6Qm96MEVSU0ZLWS1sZ1JBYlBZOEpVOGRUV2V5Y2syUjY4dXNHcUxsMUxGZGNLcjJCZDItM2RLUjJlX3FLcllCN3lqNHJuLVIxVExMdw?oc=5) — RACER｜要確認｜2026-12-05T02:31:15+00:00 UTC｜discovery_index
-- [What is dirty air? - RACER - Racing News](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZ1o0a0pnZkNleXlUa1hzQW1NSFNJSXo0LWVLOUduVklleU1PY25QaGgyWmxwYmRaRFhFeXF2V1hlbjdYZ3ZLMUd3UkxWVHlydzR3Wjh3OFVQUm1rd0lxckZSWEZ4bFNC?oc=5) — RACER｜要確認｜2026-12-04T19:32:32+00:00 UTC｜discovery_index

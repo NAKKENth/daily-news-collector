@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "67c67b7342a2872bb652637e",
-      "topic": "NASCAR",
-      "title": "Tracks Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwR2sydHNZZU02dXRSUTc5WUhTYjFaVk9LTjBTa21jWHFVYU9LVElmVUhtc1FQRnBuRnVUdVliOE9BbzIzZEVuTFRXQlhYRUJwc3dXYmZST3hSdEJIWFMw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Tracks Archives NASCAR.com",
-      "published_utc": "2026-12-07T23:41:59+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwR2sydHNZZU02dXRSUTc5WUhTYjFaVk9LTjBTa21jWHFVYU9LVElmVUhtc1FQRnBuRnVUdVliOE9BbzIzZEVuTFRXQlhYRUJwc3dXYmZST3hSdEJIWFMw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T23:41:59+00:00",
-          "title": "Tracks Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "136a83da35b58ef2478b63e9",
       "topic": "NASCAR",
       "title": "Joey Logano Archives - NASCAR.com",
@@ -450,6 +424,32 @@
       ]
     },
     {
+      "id": "676ef5d1bb4e5fcdded099f2",
+      "topic": "IndyCar",
+      "title": "What is dirty air? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZ1o0a0pnZkNleXlUa1hzQW1NSFNJSXo0LWVLOUduVklleU1PY25QaGgyWmxwYmRaRFhFeXF2V1hlbjdYZ3ZLMUd3UkxWVHlydzR3Wjh3OFVQUm1rd0lxckZSWEZ4bFNC?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What is dirty air? RACER - Racing News",
+      "published_utc": "2026-12-08T13:51:34+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZ1o0a0pnZkNleXlUa1hzQW1NSFNJSXo0LWVLOUduVklleU1PY25QaGgyWmxwYmRaRFhFeXF2V1hlbjdYZ3ZLMUd3UkxWVHlydzR3Wjh3OFVQUm1rd0lxckZSWEZ4bFNC?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:51:34+00:00",
+          "title": "What is dirty air? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "e61cb6c6c63e90ae55b2b572",
       "topic": "F1",
       "title": "How Formula 1 cars have evolved - RACER - Racing News",
@@ -580,32 +580,6 @@
       ]
     },
     {
-      "id": "ff0d921961b7e65a84e5317d",
-      "topic": "F1",
-      "title": "Why don't F1 cars refuel during pitstops? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE0yZ2o0OFFhS0JxOGFkdTlKQ2NoRG4ydzJDREZPbHYxOE5zdjVkZTZJR2hZMVl4ZEpUeUF1aXVnWFcwdk10VGo0a3l3RHpfTUh5N3dGSm5RdmJtcV92RjJzNk1SUmhzc0ltSXowbjE3TU04dVVpTzBCajhOTzB1OVNqajJxeFVUaW8yblBwX2cxZ3NGNVptdg?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "Why don't F1 cars refuel during pitstops? RACER - Racing News",
-      "published_utc": "2026-12-07T21:44:19+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE0yZ2o0OFFhS0JxOGFkdTlKQ2NoRG4ydzJDREZPbHYxOE5zdjVkZTZJR2hZMVl4ZEpUeUF1aXVnWFcwdk10VGo0a3l3RHpfTUh5N3dGSm5RdmJtcV92RjJzNk1SUmhzc0ltSXowbjE3TU04dVVpTzBCajhOTzB1OVNqajJxeFVUaW8yblBwX2cxZ3NGNVptdg?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T21:44:19+00:00",
-          "title": "Why don't F1 cars refuel during pitstops? - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "af87ec1919e2ec44857e087b",
       "topic": "IndyCar",
       "title": "IMSA class guide - RACER - Racing News",
@@ -680,6 +654,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T09:03:48+00:00",
           "title": "Racing Teams Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "95d1fedfd15512f88d35e801",
+      "topic": "NASCAR",
+      "title": "Zane Smith Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zS214OXFtZ1FiaFR0ekJVWjIxMUhMNFJVV2E5VjVMNDhCM2VhLVBrWThNTmhHdFBJNEtCZVJMMG9IcTY3QUYzc3JtUy12T21GQjdzd3ZUM2NnOF9jeTR5cDM1T0VxY0hkWGlUZ1dYUQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Zane Smith Archives NASCAR.com",
+      "published_utc": "2026-12-08T08:02:06+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zS214OXFtZ1FiaFR0ekJVWjIxMUhMNFJVV2E5VjVMNDhCM2VhLVBrWThNTmhHdFBJNEtCZVJMMG9IcTY3QUYzc3JtUy12T21GQjdzd3ZUM2NnOF9jeTR5cDM1T0VxY0hkWGlUZ1dYUQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:02:06+00:00",
+          "title": "Zane Smith Archives - NASCAR.com"
         }
       ]
     },
@@ -11178,6 +11178,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T19:01:17+00:00",
           "title": "Falla Fabio - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1168ec4e99bc9d659c52298a",
+      "topic": "F1",
+      "title": "Mens Hats, Cap - F1 US Store",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVzVEbFNpY2F1TndEWXZ4dlAtVkJITDBXNDZqd29zdlBMMV96aVFNd0U3S2dlOThWRkFMWHJ3azgwV0liLWx2UlJxQmFPTURxeU9qQnNJNGdJUm1zNUVleGtqZjk4TE1VLUJxT1ZGWWxHdldsd2FYbGRJWVpEVE11anBnNzVKd1VSbWo4SVZMOU92MG1ZUXJ6UG5aMmdqX3FhNVpGWXBBdlRVZG5rYWI4T1hOb1ZrQkZCTzdSei0yVjI0QlE0WGdfMjczcW4?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 US Store",
+      "description": "Mens Hats, Cap F1 US Store",
+      "published_utc": "2026-12-08T04:56:03+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVzVEbFNpY2F1TndEWXZ4dlAtVkJITDBXNDZqd29zdlBMMV96aVFNd0U3S2dlOThWRkFMWHJ3azgwV0liLWx2UlJxQmFPTURxeU9qQnNJNGdJUm1zNUVleGtqZjk4TE1VLUJxT1ZGWWxHdldsd2FYbGRJWVpEVE11anBnNzVKd1VSbWo4SVZMOU92MG1ZUXJ6UG5aMmdqX3FhNVpGWXBBdlRVZG5rYWI4T1hOb1ZrQkZCTzdSei0yVjI0QlE0WGdfMjczcW4?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 US Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T04:56:03+00:00",
+          "title": "Mens Hats, Cap - F1 US Store"
+        }
+      ]
+    },
+    {
+      "id": "a50dd87c09164af4ba5f8c8e",
+      "topic": "F1",
+      "title": "Ferrari F1 F1 Team Apparel , Scuderia Ferrari F1 Team Apparel - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHdvSXR2ZVJlQzd6cHpwYy1XcW9LdGcwTDkwOWF0VkdWZ3U4QW9wRV9BUlNVVU9pdVRjTXRhQ29VSzFKaTdIMXp3dEVQVWxkcjh2bkJFeUk3WjNyWGVTUG92VUh1U1lKTTduWEZvT3BneEs4UGd1R3JHZ0x5MnhOTGFkNGJJdEFuMG1odXViM1JfajhPc0RpVkROV3I1cnkzUlo1Y2xqUlRpOWQzNkVMNWxFbk04VWc5YlRTcU5rVEJnNWE2SG83QTJtdU9kLUFPeU1aWg?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Ferrari F1 F1 Team Apparel , Scuderia Ferrari F1 Team Apparel F1 Store",
+      "published_utc": "2026-12-07T22:37:42+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHdvSXR2ZVJlQzd6cHpwYy1XcW9LdGcwTDkwOWF0VkdWZ3U4QW9wRV9BUlNVVU9pdVRjTXRhQ29VSzFKaTdIMXp3dEVQVWxkcjh2bkJFeUk3WjNyWGVTUG92VUh1U1lKTTduWEZvT3BneEs4UGd1R3JHZ0x5MnhOTGFkNGJJdEFuMG1odXViM1JfajhPc0RpVkROV3I1cnkzUlo1Y2xqUlRpOWQzNkVMNWxFbk04VWc5YlRTcU5rVEJnNWE2SG83QTJtdU9kLUFPeU1aWg?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T22:37:42+00:00",
+          "title": "Ferrari F1 F1 Team Apparel , Scuderia Ferrari F1 Team Apparel - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "87fe66f7c4cdb03eecabd863",
+      "topic": "F1",
+      "title": "Backpacks & Bags - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTdVRXE0djdqdm9kcEExUFExMm8zQnZjYjJDWGt0QWlwTkUyUGJvSzljdEEzcXFja3g0S2JnbmZKV09veUNUMEpDaklUampfM0l0eFVNRno3Z2pRV0VuV0o2LW9GaEFKSjZCams2VDhqSFItMGMwdzR5OFhySVNZdDV0YWFhZTl5bUk1MU16YkNGNXRnR2Q0ZEhxb3EyOWtvTm81T2FraF80MXJwRk5sNU1FeFJzd2hxVi1pNjhWWlJtM0RaT2MxTU85WHItX1hBVGRNT3JsODNjSENJMTN5OFZqR2QtOElOeTVQTDF3RQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Backpacks & Bags F1 Store",
+      "published_utc": "2026-12-08T09:17:51+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTdVRXE0djdqdm9kcEExUFExMm8zQnZjYjJDWGt0QWlwTkUyUGJvSzljdEEzcXFja3g0S2JnbmZKV09veUNUMEpDaklUampfM0l0eFVNRno3Z2pRV0VuV0o2LW9GaEFKSjZCams2VDhqSFItMGMwdzR5OFhySVNZdDV0YWFhZTl5bUk1MU16YkNGNXRnR2Q0ZEhxb3EyOWtvTm81T2FraF80MXJwRk5sNU1FeFJzd2hxVi1pNjhWWlJtM0RaT2MxTU85WHItX1hBVGRNT3JsODNjSENJMTN5OFZqR2QtOElOeTVQTDF3RQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T09:17:51+00:00",
+          "title": "Backpacks & Bags - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "bb6e90e30aa1d6652982b3ce",
+      "topic": "WRC",
+      "title": "Qassim Baja Toyota Rally - Bikes 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTZqV1hoMXV6NG1iMU93N3EtN1lNUEdKOHNHQzNSQ1E4Yl9PejBEWi1aaUZaZzJEVVg3eU12bjBjRE5iZW5BNnlJYnNtdlVGLTdRR0FuM0FLemRrVXZZSWZ3a29zam9DYVkxLXJyeEpXU3VTS3lNMHM3OW1zUXE1ZEtNTk1ZVERUSHpsZGJsazI?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Qassim Baja Toyota Rally - Bikes 2026 eWRC-results.com",
+      "published_utc": "2026-12-08T13:29:42+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTZqV1hoMXV6NG1iMU93N3EtN1lNUEdKOHNHQzNSQ1E4Yl9PejBEWi1aaUZaZzJEVVg3eU12bjBjRE5iZW5BNnlJYnNtdlVGLTdRR0FuM0FLemRrVXZZSWZ3a29zam9DYVkxLXJyeEpXU3VTS3lNMHM3OW1zUXE1ZEtNTk1ZVERUSHpsZGJsazI?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:29:42+00:00",
+          "title": "Qassim Baja Toyota Rally - Bikes 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f9ddabd5df837983ba1c9cb8",
+      "topic": "WRC",
+      "title": "Qassim Baja Toyota Rally - Cars 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1c2U2lESjAxeVh5MHRjeTFkc2lDZExLSVJVZXZiSk9zbzV1WWluOGF3eENSMVBVaW1ZWWVYd3VNZnU5ZURCUE10cTB3N0RKNDBkbGtYaUtFdDBPbkpIcTMzcXdPX0NaalJMUW1hVmlXQVFSQWZtT1diRkNjY1hVX01VVDU0dnp2Y211LWtGTQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Qassim Baja Toyota Rally - Cars 2026 eWRC-results.com",
+      "published_utc": "2026-12-08T13:29:42+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1c2U2lESjAxeVh5MHRjeTFkc2lDZExLSVJVZXZiSk9zbzV1WWluOGF3eENSMVBVaW1ZWWVYd3VNZnU5ZURCUE10cTB3N0RKNDBkbGtYaUtFdDBPbkpIcTMzcXdPX0NaalJMUW1hVmlXQVFSQWZtT1diRkNjY1hVX01VVDU0dnp2Y211LWtGTQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T13:29:42+00:00",
+          "title": "Qassim Baja Toyota Rally - Cars 2026 - eWRC-results.com"
         }
       ]
     }
