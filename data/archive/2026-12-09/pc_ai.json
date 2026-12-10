@@ -188,66 +188,6 @@
       ]
     },
     {
-      "id": "6ca1d2cb5abda58bbdfcaa57",
-      "topic": "pc",
-      "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
-      "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、1億曲以上が聴ける定額制音楽ストリーミングサービス『Amazon Music Unlimited』の長期無料キャンペーンが開催されています。通常、Amazon Music Unlimitedは月額1,1 […]",
-      "published_utc": "2026-12-09T05:50:30+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-09T05:50:30+00:00",
-          "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/11/24",
-      "article_modified_raw": "2026/11/24",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "cf3d2803cf1a2cfad345cae7",
-      "topic": "pc",
-      "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き",
-      "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに申し込むと、500円分 […]",
-      "published_utc": "2026-12-09T08:58:27+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-09T08:58:27+00:00",
-          "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/07",
-      "article_modified_raw": "2026/12/07",
-      "enrichment": "url_only"
-    },
-    {
       "id": "56e31b9081e64dd0f8647482",
       "topic": "pc",
       "title": "AI Playground - Microsoft Store",
@@ -803,7 +743,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "After launching frontier and audio models in recent weeks, Google is now rolling out Gemini Nano Banana 3. This image generation model focuses on boosting precision and providing more user control. more…",
-      "published_utc": "2026-12-08T17:00:00+00:00",
+      "published_utc": "2026-12-08T17:03:15+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -816,7 +756,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-08T17:00:00+00:00",
+          "published_utc": "2026-12-08T17:03:15+00:00",
           "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
         }
       ],

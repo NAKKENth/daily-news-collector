@@ -1,0 +1,6 @@
+# racing_games / 2026-12-10 / 候補 51–54
+
+- [Wreckfest - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5) — Steam racing updates｜要確認｜2026-12-10T11:27:34+00:00 UTC｜discovery_index
+- [Yeongam International Kart Circuit (Korea) (2026-12-10 update) 0.7 - overtake.gg](https://news.google.com/rss/articles/CBMioAFBVV95cUxNREhvZ3lrdHhXZFhlbnJYcHF5WS15TEhCWXhJQXYxdnhtajlvRVRUUHhCV0JqcWV4SXhGOGpWXzdESWtWQ0szczE2cVFxN3ROVVlXQlV6TktYNFlEYWE4VnVJRFZJRTQ5Q1BpNjE2SGk2ZmQza0Z2WjVHbG11OGtLbHRkQWtaSV9tWUE2emxyajNUX1VtSkZKdGpsSFY4ajJx?oc=5) — OverTake｜要確認｜2026-12-09T17:41:33+00:00 UTC｜discovery_index
+- [ZeroNoise 1.0.0 - overtake.gg](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WWGJ6ZFdRZGYwR0lhcUd1blhpZkliRVF2eG1nY0lreUFERFVOZTVhUkdkbG8yeGNCaVZkQUZCU2YtMU16ckcwZVdHczBxLWk0V3c2emlJd3cwTzVKVjVZ?oc=5) — OverTake｜要確認｜2026-12-09T17:11:34+00:00 UTC｜discovery_index
+- [ZeroNoise 1.0.0 - overtake.gg](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yTGstRmJrMW00WjI4VUNfekRJRFJzRFJKZlpMTU55dE1BRExIbWZlb3ExU2ltXzJTTU9SeDgwVHR4ZGtkNXlCbkRubzBwNjRRdVBMZmF6Uk55T3VIQkNr?oc=5) — OverTake｜要確認｜2026-12-09T16:28:11+00:00 UTC｜discovery_index

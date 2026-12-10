@@ -1,7 +1,5 @@
-# racing_games / 2026-12-09 / 候補 101–109
+# racing_games / 2026-12-09 / 候補 101–107
 
-- [hohenwarth - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lWUYzZ25xV2VnZk05YjBfTU5rYmVqQ3RzdGtHZEg2ME0ydnNjZWdSN3d6WjFaTnVqUzRXdmxjZE1yR1V0NkNEQUhfc3lOZ1k0bnc?oc=5) — OverTake｜要確認｜2026-12-09T05:52:55+00:00 UTC｜discovery_index
-- [kesselberg - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3amN0c2ZuSGU5Z0FGSWVZMjkzcjA3Ynk0MFF1MWNkeHB3ZmhHTTlNdVpfV2VtakprUGNuMHhGNTV1OTZzenNyb0NKY2VnNld6Z1E?oc=5) — OverTake｜要確認｜2026-12-09T05:54:54+00:00 UTC｜discovery_index
 - [manzagol - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGd3BVNWdrdTl3dEw4ajVOOGFXNUVERjl4M2FJODFoMWFxVTlFc0tJdmFLMngwMEh3M3NRSlRGRFJ2WmNZa081bnVoYW0xRFk?oc=5) — OverTake｜要確認｜2026-12-09T05:52:41+00:00 UTC｜discovery_index
 - [over the hill - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SUhuWWRRUE0zbDkyY1B2ZlRnTXZBTEVfLUM4WVNYSi1LMTlvaVhRSXZSb1FTeXdyM1kwMk04QUNndXE5N2lLVlpNaUl4MDFybkVSV2JxVHN5ajVYbGJldzdmeTlaVmpY?oc=5) — Steam racing updates｜要確認｜2026-12-09T12:56:21+00:00 UTC｜discovery_index
 - [rFactor 2 - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR1pyWXVSTzRVT2ZUXzFGS3lhY085UkVGUWltZk1fd2xWN1o3aVktSGpsbEp5Z1hzQkNlNWRsUXlRZzlDZHdUMGRvQ2p5MDhFRk1tUVZBeHZtNUpZeGlJV2JB?oc=5) — Steam racing updates｜要確認｜2026-12-09T00:20:20+00:00 UTC｜discovery_index

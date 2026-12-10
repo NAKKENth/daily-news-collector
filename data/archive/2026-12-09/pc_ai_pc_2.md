@@ -1,9 +1,7 @@
 # pc / 2026-12-09 / 候補 51–100
 
-- [Assassin’s Creed Black Flag Resynced: Patch repariert Fehler bei Missionen und Siedlungen](https://www.computerbase.de/news/gaming/assassin-s-creed-black-flag-resynced-patch-repariert-fehler-bei-missionen-und-siedlungen.100720) — ComputerBase｜要確認｜2026-12-08T17:41:00+00:00 UTC｜feed_published
 - [Ataque a plugins do WordPress envenena notificações e cria contas de administrador](https://tugatech.com.pt/t95784-ataque-a-plugins-do-wordpress-envenena-notificacoes-e-cria-contas-de-administrador) — VideoCardz｜要確認｜2026-12-08T21:37:13+00:00 UTC｜feed_published
 - [Atualização de dezembro do Windows 11 falha na instalação: os erros de novembro voltaram](https://tugatech.com.pt/t95797-atualizacao-de-dezembro-do-windows-11-falha-na-instalacao-os-erros-de-novembro-voltaram) — VideoCardz｜要確認｜2026-12-09T07:54:10+00:00 UTC｜feed_published
-- [Audible 3か月分4500円が297円！さらに500円分のアマギフ付き](https://www.nichepcgamer.com/archives/post-134114.html) — NichePCGamer｜要確認｜2026-12-09T08:58:27+00:00 UTC｜feed_published
 - [Back 4 Blood 2 Closed Beta Shows Up on SteamDB](https://www.techpowerup.com/355607/back-4-blood-2-closed-beta-shows-up-on-steamdb) — TechPowerUp｜要確認｜2026-12-08T23:43:40+00:00 UTC｜feed_published
 - [BlizzCon Returns in November 2028, No Show Planned for 2027](https://www.techpowerup.com/355606/blizzcon-returns-in-november-2028-no-show-planned-for-2027) — TechPowerUp｜要確認｜2026-12-08T23:21:34+00:00 UTC｜feed_published
 - [CB-Funk-Podcast #196: Das Nikolaus-Rätsel 2026 läuft & Noctuas erste AiO!](https://www.computerbase.de/news/in-eigener-sache/cb-funk-podcast-196-das-nikolaus-raetsel-2026-laeuft-und-noctuas-erste-aio.100726) — ComputerBase｜要確認｜2026-12-08T16:15:00+00:00 UTC｜feed_published
@@ -50,3 +48,5 @@
 - [JBL Cove P1 Speaker Review](https://www.rtings.com/speaker/reviews/jbl/cove-p1) — RTINGS Monitor｜要確認｜2026-12-08T21:17:23+00:00 UTC｜feed_published
 - [Já não precisa de ter canal: YouTube abre deteção de deepfakes a todos no telemóvel](https://tugatech.com.pt/t95799-ja-nao-precisa-de-ter-canal-youtube-abre-detecao-de-deepfakes-a-todos-no-telemovel) — VideoCardz｜要確認｜2026-12-09T08:06:15+00:00 UTC｜feed_published
 - [KB5135566をインストールできない・失敗する不具合。一部PCで0x800f0993や0x800f0989などのエラーが発生](https://www.nichepcgamer.com/archives/post-134711.html) — NichePCGamer｜要確認｜2026-12-09T05:51:34+00:00 UTC｜feed_published
+- [KDE Plasma 6.9 To Add More System Tray Customization and Better Shutdown Warnings](https://www.techpowerup.com/355591/kde-plasma-6-9-to-add-more-system-tray-customization-and-better-shutdown-warnings) — TechPowerUp｜要確認｜2026-12-08T19:00:50+00:00 UTC｜feed_published
+- [Kingstonのエンタープライズ向け2.5インチSSD「DC600M」がオリオスペックで取り扱い開始](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162947.html) — AKIBA PC Hotline｜要確認｜2026-12-09T03:05:00+00:00 UTC｜article_metadata

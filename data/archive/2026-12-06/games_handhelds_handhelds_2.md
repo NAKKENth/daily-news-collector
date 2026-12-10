@@ -1,6 +1,3 @@
-# handhelds / 2026-12-06 / 候補 51–54
+# handhelds / 2026-12-06 / 候補 51–51
 
-- [UNFIT Demo - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JeGJoQW5fbEdfNGh5V1dQZDY3QmRzUnFFaGhWeXU4QVVPVTY4QWVWTXc4eHpGZE1oZGpCT0pEOVUwLXE5SUpBcVFHbFFxY3FOT2t3LUtBQjQ5R1NseUJMV0NCemI?oc=5) — Valve Steam Deck｜要確認｜2026-12-06T08:00:00+00:00 UTC｜discovery_index
-- [WorldBox - God Simulator - Steam](https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZGJiQnZLbVpMT1E4dS1XVy1GcG9DSHBwYjlUaGcyb0tieFNaQWNQUHVYQ2pycnp0bm1iT2V2TEdKZ2tKOElJa0xHTWxWR2xLOE9fSVhHajEyRnVxR3E0aUZLWU53M1RUZ0Z4RlMxUUpRdWgt?oc=5) — Valve Steam Deck｜要確認｜2026-12-06T14:40:52+00:00 UTC｜discovery_index
-- [Zombies Idle Defense Tycoon - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE9SNmZNLWlCV1hlVnZOLURQZzdpbDdKdy1pRlNhYVU3ZGZrbUFrYmFxbFJ0TVAwTllKVjBCUDVVcTVrNlBJcHdPLVA4TEFUMkRvRmJEb3dOdnpVZ3BneTFPcXJiQnZWak9GaE1TYVA2eDVhNmg3UWF6bzJkVQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-06T08:00:00+00:00 UTC｜discovery_index
 - [inZOI: Spotlight - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEOUFETTNPaEhlRkoyZ0pqM21HR2tyWHdxXzkyeHpIZXE1a3pEYjdHY3dzZXpSU3FaSzViYVZlT3VCRDgzcHhkTnlsUkp4S0FtMnZIYTZqdDJ0aHdvQ3VqX21acnVDbjJJVnpN?oc=5) — Valve Steam Deck｜要確認｜2026-12-05T19:08:06+00:00 UTC｜discovery_index

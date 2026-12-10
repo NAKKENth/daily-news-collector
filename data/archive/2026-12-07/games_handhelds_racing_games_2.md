@@ -1,5 +1,6 @@
-# racing_games / 2026-12-07 / 候補 51–78
+# racing_games / 2026-12-07 / 候補 51–79
 
+- [RBIC 0.9 - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U2lLdDB6NHYwbXdWaE0yVmowMVVkampDVG9KY19EaDF2WkdzV25wVXhCT1Nub0Y3Y3d2ekN3TjhFZWxNZnU4ZHR4NUJCc0pHMXRIY0l0RTA?oc=5) — OverTake｜要確認｜2026-12-06T17:19:25+00:00 UTC｜discovery_index
 - [REVLINE - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5) — Steam racing updates｜要確認｜2026-12-07T08:00:00+00:00 UTC｜discovery_index
 - [RaceRoom Racing Experience - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5) — Steam racing updates｜要確認｜2026-12-06T19:07:10+00:00 UTC｜discovery_index
 - [Rival Stars Horse Racing: Desktop Edition - Steam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTBKRzRFLUJ2QXJsSHJMcXJuX0FoYXVHeFFPWGlHVHFpWEU4TlFLcHdUbVM1bzBiS2VDekZwU0c2enhGNS1Wa3czcDNRUnUtZ3FJVVZCVzdDWFBkbk15UEE1TnVyWlNzdGE5dWljanpvRzNVMjhlNjdjX0dXd1NXUWhkQUJCbXBsdVk2bg?oc=5) — Steam racing updates｜要確認｜2026-12-07T08:00:00+00:00 UTC｜discovery_index

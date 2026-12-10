@@ -1,0 +1,345 @@
+# games_mobile_audio | 2026-12-10 JST | 見逃し回収
+生成 2026-12-10T19:50:56+00:00 / 候補 316件
+priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
+検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
+原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
+元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
+
+## priority (56)
+### racing_games
+R0173 Forza Horizon 5 | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0174 Forza Horizon 5 | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0172 Tool Stint Manager 8.3 - ACC, Le Mans Ultimate & Assetto Corsa EVO | overtake.gg | 12/03 02:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0138 Forza Horizon 6 | PCGamingWiki | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0150 GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode - Updates | overtake.gg | 12/04 04:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0155 iRacing Pedals HUD Lite v1.9 | overtake.gg | 12/04 03:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0144 Retro UI - complete retro HUD suite for Assetto Corsa - Updates | overtake.gg | 12/04 04:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0073 F1 2026 Track Sponsor REWORK - DUTCH GP - Updates | overtake.gg | 12/06 18:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0071 Ford Fiesta WRC #22 - Schubert István | Schmidt Tamás - History | overtake.gg | 12/06 11:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0080 Ford Fiesta WRC #22 - Schubert István | Schmidt Tamás v1.01 | overtake.gg | 12/06 08:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0056 Game Over Assetto Corsa 2.1.3 (update 2) | overtake.gg | 12/07 10:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0048 STAR WARS: Galactic Racer™ - Speed Legends Update | Steam | 12/07 19:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+### handhelds
+R0179 ANBERNIC's RG DDS unboxing shows a second screen that’s actually useful | Android Authority | 12/03 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+### smartphones
+R0007 Carrier-locked Galaxy A25 5G models are now getting Android 17-based One UI 9 in the US | Android Authority | 12/03 17:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0008 Will the Galaxy S27 Pro have a 10MP or 12MP zoom camera? New leak says both | Android Authority | 12/03 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0194 GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug | Android Authority | 12/07 16:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0001 New Galaxy S27 Ultra leak points to welcome brightness upgrade | Android Authority | 12/07 15:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+### wired
+R0306 Shop ear cushions for QuietComfort Headphones (2nd Gen). Restore comfort and fit with this replacement kit. Order now and get free shipping. | Bose | 12/03 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03 | 調査束 v03:53706ed47c49
+R0267 Headphones extender with no quality losses | Head-Fi.org | 12/04 15:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0236 Closed: [PD] Pentaconn Ear Liquid Links Martini 4.4mm IEM Cable | Head-Fi.org | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0240 SJY Argos Electrostatic Headphone - Head-Fi | Head-Fi.org | 12/05 08:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0257 Woo Audio WA24 Headphone Amp | Head-Fi.org | 12/05 02:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0234 Dunu DN142 IEMs 1DD+4BA+2MP | Head-Fi.org | 12/06 08:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0231 Sennheiser HD 560S – Open-Back Headphones for Accurate Sound | eu.sennheiser-hearing.com | 12/06 12:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+### portable_dac
+R0297 FiiO Presents M25 and M25 R2R Flagship-Tier AKM & R2R DAC Android Hi-Res Audio Players | HiFiGo | 12/04 17:48 article_metadata | https://hifigo.com/blogs/news/fiio-presents-m25-and-m25-r2r-flagship-tier-akm-r2r-dac-android-hi-res-audio-players | 元の日付 2026-12-04
+R0260 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0262 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0269 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0292 New Purifi DAC | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0278 New Purifi DAC | Page 10 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0277 New Purifi DAC | Page 11 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0271 New Purifi DAC | Page 12 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0270 New Purifi DAC | Page 13 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0266 New Purifi DAC | Page 14 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0265 New Purifi DAC | Page 15 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0261 New Purifi DAC | Page 16 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0280 New Purifi DAC | Page 5 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0282 New Purifi DAC | Page 6 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0281 New Purifi DAC | Page 7 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0279 New Purifi DAC | Page 8 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0283 New Purifi DAC | Page 9 | Audio Science Review (ASR) Forum | 12/04 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0247 Purifi dac coming | Audio Science Review (ASR) Forum | 12/05 00:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0214 LUXSIN B9 Officially Released | R-2R DAC · Headphone Amplifier · Preamp | Head-Fi.org | 12/06 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06 | 調査束 v03:2459726eb6b3
+R0215 LUXSIN B9 Officially Released | R-2R DAC · Headphone Amplifier · Preamp | Head-Fi.org | 12/06 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06 | 調査束 v03:2459726eb6b3
+### tws
+R0302 Adaptive noise cancelling with Smart Ambient | JBL | 12/03 01:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0304 It’s official: Xiaomi 18 launches later this month with two 200MP cameras | Android Authority | 12/03 20:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0296 Bowers & Wilkins Pi8 Earbuds | Head-Fi.org | 12/04 20:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0295 JBL Live 780NC | Wireless over-ear Noise Cancelling headphones | JBL | 12/04 22:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0275 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/04 21:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:f046bfd904f7
+R0229 [Webtoon] Your Galaxy Buds3(Pro), let's locate the missing earbuds | samsung.com | 12/06 21:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0218 JBL Live 780NC | Wireless over-ear Noise Cancelling headphones | JBL | 12/06 04:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0232 Sennheiser ACCENTUM True Wireless – Hybrid ANC Earbuds | uk.sennheiser-hearing.com | 12/06 03:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0216 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/06 03:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0228 Sennheiser MOMENTUM True Wireless 5 – ANC-Ohrhörer | eu.sennheiser-hearing.com | 12/06 02:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0187 Bose QuietComfort Ultra Earbuds (2nd Gen) | Bose | 12/08 04:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0185 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/08 14:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08 | 調査束 v03:f046bfd904f7
+
+## direct (3)
+### wired
+R0263 4K UHD BD『ノッティングヒルの恋人』、J・ロバーツと西ロンドンの輝きを焼きつけた名作！ 大画面で見るべき4K盤 | PHILE WEB | 12/04 20:42 feed_published | http://www.phileweb.com/review/column/202612/08/3252.html | 元の日付 2026-12-04
+R0272 【ミニレビュー】仮想アースの小さな巨人。光城精工のスティック型「Crystal Ep-B」の驚きの効果 | PHILE WEB | 12/04 18:12 feed_published | http://www.phileweb.com/review/article/202612/07/6766.html | 元の日付 2026-12-04
+R0192 6畳に100型＆5.1.4ch！ 投写距離と床の段差を工夫した、映画館のような専用シアター | PHILE WEB | 12/08 19:30 feed_published | http://www.phileweb.com/review/column/202612/10/3241.html | 元の日付 2026-12-08
+
+## discovery (257)
+### racing_games
+R0160 Corner Cutters | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0168 Corner Cutters | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0175 CtrlZ — Track Recovery 1.1 | overtake.gg | 12/03 19:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0165 ELMS 2026 Real Weather Full Season Pack For Pure Planner 1.0 | overtake.gg | 12/03 10:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0176 Kartodromo Laguna Viva 1 | overtake.gg | 12/03 07:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0171 Need for Speed™ Rivals | Steam | 12/03 14:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0163 Pista Viva G – Dynamic Rubber Marbles 1.1 | overtake.gg | 12/03 12:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0161 PITWALL ONE | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0164 RaycerRay - F1 Plugin & Overlay Package - Leaderboard, Halo, Driver Timing and more... [MEMBERSHIP] | overtake.gg | 12/03 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0177 Setup Assistant 1.28.9 | overtake.gg | 12/03 22:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0178 Subaru Impreza 555 Leszek Kuzaj International Kormoran Rally 1999 1.1 | overtake.gg | 12/03 05:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0147 [AMS2] F1 2021 Season - Reviews | overtake.gg | 12/04 04:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0146 Corner Cutters | Steam | 12/04 09:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0148 Corner Cutters | Steam | 12/04 09:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0145 ETIHAD AIRWAYS| ABU DHABI GRAND PRIX 2026 - Reviews | overtake.gg | 12/04 23:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0142 FIA GT 2005 - Reviews | overtake.gg | 12/04 10:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0134 GRIP: Combat Racing | Steam | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0136 Hairpin Legends | Steam | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0132 Need for Speed: The Run | PCGamingWiki | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0137 Rally Together | Steam | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0158 Save 65% on Boat Together on Steam | Steam | 12/04 22:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0149 Spórolj meg 15%-ot a(z) Corner Cutters árából a Steamen | Steam | 12/04 16:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0140 Toyota Racing - Reviews | overtake.gg | 12/04 11:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0154 WORKS: Motorsport Factory | Steam | 12/04 23:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0117 2023 Alfa Romeo | VRC Formula Alpha 2026 - Reviews | overtake.gg | 12/05 01:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0118 2023 Alfa Romeo | VRC Formula Alpha 2026 1.0 | overtake.gg | 12/05 01:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0107 Blender Tools | KN5, KSANIM, Track, Car & Mixamo - Updates | overtake.gg | 12/05 10:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0114 Cranked | Steam | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0111 Driver Studio by lurz | overtake.gg | 12/05 16:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0119 EGO GameDatabases Editor - Reviews | Page 2 | overtake.gg | 12/05 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0128 F1 Broadcast Lap Timer HUD - Updates | overtake.gg | 12/05 06:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0123 Fabia castrol by SKOON 2026-12-05 | overtake.gg | 12/05 23:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0108 Herborn - Dillenburg - Reviews | overtake.gg | 12/05 11:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0102 Hot Wheels: Infinite Rush | PCGamingWiki | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0098 Le Mans Ultimate - US Track Pack 3 | Steam | 12/05 11:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0110 Live Car Swap - Reviews | overtake.gg | 12/05 11:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0125 METAL GEAR SOLID 3: Snake Eater - Master Collection Version | Steam | 12/05 23:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0124 MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.0.8 | overtake.gg | 12/05 07:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0116 Nexus - Your Source To Most Things F1TV. (Swofty Addon) - Updates | overtake.gg | 12/05 05:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0122 Okutadami_wide_VR46kazu - History | overtake.gg | 12/05 13:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0104 Out Of Hours | Steam | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0121 Race Regulations - Extra info | overtake.gg | 12/05 13:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0109 Race Regulations - Updates | overtake.gg | 12/05 13:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0105 Racing Bulls VCARB02 Cockpit Sound - Reviews | overtake.gg | 12/05 22:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0120 Racing Bulls VCARB02 Cockpit Sound 1.0 | overtake.gg | 12/05 22:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0099 Rally Racing VR: Xtreme Speed Challenge | Steam | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0106 Type For Speed Demo | Steam | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0085 2026 F4 British Championship skins for Formula RSS 4 2024 - Reviews | overtake.gg | 12/06 07:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0077 CarX Rally | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0074 Circuit Paul Ricard - Le Castellet - Updates | overtake.gg | 12/06 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0069 Colin McRae: DiRT | PCGamingWiki | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0081 F1 2026 Track Sponsor REWORK - DUTCH GP | overtake.gg | 12/06 18:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0065 F1 2026 Track Sponsor REWORK - MONZA GP - Reviews | overtake.gg | 12/06 21:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0072 GC Auto Replay – automatic TV director for your replays 0.8.5 | overtake.gg | 12/06 07:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0089 Karting Kerpen - Erftlandring - Reviews | overtake.gg | 12/06 23:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0070 near the fear | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0087 Race Sound — Immersive Race Audio & GT4-Inspired Starting Presentation - Reviews | overtake.gg | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0088 Race Sound — Immersive Race Audio & GT4-Inspired Starting Presentation - Updates | overtake.gg | 12/06 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0068 Resources by Formulacija | overtake.gg | 12/06 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0083 rFactor 2 News | overtake.gg | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0086 Road Rash™: 30th Anniversary Edition | Steam | 12/06 07:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0084 Road To Zero | Steam | 12/06 17:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0066 San Marino Grand Prix (Swofty addon) - Reviews | overtake.gg | 12/06 05:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0082 Scania Digital Dashboard's for SimHUB 2.0 | overtake.gg | 12/06 17:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0067 Tisbury Park Raceway texture fix | overtake.gg | 12/06 08:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0095 Zero To South | Steam | 12/06 15:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0043 2000 CBA Fórmula Júnior skins for reg_f4ng2021 0.2.1 | overtake.gg | 12/07 07:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0055 CarX Street | Steam | 12/07 12:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0039 Dirt Town | Steam | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0052 F1 2026 Track Sponsor REWORK - HUNGARIAN GP - Reviews | overtake.gg | 12/07 01:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0054 F6 Look Back 1.01 | overtake.gg | 12/07 02:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0053 Formation lap & Safety Car Start mod 0.40 | overtake.gg | 12/07 21:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0041 Paddock Wire 0.7.0 | overtake.gg | 12/07 04:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0057 Pannonia-Ring 2026 1.3 | overtake.gg | 12/07 04:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0040 Rival Stars Horse Racing: Desktop Edition | Steam | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0049 Save 15% on Corner Cutters on Steam | Steam | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0050 Special Offers | Steam | 12/07 17:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0063 The Crew Motorfest | Steam | 12/07 20:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0042 VRC RHP PACK | overtake.gg | 12/07 14:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0051 WheelMates | Steam | 12/07 23:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0038 404 NOT FOUND - Updates | overtake.gg | 12/08 00:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0033 CarX Drift Racing Online 2 | Steam | 12/08 23:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0021 Circuit Paul Ricard - Le Castellet 2.6 | overtake.gg | 12/08 02:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0037 Custom Wheel Dash Texture 1.0 | overtake.gg | 12/08 21:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0022 E-Stadium for F1 26 (BETA) - Reviews | overtake.gg | 12/08 05:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0023 GRASSCUTTERS LUA HUD LITE | overtake.gg | 12/08 09:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0020 IRIS 20/20 - Ultra Realistic PPFilter - Reviews | overtake.gg | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0035 IRIS 20/20 - Ultra Realistic PPFilter 4.2-patch | overtake.gg | 12/08 05:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0026 JAnVi ACR Stages: Bassacutena - Sardinia / Bessenay - France / Ouninpohja - Finland v1.49b | overtake.gg | 12/08 21:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0025 Left! Left! LEFT! | Steam | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0024 Live Car Swap - Updates | overtake.gg | 12/08 08:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0034 Normal Golf Game | Steam | 12/08 08:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0032 Peugeot 306 Maxi - J.P. Manzagol - Tour de Corse 1998 | overtake.gg | 12/08 15:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0019 SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 | overtake.gg | 12/08 17:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08 | 調査束 v03:9f3791c54e62
+R0036 Team Replacer [Swofty Add-On] - Updates | overtake.gg | 12/08 11:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0031 VW Polo GTI R5 - P. Solberg/J. Andersson - Royal Rally of Scandinavia 2024 - Updates | overtake.gg | 12/08 11:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+### emulators
+R0003 BoxTiva STB Emulator | Microsoft Store | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+### handhelds
+R0167 3on3 FreeStyle - 10th Anniversary Memory Pack | Steam | 12/03 19:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0182 AWD INDUSTRIES: ELE-6 | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0169 Darkshaper: Caesar | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0170 Increlemental | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0181 Kingdom Come: Deliverance II | Steam | 12/03 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0162 SearchBattle | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0180 Tabletop Simulator 2.0 Overhaul - Public Beta | Steam | 12/03 05:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0166 Warhammer 40,000: Dawn of War IV | Steam | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0143 After Heaven | Steam | 12/04 23:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0139 Conan: The Black Pyramid | Steam | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0159 Echoranch | Steam | 12/04 06:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0152 FINAL FANTASY VII REMAKE INTERGRADE | Steam | 12/04 23:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0135 Hela: of Mice & Magic | Steam | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0133 Qodam: Demon Unleashed | Steam | 12/04 17:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0153 Save 85% on theHunter: Call of the Wild | Steam | 12/04 22:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0141 Sword & Banner Demo | Steam | 12/04 06:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0157 The Steam Guardian on Steam | Steam | 12/04 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0156 Thief: Reign of Ash | Steam | 12/04 06:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0151 UNCHARTED™: Legacy of Thieves Collection | Steam | 12/04 23:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0127 69番通路 | Steam | 12/05 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0112 Diggerdale | Steam | 12/05 23:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0126 Divinity: Original Sin 2 - Definitive Edition | Steam | 12/05 23:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0100 Grumpy Hero Grinder Demo | Steam | 12/05 23:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0115 KYIV 2027 | Steam | 12/05 06:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0131 Mini Crime City | Steam | 12/05 14:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0113 Mononoke Inn | Steam | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0103 PESTBOUND | Steam | 12/05 05:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0101 Put Out The Sun | Steam | 12/05 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0129 Sid Meier's Civilization VII | Steam | 12/05 23:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0130 The Blood of Dawnwalker | Steam | 12/05 23:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0079 Archlord | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0076 Blood of Rome | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0075 Goblin Must Clean | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0090 Halo: The Master Chief Collection | Steam | 12/06 22:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0064 Last Backup: A Digital Legacy Story | Steam | 12/06 02:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0091 Limbus Company | Steam | 12/06 18:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0094 Little St. Files Mayhem | Steam | 12/06 10:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0097 Save 40% on Soulmask on Steam | Steam | 12/06 21:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0096 The Invincible | Steam | 12/06 23:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0078 UNFIT Demo | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0093 WorldBox - God Simulator | Steam | 12/06 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0092 Zombies Idle Defense Tycoon | Steam | 12/06 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0046 D1AL+ogue : Hardwire | Steam | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0058 Monster Hunter Wilds | Steam | 12/07 22:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0060 Moonlight Peaks | Steam | 12/07 23:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0047 Save 15% on SAGWI on Steam | Steam | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0062 Save 30% on Obenseuer on Steam | Steam | 12/07 12:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0061 Stellar Mage | Steam | 12/07 03:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0044 Tide Table - A Coastal Sandbox | Steam | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0045 Unrivaled Under The Sun | Steam | 12/07 06:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0059 Vampire Survivors | Steam | 12/07 23:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0029 ArcheAge S: Strait of Freedom | Steam | 12/08 14:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0016 Blacksmith of sword master ~ IDLE ~ | Steam | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0030 Boogie Business | Steam | 12/08 21:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0015 Drunken Goddess Reflux | Steam | 12/08 21:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0027 Drunken Goddess Reflux SOUNDTRACK | Steam | 12/08 21:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0018 Save 10% on INTERNET4 on Steam | Steam | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0017 SEND MORE MEN | Steam | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0028 Studio Ephua: Choose Wisely Festival 2026 | Steam | 12/08 14:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08 | 調査束 v03:940ee2088e8e
+R0014 Across the Obelisk | Steam | 12/09 16:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0010 Hayaku! Island of Darkness Demo | Steam | 12/09 13:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0012 Horror In Neverland | Steam | 12/09 14:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0009 HYPERyuki: Snowboard Syndicate Demo | Steam | 12/09 09:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0013 Last Call Market | Steam | 12/09 04:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0011 MONSTER HUNTER RISE | Steam | 12/09 23:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+### smartphones
+R0004 Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory | Android Authority | 12/04 17:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0006 How do I change my audio output to my iPhone? | Microsoft Learn | 12/04 03:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0005 Pixel 11 buyers are receiving empty boxes and struggling to get refunds | Android Authority | 12/04 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0002 iTunes won't see my iPhone | Microsoft Learn | 12/06 07:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+### wired
+R0314 Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Real Step Up (Blind Buy) | Head-Fi.org | 12/03 04:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03 | 調査束 v03:7e632cf73878
+R0310 BGVP Herculis | Head-Fi.org | 12/03 19:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0309 Elysian Pilgrim 26 | Head-Fi.org | 12/03 15:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0308 Symphonium Meteor | Head-Fi.org | 12/03 23:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0298 Thieaudio Oracle MK2 | Head-Fi.org | 12/03 23:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0301 Traded: Hongshu EH1 v4 | Head-Fi.org | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0294 2- Seagate IronWolf Pro -18TB HDD - Recertified | Head-Fi.org | 12/04 16:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0289 Luxury & Precision EA4 Portable Tube AMP | Head-Fi.org | 12/04 12:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0288 Seagate IronWolf Pro -18TB X 2 - Recertified | Head-Fi.org | 12/04 13:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0255 ADAM Audio Sub8 | Head-Fi.org | 12/05 05:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0254 Audeze MM-500 | Head-Fi.org | 12/05 05:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0251 Bay Area Meet February 20, 2027 - Thread Gallery | Head-Fi.org | 12/05 07:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0256 Cayin N8ii | Head-Fi.org | 12/05 11:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0241 Cayin ru 6 | Head-Fi.org | 12/05 17:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0239 FIIO 2026 New Product Schedule-By FIIO James - Head-Fi | Head-Fi.org | 12/05 13:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0248 Has anybody Compared the ZMF Bokah Open to the new Grado S550? | Head-Fi.org | 12/05 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0259 iBasso D18 Crotalus | Head-Fi.org | 12/05 01:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0242 nd1 | Head-Fi.org | 12/05 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0252 Purifi Audio EigenDAC - discussion | Head-Fi.org | 12/05 22:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0250 Sony TA-F700ES integrated amplifier | Head-Fi.org | 12/05 08:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0249 Sparkos Aries full model (w/ XLR & Preamp - $3000 MSRP) | Head-Fi.org | 12/05 11:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0245 Vision Ears - ZEN | Head-Fi.org | 12/05 02:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0258 xa25 | Head-Fi.org | 12/05 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0226 ampsandsound (aka Amps & Sound) - Head-Fi | Head-Fi.org | 12/06 09:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0233 Audiolab DC Block Power Filter | Head-Fi.org | 12/06 15:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0224 Cayin RU6 - Head-Fi | Head-Fi.org | 12/06 18:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0223 Cheap 3.5 to 4.4mm adapter for Chord Mojo 2? Also questions! | Head-Fi.org | 12/06 23:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0225 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/06 12:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0221 Schiit Happened - Head-Fi | Head-Fi.org | 12/06 13:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0222 Schiit Happened - Head-Fi | Head-Fi.org | 12/06 09:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0227 Shure 215 alternatives? - Head-Fi | Head-Fi.org | 12/06 17:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0207 Audeze LCD-X Post 2021 | Head-Fi.org | 12/07 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0206 DIY Ground Box Thread - Head-Fi | Head-Fi.org | 12/07 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0198 Effect Audio cables thread - Head-Fi | Head-Fi.org | 12/07 22:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0196 FIIO 2026 New Product Schedule-By FIIO James - Head-Fi | Head-Fi.org | 12/07 18:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0210 Focal Stellia | Head-Fi.org | 12/07 09:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0201 Gustard R30 | Head-Fi.org | 12/07 05:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0211 IBasso DC Elite | Head-Fi.org | 12/07 11:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0212 Mysticraft Myth | Head-Fi.org | 12/07 03:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0195 Rate the video games you're currently playing - Head-Fi | Head-Fi.org | 12/07 13:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0197 Schiit Freya 2 - initial impressions - Head-Fi | Head-Fi.org | 12/07 19:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0203 Schiit Happened - Head-Fi | Head-Fi.org | 12/07 12:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0213 Super (capacitor) charging your iFi Zen Can (and other zen products and possibly other manufacturers) | Head-Fi.org | 12/07 22:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0199 Vision Ears EXTmk2 Black | Head-Fi.org | 12/07 02:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0188 Audeze LCD-5 — Excellent Condition - Original Case & Cable | Head-Fi.org | 12/08 05:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08 | 調査束 v03:5d72ace2d72a
+R0189 Meze Audio Empyrean II MARMURA EDITION | Head-Fi.org | 12/08 21:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+### portable_dac
+R0313 iBasso DX320 X 10th Anniversary - DAC Issue, cracked back glass | Head-Fi.org | 12/03 01:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0315 Server Update/Fixed? | Page 2 | Audio Science Review (ASR) Forum | 12/03 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0268 Buckeye NCx252MP 6-Ch Amp Review | Audio Science Review (ASR) Forum | 12/04 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:f31938ed4aa6
+R0273 Buckeye NCx252MP 6-Ch Amp Review | Audio Science Review (ASR) Forum | 12/04 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:f31938ed4aa6
+R0290 Etymotic ER4XR and It varying THD levels | Audio Science Review (ASR) Forum | 12/04 23:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:2d650728e930
+R0253 ddhifi TC44GRIP dongle | Head-Fi.org | 12/05 17:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0230 When room correction goes rogue | Audio Science Review (ASR) Forum | 12/06 19:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0205 Aurallis Core (v1.0.1) — Open-source (GPLv3) FP64 real-time DSD512 & 768 kHz PCM upsampler / Trellis modulator for Windows | Audio Science Review (ASR) Forum | 12/07 17:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0208 Ferrum Erco DAC/Amp | Head-Fi.org | 12/07 08:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0200 What should a modern CD player/transport actually do? (Community Spec Sheet & MoSCoW Vote for Manufacturers) | Audio Science Review (ASR) Forum | 12/07 04:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07 | 調査束 v03:c761b49dc4c4
+R0191 Can a power cord reduce hum? | Page 2 | Audio Science Review (ASR) Forum | 12/08 11:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+### bluetooth_dac
+R0238 FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi | Head-Fi.org | 12/05 06:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+### tws
+R0305 IP67 waterproof and dustproof | JBL | 12/03 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0303 JBL Cove X1 | JBL UK | 12/03 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0299 Product Detail | Bose | 12/03 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0311 Product Detail | Bose | 12/03 11:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0316 Samsung confirms a fix is coming for disappearing lock screen widgets | Android Authority | 12/03 22:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0300 Samsung sets the date for its CES 2027 'First Look' event | Android Authority | 12/03 18:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0307 Sennheiser AMBEO Soundbar Mini – Compact 3D Soundbar | eu.sennheiser-hearing.com | 12/03 22:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0312 TECNO's new camera concept rotates 3 lenses over a single 200MP sensor | Android Authority | 12/03 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-03
+R0291 Chrome will start showing a full-page warning for some websites in March, and here’s why | Android Authority | 12/04 20:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0293 First Google and US govt, now GrapheneOS isn’t playing around with security either | Android Authority | 12/04 22:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0276 Google Health's manual rest controls aren't broken, but Google is looking into blank live metrics | Android Authority | 12/04 20:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0264 How to make touch command on Galaxy Buds Live | samsung.com | 12/04 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0284 IP67 waterproof and dustproof | JBL | 12/04 03:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:590fed8340dc
+R0287 IP67 waterproof and dustproof | JBL | 12/04 04:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04 | 調査束 v03:590fed8340dc
+R0274 Meta says Muse could expand to watches, home devices, and a phone-like device | Android Authority | 12/04 03:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0285 Sennheiser AMBEO Soundbar Mini – Compact 3D Soundbar | eu.sennheiser-hearing.com | 12/04 00:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0286 Écouteurs sans fil Bluetooth Sennheiser ACCENTUM | Sennheiser Canada | 12/04 02:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04
+R0243 Electrifying sound with AI Sound Boost | JBL | 12/05 18:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0237 JBL Calibration mic cable for JBL Quantum 910P | JBL UK | 12/05 16:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0246 JBL Charge 6 | JBL | 12/05 05:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0244 News Archive | JBL Newsroom | 12/05 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-05
+R0219 Audio Cable for JBL Tour One M2 | JBL UK | 12/06 16:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0220 How to change settings on my Galaxy Buds4 pro? | samsung.com | 12/06 07:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0217 JBL Bar 1300XMK2 | JBL | 12/06 15:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0235 SUGGESTIONS FOR IMPROVING PADS SOFTWARE | OnePlus Community | 12/06 22:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06
+R0204 Android Authority Wrapped 2026: How you voted, argued, and read this year | Android Authority | 12/07 20:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0209 Christmas Flash Sale | EarFun | 12/07 21:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0193 Electrifying sound with AI Sound Boost | JBL | 12/07 12:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0202 Industry experts weigh in on how Bluetooth® technology will help solve the wireless challenges of tomorrow | Bluetooth® Technology Website | 12/07 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0183 Business | Galaxy Buds4 Pro | SM-R640NZWAXME | Samsung Malaysia | samsung.com | 12/08 20:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0184 Business | Galaxy Buds4 | SM-R540NZWAXME | Samsung Malaysia | samsung.com | 12/08 19:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0186 JBL Cove M1 | JBL UK | 12/08 20:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0190 JBL Cove P1 | JBL | 12/08 00:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+
+## audit (0)
