@@ -1,6 +1,12 @@
-# pc_ai | 2026-12-11 JST | 2026-12-11T19:46:11+00:00 | 候補のみ
-## discovery (114)
+# pc_ai | 2026-12-11 JST | 2026-12-11T21:30:58+00:00 | 候補のみ
+## discovery (116)
 ### pc
+C0140 Posts by Preetesh Shah | ROCm™ Blogs | 12/11 04:33 discovery_index | 見出し検索
+C0418 Processor Identification Utility causes rapid Event ID 7045 spamming in system event log | Intel Community | 12/11 08:22 discovery_index | 見出し検索
+C0413 Regular wifi drops on Wi-Fi 6E AX211 160 MHz. Error Codes 7021, 7003, 6062 | Intel Community | 12/11 02:52 discovery_index | 見出し検索
+C0185 Released: Exchange Subscription Edition (SE) Cumulative Update 1 | Microsoft Community Hub | 12/11 03:24 discovery_index | 見出し検索
+C0395 Safety Assessor | NVIDIA | 12/11 10:18 discovery_index | 見出し検索
+C0423 Security Update for Exchange Server SE CU1 SU2 (KB5133456) | Microsoft | 12/11 03:59 discovery_index | 見出し検索
 C0422 Security Update Guide | Microsoft Security Research | 12/11 04:00 discovery_index | 見出し検索
 C0388 Setup a Bimanual Manipulator using Robot Assembler | NVIDIA Developer Forums | 12/11 08:57 discovery_index | 見出し検索
 C0420 Smart Cities—Assistant Enablement Content | Intel | 12/11 20:02 discovery_index | 見出し検索
@@ -53,5 +59,7 @@ C0143 Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen | Re
 ### smartphones
 C0038 [Stable] ColorOS 17 is rolling out for the OnePlus Pad 2 [IN] | OnePlus Community | 12/11 18:49 discovery_index | 見出し検索
 C0272 SMS & OTPs completely broken after ColorOS 17 | OnePlus Community | 12/11 03:38 discovery_index | 見出し検索
+C0439 The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 | Android Authority | 12/11 21:00 discovery_index | 見出し検索
+C0441 This free and open-source app lets you use your Galaxy Watch 7 with an iPhone | Android Authority | 12/11 21:55 discovery_index | 見出し検索
 
 ## audit (0)

@@ -1,8 +1,8 @@
-# smartphones / 2026-12-11 / 候補 1–38
+# smartphones / 2026-12-11 / 候補 1–40
 
 - [9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more](https://9to5mac.com/2026/12/10/daily-december-10-2026) — 9to5Mac｜優先｜2026-12-10T17:19:57+00:00 UTC｜feed_published
 - [A new Gmail app for iPhone and iPad wants to calm your inbox](https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox) — 9to5Mac｜優先｜2026-12-10T15:38:42+00:00 UTC｜feed_published
-- [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps) — The Verge｜優先｜2026-12-10T16:50:15+00:00 UTC｜feed_published
+- [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps) — The Verge｜優先｜2026-12-10T16:50:15+00:00 UTC｜article_metadata
 - [Huawei teases the global launch of the Mate X8](https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php) — GSMArena｜優先｜2026-12-11T07:31:02+00:00 UTC｜article_metadata
 - [New ‘iPhone 20’ leak raises a very big question about Apple’s lineup](https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup) — 9to5Mac｜優先｜2026-12-10T20:49:22+00:00 UTC｜feed_published
 - [RetroFold Is A New Free PS1 Emulator For iPhone Duo That Doesn't Need A BIOS File](https://retrododo.com/retrofold-is-a-new-free-ps1-emulator-for-iphone-duo-that-doesnt-need-a-bios-file) — Retro Dodo｜優先｜2026-12-11T14:07:20+00:00 UTC｜article_metadata
@@ -37,4 +37,6 @@
 - [海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴](https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html) — ITmedia Mobile｜要確認｜2026-12-11T03:33:00+00:00 UTC｜feed_published
 - [無停電電源装置1407台をリコール](https://monoist.itmedia.co.jp/mn/articles/2612/11/news062.html) — ITmedia Mobile｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
 - [SMS & OTPs completely broken after ColorOS 17 - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zbXAwS0prcWxmb1FBcGJUQUxZVC0wUFNlWm5LOExEQXZlam9BcmNIdTRkYlM5dERFdTQxNW1QNlVZajlpSGp0dFFUbDRHRlRSajY2aUxzT2lIUDZHNlpkLVRFUlA4cEk?oc=5) — OnePlus Audio｜要確認｜2026-12-10T18:38:31+00:00 UTC｜discovery_index
+- [The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 - Android Authority](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXlOeWFrMVk3MmFQTzJod01wbmlORFYwc2RmUTBoWW5SNHloTi0xck1uYzJvVXd2SXZNOURILXBVcWFRZ21iakRMN1lyeW8zOC1pZzFnOEZ4TC1UZ3U1YTMyb05vSllhRGl6Q283MVgzbF9fRGJPcnMtd0VPRnQ4Mmo4MEotZENZRl9sWG8xdExiWWhE?oc=5) — Android Authority TWS｜要確認｜2026-12-11T12:00:00+00:00 UTC｜discovery_index
+- [This free and open-source app lets you use your Galaxy Watch 7 with an iPhone - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTE4xWVVDRk5ZVXJfby03VnFCMjd0TnlYaXk5WWVDckJoUEI4ZGcybWotcmNDaTJGZ3IxS0pzMTkteTV2VmpGQkNfVXFzcHNCV21YNVJLRGQxbi0yS1dKaUZHNnVkZWdVeFVfT2dTT19YUTY1b2VOS0VrdQ?oc=5) — Android Authority TWS｜要確認｜2026-12-11T12:55:00+00:00 UTC｜discovery_index
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad 2 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pNHktNk5FVTdVWnlOSGgtb1h6bTBMMjA2ek93YUJFVDVNaHVuLURtMzhtdkFOdGxYcWhZYUdCaDZQTUlOTUdQWlRoWjhmaEpNWll3TUE1SXNXTXp6UTRRQ3J2dzNtNnc?oc=5) — OnePlus Audio｜要確認｜2026-12-11T09:49:46+00:00 UTC｜discovery_index

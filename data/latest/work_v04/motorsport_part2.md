@@ -1,6 +1,9 @@
-# motorsport | 2026-12-11 JST | 2026-12-11T19:46:11+00:00 | 候補のみ
+# motorsport | 2026-12-11 JST | 2026-12-11T21:30:58+00:00 | 候補のみ
 ## discovery (145)
 ### F1
+C0281 Sternzeichen Widder: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索
+C0279 Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索
+C0004 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/11 12:43 discovery_index | 見出し検索
 C0076 Untitled | Federation Internationale de l'Automobile | 12/11 05:07 discovery_index | 見出し検索
 C0263 US-Forscher entwickeln neuen E-Motor ohne seltene Erden und verschleißanfällige Kohlebürsten | Auto Motor und Sport | 12/11 20:45 discovery_index | 見出し検索
 C0015 Verstappen reflects on ‘painful’ Monaco DNF | Formula 1 | 12/11 17:39 discovery_index | 見出し検索

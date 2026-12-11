@@ -1,6 +1,8 @@
-# pc_ai | 2026-12-11 JST | 2026-12-11T19:46:11+00:00 | 候補のみ
-## direct (189)
+# pc_ai | 2026-12-11 JST | 2026-12-11T21:30:58+00:00 | 候補のみ
+## direct (190)
 ### pc
+C0260 GTA VI bate recorde histórico nos The Game Awards 2026: só um troféu escapou à Rockstar | VideoCardz | 12/11 19:17 feed_published | https://tugatech.com.pt/t95874-gta-vi-bate-recorde-historico-nos-the-game-awards-2026-so-um-trofeu-escapou-a-rockstar
+C0367 Here is Jensen Huang’s plan to stop Nvidia chip diversion | TechCrunch | 12/11 06:20 feed_published | https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion
 C0079 HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year | Tom’s Hardware | 12/11 00:02 feed_published | https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027
 C0061 Huawei MatePad Air Z: Neues Tablet startet mit mattem 12-Zoll-Display | ComputerBase | 12/11 04:03 feed_published | https://www.computerbase.de/news/tablets/huawei-matepad-air-z-neues-tablet-startet-mit-mattem-12-zoll-display.100653
 C0259 Injustice 3 é anunciado no The Game Awards com estreia marcada para breve | VideoCardz | 12/11 19:22 feed_published | https://tugatech.com.pt/t95877-injustice-3-e-anunciado-no-the-game-awards-com-estreia-marcada-para-breve
@@ -21,6 +23,7 @@ C0100 Meta and NVIDIA Claim 4x Training Throughput per GPU on Vera Rubin NVL72, 
 C0165 Microsoft Rushes Out Emergency Fix for Actively Exploited IIS Flaw | TechPowerUp | 12/11 10:27 feed_published | https://www.techpowerup.com/355708/microsoft-rushes-out-emergency-fix-for-actively-exploited-iis-flaw
 C0121 Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12 | Wccftech | 12/11 03:00 feed_published | https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12
 C0372 Modder Water-Cools A 13-Year-Old PS4, Slashes Temperatures By Nearly 30°C And Hits 60 FPS In Spider-Man | Wccftech | 12/11 23:47 feed_published | https://wccftech.com/modder-water-cools-a-13-year-old-ps4-slashes-temperatures-by-nearly-30c-and-hits-60-fps-in-spider-man
+C0170 MSI Teases Another Nova Lake Motherboard: The MPG Z990 Carbon WiFi7 | TechPowerUp | 12/11 08:23 feed_published | https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7
 C0289 Neue Desktop-CPUs: ASRock feiert drei 8-Pin-Stromstecker für Nova Lake und Nachfolger | ComputerBase | 12/11 23:04 feed_published | https://www.computerbase.de/news/mainboards/neue-desktop-cpus-asrock-feiert-drei-8-pin-stromstecker-fuer-nova-lake-und-nachfolger.100777
 C0135 North Korean fake job interview hackers leave keylogger database open — security researchers discover GitHub containing source code revealing how operation worked | Tom’s Hardware | 12/11 06:00 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked
 C0098 NVIDIA Reflex 2 Frame Warp Finally Ships in The Finals, Nearly Two Years After Its CES Debut | Hardware Busters | 12/11 01:09 feed_published | https://hwbusters.com/news/nvidia-reflex-2-frame-warp-finally-ships-in-the-finals-nearly-two-years-after-its-ces-debut
@@ -29,13 +32,13 @@ C0076 Nvidia warns it may face export control fines over shipments to Taiwan cus
 C0332 Nvidia Will Keep Ownership of the AI Systems It Ships to Regional Clouds, Huang Tells Congress | Hardware Busters | 12/11 19:09 feed_published | https://hwbusters.com/news/nvidia-will-keep-ownership-of-the-ai-systems-it-ships-to-regional-clouds-huang-tells-congress
 C0362 Nvidia’s stock gives back its Huang bump entirely | TechCrunch | 12/11 09:55 feed_published | https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely
 C0172 Only 60% of Memory Orders Are Being Filled Despite Falling Spot Prices | TechPowerUp | 12/11 07:32 feed_published | https://www.techpowerup.com/355697/only-60-of-memory-orders-are-being-filled-despite-falling-spot-prices
-C0295 Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97 | TechPowerUp | 12/11 18:47 feed_published | https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
+C0295 Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97 | TechPowerUp | 12/11 19:20 feed_published | https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
 C0318 PC-88の『ザナドゥ』が41年越しでX68000に移植！ 実機で見比べるレトロPC配信＜ソーサリアンも＞【12月14日(月)21時配信】 | AKIBA PC Hotline | 12/11 13:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sp/2164010.html
 C0312 PCの大掃除、どこまでやってる？液晶・キーボードからグリス落とし、ケーブル整理まで、編集部愛用の掃除グッズをライブで紹介【12月11日(金)22時配信】 | AKIBA PC Hotline | 12/11 16:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sp/2164122.html
 C0171 PlayStation CTO Thinks Games Are Getting Too Big for Their Own Good | TechPowerUp | 12/11 08:00 feed_published | https://www.techpowerup.com/355700/playstation-cto-thinks-games-are-getting-too-big-for-their-own-good
 C0257 Proton VPN nunca bloqueou sites da LaLiga: lista gigante chegou minutos antes de um jogo | VideoCardz | 12/11 19:25 feed_published | https://tugatech.com.pt/t95879-proton-vpn-nunca-bloqueou-sites-da-laliga-lista-gigante-chegou-minutos-antes-de-um-jogo
 C0088 Razer×エヴァンゲリオンコラボ第2弾が発売、初号機デザインを採用 | AKIBA PC Hotline | 12/11 00:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163740.html
-C0294 Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI | TechPowerUp | 12/11 21:37 feed_published | https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai
+C0294 Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI | TechPowerUp | 12/11 23:11 feed_published | https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai
 C0378 Researcher Runs Alibaba’s Massive 235B AI Model On A PC With Just 32 GB Of RAM And No GPU Acceleration, Using An Ordinary SSD | Wccftech | 12/11 20:27 feed_published | https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd
 C0373 Samsung’s 2nm Production Plans Being Threatened In The Most Unlikely Manner; TSMC & Tesla Begin Poaching Tactics With Workers Offered 70% Base Pay Hikes & More | Wccftech | 12/11 21:49 feed_published | https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching
 C0252 Save 20% on this GameSir Super Nova wireless controller for your PC and Switch 2, now under $40 | Tom’s Hardware | 12/11 20:40 feed_published | https://www.tomshardware.com/peripherals/controllers-gamepads/save-20-percent-on-this-gamesir-super-nova-wireless-controller-for-your-pc-and-switch-2-now-under-usd40-limited-time-deal-nets-you-a-gamepad-with-hall-effect-sticks-charging-dock-and-a-customizable-layout
@@ -117,7 +120,7 @@ C0322 The passport data of world leaders was exposed by flaws in border systems 
 C0094 The US needs rare earth minerals. This startup has a cleaner way to get them. | Ars Technica | 12/11 00:15 feed_published | https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them
 C0112 The Verge’s 2026 holiday gift guide for moms | The Verge | 12/11 03:00 feed_published | https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026
 C0119 The Verge’s 2026 holiday gift guide for travelers | The Verge | 12/11 00:00 feed_published | https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026
-C0463 We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. | Anthropic | 日時不明 unknown | https://www.anthropic.com/news/risk-report-updates
+C0468 We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. | Anthropic | 日時不明 unknown | https://www.anthropic.com/news/risk-report-updates
 C0117 YouTube’s new hub is all about books | The Verge | 12/11 01:00 feed_published | https://www.theverge.com/streaming/1053585/youtube-books-section-launch
 C0303 You’ll soon be vibe coding too, whether you know it or not | 9to5Mac | 12/11 08:59 feed_published | https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not
 C0338 「ASUS Chromebook CM32 Detachable (Wi-Fi)」購入特典が開始。caseplay 着せ替えケースが無料に | HelenTech | 12/11 11:38 feed_published | https://helentech.jp/news-asus-chromebook-cm32-detachable-caseplay-campaign-starts-94691
@@ -149,7 +152,7 @@ C0351 三菱電機はいかに「パズルキューブ世界最速」を奪還�
 C0341 日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業 | ITmedia Mobile | 12/11 16:00 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959
 C0343 海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴 | ITmedia Mobile | 12/11 12:33 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html
 
-## discovery (114)
+## discovery (116)
 ### pc
 C0137 401 Unauthorized – Invalid JWT serialization on NVIDIA API | NVIDIA Developer Forums | 12/11 02:05 discovery_index | 見出し検索
 C0266 [News] Intel Sets January Opening for Penang Plant: Inside Its Global Advanced Packaging Push | TrendForce | 12/11 10:31 discovery_index | 見出し検索
@@ -209,9 +212,3 @@ C0414 Path Tracing in Adobe Substance 3D Designer*, Now on Intel® Graphics | In
 C0051 Perplexity Decider v1.3 Model by Perplexity-ai | NVIDIA | 12/11 05:50 discovery_index | 見出し検索
 C0406 Photonics System Design Engineer in San Jose, California | Advanced Micro Devices, Inc | AMD | 12/11 00:26 discovery_index | 見出し検索
 C0141 Posts by Aditi Rana | ROCm™ Blogs | 12/11 04:33 discovery_index | 見出し検索
-C0140 Posts by Preetesh Shah | ROCm™ Blogs | 12/11 04:33 discovery_index | 見出し検索
-C0418 Processor Identification Utility causes rapid Event ID 7045 spamming in system event log | Intel Community | 12/11 08:22 discovery_index | 見出し検索
-C0413 Regular wifi drops on Wi-Fi 6E AX211 160 MHz. Error Codes 7021, 7003, 6062 | Intel Community | 12/11 02:52 discovery_index | 見出し検索
-C0185 Released: Exchange Subscription Edition (SE) Cumulative Update 1 | Microsoft Community Hub | 12/11 03:24 discovery_index | 見出し検索
-C0395 Safety Assessor | NVIDIA | 12/11 10:18 discovery_index | 見出し検索
-C0423 Security Update for Exchange Server SE CU1 SU2 (KB5133456) | Microsoft | 12/11 03:59 discovery_index | 見出し検索

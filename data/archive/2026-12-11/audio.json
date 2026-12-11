@@ -629,7 +629,8 @@
           "published_utc": "2026-12-11T01:00:00+00:00",
           "title": "【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "43792ba49e5343c4e6bdb4b1",
@@ -655,7 +656,8 @@
           "published_utc": "2026-12-11T01:00:00+00:00",
           "title": "【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "3669250c261fe529d459dbdd",
@@ -1325,7 +1327,8 @@
           "published_utc": "2026-12-11T02:01:00+00:00",
           "title": "【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "988e587016539a4f17fac1ca",
@@ -1377,7 +1380,8 @@
           "published_utc": "2026-12-11T02:00:00+00:00",
           "title": "【12/25(金)発売】Campfire Audioから小型ながらもパワフル！USB-TypeC 接続で手軽に楽しめるポータブルDAC/AMP『Relay 2 (リレイ ツー)』が登場"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "54d53d903684a9eae9a564ef",
@@ -3036,6 +3040,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T10:12:04+00:00",
           "title": "Severe bass drop on Galaxy Buds 3 Pro after any call on Galaxy S25 (One - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "5517feddcf722e53638fa285",
+      "topic": "tws",
+      "title": "Google Play Store is making biometric purchase verification the default on Android - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXVBbjV5eHEyNnN0aFpycHYyaGtoZ2RIUTgxT3FHcVg0bUYyZUlXdkVZelBjQTRwOURlVERWMWllbEhieEtYZ3F4RnVxckt3RkpvSG5KeFFsbzZsRXctVm53MkZPSkJHTGlrRmpVZDJ6VmNGOGhNVGVqUVZ0Vl96TWpQcVBfdHdPRFl6U0hsejZDelNBd3c?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Play Store is making biometric purchase verification the default on Android Android Authority",
+      "published_utc": "2026-12-11T09:46:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXVBbjV5eHEyNnN0aFpycHYyaGtoZ2RIUTgxT3FHcVg0bUYyZUlXdkVZelBjQTRwOURlVERWMWllbEhieEtYZ3F4RnVxckt3RkpvSG5KeFFsbzZsRXctVm53MkZPSkJHTGlrRmpVZDJ6VmNGOGhNVGVqUVZ0Vl96TWpQcVBfdHdPRFl6U0hsejZDelNBd3c?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:46:00+00:00",
+          "title": "Google Play Store is making biometric purchase verification the default on Android - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "2bb6e31b791ef286435da86a",
+      "topic": "tws",
+      "title": "YouTube launches dedicated books hub that includes free audiobooks - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JWmFRY1I2aTA3T0tjQmRHS1FHcExiSTM0d3h4Y2JONGRDYnF1Y19vdkM0Tm5VRFBjdXJEN1RWSEV1WlBteENGMDhlcWxNOWljcTB6cEZwQ1NtOU1NS1p6Y2U0OVdOLUVGVF9N?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "YouTube launches dedicated books hub that includes free audiobooks Android Authority",
+      "published_utc": "2026-12-10T21:28:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JWmFRY1I2aTA3T0tjQmRHS1FHcExiSTM0d3h4Y2JONGRDYnF1Y19vdkM0Tm5VRFBjdXJEN1RWSEV1WlBteENGMDhlcWxNOWljcTB6cEZwQ1NtOU1NS1p6Y2U0OVdOLUVGVF9N?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T21:28:00+00:00",
+          "title": "YouTube launches dedicated books hub that includes free audiobooks - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "0bda29df25bc6c28150af746",
+      "topic": "tws",
+      "title": "Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xNHZ5Z3hjS0ZQdlVlcEo5Ry1lZjJiZkJ6Vjh5Zm5nYW5PUF9wY251MWZ3RXFTNlozNTRrR0ZFUWIxMF9nQkNKb094T0xpMWREX28xNzE1TEQtWGhNTWxmTkVYWjN2NGp6MFE?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone Android Authority",
+      "published_utc": "2026-12-11T06:46:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xNHZ5Z3hjS0ZQdlVlcEo5Ry1lZjJiZkJ6Vjh5Zm5nYW5PUF9wY251MWZ3RXFTNlozNTRrR0ZFUWIxMF9nQkNKb094T0xpMWREX28xNzE1TEQtWGhNTWxmTkVYWjN2NGp6MFE?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:46:00+00:00",
+          "title": "Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "2166c0aa8a9021a608d94647",
+      "topic": "tws",
+      "title": "Google’s AI detection tool gets smarter about showing you where pictures came from - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeFU1N0hyRFRHYkZHdjZFS2UxX0ZfbVdMMTNGSnVIN3AyYjVpOXA4NXR4THVkZGFwcmpZOUl3SHIwSVBwMVh2aFN5MkUwU0RQOXVzTFo3bG5mc3VNb0EtVlpmNzZ2VVlmOHFSRDJ1U2hoeHZUVjF2ZTI4bGItNWZVc1VFaw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google’s AI detection tool gets smarter about showing you where pictures came from Android Authority",
+      "published_utc": "2026-12-10T22:14:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeFU1N0hyRFRHYkZHdjZFS2UxX0ZfbVdMMTNGSnVIN3AyYjVpOXA4NXR4THVkZGFwcmpZOUl3SHIwSVBwMVh2aFN5MkUwU0RQOXVzTFo3bG5mc3VNb0EtVlpmNzZ2VVlmOHFSRDJ1U2hoeHZUVjF2ZTI4bGItNWZVc1VFaw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T22:14:00+00:00",
+          "title": "Google’s AI detection tool gets smarter about showing you where pictures came from - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "da5c03eb560e410b0c0ec5d2",
+      "topic": "tws",
+      "title": "Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XTHVVcGtQNVFlM2xrWGEtVHAxb041dGJsQ210RWFyQ2F3eHNWN0QydXBuYTEybjZSNVI4ems0bUVFUHBvQnhHNldncDEwVThaamVqeUFqQjFaakpZamhXbTRkbHVURkJjcm8wRlpqR3VYVENL?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes Android Authority",
+      "published_utc": "2026-12-11T05:07:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XTHVVcGtQNVFlM2xrWGEtVHAxb041dGJsQ210RWFyQ2F3eHNWN0QydXBuYTEybjZSNVI4ems0bUVFUHBvQnhHNldncDEwVThaamVqeUFqQjFaakpZamhXbTRkbHVURkJjcm8wRlpqR3VYVENL?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:07:00+00:00",
+          "title": "Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "1e19ed8a52c64e644f928c8d",
+      "topic": "tws",
+      "title": "The OPPO Find X10 Pro Max is your Reader's Choice for best phone of 2026 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnd6OXB3T0VDVEdjU2lCVnJQZHhlaTJTSVZIa1B3YktTRlZSLVN1SHRMTTB2VnNQOEt1dTItaWhoT1g2NEh0eVJvcVpXV1JCaFZDX2Q1RlJPNE9jLTYwOGw2MzhQcFNpOEVLMEdNblFqWFVrT3M1WEtwc0p6LUtXM1pxSUhjOWNYUHRVNkxrRFQ2TWNk?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "The OPPO Find X10 Pro Max is your Reader's Choice for best phone of 2026 Android Authority",
+      "published_utc": "2026-12-11T12:03:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnd6OXB3T0VDVEdjU2lCVnJQZHhlaTJTSVZIa1B3YktTRlZSLVN1SHRMTTB2VnNQOEt1dTItaWhoT1g2NEh0eVJvcVpXV1JCaFZDX2Q1RlJPNE9jLTYwOGw2MzhQcFNpOEVLMEdNblFqWFVrT3M1WEtwc0p6LUtXM1pxSUhjOWNYUHRVNkxrRFQ2TWNk?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T12:03:00+00:00",
+          "title": "The OPPO Find X10 Pro Max is your Reader's Choice for best phone of 2026 - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "d1dfd1b735d0372fccab47fd",
+      "topic": "tws",
+      "title": "After 8 months with the Pixel 10a, I'm not sure I'll ever buy a flagship again - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4td18zRUxLVUp6Y2djVUVGS3R3NmZfMC1zUUM4X1BmdjVXa1lxTG1NQkVoMXB4clBtaTJNRlkyb2dOUEJvR01GekJ4MDhXMWlydEY1YVFqZEpsRWJUMm1yNkZsTk03VWNUbHJZUm9URWJ5aWVxa3hKSW5PamdZZw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "After 8 months with the Pixel 10a, I'm not sure I'll ever buy a flagship again Android Authority",
+      "published_utc": "2026-12-11T14:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4td18zRUxLVUp6Y2djVUVGS3R3NmZfMC1zUUM4X1BmdjVXa1lxTG1NQkVoMXB4clBtaTJNRlkyb2dOUEJvR01GekJ4MDhXMWlydEY1YVFqZEpsRWJUMm1yNkZsTk03VWNUbHJZUm9URWJ5aWVxa3hKSW5PamdZZw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T14:00:00+00:00",
+          "title": "After 8 months with the Pixel 10a, I'm not sure I'll ever buy a flagship again - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "6bd12a6aab657f699202dac9",
+      "topic": "tws",
+      "title": "Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43RDdSQlJ4NVA2MnlXbS0zdjljd3B5ek1nY1k2TWllNmR2MkVrSWJraXdPZTN3ckh2cVIwZ0tDSDVyTUJ3SnN1YlNDSjF5cFJJYlowTmdFT2k4S2V1OGJMbUNaZzBmeUNxWW5lbzBHakpVeU1wRXc?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards Android Authority",
+      "published_utc": "2026-12-11T06:56:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43RDdSQlJ4NVA2MnlXbS0zdjljd3B5ek1nY1k2TWllNmR2MkVrSWJraXdPZTN3ckh2cVIwZ0tDSDVyTUJ3SnN1YlNDSjF5cFJJYlowTmdFT2k4S2V1OGJMbUNaZzBmeUNxWW5lbzBHakpVeU1wRXc?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:56:00+00:00",
+          "title": "Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards - Android Authority"
         }
       ]
     }

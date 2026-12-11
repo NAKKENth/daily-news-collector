@@ -1886,11 +1886,11 @@
     {
       "id": "14bee390e8c268473961ea2b",
       "topic": "pc",
-      "title": "(PR) Phanteks Introduces the EX6 PC Chassis Series",
+      "title": "Phanteks Introduces the EX6 PC Chassis Series",
       "url": "https://www.techpowerup.com/355661/phanteks-introduces-the-ex6-pc-chassis-series",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Phanteks is proud to introduce the EX6 Series, a new flagship PC chassis platform combining a unique compartmentalized architecture, premium craftsmanship and intelligent system integration. Designed to make building a PC exciting again, the EX6 moves beyond the conventional chassis with a compartmentalized architecture engineered for airflow-effic",
+      "description": "Phanteks is proud to introduce the EX6 Series, a new flagship PC chassis platform combining a unique compartmentalized architecture, premium craftsmanship and intelligent system integration. Designed to make building a PC exciting again, the EX6 moves beyond the conventional chassis with a...",
       "published_utc": "2026-12-10T15:00:00+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
@@ -1905,9 +1905,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-10T15:00:00+00:00",
-          "title": "(PR) Phanteks Introduces the EX6 PC Chassis Series"
+          "title": "Phanteks Introduces the EX6 PC Chassis Series"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "a37a1ffa9adbfae762893045",
@@ -1994,12 +1998,12 @@
       "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Samsung’s Portable SSD P7 impresses in bursty tests and tasks, with speeds near 4,000 MB/s and a lower price than its P9 sibling. But professional users or those who just want sustained speeds may want to look elsewhere.",
+      "description": "Good for games and basic storage tasks, but the P9 is much better at sustained writes.",
       "published_utc": "2026-12-10T16:00:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2007,11 +2011,15 @@
           "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T16:00:00+00:00",
           "title": "Samsung Portable SSD P7 1TB review: A bursty, good first impression"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T16:00:00Z",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1da68f2fcf1c64f3fe373698",
@@ -2231,7 +2239,9 @@
           "published_utc": "2026-12-10T16:46:03+00:00",
           "title": "Adobe just gave Meta’s Muse a useful new set of skills"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills"
     },
     {
       "id": "988554776b00e26f0b808475",
@@ -2904,12 +2914,12 @@
       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "description": "Google is launching two new AI models for audio transcription, Gemini Transcribe Live 1 and Gemini Transcribe 1, and they’ll be available to use inside the Gemini app.",
       "published_utc": "2026-12-10T19:29:32+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -2917,11 +2927,15 @@
           "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T19:29:32+00:00",
           "title": "Google’s new Gemini transcription models are built right into the app"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T19:29:32+00:00",
+      "article_modified_raw": "2026-12-10T19:29:32+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6fa044a8582d343b9a70f3a9",
@@ -3034,12 +3048,12 @@
       "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other a",
+      "description": "iPhones purchased through Apple’s new “Managed Financing” program may flip to a Restricted Mode that disables apps if a customer misses a payment.",
       "published_utc": "2026-12-10T16:50:15+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -3047,11 +3061,15 @@
           "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T16:50:15+00:00",
           "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T16:50:15+00:00",
+      "article_modified_raw": "2026-12-10T16:50:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f152f78231b47b5673d0cb1a",
@@ -3398,11 +3416,11 @@
     {
       "id": "13e724a751f75a4f38425cb3",
       "topic": "pc",
-      "title": "(PR) Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark",
+      "title": "Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark",
       "url": "https://www.techpowerup.com/355689/biwin-joins-as-the-third-sponsor-for-the-next-3dmark-gpu-benchmark",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We're pleased to announce the third and final sponsor of our upcoming benchmark: Biwin. Founded in 2010, they produce high-quality flash storage and memory for gamers, professionals and home users. Biwin shares our love for high-performance PC components and created its OC Lab team to select parts specifically for use by overclockers. As a sponsor,",
+      "description": "We're pleased to announce the third and final sponsor of our upcoming benchmark: Biwin. Founded in 2010, they produce high-quality flash storage and memory for gamers, professionals and home users. Biwin shares our love for high-performance PC components and created its OC Lab team to select...",
       "published_utc": "2026-12-10T20:29:55+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
@@ -3417,9 +3435,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-10T20:29:55+00:00",
-          "title": "(PR) Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark"
+          "title": "Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "66c089b0649b7a5493c7885c",
@@ -3428,7 +3450,7 @@
       "url": "https://www.techpowerup.com/355688/jginyue-launches-b850i-night-devil-wifi-am5-motherboard-with-oculink-support",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "JGINYUE has launched the B850I NIGHT DEVIL WIFI, a Mini-ITX motherboard for AMD AM5 processors. Based on the B850 chipset, the board came with an 8+2+1-phase DR MOS power delivery design, measures 170 x 170 mm and features a black-and-red design adorned with the Night Devil character. The two DDR5 DIMM dual-channel memory slots support up to 96 GB,",
+      "description": "JGINYUE has launched the B850I NIGHT DEVIL WIFI, a Mini-ITX motherboard for AMD AM5 processors. Based on the B850 chipset, the board came with an 8+2+1-phase DR MOS power delivery design, measures 170 x 170 mm and features a black-and-red design adorned with the Night Devil character. The two...",
       "published_utc": "2026-12-10T20:19:24+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
@@ -3445,7 +3467,11 @@
           "published_utc": "2026-12-10T20:19:24+00:00",
           "title": "JGINYUE Launches B850I NIGHT DEVIL WIFI AM5 Motherboard with OCuLink Support"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "a634ea907cebded9fd2aa9ce",
@@ -3480,12 +3506,12 @@
       "url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Google launches Gemini Transcribe 1 and Live 1 speech-to-text models for 8-hour audio and real-time voice agents in 88 languages.",
+      "description": "Gemini Transcribe 1 handles audio up to 8 hours in 93 languages, while Transcribe Live 1 targets noisy phone calls and voice agents in 88 languages.",
       "published_utc": "2026-12-10T21:23:22+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -3493,11 +3519,15 @@
           "url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T21:23:22+00:00",
           "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T21:23:22.000+00:00",
+      "article_modified_raw": "2026-12-10T21:23:22.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "053733521440f45218e53983",
@@ -4451,13 +4481,13 @@
       "url": "https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "MSI has just posted a short teaser on X for the MPG Z990 Carbon WIFI7 motherboard. This will replace the MPG Z890 Carbon and sit above the MAG Z990 Tomahawk the company teased earlier this month. This makes it the second confirmed motherboard in MSI's lineup for Intel Nova Lake-S CPUs. The clip doesn't give a lot away, though we can spot the new LG",
+      "description": "MSI has just posted a short teaser on X for the MPG Z990 Carbon WIFI7 motherboard. This will replace the MPG Z890 Carbon and sit above the MAG Z990 Tomahawk the company teased earlier this month. This makes it the second confirmed motherboard in MSI's lineup for Intel Nova Lake-S CPUs. The clip...",
       "published_utc": "2026-12-10T23:23:50+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "priority",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -4468,7 +4498,11 @@
           "published_utc": "2026-12-10T23:23:50+00:00",
           "title": "MSI Teases Another Nova Lake Motherboard: The MPG Z990 Carbon WiFi7"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "28e094ea0fba108c2696bbdf",
@@ -4555,24 +4589,28 @@
       "url": "https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Anthropic's new paper names unreleased Model 7 at about 186 on its AECI index, 5 points above Model 4, and models AI passing 300 by 2028.",
+      "description": "Anthropic's working paper names internal Model 7 at 186.32 on its capability index and models the AECI passing 300 by 2028 in 69% of scenarios.",
       "published_utc": "2026-12-10T22:53:53+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
         {
           "url": "https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T22:53:53+00:00",
           "title": "Anthropic paper names unreleased Model 7 at 186 AECI"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T22:53:53.000+00:00",
+      "article_modified_raw": "2026-12-10T22:53:53.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1663857b7dfa02c493255bd7",
@@ -6307,7 +6345,9 @@
           "published_utc": "2026-12-11T11:22:32+00:00",
           "title": "Intel Releases Arc GPU Graphics Drivers 101.9261 WHQL"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql"
     },
     {
       "id": "adaf8509440a32572709a054",
@@ -6390,11 +6430,11 @@
     {
       "id": "943bd6e658099715d4aa1f69",
       "topic": "pc",
-      "title": "(PR) Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD",
+      "title": "Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD",
       "url": "https://www.techpowerup.com/355715/team-group-readies-new-ddr5-10400-specification-for-t-force-xtreem-ckd",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Team Group Inc., a global leader in memory solutions, announces an upcoming 10400 MT/s high-speed specification (1.45 V, CL46) for its T-FORCE XTREEM CKD DDR5 Desktop Memory, further advancing its high-frequency DDR5 technology. Delivering higher data transfer rates and enhanced performance, the new specification is designed to meet the demands of ",
+      "description": "Team Group Inc., a global leader in memory solutions, announces an upcoming 10400 MT/s high-speed specification (1.45 V, CL46) for its T-FORCE XTREEM CKD DDR5 Desktop Memory, further advancing its high-frequency DDR5 technology. Delivering higher data transfer rates and enhanced performance, the...",
       "published_utc": "2026-12-11T08:32:37+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
@@ -6409,9 +6449,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-11T08:32:37+00:00",
-          "title": "(PR) Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD"
+          "title": "Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "7a9383f6b9144b4b7b790868",
@@ -6446,12 +6490,12 @@
       "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "ChatGPT code adds a hidden Persistent reasoning level, and a leaked permission entry reportedly ties it to GPT-6.3 Astra.",
+      "description": "New ChatGPT code adds a long-running Persistent reasoning level, and leaked permission entries tie it to the unannounced GPT-6.3 Astra.",
       "published_utc": "2026-12-11T10:33:36+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -6459,11 +6503,15 @@
           "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T10:33:36+00:00",
           "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T10:33:36.000+00:00",
+      "article_modified_raw": "2026-12-11T10:33:36.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d183dc9f83681f6a357c7f0b",
@@ -7696,7 +7744,7 @@
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
       "description": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video . Its Advanced Business Plan lifetime subscription costs $69.97 (reg. $540) during this sale. 1min.AI puts doz",
-      "published_utc": "2026-12-11T12:37:37+00:00",
+      "published_utc": "2026-12-11T14:11:49+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -7709,7 +7757,7 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-11T12:37:37+00:00",
+          "published_utc": "2026-12-11T14:11:49+00:00",
           "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI"
         }
       ]
@@ -7722,7 +7770,7 @@
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
       "description": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99) and installs the desktop suite on a single PC . This is a one-time purchase of the 2021 desktop su",
-      "published_utc": "2026-12-11T09:47:27+00:00",
+      "published_utc": "2026-12-11T10:20:31+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -7735,7 +7783,7 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-11T09:47:27+00:00",
+          "published_utc": "2026-12-11T10:20:31+00:00",
           "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97"
         }
       ]
@@ -9013,16 +9061,16 @@
     {
       "id": "f916a58330b952f7e4ba3a1f",
       "topic": "ai",
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
-      "published_utc": "2026-12-11T03:32:00+00:00",
+      "published_utc": "2026-12-11T03:32:56+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -9030,11 +9078,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-11T03:32:00+00:00",
-          "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T03:32:56+00:00",
+          "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T12:32:56+09:00",
+      "article_modified_raw": "2026-12-11T12:32:56+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "57b0e7142305a4c59c01c941",
@@ -9221,16 +9273,16 @@
     {
       "id": "2369e78dff8579548b54a490",
       "topic": "ai",
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
-      "published_utc": "2026-12-10T23:27:00+00:00",
+      "published_utc": "2026-12-10T23:27:01+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -9238,11 +9290,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-10T23:27:00+00:00",
-          "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-10T23:27:01+00:00",
+          "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T08:27:01+09:00",
+      "article_modified_raw": "2026-12-11T08:27:01+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "54ad46f66d52987979c217ca",
@@ -9381,7 +9437,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134783.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Microsoftは、Windows11 / Windows10 / Windows Server向けに、Internet Information Services (IIS)の脆弱性を修正した更新プログラムを緊急リリー […]",
+      "description": "Microsoftは、Windows11 / Windows10 / Windows Server向けに、Internet Information Services (IIS)の脆弱性を修正した更新...",
       "published_utc": "2026-12-10T22:27:13+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
@@ -9398,7 +9454,11 @@
           "published_utc": "2026-12-10T22:27:13+00:00",
           "title": "MS、IISの脆弱性を修正。リモートコード実行の恐れ。KB5143579やKB5143583、KB5143580などを緊急リリース。Windows11、Windows10、Windows Serverにて"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/11",
+      "article_modified_raw": "2026/12/11",
+      "enrichment": "url_only"
     },
     {
       "id": "d3a867f187603c5ff034a352",
@@ -11475,6 +11535,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T06:47:51+00:00",
           "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "85b7e5189ee927b855d8f4bc",
+      "topic": "ai",
+      "title": "Gemini in Chrome can now use your saved skills automatically - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54aFFiYzBwMWpfdVI2VkF1WXB3cHJmcjl4N0NRTFFFZmRwMXhiNWsweTFOdS1xT2VOcjJQa1FfUmFnQms3SXlhb1ppZXY0UmVWMldNM0J3cUV3ajJZWWlLSFdaV3VmSjBrVVJTRXFsMjJDYlNxbEVNNkZn?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Gemini in Chrome can now use your saved skills automatically Android Authority",
+      "published_utc": "2026-12-10T18:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54aFFiYzBwMWpfdVI2VkF1WXB3cHJmcjl4N0NRTFFFZmRwMXhiNWsweTFOdS1xT2VOcjJQa1FfUmFnQms3SXlhb1ppZXY0UmVWMldNM0J3cUV3ajJZWWlLSFdaV3VmSjBrVVJTRXFsMjJDYlNxbEVNNkZn?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T18:00:00+00:00",
+          "title": "Gemini in Chrome can now use your saved skills automatically - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "21daa3a65bb5924ffb5044c4",
+      "topic": "smartphones",
+      "title": "The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXlOeWFrMVk3MmFQTzJod01wbmlORFYwc2RmUTBoWW5SNHloTi0xck1uYzJvVXd2SXZNOURILXBVcWFRZ21iakRMN1lyeW8zOC1pZzFnOEZ4TC1UZ3U1YTMyb05vSllhRGl6Q283MVgzbF9fRGJPcnMtd0VPRnQ4Mmo4MEotZENZRl9sWG8xdExiWWhE?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 Android Authority",
+      "published_utc": "2026-12-11T12:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXlOeWFrMVk3MmFQTzJod01wbmlORFYwc2RmUTBoWW5SNHloTi0xck1uYzJvVXd2SXZNOURILXBVcWFRZ21iakRMN1lyeW8zOC1pZzFnOEZ4TC1UZ3U1YTMyb05vSllhRGl6Q283MVgzbF9fRGJPcnMtd0VPRnQ4Mmo4MEotZENZRl9sWG8xdExiWWhE?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T12:00:00+00:00",
+          "title": "The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "67d5c18befdd5ef76f6ced20",
+      "topic": "ai",
+      "title": "Android Auto could replace Gemini's live transcription with a waveform - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHpPSGhVZVJJTTdPWHhBbi05akN5YmJLXzAyN0Y4OWdqdVZ5Rmktbk43MjlvR05LQ3V2SWRzRExIYldtdmtQWXFUMkFwUzNJWW1mMjFISU93WEZZdC13aFBfU252cE5mQ1pCRUlteDZXZmJwcGRQMHlidjlGZ1hRamRvOVUtZw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Android Auto could replace Gemini's live transcription with a waveform Android Authority",
+      "published_utc": "2026-12-11T06:42:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHpPSGhVZVJJTTdPWHhBbi05akN5YmJLXzAyN0Y4OWdqdVZ5Rmktbk43MjlvR05LQ3V2SWRzRExIYldtdmtQWXFUMkFwUzNJWW1mMjFISU93WEZZdC13aFBfU252cE5mQ1pCRUlteDZXZmJwcGRQMHlidjlGZ1hRamRvOVUtZw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:42:00+00:00",
+          "title": "Android Auto could replace Gemini's live transcription with a waveform - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "86356199c20e7e4973149f68",
+      "topic": "smartphones",
+      "title": "This free and open-source app lets you use your Galaxy Watch 7 with an iPhone - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xWVVDRk5ZVXJfby03VnFCMjd0TnlYaXk5WWVDckJoUEI4ZGcybWotcmNDaTJGZ3IxS0pzMTkteTV2VmpGQkNfVXFzcHNCV21YNVJLRGQxbi0yS1dKaUZHNnVkZWdVeFVfT2dTT19YUTY1b2VOS0VrdQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "This free and open-source app lets you use your Galaxy Watch 7 with an iPhone Android Authority",
+      "published_utc": "2026-12-11T12:55:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xWVVDRk5ZVXJfby03VnFCMjd0TnlYaXk5WWVDckJoUEI4ZGcybWotcmNDaTJGZ3IxS0pzMTkteTV2VmpGQkNfVXFzcHNCV21YNVJLRGQxbi0yS1dKaUZHNnVkZWdVeFVfT2dTT19YUTY1b2VOS0VrdQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T12:55:00+00:00",
+          "title": "This free and open-source app lets you use your Galaxy Watch 7 with an iPhone - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "de9c340f60b99f645f6f4130",
+      "topic": "ai",
+      "title": "ChatGPT spots signs of a mini-stroke from user’s garbled messages - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mUEtUOGt3dk4yMzdHeTZ1QXFEeEFiT09kN0cyMFFjeGV5aFFKLXhvQjVYMmp2aDAwTDU5OTJ3M29CWWdDcEQ3SjlPTTVtYUlZNExzQlE5b3d3Ynk0aVpHbzBlRGZiNzQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "ChatGPT spots signs of a mini-stroke from user’s garbled messages Android Authority",
+      "published_utc": "2026-12-10T21:11:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mUEtUOGt3dk4yMzdHeTZ1QXFEeEFiT09kN0cyMFFjeGV5aFFKLXhvQjVYMmp2aDAwTDU5OTJ3M29CWWdDcEQ3SjlPTTVtYUlZNExzQlE5b3d3Ynk0aVpHbzBlRGZiNzQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T21:11:00+00:00",
+          "title": "ChatGPT spots signs of a mini-stroke from user’s garbled messages - Android Authority"
         }
       ]
     }

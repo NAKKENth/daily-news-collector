@@ -1,9 +1,9 @@
 # motorsport | 2026-12-11 JST | 対象日と日時不明
-生成 2026-12-11T19:46:11+00:00 / 候補 323件
+生成 2026-12-11T21:30:58+00:00 / 候補 323件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:partial, motorsport-autosport-web:partial, motorsport-ewrc-results:partial, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-gpblog:ok cap, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:deferred, motorsport-racingnews365:ok cap, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:failed, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred
 
 ## priority (61)
 ### F1
@@ -32,22 +32,22 @@ C0027 Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls con
 C0066 Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement | PlanetF1 | 12/11 04:04 discovery_index | 見出し検索・詳細JSON参照
 C0032 Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him "half a chance" | Motorsport EN F1 | 12/11 01:35 feed_published | https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519
 C0013 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 12/11 02:26 discovery_index | 見出し検索・詳細JSON参照
-C0216 Max Verstappen reveals Daytona motivation: 'Not the only thing to drive' | RacingNews365 | 12/11 18:10 feed_published | https://racingnews365.com/max-verstappen-reveals-daytona-motivation-not-the-only-thing-i-should-be-driving
+C0216 Max Verstappen reveals Daytona motivation: 'Not the only thing to drive' | RacingNews365 | 12/11 18:10 article_metadata | https://racingnews365.com/max-verstappen-reveals-daytona-motivation-not-the-only-thing-i-should-be-driving
 C0116 McLaren "all in" on Mercedes V8 engines for F1 2030 | Motorsport EN F1 | 12/11 18:26 feed_published | https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052
 C0105 McLaren "all in" to stay with Mercedes for when F1 imposes customer limit | Autosport F1 | 12/11 18:31 feed_published | https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156
 C0026 McLaren submit right of review over Lando Norris penalty that lost third in Constructors' Championship to Red Bull in Abu Dhabi GP | Sky Sports | 12/11 22:17 discovery_index | 見出し検索・詳細JSON参照
 C0201 McLaren’s $10million Norris appeal hinges on this high FIA threshold | GPblog | 12/11 20:00 feed_published | https://www.gpblog.com/en/news/mclarens-10million-norris-appeal-hinges-on-this-high-fia-threshold
-C0058 Must see: Onboard with Max Verstappen for his first laps at Daytona | RacingNews365 | 12/11 02:30 feed_published | https://racingnews365.com/must-see-onboard-with-max-verstappen-for-his-first-laps-at-daytona
+C0058 Must see: Onboard with Max Verstappen for his first laps at Daytona | RacingNews365 | 12/11 02:30 article_metadata | https://racingnews365.com/must-see-onboard-with-max-verstappen-for-his-first-laps-at-daytona
 C0291 Norris has been a great Champion – and surely will be again | Formula 1 | 12/11 20:32 discovery_index | 見出し検索・詳細JSON参照
 C0033 Official: Aston Martin announces Jonathan Wheatley as new F1 team principal | Motorsport EN F1 | 12/11 01:29 feed_published | https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045
 C0048 Perez has a clear goal in mind after his F1 departure | GPblog | 12/11 03:15 article_metadata | https://www.gpblog.com/en/interview/perez-has-a-clear-goal-in-mind-after-his-f1-departure
-C0211 Remarkable F2 rookie older than Max Verstappen to make history | RacingNews365 | 12/11 22:10 feed_published | https://racingnews365.com/remarkable-f2-rookie-older-than-max-verstappen-to-make-history
+C0211 Remarkable F2 rookie older than Max Verstappen to make history | RacingNews365 | 12/11 22:10 article_metadata | https://racingnews365.com/remarkable-f2-rookie-older-than-max-verstappen-to-make-history
 C0065 Sergio Perez makes F1 retirement announcement in Cadillac contract claim | PlanetF1 | 12/11 20:58 discovery_index | 見出し検索・詳細JSON参照
 C0256 Sky F1 taken off air after Max Verstappen wins Abu Dhabi Grand Prix | PlanetF1 | 12/11 17:04 discovery_index | 見出し検索・詳細JSON参照
 C0110 The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP | Motorsport EN F1 | 12/11 20:50 feed_published | https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200
 C0292 V8 power unit framework approved by FIA for 2030 | Formula 1 | 12/11 18:28 discovery_index | 見出し検索・詳細JSON参照
-C0205 Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win | GPblog | 12/11 15:00 feed_published | https://www.gpblog.com/en/news/verstappen-aims-brutal-fresh-dig-at-russell-after-antonellis-f1-title-win
-C0203 Verstappen Racing off to a flying start in Daytona test day | GPblog | 12/11 17:30 feed_published | https://www.gpblog.com/en/news/verstappen-racing-off-to-a-flying-start-in-daytona-test-day
+C0205 Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win | GPblog | 12/11 15:00 article_metadata | https://www.gpblog.com/en/news/verstappen-aims-brutal-fresh-dig-at-russell-after-antonellis-f1-title-win
+C0203 Verstappen Racing off to a flying start in Daytona test day | GPblog | 12/11 17:30 article_metadata | https://www.gpblog.com/en/news/verstappen-racing-off-to-a-flying-start-in-daytona-test-day
 C0180 ”ハッキネン”の姓がF1パドックに帰ってくる！ マクラーレン育成の娘エラが2027年F1アカデミー参戦へ | Motorsport JP | 12/11 17:36 feed_published | https://jp.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10882120
 C0181 寝るのマジ大事！ ハミルトン、睡眠改善で「2歳半若返った」と明かす。来年は42歳でF1参戦 | Motorsport JP | 12/11 17:02 feed_published | https://jp.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882111
 ### WRC
@@ -86,10 +86,10 @@ C0046 Antonelli incontrerà il Papa: udienza prima di Natale | FormulaPassion | 
 C0059 Aston Martin discover 'final piece of the jigsaw' with former Red Bull reunion | RacingNews365 | 12/11 02:00 feed_published | https://racingnews365.com/aston-martin-discover-final-piece-of-the-jigsaw-with-former-red-bull-reunion
 C0060 Breaking: Aston Martin make major team principal change in latest F1 reshuffle | RacingNews365 | 12/11 01:30 feed_published | https://racingnews365.com/breaking-aston-martin-make-major-team-principal-change-in-latest-f1-reshuffle
 C0111 Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers | Motorsport EN F1 | 12/11 20:31 feed_published | https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197
-C0106 Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027 | AutoRacer | 12/11 22:16 feed_published | https://autoracer.it/dalla-pole-alla-delusione-in-gara-hadjar-paga-un-problema-ricorrente-red-bull-e-fissa-un-obiettivo-per-il-2027
+C0106 Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027 | AutoRacer | 12/11 22:16 article_metadata | https://autoracer.it/dalla-pole-alla-delusione-in-gara-hadjar-paga-un-problema-ricorrente-red-bull-e-fissa-un-obiettivo-per-il-2027
 C0040 Denza BAO 5, sicurezza a cinque stelle | FormulaPassion | 12/11 03:45 feed_published | https://www.formulapassion.it/auto/auto-news/denza-bao-5-sicurezza-test-euro-ncap
 C0056 Did Oscar Piastri redeem his F1 season after late podium flourish? | RacingNews365 | 12/11 04:00 feed_published | https://racingnews365.com/did-oscar-piastri-redeem-his-f1-season-after-late-podium-flourish
-C0107 F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA | AutoRacer | 12/11 17:50 feed_published | https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia
+C0107 F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA | AutoRacer | 12/11 17:50 article_metadata | https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia
 C0029 F1, Matteo Bobbi al fianco di Antonelli e ambassador Mercedes da gennaio | AutoRacer | 12/11 03:57 feed_published | https://autoracer.it/f1-matteo-bobbi-al-fianco-di-antonelli-e-ambassador-mercedes-da-gennaio
 C0118 F1-tallin miljoonajahdissa uusi käänne – aiempi ennakkotapaus antaa toivoa | Rallit | 12/11 21:04 feed_published | https://www.rallit.fi/f1-tallin-miljoonajahdissa-uusi-kaanne-aiempi-ennakkotapaus-antaa-toivoa
 C0188 F1は2030年からまたまた新時代へ。V8エンジン復活が正式決定……FIA世界モータースポーツ評議会で承認受ける | Motorsport JP | 12/11 10:25 feed_published | https://jp.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10882110

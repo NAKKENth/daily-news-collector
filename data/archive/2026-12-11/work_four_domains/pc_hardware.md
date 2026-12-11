@@ -1,14 +1,14 @@
 # pc_hardware | 2026-12-11 JST | 対象日と日時不明
-生成 2026-12-11T19:46:11+00:00 / 候補 219件
+生成 2026-12-11T21:30:58+00:00 / 候補 219件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:empty, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial, pc_ai-samsung-semiconductor:empty, pc_ai-techpowerup:ok cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (35)
+## priority (34)
 ### processors
-C0044 (PR) Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark | TechPowerUp | 12/11 05:29 feed_published | https://www.techpowerup.com/355689/biwin-joins-as-the-third-sponsor-for-the-next-3dmark-gpu-benchmark
 C0190 AMD Ryzen™ 7 PRO 6850HS Drivers and Downloads - Latest Version | AMD | 12/11 22:16 discovery_index | 見出し検索・詳細JSON参照
+C0044 Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark | TechPowerUp | 12/11 05:29 feed_published | https://www.techpowerup.com/355689/biwin-joins-as-the-third-sponsor-for-the-next-3dmark-gpu-benchmark
 C0041 Eine GPU für viele PCs: Open-IOV überwindet Nvidias GeForce-Beschränkungen | ComputerBase | 12/11 05:17 feed_published | https://www.computerbase.de/news/grafikkarten/eine-gpu-fuer-viele-pcs-open-iov-ueberwindet-nvidias-geforce-beschraenkungen.100764
 C0107 Intel Releases Arc GPU Graphics Drivers 101.9261 WHQL | TechPowerUp | 12/11 20:22 feed_published | https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql
 C0164 MSI Unveils Its GeForce RTX 5070 12G DOCTOR DOOM EDITION OC; Includes Unique Green Backplate And Fans, 12nm Limited-Edition Dr. Doom Figurine Also Bundled | Wccftech | 12/11 20:44 article_metadata | https://wccftech.com/msi-unveils-geforce-rtx-5070-12g-doctor-doom-edition-oc
@@ -17,18 +17,17 @@ C0018 NVIDIA Rumored to Restart GeForce RTX 3070 Ti Production | TechPowerUp | 1
 C0117 Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it? | Tom’s Hardware | 12/11 20:30 feed_published | https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it
 C0151 與 Marvel 合作推特仕版，MSI GeForce RTX 5070 12G Doctor Doom Edition OC 顯示卡開箱 | BenchLife | 12/11 10:00 feed_published | https://benchlife.info/msi-geforce-rtx-5070-12g-doctor-doom-edition-oc-unbox
 ### memory_storage
-C0111 (PR) Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD | TechPowerUp | 12/11 17:32 feed_published | https://www.techpowerup.com/355715/team-group-readies-new-ddr5-10400-specification-for-t-force-xtreem-ckd
 C0132 [News] Micron Earnings Preview: Weakening NAND Prices Challenge Management’s Tight-Supply Outlook for 2027–28 | TrendForce | 12/11 10:31 discovery_index | 見出し検索・詳細JSON参照
 C0130 [News] Micron First to Ship Automotive-Grade LPDDR6; MediaTek Eyes Dimensity AX Opportunities | TrendForce | 12/11 21:37 discovery_index | 見出し検索・詳細JSON参照
 C0218 [News] U.S. ITC Launches DDR5 and SSD Patent Probe, Raising Import Risks for Kingston and Lenovo | TrendForce | 12/11 14:11 discovery_index | 見出し検索・詳細JSON参照
 C0174 LPDDR6 Memory: Low-Power DRAM for the AI Era | Micron | 12/11 12:54 discovery_index | 見出し検索・詳細JSON参照
 C0108 NAND Flash Giants Reconsider Capacity Expansion as Prices Continue to Fall | TechPowerUp | 12/11 19:50 feed_published | https://www.techpowerup.com/355720/nand-flash-giants-reconsider-capacity-expansion-as-prices-continue-to-fall
-C0022 Samsung Portable SSD P7 1TB review: A bursty, good first impression | Tom’s Hardware | 12/11 01:00 feed_published | https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review
+C0022 Samsung Portable SSD P7 1TB review: A bursty, good first impression | Tom’s Hardware | 12/11 01:00 article_metadata | https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review
 C0058 SK hynix Explores HBM With Built-In Compute to Take Load Off GPUs | TechPowerUp | 12/11 09:44 feed_published | https://www.techpowerup.com/355707/sk-hynix-explores-hbm-with-built-in-compute-to-take-load-off-gpus
+C0111 Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD | TechPowerUp | 12/11 17:32 feed_published | https://www.techpowerup.com/355715/team-group-readies-new-ddr5-10400-specification-for-t-force-xtreem-ckd
 ### windows
 C0219 ＜ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も | PHILE WEB | 12/11 19:17 feed_published | http://www.phileweb.com/news/d-av/202612/11/66613.html
 ### pc_technology
-C0019 (PR) Phanteks Introduces the EX6 PC Chassis Series | TechPowerUp | 12/11 00:00 feed_published | https://www.techpowerup.com/355661/phanteks-introduces-the-ex6-pc-chassis-series
 C0146 6.67インチ曲面AMOLEDパネル搭載の簡易水冷クーラー「PANORAMA SE 360 V2」がTRYXから、カラーは2色 | AKIBA PC Hotline | 12/11 11:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163821.html
 C0131 Accelerated U.S. Transition to Post-Quantum Cryptography to Drive Global Networking and Memory Upgrades, Says TrendForce | TrendForce | 12/11 16:03 discovery_index | 見出し検索・詳細JSON参照
 C0208 Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations | Microsoft Community Hub | 12/11 08:50 discovery_index | 見出し検索・詳細JSON参照
@@ -40,13 +39,13 @@ C0089 itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery | GS
 C0045 JGINYUE Launches B850I NIGHT DEVIL WIFI AM5 Motherboard with OCuLink Support | TechPowerUp | 12/11 05:19 feed_published | https://www.techpowerup.com/355688/jginyue-launches-b850i-night-devil-wifi-am5-motherboard-with-oculink-support
 C0165 Lords of the Fallen II Slips Out of 2026 and Now Lands April 29, 2027 on PC, PS5 and Xbox Series X|S | Wccftech | 12/11 20:41 article_metadata | https://wccftech.com/lords-of-the-fallen-ii-slips-out-of-2026-and-now-lands-april-29-2027-on-pc-ps5-and-xbox-series-xs
 C0138 MSI MPG 322URDY24 Announced with 32” 4K Tandem WOLED Panel and Dual-Mode | TFTCentral | 12/11 22:42 feed_published | https://tftcentral.co.uk/news/msi-mpg-322urdy24-announced-with-32-4k-tandem-woled-panel-and-dual-mode
-C0062 MSI Teases Another Nova Lake Motherboard: The MPG Z990 Carbon WiFi7 | TechPowerUp | 12/11 08:23 feed_published | https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7
 C0157 MS、IISの脆弱性を修正。リモートコード実行の恐れ。KB5143579やKB5143583、KB5143580などを緊急リリース。Windows11、Windows10、Windows Serverにて | NichePCGamer | 12/11 07:27 feed_published | https://www.nichepcgamer.com/archives/post-134783.html
 C0094 PC閉じても作業継続。Google Workspaceに「Geminiエージェント」 | PC Watch | 12/11 12:07 feed_published | https://pc.watch.impress.co.jp/docs/news/2163969.html
+C0019 Phanteks Introduces the EX6 PC Chassis Series | TechPowerUp | 12/11 00:00 feed_published | https://www.techpowerup.com/355661/phanteks-introduces-the-ex6-pc-chassis-series
 C0054 US lawmakers blast Nvidia despite new move to fight chip smuggling | Reuters | 12/11 17:23 discovery_index | 見出し検索・詳細JSON参照
 C0145 全高151mmのCPUクーラー「FROZN A410 V2」がID-COOLINGから、次世代「Intel LGA1954」にも対応 | AKIBA PC Hotline | 12/11 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163832.html
 
-## direct (104)
+## direct (105)
 ### processors
 C0101 GPU-Preis-Leistungs-Verhältnis: Die besten Gaming-Grafik­kar­ten in FPS pro Euro (Dezember) | ComputerBase | 12/11 20:31 feed_published | https://www.computerbase.de/artikel/grafikkarten/grafikkarten-preis-leistungs-verhaeltnis.87048
 C0024 HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year | Tom’s Hardware | 12/11 00:02 feed_published | https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027
@@ -122,6 +121,7 @@ C0103 MATCH Act: US-Regeln könnten noch länger für höhere Speicherpreise sor
 C0059 MAXSUN iCraft Z990 Vertex Motherboard Teased With Dual 80 Gbps USB-C Ports | TechPowerUp | 12/11 08:59 feed_published | https://www.techpowerup.com/355705/maxsun-icraft-z990-vertex-motherboard-teased-with-dual-80-gbps-usb-c-ports
 C0057 Microsoft Rushes Out Emergency Fix for Actively Exploited IIS Flaw | TechPowerUp | 12/11 10:27 feed_published | https://www.techpowerup.com/355708/microsoft-rushes-out-emergency-fix-for-actively-exploited-iis-flaw
 C0162 Modder Water-Cools A 13-Year-Old PS4, Slashes Temperatures By Nearly 30°C And Hits 60 FPS In Spider-Man | Wccftech | 12/11 23:47 feed_published | https://wccftech.com/modder-water-cools-a-13-year-old-ps4-slashes-temperatures-by-nearly-30c-and-hits-60-fps-in-spider-man
+C0062 MSI Teases Another Nova Lake Motherboard: The MPG Z990 Carbon WiFi7 | TechPowerUp | 12/11 08:23 feed_published | https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7
 C0047 North Korean fake job interview hackers leave keylogger database open — security researchers discover GitHub containing source code revealing how operation worked | Tom’s Hardware | 12/11 06:00 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked
 C0030 NVIDIA Reflex 2 Frame Warp Finally Ships in The Finals, Nearly Two Years After Its CES Debut | Hardware Busters | 12/11 01:09 feed_published | https://hwbusters.com/news/nvidia-reflex-2-frame-warp-finally-ships-in-the-finals-nearly-two-years-after-its-ces-debut
 C0027 NVIDIA RTX Spark搭載のミニPC「EdgeMesa N AI+」がMSIから、128GBメモリ+4TB SSDモデルは143.8万円 | AKIBA PC Hotline | 12/11 00:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163790.html
@@ -129,12 +129,12 @@ C0021 Nvidia warns it may face export control fines over shipments to Taiwan cus
 C0154 Nvidia Will Keep Ownership of the AI Systems It Ships to Regional Clouds, Huang Tells Congress | Hardware Busters | 12/11 19:09 feed_published | https://hwbusters.com/news/nvidia-will-keep-ownership-of-the-ai-systems-it-ships-to-regional-clouds-huang-tells-congress
 C0159 Nvidia’s stock gives back its Huang bump entirely | TechCrunch | 12/11 09:55 feed_published | https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely
 C0064 Only 60% of Memory Orders Are Being Filled Despite Falling Spot Prices | TechPowerUp | 12/11 07:32 feed_published | https://www.techpowerup.com/355697/only-60-of-memory-orders-are-being-filled-despite-falling-spot-prices
-C0137 Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97 | TechPowerUp | 12/11 18:47 feed_published | https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
+C0137 Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97 | TechPowerUp | 12/11 19:20 feed_published | https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
 C0144 PC-88の『ザナドゥ』が41年越しでX68000に移植！ 実機で見比べるレトロPC配信＜ソーサリアンも＞【12月14日(月)21時配信】 | AKIBA PC Hotline | 12/11 13:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sp/2164010.html
 C0063 PlayStation CTO Thinks Games Are Getting Too Big for Their Own Good | TechPowerUp | 12/11 08:00 feed_published | https://www.techpowerup.com/355700/playstation-cto-thinks-games-are-getting-too-big-for-their-own-good
 C0121 Proton VPN nunca bloqueou sites da LaLiga: lista gigante chegou minutos antes de um jogo | VideoCardz | 12/11 19:25 feed_published | https://tugatech.com.pt/t95879-proton-vpn-nunca-bloqueou-sites-da-laliga-lista-gigante-chegou-minutos-antes-de-um-jogo
 C0026 Razer×エヴァンゲリオンコラボ第2弾が発売、初号機デザインを採用 | AKIBA PC Hotline | 12/11 00:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163740.html
-C0136 Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI | TechPowerUp | 12/11 21:37 feed_published | https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai
+C0136 Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI | TechPowerUp | 12/11 23:11 feed_published | https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai
 C0166 Researcher Runs Alibaba’s Massive 235B AI Model On A PC With Just 32 GB Of RAM And No GPU Acceleration, Using An Ordinary SSD | Wccftech | 12/11 20:27 feed_published | https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd
 C0152 Servo 0.9 Renders Google Docs and Cuts Peak Memory by Three Quarters Since September | Hardware Busters | 12/11 22:09 feed_published | https://hwbusters.com/news/servo-0-9-renders-google-docs-and-cuts-peak-memory-by-three-quarters-since-september
 C0168 Square Enix Lists an RTX 5070 Ti for Final Fantasy VII Revelation at 4K@60 FPS, But Official System Requirements Stun With 250 GB Required Storage Space | Wccftech | 12/11 20:05 feed_published | https://wccftech.com/final-fantasy-vii-revelation-pc-system-requirements

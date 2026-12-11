@@ -1,5 +1,6 @@
 # ai / 2026-12-11 / 候補 51–100
 
+- [Claude Duet drops waitlist, expands to more than 150 countries](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries) — 9to5Mac｜要確認｜2026-12-10T18:39:59+00:00 UTC｜feed_published
 - [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai) — The Verge｜要確認｜2026-12-10T17:37:01+00:00 UTC｜feed_published
 - [Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser](https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser) — Ars Technica｜要確認｜2026-12-10T18:41:42+00:00 UTC｜feed_published
 - [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion) — Google DeepMind｜要確認｜2026-12-11T14:59:34+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証](https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html) — PC Watch｜要確認｜2026-12-10T21:11:00+00:00 UTC｜feed_published
 - [AA-CalendarBench: Agentic Calendar Assistant Benchmark - Artificial Analysis](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSzljQ19CamJRd1VOSGNCRzdRcmFYMFJrY2x1ZldGbDRHeXQ4eFM3VE5aYm9JbjNfRkRiS04zdDJuMy05elBQQTJkQ1kwM3hZZk96VEtDenRfVER5UEx6VUtNU0V6dw?oc=5) — Artificial Analysis｜要確認｜2026-12-10T18:17:29+00:00 UTC｜discovery_index｜同一話題候補 e541ffd7add3
 - [AA-CalendarBench: Agentic Calendar Assistant Benchmark - Artificial Analysis](https://news.google.com/rss/articles/CBMiakFVX3lxTFBodzlac0hxRTRIUDEwSkQ3aDFIV05ocWxxYkJnemt5eXhHMnZQaDVTblE5Rl80UnpfX293aWd4RktlMDk5TTA2YUxqZHBUTEJGdWRjQkJYRk1Remw2Q3Y4MnFrUmZPQ2IxcFE?oc=5) — Artificial Analysis｜要確認｜2026-12-10T19:47:43+00:00 UTC｜discovery_index｜同一話題候補 e541ffd7add3
-- [AA-CalendarBench: Agentic Calendar Assistant Benchmark - Artificial Analysis](https://news.google.com/rss/articles/CBMibkFVX3lxTE51WXhlZm9TSi1pN3ZabWV0Q1N1YzZVajJHUGdMUDhyVVhYbTllcTZpZHVNNmdYTllCa2pSUHBQWm03NTFCZDRxTEhIQ1BpVmRxVEtkRmVkRUZWVjU1ajNIbUNHQ1VBalQyTHdiNHpR?oc=5) — Artificial Analysis｜要確認｜2026-12-10T22:31:54+00:00 UTC｜discovery_index｜同一話題候補 e541ffd7add3

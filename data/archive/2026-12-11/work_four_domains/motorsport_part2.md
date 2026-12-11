@@ -1,6 +1,9 @@
-# motorsport | 2026-12-11 JST | 2026-12-11T19:46:11+00:00 | 候補のみ
+# motorsport | 2026-12-11 JST | 2026-12-11T21:30:58+00:00 | 候補のみ
 ## discovery (146)
 ### F1
+C0272 Sternzeichen Schütze: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:02b74389fec7
+C0287 Sternzeichen Schütze: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 04:21 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:02b74389fec7
+C0273 Sternzeichen Skorpion: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照
 C0274 Sternzeichen Steinbock: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照
 C0282 Sternzeichen Stier: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照
 C0278 Sternzeichen Waage: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照

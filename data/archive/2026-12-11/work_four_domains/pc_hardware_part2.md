@@ -1,6 +1,10 @@
-# pc_hardware | 2026-12-11 JST | 2026-12-11T19:46:11+00:00 | 候補のみ
+# pc_hardware | 2026-12-11 JST | 2026-12-11T21:30:58+00:00 | 候補のみ
 ## discovery (76)
 ### pc_technology
+C0199 Iternal Blockify Pro/Vision Partner Brief | Intel | 12/11 14:41 discovery_index | 見出し検索・詳細JSON参照
+C0003 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/11 08:56 discovery_index | 見出し検索・詳細JSON参照
+C0187 Make Fan/Cooling Settings Persist Across Reboots? | NVIDIA Developer Forums | 12/11 10:23 discovery_index | 見出し検索・詳細JSON参照
+C0186 Manage Device Roles, Groups, and Administrative State with the REST API | NVIDIA | 12/11 23:16 discovery_index | 見出し検索・詳細JSON参照
 C0173 Micron's Post Earnings Analyst Call | Micron Investor Relations | 12/11 04:13 discovery_index | 見出し検索・詳細JSON参照
 C0080 Microsoft Update Catalog | Microsoft Update Catalog | 12/11 04:52 discovery_index | 見出し検索・詳細JSON参照
 C0081 Microsoft Update Catalog | Microsoft Update Catalog | 12/11 08:36 discovery_index | 見出し検索・詳細JSON参照

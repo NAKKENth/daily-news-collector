@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-11 JST
-生成: 2026-12-11T19:46:11+00:00
+生成: 2026-12-11T21:30:58+00:00
 候補 149行 / 見出しグループ 149 / 同一見出し整理 0行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:deferred, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (26)
 ### racing_games
@@ -45,7 +45,7 @@ C0093 CLUTCH car list: Everything confirmed so far | Traxion | 12/11 18:32 artic
 C0087 Clutch gets March 2027 release date and post-launch DLC | Traxion | 12/11 11:10 article_metadata | https://traxion.gg/clutch-gets-march-2027-release-date-in-new-trailer
 C0063 Project Motor Racing adds free BMW 3.0 CSL and performance improvements in latest patch | Traxion | 12/11 01:33 article_metadata | https://traxion.gg/project-motor-racing-adds-free-bmw-3-0-csl-and-performance-improvements-in-latest-patch
 C0092 Star Wars: Galactic Racer wins Best Sports / Racing Game at The Game Awards 2026 | Traxion | 12/11 19:30 article_metadata | https://traxion.gg/star-wars-galactic-racer-wins-best-sports-racing-game-at-the-game-awards-2026
-C0091 The Simpsons: Hit & Run remaster announced for summer 2027 | Traxion | 12/11 20:52 feed_published | https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027
+C0091 The Simpsons: Hit & Run remaster announced for summer 2027 | Traxion | 12/11 20:52 article_metadata | https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027
 ### handhelds
 C0102 Dad Builds Retro Games Console That Stops The 'I Need To Find A Save Point' Problem | Retro Dodo | 12/11 23:28 article_metadata | https://retrododo.com/dad-builds-retro-games-console-that-stops-the-i-need-to-find-a-save-point-problem
 C0060 QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes | Retro Dodo | 12/11 00:36 article_metadata | https://retrododo.com/quzucritters-handheld-lets-you-collect-battle-creatures-by-scanning-qr-codes

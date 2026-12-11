@@ -813,7 +813,9 @@
           "published_utc": "2026-12-10T19:00:02+00:00",
           "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10"
     },
     {
       "id": "cee0b9c1bd9e9ab812473ebd",
@@ -839,7 +841,9 @@
           "published_utc": "2026-12-10T16:35:50+00:00",
           "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "1c4fb0b779203b3bf3a48f44",
@@ -1510,12 +1514,12 @@
       "url": "https://racingnews365.com/must-see-onboard-with-max-verstappen-for-his-first-laps-at-daytona",
       "source": "RacingNews365",
       "publisher": "RacingNews365",
-      "description": "Max Verstappen completes his first laps at Daytona International Speedway for Verstappen Racing! Watch the four-time Formula 1 world champion take to the iconic American circuit in the Mercedes-AMG GT3 as he prepares for his debut in the 2027 Rolex 24 at Daytona. With some onboard footage as well! The Red Bull Racing F1 driver will compete alongsid",
+      "description": "Max Verstappen completes his first laps at Daytona International Speedway for Verstappen Racing! Watch the four-time Formula 1 world champion take to the iconic American circuit in the Mercedes-AMG GT3 as he prepares for his debut in the 2027 Rolex 24 at Daytona. With some onboard footage as well!The Red Bull Racing F1 driver will compete alongside",
       "published_utc": "2026-12-10T17:30:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1523,11 +1527,15 @@
           "url": "https://racingnews365.com/must-see-onboard-with-max-verstappen-for-his-first-laps-at-daytona",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T17:30:00+00:00",
           "title": "Must see: Onboard with Max Verstappen for his first laps at Daytona"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T18:30:00+01:00",
+      "article_modified_raw": "2026-12-11T08:16:05+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "286e0659f2d41b5a5ade04de",
@@ -2764,12 +2772,12 @@
       "url": "https://autoracer.it/dalla-pole-alla-delusione-in-gara-hadjar-paga-un-problema-ricorrente-red-bull-e-fissa-un-obiettivo-per-il-2027",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Il sogno di trasformare la prima pole position in carriera in un risultato da ricordare si è trasformato in una domenica da dimenticare per Isack Hadjar. Ad Abu Dhabi, il pilota francese aveva archiviato il sabato più importante della sua prima stagione in Red Bull, mettendosi davanti a tutti in qualifica e guadagnandosi la possibilità […] L'artico",
+      "description": "Hadjar passa dalla prima pole all'ottavo posto ad Abu Dhabi: una perdita di carico sulla sua Red Bull compromette la gara",
       "published_utc": "2026-12-11T13:16:34+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2777,11 +2785,15 @@
           "url": "https://autoracer.it/dalla-pole-alla-delusione-in-gara-hadjar-paga-un-problema-ricorrente-red-bull-e-fissa-un-obiettivo-per-il-2027",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T13:16:34+00:00",
           "title": "Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T13:16:34+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "83120ac59895ec3f0541970c",
@@ -2790,12 +2802,12 @@
       "url": "https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Hankook tiene aperta la porta alla Formula 1. «La procedura di gara non è ancora iniziata e non è stata presa alcuna decisione, continuiamo a valutare diverse opportunità di sponsorizzazione nel motorsport, compresa la Formula 1», ha dichiarato un portavoce di Hankook ad AutoRacer. Il costruttore coreano ha ricordato il proprio impegno nel motorspo",
+      "description": "Hankook potrebbe contendere la fornitura di pneumatici in F1 a Pirelli per il 2030. Entrambi i costruttori attendono il bando per capire le novità sui nuovi regolamenti.",
       "published_utc": "2026-12-11T08:50:36+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2803,11 +2815,15 @@
           "url": "https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T08:50:36+00:00",
           "title": "F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T08:50:36+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9203bd3d23e1744747c84616",
@@ -2941,7 +2957,9 @@
           "published_utc": "2026-12-11T11:19:08+00:00",
           "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b064e42dbee40cafdabea515",
@@ -2993,7 +3011,9 @@
           "published_utc": "2026-12-11T10:33:10+00:00",
           "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b107516025b1db6cb75c923d",
@@ -3045,7 +3065,9 @@
           "published_utc": "2026-12-11T09:26:18+00:00",
           "title": "McLaren \"all in\" on Mercedes V8 engines for F1 2030"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4cc95fd39e5fb2517958d37b",
@@ -4085,7 +4107,9 @@
           "published_utc": "2026-12-11T14:07:33+00:00",
           "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5176c1709d5c9744a72f6094",
@@ -5312,12 +5336,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-racing-off-to-a-flying-start-in-daytona-test-day",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Verstappen Racing has started its preparation for January’s 24-hour race and has joined the fastest cars in the GTD PRO class at Daytona International Speedway. The IMSA Sanctioned Test gives teams from all four classes two days to fine-tune their cars for the 24 Hours of Daytona. For Verstappen Rac...",
+      "description": "Verstappen Racing has started its preparation for January’s 24-hour race and has joined the fastest cars in the GTD PRO class at Daytona International Speedway. The IMSA Sanctioned Test gives teams fr...",
       "published_utc": "2026-12-11T08:30:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5325,11 +5349,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-racing-off-to-a-flying-start-in-daytona-test-day",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T08:30:00+00:00",
           "title": "Verstappen Racing off to a flying start in Daytona test day"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T08:30:00.000Z",
+      "article_modified_raw": "2026-12-11T08:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aa8636ff033d66566da33a1e",
@@ -5364,12 +5392,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-aims-brutal-fresh-dig-at-russell-after-antonellis-f1-title-win",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen has aimed a fresh dig at George Russell claiming the British driver wasn't much of a 'rival' for Kimi Antonelli after the Italian cruised towards his maiden Formula 1 championship. Antonelli took 10 Grand Prix victories as he won the championship by 101 points from Verstappen, with R...",
+      "description": "Max Verstappen has aimed a fresh dig at George Russell claiming the British driver wasn't much of a 'rival' for Kimi Antonelli after the Italian cruised towards his maiden Formula 1 championship. Ant...",
       "published_utc": "2026-12-11T06:00:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5377,11 +5405,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-aims-brutal-fresh-dig-at-russell-after-antonellis-f1-title-win",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T06:00:00+00:00",
           "title": "Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T06:00:00.000Z",
+      "article_modified_raw": "2026-12-11T06:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3c6a29b1924155a8bc7a5692",
@@ -5531,9 +5563,9 @@
       "description": "Formula 2 is the final proving ground for young talent on their way to Formula 1, but next year, one rookie will break the record as the oldest debutant the championship has seen.",
       "published_utc": "2026-12-11T13:10:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5541,11 +5573,15 @@
           "url": "https://racingnews365.com/remarkable-f2-rookie-older-than-max-verstappen-to-make-history",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T13:10:00+00:00",
           "title": "Remarkable F2 rookie older than Max Verstappen to make history"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T14:10:00+01:00",
+      "article_modified_raw": "2026-12-11T17:43:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3c17f628e3466b096eebe33b",
@@ -5669,9 +5705,9 @@
       "description": "The Mercedes-AMG GT3 that Max Verstappen will drive in the Daytona 24 Hours at the end of January has now been given a striking new livery. At the unveiling of the design, the Dutch driver also looked ahead to his participation and explained what appeals to him about racing in different classes.",
       "published_utc": "2026-12-11T09:10:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5679,11 +5715,15 @@
           "url": "https://racingnews365.com/max-verstappen-reveals-daytona-motivation-not-the-only-thing-i-should-be-driving",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T09:10:00+00:00",
           "title": "Max Verstappen reveals Daytona motivation: 'Not the only thing to drive'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T10:10:00+01:00",
+      "article_modified_raw": "2026-12-11T13:43:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cf6c8ce96097da1863230cb0",
@@ -8476,8 +8516,9 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 21,
-    "partial": 7,
-    "deferred": 5
+    "ok": 9,
+    "deferred": 16,
+    "failed": 1,
+    "skipped": 7
   }
 }

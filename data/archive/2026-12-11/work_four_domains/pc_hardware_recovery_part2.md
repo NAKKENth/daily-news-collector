@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-11 JST | 2026-12-11T19:46:11+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-11 JST | 2026-12-11T21:30:58+00:00 | 候補のみ
 ## discovery (374)
 ### pc_technology
 R0131 nemo_automodel.components.models.qwen3_8_flash_next.vision | NVIDIA Docs | 12/06 07:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06

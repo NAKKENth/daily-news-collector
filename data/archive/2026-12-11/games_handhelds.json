@@ -2246,7 +2246,7 @@
       "url": "https://www.techpowerup.com/355713/clutch-the-open-world-racing-game-led-by-forza-horizon-5-creative-director-gets-release-date-at-the-game-awards",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Clutch was announced in June 2026 as an upcoming open-world action racing game in development by Maverick Games—led by Mike Brown, the creative director of Forza Horizon 5—with the announcement trailer revealing a mix of tense track racing and high-risk, chaotic underground street sprints in what...",
+      "description": "Clutch was announced in June 2026 as an upcoming open-world action racing game in development by Maverick Games—led by Mike Brown, the creative director of Forza Horizon 5 —with the announcement trailer revealing a mix of tense track racing and high-risk, chaotic underground street sprints in what the developers describe as \"Monaco that is actually",
       "published_utc": "2026-12-11T04:32:28+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "source_feed_published",
@@ -2422,16 +2422,16 @@
     {
       "id": "6ffda47ef25d1690ee8c3c8c",
       "topic": "racing_games",
-      "title": "The Simpsons: Hit & Run remaster announced for summer 2027",
+      "title": "The Simpsons: Hit &amp; Run remaster announced for summer 2027",
       "url": "https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "A \"fully remastered\" version of The Simpsons Hit & Run is heading to PC and consoles in summer 2027. The post The Simpsons: Hit & Run remaster announced for summer 2027 appeared first on Traxion.GG .",
+      "description": "A \"fully remastered\" version of The Simpsons: Hit & Run is heading to PC and consoles in summer 2027.",
       "published_utc": "2026-12-11T11:52:36+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2439,11 +2439,15 @@
           "url": "https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T11:52:36+00:00",
-          "title": "The Simpsons: Hit & Run remaster announced for summer 2027"
+          "title": "The Simpsons: Hit &amp; Run remaster announced for summer 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T11:52:36+00:00",
+      "article_modified_raw": "2026-12-11T12:21:14+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "314f4aa8c86512f678287273",
