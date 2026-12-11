@@ -1,3 +1,3 @@
-# Dakar / 2026-12-10 / 候補 1–1
+# Dakar / 2026-12-11 / 候補 1–1
 
-- [Truck race, Zala in the spotlight - Dakar official website](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wck5JOVNnaGZ3NWtwVVI0R19vdmxkanQ4Z1U3LTloNU9xUURYM3dpblRqYmEzclkzNjBpMU1SMTQtbENqLVdPTUZQR01SaXlXeGZZemJBRGpyc2tuLW55OGdCQVdvenoyMTh6US0xWkdZUk5ycFlzbnNnbmhVWEE?oc=5) — Dakar Official｜要確認｜2026-12-10T10:01:25+00:00 UTC｜discovery_index
+- [Entry list · Inscritos – Dakar - Bikes 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUHNhbTRnbWhDWFZydUlYQk9nS1I0RlJmamlNU1BxbG9obEVOZWdWQ0dJV2tQNlkweWtSdTlfclZjM1JmZWhlOTVBVEtCY3Y2VDdWMThHZHcxZmxyU0R4Tk9jSkZTWnJ0OFJ6OVNKNA?oc=5) — eWRC results｜優先｜2026-12-11T09:23:11+00:00 UTC｜discovery_index

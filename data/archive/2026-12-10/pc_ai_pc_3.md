@@ -1,5 +1,7 @@
 # pc / 2026-12-10 / 候補 101–150
 
+- [MSI trava acesso suspeito ao portal de clientes: utilizador denuncia login na Rússia](https://tugatech.com.pt/t95825-msi-trava-acesso-suspeito-ao-portal-de-clientes-utilizador-denuncia-login-na-russia) — VideoCardz｜要確認｜2026-12-09T19:13:07+00:00 UTC｜feed_published
+- [MSIに不正アクセス。MSIアカウントへの不正ログイン通知が届いたとのユーザー報告](https://www.nichepcgamer.com/archives/post-134727.html) — NichePCGamer｜要確認｜2026-12-09T16:00:37+00:00 UTC｜feed_published
 - [MSIのSocket AM4マザー「MAG B550 TOMAHAWK WIFI」が登場、Amazon専売モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163225.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜article_metadata
 - [Mal nicht für KI: SK Hynix packt in Malaysia vor allem Consumer-RAM](https://www.computerbase.de/news/arbeitsspeicher/fuer-mehr-consumer-speicher-sk-hynix-schafft-weitere-backend-kapazitaet-in-malaysia.100756) — ComputerBase｜要確認｜2026-12-10T08:01:00+00:00 UTC｜feed_published
 - [Marathon Nears All-Time High Player Count With Free Week and PvE Update](https://www.techpowerup.com/355659/marathon-nears-all-time-high-player-count-with-free-week-and-pve-update) — TechPowerUp｜要確認｜2026-12-09T23:33:58+00:00 UTC｜feed_published
@@ -22,7 +24,6 @@
 - [Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns](https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims) — Tom’s Hardware｜要確認｜2026-12-10T13:22:54+00:00 UTC｜feed_published
 - [Open-IOV Wants to Bring NVIDIA vGPU to Any VM Without a License by Emulating the GSP](https://hwbusters.com/news/open-iov-wants-to-bring-nvidia-vgpu-to-any-vm-without-a-license-by-emulating-the-gsp) — Hardware Busters｜要確認｜2026-12-09T19:09:16+00:00 UTC｜article_metadata
 - [Open-Source-Router-OS: OpenWrt verkürzt Sicherheits-Support](https://www.computerbase.de/news/internet/open-source-router-os-openwrt-verkuerzt-sicherheits-support.100747) — ComputerBase｜要確認｜2026-12-09T17:05:00+00:00 UTC｜feed_published
-- [Penguin SMART CXL-8F2W-D4 Puts Up to 1TB of Reused DDR4 on an Eight-DIMM CXL 2.0 Card](https://www.storagereview.com/news/penguin-smart-cxl-8f2w-d4-ddr4-cxl-add-in-card) — StorageReview｜要確認｜2026-12-09T16:03:50+00:00 UTC｜feed_published
 - [PerplexityでAutodesk Fusionを自動操作。HPが独占利用](https://pc.watch.impress.co.jp/docs/news/2163406.html) — PC Watch｜要確認｜2026-12-09T18:45:00+00:00 UTC｜article_metadata
 - [Pulsarのゲーミングマウスパッド「Jupiter Pro」「Neptune Pro」に新色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163410.html) — AKIBA PC Hotline｜要確認｜2026-12-10T05:30:00+00:00 UTC｜article_metadata
 - [Pulsarの超軽量ゲーミングマウス「X2 CrazyLight 2」が発売、サイズ違いで2モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163348.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Unusual Thermal Pad Mod Reportedly Drops M.2 SSD Temperatures by 36°C](https://www.techpowerup.com/355663/unusual-thermal-pad-mod-reportedly-drops-m-2-ssd-temperatures-by-36-c) — TechPowerUp｜要確認｜2026-12-10T00:47:07+00:00 UTC｜feed_published
 - [WhatsApp prepara IA local para apagar capturas de ecrã sem tocar nas suas fotografias](https://tugatech.com.pt/t95846-whatsapp-prepara-ia-local-para-apagar-capturas-de-ecra-sem-tocar-nas-suas-fotografias) — VideoCardz｜要確認｜2026-12-10T10:22:24+00:00 UTC｜feed_published
 - [Windows 11: 8-GB-Optimierungen sollen auch Gaming-PCs beschleunigen](https://www.computerbase.de/news/betriebssysteme/linux-konkurrenz-wie-microsoft-windows-11-fuer-spieler-umbaut.100755) — ComputerBase｜要確認｜2026-12-10T10:33:00+00:00 UTC｜feed_published
-- [Windows 11: atualização de dezembro corta chamadas em mãos-livres por Bluetooth](https://tugatech.com.pt/t95847-windows-11-atualizacao-de-dezembro-corta-chamadas-em-maos-livres-por-bluetooth) — VideoCardz｜要確認｜2026-12-10T10:32:23+00:00 UTC｜feed_published

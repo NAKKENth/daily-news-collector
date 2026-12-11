@@ -292,60 +292,6 @@
       ]
     },
     {
-      "id": "9004383be61a562482fe7ce7",
-      "topic": "F1",
-      "title": "Max Verstappen News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News & Rumours PlanetF1",
-      "published_utc": "2026-12-07T15:40:43+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdzZZRlhWdzhjdEN2bjhCOXBMYXRKMzZZQm1kUVR5NGl1VEJ3NXY4dmUwR2dNUzF3NWptdTVwcEVLN2ltbmxGWlhfakkySG1jQVdNUVV4YjR1Nlo4eE5udQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T15:40:43+00:00",
-          "title": "Max Verstappen News & Rumours - PlanetF1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
-      "id": "25f781dfbcbf6cee17987c7d",
-      "topic": "NASCAR",
-      "title": "William Byron Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "William Byron Archives NASCAR.com",
-      "published_utc": "2026-12-08T09:07:54+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T09:07:54+00:00",
-          "title": "William Byron Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "be34ffd6945d78ae001c4ab2",
       "topic": "NASCAR",
       "title": "Team Penske Archives - NASCAR.com",
@@ -684,32 +630,6 @@
       ]
     },
     {
-      "id": "7bf0a5aafff7364ca2b83de8",
-      "topic": "NASCAR",
-      "title": "Carson Hocevar Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50SS1PRFRYTEpLc003eWVZeWtjYVJNRXNndUxUcmxzZVFBY1NBbmpROUhBT3VsMWZfU2NSanJFZ1ZyTXdzY2NDWlN4d21QMkVBNE9DaXNSaW5wbXlMWUk4LTRqV0JoNE5VTnMwSHB5bThvWWpPQ1FYcmItMThqVmc?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Carson Hocevar Archives NASCAR.com",
-      "published_utc": "2026-12-08T03:45:11+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50SS1PRFRYTEpLc003eWVZeWtjYVJNRXNndUxUcmxzZVFBY1NBbmpROUhBT3VsMWZfU2NSanJFZ1ZyTXdzY2NDWlN4d21QMkVBNE9DaXNSaW5wbXlMWUk4LTRqV0JoNE5VTnMwSHB5bThvWWpPQ1FYcmItMThqVmc?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T03:45:11+00:00",
-          "title": "Carson Hocevar Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "a3f05de121e85d475f754a67",
       "topic": "IndyCar",
       "title": "Culture - RACER - Racing News",
@@ -1018,32 +938,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T08:26:19+00:00",
           "title": "Shane van Gisbergen Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "693d40ceca65663d15cf69d9",
-      "topic": "NASCAR",
-      "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "NASCAR Cup Series latest news | News and Results from NASCAR NASCAR.com",
-      "published_utc": "2026-12-07T15:35:11+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T15:35:11+00:00",
-          "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com"
         }
       ]
     },
@@ -8895,6 +8789,32 @@
       ]
     },
     {
+      "id": "a100b2896b97fad652eae175",
+      "topic": "F1",
+      "title": "‘What the hell?’ – Untelevised Lewis Hamilton team radio after Abu Dhabi Grand Prix - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkZBUkhzVGh6cDc1Q3FoVXk2b05Xb1lxUnh4cE1hU3pmR1dOYWpyeGFwX0lLUFVGZlBPY2hnVWxHTW9vZnh3VU4xaDhpaWlLMFQ3anZUWnp6akM3M2RtaVlDemxrcWRYXzdON3JiOFlhN0dSTi1UOUJlRDFnM19PR2V0RGpHWG93?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "‘What the hell?’ – Untelevised Lewis Hamilton team radio after Abu Dhabi Grand Prix PlanetF1",
+      "published_utc": "2026-12-08T07:46:15+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkZBUkhzVGh6cDc1Q3FoVXk2b05Xb1lxUnh4cE1hU3pmR1dOYWpyeGFwX0lLUFVGZlBPY2hnVWxHTW9vZnh3VU4xaDhpaWlLMFQ3anZUWnp6akM3M2RtaVlDemxrcWRYXzdON3JiOFlhN0dSTi1UOUJlRDFnM19PR2V0RGpHWG93?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T07:46:15+00:00",
+          "title": "‘What the hell?’ – Untelevised Lewis Hamilton team radio after Abu Dhabi Grand Prix - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "bc098cfc884a29e854a123d1",
       "topic": "F1",
       "title": "Untelevised Max Verstappen team radio as final Lambiase exchange emerges - PlanetF1",
@@ -11185,11 +11105,11 @@
     {
       "id": "bb6e90e30aa1d6652982b3ce",
       "topic": "WRC",
-      "title": "Qassim Baja Toyota Rally - Bikes 2026 - eWRC-results.com",
+      "title": "Final Results Qassim Baja Toyota Rally - Bikes 2026 - eWRC-results.com",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTZqV1hoMXV6NG1iMU93N3EtN1lNUEdKOHNHQzNSQ1E4Yl9PejBEWi1aaUZaZzJEVVg3eU12bjBjRE5iZW5BNnlJYnNtdlVGLTdRR0FuM0FLemRrVXZZSWZ3a29zam9DYVkxLXJyeEpXU3VTS3lNMHM3OW1zUXE1ZEtNTk1ZVERUSHpsZGJsazI?oc=5",
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
-      "description": "Qassim Baja Toyota Rally - Bikes 2026 eWRC-results.com",
+      "description": "Final Results Qassim Baja Toyota Rally - Bikes 2026 eWRC-results.com",
       "published_utc": "2026-12-08T13:29:42+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
@@ -11204,18 +11124,18 @@
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T13:29:42+00:00",
-          "title": "Qassim Baja Toyota Rally - Bikes 2026 - eWRC-results.com"
+          "title": "Final Results Qassim Baja Toyota Rally - Bikes 2026 - eWRC-results.com"
         }
       ]
     },
     {
       "id": "f9ddabd5df837983ba1c9cb8",
       "topic": "WRC",
-      "title": "Qassim Baja Toyota Rally - Cars 2026 - eWRC-results.com",
+      "title": "Final Results Qassim Baja Toyota Rally - Cars 2026 - eWRC-results.com",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1c2U2lESjAxeVh5MHRjeTFkc2lDZExLSVJVZXZiSk9zbzV1WWluOGF3eENSMVBVaW1ZWWVYd3VNZnU5ZURCUE10cTB3N0RKNDBkbGtYaUtFdDBPbkpIcTMzcXdPX0NaalJMUW1hVmlXQVFSQWZtT1diRkNjY1hVX01VVDU0dnp2Y211LWtGTQ?oc=5",
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
-      "description": "Qassim Baja Toyota Rally - Cars 2026 eWRC-results.com",
+      "description": "Final Results Qassim Baja Toyota Rally - Cars 2026 eWRC-results.com",
       "published_utc": "2026-12-08T13:29:42+00:00",
       "date_jst": "2026-12-08",
       "timestamp_basis": "google_news_index",
@@ -11230,7 +11150,7 @@
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T13:29:42+00:00",
-          "title": "Qassim Baja Toyota Rally - Cars 2026 - eWRC-results.com"
+          "title": "Final Results Qassim Baja Toyota Rally - Cars 2026 - eWRC-results.com"
         }
       ]
     },
@@ -11570,6 +11490,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T15:35:26+00:00",
           "title": "Casuani - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ad63b3b29882abb5d4d2af0a",
+      "topic": "WRC",
+      "title": "Nenchev Vasil - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yUFQzbFFQc3djRnJWb2d2RldpMXRUUTBZd1poaE92NUYtMjNJOW85VDBlRmVVTXBwOVhDb1hweDZ0cnJBbG9qX3Ftc1BjQ0tsVE52OEttenNUR01JSVpGd2xCbw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Nenchev Vasil eWRC-results.com",
+      "published_utc": "2026-12-08T06:58:54+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yUFQzbFFQc3djRnJWb2d2RldpMXRUUTBZd1poaE92NUYtMjNJOW85VDBlRmVVTXBwOVhDb1hweDZ0cnJBbG9qX3Ftc1BjQ0tsVE52OEttenNUR01JSVpGd2xCbw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T06:58:54+00:00",
+          "title": "Nenchev Vasil - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e4ae34afb6f79f484d96b07e",
+      "topic": "WRC",
+      "title": "Bustos Horacio - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92LXIyemJuM0l0WmZLRHp2VlF0X3luXzlfMHRBdExfbW9mM3hNeVFueW9aWm1tRU02aWx3a3BzYVduSDRYSDNwSFNjOXMwb2hDQVlQSnRMb1N1OUVhYjRlbkFoUE4?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bustos Horacio eWRC-results.com",
+      "published_utc": "2026-12-08T06:59:19+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92LXIyemJuM0l0WmZLRHp2VlF0X3luXzlfMHRBdExfbW9mM3hNeVFueW9aWm1tRU02aWx3a3BzYVduSDRYSDNwSFNjOXMwb2hDQVlQSnRMb1N1OUVhYjRlbkFoUE4?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T06:59:19+00:00",
+          "title": "Bustos Horacio - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cecd302f7d52c9d1a070781b",
+      "topic": "WRC",
+      "title": "Ilardo Giuseppe - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15bUlad1JMOWRKd3BNa1YwMzJhbnJoZEN2MldUNEZwSzZ5cURmbE9hMmd6SUl6M3cydnRrcE9SYU90eDA3blBhRTZYZW0yejIxODU4RnVzZS1sOGc5OWE5bGRiU05wQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ilardo Giuseppe eWRC-results.com",
+      "published_utc": "2026-12-08T06:59:19+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15bUlad1JMOWRKd3BNa1YwMzJhbnJoZEN2MldUNEZwSzZ5cURmbE9hMmd6SUl6M3cydnRrcE9SYU90eDA3blBhRTZYZW0yejIxODU4RnVzZS1sOGc5OWE5bGRiU05wQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T06:59:19+00:00",
+          "title": "Ilardo Giuseppe - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a22c2c1a70d2006f0e260241",
+      "topic": "WRC",
+      "title": "Pescali Giovanni Maria - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FSjhrRWhFVTBubF9HS1dld0Q1MURIM0lmTjd2c1hVZDZvMm5qWXVBSURUaUhhYS1sSk1pTTQycWJ0aHJxZGtVZE5LWmJFckRMT3BGQkt6U19QWHpjMXQ2cURqdmNkZDA3ZDl5Vk5lTQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pescali Giovanni Maria eWRC-results.com",
+      "published_utc": "2026-12-08T06:59:19+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FSjhrRWhFVTBubF9HS1dld0Q1MURIM0lmTjd2c1hVZDZvMm5qWXVBSURUaUhhYS1sSk1pTTQycWJ0aHJxZGtVZE5LWmJFckRMT3BGQkt6U19QWHpjMXQ2cURqdmNkZDA3ZDl5Vk5lTQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T06:59:19+00:00",
+          "title": "Pescali Giovanni Maria - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7adc5157a65fffb2ff162fd0",
+      "topic": "WRC",
+      "title": "Tetaz Leo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKS19tTDZ5aVB1NkV1emNrb0YyemkwSTRQZWpZZFc4dHlQUnhPejZYdm91VTZObTV1SUNUUzFLVUI4TlBOVWM1aVcxQ0wwUzNiLWtQYkFDeHBMQ2Z2QUE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Tetaz Leo eWRC-results.com",
+      "published_utc": "2026-12-08T07:03:20+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKS19tTDZ5aVB1NkV1emNrb0YyemkwSTRQZWpZZFc4dHlQUnhPejZYdm91VTZObTV1SUNUUzFLVUI4TlBOVWM1aVcxQ0wwUzNiLWtQYkFDeHBMQ2Z2QUE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T07:03:20+00:00",
+          "title": "Tetaz Leo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d851fe3388c7c0afea6253bc",
+      "topic": "WRC",
+      "title": "Ranna Indrek - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iTlNsZlhiVG9ZRllKLXFfd0RISGV4bVdfSngwOXV4eEpXNG1hWmlrQ1JkZjVCTWUzSDdmc0VXUlV3eWhrZ0JQamJ6eWs3Nld2Y3d6NTFhWHI0aGJWSkNRWWt3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ranna Indrek eWRC-results.com",
+      "published_utc": "2026-12-08T06:59:19+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iTlNsZlhiVG9ZRllKLXFfd0RISGV4bVdfSngwOXV4eEpXNG1hWmlrQ1JkZjVCTWUzSDdmc0VXUlV3eWhrZ0JQamJ6eWs3Nld2Y3d6NTFhWHI0aGJWSkNRWWt3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T06:59:19+00:00",
+          "title": "Ranna Indrek - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f594cfe55d9b8110985a1257",
+      "topic": "WRC",
+      "title": "Lyckberg Maria - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZZElsS2REMTVCY1l0dDlwSV9LdGdUWlM2UWRkMUZlcmtWLTFhdDJFckMtMmMxWml0UXZHd1d2ZW9BRktpbzJURHVScVh3V0h1M3ZjQlpacWx2QTFJU3luaGFYaG41cFU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Lyckberg Maria eWRC-results.com",
+      "published_utc": "2026-12-07T19:59:55+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZZElsS2REMTVCY1l0dDlwSV9LdGdUWlM2UWRkMUZlcmtWLTFhdDJFckMtMmMxWml0UXZHd1d2ZW9BRktpbzJURHVScVh3V0h1M3ZjQlpacWx2QTFJU3luaGFYaG41cFU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T19:59:55+00:00",
+          "title": "Lyckberg Maria - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "44ab97c844f09e213c655feb",
+      "topic": "F1",
+      "title": "McLaren F1 Miami Collection, McLaren Miami Shirt, McLaren Miami Grand Prix Apparel - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFFmNlAwQlZINFAwZnhzbENlcDFFMXpKaE1iY21FVGJfSVRreUtlV3dxWE9jUV9ZUnhydFFkcHcwQTJ2Z3ZiMmlCM3dtRDFNc1pFQjZkTFB5M183TGVIOVZ5NGxEa09aMkxqMEhUWU1CN3Qzcld5TjZvSmNsUjJvck54ZnFIYnhxOUNHVGxDNTB2UFRkSDM0U0FNb2VveXRkeVhxMTRSeVhkOVVxaFNRbFJLWlo4dThuTWxhbWNkYTZIejMzTzVJUEloSGdlUFNKV1hDYVZ3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "McLaren F1 Miami Collection, McLaren Miami Shirt, McLaren Miami Grand Prix Apparel Formula 1",
+      "published_utc": "2026-12-07T22:50:34+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFFmNlAwQlZINFAwZnhzbENlcDFFMXpKaE1iY21FVGJfSVRreUtlV3dxWE9jUV9ZUnhydFFkcHcwQTJ2Z3ZiMmlCM3dtRDFNc1pFQjZkTFB5M183TGVIOVZ5NGxEa09aMkxqMEhUWU1CN3Qzcld5TjZvSmNsUjJvck54ZnFIYnhxOUNHVGxDNTB2UFRkSDM0U0FNb2VveXRkeVhxMTRSeVhkOVVxaFNRbFJLWlo4dThuTWxhbWNkYTZIejMzTzVJUEloSGdlUFNKV1hDYVZ3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T22:50:34+00:00",
+          "title": "McLaren F1 Miami Collection, McLaren Miami Shirt, McLaren Miami Grand Prix Apparel - Formula 1"
         }
       ]
     }

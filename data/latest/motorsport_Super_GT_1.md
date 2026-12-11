@@ -1,3 +1,3 @@
-# Super GT / 2026-12-10 / 候補 1–1
+# Super GT / 2026-12-11 / 候補 1–1
 
-- [沈黙からの咆哮。ホンダHRCプレリュードGTが掴んだ栄光に迫る『スーパーGT公式ガイドブック総集編』12月10日発売 - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE41akgtLW00NnlILVhwaHpOdFY1NWpVdXNHcWVCRWhHUTF0T09jT1prS2FkWUJzdGM0aWtWSVlWQzQ2d091cDFtZkhQclR0QQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-10T09:45:55+00:00 UTC｜discovery_index
+- [松田蘭 ZENTsweeties 2026年/スーパーGT - autosport web](https://news.google.com/rss/articles/CBMickFVX3lxTFBGVXI0cFJqTTBGMWlnd2ExdHVaMHF6NElyeko4YWFHLWFqc2lfOTd1ckR6WDluY0tyVUxJQmRPZGgyM3g5dWRkRVlHV3RYbC14ekhnVlNCNU5DWWxQdWQ5c0JuWkpzOXZKRHNjV0gwbFhtZw?oc=5) — AUTOSPORT web｜要確認｜2026-12-10T17:17:00+00:00 UTC｜discovery_index

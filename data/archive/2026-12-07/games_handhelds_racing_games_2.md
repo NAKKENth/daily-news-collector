@@ -1,6 +1,5 @@
-# racing_games / 2026-12-07 / 候補 51–84
+# racing_games / 2026-12-07 / 候補 51–83
 
-- [Paddock Wire 0.7.0 - overtake.gg](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wb0hPU3NJYl9uNktVRUl6eTdyN2N2WnQweFdMYWR3aHdLV2dnSmN2T25pU3J0Yzhjam1Pa2lNUV83SEZXVFpuX1doS1pOemFYbHN1c2FGMFppazl6Y2NVSW5fUQ?oc=5) — OverTake｜要確認｜2026-12-06T19:08:54+00:00 UTC｜discovery_index
 - [Pannonia-Ring 2026 1.3 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdmgta1hlYmI3YXFXT3hTTW5vdk9SVGdmaFhwdlg5b1BUNXQtSEZmbnU4RFE2RDVnOEJJMHpIUk0wZVB1NkJBS2I5VXJ0bWJuSmlFRi1pandlY3BPS1RmcVBmVzhVT1JXd0xJ?oc=5) — OverTake｜要確認｜2026-12-06T19:18:13+00:00 UTC｜discovery_index
 - [Play FPV SkyDive : FPV Drone Simulator - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEdSTFpyZnNGT0Z4Vm5vZDFQWnZNWG1tLVRwTHJtSW9Ma1lPS0FxX0ZVNzZIbWR6dU9jZXgwM2NyZzVwaDY0ZjBZWHozOTFVNXBvdTRSNnYxZTRKbHAyVXd3a2dJaEJ3dmRUUVl0TnpRSENZUHM3V28yYmxINnptYg?oc=5) — Steam racing updates｜要確認｜2026-12-06T19:53:01+00:00 UTC｜discovery_index
 - [Proakd - Usui Touge Phase 2 Track Realistic Traffic Simulation Mod 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3B4MFh0aklJVlFUdzYzWXBjdkFyazBTWGExZk5fMEU1VkxnNUJfalg3bm9uVzBkdmV2Qk4xOEFReGJQd2pZaXB1dmZSMGNnRXEyUzBPNXZSWTFDVm1rMlI4SkpBaFdUT0RRTTVNcnZXdFEtcGRVUEMycDBRV000TGxYLV9BeFZJeUl1N0dyWl8yYkJYWHRlZFpkZE90S1hkWmpQNEpnMWQ?oc=5) — OverTake｜要確認｜2026-12-07T14:48:31+00:00 UTC｜discovery_index

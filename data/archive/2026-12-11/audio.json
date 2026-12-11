@@ -1,0 +1,3045 @@
+{
+  "schema_version": 2,
+  "date_jst": "2026-12-11",
+  "group": "audio",
+  "title": "オーディオ",
+  "status": "candidate_collection_only",
+  "items": [
+    {
+      "id": "4bb09f4e438ada7b39e1ceb6",
+      "topic": "tws",
+      "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Bluetooth® High Data Throughput communications guide Bluetooth® Technology Website",
+      "published_utc": "2026-12-10T15:46:37+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:46:37+00:00",
+          "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "f139943ba66bc0dc4388b18d",
+      "topic": "tws",
+      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-11T03:43:14+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:43:14+00:00",
+          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "5db7f7e63c8a769351e8470d",
+      "topic": "tws",
+      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-11T06:15:53+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "8a3eab521609",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:15:53+00:00",
+          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "344cfbb9203b18829db4c472",
+      "topic": "tws",
+      "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Working Group events calendar - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-10T17:41:07+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T17:41:07+00:00",
+          "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "8fe508a47c213da3e1986205",
+      "topic": "tws",
+      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Jem5uVEtiLXgyMUdDS25Gc2JoTXR6b3p4emtWcjNnbjQ3OXNNbWNoeHU5dlNWNW41RnJ6YzdKakwtdnEzcjVUN3l2T3RzZGZCQ0tGM0dyWXB2SHExbHoxMHpNTnlpYW91SzRPbw?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-11T05:34:52+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "8a3eab521609",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Jem5uVEtiLXgyMUdDS25Gc2JoTXR6b3p4emtWcjNnbjQ3OXNNbWNoeHU5dlNWNW41RnJ6YzdKakwtdnEzcjVUN3l2T3RzZGZCQ0tGM0dyWXB2SHExbHoxMHpNTnlpYW91SzRPbw?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:34:52+00:00",
+          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "52ee199543c32d68f07bc0ed",
+      "topic": "tws",
+      "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVWdTbjZpelJCeDU5V0NrX2xqQlpGc0s0Mmc5d1oyWmF0cWRwMjBZWVZieGhfSEY3MkpIY0ZXRmRqR1AxVDhDU2tVTjdkNGtHUXVXSlpLZk43M3I5eXlwZWxOcEtDODZUbFFIY2xMQkpacUpfNWwyWkJ5V3NRT3c?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones JBL",
+      "published_utc": "2026-12-10T22:14:35+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVWdTbjZpelJCeDU5V0NrX2xqQlpGc0s0Mmc5d1oyWmF0cWRwMjBZWVZieGhfSEY3MkpIY0ZXRmRqR1AxVDhDU2tVTjdkNGtHUXVXSlpLZk43M3I5eXlwZWxOcEtDODZUbFFIY2xMQkpacUpfNWwyWkJ5V3NRT3c?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T22:14:35+00:00",
+          "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "3afeaa6e336b915a7843d6ba",
+      "topic": "tws",
+      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lWEdQTHQ5eEFEQktYcXJfZUxaZGVwazdyWjhYcWQ4YU14VW8xYWNjTF9wRnFULThsQmNhanFKaU0wSzB4S1gzbHFzOHllS3c2ME9CcTRqU25zTmpiamNsMVJud3d5YXZWVmYxeHJZel9mN3Y1dkRtaA?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-10T15:42:30+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lWEdQTHQ5eEFEQktYcXJfZUxaZGVwazdyWjhYcWQ4YU14VW8xYWNjTF9wRnFULThsQmNhanFKaU0wSzB4S1gzbHFzOHllS3c2ME9CcTRqU25zTmpiamNsMVJud3d5YXZWVmYxeHJZel9mN3Y1dkRtaA?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:42:30+00:00",
+          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "8b7c84d3faabb44f0de28a29",
+      "topic": "tws",
+      "title": "ASUS Googlebook 14 (2026) Laptop Review",
+      "url": "https://www.rtings.com/laptop/reviews/asus/googlebook-14-2026",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The ASUS Googlebook 14 (2026) is a premium thin-and-light laptop running Googlebook OS. It's ASUS's first Googlebook device and is clearly positioned to be a hig...",
+      "published_utc": "2026-12-10T15:24:07+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/laptop/reviews/asus/googlebook-14-2026",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T15:24:07+00:00",
+          "title": "ASUS Googlebook 14 (2026) Laptop Review"
+        },
+        {
+          "url": "https://www.rtings.com/laptop/reviews/asus/googlebook-14-2026",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T15:24:07+00:00",
+          "title": "ASUS Googlebook 14 (2026) Laptop Review"
+        }
+      ]
+    },
+    {
+      "id": "b8389d33829f37d9c939cdb5",
+      "topic": "tws",
+      "title": "HP Googlebook 14 (2026) Laptop Review",
+      "url": "https://www.rtings.com/laptop/reviews/hp/googlebook-14-2026",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The HP Googlebook 14 (2026) is a premium 14-inch laptop for productivity and everyday use. It runs Googlebook OS, Google's Android-based operating system for lap...",
+      "published_utc": "2026-12-10T15:12:14+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/laptop/reviews/hp/googlebook-14-2026",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T15:12:14+00:00",
+          "title": "HP Googlebook 14 (2026) Laptop Review"
+        },
+        {
+          "url": "https://www.rtings.com/laptop/reviews/hp/googlebook-14-2026",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T15:12:14+00:00",
+          "title": "HP Googlebook 14 (2026) Laptop Review"
+        }
+      ]
+    },
+    {
+      "id": "a8dce73f6836da06e893aca0",
+      "topic": "wired",
+      "title": "What CES 2027 Is Really Telling Us About the Future of Technology",
+      "url": "https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology",
+      "source": "xMEMS",
+      "publisher": "xMEMS",
+      "description": "Every January, CES offers a preview of the products we’ll be talking about over the next year. What makes the event valuable, however, is what those products collectively reveal about where technology is heading over the next decade. This year, I’ll be watching for something bigger than individual announcements. I’ll be looking for patterns. Across",
+      "published_utc": "2026-12-10T18:14:50+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology",
+          "source": "xMEMS",
+          "publisher": "xMEMS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T18:14:50+00:00",
+          "title": "What CES 2027 Is Really Telling Us About the Future of Technology"
+        }
+      ]
+    },
+    {
+      "id": "1431fe37ebe4e2e0e1b8cfca",
+      "topic": "wired",
+      "title": "HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66585.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "HIFIMAN JAPANは、単体でWi-Fiストリーミング再生に対応する平面磁界ヘッドホン「HE6 WiFi」を発表した。価格は99,000円（税込）で 2027年1月以降の発売を予定している。具体的な発売日は決定次第あらためてアナウンスするとしている。",
+      "published_utc": "2026-12-10T15:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66585.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-10T15:00:00+00:00",
+          "title": "HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T00:00:00+09:00",
+      "article_modified_raw": "2026-12-11T10:47:44+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "fe39025b3aa758b434eb5260",
+      "topic": "wired",
+      "title": "ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66587.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ミミソラは、香港のイヤホンブランドICE LABの新製品として、インイヤーモニター「Lumira」を12月12日（土）より発売する。",
+      "published_utc": "2026-12-10T15:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66587.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-10T15:00:00+00:00",
+          "title": "ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T00:00:00+09:00",
+      "article_modified_raw": "2026-12-10T22:40:19+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3f85fcd3ec52c0891c03389e",
+      "topic": "wired",
+      "title": "NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力",
+      "url": "http://www.phileweb.com/review/article/202612/11/6778.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "NCF素材を活用したフルテックの中核ライン「Originシリーズ」。昨年の電源ケーブルに続き、今年はRCA/XLRのインターコネクトケーブルとフォノケーブルが加わった。その効果の高さから、今年の「オーディオアクセサリー銘機賞 2027」にてグランプリを受賞した。4人の審査委員がその音質をどう評価したか、詳細レポートをお送りする。",
+      "published_utc": "2026-12-10T16:33:20+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/11/6778.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T16:33:20+00:00",
+          "title": "NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力"
+        }
+      ]
+    },
+    {
+      "id": "6e9668f58a423e16975cf75a",
+      "topic": "wired",
+      "title": "デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く",
+      "url": "http://www.phileweb.com/review/article/202612/11/6774.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ネットワークプレーヤーやストリーマーをはじめとして、様々なオーディオコンポーネントを生み出し続ける、新進気鋭の技術集団Eversolo。その開発力の源泉を知るべく、栗原祥光氏が深セン本社のCTO蒙 在明氏を訪ねた。",
+      "published_utc": "2026-12-10T16:40:58+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/11/6774.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T16:40:58+00:00",
+          "title": "デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く"
+        }
+      ]
+    },
+    {
+      "id": "3bcbb382c66a410a4839e1c9",
+      "topic": "wired",
+      "title": "Upgrading from Meze Emyprians. DX,AR-9000,Composer, Arashi etc? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWI1ajJfb01MSFVxYUpfVVdRVjQtOU84cTZHaE1sUWJNYkgtN3Y4YnlkcXZUM3BEUnlOTXZkUlFTZ1YzM1hqY3QzU3M0eE95WG1Ud1J1X3lnT05fdmxoVjZDWnlPSW9XTm1EaHoxSWwzcHEtcjNxNGxkSnNQRHZJTVpCdFp0dy1INVZnaF9hQjRKd05fcS11eE13Y1hRTTBpN0E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Upgrading from Meze Emyprians. DX,AR-9000,Composer, Arashi etc? Head-Fi.org",
+      "published_utc": "2026-12-10T17:33:02+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWI1ajJfb01MSFVxYUpfVVdRVjQtOU84cTZHaE1sUWJNYkgtN3Y4YnlkcXZUM3BEUnlOTXZkUlFTZ1YzM1hqY3QzU3M0eE95WG1Ud1J1X3lnT05fdmxoVjZDWnlPSW9XTm1EaHoxSWwzcHEtcjNxNGxkSnNQRHZJTVpCdFp0dy1INVZnaF9hQjRKd05fcS11eE13Y1hRTTBpN0E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T17:33:02+00:00",
+          "title": "Upgrading from Meze Emyprians. DX,AR-9000,Composer, Arashi etc? - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fc1ea3d17d6226a907011ba3",
+      "topic": "wired",
+      "title": "Hifiman ananda Nano - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWlEMnVwRHh2TE40bVpVdFB4WHo4a0RoMHI2TnUwNUZWcFcybGMwbTJhSlpKTEFUTkpKT2Z4QVlJNGRxU0dpWmVmREdxcktGZ3ZPNS1BaGdYOVpiVm16bUd3dDlZX0JTc0FraWpSODU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Hifiman ananda Nano Head-Fi.org",
+      "published_utc": "2026-12-10T16:30:10+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OLWlEMnVwRHh2TE40bVpVdFB4WHo4a0RoMHI2TnUwNUZWcFcybGMwbTJhSlpKTEFUTkpKT2Z4QVlJNGRxU0dpWmVmREdxcktGZ3ZPNS1BaGdYOVpiVm16bUd3dDlZX0JTc0FraWpSODU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:30:10+00:00",
+          "title": "Hifiman ananda Nano - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "083a31e5a4dc319d705c5586",
+      "topic": "wired",
+      "title": "FiiO FH7S vs QoA Margarita - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9INUx5WEVzUklLWlFUc2lQYnhfT2tET2x0WUx0UWdZRU1iTnRxWnhuZlhBdkFNSGtSX1hKemtYdjlfdmpKeWgtWjJWa19xc2h1ZmdiSkxoTjlZelhHT1k3ZDVzN1ZONzlZMERydWxuaV9JRFN1?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "FiiO FH7S vs QoA Margarita Head-Fi.org",
+      "published_utc": "2026-12-10T15:47:53+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9INUx5WEVzUklLWlFUc2lQYnhfT2tET2x0WUx0UWdZRU1iTnRxWnhuZlhBdkFNSGtSX1hKemtYdjlfdmpKeWgtWjJWa19xc2h1ZmdiSkxoTjlZelhHT1k3ZDVzN1ZONzlZMERydWxuaV9JRFN1?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:47:53+00:00",
+          "title": "FiiO FH7S vs QoA Margarita - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0d67b4fc71cc7a8da7f5211b",
+      "topic": "bluetooth_dac",
+      "title": "FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」",
+      "url": "https://av.watch.impress.co.jp/docs/news/2163271.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "エミライは、12月12日、13日に開催される「ポタフェス 2026冬 秋葉原」に出展する新製品をメディア向けに公開した。FIIOの開放型・平面磁界駆動ヘッドフォン「JT9」や、超軽量のBluetoothレシーバー兼USB DAC「TRUSTBLU」などの初公開製品も含まれている。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2163271.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」"
+        }
+      ]
+    },
+    {
+      "id": "6ac70dcc23b1dfd9a2cc1fcf",
+      "topic": "wired",
+      "title": "【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！",
+      "url": "https://e-earphone.blog/?p=1564292",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はCayinから新製品のご紹介です。 CP6 3つの音色を備えたポータブルCDプレーヤー 2026年12月18日(金)発売！ ミリタリーグレードNOS真空管 ヴィンテージ真 […] 【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:30:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564292",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:30:00+00:00",
+          "title": "【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！"
+        }
+      ]
+    },
+    {
+      "id": "4c15e2ff59122efee6e09d92",
+      "topic": "wired",
+      "title": "【12/18(金)発売】SIVGAよりイントラコンカ型・15.4mm大口径ダイナミックドライバー搭載の有線イヤホン『M500』が登場",
+      "url": "https://e-earphone.blog/?p=1564274",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はSIVGAから新製品のご紹介です。 M500 2026年12月18日(金)発売！ 製品概要 SIVGA M500は、イントラコンカ（インナーイヤー）型イヤホンならではの自 […] 【12/18(金)発売】SIVGAよりイントラコンカ型・15.4mm大口径ダイナミックドライバー搭載の有線イヤホン『M500』が登場 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:30:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564274",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:30:00+00:00",
+          "title": "【12/18(金)発売】SIVGAよりイントラコンカ型・15.4mm大口径ダイナミックドライバー搭載の有線イヤホン『M500』が登場"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "34c1a2ef024b3852f2aebfbb",
+      "topic": "wired",
+      "title": "【12/12(土)発売】ICE LABから精密設計4層リアチャンバー構造の有線イヤホン『LUMIRA』登場！",
+      "url": "https://e-earphone.blog/?p=1564206",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はICE LABから新製品のご紹介です。 LUMIRA 2026年12月12日(土)発売！ はじめに Lumiraの開発にあたり、私たちは「抜けの良さ」「無限の伸びしろ」「 […] 【12/12(土)発売】ICE LABから精密設計4層リアチャンバー構造の有線イヤホン『LUMIRA』登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:30:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564206",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:30:00+00:00",
+          "title": "【12/12(土)発売】ICE LABから精密設計4層リアチャンバー構造の有線イヤホン『LUMIRA』登場！"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "7b456f9b1015b61cc64f15e6",
+      "topic": "wired",
+      "title": "【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！",
+      "url": "https://e-earphone.blog/?p=1564172",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はAUDMAから新製品のご紹介です。 ブランドコンセプト —音楽の正面に、あなたの席がある— AUDMA（オードマ）は、イタリア・ウンブリア州フォリーニョのヘッドホンアンプ […] 【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:30:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564172",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:30:00+00:00",
+          "title": "【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！"
+        }
+      ]
+    },
+    {
+      "id": "e690f705693d719ac380ee64",
+      "topic": "wired",
+      "title": "【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定",
+      "url": "https://e-earphone.blog/?p=1564529",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はHIFIMANから新製品のご紹介です。 HE6 WiFi WiFiストリーミング平面型ヘッドホン WiFiによるハイレゾ・ロスレス音楽のストリーミング 600MbpsのW […] 【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564529",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定"
+        }
+      ]
+    },
+    {
+      "id": "43792ba49e5343c4e6bdb4b1",
+      "topic": "bluetooth_dac",
+      "title": "【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場",
+      "url": "https://e-earphone.blog/?p=1564473",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はFIIOから新製品のご紹介です。 BTR25 スマートフォンはポケットのまま、有線イヤホンをクリップひとつで身軽に。aptX Lossless・LDAC対応のポータブルB […] 【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564473",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場"
+        }
+      ]
+    },
+    {
+      "id": "3669250c261fe529d459dbdd",
+      "topic": "wired",
+      "title": "【12/18発売】iFi-Audioから高性能DAC／アンプをUSB Type-Cケーブルに内蔵したイヤホンケーブル GO cable が登場！",
+      "url": "https://e-earphone.blog/?p=1564207",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！ 今回はiFi-Audioからの新製品のご紹介です。 iFi-Audio GO cable 2026年12月18日発売！ ケーブル1本に、ハイレゾオーディオシステムを GO c […] 【12/18発売】iFi-Audioから高性能DAC／アンプをUSB Type-Cケーブルに内蔵したイヤホンケーブル GO cable が登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564207",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "【12/18発売】iFi-Audioから高性能DAC／アンプをUSB Type-Cケーブルに内蔵したイヤホンケーブル GO cable が登場！"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "46b589b42dd1bdf9d5ddbfa8",
+      "topic": "wired",
+      "title": "【12/18(金)発売】MEE audioから音量制限付きキッズイヤホン『KidJamz Air』登場！カラバリ3色がどれもかわいい",
+      "url": "https://e-earphone.blog/?p=1564135",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はMEE audioから新製品のご紹介です。 KidJamz Air 2026年12月18日(金)発売！ KidJamzシリーズ 10周年記念モデル MEE audioのキ […] 【12/18(金)発売】MEE audioから音量制限付きキッズイヤホン『KidJamz Air』登場！カラバリ3色がどれもかわいい は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564135",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "【12/18(金)発売】MEE audioから音量制限付きキッズイヤホン『KidJamz Air』登場！カラバリ3色がどれもかわいい"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "cac392efe74b2105200ac37a",
+      "topic": "wired",
+      "title": "【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】",
+      "url": "https://e-earphone.blog/?p=1563831",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "冬のポタフェス秋葉原がいよいよ明日から開催！ これまでに公開した情報をまとめました e☆イヤホンが主催する、イヤホン・ヘッドホンを中心とした”ポータブルオーディオ”の試聴＆体験イベント「ポータブルオーディオフェスティバル […] 【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T00:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1563831",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T00:00:00+00:00",
+          "title": "【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】"
+        }
+      ]
+    },
+    {
+      "id": "2f4bd2b21827cda8a24d4381",
+      "topic": "bluetooth_dac",
+      "title": "FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66592.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、同社取り扱いブランドFIIOから、ポータブルBluetoothヘッドホンアンプ「BTR25」を12月18日（金）に発売する。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66592.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T17:26:28+00:00",
+          "title": "FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66592.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T10:00:00+09:00",
+      "article_modified_raw": "2026-12-11T02:26:28+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "34483250c3b27650a2a9f8c5",
+      "topic": "wired",
+      "title": "iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66595.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、同社取り扱いブランドiFi audioから、0.78mm 2pinコネクターとUSB Type-Cプラグを搭載するDAC内蔵イヤホンケーブル「GO cable」を12月18日に発売する。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66595.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T17:45:05+00:00",
+          "title": "iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66595.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T10:00:00+09:00",
+      "article_modified_raw": "2026-12-11T02:45:04+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "37faa808c139a325be604dbe",
+      "topic": "tws",
+      "title": "AVIOT、ダイナミック＋平面磁界ハイブリッドのイヤーカフ型完全ワイヤレス「TE-C1」。ピエール中野監修モデルも",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66591.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "プレシードジャパンは、同社AVIOTブランドより、「凛として時雨」のドラマー・ピエール中野氏がデザインとサウンドチューニングを完全監修したイヤーカフ型完全ワイヤレスイヤホン「TE-C1-PNK」を2027年1月14日（木）に発売する。",
+      "published_utc": "2026-12-11T01:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66591.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T15:55:56+00:00",
+          "title": "AVIOT、ダイナミック＋平面磁界ハイブリッドのイヤーカフ型完全ワイヤレス「TE-C1」。ピエール中野監修モデルも"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66591.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T01:00:00+00:00",
+          "title": "AVIOT、ダイナミック＋平面磁界ハイブリッドのイヤーカフ型完全ワイヤレス「TE-C1」。ピエール中野監修モデルも"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T10:00:00+09:00",
+      "article_modified_raw": "2026-12-11T11:48:00+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "65fb41ffd547b43183f7761d",
+      "topic": "wired",
+      "title": "NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66601.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エム・ティ・アイは、同社ブランドNUARL（ヌアール）のハイエンド有線イヤホン「NUARL NX1 Chapter2 HDSS Hi-Res Stereo Earphone」の希望小売価格を、本日12月11日（金）より改定する。従来の49,500円から5,500円値下げし、44,000円（いずれも税込）とする。",
+      "published_utc": "2026-12-11T01:51:12+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66601.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T01:51:12+00:00",
+          "title": "NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念"
+        }
+      ]
+    },
+    {
+      "id": "85f038a089e0477f784aab3c",
+      "topic": "tws",
+      "title": "First look: Compact Calling Cards and Nano Banana Remix in Google's Phone app - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBydFFOOGR4QTk1YjYyX3VqZzRDQnhIXzdwS0ZiWUhINXMzMjhwbjFSOGZNbFVIUVUxRG81dnJ6ZGdKS0E1am1rRUcwSUswSk9pYmRVU19FWG8yNHBuRElaeEI5aVFkVXZMR1FyZkktTEZHWHlPNGx0TkZjeWg?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "First look: Compact Calling Cards and Nano Banana Remix in Google's Phone app Android Authority",
+      "published_utc": "2026-12-10T19:35:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBydFFOOGR4QTk1YjYyX3VqZzRDQnhIXzdwS0ZiWUhINXMzMjhwbjFSOGZNbFVIUVUxRG81dnJ6ZGdKS0E1am1rRUcwSUswSk9pYmRVU19FWG8yNHBuRElaeEI5aVFkVXZMR1FyZkktTEZHWHlPNGx0TkZjeWg?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T19:35:00+00:00",
+          "title": "First look: Compact Calling Cards and Nano Banana Remix in Google's Phone app - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "a8787e440e0a44c6fe4c4d9d",
+      "topic": "tws",
+      "title": "Google Intelligent Eyewear (Gentle Monster) review: A very strong work in progress - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzB1WUJkNVBNTHBXa2NURHd6Z2ZuYWNNeGpiRkkydjN4VGJCUmp6cDFTSmFIbFRBS3FaTm1uN1h2bTJrdzBkcXZhd1JoZE12N2pocC1QQm1reXlVS2xQNlQtX3NmalMyekdrY2FfZDVrS0JsRk5mU0Q1bU9JLWg0RQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Intelligent Eyewear (Gentle Monster) review: A very strong work in progress Android Authority",
+      "published_utc": "2026-12-10T15:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzB1WUJkNVBNTHBXa2NURHd6Z2ZuYWNNeGpiRkkydjN4VGJCUmp6cDFTSmFIbFRBS3FaTm1uN1h2bTJrdzBkcXZhd1JoZE12N2pocC1QQm1reXlVS2xQNlQtX3NmalMyekdrY2FfZDVrS0JsRk5mU0Q1bU9JLWg0RQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:00:00+00:00",
+          "title": "Google Intelligent Eyewear (Gentle Monster) review: A very strong work in progress - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "d83ae36412c69791be534e51",
+      "topic": "tws",
+      "title": "Google confirms MMS group chats aren’t going away in Messages - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNktORTdhTGFrYXJWVVMwTzFCOXRDbHpUX1hFOG9GNzJTRDRuaGtmN3ZCaE9UNkswRWt4Wjl2SkdZV1BseG1YWEJBaDR2ejY3M1NTSWIzME9QYUJTVF9CdS1XRHFiMHhiQnVWZWF0ME9FeWMyejUxRXdxV1NsRUpWQzlDeC0?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google confirms MMS group chats aren’t going away in Messages Android Authority",
+      "published_utc": "2026-12-10T15:23:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNktORTdhTGFrYXJWVVMwTzFCOXRDbHpUX1hFOG9GNzJTRDRuaGtmN3ZCaE9UNkswRWt4Wjl2SkdZV1BseG1YWEJBaDR2ejY3M1NTSWIzME9QYUJTVF9CdS1XRHFiMHhiQnVWZWF0ME9FeWMyejUxRXdxV1NsRUpWQzlDeC0?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:23:00+00:00",
+          "title": "Google confirms MMS group chats aren’t going away in Messages - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "bd2bdd720fff480b00648582",
+      "topic": "tws",
+      "title": "Amazon confirms 2027 mobile hardware plans, stops short of promising a Fire Phone successor - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSkVwTDNQSS1vVkFMY1l2ejNETHAwMnBUWUlTYUZQWGdZY29fVW1CRk9LNFgxV3pfbXQ2bTNOck9jMFJkaXpJUkN6VEJGX0Uxa0VnRzB0LThZWjV6TWh6RWt4SW1CZEt1SWJmaExkZVZrTEdLUWxsczd2al90cWs?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Amazon confirms 2027 mobile hardware plans, stops short of promising a Fire Phone successor Android Authority",
+      "published_utc": "2026-12-10T16:36:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSkVwTDNQSS1vVkFMY1l2ejNETHAwMnBUWUlTYUZQWGdZY29fVW1CRk9LNFgxV3pfbXQ2bTNOck9jMFJkaXpJUkN6VEJGX0Uxa0VnRzB0LThZWjV6TWh6RWt4SW1CZEt1SWJmaExkZVZrTEdLUWxsczd2al90cWs?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:36:00+00:00",
+          "title": "Amazon confirms 2027 mobile hardware plans, stops short of promising a Fire Phone successor - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "81226bc008e6dd9cb2aaaebe",
+      "topic": "tws",
+      "title": "Android 18 Beta 1 prepares to throttle revoked Qi wireless chargers on Pixels - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGlROFpKZmZDRnMwNHBHbmxlOU5zV0tNOS1JbnRaMmF2MVJGcHVZdzRaVkx4OEx1YlJpSjhmc1R0QU1jN2ItcUFZMW5RbVEyYmRlcG5GaTdINmhuZTlBUDhJT3pfR1dhLTlMVVh6dnJwQ0FfSTZrLWI4QVU1T3RQMzNCV2s1YXIzclA2SGpzekxiRFdkSk5wUW5SMVFOdTF1R1R3?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Android 18 Beta 1 prepares to throttle revoked Qi wireless chargers on Pixels Android Authority",
+      "published_utc": "2026-12-10T16:25:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGlROFpKZmZDRnMwNHBHbmxlOU5zV0tNOS1JbnRaMmF2MVJGcHVZdzRaVkx4OEx1YlJpSjhmc1R0QU1jN2ItcUFZMW5RbVEyYmRlcG5GaTdINmhuZTlBUDhJT3pfR1dhLTlMVVh6dnJwQ0FfSTZrLWI4QVU1T3RQMzNCV2s1YXIzclA2SGpzekxiRFdkSk5wUW5SMVFOdTF1R1R3?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:25:00+00:00",
+          "title": "Android 18 Beta 1 prepares to throttle revoked Qi wireless chargers on Pixels - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "1fefc492e8b79d1a14b21e88",
+      "topic": "tws",
+      "title": "HUAWEI FreeBuds 7 review: Impressive value buds - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tVXJFUG45N29XY0tJUWpaYlFPZDRDZXNVbG44dE1ERU9iN0VkUk5Wdl93SUxwWVlDSHNNU3hpRE91X2ZtVkZwbC1QZnZpWTB5ejVrMmplcGhqdzBEeEw2SE9HZEdwSjhvWHh1WVVhcjJGYmdJ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "HUAWEI FreeBuds 7 review: Impressive value buds Android Authority",
+      "published_utc": "2026-12-10T15:09:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tVXJFUG45N29XY0tJUWpaYlFPZDRDZXNVbG44dE1ERU9iN0VkUk5Wdl93SUxwWVlDSHNNU3hpRE91X2ZtVkZwbC1QZnZpWTB5ejVrMmplcGhqdzBEeEw2SE9HZEdwSjhvWHh1WVVhcjJGYmdJ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:09:00+00:00",
+          "title": "HUAWEI FreeBuds 7 review: Impressive value buds - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "c58c867c2a36319af6d97a12",
+      "topic": "tws",
+      "title": "Shokz OpenDots 2 clip-on earbuds return to their $139.95 record low - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feTB5RXh5OHlvdWZBWHJiU3FRLU01TUpZOXFvS25nUlZNVFBhSVlNTVF0TnBJblZJdGdDaFdzTWFsZWg0dzl2THV1RmYtaVhUVDcwakpiYTFiTGRyX2t3RFdlUVV2SXNUTDRrd3Q4cDQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Shokz OpenDots 2 clip-on earbuds return to their $139.95 record low Android Authority",
+      "published_utc": "2026-12-10T16:11:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feTB5RXh5OHlvdWZBWHJiU3FRLU01TUpZOXFvS25nUlZNVFBhSVlNTVF0TnBJblZJdGdDaFdzTWFsZWg0dzl2THV1RmYtaVhUVDcwakpiYTFiTGRyX2t3RFdlUVV2SXNUTDRrd3Q4cDQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:11:00+00:00",
+          "title": "Shokz OpenDots 2 clip-on earbuds return to their $139.95 record low - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8a5f99dde76c929903474077",
+      "topic": "tws",
+      "title": "Logitech's haptic G Pro X2 Superstrike gaming mouse is $50 off - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHFyMWZNdlM3YmJSZDFSb0ZoN0NnWi1ocmR0enZDSDhoeU1TQ2drWHMtSERaeVFUTEp5YmdFczNvRFpJNGJST1NCWUFmUnhtSUlDQ2N5eHU0YjdUekR4TjJYczlfMmNxUEVmTVRodGJzZ21seXVEOTFoYXRPOUNod25B?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Logitech's haptic G Pro X2 Superstrike gaming mouse is $50 off Android Authority",
+      "published_utc": "2026-12-10T17:24:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHFyMWZNdlM3YmJSZDFSb0ZoN0NnWi1ocmR0enZDSDhoeU1TQ2drWHMtSERaeVFUTEp5YmdFczNvRFpJNGJST1NCWUFmUnhtSUlDQ2N5eHU0YjdUekR4TjJYczlfMmNxUEVmTVRodGJzZ21seXVEOTFoYXRPOUNod25B?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T17:24:00+00:00",
+          "title": "Logitech's haptic G Pro X2 Superstrike gaming mouse is $50 off - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "7906de43cbcfd6cf0c9517e9",
+      "topic": "portable_dac",
+      "title": "Putting together a hi-fi system - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGxxYmpDelpjSk51eGhHNE1aZ0NPcldwMWY5MzZQOElTSURob2V3dklIS2I2NXd2YkQ2YS04dFlhV2d3bE44dFhXQmdnTGZJSlZYTjUxbmV0cEZrNTVkWnYwVVcwTkVCMlhoMDMyak80Tl9SU0NaOWdRbkVQRVBTcXJGODBjakU2aHEzMlVtTjdLR2lVV1pIMlVOeU1OUQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Putting together a hi-fi system Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-10T17:38:20+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGxxYmpDelpjSk51eGhHNE1aZ0NPcldwMWY5MzZQOElTSURob2V3dklIS2I2NXd2YkQ2YS04dFlhV2d3bE44dFhXQmdnTGZJSlZYTjUxbmV0cEZrNTVkWnYwVVcwTkVCMlhoMDMyak80Tl9SU0NaOWdRbkVQRVBTcXJGODBjakU2aHEzMlVtTjdLR2lVV1pIMlVOeU1OUQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T17:38:20+00:00",
+          "title": "Putting together a hi-fi system - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "f8e5230984720e6adf6ffce2",
+      "topic": "portable_dac",
+      "title": "Hi new member first post go easy on me lol - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkdBdGdtLTJGY2w2ZkxKb2tkdXpxaUNyc0RVbzRpWUhsZ0F5Z0FLM2x4cklaN1JYNEpEM1FhbGJyaE1NVHdkWGZNcDlzc1hXTFJqVEtyMUFPbmF1bjVJTkE0Vy1zZklTSWpYTUN5emJOX3M2Q1RsdFU0X2hQNzAxeTRSOGFCaVgtZzJrdV9IS3dGSHliQzlHakd6Q3dLaHJlcVgtaVNJWjR1RERhUHVSWWV4RjY?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Hi new member first post go easy on me lol Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-10T16:06:45+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkdBdGdtLTJGY2w2ZkxKb2tkdXpxaUNyc0RVbzRpWUhsZ0F5Z0FLM2x4cklaN1JYNEpEM1FhbGJyaE1NVHdkWGZNcDlzc1hXTFJqVEtyMUFPbmF1bjVJTkE0Vy1zZklTSWpYTUN5emJOX3M2Q1RsdFU0X2hQNzAxeTRSOGFCaVgtZzJrdV9IS3dGSHliQzlHakd6Q3dLaHJlcVgtaVNJWjR1RERhUHVSWWV4RjY?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:06:45+00:00",
+          "title": "Hi new member first post go easy on me lol - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "cb9dc5151be7018525a48e0e",
+      "topic": "wired",
+      "title": "iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164083.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "エミライは、iFi Audioより、DACチップ内蔵のイヤフォンケーブル「GO cable」を12月18日に発売する。価格はオープンで、市場想定価格は14,300円前後。",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2164083.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円"
+        }
+      ]
+    },
+    {
+      "id": "8b12b20ad9f6b03c178e10d3",
+      "topic": "bluetooth_dac",
+      "title": "FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円",
+      "url": "https://av.watch.impress.co.jp/docs/news/2163982.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "エミライは、FIIOブランドの新製品として、着脱式マグネット背面クリップを備えたポータブルBluetooth DAC内蔵ヘッドフォンアンプ「BTR25」を、12月18日より発売する。価格はオープンで、市場想定価格は21,560円前後。カラーは、ブラック、ヴィンテージゴールド、グラデーショングリーン。",
+      "published_utc": "2026-12-11T03:20:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2163982.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T03:20:00+00:00",
+          "title": "FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T12:20:00+09:00",
+      "article_modified_raw": "2026-12-11T12:16:38+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "aa29b7a2fe6d973e17a1b0c2",
+      "topic": "portable_dac",
+      "title": "Campfire、OLEDディスプレイ搭載で音の調整も楽しめるポータブルDAC「Relay 2」",
+      "url": "https://av.watch.impress.co.jp/docs/news/2163805.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "ミックスウェーブは、Campfire AudioのポータブルUSB DAC「Relay 2」を12月25日に発売する。価格はオープンで、市場想定価格は43,200円前後。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2163805.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "Campfire、OLEDディスプレイ搭載で音の調整も楽しめるポータブルDAC「Relay 2」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T11:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "50dad97ddbafd256d8bea70c",
+      "topic": "wired",
+      "title": "【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！",
+      "url": "https://e-earphone.blog/?p=1564368",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "イヤホン・ヘッドホン専門店『e☆イヤホン』PRスタッフです！明日はいよいよポタフェス 2026冬 秋葉原！e☆イヤホンスタッフによるポタフェス 2026冬 秋葉原 前日プレスデーでのポストをまとめてみました！ 前日プレス […] 【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564368",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！"
+        }
+      ]
+    },
+    {
+      "id": "eb0c897a3b2ba017a6216ec7",
+      "topic": "wired",
+      "title": "【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！",
+      "url": "https://e-earphone.blog/?p=1564371",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はNOBUNAGA Labsから新製品のご紹介です。 玉兎 極 LIMITED EDITION / CERES-Omega LIMITED EDITION 玉兎 極 (ぎょ […] 【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T03:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564371",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:00:00+00:00",
+          "title": "【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！"
+        }
+      ]
+    },
+    {
+      "id": "c6b58a52d8db592ed81a9c58",
+      "topic": "wired",
+      "title": "Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始",
+      "url": "https://e-earphone.blog/?p=1563152",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "Daruma Audio 有線イヤホン「天籟(てんらい)」シリーズ 3 モデルのプロジェクトが 12月12日10時よりスタート！ こんにちは！e☆イヤホンのタラちゃんです！ Daruma Audio 有線イヤホン「天籟( […] Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T03:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1563152",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:00:00+00:00",
+          "title": "Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始"
+        }
+      ]
+    },
+    {
+      "id": "2ac9ce6af47bb787ab05454c",
+      "topic": "wired",
+      "title": "【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！",
+      "url": "https://e-earphone.blog/?p=1564558",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！ 今回はAVIOTからの新製品のご紹介です。 AVIOT TE-C1 ブラックは2026年12月25日発売！ペールグレージュは2027年1月14日発売！ AVIOT初のイヤーカ […] 【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T02:01:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564558",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:01:00+00:00",
+          "title": "【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！"
+        }
+      ]
+    },
+    {
+      "id": "988e587016539a4f17fac1ca",
+      "topic": "wired",
+      "title": "【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場",
+      "url": "https://e-earphone.blog/?p=1564504",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はLEPIC GAMINGから新製品のご紹介です。 PITA STANDING POUCH for SWITCH 2 純正の感性に、ひとつ上の視点を目線を上げて下部USBも […] 【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564504",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場"
+        }
+      ]
+    },
+    {
+      "id": "9eeecd7ae96cc825171b62d2",
+      "topic": "portable_dac",
+      "title": "【12/25(金)発売】Campfire Audioから小型ながらもパワフル！USB-TypeC 接続で手軽に楽しめるポータブルDAC/AMP『Relay 2 (リレイ ツー)』が登場",
+      "url": "https://e-earphone.blog/?p=1564459",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！今回はCampfire Audioから新製品のご紹介です。 Relay 2 (リレイ ツー) 初代Relayの高音質を受け継ぎ、音づくりの自由度を高めたポータブルDAC「Rel […] 【12/25(金)発売】Campfire Audioから小型ながらもパワフル！USB-TypeC 接続で手軽に楽しめるポータブルDAC/AMP『Relay 2 (リレイ ツー)』が登場 は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564459",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "【12/25(金)発売】Campfire Audioから小型ながらもパワフル！USB-TypeC 接続で手軽に楽しめるポータブルDAC/AMP『Relay 2 (リレイ ツー)』が登場"
+        }
+      ]
+    },
+    {
+      "id": "54d53d903684a9eae9a564ef",
+      "topic": "wired",
+      "title": "【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！",
+      "url": "https://e-earphone.blog/?p=1564293",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！ 今回はCampfire Audioからの新製品のご紹介です。 Campfire Audio Solaris Eclipse 2027年1月下旬発売予定！ ガラス振動板を採用し […] 【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564293",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "70c62be645a496431a1e9fc4",
+      "topic": "wired",
+      "title": "【12月下旬発売予定】Campfire Audioから初代Andromedaの響きを受け継ぐ5基のBAドライバーの有線イヤホン Andromeda 5 が登場！",
+      "url": "https://e-earphone.blog/?p=1564219",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "こんにちは！e☆イヤホンのPRスタッフです！ 今回はCampfire Audioからの新製品のご紹介です。 Campfire Audio Andromeda 5 2026年12月下旬発売予定！ 初代Andromedaの響 […] 【12月下旬発売予定】Campfire Audioから初代Andromedaの響きを受け継ぐ5基のBAドライバーの有線イヤホン Andromeda 5 が登場！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1564219",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "【12月下旬発売予定】Campfire Audioから初代Andromedaの響きを受け継ぐ5基のBAドライバーの有線イヤホン Andromeda 5 が登場！"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "521d00f85ba7d77881f96373",
+      "topic": "wired",
+      "title": "VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored",
+      "url": "https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "VGP 2027 Awards honor 6 IEMs, led by the THIEAUDIO Clairvoyance MKII (Gold), plus Kiwi Ears Halcyon, ZiiGaat Seraphim & Linsoul Avant.",
+      "published_utc": "2026-12-11T07:10:25+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T07:10:25+00:00",
+          "title": "VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T15:10:25+0800",
+      "article_modified_raw": "2026-12-11T15:10:25+0800",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c535bfb583aed641056a812f",
+      "topic": "portable_dac",
+      "title": "Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66598.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ミックスウェーブは、Campfire Audioブランドよりディスプレイを搭載したスティック型のUSB-DAC「Relay 2」を12月25日に発売する。価格はオープンだが、予想実売価格は39,600円（税込）。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66598.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T18:07:56+00:00",
+          "title": "Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66598.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T11:00:00+09:00",
+      "article_modified_raw": "2026-12-11T03:07:55+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "e6962b30f667280273c8c395",
+      "topic": "wired",
+      "title": "Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66599.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ミックスウェーブは、同社取り扱いブランドCampfire Audioから、ガラス振動板ダイナミックドライバーを含む5ドライバー／ハイブリッド構成を採用したイヤホン「Solaris Eclipse」を、2027年1月下旬より発売する。",
+      "published_utc": "2026-12-11T02:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66599.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T18:43:06+00:00",
+          "title": "Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66599.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T02:00:00+00:00",
+          "title": "Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T11:00:00+09:00",
+      "article_modified_raw": "2026-12-11T03:43:06+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "4c73569e556186f53295da00",
+      "topic": "wired",
+      "title": "Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」",
+      "url": "https://www.phileweb.com/news/d-av/202612/11/66600.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "完実電気は、同社取り扱いブランドWestone Audioから、9ドライバー／トライブリッド構成を採用したイヤホン「SUMMIT ANTERO」を発表した。2027年春ごろの発売を予定しており、価格は23万円前後が見込まれる。",
+      "published_utc": "2026-12-11T04:35:51+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66600.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T04:35:51+00:00",
+          "title": "Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/11/66600.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T04:35:51+00:00",
+          "title": "Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T13:35:51+09:00",
+      "article_modified_raw": "2026-12-11T13:35:51+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2078de2022e69a03d057409f",
+      "topic": "tws",
+      "title": "NUARL、聴覚補正システムに対応したバイアンプ完全ワイヤレスイヤホン「Inovator II」",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66603.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エム・ティ・アイは、同社オーディオブランドNUARLから、MEMS／ダイナミックドライバーのバイアンプ駆動に加えて聴覚補正システムにも対応した完全ワイヤレスイヤホンの新最上位モデル「Inovator II」を、2027年1月中旬より発売する",
+      "published_utc": "2026-12-11T03:28:56+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66603.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:28:56+00:00",
+          "title": "NUARL、聴覚補正システムに対応したバイアンプ完全ワイヤレスイヤホン「Inovator II」"
+        }
+      ]
+    },
+    {
+      "id": "675216e45b7444c65fc11e2c",
+      "topic": "wired",
+      "title": "フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル",
+      "url": "http://www.phileweb.com/news/audio/202612/11/28523.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "フォステクスカンパニーは、同社のフルレンジスピーカーユニット“FEシリーズ”の新モデルとして、16cm口径「FE163A-VB」12月18日（金）より発売する。価格は64,900円（税込）。",
+      "published_utc": "2026-12-11T07:40:41+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/11/28523.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T07:40:41+00:00",
+          "title": "フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル"
+        }
+      ]
+    },
+    {
+      "id": "d6b593a8897988d7e9b0233e",
+      "topic": "wired",
+      "title": "マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン",
+      "url": "http://www.phileweb.com/news/audio/202612/11/28522.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ディーアンドエムホールディングスは、マランツのリファレンスHi-Fiコンポーネント “10シリーズ” の発売2周年を記念して「リファレンスHi-Fiコンポーネント マランツ10シリーズ発売2周年記念高音質ケーブルプレゼントキャンペーン」を実施する。",
+      "published_utc": "2026-12-11T03:45:39+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/11/28522.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:45:39+00:00",
+          "title": "マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン"
+        }
+      ]
+    },
+    {
+      "id": "ff81f9a1466b0d269a0ea82f",
+      "topic": "wired",
+      "title": "LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」",
+      "url": "http://www.phileweb.com/news/hobby/202612/11/8802.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "アユートは、同社取り扱いの韓国ゲーミングアクセサリーブランド「LEPIC GAMING（ルピックゲーミング）」からNintendo Switch 2専用キャリングポーチ「PITA STANDING POUCH（ピタ・スタンディングポーチ）」を、12月18日（金）より発売する。価格は3,300円（税込）で、カラーはブラックとネイビーの2色。",
+      "published_utc": "2026-12-11T06:48:54+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/11/8802.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T06:48:54+00:00",
+          "title": "LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」"
+        }
+      ]
+    },
+    {
+      "id": "5b774ed77c595d44c1ffd404",
+      "topic": "wired",
+      "title": "B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催",
+      "url": "http://www.phileweb.com/news/audio/202612/11/28519.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ディーアンドエムホールディングスは、ヨドバシカメラマルチメディアAKIBAにて、Bowers & Wilkins（B&W）のブックシェルフスピーカー「805 D5」の試聴体験会を12月12日（土）に開催する。定員はなく参加は無料。",
+      "published_utc": "2026-12-11T03:27:21+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/11/28519.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:27:21+00:00",
+          "title": "B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催"
+        }
+      ]
+    },
+    {
+      "id": "84f0b610d0aa489a270f2709",
+      "topic": "wired",
+      "title": "B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催",
+      "url": "http://www.phileweb.com/news/audio/202612/11/28520.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ディーアンドエムホールディングスは、ビックカメラ5店舗にてBowers & Wilkins（B&W）の60周年記念SACDを“800 D5シリーズ”で再生する試聴体験会を12月12日（土）に開催する。定員はなく参加費、予約は不要。",
+      "published_utc": "2026-12-11T03:36:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/11/28520.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:36:00+00:00",
+          "title": "B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催"
+        }
+      ]
+    },
+    {
+      "id": "1efebe23b155a45e85019713",
+      "topic": "wired",
+      "title": "『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送",
+      "url": "http://www.phileweb.com/news/hobby/202612/11/8798.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "日本テレビ系『金曜ロードショー』にて、2027年最初のラインナップとしてスタジオジブリのアニメーション映画2作品が2週連続・本編ノーカットで放送される。1月8日（金）に『天空の城ラピュタ』、翌週1月15日（金）に『コクリコ坂から』がオンエアされる。",
+      "published_utc": "2026-12-11T02:12:02+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/11/8798.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:12:02+00:00",
+          "title": "『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送"
+        }
+      ]
+    },
+    {
+      "id": "d9a92524eddbf89eefcefcc7",
+      "topic": "wired",
+      "title": "クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売",
+      "url": "http://www.phileweb.com/news/hobby/202612/11/8797.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "クリストファー・ノーランが監督・脚本を手掛けた『オデュッセイア』の4K UHD＋ブルーレイ セット、およびブルーレイ＋DVD セットが、2027年1月9日（土）に発売される。",
+      "published_utc": "2026-12-11T02:00:18+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/11/8797.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:00:18+00:00",
+          "title": "クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売"
+        }
+      ]
+    },
+    {
+      "id": "0f8f8dbc5b46358404193e8c",
+      "topic": "tws",
+      "title": "MEE audio、85dB音量リミッター搭載のキッズ向けイヤーカフ型完全ワイヤレス「KidJamz Air」",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66604.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "宮地商会M.I.D.は、同社が取り扱うMEE audioブランドより、キッズ向けヘッドホン「KidJamzシリーズ」の10周年記念モデルとして、音量リミッター機能を備えたオープンイヤー（イヤーカフ）型完全ワイヤレスイヤホン「KidJamz Air」を12月18日（金）に発売する。",
+      "published_utc": "2026-12-11T04:13:22+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66604.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T04:13:22+00:00",
+          "title": "MEE audio、85dB音量リミッター搭載のキッズ向けイヤーカフ型完全ワイヤレス「KidJamz Air」"
+        }
+      ]
+    },
+    {
+      "id": "d421f62ad8c490c0c7ad3b49",
+      "topic": "wired",
+      "title": "XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66602.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "XREALは、ARグラスとアクセサリーなどを組み合わせた「XREAL福袋2027」を、12月14日（月）12時から2027年1月15日（金）23時59分まで、計300セット限定で販売する。取り扱いはXREAL公式オンラインショップおよびAmazon公式ストア。",
+      "published_utc": "2026-12-11T03:08:53+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66602.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T03:08:53+00:00",
+          "title": "XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定"
+        }
+      ]
+    },
+    {
+      "id": "837661df58b94fc4c0a55580",
+      "topic": "wired",
+      "title": "『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開",
+      "url": "http://www.phileweb.com/news/hobby/202612/11/8799.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "日本アニメーション（株）が運営する公式YouTubeチャンネル「日本アニメーション・シアター」にて、『アルプスの少女ハイジ』を12月18日（金）より配信すると発表した。",
+      "published_utc": "2026-12-11T02:35:44+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/11/8799.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:35:44+00:00",
+          "title": "『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開"
+        }
+      ]
+    },
+    {
+      "id": "769593760ecd1976277d5017",
+      "topic": "wired",
+      "title": "Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも",
+      "url": "http://www.phileweb.com/news/hobby/202612/11/8800.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "Amazonのオーディオブックサービス「Audible（オーディブル）」は、プレミアムプランを最初の3カ月、月額99円で利用できるキャンペーンを開催している。対象者には500円分のAmazonギフトカードもプレゼントする。期間は12月23日（水）23時59分まで。",
+      "published_utc": "2026-12-11T02:47:49+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/11/8800.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T02:47:49+00:00",
+          "title": "Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも"
+        }
+      ]
+    },
+    {
+      "id": "def888290fecf798c18d480f",
+      "topic": "tws",
+      "title": "Understanding Bluetooth® opportunities in automotive transformation - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmtvSFpRd25zTS1KTmU2TnM2Tmw4MXZHMEh6QjJrNkpuYnVCRlhtdFU3bDZvbXhwYnlEM0thWUNmTy05dkxQMUwwZXZxYTVaNElLNFVyb1FQbmkxanRrQUNvYUNiOXhpbHpsdTAzeFM4Q29Hb01yZGsxa2wyRzc3b2tRTW5RcUo3SDNSUFJWcnRnWlhlY1VSMFdiRzhUR0d6bkVvRnA1MWo2MXd4YUVUQ19MQQ?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Understanding Bluetooth® opportunities in automotive transformation Bluetooth® Technology Website",
+      "published_utc": "2026-12-10T20:58:13+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmtvSFpRd25zTS1KTmU2TnM2Tmw4MXZHMEh6QjJrNkpuYnVCRlhtdFU3bDZvbXhwYnlEM0thWUNmTy05dkxQMUwwZXZxYTVaNElLNFVyb1FQbmkxanRrQUNvYUNiOXhpbHpsdTAzeFM4Q29Hb01yZGsxa2wyRzc3b2tRTW5RcUo3SDNSUFJWcnRnWlhlY1VSMFdiRzhUR0d6bkVvRnA1MWo2MXd4YUVUQ19MQQ?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T20:58:13+00:00",
+          "title": "Understanding Bluetooth® opportunities in automotive transformation - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "632a83bcef2a7e6067e2a769",
+      "topic": "tws",
+      "title": "Exploring Bluetooth® opportunities in intelligent industrial facilities - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT2EtMmU1LXhGQzBhM1dtenAwUVYtM1UzVmxYbWdkeVhxNmw2N1dEbHdKd1NJSHU5dDVvN0RVcXVZTWRsVmo2VWhIZlQzTG94YktKaE5EZjE2ZjRxdjJScGpFRXVfTWhsOTZseE0tZjdmZEV5a01ORlNKLTFUcUoya3lKUUphWkd4S1lpVUM2WE43cGhRT0g3WTV2Rk1ZV1VKbElUZVM5MXY2QThsSVpxZHJhakVrRHZZaEFYVFZGWGpzM3ltTzVLNnMzZ3BacktSREc1Y005YVJaTTNoZGZtb19nVjVzckxVcG1OUVdYTEs?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Exploring Bluetooth® opportunities in intelligent industrial facilities Bluetooth® Technology Website",
+      "published_utc": "2026-12-10T19:23:59+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT2EtMmU1LXhGQzBhM1dtenAwUVYtM1UzVmxYbWdkeVhxNmw2N1dEbHdKd1NJSHU5dDVvN0RVcXVZTWRsVmo2VWhIZlQzTG94YktKaE5EZjE2ZjRxdjJScGpFRXVfTWhsOTZseE0tZjdmZEV5a01ORlNKLTFUcUoya3lKUUphWkd4S1lpVUM2WE43cGhRT0g3WTV2Rk1ZV1VKbElUZVM5MXY2QThsSVpxZHJhakVrRHZZaEFYVFZGWGpzM3ltTzVLNnMzZ3BacktSREc1Y005YVJaTTNoZGZtb19nVjVzckxVcG1OUVdYTEs?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T19:23:59+00:00",
+          "title": "Exploring Bluetooth® opportunities in intelligent industrial facilities - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "5d725426d755b8b65b040045",
+      "topic": "tws",
+      "title": "Denver 2027 - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oLXZfbjZZU3RNZHREaHFDZmt4eUR5dDZ2YnFBcVFLZDNsREh3ZVVRUTJpckEtYmRyY2JCOWZ5RTlKMkN6cTRtc2lVNnBCMThRSVpuYTZJX1BtczBVU3ZodXBOVHp0Q3hxa0VxWDRNMEs0MUh2YjBGOU44X0pqdEU?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Denver 2027 - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-11T04:13:07+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oLXZfbjZZU3RNZHREaHFDZmt4eUR5dDZ2YnFBcVFLZDNsREh3ZVVRUTJpckEtYmRyY2JCOWZ5RTlKMkN6cTRtc2lVNnBCMThRSVpuYTZJX1BtczBVU3ZodXBOVHp0Q3hxa0VxWDRNMEs0MUh2YjBGOU44X0pqdEU?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T04:13:07+00:00",
+          "title": "Denver 2027 - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "26ead28d5a30d3a62d09a034",
+      "topic": "tws",
+      "title": "Sites-Bose_US-Site - Bose",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzMEtCY1pJdEs5UnU4Z1RrNmlISE5CdUFhdGFJeVZSeXVnSzI3T05jenlBRG5id2NiRl9NVl9YWC1pSGJNMDhGN01TQzJITUtpOEwtNTZ2NjRVa3FNMmQtUUdpQm9jREFIMkpGNV9UTVZKdw?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Sites-Bose_US-Site Bose",
+      "published_utc": "2026-12-10T19:49:42+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzMEtCY1pJdEs5UnU4Z1RrNmlISE5CdUFhdGFJeVZSeXVnSzI3T05jenlBRG5id2NiRl9NVl9YWC1pSGJNMDhGN01TQzJITUtpOEwtNTZ2NjRVa3FNMmQtUUdpQm9jREFIMkpGNV9UTVZKdw?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T19:49:42+00:00",
+          "title": "Sites-Bose_US-Site - Bose"
+        }
+      ]
+    },
+    {
+      "id": "8acaa439ed8bb4beae81aa6d",
+      "topic": "wired",
+      "title": "e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164215.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "e☆イヤホンは、12月12日、13日の2日間でイヤフォン・ヘッドフォンを中心とした”ポータブルオーディオ”の試聴&体験イベント「ポタフェス 2026冬 秋葉原」を実施する。それに先駆けて、11日都内某所で前日プレスデーが行なわれたのでその様子をレポートする。",
+      "published_utc": "2026-12-11T10:10:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2164215.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:10:00+00:00",
+          "title": "e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど"
+        }
+      ]
+    },
+    {
+      "id": "6ab51ed0384c2a0706724a1b",
+      "topic": "wired",
+      "title": "今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164169.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "今週末の12月12日、13日に開催される、e☆イヤホンのイベント「ポタフェス 2026冬 秋葉原」。その前日となる11日に、メディア向けに一部の新製品が公開された。12日からのイベントの会場はベルサール秋葉原 B1F・1F・2F。入場料は無料で、事前登録なしのフリー入退場。",
+      "published_utc": "2026-12-11T09:06:24+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2164169.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T09:06:24+00:00",
+          "title": "今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開"
+        }
+      ]
+    },
+    {
+      "id": "66607f5779b8f33715e1d13b",
+      "topic": "tws",
+      "title": "Apple's (RED) AirPods Max 2 Hits New Low Price of $429",
+      "url": "https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price",
+      "source": "MacRumors",
+      "publisher": "MacRumors",
+      "description": "Apple launched the new line of (RED) products last week, including a Silver AirPods Max 2 with (RED) detailing. On Amazon and Best Buy, you can now...",
+      "published_utc": "2026-12-11T13:49:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price",
+          "source": "MacRumors",
+          "publisher": "MacRumors",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T13:49:04+00:00",
+          "title": "Apple's (RED) AirPods Max 2 Hits New Low Price of $429"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T13:49:04+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "1ad79698c5113c6b431f4520",
+      "topic": "portable_dac",
+      "title": "D18 Driver,Firmware",
+      "url": "https://ibasso.com/d18",
+      "source": "iBasso",
+      "publisher": "iBasso",
+      "description": "iBasso D18 FW V4.56, Dec 11th, 2026. （5.68M） iBasso D18 FW V2.89, Nov 11th, 2026. （5.68M） iBasso UAC APP for DC-series V2.2.2, Nov 5th, 2026. (13.8M) The post D18 Driver,Firmware appeared first on iBasso Audio .",
+      "published_utc": "2026-12-11T11:16:23+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://ibasso.com/d18",
+          "source": "iBasso",
+          "publisher": "iBasso",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T11:16:23+00:00",
+          "title": "D18 Driver,Firmware"
+        }
+      ]
+    },
+    {
+      "id": "ba5753df2ccba272d6e53bf8",
+      "topic": "tws",
+      "title": "5 things to know before buying the Sony WH-1000XM6",
+      "url": "https://www.soundguys.com/sony-wh-1000xm6-before-you-buy-167384",
+      "source": "SoundGuys",
+      "publisher": "SoundGuys",
+      "description": "Sony's flagship headphones are easy to recommend, but there are a few things worth knowing before you spend $450.",
+      "published_utc": "2026-12-11T10:00:43+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.soundguys.com/sony-wh-1000xm6-before-you-buy-167384",
+          "source": "SoundGuys",
+          "publisher": "SoundGuys",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:00:43+00:00",
+          "title": "5 things to know before buying the Sony WH-1000XM6"
+        }
+      ]
+    },
+    {
+      "id": "f9352db266ed0c6716fb187e",
+      "topic": "wired",
+      "title": "「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら",
+      "url": "https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "",
+      "published_utc": "2026-12-11T10:26:24+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:26:24+00:00",
+          "title": "「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら"
+        }
+      ]
+    },
+    {
+      "id": "669f8c58499929e310c74e51",
+      "topic": "wired",
+      "title": "＜ポタフェス＞元AKGメンバーのブランドから「プロの現場で使える」ワイヤレスヘッドホン／カナルワークス、加賀の職人が手がけた「蒔絵」イヤモニ",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66619.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "12月12日（土）、13日（日）に東京・秋葉原で開催されるポータブルオーディオの展示試聴イベント「ポタフェス 2026冬 秋葉原」。その開催に先駆け、出展各社が目玉製品をメディア向けに公開するプレスデーが、本日12月11日に催された。本稿では、メディア・インテグレーション／ワイズテック／カナルワークス／東京音響が出展予定の製品について紹介。イベント当日、会場めぐりの参考になれば幸いだ。",
+      "published_utc": "2026-12-11T12:19:36+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66619.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T12:19:36+00:00",
+          "title": "＜ポタフェス＞元AKGメンバーのブランドから「プロの現場で使える」ワイヤレスヘッドホン／カナルワークス、加賀の職人が手がけた「蒔絵」イヤモニ"
+        }
+      ]
+    },
+    {
+      "id": "56fded8ee5cc287a11b0ff72",
+      "topic": "wired",
+      "title": "＜ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66617.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "12月12日（土）、13日（日）に東京・秋葉原で開催されるポータブルオーディオの展示試聴イベント「ポタフェス 2026 冬 秋葉原」。その開催に先駆け、出展各社が目玉製品をメディア向けに公開するプレスデーが、本日12月11日に催された。ここでは、ティアック／キクタニミュージック（ULTRAZONE／ナカミチ）、NUARLの話題のトピックをご紹介する。",
+      "published_utc": "2026-12-11T11:58:31+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66617.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T11:58:31+00:00",
+          "title": "＜ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場"
+        }
+      ]
+    },
+    {
+      "id": "c22be6a76da79f6a559ee7c3",
+      "topic": "wired",
+      "title": "＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66616.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "12月12日（土）、13日に東京・秋葉原で開催されるポータブルオーディオの展示試聴イベント「ポタフェス 2026冬 秋葉原」。その開催に先駆け、出展各社が目玉製品をメディア向けに公開するプレスデーが、本日12月11日に催された。本稿では、アユートから出展予定の目玉製品をレポート。",
+      "published_utc": "2026-12-11T10:47:57+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66616.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:47:57+00:00",
+          "title": "＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」"
+        }
+      ]
+    },
+    {
+      "id": "5a5ae055de65f3afcee15b3d",
+      "topic": "wired",
+      "title": "＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66605.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "12月12日（土）・13日（日）にベルサール秋葉原で開催される「ポタフェス 2026冬 秋葉原」に先立ち、12月11日にプレスデーが開催された。本稿では、エミライ取り扱いのLuxsin audio／FIIO展示内容を紹介する。",
+      "published_utc": "2026-12-11T08:17:09+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66605.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T08:17:09+00:00",
+          "title": "＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示"
+        }
+      ]
+    },
+    {
+      "id": "8a74eaaf79c129d278aafc22",
+      "topic": "wired",
+      "title": "＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66606.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "「ポタフェス 2026冬 秋葉原 前日プレスデー」に参加。完実電気ブースにて本邦初公開・参考出品されるWestone Audioの新作イヤホン「SUMMIT ANTERO」をひと足早くレポートする。",
+      "published_utc": "2026-12-11T08:30:03+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66606.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T08:30:03+00:00",
+          "title": "＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能"
+        }
+      ]
+    },
+    {
+      "id": "c4a2386a114727e8d9e7a0de",
+      "topic": "wired",
+      "title": "＜ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66608.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "「ポタフェス 2026冬 秋葉原」が今週末12月12日（土）・13日（日）に開催される。これに先立って前日プレスデーが開催された。本稿ではパナソニック／TECHNICS（テクニクス）の出展と、SHOKZの出展内容をレポートする。",
+      "published_utc": "2026-12-11T08:47:08+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66608.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T08:47:08+00:00",
+          "title": "＜ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能"
+        }
+      ]
+    },
+    {
+      "id": "0092140d01856fe4c29907dc",
+      "topic": "portable_dac",
+      "title": "＜ポタフェス＞final、「DTAS DAC mini」最終外観をメディア向けに披露。価格は5,000円切りを予定",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66607.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "e☆イヤホン主催のポータブルオーディオ展示試聴イベント「ポタフェス 2026 冬 秋葉原」。開催に先立ち、本日12月11日（金）に「ポタフェス 2026冬 秋葉原 前日プレスデー」が開催された。本稿では、finalブースの注目製品をひと足早くレポートする。",
+      "published_utc": "2026-12-11T09:35:41+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66607.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T09:35:41+00:00",
+          "title": "＜ポタフェス＞final、「DTAS DAC mini」最終外観をメディア向けに披露。価格は5,000円切りを予定"
+        }
+      ]
+    },
+    {
+      "id": "c003970f90cb788f22438b35",
+      "topic": "wired",
+      "title": "＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66618.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "秋葉原のベルサール秋葉原にて開催されるe☆イヤホン主催のポータブルオーディオ展示試聴イベント「ポタフェス 2026 冬 秋葉原」。その開催に先立ち、本日12月11日（金）に秋葉原某所にて「ポタフェス 2026冬 秋葉原 前日プレスデー」が開催された。本稿では、Questyle、Pentaconn、Fosi Audioの3ブースから、明日からのポタフェス本番で注目したい製品をひと足早くレポートする。",
+      "published_utc": "2026-12-11T12:26:22+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66618.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T12:26:22+00:00",
+          "title": "＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」"
+        }
+      ]
+    },
+    {
+      "id": "7fd423c195b8456254ff209c",
+      "topic": "wired",
+      "title": "＜ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66613.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "明日12月12日（土）・13日（日）の2日間、東京・秋葉原のベルサール秋葉原にて開催されるe☆イヤホン主催のポータブルオーディオ展示試聴イベント「ポタフェス 2026 冬 秋葉原」。開催に先立ち、本日12月11日（金）に秋葉原某所にて「ポタフェス 2026冬 秋葉原 前日プレスデー」が開催された。本稿では、飯田ピアノの注目展示をひと足早くレポートする。",
+      "published_utc": "2026-12-11T10:17:10+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66613.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:17:10+00:00",
+          "title": "＜ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も"
+        }
+      ]
+    },
+    {
+      "id": "4c409993cdad704719be6815",
+      "topic": "wired",
+      "title": "＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66611.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "12月12日（土）・13日（日）に東京・秋葉原にてe☆イヤホン主催のポータブルオーディオ展示試聴イベント「ポタフェス 2026冬 秋葉原」に先立ち、12月11日にプレスデーが開催された。本稿では、ナイコム取り扱いのTHIEAUDIO／ORIVETI／LINSOUL／GRADO／Kiwi Ears／ZiiGaatを紹介する。",
+      "published_utc": "2026-12-11T10:00:32+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66611.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:00:32+00:00",
+          "title": "＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も"
+        }
+      ]
+    },
+    {
+      "id": "de58edfde692aa8e59e8a1cb",
+      "topic": "wired",
+      "title": "NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66610.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "WiseTechは、同社ブランドNOBUNAGA Labsのフラグシップリケーブル「VISION」シリーズから、主要パーツに国産天然木のヤマザクラを使用した数量限定モデル2機種を12月18日（金）に発売する。価格はいずれもオープンで、両製品とも公式サイトでの税込販売価格は77,000円。ラインナップと限定生産本数は以下の通り。",
+      "published_utc": "2026-12-11T09:47:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66610.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T09:47:04+00:00",
+          "title": "NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成"
+        }
+      ]
+    },
+    {
+      "id": "d01e974680756c71abb5614b",
+      "topic": "wired",
+      "title": "アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続",
+      "url": "http://www.phileweb.com/news/audio/202612/11/28524.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "アクシスは、スイスのハイエンドオーディオブランドFM ACOUSTICS（FMアコースティクス）との輸入総代理店契約を、2026年12月1日付で終了したことを明らかにした。",
+      "published_utc": "2026-12-11T08:42:46+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/11/28524.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T08:42:46+00:00",
+          "title": "アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続"
+        }
+      ]
+    },
+    {
+      "id": "ba634d5adaaccee8adf9f7f0",
+      "topic": "wired",
+      "title": "FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66609.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、同社取り扱いブランド・FIIOのフラグシップDAP「M27」が特別価格で購入できるキャンペーンを、12月12日（土）から31日（木）まで開催する。",
+      "published_utc": "2026-12-11T09:15:17+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66609.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T09:15:17+00:00",
+          "title": "FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催"
+        }
+      ]
+    },
+    {
+      "id": "871199b7228f326a5031f79e",
+      "topic": "tws",
+      "title": "Oneplus 12r Color os 17 update ! - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44WlgtQ2RaNW9LTjRoZ25VOU1nRnREYlZUVXMxQ1MwUlpUNG1QUDhidGFXMENtS1ptaVJtcDMzSWxnbnkwanJnYy1ZUFZJdVRKY2hiSWVhTlNRLVdkY1VUZlBkSVJpTVE?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Oneplus 12r Color os 17 update ! OnePlus Community",
+      "published_utc": "2026-12-10T16:19:22+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44WlgtQ2RaNW9LTjRoZ25VOU1nRnREYlZUVXMxQ1MwUlpUNG1QUDhidGFXMENtS1ptaVJtcDMzSWxnbnkwanJnYy1ZUFZJdVRKY2hiSWVhTlNRLVdkY1VUZlBkSVJpTVE?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:19:22+00:00",
+          "title": "Oneplus 12r Color os 17 update ! - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "eca6d0a1b309c50cb5145405",
+      "topic": "tws",
+      "title": "Color OS17 x OnePlus 12r is very good! - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RSW9DbVpHTlREMDM4a0p1YkY4dFZRUHpfNUNKanUwYlF2c214MC1RM0FhQzJwbHFtZ1RQV29HTGFlcUJ2TDlJTTU4WFJWM3NXZFBoVUZfa0pUVGNtMDNKaWZZZk9yWjA?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Color OS17 x OnePlus 12r is very good! OnePlus Community",
+      "published_utc": "2026-12-11T10:37:47+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RSW9DbVpHTlREMDM4a0p1YkY4dFZRUHpfNUNKanUwYlF2c214MC1RM0FhQzJwbHFtZ1RQV29HTGFlcUJ2TDlJTTU4WFJWM3NXZFBoVUZfa0pUVGNtMDNKaWZZZk9yWjA?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T10:37:47+00:00",
+          "title": "Color OS17 x OnePlus 12r is very good! - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "b2173e236fb460081832e15a",
+      "topic": "tws",
+      "title": "New Samsung Galaxy Buds 4 Pro - White - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbW4tQ3NzWUh0dWxBZWdGVERCM3lhTWVJVTc5SVU5Uy1kN2xlc25uSTd0X1BkREl1emsxS2tXY2pqdDNaRzVIOWR0WjRUd1Y3ejByaXdCRUtEWWxvYXpDYVZ0U3U3bERwdjdhSkc2eHNUOXRYWFE5Tnoyek5GTG9HMnV1Qk9Kdw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "New Samsung Galaxy Buds 4 Pro - White Head-Fi.org",
+      "published_utc": "2026-12-11T03:21:20+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbW4tQ3NzWUh0dWxBZWdGVERCM3lhTWVJVTc5SVU5Uy1kN2xlc25uSTd0X1BkREl1emsxS2tXY2pqdDNaRzVIOWR0WjRUd1Y3ejByaXdCRUtEWWxvYXpDYVZ0U3U3bERwdjdhSkc2eHNUOXRYWFE5Tnoyek5GTG9HMnV1Qk9Kdw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:21:20+00:00",
+          "title": "New Samsung Galaxy Buds 4 Pro - White - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "dc9a28ecb9b1ace98c36a5e4",
+      "topic": "wired",
+      "title": "EML 5U4G/Sophia Aqua III 274B/ Brimar 5Z4GY or GEC U52 Rectifier Tubes - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnB2cDJSbnNmMVBTREJwQVNkVUFydXZjTlZQY1I3Z0EzblRTX2Z5LWdabUs5Y256UnFBU3BXeFQ1TGdsZTRnejQzWjBXdkZwakZQUlhWX3JobWlEY1lyZE1zanliTGRhd0tjTHZvOUxzOXpkS2NXNkw4aThHR0RCbmxMaGV3b1lXd0pjb1ZrUW9jQUhwcDlMNllFMUlVS2lhQWJQWnJNcmFYNEEyUEhkN2ZPYw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "EML 5U4G/Sophia Aqua III 274B/ Brimar 5Z4GY or GEC U52 Rectifier Tubes Head-Fi.org",
+      "published_utc": "2026-12-10T21:22:47+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnB2cDJSbnNmMVBTREJwQVNkVUFydXZjTlZQY1I3Z0EzblRTX2Z5LWdabUs5Y256UnFBU3BXeFQ1TGdsZTRnejQzWjBXdkZwakZQUlhWX3JobWlEY1lyZE1zanliTGRhd0tjTHZvOUxzOXpkS2NXNkw4aThHR0RCbmxMaGV3b1lXd0pjb1ZrUW9jQUhwcDlMNllFMUlVS2lhQWJQWnJNcmFYNEEyUEhkN2ZPYw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T21:22:47+00:00",
+          "title": "EML 5U4G/Sophia Aqua III 274B/ Brimar 5Z4GY or GEC U52 Rectifier Tubes - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "69299aa8586143b08750dfdf",
+      "topic": "wired",
+      "title": "New: DIY amplifier topologies field guide, with Gilmore Dynalo/Dynahi device maps - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNy1meWU1VERvVmJjYWFBa1BLOUI0ODZreGhoMUVGS1RsUnV6eWNQVS1LVmM1dE4zcWJnaVlkbWVRaG5WQjhkSGlKb2FPMjZWblllMk44YkZLY2hhWWwwX0dFSnpuV2x1cWhtNkk1UTY1OFRpanREbmhQeDd2ZGhVbjA1NWtIT2lFTGY5QnBUN3dNczVhbWhPbzQ0NWkyM0pCN29UN0dETktGcnRYT3o2bTIzUzdQYVRTZDNOU3dyeHhFZXdja2ptQW05M28?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "New: DIY amplifier topologies field guide, with Gilmore Dynalo/Dynahi device maps Head-Fi.org",
+      "published_utc": "2026-12-11T04:56:13+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNy1meWU1VERvVmJjYWFBa1BLOUI0ODZreGhoMUVGS1RsUnV6eWNQVS1LVmM1dE4zcWJnaVlkbWVRaG5WQjhkSGlKb2FPMjZWblllMk44YkZLY2hhWWwwX0dFSnpuV2x1cWhtNkk1UTY1OFRpanREbmhQeDd2ZGhVbjA1NWtIT2lFTGY5QnBUN3dNczVhbWhPbzQ0NWkyM0pCN29UN0dETktGcnRYT3o2bTIzUzdQYVRTZDNOU3dyeHhFZXdja2ptQW05M28?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T04:56:13+00:00",
+          "title": "New: DIY amplifier topologies field guide, with Gilmore Dynalo/Dynahi device maps - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1cc1f67783c133fc527229eb",
+      "topic": "wired",
+      "title": "HA 6A Tube recommendations - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYmFVWFA0cWhnVDVkMU9GVlduLVZXSGlKOC1qYU8zOURGR1dHa05tRHVNSjAtZ1llTC1RRmVVWjBBcTVyOE5vMzB1TWN5MFpKTHVYRTdWZGFtMlhPdV8wOEZ6MS1DUkVxdnZ5R1h1aHdQOFJtY2UyMFlJc3ZVM0hycWIxMnBhZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "HA 6A Tube recommendations Head-Fi.org",
+      "published_utc": "2026-12-10T23:43:19+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYmFVWFA0cWhnVDVkMU9GVlduLVZXSGlKOC1qYU8zOURGR1dHa05tRHVNSjAtZ1llTC1RRmVVWjBBcTVyOE5vMzB1TWN5MFpKTHVYRTdWZGFtMlhPdV8wOEZ6MS1DUkVxdnZ5R1h1aHdQOFJtY2UyMFlJc3ZVM0hycWIxMnBhZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T23:43:19+00:00",
+          "title": "HA 6A Tube recommendations - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8c87c1690fd7c13981b66a53",
+      "topic": "wired",
+      "title": "Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGRTbzNYSFFXcmUwd3ZlclE1X1A1QVFxTzdmSm81cWUtb3gxdjVwRkJnbTJNbEVtQTRzUjUtc0l0RXlHZUEtMVRBVGltdF9LVEZ6dkRUUmRvMjVXdDRsR2JianI4WVpBOUZHWWVhT2NHUm5PYmYxNUplNUZtbGtoZnM4WWdQaFhwS2lpR2hvU1dWUXJBWDd6d3VmcDMycWRoRjdNdUs3Z3hpdGVhN1hnTHRkVzk4M0pRQmc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-11T03:47:31+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGRTbzNYSFFXcmUwd3ZlclE1X1A1QVFxTzdmSm81cWUtb3gxdjVwRkJnbTJNbEVtQTRzUjUtc0l0RXlHZUEtMVRBVGltdF9LVEZ6dkRUUmRvMjVXdDRsR2JianI4WVpBOUZHWWVhT2NHUm5PYmYxNUplNUZtbGtoZnM4WWdQaFhwS2lpR2hvU1dWUXJBWDd6d3VmcDMycWRoRjdNdUs3Z3hpdGVhN1hnTHRkVzk4M0pRQmc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:47:31+00:00",
+          "title": "Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "63b57abced60bda4e43c113b",
+      "topic": "wired",
+      "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDRrS3EzVjlJOVpqS0Zyc3JaOGFCNDJIcTdzWEJSSlhid3Bzb2xXU3J0SEFEbzNZdlpnc2lQTXNVSkZ0dm9PNTI1VmljZG5NdjNuV19hbVFjS29TX3NFbFlQVkwzUDN1a0JQSGJkLXZ0ZlZtYmRNTU5GVW1VUThpVjNOdDREZEJVcUUwMkx3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit (HappenedStammtisch) Thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-11T00:45:54+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "faddf7843815",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDRrS3EzVjlJOVpqS0Zyc3JaOGFCNDJIcTdzWEJSSlhid3Bzb2xXU3J0SEFEbzNZdlpnc2lQTXNVSkZ0dm9PNTI1VmljZG5NdjNuV19hbVFjS29TX3NFbFlQVkwzUDN1a0JQSGJkLXZ0ZlZtYmRNTU5GVW1VUThpVjNOdDREZEJVcUUwMkx3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T00:45:54+00:00",
+          "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8986e04dc0072783fd5ce849",
+      "topic": "wired",
+      "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUdQWDFmeVU2bmFGeDl2M0RjSmY3elVMNGQ3dGZra1JXVTEzRDZjWTVpMDY5UFdXVS1ETzlhaUh5aUpWcURFeGl0ZVJXRFdhWDBlYnpfeDdSUHhPX25DWVIxZUFIZUhfZmtPaXZtbUc1N21LdlZYNDhBUVFHdkZ2dHRoNFU4eGJoeVMzYzJn?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit (HappenedStammtisch) Thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-11T04:59:05+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "faddf7843815",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUdQWDFmeVU2bmFGeDl2M0RjSmY3elVMNGQ3dGZra1JXVTEzRDZjWTVpMDY5UFdXVS1ETzlhaUh5aUpWcURFeGl0ZVJXRFdhWDBlYnpfeDdSUHhPX25DWVIxZUFIZUhfZmtPaXZtbUc1N21LdlZYNDhBUVFHdkZ2dHRoNFU4eGJoeVMzYzJn?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T04:59:05+00:00",
+          "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cf943869d44cff0c60f89d19",
+      "topic": "bluetooth_dac",
+      "title": "FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZZNWtHcS04RlpGOUJOZDdkTFZ3YnJyOGNQUVVla2xST2xDeGVjbDVlZjVfTDQzNlpYSTdEcm05dDM1a0lUcDUwNE01YWZUekhiMEtCdlFad0pHa0E3clVlSG9udlV5aW5HU3Z1RXp5dE5MWkRVY1ZLWnV1YnRXLW81R1hpaHBpcWUtVjVTZDlkcFdCSnJOZlk0eTlBX00?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-11T03:47:32+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZZNWtHcS04RlpGOUJOZDdkTFZ3YnJyOGNQUVVla2xST2xDeGVjbDVlZjVfTDQzNlpYSTdEcm05dDM1a0lUcDUwNE01YWZUekhiMEtCdlFad0pHa0E3clVlSG9udlV5aW5HU3Z1RXp5dE5MWkRVY1ZLWnV1YnRXLW81R1hpaHBpcWUtVjVTZDlkcFdCSnJOZlk0eTlBX00?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:47:32+00:00",
+          "title": "FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "18bd95b034fe67e0686152e7",
+      "topic": "wired",
+      "title": "LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売",
+      "url": "http://www.phileweb.com/news/d-av/202612/12/66615.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "フォーリーフは、自社オリジナルのオーディオブランド「LOOB AUDIO（ローブ・オーディオ）」の取り扱い開始を発表。第1弾として有線イヤホン「Cascade（カスケード）」「Grace（グレイス）」、バランスケーブル「Spiral（スパイラル）」の3製品を12月12日（土）より発売する。",
+      "published_utc": "2026-12-11T10:47:49+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/12/66615.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T10:47:49+00:00",
+          "title": "LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売"
+        }
+      ]
+    },
+    {
+      "id": "b7c0e1d8a7dd368d2af08202",
+      "topic": "tws",
+      "title": "AirPods 4から買い替えるべき？ 「AirPods 5」を試して分かったANC強化の実力",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news077.html",
+      "source": "ITmedia Mobile",
+      "publisher": "ITmedia Mobile",
+      "description": "Appleの「AirPods 5」を試用した。インナーイヤー型のままANCが強化され、車の走行音だけでなく人の話し声もほぼ気にならない程度に抑えられた。AirPods 4からの変更点と、2モデルの選び方も紹介する。",
+      "published_utc": "2026-12-11T06:30:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "オーディオへ再分類",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news077.html",
+          "source": "ITmedia Mobile",
+          "publisher": "ITmedia Mobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-11T06:30:00+00:00",
+          "title": "AirPods 4から買い替えるべき？ 「AirPods 5」を試して分かったANC強化の実力"
+        }
+      ]
+    },
+    {
+      "id": "ca4ccadb0c8f79354dc9e471",
+      "topic": "wired",
+      "title": "Blog: 2026 Guangzhou International Headphone Expo",
+      "url": "https://www.headfonia.com/2026-guangzhou-international-headphone-expo",
+      "source": "Headfonia",
+      "publisher": "Headfonia",
+      "description": "In this Guangzhou International Headphone Expo preview article, we take a look at the upcoming Expo. China International Headphone Expo The China International... The post Blog: 2026 Guangzhou International Headphone Expo appeared first on https://www.headfonia.com/",
+      "published_utc": "2026-12-10T22:30:10+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.headfonia.com/2026-guangzhou-international-headphone-expo",
+          "source": "Headfonia",
+          "publisher": "Headfonia",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T22:30:10+00:00",
+          "title": "Blog: 2026 Guangzhou International Headphone Expo"
+        }
+      ]
+    },
+    {
+      "id": "648e11db6494184c9704890b",
+      "topic": "wired",
+      "title": "Audio Getting Smaller",
+      "url": "https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems",
+      "source": "xMEMS",
+      "publisher": "xMEMS",
+      "description": "",
+      "published_utc": "2026-12-10T20:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems",
+          "source": "xMEMS",
+          "publisher": "xMEMS",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T20:00:00+00:00",
+          "title": "Audio Getting Smaller"
+        }
+      ]
+    },
+    {
+      "id": "0d0215217cc3c630f72af3f3",
+      "topic": "portable_dac",
+      "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP HiFiGo",
+      "published_utc": "2026-12-11T05:20:58+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:20:58+00:00",
+          "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo"
+        }
+      ]
+    },
+    {
+      "id": "9f012e4fb8847c7d5cc9cd10",
+      "topic": "wired",
+      "title": "Linsoul Xmas & EOY Sale 2026 - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VWEUxZENLRE5TS2ZUcFNXRERMSUo1RUc2RDFLTzRnVkdLbjBFdy1ueEc5Y0g5LTVkNnZnakZDWjhkMEstUndmWmdlR2dyM3V4eUJOMjJFLThVd1FaUXgtR2pHOWpUVHc?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Linsoul Xmas & EOY Sale 2026 Linsoul Audio",
+      "published_utc": "2026-12-11T07:50:23+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VWEUxZENLRE5TS2ZUcFNXRERMSUo1RUc2RDFLTzRnVkdLbjBFdy1ueEc5Y0g5LTVkNnZnakZDWjhkMEstUndmWmdlR2dyM3V4eUJOMjJFLThVd1FaUXgtR2pHOWpUVHc?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T07:50:23+00:00",
+          "title": "Linsoul Xmas & EOY Sale 2026 - Linsoul Audio"
+        }
+      ]
+    },
+    {
+      "id": "6b5a0bc8eb69e14b06f02530",
+      "topic": "wired",
+      "title": "ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnRsMmZmUFRIbHFDZnMzNUJiZVY5QUhBOTU2bmJFN2tUdmw4WV9ZZ1NIbnBZSDVXT2pCbDhJN3BON2lDSU1JOHNYVjdZVHhvVEc5M05aMWJ6c1V1dDR2bHJ1ckpuck16a3dUYzVFS0xNMFA3djJnaWhydHRqajQ5NV9TMGVXNFJKb2hjU0ZpVQ?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? Linsoul Audio",
+      "published_utc": "2026-12-11T07:37:19+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnRsMmZmUFRIbHFDZnMzNUJiZVY5QUhBOTU2bmJFN2tUdmw4WV9ZZ1NIbnBZSDVXT2pCbDhJN3BON2lDSU1JOHNYVjdZVHhvVEc5M05aMWJ6c1V1dDR2bHJ1ckpuck16a3dUYzVFS0xNMFA3djJnaWhydHRqajQ5NV9TMGVXNFJKb2hjU0ZpVQ?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T07:37:19+00:00",
+          "title": "ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? - Linsoul Audio"
+        }
+      ]
+    },
+    {
+      "id": "3d3fbb01e05ec30e10247766",
+      "topic": "wired",
+      "title": "Linsoul Christmas Gift Card 2026 - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zVHp5QldabTBtalBObDlTM0dhWHhlTi1QQVRDVnUxaWlSRDFHSHVxbHNDeUpkblZOZ3AwWVh6b2ZTMUpEVEpSbG5yN1Z6YjI2Sl9FR0F4OGNVQjdzZVBkc1ZkR2I0eUEtT3J2bzdCd2drM1E?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Linsoul Christmas Gift Card 2026 Linsoul Audio",
+      "published_utc": "2026-12-11T07:51:29+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zVHp5QldabTBtalBObDlTM0dhWHhlTi1QQVRDVnUxaWlSRDFHSHVxbHNDeUpkblZOZ3AwWVh6b2ZTMUpEVEpSbG5yN1Z6YjI2Sl9FR0F4OGNVQjdzZVBkc1ZkR2I0eUEtT3J2bzdCd2drM1E?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T07:51:29+00:00",
+          "title": "Linsoul Christmas Gift Card 2026 - Linsoul Audio"
+        }
+      ]
+    },
+    {
+      "id": "ccda64b520bd1ee6ebd5ea08",
+      "topic": "wired",
+      "title": "iBasso Audio EXEMPLAR Review - Headfonics",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SdE5mbkJMQms1OV9FZkp6bkVkTVQ3MEJLQUVwNmpMU2RvMi16LTMyakFncFkySGN6ZXZsMmdrRDVxelhFMFplZ2FlN3BmTFV6enNfb2dhTWtvNkptR01adjFR?oc=5",
+      "source": "Headfonics",
+      "publisher": "Headfonics",
+      "description": "iBasso Audio EXEMPLAR Review Headfonics",
+      "published_utc": "2026-12-11T10:31:53+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SdE5mbkJMQms1OV9FZkp6bkVkTVQ3MEJLQUVwNmpMU2RvMi16LTMyakFncFkySGN6ZXZsMmdrRDVxelhFMFplZ2FlN3BmTFV6enNfb2dhTWtvNkptR01adjFR?oc=5",
+          "source": "Headfonics",
+          "publisher": "Headfonics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T10:31:53+00:00",
+          "title": "iBasso Audio EXEMPLAR Review - Headfonics"
+        }
+      ]
+    },
+    {
+      "id": "1c9c823b0684e40059991904",
+      "topic": "tws",
+      "title": "How do I move my galaxy buds to my wearable app? - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWm1na1ZiSlJoUWRIZlZGUnZwR3ZQQkcxc0FzQUFhZ3cySm13ckZRS3dCOThPM1BDZXd0X0tzRkNZbmgzR1VLWnFCejAwX2xNSjdGX1lBUW5LV0lTRTkwYU5aWEhkNEs3cnRCNlA5SGN5b0IxNExla2oyTWMtN1RzSEtQUTNCSlUxems0UHdvbG85eWRzVHp4ZFhUTFZ3RDNnWWNxM3dERl9teTR0N21NNjk4d0FCVXA5dGZkMjRVYWxuajl6VFhXQlphcw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "How do I move my galaxy buds to my wearable app? samsung.com",
+      "published_utc": "2026-12-10T19:02:26+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWm1na1ZiSlJoUWRIZlZGUnZwR3ZQQkcxc0FzQUFhZ3cySm13ckZRS3dCOThPM1BDZXd0X0tzRkNZbmgzR1VLWnFCejAwX2xNSjdGX1lBUW5LV0lTRTkwYU5aWEhkNEs3cnRCNlA5SGN5b0IxNExla2oyTWMtN1RzSEtQUTNCSlUxems0UHdvbG85eWRzVHp4ZFhUTFZ3RDNnWWNxM3dERl9teTR0N21NNjk4d0FCVXA5dGZkMjRVYWxuajl6VFhXQlphcw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T19:02:26+00:00",
+          "title": "How do I move my galaxy buds to my wearable app? - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "3c27de560b666c520e327ca2",
+      "topic": "tws",
+      "title": "Severe bass drop on Galaxy Buds 3 Pro after any call on Galaxy S25 (One - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTlVaNDBvLVdKNF95MDFxYUtEYS0tUl9jR0I0WW54eDVZNFJJVlJIN0FHUW13ODdzcFh4Z0Q0X2VxbGtFNHYwclNGNDIyaExkSi05M1U4aHZGU0VGbXEyVEVqY3VFSEdLbEF6X01NUmdFZ2ZESHJkQTUtNmpyVVpYangwQi1ieTJGaEtXeFEzLWN3eGVkU2VmOWpCSEdsY1JwSVc5dlBNUUZNT3E5bG8wSjJhX3VwT1VzbzI1cEdRUlh4cmtOYlpjOTA5TDFlMzBHcG95VndtVGNoVXBtcHNnZk4wdVlwUQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Severe bass drop on Galaxy Buds 3 Pro after any call on Galaxy S25 (One samsung.com",
+      "published_utc": "2026-12-11T10:12:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTlVaNDBvLVdKNF95MDFxYUtEYS0tUl9jR0I0WW54eDVZNFJJVlJIN0FHUW13ODdzcFh4Z0Q0X2VxbGtFNHYwclNGNDIyaExkSi05M1U4aHZGU0VGbXEyVEVqY3VFSEdLbEF6X01NUmdFZ2ZESHJkQTUtNmpyVVpYangwQi1ieTJGaEtXeFEzLWN3eGVkU2VmOWpCSEdsY1JwSVc5dlBNUUZNT3E5bG8wSjJhX3VwT1VzbzI1cEdRUlh4cmtOYlpjOTA5TDFlMzBHcG95VndtVGNoVXBtcHNnZk4wdVlwUQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T10:12:04+00:00",
+          "title": "Severe bass drop on Galaxy Buds 3 Pro after any call on Galaxy S25 (One - samsung.com"
+        }
+      ]
+    }
+  ],
+  "date_unknown": [],
+  "health": {}
+}

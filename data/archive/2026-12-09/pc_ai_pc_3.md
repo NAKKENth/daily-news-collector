@@ -1,5 +1,8 @@
 # pc / 2026-12-09 / 候補 101–150
 
+- [Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs](https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs) — TechPowerUp｜要確認｜2026-12-09T01:49:53+00:00 UTC｜feed_published
+- [Intel Core Ultra 9 4950K With 28 Cores Spotted At Geekbench Paired With An MSI Z990 Motherboard](https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench) — Wccftech｜要確認｜2026-12-08T15:09:41+00:00 UTC｜feed_published
+- [Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak](https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release) — Tom’s Hardware｜要確認｜2026-12-08T16:09:46+00:00 UTC｜feed_published
 - [Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb](https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb) — TechPowerUp｜要確認｜2026-12-09T13:05:17+00:00 UTC｜feed_published
 - [JBL Cove P1 Speaker Review](https://www.rtings.com/speaker/reviews/jbl/cove-p1) — RTINGS Monitor｜要確認｜2026-12-08T21:17:23+00:00 UTC｜feed_published
 - [Já não precisa de ter canal: YouTube abre deteção de deepfakes a todos no telemóvel](https://tugatech.com.pt/t95799-ja-nao-precisa-de-ter-canal-youtube-abre-detecao-de-deepfakes-a-todos-no-telemovel) — VideoCardz｜要確認｜2026-12-09T08:06:15+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [USB 3.2 Gen 2対応のCFexpressカードリーダー「RW515」など、Lexarのカードリーダーが2製品](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163034.html) — AKIBA PC Hotline｜要確認｜2026-12-09T06:05:00+00:00 UTC｜article_metadata
 - [USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから](https://pc.watch.impress.co.jp/docs/news/2163148.html) — PC Watch｜要確認｜2026-12-09T03:20:46+00:00 UTC｜article_metadata
 - [Upgrade how you read Tom’s Hardware with our new free app and ad-free reading experience](https://www.tomshardware.com/tech-industry/upgrade-how-you-read-toms-hardware-with-our-new-free-app-and-ad-free-reading-experience-subscribe-to-premium-to-unlock-a-wider-array-of-features-and-benefits) — Tom’s Hardware｜要確認｜2026-12-09T11:00:00+00:00 UTC｜feed_published
-- [Urteil des OLG Karlsruhe: Foto-Upload in ein KI-Tool kann bereits rechts­widrig sein](https://www.computerbase.de/news/wirtschaft/urteil-des-olg-karlsruhe-foto-upload-in-ein-ki-tool-kann-bereits-rechtswidrig-sein.100740) — ComputerBase｜要確認｜2026-12-09T13:52:00+00:00 UTC｜feed_published
-- [Valve Takes Down Portal 2's Online Matchmaking as Source Engine Exploits Appear](https://www.techpowerup.com/355613/valve-takes-down-portal-2s-online-matchmaking-as-source-engine-exploits-appear) — TechPowerUp｜要確認｜2026-12-09T08:37:22+00:00 UTC｜feed_published
-- [Vevo fecha portas em definitivo: destino dos videoclipes no YouTube já está traçado](https://tugatech.com.pt/t95788-vevo-fecha-portas-em-definitivo-destino-dos-videoclipes-no-youtube-ja-esta-tracado) — VideoCardz｜要確認｜2026-12-08T21:59:10+00:00 UTC｜feed_published

@@ -1,4 +1,7 @@
-# bluetooth_dac / 2026-12-10 / 候補 1–2
+# bluetooth_dac / 2026-12-11 / 候補 1–5
 
-- [Portable Bluetooth DAC and Headphone Amplifier BTR25 is Now Available! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXJFZ3lOcFhreE0yZU5LNGRhUndqdEpwR0pkTGNQVHUtSk1TZ0pTbzE4Q1J0Wk1HUHBic21FRUd1VklzR3dNTjhRYUwySXhDRUEwT1pZb05mM3JiaGN3UVdRZzdzVlk0aEJGQzZfX0pYZGtQaGpqZDlTWnpqdTBVLWVVYXdGX25GNW9LZW9iWmF3aHdfN3JreGNXeGpUZThESC12SnEtLUkwN3VDbmNUaVVxbmtyd0lXdXB1dm9Pbw?oc=5) — Head-Fi｜優先｜2026-12-10T01:28:19+00:00 UTC｜discovery_index
-- [FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdU5ZQ2lDVzdDeUEzV3UxVkFyMFdyaVFiUnpZYkpjZ21PRFNxSTdWOWRIZTQyWWFfaG13Z3R0VTlzbzViTnFsMTZjOHB6a0ZfTWg5TGVHWlU0OUxBTmlEUnFjaDJZVFhLQTljcTFMVmJHMGNILTJ0bVR6QVVQQU56b29GbGJfaTNuaHlKeG1DU3hpbXRMYWZEYUxLVVNmWFk?oc=5) — Head-Fi｜要確認｜2026-12-10T04:26:13+00:00 UTC｜discovery_index
+- [FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属](https://www.phileweb.com/news/d-av/202612/11/66592.html) — PHILE WEB｜優先｜2026-12-11T01:00:00+00:00 UTC｜article_metadata
+- [FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円](https://av.watch.impress.co.jp/docs/news/2163982.html) — AV Watch Audio｜優先｜2026-12-11T03:20:00+00:00 UTC｜article_metadata
+- [【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場](https://e-earphone.blog/?p=1564473) — e earphone｜優先｜2026-12-11T01:00:00+00:00 UTC｜feed_published
+- [FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」](https://av.watch.impress.co.jp/docs/news/2163271.html) — AV Watch Audio｜要確認｜2026-12-11T01:00:00+00:00 UTC｜feed_published
+- [FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZZNWtHcS04RlpGOUJOZDdkTFZ3YnJyOGNQUVVla2xST2xDeGVjbDVlZjVfTDQzNlpYSTdEcm05dDM1a0lUcDUwNE01YWZUekhiMEtCdlFad0pHa0E3clVlSG9udlV5aW5HU3Z1RXp5dE5MWkRVY1ZLWnV1YnRXLW81R1hpaHBpcWUtVjVTZDlkcFdCSnJOZlk0eTlBX00?oc=5) — Head-Fi｜要確認｜2026-12-11T03:47:32+00:00 UTC｜discovery_index

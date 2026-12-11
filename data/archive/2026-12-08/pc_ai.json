@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "709f9ad3a60fa06930104734",
-      "topic": "pc",
-      "title": "Agentic Coding - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "Agentic Coding - NVIDIA Build NVIDIA",
-      "published_utc": "2026-12-08T09:32:54+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T09:32:54+00:00",
-          "title": "Agentic Coding - NVIDIA Build - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "503a04457b5a117f2475be7a",
       "topic": "pc",
       "title": "Open Weights - NVIDIA Build - NVIDIA",
@@ -11843,6 +11817,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6ae96fcf0019",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1RDZVVVB6RV9RNGt0X21tMUZES0h3WDFQRVphTnA2ZWU2WTNOc1I0TDVMRTVSdGdYMTM4U1VSTk1PVnNZUUNsTlhZUDNjT1c4OFdET2ZpZWN0dw?oc=5",
@@ -13447,32 +13422,6 @@
       ]
     },
     {
-      "id": "d680e948918d73f3a29897c4",
-      "topic": "pc",
-      "title": "December 10, 2026—KB5143579 (OS Builds 26300.10251, 26200.10251 and 26100.10251) Out-of-band - Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVlhdzV4N1podVJEa0tTR1JreWxlbHRCYXd3dFlwemc2ODkydTlZbUIzN05DV1djVFl1akVQclh4dkhhYTAwa3lPWm0tZVg0Y3N6ZDRRckhnS1ZsVk9jRnVqcjdqMlBNbFhuQlFvcjU4X0lDTTNyZTA0MGN6czFZeTRSYmR2ZHp2UTFwajI0NHhUeUhvbUhaU3NKTHpETUdheWozVXVuOUNtb29lbmg1T0pOQmhZUFBjZmRN?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Support",
-      "description": "December 10, 2026—KB5143579 (OS Builds 26300.10251, 26200.10251 and 26100.10251) Out-of-band Microsoft Support",
-      "published_utc": "2026-12-08T08:00:00+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVlhdzV4N1podVJEa0tTR1JreWxlbHRCYXd3dFlwemc2ODkydTlZbUIzN05DV1djVFl1akVQclh4dkhhYTAwa3lPWm0tZVg0Y3N6ZDRRckhnS1ZsVk9jRnVqcjdqMlBNbFhuQlFvcjU4X0lDTTNyZTA0MGN6czFZeTRSYmR2ZHp2UTFwajI0NHhUeUhvbUhaU3NKTHpETUdheWozVXVuOUNtb29lbmg1T0pOQmhZUFBjZmRN?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Support",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T08:00:00+00:00",
-          "title": "December 10, 2026—KB5143579 (OS Builds 26300.10251, 26200.10251 and 26100.10251) Out-of-band - Microsoft Support"
-        }
-      ]
-    },
-    {
       "id": "15b2536debe75e47e9e4ec20",
       "topic": "pc",
       "title": "From first alert to verified outcome: How to operationalize Microsoft Perception - Microsoft Community Hub",
@@ -13565,6 +13514,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "PC技術候補",
+      "possible_event_id": "58fd64067d0e",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BQ1FaTklEVFJBNzZTc00zSTktWG5hYUM2bTJ3am1GQmM2MmpsdklYVEFla3hzcEkyMFVKeHM0T0NQUVlfelgtaHE2YmhlczVXcWxnVjFhTTZXa0NKenVXTzRPbzdkQl9Ec05kbUJB?oc=5",
@@ -13653,32 +13603,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T08:00:00+00:00",
           "title": "Windows App - Free download and install on Windows - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "91c958590d4a51e7b0bb5c08",
-      "topic": "pc",
-      "title": "AI Playground - Free download and install on Windows - Microsoft Store",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXFEeklGLUhDT2FTanRlQW5nWlFmRUx4VGxEMzdfOXo4WHlfai1DUkhINUMtdTlNMXJKVTVkX3F4OFpMNlp2NEpiSUgxOWp3LVE4c1o0QmRfUGlOYThOZU1RX3d3NE5tYS00bUR2bzZiTjBVQXU2M3FFTkVfUWN5cQ?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Store",
-      "description": "AI Playground - Free download and install on Windows Microsoft Store",
-      "published_utc": "2026-12-08T08:00:00+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXFEeklGLUhDT2FTanRlQW5nWlFmRUx4VGxEMzdfOXo4WHlfai1DUkhINUMtdTlNMXJKVTVkX3F4OFpMNlp2NEpiSUgxOWp3LVE4c1o0QmRfUGlOYThOZU1RX3d3NE5tYS00bUR2bzZiTjBVQXU2M3FFTkVfUWN5cQ?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Store",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T08:00:00+00:00",
-          "title": "AI Playground - Free download and install on Windows - Microsoft Store"
         }
       ]
     },
@@ -13965,6 +13889,138 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T22:36:15+00:00",
           "title": "Amazon Ergo vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2f76695808f1859fc3b79a2f",
+      "topic": "pc",
+      "title": "Staff Engineer, Planning - Micron",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qa3RGd3hzUnhBbjFsVEtsSGEwZ2JyTWJPcUhSMFhuNGdVNmdWTFQ3OVRaX2pxalFsdi1LSGphSlAyZGVRV3dEUFViVXpZRUZuOXlRSkJQOEFHMXRTOFFQR1g5QTdyUE5uN1otcDAwN3dGUQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Staff Engineer, Planning Micron",
+      "published_utc": "2026-12-08T11:54:18+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qa3RGd3hzUnhBbjFsVEtsSGEwZ2JyTWJPcUhSMFhuNGdVNmdWTFQ3OVRaX2pxalFsdi1LSGphSlAyZGVRV3dEUFViVXpZRUZuOXlRSkJQOEFHMXRTOFFQR1g5QTdyUE5uN1otcDAwN3dGUQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T11:54:18+00:00",
+          "title": "Staff Engineer, Planning - Micron"
+        }
+      ]
+    },
+    {
+      "id": "fbb6981dc959a99686ee851f",
+      "topic": "pc",
+      "title": "Staff Silicon Design Engineer in Cambridge, United Kingdom | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53a2RYNDRaZkxDS2thdmloSERpTDFGRlhXUFFXMEFBVUVyRVFoYmdOQnBjTDFFZk5RX3RDNzNaU1lXR3NwMVpKd2M2dnFKcUt4T2dqZU8taTlIMmN1ZVBjbWxEMXM0bG9IS1lJ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Staff Silicon Design Engineer in Cambridge, United Kingdom | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-07T23:32:10+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6ae96fcf0019",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53a2RYNDRaZkxDS2thdmloSERpTDFGRlhXUFFXMEFBVUVyRVFoYmdOQnBjTDFFZk5RX3RDNzNaU1lXR3NwMVpKd2M2dnFKcUt4T2dqZU8taTlIMmN1ZVBjbWxEMXM0bG9IS1lJ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T23:32:10+00:00",
+          "title": "Staff Silicon Design Engineer in Cambridge, United Kingdom | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "043d688c0063ede136e72cc5",
+      "topic": "pc",
+      "title": "Security Update for SQL Server 2019 RTM CU32 (KB5136060) - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZlcyQXNhb0p2TjZFTUk0RVhVUWplaGtyQk8zRnBHMW1Lbnd2a3UzQlJwRTViRE94b0JLMXpEemI3bmYtLXNCa0tqRnVBZVZtc2VZdjFRRDM1NUpPdWl0MWFTU184c2FCRUJJdThCSDlLZVdheEVLQU5KcGR4VUwxa2hKOFFOYk11NnJCNXZVT1dyTXdUNkZrQ3p4enp6UG52?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Security Update for SQL Server 2019 RTM CU32 (KB5136060) Microsoft",
+      "published_utc": "2026-12-08T08:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZlcyQXNhb0p2TjZFTUk0RVhVUWplaGtyQk8zRnBHMW1Lbnd2a3UzQlJwRTViRE94b0JLMXpEemI3bmYtLXNCa0tqRnVBZVZtc2VZdjFRRDM1NUpPdWl0MWFTU184c2FCRUJJdThCSDlLZVdheEVLQU5KcGR4VUwxa2hKOFFOYk11NnJCNXZVT1dyTXdUNkZrQ3p4enp6UG52?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:00:00+00:00",
+          "title": "Security Update for SQL Server 2019 RTM CU32 (KB5136060) - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "ec285dfb12a8b455594101e2",
+      "topic": "pc",
+      "title": "Security Update for SQL Server 2017 RTM CU31 (KB5136062) - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZktqT0NZNzNLb0pGMGtTV0dwNnhwT19oa19XeEFFX0V1SlBQb1I2WkhNSE5qdTRxYTNJb3d1c1dDQW1MZFVmWFpzeTJfTm1sS3RtTEJfTnFYMXl0bTRlMW9PemE0T2Q4MWtmdnRrUEI3VG9wSUVia0M1N2luQmoySFAxRm14VG90ckdsMkxmRFJONmVCRTVfcmhrVUNzQWRD?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Security Update for SQL Server 2017 RTM CU31 (KB5136062) Microsoft",
+      "published_utc": "2026-12-08T08:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZktqT0NZNzNLb0pGMGtTV0dwNnhwT19oa19XeEFFX0V1SlBQb1I2WkhNSE5qdTRxYTNJb3d1c1dDQW1MZFVmWFpzeTJfTm1sS3RtTEJfTnFYMXl0bTRlMW9PemE0T2Q4MWtmdnRrUEI3VG9wSUVia0M1N2luQmoySFAxRm14VG90ckdsMkxmRFJONmVCRTVfcmhrVUNzQWRD?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:00:00+00:00",
+          "title": "Security Update for SQL Server 2017 RTM CU31 (KB5136062) - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "dac979a4898c0a2a8ae5f652",
+      "topic": "pc",
+      "title": "iCloud - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3bEZwVVdzRjltVkhLbkhaQnhHTGpuWVVDYWdkTkhVbnpnTUd3RUEtZ0xROWRuR3VldnNTbU10SHRLaXpfeU5BWHQ2QUJfT3VZVHQ0UnBwbEVaZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "iCloud - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-08T08:00:00+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "58fd64067d0e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3bEZwVVdzRjltVkhLbkhaQnhHTGpuWVVDYWdkTkhVbnpnTUd3RUEtZ0xROWRuR3VldnNTbU10SHRLaXpfeU5BWHQ2QUJfT3VZVHQ0UnBwbEVaZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T08:00:00+00:00",
+          "title": "iCloud - Free download and install on Windows - Microsoft Store"
         }
       ]
     }

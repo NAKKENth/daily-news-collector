@@ -1,7 +1,5 @@
-# handhelds / 2026-12-08 / 候補 51–69
+# handhelds / 2026-12-08 / 候補 51–67
 
-- [Rewinding Cadence - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE5JbmlCa291MmJSMEVOUWtqRzcxVWQ5QVRKUTNxcHhtNWlRNDhEVkxQVzdMLWlGMXdxR3F1SUxXM2pPTjlnRHM1T0tOUktsVmhvYXpxejFyTXpmWk5OS2kweVpwcDZZUzNiQk9lelpB?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T13:17:02+00:00 UTC｜discovery_index
-- [SEND MORE MEN - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GMXNIMjFKb0k0d2ljUUJmWnpyTVBkZnZTYXdta1diWkJtUVNOWTg2RG92RlExRWthMXBCeVZqYXlPY2Rmek9fb1ZQdl9vSlFueGRaUTg1MlctREprTmY3OU9KWTZMd0lj?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T08:00:00+00:00 UTC｜discovery_index
 - [Save 10% on INTERNET4 on Steam - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fY2JiN0l1a09tYmFaM0tpYXZPTWc2X01kYzdVR0RYcWYxLU0tNndTSzRBemktMWpXWFBXaGQzMHBfUEFwcVFncWV0cXVIV3FVX1FGdFoweF95SnFUblJLR01HSQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T08:00:00+00:00 UTC｜discovery_index
 - [Save 30% on YAPYAP on Steam - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TajJ2X2haT1dsNzFuR1NZZTBjWXY1SGNQR3N6YnNYLXhMRWgteldpWnNValI1M19McEJNMGtUU3ZkUjJSeldFMnB1VGFsMVhqeVN2OFhWUWxCQWtEdW5j?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T18:42:33+00:00 UTC｜discovery_index
 - [Save 50% on Street Fighter™ 6 on Steam - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QVGR2VkpUSlZ1dGFSNVU3ZGM0Z3doSTAxY3FmZzhNbVl6RENnV0tJRWRIb3NDMGMyeENnUXZRZXdjUlZjOGNUQ0d6ODg1TWRJNmpuQ2YtRmFmRWYwTi1TY0NJRDE3REpKWERCeQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T17:58:25+00:00 UTC｜discovery_index

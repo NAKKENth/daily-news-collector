@@ -1,3 +1,5 @@
-# Dakar / 2026-12-10 / 候補 1–1
+# Dakar / 2026-12-10 / 候補 1–3
 
+- [Entry list · Inscritos – Dakar - Challenger 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE1naUd2U2FBbVFELVFGYUpibEtNS0M2eGU2aE9WSHlhR0tjaThOdUloYS11V25zOE5XZXhOUWlDU1J4U2FuMTE3WmpIZWlxV1BEWjNtNlhpbnBicG54NGVUQjZmMWZZdlNjbGU0aDdLaUVCallJRFE?oc=5) — eWRC results｜優先｜2026-12-10T13:40:29+00:00 UTC｜discovery_index
+- [Zhang Biaobiao / Ma Wenke | 48 Dakar - Ultimate 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE02YVZMZXA2MGtEbmU0TFhDNExjR2pyaFBkWWp5cF9ZY2xORUR6V1pQSndzWkk4R0pnd0FjYU1BV2l2cTE2cWxlVFN1ZWZWajhvaDc5Y0ZVWmFSMGZoNGdwdEc2a1Zhd1hpWGdsSXh6b0RRYWNPWmdfWnpB?oc=5) — eWRC results｜優先｜2026-12-10T12:03:47+00:00 UTC｜discovery_index
 - [Truck race, Zala in the spotlight - Dakar official website](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Wck5JOVNnaGZ3NWtwVVI0R19vdmxkanQ4Z1U3LTloNU9xUURYM3dpblRqYmEzclkzNjBpMU1SMTQtbENqLVdPTUZQR01SaXlXeGZZemJBRGpyc2tuLW55OGdCQVdvenoyMTh6US0xWkdZUk5ycFlzbnNnbmhVWEE?oc=5) — Dakar Official｜要確認｜2026-12-10T10:01:25+00:00 UTC｜discovery_index

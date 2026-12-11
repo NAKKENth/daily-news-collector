@@ -1,6 +1,5 @@
-# pc / 2026-12-07 / 候補 201–230
+# pc / 2026-12-07 / 候補 201–229
 
-- [Sub-system Physical design Lead in Hyderabad, India | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hVzhxQjh6cEZ2VmlEa1dlYzdUeUlaWXQ3UXBEdzNIWVBFWTUzTXhTMS1fMTVkRm50WFdRc0NmQ3I2Vzd2YnpZajFXQUtteTZ3ZVZMRGpXY2ZnR1lTRVBjN1RUQnk5b1A5WWhZ?oc=5) — AMD｜要確認｜2026-12-06T20:40:11+00:00 UTC｜discovery_index
 - [Sudoku - Killer - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYzcxdWxkNlBzMzZXU2g4S0xfSHZwZlRXREVTanRSODdFeTYyXzZ2anBkUlBqRVYzSFhzbkk5SHV5b1NDdDVJeFRfblhhcE44eThwdElxNGloT3FmLUtZZloycXBsQ2ZFbGtNUUpn?oc=5) — Microsoft Windows｜要確認｜2026-12-06T20:16:50+00:00 UTC｜discovery_index
 - [TCPI (task field) - Microsoft Support](https://news.google.com/rss/articles/CBMia0FVX3lxTE5sS2YyNzhFUV9iTk0wdVh5QTNBU3l2ZEM3N2ppNGxDZkh4bzZORFRWMXJLRm1NLTJCREpRX3VrVV9ILTNqcE8xelNlMEU3UjQxSm5BY2hBenF4T3Y0TGpsRDJ1T21rQnBxUDc0?oc=5) — Microsoft Windows｜要確認｜2026-12-07T11:36:42+00:00 UTC｜discovery_index
 - [TTS En FastPitch - NVIDIA](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU9PbEJuRjFfekV0bWpBSWVCNk9aVTlFcTdSQmwza1pSUlg1YTdVTy1YRjduZEhJOFFneXFBWWZkSVhtZF9RSllWWi1kektUQjFYR054QkUxNnRpNDd5dWhZb2RDRzRVSVJ2aFNBZlJaREs0Z1hGdnNlWmxRd1IzTF9Dd1otTDUyY2VYZy03Y1VMVmFySTVNSENjdEwtNUZU?oc=5) — NVIDIA｜要確認｜2026-12-06T17:59:57+00:00 UTC｜discovery_index

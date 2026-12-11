@@ -199,7 +199,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-09T18:45:15+00:00",
-          "title": "Anker soundcore Space 2 Pro Review"
+          "title": "Anker soundcore Space 2 Pro Headphones Review"
         }
       ],
       "discovery_url": null,
@@ -3265,6 +3265,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T21:20:52+00:00",
           "title": "Meze Liric 2 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8f6e82fe2236e65a41cf3851",
+      "topic": "portable_dac",
+      "title": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeExLWjdSQk1HN2p6RTJVT2p6RU5YTnc1VWktWHpNQkxlZ2VPcTBOeEpGYVkyclFOUGZaWGdhOXcybXVyenlVZ3ptMUY5QzdZdHE2MndBaGRMaFRJcjRpcGZ3WFQ3NjQ5dTl6UngzZWF5Zk5RS3VfbXB1WUNTaGZzNlNGOGE5WjJhWmRrUVJUUG5mN2V0ZERWMUUyUQ?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) MusicTeck",
+      "published_utc": "2026-12-09T21:01:20+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeExLWjdSQk1HN2p6RTJVT2p6RU5YTnc1VWktWHpNQkxlZ2VPcTBOeEpGYVkyclFOUGZaWGdhOXcybXVyenlVZ3ptMUY5QzdZdHE2MndBaGRMaFRJcjRpcGZ3WFQ3NjQ5dTl6UngzZWF5Zk5RS3VfbXB1WUNTaGZzNlNGOGE5WjJhWmRrUVJUUG5mN2V0ZERWMUUyUQ?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:01:20+00:00",
+          "title": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) - MusicTeck"
         }
       ]
     }

@@ -37,7 +37,7 @@
 - [9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3](https://9to5mac.com/2026/12/09/daily-december-9-2026) — 9to5Mac｜要確認｜2026-12-09T21:49:03+00:00 UTC｜feed_published
 - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z) — TechCrunch｜要確認｜2026-12-09T22:19:32+00:00 UTC｜feed_published
 - [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months) — TechCrunch｜要確認｜2026-12-09T19:11:23+00:00 UTC｜feed_published
-- [Additional information for Australian users](https://openai.com/policies/au-privacy-information) — OpenAI｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published
+- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) — OpenAI｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published
 - [AgentPhone raises $4.5M to give AI agents their own phone numbers](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers) — TechCrunch｜要確認｜2026-12-09T15:25:26+00:00 UTC｜feed_published
 - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) — Google DeepMind｜要確認｜2026-12-10T14:00:00+00:00 UTC｜article_metadata
 - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages) — Ars Technica｜要確認｜2026-12-09T19:11:57+00:00 UTC｜article_metadata

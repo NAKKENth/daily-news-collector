@@ -1,0 +1,40 @@
+# smartphones / 2026-12-11 / 候補 1–38
+
+- [9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more](https://9to5mac.com/2026/12/10/daily-december-10-2026) — 9to5Mac｜優先｜2026-12-10T17:19:57+00:00 UTC｜feed_published
+- [A new Gmail app for iPhone and iPad wants to calm your inbox](https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox) — 9to5Mac｜優先｜2026-12-10T15:38:42+00:00 UTC｜feed_published
+- [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps) — The Verge｜優先｜2026-12-10T16:50:15+00:00 UTC｜feed_published
+- [Huawei teases the global launch of the Mate X8](https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php) — GSMArena｜優先｜2026-12-11T07:31:02+00:00 UTC｜article_metadata
+- [New ‘iPhone 20’ leak raises a very big question about Apple’s lineup](https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup) — 9to5Mac｜優先｜2026-12-10T20:49:22+00:00 UTC｜feed_published
+- [RetroFold Is A New Free PS1 Emulator For iPhone Duo That Doesn't Need A BIOS File](https://retrododo.com/retrofold-is-a-new-free-ps1-emulator-for-iphone-duo-that-doesnt-need-a-bios-file) — Retro Dodo｜優先｜2026-12-11T14:07:20+00:00 UTC｜article_metadata
+- [SHANLING超弩級DAP「M10」、“使わないスマホを音楽専用機にするアプリ”新展開、beyerdynamicも](https://av.watch.impress.co.jp/docs/news/2164217.html) — AV Watch Audio｜優先｜2026-12-11T10:02:30+00:00 UTC｜article_metadata
+- [Will the Galaxy S27 bring back 128GB storage? Ice Universe says no](https://www.gsmarena.com/galaxy_s27_may_bring_back_a_128gb_storage_option-news-75846.php) — GSMArena｜優先｜2026-12-10T23:33:02+00:00 UTC｜article_metadata
+- [18.5型×4画面のモンスター級！ ノートPCと合わせて5画面を実現するDIGI+「DGP-QDS1801」を試す](https://www.itmedia.co.jp/pcuser/articles/2612/11/news052.html) — ITmedia Mobile｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
+- [AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた](https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html) — ITmedia Mobile｜要確認｜2026-12-11T09:15:00+00:00 UTC｜feed_published
+- [Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S](https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php) — GSMArena｜要確認｜2026-12-11T03:02:02+00:00 UTC｜feed_published
+- [Huawei MatePad Air Z goes global](https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php) — GSMArena｜要確認｜2026-12-11T10:39:02+00:00 UTC｜feed_published
+- [Huawei Watch Air hands-on](https://www.gsmarena.com/huawei_watch_air_handson-news-75863.php) — GSMArena｜要確認｜2026-12-10T19:02:02+00:00 UTC｜feed_published
+- [Huawei launches the thin and light Watch Air internationally](https://www.gsmarena.com/huawei_launches_the_thin_and_light_watch_air_internationally-news-75832.php) — GSMArena｜要確認｜2026-12-10T15:33:02+00:00 UTC｜feed_published
+- [Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）](https://www.itmedia.co.jp/news/article/2612/11/2000003946) — ITmedia Mobile｜要確認｜2026-12-11T02:14:00+00:00 UTC｜feed_published
+- [MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940) — ITmedia Mobile｜要確認｜2026-12-11T00:38:00+00:00 UTC｜feed_published
+- [OnePlus Turbo 7 Pro's design and colors revealed, to offer a pin connected fan](https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php) — GSMArena｜要確認｜2026-12-11T06:02:03+00:00 UTC｜feed_published
+- [Prices and chipsets for the entire Realme 17 series leak](https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php) — GSMArena｜要確認｜2026-12-11T11:43:02+00:00 UTC｜feed_published
+- [Samsung's Intelligent Eyewear glasses are available in the US and Korea again](https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_available_in_the_us_and_korea_again-news-75847.php) — GSMArena｜要確認｜2026-12-10T17:51:02+00:00 UTC｜feed_published
+- [T-Mobile brings back early upgrades for T-Mix plans, with a catch](https://www.gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php) — GSMArena｜要確認｜2026-12-10T22:02:02+00:00 UTC｜feed_published
+- [TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴](https://www.itmedia.co.jp/news/article/2612/11/2000003936) — ITmedia Mobile｜要確認｜2026-12-10T22:11:00+00:00 UTC｜feed_published
+- [WhatsApp introduces Sound Stickers](https://www.gsmarena.com/whatsapp_introduces_sound_stickers-news-75857.php) — GSMArena｜要確認｜2026-12-11T08:33:02+00:00 UTC｜feed_published
+- [Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch](https://www.gsmarena.com/xiaomi_watch_6_unveiled_with_1200mah_battery_xiaomi_ai_glasses_also_launch-news-75861.php) — GSMArena｜要確認｜2026-12-10T16:32:02+00:00 UTC｜feed_published
+- [Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor](https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php) — GSMArena｜要確認｜2026-12-11T09:36:02+00:00 UTC｜feed_published
+- [YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か](https://www.itmedia.co.jp/news/article/2612/11/2000003943) — ITmedia Mobile｜要確認｜2026-12-11T01:02:00+00:00 UTC｜feed_published
+- [iPhone 20 Pro and Pro Max each rumored to come in two versions](https://www.gsmarena.com/iphone_20_pro_and_pro_max_each_rumored_to_come_in_two_versions-news-75850.php) — GSMArena｜要確認｜2026-12-10T20:31:02+00:00 UTC｜article_metadata
+- [iPhone Duo crosses the 1 million-fold mark in durability test](https://www.gsmarena.com/iphone_duo_crosses_the_1_millionfold_mark_in_durability_test-news-75868.php) — GSMArena｜要確認｜2026-12-11T12:47:02+00:00 UTC｜article_metadata
+- [“古すぎる”CD／DVD書き込みアプリやPhotoshop Elements 9をインストールしたWindows 11が起動できない恐れ 発生時は修復操作が必要](https://www.itmedia.co.jp/pcuser/articles/2612/11/news079.html) — ITmedia Mobile｜要確認｜2026-12-11T07:00:00+00:00 UTC｜feed_published
+- [「スクイーズ」を電子レンジや口に入れないで！ 消費者庁が注意喚起……スクイーズって何だ？](https://www.itmedia.co.jp/mobile/articles/2612/11/news090.html) — ITmedia Mobile｜要確認｜2026-12-11T09:15:00+00:00 UTC｜feed_published
+- [【専門家に聞く】個人情報の危機 「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題](https://www.itmedia.co.jp/business/articles/2612/11/news011.html) — ITmedia Mobile｜要確認｜2026-12-10T22:30:00+00:00 UTC｜feed_published
+- [サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」](https://www.itmedia.co.jp/news/article/2612/11/2000003944) — ITmedia Mobile｜要確認｜2026-12-11T01:31:00+00:00 UTC｜feed_published
+- [ショート動画を「やめられない」大人は半数超 “ドパおじ”“ドパおば”から抜け出すヒントは若者にあった](https://www.itmedia.co.jp/mobile/articles/2612/11/news014.html) — ITmedia Mobile｜要確認｜2026-12-10T23:00:00+00:00 UTC｜feed_published
+- [三菱電機はいかに「パズルキューブ世界最速」を奪還したのか カギは見える化](https://monoist.itmedia.co.jp/mn/articles/2612/11/news051.html) — ITmedia Mobile｜要確認｜2026-12-10T23:30:00+00:00 UTC｜feed_published
+- [日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959) — ITmedia Mobile｜要確認｜2026-12-11T07:00:00+00:00 UTC｜feed_published
+- [海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴](https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html) — ITmedia Mobile｜要確認｜2026-12-11T03:33:00+00:00 UTC｜feed_published
+- [無停電電源装置1407台をリコール](https://monoist.itmedia.co.jp/mn/articles/2612/11/news062.html) — ITmedia Mobile｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
+- [SMS & OTPs completely broken after ColorOS 17 - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zbXAwS0prcWxmb1FBcGJUQUxZVC0wUFNlWm5LOExEQXZlam9BcmNIdTRkYlM5dERFdTQxNW1QNlVZajlpSGp0dFFUbDRHRlRSajY2aUxzT2lIUDZHNlpkLVRFUlA4cEk?oc=5) — OnePlus Audio｜要確認｜2026-12-10T18:38:31+00:00 UTC｜discovery_index
+- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad 2 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pNHktNk5FVTdVWnlOSGgtb1h6bTBMMjA2ek93YUJFVDVNaHVuLURtMzhtdkFOdGxYcWhZYUdCaDZQTUlOTUdQWlRoWjhmaEpNWll3TUE1SXNXTXp6UTRRQ3J2dzNtNnc?oc=5) — OnePlus Audio｜要確認｜2026-12-11T09:49:46+00:00 UTC｜discovery_index
