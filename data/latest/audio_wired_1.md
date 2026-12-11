@@ -1,6 +1,7 @@
 # wired / 2026-12-10 / 候補 1–50
 
 - [Anker soundcore Space 2 Pro Headphones Review](https://www.rtings.com/headphones/reviews/anker/soundcore-space-2-pro) — RTINGS Headphones｜優先｜2026-12-09T18:45:15+00:00 UTC｜feed_published
+- [Campfire Audio、初代の5BA構成に回帰したイヤホン「Andromeda 5」。最新の音響設計でブラッシュアップ](http://www.phileweb.com/news/d-av/202612/11/66597.html) — PHILE WEB｜優先｜2026-12-10T10:58:14+00:00 UTC｜feed_published
 - [HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」](http://www.phileweb.com/news/d-av/202612/11/66585.html) — PHILE WEB｜優先｜2026-12-10T13:10:27+00:00 UTC｜feed_published
 - [Hi-Unit、シリーズ初のハイブリッドイヤホン「有線ピヤホン7」。1ダイナミック+4BDで音質を追求](http://www.phileweb.com/news/d-av/202612/11/66589.html) — PHILE WEB｜優先｜2026-12-10T09:22:44+00:00 UTC｜feed_published
 - [ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」](http://www.phileweb.com/news/d-av/202612/11/66587.html) — PHILE WEB｜優先｜2026-12-10T13:40:19+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Ibasso D17 Aetheris R2R -1 bit Dual - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXY5bEwwZjhvQjd3ZHUwUUYwQjRJUEVfTzhLTmtnX3lDOS1OaTUzejZjdmRUU09JS1RBOE5YSzhLaXNGM1hrY3lveExUYTZjeVA1TVFCMWlYcEVrTVlxWV9WMFUtX3F0ZUdzelE4R3kwRVhudVRGY1B3clR3Y2dCYjBEUlJGVDhLbFFWOGgzQTk?oc=5) — Head-Fi｜要確認｜2026-12-10T13:00:14+00:00 UTC｜discovery_index
 - [Interesting machine from Luxury n Precision - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWtILXJ1b0N5WFNvSktXLXNJUnpGUDhEelRGMi1JRTllbEx1X05xaVJtRmNtZVU1emZ3dmlEbkR4bEtwQmEwOGFhZzNhNzRMOHoxOU9YeVZBeTZ6TmxEU002WXFUZ3laeE9MOWgtVlNTeWhKT2VvcHdSOU9aV0Q4QTRqRlYwcHk2ZFJxNEJJd3dJblBHQlVzT20ySjE?oc=5) — Head-Fi｜要確認｜2026-12-10T10:34:23+00:00 UTC｜discovery_index
 - [Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUItNFFHWnVWOTNxSHdic1M5QnlDckd3ZDFCY1VoODkxNFNSZzJJelhEaWQzVm8yaG1CcTVidndmTzlQSU1jRF9OdTZCM2hwWHNqUHNlZjYtRU50OVVIX0tZMG1LRllNRjJ0YXdPTzhvYmhRR01BdDFHY1V1NFNRVGxoR09hbnpSeXhMUVZR?oc=5) — Head-Fi｜要確認｜2026-12-09T19:22:12+00:00 UTC｜discovery_index
-- [Schiit Happened - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNE9qWkdnNGU2US1KeGw1c21jUEUtX1RTWFJkbnMta0hrS3FONEdqeGtJMUZGVlVvVEw4NElhTFdQeThkaWYzcUFwZkxpd1FIWDZhM0drRS0yUmlSclB5NEtZa3B2TV9KaUwzaF9JOWQ3VDJXSVlhS2pFWU1qQ0pvUXY1elpsWEdLWUx6Vi0wR0JsemN0ZFhwSFl5ZV92NDJKMmdwbGl0RmRJRW5pR3VlWWt6S0l0MElr?oc=5) — Head-Fi｜要確認｜2026-12-10T01:28:19+00:00 UTC｜discovery_index

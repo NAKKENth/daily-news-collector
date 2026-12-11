@@ -4,6 +4,72 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "263dfb92e1874c6d804c0787",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "JBL Live Beam 4 | True wireless Noise Cancelling earbuds - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xT0d0d25oZzVkTmY3UXpNeTI5XzBNUUZyN1RiZC1NYmdYOFFmQWdRbUthcFRnMHU3bi1IUWZEbXVocXgwS1EtbTJTS29famdEdEhpQ1pDX1hfcF9zdWdPY2R2ZUpEZ1hiMkhrek5jSjE0Z19oUHBQY3hRSmMtdw?oc=5",
+      "publisher": "JBL UK",
+      "description": "JBL Live Beam 4 | True wireless Noise Cancelling earbuds JBL UK",
+      "published_utc": "2026-12-09T02:24:51+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-11T08:07:28+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xT0d0d25oZzVkTmY3UXpNeTI5XzBNUUZyN1RiZC1NYmdYOFFmQWdRbUthcFRnMHU3bi1IUWZEbXVocXgwS1EtbTJTS29famdEdEhpQ1pDX1hfcF9zdWdPY2R2ZUpEZ1hiMkhrek5jSjE0Z19oUHBQY3hRSmMtdw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:24:51+00:00",
+          "title": "JBL Live Beam 4 | True wireless Noise Cancelling earbuds - JBL UK"
+        }
+      ],
+      "recovered_at_utc": "2026-12-11T08:07:28+00:00"
+    },
+    {
+      "id": "0695ec8d086052e0967558c0",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
+      "publisher": "JBL",
+      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
+      "published_utc": "2026-12-09T02:23:29+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-29T19:13:35+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:23:29+00:00",
+          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
+        }
+      ],
+      "recovered_at_utc": "2026-12-11T08:07:28+00:00"
+    },
+    {
       "id": "dda9de20b20858f91d7e9d10",
       "group_name": "audio",
       "topic": "portable_dac",
@@ -189,7 +255,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-10T22:27:23+00:00",
-      "last_seen_utc": "2026-12-11T01:59:37+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "priority",
@@ -205,6 +271,105 @@
         }
       ],
       "recovered_at_utc": "2026-12-10T22:27:23+00:00"
+    },
+    {
+      "id": "8bfcfc4d017804ed4dc43a93",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-bose",
+      "source": "Bose",
+      "source_role": "official",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORU52SDR6bHp2a3dfc2loWkRENHo0c20xZXRNalBodmg4MTFIMmJHTGpXUF8yZVNJZkxyT3k5cGZTQlJlWU5lMDVsWHVCXzJHRWY0NWozelJJRlN1azNZeGJjTVF3RmFYSWlvaV9oUkN6d1F2NVlHb3VfNy12azV0QUdJUFhnTWtjRzVPVVNB?oc=5",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-08T12:31:43+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-11T08:07:28+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORU52SDR6bHp2a3dfc2loWkRENHo0c20xZXRNalBodmg4MTFIMmJHTGpXUF8yZVNJZkxyT3k5cGZTQlJlWU5lMDVsWHVCXzJHRWY0NWozelJJRlN1azNZeGJjTVF3RmFYSWlvaV9oUkN6d1F2NVlHb3VfNy12azV0QUdJUFhnTWtjRzVPVVNB?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T12:31:43+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ],
+      "recovered_at_utc": "2026-12-11T08:07:28+00:00"
+    },
+    {
+      "id": "d29ff3e68ff02052e173331e",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-bose",
+      "source": "Bose",
+      "source_role": "official",
+      "title": "Explore Bose WaveForm’s Audio Platform and Features - Bose",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsSTQ3ZWdGVHoyRk5DbjkzVlN0ZVVzN01yWFBHaUJzRUIwXy1zYXdOczNuSXMxTlFXamx2cldleVgzbmdkT0ZVQ2pyRFJNU0ZobXc?oc=5",
+      "publisher": "Bose",
+      "description": "Explore Bose WaveForm’s Audio Platform and Features Bose",
+      "published_utc": "2026-12-08T14:07:51+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-11T08:07:28+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsSTQ3ZWdGVHoyRk5DbjkzVlN0ZVVzN01yWFBHaUJzRUIwXy1zYXdOczNuSXMxTlFXamx2cldleVgzbmdkT0ZVQ2pyRFJNU0ZobXc?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:07:51+00:00",
+          "title": "Explore Bose WaveForm’s Audio Platform and Features - Bose"
+        }
+      ],
+      "recovered_at_utc": "2026-12-11T08:07:28+00:00"
+    },
+    {
+      "id": "614055c46ebde677ad576d6e",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-jbl",
+      "source": "JBL",
+      "source_role": "official",
+      "title": "Electrifying sound with AI Sound Boost - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wbnFfNFZ5bThad3NEVGFqWkx0ZzAzYnhoVlZEXzJ3UV9EVWZMelJObEczQzZUYkhpeGR6UXczV0thc2o5dHlWUWtJLVdLUQ?oc=5",
+      "publisher": "JBL",
+      "description": "Electrifying sound with AI Sound Boost JBL",
+      "published_utc": "2026-12-07T22:39:59+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-08T13:36:14+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wbnFfNFZ5bThad3NEVGFqWkx0ZzAzYnhoVlZEXzJ3UV9EVWZMelJObEczQzZUYkhpeGR6UXczV0thc2o5dHlWUWtJLVdLUQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T22:39:59+00:00",
+          "title": "Electrifying sound with AI Sound Boost - JBL"
+        }
+      ],
+      "recovered_at_utc": "2026-12-11T08:07:28+00:00"
     },
     {
       "id": "8115faf83e182991fd6ac3e3",
@@ -336,7 +501,6 @@
           "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
         }
       ],
-      "possible_event_id": "f046bfd904f7",
       "recovered_at_utc": "2026-12-10T14:07:20+00:00"
     },
     {
@@ -355,7 +519,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-10T14:07:20+00:00",
-      "last_seen_utc": "2026-12-10T14:07:20+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -488,7 +652,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-09T22:25:02+00:00",
-      "last_seen_utc": "2026-12-09T22:25:02+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -554,7 +718,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-09T21:30:37+00:00",
-      "last_seen_utc": "2026-12-11T01:59:37+00:00",
+      "last_seen_utc": "2026-12-11T08:07:28+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",
@@ -2223,39 +2387,6 @@
         }
       ],
       "recovered_at_utc": "2026-12-08T19:24:02+00:00"
-    },
-    {
-      "id": "614055c46ebde677ad576d6e",
-      "group_name": "audio",
-      "topic": "tws",
-      "source_id": "audio-jbl",
-      "source": "JBL",
-      "source_role": "official",
-      "title": "Electrifying sound with AI Sound Boost - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wbnFfNFZ5bThad3NEVGFqWkx0ZzAzYnhoVlZEXzJ3UV9EVWZMelJObEczQzZUYkhpeGR6UXczV0thc2o5dHlWUWtJLVdLUQ?oc=5",
-      "publisher": "JBL",
-      "description": "Electrifying sound with AI Sound Boost JBL",
-      "published_utc": "2026-12-05T09:59:03+00:00",
-      "date_jst": "2026-12-05",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-08T13:36:14+00:00",
-      "last_seen_utc": "2026-12-08T13:36:14+00:00",
-      "group": "audio",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wbnFfNFZ5bThad3NEVGFqWkx0ZzAzYnhoVlZEXzJ3UV9EVWZMelJObEczQzZUYkhpeGR6UXczV0thc2o5dHlWUWtJLVdLUQ?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-05T09:59:03+00:00",
-          "title": "Electrifying sound with AI Sound Boost - JBL"
-        }
-      ],
-      "recovered_at_utc": "2026-12-08T13:36:14+00:00"
     },
     {
       "id": "3cfdd3c07650b58b2c84e01b",

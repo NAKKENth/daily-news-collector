@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-10 / 候補 1–18
+# portable_dac / 2026-12-10 / 候補 1–19
 
 - [DAC-> Actives + Sub (or) DAC -> Amp -> Passives + Sub - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWpDSEJ6UjJST2xhWjJtak5LRDdlZDY0Vk9YelZvcG5lTnVuWUhmZXBCRDkwOEtFdXNaUjE3RkRBanRHeElNR1dRaXN2Z2JpeFRDNHo1VE9abldwRmk1VXZHa05UZGJZNkRHbzZNWGRMZ2lqY0NNdUY1R1VqZElVVjRRLVdoQWprQ3VHNXhpRXpoc2F0cWF6MklzdnJBS3NadXBVXzdnd1k?oc=5) — Audio Science Review｜優先｜2026-12-09T22:04:50+00:00 UTC｜discovery_index
 - [09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes](https://en.shanling.com/article/101514) — Shanling｜優先｜日時不明 UTC｜unknown
@@ -17,4 +17,5 @@
 - [SMSL PL500 R2R DAC & CD Player - shenzhenaudio](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMk9tVUdoTk1CdE1HX3JNdk45aDF0OWlWeGNZNHczaWdleFFmMTRfaGI3STJaRi1zdmdDSW9jdzZUMU9VWEtKX2tJNElmdVdJWnFGVmEzUjdZeFpCWWd6Mi1EallYcm9oODk0MFNLelI?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-10T09:25:41+00:00 UTC｜discovery_index｜同一話題候補 e68e34de943c
 - [The technical barriers and thresholds of multi-PC streaming for new-generation PC-HiFi (0 ai) - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ0hoMlJyR214SGFrTnpKeGk0TUFfNlRIckZ4RGVQTFVyTUVPVElhUjhBbVA2djNKa214ZGxHZWNiRmJoWGxIOERPSXBtUFRQTThJLXY2MDJ4dXZVUUh0RjdBemZxVDIxQTNCdVhac3djOU9WdW0tUzVaSk1vQndUd0RnWjNSdEZZUlNOQ1BOeGloS3VaQkN1QmFvWmpRSVcwTDZ1RHJFQUxJYXp6WkhqZ2VIcnlBaU1OQ1BoYWtmbG1ndnZYZW9QMlIzSUwtVlhDM0NyblZfa2RXbWh5eGJac1o2WTdGSHV0cXVDUnJR?oc=5) — Audio Science Review｜要確認｜2026-12-09T23:14:15+00:00 UTC｜discovery_index
 - [YJCO D816 GaN Amplifier Review - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUUydTQwZXdRQ1NaQ3gtNWRwS0Vvbnhma0lKdFYzWGFVTXZMSGluU0czVmJUZXktcDhqMGZwWHhPU2hJVzdHaUE2VXR1T0dpcXBRTXAzT1ZHMGdHaFBYV3BBR3VZU1B0V3hGRHZnSlZIZFdtOFFMWVEyRXFCajFVRVJ5YTV6bWpzb3UtWjk1ZkZrM0dJYnlSdDJmbjg?oc=5) — Audio Science Review｜要確認｜2026-12-10T11:41:19+00:00 UTC｜discovery_index
+- [DUNU DTC 500X Dual CS43198 Portable DAC & AMP](https://hifigo.com/products/dunu-dtc-500x) — HiFiGo｜要確認｜日時不明 UTC｜unknown
 - [FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09](https://www.fiio.com/newsinfo/1155283.html) — FiiO｜要確認｜日時不明 UTC｜unknown

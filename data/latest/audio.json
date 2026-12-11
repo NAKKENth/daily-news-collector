@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "edde269512616caebae68fcb",
+      "topic": "tws",
+      "title": "JBL Live 460NC - JBL",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HLVJReGI4UTM4ZzRxemlTQlpkY0dzS3dVbGxlcGVpdnk4TF83blF5X2trOHFsVWFmZVozeUVfYzFsd3BxeVpfZ1pGWW9ITG4zTlc1aG1ocHptZENDd3RGMFBLblU3THY3bXEtNGphTDA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Live 460NC JBL",
+      "published_utc": "2026-12-10T14:18:07+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HLVJReGI4UTM4ZzRxemlTQlpkY0dzS3dVbGxlcGVpdnk4TF83blF5X2trOHFsVWFmZVozeUVfYzFsd3BxeVpfZ1pGWW9ITG4zTlc1aG1ocHptZENDd3RGMFBLblU3THY3bXEtNGphTDA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:18:07+00:00",
+          "title": "JBL Live 460NC - JBL"
+        }
+      ]
+    },
+    {
       "id": "ef1c516c4d93314dea36a8de",
       "topic": "wired",
       "title": "Global personal audio device market falls in Q3 2026, but headphones surge",
@@ -2070,33 +2096,6 @@
       ]
     },
     {
-      "id": "3afeaa6e336b915a7843d6ba",
-      "topic": "tws",
-      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lWEdQTHQ5eEFEQktYcXJfZUxaZGVwazdyWjhYcWQ4YU14VW8xYWNjTF9wRnFULThsQmNhanFKaU0wSzB4S1gzbHFzOHllS3c2ME9CcTRqU25zTmpiamNsMVJud3d5YXZWVmYxeHJZel9mN3Y1dkRtaA?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-09T23:33:33+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4a853d0df81d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lWEdQTHQ5eEFEQktYcXJfZUxaZGVwazdyWjhYcWQ4YU14VW8xYWNjTF9wRnFULThsQmNhanFKaU0wSzB4S1gzbHFzOHllS3c2ME9CcTRqU25zTmpiamNsMVJud3d5YXZWVmYxeHJZel9mN3Y1dkRtaA?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T23:33:33+00:00",
-          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "a99c777e33b21ccbfd483f80",
       "topic": "tws",
       "title": "Member Summit + UPF Testing: Copenhagen 2027 - Bluetooth - Bluetooth® Technology Website",
@@ -3192,6 +3191,58 @@
           "title": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) - Audio Science Review (ASR) Forum"
         }
       ]
+    },
+    {
+      "id": "56df78d0c46fd6141c70a472",
+      "topic": "wired",
+      "title": "Campfire Audio、初代の5BA構成に回帰したイヤホン「Andromeda 5」。最新の音響設計でブラッシュアップ",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66597.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ミックスウェーブは、同社取り扱いの米イヤホンブランドCampfire Audio（キャンプファイヤーオーディオ）より、ユニバーサルIEM「Andromeda 5」を12月下旬に発売する。価格はオープンで、市場での販売予想価格は税込128,700円前後。",
+      "published_utc": "2026-12-10T10:58:14+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66597.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T10:58:14+00:00",
+          "title": "Campfire Audio、初代の5BA構成に回帰したイヤホン「Andromeda 5」。最新の音響設計でブラッシュアップ"
+        }
+      ]
+    },
+    {
+      "id": "10685fcd7a070c49a308b27c",
+      "topic": "tws",
+      "title": "Wireless Microphone for JBL PartyBox Encore 2 / On-The-Go 2 / On-The-Go 2 ES - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lcHktZnpvbGtSeUlyVFZHcllKejhzdWtPTnpJWnZEcm85WTVZd2d2RW1PeF96S1dob3NSdEdyWFIwa3FtY0lFTk1Xc18?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Wireless Microphone for JBL PartyBox Encore 2 / On-The-Go 2 / On-The-Go 2 ES JBL UK",
+      "published_utc": "2026-12-10T04:05:21+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lcHktZnpvbGtSeUlyVFZHcllKejhzdWtPTnpJWnZEcm85WTVZd2d2RW1PeF96S1dob3NSdEdyWFIwa3FtY0lFTk1Xc18?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T04:05:21+00:00",
+          "title": "Wireless Microphone for JBL PartyBox Encore 2 / On-The-Go 2 / On-The-Go 2 ES - JBL UK"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3694,12 +3745,120 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "6dcf6e51f5316980ee06d6f3",
+      "topic": "portable_dac",
+      "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP",
+      "url": "https://hifigo.com/products/dunu-dtc-500x",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "Buy DUNU DTC 500X Dual CS43198 Portable DAC & AMP on HiFiGo, and you can enjoy a year warranty and the best after-sales service.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://hifigo.com/products/dunu-dtc-500x",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "f3a4408f962047d39fa78874",
+      "topic": "wired",
+      "title": "Reviews ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? Published on December 11, 2026 by Linsoul Blogger",
+      "url": "https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Reviews ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? Published on December 11, 2026 by Linsoul Blogger"
+        }
+      ]
+    },
+    {
+      "id": "3c609f8b1bf0e419bcbc08a3",
+      "topic": "wired",
+      "title": "Be the First to Review",
+      "url": "https://www.linsoul.com/products/linsoul-christmas-gift-card-2026",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/products/linsoul-christmas-gift-card-2026",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Be the First to Review"
+        }
+      ]
+    },
+    {
+      "id": "4f51d1bb947abcf1b89e87e2",
+      "topic": "wired",
+      "title": "D&A Omega T PRO CD Transport",
+      "url": "https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-cd-transport",
+      "source": "SHENZHENAUDIO",
+      "publisher": "SHENZHENAUDIO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-cd-transport",
+          "source": "SHENZHENAUDIO",
+          "publisher": "SHENZHENAUDIO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "D&A Omega T PRO CD Transport"
+        }
+      ]
     }
   ],
   "health": {
-    "partial": 17,
+    "partial": 18,
     "ok": 6,
-    "deferred": 13,
+    "deferred": 12,
     "empty": 2,
     "skipped": 4,
     "manual": 2

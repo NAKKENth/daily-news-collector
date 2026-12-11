@@ -1,6 +1,15 @@
-# games_mobile_audio | 2026-12-10 JST | 2026-12-11T01:59:37+00:00 | 候補のみ
-## discovery (190)
+# games_mobile_audio | 2026-12-10 JST | 2026-12-11T08:07:28+00:00 | 候補のみ
+## discovery (191)
 ### racing_games
+C0072 Slow Roads on Steam | Steam | 12/10 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0073 Sonic Racing: CrossWorlds | Steam | 12/10 09:14 discovery_index | 見出し検索・詳細JSON参照
+C0080 STAR WARS: Galactic Racer™ | Steam | 12/10 09:12 discovery_index | 見出し検索・詳細JSON参照
+C0184 Swatow Street Circuit (Shantou, China) - Day & Night Standalone 1.0.0 | overtake.gg | 12/10 14:15 discovery_index | 見出し検索・詳細JSON参照
+C0096 The Crew Motorfest | Steam | 12/10 06:45 discovery_index | 見出し検索・詳細JSON参照
+C0223 Thomas Harrison-Lord | Traxion.GG | 12/10 01:42 discovery_index | 見出し検索・詳細JSON参照
+C0108 Tokyo Xtreme Racer | Steam | 12/10 07:50 discovery_index | 見出し検索・詳細JSON参照
+C0173 Touhou Sukusuku Racing | Steam | 12/10 06:52 discovery_index | 見出し検索・詳細JSON参照
+C0117 WheelMates | Steam | 12/10 06:36 discovery_index | 見出し検索・詳細JSON参照
 C0142 Yeongam International Kart Circuit (Korea) (2026-12-10 update) 0.7 | overtake.gg | 12/10 02:41 discovery_index | 見出し検索・詳細JSON参照
 C0139 ZeroNoise 1.0.0 | overtake.gg | 12/10 02:11 discovery_index | 見出し検索・詳細JSON参照
 C0143 ZeroNoise 1.0.0 | overtake.gg | 12/10 01:28 discovery_index | 見出し検索・詳細JSON参照
@@ -92,47 +101,48 @@ C0327 Tonal Signature Map - Head-Fi | Head-Fi.org | 12/10 16:33 discovery_index 
 C0334 Unable to hear a difference (Pietus Maximus help) - Head-Fi | Head-Fi.org | 12/10 10:52 discovery_index | 見出し検索・詳細JSON参照
 C0320 Xenns Mangird Top Pro | Head-Fi.org | 12/10 08:09 discovery_index | 見出し検索・詳細JSON参照
 ### portable_dac
-C0250 Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) | Audio Science Review (ASR) Forum | 12/10 05:20 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e24f96abb90b
+C0251 Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) | Audio Science Review (ASR) Forum | 12/10 05:20 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e24f96abb90b
 C0346 Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) | Audio Science Review (ASR) Forum | 12/10 05:20 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e24f96abb90b
-C0252 Kodak Revives Microfilm For Long-Term Storage | Audio Science Review (ASR) Forum | 12/10 05:53 discovery_index | 見出し検索・詳細JSON参照
-C0295 MicroToNka | Audio Science Review (ASR) Forum | 12/10 20:11 discovery_index | 見出し検索・詳細JSON参照
-C0294 MrAatrox | Audio Science Review (ASR) Forum | 12/10 20:38 discovery_index | 見出し検索・詳細JSON参照
-C0248 NathanB | Audio Science Review (ASR) Forum | 12/10 11:05 discovery_index | 見出し検索・詳細JSON参照
-C0301 Need Advice on Setting Up Equipment for Measuring Analog Amplifier Distortion | Audio Science Review (ASR) Forum | 12/10 09:17 discovery_index | 見出し検索・詳細JSON参照
-C0296 NPen | Audio Science Review (ASR) Forum | 12/10 18:28 discovery_index | 見出し検索・詳細JSON参照
-C0251 Room Mode Simulation Software Rec? | Audio Science Review (ASR) Forum | 12/10 00:30 discovery_index | 見出し検索・詳細JSON参照
-C0243 SMSL PL500 R2R DAC & CD Player | shenzhenaudio | 12/10 18:25 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e68e34de943c
+C0253 Kodak Revives Microfilm For Long-Term Storage | Audio Science Review (ASR) Forum | 12/10 05:53 discovery_index | 見出し検索・詳細JSON参照
+C0296 MicroToNka | Audio Science Review (ASR) Forum | 12/10 20:11 discovery_index | 見出し検索・詳細JSON参照
+C0295 MrAatrox | Audio Science Review (ASR) Forum | 12/10 20:38 discovery_index | 見出し検索・詳細JSON参照
+C0249 NathanB | Audio Science Review (ASR) Forum | 12/10 11:05 discovery_index | 見出し検索・詳細JSON参照
+C0302 Need Advice on Setting Up Equipment for Measuring Analog Amplifier Distortion | Audio Science Review (ASR) Forum | 12/10 09:17 discovery_index | 見出し検索・詳細JSON参照
+C0297 NPen | Audio Science Review (ASR) Forum | 12/10 18:28 discovery_index | 見出し検索・詳細JSON参照
+C0252 Room Mode Simulation Software Rec? | Audio Science Review (ASR) Forum | 12/10 00:30 discovery_index | 見出し検索・詳細JSON参照
+C0244 SMSL PL500 R2R DAC & CD Player | shenzhenaudio | 12/10 18:25 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e68e34de943c
 C0345 The technical barriers and thresholds of multi-PC streaming for new-generation PC-HiFi (0 ai) | Audio Science Review (ASR) Forum | 12/10 08:14 discovery_index | 見出し検索・詳細JSON参照
-C0300 YJCO D816 GaN Amplifier Review | Audio Science Review (ASR) Forum | 12/10 20:41 discovery_index | 見出し検索・詳細JSON参照
+C0301 YJCO D816 GaN Amplifier Review | Audio Science Review (ASR) Forum | 12/10 20:41 discovery_index | 見出し検索・詳細JSON参照
 ### bluetooth_dac
 C0325 FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi | Head-Fi.org | 12/10 13:26 discovery_index | 見出し検索・詳細JSON参照
 ### tws
-C0304 A2DP | Bluetooth® Technology Website | 12/10 01:33 discovery_index | 見出し検索・詳細JSON参照
-C0292 Android document backups could soon get their own mobile data toggle | Android Authority | 12/10 18:23 discovery_index | 見出し検索・詳細JSON参照
+C0305 A2DP | Bluetooth® Technology Website | 12/10 01:33 discovery_index | 見出し検索・詳細JSON参照
+C0293 Android document backups could soon get their own mobile data toggle | Android Authority | 12/10 18:23 discovery_index | 見出し検索・詳細JSON参照
 C0343 Apple’s new always-listening Siri features are on a regulator’s radar | Android Authority | 12/10 20:39 discovery_index | 見出し検索・詳細JSON参照
-C0247 Charge 8 devices at once with $30 off UGREEN's Nexode 200W station | Android Authority | 12/10 01:40 discovery_index | 見出し検索・詳細JSON参照
-C0286 December 2026 Security Bulletin | Qualcomm Docs | 12/10 06:53 discovery_index | 見出し検索・詳細JSON参照
-C0290 Google confirms Nest Doorbell 'extreme temperature' issue, but a fix is coming | Android Authority | 12/10 21:26 discovery_index | 見出し検索・詳細JSON参照
-C0293 How to track and undo recent settings changes on your Galaxy phone | Android Authority | 12/10 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0248 Charge 8 devices at once with $30 off UGREEN's Nexode 200W station | Android Authority | 12/10 01:40 discovery_index | 見出し検索・詳細JSON参照
+C0287 December 2026 Security Bulletin | Qualcomm Docs | 12/10 06:53 discovery_index | 見出し検索・詳細JSON参照
+C0291 Google confirms Nest Doorbell 'extreme temperature' issue, but a fix is coming | Android Authority | 12/10 21:26 discovery_index | 見出し検索・詳細JSON参照
+C0294 How to track and undo recent settings changes on your Galaxy phone | Android Authority | 12/10 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0236 JBL Live 460NC | JBL | 12/10 23:18 discovery_index | 見出し検索・詳細JSON参照
 C0235 Member Summit + UPF Testing - Bluetooth | Bluetooth® Technology Website | 12/10 09:02 discovery_index | 見出し検索・詳細JSON参照
 C0306 Member Summit + UPF Testing: Copenhagen 2027 - Bluetooth | Bluetooth® Technology Website | 12/10 08:53 discovery_index | 見出し検索・詳細JSON参照
-C0245 Microsoft Outlook isn’t letting users send emails right now (Update: Fixed) | Android Authority | 12/10 02:27 discovery_index | 見出し検索・詳細JSON参照
+C0246 Microsoft Outlook isn’t letting users send emails right now (Update: Fixed) | Android Authority | 12/10 02:27 discovery_index | 見出し検索・詳細JSON参照
 C0308 MOMENTUM 5 Wireless and BTD 700 Set | Sennheiser India | 12/10 20:49 discovery_index | 見出し検索・詳細JSON参照
-C0291 Norton VPN Content Anywhere lets you access country-specific content without switching servers | Android Authority | 12/10 23:00 discovery_index | 見出し検索・詳細JSON参照
-C0287 Pixel Camera's customizable controls are now reaching older Pixel phones | Android Authority | 12/10 19:16 discovery_index | 見出し検索・詳細JSON参照
-C0260 Replacement Batteries | uk.sennheiser-hearing.com | 12/10 00:08 discovery_index | 見出し検索・詳細JSON参照
-C0261 Replacement Batteries | eu.sennheiser-hearing.com | 12/10 02:10 discovery_index | 見出し検索・詳細JSON参照
-C0288 Samsung's Android XR glasses go on sale in the US today, and they're selling out fast elsewhere | Android Authority | 12/10 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0292 Norton VPN Content Anywhere lets you access country-specific content without switching servers | Android Authority | 12/10 23:00 discovery_index | 見出し検索・詳細JSON参照
+C0288 Pixel Camera's customizable controls are now reaching older Pixel phones | Android Authority | 12/10 19:16 discovery_index | 見出し検索・詳細JSON参照
+C0261 Replacement Batteries | uk.sennheiser-hearing.com | 12/10 00:08 discovery_index | 見出し検索・詳細JSON参照
+C0262 Replacement Batteries | eu.sennheiser-hearing.com | 12/10 02:10 discovery_index | 見出し検索・詳細JSON参照
+C0289 Samsung's Android XR glasses go on sale in the US today, and they're selling out fast elsewhere | Android Authority | 12/10 19:00 discovery_index | 見出し検索・詳細JSON参照
 C0234 SDO collaboration - Bluetooth | Bluetooth® Technology Website | 12/10 06:43 discovery_index | 見出し検索・詳細JSON参照
-C0258 Sites-Bose_US-Site | Bose | 12/10 04:58 discovery_index | 見出し検索・詳細JSON参照
-C0256 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 08:51 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
-C0257 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 17:07 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
-C0303 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 07:35 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
-C0305 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 08:33 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
+C0259 Sites-Bose_US-Site | Bose | 12/10 04:58 discovery_index | 見出し検索・詳細JSON参照
+C0257 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 08:51 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
+C0258 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 17:07 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
+C0304 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 07:35 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
 C0307 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/10 08:59 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:4a853d0df81d
 C0341 The first Wide Fold of 2026 has finally left China, bringing better camera hardware than rivals | Android Authority | 12/10 21:30 discovery_index | 見出し検索・詳細JSON参照
-C0259 User feedback | OnePlus Community | 12/10 02:27 discovery_index | 見出し検索・詳細JSON参照
+C0260 User feedback | OnePlus Community | 12/10 02:27 discovery_index | 見出し検索・詳細JSON参照
 C0344 VITURE reunites with CD PROJEKT RED for special-edition Luma Cyber Ultra XR glasses | Android Authority | 12/10 23:00 discovery_index | 見出し検索・詳細JSON参照
+C0348 Wireless Microphone for JBL PartyBox Encore 2 / On-The-Go 2 / On-The-Go 2 ES | JBL UK | 12/10 13:05 discovery_index | 見出し検索・詳細JSON参照
 C0233 Writer | Android Authority | 12/10 21:31 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (1)

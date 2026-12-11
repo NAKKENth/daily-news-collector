@@ -4526,10 +4526,10 @@
   ],
   "date_unknown": [],
   "health": {
-    "deferred": 5,
-    "partial": 6,
-    "empty": 10,
+    "deferred": 6,
+    "partial": 5,
     "ok": 11,
+    "empty": 10,
     "skipped": 9,
     "manual": 4
   }

@@ -775,7 +775,9 @@
           "published_utc": "2026-12-09T15:45:02+00:00",
           "title": "Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/motogp/news/steiner-reveals-tech3-still-needs-a-new-title-sponsor-to-replace-red-bull/10881705"
     },
     {
       "id": "926eb2d05ecf84efc29e506c",
@@ -784,12 +786,12 @@
       "url": "https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "United Autosports has confirmed that Ben Hanley will complete the driver line-up of its #2 ORECA 07 – Gibson LMP2 for the 2027 24 Hours of Daytona. Reigning European Le Mans Series LMP2 Drivers’ Champion Hanley will share the #2 ORECA with Phil Fayer, Mikkel Jensen and Hunter McElrea, reuniting the quartet which finished 10th […] The post Hanley Re",
+      "description": "United Autosports has confirmed that Ben Hanley will complete the driver line-up of its #2 ORECA 07 - Gibson LMP2 for the 2027 24 Hours of Daytona.",
       "published_utc": "2026-12-09T16:30:30+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -797,11 +799,15 @@
           "url": "https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T16:30:30+00:00",
           "title": "Hanley Returns To #2 United Crew For Rolex 24"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T17:30:30+01:00",
+      "article_modified_raw": "2026-12-10T08:29:53+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7d713444175c7f840c1660ad",
@@ -810,12 +816,12 @@
       "url": "https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Aston Martin Racing factory driver Nicki Thiim will complete Car Blanche’s driver line-up at next month’s 24 Hours of Daytona. The YRB Racing-run effort, which debuted at the 6 Hours of Watkins Glen in June, is set to take on a full-season IMSA SportsCar Championship GTD Pro programme in 2027 with Marco Sorensen and Valentin […] The post Thiim Join",
+      "description": "Aston Martin Racing factory driver Nicki Thiim will complete Car Blanche’s driver line-up at next month’s 24 Hours of Daytona by the YRB Racing-run effort",
       "published_utc": "2026-12-09T16:22:26+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -823,11 +829,15 @@
           "url": "https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T16:22:26+00:00",
           "title": "Thiim Joins Car Blanche For Rolex 24"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T17:22:26+01:00",
+      "article_modified_raw": "2026-12-10T08:29:05+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "945e47fcf26c6f2f0af68b51",
@@ -1052,12 +1062,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/stellantis-marelli-trattativa-accordo-reparto-sospensioni",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il gruppo ha indicato che l'acquisizione e il trasferimento operativo avverranno entro il prossimo anno, il negoziato è già in fase conclusiva",
+      "description": "Stellantis ha indicato che l'acquisizione da Marelli e il trasferimento operativo avverranno entro il 2027, il negoziato è in fase conclusiva",
       "published_utc": "2026-12-09T18:45:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1065,11 +1075,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/stellantis-marelli-trattativa-accordo-reparto-sospensioni",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T18:45:00+00:00",
           "title": "Stellantis acquisisce il reparto sospensioni di Marelli"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T18:45:00+00:00",
+      "article_modified_raw": "2026-12-09T18:45:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "574f89a02748acb2ae9ae7f3",
@@ -1104,12 +1118,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/renault-mercato-elettrico-italia-vendite-crescita",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La casa della Losanga sa che l'elettrico non è per tutti. Ma prima o poi sarà il suo momento. E non vorrà farsi trovare impreparata",
+      "description": "Renault è convinta: il mercato elettrico arriverà anche in Italia. Non sa quanti anni ci vorranno, ma arriverà",
       "published_utc": "2026-12-09T16:45:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1117,11 +1131,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/renault-mercato-elettrico-italia-vendite-crescita",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T16:45:00+00:00",
           "title": "Perchè il mercato elettrico non sfonda in Italia, secondo Renault"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T16:45:00+00:00",
+      "article_modified_raw": "2026-12-09T16:45:07+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "be9330bed82867739ec90b84",
@@ -3628,7 +3646,9 @@
           "published_utc": "2026-12-10T12:11:34+00:00",
           "title": "FIA WMSC Approves General Principles of 2030 Rules"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/lemans/wec/fia-wmsc-approves-general-principles-of-2030-rules"
     },
     {
       "id": "2eaaaeebe5a8a8df2b478e5b",
@@ -3839,32 +3859,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T12:06:52+00:00",
           "title": "2027 FIA RALLYCROSS SPORTING REGULATIONS - Federation Internationale de l'Automobile"
-        }
-      ]
-    },
-    {
-      "id": "bedbeeee3c49af35c3c243ae",
-      "topic": "F1",
-      "title": "F1 – Antonelli tops final practice as Hamilton and Bearman crash at Madring - Federation Internationale de l'Automobile",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnJWRi1kdWFoX3dDNG54clFnaG1MUTRlT0ZzRERKamt3QXlKdFlEY1RDYkFKcHhYcW9rZExSTjR6UUoxaHEzd3BwYkNsYUk0dGw4YVRISWZJYnlOUVNNcHVHTldjcl9iR3FCRFJ1ZldnbzlpVGRUZ2dSejlBU3FDNG9HcGJKVVgzUWZ4SlFYSER1QVVsa2Vv?oc=5",
-      "source": "FIA",
-      "publisher": "Federation Internationale de l'Automobile",
-      "description": "F1 – Antonelli tops final practice as Hamilton and Bearman crash at Madring Federation Internationale de l'Automobile",
-      "published_utc": "2026-12-10T09:02:25+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnJWRi1kdWFoX3dDNG54clFnaG1MUTRlT0ZzRERKamt3QXlKdFlEY1RDYkFKcHhYcW9rZExSTjR6UUoxaHEzd3BwYkNsYUk0dGw4YVRISWZJYnlOUVNNcHVHTldjcl9iR3FCRFJ1ZldnbzlpVGRUZ2dSejlBU3FDNG9HcGJKVVgzUWZ4SlFYSER1QVVsa2Vv?oc=5",
-          "source": "FIA",
-          "publisher": "Federation Internationale de l'Automobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T09:02:25+00:00",
-          "title": "F1 – Antonelli tops final practice as Hamilton and Bearman crash at Madring - Federation Internationale de l'Automobile"
         }
       ]
     },
@@ -5759,12 +5753,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/mercedes-amg-cle-record-nurburgring-serie-speciale",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La serie speciale della sportiva della casa tedesca ha centrato il nuovo record di categoria sul leggendario Nordschleife",
+      "description": "La serie speciale della coupè sportiva di Mercedes-AMG ha centrato il nuovo record di categoria sul leggendario Nordschleife",
       "published_utc": "2026-12-10T14:45:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5772,11 +5766,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/mercedes-amg-cle-record-nurburgring-serie-speciale",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T14:45:00+00:00",
           "title": "Mercedes-AMG CLE, serie speciale regina del Nurburgring"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T14:45:00+00:00",
+      "article_modified_raw": "2026-12-10T14:45:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f03acbbbc27a3f94aad80b39",
@@ -5837,12 +5835,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/maserati-strategia-futuro-nuovi-modelli-partnership",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La roadmap di prodotto ambisce a raddoppiare la copertura del brand nel mercato del lusso e a rilanciarlo nel segmento E",
+      "description": "La roadmap di prodotto ambisce a raddoppiare la copertura di Maserati nel mercato del lusso e a rilanciarlo nel segmento E",
       "published_utc": "2026-12-10T13:28:27+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5850,11 +5848,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/maserati-strategia-futuro-nuovi-modelli-partnership",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T13:28:27+00:00",
           "title": "Rivelato il futuro di Maserati: partnership e nuovi modelli"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T13:28:27+00:00",
+      "article_modified_raw": "2026-12-10T13:28:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "77c683e6d111122576e19c33",
@@ -5911,16 +5913,16 @@
     {
       "id": "acfef60d16bdd422a15c114c",
       "topic": "F1",
-      "title": "Volkswagen ID. Polo, quando l’elettrico è sicuro",
+      "title": "Volkswagen ID. Polo, quando l&#8217;elettrico è sicuro",
       "url": "https://www.formulapassion.it/auto/auto-elettriche/volkswagen-id-polo-elettrica-test-euro-ncap",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Nei test di sicurezza Euro NCAP 2026 l'elettrica della casa tedesca ha ottenuto il punteggio massimo di cinque stelle",
+      "description": "Nei test di sicurezza Euro NCAP 2026 la nuova Volkswagen ID. POlo ha ottenuto il punteggio massimo di cinque stelle",
       "published_utc": "2026-12-10T11:15:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5928,11 +5930,15 @@
           "url": "https://www.formulapassion.it/auto/auto-elettriche/volkswagen-id-polo-elettrica-test-euro-ncap",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T11:15:00+00:00",
-          "title": "Volkswagen ID. Polo, quando l’elettrico è sicuro"
+          "title": "Volkswagen ID. Polo, quando l&#8217;elettrico è sicuro"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T11:15:00+00:00",
+      "article_modified_raw": "2026-12-10T11:15:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9a5787356bd2318d793bc15e",
@@ -5989,16 +5995,16 @@
     {
       "id": "3c34285bc4c300b8fe884f5e",
       "topic": "F1",
-      "title": "Renault e Geely, nuovi accordi al di fuori dell’Europa",
+      "title": "Renault e Geely, nuovi accordi al di fuori dell&#8217;Europa",
       "url": "https://www.formulapassion.it/auto/auto-news/renault-geely-accordo-collaborazione-produzione-brasile",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Renault e Geely hanno annunciato nuovi accordi per estendere la collaborazione in Argentina, Corea del Sud e Brasile",
+      "description": "Renault e Geely hanno annunciato di aver esteso la collaborazione commerciale in Argentina, Corea del Sud e Brasile",
       "published_utc": "2026-12-10T10:01:50+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6006,11 +6012,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/renault-geely-accordo-collaborazione-produzione-brasile",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T10:01:50+00:00",
-          "title": "Renault e Geely, nuovi accordi al di fuori dell’Europa"
+          "title": "Renault e Geely, nuovi accordi al di fuori dell&#8217;Europa"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T10:01:50+00:00",
+      "article_modified_raw": "2026-12-10T10:01:53+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f1c50d08fb7a399e13faefdc",
@@ -6424,7 +6434,9 @@
           "published_utc": "2026-12-10T11:47:53+00:00",
           "title": "来季もアストンマーティン・ホンダでリザーブ継続のクロフォード、並行してトヨタ陣営からSF参戦するのか？「レースへの参戦機会を増やしたい」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6096750f7174317151f7f9d7",
@@ -6450,7 +6462,9 @@
           "published_utc": "2026-12-10T11:04:55+00:00",
           "title": "岩佐歩夢、トヨタ移籍後初のSFテストでいきなり好タイム「ワクワク感はいつも以上。大きく成長できるチャンスなので楽しみです」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/super-formula/news/2026-sf-rookie-testing-iwasa-day2/10881945"
     },
     {
       "id": "ff1f95158c37b3d5d448831c",
@@ -6532,7 +6546,9 @@
           "published_utc": "2026-12-10T09:12:55+00:00",
           "title": "「前世は日本人だったかもしれない」F2で4季参戦のインド人マイニ、TKGにハマる。来季スーパーフォーミュラ参戦に向けて太り過ぎに注意？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0189be40d664cbd20eba18ce",
@@ -6698,7 +6714,9 @@
           "published_utc": "2026-12-10T03:48:27+00:00",
           "title": "4年前のF3王者、WECでも大活躍中のマルタンスがスーパーフォーミュラテスト参加。IMPUL駆り好印象……来季参戦も「前向きに考えている」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "eafe2593ee8ed77e3cab4234",
@@ -6933,12 +6951,12 @@
       "url": "https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Double TT Racing has committed to the full 2027 International GT Open season after its two maiden outings this year at Hockenheim and the Barcelona season finale. The Italian team will continue running their Ferrari 296 GT3 Evo, having retained 25-year-old Gilles Renmans and paired him with Lorenzo Ferrari, another young star who also contested […]",
+      "description": "Double TT Racing has committed to the full 2027 International GT Open season after its two maiden outings this year at Hockenheim and the Barcelona finale",
       "published_utc": "2026-12-10T10:36:59+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6946,11 +6964,15 @@
           "url": "https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T10:36:59+00:00",
           "title": "Double TT Racing Commits Ferrari To 2027 GT Open Campaign"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T11:36:59+01:00",
+      "article_modified_raw": "2026-12-11T08:39:16+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "be940badb26d22f2ecabb226",
@@ -6959,12 +6981,12 @@
       "url": "https://www.dailysportscar.com/2026/12/09/imsa-publishes-61-car-daytona-24-hours-entry-list.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "IMSA has released the provisional entry list for the 65th running of the Rolex 24 At Daytona, featuring a capacity grid of 61 cars across four classes. The field will be led by a nine-car GTP field, smaller than last season following the departure of Acura and Meyer Shank Racing. All nine teams have revealed […] The post IMSA Publishes 61-Car Dayto",
+      "description": "IMSA Publishes 61-Car Daytona 24 Hours Entry List | Headlined by nine GTPs, joined by 13 LMP2s, and 39 GT3 cars – 15 in GTD Pro, 24 in GTD...",
       "published_utc": "2026-12-09T21:17:17+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6972,11 +6994,15 @@
           "url": "https://www.dailysportscar.com/2026/12/09/imsa-publishes-61-car-daytona-24-hours-entry-list.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T21:17:17+00:00",
           "title": "IMSA Publishes 61-Car Daytona 24 Hours Entry List"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T22:17:17+01:00",
+      "article_modified_raw": "2026-12-10T18:01:40+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "df53f833cb585f02b55e7807",
@@ -6985,12 +7011,12 @@
       "url": "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "As the 2027 IMSA grid came out of their packages Wednesday morning, some familiar yet unexpected names were spotted stickered above the doors of some prototype teams, both in GTP and LMP2. Former Formula 2 driver and current Williams reserve driver and Driver Academy member Luke Browning seems to be unofficially tied to the #31 […] The post Daytona",
+      "description": "Daytona Sanctioned Test, Wednesday Prototype Notebook | As the 2027 IMSA grid came out of its garages Wednesday morning, some familiar names were spotted",
       "published_utc": "2026-12-09T19:01:40+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6998,11 +7024,15 @@
           "url": "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T19:01:40+00:00",
           "title": "Daytona Sanctioned Test, Wednesday Prototype Notebook"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T20:01:40+01:00",
+      "article_modified_raw": "2026-12-10T08:35:59+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2dea85f9630c2684b8c35139",
@@ -8932,10 +8962,9 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 9,
+    "ok": 12,
     "deferred": 13,
     "failed": 1,
-    "partial": 3,
     "skipped": 7
   }
 }

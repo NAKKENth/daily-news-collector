@@ -1,5 +1,6 @@
-# wired / 2026-12-10 / 候補 51–70
+# wired / 2026-12-10 / 候補 51–74
 
+- [Schiit Happened - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNE9qWkdnNGU2US1KeGw1c21jUEUtX1RTWFJkbnMta0hrS3FONEdqeGtJMUZGVlVvVEw4NElhTFdQeThkaWYzcUFwZkxpd1FIWDZhM0drRS0yUmlSclB5NEtZa3B2TV9KaUwzaF9JOWQ3VDJXSVlhS2pFWU1qQ0pvUXY1elpsWEdLWUx6Vi0wR0JsemN0ZFhwSFl5ZV92NDJKMmdwbGl0RmRJRW5pR3VlWWt6S0l0MElr?oc=5) — Head-Fi｜要確認｜2026-12-10T01:28:19+00:00 UTC｜discovery_index
 - [Schiit Happened - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2Jza0szWXFpaElSM0J3V0ZFaWItbHJVY2ZiN244RGdFLUdVdWYzaHhIcjQzX2daUDkteW00a3RObUs2X2JsV0VjZTdSOG1kY1QybnRVc1BobE82OThnQVNobEptc2xrX3B2TDRWNnFaRXlWZF82aFFzdDU5ZTZyektUb3FuTVkyX1pmQVJkTDJwT2ZZTHBBU05adlRseW9kZFRIV0U2NU9ZVmp4aTVBSElXczVNNXhP?oc=5) — Head-Fi｜要確認｜2026-12-09T19:22:12+00:00 UTC｜discovery_index
 - [Schiit Vali 3 : Impressions Thread - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmI0QVBRQUE5MFFDZkN3U3hhd2l2Q19icENvUTRPOXpZUUNfNXBVdWN5UElSc2s3blhLeEkzd3E3eGgwV3NFaUwtVVJzVDRvWHpIUDZ4YkptbU1RRW5BbXdZTUFvZXZweFJROUtpVF8zNVpzaHk0RlFjUXYtVlpidHhxOUNESDc1cDcwa1B3?oc=5) — Head-Fi｜要確認｜2026-12-10T09:42:57+00:00 UTC｜discovery_index
 - [Schiit Wishlist products - ADC, DDCs, DSP - Head-Fi.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWndUclA4MFI0T2pXMEtya1ljMjdWMjdraUZqT21PbFlzOVVGZFJnRlNaaUFVZEUxb3MxQnVzcmZSUlhDdWdNcGlXeWpnVDR1Z0RhNzdOeW1yTEJVcVg5MkxaZUtWLUkwdWtabXdCbmdoeTByX1MtbFgtQm9pbjlOMTk1dFRhczRLS3RZ?oc=5) — Head-Fi｜要確認｜2026-12-10T01:38:48+00:00 UTC｜discovery_index
@@ -8,8 +9,10 @@
 - [Tonal Signature Map - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxORFNBeE5GWGFrZHVKa0cya0RidExOdmZKcWoyYWdidHV0RHZzT25SSWFVTjZXeF82MXRuNjE0Q3k3ZDlLTnF0aEt4SzNaRWhVYktqYkU3WXBMY19VZFdCdHUxTHJTUWdkOUhvX3FNSFpPTGJETFI3eXBkRFM4S25TUG5MbE1ZUnNma1gyblZBYzhaazFscGpadENWNmR1UXNBUXg3bm15MTZENGszdVpMbnF6THdHRmpOWFY4RFpHMFdCam9r?oc=5) — Head-Fi｜要確認｜2026-12-10T07:33:26+00:00 UTC｜discovery_index
 - [Unable to hear a difference (Pietus Maximus help) - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEtHX1h6dnY1YWg0OTVHdXAyM1haUU1EZnJQcTJMd202bXlGSmViR1pNdzltMDNmLXphU3hfU1lpX0lHQm53cEE1VGVxdklDdDNqNW1tb2hkQnZvdVRTX2dkOTlWUXJSTGJfWXhxMjNqY3c0OHI2OGlXTE91X1BnM2tkWC0yV3VMcmRRdzZjOVN6ajJlTTNSTHlKVDQ0ZVJVdEE?oc=5) — Head-Fi｜要確認｜2026-12-10T01:52:16+00:00 UTC｜discovery_index
 - [Xenns Mangird Top Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TaXZJVkNDTTdfUnZUSzRUcklibUhvTWhMVDRyLUFQU0gzTVRWdWs1SWFLRkpOUUhnUGppN1RDaDJ2X3hzQlhNQjNaRmhfeGlXQ01lRGtlNEFnYmxHT2tOZWJfTUlPMG01d3ZmekJWQTVRNzg?oc=5) — Head-Fi｜要確認｜2026-12-09T23:09:39+00:00 UTC｜discovery_index
+- [Be the First to Review](https://www.linsoul.com/products/linsoul-christmas-gift-card-2026) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [Cayin N6Pro](https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [Cayin N6Pro](https://shop.musicteck.com/products/cayin-n6pro) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [D&A Omega T PRO CD Transport](https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-cd-transport) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown
 - [DUNU PRS 5](https://www.linsoul.com/products/dunu-prs-5) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs](https://www.linsoul.com/products/dunu-prs-6) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [HiFiGo Christmas Early Bird Savings Pass](https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass) — HiFiGo｜要確認｜日時不明 UTC｜unknown｜同一話題候補 34a03100bfd9
@@ -17,6 +20,7 @@
 - [Meze Audio EMPYREAN II MARMURA EDITION](https://shop.musicteck.com/products/meze-audio-empyrean-ii-marmura-edition) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 608488c488d4
 - [Noble KRONOS](https://shop.musicteck.com/collections/new-arrivals/products/noble-kronos) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [Noble KRONOS](https://shop.musicteck.com/products/noble-kronos) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [Reviews ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? Published on December 11, 2026 by Linsoul Blogger](https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [SMSL PL500](https://www.linsoul.com/products/smsl-pl500) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [THIEAUDIO Clairvoyance MKII](https://shop.musicteck.com/collections/new-arrivals/products/thieaudio-clairvoyance-mkii) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 6a0122bb5e2e
 - [THIEAUDIO Clairvoyance MKII](https://shop.musicteck.com/products/thieaudio-clairvoyance-mkii) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 6a0122bb5e2e

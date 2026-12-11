@@ -29,7 +29,7 @@
 - [Kodak、AI時代にマイクロフィルム復活 サイバー攻撃対策の需要受け製造再開へ](https://www.itmedia.co.jp/news/article/2612/10/2000003893) — ITmedia Mobile｜要確認｜2026-12-10T01:24:00+00:00 UTC｜feed_published
 - [Leak details the cameras of the Galaxy Z Fold9, Fold9 Ultra, and Flip9](https://www.gsmarena.com/leak_details_the_cameras_of_the_galaxy_z_fold9_fold9_ultra_and_flip9-news-75836.php) — GSMArena｜要確認｜2026-12-09T20:39:02+00:00 UTC｜feed_published
 - [More Xiaomi 18 live images leak ahead of its imminent unveiling](https://www.gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php) — GSMArena｜要確認｜2026-12-10T12:02:02+00:00 UTC｜feed_published
-- [NHK ONE、スマホ／テレビアプリに「チャプター機能」追加。『紅白』の見たいところへすぐ飛べる](http://www.phileweb.com/news/hobby/202612/10/8796.html) — PHILE WEB｜要確認｜2026-12-10T09:13:24+00:00 UTC｜feed_published
+- [NHK ONE、スマホ／テレビアプリに「チャプター機能」追加。『紅白』の見たいところへすぐ飛べる](https://www.phileweb.com/news/hobby/202612/10/8796.html) — PHILE WEB｜要確認｜2026-12-10T09:13:23+00:00 UTC｜article_metadata
 - [NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効](https://www.itmedia.co.jp/news/article/2612/10/2000003891) — ITmedia Mobile｜要確認｜2026-12-10T00:37:00+00:00 UTC｜feed_published
 - [Nothing Phone (3) gets AirDrop support through Quick Share](https://www.gsmarena.com/nothing_phone_3_gets_airdrop_support_through_quick_share-news-75840.php) — GSMArena｜要確認｜2026-12-10T00:02:02+00:00 UTC｜feed_published
 - [Oppo Pocket key specs revealed](https://www.gsmarena.com/oppo_pocket_key_specs_revealed_-news-75848.php) — GSMArena｜要確認｜2026-12-10T11:02:02+00:00 UTC｜feed_published

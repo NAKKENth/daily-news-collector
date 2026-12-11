@@ -63,15 +63,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "0381298604e122874595b14e",
     "group": "pc_ai",
     "topic": "ai",
@@ -158,6 +149,15 @@
     "topic": "tws",
     "title": "- JBL UK",
     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQQ1Y4eUkweGFNaGxNMDZ5ZWFuT2dVTUhyZ3AySmxHbUVPdDlmczBuWktHZjhMSThfNWpfYXgyYUdPTmYxVENaekREb3BXdk51RjZIeVZPWWxDWEttZzhmbEdxYXJkWXVlVFBmVmZKX3ZHb01tZUVrT2tpa3BzQWstaFZNcDJHWFFJbkxLYkRTbjVDVWFtUXFvMDhwMkhaZXVzWlhJaWhIbnk1VmtrcW5iVzV4QlM3anhFVzNEeXllZHJiWXBLbjhFblMyXzhaQjFPVldSbllPLW5nVEx1YVpYbWx2WFNRc0l3ckVIZ0F6T0NQcmlyNWpNb1BmZEo0Rll5VGk1NENhMzU4UGU4QlN0V1BveGV1Z25feV93QTJnT19oWVc0TjF4VENBSHc5c2tENkFyRnBkTzRTamVZTVU3WW5tQ1M5dEhkUi1CZE90bGFteHoxS2lLcXE0VVo?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "25270fe412b446ff0ef768f6",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaGMyRFdQNDJIN25iQ0F5Wld2Mmx1S2xlRUVkNUNNYkRjcGYwQlhvbUZGaFBPOTRZNExNMG9DOEdldng3WERjXzdRNFFsODUyQzBmN1JIMVRnckpkeE9UMXFiaUtMMWVaTnY3T1RmMUk4bE1POE1BMWIwTnVWektRUEZQLTFWSV9MMlU0eGdJT0U0QXh6STB5NmxDTEk3Wk1pTWdkcTd4Wmh4S1JVaFVaS2VwVVVzRjhOa1laR1pOellPWkw5RGg0cndUd3ZCY2lH?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -1195,5 +1195,59 @@
     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM09LV2hLalNHb2x6STVPWHIyU2hKYVdiUTJTdDgtMnQyV0hIcmQwRWRwQmNCRkluSk1pMDlzSHhQY2NNMGpUMEhKd2JLdTVjSVhTV1FhUXUzajZEamxwLWg1VUhzcXFpTER6c2ZUSGt2RXI2ZVBCRk5ZZmlGVVhiUnd2M2c1SkszZGp3bE84ckRwRWZFQzliUFAtRXpOTVJCaHZsMzc0SC01SVJxaVhDWkFnZ2J6eXkwWk9UcS1DeTUxVGpJZUl4V0xrRE96ZlBkS0dua0dzYm9WMUJ4TEN5TkJ3M0EzS3ItTVZZeFNCQ05RaUU?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "8a5a3271dab93dc5ed4afe02",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Portable party speaker with real-time AI vocal removal, a wireless mic, handle and a shoulder strap - JBL",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKYWktN1pHOVdaUmNHLUVwTEF5V3VJejdvVlMtWG9SUG5ETHdQUVFOVGd3bGxpczRFSVkxcENXcDhzSWxwMHgyZUhBOW45YUdFSXllQWFIUXdZRlNtM0E?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器"
+  },
+  {
+    "id": "4e2706f08b4990e94d566c42",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONUplOUIxNVkxcEg1ZW5jY09fdEhJaHI0WC1Fb3ZKZzhoSnM1UDhTTXI2Y3otUHhSeVRCM1EwanVKaXgtbHFPbnQzcU1qYjM0RnFYd0VoNk0tRU1VM1ZyQ1ZSLVBRS2o2aGZSZFV0NGR6Q0x2d3pwb3IzangybmtHemlmdGhjMktLNTFyQ21JdkhOUW5EYS1DTFpnU3lIMVdlTnowRTJha3ltZFA5cy01QzB0UXZ0ZFlyMDd1S0poVjJfYUVpTldLbUFMY3FqbWtUSjBFWFZwQm5hV1FuRklHN3I5VVpIZ19BV19mZGZZTnIxeDNwOEtyWWtHM2JHRDZleDF3ZWlnWlU2Szdl?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "31d4e2e540e18685bb1ac1c1",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR181UzRoZTJuZ2EwV0dVQjN6V21nbU9Pby0zMkVkWkRuclpRM0VpREhDLTl2ME00YmZXSjVwa2lHdzNSbll2V3NFeERwNG5lXzU5ZTN1NGZvQlU0NFlHVmlHR2FFQ2pxTXVLcnJ0LW83SlJhUEl2bFRLV25MYzlqbTZKbnlKQ3dsWWxaWVl1cVh3cnFlQURtVDU1eTFQdk10bTlRZ3FzRmowZ0diTVJLdDl5T0VibUVnV3Jfdm5ScFZaY3M?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "189b65303aab196d4fcbe961",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUXhIMldVZEZSMjBucy0ycmZwUUlZVmp4ejJyWDI2dWdWSXNDNkFSYjBlRkUyYWtuRERJRUZmbjFvdTV3VG15MUhjZGNiZ0poOEszT2c0VTNnQ3RLUXlNTVpkbGpncm1oSW5oQmVtLU9LcFFOZEwxZDNnZm8waXBMR2NPbGdUQUNsSjNCWG9YNjk0c01iMXFvMVNrZi1OMmtVMGNTekh5RmY3REZyRWNlWkhmVnFHTWpwOVFNcWx6a0ZJTFM1UDdpOFRTbTJ3Q1lZV2llUnVpSWJGY1hNSDJad3Z5SkUwRm9jdVFLaHlNaXpOeDVXSU92QkxtSG9FZWtrZmtOU3I3dF9LeWhXbDJTWm5jbHhrOUFkNE5F?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "145fe0f6de3f616b1a02e032",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHRKVmY2SG00T29STWNQeC1POU9wZFI3Z0xhNHA5RDM4S2tYbjFtWWRyNTh1VVo4Yy1XTkVDSmJ3c1RMRDZkNHlvaUVndUl3dndLWGdVS2ZEU2JTak1lTXRRTWJxWGdqQnYySmQ4Y01fSkNVZ1BwUmYzTkRxXzc3YWVmLTlCaWV1MGRpUmhuUXBUOW5WZVBEYWNQRmpIOXVBakJuN1NjMTRTRkFWMHlvZUFlOVJqMlFndi1BUE44ZnJvREQxRUE?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "eb971ddca8fe0c9605f26035",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejlVdktWd3RuamdxQndmVXZhYjUyR3ZvTkFnS0VZV2JuY0VrWmxDeDhqV3pjSzdIUUVncnYya0NrWG9RZE1nUzlnT0I5c3l3d0h3MGNXMGlvVUctV0ZueTkzaVNOOFRyZUpMakhITElxYXUydXFoYl9RSTlfWU91OGJMYUNjUHgyZ21scFB4c193MThSMzVzUDJ0OVB2TmY1bWxublhEaWpCSmZLOE9tTTVBQTA1SGsydEhVVkptZkpqMDlV?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

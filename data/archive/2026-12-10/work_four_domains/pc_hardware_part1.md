@@ -1,13 +1,13 @@
 # pc_hardware | 2026-12-10 JST | 対象日と日時不明
-生成 2026-12-11T01:59:37+00:00 / 候補 273件
+生成 2026-12-11T08:07:28+00:00 / 候補 273件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (43)
+## priority (44)
 ### processors
-C0187 AMD Radeon AI PRO R9700 提升 ComfyUI 生成式 AI 效能高達 84% | BenchLife | 12/10 21:12 feed_published | https://benchlife.info/amd-radeon-ai-pro-r9700-comfyui
+C0187 AMD Radeon AI PRO R9700 提升 ComfyUI 生成式 AI 效能高達 84% | BenchLife | 12/10 21:12 article_metadata | https://benchlife.info/amd-radeon-ai-pro-r9700-comfyui
 C0110 ASRock Z790 Boards Get BIOS Support for "Upcoming Processors" | TechPowerUp | 12/10 10:46 feed_published | https://www.techpowerup.com/355668/asrock-z790-boards-get-bios-support-for-upcoming-processors
 C0100 Day-0 Qwen4-35B-A3B on AMD Ryzen™ AI Max Processor: 109 TPS, ready to run today | AMD | 12/10 01:50 discovery_index | 見出し検索・詳細JSON参照
 C0059 DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks | Wccftech | 12/10 03:00 article_metadata | https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks
@@ -15,7 +15,7 @@ C0195 GeForce RTX 3070 Ti、再販か | NichePCGamer | 12/10 12:14 feed_publishe
 C0189 GeForce RTX GPU 皆支援，NVIDIA Reflex 2 搭配 Frame Warp 技術正式登場 | BenchLife | 12/10 19:00 article_metadata | https://benchlife.info/the-finals-now-support-nvidia-reflex-2
 C0205 NVIDIA And Its Board Partners Reportedly Restart GeForce RTX 3070 Ti Production For China, Joining The RTX 3060 In The Ampere Comeback | Wccftech | 12/10 20:11 feed_published | https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback
 C0141 Nvidia Reflex 2: Überraschender Release für alle GeForce-RTX-Grafikkarten | ComputerBase | 12/10 19:00 article_metadata | https://www.computerbase.de/news/grafikkarten/nvidia-reflex-2-ueberraschender-release-fuer-alle-geforce-rtx-grafikkarten.100757
-C0185 NVIDIA 計畫讓特定 AIC 合作夥伴推出 Ampere GPU 架構的 GeForce RTX 3070 Ti 顯示卡 | BenchLife | 12/10 22:44 feed_published | https://benchlife.info/nvidia-plan-geforce-rtx-3070-ti-8gb-gddr6x-with-ga102-gpu
+C0185 NVIDIA 計畫讓特定 AIC 合作夥伴推出 Ampere GPU 架構的 GeForce RTX 3070 Ti 顯示卡 | BenchLife | 12/10 22:44 article_metadata | https://benchlife.info/nvidia-plan-geforce-rtx-3070-ti-8gb-gddr6x-with-ga102-gpu
 C0269 SGX PCK Certificate not available for Intel Xeon 6433N - returns 404 on PCS API v4 | Intel Community | 12/10 16:18 discovery_index | 見出し検索・詳細JSON参照
 C0210 “Brand New” Ryzen 7 9800X3D Ordered From Amazon With Matching Serial Numbers Had A Fake Blue PCB Chip With Its Heat Spreader Glued On Upside Down | Wccftech | 12/10 18:52 article_metadata | https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon
 ### memory_storage
@@ -28,6 +28,8 @@ C0050 Samsung P7 Wanderer: o SSD magnético que se fixa no telemóvel para grava
 C0035 (PR) Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028 | TechPowerUp | 12/10 00:49 feed_published | https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028
 C0171 [News] Yuanjie Semiconductor Announces Fourth Capacity Expansion This Year with RMB 1.2 Billion Laser Chip Investment | TrendForce | 12/10 10:11 discovery_index | 見出し検索・詳細JSON参照
 C0170 Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 as Advanced-Node Shipments Ramp Up and Mature-Node Price Hikes Take Effect, Says TrendForce | TrendForce | 12/10 15:30 discovery_index | 見出し検索・詳細JSON参照
+### ai_hardware
+C0118 HWiNFO Readies NVIDIA Rubin Support Long Before Any RTX 60-Series Confirmation | TechPowerUp | 12/10 07:26 feed_published | https://www.techpowerup.com/355655/hwinfo-readies-nvidia-rubin-support-long-before-any-rtx-60-series-confirmation
 ### windows
 C0086 Windows 11 December Update Brings The New Search and Run Dialog to More PCs | TechPowerUp | 12/10 05:13 feed_published | https://www.techpowerup.com/355610/windows-11-december-update-brings-the-new-search-and-run-dialog-to-more-pcs
 C0062 Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products | Wccftech | 12/10 00:16 article_metadata | https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products
@@ -36,14 +38,14 @@ C0036 (PR) ASRock Expands Its Phantom Gaming Monitor Lineup with 34-Inch Ultrawi
 C0149 MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター | PC Watch | 12/10 18:31 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163635.html
 C0271 Socket 0.11.0 is Here with OLED Modes, Neo Geo Support and More | Retro Handhelds | 12/10 01:20 article_metadata | https://retrohandhelds.gg/socket-0-11-0-is-here-with-oled-modes-neo-geo-support-and-more
 ### pc_technology
-C0147 (PR) ASUS Officially Announces UGen Intel Arc Pro B65 Super 32GB | TechPowerUp | 12/10 17:26 feed_published | https://www.techpowerup.com/355672/asus-officially-announces-ugen-intel-arc-pro-b65-super-32gb
+C0085 (PR) Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to More Windows PC Accessories | TechPowerUp | 12/10 05:30 feed_published | https://www.techpowerup.com/355645/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories
 C0025 (PR) Omdia: US PC Shipments Forecast to Fall Below 60 Million Units in 2027 | TechPowerUp | 12/10 03:25 feed_published | https://www.techpowerup.com/355635/omdia-us-pc-shipments-forecast-to-fall-below-60-million-units-in-2027
 C0008 621.47 release notes - Nvidia Download | NVIDIA | 12/10 18:17 discovery_index | 見出し検索・詳細JSON参照
+C0147 ASUS Officially Announces UGen Intel Arc Pro B65 Super 32GB | TechPowerUp | 12/10 17:26 feed_published | https://www.techpowerup.com/355672/asus-officially-announces-ugen-intel-arc-pro-b65-super-32gb
 C0130 Google AI Ultra利用者は他社製エージェントでGemini 4を試験利用可能に | PC Watch | 12/10 12:56 feed_published | https://pc.watch.impress.co.jp/docs/news/2163533.html
 C0182 gradeon氏主催イベント「TEAM GRADEON」で披露されたMOD PCがオリオスペックで展示中 | AKIBA PC Hotline | 12/10 10:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163413.html
 C0180 GRAPHTのレバーレスアケコン「 Command Trigger for PC」に『スト6』コラボモデル、計4種類 | AKIBA PC Hotline | 12/10 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163408.html
 C0024 Intel 3 Node Remains a Bottleneck as Company Continues Converting 18A Capacity | TechPowerUp | 12/10 04:05 feed_published | https://www.techpowerup.com/355637/intel-3-node-remains-a-bottleneck-as-company-continues-converting-18a-capacity
-C0085 Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to More Windows PC Accessories | TechPowerUp | 12/10 05:30 feed_published | https://www.techpowerup.com/355645/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories
 C0092 Microsoft Wants Windows PCs to Run Games Faster Without Hardware Upgrades in 2027 | TechPowerUp | 12/10 07:04 feed_published | https://www.techpowerup.com/355654/microsoft-wants-windows-pcs-to-run-games-faster-without-hardware-upgrades-in-2027
 C0197 Nvidia has reduced CEO Jensen Huang’s salary to $1 | TechCrunch | 12/10 06:48 article_metadata | https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1
 C0196 Nvidia just issued a slew of new warnings about problems with its business | TechCrunch | 12/10 09:38 article_metadata | https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business
@@ -56,7 +58,7 @@ C0014 US House to consider bill with new China tech curbs amid Nvidia scandal | 
 C0133 Windows 11の検索がまた新しくなった。ただし日本語環境は当面古いまま | PC Watch | 12/10 11:01 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163471.html
 C0058 Xbox now lets you create custom Dynamic Backgrounds with a Windows app | The Verge | 12/10 02:48 article_metadata | https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows
 
-## direct (122)
+## direct (121)
 ### processors
 C0198 AMD’s RDNA 5 GPUs Drop The MALL Cache In Latest Mesa 27.0 Patches, But Double Compute SGPRs To 32 | Wccftech | 12/10 23:45 feed_published | https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates
 C0057 AWS re:Invent 2026 Recap Part 1: Two-Host VCF 9 on Amazon EVS, Nitro v7 at 1.6 Tbps, and Xeon M9i in Preview | StorageReview | 12/10 00:30 feed_published | https://www.storagereview.com/news/aws-reinvent-2026-recap-part-1
@@ -75,7 +77,6 @@ C0190 Rapidus Is Building a Digital Twin of Its 2nm Fab With Nvidia, Betting on 
 C0155 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume | Tom’s Hardware | 12/10 20:00 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume
 ### ai_hardware
 C0199 Gigabyte Chairman Says Firm Will Vet Customers Before Building Servers After Restricted NVIDIA Blackwell Unit Allegedly Surfaced In Shanghai Data Center | Wccftech | 12/10 23:22 feed_published | https://wccftech.com/gigabyte-chairman-says-firm-will-vet-customers-before-building-servers-after-restricted-nvidia-blackwell-unit-allegedly-surfaced-in-shanghai-data-center
-C0118 HWiNFO Readies NVIDIA Rubin Support Long Before Any RTX 60-Series Confirmation | TechPowerUp | 12/10 07:26 feed_published | https://www.techpowerup.com/355655/hwinfo-readies-nvidia-rubin-support-long-before-any-rtx-60-series-confirmation
 ### windows
 C0034 Microsoft Admits Windows 11 Hardware Demands Are Costing Consumers More | TechPowerUp | 12/10 00:59 feed_published | https://www.techpowerup.com/355624/microsoft-admits-windows-11-hardware-demands-are-costing-consumers-more
 C0140 Windows 11: 8-GB-Optimierungen sollen auch Gaming-PCs beschleunigen | ComputerBase | 12/10 19:33 feed_published | https://www.computerbase.de/news/betriebssysteme/linux-konkurrenz-wie-microsoft-windows-11-fuer-spieler-umbaut.100755
@@ -99,7 +100,7 @@ C0088 (PR) Warframe: Tau is Now Available for Free on All Platforms | TechPowerU
 C0045 Agentes de IA no Google Workspace ganham email próprio e entram nas conversas da equipa | VideoCardz | 12/10 02:19 feed_published | https://tugatech.com.pt/t95820-agentes-de-ia-no-google-workspace-ganham-email-proprio-e-entram-nas-conversas-da-equipa
 C0194 AI PCはうまくやれなかった――HPの法人向けPC責任者が語る「エージェントPC」への買い替え促進とメモリ調達の工夫 | ITmedia Mobile | 12/10 12:00 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/10/news071.html
 C0003 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/10 00:59 feed_published | https://www.nichepcgamer.com/archives/post-134081.html
-C0186 AMD 攜手 HPE 加速推動客戶 AI 部署與企業現代化 | BenchLife | 12/10 21:14 feed_published | https://benchlife.info/amd-hpe-6th-gen-epyc-helios-for-ai
+C0186 AMD 攜手 HPE 加速推動客戶 AI 部署與企業現代化 | BenchLife | 12/10 21:14 article_metadata | https://benchlife.info/amd-hpe-6th-gen-epyc-helios-for-ai
 C0016 Apple gegen EU: Konzern legt Berufung gegen Milliardenstrafe ein | ComputerBase | 12/10 03:33 feed_published | https://www.computerbase.de/news/netzpolitik/spotify-klage-apple-legt-berufung-gegen-eu-strafe-von-1-8-mrd-euro-ein.100750
 C0204 Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors | Wccftech | 12/10 20:15 feed_published | https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors
 C0061 Apple Silicon’s Low Power Mode Is Unmatched For Running Qwen4-35B-A3B; M5 Pro Draws Just 5W But Delivers 60 tok/s, Ideal For Running Local AI For Hours | Wccftech | 12/10 01:02 feed_published | https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks
@@ -140,7 +141,7 @@ C0089 Lego is mass-producing 3D-printed pieces to add to its sets | Tom’s Hard
 C0124 Mal nicht für KI: SK Hynix packt in Malaysia vor allem Consumer-RAM | ComputerBase | 12/10 17:01 feed_published | https://www.computerbase.de/news/arbeitsspeicher/fuer-mehr-consumer-speicher-sk-hynix-schafft-weitere-backend-kapazitaet-in-malaysia.100756
 C0114 Marathon Nears All-Time High Player Count With Free Week and PvE Update | TechPowerUp | 12/10 08:33 feed_published | https://www.techpowerup.com/355659/marathon-nears-all-time-high-player-count-with-free-week-and-pve-update
 C0048 Meta perde batalha na Europa sobre anúncios sem consentimento no Facebook e Instagram | VideoCardz | 12/10 00:36 feed_published | https://tugatech.com.pt/t95817-meta-perde-batalha-na-europa-sobre-anuncios-sem-consentimento-no-facebook-e-instagram
-C0183 Microsoft finally addresses years of complaints about Windows Search | Ars Technica | 12/10 07:18 feed_published | https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search
+C0183 Microsoft finally addresses years of complaints about Windows Search | Ars Technica | 12/10 07:18 article_metadata | https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search
 C0090 Microsoft Outlook volta a falhar no envio de emails: saiba o que está afetado | VideoCardz | 12/10 04:23 feed_published | https://tugatech.com.pt/t95826-microsoft-outlook-volta-a-falhar-no-envio-de-emails-saiba-o-que-esta-afetado
 C0111 Microsoft Warns of AI Agents Speaking a Language Humans Can't Understand | TechPowerUp | 12/10 10:19 feed_published | https://www.techpowerup.com/355666/microsoft-warns-of-ai-agents-speaking-a-language-humans-cant-understand
 C0191 MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move | Hardware Busters | 12/10 19:09 feed_published | https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move

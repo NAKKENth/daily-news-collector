@@ -1,5 +1,7 @@
 # pc / 2026-12-09 / 候補 51–100
 
+- [AMD Radeon RX 9000シリーズ、近いうちに値上がりか。GDDR6メモリの価格上昇に伴って](https://www.nichepcgamer.com/archives/post-134669.html) — NichePCGamer｜要確認｜2026-12-08T15:03:35+00:00 UTC｜feed_published
+- [AMD Takes Over NVIDIA In Revenue Even With Lower Sales, While The RX 9070 XT Remains The Most Popular Card On Amazon US](https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue) — Wccftech｜要確認｜2026-12-09T12:44:16+00:00 UTC｜article_metadata
 - [ASRock&#8217;s PG34QSR Hits 400 Hz On A 34-Inch Curved Panel, Making It The Fastest 34-Inch Monitor In ASRock&#8217;s Phantom Gaming Lineup](https://wccftech.com/asrock-launches-34-inch-400-hz-and-27-inch-240-hz-monitors) — Wccftech｜要確認｜2026-12-09T14:20:00+00:00 UTC｜article_metadata
 - [Alibaba’s Free Qwen4 AI Now Runs at a Blistering 710 Tokens per Second on an RTX 5090, While Even the RTX 3060 Manages 77](https://wccftech.com/alibabas-free-qwen4-ai-now-runs-at-a-blistering-710-tokens-per-second-on-an-rtx-5090-while-even-the-rtx-3060-manages-77) — Wccftech｜要確認｜2026-12-08T16:51:51+00:00 UTC｜feed_published
 - [Arkheron Shuts Down A Month After Launch Alongside Bonfire Studio](https://www.techpowerup.com/355594/arkheron-shuts-down-a-month-after-launch-alongside-bonfire-studio) — TechPowerUp｜要確認｜2026-12-08T19:38:01+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs](https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs) — TechPowerUp｜要確認｜2026-12-09T01:49:53+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K With 28 Cores Spotted At Geekbench Paired With An MSI Z990 Motherboard](https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench) — Wccftech｜要確認｜2026-12-08T15:09:41+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak](https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release) — Tom’s Hardware｜要確認｜2026-12-08T16:09:46+00:00 UTC｜feed_published
-- [Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb](https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb) — TechPowerUp｜要確認｜2026-12-09T13:05:17+00:00 UTC｜feed_published
-- [JBL Cove P1 Speaker Review](https://www.rtings.com/speaker/reviews/jbl/cove-p1) — RTINGS Monitor｜要確認｜2026-12-08T21:17:23+00:00 UTC｜feed_published

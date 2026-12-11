@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-10 JST | 2026-12-11T01:59:37+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-10 JST | 2026-12-11T08:07:28+00:00 | 候補のみ
 ## discovery (474)
 ### pc_technology
 R0348 The Intelligent Healthcare Enterprise: Microsoft IQ in Action | Microsoft Community Hub | 12/04 05:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-04

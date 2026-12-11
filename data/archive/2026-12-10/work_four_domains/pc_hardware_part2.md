@@ -1,10 +1,10 @@
-# pc_hardware | 2026-12-10 JST | 2026-12-11T01:59:37+00:00 | 候補のみ
-## direct (122)
+# pc_hardware | 2026-12-10 JST | 2026-12-11T08:07:28+00:00 | 候補のみ
+## direct (121)
 ### pc_technology
 C0083 バッテリの処分、本当に楽になった？「PSP」で苦労した筆者の結論 | PC Watch | 12/10 06:06 feed_published | https://pc.watch.impress.co.jp/docs/topic/feature/2163321.html
 C0181 ポータブルオーディオの展示試聴イベント「ポタフェス2026冬 秋葉原」が12月12日～13日に開催 | AKIBA PC Hotline | 12/10 11:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163380.html
 C0179 楽天スーパーSALEは11日(金)1:59まで、周辺機器などがお得！ | AKIBA PC Hotline | 12/10 12:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2163401.html
-C0188 硬體、遊戲整合創作，2026 GAMFORCE 電競嘉年華熱鬧開幕 | BenchLife | 12/10 21:10 feed_published | https://benchlife.info/gamforce-2026
+C0188 硬體、遊戲整合創作，2026 GAMFORCE 電競嘉年華熱鬧開幕 | BenchLife | 12/10 21:10 article_metadata | https://benchlife.info/gamforce-2026
 C0132 荒木美鈴さんも驚く小ささ！卓上GALLERIAはRTX 5070 Ti搭載でゲームも配信も快適 [Sponsored] | PC Watch | 12/10 12:00 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2158634.html
 C0129 読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」 | PC Watch | 12/10 14:49 feed_published | https://pc.watch.impress.co.jp/docs/news/2163601.html
 

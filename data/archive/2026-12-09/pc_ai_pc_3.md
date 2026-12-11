@@ -1,5 +1,7 @@
 # pc / 2026-12-09 / 候補 101–150
 
+- [Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb](https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb) — TechPowerUp｜要確認｜2026-12-09T13:05:17+00:00 UTC｜feed_published
+- [JBL Cove P1 Speaker Review](https://www.rtings.com/speaker/reviews/jbl/cove-p1) — RTINGS Monitor｜要確認｜2026-12-08T21:17:23+00:00 UTC｜feed_published
 - [Já não precisa de ter canal: YouTube abre deteção de deepfakes a todos no telemóvel](https://tugatech.com.pt/t95799-ja-nao-precisa-de-ter-canal-youtube-abre-detecao-de-deepfakes-a-todos-no-telemovel) — VideoCardz｜要確認｜2026-12-09T08:06:15+00:00 UTC｜feed_published
 - [KB5135566をインストールできない・失敗する不具合。一部PCで0x800f0993や0x800f0989などのエラーが発生](https://www.nichepcgamer.com/archives/post-134711.html) — NichePCGamer｜要確認｜2026-12-09T05:51:34+00:00 UTC｜feed_published
 - [KDE Plasma 6.9 To Add More System Tray Customization and Better Shutdown Warnings](https://www.techpowerup.com/355591/kde-plasma-6-9-to-add-more-system-tray-customization-and-better-shutdown-warnings) — TechPowerUp｜要確認｜2026-12-08T19:00:50+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [Urteil des OLG Karlsruhe: Foto-Upload in ein KI-Tool kann bereits rechts­widrig sein](https://www.computerbase.de/news/wirtschaft/urteil-des-olg-karlsruhe-foto-upload-in-ein-ki-tool-kann-bereits-rechtswidrig-sein.100740) — ComputerBase｜要確認｜2026-12-09T13:52:00+00:00 UTC｜feed_published
 - [Valve Takes Down Portal 2's Online Matchmaking as Source Engine Exploits Appear](https://www.techpowerup.com/355613/valve-takes-down-portal-2s-online-matchmaking-as-source-engine-exploits-appear) — TechPowerUp｜要確認｜2026-12-09T08:37:22+00:00 UTC｜feed_published
 - [Vevo fecha portas em definitivo: destino dos videoclipes no YouTube já está traçado](https://tugatech.com.pt/t95788-vevo-fecha-portas-em-definitivo-destino-dos-videoclipes-no-youtube-ja-esta-tracado) — VideoCardz｜要確認｜2026-12-08T21:59:10+00:00 UTC｜feed_published
-- [Vom Konzept zum Produkt: Lenovo ThinkBook 14 VertiFlex lässt das Display drehen](https://www.computerbase.de/news/notebooks/vom-konzept-zum-produkt-lenovo-thinkbook-14-vertiflex-laesst-das-display-drehen.100723) — ComputerBase｜要確認｜2026-12-08T18:45:00+00:00 UTC｜feed_published
-- [WD TrackFlex Lets One Hard Drive Switch Between CMR and UltraSMR With a Single Command](https://hwbusters.com/news/wd-trackflex-lets-one-hard-drive-switch-between-cmr-and-ultrasmr-with-a-single-command) — Hardware Busters｜要確認｜2026-12-08T19:10:27+00:00 UTC｜article_metadata
