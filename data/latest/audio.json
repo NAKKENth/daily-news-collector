@@ -483,9 +483,9 @@
       "description": "エミライは、12月12日、13日に開催される「ポタフェス 2026冬 秋葉原」に出展する新製品をメディア向けに公開した。FIIOの開放型・平面磁界駆動ヘッドフォン「JT9」や、超軽量のBluetoothレシーバー兼USB DAC「TRUSTBLU」などの初公開製品も含まれている。",
       "published_utc": "2026-12-11T01:00:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -493,11 +493,15 @@
           "url": "https://av.watch.impress.co.jp/docs/news/2163271.html",
           "source": "AV Watch Audio",
           "publisher": "AV Watch Audio",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T01:00:00+00:00",
           "title": "FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T10:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6ac70dcc23b1dfd9a2cc1fcf",
@@ -523,7 +527,8 @@
           "published_utc": "2026-12-11T01:30:00+00:00",
           "title": "【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "4c15e2ff59122efee6e09d92",
@@ -603,7 +608,8 @@
           "published_utc": "2026-12-11T01:30:00+00:00",
           "title": "【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "e690f705693d719ac380ee64",
@@ -737,7 +743,8 @@
           "published_utc": "2026-12-11T00:00:00+00:00",
           "title": "【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "2f4bd2b21827cda8a24d4381",
@@ -1149,9 +1156,9 @@
       "description": "エミライは、iFi Audioより、DACチップ内蔵のイヤフォンケーブル「GO cable」を12月18日に発売する。価格はオープンで、市場想定価格は14,300円前後。",
       "published_utc": "2026-12-11T08:00:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1159,11 +1166,15 @@
           "url": "https://av.watch.impress.co.jp/docs/news/2164083.html",
           "source": "AV Watch Audio",
           "publisher": "AV Watch Audio",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T08:00:00+00:00",
           "title": "iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T17:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8b12b20ad9f6b03c178e10d3",
@@ -1249,7 +1260,8 @@
           "published_utc": "2026-12-11T08:00:00+00:00",
           "title": "【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "eb0c897a3b2ba017a6216ec7",
@@ -1275,7 +1287,8 @@
           "published_utc": "2026-12-11T03:00:00+00:00",
           "title": "【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "c6b58a52d8db592ed81a9c58",
@@ -1301,7 +1314,8 @@
           "published_utc": "2026-12-11T03:00:00+00:00",
           "title": "Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "2ac9ce6af47bb787ab05454c",
@@ -2007,9 +2021,9 @@
       "description": "e☆イヤホンは、12月12日、13日の2日間でイヤフォン・ヘッドフォンを中心とした”ポータブルオーディオ”の試聴&体験イベント「ポタフェス 2026冬 秋葉原」を実施する。それに先駆けて、11日都内某所で前日プレスデーが行なわれたのでその様子をレポートする。",
       "published_utc": "2026-12-11T10:10:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -2017,11 +2031,15 @@
           "url": "https://av.watch.impress.co.jp/docs/news/2164215.html",
           "source": "AV Watch Audio",
           "publisher": "AV Watch Audio",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T10:10:00+00:00",
           "title": "e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T19:10:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6ab51ed0384c2a0706724a1b",
@@ -2033,9 +2051,9 @@
       "description": "今週末の12月12日、13日に開催される、e☆イヤホンのイベント「ポタフェス 2026冬 秋葉原」。その前日となる11日に、メディア向けに一部の新製品が公開された。12日からのイベントの会場はベルサール秋葉原 B1F・1F・2F。入場料は無料で、事前登録なしのフリー入退場。",
       "published_utc": "2026-12-11T09:06:24+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2043,11 +2061,15 @@
           "url": "https://av.watch.impress.co.jp/docs/news/2164169.html",
           "source": "AV Watch Audio",
           "publisher": "AV Watch Audio",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T09:06:24+00:00",
           "title": "今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T18:06:24+09:00",
+      "article_modified_raw": "2026-12-12T01:06:12+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "66607f5779b8f33715e1d13b",
@@ -3251,6 +3273,422 @@
           "title": "Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards - Android Authority"
         }
       ]
+    },
+    {
+      "id": "13bd467af905dbb68afe20c3",
+      "topic": "portable_dac",
+      "title": "KEF LS LUXE measurements by Erin! - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenhNczBSTk1McS1GV0lITHlDV09JRm1Fa2NUZDZaS05SRTg2ejlGQ0QzbEV5OU0zSTlHSko0U2pkZHlrQUozbXhaYXc0aFFNVHgxSTJMQnFDVDFodlFSNF9ZX1hGeFJZb0JsWXo1NXdlMllmYzVPNk52d2NZb2FQeGJNWTNsc0ladVpGeC1hb3JWT3ZvOUcxbHlKYUluQTA?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "KEF LS LUXE measurements by Erin! Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T08:34:44+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenhNczBSTk1McS1GV0lITHlDV09JRm1Fa2NUZDZaS05SRTg2ejlGQ0QzbEV5OU0zSTlHSko0U2pkZHlrQUozbXhaYXc0aFFNVHgxSTJMQnFDVDFodlFSNF9ZX1hGeFJZb0JsWXo1NXdlMllmYzVPNk52d2NZb2FQeGJNWTNsc0ladVpGeC1hb3JWT3ZvOUcxbHlKYUluQTA?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:34:44+00:00",
+          "title": "KEF LS LUXE measurements by Erin! - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "58b1b5ea941a044dbe8806c0",
+      "topic": "portable_dac",
+      "title": "Vintage CD Player Test Data: Magnavox CDB650 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlBwWFRoUkItekV1T0pXNU9Qd3hZVjRBaU11MGJEYnl3MEt1VlhLYjZIWElOb1lYc0RISjU2RHhlYS1TQ2VDU2NJQ2ZHOWQ3dmh0ckRtSld3b1JadmpNaEJkLVR1T0JWcnY3blJJdFJVNnF5bGNlajdMV1RJaGVwUVVPdkNESW5YT0dhcXZ2N05DS1g2bmZpU0FzOGhVX1N1VTFIOG1raGlqUVFvRGc?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Vintage CD Player Test Data: Magnavox CDB650 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T02:08:33+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlBwWFRoUkItekV1T0pXNU9Qd3hZVjRBaU11MGJEYnl3MEt1VlhLYjZIWElOb1lYc0RISjU2RHhlYS1TQ2VDU2NJQ2ZHOWQ3dmh0ckRtSld3b1JadmpNaEJkLVR1T0JWcnY3blJJdFJVNnF5bGNlajdMV1RJaGVwUVVPdkNESW5YT0dhcXZ2N05DS1g2bmZpU0FzOGhVX1N1VTFIOG1raGlqUVFvRGc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T02:08:33+00:00",
+          "title": "Vintage CD Player Test Data: Magnavox CDB650 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "34be6359be1509dfed2ce700",
+      "topic": "portable_dac",
+      "title": "cs4308p - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMlVEc05PRUg3QXozaUFTaHBnWUdTTEs1dXQ3N2tJQ1ByREczQVAzZjRLeE82RE1HMFNidlZuLURsdlVxNkE1OFc2WjQ0aWxIeUdWUUJPQldGRmF5UGpEZmVSNTVhTFRTS3RpNy1sTE1lUQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "cs4308p Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T09:07:23+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMlVEc05PRUg3QXozaUFTaHBnWUdTTEs1dXQ3N2tJQ1ByREczQVAzZjRLeE82RE1HMFNidlZuLURsdlVxNkE1OFc2WjQ0aWxIeUdWUUJPQldGRmF5UGpEZmVSNTVhTFRTS3RpNy1sTE1lUQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:07:23+00:00",
+          "title": "cs4308p - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "64a1b84070f4956e1cabc7e3",
+      "topic": "portable_dac",
+      "title": "e1da cosmos adciso - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEtldUhueW1BMWN2X2psb3JCNlFYLVBMaGRzVE9RVXlBODN6a0E4NWVkdjdiTXY2UzU2bUE5cFpLUWItNE9pOG15bE9RX3NncVl4RDZ2blppY2ExM0I2VnVfai1zLXVxX05qSGV3RWdMVWhmdFhGWnRXWjNobE1MWA?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "e1da cosmos adciso Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T09:07:22+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEtldUhueW1BMWN2X2psb3JCNlFYLVBMaGRzVE9RVXlBODN6a0E4NWVkdjdiTXY2UzU2bUE5cFpLUWItNE9pOG15bE9RX3NncVl4RDZ2blppY2ExM0I2VnVfai1zLXVxX05qSGV3RWdMVWhmdFhGWnRXWjNobE1MWA?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:07:22+00:00",
+          "title": "e1da cosmos adciso - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "b91818bb4313e3a50800a361",
+      "topic": "portable_dac",
+      "title": "acm8816 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cXZXMUVfa0syTVpTR2JLcVZOdldBZjM1UFFhb21xSDNLSGZxNXlTNzRKRXBNSEs5eWhCakh5TDJkQnBQYU1sM3VNOTdTY2tSZVNYZV9IVmRiTEppY25ZVFdmb0ZXTHhlTFdJVFAwUEFrQQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "acm8816 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-10T21:47:28+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cXZXMUVfa0syTVpTR2JLcVZOdldBZjM1UFFhb21xSDNLSGZxNXlTNzRKRXBNSEs5eWhCakh5TDJkQnBQYU1sM3VNOTdTY2tSZVNYZV9IVmRiTEppY25ZVFdmb0ZXTHhlTFdJVFAwUEFrQQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T21:47:28+00:00",
+          "title": "acm8816 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "5e585eb576bc34a580df51d0",
+      "topic": "portable_dac",
+      "title": "Help building my first Hi-Fi setup (400€ budget) | Page 2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjBWTmpoZ3phX3I1d3IyaVpYcDdkbmw3X2ZwTWJVSURDWnk2MjhjTmdnbzNWdk5BN3pUYVJ3Y2g5aFdMRDZSRVNDUHgtWjdYZ1o2WEZOWmZFVXhSQzhCWFF1WWhWY1FuTWpGSDEtV0RaYnl6MjJiZkJmRTAyMy02X2NpRkRxN0tUYmZMb1oyN1VYb1R3bTFOTDlsUVZjUzE2NXBMZU85ZmF1ajVQWDdURzgzZnp4aDB3MnhfVHQwRzk0Rmp3?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Help building my first Hi-Fi setup (400€ budget) | Page 2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T06:50:15+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjBWTmpoZ3phX3I1d3IyaVpYcDdkbmw3X2ZwTWJVSURDWnk2MjhjTmdnbzNWdk5BN3pUYVJ3Y2g5aFdMRDZSRVNDUHgtWjdYZ1o2WEZOWmZFVXhSQzhCWFF1WWhWY1FuTWpGSDEtV0RaYnl6MjJiZkJmRTAyMy02X2NpRkRxN0tUYmZMb1oyN1VYb1R3bTFOTDlsUVZjUzE2NXBMZU85ZmF1ajVQWDdURzgzZnp4aDB3MnhfVHQwRzk0Rmp3?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:50:15+00:00",
+          "title": "Help building my first Hi-Fi setup (400€ budget) | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "8731d4fe4b3574f32e266cee",
+      "topic": "portable_dac",
+      "title": "Modding/Upgrading my 6-Channel Buckeye Hypex Amplifier - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekJZS1ZUU1Y5ZzVFbHQxUkk2MFFETGFUOEtlZlcwOGEwcW5TVXVPX2dmSU1qTk9PVjJFb3FKMlNWWWd2bXRLOUx2Nl9WaE1nZzZleVFhNk8tQUlSYkFrLXNkX1MxYVFjeWpQS05RRzVaSHRDbDRoWFpOMS1CWGFrYmJxV3FxVGxNb3ZDM29rY1VDNXRkSUk0c3ZISWhreUl1RWpwVENkX0JHNG9rM1ZCT3IwS2lXOGk0bDNWWQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Modding/Upgrading my 6-Channel Buckeye Hypex Amplifier Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T06:04:09+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekJZS1ZUU1Y5ZzVFbHQxUkk2MFFETGFUOEtlZlcwOGEwcW5TVXVPX2dmSU1qTk9PVjJFb3FKMlNWWWd2bXRLOUx2Nl9WaE1nZzZleVFhNk8tQUlSYkFrLXNkX1MxYVFjeWpQS05RRzVaSHRDbDRoWFpOMS1CWGFrYmJxV3FxVGxNb3ZDM29rY1VDNXRkSUk0c3ZISWhreUl1RWpwVENkX0JHNG9rM1ZCT3IwS2lXOGk0bDNWWQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:04:09+00:00",
+          "title": "Modding/Upgrading my 6-Channel Buckeye Hypex Amplifier - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "444d9f183f976fcb492e5fe7",
+      "topic": "bluetooth_dac",
+      "title": "SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObGZkLWxqT29xTXhSTFlPaDBzZDI5c05lcHpFSXRiWE5mUktKUm83dUhSVWhxM0oxOWNfand3MGNfMG1LRjRORzkzWG1VeGF2T2JvNndORGZ0Z2dKSU9nMjJlZVJPbUxBaEJESi1Va1dkNlJmU2FuV2RWdFVkalUzMXpyUHBjWDRZOWphb2V2QXE1eEl1U2VYMHBJNDVNX2tnZXA0STlrRExpaGZiTXZXell4cDRYNzhOVFZITHR6SzBhV2c0Zy0wbnJiVl9zVFZVVVRRVU9ncHNtQQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T03:46:52+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObGZkLWxqT29xTXhSTFlPaDBzZDI5c05lcHpFSXRiWE5mUktKUm83dUhSVWhxM0oxOWNfand3MGNfMG1LRjRORzkzWG1VeGF2T2JvNndORGZ0Z2dKSU9nMjJlZVJPbUxBaEJESi1Va1dkNlJmU2FuV2RWdFVkalUzMXpyUHBjWDRZOWphb2V2QXE1eEl1U2VYMHBJNDVNX2tnZXA0STlrRExpaGZiTXZXell4cDRYNzhOVFZITHR6SzBhV2c0Zy0wbnJiVl9zVFZVVVRRVU9ncHNtQQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:46:52+00:00",
+          "title": "SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "1d9dd9fdd8ea020b7b804cd4",
+      "topic": "portable_dac",
+      "title": "Help building my first Hi-Fi setup (400€ budget) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdlVnZ2ZNOGNBVDNYZHNITWswenA5ZGpaTmRqTFdHblVlREF4RjFzaURTbDhuam1WeFdpNDZLYTU3TUh0dElfYllVczlhWjhoZ1Q4RkYwUXdpbmtvRVY1ZU9rdVpuZUpyQlNlek5sNGdxMzY0TVBtNFp1RDRoWm5hLVdNZkcxMVRiajJSTWIzMm9leGZuR3otX2VQVml5RllWTVlHT1QzRVY2dG1HXzItazNNWi1IMmdIUGs3aw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Help building my first Hi-Fi setup (400€ budget) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T06:50:15+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdlVnZ2ZNOGNBVDNYZHNITWswenA5ZGpaTmRqTFdHblVlREF4RjFzaURTbDhuam1WeFdpNDZLYTU3TUh0dElfYllVczlhWjhoZ1Q4RkYwUXdpbmtvRVY1ZU9rdVpuZUpyQlNlek5sNGdxMzY0TVBtNFp1RDRoWm5hLVdNZkcxMVRiajJSTWIzMm9leGZuR3otX2VQVml5RllWTVlHT1QzRVY2dG1HXzItazNNWi1IMmdIUGs3aw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:50:15+00:00",
+          "title": "Help building my first Hi-Fi setup (400€ budget) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "7766f924f9e3cb1cd4a3887f",
+      "topic": "bluetooth_dac",
+      "title": "FIIO BTR25 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3g4b2l3LUZVVWRIQ1BLeHRNUTVNbEtHTmlzM2diT3dLeUl2SjM2cUpUc29tMFYzWlpuMEdVVEtGSFBfUkFZb19PRGJqRDV3bnpLcVBBeUVUd19WXzZOV2hmeEpzdDczeDk3VzZiOGd4VTJURDM0SFVhS1R5V3oxYkNR?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "FIIO BTR25 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T14:19:22+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3g4b2l3LUZVVWRIQ1BLeHRNUTVNbEtHTmlzM2diT3dLeUl2SjM2cUpUc29tMFYzWlpuMEdVVEtGSFBfUkFZb19PRGJqRDV3bnpLcVBBeUVUd19WXzZOV2hmeEpzdDczeDk3VzZiOGd4VTJURDM0SFVhS1R5V3oxYkNR?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T14:19:22+00:00",
+          "title": "FIIO BTR25 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "49d1b0e27a20b5c14d06ca49",
+      "topic": "tws",
+      "title": "UPF Testing: Shenzhen 2026 - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMnJOM1Z0bG5iUnEyWEhpZG9ielczVUFPZ0dBcy1lQnQzdGxKazlVX3ZMOU80Ry1MODZmQlB6Z3NGSTJrSHRuTktkV0NDeE1VMzh5U0lFeEtEbzNzd0l4endMeVdrVE9UMExVY1B1RGlKVm5yZEtN?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "UPF Testing: Shenzhen 2026 - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-11T06:21:30+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMnJOM1Z0bG5iUnEyWEhpZG9ielczVUFPZ0dBcy1lQnQzdGxKazlVX3ZMOU80Ry1MODZmQlB6Z3NGSTJrSHRuTktkV0NDeE1VMzh5U0lFeEtEbzNzd0l4endMeVdrVE9UMExVY1B1RGlKVm5yZEtN?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:21:30+00:00",
+          "title": "UPF Testing: Shenzhen 2026 - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "06c6b8eb9d92a5ac16d213b9",
+      "topic": "tws",
+      "title": "Bangkok 2026 - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1A5OHFhRERfR0xfLUlmdFIyVkl2V1hyRVF0TVdHYjJkWlpfa3g0QjRueUJKLVpjUkR1UTQxOEdGOWdYLUVGX181RGZCOEVpaUFCUE5KWG5VaEhkNWhfNlFPS2Z4S0c0WmNXZnB6LXVFNlB5Qkg1aWJMdnBaaUVtMw?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Bangkok 2026 - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-11T06:24:47+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1A5OHFhRERfR0xfLUlmdFIyVkl2V1hyRVF0TVdHYjJkWlpfa3g0QjRueUJKLVpjUkR1UTQxOEdGOWdYLUVGX181RGZCOEVpaUFCUE5KWG5VaEhkNWhfNlFPS2Z4S0c0WmNXZnB6LXVFNlB5Qkg1aWJMdnBaaUVtMw?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:24:47+00:00",
+          "title": "Bangkok 2026 - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "1057fe747e238bce791285c7",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXFYak14a0hpZmQ3ek4wbFN0a1FNdDFTRzhpb3ZaQWViRnNHbkotMVdBckotbU5KZkRpWWRPNHpna1RxTnNOQlljS1BVbFhzM3BESGl2em5LajhrNEd0TjFpNHM3QXJzRXRueEhmb1AtN3R5THRSYTVTNWlDRlBoNkprMmV5aUtVX3FuUDhlOWlsdk1Ta1VMVFVKNkNhdmlvVVlEWnppM1FNNDQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-12-11T04:15:48+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXFYak14a0hpZmQ3ek4wbFN0a1FNdDFTRzhpb3ZaQWViRnNHbkotMVdBckotbU5KZkRpWWRPNHpna1RxTnNOQlljS1BVbFhzM3BESGl2em5LajhrNEd0TjFpNHM3QXJzRXRueEhmb1AtN3R5THRSYTVTNWlDRlBoNkprMmV5aUtVX3FuUDhlOWlsdk1Ta1VMVFVKNkNhdmlvVVlEWnppM1FNNDQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T04:15:48+00:00",
+          "title": "Product Registration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "d7c050c8e163c04182ab2e2f",
+      "topic": "tws",
+      "title": "Stutter with bluetooth buds and Youtube on OOS12 - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VVDlPSDRKUm9MQktTSDRiTjh1bjExek9RbEREd0JVVmdwdFdxcHZzVmtlb0pCM01JUlNjMDZIWUZ4blhYSkJLYzdLMXJwSFVYNTc4WUg0NXZ4QmctWS04ZHZ5WDhxV1U?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Stutter with bluetooth buds and Youtube on OOS12 OnePlus Community",
+      "published_utc": "2026-12-10T16:36:23+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VVDlPSDRKUm9MQktTSDRiTjh1bjExek9RbEREd0JVVmdwdFdxcHZzVmtlb0pCM01JUlNjMDZIWUZ4blhYSkJLYzdLMXJwSFVYNTc4WUg0NXZ4QmctWS04ZHZ5WDhxV1U?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:36:23+00:00",
+          "title": "Stutter with bluetooth buds and Youtube on OOS12 - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "aaaa20301b5673ee90cf1ad7",
+      "topic": "wired",
+      "title": "LHY UIP USB audio isolator - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnVhc2gtYTcyYzcydEotazF4MVFlYUtCLTE1SExMZnlaOWljMzBhTDVwSThNVmJKY1hHS0xTajVkVHZHbXZ2c0pQT2w5Rm9waGltOE1qV01RLXAtYWJjT0RrRGpHS3lzV0IweVF3cldWQVRBd0dBTW0tTHNhX1Nqa1ItWDBTQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "LHY UIP USB audio isolator - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-11T09:54:03+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnVhc2gtYTcyYzcydEotazF4MVFlYUtCLTE1SExMZnlaOWljMzBhTDVwSThNVmJKY1hHS0xTajVkVHZHbXZ2c0pQT2w5Rm9waGltOE1qV01RLXAtYWJjT0RrRGpHS3lzV0IweVF3cldWQVRBd0dBTW0tTHNhX1Nqa1ItWDBTQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:54:03+00:00",
+          "title": "LHY UIP USB audio isolator - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4d9f7b50f6ccf358fe4080b7",
+      "topic": "wired",
+      "title": "Nihilo Restock: Pico Origa-SG, Limited Units Available - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzIzR09tLWp6aG1uMXpVaGktUHNMUWtBNEQ5TzE0azVjYVZRUUtsdjl6ZFA2RlY1Q3l3UndpejBkUm5rMTZKUTJkbGhWdmswbURUbEVzMFo0OGNzaG5GUDNzRmU1NWxBNDdUeVY3STI2MEtkWmRPZFpVal9TMUJhcG9xdGRnRUJXLUNmanhLX1VfWVY4TzJ3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Nihilo Restock: Pico Origa-SG, Limited Units Available Head-Fi.org",
+      "published_utc": "2026-12-11T08:56:42+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzIzR09tLWp6aG1uMXpVaGktUHNMUWtBNEQ5TzE0azVjYVZRUUtsdjl6ZFA2RlY1Q3l3UndpejBkUm5rMTZKUTJkbGhWdmswbURUbEVzMFo0OGNzaG5GUDNzRmU1NWxBNDdUeVY3STI2MEtkWmRPZFpVal9TMUJhcG9xdGRnRUJXLUNmanhLX1VfWVY4TzJ3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:56:42+00:00",
+          "title": "Nihilo Restock: Pico Origa-SG, Limited Units Available - Head-Fi.org"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3631,9 +4069,9 @@
     }
   ],
   "health": {
-    "partial": 15,
-    "ok": 7,
-    "deferred": 14,
+    "partial": 21,
+    "ok": 10,
+    "deferred": 5,
     "empty": 1,
     "skipped": 5,
     "manual": 2

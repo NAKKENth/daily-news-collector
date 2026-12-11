@@ -762,32 +762,6 @@
       ]
     },
     {
-      "id": "8ba237c3fdfd49756bee4efd",
-      "topic": "racing_games",
-      "title": "Need for Speed™ Unbound - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMm41VXBPdEI5Y0R1bTl1YWE1MDRRa1VNZjloVVlwakszVXhnaHpHU2RBRXVVUkNkOE5ISm8wcjh2eWM4YXNfRzktM1pnUWkzd1FrR1ZrTE5rM0V0TWRSTmlyM3VETEtRUVduXzVCOEN5NjRC?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Need for Speed™ Unbound Steam",
-      "published_utc": "2026-12-07T20:22:29+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMm41VXBPdEI5Y0R1bTl1YWE1MDRRa1VNZjloVVlwakszVXhnaHpHU2RBRXVVUkNkOE5ISm8wcjh2eWM4YXNfRzktM1pnUWkzd1FrR1ZrTE5rM0V0TWRSTmlyM3VETEtRUVduXzVCOEN5NjRC?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-07T20:22:29+00:00",
-          "title": "Need for Speed™ Unbound - Steam"
-        }
-      ]
-    },
-    {
       "id": "aa17b5e2ee6465132e260a9a",
       "topic": "racing_games",
       "title": "JAnVi ACR Stages: Bassacutena - Sardinia / Bessenay - France / Ouninpohja - Finland v1.49b - overtake.gg",
@@ -3894,6 +3868,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "61a609077dc7",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV01hQXZTT01hN2RON0JSbjRodjgzUmJ6Tldtay1STW9jRzVkdkgyNThFZ0t3UnVXelhVUjdzWFZlZGtxRWF2RHRSdzlDaDJxNktLVDNLSDhMTnd6dWtuYjk0VTc1b2w5VzNUVUhUSjBrMHpqMGdEbm9PYTlvSHNQUjVtNTk2S3dWMnc?oc=5",
@@ -4767,6 +4742,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T12:16:30+00:00",
           "title": "Drunken Goddess Reflux - DIGITAL ARTWORKS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4bf78e9ea68863d6f7adde51",
+      "topic": "racing_games",
+      "title": "CarX Drift Racing Online 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOEJtQVp1V3Y3WW1TX0d5b3JxMnhDeWtfek16ZGNPZXU2VzVzMXlEbFNweHlvRlJHa1NHeVFZNzVsem9ZQWVLTVN6TC1WUEpFdURYYVZCajRiMlFtV2pmZjlyZUF1NFEtaVAxeThEZTVNem9zallDN3A1cXBTN3liajlXeFV3dVFHUHlUNGp2TmxGM3VxQW1EWV9MYXp0SEdodDhxSWNSYndxcGpaNHlvQkNYZ3otMEJtSTNRYURqRndsd09tMHdsU3o1ZzR6M0U1dmUybkREcFZWdw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Drift Racing Online 2 Steam",
+      "published_utc": "2026-12-08T14:28:20+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "61a609077dc7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOEJtQVp1V3Y3WW1TX0d5b3JxMnhDeWtfek16ZGNPZXU2VzVzMXlEbFNweHlvRlJHa1NHeVFZNzVsem9ZQWVLTVN6TC1WUEpFdURYYVZCajRiMlFtV2pmZjlyZUF1NFEtaVAxeThEZTVNem9zallDN3A1cXBTN3liajlXeFV3dVFHUHlUNGp2TmxGM3VxQW1EWV9MYXp0SEdodDhxSWNSYndxcGpaNHlvQkNYZ3otMEJtSTNRYURqRndsd09tMHdsU3o1ZzR6M0U1dmUybkREcFZWdw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T14:28:20+00:00",
+          "title": "CarX Drift Racing Online 2 - Steam"
         }
       ]
     }

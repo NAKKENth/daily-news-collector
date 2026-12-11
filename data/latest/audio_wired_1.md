@@ -28,8 +28,8 @@
 - [VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored](https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold) — Linsoul｜要確認｜2026-12-11T07:10:25+00:00 UTC｜article_metadata
 - [What CES 2027 Is Really Telling Us About the Future of Technology](https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology) — xMEMS｜要確認｜2026-12-10T18:14:50+00:00 UTC｜feed_published
 - [XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定](http://www.phileweb.com/news/d-av/202612/11/66602.html) — PHILE WEB｜要確認｜2026-12-11T03:08:53+00:00 UTC｜feed_published
-- [e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど](https://av.watch.impress.co.jp/docs/news/2164215.html) — AV Watch Audio｜要確認｜2026-12-11T10:10:00+00:00 UTC｜feed_published
-- [iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円](https://av.watch.impress.co.jp/docs/news/2164083.html) — AV Watch Audio｜要確認｜2026-12-11T08:00:00+00:00 UTC｜feed_published
+- [e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど](https://av.watch.impress.co.jp/docs/news/2164215.html) — AV Watch Audio｜要確認｜2026-12-11T10:10:00+00:00 UTC｜article_metadata
+- [iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円](https://av.watch.impress.co.jp/docs/news/2164083.html) — AV Watch Audio｜要確認｜2026-12-11T08:00:00+00:00 UTC｜article_metadata
 - [「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら](https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=) — PHILE WEB｜要確認｜2026-12-11T10:26:24+00:00 UTC｜feed_published
 - [『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開](http://www.phileweb.com/news/hobby/202612/11/8799.html) — PHILE WEB｜要確認｜2026-12-11T02:35:44+00:00 UTC｜feed_published
 - [『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送](http://www.phileweb.com/news/hobby/202612/11/8798.html) — PHILE WEB｜要確認｜2026-12-11T02:12:02+00:00 UTC｜feed_published
@@ -44,7 +44,7 @@
 - [デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く](http://www.phileweb.com/review/article/202612/11/6774.html) — PHILE WEB｜要確認｜2026-12-10T16:40:58+00:00 UTC｜feed_published
 - [フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル](http://www.phileweb.com/news/audio/202612/11/28523.html) — PHILE WEB｜要確認｜2026-12-11T07:40:41+00:00 UTC｜feed_published
 - [マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン](http://www.phileweb.com/news/audio/202612/11/28522.html) — PHILE WEB｜要確認｜2026-12-11T03:45:39+00:00 UTC｜feed_published
-- [今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開](https://av.watch.impress.co.jp/docs/news/2164169.html) — AV Watch Audio｜要確認｜2026-12-11T09:06:24+00:00 UTC｜feed_published
+- [今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開](https://av.watch.impress.co.jp/docs/news/2164169.html) — AV Watch Audio｜要確認｜2026-12-11T09:06:24+00:00 UTC｜article_metadata
 - [＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示](http://www.phileweb.com/news/d-av/202612/11/66605.html) — PHILE WEB｜要確認｜2026-12-11T08:17:09+00:00 UTC｜feed_published
 - [＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」](http://www.phileweb.com/news/d-av/202612/11/66618.html) — PHILE WEB｜要確認｜2026-12-11T12:26:22+00:00 UTC｜feed_published
 - [＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」](http://www.phileweb.com/news/d-av/202612/11/66616.html) — PHILE WEB｜要確認｜2026-12-11T10:47:57+00:00 UTC｜feed_published

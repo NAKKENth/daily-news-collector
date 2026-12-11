@@ -1,7 +1,5 @@
-# racing_games / 2026-12-07 / 候補 51–83
+# racing_games / 2026-12-07 / 候補 51–81
 
-- [Pannonia-Ring 2026 1.3 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdmgta1hlYmI3YXFXT3hTTW5vdk9SVGdmaFhwdlg5b1BUNXQtSEZmbnU4RFE2RDVnOEJJMHpIUk0wZVB1NkJBS2I5VXJ0bWJuSmlFRi1pandlY3BPS1RmcVBmVzhVT1JXd0xJ?oc=5) — OverTake｜要確認｜2026-12-06T19:18:13+00:00 UTC｜discovery_index
-- [Play FPV SkyDive : FPV Drone Simulator - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEdSTFpyZnNGT0Z4Vm5vZDFQWnZNWG1tLVRwTHJtSW9Ma1lPS0FxX0ZVNzZIbWR6dU9jZXgwM2NyZzVwaDY0ZjBZWHozOTFVNXBvdTRSNnYxZTRKbHAyVXd3a2dJaEJ3dmRUUVl0TnpRSENZUHM3V28yYmxINnptYg?oc=5) — Steam racing updates｜要確認｜2026-12-06T19:53:01+00:00 UTC｜discovery_index
 - [Proakd - Usui Touge Phase 2 Track Realistic Traffic Simulation Mod 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3B4MFh0aklJVlFUdzYzWXBjdkFyazBTWGExZk5fMEU1VkxnNUJfalg3bm9uVzBkdmV2Qk4xOEFReGJQd2pZaXB1dmZSMGNnRXEyUzBPNXZSWTFDVm1rMlI4SkpBaFdUT0RRTTVNcnZXdFEtcGRVUEMycDBRV000TGxYLV9BeFZJeUl1N0dyWl8yYkJYWHRlZFpkZE90S1hkWmpQNEpnMWQ?oc=5) — OverTake｜要確認｜2026-12-07T14:48:31+00:00 UTC｜discovery_index
 - [RBIC 0.9 - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U2lLdDB6NHYwbXdWaE0yVmowMVVkampDVG9KY19EaDF2WkdzV25wVXhCT1Nub0Y3Y3d2ekN3TjhFZWxNZnU4ZHR4NUJCc0pHMXRIY0l0RTA?oc=5) — OverTake｜要確認｜2026-12-06T17:19:25+00:00 UTC｜discovery_index
 - [REVLINE - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaDFlNW5tVU9tb0dRdkYzVHNYVnlxbm9TLWprN2dRRFIzNGdvS0RJUC01ZXdhS2FjTlUyanJ6bmlFU211NXgyVzRMUURXRHV0al8wQjJ4RFgxZFNrRF95bg?oc=5) — Steam racing updates｜要確認｜2026-12-07T08:00:00+00:00 UTC｜discovery_index

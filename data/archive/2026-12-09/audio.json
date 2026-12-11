@@ -169,7 +169,7 @@
       "source": "JBL",
       "publisher": "JBL",
       "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
-      "published_utc": "2026-12-09T02:23:29+00:00",
+      "published_utc": "2026-12-09T07:15:45+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,7 +182,7 @@
           "source": "JBL",
           "publisher": "JBL",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T02:23:29+00:00",
+          "published_utc": "2026-12-09T07:15:45+00:00",
           "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
         }
       ]
@@ -3140,6 +3140,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T08:50:00+00:00",
           "title": "GrapheneOS Messaging app gets better defense against phishing links, plus some Pixel Tablet love - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "fe853470064e162db220c22c",
+      "topic": "tws",
+      "title": "Mood-boosting ambient edge lighting - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BWkZMNUJJYU1kMmFZaFY5a0lIbEZCRFZ3WDVRa0F5Uk44NjlYWTJmeG80ZUxDdzVVNVZnTE1Oa2o1Zw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Mood-boosting ambient edge lighting JBL",
+      "published_utc": "2026-12-09T14:52:49+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BWkZMNUJJYU1kMmFZaFY5a0lIbEZCRFZ3WDVRa0F5Uk44NjlYWTJmeG80ZUxDdzVVNVZnTE1Oa2o1Zw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:52:49+00:00",
+          "title": "Mood-boosting ambient edge lighting - JBL"
         }
       ]
     }

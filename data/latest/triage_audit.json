@@ -1,14 +1,5 @@
 [
   {
-    "id": "b62b4188835ae8fcf5b48a04",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "- Federation Internationale de l'Automobile",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55azk4bWw5QkZ4c3ljUGljYUdZamNfNjZmcGhfQm0zZUJwZkhYazNaSzQtUHRTQW9qSDlLRFpuVEdYdw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "a9c03decb604ac43d2f6da79",
     "group": "motorsport",
     "topic": "WRC",
@@ -52,15 +43,6 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPME1fUlUtanhLN0Z1eU1BYk02b20yTFh0Y2JLbzA2clBTVTFKZXpHZXRsMVF4MXJieGdIWUxaMmg0dmlXVU5OQTdKZHItc2cyLU9OSllsZUF3c3NDbGdsaTVaQ1F2QXlUSG1kbVpfT1dCNHE3eVdhdWRVUGRBcFY1Q0ZENE5xT25QVHAzTl9GTHY5S3VYaUFDTWNvNlpyNmVST3pjWA?oc=5",
     "triage": "exclude",
     "reason": "据え置き/DAP/DDC候補"
-  },
-  {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "e8cdbefddeb2390ce779953b",
@@ -108,11 +90,29 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "d1c1d0ab740c506e15ff9782",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmNKNF9tTjJuejZYSTFmVlJSQjdhcFdUbEFfeUtJRWRRQVRXd0tWTWFQR0V0REs5bHNBZWs3a25IWlNrMGRZeWV4Wm5FV2tqaTF5U3BfUnNVeEVhQ1I5UXBQSnlBYm1DMXNoeWd6V1kxV1RHTHR5SDJQSzdQZUg4YVFwYVFIM2xHazB0Uk9MbnljNlN1Tm1wMVZMS0hBWFFZNlhzTGJpemlndXBId1JvcWkyb0ktaHNjVEwyOGdKdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "25ce1efd2ba5747abd6fb6ca",
     "group": "audio",
     "topic": "wired",
     "title": "- Linsoul Audio",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yUGJJLURjbjBkSE1BX05xcTRxSmI1ODFoN0tQVzU4aVl2b3ZBdDFDRU9BbHNxM1J6QVJNRlhtSGU5UWtmWmVKdkEzX05XLUVnM21FejV2bUR0SE5W?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "31451806029c44afe4322547",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- Bluetooth® Technology Website",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdlVLZTAwdkVWWEI3Qmo4Wmx3NVJXMEp4aV8tV0dMcEs1amxuSm15Q3dzZFRaVERsNFJjeklXSXRmRXc4TURrSlA0YnA?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -135,11 +135,29 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "6e682faea87478e41e111d6a",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTRkUTFrVDFZV1hyU2ZIbWRjVmpTTl9mcXRBTmJBaUpUY3Voal92Z1draEk2MkJPMG1SYmZLTXAzNGVlbmFiWE1uTUFkNzRKS0NNblJzdGVOY2lpSThrX2dQRnVYN1h5OWhzSHduNmwyb3htRFJqMDJqZXZZZ0kxTEZqN09zZFdraHlWYVN6M2hqU2NoNE1HWnJOX1Q2enJwQkRpSkQ0ekFlVHpZMFlrTk04aDdKQjZrT2RGT0R3TXNlYnRpWmc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "08298813654d5fd7f656948b",
     "group": "audio",
     "topic": "wired",
     "title": "- Linsoul Audio",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfejI1UmZuc21xdHk3NHNxV3NJQkpYWWN0VzBDb0pVSzFBdTZzanhxVFBUMU15ZnRHR0NBdUt3cnFkTVVPQTVWcXdZaw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "25270fe412b446ff0ef768f6",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaGMyRFdQNDJIN25iQ0F5Wld2Mmx1S2xlRUVkNUNNYkRjcGYwQlhvbUZGaFBPOTRZNExNMG9DOEdldng3WERjXzdRNFFsODUyQzBmN1JIMVRnckpkeE9UMXFiaUtMMWVaTnY3T1RmMUk4bE1POE1BMWIwTnVWektRUEZQLTFWSV9MMlU0eGdJT0U0QXh6STB5NmxDTEk3Wk1pTWdkcTd4Wmh4S1JVaFVaS2VwVVVzRjhOa1laR1pOellPWkw5RGg0cndUd3ZCY2lH?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -180,6 +198,24 @@
     "reason": "通常セール・販促・中古"
   },
   {
+    "id": "696ef511e30e993e36295795",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaE9QWXotbGxFWGgzMlBVbW82YlFYT2dEQjlWdEZCbGtDbkY3T3RKTjYyaWtfdTRhZlZZb19sREduZWdGWXN3QzRqb3h0Sm9aUmRWaHlXTjZoUEU2Y1NTYk1NT0pBRk53OGtOaUFNbTdqYW9uODBCWTZ0bjhkdi1SWm5yOFRLYWs3X1g3Z0R0RjdnaVhFQjkxLU5sbVNYYi01NnhIemVlRHIteVJOYXo3TnRwTDVZaUw2Zmc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2a6093bfbad653e508c44ee5",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYm9PaTNLcVMwMFYxeGtyU1BUOXdvb2N4REtkRG5meFViTTJXeVp3VmhoMG0yNnQweVRqdmxPMi03aThDZlkyTFVxR0lsNXZFMnhRbFlVc2VsazRmay1xRjVSajVsTklxNHBKVWgta2hzOTJWbWNiYkNwUGhBNTZwY3E3YktaUGN3ejc3Qy10QlNDTS1jbjRwU21xREMxdmVtbWJfQjNXYnRDaUdOLVNLbVNlSFBZLVZfTXc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "3be7a536fc9036cdf11f13b5",
     "group": "pc_ai",
     "topic": "ai",
@@ -187,6 +223,15 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFZZdERHSFEzcXl3MFRpRWZJWUlQRkV5VUowaUdLWlZ3Y0xuUFB5eklaVlVxWUJtUXM1MV9NNkdwNmFhWXVleHR4UUh1bm8tX1owajlkd2pUaGE5OHVpWXNicmlKbDNNVU9mSVlYQ0JYOHdsRV90cHJGNmpqczBpb0laamRGYk5iMmZiSWo4cWJZZmkta25IQVlmNG01RVdJUEVGUms0WFB0MUpVMVhMdC1neDJFSEJwRzRyN3o0S0l0QkhKNkJrRQ?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "54934edde7083a2dda8ad429",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTldZX3lacUVpTnNvU2dMUmRaWEsyUmJJVDlIOTRNYzBzOTMxX2RrV0VBaTdMa2M1V0JITzhfQ0hSTDhLZjdfRFY2TUIwbHFVUC1KbFNTS1JodEV6VXFDQ1N6M3JDdk41WHV1NnFMeVBKXy1pOUpDQ3pscmVXTXdrejc2eF9sMlNtVVpWanc5amx1ZVBYNGVmTDZTb1hLSFB3Umg2YWFCaUVkODd1VVFlMXEzQkpKdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "f329f078d013adbd986fb592",
@@ -491,15 +536,6 @@
     "topic": "tws",
     "title": "- JBL",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGx6aFpkLWJISENlOGEwSmVDczlEcFZjal9ESDlXMERBd0JCaFRVYnhXT3JnejZVNUE2YzVvQ2RGVk9QV3VyZWFJNUZyclh4S18wMVo0X2hhbjNkMzFUSlBMMjN4LUVqWmRNQTZTNDhTYUNycE1zeE1WaC1CLW9QS2FXWGtiVWl0WTVtQmZnMUczRVpFVTBJam1xZFpDVk4xZU4xZmFpY0RzWnRlOXRib2Z5N0JUSkNENVpJ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "dfb0f6a9d7e7ea333711ab18",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSUJnUU5WSU1xdjhvTzVrc3NyMFoyUGJPTTlwZzNFNkhaN0hMVERBckFEVWRydFE4b3ZHMXhva1pYMUFfODZHZ3R1VVRrOU9ORjBDa2llSnRrVE9xSTRfLUdiUmZzN2lGMzRpWEVYQVZ0dzhiVXEyQVAxQjc2U003S2tZRkVMT0VNSGNjUGtLQ1BqZ3d6UzZDZVhmSElzZWpQUmhQRFBLVWNHVFBJRGMtcGZkU2oyRnJJOXVaZ2Jxd1RIVUgwQjM0?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -997,5 +1033,104 @@
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12YnI4cW9zX2J4TmRlUmhXMnlFSlZtMUhTYUhaTGJEMFNVenp2NmVlRUhTSlczS2FkSmhYSXFqb1RmUVJFTFY3MTQzazJEbFBaQmRiNFh0Yi1MRUtpUDFUWVZfRHhsa2NfdUtRS1hrVGNDUFR5dWc?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "9361d002da0525dc0944f879",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVXd6ZFdRX2pjNXppenZWRlRkRkZkUDlzNm1VTkQ1OHhvSVRhRWNJUkhGNHdiM3U3bTJGMUpVMzRmNHFfbjFqYU1lRm82Tng5WWVXWV8xMVhzX0pDa3hvQkV6a2VSRnk0UUdYT2k2bG0tdGctM2JESnZ6LVVQZnZmSVV2Q3hwNjV5M3RJSUlqb0RCX3pWSW9xZ0wwRVdzb3J1Rm9PRUNVbDZXUzJvZjFPdjhPRlB2dnRpdWFRcXEtMnQ5Y1lVV3lfeUpKT3NKMjJvaHQ1OWRkcTVJdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "68e16fe7b55c78ccddca980c",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL Uruguay",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzZaaXBYeGlvYlBITHBJUnJfUDlWSEEtQU5GZlgwRmdmZm0tUGlFQXdJX1l0WHpYd1haeENsc1ZtUDlqS3B1bTkxNThqOW1udEpJeU5Wb2VWeUNpU2dMS1ZKYUJTRGVtVUEyWjdKZER1U3YyZGdKN1FFSHpWekY4b0Z2dzRUdHdiS2ZjeVpQeE5VU3o0TkoyaHloU2dNYTJXZ0JfRWZ3R0k0R2FXZVhhWnhrSWpBUi1nSlliMGxNTjBRSnM?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f62f7a607169f4a03dc9c057",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVNDNFEtYkQtMl94Q1BMUTVzNkJSNWlrS0pQbm50MWFobl91V2x2SG5wZEJENnRvUUJtUlV5eTJXOG5FQjA1OFY0QTZydnlQSHFESU05OE96ZGNqMmdnbzF2dlB3cU9OWXhJeTZTWFcyZldEY1RmMWFaVjcwQVM3SkMxRUt6Q1IzanVxQTJTa0l2S2dWRlJWV19PMjZNN0hxcW5fbE5rek9rVGpSODE0WS00eG9XUkJ6YlE?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "488a887e55e9a745d2f6cf12",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL Uruguay",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnlON3BJT2REcVMzRjBQdEQ4RDJQY1pEalZrN0t6ZkJZZjVCSUUzb25VTXZZWTd3ZU1SZkl2TjViOVJzTURFTlUxQTZkYUZfUVc3OTIyd3FxT2YyaFA5ckJjcXp4VjdkTXNURExCaVFUSE5HSU5fdHl3Q2ozcTJaSHNBd3Z0Q0dnRVlhZUZfc3hBbHc1UXF3eDUtMEhta2p4SUNxR3BQTFVlcFhkdWM1VzFmS2RqZGRsZGdjTGxfa3F2WWJmdHc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9347eaf913f91f0529fccff6",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL Uruguay",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdm1GVkJmV3E4MndWdndIZm0tdVBLWDJ3Y2g2WUVDemEzY1VPb1FiNVduM0VLS0NKVm5xeHdoYVZLVERERjRkTzlUeEE3SVJ6TnR3LWZnV2JyV082ZmNxMjVsTzhpMzBkOVdZRjNOZWxOcXlSRjlHVjVxUy1WMUhIU3ZkcG1vZ3NTaElKLUdrWmI4Qy1Xb0JreE9MdktyQkJ5VnFvUEhsdTU0dWJuYlp5N3FGN3l1YWx1QXBOWWprSU55dw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d3d58d32c6b2aa4952d0a2a7",
+    "group": "audio",
+    "topic": "wired",
+    "title": "SMSL D150 – Desktop DAC & Amp 32-band PEQ Dual CS4308P - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZzQ2QTRvSmgzcENZYlBNZ3ZIWmNtR3BYdXJtQXR3d3RVY0QwdFc2MUZWdjVsaG1mZjI5dEhrMV9fR2ctVHlOdlhWYnZabDk1OFdZckFXdGh4dDZyTkFfVE92NDl5R2Q4Wm5jVWhtRExKRFdVVTdoMHF2MjdtQXZEWEFrV0tBOFlLNmJSZEp6bS1VX0ZMb192Mk5PajVQZkdtTHc?oc=5",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "cd5594efcc81e5eea2199bcd",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSGdmSDdBdDIwc0lmY1pRNVo5MVNXdmowcW9kRGliYnBjcXJuQ3RTU2lOWWFSMUsxLXFVSU9fRHBMeXJnRDJROFJhRXd0cUNjd1lHZV9fUG5zNHczcjJwTW9Rd21TZmw0SGFFREx2ZW1ZaWZZT0d3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "88581207cec8e52d984deaa5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3o0dnBia3V0bVJQaXZqWGZ1NDdMeW1JMXdPaEd2bzBJczlCdE9UaEE3dUx3Z2hxWGxhTlQtWG9TTG52YzFaeXYwc0VPcFhkTDNTdXVFTHNYVndDdkNmTUxHZlJtaTdVOEhFQzdvdkhJTGhFazhtbmsxZVphYThUbEoyOHdvM2lOOGpfakV6czRXblc4blg1UlE4UV9wQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e79fe4e578c9d3f2f9c44ffc",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORF9qNm1sSmdBVXRUMVBnSzFpTmMzelQ1Y1V3QjlWLXFKcnp1cklJQ1dKZlNTbjVQVy1od25ILUJfdlNtWFZPYmFubVUyaWlNYTI0a2ZhM2FXMHJHTHlYNFJwSmRHcy0tQ0lSYURHWldIMi1WakgyWC1nQ3BnN1oxaXBmbkd2MWtLc1pVZ1BPQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "dca5522658cdfa12f78ea5bc",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWjUyNXVSQUxNei1rZUVOd293djhGU2pjYkRYdk1zYWpxSmFTOE83RTlrQmFySnVLTnpUUlF2clk3R0pOQlhwNU1yOGIxX2tyUTNXTnR1RFFGQXJmUHI2RHdyMXMyd0M1dVBzYTk2TGFNUmtNODlxWGh2MUdrTzhDWmc5NzdmYWV6MU9ZSUdR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f9fd3c253ddbe63dd1528c48",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Kids Clothing, Deals, Kids Apparel On Sale - F1 Store",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbS1ON2VKeXBmVVJoMjY1SEZZWlZVbVktYnk2ZHg5dkpNbUdhRFRaY1NVd2NlQ2cwdmlRdnRMYVNwZWJ2NmVLVmR2dmtfNnFISnhaS2k1aFVhVGswUjFkdE03NlVZUDVONDVPamI5VTE4Q191bEY2Qm40QnI3a2dELXJxRDRab1oxZzh5Y3NxQm5JM3V3OWVwaHBsbzhTLXhpRnZzT0U2RVE2X0VjbDNRbkNDMDE1c0NNMWp1b2lrSV9DMHBvcDNFNi1uczNFWE9JNE4yX1V0bG4?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
   }
 ]

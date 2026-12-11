@@ -1,0 +1,5 @@
+# WRC / 2026-12-11 / 候補 51–53
+
+- [Tosetto Paolo Maria / Angeli Alessio | 27 Prealpi Master Show 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnFCUzFXVURWT1Z3SU5faHF0OURmc09rQUxwel9LM3pucEI2V1FyOUdGX19lcmE2NnloRWNOZkZlWUFoLVBzQnJvWkFhdlhtUS0tZkk2eTlxVC1Nd3MzaFhqWVNGQ2ZQMjdZZmxhaWpuNWw2d1l2WTNZNzRWZlppUXFB?oc=5) — eWRC results｜要確認｜2026-12-11T05:42:18+00:00 UTC｜discovery_index
+- [What Tänak expects from a new-look WRC in 2027 - WRC.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVk5WlY1V2dJcGk0LUxWajRxZzhFZkNBdmhJbFJyNlkwSHl5bnByWVRTNGNSdnY0S0ZRMGtLbGpieHdtZ0lvVExvRGkzTmNmSEMxM3NtcF80TEdEX01rRGd6WFQtYVBZZVdXYnlPX1QtTVgwLVo5c1VwMjZoMjFrUw?oc=5) — WRC Official｜要確認｜2026-12-11T09:34:11+00:00 UTC｜discovery_index
+- [プロジェクト・ラリー・ワンがニューマシンを実戦投入。来季WRC参戦へ向け「非常に満足。高い信頼性の証明ができた」 - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83VHBGQTE4NUtMNjVrRkhmTV9pbUtERFRsRWZaVzE5RkdxN1RYaHNwSkMya1l3dUFNVU9mZ0dtbjFxZXhLeVYzaEc4aw?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T07:41:00+00:00 UTC｜discovery_index

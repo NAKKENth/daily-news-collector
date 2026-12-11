@@ -1864,7 +1864,7 @@
       "source": "Audio Science Review",
       "publisher": "Audio Science Review (ASR) Forum",
       "description": "MicroToNka Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-10T11:11:21+00:00",
+      "published_utc": "2026-12-10T11:24:37+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1877,7 +1877,7 @@
           "source": "Audio Science Review",
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T11:11:21+00:00",
+          "published_utc": "2026-12-10T11:24:37+00:00",
           "title": "MicroToNka - Audio Science Review (ASR) Forum"
         }
       ]
@@ -3421,6 +3421,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T20:29:00+00:00",
           "title": "Google Home update delivers energy savings estimates, camera reliability improvements, and more - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "f381cd6653ca73cda8adbb49",
+      "topic": "portable_dac",
+      "title": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQWZjY01HYURDRm5pVzlvd2VJX0xhNVZHbkxGMDliVDhLLUJ3ZWludU1ReGR3c3ZxNlFkY2VoZk1MZWd4Z19JZ09QYUxzbUx5SlNUU0hUZU9EOTh1OGxEUU1McnZZRVJZQ185ZUVpcmFnZi1DSnJybWw2ZkIydk5vdk5hYVVnbGEwZzhqY0NNUGxwUnFORzltNE1ZZ2paYlZyczNsRjZtVXhic1ZuaWVmTjNLM2JKTTJ6NGI2d3o4S2x3UUg5aUNjNzd4VFVvN1NJSklIX3VONmEzRHNfS204?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T20:20:34+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e24f96abb90b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQWZjY01HYURDRm5pVzlvd2VJX0xhNVZHbkxGMDliVDhLLUJ3ZWludU1ReGR3c3ZxNlFkY2VoZk1MZWd4Z19JZ09QYUxzbUx5SlNUU0hUZU9EOTh1OGxEUU1McnZZRVJZQ185ZUVpcmFnZi1DSnJybWw2ZkIydk5vdk5hYVVnbGEwZzhqY0NNUGxwUnFORzltNE1ZZ2paYlZyczNsRjZtVXhic1ZuaWVmTjNLM2JKTTJ6NGI2d3o4S2x3UUg5aUNjNzd4VFVvN1NJSklIX3VONmEzRHNfS204?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T20:20:34+00:00",
+          "title": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) - Audio Science Review (ASR) Forum"
         }
       ]
     }
