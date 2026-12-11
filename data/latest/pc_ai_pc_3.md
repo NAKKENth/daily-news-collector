@@ -1,5 +1,6 @@
 # pc / 2026-12-10 / 候補 101–150
 
+- [Mal nicht für KI: SK Hynix packt in Malaysia vor allem Consumer-RAM](https://www.computerbase.de/news/arbeitsspeicher/fuer-mehr-consumer-speicher-sk-hynix-schafft-weitere-backend-kapazitaet-in-malaysia.100756) — ComputerBase｜要確認｜2026-12-10T08:01:00+00:00 UTC｜feed_published
 - [Marathon Nears All-Time High Player Count With Free Week and PvE Update](https://www.techpowerup.com/355659/marathon-nears-all-time-high-player-count-with-free-week-and-pve-update) — TechPowerUp｜要確認｜2026-12-09T23:33:58+00:00 UTC｜feed_published
 - [Meta perde batalha na Europa sobre anúncios sem consentimento no Facebook e Instagram](https://tugatech.com.pt/t95817-meta-perde-batalha-na-europa-sobre-anuncios-sem-consentimento-no-facebook-e-instagram) — VideoCardz｜要確認｜2026-12-09T15:36:20+00:00 UTC｜feed_published
 - [Microsoft Admits Windows 11 Hardware Demands Are Costing Consumers More](https://www.techpowerup.com/355624/microsoft-admits-windows-11-hardware-demands-are-costing-consumers-more) — TechPowerUp｜要確認｜2026-12-09T15:59:53+00:00 UTC｜feed_published
@@ -22,7 +23,7 @@
 - [Open-Source-Router-OS: OpenWrt verkürzt Sicherheits-Support](https://www.computerbase.de/news/internet/open-source-router-os-openwrt-verkuerzt-sicherheits-support.100747) — ComputerBase｜要確認｜2026-12-09T17:05:00+00:00 UTC｜feed_published
 - [Penguin SMART CXL-8F2W-D4 Puts Up to 1TB of Reused DDR4 on an Eight-DIMM CXL 2.0 Card](https://www.storagereview.com/news/penguin-smart-cxl-8f2w-d4-ddr4-cxl-add-in-card) — StorageReview｜要確認｜2026-12-09T16:03:50+00:00 UTC｜feed_published
 - [PerplexityでAutodesk Fusionを自動操作。HPが独占利用](https://pc.watch.impress.co.jp/docs/news/2163406.html) — PC Watch｜要確認｜2026-12-09T18:45:00+00:00 UTC｜feed_published
-- [Pulsarのゲーミングマウスパッド「Jupiter Pro」「Neptune Pro」に新色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163410.html) — AKIBA PC Hotline｜要確認｜2026-12-10T05:30:00+00:00 UTC｜feed_published
+- [Pulsarのゲーミングマウスパッド「Jupiter Pro」「Neptune Pro」に新色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163410.html) — AKIBA PC Hotline｜要確認｜2026-12-10T05:30:00+00:00 UTC｜article_metadata
 - [Pulsarの超軽量ゲーミングマウス「X2 CrazyLight 2」が発売、サイズ違いで2モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163348.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜article_metadata
 - [RAMageddon Isn’t Over Yet: Memory Makers Are Reportedly Fulfilling Only 60% Of Orders, With A Major Price Crash Unlikely In 2027](https://wccftech.com/ramageddon-isnt-over-yet-memory-makers-are-reportedly-fulfilling-only-60-of-orders-with-a-major-price-crash-unlikely-in-2027) — Wccftech｜要確認｜2026-12-10T13:10:20+00:00 UTC｜feed_published
 - [Ransomware Emperador abusa de driver da Microsoft para desligar antivírus em ciclo](https://tugatech.com.pt/t95844-ransomware-emperador-abusa-de-driver-da-microsoft-para-desligar-antivirus-em-ciclo) — VideoCardz｜要確認｜2026-12-10T09:38:25+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Windows 11: 8-GB-Optimierungen sollen auch Gaming-PCs beschleunigen](https://www.computerbase.de/news/betriebssysteme/linux-konkurrenz-wie-microsoft-windows-11-fuer-spieler-umbaut.100755) — ComputerBase｜要確認｜2026-12-10T10:33:00+00:00 UTC｜feed_published
 - [Windows 11: atualização de dezembro corta chamadas em mãos-livres por Bluetooth](https://tugatech.com.pt/t95847-windows-11-atualizacao-de-dezembro-corta-chamadas-em-maos-livres-por-bluetooth) — VideoCardz｜要確認｜2026-12-10T10:32:23+00:00 UTC｜feed_published
 - [WordPress 7.2 chega com tema minimalista, novas APIs e suporte para PHP 8.6](https://tugatech.com.pt/t95843-wordpress-7-2-chega-com-tema-minimalista-novas-apis-e-suporte-para-php-8-6) — VideoCardz｜要確認｜2026-12-10T09:27:25+00:00 UTC｜feed_published
-- [Xenoblade Chronicles 3 Switch 2 Edition Sets the Stage for What’s Next for Monolith Soft in Solid, if Unspectacular, Fashion](https://wccftech.com/xenoblade-chronicles-3-nintendo-switch-2-edition-hands-on) — Wccftech｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published

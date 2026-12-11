@@ -240,6 +240,32 @@
       ]
     },
     {
+      "id": "8c7d0dbc7fc880c3ca5af5c6",
+      "topic": "F1",
+      "title": "Lewis Hamilton News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton News & Rumours PlanetF1",
+      "published_utc": "2026-12-10T12:03:48+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:03:48+00:00",
+          "title": "Lewis Hamilton News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "15702bf2cb7b060df188239e",
       "topic": "F1",
       "title": "Red Bull News & Rumours - PlanetF1",
@@ -473,7 +499,9 @@
           "published_utc": "2026-12-09T17:25:41+00:00",
           "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/108818"
     },
     {
       "id": "1261d8c5ca1f4a3578cc1979",
@@ -633,7 +661,9 @@
           "published_utc": "2026-12-09T17:54:28+00:00",
           "title": "Bourdais Relishing “Unseen Option” at JDC-Miller"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/iwsc/bourdais-relishing-unseen-option-at-jdc-miller"
     },
     {
       "id": "4dd983e0219f7f4793e9f847",
@@ -659,7 +689,9 @@
           "published_utc": "2026-12-09T16:18:18+00:00",
           "title": "Inception Already “Reasonably Comfortable” With Corvette"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7050badf16066e3496719d31",
@@ -685,7 +717,9 @@
           "published_utc": "2026-12-09T15:31:02+00:00",
           "title": "Verstappen Mercedes-AMG Livery for Rolex 24 Revealed"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "856ea70d406168cdd21b37d1",
@@ -1267,9 +1301,9 @@
       "description": "Cadillac's 2027 development has already taken a hit.",
       "published_utc": "2026-12-09T16:35:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1277,11 +1311,15 @@
           "url": "https://racingnews365.com/valtteri-bottas-confirms-major-cadillac-f1-setback-nothing-we-can-do",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T16:35:00+00:00",
           "title": "Valtteri Bottas confirms major Cadillac F1 setback: 'Nothing we can do'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T17:35:00+01:00",
+      "article_modified_raw": "2026-12-10T08:09:47+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fb29db2049a398864c0df1f7",
@@ -1293,9 +1331,9 @@
       "description": "Max Verstappen will compete in the 24 Hours of Daytona at the end of January, alongside Dani Juncadella and Jules Gounon. Red Bull has provided an early preview of what his Mercedes-AMG GT3 will look like.",
       "published_utc": "2026-12-09T15:40:00+00:00",
       "date_jst": "2026-12-10",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1303,11 +1341,15 @@
           "url": "https://racingnews365.com/max-verstappen-gets-bold-new-red-bull-livery-for-24-hours-of-daytona-debut",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-09T15:40:00+00:00",
           "title": "Max Verstappen gets bold new Red Bull livery for 24 Hours of Daytona debut"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-09T16:40:00+01:00",
+      "article_modified_raw": "2026-12-10T10:00:56+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d7f24e148afeb69946c74b5c",
@@ -1726,7 +1768,9 @@
           "published_utc": "2026-12-09T21:50:09+00:00",
           "title": "Daytona Wednesday Notebook"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "9f9f68e64a627838588a3f81",
@@ -1736,7 +1780,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty PlanetF1",
-      "published_utc": "2026-12-10T06:14:27+00:00",
+      "published_utc": "2026-12-09T17:47:03+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1749,34 +1793,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T06:14:27+00:00",
+          "published_utc": "2026-12-09T17:47:03+00:00",
           "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "a72430323786e4cb01452c83",
-      "topic": "F1",
-      "title": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2tVSWFrZWpHUzhNaUx3UGNJaUtRV0pGcFZub1V2Yi0tN0xQcXBEV3ZRYzVLdnN3aXFJMDdMVWFrYjh6c1UyXzRaakJUbGMyMklrTHQzZjczMjlfZ0IxQXhyNTlHck1DejFfTEpndTQyLVZqb2ZLNVdlSWp4MkVVMG13?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future PlanetF1",
-      "published_utc": "2026-12-10T06:16:28+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2tVSWFrZWpHUzhNaUx3UGNJaUtRV0pGcFZub1V2Yi0tN0xQcXBEV3ZRYzVLdnN3aXFJMDdMVWFrYjh6c1UyXzRaakJUbGMyMklrTHQzZjczMjlfZ0IxQXhyNTlHck1DejFfTEpndTQyLVZqb2ZLNVdlSWp4MkVVMG13?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T06:16:28+00:00",
-          "title": "Alex Dunne's F2 triumph delivers unexpected twist in Alpine future - PlanetF1"
         }
       ]
     },
@@ -1788,7 +1806,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack PlanetF1",
-      "published_utc": "2026-12-10T08:46:27+00:00",
+      "published_utc": "2026-12-09T23:46:27+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1801,7 +1819,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T08:46:27+00:00",
+          "published_utc": "2026-12-09T23:46:27+00:00",
           "title": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack - PlanetF1"
         }
       ]
@@ -1814,7 +1832,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lando Norris explains bizarre McLaren strategy after $95m penalty PlanetF1",
-      "published_utc": "2026-12-10T11:06:52+00:00",
+      "published_utc": "2026-12-10T05:56:52+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1827,7 +1845,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T11:06:52+00:00",
+          "published_utc": "2026-12-10T05:56:52+00:00",
           "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty - PlanetF1"
         }
       ]
@@ -1866,7 +1884,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Flavio Briatore sets bold target for Alpine in 2027 PlanetF1",
-      "published_utc": "2026-12-10T05:36:02+00:00",
+      "published_utc": "2026-12-09T16:37:03+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1879,34 +1897,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T05:36:02+00:00",
+          "published_utc": "2026-12-09T16:37:03+00:00",
           "title": "Flavio Briatore sets bold target for Alpine in 2027 - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "1a43fff982f6cab19fe35bec",
-      "topic": "F1",
-      "title": "Red Bull responds to 'very embarrassing' Isack Hadjar comment - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFVMNk9RSG9CMGJLZFFjbGhGdVFaTWtiZGRERXE5NHBWcE1janlOeWl6ZXR2VmJKZ1RROGJhY0o4T3RTU2dZQXJiUlRYbW5ucHloU1h3bE1NVzRiOEhtQnlGNUhlVlBYcl8tRjlWUzBvZDNGN1REWjBzVDNyRVFWR05neVdNVmx4cHhhME91UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull responds to 'very embarrassing' Isack Hadjar comment PlanetF1",
-      "published_utc": "2026-12-10T06:22:31+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFVMNk9RSG9CMGJLZFFjbGhGdVFaTWtiZGRERXE5NHBWcE1janlOeWl6ZXR2VmJKZ1RROGJhY0o4T3RTU2dZQXJiUlRYbW5ucHloU1h3bE1NVzRiOEhtQnlGNUhlVlBYcl8tRjlWUzBvZDNGN1REWjBzVDNyRVFWR05neVdNVmx4cHhhME91UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T06:22:31+00:00",
-          "title": "Red Bull responds to 'very embarrassing' Isack Hadjar comment - PlanetF1"
         }
       ]
     },
@@ -1918,7 +1910,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls PlanetF1",
-      "published_utc": "2026-12-10T08:20:01+00:00",
+      "published_utc": "2026-12-09T19:17:03+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1931,7 +1923,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T08:20:01+00:00",
+          "published_utc": "2026-12-09T19:17:03+00:00",
           "title": "Liam Lawson key weakness to 'sharpen' found by Racing Bulls - PlanetF1"
         }
       ]
@@ -2859,32 +2851,6 @@
       ]
     },
     {
-      "id": "5b47a5b2bbef57149c8083ca",
-      "topic": "F1",
-      "title": "Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGtCOU9OeDM1cnBzaUNXYW95SW1RRjlTVExuYy12Ny1YeVZIS0h2Z3FYYXQ5aGFRbVZ1NFo2OGtUb2lNWlVQUXlGOC16OGI0WWkyZHdINTYyNEF3VVc1aWFxUHpVbGt6V2pYNjFqUmJra1RlT2QtbnJZMURsZXVmTEF6cHlZaGlNWFJiRHpocw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga PlanetF1",
-      "published_utc": "2026-12-09T20:09:39+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGtCOU9OeDM1cnBzaUNXYW95SW1RRjlTVExuYy12Ny1YeVZIS0h2Z3FYYXQ5aGFRbVZ1NFo2OGtUb2lNWlVQUXlGOC16OGI0WWkyZHdINTYyNEF3VVc1aWFxUHpVbGt6V2pYNjFqUmJra1RlT2QtbnJZMURsZXVmTEF6cHlZaGlNWFJiRHpocw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T20:09:39+00:00",
-          "title": "Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "94b082a533074e4754ce1755",
       "topic": "F1",
       "title": "Antonelli chiude la stagione sul podio: “nel 2027 il pilota potrebbe fare la differenza”",
@@ -3634,7 +3600,9 @@
           "published_utc": "2026-12-10T12:13:04+00:00",
           "title": "Pirelli Named Tire Provider for New Temerario Super Trofeo"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "24e11ffb966048e0711bbeec",
@@ -5670,7 +5638,9 @@
           "published_utc": "2026-12-10T14:42:35+00:00",
           "title": "Latorre Takes Majority Share of Algarve Pro Racing"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "dbad22631ae5955206d4f43e",
@@ -6616,7 +6586,9 @@
           "published_utc": "2026-12-10T07:47:24+00:00",
           "title": "トヨタ初乗りの岩佐歩夢、ドライで6番手＆ウエットでトップタイム！ いきなり速さ見せる｜スーパーフォーミュラ合同・ルーキーテスト2日目"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7ece78528e5c2555218aaf2a",
@@ -6698,7 +6670,9 @@
           "published_utc": "2026-12-10T03:56:49+00:00",
           "title": "「ホンダらしい面白い商品」が次々生まれる会社に……新社長となる四竈氏、厳しさ増す事業環境でのビジョン示す"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0b27dfbcf8a2910b4361547a",
@@ -6750,7 +6724,9 @@
           "published_utc": "2026-12-10T03:27:55+00:00",
           "title": "アプリリア、バニャイヤの加入”新たな風”を期待。一方で2027年の新レギュレーションへの適応には時間が必要と認める"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "2a71276782dceedc21cd3de0",
@@ -6804,7 +6780,9 @@
           "published_utc": "2026-12-10T02:42:24+00:00",
           "title": "岩佐歩夢、SFトヨタエンジン車で初走行。TGR入りについてもコメント「展開が進んだのは結構短い時間でした」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "166c62416b215f98e85b9fdb",
@@ -6858,7 +6836,9 @@
           "published_utc": "2026-12-10T01:32:00+00:00",
           "title": "ホンダ、2027年4月に社長交代。新社長は自動運転などの開発に携わった四竈真人氏。現社長の三部氏は会長へ"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/general/news/honda-change-President-2027-04/10881897"
     },
     {
       "id": "1ca951e28ef95c97a87709f9",
@@ -6884,7 +6864,9 @@
           "published_utc": "2026-12-09T23:42:38+00:00",
           "title": "フェルスタッペン参加のデイトナ24時間、マシンカラーリングが公開。レッドブルのエナジードリンク缶がモチーフに"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4962675906816211a66a1f3c",
@@ -7569,32 +7551,6 @@
       ]
     },
     {
-      "id": "78674b96ab6e22d28f8a4c39",
-      "topic": "F1",
-      "title": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ09NZ3pNeW9tZExyWVlPQ3IxSHQyZnFRazFQTXZmck4tc2RvX05rN2RhZDh1R1JjRFRIeFgzdkxvOXF5NktuT3V2UDV4bHdZQUxJcVBMU1lmTDFrV2I1MExEeEUxOWJ3dTh1Z3hJMjNFb1NvQy1nQnhkeFZYc3M5bFloWkxIdw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim PlanetF1",
-      "published_utc": "2026-12-10T05:54:06+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ09NZ3pNeW9tZExyWVlPQ3IxSHQyZnFRazFQTXZmck4tc2RvX05rN2RhZDh1R1JjRFRIeFgzdkxvOXF5NktuT3V2UDV4bHdZQUxJcVBMU1lmTDFrV2I1MExEeEUxOWJ3dTh1Z3hJMjNFb1NvQy1nQnhkeFZYc3M5bFloWkxIdw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T05:54:06+00:00",
-          "title": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "1a4b1b00ec9881450fcb16ae",
       "topic": "F1",
       "title": "Max Verstappen complication emerges ahead of Daytona 24 Hours debut - PlanetF1",
@@ -7643,6 +7599,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T13:14:21+00:00",
           "title": "Zak Brown presents unique theory in fresh Cadillac F1 sale backlash - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "dab32c2392f6e34690a5e8f3",
+      "topic": "F1",
+      "title": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UbmVPSkd0SExFbHlNNC1zMEdnX1ozc2Zoa2w0Mjc0RHJVcXphRTNxTTBpNXNxM1J3S2lTUXBibjVicUd0NlAtYTRST1QxOXNPWVRDUVlPN1JHSWdDa040RFZXYVp0VklSTnpxT0xnZkMzVnBvbkE?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement PlanetF1",
+      "published_utc": "2026-12-10T09:05:13+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UbmVPSkd0SExFbHlNNC1zMEdnX1ozc2Zoa2w0Mjc0RHJVcXphRTNxTTBpNXNxM1J3S2lTUXBibjVicUd0NlAtYTRST1QxOXNPWVRDUVlPN1JHSWdDa040RFZXYVp0VklSTnpxT0xnZkMzVnBvbkE?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:05:13+00:00",
+          "title": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement - PlanetF1"
         }
       ]
     },
@@ -8918,6 +8900,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T06:32:15+00:00",
           "title": "Timetable 10 Rallysprint de Santanyí 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c4931256d963dad8156eaf28",
+      "topic": "F1",
+      "title": "Allan McNish conflicted over Lando Norris Abu Dhabi penalty - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fRVh4VmFJLWczSTh2cUF1UmVySDQwUkNNTk1EN01KRXoxVlljZU1xRXFudHQ0VFl1a1AyQ1dKb2o1VEVwNlBPMUR4T1p2X3hSc1RaS200ZnNPOXppamJmTk9KSG9fZi1xM3BaQjFjSGQyeWlNOVBqajk1ZWw0UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Allan McNish conflicted over Lando Norris Abu Dhabi penalty PlanetF1",
+      "published_utc": "2026-12-10T11:05:28+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fRVh4VmFJLWczSTh2cUF1UmVySDQwUkNNTk1EN01KRXoxVlljZU1xRXFudHQ0VFl1a1AyQ1dKb2o1VEVwNlBPMUR4T1p2X3hSc1RaS200ZnNPOXppamJmTk9KSG9fZi1xM3BaQjFjSGQyeWlNOVBqajk1ZWw0UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T11:05:28+00:00",
+          "title": "Allan McNish conflicted over Lando Norris Abu Dhabi penalty - PlanetF1"
         }
       ]
     }

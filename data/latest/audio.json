@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "1554bf609c9e0a5a886d2686",
+      "topic": "tws",
+      "title": "Writer - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zME1rNDMxa3FJMVYtNDhuTlRnXzk5dlNBWTBiTnFGdEZnby05d093ZzlfaWM2RWVZNWQzR29TUFNXYmIwcUZiVGtkalVZVjRoand3b2lqYWl3NUpCSThDV2h3?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Writer Android Authority",
+      "published_utc": "2026-12-10T12:31:40+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zME1rNDMxa3FJMVYtNDhuTlRnXzk5dlNBWTBiTnFGdEZnby05d093ZzlfaWM2RWVZNWQzR29TUFNXYmIwcUZiVGtkalVZVjRoand3b2lqYWl3NUpCSThDV2h3?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:31:40+00:00",
+          "title": "Writer - Android Authority"
+        }
+      ]
+    },
+    {
       "id": "8f8f380df6d995bad751141f",
       "topic": "tws",
       "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
@@ -158,7 +184,7 @@
     {
       "id": "8d6b62f972759ed4652a3df9",
       "topic": "tws",
-      "title": "Bosch Unlimited 10 Review",
+      "title": "Bosch Unlimited 10 Vacuum Review",
       "url": "https://www.rtings.com/vacuum/reviews/bosch/unlimited-10",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -177,7 +203,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-09T15:03:45+00:00",
-          "title": "Bosch Unlimited 10 Review"
+          "title": "Bosch Unlimited 10 Vacuum Review"
         },
         {
           "url": "https://www.rtings.com/vacuum/reviews/bosch/unlimited-10",
@@ -508,6 +534,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e24f96abb90b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLUZfQjRyNHFtSWptNXpTTElla0hfcXd6YjRqQWUxcGl6b3FjaXZkZ3ZvMGR2YTZBdmk4Zl9GV05RYmI5ajJPT2pvSHdxTEdFcnFwR1VHZXh5c1lmMGNiYVFEeWZ3X1I0eFh1d3poNTM0MWRwUXhRTkE0UHZEcXFIbXM2enRBNklYcWU1OTNVUXQ0RVhIak9kejBtbjgzWDNha1JDcVN1aWdoNXZxemQ1S1V6TzVJdHM0bG5YYmZVUXhZWlJvSVoxSEdzYWJ0b0I2N0d0TjhmSQ?oc=5",
@@ -1363,7 +1390,7 @@
     {
       "id": "3c871f4722c2b8bd2abcc8d0",
       "topic": "tws",
-      "title": "Cuisinart 4-Slice XL-Slot CPT-1800 Review",
+      "title": "Cuisinart 4-Slice XL-Slot CPT-1800 Toaster Review",
       "url": "https://www.rtings.com/toaster/reviews/cuisinart/4-slice-xl-slot-cpt-1800",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1382,7 +1409,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-10T13:46:50+00:00",
-          "title": "Cuisinart 4-Slice XL-Slot CPT-1800 Review"
+          "title": "Cuisinart 4-Slice XL-Slot CPT-1800 Toaster Review"
         },
         {
           "url": "https://www.rtings.com/toaster/reviews/cuisinart/4-slice-xl-slot-cpt-1800",
@@ -2151,7 +2178,7 @@
     {
       "id": "0e501f773b8d3cc8c77519d0",
       "topic": "tws",
-      "title": "Epson Home Cinema LS6000 Review",
+      "title": "Epson Home Cinema LS6000 Projector Review",
       "url": "https://www.rtings.com/projector/reviews/epson/home-cinema-ls6000",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -2170,7 +2197,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-10T14:44:55+00:00",
-          "title": "Epson Home Cinema LS6000 Review"
+          "title": "Epson Home Cinema LS6000 Projector Review"
         },
         {
           "url": "https://www.rtings.com/projector/reviews/epson/home-cinema-ls6000",
@@ -2904,6 +2931,267 @@
           "title": "HiFiGo Christmas Early Bird Savings Pass - HiFiGo"
         }
       ]
+    },
+    {
+      "id": "cefbe456c23c34d479c02894",
+      "topic": "wired",
+      "title": "MAGNETAR、新旗艦ユニバーサルディスクトランスポート「ULTIMA」。セパレート筐体で“ブランド史上最高”の画質・音質を追求",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66596.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、同社取り扱いのMAGNETAR（マグネター）ブランドより、画質／音質ともにブランド最高を目指したユニバーサルディスクトランスポート「ULTIMA」を発売する。価格はオープンだが、税込2,200,000円前後での実売が予想される。カラーはブラックとシルバーの2色展開。",
+      "published_utc": "2026-12-10T10:51:28+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66596.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T10:51:28+00:00",
+          "title": "MAGNETAR、新旗艦ユニバーサルディスクトランスポート「ULTIMA」。セパレート筐体で“ブランド史上最高”の画質・音質を追求"
+        }
+      ]
+    },
+    {
+      "id": "34a34e240e0b882de642f621",
+      "topic": "wired",
+      "title": "エミライが2026年度冬の注目製品を一挙公開。FIIOの真空管アンプ／デジタルトラポ、iFiのUSB-Cリケーブル等々",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66588.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、同社が取り扱うFIIO／SNOWSKY／Luxsin audio／iFi audio／em各ブランドから、今後発売を予定する新製品や発売直後の注目モデルを披露する「2026年冬 エミライ 新製品内覧会」を開催した。本稿では、注目のラインナップを一挙に紹介する。",
+      "published_utc": "2026-12-10T12:37:36+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66588.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T12:37:36+00:00",
+          "title": "エミライが2026年度冬の注目製品を一挙公開。FIIOの真空管アンプ／デジタルトラポ、iFiのUSB-Cリケーブル等々"
+        }
+      ]
+    },
+    {
+      "id": "63ae1f2c2b55a2d4d3dc379d",
+      "topic": "wired",
+      "title": "AVIOT、ピエール中野完全監修“ピッドホン”に新モデル「WA-J1-PNK」",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66594.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "プレシードジャパンは、同社AVIOTブランドより、「凛として時雨」のドラマー・ピエール中野氏がデザインとサウンドチューニングを完全監修したワイヤレスヘッドホン「WA-J1-PNK」を発売する。",
+      "published_utc": "2026-12-10T12:19:24+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66594.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T12:19:24+00:00",
+          "title": "AVIOT、ピエール中野完全監修“ピッドホン”に新モデル「WA-J1-PNK」"
+        }
+      ]
+    },
+    {
+      "id": "13ea24b09c19851b37229e9c",
+      "topic": "wired",
+      "title": "Hi-Unit、シリーズ初のハイブリッドイヤホン「有線ピヤホン7」。1ダイナミック+4BDで音質を追求",
+      "url": "http://www.phileweb.com/news/d-av/202612/11/66589.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "Hi-Unitは、ドラマー・ピエール中野氏の監修で音質をチューニングした有線イヤホンの第7弾となる“有線ピヤホン7”「Hi-Unit 007-pnk」を2027年1月下旬より発売する。価格は66,000円（税込）。2026年12月12日（土）午前11時より、Hi-Unitダイレクトshop の会員を対象とした数量限定の先行予約を開始する。",
+      "published_utc": "2026-12-10T09:22:44+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/11/66589.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-10T09:22:44+00:00",
+          "title": "Hi-Unit、シリーズ初のハイブリッドイヤホン「有線ピヤホン7」。1ダイナミック+4BDで音質を追求"
+        }
+      ]
+    },
+    {
+      "id": "49d14da30c93f9bb70a76f01",
+      "topic": "tws",
+      "title": "The first Wide Fold of 2026 has finally left China, bringing better camera hardware than rivals - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0RoeFd5YVZ3TmY4eUo1N2hXT25ZeTdrYTdzem4waERvdERxSFRlOG54X3FGSWpNc21MNHY2Q3BqVVNPOWhOS3pFZ18zSEZwd3NadDRqLWg1VC1zZU9yZExPUHdETTZ5bnp4SURYOXlUMk9WVzZGNEt6S0VhNk5mdg?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "The first Wide Fold of 2026 has finally left China, bringing better camera hardware than rivals Android Authority",
+      "published_utc": "2026-12-10T12:30:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0RoeFd5YVZ3TmY4eUo1N2hXT25ZeTdrYTdzem4waERvdERxSFRlOG54X3FGSWpNc21MNHY2Q3BqVVNPOWhOS3pFZ18zSEZwd3NadDRqLWg1VC1zZU9yZExPUHdETTZ5bnp4SURYOXlUMk9WVzZGNEt6S0VhNk5mdg?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:30:00+00:00",
+          "title": "The first Wide Fold of 2026 has finally left China, bringing better camera hardware than rivals - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "05e449099fd5454590a54865",
+      "topic": "wired",
+      "title": "Sony WH-1000XM4C headphones hit a record low with $122 off - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82YzVZOE1sUTdVVU1JcWlGYVJVenlNZEI5aG1WeU9mbmp4dGtlQUhtM3FibXk3ZV9qZWpjTUgtUUl0MzdhTGZPR2dCckxGZDl5MURrbkVaMWV0WnhwRjF0bkRUOG1DMEJrNEhVVngzNjBkbG5ybjhIQVVR?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Sony WH-1000XM4C headphones hit a record low with $122 off Android Authority",
+      "published_utc": "2026-12-10T14:45:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82YzVZOE1sUTdVVU1JcWlGYVJVenlNZEI5aG1WeU9mbmp4dGtlQUhtM3FibXk3ZV9qZWpjTUgtUUl0MzdhTGZPR2dCckxGZDl5MURrbkVaMWV0WnhwRjF0bkRUOG1DMEJrNEhVVngzNjBkbG5ybjhIQVVR?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:45:00+00:00",
+          "title": "Sony WH-1000XM4C headphones hit a record low with $122 off - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "fe9e3407c8fe8f4bd1a90af8",
+      "topic": "tws",
+      "title": "Apple’s new always-listening Siri features are on a regulator’s radar - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3FRcEszOUtVNHFKZ1ZLX0VsV3dBaUpGSU9Ud0EwOUtKU1RhdXFJSk1oQ3hvY0JVQ1JYSWVjZHZyS1dXdWQydHAwSE5QdGp3bmNIZmd1TklrVWdkUHluNm9VRnozUmpuTUpfNGtqbmlLdWt5X3FjQ0RPcjc5UVFuVm5FbjF6emJFRFFXQm14U0JmMDRab18zSzRn?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Apple’s new always-listening Siri features are on a regulator’s radar Android Authority",
+      "published_utc": "2026-12-10T11:39:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3FRcEszOUtVNHFKZ1ZLX0VsV3dBaUpGSU9Ud0EwOUtKU1RhdXFJSk1oQ3hvY0JVQ1JYSWVjZHZyS1dXdWQydHAwSE5QdGp3bmNIZmd1TklrVWdkUHluNm9VRnozUmpuTUpfNGtqbmlLdWt5X3FjQ0RPcjc5UVFuVm5FbjF6emJFRFFXQm14U0JmMDRab18zSzRn?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T11:39:00+00:00",
+          "title": "Apple’s new always-listening Siri features are on a regulator’s radar - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8e9de8f109713767aa6cb9da",
+      "topic": "tws",
+      "title": "VITURE reunites with CD PROJEKT RED for special-edition Luma Cyber Ultra XR glasses - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JR2NBMF9pY21mLURwZ2NNNkhvaTY2OW5LYmc2V1l2LXVpZ21CeVZCYk40YUNaUzBMMUhIS2xWQU5BWUZzYlk4QWFtTzFkQ2J2WWdzNEF3WjljNjFFMG5mR1JNazZtMjVLSElaRnRWZVExU0U?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "VITURE reunites with CD PROJEKT RED for special-edition Luma Cyber Ultra XR glasses Android Authority",
+      "published_utc": "2026-12-10T14:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JR2NBMF9pY21mLURwZ2NNNkhvaTY2OW5LYmc2V1l2LXVpZ21CeVZCYk40YUNaUzBMMUhIS2xWQU5BWUZzYlk4QWFtTzFkQ2J2WWdzNEF3WjljNjFFMG5mR1JNazZtMjVLSElaRnRWZVExU0U?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:00:00+00:00",
+          "title": "VITURE reunites with CD PROJEKT RED for special-edition Luma Cyber Ultra XR glasses - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "9ad1b476d3522841b72df887",
+      "topic": "portable_dac",
+      "title": "The technical barriers and thresholds of multi-PC streaming for new-generation PC-HiFi (0 ai) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ0hoMlJyR214SGFrTnpKeGk0TUFfNlRIckZ4RGVQTFVyTUVPVElhUjhBbVA2djNKa214ZGxHZWNiRmJoWGxIOERPSXBtUFRQTThJLXY2MDJ4dXZVUUh0RjdBemZxVDIxQTNCdVhac3djOU9WdW0tUzVaSk1vQndUd0RnWjNSdEZZUlNOQ1BOeGloS3VaQkN1QmFvWmpRSVcwTDZ1RHJFQUxJYXp6WkhqZ2VIcnlBaU1OQ1BoYWtmbG1ndnZYZW9QMlIzSUwtVlhDM0NyblZfa2RXbWh5eGJac1o2WTdGSHV0cXVDUnJR?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "The technical barriers and thresholds of multi-PC streaming for new-generation PC-HiFi (0 ai) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T23:14:15+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ0hoMlJyR214SGFrTnpKeGk0TUFfNlRIckZ4RGVQTFVyTUVPVElhUjhBbVA2djNKa214ZGxHZWNiRmJoWGxIOERPSXBtUFRQTThJLXY2MDJ4dXZVUUh0RjdBemZxVDIxQTNCdVhac3djOU9WdW0tUzVaSk1vQndUd0RnWjNSdEZZUlNOQ1BOeGloS3VaQkN1QmFvWmpRSVcwTDZ1RHJFQUxJYXp6WkhqZ2VIcnlBaU1OQ1BoYWtmbG1ndnZYZW9QMlIzSUwtVlhDM0NyblZfa2RXbWh5eGJac1o2WTdGSHV0cXVDUnJR?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:14:15+00:00",
+          "title": "The technical barriers and thresholds of multi-PC streaming for new-generation PC-HiFi (0 ai) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "56db54741bf0b5a12e87bff5",
+      "topic": "portable_dac",
+      "title": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYkxWOXdIQUh6VWN4X3J5eTJvNl9nZGYwV004U3NTRFZ3OXhhNmFGNWlBWUl0WXJWTnNzbG5mRDl0Z2FuNmw2NVl6N25VTzVPMGFtVTB3WnBaUDE0UEozY18xd0NTaVpma0w3VWYyYjJkUW1NeW9KRlhQbkZKbUVEMUJCRHVWc0FsWXJ6cWMzZjJDd09YOXk5SnhHM0lycnNCZ2NBWURMR1lPU3h6cGtEbGhnSktXZTNDM2NzOFVhWlAxY0tfVlBPZmNyTmRTaFZmcmlTWjlBZnBEQml6eXlUUTNIVU9nLWc?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T20:20:34+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e24f96abb90b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYkxWOXdIQUh6VWN4X3J5eTJvNl9nZGYwV004U3NTRFZ3OXhhNmFGNWlBWUl0WXJWTnNzbG5mRDl0Z2FuNmw2NVl6N25VTzVPMGFtVTB3WnBaUDE0UEozY18xd0NTaVpma0w3VWYyYjJkUW1NeW9KRlhQbkZKbUVEMUJCRHVWc0FsWXJ6cWMzZjJDd09YOXk5SnhHM0lycnNCZ2NBWURMR1lPU3h6cGtEbGhnSktXZTNDM2NzOFVhWlAxY0tfVlBPZmNyTmRTaFZmcmlTWjlBZnBEQml6eXlUUTNIVU9nLWc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T20:20:34+00:00",
+          "title": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) - Audio Science Review (ASR) Forum"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3409,10 +3697,10 @@
     }
   ],
   "health": {
-    "partial": 15,
-    "ok": 10,
+    "partial": 17,
+    "ok": 6,
+    "deferred": 13,
     "empty": 2,
-    "deferred": 11,
     "skipped": 4,
     "manual": 2
   }

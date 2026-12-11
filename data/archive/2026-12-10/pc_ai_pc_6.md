@@ -1,5 +1,6 @@
-# pc / 2026-12-10 / 候補 251–276
+# pc / 2026-12-10 / 候補 251–277
 
+- [Solve NCCL Communication Issues Faster with Runtime Diagnostics | NVIDIA Technical Blog - NVIDIA Developer](https://news.google.com/rss/articles/CBMinwFBVV95cUxObWJEMGhoZVVQSWMzdHpnZGp4amxZaGtMcEJFTDAyV0daSGJKTmNlOWJwMUxrbi1RUlNqQUgxZi1yXzBwVTZpd0xCM21HelVlbHZ3dmpTaU8wNnpUazA1aHZJaUc1cUhyZS0xRHd6czlVT0JJREZMb04zbjdhcUg2aHZndUY1WXY3VWJpYnlNVXl2NHNPUWZveUhJeHp0LU0?oc=5) — NVIDIA｜要確認｜2026-12-09T18:18:06+00:00 UTC｜discovery_index
 - [Squid 7 on Ubuntu 26.04 LTS by cloudimg - Microsoft Marketplace](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXo3MTRNcVdwYlRCS3ZoUUZJZEJrSkF2VkRhbHVubm9zMzRzX2ZYbjlmUE04R2RDSFdPbUl2d082dGhSMjg4VTFXTGFWQUE1eEZabnZLQnYwSEU3M3BhVVdsNGlMc0pyVUtkWVhHYVVRVldrZDlmd2NVbGVQMGtPczBDbWJhUE1qTEY0LVdjTmFJQQ?oc=5) — Microsoft Windows｜要確認｜2026-12-09T16:18:14+00:00 UTC｜discovery_index
 - [Sr. Fellow -GPU Performance Architecture and Modeling in Austin, Texas | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYb245RFhrYUd3MXlmWExnZ0FTc01zRi1sdGRpSGxLSDYxSFFtN0tZRERtZmNDV2VqTThLRlVvcE9IaHJFanUydzFNTWExYTJYVmFnVGUxM1RIdw?oc=5) — AMD｜要確認｜2026-12-09T19:21:39+00:00 UTC｜discovery_index
 - [Subscription activation - Microsoft Learn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWVZTTI0b2hkVmhUdXV5YjJTbFZ6NEJuZkJsUmVYOGphRVBzSDFJazM1eUZJeEt2Q3ozd1RLdnRFZkZOZ2J2T0tKVHctSGFLQjVxSXlTRDc0R1h6ai1iVFItZHNEaUhWY3dhZGlQb0JMdHp2a25lVU5LcUFnbDJQdjhNVUNGYWU3YVNv?oc=5) — Microsoft Windows｜要確認｜2026-12-09T15:43:33+00:00 UTC｜discovery_index

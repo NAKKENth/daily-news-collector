@@ -13078,6 +13078,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "PC技術候補",
+      "possible_event_id": "0ea0eaf6bc1d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ha3NRTFh4NXRweUV0NG9ZNlpzY1ZoTlpPYnEtMmtoamVjbzNCbWJJYkxwbWREZE9RQWlEYlJ6bG5Db1EwTU1xc1ZVRXV6M0ZyNHl6T0tlYk1EdzJQMldRLXNoZm11a2JIckN0aVZn?oc=5",
@@ -13502,6 +13503,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T06:38:17+00:00",
           "title": "Qwen4 35B A3B vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "036ea800359255660aba382d",
+      "topic": "pc",
+      "title": "Role-based security roles for Dataverse - Power Platform - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZWx0SGgtY2IxS1hiemhRUmpVamR3dUd0N2FGQU5tOTQwVjFsVkx0VEVjUWZ4WkJkQUQ2Ny15SlllaWR3VE1vS3RWMVZEY3dKUVFTdTIxSUNuRTF1WGZUdWwydGIwTjB1c012ZS1oTDByR0hHUmxkU2JfZUc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Role-based security roles for Dataverse - Power Platform Microsoft Learn",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZWx0SGgtY2IxS1hiemhRUmpVamR3dUd0N2FGQU5tOTQwVjFsVkx0VEVjUWZ4WkJkQUQ2Ny15SlllaWR3VE1vS3RWMVZEY3dKUVFTdTIxSUNuRTF1WGZUdWwydGIwTjB1c012ZS1oTDByR0hHUmxkU2JfZUc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Role-based security roles for Dataverse - Power Platform - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "6f53674ee2b41cbbe881be67",
+      "topic": "pc",
+      "title": "Snipping Tool - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4QnQtYjRrSmpkRWpnVlUtYkdZVzlLWXBsRGdtT1FnMzlxekJ6WnJqY01FNDFqTHhld0RxQlI4X3ZUVzFZbDRpVEFJWGRDckd0ZERzS1hLbjNHdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Snipping Tool - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "possible_event_id": "0ea0eaf6bc1d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4QnQtYjRrSmpkRWpnVlUtYkdZVzlLWXBsRGdtT1FnMzlxekJ6WnJqY01FNDFqTHhld0RxQlI4X3ZUVzFZbDRpVEFJWGRDckd0ZERzS1hLbjNHdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Snipping Tool - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "e315c8d35408901f2e4fcddc",
+      "topic": "pc",
+      "title": "Picsart Photo Editor - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbU5ZZTBpSGNWRVdqRXpLYUluVVc2dHcyVHhoZnFGUlVxN2N5ZVk3SG9ya0FuX0ktOTU3VmJvSVU4di13eFNDTEtTRnk5U2VscVNuNm5GbGNPQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Picsart Photo Editor - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbU5ZZTBpSGNWRVdqRXpLYUluVVc2dHcyVHhoZnFGUlVxN2N5ZVk3SG9ya0FuX0ktOTU3VmJvSVU4di13eFNDTEtTRnk5U2VscVNuNm5GbGNPQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Picsart Photo Editor - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "78d33becc739053edca94ecf",
+      "topic": "pc",
+      "title": "Kortext - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2dnY1Nnl2Y0JXVi1YVkY1RXZDbTBLSWUtNGtjTWFJZ19TMUNsSlhHOHJNYThuZnVZV0pra0czaGJJVmhONEYweVpUcEtfbVBVV2kzUHBaSklaUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Kortext - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2dnY1Nnl2Y0JXVi1YVkY1RXZDbTBLSWUtNGtjTWFJZ19TMUNsSlhHOHJNYThuZnVZV0pra0czaGJJVmhONEYweVpUcEtfbVBVV2kzUHBaSklaUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Kortext - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "28efd95ece40cd5f543f8358",
+      "topic": "pc",
+      "title": "Power BI Authoring MCP server - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYU5ZbzUtNExDOTlYMGU2WmNJdnl6Y25kcTFJb1ktR2pfUXNQNGxuSllVU2xfQ1FQbS01TjFjQ3A2N2I5Q3FsUEpiUGhQVGR6a3BkV2d5RE5IWHZHb1dYUjkyNnNrVzFxTGgwaDRzaUNQcDNUaDI4NUZGSGZNVVhtYU5XYkEtZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Power BI Authoring MCP server Microsoft Learn",
+      "published_utc": "2026-12-07T08:00:00+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYU5ZbzUtNExDOTlYMGU2WmNJdnl6Y25kcTFJb1ktR2pfUXNQNGxuSllVU2xfQ1FQbS01TjFjQ3A2N2I5Q3FsUEpiUGhQVGR6a3BkV2d5RE5IWHZHb1dYUjkyNnNrVzFxTGgwaDRzaUNQcDNUaDI4NUZGSGZNVVhtYU5XYkEtZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T08:00:00+00:00",
+          "title": "Power BI Authoring MCP server - Microsoft Learn"
         }
       ]
     }
