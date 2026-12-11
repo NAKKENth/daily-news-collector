@@ -1,5 +1,6 @@
-# wired / 2026-12-08 / 候補 51–77
+# wired / 2026-12-08 / 候補 51–78
 
+- [FIIO 2026 New Product Schedule-By FIIO James - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNU2pwdFNsYVRiV3I5eVhZNG5VRHVnSURteU1DT0JKRTcxanZqMGVaOUZwYXVyWmJXNnpGN25GSXNuM3dMMWlDZFQ2Q0xzZ1pRZk12dDhxcjE4NmwwZHgwaldEbTROZVB1ZFdEaE5wcnNxOWZFQ09TVmZqdjU1d0d5TnpfRFBvbUROWkRMcDFBMkN0TXk5TUh2azVUanJkQQ?oc=5) — Head-Fi｜要確認｜2026-12-08T05:01:51+00:00 UTC｜discovery_index
 - [Fangsound Nereus Brass - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdXBoa3FwSVJUWXBuV0VrQzMzU0gzM0MyYlhrQzFFRy1VYTRqYktpRngzcGthVEp5UTJaNmVZenAtelRxM01CNWg3cWhEQ1dvLXR5NEpndFZHUmdGTnNwdElxdzRSMWVDZHBxYmRZamhqSlZl?oc=5) — Head-Fi｜要確認｜2026-12-07T15:23:58+00:00 UTC｜discovery_index
 - [FiiO FT1 Pro Open-Back Planar Magnetic Wired Hi-Fi Headphone (Black) - Head-Fi.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNW5lU1VtbDhZUGpORmdDZ210U3dLUEtvT1dlenVnRGFHWlI2MkQ5S2puZ1Myd29WbXdHN2dnOG5Ma1ZMTlBaNE5VUU9EcDE5RmVpajBCSUpTMEYycjRqOC1PdEZhek5LUHZPME5odWRzOHlLQVZHeWZQU1hWVWRTNS0tUUhHZVp4MV9mN3Vfc0VONG1ORENhcUdOaHN3SHZ6NXVsRUpqRTlJX19VUkI0?oc=5) — Head-Fi｜要確認｜2026-12-08T04:03:05+00:00 UTC｜discovery_index
 - [Headphone suggestion - Head-Fi.org](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OZkV6UUJhREJuckdhTFAwbTl2OU9DMF90UmttZEtsWEhIZFh5am0wdHJEV1Y4T3NTU0JvbTFPay13YmNmZV9GS1VXaVFQSmNyUDlxamEya2VZYXQ1ZVRXUDRSNWFsN2FOVmdYNg?oc=5) — Head-Fi｜要確認｜2026-12-07T18:27:18+00:00 UTC｜discovery_index

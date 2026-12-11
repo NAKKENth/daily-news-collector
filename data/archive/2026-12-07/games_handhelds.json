@@ -2800,6 +2800,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b389d2c6431a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UWUc4bDdXeUloQzNodkhLRS1CaF9QMEJXeUt6NXFUNXNHZDV3ekVhU2MxeHEwNVpzVnpvWlZqcTl4RVZvN0psYk5mSjFjLWlmc1dfVDRyR3hXN01YNllpcy0zZWVaZzliWkVGSmtJMms4eDE5TjBKeGZSbw?oc=5",
@@ -3618,6 +3619,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-07T13:05:25+00:00",
           "title": "Simagic’s KTM X-Bow GT2 steering wheel replica set for pre-Christmas release - Traxion.GG"
+        }
+      ]
+    },
+    {
+      "id": "6cde335658cbe0143ba9077b",
+      "topic": "racing_games",
+      "title": "Team 5ZIGEN #500 GTWC Asia 2026 v1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21yOHdtS3dZZ05Nb3Uxc1BfRkx4X3JFOGE3TmR4Y3YwMkIzbmRKWkhBcjhFUHRwMmhPUHJYWlNOX3VWa05kSHh1bzYyQXU4Rk4wdjRELUQzNk9BNnNfbVBTQUtac3VoZU1CWjNEVU10UFVJei1ISW9NMi04V09INFNfRDc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Team 5ZIGEN #500 GTWC Asia 2026 v1 overtake.gg",
+      "published_utc": "2026-12-07T13:59:56+00:00",
+      "date_jst": "2026-12-07",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b389d2c6431a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21yOHdtS3dZZ05Nb3Uxc1BfRkx4X3JFOGE3TmR4Y3YwMkIzbmRKWkhBcjhFUHRwMmhPUHJYWlNOX3VWa05kSHh1bzYyQXU4Rk4wdjRELUQzNk9BNnNfbVBTQUtac3VoZU1CWjNEVU10UFVJei1ISW9NMi04V09INFNfRDc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-07T13:59:56+00:00",
+          "title": "Team 5ZIGEN #500 GTWC Asia 2026 v1 - overtake.gg"
         }
       ]
     }

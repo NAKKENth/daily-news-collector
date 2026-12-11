@@ -1,7 +1,8 @@
-# smartphones / 2026-12-10 / 候補 51–55
+# smartphones / 2026-12-10 / 候補 51–56
 
-- [自社にPFASは潜んでいる？ 製品、工程、設備、非製品領域、4つの要チェック領域](https://monoist.itmedia.co.jp/mn/articles/2612/10/news014.html) — ITmedia Mobile｜要確認｜2026-12-09T22:00:00+00:00 UTC｜feed_published
+- [自社にPFASは潜んでいる？　製品、工程、設備、非製品領域、4つの要チェック領域：PFASの基礎知識と最新動向（3）（1/9 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/10/news014.html) — ITmedia Mobile｜要確認｜2026-12-09T22:00:00+00:00 UTC｜article_metadata
 - [誕生30周年のHHKB、生みの親と初代開発陣が今だから明かす秘話 33万円記念モデルの裏側と次世代へのバトン継承](https://www.itmedia.co.jp/pcuser/articles/2612/10/news030.html) — ITmedia Mobile｜要確認｜2026-12-10T05:00:00+00:00 UTC｜feed_published
+- [OxygenOS 16.0.5.1302 for the OnePlus 11 \[NA ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNGduMFhIREhwemhIQ1ZsWXkxb0VsVjlIMGRvaVlXc3J2VVVWNTNjX2Q5S29JSXhUOUlQQUZBWjFsYms3elhYWEFvVXlJWDFxSUZUWkozT0N5QXZ4bzVtVGpDdlpGcjQ?oc=5) — OnePlus Audio｜要確認｜2026-12-10T11:16:19+00:00 UTC｜discovery_index
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus 12R \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMkZUOVk2b2hKZkJBX1lwdlo3NHk2ZFRQT2U5Q01JQjRsNldLUW5xNmZYTlllQ3llbjFrWW0xWWhlV3pJQzd5bHFsTGpHWHc0QjBrWFRYem55RHF6VHhwbUEyZEhlWDQ?oc=5) — OnePlus Audio｜要確認｜2026-12-10T09:04:33+00:00 UTC｜discovery_index
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus Nord 5 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14SXROZXY0NG5VZGlQTTduWGNsb2hGOHBReUlHNThOZ0xjUlllVXAxYjdndlFNUFljWlJmTXJvbFkxZ043cnZ5NUs0Ry1sdmNOVy11SFo0ckxXV0QwMi0wc3Y5RHY2ZFU?oc=5) — OnePlus Audio｜要確認｜2026-12-10T10:40:55+00:00 UTC｜discovery_index
-- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad 2 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pNHktNk5FVTdVWnlOSGgtb1h6bTBMMjA2ek93YUJFVDVNaHVuLURtMzhtdkFOdGxYcWhZYUdCaDZQTUlOTUdQWlRoWjhmaEpNWll3TUE1SXNXTXp6UTRRQ3J2dzNtNnc?oc=5) — OnePlus Audio｜要確認｜2026-12-10T12:40:42+00:00 UTC｜discovery_index
+- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Nord CE5 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNk5QNTA4bG80a1BSdHlDaERqM1JlNHhIVjE5anZrVGI2RE9FdnduUFVscHJpOHRfQzVROXdpUnluUHkwb09vNjRiX2YyWWU3Y05DWTRDcVBrOENLRjJyT0h3RHY3T3M?oc=5) — OnePlus Audio｜要確認｜2026-12-10T10:40:57+00:00 UTC｜discovery_index

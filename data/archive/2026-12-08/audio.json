@@ -278,32 +278,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "a5dcaa72da858aad6c9523b1",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds - eu.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00SHdUOEhDbXBYdHN3em8zdHV1dDh3RXRiUjRIMW81elNWeXltcUVSRGUyVjdVdDlwanNDUzhCcmdRVmpnOGlhOVpBSUFnTFVRdlBDeFVROXRtZUVtdTFHVjVFTDJORHZqc0gtNk9qd2VBenlEQlVpb1hVeU01UQ?oc=5",
-      "source": "Sennheiser",
-      "publisher": "eu.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-08T01:12:42+00:00",
-      "date_jst": "2026-12-08",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00SHdUOEhDbXBYdHN3em8zdHV1dDh3RXRiUjRIMW81elNWeXltcUVSRGUyVjdVdDlwanNDUzhCcmdRVmpnOGlhOVpBSUFnTFVRdlBDeFVROXRtZUVtdTFHVjVFTDJORHZqc0gtNk9qd2VBenlEQlVpb1hVeU01UQ?oc=5",
-          "source": "Sennheiser",
-          "publisher": "eu.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T01:12:42+00:00",
-          "title": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds - eu.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
       "id": "943691068149f353b7a26bf6",
       "topic": "wired",
       "title": "Moondrop Illustrious - Head-Fi.org",
@@ -1452,6 +1426,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9766e4234ef0",
       "sources": [
         {
           "url": "https://shenzhenaudio.com/blogs/news/d-a-omega-t-pro-a-new-chapter-in-precision-cd-playback",
@@ -4742,6 +4717,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T14:07:51+00:00",
           "title": "Explore Bose WaveForm’s Audio Platform and Features - Bose"
+        }
+      ]
+    },
+    {
+      "id": "c837c8dbef9b687f8c1c01ec",
+      "topic": "wired",
+      "title": "D&A Omega T PRO: A New Chapter in Precision CD Playback - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3NmYTZtWnQzMTdNajluWWE4bzBUci01V1pIaUVBRV84b2dLRDR5azlyUHBBYVdMS1NZMi1nY2xLeV9GMUI5OV9KN0dXRmY0b1hpOTU3Z0p1LTFlQ1NGLTR4Z2lxWll4UC15RmpUOE95TGt2RkVMYlloeFZQTVBFcTF6UEl0cDgtMkF3Q3NYVlpKZGFyS3JqNFB3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "D&A Omega T PRO: A New Chapter in Precision CD Playback Head-Fi.org",
+      "published_utc": "2026-12-08T03:50:34+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9766e4234ef0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3NmYTZtWnQzMTdNajluWWE4bzBUci01V1pIaUVBRV84b2dLRDR5azlyUHBBYVdMS1NZMi1nY2xLeV9GMUI5OV9KN0dXRmY0b1hpOTU3Z0p1LTFlQ1NGLTR4Z2lxWll4UC15RmpUOE95TGt2RkVMYlloeFZQTVBFcTF6UEl0cDgtMkF3Q3NYVlpKZGFyS3JqNFB3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T03:50:34+00:00",
+          "title": "D&A Omega T PRO: A New Chapter in Precision CD Playback - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "849135a20b4cb296efee2be1",
+      "topic": "portable_dac",
+      "title": "SMSL PL500 – A Slim, Precision-Built R2R DAC CD Player with Gapless Playback and Web-Based PEQ dual AD1861-J - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZi1taU41YlVjZE5nZGk3YTkyM2pXTkJuWlFHMmdUTTRZeFFuUVVMTW5xVXhaWC1CSGRMZ3BXYWhHUE5hYzRhVG9Yb2lKeGNLdEFveGo0ZFZOcDc5RUZEREZUT1ZCT1Z2NExhd2xraXVTV05iRnRXMG5IM05kNUhzYWdhSWZTN0NKcEo5ZDNPTjdIUTA3V20tX2FhRk5ydzlHZTNRYkd1VTBQTERVRF9ld1luNjhhaXdiMkRPV3RjbjFuUlZaMU9GdTBlaVBKTjdwQldFbTRkX0lXRFgweUhTZnYyRW1GcFctUXlJ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "SMSL PL500 – A Slim, Precision-Built R2R DAC CD Player with Gapless Playback and Web-Based PEQ dual AD1861-J Head-Fi.org",
+      "published_utc": "2026-12-08T07:28:39+00:00",
+      "date_jst": "2026-12-08",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZi1taU41YlVjZE5nZGk3YTkyM2pXTkJuWlFHMmdUTTRZeFFuUVVMTW5xVXhaWC1CSGRMZ3BXYWhHUE5hYzRhVG9Yb2lKeGNLdEFveGo0ZFZOcDc5RUZEREZUT1ZCT1Z2NExhd2xraXVTV05iRnRXMG5IM05kNUhzYWdhSWZTN0NKcEo5ZDNPTjdIUTA3V20tX2FhRk5ydzlHZTNRYkd1VTBQTERVRF9ld1luNjhhaXdiMkRPV3RjbjFuUlZaMU9GdTBlaVBKTjdwQldFbTRkX0lXRFgweUhTZnYyRW1GcFctUXlJ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T07:28:39+00:00",
+          "title": "SMSL PL500 – A Slim, Precision-Built R2R DAC CD Player with Gapless Playback and Web-Based PEQ dual AD1861-J - Head-Fi.org"
         }
       ]
     }

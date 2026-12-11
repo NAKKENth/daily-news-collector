@@ -22,7 +22,7 @@
 - [Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911) — ITmedia Mobile｜要確認｜2026-12-10T04:33:00+00:00 UTC｜feed_published
 - [Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も](https://www.itmedia.co.jp/news/article/2612/10/2000003888) — ITmedia Mobile｜要確認｜2026-12-09T22:38:00+00:00 UTC｜feed_published
 - [Google、量子コンピュータ初の商用契約をMITと締結 2028年に稼働へ](https://www.itmedia.co.jp/news/article/2612/10/2000003890) — ITmedia Mobile｜要確認｜2026-12-10T00:02:00+00:00 UTC｜feed_published
-- [GrapheneOS、Pixel 11 シリーズ全 4 モデル向けに実験的ビルドを公開。安定版の時期は未定](https://helentech.jp/news-grapheneos-releases-pixel-11-experimental-builds-94658) — HelenTech｜要確認｜2026-12-10T03:43:15+00:00 UTC｜feed_published
+- [GrapheneOS、Pixel 11 シリーズ全 4 モデル向けに実験的ビルドを公開。安定版の時期は未定](https://helentech.jp/news-grapheneos-releases-pixel-11-experimental-builds-94658) — HelenTech｜要確認｜2026-12-10T03:43:15+00:00 UTC｜article_metadata
 - [Here are five Messages features I’ve been loving lately on iPhone](https://9to5mac.com/2026/12/09/best-messages-features-iphone) — 9to5Mac AirPods｜要確認｜2026-12-10T00:55:59+00:00 UTC｜feed_published
 - [Here's your first look at the upcoming Infinix Note 70 Pro](https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php) — GSMArena｜要確認｜2026-12-09T16:31:02+00:00 UTC｜feed_published
 - [Huawei Pura X Max review](https://www.gsmarena.com/huawei_pura_x_max-review-3016.php) — GSMArena｜要確認｜2026-12-10T12:43:28+00:00 UTC｜feed_published
@@ -44,9 +44,9 @@
 - [Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro](https://www.gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php) — GSMArena｜要確認｜2026-12-10T14:29:02+00:00 UTC｜feed_published
 - [iPhone Air 3 might not exist](https://www.gsmarena.com/iphone_air_3_might_not_exist-news-75833.php) — GSMArena｜要確認｜2026-12-09T19:11:02+00:00 UTC｜feed_published
 - [「クリスタ」開発元からイラストSNS 独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向](https://www.itmedia.co.jp/news/article/2612/10/2000003896) — ITmedia Mobile｜要確認｜2026-12-10T02:00:00+00:00 UTC｜feed_published
-- [シーメンスが「Designcenter」を強化、MCPとAIエージェントで設計開発を支援](https://monoist.itmedia.co.jp/mn/articles/2612/10/news065.html) — ITmedia Mobile｜要確認｜2026-12-10T02:00:00+00:00 UTC｜feed_published
+- [シーメンスが「Designcenter」を強化、MCPとAIエージェントで設計開発を支援：CADニュース](https://monoist.itmedia.co.jp/mn/articles/2612/10/news065.html) — ITmedia Mobile｜要確認｜2026-12-10T02:00:00+00:00 UTC｜article_metadata
 - [スマホ値引き「4万4000円上限」見直しへ 3キャリアが緩和要求も、楽天モバイルは「通信と端末の一体化」に反対](https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html) — ITmedia Mobile｜要確認｜2026-12-10T10:26:00+00:00 UTC｜feed_published
-- [ロードバイクの風切り音対策に新発想](https://monoist.itmedia.co.jp/mn/articles/2612/10/news086.html) — ITmedia Mobile｜要確認｜2026-12-10T07:30:00+00:00 UTC｜feed_published
-- [主機も補機もアンモニアで動く！ アンモニア燃料アンモニア輸送船「いざなみ」](https://monoist.itmedia.co.jp/mn/articles/2612/10/news024.html) — ITmedia Mobile｜要確認｜2026-12-10T00:00:00+00:00 UTC｜feed_published
+- [ロードバイクの風切り音対策に新発想：3Dプリンタニュース](https://monoist.itmedia.co.jp/mn/articles/2612/10/news086.html) — ITmedia Mobile｜要確認｜2026-12-10T07:30:00+00:00 UTC｜article_metadata
+- [主機も補機もアンモニアで動く！ アンモニア燃料アンモニア輸送船「いざなみ」：イマドキのフナデジ！（21）（1/3 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/10/news024.html) — ITmedia Mobile｜要確認｜2026-12-10T00:00:00+00:00 UTC｜article_metadata
 - [年会費「5万円超」でも20代会員「2年で3倍」に アメックス・ダイナースの牙城を崩した「金属製クレカ」](https://www.itmedia.co.jp/business/articles/2612/10/news023.html) — ITmedia Mobile｜要確認｜2026-12-09T22:00:00+00:00 UTC｜feed_published
 - [経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？](https://www.itmedia.co.jp/business/articles/2612/10/news088.html) — ITmedia Mobile｜要確認｜2026-12-10T08:15:00+00:00 UTC｜feed_published

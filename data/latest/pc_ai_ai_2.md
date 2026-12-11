@@ -1,6 +1,8 @@
 # ai / 2026-12-10 / 候補 51–100
 
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -11,7 +13,7 @@
 - [9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3](https://9to5mac.com/2026/12/09/daily-december-9-2026) — 9to5Mac｜要確認｜2026-12-09T21:49:03+00:00 UTC｜feed_published
 - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z) — TechCrunch｜要確認｜2026-12-09T22:19:32+00:00 UTC｜feed_published
 - [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months) — TechCrunch｜要確認｜2026-12-09T19:11:23+00:00 UTC｜feed_published
-- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) — OpenAI｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published
+- [Additional information for Australian users](https://openai.com/policies/au-privacy-information) — OpenAI｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published
 - [AgentPhone raises $4.5M to give AI agents their own phone numbers](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers) — TechCrunch｜要確認｜2026-12-09T15:25:26+00:00 UTC｜feed_published
 - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) — Google DeepMind｜要確認｜2026-12-10T14:00:00+00:00 UTC｜article_metadata
 - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages) — Ars Technica｜要確認｜2026-12-09T19:11:57+00:00 UTC｜article_metadata
@@ -27,7 +29,7 @@
 - [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil) — TechCrunch｜要確認｜2026-12-09T22:26:39+00:00 UTC｜feed_published
 - [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses) — TechCrunch｜要確認｜2026-12-09T17:00:00+00:00 UTC｜feed_published
 - [Google AI Ultra、外部コーディングツールで Gemini 4 の試験提供を開始。2027 年 1 月 9 日まで](https://helentech.jp/news-google-ai-ultra-coding-agents-pilot-94651) — HelenTech｜要確認｜2026-12-10T02:29:53+00:00 UTC｜article_metadata
-- [Google Home、Google ウォレットのホームキーを一般提供開始。カメラのライブ映像エラー軽減や Nest の更新も](https://helentech.jp/news-google-home-update-gemini-memory-home-key-94648) — HelenTech｜要確認｜2026-12-10T01:54:15+00:00 UTC｜feed_published
+- [Google Home、Google ウォレットのホームキーを一般提供開始。カメラのライブ映像エラー軽減や Nest の更新も](https://helentech.jp/news-google-home-update-gemini-memory-home-key-94648) — HelenTech｜要確認｜2026-12-10T01:54:15+00:00 UTC｜article_metadata
 - [Google brings AI Ultra plans to third-party coding agents](https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents) — TestingCatalog｜要確認｜2026-12-10T09:32:00+00:00 UTC｜feed_published
 - [Google brings Gemini agent and Minis to Google Workspace](https://www.testingcatalog.com/google-brings-gemini-agent-and-minis-to-google-workspace) — TestingCatalog｜要確認｜2026-12-09T15:51:03+00:00 UTC｜feed_published
 - [Google will spin up quantum computer at MIT in 2028](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028) — Ars Technica｜要確認｜2026-12-09T20:36:12+00:00 UTC｜article_metadata
@@ -48,5 +50,3 @@
 - [Perplexity launches multiplayer Teammates for Projects](https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects) — TestingCatalog｜要確認｜2026-12-10T09:23:09+00:00 UTC｜feed_published
 - [Polymarket says gambling on anything is a First Amendment right](https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit) — The Verge｜要確認｜2026-12-09T18:17:38+00:00 UTC｜feed_published
 - [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) — OpenAI｜要確認｜2026-12-10T08:00:00+00:00 UTC｜feed_published
-- [Report: App Store could see nearly 3 million new apps in 2027](https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027) — 9to5Mac｜要確認｜2026-12-09T21:52:43+00:00 UTC｜feed_published
-- [Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs](https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production) — The Verge｜要確認｜2026-12-09T18:15:00+00:00 UTC｜article_metadata

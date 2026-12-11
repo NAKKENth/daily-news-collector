@@ -3243,6 +3243,32 @@
           "title": "Wireless Microphone for JBL PartyBox Encore 2 / On-The-Go 2 / On-The-Go 2 ES - JBL UK"
         }
       ]
+    },
+    {
+      "id": "2a33a4a16caef03719a3d09b",
+      "topic": "wired",
+      "title": "Meze Liric 2 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OamJsZHBXNHQ1cHFOVThIOGJsakdJZVpDZDZGVDJQT3oybFVoM3JCdFBlRTNOWGp1N0tUQU9fckRGV09oQ1I5TVJzeUtqNTN4aUdhUUxJcHZaclMzUUFOXzY3WjhVaGc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Meze Liric 2 Head-Fi.org",
+      "published_utc": "2026-12-09T21:20:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OamJsZHBXNHQ1cHFOVThIOGJsakdJZVpDZDZGVDJQT3oybFVoM3JCdFBlRTNOWGp1N0tUQU9fckRGV09oQ1I5TVJzeUtqNTN4aUdhUUxJcHZaclMzUUFOXzY3WjhVaGc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:20:52+00:00",
+          "title": "Meze Liric 2 - Head-Fi.org"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3856,10 +3882,10 @@
     }
   ],
   "health": {
-    "partial": 18,
-    "ok": 6,
-    "deferred": 12,
-    "empty": 2,
+    "partial": 19,
+    "ok": 7,
+    "deferred": 11,
+    "empty": 1,
     "skipped": 4,
     "manual": 2
   }

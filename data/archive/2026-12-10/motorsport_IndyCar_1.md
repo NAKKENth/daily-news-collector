@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-10 / 候補 1–28
+# IndyCar / 2026-12-10 / 候補 1–29
 
 - [Grosjean on IndyCar exit: "Time to leave the seat to someone else"](https://www.autosport.com/indycar/news/grosjean-reflects-on-indycar-exit/10881941) — Autosport all｜優先｜2026-12-10T10:00:59+00:00 UTC｜feed_published
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9YVE40dGh4cDJiT1Z5N3pXR2RGdkVJb0d3T2tRcFhOcHFnUkpXdFdzTFEzNTlVQlI4VWRuRTNKTmQ?oc=5) — IndyCar Official｜優先｜2026-12-09T18:16:29+00:00 UTC｜discovery_index
@@ -17,6 +17,7 @@
 - [Jeff curtis - RACER - Racing News](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1reEhMblA5alFLMHE5WjNIcGNYNlhYOGFGclI1RmNZMzJMTkhBN0JXUUV2Ny1WZEgxaGtCSWU4eHBubTBZWGVJT2pXNA?oc=5) — RACER｜要確認｜2026-12-09T17:38:46+00:00 UTC｜discovery_index
 - [Multimatic mustang gt3 evo - RACER - Racing News](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RNmdNZVBwN0pvU0hNTGpWbnNJNWxaZjNnak5aU2ozOExqT0d2WWU4TVlGSFFyZFBLaHJ0X3ZwWExCRVBkdjRqYUlOcVJ0Zk9oTVd6NDlja2w5SW9pSy11YllTUUpkdw?oc=5) — RACER｜要確認｜2026-12-10T02:29:07+00:00 UTC｜discovery_index｜同一話題候補 8719ead9af2a
 - [Multimatic mustang gt3 evo - RACER - Racing News](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OZ3BuMEtpN00zVU8wVDBORXgxQzJYdjlDV0FuY3Jld3RtUjRxVm1kTEdGM1NqODRON1BCNURPcUpZbXgwWGJYVzlUMzUwRFVseWVLck1DbTBKd2ZFdEc2WkE3bnM?oc=5) — RACER｜要確認｜2026-12-10T02:29:07+00:00 UTC｜discovery_index｜同一話題候補 8719ead9af2a
+- [Robert richardson jr - RACER - Racing News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jbm5uS3FiS2stZnZ1ejhUQ09WNDVNbVhCOHFQZWhXQ3dqZUpHYzdBb2NEaWNBNTVhY3VPSjYtNEkyRXhwektERGlZMGliZ1VnZmZ0V1ZRWGU0UQ?oc=5) — RACER｜要確認｜2026-12-10T12:41:15+00:00 UTC｜discovery_index
 - [Ryan chism - RACER - Racing News](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wbUswQjl1ODRIN2RiWjNZcHV4VzA0TkpYZHF0cnV1bnNkUVIyYUNydXEtQzYtZ3hQdFFuNzYxNTRuNjZEUlViZWh3?oc=5) — RACER｜要確認｜2026-12-10T03:19:03+00:00 UTC｜discovery_index
 - [Tdk - RACER - Racing News](https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBOUlCU3ZyQ29jSE5XcXluUDh1TTFNa0Z6NksxU2hLd0ZKX2REb2FsaWlTMWwzelNNVnhESWtkYw?oc=5) — RACER｜要確認｜2026-12-09T17:58:39+00:00 UTC｜discovery_index
 - [The tech behind Cadillac's title-winning LMDh program - RACER - Racing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPekxZMUF1cVdDR3V2NW5fZjJVbjRGRlZfQnNyXzBkRWZWdGpWNVB1YW1HQjFiODU0V1U1eHNiRnVydm1nOXhEZ1o3Z2NLTzVwUWVXN29GazJ1VkMzZVYxaUhHMXN3SVpZVTlQeUJoWlZUYnlXZ3RBcHRMY3dER21IaXk3X3h6REZVZEE?oc=5) — RACER｜要確認｜2026-12-10T13:00:00+00:00 UTC｜discovery_index

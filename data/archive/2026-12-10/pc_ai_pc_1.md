@@ -1,11 +1,11 @@
 # pc / 2026-12-10 / 候補 1–50
 
 - [(PR) ASRock Expands Its Phantom Gaming Monitor Lineup with 34-Inch Ultrawide Dual Mode and 27-Inch QHD 240Hz Models](https://www.techpowerup.com/355622/asrock-expands-its-phantom-gaming-monitor-lineup-with-34-inch-ultrawide-dual-mode-and-27-inch-qhd-240hz-models) — TechPowerUp｜優先｜2026-12-09T15:42:10+00:00 UTC｜feed_published
+- [(PR) ASUS Officially Announces UGen Intel Arc Pro B65 Super 32GB](https://www.techpowerup.com/355672/asus-officially-announces-ugen-intel-arc-pro-b65-super-32gb) — TechPowerUp｜優先｜2026-12-10T08:26:53+00:00 UTC｜feed_published
 - [(PR) Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028](https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028) — TechPowerUp｜優先｜2026-12-09T15:49:51+00:00 UTC｜feed_published
 - [(PR) Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to More Windows PC Accessories](https://www.techpowerup.com/355645/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories) — TechPowerUp｜優先｜2026-12-09T20:30:37+00:00 UTC｜feed_published
 - [(PR) Omdia: US PC Shipments Forecast to Fall Below 60 Million Units in 2027](https://www.techpowerup.com/355635/omdia-us-pc-shipments-forecast-to-fall-below-60-million-units-in-2027) — TechPowerUp｜優先｜2026-12-09T18:25:05+00:00 UTC｜feed_published
 - [ASRock Z790 Boards Get BIOS Support for "Upcoming Processors"](https://www.techpowerup.com/355668/asrock-z790-boards-get-bios-support-for-upcoming-processors) — TechPowerUp｜優先｜2026-12-10T01:46:38+00:00 UTC｜feed_published
-- [ASUS Officially Announces UGen Intel Arc Pro B65 Super 32GB](https://www.techpowerup.com/355672/asus-officially-announces-ugen-intel-arc-pro-b65-super-32gb) — TechPowerUp｜優先｜2026-12-10T08:26:53+00:00 UTC｜feed_published
 - [DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD &#038; Intel GPUs in New Evolve Benchmarks](https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks) — Wccftech｜優先｜2026-12-09T18:00:00+00:00 UTC｜article_metadata
 - [GRAPHTのレバーレスアケコン「 Command Trigger for PC」に『スト6』コラボモデル、計4種類](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163408.html) — AKIBA PC Hotline｜優先｜2026-12-10T02:30:00+00:00 UTC｜article_metadata
 - [GeForce RTX GPU 皆支援，NVIDIA Reflex 2 搭配 Frame Warp 技術正式登場](https://benchlife.info/the-finals-now-support-nvidia-reflex-2) — BenchLife｜優先｜2026-12-10T10:00:22+00:00 UTC｜article_metadata
@@ -41,6 +41,7 @@
 - [(PR) Razer Unveils Viper V4 Pro and Gigantus V2 Pro Faker Editions](https://www.techpowerup.com/355625/razer-unveils-viper-v4-pro-and-gigantus-v2-pro-faker-editions) — TechPowerUp｜要確認｜2026-12-09T16:09:48+00:00 UTC｜feed_published
 - [(PR) Synology Launches GridStation GS3400 Scale-Out Storage for Petabyte-Scale Unstructured Data](https://www.techpowerup.com/355627/synology-launches-gridstation-gs3400-scale-out-storage-for-petabyte-scale-unstructured-data) — TechPowerUp｜要確認｜2026-12-09T16:24:20+00:00 UTC｜feed_published
 - [(PR) Warframe: Tau is Now Available for Free on All Platforms](https://www.techpowerup.com/355641/warframe-tau-is-now-available-for-free-on-all-platforms) — TechPowerUp｜要確認｜2026-12-09T19:40:41+00:00 UTC｜feed_published
+- [8インチ好きなら、iPad mini(A20 Pro)のOLEDと薄さに感動せざるを得ない](https://pc.watch.impress.co.jp/docs/column/hothot/2163232.html) — PC Watch｜要確認｜2026-12-09T21:10:00+00:00 UTC｜article_metadata
 - [AI PCはうまくやれなかった――HPの法人向けPC責任者が語る「エージェントPC」への買い替え促進とメモリ調達の工夫](https://www.itmedia.co.jp/pcuser/articles/2612/10/news071.html) — ITmedia Mobile｜要確認｜2026-12-10T03:00:00+00:00 UTC｜feed_published
 - [AMD Radeon AI PRO R9700 提升 ComfyUI 生成式 AI 效能高達 84%](https://benchlife.info/amd-radeon-ai-pro-r9700-comfyui) — BenchLife｜要確認｜2026-12-10T12:12:09+00:00 UTC｜article_metadata
 - [AMD 攜手 HPE 加速推動客戶 AI 部署與企業現代化](https://benchlife.info/amd-hpe-6th-gen-epyc-helios-for-ai) — BenchLife｜要確認｜2026-12-10T12:14:18+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [AWS re:Invent 2026 Recap Part 1: Two-Host VCF 9 on Amazon EVS, Nitro v7 at 1.6 Tbps, and Xeon M9i in Preview](https://www.storagereview.com/news/aws-reinvent-2026-recap-part-1) — StorageReview｜要確認｜2026-12-09T15:30:23+00:00 UTC｜feed_published
 - [AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i](https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2) — StorageReview｜要確認｜2026-12-09T15:30:40+00:00 UTC｜feed_published
 - [Agentes de IA no Google Workspace ganham email próprio e entram nas conversas da equipa](https://tugatech.com.pt/t95820-agentes-de-ia-no-google-workspace-ganham-email-proprio-e-entram-nas-conversas-da-equipa) — VideoCardz｜要確認｜2026-12-09T17:19:08+00:00 UTC｜feed_published
-- [Amazon Music Unlimited、3か月分3540円が無料キャンペーン中](https://www.nichepcgamer.com/archives/post-134081.html) — NichePCGamer｜要確認｜2026-12-09T15:59:30+00:00 UTC｜feed_published

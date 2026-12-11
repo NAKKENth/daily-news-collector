@@ -2771,6 +2771,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "4cfaa4380cd2",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2pFcjZiR2hqVHNDXzRydzdZeUpwM1ZzQ0swbnNoY0FZUFdQbkEtZEJMUFJXWU03UmVjYWhXbVpocUJZM0l6eTItZzlXczRrOE15VFcwb3pDU292bjI2dkJabTVEanBXbzFhOHZjejl0SnRVZXc1T0pTcURvVUJkakUzVkk3bXBvZU9HXzQ4Qk5UX3RvRkpxY1VJRUNpVk5uUmEyQ2FXM3hkZG95Ync?oc=5",
@@ -4779,6 +4780,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T13:22:09+00:00",
           "title": "Skip Both Intros 2026-12-09 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a113567e1943ac87598efbc6",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO's 400km Free-Roam Map Is Finally Here With 0.10 Update - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXhNUlF4aTRldnV4d2ZTUUlfaVNTSmZVQUl5MDkxZVNPRTVrM2t1NjFRVEVzNG9TVTZoa3BDdzdEWGxUM0xubnNKbTRJa2Fad2paRDhIaWJ0bHVZb3RJaUpCWUllQWNub0E3cDBsdUw3X2MtbVh5a2YwTy1ON2NMVTQyRGtaTHBFbC1aTjlSVzIyN29KRlJ4TkZkcEJ4QjdUSFROOW9UaDE1cGM2UWhhVHRaZUpsbnNIRS1aN3VrbGJrVjZ6VHBRU0ZDVnA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa EVO's 400km Free-Roam Map Is Finally Here With 0.10 Update overtake.gg",
+      "published_utc": "2026-12-09T10:00:01+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "4cfaa4380cd2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXhNUlF4aTRldnV4d2ZTUUlfaVNTSmZVQUl5MDkxZVNPRTVrM2t1NjFRVEVzNG9TVTZoa3BDdzdEWGxUM0xubnNKbTRJa2Fad2paRDhIaWJ0bHVZb3RJaUpCWUllQWNub0E3cDBsdUw3X2MtbVh5a2YwTy1ON2NMVTQyRGtaTHBFbC1aTjlSVzIyN29KRlJ4TkZkcEJ4QjdUSFROOW9UaDE1cGM2UWhhVHRaZUpsbnNIRS1aN3VrbGJrVjZ6VHBRU0ZDVnA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T10:00:01+00:00",
+          "title": "Assetto Corsa EVO's 400km Free-Roam Map Is Finally Here With 0.10 Update - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b85dc8143439f2c7b0fe39c3",
+      "topic": "racing_games",
+      "title": "Factory Seat - Career Mode for Le Mans Ultimate 1.5.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTHlYQnJIRm1LeWtaTVlrdElCcUU4VkJRUTBIUUR3WVZkc0tKMW1VaVBkcHAwVy1pS3pBbEtQbHNYeE1EOUlWNEgzN3RJMkpOcF9VUlVGVzIwZUsyYzNPdW5WSzhRbTRHbzNkZ2dwSEpRdDVaWDZlZmJVNlhhc2pDRjAtU3g0M2pFbXFPQ0lvOA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Factory Seat - Career Mode for Le Mans Ultimate 1.5.2 overtake.gg",
+      "published_utc": "2026-12-09T12:31:52+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTHlYQnJIRm1LeWtaTVlrdElCcUU4VkJRUTBIUUR3WVZkc0tKMW1VaVBkcHAwVy1pS3pBbEtQbHNYeE1EOUlWNEgzN3RJMkpOcF9VUlVGVzIwZUsyYzNPdW5WSzhRbTRHbzNkZ2dwSEpRdDVaWDZlZmJVNlhhc2pDRjAtU3g0M2pFbXFPQ0lvOA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:31:52+00:00",
+          "title": "Factory Seat - Career Mode for Le Mans Ultimate 1.5.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "519a10cbcaf51bca50b1e7d9",
+      "topic": "racing_games",
+      "title": "update 0.10 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KWE1RY3lhempQa0lEZjFNS1JoTmJUZzlqNEQzNUpGamxOb011US1NMFNfY3R1bGEyRmdmb1FFREdRbFZhNE1SSnc3N3JIR1FYeWc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "update 0.10 overtake.gg",
+      "published_utc": "2026-12-09T12:16:25+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KWE1RY3lhempQa0lEZjFNS1JoTmJUZzlqNEQzNUpGamxOb011US1NMFNfY3R1bGEyRmdmb1FFREdRbFZhNE1SSnc3N3JIR1FYeWc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T12:16:25+00:00",
+          "title": "update 0.10 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6266e24d7e948f6b72d925e9",
+      "topic": "racing_games",
+      "title": "Mount Pindus Touge Pass - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rQ3hDaDZrRHBOOU9GT3dsRlJpczRHRUdoQmFDSjVOVmUwUUdvMkZIOVc5SVF0eUxUSFE1UU5KZ2lpcGtfcmpDejlKNUp3OF9ON2RGaHJyckc2VDdESU1KRlE2N2RON3ZSQ2Mta2VlNWg3NGNBazJSbTJqaw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mount Pindus Touge Pass - Reviews overtake.gg",
+      "published_utc": "2026-12-08T21:15:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rQ3hDaDZrRHBOOU9GT3dsRlJpczRHRUdoQmFDSjVOVmUwUUdvMkZIOVc5SVF0eUxUSFE1UU5KZ2lpcGtfcmpDejlKNUp3OF9ON2RGaHJyckc2VDdESU1KRlE2N2RON3ZSQ2Mta2VlNWg3NGNBazJSbTJqaw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-08T21:15:47+00:00",
+          "title": "Mount Pindus Touge Pass - Reviews - overtake.gg"
         }
       ]
     }

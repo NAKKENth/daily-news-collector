@@ -4,8 +4,8 @@
 - [Bourdais Relishing “Unseen Option” at JDC-Miller](https://sportscar365.com/imsa/iwsc/bourdais-relishing-unseen-option-at-jdc-miller) — Sportscar365｜要確認｜2026-12-09T17:54:28+00:00 UTC｜feed_published
 - [Capacity 61-Car Rolex 24 Entry List Released](https://sportscar365.com/imsa/iwsc/61-car-rolex-24-entry-list-released-2) — Sportscar365｜要確認｜2026-12-09T21:00:05+00:00 UTC｜feed_published
 - [Check Out First Photos as Teams Unload for IMSA Sanctioned Test](https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test) — Sportscar365｜要確認｜2026-12-09T20:00:01+00:00 UTC｜feed_published
-- [Daytona Sanctioned Test, Wednesday GT Notebook](https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-gt-notebook.html) — DailySportscar｜要確認｜2026-12-09T19:00:45+00:00 UTC｜feed_published
-- [Daytona Sanctioned Test, Wednesday Prototype Notebook](https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html) — DailySportscar｜要確認｜2026-12-09T19:01:40+00:00 UTC｜article_metadata
+- [Daytona Sanctioned Test, Wednesday GT Notebook](https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html) — DailySportscar｜要確認｜2026-12-09T19:00:45+00:00 UTC｜article_metadata｜同一話題候補 cacf4eb19062
+- [Daytona Sanctioned Test, Wednesday GT Notebook](https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-gt-notebook.html) — DailySportscar｜要確認｜2026-12-09T19:00:45+00:00 UTC｜feed_published｜同一話題候補 cacf4eb19062
 - [Daytona Wednesday Notebook](https://sportscar365.com/imsa/iwsc/daytona-wednesday-notebook-19) — Sportscar365｜要確認｜2026-12-09T21:50:09+00:00 UTC｜feed_published
 - [FIA Approves 2030 Hypercar Concept At WMSC Meeting](https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html) — DailySportscar｜要確認｜2026-12-10T11:35:37+00:00 UTC｜article_metadata
 - [FIA WMSC Approves General Principles of 2030 Rules](https://sportscar365.com/lemans/wec/fia-wmsc-approves-general-principles-of-2030-rules) — Sportscar365｜要確認｜2026-12-10T12:11:34+00:00 UTC｜feed_published
