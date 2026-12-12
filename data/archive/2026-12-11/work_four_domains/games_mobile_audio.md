@@ -1,46 +1,49 @@
 # games_mobile_audio | 2026-12-11 JST | 対象日と日時不明
-生成 2026-12-12T01:56:34+00:00 / 候補 364件
+生成 2026-12-12T07:55:24+00:00 / 候補 400件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xenia-canary:empty, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-phile-web:ok cap, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xenia-canary:empty, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (95)
+## priority (101)
 ### racing_games
-C0208 Assetto Corsa | Steam | 12/11 05:14 discovery_index | 見出し検索・詳細JSON参照
-C0085 Assetto Corsa Competizione | Steam | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
-C0155 Assetto Corsa EVO Update 0.10 Overhauls AI With New Behaviour Systems | overtake.gg | 12/11 04:00 discovery_index | 見出し検索・詳細JSON参照
+C0216 Assetto Corsa | Steam | 12/11 05:14 discovery_index | 見出し検索・詳細JSON参照
+C0088 Assetto Corsa Competizione | Steam | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
+C0163 Assetto Corsa EVO Update 0.10 Overhauls AI With New Behaviour Systems | overtake.gg | 12/11 04:00 discovery_index | 見出し検索・詳細JSON参照
 C0062 Assetto Corsa Rally | Steam | 12/11 02:31 discovery_index | 見出し検索・詳細JSON参照
-C0145 Clutch, the Open-World Racing Game Led By Forza Horizon 5 Creative Director, Gets Release Date at The Game Awards | TechPowerUp | 12/11 13:32 feed_published | https://www.techpowerup.com/355713/clutch-the-open-world-racing-game-led-by-forza-horizon-5-creative-director-gets-release-date-at-the-game-awards
-C0158 Column: I Re-Subscribed for iRacing's Career Mode - Was it Worth it? | overtake.gg | 12/11 02:00 discovery_index | 見出し検索・詳細JSON参照
-C0133 F1 2026 Track Sponsor REWORK - SINGAPORE GP - Updates | overtake.gg | 12/11 05:56 discovery_index | 見出し検索・詳細JSON参照
-C0063 Forza Horizon 5 | Steam | 12/11 06:16 discovery_index | 見出し検索・詳細JSON参照
-C0149 Forza Horizon 6 leva o maior mapa de expansão a Okinawa com ator de Velocidade Furiosa | TugaTech | VideoCardz | 12/11 19:21 feed_published | https://tugatech.com.pt/t95875-forza-horizon-6-leva-o-maior-mapa-de-expansao-a-okinawa-com-ator-de-velocidade-furiosa
-C0148 Forza Horizon 6: Erweiterung „Racers Paradise“ mit neuer Kampange auf Okinawa | ComputerBase | 12/11 19:45 article_metadata | https://www.computerbase.de/news/gaming/forza-horizon-6-erweiterung-racers-paradise-mit-neuer-kampange-auf-okinawa.100773
-C0162 Forza Horizon 6: Racers Paradise | Steam | 12/11 13:37 discovery_index | 見出し検索・詳細JSON参照
-C0165 Forza Horizon 6: Racers Paradise Coming January 21 | Steam | 12/11 13:03 discovery_index | 見出し検索・詳細JSON参照
-C0154 Forza Horizon 6’s Racers Paradise expansion is a new island with Sung Kang as its boss | Traxion | 12/11 18:03 article_metadata | https://traxion.gg/forza-horizon-6s-racers-paradise-expansion-is-a-new-island-with-sung-kang-as-its-boss
-C0156 Game Over Assetto Corsa - Updates | overtake.gg | 12/11 09:09 discovery_index | 見出し検索・詳細JSON参照
-C0205 Gran Turismo 5 Helmets For VRC-RHP 0.1 | overtake.gg | 12/11 07:04 discovery_index | 見出し検索・詳細JSON参照
-C0139 Gran Turismo 7 Online Time Trial: Five Golden Rings | GTPlanet | 12/11 09:18 article_metadata | https://www.gtplanet.net/gran-turismo-7-online-time-trial-five-gold-rings-20261210
-C0128 Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes | GTPlanet | 12/11 05:53 article_metadata | https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210
-C0140 Gran Turismo 7 Weekly Challenges: Have Yourself a Merry Little Prius | GTPlanet | 12/11 08:54 article_metadata | https://www.gtplanet.net/gran-turismo-7-weekly-challenges-prius-to-meet-you-20261210
-C0146 MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 | GTPlanet | 12/11 11:23 article_metadata | https://www.gtplanet.net/mozas-ps5-wheels-launch-at-469-with-pureforce-in-gran-turismo-7-20261210
-C0199 Opinion: Assetto Corsa EVO Needs More Older Road Cars | overtake.gg | 12/11 23:00 discovery_index | 見出し検索・詳細JSON参照
-C0201 Star Wars: Galactic Racer Beats Forza Horizon 6 to Best Racing / Sports Game of the Year | overtake.gg | 12/11 21:00 discovery_index | 見出し検索・詳細JSON参照
-C0200 Will Forza Horizon 6's Okinawa Expansion Save its Dropping Popularity? | overtake.gg | 12/11 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0153 Clutch, the Open-World Racing Game Led By Forza Horizon 5 Creative Director, Gets Release Date at The Game Awards | TechPowerUp | 12/11 13:32 feed_published | https://www.techpowerup.com/355713/clutch-the-open-world-racing-game-led-by-forza-horizon-5-creative-director-gets-release-date-at-the-game-awards
+C0166 Column: I Re-Subscribed for iRacing's Career Mode - Was it Worth it? | overtake.gg | 12/11 02:00 discovery_index | 見出し検索・詳細JSON参照
+C0141 F1 2026 Track Sponsor REWORK - SINGAPORE GP - Updates | overtake.gg | 12/11 05:56 discovery_index | 見出し検索・詳細JSON参照
+C0064 Forza Horizon 5 | Steam | 12/11 06:16 discovery_index | 見出し検索・詳細JSON参照
+C0094 Forza Horizon 5 | Steam | 12/11 09:56 discovery_index | 見出し検索・詳細JSON参照
+C0157 Forza Horizon 6 leva o maior mapa de expansão a Okinawa com ator de Velocidade Furiosa | TugaTech | VideoCardz | 12/11 19:21 feed_published | https://tugatech.com.pt/t95875-forza-horizon-6-leva-o-maior-mapa-de-expansao-a-okinawa-com-ator-de-velocidade-furiosa
+C0156 Forza Horizon 6: Erweiterung „Racers Paradise“ mit neuer Kampange auf Okinawa | ComputerBase | 12/11 19:45 article_metadata | https://www.computerbase.de/news/gaming/forza-horizon-6-erweiterung-racers-paradise-mit-neuer-kampange-auf-okinawa.100773
+C0170 Forza Horizon 6: Racers Paradise | Steam | 12/11 13:37 discovery_index | 見出し検索・詳細JSON参照
+C0173 Forza Horizon 6: Racers Paradise Coming January 21 | Steam | 12/11 13:03 discovery_index | 見出し検索・詳細JSON参照
+C0162 Forza Horizon 6’s Racers Paradise expansion is a new island with Sung Kang as its boss | Traxion | 12/11 18:03 article_metadata | https://traxion.gg/forza-horizon-6s-racers-paradise-expansion-is-a-new-island-with-sung-kang-as-its-boss
+C0164 Game Over Assetto Corsa - Updates | overtake.gg | 12/11 09:09 discovery_index | 見出し検索・詳細JSON参照
+C0213 Gran Turismo 5 Helmets For VRC-RHP 0.1 | overtake.gg | 12/11 07:04 discovery_index | 見出し検索・詳細JSON参照
+C0147 Gran Turismo 7 Online Time Trial: Five Golden Rings | GTPlanet | 12/11 09:18 article_metadata | https://www.gtplanet.net/gran-turismo-7-online-time-trial-five-gold-rings-20261210
+C0136 Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes | GTPlanet | 12/11 05:53 article_metadata | https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210
+C0148 Gran Turismo 7 Weekly Challenges: Have Yourself a Merry Little Prius | GTPlanet | 12/11 08:54 article_metadata | https://www.gtplanet.net/gran-turismo-7-weekly-challenges-prius-to-meet-you-20261210
+C0093 iRacing® Studios NASCAR 26 | Steam | 12/11 11:58 discovery_index | 見出し検索・詳細JSON参照
+C0154 MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 | GTPlanet | 12/11 11:23 article_metadata | https://www.gtplanet.net/mozas-ps5-wheels-launch-at-469-with-pureforce-in-gran-turismo-7-20261210
+C0207 Opinion: Assetto Corsa EVO Needs More Older Road Cars | overtake.gg | 12/11 23:00 discovery_index | 見出し検索・詳細JSON参照
+C0209 Star Wars: Galactic Racer Beats Forza Horizon 6 to Best Racing / Sports Game of the Year | overtake.gg | 12/11 21:00 discovery_index | 見出し検索・詳細JSON参照
+C0208 Will Forza Horizon 6's Okinawa Expansion Save its Dropping Popularity? | overtake.gg | 12/11 19:00 discovery_index | 見出し検索・詳細JSON参照
 ### emulators
 C0027 RetroFold Is A New Free PS1 Emulator For iPhone Duo That Doesn't Need A BIOS File | Retro Dodo | 12/11 23:07 article_metadata | https://retrododo.com/retrofold-is-a-new-free-ps1-emulator-for-iphone-duo-that-doesnt-need-a-bios-file
 ### handhelds
-C0138 FEX Release FEX-2612.1 | FEX-Emu/FEX | 12/11 09:33 github_event | https://github.com/FEX-Emu/FEX/releases/tag/FEX-2612.1
-C0120 MANGMI Teases Air X Pro Ahead of Tonight’s Official Launch | Retro Handhelds | 12/11 01:34 article_metadata | https://retrohandhelds.gg/mangmi-teases-air-x-pro-ahead-of-tonights-official-launch
-C0142 nightly-20261210 | ROCKNIX/distribution-nightly | 12/11 08:40 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261210
+C0220 Anbernic RG DDS First Impressions: A Year in the Making | Retro Handhelds | 12/11 14:55 article_metadata | https://retrohandhelds.gg/anbernic-rg-dds-first-impressions
+C0146 FEX Release FEX-2612.1 | FEX-Emu/FEX | 12/11 09:33 github_event | https://github.com/FEX-Emu/FEX/releases/tag/FEX-2612.1
+C0128 MANGMI Teases Air X Pro Ahead of Tonight’s Official Launch | Retro Handhelds | 12/11 01:34 article_metadata | https://retrohandhelds.gg/mangmi-teases-air-x-pro-ahead-of-tonights-official-launch
+C0150 nightly-20261210 | ROCKNIX/distribution-nightly | 12/11 08:40 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261210
 ### smartphones
 C0006 9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more | 9to5Mac | 12/11 02:19 feed_published | https://9to5mac.com/2026/12/10/daily-december-10-2026
 C0007 A new Gmail app for iPhone and iPad wants to calm your inbox | 9to5Mac | 12/11 00:38 feed_published | https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox
-C0327 Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes | Android Authority | 12/11 14:07 discovery_index | 見出し検索・詳細JSON参照
-C0348 Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone | Android Authority | 12/11 22:41 discovery_index | 見出し検索・詳細JSON参照
-C0247 Android 18 Beta 1 prepares to throttle revoked Qi wireless chargers on Pixels | Android Authority | 12/11 01:25 discovery_index | 見出し検索・詳細JSON参照
+C0340 Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes | Android Authority | 12/11 14:07 discovery_index | 見出し検索・詳細JSON参照
+C0361 Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone | Android Authority | 12/11 22:41 discovery_index | 見出し検索・詳細JSON参照
+C0260 Android 18 Beta 1 prepares to throttle revoked Qi wireless chargers on Pixels | Android Authority | 12/11 01:25 discovery_index | 見出し検索・詳細JSON参照
 C0008 Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time | The Verge | 12/11 01:50 article_metadata | https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps
 C0031 Google、Pixel 向けに Android 17 QPR3 Beta 5.1 を配信開始。安定性の修正を含むマイナーアップデート | HelenTech | 12/11 12:13 article_metadata | https://helentech.jp/news-pixel-android-17-qpr3-beta-5-1-release-94694
 C0012 Huawei teases the global launch of the Mate X8 | GSMArena | 12/11 16:31 article_metadata | https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php
@@ -48,85 +51,88 @@ C0026 New ‘iPhone 20’ leak raises a very big question about Apple’s lineup
 C0016 SHANLING超弩級DAP「M10」、“使わないスマホを音楽専用機にするアプリ”新展開、beyerdynamicも | AV Watch Audio | 12/11 19:02 article_metadata | https://av.watch.impress.co.jp/docs/news/2164217.html
 C0046 TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴 | ITmedia Mobile | 12/11 07:11 feed_published | https://www.itmedia.co.jp/news/article/2612/11/2000003936
 C0011 Will the Galaxy S27 bring back 128GB storage? Ice Universe says no | GSMArena | 12/11 08:33 article_metadata | https://www.gsmarena.com/galaxy_s27_may_bring_back_a_128gb_storage_option-news-75846.php
-C0037 無停電電源装置1407台をリコール | ITmedia Mobile | 12/11 12:00 feed_published | https://monoist.itmedia.co.jp/mn/articles/2612/11/news062.html
+C0037 無停電電源装置1407台をリコール：リコール製品情報 | ITmedia Mobile | 12/11 12:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/11/news062.html
 ### azur_lane
-C0172 アズールレーン リズムウェーブ | azurlane.jp | 12/11 22:55 discovery_index | 見出し検索・詳細JSON参照
+C0180 アズールレーン リズムウェーブ | azurlane.jp | 12/11 22:55 discovery_index | 見出し検索・詳細JSON参照
 ### game_peripherals
 C0030 GameSirのゲームパッド「G7 Pro 8K PC」が登場、カラーはブラック | AKIBA PC Hotline | 12/11 13:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163620.html
-C0141 Gran Turismo 7 Finally Gets Fanatec Intelligent Telemetry Mode | GTPlanet | 12/11 07:51 article_metadata | https://www.gtplanet.net/gran-turismo-7-finally-gets-fanatec-intelligent-telemetry-mode-20261210
-C0117 Moza R5S Pro Racing Simulator review: Tiny wheelbase that packs a precise punch | Notebookcheck Handheld | 12/11 01:33 article_metadata | https://www.notebookcheck.net/Moza-R5S-Pro-Racing-Simulator-review-Tiny-wheelbase-that-packs-a-precise-punch.1473140.0.html
+C0149 Gran Turismo 7 Finally Gets Fanatec Intelligent Telemetry Mode | GTPlanet | 12/11 07:51 article_metadata | https://www.gtplanet.net/gran-turismo-7-finally-gets-fanatec-intelligent-telemetry-mode-20261210
+C0125 Moza R5S Pro Racing Simulator review: Tiny wheelbase that packs a precise punch | Notebookcheck Handheld | 12/11 01:33 article_metadata | https://www.notebookcheck.net/Moza-R5S-Pro-Racing-Simulator-review-Tiny-wheelbase-that-packs-a-precise-punch.1473140.0.html
 ### wired
-C0314 Blog: 2026 Guangzhou International Headphone Expo | Headfonia | 12/11 07:30 feed_published | https://www.headfonia.com/2026-guangzhou-international-headphone-expo
-C0266 Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」 | PHILE WEB | 12/11 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66599.html
-C0258 Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始 | e earphone | 12/11 12:00 feed_published | https://e-earphone.blog/?p=1563152
-C0357 DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-6
-C0284 e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど | AV Watch Audio | 12/11 19:10 article_metadata | https://av.watch.impress.co.jp/docs/news/2164215.html
-C0222 HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」 | PHILE WEB | 12/11 00:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66585.html
-C0223 ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」 | PHILE WEB | 12/11 00:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66587.html
-C0240 iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載 | PHILE WEB | 12/11 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66595.html
-C0312 LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 | PHILE WEB | 12/11 19:47 feed_published | http://www.phileweb.com/news/d-av/202612/12/66615.html
-C0242 NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念 | PHILE WEB | 12/11 10:51 feed_published | http://www.phileweb.com/news/d-av/202612/11/66601.html
-C0264 VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored | Linsoul | 12/11 16:10 article_metadata | https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold
-C0267 Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」 | PHILE WEB | 12/11 13:35 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66600.html
-C0277 XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定 | PHILE WEB | 12/11 12:08 feed_published | http://www.phileweb.com/news/d-av/202612/11/66602.html
-C0234 【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定 | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564529
-C0232 【12/12(土)発売】ICE LABから精密設計4層リアチャンバー構造の有線イヤホン『LUMIRA』登場！ | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564206
-C0230 【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！ | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564292
-C0260 【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場 | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564504
-C0237 【12/18(金)発売】MEE audioから音量制限付きキッズイヤホン『KidJamz Air』登場！カラバリ3色がどれもかわいい | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564135
-C0257 【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！ | e earphone | 12/11 12:00 feed_published | https://e-earphone.blog/?p=1564371
-C0231 【12/18(金)発売】SIVGAよりイントラコンカ型・15.4mm大口径ダイナミックドライバー搭載の有線イヤホン『M500』が登場 | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564274
-C0236 【12/18発売】iFi-Audioから高性能DAC／アンプをUSB Type-Cケーブルに内蔵したイヤホンケーブル GO cable が登場！ | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564207
-C0263 【12月下旬発売予定】Campfire Audioから初代Andromedaの響きを受け継ぐ5基のBAドライバーの有線イヤホン Andromeda 5 が登場！ | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564219
-C0259 【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！ | e earphone | 12/11 11:01 feed_published | https://e-earphone.blog/?p=1564558
-C0262 【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！ | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564293
-C0275 クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売 | PHILE WEB | 12/11 11:00 feed_published | http://www.phileweb.com/news/hobby/202612/11/8797.html
-C0293 ＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示 | PHILE WEB | 12/11 17:17 feed_published | http://www.phileweb.com/news/d-av/202612/11/66605.html
-C0297 ＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」 | PHILE WEB | 12/11 21:26 feed_published | http://www.phileweb.com/news/d-av/202612/11/66618.html
-C0298 ＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も | PHILE WEB | 12/11 19:00 feed_published | http://www.phileweb.com/news/d-av/202612/11/66611.html
-C0294 ＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能 | PHILE WEB | 12/11 17:30 feed_published | http://www.phileweb.com/news/d-av/202612/11/66606.html
-C0291 ＜ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場 | PHILE WEB | 12/11 20:58 feed_published | http://www.phileweb.com/news/d-av/202612/11/66617.html
-C0290 ＜ポタフェス＞元AKGメンバーのブランドから「プロの現場で使える」ワイヤレスヘッドホン／カナルワークス、加賀の職人が手がけた「蒔絵」イヤモニ | PHILE WEB | 12/11 21:19 feed_published | http://www.phileweb.com/news/d-av/202612/11/66619.html
+C0327 Blog: 2026 Guangzhou International Headphone Expo | Headfonia | 12/11 07:30 feed_published | https://www.headfonia.com/2026-guangzhou-international-headphone-expo
+C0279 Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」 | PHILE WEB | 12/11 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66599.html
+C0271 Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始 | e earphone | 12/11 12:00 feed_published | https://e-earphone.blog/?p=1563152
+C0392 DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-6
+C0297 e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど | AV Watch Audio | 12/11 19:10 article_metadata | https://av.watch.impress.co.jp/docs/news/2164215.html
+C0366 Feliks Elise MKII OTL Tube Headphones Amplifier | Head-Fi.org | 12/11 01:30 discovery_index | 見出し検索・詳細JSON参照
+C0235 HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」 | PHILE WEB | 12/11 00:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66585.html
+C0236 ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」 | PHILE WEB | 12/11 00:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66587.html
+C0253 iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載 | PHILE WEB | 12/11 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66595.html
+C0325 LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 | PHILE WEB | 12/11 19:47 feed_published | http://www.phileweb.com/news/d-av/202612/12/66615.html
+C0255 NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念 | PHILE WEB | 12/11 10:51 feed_published | http://www.phileweb.com/news/d-av/202612/11/66601.html
+C0277 VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored | Linsoul | 12/11 16:10 article_metadata | https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold
+C0280 Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」 | PHILE WEB | 12/11 13:35 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66600.html
+C0290 XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定 | PHILE WEB | 12/11 12:08 feed_published | http://www.phileweb.com/news/d-av/202612/11/66602.html
+C0247 【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定 | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564529
+C0245 【12/12(土)発売】ICE LABから精密設計4層リアチャンバー構造の有線イヤホン『LUMIRA』登場！ | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564206
+C0243 【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！ | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564292
+C0273 【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場 | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564504
+C0250 【12/18(金)発売】MEE audioから音量制限付きキッズイヤホン『KidJamz Air』登場！カラバリ3色がどれもかわいい | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564135
+C0270 【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！ | e earphone | 12/11 12:00 feed_published | https://e-earphone.blog/?p=1564371
+C0244 【12/18(金)発売】SIVGAよりイントラコンカ型・15.4mm大口径ダイナミックドライバー搭載の有線イヤホン『M500』が登場 | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564274
+C0249 【12/18発売】iFi-Audioから高性能DAC／アンプをUSB Type-Cケーブルに内蔵したイヤホンケーブル GO cable が登場！ | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564207
+C0276 【12月下旬発売予定】Campfire Audioから初代Andromedaの響きを受け継ぐ5基のBAドライバーの有線イヤホン Andromeda 5 が登場！ | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564219
+C0272 【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！ | e earphone | 12/11 11:01 feed_published | https://e-earphone.blog/?p=1564558
+C0275 【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！ | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564293
+C0288 クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売 | PHILE WEB | 12/11 11:00 feed_published | http://www.phileweb.com/news/hobby/202612/11/8797.html
+C0306 ＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示 | PHILE WEB | 12/11 17:17 feed_published | http://www.phileweb.com/news/d-av/202612/11/66605.html
+C0310 ＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」 | PHILE WEB | 12/11 21:26 feed_published | http://www.phileweb.com/news/d-av/202612/11/66618.html
+C0311 ＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も | PHILE WEB | 12/11 19:00 feed_published | http://www.phileweb.com/news/d-av/202612/11/66611.html
+C0307 ＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能 | PHILE WEB | 12/11 17:30 feed_published | http://www.phileweb.com/news/d-av/202612/11/66606.html
+C0304 ＜ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場 | PHILE WEB | 12/11 20:58 feed_published | http://www.phileweb.com/news/d-av/202612/11/66617.html
+C0303 ＜ポタフェス＞元AKGメンバーのブランドから「プロの現場で使える」ワイヤレスヘッドホン／カナルワークス、加賀の職人が手がけた「蒔絵」イヤモニ | PHILE WEB | 12/11 21:19 feed_published | http://www.phileweb.com/news/d-av/202612/11/66619.html
 ### portable_dac
-C0356 09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes | Shanling | 日時不明 unknown | https://en.shanling.com/article/101514
-C0265 Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」 | PHILE WEB | 12/11 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66598.html
-C0255 Campfire、OLEDディスプレイ搭載で音の調整も楽しめるポータブルDAC「Relay 2」 | AV Watch Audio | 12/11 11:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2163805.html
-C0316 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 12/11 14:20 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:b5a227a0636e
-C0361 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x | 調査束 v03:b5a227a0636e
-C0261 【12/25(金)発売】Campfire Audioから小型ながらもパワフル！USB-TypeC 接続で手軽に楽しめるポータブルDAC/AMP『Relay 2 (リレイ ツー)』が登場 | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564459
+C0391 09 2026-12 Introducing Shanling SM90T Streamer with upgraded DAC and Tubes | Shanling | 日時不明 unknown | https://en.shanling.com/article/101514
+C0278 Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」 | PHILE WEB | 12/11 11:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66598.html
+C0268 Campfire、OLEDディスプレイ搭載で音の調整も楽しめるポータブルDAC「Relay 2」 | AV Watch Audio | 12/11 11:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2163805.html
+C0329 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 12/11 14:20 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:b5a227a0636e
+C0396 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x | 調査束 v03:b5a227a0636e
+C0274 【12/25(金)発売】Campfire Audioから小型ながらもパワフル！USB-TypeC 接続で手軽に楽しめるポータブルDAC/AMP『Relay 2 (リレイ ツー)』が登場 | e earphone | 12/11 11:00 feed_published | https://e-earphone.blog/?p=1564459
 ### bluetooth_dac
-C0340 FIIO BTR25 | Audio Science Review (ASR) Forum | 12/11 23:19 discovery_index | 見出し検索・詳細JSON参照
-C0239 FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属 | PHILE WEB | 12/11 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66592.html
-C0254 FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円 | AV Watch Audio | 12/11 12:20 article_metadata | https://av.watch.impress.co.jp/docs/news/2163982.html
-C0338 SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 | Audio Science Review (ASR) Forum | 12/11 12:46 discovery_index | 見出し検索・詳細JSON参照
-C0235 【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場 | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564473
+C0400 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
+C0353 FIIO BTR25 | Audio Science Review (ASR) Forum | 12/11 23:19 discovery_index | 見出し検索・詳細JSON参照
+C0252 FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属 | PHILE WEB | 12/11 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66592.html
+C0267 FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円 | AV Watch Audio | 12/11 12:20 article_metadata | https://av.watch.impress.co.jp/docs/news/2163982.html
+C0351 SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 | Audio Science Review (ASR) Forum | 12/11 12:46 discovery_index | 見出し検索・詳細JSON参照
+C0248 【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場 | e earphone | 12/11 10:00 feed_published | https://e-earphone.blog/?p=1564473
 ### tws
-C0313 AirPods 4から買い替えるべき？ 「AirPods 5」を試して分かったANC強化の実力 | ITmedia Mobile | 12/11 15:30 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/11/news077.html
-C0286 Apple's (RED) AirPods Max 2 Hits New Low Price of $429 | MacRumors | 12/11 22:49 article_metadata | https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price
-C0241 AVIOT、ダイナミック＋平面磁界ハイブリッドのイヤーカフ型完全ワイヤレス「TE-C1」。ピエール中野監修モデルも | PHILE WEB | 12/11 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66591.html
-C0217 JBL Live 680NC | Wireless on-ear Noise Cancelling headphones | JBL | 12/11 07:14 discovery_index | 見出し検索・詳細JSON参照
-C0276 MEE audio、85dB音量リミッター搭載のキッズ向けイヤーカフ型完全ワイヤレス「KidJamz Air」 | PHILE WEB | 12/11 13:13 feed_published | http://www.phileweb.com/news/d-av/202612/11/66604.html
-C0304 New Samsung Galaxy Buds 4 Pro - White | Head-Fi.org | 12/11 12:21 discovery_index | 見出し検索・詳細JSON参照
-C0268 NUARL、聴覚補正システムに対応したバイアンプ完全ワイヤレスイヤホン「Inovator II」 | PHILE WEB | 12/11 12:28 feed_published | http://www.phileweb.com/news/d-av/202612/11/66603.html
-C0249 Shokz OpenDots 2 clip-on earbuds return to their $139.95 record low | Android Authority | 12/11 01:11 discovery_index | 見出し検索・詳細JSON参照
-C0352 TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/tanchjim-rita-at
-C0324 YouTube launches dedicated books hub that includes free audiobooks | Android Authority | 12/11 06:28 discovery_index | 見出し検索・詳細JSON参照
+C0326 AirPods 4から買い替えるべき？ 「AirPods 5」を試して分かったANC強化の実力 | ITmedia Mobile | 12/11 15:30 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/11/news077.html
+C0299 Apple's (RED) AirPods Max 2 Hits New Low Price of $429 | MacRumors | 12/11 22:49 article_metadata | https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price
+C0254 AVIOT、ダイナミック＋平面磁界ハイブリッドのイヤーカフ型完全ワイヤレス「TE-C1」。ピエール中野監修モデルも | PHILE WEB | 12/11 10:00 article_metadata | https://www.phileweb.com/news/d-av/202612/11/66591.html
+C0230 JBL Live 680NC | Wireless on-ear Noise Cancelling headphones | JBL | 12/11 07:14 discovery_index | 見出し検索・詳細JSON参照
+C0289 MEE audio、85dB音量リミッター搭載のキッズ向けイヤーカフ型完全ワイヤレス「KidJamz Air」 | PHILE WEB | 12/11 13:13 feed_published | http://www.phileweb.com/news/d-av/202612/11/66604.html
+C0317 New Samsung Galaxy Buds 4 Pro - White | Head-Fi.org | 12/11 12:21 discovery_index | 見出し検索・詳細JSON参照
+C0281 NUARL、聴覚補正システムに対応したバイアンプ完全ワイヤレスイヤホン「Inovator II」 | PHILE WEB | 12/11 12:28 feed_published | http://www.phileweb.com/news/d-av/202612/11/66603.html
+C0262 Shokz OpenDots 2 clip-on earbuds return to their $139.95 record low | Android Authority | 12/11 01:11 discovery_index | 見出し検索・詳細JSON参照
+C0376 SoundPeats CC3 Pro TWS Earbuds | Head-Fi.org | 12/11 04:20 discovery_index | 見出し検索・詳細JSON参照
+C0387 TANCHJIM RITA AT Limited Edition 40mm Dynamic Driver Bluetooth Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/tanchjim-rita-at
+C0337 YouTube launches dedicated books hub that includes free audiobooks | Android Authority | 12/11 06:28 discovery_index | 見出し検索・詳細JSON参照
 
 ## direct (80)
 ### racing_games
-C0121 American Truck Simulator’s RAM & Dodge car DLC releases this month | Traxion | 12/11 01:43 article_metadata | https://traxion.gg/release-date-for-american-truck-simulators-ram-dodge-car-dlc-revealed
-C0153 CLUTCH car list: Everything confirmed so far | Traxion | 12/11 18:32 article_metadata | https://traxion.gg/clutch-every-car-confirmed-so-far-in-maverick-games-new-driving-game
-C0147 Clutch gets March 2027 release date and post-launch DLC | Traxion | 12/11 11:10 article_metadata | https://traxion.gg/clutch-gets-march-2027-release-date-in-new-trailer
-C0122 Project Motor Racing adds free BMW 3.0 CSL and performance improvements in latest patch | Traxion | 12/11 01:33 article_metadata | https://traxion.gg/project-motor-racing-adds-free-bmw-3-0-csl-and-performance-improvements-in-latest-patch
-C0152 Star Wars: Galactic Racer wins Best Sports / Racing Game at The Game Awards 2026 | Traxion | 12/11 19:30 article_metadata | https://traxion.gg/star-wars-galactic-racer-wins-best-sports-racing-game-at-the-game-awards-2026
-C0151 The Simpsons: Hit & Run remaster announced for summer 2027 | Traxion | 12/11 20:52 article_metadata | https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027
+C0129 American Truck Simulator’s RAM & Dodge car DLC releases this month | Traxion | 12/11 01:43 article_metadata | https://traxion.gg/release-date-for-american-truck-simulators-ram-dodge-car-dlc-revealed
+C0161 CLUTCH car list: Everything confirmed so far | Traxion | 12/11 18:32 article_metadata | https://traxion.gg/clutch-every-car-confirmed-so-far-in-maverick-games-new-driving-game
+C0155 Clutch gets March 2027 release date and post-launch DLC | Traxion | 12/11 11:10 article_metadata | https://traxion.gg/clutch-gets-march-2027-release-date-in-new-trailer
+C0130 Project Motor Racing adds free BMW 3.0 CSL and performance improvements in latest patch | Traxion | 12/11 01:33 article_metadata | https://traxion.gg/project-motor-racing-adds-free-bmw-3-0-csl-and-performance-improvements-in-latest-patch
+C0160 Star Wars: Galactic Racer wins Best Sports / Racing Game at The Game Awards 2026 | Traxion | 12/11 19:30 article_metadata | https://traxion.gg/star-wars-galactic-racer-wins-best-sports-racing-game-at-the-game-awards-2026
+C0159 The Simpsons: Hit & Run remaster announced for summer 2027 | Traxion | 12/11 20:52 article_metadata | https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027
 ### emulators
 C0024 Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration | Tom’s Hardware | 12/11 23:31 feed_published | https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95
 ### handhelds
-C0161 Dad Builds Retro Games Console That Stops The 'I Need To Find A Save Point' Problem | Retro Dodo | 12/11 23:28 article_metadata | https://retrododo.com/dad-builds-retro-games-console-that-stops-the-i-need-to-find-a-save-point-problem
-C0119 QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes | Retro Dodo | 12/11 00:36 article_metadata | https://retrododo.com/quzucritters-handheld-lets-you-collect-battle-creatures-by-scanning-qr-codes
-C0118 The Legend Of Mario: Ocarina Of Time 3D Combines Two Legendary N64 Games | Retro Dodo | 12/11 02:07 article_metadata | https://retrododo.com/the-legend-of-mario-ocarina-of-time-3d-combines-two-legendary-n64-games
-C0150 Yep, We're Getting A Simpsons Hit & Run Remake | Retro Dodo | 12/11 19:27 article_metadata | https://retrododo.com/yep-were-getting-a-simpsons-hit-run-remake
+C0169 Dad Builds Retro Games Console That Stops The 'I Need To Find A Save Point' Problem | Retro Dodo | 12/11 23:28 article_metadata | https://retrododo.com/dad-builds-retro-games-console-that-stops-the-i-need-to-find-a-save-point-problem
+C0127 QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes | Retro Dodo | 12/11 00:36 article_metadata | https://retrododo.com/quzucritters-handheld-lets-you-collect-battle-creatures-by-scanning-qr-codes
+C0126 The Legend Of Mario: Ocarina Of Time 3D Combines Two Legendary N64 Games | Retro Dodo | 12/11 02:07 article_metadata | https://retrododo.com/the-legend-of-mario-ocarina-of-time-3d-combines-two-legendary-n64-games
+C0158 Yep, We're Getting A Simpsons Hit & Run Remake | Retro Dodo | 12/11 19:27 article_metadata | https://retrododo.com/yep-were-getting-a-simpsons-hit-run-remake
 ### smartphones
 C0038 18.5型×4画面のモンスター級！ ノートPCと合わせて5画面を実現するDIGI+「DGP-QDS1801」を試す | ITmedia Mobile | 12/11 12:00 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/11/news052.html
 C0032 AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた | ITmedia Mobile | 12/11 18:15 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html
@@ -152,7 +158,7 @@ C0033 「スクイーズ」を電子レンジや口に入れないで！ 消費�
 C0045 【専門家に聞く】個人情報の危機 「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題 | ITmedia Mobile | 12/11 07:30 feed_published | https://www.itmedia.co.jp/business/articles/2612/11/news011.html
 C0040 サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」 | ITmedia Mobile | 12/11 10:31 feed_published | https://www.itmedia.co.jp/news/article/2612/11/2000003944
 C0044 ショート動画を「やめられない」大人は半数超 “ドパおじ”“ドパおば”から抜け出すヒントは若者にあった | ITmedia Mobile | 12/11 08:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/11/news014.html
-C0043 三菱電機はいかに「パズルキューブ世界最速」を奪還したのか カギは見える化 | ITmedia Mobile | 12/11 08:30 feed_published | https://monoist.itmedia.co.jp/mn/articles/2612/11/news051.html
+C0043 三菱電機はいかに「パズルキューブ世界最速」を奪還したのか カギは見える化：SEMICON Japan 2026（1/2 ページ） | ITmedia Mobile | 12/11 08:30 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/11/news051.html
 C0034 日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業 | ITmedia Mobile | 12/11 16:00 feed_published | https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959
 C0036 海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴 | ITmedia Mobile | 12/11 12:33 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html
 ### game_peripherals
@@ -161,246 +167,276 @@ C0022 Save 20% on this GameSir Super Nova wireless controller for your PC and Sw
 C0028 ネコミミが配信と連動して光るRazerのゲーミングヘッドセット「Razer Kraken Kitty V3」が発売、色違いで計3モデル | AKIBA PC Hotline | 12/11 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163839.html
 C0029 静電容量式スティック採用のゲームパッド「Wolverine V4 Pro / Tournament Edition」が発売 | AKIBA PC Hotline | 12/11 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163845.html
 ### wired
-C0279 Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも | PHILE WEB | 12/11 11:47 feed_published | http://www.phileweb.com/news/hobby/202612/11/8800.html
-C0315 Audio Getting Smaller | xMEMS | 12/11 05:00 feed_published | https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems
-C0272 B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催 | PHILE WEB | 12/11 12:27 feed_published | http://www.phileweb.com/news/audio/202612/11/28519.html
-C0273 B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催 | PHILE WEB | 12/11 12:36 feed_published | http://www.phileweb.com/news/audio/202612/11/28520.html
-C0363 Be the First to Review | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/linsoul-christmas-gift-card-2026
-C0359 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro
-C0360 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/cayin-n6pro
-C0364 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-cd-transport
-C0355 DUNU PRS 5 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-5
-C0301 FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催 | PHILE WEB | 12/11 18:15 feed_published | http://www.phileweb.com/news/d-av/202612/11/66609.html
-C0358 HiFiGo Christmas Early Bird Savings Pass | HiFiGo | 日時不明 unknown | https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass
-C0253 iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円 | AV Watch Audio | 12/11 17:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2164083.html
-C0271 LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」 | PHILE WEB | 12/11 15:48 feed_published | http://www.phileweb.com/news/hobby/202612/11/8802.html
-C0224 NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力 | PHILE WEB | 12/11 01:33 feed_published | http://www.phileweb.com/review/article/202612/11/6778.html
-C0299 NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成 | PHILE WEB | 12/11 18:47 feed_published | http://www.phileweb.com/news/d-av/202612/11/66610.html
-C0362 Reviews ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? Published on December 11, 2026 by Linsoul Blogger | Linsoul | 日時不明 unknown | https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels
-C0353 SMSL PL500 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/smsl-pl500
-C0221 What CES 2027 Is Really Telling Us About the Future of Technology | xMEMS | 12/11 03:14 feed_published | https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology
-C0289 「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら | PHILE WEB | 12/11 19:26 feed_published | https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=
-C0278 『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開 | PHILE WEB | 12/11 11:35 feed_published | http://www.phileweb.com/news/hobby/202612/11/8799.html
-C0274 『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送 | PHILE WEB | 12/11 11:12 feed_published | http://www.phileweb.com/news/hobby/202612/11/8798.html
-C0238 【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】 | e earphone | 12/11 09:00 feed_published | https://e-earphone.blog/?p=1563831
-C0256 【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！ | e earphone | 12/11 17:00 feed_published | https://e-earphone.blog/?p=1564368
-C0233 【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！ | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564172
-C0300 アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続 | PHILE WEB | 12/11 17:42 feed_published | http://www.phileweb.com/news/audio/202612/11/28524.html
-C0225 デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く | PHILE WEB | 12/11 01:40 feed_published | http://www.phileweb.com/review/article/202612/11/6774.html
-C0269 フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル | PHILE WEB | 12/11 16:40 feed_published | http://www.phileweb.com/news/audio/202612/11/28523.html
-C0270 マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン | PHILE WEB | 12/11 12:45 feed_published | http://www.phileweb.com/news/audio/202612/11/28522.html
-C0285 今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開 | AV Watch Audio | 12/11 18:06 article_metadata | https://av.watch.impress.co.jp/docs/news/2164169.html
-C0292 ＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」 | PHILE WEB | 12/11 19:47 feed_published | http://www.phileweb.com/news/d-av/202612/11/66616.html
-C0295 ＜ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能 | PHILE WEB | 12/11 17:47 feed_published | http://www.phileweb.com/news/d-av/202612/11/66608.html
+C0292 Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも | PHILE WEB | 12/11 11:47 feed_published | http://www.phileweb.com/news/hobby/202612/11/8800.html
+C0328 Audio Getting Smaller | xMEMS | 12/11 05:00 feed_published | https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems
+C0285 B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催 | PHILE WEB | 12/11 12:27 feed_published | http://www.phileweb.com/news/audio/202612/11/28519.html
+C0286 B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催 | PHILE WEB | 12/11 12:36 feed_published | http://www.phileweb.com/news/audio/202612/11/28520.html
+C0398 Be the First to Review | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/linsoul-christmas-gift-card-2026
+C0394 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro
+C0395 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/cayin-n6pro
+C0399 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/d-a-omega-t-pro-cd-transport
+C0390 DUNU PRS 5 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-5
+C0314 FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催 | PHILE WEB | 12/11 18:15 feed_published | http://www.phileweb.com/news/d-av/202612/11/66609.html
+C0393 HiFiGo Christmas Early Bird Savings Pass | HiFiGo | 日時不明 unknown | https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass
+C0266 iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円 | AV Watch Audio | 12/11 17:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2164083.html
+C0284 LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」 | PHILE WEB | 12/11 15:48 feed_published | http://www.phileweb.com/news/hobby/202612/11/8802.html
+C0237 NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力 | PHILE WEB | 12/11 01:33 feed_published | http://www.phileweb.com/review/article/202612/11/6778.html
+C0312 NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成 | PHILE WEB | 12/11 18:47 feed_published | http://www.phileweb.com/news/d-av/202612/11/66610.html
+C0397 Reviews ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? Published on December 11, 2026 by Linsoul Blogger | Linsoul | 日時不明 unknown | https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels
+C0388 SMSL PL500 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/smsl-pl500
+C0234 What CES 2027 Is Really Telling Us About the Future of Technology | xMEMS | 12/11 03:14 feed_published | https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology
+C0302 「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら | PHILE WEB | 12/11 19:26 feed_published | https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=
+C0291 『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開 | PHILE WEB | 12/11 11:35 feed_published | http://www.phileweb.com/news/hobby/202612/11/8799.html
+C0287 『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送 | PHILE WEB | 12/11 11:12 feed_published | http://www.phileweb.com/news/hobby/202612/11/8798.html
+C0251 【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】 | e earphone | 12/11 09:00 feed_published | https://e-earphone.blog/?p=1563831
+C0269 【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！ | e earphone | 12/11 17:00 feed_published | https://e-earphone.blog/?p=1564368
+C0246 【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！ | e earphone | 12/11 10:30 feed_published | https://e-earphone.blog/?p=1564172
+C0313 アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続 | PHILE WEB | 12/11 17:42 feed_published | http://www.phileweb.com/news/audio/202612/11/28524.html
+C0238 デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く | PHILE WEB | 12/11 01:40 feed_published | http://www.phileweb.com/review/article/202612/11/6774.html
+C0282 フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル | PHILE WEB | 12/11 16:40 feed_published | http://www.phileweb.com/news/audio/202612/11/28523.html
+C0283 マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン | PHILE WEB | 12/11 12:45 feed_published | http://www.phileweb.com/news/audio/202612/11/28522.html
+C0298 今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開 | AV Watch Audio | 12/11 18:06 article_metadata | https://av.watch.impress.co.jp/docs/news/2164169.html
+C0305 ＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」 | PHILE WEB | 12/11 19:47 feed_published | http://www.phileweb.com/news/d-av/202612/11/66616.html
+C0308 ＜ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能 | PHILE WEB | 12/11 17:47 feed_published | http://www.phileweb.com/news/d-av/202612/11/66608.html
 ### portable_dac
-C0287 D18 Driver,Firmware | iBasso | 12/11 20:16 feed_published | https://ibasso.com/d18
-C0354 FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155283.html
-C0296 ＜ポタフェス＞final、「DTAS DAC mini」最終外観をメディア向けに披露。価格は5,000円切りを予定 | PHILE WEB | 12/11 18:35 feed_published | http://www.phileweb.com/news/d-av/202612/11/66607.html
+C0300 D18 Driver,Firmware | iBasso | 12/11 20:16 feed_published | https://ibasso.com/d18
+C0389 FIIO KA15 Firmware V2.0.0 Released: Improved Stability and Smoother Playback! 2026-12-09 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155283.html
+C0309 ＜ポタフェス＞final、「DTAS DAC mini」最終外観をメディア向けに披露。価格は5,000円切りを予定 | PHILE WEB | 12/11 18:35 feed_published | http://www.phileweb.com/news/d-av/202612/11/66607.html
 ### bluetooth_dac
-C0229 FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」 | AV Watch Audio | 12/11 10:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2163271.html
+C0242 FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」 | AV Watch Audio | 12/11 10:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2163271.html
 ### tws
-C0288 5 things to know before buying the Sony WH-1000XM6 | SoundGuys | 12/11 19:00 feed_published | https://www.soundguys.com/sony-wh-1000xm6-before-you-buy-167384
-C0219 ASUS Googlebook 14 (2026) Laptop Review | RTINGS Headphones | 12/11 00:24 feed_published | https://www.rtings.com/laptop/reviews/asus/googlebook-14-2026
-C0220 HP Googlebook 14 (2026) Laptop Review | RTINGS Headphones | 12/11 00:12 feed_published | https://www.rtings.com/laptop/reviews/hp/googlebook-14-2026
+C0301 5 things to know before buying the Sony WH-1000XM6 | SoundGuys | 12/11 19:00 feed_published | https://www.soundguys.com/sony-wh-1000xm6-before-you-buy-167384
+C0232 ASUS Googlebook 14 (2026) Laptop Review | RTINGS Headphones | 12/11 00:24 feed_published | https://www.rtings.com/laptop/reviews/asus/googlebook-14-2026
+C0233 HP Googlebook 14 (2026) Laptop Review | RTINGS Headphones | 12/11 00:12 feed_published | https://www.rtings.com/laptop/reviews/hp/googlebook-14-2026
 
-## discovery (189)
+## discovery (219)
 ### racing_games
-C0134 2027 IMSA Verstappen #03 Livery - Reviews | overtake.gg | 12/11 05:58 discovery_index | 見出し検索・詳細JSON参照
-C0137 2027 IMSA Verstappen #03 Livery 1.0 | overtake.gg | 12/11 05:34 discovery_index | 見出し検索・詳細JSON参照
-C0204 ace news | overtake.gg | 12/11 04:18 discovery_index | 見出し検索・詳細JSON参照
-C0064 Ahorra un 75 % en «Resident Evil 5 | Steam | 12/11 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0112 Belleforet Moto Arena (Korea) - Kart & Technical Circuit (2026-12-10 update) 1.6 | overtake.gg | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照
-C0164 Besiege Together | Steam | 12/11 10:03 discovery_index | 見出し検索・詳細JSON参照
-C0166 Burnout™ Paradise Remastered | Steam | 12/11 20:07 discovery_index | 見出し検索・詳細JSON参照
-C0203 Créquy/StMichel sousBois 2.0 | overtake.gg | 12/11 20:50 discovery_index | 見出し検索・詳細JSON参照
-C0136 F1 2026 Track Sponsor REWORK - SINGAPORE GP | overtake.gg | 12/11 05:51 discovery_index | 見出し検索・詳細JSON参照
-C0131 F1 2026 Track Sponsor REWORK - SINGAPORE GP - Reviews | overtake.gg | 12/11 05:56 discovery_index | 見出し検索・詳細JSON参照
-C0080 FPV SkyDive : FPV Drone Simulator | Steam | 12/11 07:11 discovery_index | 見出し検索・詳細JSON参照
-C0159 HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 | overtake.gg | 12/11 19:00 discovery_index | 見出し検索・詳細JSON参照
-C0132 Inter Europol Competition - 2027 WEC Skin 1.0 | overtake.gg | 12/11 01:19 discovery_index | 見出し検索・詳細JSON参照
-C0206 John Player Special #3 & #4 1.0 | overtake.gg | 12/11 07:18 discovery_index | 見出し検索・詳細JSON参照
-C0163 Le Mans Ultimate - US Track Pass | Steam | 12/11 01:49 discovery_index | 見出し検索・詳細JSON参照
-C0071 Liftoff®: FPV Drone Racing | Steam | 12/11 08:00 discovery_index | 見出し検索・詳細JSON参照
-C0169 Liftoff®: Micro Drones | Steam | 12/11 01:58 discovery_index | 見出し検索・詳細JSON参照
-C0104 LIMP MODE | Steam | 12/11 08:43 discovery_index | 見出し検索・詳細JSON参照
-C0143 Mafia | Steam | 12/11 04:28 discovery_index | 見出し検索・詳細JSON参照
-C0157 March 8 2027 Confirmed As CLUTCH Launch Date | overtake.gg | 12/11 17:28 discovery_index | 見出し検索・詳細JSON参照
-C0135 Mercedes LMP1 – Fictional 1.0 | overtake.gg | 12/11 00:43 discovery_index | 見出し検索・詳細JSON参照
-C0069 Motocross The Game | Steam | 12/11 19:34 discovery_index | 見出し検索・詳細JSON参照
-C0097 Need for Speed™ | Steam | 12/11 05:39 discovery_index | 見出し検索・詳細JSON参照
-C0167 Need for Speed™ Hot Pursuit Remastered | Steam | 12/11 17:42 discovery_index | 見出し検索・詳細JSON参照
-C0107 Need for Speed™ Most Wanted | Steam | 12/11 07:30 discovery_index | 見出し検索・詳細JSON参照
-C0095 Need for Speed™ Unbound | Steam | 12/11 05:09 discovery_index | 見出し検索・詳細JSON参照
-C0111 Normal Golf Game | Steam | 12/11 04:55 discovery_index | 見出し検索・詳細JSON参照
-C0160 Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) 1.1 | overtake.gg | 12/11 12:55 discovery_index | 見出し検索・詳細JSON参照
-C0086 over the hill | Steam | 12/11 04:21 discovery_index | 見出し検索・詳細JSON参照
-C0130 Project Motor Racing Archives | Traxion.GG | 12/11 01:34 discovery_index | 見出し検索・詳細JSON参照
-C0073 RaceRoom Racing Experience | Steam | 12/11 07:34 discovery_index | 見出し検索・詳細JSON参照
-C0210 RealFlight Evolution | Steam | 12/11 08:40 discovery_index | 見出し検索・詳細JSON参照
-C0129 Release date for American Truck Simulator’s RAM & Dodge car DLC revealed | Traxion.GG | 12/11 01:43 discovery_index | 見出し検索・詳細JSON参照
-C0207 Revised AI for Fenryr's Albert Park 2026 1.05 1.0 | overtake.gg | 12/11 15:47 discovery_index | 見出し検索・詳細JSON参照
-C0077 Road Rash™: 30th Anniversary Edition | Steam | 12/11 10:43 discovery_index | 見出し検索・詳細JSON参照
-C0144 Road Trip: RAM & Dodge Release Date + Video Trailer Reveal | Steam | 12/11 01:00 discovery_index | 見出し検索・詳細JSON参照
-C0110 Russian Fishing 4 | Steam | 12/11 04:40 discovery_index | 見出し検索・詳細JSON参照
-C0072 Save 75% on MX vs ATV Legends on Steam | Steam | 12/11 05:41 discovery_index | 見出し検索・詳細JSON参照
-C0090 Save 75% on Wreckfest on Steam | Steam | 12/11 03:01 discovery_index | 見出し検索・詳細JSON参照
-C0116 SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 | overtake.gg | 12/11 04:12 discovery_index | 見出し検索・詳細JSON参照
-C0091 Screamer - Demo | Steam | 12/11 17:56 discovery_index | 見出し検索・詳細JSON参照
-C0211 Sign In To Get Personalized News | Steam | 12/11 19:36 discovery_index | 見出し検索・詳細JSON参照
-C0170 Slope Rivals | Steam | 12/11 01:49 discovery_index | 見出し検索・詳細JSON参照
-C0054 Sonic Racing: CrossWorlds | Steam | 12/11 08:51 discovery_index | 見出し検索・詳細JSON参照
-C0171 Takeover 2 | Steam | 12/11 15:09 discovery_index | 見出し検索・詳細JSON参照
-C0103 Test Drive Unlimited Solar Crown | Steam | 12/11 07:41 discovery_index | 見出し検索・詳細JSON参照
-C0076 The Crew Motorfest | Steam | 12/11 07:02 discovery_index | 見出し検索・詳細JSON参照
-C0089 The Riftbreaker | Steam | 12/11 09:43 discovery_index | 見出し検索・詳細JSON参照
-C0094 Tokyo Xtreme Racer | Steam | 12/11 05:03 discovery_index | 見出し検索・詳細JSON参照
-C0168 Tokyo Xtreme Racer | Steam | 12/11 21:59 discovery_index | 見出し検索・詳細JSON参照
-C0202 Verstappen Racing Red Bull livery for 24 Hours of Daytona 1.1 | overtake.gg | 12/11 20:24 discovery_index | 見出し検索・詳細JSON参照
-C0209 极限竞速：地平线 6 - Take the Celebration Off the Road with the SVT Raptor | Steam | 12/11 00:30 discovery_index | 見出し検索・詳細JSON参照
+C0224 #35 The Smallest Cog - Reviews | overtake.gg | 12/11 09:38 discovery_index | 見出し検索・詳細JSON参照
+C0223 #35 The Smallest Cog 1.0 | overtake.gg | 12/11 09:28 discovery_index | 見出し検索・詳細JSON参照
+C0142 2027 IMSA Verstappen #03 Livery - Reviews | overtake.gg | 12/11 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0145 2027 IMSA Verstappen #03 Livery 1.0 | overtake.gg | 12/11 05:34 discovery_index | 見出し検索・詳細JSON参照
+C0212 ace news | overtake.gg | 12/11 04:18 discovery_index | 見出し検索・詳細JSON参照
+C0065 Ahorra un 75 % en «Resident Evil 5 | Steam | 12/11 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0063 Arma Reforger - Rally | Steam | 12/11 12:03 discovery_index | 見出し検索・詳細JSON参照
+C0119 Belleforet Moto Arena (Korea) - Kart & Technical Circuit (2026-12-10 update) 1.6 | overtake.gg | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照
+C0172 Besiege Together | Steam | 12/11 10:03 discovery_index | 見出し検索・詳細JSON参照
+C0174 Burnout™ Paradise Remastered | Steam | 12/11 20:07 discovery_index | 見出し検索・詳細JSON参照
+C0221 CarX Drift Racing Online | Steam | 12/11 12:26 discovery_index | 見出し検索・詳細JSON参照
+C0117 CarX Street on Steam | Steam | 12/11 15:13 discovery_index | 見出し検索・詳細JSON参照
+C0211 Créquy/StMichel sousBois 2.0 | overtake.gg | 12/11 20:50 discovery_index | 見出し検索・詳細JSON参照
+C0222 DARK SOULS™: REMASTERED | Steam | 12/11 15:14 discovery_index | 見出し検索・詳細JSON参照
+C0074 Driving Rogue | Steam | 12/11 10:01 discovery_index | 見出し検索・詳細JSON参照
+C0144 F1 2026 Track Sponsor REWORK - SINGAPORE GP | overtake.gg | 12/11 05:51 discovery_index | 見出し検索・詳細JSON参照
+C0139 F1 2026 Track Sponsor REWORK - SINGAPORE GP - Reviews | overtake.gg | 12/11 05:56 discovery_index | 見出し検索・詳細JSON参照
+C0083 FPV SkyDive : FPV Drone Simulator | Steam | 12/11 07:11 discovery_index | 見出し検索・詳細JSON参照
+C0123 GOALS | Steam | 12/11 11:40 discovery_index | 見出し検索・詳細JSON参照
+C0073 Happy Wheels on Steam | Steam | 12/11 13:59 discovery_index | 見出し検索・詳細JSON参照
+C0167 HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 | overtake.gg | 12/11 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0140 Inter Europol Competition - 2027 WEC Skin 1.0 | overtake.gg | 12/11 01:19 discovery_index | 見出し検索・詳細JSON参照
+C0214 John Player Special #3 & #4 1.0 | overtake.gg | 12/11 07:18 discovery_index | 見出し検索・詳細JSON参照
+C0171 Le Mans Ultimate - US Track Pass | Steam | 12/11 01:49 discovery_index | 見出し検索・詳細JSON参照
+C0072 Liftoff®: FPV Drone Racing | Steam | 12/11 08:00 discovery_index | 見出し検索・詳細JSON参照
+C0177 Liftoff®: Micro Drones | Steam | 12/11 01:58 discovery_index | 見出し検索・詳細JSON参照
+C0109 LIMP MODE | Steam | 12/11 08:43 discovery_index | 見出し検索・詳細JSON参照
+C0151 Mafia | Steam | 12/11 04:28 discovery_index | 見出し検索・詳細JSON参照
+C0165 March 8 2027 Confirmed As CLUTCH Launch Date | overtake.gg | 12/11 17:28 discovery_index | 見出し検索・詳細JSON参照
+C0143 Mercedes LMP1 – Fictional 1.0 | overtake.gg | 12/11 00:43 discovery_index | 見出し検索・詳細JSON参照
+C0070 Motocross The Game | Steam | 12/11 19:34 discovery_index | 見出し検索・詳細JSON参照
+C0102 Need for Speed™ | Steam | 12/11 05:39 discovery_index | 見出し検索・詳細JSON参照
+C0115 Need for Speed™ Hot Pursuit Remastered | Steam | 12/11 14:05 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:a2db30f23f3f
+C0175 Need for Speed™ Hot Pursuit Remastered | Steam | 12/11 17:42 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:a2db30f23f3f
+C0112 Need for Speed™ Most Wanted | Steam | 12/11 16:36 discovery_index | 見出し検索・詳細JSON参照
+C0100 Need for Speed™ Unbound | Steam | 12/11 05:09 discovery_index | 見出し検索・詳細JSON参照
+C0118 Normal Golf Game | Steam | 12/11 04:55 discovery_index | 見出し検索・詳細JSON参照
+C0168 Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) 1.1 | overtake.gg | 12/11 12:55 discovery_index | 見出し検索・詳細JSON参照
+C0089 over the hill | Steam | 12/11 13:30 discovery_index | 見出し検索・詳細JSON参照
+C0138 Project Motor Racing Archives | Traxion.GG | 12/11 01:34 discovery_index | 見出し検索・詳細JSON参照
+C0076 RaceRoom Racing Experience | Steam | 12/11 07:34 discovery_index | 見出し検索・詳細JSON参照
+C0218 RealFlight Evolution | Steam | 12/11 08:40 discovery_index | 見出し検索・詳細JSON参照
+C0137 Release date for American Truck Simulator’s RAM & Dodge car DLC revealed | Traxion.GG | 12/11 01:43 discovery_index | 見出し検索・詳細JSON参照
+C0215 Revised AI for Fenryr's Albert Park 2026 1.05 1.0 | overtake.gg | 12/11 15:47 discovery_index | 見出し検索・詳細JSON参照
+C0080 Road Rash™: 30th Anniversary Edition | Steam | 12/11 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0152 Road Trip: RAM & Dodge Release Date + Video Trailer Reveal | Steam | 12/11 01:00 discovery_index | 見出し検索・詳細JSON参照
+C0116 Russian Fishing 4 | Steam | 12/11 04:40 discovery_index | 見出し検索・詳細JSON参照
+C0075 Save 75% on MX vs ATV Legends on Steam | Steam | 12/11 08:42 discovery_index | 見出し検索・詳細JSON参照
+C0095 Save 75% on Wreckfest on Steam | Steam | 12/11 03:01 discovery_index | 見出し検索・詳細JSON参照
+C0124 SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 | overtake.gg | 12/11 04:12 discovery_index | 見出し検索・詳細JSON参照
+C0096 Screamer - Demo | Steam | 12/11 17:56 discovery_index | 見出し検索・詳細JSON参照
+C0219 Sign In To Get Personalized News | Steam | 12/11 19:36 discovery_index | 見出し検索・詳細JSON参照
+C0178 Slope Rivals | Steam | 12/11 01:49 discovery_index | 見出し検索・詳細JSON参照
+C0054 Sonic Racing: CrossWorlds | Steam | 12/11 11:31 discovery_index | 見出し検索・詳細JSON参照
+C0179 Takeover 2 | Steam | 12/11 15:09 discovery_index | 見出し検索・詳細JSON参照
+C0108 Test Drive Unlimited Solar Crown | Steam | 12/11 07:41 discovery_index | 見出し検索・詳細JSON参照
+C0079 The Crew Motorfest | Steam | 12/11 07:02 discovery_index | 見出し検索・詳細JSON参照
+C0092 The Riftbreaker | Steam | 12/11 09:43 discovery_index | 見出し検索・詳細JSON参照
+C0099 Tokyo Xtreme Racer | Steam | 12/11 05:03 discovery_index | 見出し検索・詳細JSON参照
+C0176 Tokyo Xtreme Racer | Steam | 12/11 21:59 discovery_index | 見出し検索・詳細JSON参照
+C0210 Verstappen Racing Red Bull livery for 24 Hours of Daytona 1.1 | overtake.gg | 12/11 20:24 discovery_index | 見出し検索・詳細JSON参照
+C0217 极限竞速：地平线 6 - Take the Celebration Off the Road with the SVT Raptor | Steam | 12/11 00:30 discovery_index | 見出し検索・詳細JSON参照
 ### handhelds
-C0175 Ace Attorney: Next Chapter | Steam | 12/11 17:56 discovery_index | 見出し検索・詳細JSON参照
+C0183 Ace Attorney: Next Chapter | Steam | 12/11 17:56 discovery_index | 見出し検索・詳細JSON参照
 C0060 ACE COMBAT 8: WINGS OF THEVE | Steam | 12/11 03:27 discovery_index | 見出し検索・詳細JSON参照
-C0096 Across the Obelisk | Steam | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
-C0068 Age of Empires II: Definitive Edition | Steam | 12/11 02:36 discovery_index | 見出し検索・詳細JSON参照
-C0183 ARMORED CORE PRISONER'S VIGIL | Steam | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照
-C0105 Balatro | Steam | 12/11 04:00 discovery_index | 見出し検索・詳細JSON参照
-C0173 BioShock | Steam | 12/11 10:42 discovery_index | 見出し検索・詳細JSON参照
-C0185 BioShock 2: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索・詳細JSON参照
-C0174 BioShock Infinite: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索・詳細JSON参照
-C0123 BioShock: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索・詳細JSON参照
+C0101 Across the Obelisk | Steam | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
+C0069 Age of Empires II: Definitive Edition | Steam | 12/11 02:36 discovery_index | 見出し検索・詳細JSON参照
+C0191 ARMORED CORE PRISONER'S VIGIL | Steam | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照
+C0110 Balatro | Steam | 12/11 04:00 discovery_index | 見出し検索・詳細JSON参照
+C0181 BioShock | Steam | 12/11 10:42 discovery_index | 見出し検索・詳細JSON参照
+C0193 BioShock 2: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索・詳細JSON参照
+C0182 BioShock Infinite: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索・詳細JSON参照
+C0131 BioShock: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索・詳細JSON参照
 C0050 Black Myth: Wukong | Steam | 12/11 01:34 discovery_index | 見出し検索・詳細JSON参照
-C0101 Buy LEGO Batman: Legacy of the Dark Knight | Steam | 12/11 02:08 discovery_index | 見出し検索・詳細JSON参照
-C0083 Call of Duty®: Warzone™ | Steam | 12/11 01:58 discovery_index | 見出し検索・詳細JSON参照
-C0078 Call of Duty®: WWII | Steam | 12/11 20:39 discovery_index | 見出し検索・詳細JSON参照
-C0098 Clair Obscur: Expedition 33 | Steam | 12/11 04:20 discovery_index | 見出し検索・詳細JSON参照
-C0193 CONTROL Ultimate Edition | Steam | 12/11 01:37 discovery_index | 見出し検索・詳細JSON参照
-C0053 CPM 2 | Steam | 12/11 08:28 discovery_index | 見出し検索・詳細JSON参照
-C0177 Dawnfire | Steam | 12/11 12:49 discovery_index | 見出し検索・詳細JSON参照
-C0179 Dead Rising Wreckoning | Steam | 12/11 16:36 discovery_index | 見出し検索・詳細JSON参照
+C0106 Buy LEGO Batman: Legacy of the Dark Knight | Steam | 12/11 02:08 discovery_index | 見出し検索・詳細JSON参照
+C0086 Call of Duty®: Warzone™ | Steam | 12/11 01:58 discovery_index | 見出し検索・詳細JSON参照
+C0081 Call of Duty®: WWII | Steam | 12/11 20:39 discovery_index | 見出し検索・詳細JSON参照
+C0103 Clair Obscur: Expedition 33 | Steam | 12/11 04:20 discovery_index | 見出し検索・詳細JSON参照
+C0201 CONTROL Ultimate Edition | Steam | 12/11 01:37 discovery_index | 見出し検索・詳細JSON参照
+C0053 CPM 2 | Steam | 12/11 14:33 discovery_index | 見出し検索・詳細JSON参照
+C0185 Dawnfire | Steam | 12/11 12:49 discovery_index | 見出し検索・詳細JSON参照
+C0187 Dead Rising Wreckoning | Steam | 12/11 16:36 discovery_index | 見出し検索・詳細JSON参照
 C0058 DOOM Eternal | Steam | 12/11 01:09 discovery_index | 見出し検索・詳細JSON参照
-C0106 DRAGON BALL Z: KAKAROT | Steam | 12/11 03:54 discovery_index | 見出し検索・詳細JSON参照
-C0079 Escape the Backrooms | Steam | 12/11 03:26 discovery_index | 見出し検索・詳細JSON参照
-C0052 Farming Simulator 22 | Steam | 12/11 02:19 discovery_index | 見出し検索・詳細JSON参照
-C0081 Farming Simulator 25 | Steam | 12/11 02:49 discovery_index | 見出し検索・詳細JSON参照
-C0067 FINAL FANTASY VII REBIRTH | Steam | 12/11 01:57 discovery_index | 見出し検索・詳細JSON参照
-C0192 Grand Theft Auto: San Andreas – The Definitive Edition | Steam | 12/11 02:15 discovery_index | 見出し検索・詳細JSON参照
-C0093 Grim Dawn | Steam | 12/11 02:01 discovery_index | 見出し検索・詳細JSON参照
-C0065 Hogwarts Legacy | Steam | 12/11 04:15 discovery_index | 見出し検索・詳細JSON参照
-C0178 It Takes Another Two | Steam | 12/11 13:52 discovery_index | 見出し検索・詳細JSON参照
-C0195 KINGDOM HEARTS -HD 1.5+2.5 ReMIX- | Steam | 12/11 02:27 discovery_index | 見出し検索・詳細JSON参照
-C0189 Lootun 2 | Steam | 12/11 09:59 discovery_index | 見出し検索・詳細JSON参照
-C0181 LUFONA: Lior's Nocturne | Steam | 12/11 11:12 discovery_index | 見出し検索・詳細JSON参照
-C0186 Mark of the Ninja: Remastered | Steam | 12/11 04:26 discovery_index | 見出し検索・詳細JSON参照
-C0075 Marvel’s Spider-Man Remastered | Steam | 12/11 03:28 discovery_index | 見出し検索・詳細JSON参照
-C0190 Metaphor: ReFantazio | Steam | 12/11 02:49 discovery_index | 見出し検索・詳細JSON参照
-C0187 NEKOPARA Vol. 1 | Steam | 12/11 03:01 discovery_index | 見出し検索・詳細JSON参照
-C0125 OneShot: The Pancake Episode | Steam | 12/11 01:53 discovery_index | 見出し検索・詳細JSON参照
+C0111 DRAGON BALL Z: KAKAROT | Steam | 12/11 03:54 discovery_index | 見出し検索・詳細JSON参照
+C0082 Escape the Backrooms | Steam | 12/11 03:26 discovery_index | 見出し検索・詳細JSON参照
+C0052 Farming Simulator 22 | Steam | 12/11 13:27 discovery_index | 見出し検索・詳細JSON参照
+C0084 Farming Simulator 25 | Steam | 12/11 02:49 discovery_index | 見出し検索・詳細JSON参照
+C0068 FINAL FANTASY VII REBIRTH | Steam | 12/11 01:57 discovery_index | 見出し検索・詳細JSON参照
+C0200 Grand Theft Auto: San Andreas – The Definitive Edition | Steam | 12/11 02:15 discovery_index | 見出し検索・詳細JSON参照
+C0098 Grim Dawn | Steam | 12/11 02:01 discovery_index | 見出し検索・詳細JSON参照
+C0066 Hogwarts Legacy | Steam | 12/11 04:15 discovery_index | 見出し検索・詳細JSON参照
+C0186 It Takes Another Two | Steam | 12/11 13:52 discovery_index | 見出し検索・詳細JSON参照
+C0203 KINGDOM HEARTS -HD 1.5+2.5 ReMIX- | Steam | 12/11 02:27 discovery_index | 見出し検索・詳細JSON参照
+C0197 Lootun 2 | Steam | 12/11 09:59 discovery_index | 見出し検索・詳細JSON参照
+C0189 LUFONA: Lior's Nocturne | Steam | 12/11 11:12 discovery_index | 見出し検索・詳細JSON参照
+C0194 Mark of the Ninja: Remastered | Steam | 12/11 04:26 discovery_index | 見出し検索・詳細JSON参照
+C0078 Marvel’s Spider-Man Remastered | Steam | 12/11 03:28 discovery_index | 見出し検索・詳細JSON参照
+C0198 Metaphor: ReFantazio | Steam | 12/11 02:49 discovery_index | 見出し検索・詳細JSON参照
+C0195 NEKOPARA Vol. 1 | Steam | 12/11 03:01 discovery_index | 見出し検索・詳細JSON参照
+C0133 OneShot: The Pancake Episode | Steam | 12/11 01:53 discovery_index | 見出し検索・詳細JSON参照
 C0051 Order of the Sinking Star | Steam | 12/11 01:38 discovery_index | 見出し検索・詳細JSON参照
-C0182 Pre-Purchase Injustice™ 3 | Steam | 12/11 14:34 discovery_index | 見出し検索・詳細JSON参照
-C0109 REANIMAL | Steam | 12/11 01:35 discovery_index | 見出し検索・詳細JSON参照
-C0100 Resident Evil 7 Biohazard | Steam | 12/11 00:53 discovery_index | 見出し検索・詳細JSON参照
-C0126 Rig'n'Roll: GOLD | Steam | 12/11 07:43 discovery_index | 見出し検索・詳細JSON参照
-C0196 RimWorld | Steam | 12/11 03:26 discovery_index | 見出し検索・詳細JSON参照
-C0070 RoadCraft | Steam | 12/11 05:11 discovery_index | 見出し検索・詳細JSON参照
+C0190 Pre-Purchase Injustice™ 3 | Steam | 12/11 14:34 discovery_index | 見出し検索・詳細JSON参照
+C0114 REANIMAL | Steam | 12/11 01:35 discovery_index | 見出し検索・詳細JSON参照
+C0105 Resident Evil 7 Biohazard | Steam | 12/11 00:53 discovery_index | 見出し検索・詳細JSON参照
+C0134 Rig'n'Roll: GOLD | Steam | 12/11 07:43 discovery_index | 見出し検索・詳細JSON参照
+C0204 RimWorld | Steam | 12/11 03:26 discovery_index | 見出し検索・詳細JSON参照
+C0071 RoadCraft | Steam | 12/11 05:11 discovery_index | 見出し検索・詳細JSON参照
 C0059 RuneScape: Dragonwilds | Steam | 12/11 03:05 discovery_index | 見出し検索・詳細JSON参照
 C0056 S.T.A.L.K.E.R. 2: Heart of Chornobyl | Steam | 12/11 02:54 discovery_index | 見出し検索・詳細JSON参照
-C0102 Save 30% on REPLACED on Steam | Steam | 12/11 04:31 discovery_index | 見出し検索・詳細JSON参照
-C0108 Save 35% on Necesse on Steam | Steam | 12/11 01:11 discovery_index | 見出し検索・詳細JSON参照
-C0191 Save 75% on Inscryption on Steam | Steam | 12/11 02:07 discovery_index | 見出し検索・詳細JSON参照
+C0107 Save 30% on REPLACED on Steam | Steam | 12/11 04:31 discovery_index | 見出し検索・詳細JSON参照
+C0113 Save 35% on Necesse on Steam | Steam | 12/11 01:11 discovery_index | 見出し検索・詳細JSON参照
+C0199 Save 75% on Inscryption on Steam | Steam | 12/11 02:07 discovery_index | 見出し検索・詳細JSON参照
 C0057 Save 80% on Fallout 76 on Steam | Steam | 12/11 00:41 discovery_index | 見出し検索・詳細JSON参照
-C0099 Save 85% on theHunter: Call of the Wild | Steam | 12/11 00:17 discovery_index | 見出し検索・詳細JSON参照
-C0127 Schedule I | Steam | 12/11 04:42 discovery_index | 見出し検索・詳細JSON参照
+C0104 Save 85% on theHunter: Call of the Wild | Steam | 12/11 00:17 discovery_index | 見出し検索・詳細JSON参照
+C0135 Schedule I | Steam | 12/11 04:42 discovery_index | 見出し検索・詳細JSON参照
 C0055 Sea of Thieves: 2026 Edition | Steam | 12/11 03:58 discovery_index | 見出し検索・詳細JSON参照
-C0188 Shadebound | Steam | 12/11 10:50 discovery_index | 見出し検索・詳細JSON参照
-C0115 Shadow of the Tomb Raider: Definitive Edition | Steam | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
-C0066 SILENT HILL 2 | Steam | 12/11 00:17 discovery_index | 見出し検索・詳細JSON参照
-C0197 STAGE TOUR | Steam | 12/11 03:54 discovery_index | 見出し検索・詳細JSON参照
-C0194 STAR WARS™ Knights of the Old Republic™ | Steam | 12/11 00:48 discovery_index | 見出し検索・詳細JSON参照
-C0087 Stray | Steam | 12/11 03:27 discovery_index | 見出し検索・詳細JSON参照
-C0184 Sword & Fairy: The Twin Blades | Steam | 12/11 12:12 discovery_index | 見出し検索・詳細JSON参照
-C0092 The Elder Scrolls V: Skyrim Special Edition | Steam | 12/11 03:38 discovery_index | 見出し検索・詳細JSON参照
-C0180 The Fall of Sil Myrrha | Steam | 12/11 09:39 discovery_index | 見出し検索・詳細JSON参照
-C0084 The Lord of the Rings: Return to Moria™ | Steam | 12/11 03:40 discovery_index | 見出し検索・詳細JSON参照
+C0196 Shadebound | Steam | 12/11 10:50 discovery_index | 見出し検索・詳細JSON参照
+C0122 Shadow of the Tomb Raider: Definitive Edition | Steam | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
+C0067 SILENT HILL 2 | Steam | 12/11 00:17 discovery_index | 見出し検索・詳細JSON参照
+C0205 STAGE TOUR | Steam | 12/11 03:54 discovery_index | 見出し検索・詳細JSON参照
+C0202 STAR WARS™ Knights of the Old Republic™ | Steam | 12/11 00:48 discovery_index | 見出し検索・詳細JSON参照
+C0090 Stray | Steam | 12/11 03:27 discovery_index | 見出し検索・詳細JSON参照
+C0192 Sword & Fairy: The Twin Blades | Steam | 12/11 12:12 discovery_index | 見出し検索・詳細JSON参照
+C0097 The Elder Scrolls V: Skyrim Special Edition | Steam | 12/11 03:38 discovery_index | 見出し検索・詳細JSON参照
+C0188 The Fall of Sil Myrrha | Steam | 12/11 09:39 discovery_index | 見出し検索・詳細JSON参照
+C0087 The Lord of the Rings: Return to Moria™ | Steam | 12/11 03:40 discovery_index | 見出し検索・詳細JSON参照
 C0061 The Planet Crafter | Steam | 12/11 01:02 discovery_index | 見出し検索・詳細JSON参照
-C0113 Tide Table - A Coastal Sandbox | Steam | 12/11 23:25 discovery_index | 見出し検索・詳細JSON参照
-C0114 Tiny Bookshop | Steam | 12/11 04:10 discovery_index | 見出し検索・詳細JSON参照
-C0074 tModLoader | Steam | 12/11 02:08 discovery_index | 見出し検索・詳細JSON参照
+C0120 Tide Table - A Coastal Sandbox | Steam | 12/11 23:25 discovery_index | 見出し検索・詳細JSON参照
+C0121 Tiny Bookshop | Steam | 12/11 04:10 discovery_index | 見出し検索・詳細JSON参照
+C0077 tModLoader | Steam | 12/11 02:08 discovery_index | 見出し検索・詳細JSON参照
 C0049 UNCHARTED™: Legacy of Thieves Collection | Steam | 12/11 01:57 discovery_index | 見出し検索・詳細JSON参照
-C0124 Warhammer 40,000: Gladius - Decimation Pack | Steam | 12/11 00:58 discovery_index | 見出し検索・詳細JSON参照
-C0088 Wobbly Life | Steam | 12/11 01:41 discovery_index | 見出し検索・詳細JSON参照
-C0082 Yu-Gi-Oh! Master Duel | Steam | 12/11 02:10 discovery_index | 見出し検索・詳細JSON参照
-C0176 永遠のアセリア：Re | Steam | 12/11 19:46 discovery_index | 見出し検索・詳細JSON参照
+C0132 Warhammer 40,000: Gladius - Decimation Pack | Steam | 12/11 00:58 discovery_index | 見出し検索・詳細JSON参照
+C0091 Wobbly Life | Steam | 12/11 01:41 discovery_index | 見出し検索・詳細JSON参照
+C0085 Yu-Gi-Oh! Master Duel | Steam | 12/11 02:10 discovery_index | 見出し検索・詳細JSON参照
+C0184 永遠のアセリア：Re | Steam | 12/11 19:46 discovery_index | 見出し検索・詳細JSON参照
 ### smartphones
 C0001 [Stable] ColorOS 17 is rolling out for the OnePlus Pad 2 [IN] | OnePlus Community | 12/11 18:49 discovery_index | 見出し検索・詳細JSON参照
-C0303 Color OS17 x OnePlus 12r is very good! | OnePlus Community | 12/11 19:37 discovery_index | 見出し検索・詳細JSON参照
-C0302 Oneplus 12r Color os 17 update ! | OnePlus Community | 12/11 01:19 discovery_index | 見出し検索・詳細JSON参照
-C0322 Severe bass drop on Galaxy Buds 3 Pro after any call on Galaxy S25 (One | samsung.com | 12/11 19:12 discovery_index | 見出し検索・詳細JSON参照
+C0316 Color OS17 x OnePlus 12r is very good! | OnePlus Community | 12/11 19:37 discovery_index | 見出し検索・詳細JSON参照
+C0315 Oneplus 12r Color os 17 update ! | OnePlus Community | 12/11 01:19 discovery_index | 見出し検索・詳細JSON参照
+C0335 Severe bass drop on Galaxy Buds 3 Pro after any call on Galaxy S25 (One | samsung.com | 12/11 19:12 discovery_index | 見出し検索・詳細JSON参照
 C0023 SMS & OTPs completely broken after ColorOS 17 | OnePlus Community | 12/11 03:38 discovery_index | 見出し検索・詳細JSON参照
 C0047 The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 | Android Authority | 12/11 21:00 discovery_index | 見出し検索・詳細JSON参照
 C0048 This free and open-source app lets you use your Galaxy Watch 7 with an iPhone | Android Authority | 12/11 21:55 discovery_index | 見出し検索・詳細JSON参照
 ### azur_lane
-C0198 Yostar OFFICIAL SHOP | Yostar OFFICIAL SHOP | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照
+C0206 Yostar OFFICIAL SHOP | Yostar OFFICIAL SHOP | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照
 ### game_peripherals
-C0250 Logitech's haptic G Pro X2 Superstrike gaming mouse is $50 off | Android Authority | 12/11 02:24 discovery_index | 見出し検索・詳細JSON参照
+C0263 Logitech's haptic G Pro X2 Superstrike gaming mouse is $50 off | Android Authority | 12/11 02:24 discovery_index | 見出し検索・詳細JSON参照
 ### wired
-C0305 EML 5U4G/Sophia Aqua III 274B/ Brimar 5Z4GY or GEC U52 Rectifier Tubes | Head-Fi.org | 12/11 06:22 discovery_index | 見出し検索・詳細JSON参照
-C0228 FiiO FH7S vs QoA Margarita | Head-Fi.org | 12/11 00:47 discovery_index | 見出し検索・詳細JSON参照
-C0307 HA 6A Tube recommendations | Head-Fi.org | 12/11 08:43 discovery_index | 見出し検索・詳細JSON参照
-C0227 Hifiman ananda Nano | Head-Fi.org | 12/11 01:30 discovery_index | 見出し検索・詳細JSON参照
-C0320 iBasso Audio EXEMPLAR Review | Headfonics | 12/11 19:31 discovery_index | 見出し検索・詳細JSON参照
-C0345 LHY UIP USB audio isolator - Head-Fi | Head-Fi.org | 12/11 18:54 discovery_index | 見出し検索・詳細JSON参照
-C0319 Linsoul Christmas Gift Card 2026 | Linsoul Audio | 12/11 16:51 discovery_index | 見出し検索・詳細JSON参照
-C0317 Linsoul Xmas & EOY Sale 2026 | Linsoul Audio | 12/11 16:50 discovery_index | 見出し検索・詳細JSON参照
-C0306 New: DIY amplifier topologies field guide, with Gilmore Dynalo/Dynahi device maps | Head-Fi.org | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照
-C0346 Nihilo Restock: Pico Origa-SG, Limited Units Available | Head-Fi.org | 12/11 17:56 discovery_index | 見出し検索・詳細JSON参照
-C0309 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/11 09:45 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:faddf7843815
-C0310 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/11 13:59 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:faddf7843815
-C0308 Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi | Head-Fi.org | 12/11 12:47 discovery_index | 見出し検索・詳細JSON参照
-C0226 Upgrading from Meze Emyprians. DX,AR-9000,Composer, Arashi etc? | Head-Fi.org | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
-C0318 ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? | Linsoul Audio | 12/11 16:37 discovery_index | 見出し検索・詳細JSON参照
+C0380 Audeze LCD-X | Head-Fi.org | 12/11 03:26 discovery_index | 見出し検索・詳細JSON参照
+C0367 Auralic Vega G2.2 | Head-Fi.org | 12/11 06:22 discovery_index | 見出し検索・詳細JSON参照
+C0383 Campfire Audio Moon Rover | Head-Fi.org | 12/11 06:30 discovery_index | 見出し検索・詳細JSON参照
+C0371 Cayin RU9 | Head-Fi.org | 12/11 01:30 discovery_index | 見出し検索・詳細JSON参照
+C0382 Duality | Head-Fi.org | 12/11 11:22 discovery_index | 見出し検索・詳細JSON参照
+C0318 EML 5U4G/Sophia Aqua III 274B/ Brimar 5Z4GY or GEC U52 Rectifier Tubes | Head-Fi.org | 12/11 06:22 discovery_index | 見出し検索・詳細JSON参照
+C0373 Eversolo T8 streamer | Head-Fi.org | 12/11 06:38 discovery_index | 見出し検索・詳細JSON参照
+C0241 FiiO FH7S vs QoA Margarita | Head-Fi.org | 12/11 00:47 discovery_index | 見出し検索・詳細JSON参照
+C0365 Grado HP100SE | Head-Fi.org | 12/11 00:52 discovery_index | 見出し検索・詳細JSON参照
+C0320 HA 6A Tube recommendations | Head-Fi.org | 12/11 08:43 discovery_index | 見出し検索・詳細JSON参照
+C0240 Hifiman ananda Nano | Head-Fi.org | 12/11 01:30 discovery_index | 見出し検索・詳細JSON参照
+C0385 Hifiman Ananda Stealth | Head-Fi.org | 12/11 01:30 discovery_index | 見出し検索・詳細JSON参照
+C0379 HIFIMAN Susvara OG 3.5mm | Head-Fi.org | 12/11 09:39 discovery_index | 見出し検索・詳細JSON参照
+C0374 holo audio red | Head-Fi.org | 12/11 03:38 discovery_index | 見出し検索・詳細JSON参照
+C0333 iBasso Audio EXEMPLAR Review | Headfonics | 12/11 19:31 discovery_index | 見出し検索・詳細JSON参照
+C0384 IBasso DX180 | Head-Fi.org | 12/11 07:51 discovery_index | 見出し検索・詳細JSON参照
+C0368 iFi iDSD Neo 2 | Head-Fi.org | 12/11 06:22 discovery_index | 見出し検索・詳細JSON参照
+C0372 Laidys Gold Edition Tube Amp | Head-Fi.org | 12/11 13:36 discovery_index | 見出し検索・詳細JSON参照
+C0358 LHY UIP USB audio isolator - Head-Fi | Head-Fi.org | 12/11 18:54 discovery_index | 見出し検索・詳細JSON参照
+C0332 Linsoul Christmas Gift Card 2026 | Linsoul Audio | 12/11 16:51 discovery_index | 見出し検索・詳細JSON参照
+C0330 Linsoul Xmas & EOY Sale 2026 | Linsoul Audio | 12/11 16:50 discovery_index | 見出し検索・詳細JSON参照
+C0370 Meze Elite Silver + add-ons | Head-Fi.org | 12/11 01:14 discovery_index | 見出し検索・詳細JSON参照
+C0381 Musehifi M6 Double | Head-Fi.org | 12/11 09:23 discovery_index | 見出し検索・詳細JSON参照
+C0319 New: DIY amplifier topologies field guide, with Gilmore Dynalo/Dynahi device maps | Head-Fi.org | 12/11 13:56 discovery_index | 見出し検索・詳細JSON参照
+C0359 Nihilo Restock: Pico Origa-SG, Limited Units Available | Head-Fi.org | 12/11 17:56 discovery_index | 見出し検索・詳細JSON参照
+C0378 Piece Unique Brise Yatono 8 Wire (Yatono OG) | Head-Fi.org | 12/11 01:14 discovery_index | 見出し検索・詳細JSON参照
+C0377 Raytheon/RCA 6EW7 or Sylvania/RCA 6FD7 Tubes - Matched Pairs | Head-Fi.org | 12/11 09:43 discovery_index | 見出し検索・詳細JSON参照
+C0322 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/11 09:45 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:faddf7843815
+C0323 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/11 13:59 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:faddf7843815
+C0386 Sennheiser HD 800 S + Hart cable w/o IC | Head-Fi.org | 12/11 06:56 discovery_index | 見出し検索・詳細JSON参照
+C0321 Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi | Head-Fi.org | 12/11 12:47 discovery_index | 見出し検索・詳細JSON参照
+C0239 Upgrading from Meze Emyprians. DX,AR-9000,Composer, Arashi etc? | Head-Fi.org | 12/11 02:33 discovery_index | 見出し検索・詳細JSON参照
+C0375 Work a trade, my Mojo2 for a Hugo2? | Head-Fi.org | 12/11 03:22 discovery_index | 見出し検索・詳細JSON参照
+C0331 ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? | Linsoul Audio | 12/11 16:37 discovery_index | 見出し検索・詳細JSON参照
 ### portable_dac
-C0335 acm8816 | Audio Science Review (ASR) Forum | 12/11 06:47 discovery_index | 見出し検索・詳細JSON参照
-C0333 cs4308p | Audio Science Review (ASR) Forum | 12/11 18:07 discovery_index | 見出し検索・詳細JSON参照
-C0334 e1da cosmos adciso | Audio Science Review (ASR) Forum | 12/11 18:07 discovery_index | 見出し検索・詳細JSON参照
-C0339 Help building my first Hi-Fi setup (400€ budget) | Audio Science Review (ASR) Forum | 12/11 15:50 discovery_index | 見出し検索・詳細JSON参照
-C0336 Help building my first Hi-Fi setup (400€ budget) | Page 2 | Audio Science Review (ASR) Forum | 12/11 15:50 discovery_index | 見出し検索・詳細JSON参照
-C0252 Hi new member first post go easy on me lol | Audio Science Review (ASR) Forum | 12/11 01:06 discovery_index | 見出し検索・詳細JSON参照
-C0331 KEF LS LUXE measurements by Erin! | Audio Science Review (ASR) Forum | 12/11 17:34 discovery_index | 見出し検索・詳細JSON参照
-C0337 Modding/Upgrading my 6-Channel Buckeye Hypex Amplifier | Audio Science Review (ASR) Forum | 12/11 15:04 discovery_index | 見出し検索・詳細JSON参照
-C0251 Putting together a hi-fi system | Audio Science Review (ASR) Forum | 12/11 02:38 discovery_index | 見出し検索・詳細JSON参照
-C0347 Shenzhen Shanling Digital Techno | Shanling | 12/11 02:12 discovery_index | 見出し検索・詳細JSON参照
-C0332 Vintage CD Player Test Data: Magnavox CDB650 | Audio Science Review (ASR) Forum | 12/11 11:08 discovery_index | 見出し検索・詳細JSON参照
+C0348 acm8816 | Audio Science Review (ASR) Forum | 12/11 06:47 discovery_index | 見出し検索・詳細JSON参照
+C0346 cs4308p | Audio Science Review (ASR) Forum | 12/11 18:07 discovery_index | 見出し検索・詳細JSON参照
+C0347 e1da cosmos adciso | Audio Science Review (ASR) Forum | 12/11 18:07 discovery_index | 見出し検索・詳細JSON参照
+C0352 Help building my first Hi-Fi setup (400€ budget) | Audio Science Review (ASR) Forum | 12/11 15:50 discovery_index | 見出し検索・詳細JSON参照
+C0349 Help building my first Hi-Fi setup (400€ budget) | Page 2 | Audio Science Review (ASR) Forum | 12/11 15:50 discovery_index | 見出し検索・詳細JSON参照
+C0265 Hi new member first post go easy on me lol | Audio Science Review (ASR) Forum | 12/11 01:06 discovery_index | 見出し検索・詳細JSON参照
+C0344 KEF LS LUXE measurements by Erin! | Audio Science Review (ASR) Forum | 12/11 17:34 discovery_index | 見出し検索・詳細JSON参照
+C0350 Modding/Upgrading my 6-Channel Buckeye Hypex Amplifier | Audio Science Review (ASR) Forum | 12/11 15:04 discovery_index | 見出し検索・詳細JSON参照
+C0264 Putting together a hi-fi system | Audio Science Review (ASR) Forum | 12/11 02:38 discovery_index | 見出し検索・詳細JSON参照
+C0360 Shenzhen Shanling Digital Techno | Shanling | 12/11 02:12 discovery_index | 見出し検索・詳細JSON参照
+C0345 Vintage CD Player Test Data: Magnavox CDB650 | Audio Science Review (ASR) Forum | 12/11 11:08 discovery_index | 見出し検索・詳細JSON参照
+C0369 Weiss DAC 205 | Head-Fi.org | 12/11 06:22 discovery_index | 見出し検索・詳細JSON参照
 ### bluetooth_dac
-C0311 FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi | Head-Fi.org | 12/11 12:47 discovery_index | 見出し検索・詳細JSON参照
+C0324 FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi | Head-Fi.org | 12/11 12:47 discovery_index | 見出し検索・詳細JSON参照
 ### tws
-C0329 After 8 months with the Pixel 10a, I'm not sure I'll ever buy a flagship again | Android Authority | 12/11 23:00 discovery_index | 見出し検索・詳細JSON参照
-C0246 Amazon confirms 2027 mobile hardware plans, stops short of promising a Fire Phone successor | Android Authority | 12/11 01:36 discovery_index | 見出し検索・詳細JSON参照
-C0214 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 15:15 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609
-C0216 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 14:34 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609
-C0342 Bangkok 2026 - Bluetooth | Bluetooth® Technology Website | 12/11 15:24 discovery_index | 見出し検索・詳細JSON参照
-C0212 Bluetooth® High Data Throughput communications guide | Bluetooth® Technology Website | 12/11 00:46 discovery_index | 見出し検索・詳細JSON参照
-C0282 Denver 2027 - Bluetooth | Bluetooth® Technology Website | 12/11 13:13 discovery_index | 見出し検索・詳細JSON参照
-C0281 Exploring Bluetooth® opportunities in intelligent industrial facilities | Bluetooth® Technology Website | 12/11 04:23 discovery_index | 見出し検索・詳細JSON参照
-C0243 First look: Compact Calling Cards and Nano Banana Remix in Google's Phone app | Android Authority | 12/11 04:35 discovery_index | 見出し検索・詳細JSON参照
-C0245 Google confirms MMS group chats aren’t going away in Messages | Android Authority | 12/11 00:23 discovery_index | 見出し検索・詳細JSON参照
-C0244 Google Intelligent Eyewear (Gentle Monster) review: A very strong work in progress | Android Authority | 12/11 00:00 discovery_index | 見出し検索・詳細JSON参照
-C0323 Google Play Store is making biometric purchase verification the default on Android | Android Authority | 12/11 18:46 discovery_index | 見出し検索・詳細JSON参照
-C0326 Google’s AI detection tool gets smarter about showing you where pictures came from | Android Authority | 12/11 07:14 discovery_index | 見出し検索・詳細JSON参照
-C0213 Healthcare & wellness blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 12:43 discovery_index | 見出し検索・詳細JSON参照
-C0321 How do I move my galaxy buds to my wearable app? | samsung.com | 12/11 04:02 discovery_index | 見出し検索・詳細JSON参照
-C0248 HUAWEI FreeBuds 7 review: Impressive value buds | Android Authority | 12/11 00:09 discovery_index | 見出し検索・詳細JSON参照
-C0343 Product Registration | JBL | 12/11 13:15 discovery_index | 見出し検索・詳細JSON参照
-C0350 Search Live in the Google app can now show visual responses in real time | Android Authority | 12/11 04:20 discovery_index | 見出し検索・詳細JSON参照
-C0283 Sites-Bose_US-Site | Bose | 12/11 04:49 discovery_index | 見出し検索・詳細JSON参照
-C0330 Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards | Android Authority | 12/11 15:56 discovery_index | 見出し検索・詳細JSON参照
-C0344 Stutter with bluetooth buds and Youtube on OOS12 | OnePlus Community | 12/11 01:36 discovery_index | 見出し検索・詳細JSON参照
-C0218 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 00:42 discovery_index | 見出し検索・詳細JSON参照
-C0349 Survey shows nearly a third of readers already use GrapheneOS | Android Authority | 12/11 21:00 discovery_index | 見出し検索・詳細JSON参照
-C0328 The OPPO Find X10 Pro Max is your Reader's Choice for best phone of 2026 | Android Authority | 12/11 21:03 discovery_index | 見出し検索・詳細JSON参照
-C0280 Understanding Bluetooth® opportunities in automotive transformation | Bluetooth® Technology Website | 12/11 05:58 discovery_index | 見出し検索・詳細JSON参照
-C0341 UPF Testing: Shenzhen 2026 - Bluetooth | Bluetooth® Technology Website | 12/11 15:21 discovery_index | 見出し検索・詳細JSON参照
-C0215 Working Group events calendar - Bluetooth | Bluetooth® Technology Website | 12/11 02:41 discovery_index | 見出し検索・詳細JSON参照
-C0325 Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone | Android Authority | 12/11 15:46 discovery_index | 見出し検索・詳細JSON参照
-C0351 YouTube now lets US viewers buy products from ads without leaving the app | Android Authority | 12/11 17:16 discovery_index | 見出し検索・詳細JSON参照
+C0342 After 8 months with the Pixel 10a, I'm not sure I'll ever buy a flagship again | Android Authority | 12/11 23:00 discovery_index | 見出し検索・詳細JSON参照
+C0259 Amazon confirms 2027 mobile hardware plans, stops short of promising a Fire Phone successor | Android Authority | 12/11 01:36 discovery_index | 見出し検索・詳細JSON参照
+C0227 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 15:15 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609
+C0229 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 14:34 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609
+C0355 Bangkok 2026 - Bluetooth | Bluetooth® Technology Website | 12/11 15:24 discovery_index | 見出し検索・詳細JSON参照
+C0225 Bluetooth® High Data Throughput communications guide | Bluetooth® Technology Website | 12/11 00:46 discovery_index | 見出し検索・詳細JSON参照
+C0295 Denver 2027 - Bluetooth | Bluetooth® Technology Website | 12/11 13:13 discovery_index | 見出し検索・詳細JSON参照
+C0294 Exploring Bluetooth® opportunities in intelligent industrial facilities | Bluetooth® Technology Website | 12/11 04:23 discovery_index | 見出し検索・詳細JSON参照
+C0256 First look: Compact Calling Cards and Nano Banana Remix in Google's Phone app | Android Authority | 12/11 04:35 discovery_index | 見出し検索・詳細JSON参照
+C0258 Google confirms MMS group chats aren’t going away in Messages | Android Authority | 12/11 00:23 discovery_index | 見出し検索・詳細JSON参照
+C0257 Google Intelligent Eyewear (Gentle Monster) review: A very strong work in progress | Android Authority | 12/11 00:00 discovery_index | 見出し検索・詳細JSON参照
+C0336 Google Play Store is making biometric purchase verification the default on Android | Android Authority | 12/11 18:46 discovery_index | 見出し検索・詳細JSON参照
+C0339 Google’s AI detection tool gets smarter about showing you where pictures came from | Android Authority | 12/11 07:14 discovery_index | 見出し検索・詳細JSON参照
+C0226 Healthcare & wellness blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 12:43 discovery_index | 見出し検索・詳細JSON参照
+C0334 How do I move my galaxy buds to my wearable app? | samsung.com | 12/11 04:02 discovery_index | 見出し検索・詳細JSON参照
+C0261 HUAWEI FreeBuds 7 review: Impressive value buds | Android Authority | 12/11 00:09 discovery_index | 見出し検索・詳細JSON参照
+C0356 Product Registration | JBL | 12/11 13:15 discovery_index | 見出し検索・詳細JSON参照
+C0363 Search Live in the Google app can now show visual responses in real time | Android Authority | 12/11 04:20 discovery_index | 見出し検索・詳細JSON参照
+C0296 Sites-Bose_US-Site | Bose | 12/11 04:49 discovery_index | 見出し検索・詳細JSON参照
+C0343 Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards | Android Authority | 12/11 15:56 discovery_index | 見出し検索・詳細JSON参照
+C0357 Stutter with bluetooth buds and Youtube on OOS12 | OnePlus Community | 12/11 01:36 discovery_index | 見出し検索・詳細JSON参照
+C0231 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/11 00:42 discovery_index | 見出し検索・詳細JSON参照
+C0362 Survey shows nearly a third of readers already use GrapheneOS | Android Authority | 12/11 21:00 discovery_index | 見出し検索・詳細JSON参照
+C0341 The OPPO Find X10 Pro Max is your Reader's Choice for best phone of 2026 | Android Authority | 12/11 21:03 discovery_index | 見出し検索・詳細JSON参照
+C0293 Understanding Bluetooth® opportunities in automotive transformation | Bluetooth® Technology Website | 12/11 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0354 UPF Testing: Shenzhen 2026 - Bluetooth | Bluetooth® Technology Website | 12/11 15:21 discovery_index | 見出し検索・詳細JSON参照
+C0228 Working Group events calendar - Bluetooth | Bluetooth® Technology Website | 12/11 02:41 discovery_index | 見出し検索・詳細JSON参照
+C0338 Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone | Android Authority | 12/11 15:46 discovery_index | 見出し検索・詳細JSON参照
+C0364 YouTube now lets US viewers buy products from ads without leaving the app | Android Authority | 12/11 17:16 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (0)

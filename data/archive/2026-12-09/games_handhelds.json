@@ -944,32 +944,6 @@
       ]
     },
     {
-      "id": "af9187d90834c728611f07e7",
-      "topic": "racing_games",
-      "title": "CarX Street on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "CarX Street on Steam Steam",
-      "published_utc": "2026-12-08T20:45:19+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T20:45:19+00:00",
-          "title": "CarX Street on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "e47473b91274c6f7e279bf01",
       "topic": "racing_games",
       "title": "Backseat Champions - Steam",
@@ -3361,6 +3335,32 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "fef86e1f6b124372f5771a33",
+      "topic": "racing_games",
+      "title": "Quickdrive - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Quickdrive Steam",
+      "published_utc": "2026-12-09T11:56:06+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:56:06+00:00",
+          "title": "Quickdrive - Steam"
+        }
+      ]
+    },
+    {
       "id": "4d070df9762d87fcf791bcd5",
       "topic": "racing_games",
       "title": "Rideshare \"Stimulator\" Demo - Steam",
@@ -4729,6 +4729,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T14:11:35+00:00",
           "title": "over the hill - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7782e78eec5d389da11737fc",
+      "topic": "racing_games",
+      "title": "Quickdrive - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdk5kQmlNSkNKY2F6ZF9HQVpsVjFDbEJUZDVVNWR1M1JEUmFHN1plaWRVTnJ2U0x0NXNEREg1YXJCcHl6ZG81MEh3b3lrYWdxRnhDSmM5enplek83ZU9mb3ZjN3hxSmViMDVOZjBNakhYdks2UkFWbkU5MnB1eWxXWUw2OEVzbm5HQm1TX3BwbEk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Quickdrive Steam",
+      "published_utc": "2026-12-09T11:06:18+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdk5kQmlNSkNKY2F6ZF9HQVpsVjFDbEJUZDVVNWR1M1JEUmFHN1plaWRVTnJ2U0x0NXNEREg1YXJCcHl6ZG81MEh3b3lrYWdxRnhDSmM5enplek83ZU9mb3ZjN3hxSmViMDVOZjBNakhYdks2UkFWbkU5MnB1eWxXWUw2OEVzbm5HQm1TX3BwbEk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:06:18+00:00",
+          "title": "Quickdrive - Steam"
         }
       ]
     }

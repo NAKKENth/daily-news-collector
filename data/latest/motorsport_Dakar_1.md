@@ -1,5 +1,6 @@
-# Dakar / 2026-12-11 / 候補 1–3
+# Dakar / 2026-12-11 / 候補 1–4
 
+- [48 Dakar - Bikes 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE9oMkVzVEVnSTFkS3R1MXBTYXV2ampfcUVTc3M4NEhDV29sZm5HSE9raXdPX1h3RFZKWHg4R2JUaTdpbFlpcEJtVHhkdzRrNFkzcW8xNjEzbHJnS3doN3FtRm5sVXFzSDdWa3RDYzM0Y2tnTTVfUEE?oc=5) — eWRC results｜優先｜2026-12-11T11:40:31+00:00 UTC｜discovery_index
 - [48 Dakar - Stock 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE51c1FvSXVubDg5Z2hILVVJSWIyVVludmJOaENTbnl0bG5vTkJRRFljekMzWmc3NHhVQ0M0WUV5VVY4bzZwemp2QzhTT1BDajJJVFk1TnEzZElEZ0ozbFV1N2lFVTdQa21JOXVLMmRIajJMM3NGZHc?oc=5) — eWRC results｜優先｜2026-12-11T07:33:28+00:00 UTC｜discovery_index
 - [Ebster Tobias | 48 Dakar - Bikes 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE10MS1MbGJXSEphbGdUTWlCQmptZ0Y5blhPVEotcTFxamNSU29rMzNqSTJJeGQxelpCTk1ydkJrUFJWdDZObzBTVHQtbEdXV2xuQVVzaDNLOTRqWW5jMXdJR01VME92Umdta1VLdk91N2hjdFhwNlE?oc=5) — eWRC results｜優先｜2026-12-10T17:44:24+00:00 UTC｜discovery_index
 - [Entry list · Inscritos – Dakar - Bikes 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUHNhbTRnbWhDWFZydUlYQk9nS1I0RlJmamlNU1BxbG9obEVOZWdWQ0dJV2tQNlkweWtSdTlfclZjM1JmZWhlOTVBVEtCY3Y2VDdWMThHZHcxZmxyU0R4Tk9jSkZTWnJ0OFJ6OVNKNA?oc=5) — eWRC results｜優先｜2026-12-11T09:23:11+00:00 UTC｜discovery_index

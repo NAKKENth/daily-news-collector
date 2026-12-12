@@ -1,4 +1,4 @@
-# racing_games / 2026-12-07 / 候補 51–80
+# racing_games / 2026-12-07 / 候補 51–79
 
 - [Proakd - Usui Touge Phase 2 Track Realistic Traffic Simulation Mod 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3B4MFh0aklJVlFUdzYzWXBjdkFyazBTWGExZk5fMEU1VkxnNUJfalg3bm9uVzBkdmV2Qk4xOEFReGJQd2pZaXB1dmZSMGNnRXEyUzBPNXZSWTFDVm1rMlI4SkpBaFdUT0RRTTVNcnZXdFEtcGRVUEMycDBRV000TGxYLV9BeFZJeUl1N0dyWl8yYkJYWHRlZFpkZE90S1hkWmpQNEpnMWQ?oc=5) — OverTake｜要確認｜2026-12-07T14:48:31+00:00 UTC｜discovery_index
 - [RBIC 0.9 - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U2lLdDB6NHYwbXdWaE0yVmowMVVkampDVG9KY19EaDF2WkdzV25wVXhCT1Nub0Y3Y3d2ekN3TjhFZWxNZnU4ZHR4NUJCc0pHMXRIY0l0RTA?oc=5) — OverTake｜要確認｜2026-12-06T17:19:25+00:00 UTC｜discovery_index
@@ -24,7 +24,6 @@
 - [catch up - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wd2hjVmk3SU9QcEtHUlNFSVZrbm9LRkYtQmxINU9IZnVUN2NDOWtvQ0xnc2VmTDFscnJUWjZpWk4xMExQTmNfRjZGLVc4WUE?oc=5) — OverTake｜要確認｜2026-12-07T05:52:32+00:00 UTC｜discovery_index
 - [countdown - overtake.gg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sd3AyQ2pIR2p4MW5IVHQzMzFzQm4tTTVWQkplcXl6YTNNeE4wa3NHTlE5OEszOUJHdlR5MDRjV3pYcEJrTmt2WnZYdlVtbFBp?oc=5) — OverTake｜要確認｜2026-12-07T05:52:32+00:00 UTC｜discovery_index
 - [getfit - overtake.gg](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwbnc1QkpPc2ZxaGFrZ1NublUzWW0zVTlsV2FCYTU0R1lxNDhoa0s1eTNmQmtvdkNGOV9oakFjcnk1UlBsRmlEeDA5bkI?oc=5) — OverTake｜要確認｜2026-12-07T05:52:33+00:00 UTC｜discovery_index
-- [iRacing® Studios NASCAR 26 - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5) — Steam racing updates｜要確認｜2026-12-07T14:52:04+00:00 UTC｜discovery_index
 - [playlist - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0c0hQcHdQZGdscGN6blI5U2JKNTJEUTVsRHJEZmJ4U3BsYTVWR2lBWXdyZTJxUWhVZjNSckQtN2ZkVVBDbHplcUhZdWhQalU?oc=5) — OverTake｜要確認｜2026-12-07T05:52:33+00:00 UTC｜discovery_index
 - [race intro - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ZGJWbDBUTzEyeXlyYnA0SGpSRnQ5a3RmMkNkbF9hWTNsQXJrZmc0bnRQa3Z2TjNVVHVDOEJORGRlWVZ5TzZudWNoMFd4alJ1eHc?oc=5) — OverTake｜要確認｜2026-12-07T05:51:15+00:00 UTC｜discovery_index
 - [race music - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Q2hNaG5MTFRjY3JZY3REeUNzTm8tYjNqMGNyMkZJWThQWjkzNHY5Wm9kQzlVOHV5NWVEMDdXbHhKYWtxb1NFWjZwZGtaQWNEd0E?oc=5) — OverTake｜要確認｜2026-12-07T05:52:33+00:00 UTC｜discovery_index

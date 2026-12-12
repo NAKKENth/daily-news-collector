@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-11 JST | 2026-12-12T01:56:34+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-11 JST | 2026-12-12T07:55:24+00:00 | 候補のみ
 ## discovery (374)
 ### pc_technology
 R0139 nemo_automodel.components.models.gs1 | NVIDIA Docs | 12/06 10:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-06

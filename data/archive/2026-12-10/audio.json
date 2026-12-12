@@ -1649,32 +1649,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "243c8e925f4e37f76b1e42bf",
-      "topic": "tws",
-      "title": "December 2026 Security Bulletin - Qualcomm Docs",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uUUZqb3FUOFhlcjY3eHNfeldNWXI2QlBadVg4cm1PLW82dnZRYVNoTTkwV0JES1ltV2w3YzJPaHUwaFJma3F0WFNoc0dsMkRUVVZ0M3V1TmY1MDlHVUhXeE5USGhJMF9jbDlveFdNeWFmVmZaeHV3TFpR?oc=5",
-      "source": "Qualcomm Audio",
-      "publisher": "Qualcomm Docs",
-      "description": "December 2026 Security Bulletin Qualcomm Docs",
-      "published_utc": "2026-12-09T21:53:48+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uUUZqb3FUOFhlcjY3eHNfeldNWXI2QlBadVg4cm1PLW82dnZRYVNoTTkwV0JES1ltV2w3YzJPaHUwaFJma3F0WFNoc0dsMkRUVVZ0M3V1TmY1MDlHVUhXeE5USGhJMF9jbDlveFdNeWFmVmZaeHV3TFpR?oc=5",
-          "source": "Qualcomm Audio",
-          "publisher": "Qualcomm Docs",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T21:53:48+00:00",
-          "title": "December 2026 Security Bulletin - Qualcomm Docs"
-        }
-      ]
-    },
-    {
       "id": "4e7760e6884383eae5f2596f",
       "topic": "tws",
       "title": "Pixel Camera's customizable controls are now reaching older Pixel phones - Android Authority",
@@ -2490,11 +2464,11 @@
     {
       "id": "056abf518be28be313bcefc0",
       "topic": "wired",
-      "title": "Fiio DM15 R2R Desktop/Portable CD Transport - Head-Fi.org",
+      "title": "Closed: Fiio DM15 R2R Desktop/Portable CD Transport - Head-Fi.org",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzRqc25CLXZ4Z29DVi1xek9yTnYwaUNfR19nYi1nZ0lTdVBMN1F5V2Z3RzNtajhueGstV05wdnI0YXRWRXctSVl2TFoyU3hxWHJYWVRDb1NjUl91NXMzY0hCUllQaHFCQ2M1TjREd1BsbFRPQl9ueGNlem5HaDNISzVoMnZxVVNaa2lVcV94VkY?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Fiio DM15 R2R Desktop/Portable CD Transport Head-Fi.org",
+      "description": "Closed: Fiio DM15 R2R Desktop/Portable CD Transport Head-Fi.org",
       "published_utc": "2026-12-09T21:20:52+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
@@ -2509,7 +2483,7 @@
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T21:20:52+00:00",
-          "title": "Fiio DM15 R2R Desktop/Portable CD Transport - Head-Fi.org"
+          "title": "Closed: Fiio DM15 R2R Desktop/Portable CD Transport - Head-Fi.org"
         }
       ]
     },
@@ -3528,6 +3502,448 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T21:01:20+00:00",
           "title": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "8862e0f7d4b1c05a08f7148b",
+      "topic": "wired",
+      "title": "Soltanus Acoustics Euridiche (S, L-SX, or D-SX) – EU only - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFVKWW1jY3ctU0xGWU9ReUJQRnduTlZya1pjU0FuQzJQOEdlRmowX1J1bG9KY0pWV0NhR21RNFFTREpISkpTTTRxaGRfZ2lyTHR4SW1HSGE1RDN3TjFKVTdsTnlBU3RXMDBLc2NaNU5BNHVFcWlGZVBDYTl4b3FFS0VSTGVJMTNqa0xRakI5aGpvV2ZkNEdxUm5lS3JWRFlhbW1heFB3eWU?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Soltanus Acoustics Euridiche (S, L-SX, or D-SX) – EU only Head-Fi.org",
+      "published_utc": "2026-12-09T18:19:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFVKWW1jY3ctU0xGWU9ReUJQRnduTlZya1pjU0FuQzJQOEdlRmowX1J1bG9KY0pWV0NhR21RNFFTREpISkpTTTRxaGRfZ2lyTHR4SW1HSGE1RDN3TjFKVTdsTnlBU3RXMDBLc2NaNU5BNHVFcWlGZVBDYTl4b3FFS0VSTGVJMTNqa0xRakI5aGpvV2ZkNEdxUm5lS3JWRFlhbW1heFB3eWU?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T18:19:52+00:00",
+          "title": "Soltanus Acoustics Euridiche (S, L-SX, or D-SX) – EU only - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a13576a02662bd8cb732f469",
+      "topic": "wired",
+      "title": "Cayin N8iii - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OYVVvVUJhcWlNTDR4SUtqaE5GMHZUaUNOMUZHZE1PTkFQdDdIZWNuelNxY3dobTJMcEtHSUFtbHlLRnZSSkh1REZEVmlvWnE2RnpGVXk0Q2dXTi1KWnBwZWRfdi1CQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Cayin N8iii Head-Fi.org",
+      "published_utc": "2026-12-09T18:19:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OYVVvVUJhcWlNTDR4SUtqaE5GMHZUaUNOMUZHZE1PTkFQdDdIZWNuelNxY3dobTJMcEtHSUFtbHlLRnZSSkh1REZEVmlvWnE2RnpGVXk0Q2dXTi1KWnBwZWRfdi1CQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T18:19:52+00:00",
+          "title": "Cayin N8iii - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ddb1257b0cebd36a92d3b08f",
+      "topic": "wired",
+      "title": "Norne Audio Silvergarde S5 – Flagship Pure Silver Headphone Cable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnQ1eDZsdS1Rd2FlanU0LUp5TWR2WmNlcFA5ZUVHeVNPXzRBMUw5NkRvUjFIc1ZnUFRlMXRlaktYZm5vMFlQVUppd2hxNWdmSlh1aFY5Z19tOVBnQzU0YXN0dy1IRG1xbkNKV0xHX0tVd2dlbFdKZkJRNVVpQ0NtUzR4TG9neFM0cTlKRVJmMWxSRUc2TFVUOWRlcWlWQlNBMkh4R1d5SVVyOEdXbmlCUWpXTlBCQ0Vt?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Norne Audio Silvergarde S5 – Flagship Pure Silver Headphone Cable Head-Fi.org",
+      "published_utc": "2026-12-09T18:19:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnQ1eDZsdS1Rd2FlanU0LUp5TWR2WmNlcFA5ZUVHeVNPXzRBMUw5NkRvUjFIc1ZnUFRlMXRlaktYZm5vMFlQVUppd2hxNWdmSlh1aFY5Z19tOVBnQzU0YXN0dy1IRG1xbkNKV0xHX0tVd2dlbFdKZkJRNVVpQ0NtUzR4TG9neFM0cTlKRVJmMWxSRUc2TFVUOWRlcWlWQlNBMkh4R1d5SVVyOEdXbmlCUWpXTlBCQ0Vt?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T18:19:52+00:00",
+          "title": "Norne Audio Silvergarde S5 – Flagship Pure Silver Headphone Cable - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d0f13a939efb21eb410836b1",
+      "topic": "wired",
+      "title": "Audio-Technica ATH-R70xa - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PTDVlTHZIdmtPdjFoMTRmZTdDM0xVQzg1U1pwUmpvRmlSLVROOGdnQTAtaDNnREtLOTNnalNhYVZadWdiQXdxWkJid2dWVG5FamVTQVVYQm0yWGluRFRxbkZQR083bEhvSUlFQmhnWDJRdTRnQlVR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Audio-Technica ATH-R70xa Head-Fi.org",
+      "published_utc": "2026-12-09T15:18:55+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PTDVlTHZIdmtPdjFoMTRmZTdDM0xVQzg1U1pwUmpvRmlSLVROOGdnQTAtaDNnREtLOTNnalNhYVZadWdiQXdxWkJid2dWVG5FamVTQVVYQm0yWGluRFRxbkZQR083bEhvSUlFQmhnWDJRdTRnQlVR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T15:18:55+00:00",
+          "title": "Audio-Technica ATH-R70xa - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "89ab5798124ddc44e1abcd0f",
+      "topic": "wired",
+      "title": "MOONDROP KADENZ - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xVkp6aTd1TzZRNFl3NngtME81X0Y3TzhsYTVUc1JpS2c0MS1fdkt1My0yUlMwX0gteEl4T014VUlONG0tQ2ZJOFBmcWZTTGFRNnZveWsxbmJjQ21JZkhlUzNyQk53eDM5eW9N?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "MOONDROP KADENZ Head-Fi.org",
+      "published_utc": "2026-12-10T07:53:29+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xVkp6aTd1TzZRNFl3NngtME81X0Y3TzhsYTVUc1JpS2c0MS1fdkt1My0yUlMwX0gteEl4T014VUlONG0tQ2ZJOFBmcWZTTGFRNnZveWsxbmJjQ21JZkhlUzNyQk53eDM5eW9N?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T07:53:29+00:00",
+          "title": "MOONDROP KADENZ - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "500afc3fda0387e71a44a90b",
+      "topic": "wired",
+      "title": "[PD] Audirect 4.4mm interconnect cable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMy13aGhpLWZIbGdNY21RRmliekY4dXpsTDZhVWdhQnM4RkJuenhSXzQtem5wajVHeUx5YmZ5UHJFUDQ1MU5fTW1oWnJtR21RVUxDVjRZVl9GOVBSYXFUYl9kWWllWDhLTFNwMG5DTzlHQnRINXFEdFRBakRpSmVGaFdHbEdzbjA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "[PD] Audirect 4.4mm interconnect cable Head-Fi.org",
+      "published_utc": "2026-12-10T09:26:05+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMy13aGhpLWZIbGdNY21RRmliekY4dXpsTDZhVWdhQnM4RkJuenhSXzQtem5wajVHeUx5YmZ5UHJFUDQ1MU5fTW1oWnJtR21RVUxDVjRZVl9GOVBSYXFUYl9kWWllWDhLTFNwMG5DTzlHQnRINXFEdFRBakRpSmVGaFdHbEdzbjA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:26:05+00:00",
+          "title": "[PD] Audirect 4.4mm interconnect cable - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1b24240676b1977e5e06a6fa",
+      "topic": "wired",
+      "title": "Aune AR3000/Ibasso SR3 / Hifiman Edition XV - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckNTYlQtdEZrUXczSUdSOWZUZDV3elF3elhzdXJkOXI2MENyQkxUT3NTb2FvRjcxYWxHY1RldTZVU05oVDhZNTQ5LUJQeUYzeTNwVExQNnAtNXMxSGFrX1BwSUlvbkdnLVpWdktkWi1HeUxNT2hBUW5lVXJpTkIySWZYcHhSUHJJTjNPWVFR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Aune AR3000/Ibasso SR3 / Hifiman Edition XV Head-Fi.org",
+      "published_utc": "2026-12-10T09:26:05+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckNTYlQtdEZrUXczSUdSOWZUZDV3elF3elhzdXJkOXI2MENyQkxUT3NTb2FvRjcxYWxHY1RldTZVU05oVDhZNTQ5LUJQeUYzeTNwVExQNnAtNXMxSGFrX1BwSUlvbkdnLVpWdktkWi1HeUxNT2hBUW5lVXJpTkIySWZYcHhSUHJJTjNPWVFR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:26:05+00:00",
+          "title": "Aune AR3000/Ibasso SR3 / Hifiman Edition XV - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fc349d56283d28eaea3b9f1b",
+      "topic": "wired",
+      "title": "Sony Walkman WM1ZM2 Uncapped Japan Import - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRW9sNy02aEdSOXhJZ0lhTTY4NmJ2YTlZUnlERmdhVl9XMER3M1EyX0ZtTFJTTWhNX3V6VzNHczhpMWZfZW0wbFNMSjRhMUFNcXBlbmlMN0p6U0N6VzN6UWxRckJDVDNOaklHWUVDaXVySTZaR003NW82NmUzN2ZCeWh2cHhGWkMzRHFxUVBR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sony Walkman WM1ZM2 Uncapped Japan Import Head-Fi.org",
+      "published_utc": "2026-12-10T13:52:02+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRW9sNy02aEdSOXhJZ0lhTTY4NmJ2YTlZUnlERmdhVl9XMER3M1EyX0ZtTFJTTWhNX3V6VzNHczhpMWZfZW0wbFNMSjRhMUFNcXBlbmlMN0p6U0N6VzN6UWxRckJDVDNOaklHWUVDaXVySTZaR003NW82NmUzN2ZCeWh2cHhGWkMzRHFxUVBR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T13:52:02+00:00",
+          "title": "Sony Walkman WM1ZM2 Uncapped Japan Import - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "32a7e1c07b9445ec747a761b",
+      "topic": "wired",
+      "title": "Sony XBA-N3 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PU0QwZG5QSUZXd2tEbVBFY2xJUGhjOGx5elFGUUlvVWFDRmRER1Z0b0d2QUkyQUQ1dDZjWG9tb2kwM2QzTnBXUjFCYV9mMnh4ZThsNFh6QkRuQy1wTGtEU2VXZ0M4UQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sony XBA-N3 Head-Fi.org",
+      "published_utc": "2026-12-09T19:16:08+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PU0QwZG5QSUZXd2tEbVBFY2xJUGhjOGx5elFGUUlvVWFDRmRER1Z0b0d2QUkyQUQ1dDZjWG9tb2kwM2QzTnBXUjFCYV9mMnh4ZThsNFh6QkRuQy1wTGtEU2VXZ0M4UQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T19:16:08+00:00",
+          "title": "Sony XBA-N3 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a574b0322f80b1a2a5005945",
+      "topic": "wired",
+      "title": "Head(amame) Pro w/ Case and Stand - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW1ZZDA4bFJKZ2pQclBWb183Ynl4by1vY0lSWlBVN05Ia0hsYmdQWms0ZHgyaDhCdnlHaGFZXzdQN3pNa1l1NUhCT1RkZ09ITzgyRjJ3NGlxY0huSGstcTlyam1CSXlRMHVYbjNsaHpaRE8xQjc5ZWRXUGpoVmlweg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Head(amame) Pro w/ Case and Stand Head-Fi.org",
+      "published_utc": "2026-12-10T12:26:49+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW1ZZDA4bFJKZ2pQclBWb183Ynl4by1vY0lSWlBVN05Ia0hsYmdQWms0ZHgyaDhCdnlHaGFZXzdQN3pNa1l1NUhCT1RkZ09ITzgyRjJ3NGlxY0huSGstcTlyam1CSXlRMHVYbjNsaHpaRE8xQjc5ZWRXUGpoVmlweg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:26:49+00:00",
+          "title": "Head(amame) Pro w/ Case and Stand - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7b5abfac2c82005e7e905e6e",
+      "topic": "wired",
+      "title": "Westone Mach 60 + Sogno I/O -iFi GO pod Wireless Bundle - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkpkU0JCelp3MVY5QVBPeTc4Z2cyM3h5QmtFOHp6ZUZaV3hzTmk4ZmkzTzVhck11TGRWV2pPZjFFTGtSNGVfWHdYS3QtOHd4eWNzcXEya1JyRWQyeXJ1YjczckEtWkx6dGxqLXFjTm5kUmllV1NiV3RxdHRrbk1ZTWZGemE2cy15a0EtQWlYRUdZQ0g2dXBaeGFxVjY?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Westone Mach 60 + Sogno I/O -iFi GO pod Wireless Bundle Head-Fi.org",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkpkU0JCelp3MVY5QVBPeTc4Z2cyM3h5QmtFOHp6ZUZaV3hzTmk4ZmkzTzVhck11TGRWV2pPZjFFTGtSNGVfWHdYS3QtOHd4eWNzcXEya1JyRWQyeXJ1YjczckEtWkx6dGxqLXFjTm5kUmllV1NiV3RxdHRrbk1ZTWZGemE2cy15a0EtQWlYRUdZQ0g2dXBaeGFxVjY?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Westone Mach 60 + Sogno I/O -iFi GO pod Wireless Bundle - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0ce91be1e55d5cb3e54bfb28",
+      "topic": "wired",
+      "title": "Closed: (Sold) Beyerdynamic Xelento (1st Generation) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPby1LWExRQTE3dzk5VjB1d0ZnakYtbGJJLXhfNzB0UEQ5NF9TWlVLU1hsMm9GUTZLZjdyS2hvQ1VpZmo0SkFObjhXYV9FQlRXYzE4c0NENzc2TVlJVDVLS1RSZFN1endpb0N5REdOZEd4WlJSYlF5UV8tZmVyQnlqcnJhMEFRcjFvd2tzQw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Closed: (Sold) Beyerdynamic Xelento (1st Generation) Head-Fi.org",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPby1LWExRQTE3dzk5VjB1d0ZnakYtbGJJLXhfNzB0UEQ5NF9TWlVLU1hsMm9GUTZLZjdyS2hvQ1VpZmo0SkFObjhXYV9FQlRXYzE4c0NENzc2TVlJVDVLS1RSZFN1endpb0N5REdOZEd4WlJSYlF5UV8tZmVyQnlqcnJhMEFRcjFvd2tzQw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Closed: (Sold) Beyerdynamic Xelento (1st Generation) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "181f692a6fb99e63a5392fc8",
+      "topic": "wired",
+      "title": "Takatsuki TA-300B Matched Pair (only used once) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFFCbUtFU0xNMzk2OVQyZjdSNnY5TXRxY2pjUld4ajlKRzY2dmMxaENqMWRuMThlaG1CVUFFMmd2b2NIZHpUT1BaODdWdFhoNEdPTTU1VTAxdllaOE15M25nMTVEZTJJbFBKMVZocVh1Ui00VW42MDVFQ1IwSXcxMlE1cE51RWFDV3N4X0dzQkVUbkk?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Takatsuki TA-300B Matched Pair (only used once) Head-Fi.org",
+      "published_utc": "2026-12-10T02:37:14+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFFCbUtFU0xNMzk2OVQyZjdSNnY5TXRxY2pjUld4ajlKRzY2dmMxaENqMWRuMThlaG1CVUFFMmd2b2NIZHpUT1BaODdWdFhoNEdPTTU1VTAxdllaOE15M25nMTVEZTJJbFBKMVZocVh1Ui00VW42MDVFQ1IwSXcxMlE1cE51RWFDV3N4X0dzQkVUbkk?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T02:37:14+00:00",
+          "title": "Takatsuki TA-300B Matched Pair (only used once) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6b4059d3c8e9f1cf430d97c5",
+      "topic": "wired",
+      "title": "Subtonic Storm - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zb2lhRlExV21ZRG9mbFdXQnRCbnFzenpHakdCdndxR05GWG9pdjZxdTQxdWdMdmVoZjVJTkJTTFl3ZVh3RG9SN3BTVHY3MmlXLWRSWEZCTFNMUzFmNUdLNFBEcVlaVkJGaEE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Subtonic Storm Head-Fi.org",
+      "published_utc": "2026-12-10T13:43:05+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zb2lhRlExV21ZRG9mbFdXQnRCbnFzenpHakdCdndxR05GWG9pdjZxdTQxdWdMdmVoZjVJTkJTTFl3ZVh3RG9SN3BTVHY3MmlXLWRSWEZCTFNMUzFmNUdLNFBEcVlaVkJGaEE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T13:43:05+00:00",
+          "title": "Subtonic Storm - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "be7223198213c034b4514fc5",
+      "topic": "wired",
+      "title": "HiFiMan Arya V2 (non-stealth) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11bUZtYklUcmMzUVB0REpQTXNGQWM2TGVuOXMxVnJqZGRkNWkyWHk5VUZtaDJGUDljZGFXc3NncjVXUUVONVd3NTI0MEo4WDlBWHgyNjBiWVpJSzJ0TVJBeVlDOUI0U1RDbVhuVFJNUmZIU3lkb1BKYUtacw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "HiFiMan Arya V2 (non-stealth) Head-Fi.org",
+      "published_utc": "2026-12-10T06:25:13+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11bUZtYklUcmMzUVB0REpQTXNGQWM2TGVuOXMxVnJqZGRkNWkyWHk5VUZtaDJGUDljZGFXc3NncjVXUUVONVd3NTI0MEo4WDlBWHgyNjBiWVpJSzJ0TVJBeVlDOUI0U1RDbVhuVFJNUmZIU3lkb1BKYUtacw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T06:25:13+00:00",
+          "title": "HiFiMan Arya V2 (non-stealth) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6be36482d40031daeb167367",
+      "topic": "wired",
+      "title": "*SOLD* Rare NOS RCA 807 Vacuum Tubes with ceramic bases - Pair - (2 pairs or 1 quad available) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXFwNnBLS19LaUg3a1BuTFFNOXg1b3UtRmd2YjFib2gyWmEwd0h5aXNWYV9qN3M1ZGRqZ09Pbkctcy01ZFMwS1NWM0x0QkNyS3AyVEtmWXA3Q21PT3M1M2J4bGVLeWFLNDBscW95c2lQM1dhRDFNd0x1VTlTSGV3SmF6R0xHa1lHUC01OGpZbVpIb1hBVy1SMk40S0x4Yzk3M0dyeVhWNVNpSTF2dzlNbVkxV0dvdkVEWDBKbTlZdjNmZmprdS0tOTZn?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "*SOLD* Rare NOS RCA 807 Vacuum Tubes with ceramic bases - Pair - (2 pairs or 1 quad available) Head-Fi.org",
+      "published_utc": "2026-12-10T04:26:44+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXFwNnBLS19LaUg3a1BuTFFNOXg1b3UtRmd2YjFib2gyWmEwd0h5aXNWYV9qN3M1ZGRqZ09Pbkctcy01ZFMwS1NWM0x0QkNyS3AyVEtmWXA3Q21PT3M1M2J4bGVLeWFLNDBscW95c2lQM1dhRDFNd0x1VTlTSGV3SmF6R0xHa1lHUC01OGpZbVpIb1hBVy1SMk40S0x4Yzk3M0dyeVhWNVNpSTF2dzlNbVkxV0dvdkVEWDBKbTlZdjNmZmprdS0tOTZn?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T04:26:44+00:00",
+          "title": "*SOLD* Rare NOS RCA 807 Vacuum Tubes with ceramic bases - Pair - (2 pairs or 1 quad available) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6d10f1a8f1da1f40a0d983fc",
+      "topic": "wired",
+      "title": "SP3000 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pN28xVVkwR2UxVWV2cEwxVzNlcV8xU0VXUkFVSWdLQy1jY0hHbEU1LUVTejdodVBFLXd3eXVBNU9qZWVneUFNamJPUm9OemhFRXFJdllZeGVlWm5hZy1F?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "SP3000 Head-Fi.org",
+      "published_utc": "2026-12-09T21:20:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pN28xVVkwR2UxVWV2cEwxVzNlcV8xU0VXUkFVSWdLQy1jY0hHbEU1LUVTejdodVBFLXd3eXVBNU9qZWVneUFNamJPUm9OemhFRXFJdllZeGVlWm5hZy1F?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:20:52+00:00",
+          "title": "SP3000 - Head-Fi.org"
         }
       ]
     }

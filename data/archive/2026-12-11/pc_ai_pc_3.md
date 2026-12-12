@@ -19,7 +19,7 @@
 - [Thermaltake Toughpower GF3 1000W (2026) ATX v3.1 PSU Review](https://hwbusters.com/psus/thermaltake-toughpower-gf3-1000w-2026-psu-review) — Hardware Busters｜要確認｜2026-12-11T11:20:54+00:00 UTC｜article_metadata
 - [Unreal Engine 5.9 Is Out, Adds Browser Builds and a Stack of AI Tools](https://www.techpowerup.com/355703/unreal-engine-5-9-is-out-adds-browser-builds-and-a-stack-of-ai-tools) — TechPowerUp｜要確認｜2026-12-10T23:39:18+00:00 UTC｜feed_published
 - [Unreal Engine 5.9 corre jogos no navegador sem instalações nem serviços na cloud](https://tugatech.com.pt/t95880-unreal-engine-5-9-corre-jogos-no-navegador-sem-instalacoes-nem-servicos-na-cloud) — VideoCardz｜要確認｜2026-12-11T10:27:12+00:00 UTC｜feed_published
-- [VRAM不足はこれで解決？AIの記憶を外に逃がす富士通の「ARC」技術](https://pc.watch.impress.co.jp/docs/news/2163913.html) — PC Watch｜要確認｜2026-12-11T01:45:27+00:00 UTC｜feed_published
+- [VRAM不足はこれで解決？AIの記憶を外に逃がす富士通の「ARC」技術](https://pc.watch.impress.co.jp/docs/news/2163913.html) — PC Watch｜要確認｜2026-12-11T01:45:27+00:00 UTC｜article_metadata
 - [Vintage PC software collection kept pristine in locked Kansas vault hits eBay for just $999, dates back to 1979 and VisiCalc spreadsheet software](https://www.tomshardware.com/software/vintage-pc-software-collection-kept-pristine-in-locked-kansas-vault-hits-ebay-for-just-usd999-dates-back-to-1979-and-visicalc-spreadsheet-software-massive-haul-of-20th-century-software-hits-including-ancient-ibm-windows-and-apple-offerings) — Tom’s Hardware｜要確認｜2026-12-11T12:03:30+00:00 UTC｜feed_published
 - [Weihnachten wie 1998: Fan beschert dem N64 ein neues Banjo-Kazooie](https://www.computerbase.de/news/gaming/banjo-kazooie-4-fan-stellt-nach-fuenf-jahren-eigenen-nachfolger-fertig.100768) — ComputerBase｜要確認｜2026-12-11T11:45:00+00:00 UTC｜feed_published
 - [WhatsApp expulsa agentes de IA rivais da plataforma: Europa e Brasil escapam ao corte](https://tugatech.com.pt/t95871-whatsapp-expulsa-agentes-de-ia-rivais-da-plataforma-europa-e-brasil-escapam-ao-corte) — VideoCardz｜要確認｜2026-12-11T09:55:08+00:00 UTC｜feed_published
@@ -27,15 +27,15 @@
 - [“グラボ”では動かない120B級LLMが動く強み。RTX Sparkノートの実力を徹底検証 ～ローカルAIの常識を変える「Prestige N16 Flip AI+」\[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/special/2163035.html) — PC Watch｜要確認｜2026-12-10T21:30:00+00:00 UTC｜feed_published
 - [『スカル アンド ボーンズ デラックスエディション』が無料！Epic Games Storeにて配布中。2026年12月18日AM1時まで](https://www.nichepcgamer.com/archives/post-133162.html) — NichePCGamer｜要確認｜2026-12-10T16:28:17+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応](https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html) — PC Watch｜要確認｜2026-12-11T05:02:11+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】レノボの15.3型ノートPCが3万円引き！Amazonでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html) — PC Watch｜要確認｜2026-12-11T01:13:21+00:00 UTC｜feed_published
-- [これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略](https://pc.watch.impress.co.jp/docs/news/2163994.html) — PC Watch｜要確認｜2026-12-11T03:36:22+00:00 UTC｜feed_published
+- [これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略](https://pc.watch.impress.co.jp/docs/news/2163994.html) — PC Watch｜要確認｜2026-12-11T03:36:22+00:00 UTC｜article_metadata
 - [ネコミミが配信と連動して光るRazerのゲーミングヘッドセット「Razer Kraken Kitty V3」が発売、色違いで計3モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163839.html) — AKIBA PC Hotline｜要確認｜2026-12-11T06:05:00+00:00 UTC｜article_metadata
 - [ハプティクス機能搭載のゲーミングチェア「Razer Soma Pro」「Razer Soma Sensa HD Haptics」が発売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163842.html) — AKIBA PC Hotline｜要確認｜2026-12-11T08:05:00+00:00 UTC｜article_metadata
 - [ホロライブVTuber「さくらみこ」×HYTEコラボのPCケースが店頭入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163831.html) — AKIBA PC Hotline｜要確認｜2026-12-11T04:30:00+00:00 UTC｜article_metadata
 - [ラピトリ/8Kポーリングレート対応の65%キーボード「Reclusa Mini 65%」がRazerから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163840.html) — AKIBA PC Hotline｜要確認｜2026-12-11T05:05:00+00:00 UTC｜article_metadata
+- [レノボの15.3型ノートPCが3万円引き！Amazonでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html) — PC Watch｜要確認｜2026-12-11T01:13:21+00:00 UTC｜article_metadata
 - [加速智慧終端 AI 發展，Micron 車用級 LPDDR6 率先出貨](https://benchlife.info/micron-lpddr6) — BenchLife｜要確認｜2026-12-11T02:16:06+00:00 UTC｜article_metadata
-- [展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた](https://pc.watch.impress.co.jp/docs/news/2164046.html) — PC Watch｜要確認｜2026-12-11T04:39:45+00:00 UTC｜feed_published
-- [白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から](https://pc.watch.impress.co.jp/docs/news/2164005.html) — PC Watch｜要確認｜2026-12-11T04:36:47+00:00 UTC｜feed_published
+- [展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた](https://pc.watch.impress.co.jp/docs/news/2164046.html) — PC Watch｜要確認｜2026-12-11T04:39:45+00:00 UTC｜article_metadata
+- [白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から](https://pc.watch.impress.co.jp/docs/news/2164005.html) — PC Watch｜要確認｜2026-12-11T04:36:47+00:00 UTC｜article_metadata
 - [與 Marvel 合作推特仕版，MSI GeForce RTX 5070 12G Doctor Doom Edition OC 顯示卡開箱](https://benchlife.info/msi-geforce-rtx-5070-12g-doctor-doom-edition-oc-unbox) — BenchLife｜要確認｜2026-12-11T01:00:33+00:00 UTC｜article_metadata
 - [静電容量式スティック採用のゲームパッド「Wolverine V4 Pro / Tournament Edition」が発売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163845.html) — AKIBA PC Hotline｜要確認｜2026-12-11T05:30:00+00:00 UTC｜article_metadata
 - [401 Unauthorized – Invalid JWT serialization on NVIDIA API - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZU9kaFRCYlRPME1CbHptYmtvQUg1eUkwQzVLay1kcU5jNVBIbEp2d09zLVoxMVEwVHJRSkJiTjFmU1VOQWkwaUM3SWlEX04xTGJGRHdKak41SzloMm9ZcUFIWjRnLWItZGNyb1JlZ3FVN00ydFc2Rlc2Mm5zRlBhS0lsMVFaVzVTYWpGYXdPSmltMDZrdU9keUJpOEp5cGpGbjJj?oc=5) — NVIDIA｜要確認｜2026-12-10T17:05:33+00:00 UTC｜discovery_index

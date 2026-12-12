@@ -48,5 +48,5 @@
 - [Only 60% of Memory Orders Are Being Filled Despite Falling Spot Prices](https://www.techpowerup.com/355697/only-60-of-memory-orders-are-being-filled-despite-falling-spot-prices) — TechPowerUp｜要確認｜2026-12-10T22:32:20+00:00 UTC｜feed_published
 - [PC-88の『ザナドゥ』が41年越しでX68000に移植！　実機で見比べるレトロPC配信＜ソーサリアンも＞【12月14日(月)21時配信】](https://akiba-pc.watch.impress.co.jp/docs/sp/2164010.html) — AKIBA PC Hotline｜要確認｜2026-12-11T04:00:00+00:00 UTC｜article_metadata
 - [PCの大掃除、どこまでやってる？液晶・キーボードからグリス落とし、ケーブル整理まで、編集部愛用の掃除グッズをライブで紹介【12月11日(金)22時配信】](https://akiba-pc.watch.impress.co.jp/docs/sp/2164122.html) — AKIBA PC Hotline｜要確認｜2026-12-11T07:30:00+00:00 UTC｜article_metadata
-- [PC閉じても作業継続。Google Workspaceに「Geminiエージェント」](https://pc.watch.impress.co.jp/docs/news/2163969.html) — PC Watch｜要確認｜2026-12-11T03:07:19+00:00 UTC｜feed_published
+- [PC閉じても作業継続。Google Workspaceに「Geminiエージェント」](https://pc.watch.impress.co.jp/docs/news/2163969.html) — PC Watch｜要確認｜2026-12-11T03:07:19+00:00 UTC｜article_metadata
 - [PlayStation CTO Thinks Games Are Getting Too Big for Their Own Good](https://www.techpowerup.com/355700/playstation-cto-thinks-games-are-getting-too-big-for-their-own-good) — TechPowerUp｜要確認｜2026-12-10T23:00:02+00:00 UTC｜feed_published

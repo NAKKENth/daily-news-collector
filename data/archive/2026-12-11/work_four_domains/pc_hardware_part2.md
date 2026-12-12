@@ -1,6 +1,8 @@
-# pc_hardware | 2026-12-11 JST | 2026-12-12T01:56:34+00:00 | 候補のみ
+# pc_hardware | 2026-12-11 JST | 2026-12-12T07:55:24+00:00 | 候補のみ
 ## discovery (76)
 ### pc_technology
+C0183 Manage Device Roles, Groups, and Administrative State with the REST API | NVIDIA | 12/11 23:16 discovery_index | 見出し検索・詳細JSON参照
+C0170 Micron's Post Earnings Analyst Call | Micron Investor Relations | 12/11 04:13 discovery_index | 見出し検索・詳細JSON参照
 C0079 Microsoft Update Catalog | Microsoft Update Catalog | 12/11 04:52 discovery_index | 見出し検索・詳細JSON参照
 C0080 Microsoft Update Catalog | Microsoft Update Catalog | 12/11 08:36 discovery_index | 見出し検索・詳細JSON参照
 C0081 Microsoft Update Catalog | Microsoft Update Catalog | 12/11 05:24 discovery_index | 見出し検索・詳細JSON参照
@@ -32,10 +34,9 @@ C0180 Upgrade NVIDIA Minerva on Docker Swarm | NVIDIA | 12/11 23:16 discovery_in
 C0200 Video Creative Vision: Realized CyberLink PowerDirector 365 Agentic Editor on Intel® Core™ Ultra Series 3 with Intel Arc™ B390 graphics | Intel | 12/11 14:41 discovery_index | 見出し検索・詳細JSON参照
 C0178 • Manual Account Verification Request - Pakistan (+92) | NVIDIA Developer Forums | 12/11 12:53 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (4)
+## audit (3)
 ### semiconductors
 C0004 TSMC Online | TSMC | 12/11 18:45 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 ### pc_technology
 C0002 Outlook - Microsoft | Microsoft | 12/11 07:20 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 C0089 【本日みつけたお買い得品】Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応 | PC Watch | 12/11 14:02 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html | retail_or_referral_promotion
-C0055 【本日みつけたお買い得品】レノボの15.3型ノートPCが3万円引き！Amazonでオトク | PC Watch | 12/11 10:13 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html | retail_or_referral_promotion

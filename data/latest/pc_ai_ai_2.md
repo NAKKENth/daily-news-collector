@@ -1,5 +1,7 @@
 # ai / 2026-12-11 / 候補 51–100
 
+- [Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says) — Ars Technica｜要確認｜2026-12-10T19:48:22+00:00 UTC｜article_metadata
+- [Anthropic paper names unreleased Model 7 at 186 AECI](https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci) — TestingCatalog｜要確認｜2026-12-10T22:53:53+00:00 UTC｜article_metadata
 - [Anthropic takes Claude Duet out of research preview](https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview) — TestingCatalog｜要確認｜2026-12-10T21:32:25+00:00 UTC｜feed_published
 - [Apple releases HomeView 27.3 update with these new features](https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update) — 9to5Mac｜要確認｜2026-12-10T18:20:23+00:00 UTC｜feed_published
 - [Bitrig gives you another reason to team up with a Mac mini](https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini) — 9to5Mac｜要確認｜2026-12-10T21:37:35+00:00 UTC｜feed_published
@@ -9,12 +11,12 @@
 - [Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser](https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser) — Ars Technica｜要確認｜2026-12-10T18:41:42+00:00 UTC｜article_metadata
 - [ElevenLabs launches ElevenAI for meeting notes and dictation](https://www.testingcatalog.com/elevenlabs-launches-elevenai-for-meeting-notes-and-dictation) — TestingCatalog｜要確認｜2026-12-10T16:01:12+00:00 UTC｜feed_published
 - [Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog](https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life) — Ars Technica｜要確認｜2026-12-10T15:00:00+00:00 UTC｜article_metadata
-- [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters) — TechCrunch｜要確認｜2026-12-11T06:13:00+00:00 UTC｜feed_published
-- [FBI data breach exposed personal information of 100,000 people, lawmaker says](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says) — TechCrunch｜要確認｜2026-12-10T21:09:39+00:00 UTC｜feed_published
+- [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters) — TechCrunch｜要確認｜2026-12-11T06:13:00+00:00 UTC｜article_metadata
+- [FBI data breach exposed personal information of 100,000 people, lawmaker says](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says) — TechCrunch｜要確認｜2026-12-10T21:09:39+00:00 UTC｜article_metadata
 - [FCC Chair Brendan Carr indicates more China tech bans are coming](https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans) — The Verge｜要確認｜2026-12-10T17:01:08+00:00 UTC｜feed_published
 - [Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV](https://9to5mac.com/2026/12/10/four-part-docuseries-timberlake-premieres-on-apple-tv) — 9to5Mac｜要確認｜2026-12-11T02:00:31+00:00 UTC｜feed_published
 - [Gemini Notebook upgrade promises 93% fewer hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations) — Ars Technica｜要確認｜2026-12-10T17:25:57+00:00 UTC｜article_metadata
-- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills) — TechCrunch｜要確認｜2026-12-10T18:49:39+00:00 UTC｜feed_published
+- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills) — TechCrunch｜要確認｜2026-12-10T18:49:39+00:00 UTC｜article_metadata
 - [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development) — TechCrunch｜要確認｜2026-12-10T21:14:59+00:00 UTC｜feed_published
 - [Google prepares Reset button for Antigravity banked resets](https://www.testingcatalog.com/google-prepares-reset-button-for-antigravity-banked-resets) — TestingCatalog｜要確認｜2026-12-11T13:03:10+00:00 UTC｜feed_published
 - [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads) — TechCrunch｜要確認｜2026-12-10T17:00:00+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [The passport data of world leaders was exposed by flaws in border systems](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems) — Ars Technica｜要確認｜2026-12-11T11:00:59+00:00 UTC｜article_metadata
 - [YouTube’s new hub is all about books](https://www.theverge.com/streaming/1053585/youtube-books-section-launch) — The Verge｜要確認｜2026-12-10T16:00:00+00:00 UTC｜feed_published
 - [You’ll soon be vibe coding too, whether you know it or not](https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not) — 9to5Mac｜要確認｜2026-12-10T23:59:31+00:00 UTC｜feed_published
-- [macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories](https://9to5mac.com/2026/12/10/happy-hour-620) — 9to5Mac｜要確認｜2026-12-10T21:33:20+00:00 UTC｜feed_published
-- [「ASUS Chromebook CM32 Detachable (Wi-Fi)」購入特典が開始。caseplay 着せ替えケースが無料に](https://helentech.jp/news-asus-chromebook-cm32-detachable-caseplay-campaign-starts-94691) — HelenTech｜要確認｜2026-12-11T02:38:42+00:00 UTC｜article_metadata

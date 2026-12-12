@@ -1,5 +1,6 @@
-# handhelds / 2026-12-11 / 候補 51–79
+# handhelds / 2026-12-11 / 候補 51–80
 
+- [RimWorld - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcTRNV0d4WUpwWENYWGlRMkNfVkVTVnZhSmctZ2FuTzlfT01PRGluWjZ0V3NvenFmdnFhVWk1Q05faDZHcHMwSXFWaUNwd0FVQ2hpa2psYVNpNC1uWTdFbw?oc=5) — Valve Steam Deck｜要確認｜2026-12-10T18:26:13+00:00 UTC｜discovery_index
 - [RoadCraft - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44emxxVDkxdVY3SkhmS2dlMmFENlNDekx0QThHeEhGQ3U5Z1g5d3hxWWZOR1gyNUtzZWZvZnZMa0lvSmhJMTBGSmVJMHJhM2lKZ1I0MFBCcmtBTC1vaGJhMU1xSQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-10T20:11:44+00:00 UTC｜discovery_index
 - [RuneScape: Dragonwilds - Steam](https://news.google.com/rss/articles/CBMic0FVX3lxTE41Yk5XUWExd3dEQ0ZzV2tLMHRGUzZFVFVmRnlHQ2ppendnVjMxdEZwMkw4VldTV21yTm01a2p1dVMzRFJ5bnpubmd4RGpMSXNtRnhzN29veHhGakV4V3M3QnJjTmk1QUZDY3JZdk8xS2R6TUE?oc=5) — Valve Steam Deck｜要確認｜2026-12-10T18:05:49+00:00 UTC｜discovery_index
 - [S.T.A.L.K.E.R. 2: Heart of Chornobyl - Steam](https://news.google.com/rss/articles/CBMifEFVX3lxTE0tSWpvN3lRZVN1VTFIRW9XdUxlbmM3VzVZTE1rNHZTbnRxMTFmZWEtOS05S3g3cThVRlZiWmZXbGVsNWdIclNUNG1aQVUwdXdkeUJ1bWJwNFd5bjJhXzVFNG1wVndWSjBvOFNvaU4yR2Vya2ZXM09BVUUzWV8?oc=5) — Valve Steam Deck｜要確認｜2026-12-10T17:54:29+00:00 UTC｜discovery_index

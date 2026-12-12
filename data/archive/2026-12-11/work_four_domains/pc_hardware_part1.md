@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-11 JST | 対象日と日時不明
-生成 2026-12-12T01:56:34+00:00 / 候補 216件
+生成 2026-12-12T07:55:24+00:00 / 候補 216件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -42,10 +42,10 @@ C0162 Lords of the Fallen II Slips Out of 2026 and Now Lands April 29, 2027 on P
 C0135 MSI MPG 322URDY24 Announced with 32” 4K Tandem WOLED Panel and Dual-Mode | TFTCentral | 12/11 22:42 feed_published | https://tftcentral.co.uk/news/msi-mpg-322urdy24-announced-with-32-4k-tandem-woled-panel-and-dual-mode
 C0061 MSI Teases Another Nova Lake Motherboard: The MPG Z990 Carbon WiFi7 | TechPowerUp | 12/11 08:23 feed_published | https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7
 C0154 MS、IISの脆弱性を修正。リモートコード実行の恐れ。KB5143579やKB5143583、KB5143580などを緊急リリース。Windows11、Windows10、Windows Serverにて | NichePCGamer | 12/11 07:27 feed_published | https://www.nichepcgamer.com/archives/post-134783.html
-C0093 PC閉じても作業継続。Google Workspaceに「Geminiエージェント」 | PC Watch | 12/11 12:07 feed_published | https://pc.watch.impress.co.jp/docs/news/2163969.html
+C0093 PC閉じても作業継続。Google Workspaceに「Geminiエージェント」 | PC Watch | 12/11 12:07 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163969.html
 C0142 全高151mmのCPUクーラー「FROZN A410 V2」がID-COOLINGから、次世代「Intel LGA1954」にも対応 | AKIBA PC Hotline | 12/11 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163832.html
 
-## direct (102)
+## direct (103)
 ### processors
 C0100 GPU-Preis-Leistungs-Verhältnis: Die besten Gaming-Grafik­kar­ten in FPS pro Euro (Dezember) | ComputerBase | 12/11 20:31 feed_published | https://www.computerbase.de/artikel/grafikkarten/grafikkarten-preis-leistungs-verhaeltnis.87048
 C0024 HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year | Tom’s Hardware | 12/11 00:02 feed_published | https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027
@@ -146,15 +146,16 @@ C0150 Thermaltake Toughpower GF3 1000W (2026) ATX v3.1 PSU Review | Hardware Bus
 C0119 Unreal Engine 5.9 corre jogos no navegador sem instalações nem serviços na cloud | VideoCardz | 12/11 19:27 feed_published | https://tugatech.com.pt/t95880-unreal-engine-5-9-corre-jogos-no-navegador-sem-instalacoes-nem-servicos-na-cloud
 C0059 Unreal Engine 5.9 Is Out, Adds Browser Builds and a Stack of AI Tools | TechPowerUp | 12/11 08:39 feed_published | https://www.techpowerup.com/355703/unreal-engine-5-9-is-out-adds-browser-builds-and-a-stack-of-ai-tools
 C0114 Vintage PC software collection kept pristine in locked Kansas vault hits eBay for just $999, dates back to 1979 and VisiCalc spreadsheet software | Tom’s Hardware | 12/11 21:03 feed_published | https://www.tomshardware.com/software/vintage-pc-software-collection-kept-pristine-in-locked-kansas-vault-hits-ebay-for-just-usd999-dates-back-to-1979-and-visicalc-spreadsheet-software-massive-haul-of-20th-century-software-hits-including-ancient-ibm-windows-and-apple-offerings
-C0054 VRAM不足はこれで解決？AIの記憶を外に逃がす富士通の「ARC」技術 | PC Watch | 12/11 10:45 feed_published | https://pc.watch.impress.co.jp/docs/news/2163913.html
+C0054 VRAM不足はこれで解決？AIの記憶を外に逃がす富士通の「ARC」技術 | PC Watch | 12/11 10:45 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163913.html
 C0099 Weihnachten wie 1998: Fan beschert dem N64 ein neues Banjo-Kazooie | ComputerBase | 12/11 20:45 feed_published | https://www.computerbase.de/news/gaming/banjo-kazooie-4-fan-stellt-nach-fuenf-jahren-eigenen-nachfolger-fertig.100768
 C0126 WhatsApp expulsa agentes de IA rivais da plataforma: Europa e Brasil escapam ao corte | VideoCardz | 12/11 18:55 feed_published | https://tugatech.com.pt/t95871-whatsapp-expulsa-agentes-de-ia-rivais-da-plataforma-europa-e-brasil-escapam-ao-corte
 C0031 『スカル アンド ボーンズ デラックスエディション』が無料！Epic Games Storeにて配布中。2026年12月18日AM1時まで | NichePCGamer | 12/11 01:28 feed_published | https://www.nichepcgamer.com/archives/post-133162.html
-C0092 これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略 | PC Watch | 12/11 12:36 feed_published | https://pc.watch.impress.co.jp/docs/news/2163994.html
+C0092 これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略 | PC Watch | 12/11 12:36 article_metadata | https://pc.watch.impress.co.jp/docs/news/2163994.html
 C0137 ハプティクス機能搭載のゲーミングチェア「Razer Soma Pro」「Razer Soma Sensa HD Haptics」が発売 | AKIBA PC Hotline | 12/11 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163842.html
 C0140 ホロライブVTuber「さくらみこ」×HYTEコラボのPCケースが店頭入荷 | AKIBA PC Hotline | 12/11 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163831.html
-C0090 展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた | PC Watch | 12/11 13:39 feed_published | https://pc.watch.impress.co.jp/docs/news/2164046.html
-C0091 白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から | PC Watch | 12/11 13:36 feed_published | https://pc.watch.impress.co.jp/docs/news/2164005.html
+C0055 レノボの15.3型ノートPCが3万円引き！Amazonでオトク | PC Watch | 12/11 10:13 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html
+C0090 展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた | PC Watch | 12/11 13:39 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164046.html
+C0091 白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から | PC Watch | 12/11 13:36 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164005.html
 
 ## discovery (76)
 ### processors
@@ -204,5 +205,3 @@ C0195 Iternal AirgapAI Translator Partner Brief | Intel | 12/11 14:41 discovery_
 C0196 Iternal Blockify Pro/Vision Partner Brief | Intel | 12/11 14:41 discovery_index | 見出し検索・詳細JSON参照
 C0003 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/11 08:56 discovery_index | 見出し検索・詳細JSON参照
 C0184 Make Fan/Cooling Settings Persist Across Reboots? | NVIDIA Developer Forums | 12/11 10:23 discovery_index | 見出し検索・詳細JSON参照
-C0183 Manage Device Roles, Groups, and Administrative State with the REST API | NVIDIA | 12/11 23:16 discovery_index | 見出し検索・詳細JSON参照
-C0170 Micron's Post Earnings Analyst Call | Micron Investor Relations | 12/11 04:13 discovery_index | 見出し検索・詳細JSON参照

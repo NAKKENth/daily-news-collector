@@ -1,5 +1,3 @@
-# ai / 2026-12-10 / 候補 251–253
+# ai / 2026-12-10 / 候補 251–251
 
-- [Why did I get an account notice about biological safety? - OpenAI Help Center](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHhuM1lBTnVxWHRVMmJkUkRERS12VnlES2RuYmFQT2NfYXlieFVLbDlKZHZXVmlQNFMxVVEwZ1R3RS1qbHhRTW4wcVpPNlRBbjVwUThzY0kzbllNQml4TFVObE1LZ282Qm5rb19CNTFEa3FqOW5kSktLTlc0R3R5YTlTUlREcmxzZkFubFBLaGdGVWhNaVRiOEZZaThGTHk4a0c5NWdB?oc=5) — OpenAI Help｜要確認｜2026-12-10T01:01:19+00:00 UTC｜discovery_index｜同一話題候補 34d2c9e427dc
-- [Why did I get an account notice about biological safety? - OpenAI Help Center](https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0l4Nzh3OWhobFZWby1ERVE2OUk1eVdtak1DZGhkZDhCdGJEZWFSMkdLc3NDUS1hRlk5cWh1MGFNY0JQc3RQNEM2aE1lVkdZMUt2Mmp6TmlyMWc0eUdodGZDOVJScTlnYjU2czBkcGVMYU1rTldLOTl5ZHQtMlN1X3ljYlNPN0JDSkhZaHNhM3RNZGI5VDA5M1pSTVdkSmoyd3pwaVJMb1Vsanp5?oc=5) — OpenAI Help｜要確認｜2026-12-10T00:36:14+00:00 UTC｜discovery_index｜同一話題候補 34d2c9e427dc
 - [Your first day in Claude Code | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMigwFBVV95cUxON2Q3Q0Y4UVNnLWpiRFVidEVyOEZaQ0lPVVZQX0dUMFBsSnZ1TU14aFBnQ0lfWUtmYzN4WEd1RUR6LW9ZejVEdlVYb2FLdV9fVnhWUGJrNDE1MV8xb1ZEM1VzaUUyUEJXVU5yTGdzYzZlWHlSc3o5QWM5MVlseXpsTGxDYw?oc=5) — Claude Help｜要確認｜2026-12-10T00:06:49+00:00 UTC｜discovery_index

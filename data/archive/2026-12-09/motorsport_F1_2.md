@@ -1,6 +1,5 @@
 # F1 / 2026-12-09 / 候補 51–100
 
-- [Hadjar sets himself a brutal 2027 deadline after Abu Dhabi heartbreak](https://www.gpblog.com/en/news/hadjar-sets-himself-a-brutal-2027-deadline-after-abu-dhabi-heartbreak) — GPblog｜要確認｜2026-12-09T08:30:00+00:00 UTC｜feed_published
 - [Hamilton hit with setback during last 2026 outing: 'It did not go to plan'](https://www.gpblog.com/en/news/hamilton-hit-with-setback-during-last-2026-outing-it-did-not-go-to-plan) — GPblog｜要確認｜2026-12-08T19:00:00+00:00 UTC｜feed_published
 - [Hamilton replica a Musk: “Sono ricco e privilegiato, è vero. Ma il privilegio non è una scusa per il silenzio, anzi”](https://www.formulapassion.it/f1/f1-news/hamilton-replica-a-musk-sono-ricco-privilegiato-ma-privilegio-non-scusa-per-silenzio-anzi) — FormulaPassion｜要確認｜2026-12-08T16:58:46+00:00 UTC｜feed_published
 - [Hamilton responds to Musk and online criticism: 'I'll keep speaking up'](https://www.gpblog.com/en/news/hamilton-makes-his-stance-clear-after-musks-criticism-ill-keep-speaking-up) — GPblog｜要確認｜2026-12-08T16:57:00+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [マクラーレンのブラウンCEO、キャデラックF1チーム株式売却の噂を批判「TWGはこのスポーツにとって好ましくない」](https://jp.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880925) — Motorsport JP｜要確認｜2026-12-09T03:27:01+00:00 UTC｜feed_published
 - [ランキング3位奪還へ。マクラーレン、アブダビGPでのペナルティに再審請求を実施](https://jp.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881664) — Motorsport JP｜要確認｜2026-12-08T23:35:45+00:00 UTC｜feed_published
 - [ルクレール、2027年シーズンに向けて本気！ オフ期間は妻子といっしょにイタリア住み込み、準備に注力](https://jp.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881388) — Motorsport JP｜要確認｜2026-12-08T23:04:08+00:00 UTC｜feed_published
+- [元レッドブルのマルコ博士、ハミルトンの”批判”に反撃「もっと心配することがあるだろう？」](https://jp.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881669) — Motorsport JP｜要確認｜2026-12-09T02:39:01+00:00 UTC｜feed_published
