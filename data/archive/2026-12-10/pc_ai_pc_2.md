@@ -1,7 +1,5 @@
 # pc / 2026-12-10 / 候補 51–100
 
-- [AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i](https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2) — StorageReview｜要確認｜2026-12-09T15:30:40+00:00 UTC｜feed_published
-- [Agentes de IA no Google Workspace ganham email próprio e entram nas conversas da equipa](https://tugatech.com.pt/t95820-agentes-de-ia-no-google-workspace-ganham-email-proprio-e-entram-nas-conversas-da-equipa) — VideoCardz｜要確認｜2026-12-09T17:19:08+00:00 UTC｜feed_published
 - [Amazon Music Unlimited、3か月分3540円が無料キャンペーン中](https://www.nichepcgamer.com/archives/post-134081.html) — NichePCGamer｜要確認｜2026-12-09T15:59:30+00:00 UTC｜feed_published
 - [Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors](https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors) — Wccftech｜要確認｜2026-12-10T11:15:54+00:00 UTC｜feed_published
 - [Apple Silicon’s Low Power Mode Is Unmatched For Running Qwen4-35B-A3B; M5 Pro Draws Just 5W But Delivers 60 tok/s, Ideal For Running Local AI For Hours](https://wccftech.com/apple-silicon-low-power-mode-m5-pro-draws-5w-qwen4-35b-a3b-60-toks) — Wccftech｜要確認｜2026-12-09T16:02:22+00:00 UTC｜feed_published
@@ -50,3 +48,5 @@
 - [MSI Confirms MPG Z990 Carbon WiFi 7 For Nova Lake-S, Reveals An Updated Dragon Form On The I/O Shroud](https://wccftech.com/msi-confirms-mpg-z990-carbon-wifi-7-for-nova-lake-s) — Wccftech｜要確認｜2026-12-10T11:51:38+00:00 UTC｜feed_published
 - [MSI Member Data May Be Compromised After Suspected Unauthorized Access](https://www.techpowerup.com/355658/msi-member-data-may-be-compromised-after-suspected-unauthorized-access) — TechPowerUp｜要確認｜2026-12-09T23:21:55+00:00 UTC｜feed_published
 - [MSI trava acesso suspeito ao portal de clientes: utilizador denuncia login na Rússia](https://tugatech.com.pt/t95825-msi-trava-acesso-suspeito-ao-portal-de-clientes-utilizador-denuncia-login-na-russia) — VideoCardz｜要確認｜2026-12-09T19:13:07+00:00 UTC｜feed_published
+- [MSIに不正アクセス。MSIアカウントへの不正ログイン通知が届いたとのユーザー報告](https://www.nichepcgamer.com/archives/post-134727.html) — NichePCGamer｜要確認｜2026-12-09T16:00:37+00:00 UTC｜feed_published
+- [MSIのSocket AM4マザー「MAG B550 TOMAHAWK WIFI」が登場、Amazon専売モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163225.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜article_metadata

@@ -1,4 +1,4 @@
-# WEC / 2026-12-09 / 候補 1–15
+# WEC / 2026-12-09 / 候補 1–16
 
 - [Bourdais Joins Fittipaldi in New-Look JDC-Miller Porsche Lineup](https://sportscar365.com/imsa/iwsc/bourdais-to-join-fittipaldi-in-new-look-jdc-miller-porsche-963-lineup) — Sportscar365｜要確認｜2026-12-08T16:30:02+00:00 UTC｜feed_published
 - [Bourdais, Fittipaldi Join JDC-Miller MotorSports For 2027](https://www.dailysportscar.com/2026/12/08/bourdais-fittipaldi-join-jdc-miller-motorsports-for-2027.html) — DailySportscar｜要確認｜2026-12-08T16:30:11+00:00 UTC｜article_metadata
@@ -15,3 +15,4 @@
 - [Updated Aston Martin Valkyrie AMR-LMH Unloads At Daytona](https://www.dailysportscar.com/2026/12/09/updated-aston-martin-valkyrie-amr-lmh-unloads-at-daytona.html) — DailySportscar｜要確認｜2026-12-09T13:55:54+00:00 UTC｜article_metadata
 - [WEC: pubblicata l&#8217;entry list 2027, ecco cosa cambia in Hypercar e LMGT3](https://autoracer.it/wec-pubblicata-lentry-list-2027-ecco-cosa-cambia-in-hypercar-e-lmgt3) — AutoRacer｜要確認｜2026-12-08T16:04:16+00:00 UTC｜article_metadata
 - [Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNblgxU29RVjFZLUNQNzYxa2ZzV2hhc21OOWkwZnFmelpMSDJKQlZ2c25sdndCMnpUdkl2ZG1LY3RwOXhUVUtIT1NWSzMtcmNOUzB5aXhQYkdsdlprN3JWTGVQMVRfUk5ad0V4WXVWU3U1aXd1VHlqOGZfRTcwckVaTGFIMVAwOWJSeTE0?oc=5) — RaceFans｜要確認｜2026-12-09T07:46:18+00:00 UTC｜discovery_index
+- [TOYOTA RACING #7 - FIA WEC](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUanlINENuUXVNTTBWaUItZ1Y0TXo3QWFyUWxPRzJFNXB0eVBQbWNHdmpVbl9tckRiVGR5T1dWcDhvNGYwY1h0STVzV1E?oc=5) — FIA WEC｜要確認｜2026-12-09T05:50:01+00:00 UTC｜discovery_index

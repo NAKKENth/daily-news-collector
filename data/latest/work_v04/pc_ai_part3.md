@@ -1,81 +1,69 @@
-# pc_ai | 2026-12-11 JST | 2026-12-12T13:39:27+00:00 | 候補のみ
-## discovery (112)
-### pc
-C0399 Intel® Arc™ Graphics - Windows* | Intel | 12/11 20:51 discovery_index | 見出し検索
-C0402 Iternal AirgapAI Translator Partner Brief | Intel | 12/11 14:41 discovery_index | 見出し検索
-C0403 Iternal Blockify Pro/Vision Partner Brief | Intel | 12/11 14:41 discovery_index | 見出し検索
-C0003 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/11 08:56 discovery_index | 見出し検索
-C0391 Make Fan/Cooling Settings Persist Across Reboots? | NVIDIA Developer Forums | 12/11 10:23 discovery_index | 見出し検索
-C0390 Manage Device Roles, Groups, and Administrative State with the REST API | NVIDIA | 12/11 23:16 discovery_index | 見出し検索
-C0375 Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge | Micron Investor Relations | 12/11 11:03 discovery_index | 見出し検索
-C0376 Micron's Post Earnings Analyst Call | Micron Investor Relations | 12/11 04:13 discovery_index | 見出し検索
-C0183 Microsoft Update Catalog | Microsoft Update Catalog | 12/11 04:52 discovery_index | 8候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり
-C0388 Multi-Plane Dashboards | NVIDIA | 12/11 23:16 discovery_index | 見出し検索
-C0389 nemo_automodel.components.models.nemotron_decision.packed | NVIDIA Docs | 12/11 08:59 discovery_index | 見出し検索
-C0382 NVIDIA Minerva NVLink API User Guide | NVIDIA | 12/11 23:16 discovery_index | 見出し検索
-C0380 Omniverse Base Container - Ubuntu 22 (aarch64) | NVIDIA | 12/11 15:47 discovery_index | 見出し検索
-C0406 Opening multiple tabs in VMware Workstation 26H1u1 causes virtual machine crash | Intel Community | 12/11 16:54 discovery_index | 見出し検索
-C0135 Order the AMD Kria™ AI Robotics Developer Platform Now and Start Building Your Next Physical AI Applications | AMD | 12/11 00:15 discovery_index | 見出し検索
-C0002 Outlook - Microsoft | Microsoft | 12/11 07:20 discovery_index | 見出し検索
-C0405 Path Tracing in Adobe Substance 3D Designer*, Now on Intel® Graphics | Intel | 12/11 07:41 discovery_index | 見出し検索
-C0047 Perplexity Decider v1.3 Model by Perplexity-ai | NVIDIA | 12/11 05:50 discovery_index | 見出し検索
-C0397 Photonics System Design Engineer in San Jose, California | Advanced Micro Devices, Inc | AMD | 12/11 00:26 discovery_index | 見出し検索
-C0137 Posts by Aditi Rana | ROCm™ Blogs | 12/11 04:33 discovery_index | 見出し検索
-C0136 Posts by Preetesh Shah | ROCm™ Blogs | 12/11 04:33 discovery_index | 見出し検索
-C0409 Processor Identification Utility causes rapid Event ID 7045 spamming in system event log | Intel Community | 12/11 08:22 discovery_index | 見出し検索
-C0404 Regular wifi drops on Wi-Fi 6E AX211 160 MHz. Error Codes 7021, 7003, 6062 | Intel Community | 12/11 02:52 discovery_index | 見出し検索
-C0179 Released: Exchange Subscription Edition (SE) Cumulative Update 1 | Microsoft Community Hub | 12/11 03:24 discovery_index | 見出し検索
-C0386 Safety Assessor | NVIDIA | 12/11 10:18 discovery_index | 見出し検索
-C0414 Security Update for Exchange Server SE CU1 SU2 (KB5133456) | Microsoft | 12/11 03:59 discovery_index | 見出し検索
-C0413 Security Update Guide | Microsoft Security Research | 12/11 04:00 discovery_index | 見出し検索
-C0379 Setup a Bimanual Manipulator using Robot Assembler | NVIDIA Developer Forums | 12/11 08:57 discovery_index | 見出し検索
-C0411 Smart Cities—Assistant Enablement Content | Intel | 12/11 20:02 discovery_index | 見出し検索
-C0014 Spotlight Sessions - NVIDIA | NVIDIA | 12/11 18:04 discovery_index | 見出し検索
-C0004 TSMC Online | TSMC | 12/11 18:45 discovery_index | 見出し検索
-C0387 Upgrade NVIDIA Minerva on Docker Swarm | NVIDIA | 12/11 23:16 discovery_index | 見出し検索
-C0407 Video Creative Vision: Realized CyberLink PowerDirector 365 Agentic Editor on Intel® Core™ Ultra Series 3 with Intel Arc™ B390 graphics | Intel | 12/11 14:41 discovery_index | 見出し検索
-C0385 • Manual Account Verification Request - Pakistan (+92) | NVIDIA Developer Forums | 12/11 12:53 discovery_index | 見出し検索
+# pc_ai | 2026-12-12 JST | 2026-12-12T19:35:15+00:00 | 候補のみ
+## discovery (234)
 ### ai
-C0434 Analyzing uploaded audio with Audio Understanding | OpenAI Help Center | 12/11 09:10 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:1583ff0fa474
-C0146 AA-CalendarBench: Agentic Calendar Assistant Benchmark | Artificial Analysis | 12/11 03:17 discovery_index | 5候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:e541ffd7add3
-C0213 The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word | Artificial Analysis | 12/11 12:57 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:ecb16e9cca6a
-C0268 AI debt binge is starting to rattle credit markets | Reuters | 12/11 21:29 discovery_index | 見出し検索
-C0276 AI is top challenge for law firms in 2027, new report says​ | Reuters | 12/11 07:37 discovery_index | 見出し検索
-C0272 Australia PM to meet AI CEOs as cyberattack surge threatens economy | Reuters | 12/11 06:45 discovery_index | 見出し検索
-C0144 Australians fear personal data is no longer safe after wave of major cyberattacks | Reuters | 12/11 22:30 discovery_index | 見出し検索
-C0140 Bank of Canada's new forecasting model contributes to more aggressive rate hikes | Reuters | 12/11 02:42 discovery_index | 見出し検索
-C0211 Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1 | Artificial Analysis | 12/11 05:47 discovery_index | 見出し検索
-C0424 Early AI usage lifts productivity, poorer nations lagging, OECD says | Reuters | 12/11 20:45 discovery_index | 見出し検索
-C0141 EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say | Reuters | 12/11 02:49 discovery_index | 見出し検索
-C0150 Find your way around Organization settings | Claude Help Center | 12/11 03:02 discovery_index | 見出し検索
-C0277 Foreign adversary hacked two US Cyber Command networks, NBC reports | Reuters | 12/11 02:49 discovery_index | 見出し検索
-C0153 From brand building to performance on YouTube: Driven by creator trust and Google AI | blog.google | 12/11 00:05 discovery_index | 見出し検索
-C0048 Getty Images loses appeal in UK copyright lawsuit over AI image generator | Reuters | 12/11 01:15 discovery_index | 見出し検索
-C0436 Global equity funds see renewed outflows on AI concerns, Fed rate hike bets | Reuters | 12/11 20:19 discovery_index | 見出し検索
-C0274 Indian rupee gains on week as oil prices drop, AI worries draw foreign flows | Reuters | 12/11 19:04 discovery_index | 見出し検索
-C0273 Indian shares log weekly gains as lower crude offsets US rate woes | Reuters | 12/11 19:32 discovery_index | 見出し検索
-C0145 Investors brace for growth risks as Fed signals more rate hikes | Reuters | 12/11 02:58 discovery_index | 見出し検索
-C0278 Malaysia says US-blacklisted MSFusion has no approval to operate data centres | Reuters | 12/11 14:25 discovery_index | 見出し検索
-C0419 Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day | Microsoft | 12/11 01:00 discovery_index | 見出し検索
-C0279 Microsoft issues emergency fix for critical flaw under active attack | Reuters | 12/11 18:29 discovery_index | 見出し検索
-C0271 Morning Bid: AI, AI, AI... so who pays for it? | Reuters | 12/11 15:00 discovery_index | 見出し検索
-C0049 Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears, survey shows | Reuters | 12/11 02:39 discovery_index | 見出し検索
-C0269 PODCAST: The AI debt question | Reuters | 12/11 21:17 discovery_index | 見出し検索
-C0142 Rogo hits $3.75 billion valuation on strong demand from Wall Street banks | Reuters | 12/11 03:15 discovery_index | 見出し検索
-C0275 Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars | Reuters | 12/11 06:03 discovery_index | 見出し検索
-C0149 Set up separate workspaces to offer zero data retention to your customers | Claude Help Center | 12/11 04:28 discovery_index | 見出し検索
-C0427 SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots | Reuters | 12/11 15:47 discovery_index | 見出し検索
-C0259 Staying ahead of AI scams this summer | blog.google | 12/11 10:04 discovery_index | 見出し検索
-C0194 Stocks sell off with AI shares, bonds get safe-haven bid | Reuters | 12/11 07:54 discovery_index | 見出し検索
-C0152 The American Medical Association brings our AI training to healthcare professionals. | blog.google | 12/11 02:47 discovery_index | 見出し検索
-C0426 US equity funds post weekly outflows on AI and rate concerns | Reuters | 12/11 20:58 discovery_index | 見出し検索
-C0147 User profiles for platforms FAQ | Claude Help Center | 12/11 04:30 discovery_index | 見出し検索
-C0445 Volkswagen to develop own automotive chips at 'Silicon Saxony' hub | Reuters | 12/11 20:53 discovery_index | 見出し検索
-C0139 Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen | Reuters | 12/11 09:32 discovery_index | 見出し検索
-C0040 איך להגיש מועמדות ל-OpenWorks ולעקוב אחר הטיפול בה | OpenAI Help Center | 12/11 11:39 discovery_index | 見出し検索
+C0181 GPT-6.3 Astra vs. GPT-6.2 Sol: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0199 GPT-6.3 Astra vs. gpt-oss-120b: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0188 GPT-6.3 Astra vs. gpt-oss-20b: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:58 discovery_index | 見出し検索
+C0309 GPT-6.3 Astra vs. gpt-oss-20b：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:27 discovery_index | 見出し検索
+C0174 GPT-6.3 Astra vs. Grok 4.7: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0311 GPT-6.3 Astra vs. Hermes 4 - Llama-3.1 405B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0312 GPT-6.3 Astra vs. Hermes 4 - Llama-3.1 405B：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:28 discovery_index | 見出し検索
+C0165 GPT-6.3 Astra vs. Hermes 4 - Llama-3.1 70B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:11 discovery_index | 見出し検索
+C0304 GPT-6.3 Astra vs. Hermes 4 - Llama-3.1 70B：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:28 discovery_index | 見出し検索
+C0187 GPT-6.3 Astra vs. Inkling 2 Small: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:03 discovery_index | 見出し検索
+C0189 GPT-6.3 Astra vs. Inkling: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:58 discovery_index | 見出し検索
+C0209 GPT-6.3 Astra vs. K2 Horizon 375B A23B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0172 GPT-6.3 Astra vs. Kimi K3.1 Pro: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0177 GPT-6.3 Astra vs. Ling 3.2 Flash: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0164 GPT-6.3 Astra vs. MiniCPM5-1B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0173 GPT-6.3 Astra vs. MiniMax-M4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0186 GPT-6.3 Astra vs. Mistral Large 4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:03 discovery_index | 見出し検索
+C0193 GPT-6.3 Astra vs. Mistral Small 4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0214 GPT-6.3 Astra vs. Muse Ember 1.1: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0300 GPT-6.3 Astra vs. Muse Ember 1.1：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:28 discovery_index | 見出し検索
+C0195 GPT-6.3 Astra vs. Muse Wonder: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0192 GPT-6.3 Astra vs. Nemotron 3.5 Super VL: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0301 GPT-6.3 Astra vs. Nemotron 3.5 Super VL：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:26 discovery_index | 見出し検索
+C0213 GPT-6.3 Astra vs. Nova 2.0 Lite: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0183 GPT-6.3 Astra vs. Nova 2.0 Omni: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0241 GPT-6.3 Astra vs. Nova 2.0 Pro Preview: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0333 GPT-6.3 Astra vs. Nova 2.0 Pro Preview：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:27 discovery_index | 見出し検索
+C0201 GPT-6.3 Astra vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0182 GPT-6.3 Astra vs. Qwen3.5 122B A10B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0212 GPT-6.3 Astra vs. Qwen3.5 2B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:10 discovery_index | 見出し検索
+C0205 GPT-6.3 Astra vs. Qwen3.5 397B A17B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0479 GPT-6.3 Astra vs. Qwen3.5 4B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:37 discovery_index | 見出し検索
+C0198 GPT-6.3 Astra vs. Qwen3.5 4B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0481 GPT-6.3 Astra vs. Qwen3.5 9B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:37 discovery_index | 見出し検索
+C0197 GPT-6.3 Astra vs. Qwen3.5 9B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0210 GPT-6.3 Astra vs. Qwen4 35B A3B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0211 GPT-6.3 Astra vs. Qwen4 Max: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0480 GPT-6.3 Astra vs. Solar Mini 4.5: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:39 discovery_index | 見出し検索
+C0175 GPT-6.3 Astra vs. Solar Mini 4.5: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索
+C0308 GPT-6.3 Astra vs. Solar Mini 4.5：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:27 discovery_index | 見出し検索
+C0170 GPT-6.3 Astra vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:00 discovery_index | 見出し検索
+C0190 GPT-6.3 Astra vs. Tencent Hy4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索
+C0239 GPT-6.3 Astra 模型：智能、性能与价格对比 | Artificial Analysis | 12/12 05:04 discovery_index | 見出し検索
+C0256 GPT-6.3 Astra 모델: 지능, 성능 및 가격 비교 | Artificial Analysis | 12/12 07:39 discovery_index | 見出し検索
+C0240 GPT-6.3 Astra: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/12 05:03 discovery_index | 見出し検索
+C0320 Harry and Meghan among millions whose passport data may have been breached | Reuters | 12/12 18:32 discovery_index | 見出し検索
+C0319 Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system | Reuters | 12/12 09:01 discovery_index | 見出し検索
+C0474 Modelos GPT-6.3 Astra: comparación de inteligencia, rendimiento y precio | Artificial Analysis | 12/12 05:46 discovery_index | 見出し検索
+C0178 Modelos GPT-6.3 Astra: comparação de inteligência, desempenho e preço | Artificial Analysis | 12/12 06:41 discovery_index | 見出し検索
+C0144 Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil | Reuters | 12/12 10:16 discovery_index | 見出し検索
+C0255 Nex N3-Flash-Preview - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/12 08:46 discovery_index | 見出し検索
+C0476 Nex N3-Flash-Preview: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/12 09:04 discovery_index | 見出し検索
+C0465 Qwen4 Max vs MiniCPM5-1B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 22:48 discovery_index | 見出し検索
+C0473 Solon 1.0: Release, Decision Index Score, Performance & Price | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索
+C0058 Texas power demand could triple over next six years on data center boom, grid operator says | Reuters | 12/12 03:22 discovery_index | 見出し検索
+C0057 UK economy stalls in October but AI-linked sectors race ahead | Reuters | 12/12 02:09 discovery_index | 見出し検索
+C0336 US calls Mexico's manufacturing practices unreasonable and actionable under trade act | Reuters | 12/12 15:23 discovery_index | 見出し検索
+C0056 US dollar set for eighth straight weekly gain against euro | Reuters | 12/12 01:44 discovery_index | 見出し検索
+C0222 US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch | Reuters | 12/12 01:10 discovery_index | 見出し検索
+C0220 US Senate passes funding bill that also gives Trump control over Copyright Office | Reuters | 12/12 21:15 discovery_index | 見出し検索
+C0055 US stocks end mostly higher and bonds gain as oil drops | Reuters | 12/12 08:32 discovery_index | 見出し検索
 ### smartphones
-C0266 SMS & OTPs completely broken after ColorOS 17 | OnePlus Community | 12/11 03:38 discovery_index | 見出し検索
-C0429 The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 | Android Authority | 12/11 21:00 discovery_index | 見出し検索
-C0431 This free and open-source app lets you use your Galaxy Watch 7 with an iPhone | Android Authority | 12/11 21:55 discovery_index | 見出し検索
+C0044 [Stable] ColorOS 17 is rolling out for the OnePlus Pad 2 [EU/GLO ADDED] | OnePlus Community | 12/12 20:42 discovery_index | 見出し検索
+C0335 I tested three of the best flagship phone batteries, and I'd pick the Pixel 11 Pro XL | Android Authority | 12/12 20:00 discovery_index | 見出し検索
 
 ## audit (0)

@@ -1,0 +1,4 @@
+# pc / 2026-12-11 / 候補 251–252
+
+- [nemo_automodel.components.models.nemotron_decision.packed - NVIDIA Docs](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWERSdWhibEFXZ21iZ0RzNDlzenFsM2RGZnUwSlBqcXR5QnFBcnF2RGNWYnpOblE4VFBwZVlQTU1tTUxUMjBSeU1IUlNHR1l3MVQxWjVlSVNkM0lvRFllRVhWQ3FNOUJoYmgyOGJEVDZhSHYxdk5wOUdoSVNmelRZampzbVhXc0VPUEc5MjAzbm45LVF5U0xIUXdjcHd0OTl1MU5LTTkzc0xRQnJnM0V2cg?oc=5) — NVIDIA｜要確認｜2026-12-10T23:59:05+00:00 UTC｜discovery_index
+- [• Manual Account Verification Request - Pakistan (+92) - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0NvX0hhZUhMXzBqUGdkdmtsVjlXcmhuZ0FrVm9wdmFKeGY4ekFvMzRxSC11VDhhbmFWSGRJU1JUNy1VSno0NWV6WkpGcU50RTlqNUhNdWNnLXlYUmJkTkNNQ21NR3U1SkYzSWVyOEpCUEdXV1E0Nld3NHpGcHF6RDZ2eGNZaXM2RFJmZWMwLWtySlM3QWpr?oc=5) — NVIDIA｜要確認｜2026-12-11T03:53:03+00:00 UTC｜discovery_index

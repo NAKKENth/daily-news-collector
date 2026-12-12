@@ -1,198 +1,133 @@
-# games_handhelds preflight v0.4 | 2026-12-11 JST
-生成: 2026-12-12T13:39:27+00:00
-候補 174行 / 見出しグループ 174 / 同一見出し整理 0行。候補のみ。
+# games_handhelds preflight v0.4 | 2026-12-12 JST
+生成: 2026-12-12T19:35:15+00:00
+候補 108行 / 見出しグループ 108 / 同一見出し整理 0行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xenia-canary:empty, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:partial, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-xenia-canary:empty
 
-## priority (31)
+## priority (18)
 ### racing_games
-C0037 Assetto Corsa Competizione | Steam | 12/11 02:33 discovery_index | 見出し検索
-C0106 Assetto Corsa EVO Update 0.10 Overhauls AI With New Behaviour Systems | overtake.gg | 12/11 04:00 discovery_index | 見出し検索
-C0014 Assetto Corsa Rally | Steam | 12/11 02:31 discovery_index | 見出し検索
-C0159 Assetto Corsa | Steam | 12/11 05:14 discovery_index | 見出し検索
-C0096 Clutch, the Open-World Racing Game Led By Forza Horizon 5 Creative Director, Gets Release Date at The Game Awards | TechPowerUp | 12/11 13:32 feed_published | https://www.techpowerup.com/355713/clutch-the-open-world-racing-game-led-by-forza-horizon-5-creative-director-gets-release-date-at-the-game-awards
-C0109 Column: I Re-Subscribed for iRacing's Career Mode - Was it Worth it? | overtake.gg | 12/11 02:00 discovery_index | 見出し検索
-C0084 F1 2026 Track Sponsor REWORK - SINGAPORE GP - Updates | overtake.gg | 12/11 05:56 discovery_index | 見出し検索
-C0015 Forza Horizon 5 | Steam | 12/11 06:16 discovery_index | 見出し検索
-C0100 Forza Horizon 6 leva o maior mapa de expansão a Okinawa com ator de Velocidade Furiosa | TugaTech | VideoCardz | 12/11 19:21 feed_published | https://tugatech.com.pt/t95875-forza-horizon-6-leva-o-maior-mapa-de-expansao-a-okinawa-com-ator-de-velocidade-furiosa
-C0099 Forza Horizon 6: Erweiterung „Racers Paradise“ mit neuer Kampange auf Okinawa | ComputerBase | 12/11 19:45 article_metadata | https://www.computerbase.de/news/gaming/forza-horizon-6-erweiterung-racers-paradise-mit-neuer-kampange-auf-okinawa.100773
-C0116 Forza Horizon 6: Racers Paradise Coming January 21 | Steam | 12/11 13:03 discovery_index | 見出し検索
-C0113 Forza Horizon 6: Racers Paradise | Steam | 12/11 14:34 discovery_index | 見出し検索
-C0105 Forza Horizon 6’s Racers Paradise expansion is a new island with Sung Kang as its boss | Traxion | 12/11 18:03 article_metadata | https://traxion.gg/forza-horizon-6s-racers-paradise-expansion-is-a-new-island-with-sung-kang-as-its-boss
-C0107 Game Over Assetto Corsa - Updates | overtake.gg | 12/11 09:09 discovery_index | 見出し検索
-C0156 Gran Turismo 5 Helmets For VRC-RHP 0.1 | overtake.gg | 12/11 07:04 discovery_index | 見出し検索
-C0090 Gran Turismo 7 Online Time Trial: Five Golden Rings | GTPlanet | 12/11 09:18 article_metadata | https://www.gtplanet.net/gran-turismo-7-online-time-trial-five-gold-rings-20261210
-C0079 Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes | GTPlanet | 12/11 05:53 article_metadata | https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210
-C0091 Gran Turismo 7 Weekly Challenges: Have Yourself a Merry Little Prius | GTPlanet | 12/11 08:54 article_metadata | https://www.gtplanet.net/gran-turismo-7-weekly-challenges-prius-to-meet-you-20261210
-C0169 iRacing® Studios NASCAR 26 - Patch Notes - December 10 | Steam | 12/11 03:08 discovery_index | 見出し検索
-C0150 Opinion: Assetto Corsa EVO Needs More Older Road Cars | overtake.gg | 12/11 23:00 discovery_index | 見出し検索
-C0152 Star Wars: Galactic Racer Beats Forza Horizon 6 to Best Racing / Sports Game of the Year | overtake.gg | 12/11 21:00 discovery_index | 見出し検索
-C0151 Will Forza Horizon 6's Okinawa Expansion Save its Dropping Popularity? | overtake.gg | 12/11 19:00 discovery_index | 見出し検索
-C0173 WRC 2015, Citroen DS3 and VW Polo 1.0 | overtake.gg | 12/11 03:20 discovery_index | 見出し検索
+C0010 Assetto Corsa Rally | Steam | 12/12 00:10 discovery_index | 見出し検索
+C0084 Clutch: Forza Horizon wird im März herausgefordert | ComputerBase | 12/12 21:00 article_metadata | https://www.computerbase.de/news/gaming/clutch-forza-horizon-wird-im-maerz-herausgefordert.100786
+C0013 Forza Horizon 5 | Steam | 12/12 00:38 discovery_index | 見出し検索
+C0041 Forza Horizon 5 | Steam | 12/12 02:08 discovery_index | 見出し検索
+C0085 Forza Motorsport | Steam | 12/12 18:30 discovery_index | 見出し検索
+C0078 Gran Turismo 7 Holiday Login Bonuses Return for 2026 | GTPlanet | 12/12 06:34 article_metadata | https://www.gtplanet.net/gran-turismo-7-holiday-login-bonuses-return-for-2026-20261211
+C0040 iRacing® Studios NASCAR 26 | Steam | 12/12 00:38 discovery_index | 見出し検索
+### emulators
+C0002 Latest Development Build | xemu-project/xemu | 12/12 03:20 github_event | https://github.com/xemu-project/xemu/releases/tag/pre-release
+C0089 Merged PR #15094: State: Fix Load State Last N loading one state too old | dolphin-emu/dolphin | 12/12 09:31 github_event | https://github.com/dolphin-emu/dolphin/pull/15094
+C0090 Merged PR #15103: GameSettings: Fix Game ID for Japanese version of Rogue Squadron III. | dolphin-emu/dolphin | 12/12 06:09 github_event | https://github.com/dolphin-emu/dolphin/pull/15103
 ### handhelds
-C0163 Anbernic RG DDS First Impressions: A Year in the Making | Retro Handhelds | 12/11 14:55 article_metadata | https://retrohandhelds.gg/anbernic-rg-dds-first-impressions
-C0089 FEX Release FEX-2612.1 | FEX-Emu/FEX | 12/11 09:33 github_event | https://github.com/FEX-Emu/FEX/releases/tag/FEX-2612.1
-C0071 MANGMI Teases Air X Pro Ahead of Tonight’s Official Launch | Retro Handhelds | 12/11 01:34 article_metadata | https://retrohandhelds.gg/mangmi-teases-air-x-pro-ahead-of-tonights-official-launch
-C0093 nightly-20261210 | ROCKNIX/distribution-nightly | 12/11 08:40 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261210
+C0082 Anbernic RG 47G1 First Impressions: An Anbernic Lovechild | Retro Handhelds | 12/12 02:32 article_metadata | https://retrohandhelds.gg/anbernic-rg-47g1-first-impressions
+C0108 AYANEO CONTROLLER FLEX + | AYANEO | 日時不明 unknown | https://www.ayaneo.com/product/AYANEO-AC01
+C0081 AYANEO’s Next Handheld is a B.Duck Pocket ACE | Retro Handhelds | 12/12 03:32 article_metadata | https://retrohandhelds.gg/ayaneos-next-handheld-is-a-b-duck-pocket-ace
+C0088 GammaOS 1.5.1 Dropped for the Retroid Pocket Duo Lite with Some Solid New Features | Retro Handhelds | 12/12 13:59 article_metadata | https://retrohandhelds.gg/gammaos-1-5-1-dropped-for-the-retroid-pocket-duo-lite-with-some-solid-new-features
+C0093 Merged PR #3747: kde: drop KWin composite-immediately to fix game frame pacing | ROCKNIX/distribution | 12/12 07:37 github_event | https://github.com/ROCKNIX/distribution/pull/3747
+C0092 Merged PR #3748: kwin: fix scaling not being set rgds | ROCKNIX/distribution | 12/12 08:36 github_event | https://github.com/ROCKNIX/distribution/pull/3748
 ### azur_lane
-C0123 アズールレーン リズムウェーブ | azurlane.jp | 12/11 22:55 discovery_index | 見出し検索
+C0072 アズールレーン10周年プロジェクトサイト | azurlane.jp | 12/12 02:50 discovery_index | 見出し検索
 ### peripherals
-C0092 Gran Turismo 7 Finally Gets Fanatec Intelligent Telemetry Mode | GTPlanet | 12/11 07:51 article_metadata | https://www.gtplanet.net/gran-turismo-7-finally-gets-fanatec-intelligent-telemetry-mode-20261210
-C0068 Moza R5S Pro Racing Simulator review: Tiny wheelbase that packs a precise punch | Notebookcheck Handheld | 12/11 01:33 article_metadata | https://www.notebookcheck.net/Moza-R5S-Pro-Racing-Simulator-review-Tiny-wheelbase-that-packs-a-precise-punch.1473140.0.html
-C0097 MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 | GTPlanet | 12/11 11:23 article_metadata | https://www.gtplanet.net/mozas-ps5-wheels-launch-at-469-with-pureforce-in-gran-turismo-7-20261210
+C0074 MOZA Adds Project Motor Racing Support for NEW PlayStation Wheelbases - Why Not Every PS5 Title? | overtake.gg | 12/12 02:53 discovery_index | 見出し検索
 
-## direct (10)
+## direct (5)
 ### racing_games
-C0072 American Truck Simulator’s RAM & Dodge car DLC releases this month | Traxion | 12/11 01:43 article_metadata | https://traxion.gg/release-date-for-american-truck-simulators-ram-dodge-car-dlc-revealed
-C0104 CLUTCH car list: Everything confirmed so far | Traxion | 12/11 18:32 article_metadata | https://traxion.gg/clutch-every-car-confirmed-so-far-in-maverick-games-new-driving-game
-C0098 Clutch gets March 2027 release date and post-launch DLC | Traxion | 12/11 11:10 article_metadata | https://traxion.gg/clutch-gets-march-2027-release-date-in-new-trailer
-C0073 Project Motor Racing adds free BMW 3.0 CSL and performance improvements in latest patch | Traxion | 12/11 01:33 article_metadata | https://traxion.gg/project-motor-racing-adds-free-bmw-3-0-csl-and-performance-improvements-in-latest-patch
-C0103 Star Wars: Galactic Racer wins Best Sports / Racing Game at The Game Awards 2026 | Traxion | 12/11 19:30 article_metadata | https://traxion.gg/star-wars-galactic-racer-wins-best-sports-racing-game-at-the-game-awards-2026
-C0102 The Simpsons: Hit & Run remaster announced for summer 2027 | Traxion | 12/11 20:52 article_metadata | https://traxion.gg/the-simpsons-hit-and-run-remaster-announced-for-summer-2027
+C0069 Dynamic lighting, 1000Hz physics and expanded tracks headline new Live for Speed update | Traxion | 12/12 03:00 article_metadata | https://traxion.gg/dynamic-lighting-1000hz-physics-and-expanded-tracks-headline-new-live-for-speed-update
+### emulators
+C0070 Merged PR #15076: DriverPackageMetadata: Allow most fields to be missing in the meta.json file. | dolphin-emu/dolphin | 12/12 04:28 github_event | https://github.com/dolphin-emu/dolphin/pull/15076
+C0091 Merged PR #15104: InputCommon: Add i18n comments for Relative Input strings | dolphin-emu/dolphin | 12/12 05:45 github_event | https://github.com/dolphin-emu/dolphin/pull/15104
 ### handhelds
-C0112 Dad Builds Retro Games Console That Stops The 'I Need To Find A Save Point' Problem | Retro Dodo | 12/11 23:28 article_metadata | https://retrododo.com/dad-builds-retro-games-console-that-stops-the-i-need-to-find-a-save-point-problem
-C0070 QuzucritteRs Handheld Lets You Collect & Battle Creatures By Scanning QR Codes | Retro Dodo | 12/11 00:36 article_metadata | https://retrododo.com/quzucritters-handheld-lets-you-collect-battle-creatures-by-scanning-qr-codes
-C0069 The Legend Of Mario: Ocarina Of Time 3D Combines Two Legendary N64 Games | Retro Dodo | 12/11 02:07 article_metadata | https://retrododo.com/the-legend-of-mario-ocarina-of-time-3d-combines-two-legendary-n64-games
-C0101 Yep, We're Getting A Simpsons Hit & Run Remake | Retro Dodo | 12/11 19:27 article_metadata | https://retrododo.com/yep-were-getting-a-simpsons-hit-run-remake
+C0068 Earthworm Jim 1 & 2 Arrive On M64/N64 Alongside Driving Strikers 64 | Retro Dodo | 12/12 00:42 article_metadata | https://retrododo.com/earthworm-jim-1-2-arrive-on-m64-n64-alongside-driving-strikers-64
+C0071 PPSSPP 2.0, Achievements on Recomps, DroidDeck update & Game Awards Recap // Joey's Retro Newscast | Joey Retro Handhelds | 12/12 04:26 article_metadata | https://www.joeysretrohandhelds.com/latest-news/ppsspp-2-0-achievements-on-recomps-droiddeck-update-game-awards-recap-joeys-retro-newscast
 
-## discovery (133)
+## discovery (85)
 ### racing_games
-C0166 #35 The Smallest Cog - Reviews | overtake.gg | 12/11 09:38 discovery_index | 見出し検索
-C0165 #35 The Smallest Cog 1.0 | overtake.gg | 12/11 09:28 discovery_index | 見出し検索
-C0085 2027 IMSA Verstappen #03 Livery - Reviews | overtake.gg | 12/11 05:58 discovery_index | 見出し検索
-C0088 2027 IMSA Verstappen #03 Livery 1.0 | overtake.gg | 12/11 05:34 discovery_index | 見出し検索
-C0155 ace news | overtake.gg | 12/11 04:18 discovery_index | 見出し検索
-C0170 American Truck Simulator - Road Trip: RAM & Dodge Release Date + Video Trailer Reveal | Steam | 12/11 01:00 discovery_index | 見出し検索
-C0167 BeamNG.drive | Steam | 12/11 22:11 discovery_index | 見出し検索
-C0115 Besiege Together | Steam | 12/11 10:03 discovery_index | 見出し検索
-C0117 Burnout™ Paradise Remastered | Steam | 12/11 20:07 discovery_index | 見出し検索
-C0062 CarX Street on Steam | Steam | 12/11 15:13 discovery_index | 見出し検索
-C0154 Créquy/StMichel sousBois 2.0 | overtake.gg | 12/11 20:50 discovery_index | 見出し検索
-C0164 DARK SOULS™: REMASTERED | Steam | 12/11 15:14 discovery_index | 見出し検索
-C0024 Driving Rogue | Steam | 12/11 10:01 discovery_index | 見出し検索
-C0171 F1 2026 Track Sponsor REWORK - BAKU GP | overtake.gg | 12/11 05:40 discovery_index | 見出し検索
-C0082 F1 2026 Track Sponsor REWORK - SINGAPORE GP - Reviews | overtake.gg | 12/11 05:56 discovery_index | 見出し検索
-C0087 F1 2026 Track Sponsor REWORK - SINGAPORE GP | overtake.gg | 12/11 05:51 discovery_index | 見出し検索
-C0172 F1 2026 Track Sponsor REWORK - SPANISH GP | overtake.gg | 12/11 05:45 discovery_index | 見出し検索
-C0023 Happy Wheels on Steam | Steam | 12/11 13:59 discovery_index | 見出し検索
-C0110 HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 | overtake.gg | 12/11 19:00 discovery_index | 見出し検索
-C0083 Inter Europol Competition - 2027 WEC Skin 1.0 | overtake.gg | 12/11 01:19 discovery_index | 見出し検索
-C0157 John Player Special #3 & #4 1.0 | overtake.gg | 12/11 07:18 discovery_index | 見出し検索
-C0114 Le Mans Ultimate - US Track Pass | Steam | 12/11 01:49 discovery_index | 見出し検索
-C0022 Liftoff®: FPV Drone Racing | Steam | 12/11 08:00 discovery_index | 見出し検索
-C0120 Liftoff®: Micro Drones | Steam | 12/11 01:58 discovery_index | 見出し検索
-C0055 LIMP MODE | Steam | 12/11 08:43 discovery_index | 見出し検索
-C0094 Mafia | Steam | 12/11 04:28 discovery_index | 見出し検索
-C0108 March 8 2027 Confirmed As CLUTCH Launch Date | overtake.gg | 12/11 17:28 discovery_index | 見出し検索
-C0086 Mercedes LMP1 – Fictional 1.0 | overtake.gg | 12/11 00:43 discovery_index | 見出し検索
-C0020 Motocross The Game | Steam | 12/11 19:34 discovery_index | 見出し検索
-C0118 Need for Speed™ Hot Pursuit Remastered | Steam | 12/11 17:42 discovery_index | 見出し検索
-C0058 Need for Speed™ Most Wanted | Steam | 12/11 22:36 discovery_index | 見出し検索
-C0048 Need for Speed™ | Steam | 12/11 05:39 discovery_index | 見出し検索
-C0046 NIGHT-RUNNERS™ PROLOGUE | Steam | 12/11 21:04 discovery_index | 見出し検索
-C0111 Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) 1.1 | overtake.gg | 12/11 12:55 discovery_index | 見出し検索
-C0038 over the hill | Steam | 12/11 22:34 discovery_index | 見出し検索
-C0081 Project Motor Racing Archives | Traxion.GG | 12/11 01:34 discovery_index | 見出し検索
-C0026 RaceRoom Racing Experience | Steam | 12/11 07:34 discovery_index | 見出し検索
-C0161 RealFlight Evolution | Steam | 12/11 08:40 discovery_index | 見出し検索
-C0080 Release date for American Truck Simulator’s RAM & Dodge car DLC revealed | Traxion.GG | 12/11 01:43 discovery_index | 見出し検索
-C0158 Revised AI for Fenryr's Albert Park 2026 1.05 1.0 | overtake.gg | 12/11 15:47 discovery_index | 見出し検索
-C0066 Rideshare "Stimulator" Demo | Steam | 12/11 16:42 discovery_index | 見出し検索
-C0030 Road Rash™: 30th Anniversary Edition | Steam | 12/11 10:43 discovery_index | 見出し検索
-C0095 Road Trip: RAM & Dodge Release Date + Video Trailer Reveal | Steam | 12/11 01:00 discovery_index | 見出し検索
-C0061 Russian Fishing 4 | Steam | 12/11 04:40 discovery_index | 見出し検索
-C0025 Save 75% on MX vs ATV Legends on Steam | Steam | 12/11 16:38 discovery_index | 見出し検索
-C0041 Save 75% on Wreckfest on Steam | Steam | 12/11 03:01 discovery_index | 見出し検索
-C0067 SCCA Spec Racer Ford skins for dj_spec_racer_ford_gen2 0.1 | overtake.gg | 12/11 04:12 discovery_index | 見出し検索
-C0042 Screamer - Demo | Steam | 12/11 17:56 discovery_index | 見出し検索
-C0162 Sign In To Get Personalized News | Steam | 12/11 19:36 discovery_index | 見出し検索
-C0121 Slope Rivals | Steam | 12/11 01:49 discovery_index | 見出し検索
-C0006 Sonic Racing: CrossWorlds | Steam | 12/11 21:15 discovery_index | 見出し検索
-C0174 T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 1 | overtake.gg | 12/11 20:45 discovery_index | 見出し検索
-C0122 Takeover 2 | Steam | 12/11 15:09 discovery_index | 見出し検索
-C0054 Test Drive Unlimited Solar Crown | Steam | 12/11 07:41 discovery_index | 見出し検索
-C0029 The Crew Motorfest | Steam | 12/11 07:02 discovery_index | 見出し検索
-C0045 Tokyo Xtreme Racer | Steam | 12/11 05:03 discovery_index | 見出し検索
-C0119 Tokyo Xtreme Racer | Steam | 12/11 21:59 discovery_index | 見出し検索
-C0168 TOP STEED | Steam | 12/11 16:06 discovery_index | 見出し検索
-C0153 Verstappen Racing Red Bull livery for 24 Hours of Daytona 1.1 | overtake.gg | 12/11 20:24 discovery_index | 見出し検索
-C0160 极限竞速：地平线 6 - Take the Celebration Off the Road with the SVT Raptor | Steam | 12/11 00:30 discovery_index | 見出し検索
+C0076 2027 Citroën Racing | My Team Helmet Package 1.0 | overtake.gg | 12/12 00:31 discovery_index | 見出し検索
+C0001 9 Kings | Steam | 12/12 18:14 discovery_index | 見出し検索
+C0012 Ahorra un 75 % en «Resident Evil 5 | Steam | 12/12 20:41 discovery_index | 見出し検索
+C0043 American Truck Simulator | Steam | 12/12 01:50 discovery_index | 見出し検索
+C0011 Arma Reforger - Rally | Steam | 12/12 19:45 discovery_index | 見出し検索
+C0051 BlazBlue Centralfiction | Steam | 12/12 03:39 discovery_index | 見出し検索
+C0018 Blue Archive | Steam | 12/12 03:01 discovery_index | 見出し検索
+C0044 Car Flipper | Steam | 12/12 02:08 discovery_index | 見出し検索
+C0083 CarX Drift Racing Online | Steam | 12/12 02:29 discovery_index | 見出し検索
+C0060 CarX Street on Steam | Steam | 12/12 00:20 discovery_index | 見出し検索
+C0087 CLUTCH | Steam | 12/12 19:58 discovery_index | 見出し検索
+C0031 DEATH STRANDING DIRECTOR'S CUT | Steam | 12/12 03:38 discovery_index | 見出し検索
+C0021 Driving Rogue | Steam | 12/12 00:29 discovery_index | 見出し検索
+C0023 FlatOut 2 | Steam | 12/12 00:58 discovery_index | 見出し検索
+C0030 FPV SkyDive : FPV Drone Simulator | Steam | 12/12 01:36 discovery_index | 見出し検索
+C0045 Frostpunk | Steam | 12/12 03:37 discovery_index | 見出し検索
+C0086 Garfield Kart - Furious Racing | Steam | 12/12 20:50 discovery_index | 見出し検索
+C0067 GOALS | Steam | 12/12 19:14 discovery_index | 見出し検索
+C0079 Hit racing board game Magical Athlete changes credits on Second Wind sequel after backlash online | Steam | 12/12 03:56 discovery_index | 見出し検索
+C0075 Inje Speedium (Korea) - Full / Night Race / Winter (2026-12-12 update) 2.1 - Reviews | overtake.gg | 12/12 01:28 discovery_index | 見出し検索
+C0077 Inje Speedium (Korea) - Full / Night Race / Winter (2026-12-12 update) 2.1 | overtake.gg | 12/12 01:28 discovery_index | 見出し検索
+C0106 Kerbal Space Program | Steam | 12/12 03:06 discovery_index | 見出し検索
+C0025 My Summer Car | Steam | 12/12 18:48 discovery_index | 見出し検索
+C0047 My Winter Car | Steam | 12/12 20:21 discovery_index | 見出し検索
+C0057 Need for Speed™ Hot Pursuit Remastered | Steam | 12/12 03:31 discovery_index | 見出し検索
+C0033 Need for Speed™ Payback | Steam | 12/12 19:22 discovery_index | 見出し検索
+C0042 Need for Speed™ Unbound | Steam | 12/12 01:58 discovery_index | 見出し検索
+C0063 Normal Golf Game | Steam | 12/12 01:17 discovery_index | 見出し検索
+C0066 Quickdrive | Steam | 12/12 20:04 discovery_index | 見出し検索
+C0024 Road Rash™: 30th Anniversary Edition | Steam | 12/12 02:06 discovery_index | 見出し検索
+C0058 Road To Zero | Steam | 12/12 00:24 discovery_index | 見出し検索
+C0059 Russian Fishing 4 | Steam | 12/12 00:47 discovery_index | 見出し検索
+C0062 Save 50% on Teardown on Steam | Steam | 12/12 04:01 discovery_index | 見出し検索
+C0022 Save 75% on MX vs ATV Legends on Steam | Steam | 12/12 02:35 discovery_index | 見出し検索
+C0007 Sonic Racing: CrossWorlds | Steam | 12/12 01:26 discovery_index | 見出し検索
+C0037 The Riftbreaker | Steam | 12/12 18:48 discovery_index | 見出し検索
+C0080 Uncrashed : FPV Drone Simulator | Steam | 12/12 02:43 discovery_index | 見出し検索
+C0061 Wreckfest 2 | Steam | 12/12 03:43 discovery_index | 見出し検索
+C0107 Xbox is Combining Playground Games and Turn 10 Into 1 Studio | Steam | 12/12 16:04 discovery_index | 見出し検索
 ### handhelds
-C0126 Ace Attorney: Next Chapter | Steam | 12/11 17:56 discovery_index | 見出し検索
-C0012 ACE COMBAT 8: WINGS OF THEVE | Steam | 12/11 03:27 discovery_index | 見出し検索
-C0047 Across the Obelisk | Steam | 12/11 02:33 discovery_index | 見出し検索
-C0019 Age of Empires II: Definitive Edition | Steam | 12/11 02:36 discovery_index | 見出し検索
-C0134 ARMORED CORE PRISONER'S VIGIL | Steam | 12/11 12:36 discovery_index | 見出し検索
-C0056 Balatro | Steam | 12/11 04:00 discovery_index | 見出し検索
-C0136 BioShock 2: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索
-C0125 BioShock Infinite: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索
-C0124 BioShock | Steam | 12/11 10:42 discovery_index | 見出し検索
-C0074 BioShock: Legacy Edition Update Notes – December 10, 2026 | Steam | 12/11 03:02 discovery_index | 見出し検索
-C0002 Black Myth: Wukong | Steam | 12/11 01:34 discovery_index | 見出し検索
-C0052 Buy LEGO Batman: Legacy of the Dark Knight | Steam | 12/11 02:08 discovery_index | 見出し検索
-C0035 Call of Duty®: Warzone™ | Steam | 12/11 01:58 discovery_index | 見出し検索
-C0031 Call of Duty®: WWII | Steam | 12/11 20:39 discovery_index | 見出し検索
-C0049 Clair Obscur: Expedition 33 | Steam | 12/11 04:20 discovery_index | 見出し検索
-C0144 CONTROL Ultimate Edition | Steam | 12/11 01:37 discovery_index | 見出し検索
-C0005 CPM 2 | Steam | 12/11 14:33 discovery_index | 見出し検索
-C0128 Dawnfire | Steam | 12/11 12:49 discovery_index | 見出し検索
-C0130 Dead Rising Wreckoning | Steam | 12/11 16:36 discovery_index | 見出し検索
-C0010 DOOM Eternal | Steam | 12/11 01:09 discovery_index | 見出し検索
-C0057 DRAGON BALL Z: KAKAROT | Steam | 12/11 03:54 discovery_index | 見出し検索
-C0032 Escape the Backrooms | Steam | 12/11 03:26 discovery_index | 見出し検索
-C0004 Farming Simulator 22 | Steam | 12/11 22:34 discovery_index | 見出し検索
-C0033 Farming Simulator 25 | Steam | 12/11 02:49 discovery_index | 見出し検索
-C0018 FINAL FANTASY VII REBIRTH | Steam | 12/11 01:57 discovery_index | 見出し検索
-C0143 Grand Theft Auto: San Andreas – The Definitive Edition | Steam | 12/11 02:15 discovery_index | 見出し検索
-C0044 Grim Dawn | Steam | 12/11 02:01 discovery_index | 見出し検索
-C0016 Hogwarts Legacy | Steam | 12/11 04:15 discovery_index | 見出し検索
-C0129 It Takes Another Two | Steam | 12/11 13:52 discovery_index | 見出し検索
-C0146 KINGDOM HEARTS -HD 1.5+2.5 ReMIX- | Steam | 12/11 02:27 discovery_index | 見出し検索
-C0140 Lootun 2 | Steam | 12/11 09:59 discovery_index | 見出し検索
-C0132 LUFONA: Lior's Nocturne | Steam | 12/11 11:12 discovery_index | 見出し検索
-C0137 Mark of the Ninja: Remastered | Steam | 12/11 04:26 discovery_index | 見出し検索
-C0028 Marvel’s Spider-Man Remastered | Steam | 12/11 03:28 discovery_index | 見出し検索
-C0141 Metaphor: ReFantazio | Steam | 12/11 02:49 discovery_index | 見出し検索
-C0138 NEKOPARA Vol. 1 | Steam | 12/11 03:01 discovery_index | 見出し検索
-C0076 OneShot: The Pancake Episode | Steam | 12/11 01:53 discovery_index | 見出し検索
-C0003 Order of the Sinking Star | Steam | 12/11 01:38 discovery_index | 見出し検索
-C0133 Pre-Purchase Injustice™ 3 | Steam | 12/11 14:34 discovery_index | 見出し検索
-C0060 REANIMAL | Steam | 12/11 01:35 discovery_index | 見出し検索
-C0051 Resident Evil 7 Biohazard | Steam | 12/11 00:53 discovery_index | 見出し検索
-C0077 Rig'n'Roll: GOLD | Steam | 12/11 07:43 discovery_index | 見出し検索
-C0147 RimWorld | Steam | 12/11 03:26 discovery_index | 見出し検索
-C0021 RoadCraft | Steam | 12/11 05:11 discovery_index | 見出し検索
-C0011 RuneScape: Dragonwilds | Steam | 12/11 03:05 discovery_index | 見出し検索
-C0008 S.T.A.L.K.E.R. 2: Heart of Chornobyl | Steam | 12/11 02:54 discovery_index | 見出し検索
-C0053 Save 30% on REPLACED on Steam | Steam | 12/11 04:31 discovery_index | 見出し検索
-C0059 Save 35% on Necesse on Steam | Steam | 12/11 01:11 discovery_index | 見出し検索
-C0142 Save 75% on Inscryption on Steam | Steam | 12/11 02:07 discovery_index | 見出し検索
-C0009 Save 80% on Fallout 76 on Steam | Steam | 12/11 00:41 discovery_index | 見出し検索
-C0050 Save 85% on theHunter: Call of the Wild | Steam | 12/11 00:17 discovery_index | 見出し検索
-C0078 Schedule I | Steam | 12/11 04:42 discovery_index | 見出し検索
-C0007 Sea of Thieves: 2026 Edition | Steam | 12/11 03:58 discovery_index | 見出し検索
-C0139 Shadebound | Steam | 12/11 10:50 discovery_index | 見出し検索
-C0065 Shadow of the Tomb Raider: Definitive Edition | Steam | 12/11 02:33 discovery_index | 見出し検索
-C0017 SILENT HILL 2 | Steam | 12/11 00:17 discovery_index | 見出し検索
-C0148 STAGE TOUR | Steam | 12/11 03:54 discovery_index | 見出し検索
-C0145 STAR WARS™ Knights of the Old Republic™ | Steam | 12/11 00:48 discovery_index | 見出し検索
-C0039 Stray | Steam | 12/11 03:27 discovery_index | 見出し検索
-C0135 Sword & Fairy: The Twin Blades | Steam | 12/11 12:12 discovery_index | 見出し検索
-C0043 The Elder Scrolls V: Skyrim Special Edition | Steam | 12/11 03:38 discovery_index | 見出し検索
-C0131 The Fall of Sil Myrrha | Steam | 12/11 09:39 discovery_index | 見出し検索
-C0036 The Lord of the Rings: Return to Moria™ | Steam | 12/11 03:40 discovery_index | 見出し検索
-C0013 The Planet Crafter | Steam | 12/11 01:02 discovery_index | 見出し検索
-C0063 Tide Table - A Coastal Sandbox | Steam | 12/11 23:25 discovery_index | 見出し検索
-C0064 Tiny Bookshop | Steam | 12/11 04:10 discovery_index | 見出し検索
-C0027 tModLoader | Steam | 12/11 02:08 discovery_index | 見出し検索
-C0001 UNCHARTED™: Legacy of Thieves Collection | Steam | 12/11 01:57 discovery_index | 見出し検索
-C0075 Warhammer 40,000: Gladius - Decimation Pack | Steam | 12/11 00:58 discovery_index | 見出し検索
-C0040 Wobbly Life | Steam | 12/11 01:41 discovery_index | 見出し検索
-C0034 Yu-Gi-Oh! Master Duel | Steam | 12/11 02:10 discovery_index | 見出し検索
-C0127 永遠のアセリア：Re | Steam | 12/11 19:46 discovery_index | 見出し検索
-### azur_lane
-C0149 Yostar OFFICIAL SHOP | Yostar OFFICIAL SHOP | 12/11 12:36 discovery_index | 見出し検索
+C0102 Assassin's Creed Valhalla | Steam | 12/12 02:38 discovery_index | 見出し検索
+C0054 Assassin's Creed® Odyssey | Steam | 12/12 01:15 discovery_index | 見出し検索
+C0053 Balatro | Steam | 12/12 04:24 discovery_index | 見出し検索
+C0055 Batman™: Arkham Knight | Steam | 12/12 03:39 discovery_index | 見出し検索
+C0028 Castlevania: Belmont's Curse | Steam | 12/12 01:15 discovery_index | 見出し検索
+C0035 Clive Barker's Hellraiser: Revival | Steam | 12/12 01:48 discovery_index | 見出し検索
+C0039 Conan Exiles Enhanced | Steam | 12/12 02:30 discovery_index | 見出し検索
+C0026 Detroit: Become Human | Steam | 12/12 03:34 discovery_index | 見出し検索
+C0064 Disco Elysium - The Final Cut | Steam | 12/12 03:55 discovery_index | 見出し検索
+C0103 DRAGON BALL XENOVERSE 2 | Steam | 12/12 04:28 discovery_index | 見出し検索
+C0032 Dragon's Dogma 2 | Steam | 12/12 02:32 discovery_index | 見出し検索
+C0105 Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition | Steam | 12/12 01:15 discovery_index | 見出し検索
+C0097 Escape Simulator: Museum DLC | Steam | 12/12 02:04 discovery_index | 見出し検索
+C0006 Farming Simulator 22 | Steam | 12/12 01:36 discovery_index | 見出し検索
+C0038 God of War | Steam | 12/12 00:32 discovery_index | 見出し検索
+C0048 Half-Life | Steam | 12/12 04:09 discovery_index | 見出し検索
+C0095 HITLER BACKROOMS | Steam | 12/12 03:04 discovery_index | 見出し検索
+C0015 Hood Warfare 2 | Steam | 12/12 02:00 discovery_index | 見出し検索
+C0046 Kingdom Come: Deliverance II | Steam | 12/12 03:05 discovery_index | 見出し検索
+C0099 Loose Ends: A Space Station Wiring Game | Steam | 12/12 05:30 discovery_index | 見出し検索
+C0101 Mortal Kombat 1 | Steam | 12/12 01:12 discovery_index | 見出し検索
+C0029 OMSI 2: Steam Edition on Steam | Steam | 12/12 03:40 discovery_index | 見出し検索
+C0096 One Last Grain | Steam | 12/12 01:19 discovery_index | 見出し検索
+C0014 Outer Wilds | Steam | 12/12 03:32 discovery_index | 見出し検索
+C0027 Palia | Steam | 12/12 00:55 discovery_index | 見出し検索
+C0003 Path of Exile 2 | Steam | 12/12 01:03 discovery_index | 見出し検索
+C0056 REANIMAL | Steam | 12/12 01:50 discovery_index | 見出し検索
+C0052 Resident Evil 2 | Steam | 12/12 04:01 discovery_index | 見出し検索
+C0049 Resident Evil 7 Biohazard | Steam | 12/12 04:14 discovery_index | 見出し検索
+C0020 RoadCraft | Steam | 12/12 02:27 discovery_index | 見出し検索
+C0050 Save 30% on REPLACED on Steam | Steam | 12/12 02:55 discovery_index | 見出し検索
+C0009 Save 34% on Cairn on Steam | Steam | 12/12 03:56 discovery_index | 見出し検索
+C0008 Save 80% on Fallout 76 on Steam | Steam | 12/12 01:05 discovery_index | 見出し検索
+C0019 SILENT HILL: Townfall | Steam | 12/12 03:26 discovery_index | 見出し検索
+C0104 STAR WARS™ Battlefront™ II | Steam | 12/12 02:24 discovery_index | 見出し検索
+C0034 Stray | Steam | 12/12 03:43 discovery_index | 見出し検索
+C0016 TEKKEN 8 | Steam | 12/12 04:31 discovery_index | 見出し検索
+C0098 The Final Gold | Steam | 12/12 02:49 discovery_index | 見出し検索
+C0100 The King is Watching | Steam | 12/12 03:39 discovery_index | 見出し検索
+C0073 The Witcher 4 | Steam | 12/12 02:00 discovery_index | 見出し検索
+C0065 Tiny Bookshop | Steam | 12/12 01:24 discovery_index | 見出し検索
+C0004 Tomb Raider Game of the Year | Steam | 12/12 02:09 discovery_index | 見出し検索
+C0036 Total War: WARHAMMER III | Steam | 12/12 03:58 discovery_index | 見出し検索
+C0017 V Rising | Steam | 12/12 03:09 discovery_index | 見出し検索
+C0005 Valheim | Steam | 12/12 02:12 discovery_index | 見出し検索
+C0094 WATANOSOKO, OKITSUMIKAMINO: Kudan-zaka Tales of the Strange | Steam | 12/12 23:51 discovery_index | 見出し検索
 
 ## audit (0)

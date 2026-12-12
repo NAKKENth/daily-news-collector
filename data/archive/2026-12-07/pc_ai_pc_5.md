@@ -1,7 +1,5 @@
-# pc / 2026-12-07 / 候補 201–229
+# pc / 2026-12-07 / 候補 201–227
 
-- [Sudoku - Killer - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYzcxdWxkNlBzMzZXU2g4S0xfSHZwZlRXREVTanRSODdFeTYyXzZ2anBkUlBqRVYzSFhzbkk5SHV5b1NDdDVJeFRfblhhcE44eThwdElxNGloT3FmLUtZZloycXBsQ2ZFbGtNUUpn?oc=5) — Microsoft Windows｜要確認｜2026-12-06T20:16:50+00:00 UTC｜discovery_index
-- [TCPI (task field) - Microsoft Support](https://news.google.com/rss/articles/CBMia0FVX3lxTE5sS2YyNzhFUV9iTk0wdVh5QTNBU3l2ZEM3N2ppNGxDZkh4bzZORFRWMXJLRm1NLTJCREpRX3VrVV9ILTNqcE8xelNlMEU3UjQxSm5BY2hBenF4T3Y0TGpsRDJ1T21rQnBxUDc0?oc=5) — Microsoft Windows｜要確認｜2026-12-07T11:36:42+00:00 UTC｜discovery_index
 - [TTS En FastPitch - NVIDIA](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU9PbEJuRjFfekV0bWpBSWVCNk9aVTlFcTdSQmwza1pSUlg1YTdVTy1YRjduZEhJOFFneXFBWWZkSVhtZF9RSllWWi1kektUQjFYR054QkUxNnRpNDd5dWhZb2RDRzRVSVJ2aFNBZlJaREs0Z1hGdnNlWmxRd1IzTF9Dd1otTDUyY2VYZy03Y1VMVmFySTVNSENjdEwtNUZU?oc=5) — NVIDIA｜要確認｜2026-12-06T17:59:57+00:00 UTC｜discovery_index
 - [Talk to a real person - Microsoft Learn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbENfM2FYN0lET2l6bUxoSnZYaThSTzIxSnd1bXE3bWllS0hyWFdBV3haMjJvU2pHOGM5RXhiVTA2WlFkQnFIVmZla3hORi1IYmFNVEpHZ2tzbDQ0MFVUeWFuNUxNMW5FQzVfdVAwTVVDQjgwU2NzN0EzS01ZYWxpLVV4d091R0hO?oc=5) — Microsoft Windows｜要確認｜2026-12-07T14:37:58+00:00 UTC｜discovery_index
 - [Trending apps - Microsoft](https://news.google.com/rss/articles/CBMijwFBVV95cUxORFFKYkZWSVNmM0xHTm52RXVrT0phek5Mdk1OVG1XY3VPUVhtN0w5NmxCMktEbXBmd1JyaS0ySDdrZ2VpcUJtenlyV3prTDNST2lQT01WdDVpd3l3QjdCOUI0dVJwSjFrc1JZN2hGX2lTWGl4NXJjRzlmLVVYVEJXVER6UVhnbGc1OHRYUW9HMA?oc=5) — Microsoft Windows｜要確認｜2026-12-07T04:27:31+00:00 UTC｜discovery_index

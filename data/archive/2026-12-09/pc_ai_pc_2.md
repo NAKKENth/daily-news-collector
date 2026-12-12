@@ -1,5 +1,6 @@
 # pc / 2026-12-09 / 候補 51–100
 
+- [8BitDo Reveals SN30 Pro 2.4G Wireless Gamepad with TMR Joysticks and Retro Design](https://www.techpowerup.com/355586/8bitdo-reveals-sn30-pro-2-4g-wireless-gamepad-with-tmr-joysticks-and-retro-design) — TechPowerUp｜要確認｜2026-12-08T16:49:14+00:00 UTC｜feed_published
 - [A Cloudflare foi atacada? Rumores virais no X falam em fuga de dados mas faltam provas](https://tugatech.com.pt/t95806-a-cloudflare-foi-atacada-rumores-virais-no-x-falam-em-fuga-de-dados-mas-faltam-provas) — VideoCardz｜要確認｜2026-12-09T11:23:07+00:00 UTC｜feed_published
 - [A Compiler Turned a Real RISC-V Core Into 572,659 Blocks of Minecraft Redstone](https://hwbusters.com/news/a-compiler-turned-a-real-risc-v-core-into-572659-blocks-of-minecraft-redstone) — Hardware Busters｜要確認｜2026-12-09T10:09:37+00:00 UTC｜article_metadata
 - [AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times) — Tom’s Hardware｜要確認｜2026-12-09T10:30:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Guild Wars 3 Rewards Can Be Earned Starting Now in Guild Wars 2, and Some Hall of Monuments Achievements Even Count Retroactively](https://wccftech.com/guild-wars-3-rewards-guild-wars-2-hall-of-monuments) — Wccftech｜要確認｜2026-12-08T17:00:00+00:00 UTC｜feed_published
 - [HDDの記録方式は買ったあとで決めればいい、WDが「TrackFlex」発表](https://pc.watch.impress.co.jp/docs/news/2162999.html) — PC Watch｜要確認｜2026-12-09T00:00:00+00:00 UTC｜article_metadata
 - [HDMIとミニD-Sub15ピン搭載のUSB Type-Cドック、サンワサプライから](https://pc.watch.impress.co.jp/docs/news/2163106.html) — PC Watch｜要確認｜2026-12-09T02:25:05+00:00 UTC｜article_metadata
-- [HWiNFO Brings Early NVIDIA RTX 60 GPU Support, Hinting At The Next-Gen RTX 60 Series](https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support) — Wccftech｜要確認｜2026-12-09T11:53:50+00:00 UTC｜article_metadata

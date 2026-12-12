@@ -1,10 +1,4 @@
-# bluetooth_dac / 2026-12-11 / 候補 1–8
+# bluetooth_dac / 2026-12-12 / 候補 1–2
 
-- [FIIO、ESS製DAC＆アンプチップ搭載のBluetoothアンプ「BTR25」。マグネット着脱式クリップも付属](https://www.phileweb.com/news/d-av/202612/11/66592.html) — PHILE WEB｜優先｜2026-12-11T01:00:00+00:00 UTC｜article_metadata
-- [FIIOから着脱式クリップ付きBluetoothアンプ「BTR25」。約2.2万円](https://av.watch.impress.co.jp/docs/news/2163982.html) — AV Watch Audio｜優先｜2026-12-11T03:20:00+00:00 UTC｜article_metadata
-- [【12/18(金)発売】DACもアンプも妥協しない！無線化が捗るBluetooth DAC内蔵ヘッドホンアンプ『BTR25』がFIIOから登場](https://e-earphone.blog/?p=1564473) — e earphone｜優先｜2026-12-11T01:00:00+00:00 UTC｜feed_published
-- [FIIO BTR25 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3g4b2l3LUZVVWRIQ1BLeHRNUTVNbEtHTmlzM2diT3dLeUl2SjM2cUpUc29tMFYzWlpuMEdVVEtGSFBfUkFZb19PRGJqRDV3bnpLcVBBeUVUd19WXzZOV2hmeEpzdDczeDk3VzZiOGd4VTJURDM0SFVhS1R5V3oxYkNR?oc=5) — Audio Science Review｜優先｜2026-12-11T14:19:22+00:00 UTC｜discovery_index
-- [SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObGZkLWxqT29xTXhSTFlPaDBzZDI5c05lcHpFSXRiWE5mUktKUm83dUhSVWhxM0oxOWNfand3MGNfMG1LRjRORzkzWG1VeGF2T2JvNndORGZ0Z2dKSU9nMjJlZVJPbUxBaEJESi1Va1dkNlJmU2FuV2RWdFVkalUzMXpyUHBjWDRZOWphb2V2QXE1eEl1U2VYMHBJNDVNX2tnZXA0STlrRExpaGZiTXZXell4cDRYNzhOVFZITHR6SzBhV2c0Zy0wbnJiVl9zVFZVVVRRVU9ncHNtQQ?oc=5) — Audio Science Review｜優先｜2026-12-11T03:46:52+00:00 UTC｜discovery_index
+- [Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available!-FIIO---BORN FOR MUSIC - FiiO](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3aTZBWVFOOHlUdFVXUmNJUG5IUXlWSHhscHEzcktHRlllQ1hvLU5XYmk4dzgybU5qVzlORUFvdFJuYkJFVVVCZFJmVVI5S0Vsc1pFMw?oc=5) — FiiO｜優先｜2026-12-12T03:31:06+00:00 UTC｜discovery_index
 - [Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11](https://www.fiio.com/newsinfo/1155579.html) — FiiO｜優先｜日時不明 UTC｜unknown
-- [FIIOやiFi audioから多数の参考展示。初公開の平面磁界ヘッドフォン「JT9」やハイコスパイヤフォン「HP11」](https://av.watch.impress.co.jp/docs/news/2163271.html) — AV Watch Audio｜要確認｜2026-12-11T01:00:00+00:00 UTC｜article_metadata
-- [FIIO BTR19 portable bluetooth amp, coming soon! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWZZNWtHcS04RlpGOUJOZDdkTFZ3YnJyOGNQUVVla2xST2xDeGVjbDVlZjVfTDQzNlpYSTdEcm05dDM1a0lUcDUwNE01YWZUekhiMEtCdlFad0pHa0E3clVlSG9udlV5aW5HU3Z1RXp5dE5MWkRVY1ZLWnV1YnRXLW81R1hpaHBpcWUtVjVTZDlkcFdCSnJOZlk0eTlBX00?oc=5) — Head-Fi｜要確認｜2026-12-11T03:47:32+00:00 UTC｜discovery_index

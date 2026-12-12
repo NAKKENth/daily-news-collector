@@ -1,239 +1,250 @@
-# motorsport preflight v0.4 | 2026-12-11 JST
-生成: 2026-12-12T13:39:27+00:00
-候補 369行 / 見出しグループ 367 / 同一見出し整理 2行。候補のみ。
+# motorsport preflight v0.4 | 2026-12-12 JST
+生成: 2026-12-12T19:35:15+00:00
+候補 283行 / 見出しグループ 280 / 同一見出し整理 3行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:partial, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial, motorsport-f1technical:partial, motorsport-fia-wec:failed, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial
+収集補完対象（最新回）: motorsport-amus:partial, motorsport-autosport-web:partial, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:partial, motorsport-gpblog:ok cap, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
-## priority (62)
+## priority (54)
 ### F1
-C0032 Abu Dhabi Grand Prix: Latest news, results, standings and schedules | PlanetF1 | 12/11 21:29 discovery_index | 見出し検索 | 調査束 F1:abu dhabi:standings
-C0057 Aston Martin confirms new team principal for the 2027 F1 season | GPblog | 12/11 01:36 article_metadata | https://www.gpblog.com/en/breaking-news/aston-martin-confirms-new-team-principal-for-the-2027-f1-season
-C0034 Aston Martin confirms Wheatley as new F1 team principal | Autosport F1 | 12/11 01:31 feed_published | https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051
-C0202 Cadillac’s ownership debate could force F1 to rethink how new teams are protected | GPblog | 12/11 23:30 article_metadata | https://www.gpblog.com/en/analysis/cadillacs-ownership-debate-could-force-f1-to-rethink-how-new-teams-are-protected
-C0206 F1 The Show sells out in Milan: what fans who missed out can do instead | GPblog | 12/11 18:45 article_metadata | https://www.gpblog.com/en/news/f1-the-show-sells-out-in-milan-what-fans-who-missed-out-can-do-instead
-C0203 F1’s new engine reset before the V8s arrive - rules for '27 explained | GPblog | 12/11 22:15 article_metadata | https://www.gpblog.com/en/features/f1s-new-engine-reset-before-the-v8s-arrive-rules-for-27-explained
-C0219 Familiar F1 voice causes a stir with sudden departure: 'I'll miss you' | RacingNews365 | 12/11 19:05 article_metadata | https://racingnews365.com/familiar-f1-voice-causes-a-stir-with-sudden-departure-ill-miss-you
-C0223 Ferrari explain reasons behind 'huge step forward' from Lewis Hamilton | RacingNews365 | 12/11 15:25 article_metadata | https://racingnews365.com/ferrari-explain-reasons-behind-huge-step-forward-from-lewis-hamilton
-C0255 FIA makes announcement as F1 2026 driver lands surprise presenting role | PlanetF1 | 12/11 21:39 discovery_index | 見出し検索
-C0257 First Adrian Newey reaction as Aston Martin makes major F1 2027 announcement | PlanetF1 | 12/11 15:54 discovery_index | 見出し検索
-C0037 Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen | Motorsport EN F1 | 12/11 04:00 feed_published | https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491
-C0067 Gianpiero Lambiase reveals apology to Max Verstappen before 'magic' fight back | RacingNews365 | 12/11 00:35 article_metadata | https://racingnews365.com/gianpiero-lambiase-reveals-apology-to-max-verstappen-before-magic-fight-back
-C0118 Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren | Motorsport EN F1 | 12/11 19:40 feed_published | https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513
-C0160 Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market | Motorsport EN F1 | 12/11 23:07 feed_published | https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263
-C0264 Honda F1 chief addresses exit amid F1 2026 admission | PlanetF1 | 12/11 21:10 discovery_index | 見出し検索
-C0014 How long do the drivers’ current contracts last? | Formula 1 | 12/11 16:48 discovery_index | 見出し検索
-C0117 Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race | Motorsport EN F1 | 12/11 20:19 feed_published | https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192
-C0213 Kimi Antonelli makes 'surreal' admission as Mercedes celebrate F1 titles | RacingNews365 | 12/11 23:52 article_metadata | https://racingnews365.com/kimi-antonelli-makes-surreal-admission-as-mercedes-celebrate-f1-titles
-C0069 Lando Norris penalty incident a Hamilton-Verstappen 2021 controversy ‘replay’ | PlanetF1 | 12/11 06:05 discovery_index | 見出し検索
-C0256 Lewis Hamilton breakthrough as Ferrari boss casts final F1 2026 verdict | PlanetF1 | 12/11 17:37 discovery_index | 見出し検索
-C0025 Lewis Hamilton News, Results, Career, Biography & Standings | PlanetF1 | 12/11 21:55 discovery_index | 見出し検索
-C0216 Lewis Hamilton sets 'clear' goals for F1 off-season | RacingNews365 | 12/11 21:20 article_metadata | https://racingnews365.com/lewis-hamilton-sets-clear-goals-for-f1-off-season
-C0119 Lewis Hamilton: Ferrari would have won F1 title with better engine | Motorsport EN F1 | 12/11 19:33 feed_published | https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038
-C0063 Liam Lawson hits back at 'dragged out' F1 contract: 'Waiting for me to fail' | RacingNews365 | 12/11 03:15 article_metadata | https://racingnews365.com/liam-lawson-hits-back-at-dragged-out-f1-contract-waiting-for-me-to-fail
-C0033 Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga | PlanetF1 | 12/11 03:38 discovery_index | 見出し検索
-C0071 Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement | PlanetF1 | 12/11 04:04 discovery_index | 見出し検索
-C0038 Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him "half a chance" | Motorsport EN F1 | 12/11 01:35 feed_published | https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519
-C0012 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 12/11 02:26 discovery_index | 見出し検索
-C0220 Max Verstappen reveals Daytona motivation: 'Not the only thing to drive' | RacingNews365 | 12/11 18:10 article_metadata | https://racingnews365.com/max-verstappen-reveals-daytona-motivation-not-the-only-thing-i-should-be-driving
-C0121 McLaren "all in" on Mercedes V8 engines for F1 2030 | Motorsport EN F1 | 12/11 18:26 feed_published | https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052
-C0110 McLaren "all in" to stay with Mercedes for when F1 imposes customer limit | Autosport F1 | 12/11 18:31 feed_published | https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156
-C0205 McLaren’s $10million Norris appeal hinges on this high FIA threshold | GPblog | 12/11 20:00 article_metadata | https://www.gpblog.com/en/news/mclarens-10million-norris-appeal-hinges-on-this-high-fia-threshold
-C0064 Must see: Onboard with Max Verstappen for his first laps at Daytona | RacingNews365 | 12/11 02:30 article_metadata | https://racingnews365.com/must-see-onboard-with-max-verstappen-for-his-first-laps-at-daytona
-C0296 Norris has been a great Champion – and surely will be again | Formula 1 | 12/11 19:54 discovery_index | 見出し検索
-C0039 Official: Aston Martin announces Jonathan Wheatley as new F1 team principal | Motorsport EN F1 | 12/11 01:29 feed_published | https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045
-C0054 Perez has a clear goal in mind after his F1 departure | GPblog | 12/11 03:15 article_metadata | https://www.gpblog.com/en/interview/perez-has-a-clear-goal-in-mind-after-his-f1-departure
-C0215 Remarkable F2 rookie older than Max Verstappen to make history | RacingNews365 | 12/11 22:10 article_metadata | https://racingnews365.com/remarkable-f2-rookie-older-than-max-verstappen-to-make-history
-C0261 Sky F1 taken off air after Max Verstappen wins Abu Dhabi Grand Prix | PlanetF1 | 12/11 17:04 discovery_index | 見出し検索
-C0115 The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP | Motorsport EN F1 | 12/11 20:50 feed_published | https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200
-C0297 V8 power unit framework approved by FIA for 2030 | Formula 1 | 12/11 18:28 discovery_index | 見出し検索
-C0209 Verstappen aims brutal fresh dig at Russell after Antonelli’s F1 title win | GPblog | 12/11 15:00 article_metadata | https://www.gpblog.com/en/news/verstappen-aims-brutal-fresh-dig-at-russell-after-antonellis-f1-title-win
-C0207 Verstappen Racing off to a flying start in Daytona test day | GPblog | 12/11 17:30 article_metadata | https://www.gpblog.com/en/news/verstappen-racing-off-to-a-flying-start-in-daytona-test-day
-C0184 ”ハッキネン”の姓がF1パドックに帰ってくる！ マクラーレン育成の娘エラが2027年F1アカデミー参戦へ | Motorsport JP | 12/11 17:36 feed_published | https://jp.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10882120
-C0185 寝るのマジ大事！ ハミルトン、睡眠改善で「2歳半若返った」と明かす。来年は42歳でF1参戦 | Motorsport JP | 12/11 17:02 feed_published | https://jp.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882111
+C0022 Abu Dhabi Grand Prix: Latest news, results, standings and schedules | PlanetF1 | 12/12 12:42 discovery_index | 見出し検索 | 調査束 F1:abu dhabi:standings
+C0091 2027 APPENDIX D REGULATIONS FOR LAND SPEED RECORD ATTEMPTS | Federation Internationale de l'Automobile | 12/12 05:10 discovery_index | 見出し検索
+C0248 Crucial Lewis Hamilton question asked as Ferrari search for more power | RacingNews365 | 12/12 16:20 article_metadata | https://racingnews365.com/crucial-lewis-hamilton-question-asked-as-ferrari-search-for-more-power
+C0042 Daytona winner Juncadella reveals how Verstappen's debut came together | GPblog | 12/12 03:00 article_metadata | https://www.gpblog.com/en/interview/juncadella-assigns-verstappen-a-special-role-in-the-closing-stages-of-the-24-hours-of-daytona
+C0224 Doubts remain over Max Verstappen's attendance at the FIA Awards 2026 | GPblog | 12/12 17:30 article_metadata | https://www.gpblog.com/en/news/doubts-remain-over-max-verstappens-attendance-at-the-fia-awards-2026
+C0244 Explained: Why McLaren had its appeal into costly Abu Dhabi penalty rejected | RacingNews365 | 12/12 18:40 feed_published | https://racingnews365.com/explained-why-mclaren-had-its-appeal-into-costly-abu-dhabi-penalty-rejected
+C0254 F1 2027 regulation changes: Race distance, engine tweaks and more | PlanetF1 | 12/12 17:54 discovery_index | 見出し検索
+C0140 F1 champion Kimi Antonelli squeezes in "GTA 6" session on flight to FIA Awards | Motorsport EN F1 | 12/12 21:57 feed_published | https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438
+C0021 F1 News, Live Race Coverage, Results & Standings | PlanetF1.com | PlanetF1 | 12/12 13:36 discovery_index | 見出し検索
+C0005 Ferrari News, Results, Standings, Schedule & History | PlanetF1 | 12/12 03:00 discovery_index | 見出し検索
+C0227 FIA reveals new project to cut karting costs with F1 champion as ambassador | GPblog | 12/12 13:05 article_metadata | https://www.gpblog.com/en/news/fia-reveals-new-project-to-cut-karting-costs-with-f1-champion-as-ambassador
+C0222 Final 2026 F1 Constructors' standings after FIA's McLaren verdict | GPblog | 12/12 18:45 article_metadata | https://www.gpblog.com/en/news/final-2026-f1-constructors-standings-after-fias-mclaren-verdict
+C0025 Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership | Motorsport EN F1 | 12/12 02:00 feed_published | https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278
+C0187 Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now | Autosport F1 | 12/12 23:00 feed_published | https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449
+C0139 Isack Hadjar reflects on the “shame” of his 2025 F1 debut crash: “My world collapsed” | Motorsport EN F1 | 12/12 22:35 feed_published | https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098
+C0253 Kimi Antonelli and Mercedes officially crowned F1 champions | PlanetF1 | 12/12 13:47 discovery_index | 見出し検索
+C0217 Kimi Antonelli finally gets his hands on F1’s biggest prize at FIA Gala | GPblog | 12/12 22:37 article_metadata | https://www.gpblog.com/en/news/kimi-antonelli-finally-gets-his-hands-on-f1s-biggest-prize-at-fia-gala
+C0238 Kimi Antonelli officially makes F1 history as champion status finally confirmed | RacingNews365 | 12/12 23:15 article_metadata | https://racingnews365.com/kimi-antonelli-officially-makes-f1-history-as-champion-status-finally-confirmed
+C0118 Lawrence Stroll casts Adrian Newey verdict after big Aston Martin announcement | PlanetF1 | 12/12 16:10 discovery_index | 見出し検索
+C0251 Lewis Hamilton 'targets' emerge as renowned F1 voice makes surprise exit - RacingNews365 Review | RacingNews365 | 12/12 06:00 article_metadata | https://racingnews365.com/lewis-hamilton-targets-emerge-as-renowned-f1-voice-makes-surprise-exit-racingnews365-review
+C0026 Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive | Motorsport EN F1 | 12/12 01:00 feed_published | https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287
+C0218 Lewis Hamilton lays out 'clear' Ferrari targets over F1's winter break | GPblog | 12/12 22:15 feed_published | https://www.gpblog.com/en/news/lewis-hamilton-lays-out-clear-ferrari-targets-over-f1s-winter-break
+C0047 Liam Lawson reveals crucial ally in avoiding F1 exit: 'Very lucky to have him' | RacingNews365 | 12/12 03:10 article_metadata | https://racingnews365.com/liam-lawson-reveals-crucial-ally-in-avoiding-f1-exit-very-lucky-to-have-him
+C0221 LIVE | Watch Kimi Antonelli finally lift F1 title trophy at FIA Awards | GPblog | 12/12 20:00 article_metadata | https://www.gpblog.com/en/live/live-watch-kimi-antonelli-finally-lift-f1-title-trophy-at-fia-awards
+C0249 Max Verstappen handed early 24 Hours of Daytona verdict as debut looms | RacingNews365 | 12/12 15:25 feed_published | https://racingnews365.com/max-verstappen-handed-early-24-hours-of-daytona-verdict-as-debut-looms
+C0246 Max Verstappen to miss FIA end-of-season awards ceremony in Shanghai | RacingNews365 | 12/12 17:30 article_metadata | https://racingnews365.com/max-verstappen-to-miss-fia-end-of-season-awards-ceremony-in-shanghai
+C0172 McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship | Sky Sports | 12/12 18:34 discovery_index | 見出し検索
+C0170 McLaren fails in bid to overturn Norris’s Abu Dhabi Grand Prix penalty | RaceFans | 12/12 17:53 discovery_index | 見出し検索
+C0231 McLaren has to wait a bit longer for multi-million-dollar stewards' verdict - F1 Today | GPblog | 12/12 05:15 feed_published | https://www.gpblog.com/en/news/mclaren-has-to-wait-a-bit-longer-for-multi-million-dollar-stewards-verdict-f1-today
+C0223 McLaren learn their fate as FIA stewards deliver Norris penalty verdict | GPblog | 12/12 18:00 feed_published | https://www.gpblog.com/en/breaking-news/mclaren-learn-their-fate-as-fia-stewards-deliver-norris-penalty-verdict
+C0255 Mercedes issues F1 V8 return verdict amid FIA announcement | PlanetF1 | 12/12 19:45 discovery_index | 見出し検索
+C0225 Mercedes said to 'still be favorites' for 2027 amid Verstappen's late surge | GPblog | 12/12 16:15 feed_published | https://www.gpblog.com/en/news/mercedes-tipped-to-still-be-favorites-for-2027-despite-red-bulls-rise
+C0080 On This Day: Race director’s error swings outcome of 2021 F1 championship fight | RaceFans | 12/12 09:01 discovery_index | 見出し検索
+C0076 Oscar Piastri receives ‘too little, too late’ verdict on F1 2026 resurgence | PlanetF1 | 12/12 05:39 discovery_index | 見出し検索
+C0230 Red Bull driver's transfer raises questions in battle for an F1 seat | GPblog | 12/12 06:15 feed_published | https://www.gpblog.com/en/news/red-bull-driver-transfer-raises-questions-about-the-battle-for-an-f1-seat
+C0135 Red Bull retains third in F1 standings as McLaren's right of review is rejected | Autosport F1 | 12/12 18:03 feed_published | https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392
+C0027 Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season | Motorsport EN F1 | 12/12 00:09 feed_published | https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033
+C0158 Ricciardo ‘grateful’ Red Bull made F1 exit decision for him | Formula 1 | 12/12 07:58 discovery_index | 見出し検索
+C0117 Sky F1 pundit to officially join Kimi Antonelli’s inner circle for F1 2027 season | PlanetF1 | 12/12 15:10 discovery_index | 見出し検索
+C0155 Verdict delivered in McLaren’s Abu Dhabi Right of Review bid | Formula 1 | 12/12 18:58 discovery_index | 見出し検索
+C0243 Verstappen Racing gets major confidence boost after strong Daytona test | RacingNews365 | 12/12 19:35 article_metadata | https://racingnews365.com/verstappen-racing-gets-major-confidence-boost-after-strong-daytona-test
+C0228 Verstappen's Daytona teammates share new helmets with the Dutchman's cheeky verdict | GPblog | 12/12 08:00 feed_published | https://www.gpblog.com/en/news/verstappens-teammates-reveal-new-helmets-as-dutchman-drops-cheeky-verdict
+C0189 Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1 | Motorsport EN F1 | 12/12 23:00 feed_published | https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228
+C0150 ‘Not worth it’ - Why Perez’s already set F1 exit date | The Race | 12/12 21:09 article_metadata | https://www.the-race.com/formula-1/not-worth-it-why-perezs-already-set-f1-exit-date
+C0207 次期PU規則のブーストはこうすべき！ サインツJr.が提言「コーナー立ち上がりでパワーを使えるようにすれば、“自分の力”で追い抜きできる」 | Motorsport JP | 12/12 20:00 feed_published | https://jp.motorsport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878948
 ### WRC
-C0244 Entry list – Qatar Off Road Championship - Round 4 2026 | eWRC-results.com | 12/11 15:28 discovery_index | 見出し検索
-C0232 Final results – Qatar Off Road Championship - Round 4 2026 | eWRC-results.com | 12/11 15:28 discovery_index | 見出し検索
-C0234 Itinerary – Qatar Off Road Championship - Round 4 2026 | eWRC-results.com | 12/11 15:25 discovery_index | 見出し検索
-C0333 Jean-Joseph joins Project Rally One as team manager | WRC.com | 12/11 19:21 discovery_index | 見出し検索
-C0165 New WRC team hires ERC champion as manager | Autosport all | 12/11 19:58 feed_published | https://www.autosport.com/wrc/news/new-wrc-team-hires-erc-champion-as-manager/10882189
-C0163 New WRC team recruits Sébastien Ogier’s long-time trusted ally | RallyJournal | 12/11 23:30 article_metadata | https://rallyjournal.com/new-wrc-team-recruits-sebastien-ogiers-long-time-trusted-ally
-C0113 Project Rally One adds Jean-Joseph to WRC leadership team | DirtFish | 12/11 19:22 article_metadata | https://dirtfish.com/rally/wrc/project-rally-one-adds-jean-joseph-to-wrc-leadership-team
-C0245 Qatar Off Road Championship - Round 4 - Bikes 2026 | eWRC-results.com | 12/11 22:45 discovery_index | 見出し検索
-### WEC
-C0211 Revealed! How Mercedes is quietly helping McLaren with its Le Mans project | GPblog | 12/11 06:30 article_metadata | https://www.gpblog.com/en/exclusive-news/revealed-how-mercedes-is-quietly-helping-mclaren-with-its-le-mans-project
-### Super Formula
-C0311 【タイム結果】2026スーパーフォーミュラ合同／ルーキーテスト 12月11日午前セッション5 | autosport web | 12/11 11:35 discovery_index | 見出し検索
-C0310 【タイム結果】2026スーパーフォーミュラ合同／ルーキーテスト 12月11日午後セッション6 | autosport web | 12/11 15:36 discovery_index | 見出し検索
-C0187 この日がSF初走行、加藤大翔がトップタイム。卜部、クロフォード続く｜スーパーフォーミュラ合同・ルーキーテスト：3日目午後タイム結果 | Motorsport JP | 12/11 15:39 feed_published | https://jp.motorsport.com/super-formula/news/2026-sf-rookie-test-session6-time/10882123
-C0181 ドゥーハンが再び鈴鹿に。沈黙破る。昨年3度クラッシュのSFテストでは「リスク管理」を徹底……今季KONDOと契約に至らなかった経緯も明かす | Motorsport JP | 12/11 19:36 feed_published | https://jp.motorsport.com/super-formula/news/2026-sf-rookie-test-doohan-day3/10882158
-C0190 新人枠開始、最速ジルテール。初乗り組トップは加藤大翔……中村仁は130Rでクラッシュ｜スーパーフォーミュラ合同・ルーキーテスト：3日目午前タイム結果 | Motorsport JP | 12/11 11:39 feed_published | https://jp.motorsport.com/super-formula/news/2026-sf-rookie-testing-session5-time/10882116
+C0237 2027年にWRC復帰のカッレ・ロバンペラが、ラリー・デュ・デボリュイで優勝 | RALLY PLUS | 12/12 09:00 article_metadata | https://www.rallyplus.net/130166
+C0051 FIA Season WRC 2026 | eWRC-results.com | 12/12 00:28 discovery_index | 見出し検索
+C0236 TGR WRCチャレンジプログラムの松下拓未とヤスパー・バヘルが仏のラリー・デュ・デボリュイに参戦 | RALLY PLUS | 12/12 11:00 feed_published | https://www.rallyplus.net/130159
+C0113 Ventura Amerigo / Mingozzi Erika | Qatar Off Road Championship - Round 3 - Cars 2025 | eWRC-results.com | 12/12 04:50 discovery_index | 見出し検索
+C0068 プロジェクト・ラリー・ワンがニューマシンを実戦投入。来季WRC参戦へ向け「非常に満足。高い信頼性の証明ができた」 | autosport web | 12/12 19:27 discovery_index | 見出し検索
 ### IndyCar
-C0152 V8 power units | RACER - Racing News | 12/11 12:23 discovery_index | 見出し検索
+C0173 Gridlife hp tuners trackbattle championship | RACER - Racing News | 12/12 04:09 discovery_index | 見出し検索
+C0072 RACER Radio: Birth of a champion (Kimi Antonelli, 2006) | RACER - Racing News | 12/12 06:07 discovery_index | 見出し検索
 ### other_motorsport
-C0309 SF初走行のクロフォード「高速コーナーでのドライビングは予想以上に印象的」来季参戦にも前向き | autosport web | 12/11 15:00 discovery_index | 見出し検索
-C0321 キャデラック、新型SUV『ヴィスティック』を導入。新たな時代を象徴する3列シートフルサイズBEV第2弾 | autosport web | 12/11 14:32 discovery_index | 見出し検索
-C0324 新型メルセデス投入でETRC現役参戦中だったルイス・レクエンコが急逝。パドックから追悼の声 | autosport web | 12/11 14:32 discovery_index | 見出し検索
+C0101 「これが僕の最終スティントだ」今夏に契約延長のペレス、2029年でのF1引退を示唆。子供との時間が最優先 | autosport web | 12/12 07:00 discovery_index | 見出し検索
+C0099 新型コルベットに乗り換えたインセプション、フェラーリからの変更に手応え。デイトナはミルロイの復帰戦に | autosport web | 12/12 11:56 discovery_index | 見出し検索
 
-## direct (92)
+## direct (83)
 ### F1
-C0058 'Ducati ready to break the bank to replace Marc Marquez' | GPblog | 12/11 01:15 article_metadata | https://www.gpblog.com/en/motogp/ducati-raul-fernandez-5-million-transfer-marc-marquez-replacement
-C0217 'Terrifying' F1 first for Chinese driver in Williams test - On This Day | RacingNews365 | 12/11 20:30 article_metadata | https://racingnews365.com/terrifying-f1-first-for-chinese-driver-in-williams-test---on-this-day
-C0179 100 km dei Campioni 2026: in 46 al via per la 12esima edizione, c’è anche Pedro Acosta | FormulaPassion | 12/11 16:25 feed_published | https://www.formulapassion.it/motogp/motogp-news/100-km-campioni-2026-46-piloti-ranch-tavullia-valentino-rossi-pedro-acosta
-C0133 A key under-the-radar F1 2028 change explained | The Race | 12/11 18:38 feed_published | https://www.the-race.com/formula-1/a-key-under-the-radar-f1-2028-change-explained
-C0051 Agostini: “Ho vinto più di Rossi, dovrebbe essere lui quello geloso. Ma l’ho sempre ammirato” | FormulaPassion | 12/11 01:28 feed_published | https://www.formulapassion.it/motogp/motogp-news/agostini-ho-vinto-piu-di-rossi-dovrebbe-essere-lui-quello-geloso-sempre-ammirato
-C0210 American talent ends the year on a high in Formula 2 after stunning debut | GPblog | 12/11 08:01 article_metadata | https://www.gpblog.com/en/news/f2-full-results-american-talent-continues-to-shine-in-abu-dhabi
-C0052 Antonelli incontrerà il Papa: udienza prima di Natale | FormulaPassion | 12/11 01:22 article_metadata | https://www.formulapassion.it/f1/f1-news/antonelli-incontrera-il-papa-udienza-prima-di-natale
-C0065 Aston Martin discover 'final piece of the jigsaw' with former Red Bull reunion | RacingNews365 | 12/11 02:00 article_metadata | https://racingnews365.com/aston-martin-discover-final-piece-of-the-jigsaw-with-former-red-bull-reunion
-C0066 Breaking: Aston Martin make major team principal change in latest F1 reshuffle | RacingNews365 | 12/11 01:30 article_metadata | https://racingnews365.com/breaking-aston-martin-make-major-team-principal-change-in-latest-f1-reshuffle
-C0116 Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers | Motorsport EN F1 | 12/11 20:31 feed_published | https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197
-C0111 Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027 | AutoRacer | 12/11 22:16 article_metadata | https://autoracer.it/dalla-pole-alla-delusione-in-gara-hadjar-paga-un-problema-ricorrente-red-bull-e-fissa-un-obiettivo-per-il-2027
-C0046 Denza BAO 5, sicurezza a cinque stelle | FormulaPassion | 12/11 03:45 article_metadata | https://www.formulapassion.it/auto/auto-news/denza-bao-5-sicurezza-test-euro-ncap
-C0062 Did Oscar Piastri redeem his F1 season after late podium flourish? | RacingNews365 | 12/11 04:00 article_metadata | https://racingnews365.com/did-oscar-piastri-redeem-his-f1-season-after-late-podium-flourish
-C0112 F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA | AutoRacer | 12/11 17:50 article_metadata | https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia
-C0035 F1, Matteo Bobbi al fianco di Antonelli e ambassador Mercedes da gennaio | AutoRacer | 12/11 03:57 article_metadata | https://autoracer.it/f1-matteo-bobbi-al-fianco-di-antonelli-e-ambassador-mercedes-da-gennaio
-C0123 F1-tallin miljoonajahdissa uusi käänne – aiempi ennakkotapaus antaa toivoa | Rallit | 12/11 21:04 article_metadata | https://www.rallit.fi/f1-tallin-miljoonajahdissa-uusi-kaanne-aiempi-ennakkotapaus-antaa-toivoa
-C0192 F1は2030年からまたまた新時代へ。V8エンジン復活が正式決定……FIA世界モータースポーツ評議会で承認受ける | Motorsport JP | 12/11 10:25 feed_published | https://jp.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10882110
-C0132 F2 splits with original engine manufacturer after 22 seasons | The Race | 12/11 19:35 feed_published | https://www.the-race.com/business/f2-splits-with-original-engine-manufacturer-after-22-seasons
-C0172 Fernandez-Ducati, annuncio in vista? Raul ‘rimuove’ Trackhouse dalla bio su Instagram | FormulaPassion | 12/11 19:16 feed_published | https://www.formulapassion.it/motogp/motogp-news/fernandez-ducati-annuncio-in-vista-raul-rimuove-trackhouse-dalla-bio-su-instagram
-C0125 FIA-pomo haluaa Cadillacin F1-tallille uuden pääomistajan – keskustelut käynnissä | Rallit | 12/11 19:15 feed_published | https://www.rallit.fi/fia-pomo-haluaa-cadillacin-f1-tallille-uuden-paaomistajan-keskustelut-kaynnissa
-C0218 Formula 2 and Formula 3 announce huge change for series' in 2027 | RacingNews365 | 12/11 19:42 article_metadata | https://racingnews365.com/formula-2-and-formula-3-announce-huge-change-for-series-in-2027
-C0169 Hyundai NEXO, quando l’idrogeno paga i dividendi | FormulaPassion | 12/11 22:30 article_metadata | https://www.formulapassion.it/auto/auto-news/hyundai-nexo-idrogeno-autonomia-guinness-record
-C0175 Il più grande rimpianto di Lewis Hamilton e le altre news del 11/12 | WarmUp F1 Podcast #341 | FormulaPassion | 12/11 18:00 feed_published | https://www.formulapassion.it/video/video-f1/f1-ferrari-lewis-hamilton-grande-rimpianto-power-unit-news-11-12-warmup-podcast-341
-C0120 Isack Hadjar reveals family sacrifice behind his F1 career: 'Didn't make them suffer to be average' | Motorsport EN F1 | 12/11 19:26 feed_published | https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106
-C0053 Kim Kardashian reveals Hamilton’s role in Antonelli towel saga | GPblog | 12/11 04:00 article_metadata | https://www.gpblog.com/en/news/kim-kardashian-reveals-hamiltons-role-in-antonelli-towel-saga
-C0222 Kimi Antonelli flags 'disconnected' Mercedes in glorified F1 test session | RacingNews365 | 12/11 16:20 article_metadata | https://racingnews365.com/kimi-antonelli-flags-disconnected-mercedes-in-glorified-f1-test-session
-C0050 La nuova era di Maserati inizia con un cambio al vertice | FormulaPassion | 12/11 01:45 article_metadata | https://www.formulapassion.it/auto/auto-news/maserati-nuova-era-levante-quattroporte-ceo-galliera
-C0171 Le novità di Renault al Salone di Bruxelles 2027 | FormulaPassion | 12/11 20:45 article_metadata | https://www.formulapassion.it/auto/saloni/renault-salone-bruxelles-twingo-trafic-kangoo
-C0174 Maserati Levante si rinnova nel 2028: cosa sappiamo | FormulaPassion | 12/11 18:43 article_metadata | https://www.formulapassion.it/auto/auto-news/maserati-levante-nuovo-design-motori-gamma-prezzi
-C0104 Max Verstappen ohitti Michael Schumacherin komeassa F1-tilastossa | Rallit | 12/11 16:30 feed_published | https://www.rallit.fi/max-verstappen-ohitti-michael-schumacherin-komeassa-f1-tilastossa
-C0201 McLaren faces prolonged uncertainty over FIA stewards’ multi-million-dollar decision | GPblog | 12/11 23:57 article_metadata | https://www.gpblog.com/en/news/red-bull-faces-prolonged-uncertainty-over-fia-stewards-multi-million-dollar-decision
-C0208 Mekies admits key Red Bull project is 'very, very far' from being ready | GPblog | 12/11 16:15 article_metadata | https://www.gpblog.com/en/news/mekies-admits-key-red-bull-project-is-very-very-far-from-being-ready
-C0059 Monaghan’s future at Red Bull revealed after all the rumors | GPblog | 12/11 01:00 article_metadata | https://www.gpblog.com/en/exclusive-news/monaghans-future-at-red-bull-revealed-after-all-the-rumours
-C0048 Motori V8 2030: i quattro punti in sospeso | FormulaPassion | 12/11 02:00 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/motori-v8-2030-quattro-punti-sospeso
-C0170 ORECA nuovo fornitore unico di motori per la Formula 2 e la Formula 3 dal 2027 | FormulaPassion | 12/11 21:36 feed_published | https://www.formulapassion.it/f2/f2-news/oreca-nuovo-fornitore-unico-di-motori-per-f2-f3-dal-2027
-C0176 Perez fissa il 2029 come l’anno del suo ritiro dalla F1: “Questo è il mio ultimo capitolo” | FormulaPassion | 12/11 17:21 article_metadata | https://www.formulapassion.it/f1/f1-news/perez-fissa-anno-del-suo-ritiro-questo-e-mio-ultimo-capitolo
-C0178 Pirro: “Acosta guarda ai fatti, la sua espressione dopo i test dice più di mille parole” | FormulaPassion | 12/11 16:27 feed_published | https://www.formulapassion.it/motogp/motogp-news/pirro-acosta-guarda-ai-fatti-la-sua-espressione-dopo-i-test-dice-piu-di-mille-parole
-C0224 Red Bull hail Max Verstappen relationship for shaping a 'total lack of compromise' | RacingNews365 | 12/11 14:30 article_metadata | https://racingnews365.com/red-bull-hail-max-verstappen-relationship-for-shaping-a-total-lack-of-compromise
-C0225 Sergio Perez reveals retirement plan as Aston Martin announce new boss - RacingNews365 Review | RacingNews365 | 12/11 06:00 article_metadata | https://racingnews365.com/sergio-perez-reveals-retirement-plan-as-aston-martin-announce-new-boss-racingnews365-review
-C0212 Surprise F1 driver appears at Kelly Piquet's party - F1 Today | GPblog | 12/11 05:15 article_metadata | https://www.gpblog.com/en/news/aston-martin-confirms-new-team-boss-as-surprise-f1-driver-appears-at-kelly-piquets-party
-C0177 Test Valencia: primi segnali convincenti del team Aruba.it-Ducati, soprattutto nel Day-2 | FormulaPassion | 12/11 16:37 feed_published | https://www.formulapassion.it/superbike/superbike-news/test-valencia-primi-segnali-convincenti-team-aruba-ducati-nel-day-2
-C0043 The evidence McLaren will use to try to overturn Norris's penalty | The Race | 12/11 01:49 feed_published | https://www.the-race.com/formula-1/the-evidence-mclaren-will-use-to-try-to-overturn-norriss-penalty
-C0221 The previous Right of Review cases that offer McLaren hope in high-stakes penalty fight | RacingNews365 | 12/11 17:15 article_metadata | https://racingnews365.com/the-previous-right-of-review-cases-that-offer-mclaren-hope-in-high-stakes-penalty-fight
-C0047 Tutto il Tridente che c’è | FormulaPassion | 12/11 02:42 article_metadata | https://www.formulapassion.it/auto/auto-news/tutto-il-tridente-che-ce
-C0036 UFFICIALE, Aston Martin: Wheatley sarà il nuovo Team Principal, Cardile promosso a Managing Director. Newey dirigerà l’area tecnica | AutoRacer | 12/11 01:44 article_metadata | https://autoracer.it/ufficiale-aston-martin-wheatley-sara-il-nuovo-team-principal-cardile-promosso-a-managing-director-newey-dirigera-larea-tecnica
-C0049 Ufficiale, Wheatley nuovo team principal Aston Martin. Newey si concentrerà sulla tecnica, Cardile promosso | FormulaPassion | 12/11 01:59 article_metadata | https://www.formulapassion.it/f1/f1-news/ufficiale-wheatley-nuovo-team-principal-aston-martin-newey-cardile
-C0055 Valentino Rossi attracts star-studded line-up to his famous Ranch | GPblog | 12/11 03:00 article_metadata | https://www.gpblog.com/en/motogp/valentino-rossi-ranch-100km-champions-pedro-acosta-motogp
-C0056 Verstappen reports to Red Bull factory after Kelly Piquet's birthday | GPblog | 12/11 02:30 article_metadata | https://www.gpblog.com/en/news/verstappen-reports-at-the-red-bull-factory-after-kelly-piquets-birthday
-C0168 Villeneuve: “Leclerc non ha dato il giusto peso a Hamilton sul piano politico” | FormulaPassion | 12/11 22:57 article_metadata | https://www.formulapassion.it/f1/f1-news/villeneuve-leclerc-non-ha-dato-giusto-peso-a-hamilton-sul-piano-politico
-C0045 Voci su una trattativa per la cessione della F1 a TKO Group Holdings (proprietaria di UFC e WWE) | FormulaPassion | 12/11 04:08 feed_published | https://www.formulapassion.it/f1/f1-news/voci-su-trattativa-cessione-f1-a-tko-group-holding-proprietaria-di-ufc-e-wwe
-C0204 What Jonathan Wheatley’s Aston Martin appointment means for Adrian Newey | GPblog | 12/11 21:00 article_metadata | https://www.gpblog.com/en/news/what-jonathan-wheatleys-aston-martin-appointment-means-for-adrian-newey
-C0044 Wheatley joins Aston Martin as team boss in latest reshuffle | The Race | 12/11 01:38 feed_published | https://www.the-race.com/formula-1/wheatley-joins-aston-martin-as-team-boss-in-latest-reshuffle
-C0214 Why nobody overtakes like Max Verstappen | RacingNews365 | 12/11 23:05 article_metadata | https://racingnews365.com/why-nobody-overtakes-like-max-verstappen
-C0173 “Alfa Romeo, dalle origini a oggi”: un monumento al Biscione | FormulaPassion | 12/11 18:58 article_metadata | https://www.formulapassion.it/auto/auto-news/alfa-romeo-dalle-origini-a-oggi-un-monumento-al-biscione
-C0180 「これが最後の章」ペレス、2029年限りでF1は引退の意向。キャデラック成功に導けるか？ | Motorsport JP | 12/11 20:18 feed_published | https://jp.motorsport.com/f1/news/this-is-my-last-contract-why-sergio-perez-will-end-his-f1-career-in-2029/10882115
-C0193 アゴスチーニ、ロッシの”黙ってろ”発言に失望「誰を夕食に招くかにも気をつける必要があるようだ」 | Motorsport JP | 12/11 09:05 feed_published | https://jp.motorsport.com/motogp/news/giacomo-agostini-responds-to-valentino-rossi-and-his-vulgar-remarks-about-marc-marquez/10881918
-C0183 アストンマーティン新代表のウィートリーが語るホンダへの期待「彼らには情熱、仕事への誇りがある」 | Motorsport JP | 12/11 18:13 feed_published | https://jp.motorsport.com/f1/news/f1-2027-astonmartin-jonathan-wheetly-talk-about-honda/10882122
-C0191 アントネッリはシューマッハーを超えた？ メルセデス代表の予想「イタリアでは超える人気を獲得しているはず」 | Motorsport JP | 12/11 11:34 feed_published | https://jp.motorsport.com/f1/news/toto-wolff-predicts-kimi-antonelli-will-become-more-popular-in-italy-than-michael-schumacher/10874988
-C0194 フェラーリ、”薄氷を踏むような”チームオーダー成功。ごくスムーズにも思えたが……ドライバー無線から見えるモノ | Motorsport JP | 12/11 08:04 feed_published | https://jp.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-ferrari-team-order-frustration/10881394
-C0189 マルケスのタイトル獲得記念イベントが延期に。5万人超の応募で安全面を懸念、2027年カタルニアGP開催時に実施へ | Motorsport JP | 12/11 12:08 feed_published | https://jp.motorsport.com/motogp/news/marc-marquezs-title-celebration-in-barcelona-postponed-after-50000-ticket-requests/10881950
-C0188 今週末は六本木でホンダのモータースポーツ感謝イベント。注目したいふたつのコンテンツ……サプライズあるか？ | Motorsport JP | 12/11 12:15 feed_published | https://jp.motorsport.com/f1/news/f1-2026-HondaRacingSeasonFinale-osusume-contents/10882117
-C0060 公式発表｜大苦戦アストンマーティン・ホンダ、ジョナサン・ウィートリーを次期チーム代表に任命「チャンピオンという目標に向け共に歩んでいくのが楽しみ」 | Motorsport JP | 12/11 01:49 feed_published | https://jp.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882065
+C0240 Adrian Newey reveals reason for filling major Aston Martin 'hole' | RacingNews365 | 12/12 21:25 feed_published | https://racingnews365.com/adrian-newey-reveals-reason-for-filling-major-aston-martin-hole
+C0037 Antonelli, che show in Malesia: “Quello che abbiamo fatto nel 2026 è stato surreale” – VIDEO | FormulaPassion | 12/12 00:38 feed_published | https://www.formulapassion.it/f1/f1-news/kimi-antonelli-che-show-in-malesia-quello-che-abbiamo-fatto-nel-2026-e-stato-surreale-video
+C0050 Aston Martin to be run on 'nods and winks' after reunion of Red Bull alliance | RacingNews365 | 12/12 00:40 feed_published | https://racingnews365.com/aston-martin-to-be-run-on-nods-and-winks-after-reunion-of-red-bull-alliance
+C0041 Aston Martin's new team boss aims to build on successful Red Bull partnership with Newey | GPblog | 12/12 04:00 feed_published | https://www.gpblog.com/en/news/aston-martins-new-team-boss-aims-to-build-on-successful-red-bull-partnership-with-newey
+C0195 Caso Norris, la McLaren contesta il metro di giudizio FIA: “O cedi la posizione o prendi penalità” | FormulaPassion | 12/12 21:00 feed_published | https://www.formulapassion.it/f1/f1-news/caso-norris-la-mclaren-contesta-il-metro-di-giudizio-fia-o-cedi-la-posizione-o-prendi-penalita
+C0049 Colton Herta reveals why he snubbed Cadillac reserve role after F2 'complete failure' | RacingNews365 | 12/12 01:36 feed_published | https://racingnews365.com/colton-herta-reveals-why-he-snubbed-cadillac-reserve-role-after-f2-complete-failure
+C0205 Dall’Austria con furore, Marko: “I figli di Berger e Wolff sono sulla strada giusta verso la F1, vedremo quando avranno 14 anni” | FormulaPassion | 12/12 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/marko-figli-wolff-berger-strada-giusta-f1-kart-vedremo-14-anni
+C0095 F1-tähti teki hurjan heräteostoksen – ”Hän tulee olemaan raivoissaan” | Rallit | 12/12 16:50 feed_published | https://www.rallit.fi/f1-tahti-teki-hurjan-herateostoksen-han-tulee-olemaan-raivoissaan
+C0226 F1’s 2027 schedule causes a late-night problem for some fans | GPblog | 12/12 15:00 feed_published | https://www.gpblog.com/en/news/f1s-2027-schedule-causes-a-late-night-problem-for-some-fans
+C0216 FIA announces surprise winner of 2026 Action of the Year award | GPblog | 12/12 23:08 feed_published | https://www.gpblog.com/en/news/fia-announces-surprise-winner-of-2026-action-of-the-year-award
+C0204 FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1 – Rivivi la diretta | FormulaPassion | 12/12 17:00 feed_published | https://www.formulapassion.it/f1/f1-news/fia-awards-2026-kimi-antonelli-riceve-il-premio-da-campione-del-mondo-f1-diretta-dalle-13-00
+C0214 FIA F2とFIA F3が、2027年からオレカ製エンジンへの変更を発表！ 当初メカクローム製継続使用と発表されていたが…… | Motorsport JP | 12/12 10:27 feed_published | https://jp.motorsport.com/fia-f2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882364
+C0196 FIA Global Kart, arriva nel 2027 la nuova generazione di kart a costo ridotto: Antonelli ambasciatore | FormulaPassion | 12/12 20:15 feed_published | https://www.formulapassion.it/f1/f1-news/fia-global-kart-2027-nuova-generazione-kart-low-cost-kimi-antonelli-ambasciatore
+C0034 Gabarrini: “Il problema di Bagnaia non siamo riusciti a vederlo dai dati” | FormulaPassion | 12/12 03:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/gabarrini-il-problema-di-bagnaia-non-siamo-riusciti-a-vederlo-dai-dati
+C0219 George Russell speaks out at FIA Gala as Antonelli prepares to lift trophy | GPblog | 12/12 21:00 feed_published | https://www.gpblog.com/en/news/george-russell-speaks-out-at-fia-gala-as-antonelli-prepares-to-lift-trophy
+C0039 Graziano Rossi: “Spero che Valentino un giorno possa guardare al 2015 con maggior leggerezza. Spero in una cena con lui, Agostini e Marquez” | FormulaPassion | 12/12 00:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/graziano-rossi-spero-che-valentino-un-giorno-possa-guardare-al-2015-con-maggior-leggerezza-spero-in-una-cena-con-lui-agostini-e-marquez
+C0043 Herta confirms: Formula 1 dream abandoned after Cadillac departure | GPblog | 12/12 02:00 feed_published | https://www.gpblog.com/en/news/cadillac-confirms-formula-1-dream-abandoned-after-cadillac-departure
+C0033 Honda cambia CEO. E sull’elettrico avanza con cautela | FormulaPassion | 12/12 03:45 feed_published | https://www.formulapassion.it/auto/auto-news/honda-nuovo-ceo-strategia-elettrico-ibrido
+C0210 Honda Racing Season Finale 2026がスタート！ ライダーが六本木に集まりファンと交流。2日目は四輪ドライバーが集結へ | Motorsport JP | 12/12 17:05 feed_published | https://jp.motorsport.com/motogp/news/Honda-2026-season-finale-day1/10882370
+C0146 Honda vaihtaa F1-johtajaa – seuraaja aloittaa tammikuussa | Rallit | 12/12 19:02 feed_published | https://www.rallit.fi/honda-vaihtaa-f1-johtajaa-seuraaja-aloittaa-tammikuussa
+C0046 Isack Hadjar 'head into next year' after Red Bull 'pain' feeling | RacingNews365 | 12/12 04:00 feed_published | https://racingnews365.com/isack-hadjar-head-into-next-year-after-red-bull-pain-feeling
+C0200 La FIA respinge il ricorso McLaren: Norris è penalizzato, la Red Bull resta terza nel Costruttori | FormulaPassion | 12/12 18:55 feed_published | https://www.formulapassion.it/f1/f1-news/fia-respinge-ricorso-mclaren-norris-penalizzato-red-bull-resta-terza-costruttori
+C0197 La leggenda della Ferrari 499P – VIDEO | FormulaPassion | 12/12 20:00 feed_published | https://www.formulapassion.it/video/leggenda-ferrari-499p
+C0250 Lando Norris uses Lewis Hamilton to underline brutal reality of F1 title defence | RacingNews365 | 12/12 14:30 feed_published | https://racingnews365.com/lando-norris-uses-lewis-hamilton-to-underline-brutal-reality-of-f1-title-defence
+C0241 LIVE: 2026 FIA Awards Ceremony | RacingNews365 | 12/12 20:30 feed_published | https://racingnews365.com/live-2026-fia-awards-ceremony
+C0045 Marc Marquez's tribute event in Barcelona postponed for safety reasons | GPblog | 12/12 00:30 feed_published | https://www.gpblog.com/en/motogp/marc-marquezs-tribute-in-barcelona-postponed-for-safety-reasons
+C0198 Masi, Latifi, Wheatley…cosa fanno oggi i protagonisti del GP di Abu Dhabi 2021? | FormulaPassion | 12/12 19:52 feed_published | https://www.formulapassion.it/f1/f1-news/masi-latifi-wheatley-cosa-fanno-oggi-i-protagonisti-del-gp-di-abu-dhabi-2021
+C0048 Max Verstappen reveals why 'iconic' challenge 'sparked desire' | RacingNews365 | 12/12 02:20 feed_published | https://racingnews365.com/max-verstappen-reveals-why-iconic-challenge-sparked-desire
+C0229 Max Verstappen's presence at the FIA Gala is highly uncertain | GPblog | 12/12 07:29 feed_published | https://www.gpblog.com/en/news/max-verstappens-attendance-at-fia-gala-highly-uncertain
+C0242 McLaren ask FIA serious questions in hard-hitting statement after rejected review | RacingNews365 | 12/12 20:09 feed_published | https://racingnews365.com/mclaren-release-statement-posing-key-questions-after-fia-reject-right-of-review
+C0245 McLaren learn FIA decision after Lando Norris penalty review | RacingNews365 | 12/12 17:50 feed_published | https://racingnews365.com/breaking-mclaren-learn-fia-decision-after-lando-norris-penalty-review
+C0220 McLaren question FIA's decision to reject review of key Norris penalty | GPblog | 12/12 20:16 feed_published | https://www.gpblog.com/en/breaking-news/mclaren-question-fias-decision-to-reject-review-of-norris-f1-penalty
+C0134 McLaren questions consistency in response to rejected right of review | Autosport F1 | 12/12 20:40 feed_published | https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429
+C0141 McLaren raises two questions in response to right of review rejection | Motorsport EN F1 | 12/12 20:37 feed_published | https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425
+C0136 McLaren risponde alla decisione FIA “Rimangono due questioni fondamentali senza risposta” | AutoRacer | 12/12 20:47 article_metadata | https://autoracer.it/mclaren-risponde-decisione-fia-questioni-fondamentali-senza-risposta
+C0206 McLaren rivoluziona il suo vivaio. Tra i nuovi arrivi una figlia d’arte: Ella Hakkinen | FormulaPassion | 12/12 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/mclaren-rivoluziona-suo-vivaio-tra-nuovi-arrivi-figlia-arte-ella-hakkinen
+C0044 McLaren sells 2027 F1 car - before it has raced a single lap | GPblog | 12/12 01:00 feed_published | https://www.gpblog.com/en/news/mclaren-sells-2027-f1-car-before-it-has-raced-a-single-lap
+C0143 McLaren's Abu Dhabi right of review rejected | Motorsport EN F1 | 12/12 18:01 feed_published | https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387
+C0151 McLaren's bid to overturn Norris's penalty fails | The Race | 12/12 18:39 feed_published | https://www.the-race.com/formula-1/mclarens-bid-to-overturn-norriss-penalty-fails
+C0193 Nissan, progetto pilota di mobilità autonoma | FormulaPassion | 12/12 21:45 feed_published | https://www.formulapassion.it/auto/auto-news/nissan-progetto-mobilita-autonoma-giappone-tokyo
+C0188 Oscar Piastri takes scissors to McLaren team member's beard in "end of season weight saving" | Motorsport EN F1 | 12/12 23:05 feed_published | https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440
+C0144 Oscar Piastrin tulevaisuudesta kova arvio – F1-pomo neuvoi valmistautumaan lähtöön | Rallit | 12/12 21:41 feed_published | https://www.rallit.fi/oscar-piastrin-tulevaisuudesta-kova-arvio-f1-pomo-neuvoi-valmistautumaan-lahtoon
+C0038 Peugeot E-T16 Concept, nuova concezione di interni | FormulaPassion | 12/12 00:04 feed_published | https://www.formulapassion.it/auto/auto-news/peugeot-et16-concept-interni-materiali-pelinova
+C0142 Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations' | Motorsport EN F1 | 12/12 19:39 feed_published | https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272
+C0036 Steiner, consiglio a Piastri: “Guardati intorno, sei ancora giovane” | FormulaPassion | 12/12 01:30 feed_published | https://www.formulapassion.it/f1/f1-news/steiner-consiglio-a-piastri-guardati-intorno-sei-ancora-giovane
+C0035 Stellantis, i cinesi per il futuro di Opel in Germania | FormulaPassion | 12/12 01:45 feed_published | https://www.formulapassion.it/auto/auto-news/stellantis-partner-cinesi-gac-opel-germania
+C0201 Stellantis, il Piano Italia e le ricadute sulla produzione | FormulaPassion | 12/12 18:45 feed_published | https://www.formulapassion.it/auto/auto-news/stellantis-piano-italia-produzione-incontro-mimit
+C0247 The little-known overhaul behind F1 drivers super licence costs | RacingNews365 | 12/12 17:15 feed_published | https://racingnews365.com/the-little-known-overhaul-behind-f1-drivers-super-licence-costs
+C0137 UFFICIALE: Respinto il ricorso McLaren per la penalità di Norris, Red Bull mantiene la P3 nel Mondiale Costruttori | AutoRacer | 12/12 18:12 article_metadata | https://autoracer.it/ufficiale-respinto-ricorso-mclaren-penalita-norris-red-bull-p3-mondiale-costruttori
+C0203 Verstappen cannibale: “Spettacolo? No grazie. Meglio 10 vittorie prevedibili che 3 sofferte. Conta solo diventare campioni” | FormulaPassion | 12/12 17:44 feed_published | https://www.formulapassion.it/f1/f1-news/verstappen-cannibale-spettacolo-no-grazie-meglio-10-vittorie-prevedibili-che-3-sofferte-conta-solo-diventare-campioni
+C0202 Verstappen salta il Galà FIA di Shangai: assente per “ragioni personali” | FormulaPassion | 12/12 18:02 feed_published | https://www.formulapassion.it/f1/f1-news/verstappen-salta-il-gala-fia-di-shangai-assente-per-ragioni-personali
+C0239 Was the FIA right to reject McLaren's Right of Review? | RacingNews365 | 12/12 22:20 feed_published | https://racingnews365.com/was-the-fia-right-to-reject-mclarens-right-of-review
+C0031 When did Formula 1 become so fashionable? | The Race | 12/12 02:48 feed_published | https://www.the-race.com/business/when-did-formula-1-become-so-fashionable
+C0032 Why Herta turned down 2027 Cadillac F1 reserve offer | The Race | 12/12 00:15 feed_published | https://www.the-race.com/formula-1/why-herta-turned-down-2027-cadillac-f1-reserve-offer
+C0028 Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer | Motorsport EN F1 | 12/12 00:00 feed_published | https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108
+C0212 もっと良いエンジンがあればな……ハミルトンが振り返る2026年「僕らがチャンピオンだったかも」 | Motorsport JP | 12/12 12:25 feed_published | https://jp.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882366
+C0213 アントネッリの今季11勝目を阻んだのは、3つの不運？ メルセデスF1副代表解説「2ストップが最適だったのは間違いない」 | Motorsport JP | 12/12 11:39 feed_published | https://jp.motorsport.com/f1/news/f1-mercedes-spiega-perche-kimi-non-e-riuscito-a-difendersi-da-max-ne-a-lottare-per-la-vittoria-ad-a/10882365
+C0211 パパになったルクレール。でも遅くはならないよ……「今はF1マシンがすごく安全になったからね！」 | Motorsport JP | 12/12 16:19 feed_published | https://jp.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882368
+C0215 フェラーリ、ランキング2位に満足せず。2027年に向けて改善すべき箇所は”明確”……バスール代表「速さだけでなく安定性が重要」 | Motorsport JP | 12/12 08:11 feed_published | https://jp.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10882143
+C0209 マクラーレン、ランキング4位が確定。アブダビGPペナルティの再審請求は却下に | Motorsport JP | 12/12 18:26 feed_published | https://jp.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882397
+C0208 モレイラ、マルケス引退を前日に知るも「そうだろうなと思っていた」トレーニング仲間の肉体限界を察する | Motorsport JP | 12/12 19:27 feed_published | https://jp.motorsport.com/motogp/news/Moreira-said-marc-retire-is-not-surprised/10882394
 ### WRC
-C0073 Aston Martin laittoi johtonsa uusiksi – ”Palapelin viimeinen pala” | Rallit | 12/11 05:26 article_metadata | https://www.rallit.fi/aston-martin-laittoi-johtonsa-uusiksi-palapelin-viimeinen-pala
-C0129 FIA revamps historic rallying with four European titles up for grabs | RallyJournal | 12/11 18:15 article_metadata | https://rallyjournal.com/fia-revamps-historic-rallying-with-four-european-titles-up-for-grabs
-C0200 FIAがWRCの「スーパーライセンス」導入を承認 | RALLY PLUS | 12/11 13:20 feed_published | https://www.rallyplus.net/130153
-C0126 Jari-Matti Latvalan voittamaan EM-sarjaan lisää panoksia – FIA:lta merkittävä muutos | Rallit | 12/11 18:15 feed_published | https://www.rallit.fi/jari-matti-latvalan-voittamaan-em-sarjaan-lisaa-panoksia-fialta-merkittava-muutos
-C0122 Rallilegenda pääsi kahden WRC-uutuuden kyytiin – huomasi selvän eron | Rallit | 12/11 22:15 feed_published | https://www.rallit.fi/rallilegenda-paasi-kahden-wrc-uutuuden-kyytiin-huomasi-selvan-eron
-C0127 Rally legend samples two new WRC cars – and spots a clear difference | RallyJournal | 12/11 22:15 article_metadata | https://rallyjournal.com/rally-legend-samples-two-new-wrc-cars-and-spots-a-clear-difference
-C0128 Teemu Suninen’s ERC triumph brings a handsome reward | RallyJournal | 12/11 20:10 article_metadata | https://rallyjournal.com/teemu-suninens-erc-triumph-brings-a-handsome-reward
-C0124 Teemu Sunisen EM-kulta toi tiimille tuntuvan edun | Rallit | 12/11 20:10 feed_published | https://www.rallit.fi/teemu-sunisen-em-kulta-toi-tiimille-tuntuvan-edun
-C0114 The egoless attitude enabling rallycross to grow | DirtFish | 12/11 18:08 article_metadata | https://dirtfish.com/rallycross/erx/the-egoless-attitude-enabling-rallycross-to-grow
-C0040 Tuukka Taponen päätti F2-testit komealla tavalla | Rallit | 12/11 04:18 feed_published | https://www.rallit.fi/tuukka-taponen-paatti-f2-testit-komealla-tavalla
-C0161 Uusi WRC-talli nappasi Sebastien Ogierin pitkäaikaisen luottomiehen | Rallit | 12/11 23:30 feed_published | https://www.rallit.fi/uusi-wrc-talli-nappasi-sebastien-ogierin-pitkaaikaisen-luottomiehen
+C0235 2026 JRCAアワードは豊田自動織機 Racing Teamが受賞 | RALLY PLUS | 12/12 17:16 feed_published | https://www.rallyplus.net/130196
+C0148 Acropolis Rally underlines its value with remarkable economic figures | RallyJournal | 12/12 20:15 feed_published | https://rallyjournal.com/acropolis-rally-underlines-its-value-with-remarkable-economic-figures
+C0149 FIA steps up WRC policing with new stewards panel | RallyJournal | 12/12 18:15 feed_published | https://rallyjournal.com/fia-steps-up-wrc-policing-with-new-stewards-panel
+C0147 FIA:lta merkittävä uudistus rallin MM-sarjan tuomaritoimintaan | Rallit | 12/12 18:15 feed_published | https://www.rallit.fi/fialta-merkittava-uudistus-rallin-mm-sarjan-tuomaritoimintaan
+C0096 Ford asetti kovan vaatimuksen kauden 2027 kuljettajalle | Rallit | 12/12 15:45 feed_published | https://www.rallit.fi/ford-asetti-kovan-vaatimuksen-kauden-2027-kuljettajalle
+C0097 Ford sets exacting requirement for its 2027 driver | RallyJournal | 12/12 15:45 feed_published | https://rallyjournal.com/ford-sets-exacting-requirement-for-its-2027-driver
+C0190 Joutuuko McLaren luopumaan Mercedes-moottoreista? ”Emme ole työstäneet suunnitelmaa B” | Rallit | 12/12 23:00 feed_published | https://www.rallit.fi/joutuuko-mclaren-luopumaan-mercedes-moottoreista-emme-ole-tyostaneet-suunnitelmaa-b
+C0145 Kreikan MM-ralli on melkoinen rahasampo – järjestäjät julkistivat hurjat luvut | Rallit | 12/12 20:30 feed_published | https://www.rallit.fi/kreikan-mm-ralli-on-melkoinen-rahasampo-jarjestajat-julkistivat-hurjat-luvut
+C0138 The most political and emotional season in WRC history | DirtFish | 12/12 20:40 article_metadata | https://dirtfish.com/rally/wrc/the-most-political-and-emotional-season-in-wrc-history
 ### WEC
-C0195 Le Mans 24 Hours 2027: Best Rental Accommodation Options For Groups Of All Sizes, From 3-15 Nights, From Project 100 | DailySportscar | 12/11 17:24 feed_published | 2候補・直接URL 2本 | https://www.dailysportscar.com/2026/12/11/le-mans-24-hours-2027-best-rental-accommodation-options.html | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:6877036fc0b9
-C0196 #24 WRT BMW Leads Daytona Test Session 3 | DailySportscar | 12/11 11:14 article_metadata | https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html
-C0042 Andlauer Leads Porsche Penske 1-2 in First Session at Daytona | Sportscar365 | 12/11 02:59 feed_published | https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona
-C0131 Bell to Join Workman in RAFA GR Supra GT4 EVO2 | Sportscar365 | 12/11 21:00 feed_published | https://sportscar365.com/imsa/impc/bell-to-join-workman-in-rafa-gr-supra-gt4-evo2
-C0105 BMW’s Vanthoor Paces Night Session at Daytona | Sportscar365 | 12/11 11:16 feed_published | https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona
-C0198 Cadillac Locks Out Top Three In Second Session | DailySportscar | 12/11 08:02 article_metadata | https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html
-C0197 Daytona Sanctioned Test, Thursday Notebook | DailySportscar | 12/11 10:06 article_metadata | https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html
-C0101 Daytona Thursday Notebook | Sportscar365 | 12/11 08:35 feed_published | https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24
-C0130 Harper: Daytona Test “Biggest Learning Curve” in GTP Debut | Sportscar365 | 12/11 21:08 feed_published | https://sportscar365.com/imsa/iwsc/harper-daytona-test-biggest-learning-curve-in-gtp-debut
-C0199 Millroy Back Behind The Wheel For The First Time Since Shanghai Accident | DailySportscar | 12/11 05:21 article_metadata | https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html
-C0041 Millroy Ready to “Move Forward” After Return to Wheel | Sportscar365 | 12/11 03:59 feed_published | https://sportscar365.com/imsa/iwsc/millroy-ready-to-move-forward-after-return-to-wheel
-C0102 Nato Quickest for WTR in Second Session at Daytona | Sportscar365 | 12/11 08:28 feed_published | https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona
-C0061 Penske Porsches Lead Opening Test Session At Daytona | DailySportscar | 12/11 02:58 article_metadata | https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html
-C0162 Toney Confirms Bogle, Buffomante for LMP3 Season | Sportscar365 | 12/11 23:11 feed_published | https://sportscar365.com/imsa/vp-racing-sportscar-challenge/toney-confirms-buffomante-bogle-for-lmp3-season
-### Super Formula
-C0164 Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing | Autosport all | 12/11 22:01 feed_published | https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231
-C0167 Fukuzumi tops Suzuka test as rookies sample Super Formula machinery | Autosport all | 12/11 16:12 feed_published | https://www.autosport.com/super-formula/news/fukuzumi-tops-suzuka-test-as-rookies-sample-super-formula-machinery/10882127
-C0186 スーパーフォーミュラ合同・ルーキーテスト終了。最終日の新人枠はホンダ育成の加藤大翔が2番手にコンマ7秒差つけトップ | Motorsport JP | 12/11 16:19 feed_published | https://jp.motorsport.com/super-formula/news/2026-sf-rookie-testing-day3-report/10882124
-C0182 ホンダ育成の加藤大翔、スーパーフォーミュラのルーキーテストで圧倒的トップタイム！ しかし全開ではなかった「野尻さんの顔を思い浮かべて……」 | Motorsport JP | 12/11 18:20 feed_published | https://jp.motorsport.com/super-formula/news/2026-sf-rookie-test-kato-day3/10882148
+C0040 BMW M Team WRT Opens Second Test Day With Top Time | DailySportscar | 12/12 03:01 feed_published | https://www.dailysportscar.com/2026/12/11/bmw-m-team-wrt-opens-second-test-day-with-top-time.html
+C0078 Daytona Friday Notebook | Sportscar365 | 12/12 07:38 feed_published | https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26
+C0232 Daytona Sanctioned Test, Friday Notebook | DailySportscar | 12/12 20:56 feed_published | https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html
+C0233 Gibson & Motul Expand Collaboration | DailySportscar | 12/12 18:52 feed_published | https://www.dailysportscar.com/2026/12/12/gibson-motul-expand-collaboration.html
+C0030 IMSA Investigating Implementing Driver Compensation Weight | Sportscar365 | 12/12 07:24 feed_published | https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight
+C0194 Lavori in corso a Le Mans: nuovo asfalto e nuova area spettatori per il 2027 | FormulaPassion | 12/12 21:29 feed_published | https://www.formulapassion.it/motogp/motogp-news/lavori-in-corso-le-mans-nuovo-asfalto-area-spettatori-per-2027
+C0079 Nato’s Thursday Time Tops IMSA-Sanctioned Daytona Test | Sportscar365 | 12/12 07:19 feed_published | https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes
+C0234 Porsche Penske Bookends IMSA Sanctioned Test With 1-2 In Final Session | DailySportscar | 12/12 07:47 feed_published | https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html
+C0029 Vanthoor Keeps BMW on Top in Friday Morning Session | Sportscar365 | 12/12 03:10 feed_published | https://sportscar365.com/imsa/iwsc/bmws-vanthoor-tops-friday-morning-session-at-daytona
+C0191 Watch ‘Build to Win’ S1 E7: Inside ORECA’s Engine Facility | Sportscar365 | 12/12 14:01 feed_published | https://sportscar365.com/industry/watch-build-to-win-s1-e7-inside-orecas-engine-facility
+### IndyCar
+C0024 Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot | Motorsport EN F1 | 12/12 04:36 feed_published | https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339
+### Dakar
+C0199 Alonso rientra nella categoria dei piloti ‘Gold’ nella Dakar | FormulaPassion | 12/12 19:44 feed_published | https://www.formulapassion.it/dakar/alonso-rientra-nella-categoria-dei-piloti-gold
 ### other_motorsport
-C0166 ORECA replaces Mecachrome as F2 and F3 engine supplier | Autosport all | 12/11 19:55 feed_published | https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332
+C0192 Over 40 layouts simulated: how the FIA will unlock Gen4's potential with energy limits | Autosport all | 12/12 21:15 feed_published | https://www.autosport.com/formula-e/news/over-40-layouts-simulated-how-fia-will-unlock-gen-4-potential/10882420
 
-## discovery (161)
+## discovery (119)
 ### F1
-C0276 Sternzeichen Schütze: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:02b74389fec7
-C0288 20 Prozent weniger Bonus: Mercedes-Benz-Vorstand spart 2026 | Auto Motor und Sport | 12/11 19:45 discovery_index | 見出し検索
-C0108 2026 FIA PRESIDENT’S AWARDS WINNERS CELEBRATED IN SHANGHAI | Federation Internationale de l'Automobile | 12/11 11:23 discovery_index | 見出し検索
-C0084 2026 | Formula 1 | 12/11 22:41 discovery_index | 見出し検索
-C0103 Allan McNish conflicted over Lando Norris Abu Dhabi penalty | PlanetF1 | 12/11 09:04 discovery_index | 見出し検索
-C0079 Annexe 7 / Appendix 7 | Federation Internationale de l'Automobile | 12/11 05:07 discovery_index | 見出し検索
-C0082 Aston Martin announce Wheatley as new Team Principal in managerial reshuffle | Formula 1 | 12/11 01:47 discovery_index | 見出し検索
-C0088 Aston Martin confirms appointment of Wheatley as team principal | RaceFans | 12/11 02:05 discovery_index | 見出し検索
-C0089 Aston Martin have signed Jonathan Wheatley as their new team principal from January. | Sky Sports | 12/11 03:07 discovery_index | 見出し検索
-C0266 BMW zeigt erstmals M5 E39 Touring öffentlich in einem Video | Auto Motor und Sport | 12/11 14:08 discovery_index | 見出し検索
-C0280 BMW-Vorstand: "E-Autos werden nur über die Lieferkette nachhaltig" | Auto Motor und Sport | 12/11 19:23 discovery_index | 見出し検索
-C0359 Destination Baku: An F1 fan’s guide | Formula 1 | 12/11 03:49 discovery_index | 見出し検索
-C0302 Destination Milan: An F1 fan’s guide | Formula 1 | 12/11 18:14 discovery_index | 見出し検索
-C0013 Destination Monaco: An F1 fan’s guide | Formula 1 | 12/11 20:48 discovery_index | 見出し検索
-C0301 Destination Spielberg: An F1 fan’s guide | Formula 1 | 12/11 11:47 discovery_index | 見出し検索
-C0272 Digitaler Führerschein: Leerer Handy-Akku bei der Kontrolle? Kostet 10 Euro! | Auto Motor und Sport | 12/11 21:45 discovery_index | 見出し検索
-C0304 F1 Drivers react to their 2026 predictions | Formula 1 | 12/11 04:49 discovery_index | 見出し検索
-C0024 F1 Features | PlanetF1 | 12/11 23:56 discovery_index | 見出し検索
-C0269 Falsches Auto auf dem falschen Parkplatz? 5.000 Euro Strafe für VfB-Profis! | Auto Motor und Sport | 12/11 22:00 discovery_index | 見出し検索
-C0295 FIA INNOVATION CHALLENGE GLOBAL WINNERS ANNOUNCED IN SHANGHAI | Federation Internationale de l'Automobile | 12/11 21:33 discovery_index | 見出し検索
-C0294 Ford bringt einen neuen Billig-Pick-up: Frontline kommt 2027 | Auto Motor und Sport | 12/11 17:25 discovery_index | 見出し検索
-C0291 Formel 1: Dieser F1-Star kündigt sein Karriereende für 2029 an | Auto Motor und Sport | 12/11 20:05 discovery_index | 見出し検索
-C0076 Formel 1: Rollende Red-Bull-Dose: In diesem Look fährt Verstappen in Daytona | Auto Motor und Sport | 12/11 01:19 discovery_index | 見出し検索
-C0109 FORMULA 1 AWS HUNGARIAN GRAND PRIX 2026 - Budapest | Federation Internationale de l'Automobile | 12/11 10:12 discovery_index | 見出し検索
-C0080 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - Las Vegas Race Provisional Classification after 50 Laps - 309.958 km | Federation Internationale de l'Automobile | 12/11 00:06 discovery_index | 見出し検索
-C0003 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® | Formula 1 | 12/11 12:11 discovery_index | 見出し検索
-C0262 Formula 2 makes new engine announcement after Abu Dhabi GP | PlanetF1 | 12/11 23:09 discovery_index | 見出し検索
-C0270 Genesis G90: Luxuslimousine mit neuem Gesicht | Auto Motor und Sport | 12/11 15:40 discovery_index | 見出し検索
-C0271 GM 8,3-Liter-Duramax-Motor: 7 irre Technik-Details des Diesel-Giganten | Auto Motor und Sport | 12/11 16:05 discovery_index | 見出し検索
-C0075 GWM Haval Jolion Max (1. Generation) Bewertungen | Auto Motor und Sport | 12/11 00:54 discovery_index | 見出し検索
-C0077 GWM Haval Jolion Max (1. Generation) Technische Daten | Auto Motor und Sport | 12/11 00:54 discovery_index | 見出し検索
-C0293 GWM Ora 5 Neuvorstellung: Elektro-SUV zum Verbrenner-Preis | Auto Motor und Sport | 12/11 13:41 discovery_index | 見出し検索
-C0290 Iveco LMV BR2: So wird aus dem Husar ein Guaicurus | Auto Motor und Sport | 12/11 17:18 discovery_index | 見出し検索
-C0072 Jonathan Wheatley joins Aston Martin as Sergio Perez confirms retirement plan | PlanetF1 | 12/11 03:01 discovery_index | 見出し検索
-C0068 Jonathan Wheatley reunites with Adrian Newey as Aston Martin confirms major F1 appointment | PlanetF1 | 12/11 22:32 discovery_index | 見出し検索
-C0263 Lewis Hamilton blows away Leclerc as Antonelli beaten in final F1 2026 ranking | PlanetF1 | 12/11 20:04 discovery_index | 見出し検索
-C0303 Lifestyle & Culture - F1 | Formula 1 | 12/11 22:55 discovery_index | 見出し検索
-C0074 Maserati-Zukunft: Neuer Levante, neuer Quattroporte und exklusiver Trident | Auto Motor und Sport | 12/11 00:33 discovery_index | 見出し検索
-C0260 Max Verstappen takes fresh shot at George Russell after Antonelli defeat | PlanetF1 | 12/11 18:59 discovery_index | 見出し検索
-C0142 McLaren is first racing team to exceed a billion dollars in revenue – Brown | RaceFans | 12/11 16:15 discovery_index | 見出し検索
-C0258 McLaren Right of Review: Slam-dunk penalty or did the stewards make a mistake? | PlanetF1 | 12/11 15:04 discovery_index | 見出し検索
-C0070 McLaren sell 2027 F1 car for $9 million before it races | PlanetF1 | 12/11 02:14 discovery_index | 見出し検索
-C0005 Mercedes: News, Results, Standings, Schedule | PlanetF1 | 12/11 22:47 discovery_index | 見出し検索
-C0287 Neue Audi-Dienstwagen: Das ist das beliebteste Modell der FC-Bayern-Profis | Auto Motor und Sport | 12/11 18:20 discovery_index | 見出し検索
-C0284 Neuvorstellung Mercedes C 53 AMG elektrisch | Auto Motor und Sport | 12/11 08:28 discovery_index | 見出し検索
-C0327 Nikola Tsolov, Formula 2, Baku, 2026 | RaceFans | 12/11 19:24 discovery_index | 見出し検索
-C0265 Ollie Bearman Abu Dhabi aggression on Nico Hulkenberg explained | PlanetF1 | 12/11 23:30 discovery_index | 見出し検索
-C0029 Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10... | PlanetF1 | 12/11 21:34 discovery_index | 見出し検索
-C0279 Partnerschaft mit China: Renault verkauft jetzt Geely-Modelle | Auto Motor und Sport | 12/11 21:40 discovery_index | 見出し検索
-C0268 Patent für neue Displaytechnik: Mercedes macht Holzdekor zum 3D-Display | Auto Motor und Sport | 12/11 15:20 discovery_index | 見出し検索
-C0358 Racing Bulls News & Rumours | PlanetF1 | 12/11 23:24 discovery_index | 見出し検索
-C0259 Rafael Camara reveals Lewis Hamilton assist after Qatar exhaustion | PlanetF1 | 12/11 11:09 discovery_index | 見出し検索
-C0002 Red Bull hire Gwen Lagrue from Mercedes to lead Junior Programme in 2027 | Formula 1 | 12/11 15:06 discovery_index | 見出し検索
-C0347 Red Bull Racing Castore Merchandise, Red Bull Racing Castore Apparel, Clothing | F1 Store | 12/11 17:34 discovery_index | 見出し検索
-C0143 Social Media: F2 and F3 replace Mecachrome with ORECA as engine supplier | RaceFans | 12/11 19:25 discovery_index | 見出し検索
-C0300 Sprint Qualifying - F1 | Formula 1 | 12/11 18:46 discovery_index | 見出し検索
-C0281 Sternzeichen Fische: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索
-C0289 Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索
-C0273 Sternzeichen Krebs: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索
-C0274 Sternzeichen Löwe: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/11 13:56 discovery_index | 見出し検索
+C0154 2026 ABU DHABI GRAND PRIX | Federation Internationale de l'Automobile | 12/12 18:57 discovery_index | 見出し検索
+C0271 Abgeschmetterter Protest kostet McLaren Millionen | Auto Motor und Sport | 12/12 15:16 discovery_index | 見出し検索
+C0259 Alpine News, Results, Standings, Schedule & History | PlanetF1 | 12/12 08:29 discovery_index | 見出し検索
+C0119 APP550 und neues Cockpit im Audi Q4 Sportback – wie fährt das Update? | Auto Motor und Sport | 12/12 13:04 discovery_index | 見出し検索
+C0063 Applications Open for the Fifth Edition of the FIA Engineering Scholarship | Federation Internationale de l'Automobile | 12/12 00:01 discovery_index | 見出し検索
+C0013 Aston Martin News & Rumours | PlanetF1 | 12/12 12:18 discovery_index | 見出し検索
+C0088 Audi: Neues Patent zur Marderabwehr und Wert des F1-Teams | Auto Motor und Sport | 12/12 09:19 discovery_index | 見出し検索
+C0273 Audi: Schreddert das VW-Gesetz Döllners US-Pläne? | Auto Motor und Sport | 12/12 12:24 discovery_index | 見出し検索
+C0069 Cadillac F1 reserve role “wasn’t super-appetising” to Herta | RaceFans | 12/12 02:41 discovery_index | 見出し検索
+C0017 Carlos Sainz News, Results, Career, Biography & Standings | PlanetF1 | 12/12 12:57 discovery_index | 見出し検索
+C0014 Charles Leclerc News & Rumours | PlanetF1 | 12/12 01:27 discovery_index | 見出し検索
+C0252 Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory | PlanetF1 | 12/12 17:15 discovery_index | 見出し検索
+C0053 Colton Herta confirms why he rejected Cadillac F1 2027 reserve role | PlanetF1 | 12/12 02:04 discovery_index | 見出し検索
+C0159 Competition - F1 | Formula 1 | 12/12 11:58 discovery_index | 見出し検索
+C0275 Destination Singapore: An F1 fan’s guide | Formula 1 | 12/12 17:28 discovery_index | 見出し検索
+C0060 DFM Forthing 6 (1. Generation) Bewertungen | Auto Motor und Sport | 12/12 00:59 discovery_index | 見出し検索
+C0061 DFM Forthing 6 (1. Generation) Technische Daten | Auto Motor und Sport | 12/12 00:59 discovery_index | 見出し検索
+C0059 DFM Forthing 6 ► Alle Generationen, neue Modelle, Tests & Fahrberichte | Auto Motor und Sport | 12/12 00:59 discovery_index | 見出し検索
+C0268 Drei Isofix-Sitze? Beim Citroën Berlingo III gehen sie rein! | Auto Motor und Sport | 12/12 15:04 discovery_index | 見出し検索
+C0132 E-Autos haben gewonnen: Mehrheit der Neuwagenkäufer wählt Strom | Auto Motor und Sport | 12/12 14:23 discovery_index | 見出し検索
+C0058 Ein Gutschein, viele Wochen Autofaszination: ams PLUS als Geschenkgutschein | Auto Motor und Sport | 12/12 01:00 discovery_index | 見出し検索
+C0129 Ex-Top-Gear-Moderator warnt: China ist Europa bei Autos 5 Jahre voraus | Auto Motor und Sport | 12/12 21:36 discovery_index | 見出し検索
+C0258 F1 Fast Track: Nikola Tsolov crowned despite Alex Dunne late surge | PlanetF1 | 12/12 22:09 discovery_index | 見出し検索
+C0018 F1 Features | PlanetF1 | 12/12 11:19 discovery_index | 見出し検索
+C0054 Ferrari junior addresses elephant in the room ahead of F1 2027 battle | PlanetF1 | 12/12 01:25 discovery_index | 見出し検索
+C0015 Ferrari News & Rumours | PlanetF1 | 12/12 17:46 discovery_index | 見出し検索
+C0152 FIA GENERAL ASSEMBLIES: DECEMBER 2026 | Federation Internationale de l'Automobile | 12/12 13:23 discovery_index | 見出し検索
+C0257 FIA President handed surprise Mercedes award with special message | PlanetF1 | 12/12 23:54 discovery_index | 見出し検索
+C0153 FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart | Federation Internationale de l'Automobile | 12/12 09:52 discovery_index | 見出し検索
+C0133 Formel 1: Bizarre FIA-Regel: Warum Antonelli für den eigenen WM-Pokal bezahlen muss | Auto Motor und Sport | 12/12 19:31 discovery_index | 見出し検索
+C0157 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 | Formula 1 | 12/12 09:35 discovery_index | 見出し検索
+C0277 Formula 1 Las Vegas Grand Prix: An F1 fan’s guide to travel, attractions and things to do | Formula 1 | 12/12 05:49 discovery_index | 見出し検索
+C0276 Formula 1 Singapore Grand Prix: what makes the race special and why you should see it | Formula 1 | 12/12 07:18 discovery_index | 見出し検索
+C0003 From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records | Formula 1 | 12/12 08:26 discovery_index | 見出し検索
+C0264 Gebrauchtwagenkauf: Dauerhafte Extras gehören einzeln in den Kaufvertrag | Auto Motor und Sport | 12/12 12:23 discovery_index | 見出し検索
+C0010 Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break | Formula 1 | 12/12 04:24 discovery_index | 見出し検索
+C0256 Honda clarifies F1 2027 fast-tracked update after Abu Dhabi breakthrough | PlanetF1 | 12/12 21:25 discovery_index | 見出し検索
+C0066 Hot New Arrivals | F1 Store | 12/12 00:07 discovery_index | 見出し検索
+C0262 Hägglunds BV 206 von Vattenfall: Kettentransporter als autonomer Versorger | Auto Motor und Sport | 12/12 20:09 discovery_index | 見出し検索
+C0094 Kimi Antonelli F1 adidas Originals Merchandise, Kimi Antonelli Formula 1 adidas Originals Apparel, Clothing | F1 Store | 12/12 01:43 discovery_index | 見出し検索
+C0001 Kings of Leon complete star-studded line-up for Abu Dhabi GP | Formula 1 | 12/12 11:42 discovery_index | 見出し検索
+C0092 Ladies Accessories, Gifts | F1 Store | 12/12 00:39 discovery_index | 見出し検索
+C0011 Latest F1 News | PlanetF1 | 12/12 03:53 discovery_index | 見出し検索
+C0056 Lewis Hamilton makes breakthrough; F1 2026 season ratings revealed | PlanetF1 | 12/12 03:00 discovery_index | 見出し検索
+C0019 Lewis Hamilton News & Rumours | PlanetF1 | 12/12 18:45 discovery_index | 見出し検索
+C0006 Max Verstappen News & Rumours | PlanetF1 | 12/12 01:44 discovery_index | 見出し検索
+C0012 McLaren News & Rumours | PlanetF1 | 12/12 18:07 discovery_index | 見出し検索
+C0009 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 12/12 21:22 discovery_index | 見出し検索
+C0171 McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat | RaceFans | 12/12 20:15 discovery_index | 見出し検索
+C0064 McLaren sells future 2027 F1 car at auction for over $9m | Formula 1 | 12/12 01:46 discovery_index | 見出し検索
+C0093 Mercedes F1 Kimi Antonelli Home Decor, Mercedes F1 Office Accessories | F1 Store | 12/12 00:25 discovery_index | 見出し検索
+C0266 Milliarden-Invest für neue Offroader: Nissan bringt den Xterra zurück | Auto Motor und Sport | 12/12 13:37 discovery_index | 見出し検索
+C0263 Neue Marktanalyse: Kleine E-Autos sind 8.300 Euro teurer als Verbrenner | Auto Motor und Sport | 12/12 08:56 discovery_index | 見出し検索
+C0057 Ollie Bearman Abu Dhabi aggression on Nico Hulkenberg explained | PlanetF1 | 12/12 02:30 discovery_index | 見出し検索
+C0269 Parken in München könnte zehnmal teurer werden | Auto Motor und Sport | 12/12 19:04 discovery_index | 見出し検索
+C0261 Probefahrt: Bekannte Mängel am gebrauchten Golf 8 selbst entdecken | Auto Motor und Sport | 12/12 19:00 discovery_index | 見出し検索
+C0020 Red Bull News & Rumours | PlanetF1 | 12/12 11:24 discovery_index | 見出し検索
+C0077 Red Bull Racing Hot Wheels Merchandise, Red Bull Racing Hot Wheels Apparel, Clothing | F1 Store | 12/12 00:17 discovery_index | 見出し検索
+C0272 Rekord-Strompreise: Ab wie viel Cent pro kWh fährt der Verbrenner billiger? | Auto Motor und Sport | 12/12 21:54 discovery_index | 見出し検索
+C0265 Schwerer Unfall in Mailand: Fußball-Nationalspieler Bisseck crasht Lamborghini | Auto Motor und Sport | 12/12 22:00 discovery_index | 見出し検索
+C0126 Sternzeichen Fische: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0128 Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0089 Sternzeichen Krebs: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 09:47 discovery_index | 見出し検索
+C0121 Sternzeichen Löwe: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0125 Sternzeichen Schütze: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0130 Sternzeichen Skorpion: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0124 Sternzeichen Steinbock: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0131 Sternzeichen Stier: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0120 Sternzeichen Waage: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0123 Sternzeichen Wassermann: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0127 Sternzeichen Widder: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0122 Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索
+C0004 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/12 11:22 discovery_index | 見出し検索
+C0274 The Official Home of Formula 1® Racing | Formula 1 | 12/12 21:58 discovery_index | 見出し検索
+C0160 The story of the 2026 F1 season | Formula 1 | 12/12 03:29 discovery_index | 見出し検索
+C0016 Verstappen reflects on ‘painful’ Monaco DNF | Formula 1 | 12/12 08:57 discovery_index | 見出し検索
+C0267 Volkswagens Auslieferungszentrum Nummer zwei in Deutschland bekommt Chippläne | Auto Motor und Sport | 12/12 09:35 discovery_index | 見出し検索
+C0270 VW Golf R mit 48 Volt: Zusatz-Verdichter kommt, Spitzenleistung bleibt | Auto Motor und Sport | 12/12 13:03 discovery_index | 見出し検索
+C0260 VW Käfer "Herbie" von 1962 trägt eine Disney-Plakette – reicht das als Filmbeleg? | Auto Motor und Sport | 12/12 22:09 discovery_index | 見出し検索
+C0055 What GianPiero Lambiase will miss about Max Verstappen as 11-year duo ends | PlanetF1 | 12/12 03:55 discovery_index | 見出し検索
+C0156 What struck me most about Antonelli just hours after his title win | Formula 1 | 12/12 20:51 discovery_index | 見出し検索
+C0002 When is the earliest Antonelli could win the title? | Formula 1 | 12/12 03:26 discovery_index | 見出し検索
+C0008 Why the Barcelona-Catalunya Grand Prix is special | Formula 1 | 12/12 07:00 discovery_index | 見出し検索
+C0067 Why the Monaco Grand Prix is special | Formula 1 | 12/12 06:31 discovery_index | 見出し検索
+C0065 ‘Time and distance is everything’ – Inside the huge operation to photograph an F1 season finale | Formula 1 | 12/12 00:03 discovery_index | 見出し検索
+C0106 “Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed | RaceFans | 12/12 16:15 discovery_index | 見出し検索
+### IndyCar
+C0062 Colton Herta Finds His Way Home to the NTT INDYCAR SERIES | INDYCAR.com | 12/12 04:24 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:15476f51b2b8
+C0081 52 years in a box: A 1974 Triumph Trident that never left the crate | RACER - Racing News | 12/12 05:13 discovery_index | 見出し検索

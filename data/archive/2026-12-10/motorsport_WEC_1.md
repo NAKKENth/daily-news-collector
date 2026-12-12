@@ -1,4 +1,4 @@
-# WEC / 2026-12-10 / 候補 1–17
+# WEC / 2026-12-10 / 候補 1–19
 
 - [Aitken Could Drive for Action Express at 24H Le Mans](https://sportscar365.com/lemans/wec/aitken-could-drive-for-action-express-at-24h-le-mans) — Sportscar365｜優先｜2026-12-10T14:12:08+00:00 UTC｜feed_published
 - [Bourdais Relishing “Unseen Option” at JDC-Miller](https://sportscar365.com/imsa/iwsc/bourdais-relishing-unseen-option-at-jdc-miller) — Sportscar365｜要確認｜2026-12-09T17:54:28+00:00 UTC｜feed_published
@@ -17,3 +17,5 @@
 - [Pirelli Named Tire Provider for New Temerario Super Trofeo](https://sportscar365.com/imsa/lamborghini-st/pirelli-named-tire-provider-for-new-temerario-super-trofeo) — Sportscar365｜要確認｜2026-12-10T12:13:04+00:00 UTC｜feed_published
 - [Thiim Joins Car Blanche For Rolex 24](https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html) — DailySportscar｜要確認｜2026-12-09T16:22:26+00:00 UTC｜article_metadata
 - [2030 Hypercar vision takes shape - FIA WEC](https://news.google.com/rss/articles/CBMieEFVX3lxTE5kSTdsZFFnc3E0VlJWcllucmZwc0NfdVFWa3E1XzlxTUY2ZVNuQ3pzb21LV1pmUjdybVZsLVA4WmptZnJxdjJKUF9OSl9EY0U1TjFUQVotUHZZU1BSWDZta2FyQXFaV21LSUhWNXR1ZkRkM3QwYnp3UA?oc=5) — FIA WEC｜要確認｜2026-12-10T11:15:00+00:00 UTC｜discovery_index
+- [CRESSONI - FIA WEC](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QRVNTNW90c18zSERXTVpWRkpBQ05YVU1HQmxUWElXSm5DV29xdE5kdFVmOGlpWm8wNmVGYUFXTlFOdUR1VEdNaXI3NDRQQkthTGpj?oc=5) — FIA WEC｜要確認｜2026-12-10T09:33:21+00:00 UTC｜discovery_index
+- [Hirakawa - FIA WEC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSDJldklCbVN3ak1GQTRseDdtNTR4Mm9lVWQxR3NsYmVoNFV1SmtHRXdOb24ybHhKbFBVZlBYVnlkTGxFdHR6MWFCTWV4UF9xWmlocg?oc=5) — FIA WEC｜要確認｜2026-12-09T15:21:26+00:00 UTC｜discovery_index

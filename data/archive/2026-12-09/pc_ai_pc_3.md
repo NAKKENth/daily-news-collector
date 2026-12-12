@@ -1,5 +1,6 @@
 # pc / 2026-12-09 / 候補 101–150
 
+- [HWiNFO Brings Early NVIDIA RTX 60 GPU Support, Hinting At The Next-Gen RTX 60 Series](https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support) — Wccftech｜要確認｜2026-12-09T11:53:50+00:00 UTC｜article_metadata
 - [Huawei Mate 100 Pro e Pro Max podem trocar o formato alongado por ecrãs mais largos](https://tugatech.com.pt/t95771-huawei-mate-100-pro-e-pro-max-podem-trocar-o-formato-alongado-por-ecras-mais-largos) — VideoCardz｜要確認｜2026-12-08T16:36:09+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs](https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs) — TechPowerUp｜要確認｜2026-12-09T01:49:53+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K With 28 Cores Spotted At Geekbench Paired With An MSI Z990 Motherboard](https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench) — Wccftech｜要確認｜2026-12-08T15:09:41+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Thunderbird 162 zum Download: Update schließt 121 Lücken und öffnet Graph-Postfächer](https://www.computerbase.de/news/apps/thunderbird-162-zum-download-update-schliesst-121-luecken-und-oeffnet-graph-postfaecher.100734) — ComputerBase｜要確認｜2026-12-09T08:35:00+00:00 UTC｜feed_published
 - [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed) — TechCrunch｜要確認｜2026-12-08T17:00:38+00:00 UTC｜feed_published
 - [USB 3.2 Gen 2対応のCFexpressカードリーダー「RW515」など、Lexarのカードリーダーが2製品](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163034.html) — AKIBA PC Hotline｜要確認｜2026-12-09T06:05:00+00:00 UTC｜article_metadata
-- [USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから](https://pc.watch.impress.co.jp/docs/news/2163148.html) — PC Watch｜要確認｜2026-12-09T03:20:46+00:00 UTC｜article_metadata

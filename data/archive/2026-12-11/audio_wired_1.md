@@ -28,6 +28,7 @@
 - [VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored](https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold) — Linsoul｜要確認｜2026-12-11T07:10:25+00:00 UTC｜article_metadata
 - [What CES 2027 Is Really Telling Us About the Future of Technology](https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology) — xMEMS｜要確認｜2026-12-10T18:14:50+00:00 UTC｜feed_published
 - [XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定](http://www.phileweb.com/news/d-av/202612/11/66602.html) — PHILE WEB｜要確認｜2026-12-11T03:08:53+00:00 UTC｜feed_published
+- [ZiiGaat x Jay Audio Seraphim – Little Aural Angels??](https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels) — Linsoul｜要確認｜2026-12-11T07:37:19+00:00 UTC｜article_metadata｜同一話題候補 6a9977a978d4
 - [e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど](https://av.watch.impress.co.jp/docs/news/2164215.html) — AV Watch Audio｜要確認｜2026-12-11T10:10:00+00:00 UTC｜article_metadata
 - [iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円](https://av.watch.impress.co.jp/docs/news/2164083.html) — AV Watch Audio｜要確認｜2026-12-11T08:00:00+00:00 UTC｜article_metadata
 - [「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら](https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=) — PHILE WEB｜要確認｜2026-12-11T10:26:24+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」](http://www.phileweb.com/news/d-av/202612/11/66618.html) — PHILE WEB｜要確認｜2026-12-11T12:26:22+00:00 UTC｜feed_published
 - [＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」](http://www.phileweb.com/news/d-av/202612/11/66616.html) — PHILE WEB｜要確認｜2026-12-11T10:47:57+00:00 UTC｜feed_published
 - [＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も](http://www.phileweb.com/news/d-av/202612/11/66611.html) — PHILE WEB｜要確認｜2026-12-11T10:00:32+00:00 UTC｜feed_published
-- [＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能](http://www.phileweb.com/news/d-av/202612/11/66606.html) — PHILE WEB｜要確認｜2026-12-11T08:30:03+00:00 UTC｜feed_published
