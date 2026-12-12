@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "f139943ba66bc0dc4388b18d",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-11T03:43:14+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T03:43:14+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "5db7f7e63c8a769351e8470d",
       "topic": "tws",
       "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -1135,6 +1109,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "32cde8de8e46",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkdBdGdtLTJGY2w2ZkxKb2tkdXpxaUNyc0RVbzRpWUhsZ0F5Z0FLM2x4cklaN1JYNEpEM1FhbGJyaE1NVHdkWGZNcDlzc1hXTFJqVEtyMUFPbmF1bjVJTkE0Vy1zZklTSWpYTUN5emJOX3M2Q1RsdFU0X2hQNzAxeTRSOGFCaVgtZzJrdV9IS3dGSHliQzlHakd6Q3dLaHJlcVgtaVNJWjR1RERhUHVSWWV4RjY?oc=5",
@@ -4391,6 +4366,137 @@
           "title": "Sennheiser HD 800 S + Hart cable w/o IC - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "3669f7809e6e118abd89a214",
+      "topic": "tws",
+      "title": "How to play audio through the TV speakers and Bluetooth headphones at the same time - Sony",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTSnhlb2ZnRzdRci1nLUprQ0VFWjl4UnJDY2FKYjE4Snc4WjZQWWFnTDBwS3Yxay1iZ0p2SFAxYjdjWTNQZVJzMVUzNzdyczUtalM5SHMwb2xpczhxTU5aNGdrME1SYUM0WWc?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "How to play audio through the TV speakers and Bluetooth headphones at the same time Sony",
+      "published_utc": "2026-12-11T06:10:50+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTSnhlb2ZnRzdRci1nLUprQ0VFWjl4UnJDY2FKYjE4Snc4WjZQWWFnTDBwS3Yxay1iZ0p2SFAxYjdjWTNQZVJzMVUzNzdyczUtalM5SHMwb2xpczhxTU5aNGdrME1SYUM0WWc?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:10:50+00:00",
+          "title": "How to play audio through the TV speakers and Bluetooth headphones at the same time - Sony"
+        }
+      ]
+    },
+    {
+      "id": "a7052fad8718afdf8ff92677",
+      "topic": "tws",
+      "title": "YouTube’s custom app icons are reaching more people, but they’re still a Premium perk - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43cWo2SG9WeWxVaU5ZaDgyOGRiUklySXJocTIzWDdoMUs5U1dYRmVWc2ZPcFpDMTFVRGkzVkVMWWJ4bXdnemluazdkcnFVZUh4d3QzeFE3cUlUOUpxaEIyS3NOcjJFWVBSem9weFA1eFdkSnZo?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "YouTube’s custom app icons are reaching more people, but they’re still a Premium perk Android Authority",
+      "published_utc": "2026-12-11T09:40:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43cWo2SG9WeWxVaU5ZaDgyOGRiUklySXJocTIzWDdoMUs5U1dYRmVWc2ZPcFpDMTFVRGkzVkVMWWJ4bXdnemluazdkcnFVZUh4d3QzeFE3cUlUOUpxaEIyS3NOcjJFWVBSem9weFA1eFdkSnZo?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:40:00+00:00",
+          "title": "YouTube’s custom app icons are reaching more people, but they’re still a Premium perk - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "177f3fb13e1a2199249d772d",
+      "topic": "tws",
+      "title": "Meta Adventurer AI glasses hit a record low with $104 off - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mRG9kdGJkVUFfdDBaUFNhOV80MjZleS0yYWlOT1h0clVYdzRqYjFPVmlqb3JYYVNwSFg2VDlBTlluTjNaWHBLdDNqc1lGcXBuS0RYZE1Kd0VteDRGRjM5T3ktTWQ0YTVLNXY5cjNDcw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Meta Adventurer AI glasses hit a record low with $104 off Android Authority",
+      "published_utc": "2026-12-10T16:27:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mRG9kdGJkVUFfdDBaUFNhOV80MjZleS0yYWlOT1h0clVYdzRqYjFPVmlqb3JYYVNwSFg2VDlBTlluTjNaWHBLdDNqc1lGcXBuS0RYZE1Kd0VteDRGRjM5T3ktTWQ0YTVLNXY5cjNDcw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:27:00+00:00",
+          "title": "Meta Adventurer AI glasses hit a record low with $104 off - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8caa59bdeb8de7a24a09ba5b",
+      "topic": "portable_dac",
+      "title": "Hi new member first post go easy on me lol - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWdLUWdQRmpKekttS1NzZHFGS29pV0xHVm81dTNDWThqY3k1aGhyZTk1NG8xVjB3TUljcXMyWWdjbWl1Um9ycTFDRFJxV3FnUnBCeEtCaWtBVmM4SGstdEpGRlNLaFh5UWRNZ1R5MlJDVWpSbEpyYmJaRDViUDR0VFB2UnczTDVjYURjb3FOSVBWRDJYZnp0WEp5X0JRR1EyeFFyemJRRVFxR05F?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Hi new member first post go easy on me lol Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-10T16:06:45+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "32cde8de8e46",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWdLUWdQRmpKekttS1NzZHFGS29pV0xHVm81dTNDWThqY3k1aGhyZTk1NG8xVjB3TUljcXMyWWdjbWl1Um9ycTFDRFJxV3FnUnBCeEtCaWtBVmM4SGstdEpGRlNLaFh5UWRNZ1R5MlJDVWpSbEpyYmJaRDViUDR0VFB2UnczTDVjYURjb3FOSVBWRDJYZnp0WEp5X0JRR1EyeFFyemJRRVFxR05F?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T16:06:45+00:00",
+          "title": "Hi new member first post go easy on me lol - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "3593d91e896c8781b427507b",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS180T3FRRUpZQ1dQc1FFYUEwMHR2bnJpbEtWWDVYdzh2TW53YlQ3Zm5RU1BHRUo0aHI2YURGUTd6Yy1SMmVwcGphOEZNekQ5eHRhbmx3dXdNLXNOUk1WLXN6dlNyRklDRXNPZU5kQ3B6ZExHUmdZVmZWRnFMeXNBbm41LS1KT0ZhNGhaU1BDTUdjTnVldDFScUJrNV8zU2c?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-12-11T05:11:47+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS180T3FRRUpZQ1dQc1FFYUEwMHR2bnJpbEtWWDVYdzh2TW53YlQ3Zm5RU1BHRUo0aHI2YURGUTd6Yy1SMmVwcGphOEZNekQ5eHRhbmx3dXdNLXNOUk1WLXN6dlNyRklDRXNPZU5kQ3B6ZExHUmdZVmZWRnFMeXNBbm41LS1KT0ZhNGhaU1BDTUdjTnVldDFScUJrNV8zU2c?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:11:47+00:00",
+          "title": "Product Registration - JBL"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -4801,9 +4907,9 @@
     }
   ],
   "health": {
-    "partial": 20,
-    "ok": 9,
-    "deferred": 7,
+    "partial": 23,
+    "ok": 8,
+    "deferred": 5,
     "empty": 1,
     "skipped": 5,
     "manual": 2

@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "8f8f380df6d995bad751141f",
-      "topic": "tws",
-      "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "SDO collaboration - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-09T21:43:35+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1JNNEFoTHp1b3dMU0ltYUhzWmljeDdDM3FsSkVydjhkNk5TVWZaQ01SNDlIUVNTam9oRnlaLUdDanJKV2twYkhOcTE1Y2R4UHdFZ2c1QWwwOU1vYmZMOFdsWDU3ekNoNmdKMmFsbzJsU0ZEcGp6SXRudWdxb3JMUjU4WQ?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T21:43:35+00:00",
-          "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "2a950df7b4400bc99d8dfcb8",
       "topic": "tws",
       "title": "Member Summit + UPF Testing - Bluetooth - Bluetooth® Technology Website",
@@ -638,6 +612,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "8129b4655d57",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGVMUnZybHdYZFUyXzNsOGxCaG1GY0Q5NGgzSEpGQng2c0dCN0FRUTdOdHFsVzh0ZEp0VVpFMF9lUmJhN0dYRUVuS05temlrNVBBWWNBSU9uZTNpcXpOeWNSbXpvVmo0bkdLY3NfVlh4OFNJS1lrQWtJX21yMWI0YThiTlBCVC0tZi1KajVjOTdiVzJ4c3lJOFNZdHFaM1B2SE9TTlNPX212My1Oa0lYaw?oc=5",
@@ -2064,33 +2039,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T09:24:18+00:00",
           "title": "Closed-back headphones up to €200 (new/used) - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "31492d70c62cb694b84b114c",
-      "topic": "tws",
-      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vRDNRUnBRWURETjUxZ0tucFhpMnhUdGpJMGVlT09jQTcxV3I5dVBxTnZ1em43MTRGU3N6cURseGV6eFJXS0FRYXFzVzRvU3JPZjJxYk5RWDhLMmlVRXI0SnY3SzBoMkducDNTdUN0cnlJUmJfMFpnMVhnT3g?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-09T22:35:25+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4a853d0df81d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vRDNRUnBRWURETjUxZ0tucFhpMnhUdGpJMGVlT09jQTcxV3I5dVBxTnZ1em43MTRGU3N6cURseGV6eFJXS0FRYXFzVzRvU3JPZjJxYk5RWDhLMmlVRXI0SnY3SzBoMkducDNTdUN0cnlJUmJfMFpnMVhnT3g?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T22:35:25+00:00",
-          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
         }
       ]
     },
@@ -3944,6 +3892,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T21:20:52+00:00",
           "title": "SP3000 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2e9b262f255252eb9070a050",
+      "topic": "portable_dac",
+      "title": "Room Mode Simulation Software Rec? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0IwdjE2S1pjMDhJVzdFZ2EwbDA1Z2VSV3NnMGVqUjA5cmZ4OFVYN09iQmYtaUdsR3V6OFlKOWFzd0k1aXJYeEw2OFlSNHVlRjVobnJpUE1LOUJia3VzaW5yQldIaDBBeklzZ2t0czE4cG1JcThfbVZlREdOaV85NTE2REc2VVpzYXlRWlRmNXhXVjBxTGJlbWZ5R1R6UXBy?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Room Mode Simulation Software Rec? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-09T15:30:19+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "8129b4655d57",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0IwdjE2S1pjMDhJVzdFZ2EwbDA1Z2VSV3NnMGVqUjA5cmZ4OFVYN09iQmYtaUdsR3V6OFlKOWFzd0k1aXJYeEw2OFlSNHVlRjVobnJpUE1LOUJia3VzaW5yQldIaDBBeklzZ2t0czE4cG1JcThfbVZlREdOaV85NTE2REc2VVpzYXlRWlRmNXhXVjBxTGJlbWZ5R1R6UXBy?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T15:30:19+00:00",
+          "title": "Room Mode Simulation Software Rec? - Audio Science Review (ASR) Forum"
         }
       ]
     }

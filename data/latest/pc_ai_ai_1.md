@@ -38,6 +38,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -49,4 +50,3 @@
 - [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio) — Google DeepMind｜要確認｜2026-12-10T17:06:40+00:00 UTC｜feed_published｜同一話題候補 c5fa5ffb9652
 - [Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) — Google DeepMind｜要確認｜2026-12-10T17:00:00+00:00 UTC｜article_metadata｜同一話題候補 c5fa5ffb9652
 - [Adobe just gave Meta’s Muse a useful new set of skills](https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills) — 9to5Mac｜要確認｜2026-12-10T16:46:03+00:00 UTC｜feed_published
-- [Allstate&#8217;s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages) — TechCrunch｜要確認｜2026-12-10T19:18:10+00:00 UTC｜article_metadata

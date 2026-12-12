@@ -1,5 +1,6 @@
-# WRC / 2026-12-10 / 候補 51–83
+# WRC / 2026-12-10 / 候補 51–84
 
+- [Krištofovič Michal - eWRC-results.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSWNvaEtrZWpFR04yWlFvWElqblFNazRQbWVvcFhsa1hsYmhwczlFaGNtSjl6MGpZRlM2LXJ6UW1jR09YZml4NGtqN2pzYkhnTjJUSzQ5a3lrSFRuSEdQR2tXMzFSMDRxVFE?oc=5) — eWRC results｜要確認｜2026-12-10T08:48:55+00:00 UTC｜discovery_index
 - [Lamberg Tapio - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwcXZDZkpaNlVfS3lZV1A2QUN4Q0p3UkRrajBzanAzMjk1ZUpjc25udUpJcGhxT3I1ZGJNd3hLTU5EcWdlUVlSZlhCc1dqbXJUYnFDUUVMTmxfWmZnQ2NkVWVKbw?oc=5) — eWRC results｜要確認｜2026-12-10T09:45:12+00:00 UTC｜discovery_index
 - [Lugn Harry - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0VkozWE5YTUdfa3hJUWs4ck9na2ZDbjhXNm9kdmtWUW1MaDVac3dhZWdHVFVpZ1l6X2xBbDhIVXpRMGtVa1B3TXhKc2p3d3lJN1dhbm9MeWMwUy0zOGQzRHp3?oc=5) — eWRC results｜要確認｜2026-12-09T16:14:19+00:00 UTC｜discovery_index
 - [Lukkariniemi J - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tV3BIamF0SXFoekVBVEJXS3B0d2tpcHg2aWxFajg2c2tvQmNfS3ZRWmVKRzdrVmJuc3VvRUU2Ql83aUtSZTZPekFlSVF5cldLTERrX1kwcTNibHpHV2lELVlXU2Y?oc=5) — eWRC results｜要確認｜2026-12-10T10:05:15+00:00 UTC｜discovery_index

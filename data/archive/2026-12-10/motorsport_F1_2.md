@@ -1,5 +1,6 @@
 # F1 / 2026-12-10 / 候補 51–100
 
+- [Antonelli chiude la stagione sul podio: “nel 2027 il pilota potrebbe fare la differenza”](https://autoracer.it/antonelli-chiude-la-stagione-sul-podio-nel-2027-il-pilota-potrebbe-fare-la-differenza) — AutoRacer｜要確認｜2026-12-10T14:01:23+00:00 UTC｜article_metadata
 - [Arrest warrant issued for British former F1 driver - On This Day](https://racingnews365.com/arrest-warrant-issued-for-british-former-f1-driver-on-this-day) — RacingNews365｜要確認｜2026-12-10T09:10:00+00:00 UTC｜article_metadata
 - [Arvid Lindlad would 'cry' if he 'couldn't laugh' at torrid end to rookie season](https://racingnews365.com/arvid-lindlad-would-cry-if-he-couldnt-laugh-at-torrid-end-to-rookie-season) — RacingNews365｜要確認｜2026-12-09T17:30:00+00:00 UTC｜article_metadata
 - [Double TT Racing Commits Ferrari To 2027 GT Open Campaign](https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html) — DailySportscar｜要確認｜2026-12-10T10:36:59+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Verstappen: &#8220;Difficile valutare Antonelli, il suo unico rivale era Russell, di sicuro Toto Wolff è contento perché Kimi è costato poco&#8221;](https://www.formulapassion.it/f1/f1-news/verstappen-altro-siluro-russell-difficile-valutare-antonelli-unico-rivale-george-toto-wolff) — FormulaPassion｜要確認｜2026-12-10T13:30:00+00:00 UTC｜article_metadata
 - [Volkswagen ID. Polo, quando l&#8217;elettrico è sicuro](https://www.formulapassion.it/auto/auto-elettriche/volkswagen-id-polo-elettrica-test-euro-ncap) — FormulaPassion｜要確認｜2026-12-10T11:15:00+00:00 UTC｜article_metadata
 - [What gives Fernando Alonso cause for optimism in 2027?](https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819) — Motorsport EN F1｜要確認｜2026-12-09T16:44:09+00:00 UTC｜feed_published
-- [Why Max Verstappen is skipping this week's Daytona test before Rolex 24 debut](https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960) — Motorsport EN F1｜要確認｜2026-12-10T10:42:42+00:00 UTC｜feed_published

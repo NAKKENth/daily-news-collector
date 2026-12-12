@@ -3335,58 +3335,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "fef86e1f6b124372f5771a33",
-      "topic": "racing_games",
-      "title": "Quickdrive - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Quickdrive Steam",
-      "published_utc": "2026-12-09T11:56:06+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T11:56:06+00:00",
-          "title": "Quickdrive - Steam"
-        }
-      ]
-    },
-    {
-      "id": "4d070df9762d87fcf791bcd5",
-      "topic": "racing_games",
-      "title": "Rideshare \"Stimulator\" Demo - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TVTRRNUJTSlZZNGZURjlIaVh4LUFBbExCdUFaZm5OX2dkVWJOTElIejRkUmpjU0VOQU9wX0MtMmlPOEIzNnBTOWJhRm5ucTlGbW9OTmFEMFdLTmlQNEYtMTRQdWdfdWktV25MZC13RC11d012bmlUOA?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Rideshare \"Stimulator\" Demo Steam",
-      "published_utc": "2026-12-09T13:23:31+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TVTRRNUJTSlZZNGZURjlIaVh4LUFBbExCdUFaZm5OX2dkVWJOTElIejRkUmpjU0VOQU9wX0MtMmlPOEIzNnBTOWJhRm5ucTlGbW9OTmFEMFdLTmlQNEYtMTRQdWdfdWktV25MZC13RC11d012bmlUOA?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T13:23:31+00:00",
-          "title": "Rideshare \"Stimulator\" Demo - Steam"
-        }
-      ]
-    },
-    {
       "id": "80cd648dd5dc39ef6830102f",
       "topic": "racing_games",
       "title": "2027 Season 1 Initial Release - Steam",

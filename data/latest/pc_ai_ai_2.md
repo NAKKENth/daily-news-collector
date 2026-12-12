@@ -1,5 +1,6 @@
 # ai / 2026-12-11 / 候補 51–100
 
+- [Allstate&#8217;s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages) — TechCrunch｜要確認｜2026-12-10T19:18:10+00:00 UTC｜article_metadata
 - [Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says) — Ars Technica｜要確認｜2026-12-10T19:48:22+00:00 UTC｜article_metadata
 - [Anthropic paper names unreleased Model 7 at 186 AECI](https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci) — TestingCatalog｜要確認｜2026-12-10T22:53:53+00:00 UTC｜article_metadata
 - [Anthropic takes Claude Duet out of research preview](https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview) — TestingCatalog｜要確認｜2026-12-10T21:32:25+00:00 UTC｜feed_published
@@ -17,9 +18,9 @@
 - [Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV](https://9to5mac.com/2026/12/10/four-part-docuseries-timberlake-premieres-on-apple-tv) — 9to5Mac｜要確認｜2026-12-11T02:00:31+00:00 UTC｜feed_published
 - [Gemini Notebook upgrade promises 93% fewer hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations) — Ars Technica｜要確認｜2026-12-10T17:25:57+00:00 UTC｜article_metadata
 - [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills) — TechCrunch｜要確認｜2026-12-10T18:49:39+00:00 UTC｜article_metadata
-- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development) — TechCrunch｜要確認｜2026-12-10T21:14:59+00:00 UTC｜feed_published
+- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development) — TechCrunch｜要確認｜2026-12-10T21:14:59+00:00 UTC｜article_metadata
 - [Google prepares Reset button for Antigravity banked resets](https://www.testingcatalog.com/google-prepares-reset-button-for-antigravity-banked-resets) — TestingCatalog｜要確認｜2026-12-11T13:03:10+00:00 UTC｜feed_published
-- [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads) — TechCrunch｜要確認｜2026-12-10T17:00:00+00:00 UTC｜feed_published
+- [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads) — TechCrunch｜要確認｜2026-12-10T17:00:00+00:00 UTC｜article_metadata
 - [Google アプリの「検索 Live」、音声会話にあわせた視覚的な応答を追加。手順や比較、ウェブリンクをリアルタイム表示](https://helentech.jp/news-search-live-adds-visual-responses-94700) — HelenTech｜要確認｜2026-12-11T06:15:10+00:00 UTC｜article_metadata
 - [Google ドライブの共有ドライブ、アイテム数の上限を 50 万件から 100 万件に引き上げ。従来の 2 倍に拡大](https://helentech.jp/news-drive-shared-drives-doubles-item-limit-94696) — HelenTech｜要確認｜2026-12-11T05:48:41+00:00 UTC｜article_metadata
 - [Google、Pixel 向けに Android 17 QPR3 Beta 5.1 を配信開始。安定性の修正を含むマイナーアップデート](https://helentech.jp/news-pixel-android-17-qpr3-beta-5-1-release-94694) — HelenTech｜要確認｜2026-12-11T03:13:57+00:00 UTC｜article_metadata
@@ -29,11 +30,11 @@
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI｜要確認｜2026-12-11T00:00:00+00:00 UTC｜feed_published
 - [IA da Anthropic pode superar os melhores humanos em dois anos, aponta estudo](https://tugatech.com.pt/t95878-ia-da-anthropic-pode-superar-os-melhores-humanos-em-dois-anos-aponta-estudo) — VideoCardz｜要確認｜2026-12-11T10:23:21+00:00 UTC｜feed_published
 - [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI｜要確認｜2026-12-10T15:00:00+00:00 UTC｜feed_published
-- [It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign) — TechCrunch｜要確認｜2026-12-10T23:08:36+00:00 UTC｜feed_published
-- [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits) — TechCrunch｜要確認｜2026-12-10T16:00:00+00:00 UTC｜feed_published
+- [It shouldn&#8217;t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign) — TechCrunch｜要確認｜2026-12-10T23:08:36+00:00 UTC｜article_metadata
+- [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits) — TechCrunch｜要確認｜2026-12-10T16:00:00+00:00 UTC｜article_metadata
 - [Meta’s Muse is now the top free App Store app in all 27 EU countries](https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries) — 9to5Mac｜要確認｜2026-12-10T21:01:41+00:00 UTC｜feed_published
 - [Microsoft’s 25th anniversary Xbox Series X is available by invite again](https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability) — The Verge｜要確認｜2026-12-10T17:55:08+00:00 UTC｜feed_published
-- [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms) — TechCrunch｜要確認｜2026-12-10T16:00:00+00:00 UTC｜feed_published
+- [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms) — TechCrunch｜要確認｜2026-12-10T16:00:00+00:00 UTC｜article_metadata
 - [NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical) — Ars Technica｜要確認｜2026-12-10T22:31:22+00:00 UTC｜article_metadata
 - [New Soundscapes app now available with HomeView 27.3](https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3) — 9to5Mac｜要確認｜2026-12-10T19:00:20+00:00 UTC｜feed_published
 - [Polymarket sues Utah, says gambling ban violates First Amendment speech rights](https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights) — Ars Technica｜要確認｜2026-12-10T19:06:48+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [The Verge’s 2026 holiday gift guide for travelers](https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026) — The Verge｜要確認｜2026-12-10T15:00:00+00:00 UTC｜feed_published
 - [The passport data of world leaders was exposed by flaws in border systems](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems) — Ars Technica｜要確認｜2026-12-11T11:00:59+00:00 UTC｜article_metadata
 - [YouTube’s new hub is all about books](https://www.theverge.com/streaming/1053585/youtube-books-section-launch) — The Verge｜要確認｜2026-12-10T16:00:00+00:00 UTC｜feed_published
-- [You’ll soon be vibe coding too, whether you know it or not](https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not) — 9to5Mac｜要確認｜2026-12-10T23:59:31+00:00 UTC｜feed_published

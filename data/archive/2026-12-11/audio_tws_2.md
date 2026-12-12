@@ -1,0 +1,4 @@
+# tws / 2026-12-11 / 候補 51–52
+
+- [YouTube now lets US viewers buy products from ads without leaving the app - Android Authority](https://news.google.com/rss/articles/CBMifEFVX3lxTE9KbWx2SUU4aFhJWHFwM1lzRDRYMEdDa0tIam5LRmR0NVJwX3ltSE9adUljUVQ5ZXFFQ1QzOHEyY3hPTThkWEc2NkROXzd6eGZNU3lreTd3YUpJNjZTZWtGUms4SHUwSUVNNExTclNDQWpqSEVIZi1YbVZoZzA?oc=5) — Android Authority TWS｜要確認｜2026-12-11T08:16:00+00:00 UTC｜discovery_index
+- [YouTube’s custom app icons are reaching more people, but they’re still a Premium perk - Android Authority](https://news.google.com/rss/articles/CBMidEFVX3lxTE43cWo2SG9WeWxVaU5ZaDgyOGRiUklySXJocTIzWDdoMUs5U1dYRmVWc2ZPcFpDMTFVRGkzVkVMWWJ4bXdnemluazdkcnFVZUh4d3QzeFE3cUlUOUpxaEIyS3NOcjJFWVBSem9weFA1eFdkSnZo?oc=5) — Android Authority TWS｜要確認｜2026-12-11T09:40:00+00:00 UTC｜discovery_index

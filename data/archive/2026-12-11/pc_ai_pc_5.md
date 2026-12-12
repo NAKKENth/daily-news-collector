@@ -1,5 +1,6 @@
-# pc / 2026-12-11 / 候補 201–224
+# pc / 2026-12-11 / 候補 201–225
 
+- [Outlook - Microsoft - Microsoft](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHhnWVpJQlJydWFWdkRxdk83TnpjcXM1LVE5UWttZlVBMHViYTdwTWVlbVVkVDB6VGJhcll4ZS1wTVM0NUhfa0hBczEtd092dHd4T1k4OTNvVUk3YTZrR2ktOHc1eVRRcmxpREhQNDhNOGFYSjd4QkYtelJTQ2xWMXFsc0dvLUI2VFlZaTZ1eU95UmZsaGhyRHJlMWJpQjItSEhPWkdrSE5LUQ?oc=5) — Microsoft Windows｜要確認｜2026-12-10T22:20:02+00:00 UTC｜discovery_index
 - [Path Tracing in Adobe Substance 3D Designer*, Now on Intel® Graphics - Intel](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzlKQnU1MFp1bHJZWl9MbTdPcmNMejJJZUVXME5MUFB1VkJFLUdpZ2JfdElKcy1FXzVmWUZXbzg3U3Vwd0l1eDVqa1BlaDFWSmlyY1BZc2xQQlV6VEhhek5xVkVuUVd5aHhMMFZUV1FzTS1BVVhZQVg2enZkY1NlRkY2dDJVUHNycG55RU02ZHpqWVR1RE9wZ1NkcXVZbG9CeDgzWXRhbTBGeU9SbEZjZ1p2MjJSZEQ5?oc=5) — Intel｜要確認｜2026-12-10T22:41:55+00:00 UTC｜discovery_index
 - [Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3VDlIQnBHN21BUnZIYXo4dGR0MjFSd29XMzJmazU5LVdObUZMQm5qc0dfOHVmaDBiQktnRmEtVGoyV0o2R1VUcWFRdG9Uc2l6YmVGUl82QkUza0NlSEMwZzNQTlZ1c0U?oc=5) — NVIDIA｜要確認｜2026-12-10T20:50:03+00:00 UTC｜discovery_index
 - [Photonics System Design Engineer in San Jose, California | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMia0FVX3lxTE9sT1JiWlA1emxIUFpZd3U1NFM2Q1FrMTdhaHk5eWVZZXh6aEVPZTg0QXRmZXhFeE9mN0ZJY3JhdUFuSW1weFpxMFVST3JZNklMdnJrRWZLSXctMW1TbnZsY3E4bkRsLVl1VXFj?oc=5) — AMD｜要確認｜2026-12-10T15:26:58+00:00 UTC｜discovery_index

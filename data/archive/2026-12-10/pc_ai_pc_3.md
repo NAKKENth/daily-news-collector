@@ -1,6 +1,5 @@
 # pc / 2026-12-10 / 候補 101–150
 
-- [MSI trava acesso suspeito ao portal de clientes: utilizador denuncia login na Rússia](https://tugatech.com.pt/t95825-msi-trava-acesso-suspeito-ao-portal-de-clientes-utilizador-denuncia-login-na-russia) — VideoCardz｜要確認｜2026-12-09T19:13:07+00:00 UTC｜feed_published
 - [MSIに不正アクセス。MSIアカウントへの不正ログイン通知が届いたとのユーザー報告](https://www.nichepcgamer.com/archives/post-134727.html) — NichePCGamer｜要確認｜2026-12-09T16:00:37+00:00 UTC｜feed_published
 - [MSIのSocket AM4マザー「MAG B550 TOMAHAWK WIFI」が登場、Amazon専売モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163225.html) — AKIBA PC Hotline｜要確認｜2026-12-10T04:05:00+00:00 UTC｜article_metadata
 - [Mal nicht für KI: SK Hynix packt in Malaysia vor allem Consumer-RAM](https://www.computerbase.de/news/arbeitsspeicher/fuer-mehr-consumer-speicher-sk-hynix-schafft-weitere-backend-kapazitaet-in-malaysia.100756) — ComputerBase｜要確認｜2026-12-10T08:01:00+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Unusual Thermal Pad Mod Reportedly Drops M.2 SSD Temperatures by 36°C](https://www.techpowerup.com/355663/unusual-thermal-pad-mod-reportedly-drops-m-2-ssd-temperatures-by-36-c) — TechPowerUp｜要確認｜2026-12-10T00:47:07+00:00 UTC｜feed_published
 - [WhatsApp prepara IA local para apagar capturas de ecrã sem tocar nas suas fotografias](https://tugatech.com.pt/t95846-whatsapp-prepara-ia-local-para-apagar-capturas-de-ecra-sem-tocar-nas-suas-fotografias) — VideoCardz｜要確認｜2026-12-10T10:22:24+00:00 UTC｜feed_published
 - [Windows 11: 8-GB-Optimierungen sollen auch Gaming-PCs beschleunigen](https://www.computerbase.de/news/betriebssysteme/linux-konkurrenz-wie-microsoft-windows-11-fuer-spieler-umbaut.100755) — ComputerBase｜要確認｜2026-12-10T10:33:00+00:00 UTC｜feed_published
+- [Windows 11: atualização de dezembro corta chamadas em mãos-livres por Bluetooth](https://tugatech.com.pt/t95847-windows-11-atualizacao-de-dezembro-corta-chamadas-em-maos-livres-por-bluetooth) — VideoCardz｜要確認｜2026-12-10T10:32:23+00:00 UTC｜feed_published

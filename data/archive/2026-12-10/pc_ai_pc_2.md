@@ -1,6 +1,5 @@
 # pc / 2026-12-10 / 候補 51–100
 
-- [AWS re:Invent 2026 Recap Part 1: Two-Host VCF 9 on Amazon EVS, Nitro v7 at 1.6 Tbps, and Xeon M9i in Preview](https://www.storagereview.com/news/aws-reinvent-2026-recap-part-1) — StorageReview｜要確認｜2026-12-09T15:30:23+00:00 UTC｜feed_published
 - [AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i](https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2) — StorageReview｜要確認｜2026-12-09T15:30:40+00:00 UTC｜feed_published
 - [Agentes de IA no Google Workspace ganham email próprio e entram nas conversas da equipa](https://tugatech.com.pt/t95820-agentes-de-ia-no-google-workspace-ganham-email-proprio-e-entram-nas-conversas-da-equipa) — VideoCardz｜要確認｜2026-12-09T17:19:08+00:00 UTC｜feed_published
 - [Amazon Music Unlimited、3か月分3540円が無料キャンペーン中](https://www.nichepcgamer.com/archives/post-134081.html) — NichePCGamer｜要確認｜2026-12-09T15:59:30+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [MIT Squeezes a Hair-Width Cantilever to Within a Few Quanta of Its Ground State](https://hwbusters.com/news/mit-squeezes-a-hair-width-cantilever-to-within-a-few-quanta-of-its-ground-state) — Hardware Busters｜要確認｜2026-12-09T16:09:24+00:00 UTC｜article_metadata
 - [MSI Confirms MPG Z990 Carbon WiFi 7 For Nova Lake-S, Reveals An Updated Dragon Form On The I/O Shroud](https://wccftech.com/msi-confirms-mpg-z990-carbon-wifi-7-for-nova-lake-s) — Wccftech｜要確認｜2026-12-10T11:51:38+00:00 UTC｜feed_published
 - [MSI Member Data May Be Compromised After Suspected Unauthorized Access](https://www.techpowerup.com/355658/msi-member-data-may-be-compromised-after-suspected-unauthorized-access) — TechPowerUp｜要確認｜2026-12-09T23:21:55+00:00 UTC｜feed_published
+- [MSI trava acesso suspeito ao portal de clientes: utilizador denuncia login na Rússia](https://tugatech.com.pt/t95825-msi-trava-acesso-suspeito-ao-portal-de-clientes-utilizador-denuncia-login-na-russia) — VideoCardz｜要確認｜2026-12-09T19:13:07+00:00 UTC｜feed_published
