@@ -1,4 +1,4 @@
-# racing_games / 2026-12-09 / 候補 101–116
+# racing_games / 2026-12-09 / 候補 101–117
 
 - [WATCH: Assetto Corsa EVO’s free roam is better with friends - Traxion.GG](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNlJyZDJ6RkhpZzhoRURXS1Jnbkx4VllQc0RvSnNnOF94X1dJUmU0UktadGk5aHlfUk1hQ0xCNzl0QUJqcGtXOU12MThaMGpiNHktTDBwR1lwY0tuWEUzR1lvaFo3Vm9BYzRsbVh4WTZnTlhuVVBpRDFRY1luQXpvUUNmNA?oc=5) — Traxion｜要確認｜2026-12-09T10:13:23+00:00 UTC｜discovery_index｜同一話題候補 20ba7c9f614c
 - [Winning Post DREAMS - Steam](https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZE1EajJ1RzFkdlRQaFJDdDFqc0JZUzJsblJuLWtURUFTQVU1YzdxbHVuVUx2V1l5TU5HMWtWbGdZX2RGMnpSSVFORVdtRlVIYkpHeXFYNEEyam8wOFhOSVNTNUpVUmpxQWd2d3ZpMXo?oc=5) — Steam racing updates｜要確認｜2026-12-08T15:39:22+00:00 UTC｜discovery_index
@@ -11,6 +11,7 @@
 - [hohenwarth - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lWUYzZ25xV2VnZk05YjBfTU5rYmVqQ3RzdGtHZEg2ME0ydnNjZWdSN3d6WjFaTnVqUzRXdmxjZE1yR1V0NkNEQUhfc3lOZ1k0bnc?oc=5) — OverTake｜要確認｜2026-12-09T05:52:55+00:00 UTC｜discovery_index
 - [kesselberg - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3amN0c2ZuSGU5Z0FGSWVZMjkzcjA3Ynk0MFF1MWNkeHB3ZmhHTTlNdVpfV2VtakprUGNuMHhGNTV1OTZzenNyb0NKY2VnNld6Z1E?oc=5) — OverTake｜要確認｜2026-12-09T05:54:54+00:00 UTC｜discovery_index
 - [manzagol - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGd3BVNWdrdTl3dEw4ajVOOGFXNUVERjl4M2FJODFoMWFxVTlFc0tJdmFLMngwMEh3M3NRSlRGRFJ2WmNZa081bnVoYW0xRFk?oc=5) — OverTake｜要確認｜2026-12-09T05:52:41+00:00 UTC｜discovery_index
+- [over the hill - Steam](https://news.google.com/rss/articles/CBMihgFBVV95cUxNenFaOG9CcnBUNkh2aFhFOU85dkFLVW5CRTd5aDAyRi1WLWFrX21BWXhoWjRKQWRkV1JaRTdTVkhUbmt4TGgzLUlCcVRBWENNSTdZYWVfeEZVRnJJQnJpbzR2UlpJaWpUakxOTXVTWDVLUzdHd1hmZ19SeDIwSTRCZExOUE1Odw?oc=5) — Steam racing updates｜要確認｜2026-12-09T14:11:35+00:00 UTC｜discovery_index
 - [setup tuner - overtake.gg](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jejdFWjZHMGFYQjRia3ZzRmVvUTdGUXExR2NEQlJjTWRYUzVWeDZ1dVRzVzU5ZlhkNW1kRER1bWVlZGdISGU1Rmk0Q1djeUhUWFRN?oc=5) — OverTake｜要確認｜2026-12-09T05:52:55+00:00 UTC｜discovery_index
 - [telemetry tools - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rYUR6RnNBRGhvREE0WnFoY2Zhc1ZSTERYcnB1b09jZHFaMG1wX1FwSmtpUXktdjhaS0lGUHBxUGRIX3ZhZjk3MXB1eTJEdlo0QlN6bzRqeUc?oc=5) — OverTake｜要確認｜2026-12-09T05:54:55+00:00 UTC｜discovery_index
 - [update 0.10 - overtake.gg](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KWE1RY3lhempQa0lEZjFNS1JoTmJUZzlqNEQzNUpGamxOb011US1NMFNfY3R1bGEyRmdmb1FFREdRbFZhNE1SSnc3N3JIR1FYeWc?oc=5) — OverTake｜要確認｜2026-12-09T12:16:25+00:00 UTC｜discovery_index

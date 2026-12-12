@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "0695ec8d086052e0967558c0",
+      "topic": "tws",
+      "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "True Adaptive Noise Cancelling 2.0, real time calibration JBL",
+      "published_utc": "2026-12-09T21:56:47+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSlBaOUlZSzFZVk1UZUtPSGNKUXJFM0dQODFZUGhpc2VqcFlnTVJTa3NVTnZhQzhUbTBMZlhhVFB5TUNia2Z2VWQ4LW5TRGZ4Y25ELXNxRng5b2NsWGtseE9nUm8?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:56:47+00:00",
+          "title": "True Adaptive Noise Cancelling 2.0, real time calibration - JBL"
+        }
+      ]
+    },
+    {
       "id": "1554bf609c9e0a5a886d2686",
       "topic": "tws",
       "title": "Writer - Android Authority",
@@ -3309,6 +3335,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e56fb57e365c",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeExLWjdSQk1HN2p6RTJVT2p6RU5YTnc1VWktWHpNQkxlZ2VPcTBOeEpGYVkyclFOUGZaWGdhOXcybXVyenlVZ3ptMUY5QzdZdHE2MndBaGRMaFRJcjRpcGZ3WFQ3NjQ5dTl6UngzZWF5Zk5RS3VfbXB1WUNTaGZzNlNGOGE5WjJhWmRrUVJUUG5mN2V0ZERWMUUyUQ?oc=5",
@@ -3448,6 +3475,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T20:20:34+00:00",
           "title": "Denon AVR-4520CI Review -Modded as an 8-Channel Power Amplifier (ObjectAudio) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "fe853470064e162db220c22c",
+      "topic": "tws",
+      "title": "Mood-boosting ambient edge lighting - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BWkZMNUJJYU1kMmFZaFY5a0lIbEZCRFZ3WDVRa0F5Uk44NjlYWTJmeG80ZUxDdzVVNVZnTE1Oa2o1Zw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Mood-boosting ambient edge lighting JBL",
+      "published_utc": "2026-12-09T23:56:32+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BWkZMNUJJYU1kMmFZaFY5a0lIbEZCRFZ3WDVRa0F5Uk44NjlYWTJmeG80ZUxDdzVVNVZnTE1Oa2o1Zw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:56:32+00:00",
+          "title": "Mood-boosting ambient edge lighting - JBL"
+        }
+      ]
+    },
+    {
+      "id": "113df88b1e8ba295846f014a",
+      "topic": "portable_dac",
+      "title": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyX2JJcTl3WDZMY3otTUJWcVZtNU9veUU3WTlDdDg1SjJwM3dmRGtIeGhxN2lTVDBveEZvWGE3U3BaMFk0N3BtcWlqWnhrcDVNaURBSUJwWU5vcE9ISmpIUlJ2czhfLWRxTG43N1F2bWRBQWllR3BPRnRB?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) MusicTeck",
+      "published_utc": "2026-12-09T21:01:20+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e56fb57e365c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyX2JJcTl3WDZMY3otTUJWcVZtNU9veUU3WTlDdDg1SjJwM3dmRGtIeGhxN2lTVDBveEZvWGE3U3BaMFk0N3BtcWlqWnhrcDVNaURBSUJwWU5vcE9ISmpIUlJ2czhfLWRxTG43N1F2bWRBQWllR3BPRnRB?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:01:20+00:00",
+          "title": "Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) - MusicTeck"
         }
       ]
     }

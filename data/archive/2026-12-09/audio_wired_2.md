@@ -1,6 +1,3 @@
-# wired / 2026-12-09 / 候補 51–54
+# wired / 2026-12-09 / 候補 51–51
 
-- [ZMF Atrium Closed Maple Wood - Head-Fi.org](https://news.google.com/rss/articles/CBMifEFVX3lxTE01eFdBaGNPOE1YV2NlSzRnTjlzaDNEOUhxTDJzc0RvZ2VoZHNiZUJ5VjZ4WEMyUkhuOThZbUxfS2MxTGJmWUZTU0dIRk5EU0FiQk9jLXMyRUliQ3FmVFlhNVRTeHpsMHdyekxURUwyTmNzc0hQU0NBZ1UzWks?oc=5) — Head-Fi｜要確認｜2026-12-09T10:33:44+00:00 UTC｜discovery_index
-- [\[reauthor\] Make SACD iso from scratch - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0hjMTVqTzMxWUdhSm9Ld21YUWh2NXJmSEZnaXpXWDdabkktSC1fU2t3T0JfaVlvVVpfNW1GREVmTU4zTGhIU2FKek9QZjF1UjhIWU9kZk1WaVJFYno0dlQ0UUNZeDBia1FzSjV3X1lXa2dpOHhoTUVuc0hXVGtsb2lVbEN1bzluMG80UlA0RnFWQQ?oc=5) — Head-Fi｜要確認｜2026-12-08T20:15:24+00:00 UTC｜discovery_index
-- [ddHiFi TC35AL & TC35Air Review - Headfonics](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xQjBIektWMDlUVGROR2g1Y2ZNRzlyZVYtZHRYbkl0WDdtR1pRNW44WlFtMUozdHZTWl9VMlR0UHBKazZSQTdBUUFNNTBpSTFvempoNGd1RGJpVnlnZ3ZfZkpB?oc=5) — Headfonics｜要確認｜2026-12-09T10:42:38+00:00 UTC｜discovery_index
 - [iBasso DX-series OS Rooting & S/W Level Optimization Guides and Discussion - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQThrY0tyUF9kYlRIc01ya3RudFg1a1QzcldaTnVUMHhONVNqdmVwVDRXR3JEUkFoam1KLWFzSTg3d1NmeFkyVzMtVHplOXY0V3FweGdiRDRsVmhDX29VTFNzaktnQ0hDT0lIYXE1cG1rTzNDZ3FMM3RkaVMyOFlJNFJzWWJnNm1QUnNoektqNHVobFE5TGM2TEwyN015ZDVOT3Rsa0JBbWJTOXVmNC0wZkZydlZodU8zTzBpMTJLd0tFVjQ?oc=5) — Head-Fi｜要確認｜2026-12-09T10:16:56+00:00 UTC｜discovery_index

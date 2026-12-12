@@ -1,15 +1,16 @@
-# WEC / 2026-12-11 / 候補 1–17
+# WEC / 2026-12-11 / 候補 1–18
 
 - [Revealed! How Mercedes is quietly helping McLaren with its Le Mans project](https://www.gpblog.com/en/exclusive-news/revealed-how-mercedes-is-quietly-helping-mclaren-with-its-le-mans-project) — GPblog｜優先｜2026-12-10T21:30:00+00:00 UTC｜article_metadata
-- [#24 WRT BMW Leads Daytona Test Session 3](https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html) — DailySportscar｜要確認｜2026-12-11T02:14:37+00:00 UTC｜feed_published
+- [#24 WRT BMW Leads Daytona Test Session 3](https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html) — DailySportscar｜要確認｜2026-12-11T02:14:37+00:00 UTC｜article_metadata
 - [Andlauer Leads Porsche Penske 1-2 in First Session at Daytona](https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona) — Sportscar365｜要確認｜2026-12-10T17:59:43+00:00 UTC｜feed_published
 - [BMW’s Vanthoor Paces Night Session at Daytona](https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona) — Sportscar365｜要確認｜2026-12-11T02:16:44+00:00 UTC｜feed_published
 - [Bell to Join Workman in RAFA GR Supra GT4 EVO2](https://sportscar365.com/imsa/impc/bell-to-join-workman-in-rafa-gr-supra-gt4-evo2) — Sportscar365｜要確認｜2026-12-11T12:00:36+00:00 UTC｜feed_published
-- [Cadillac Locks Out Top Three In Second Session](https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html) — DailySportscar｜要確認｜2026-12-10T23:02:19+00:00 UTC｜feed_published
-- [Daytona Sanctioned Test, Thursday Notebook](https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html) — DailySportscar｜要確認｜2026-12-11T01:06:49+00:00 UTC｜feed_published
+- [Cadillac Locks Out Top Three In Second Session](https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html) — DailySportscar｜要確認｜2026-12-10T23:02:19+00:00 UTC｜article_metadata
+- [Daytona Sanctioned Test, Thursday Notebook](https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html) — DailySportscar｜要確認｜2026-12-11T01:06:49+00:00 UTC｜article_metadata
 - [Daytona Thursday Notebook](https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24) — Sportscar365｜要確認｜2026-12-10T23:35:03+00:00 UTC｜feed_published
 - [Harper: Daytona Test “Biggest Learning Curve” in GTP Debut](https://sportscar365.com/imsa/iwsc/harper-daytona-test-biggest-learning-curve-in-gtp-debut) — Sportscar365｜要確認｜2026-12-11T12:08:06+00:00 UTC｜feed_published
-- [Le Mans 24 Hours 2027: Best Rental Accommodation Options For Groups Of All Sizes, From 3-15 Nights, From Project 100](https://www.dailysportscar.com/2026/12/11/le-mans-24-hours-2027-best-rental-accommodation-options.html) — DailySportscar｜要確認｜2026-12-11T08:24:55+00:00 UTC｜feed_published
+- [Le Mans 24 Hours 2027: Best Rental Accommodation Options For Groups Of All Sizes, From 3-15 Nights, From Project 100](https://www.dailysportscar.com/2026/10/18/top-accommodation-options-from-3-60-bedrooms-on-a-single-site-from-project-100.html) — DailySportscar｜要確認｜2026-12-11T08:24:55+00:00 UTC｜article_metadata｜同一話題候補 6877036fc0b9
+- [Le Mans 24 Hours 2027: Best Rental Accommodation Options For Groups Of All Sizes, From 3-15 Nights, From Project 100](https://www.dailysportscar.com/2026/12/11/le-mans-24-hours-2027-best-rental-accommodation-options.html) — DailySportscar｜要確認｜2026-12-11T08:24:55+00:00 UTC｜feed_published｜同一話題候補 6877036fc0b9
 - [Millroy Back Behind The Wheel For The First Time Since Shanghai Accident](https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html) — DailySportscar｜要確認｜2026-12-10T20:21:51+00:00 UTC｜article_metadata
 - [Millroy Ready to “Move Forward” After Return to Wheel](https://sportscar365.com/imsa/iwsc/millroy-ready-to-move-forward-after-return-to-wheel) — Sportscar365｜要確認｜2026-12-10T18:59:26+00:00 UTC｜feed_published
 - [Nato Quickest for WTR in Second Session at Daytona](https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona) — Sportscar365｜要確認｜2026-12-10T23:28:30+00:00 UTC｜feed_published

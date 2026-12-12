@@ -140,34 +140,6 @@
       ]
     },
     {
-      "id": "bd28146c69eaf87f3396cfe6",
-      "topic": "handhelds",
-      "title": "CPM 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "CPM 2 Steam",
-      "published_utc": "2026-12-09T23:20:42+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTWtsLV9VX0t4VGZnYVFCMWNCeHk1bTF5RTc2TzNCSExvVERJbDBwWXZnX2trWUNocEphaVI1VENMbG9WWHNnbWI0NGt1T2pBVWNjUG5jSUR3SEg0Y3c?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T23:20:42+00:00",
-          "title": "CPM 2 - Steam"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "b5243d2f0420c4cff645a5e9",
       "topic": "racing_games",
       "title": "Slow Roads on Steam - Steam",
@@ -636,6 +608,32 @@
       ]
     },
     {
+      "id": "88eabd60918d9b9052f3680b",
+      "topic": "racing_games",
+      "title": "DiRT Rally 2.0 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWdnZGZIQkN6SUFSWHFzUVVkVTFYb01BWUdjOEhsR0JraURHaTdwNlhVTkVSNHpGVGFoWnJaWHcwanFESnJBOGxyT09Xc0lnN1I3T2E5T2NfM0FpT0Z3TWhoZEtEc1dxNkZjZzF2eVpZR3VyMUJKQ0FaX1IxQVZOZzB3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "DiRT Rally 2.0 Steam",
+      "published_utc": "2026-12-10T04:28:07+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWdnZGZIQkN6SUFSWHFzUVVkVTFYb01BWUdjOEhsR0JraURHaTdwNlhVTkVSNHpGVGFoWnJaWHcwanFESnJBOGxyT09Xc0lnN1I3T2E5T2NfM0FpT0Z3TWhoZEtEc1dxNkZjZzF2eVpZR3VyMUJKQ0FaX1IxQVZOZzB3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T04:28:07+00:00",
+          "title": "DiRT Rally 2.0 - Steam"
+        }
+      ]
+    },
+    {
       "id": "bec8fbdde5e0ee0ba51b2fad",
       "topic": "racing_games",
       "title": "F1® 25: 2026 Season Pack - Steam",
@@ -944,32 +942,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T09:09:00+00:00",
           "title": "Frostpunk - Steam"
-        }
-      ]
-    },
-    {
-      "id": "e91fdf19292a3114801c6250",
-      "topic": "racing_games",
-      "title": "Need for Speed™ - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Need for Speed™ Steam",
-      "published_utc": "2026-12-09T19:08:02+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWU5IQ2xDdzBCX1RMUDY1ZU1ZM0dneDB6d3NSWTk5Q1JVVFlMdnlTaU9VYVU2X1hJdmg3aWZ3Qjg0NFZWZ21PVFVJbGE2LXdjaDBMQjEtRDdmZW9CYmdxX0cwNWJKQVpCRUE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T19:08:02+00:00",
-          "title": "Need for Speed™ - Steam"
         }
       ]
     },
@@ -4242,6 +4214,32 @@
       ]
     },
     {
+      "id": "46dcc2db74726eed41e24e36",
+      "topic": "racing_games",
+      "title": "Breakout Garage - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sS251SUR3VXAxSENybm1JQzFWcWtjWTFMbmUwTFVUOUhkbFFWT3pGNTNDaGhoVy1NS2pPeG9Va0w0ajJydnRiTmM3S0pLeTJXUGNpV0ZJWmVYaE1lTXBDMEdfRWgzemg3NElJ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Breakout Garage Steam",
+      "published_utc": "2026-12-10T10:42:13+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sS251SUR3VXAxSENybm1JQzFWcWtjWTFMbmUwTFVUOUhkbFFWT3pGNTNDaGhoVy1NS2pPeG9Va0w0ajJydnRiTmM3S0pLeTJXUGNpV0ZJWmVYaE1lTXBDMEdfRWgzemg3NElJ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T10:42:13+00:00",
+          "title": "Breakout Garage - Steam"
+        }
+      ]
+    },
+    {
       "id": "b8638e3d148f9c14b4a9a791",
       "topic": "peripherals",
       "title": "Satisfactory now has controller support, so there’s no excuse for your bad lines - Steam",
@@ -4576,6 +4574,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T17:08:58+00:00",
           "title": "EVO Web Server Manager (Web UI for Dedicated Server) 1.6.0 Beta - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a4d422996080f8a4c50faaf3",
+      "topic": "racing_games",
+      "title": "2027 Season 1 Initial Release - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeVhya1lxd2FVTGo0ZGxFNmZMUlVmc3R0TWJFLTVtekxnWU5tbnV4bWREc0tvcWFTM2JVTzFNWnBrYUh6MzJxTENaWVhEeDdWOW5xTlQ4TVlSakptc3oydXlWeDIwS1ZPRWJQNmZIalg2RkVQbGg3d3ZlUDQ0aTU5T2xVLTAyMDNkU1JZdmlhUVQ2YnJ1QnR0NXZCaUw4LWhQVVNjTTVYd2dhaWgxQVJOMmYtWkRHeGlTS3lhR3ZHZ2t2ZVRvMDdERHZ3RkRFZGc0UWtTa2ZsM3lINnBPVVJPMGhlS1M2UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2027 Season 1 Initial Release Steam",
+      "published_utc": "2026-12-09T16:16:33+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "77ab65bdb9e8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeVhya1lxd2FVTGo0ZGxFNmZMUlVmc3R0TWJFLTVtekxnWU5tbnV4bWREc0tvcWFTM2JVTzFNWnBrYUh6MzJxTENaWVhEeDdWOW5xTlQ4TVlSakptc3oydXlWeDIwS1ZPRWJQNmZIalg2RkVQbGg3d3ZlUDQ0aTU5T2xVLTAyMDNkU1JZdmlhUVQ2YnJ1QnR0NXZCaUw4LWhQVVNjTTVYd2dhaWgxQVJOMmYtWkRHeGlTS3lhR3ZHZ2t2ZVRvMDdERHZ3RkRFZGc0UWtTa2ZsM3lINnBPVVJPMGhlS1M2UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T16:16:33+00:00",
+          "title": "2027 Season 1 Initial Release - Steam"
         }
       ]
     }

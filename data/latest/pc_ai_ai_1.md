@@ -35,6 +35,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -49,4 +50,3 @@
 - [Allstate’s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages) — TechCrunch｜要確認｜2026-12-10T19:18:10+00:00 UTC｜feed_published
 - [Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says) — Ars Technica｜要確認｜2026-12-10T19:48:22+00:00 UTC｜article_metadata
 - [Anthropic paper names unreleased Model 7 at 186 AECI](https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci) — TestingCatalog｜要確認｜2026-12-10T22:53:53+00:00 UTC｜article_metadata
-- [Anthropic takes Claude Duet out of research preview](https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview) — TestingCatalog｜要確認｜2026-12-10T21:32:25+00:00 UTC｜feed_published

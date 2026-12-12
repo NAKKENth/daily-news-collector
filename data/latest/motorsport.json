@@ -457,7 +457,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
-      "published_utc": "2026-12-11T08:39:05+00:00",
+      "published_utc": "2026-12-11T10:26:14+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -470,7 +470,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T08:39:05+00:00",
+          "published_utc": "2026-12-11T10:26:14+00:00",
           "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
         }
       ]
@@ -717,7 +717,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10... PlanetF1",
-      "published_utc": "2026-12-11T12:32:10+00:00",
+      "published_utc": "2026-12-11T12:33:18+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -730,10 +730,41 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T12:32:10+00:00",
+          "published_utc": "2026-12-11T12:33:18+00:00",
           "title": "Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10... - PlanetF1"
         }
       ]
+    },
+    {
+      "id": "548c097e77977f51fd7e08a7",
+      "topic": "WEC",
+      "title": "Le Mans 24 Hours 2027: Best Rental Accommodation Options For Groups Of All Sizes, From 3-15 Nights, From Project 100",
+      "url": "https://www.dailysportscar.com/2026/10/18/top-accommodation-options-from-3-60-bedrooms-on-a-single-site-from-project-100.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "Accommodation Options From Project 100 | Le Mans 24 Hours 2027 | cottages, villas, farmhouses, manors and châteaux for teams, drivers & guests",
+      "published_utc": "2026-12-11T08:24:55+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "6877036fc0b9",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/10/18/top-accommodation-options-from-3-60-bedrooms-on-a-single-site-from-project-100.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-11T08:24:55+00:00",
+          "title": "Le Mans 24 Hours 2027: Best Rental Accommodation Options For Groups Of All Sizes, From 3-15 Nights, From Project 100"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T09:24:55+01:00",
+      "article_modified_raw": "2026-12-11T09:26:11+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6185d3e504c37e5e41bbae0c",
@@ -758,32 +789,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T09:06:26+00:00",
           "title": "2026スーパーフォーミュラ鈴鹿合同テスト・ルーキーテスト TV放送／タイムスケジュール／最新エントリーリスト - autosport web"
-        }
-      ]
-    },
-    {
-      "id": "c01186f70bf93d5be1371582",
-      "topic": "F1",
-      "title": "McLaren submit right of review over Lando Norris penalty that lost third in Constructors' Championship to Red Bull in Abu Dhabi GP - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUWYzTEJzVTYxbERlNkMxQ2xtYzl5a2dkWGpSSjRNcEpmUFNEZ3FTd0l3TkpjdkFLTHdZWGRXSVVKdnZpUEh0dVBZcXRiVnlKejcwMHh1eVd4VFg1cDI0dlBxaFhiWkRPaUZpYnFZcWp1R1A1cnZIamF1QXdOTXpldTNab3Y0MXBNdHh1T2g0cVNlN09UeVhNWkJWZXZjeWI4YXFYdkg5LWtjaXZTVnYtT0RDU240VUpiVTJZRDhtS1c3NmJpSEVISzVQV2R1UVQyRzFtX2RhbDNxRmZkTFhKUXcxcFZIdHVpalozdU53RGszWm1hNmg0b042YUNGSkMtNlE?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "McLaren submit right of review over Lando Norris penalty that lost third in Constructors' Championship to Red Bull in Abu Dhabi GP Sky Sports",
-      "published_utc": "2026-12-11T13:17:05+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUWYzTEJzVTYxbERlNkMxQ2xtYzl5a2dkWGpSSjRNcEpmUFNEZ3FTd0l3TkpjdkFLTHdZWGRXSVVKdnZpUEh0dVBZcXRiVnlKejcwMHh1eVd4VFg1cDI0dlBxaFhiWkRPaUZpYnFZcWp1R1A1cnZIamF1QXdOTXpldTNab3Y0MXBNdHh1T2g0cVNlN09UeVhNWkJWZXZjeWI4YXFYdkg5LWtjaXZTVnYtT0RDU240VUpiVTJZRDhtS1c3NmJpSEVISzVQV2R1UVQyRzFtX2RhbDNxRmZkTFhKUXcxcFZIdHVpalozdU53RGszWm1hNmg0b042YUNGSkMtNlE?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T13:17:05+00:00",
-          "title": "McLaren submit right of review over Lando Norris penalty that lost third in Constructors' Championship to Red Bull in Abu Dhabi GP - Sky Sports"
         }
       ]
     },
@@ -1541,7 +1546,9 @@
           "published_utc": "2026-12-10T16:49:06+00:00",
           "title": "公式発表｜大苦戦アストンマーティン・ホンダ、ジョナサン・ウィートリーを次期チーム代表に任命「チャンピオンという目標に向け共に歩んでいくのが楽しみ」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882065"
     },
     {
       "id": "c531fe2d6533da95873525cb",
@@ -2663,7 +2670,9 @@
           "published_utc": "2026-12-10T23:28:30+00:00",
           "title": "Nato Quickest for WTR in Second Session at Daytona"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona"
     },
     {
       "id": "c4931256d963dad8156eaf28",
@@ -4297,7 +4306,9 @@
           "published_utc": "2026-12-11T14:11:55+00:00",
           "title": "Toney Confirms Bogle, Buffomante for LMP3 Season"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "10600dcbf7f7c578bbb529f6",
@@ -4777,7 +4788,9 @@
           "published_utc": "2026-12-11T11:18:32+00:00",
           "title": "「これが最後の章」ペレス、2029年限りでF1は引退の意向。キャデラック成功に導けるか？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d3e27e6628fa3c38a070eaf8",
@@ -4803,7 +4816,9 @@
           "published_utc": "2026-12-11T10:36:38+00:00",
           "title": "ドゥーハンが再び鈴鹿に。沈黙破る。昨年3度クラッシュのSFテストでは「リスク管理」を徹底……今季KONDOと契約に至らなかった経緯も明かす"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "38d768d2fe6ab4779926fe4f",
@@ -5021,7 +5036,9 @@
           "published_utc": "2026-12-11T03:08:47+00:00",
           "title": "マルケスのタイトル獲得記念イベントが延期に。5万人超の応募で安全面を懸念、2027年カタルニアGP開催時に実施へ"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "3c6e48eb16b5c58f538eb0fe",
@@ -5075,7 +5092,9 @@
           "published_utc": "2026-12-11T02:34:29+00:00",
           "title": "アントネッリはシューマッハーを超えた？ メルセデス代表の予想「イタリアでは超える人気を獲得しているはず」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "fb4697c7004e15e2aca1c15b",
@@ -5129,7 +5148,9 @@
           "published_utc": "2026-12-11T00:05:07+00:00",
           "title": "アゴスチーニ、ロッシの”黙ってろ”発言に失望「誰を夕食に招くかにも気をつける必要があるようだ」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5d5d2a1baf1b1eddaa5d0733",
@@ -5174,6 +5195,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "6877036fc0b9",
       "sources": [
         {
           "url": "https://www.dailysportscar.com/2026/12/11/le-mans-24-hours-2027-best-rental-accommodation-options.html",
@@ -5192,12 +5214,12 @@
       "url": "https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "The third and final session of IMSA Sanctioned Test Day One got underway under the lights at Daytona International Speedway. The #24 BMW M Team WRT Hybrid V8 turned 49 laps and topped the time sheet overall with a 1:37.234 set by Dries Vanthoor. The #24 placed eighth and fifth in the previous sessions, with […] The post #24 WRT BMW Leads Daytona Te",
+      "description": "#24 WRT BMW Leads Daytona Test Session 3 | Three different GTP manufacturers take turns at the top of the timesheets in Thursday's IMSA Sanctioned Test",
       "published_utc": "2026-12-11T02:14:37+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5205,11 +5227,15 @@
           "url": "https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T02:14:37+00:00",
           "title": "#24 WRT BMW Leads Daytona Test Session 3"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T03:14:37+01:00",
+      "article_modified_raw": "2026-12-11T14:16:27+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1b76663c4f12c7f0ca56a771",
@@ -5218,12 +5244,12 @@
       "url": "https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Names of note in Sanctioned Test entry list All four of Cadillac Wayne Taylor Racing’s full-time drivers (Jordan and Ricky Taylor, Filipe Albuquerque, and Louis Delétraz) are listed on both of the team’s Cadillac V-Series.R this week. Likewise, Robin Frijns is signed up to drive both BMW M Team WRT Hybrid V8s. Porsche Penske Motorsport […] The post",
+      "description": "Daytona Sanctioned Test, Thursday Notebook | Rolex 24 ticket sales surge after Verstappen announcement, Names of note in Sanctioned Test entry list",
       "published_utc": "2026-12-11T01:06:49+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5231,11 +5257,15 @@
           "url": "https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T01:06:49+00:00",
           "title": "Daytona Sanctioned Test, Thursday Notebook"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T02:06:49+01:00",
+      "article_modified_raw": "2026-12-11T08:46:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "11bad94b77aac063050061fc",
@@ -5244,12 +5274,12 @@
       "url": "https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Cadillac finished 1-2-3 at the conclusion of IMSA Sanctioned Test Session #2 from Daytona International Speedway, picking up where Porsche left off this morning. In contrast to the earlier wet conditions and intermittent rain, conditions were sunny and near-perfect. Even better, teams were able to complete four and a half hours of running with no [",
+      "description": "Cadillac finished 1-2-3 at the conclusion of IMSA Sanctioned Test Session #2 from Daytona International Speedway, picking up where Porsche left off this morning",
       "published_utc": "2026-12-10T23:02:19+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5257,11 +5287,15 @@
           "url": "https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T23:02:19+00:00",
           "title": "Cadillac Locks Out Top Three In Second Session"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T00:02:19+01:00",
+      "article_modified_raw": "2026-12-11T08:36:05+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bf6680f8b90c0bf0ab4f4de0",
@@ -5692,12 +5726,12 @@
       "url": "https://racingnews365.com/why-nobody-overtakes-like-max-verstappen",
       "source": "RacingNews365",
       "publisher": "RacingNews365",
-      "description": "How does Max Verstappen overtake where other Formula 1 drivers wouldn’t even try?",
+      "description": "How does Max Verstappen overtake where other Formula 1 drivers wouldn’t even try? At the 2026 Abu Dhabi Grand Prix, the Red Bull Racing driver passed George Russell, Kimi Antonelli, Lando Norris and Oscar Piastri on his way to a comeback victory. We break down what made those overtakes possible.This F1 explainer looks at the secrets behind Verstapp",
       "published_utc": "2026-12-11T14:05:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5705,11 +5739,15 @@
           "url": "https://racingnews365.com/why-nobody-overtakes-like-max-verstappen",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T14:05:00+00:00",
           "title": "Why nobody overtakes like Max Verstappen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T15:05:00+01:00",
+      "article_modified_raw": "2026-12-11T23:25:43+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6f24bb164c4c51fc6e2d69bc",
@@ -5781,9 +5819,9 @@
       "description": "23 years ago today, Ho-Pin Tung became the first Chinese driver to test an F1 car, taking to the Circuito de Jerez with Williams in what he described as a \"terrifying\" experience.",
       "published_utc": "2026-12-11T11:30:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5791,11 +5829,15 @@
           "url": "https://racingnews365.com/terrifying-f1-first-for-chinese-driver-in-williams-test---on-this-day",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T11:30:00+00:00",
           "title": "'Terrifying' F1 first for Chinese driver in Williams test - On This Day"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T12:30:00+01:00",
+      "article_modified_raw": "2026-12-11T14:25:57+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "22d632275bd6eb483a6bfcf4",
@@ -5897,9 +5939,9 @@
       "description": "McLaren has lodged a Right of Review against Lando Norris' five-second time penalty from the Abu Dhabi Grand Prix, and over $10 million could rest on it. But does the team have a case?",
       "published_utc": "2026-12-11T08:15:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5907,11 +5949,15 @@
           "url": "https://racingnews365.com/the-previous-right-of-review-cases-that-offer-mclaren-hope-in-high-stakes-penalty-fight",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T08:15:00+00:00",
           "title": "The previous Right of Review cases that offer McLaren hope in high-stakes penalty fight"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T09:15:00+01:00",
+      "article_modified_raw": "2026-12-11T23:26:56+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b7e74441b07b4b45539f4324",
@@ -6013,9 +6059,9 @@
       "description": "Catch up with all the latest F1 news, including a breaking announcement!",
       "published_utc": "2026-12-10T21:00:00+00:00",
       "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6023,11 +6069,15 @@
           "url": "https://racingnews365.com/sergio-perez-reveals-retirement-plan-as-aston-martin-announce-new-boss-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-10T21:00:00+00:00",
           "title": "Sergio Perez reveals retirement plan as Aston Martin announce new boss - RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-10T22:00:00+01:00",
+      "article_modified_raw": "2026-12-11T08:17:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3fb2f3d15917a6cca95b682f",
@@ -6843,7 +6893,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "First Adrian Newey reaction as Aston Martin makes major F1 2027 announcement PlanetF1",
-      "published_utc": "2026-12-11T13:18:08+00:00",
+      "published_utc": "2026-12-11T06:54:51+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6856,7 +6906,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T13:18:08+00:00",
+          "published_utc": "2026-12-11T06:54:51+00:00",
           "title": "First Adrian Newey reaction as Aston Martin makes major F1 2027 announcement - PlanetF1"
         }
       ]
@@ -7018,32 +7068,6 @@
       ]
     },
     {
-      "id": "cc44af9a5423cb7d195f8558",
-      "topic": "F1",
-      "title": "Ein Gutschein, viele Wochen Autofaszination: ams PLUS als Geschenkgutschein - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHhWTGhheHhGNVlkQy0tblVRSnhIa21hY2dKNzZaTlpRQXh3VVNLdEdFSlFkNVJKZVRXZFBwbi12eW40RnFXNnFJMWk3aDVMdkt1QlNjTDJpUW9NY1FEQTNfZi1NdTkzVkpWLVdmcWpYWU1wdVUySHZQZXZ3NG8zSEktNkZRbWNXbklQMEItNGRzYV9uaVRCT2NNZ3dMR3hxaVNTVVVSbXA4V3ZfbWVkTkpBNU9FY1VUcVE?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Ein Gutschein, viele Wochen Autofaszination: ams PLUS als Geschenkgutschein Auto Motor und Sport",
-      "published_utc": "2026-12-11T00:00:45+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHhWTGhheHhGNVlkQy0tblVRSnhIa21hY2dKNzZaTlpRQXh3VVNLdEdFSlFkNVJKZVRXZFBwbi12eW40RnFXNnFJMWk3aDVMdkt1QlNjTDJpUW9NY1FEQTNfZi1NdTkzVkpWLVdmcWpYWU1wdVUySHZQZXZ3NG8zSEktNkZRbWNXbklQMEItNGRzYV9uaVRCT2NNZ3dMR3hxaVNTVVVSbXA4V3ZfbWVkTkpBNU9FY1VUcVE?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T00:00:45+00:00",
-          "title": "Ein Gutschein, viele Wochen Autofaszination: ams PLUS als Geschenkgutschein - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "6d24ad079fbde8164d55e28e",
       "topic": "F1",
       "title": "BMW zeigt erstmals M5 E39 Touring öffentlich in einem Video - Auto Motor und Sport",
@@ -7051,7 +7075,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "BMW zeigt erstmals M5 E39 Touring öffentlich in einem Video Auto Motor und Sport",
-      "published_utc": "2026-12-11T10:02:49+00:00",
+      "published_utc": "2026-12-11T05:08:50+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7064,7 +7088,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T10:02:49+00:00",
+          "published_utc": "2026-12-11T05:08:50+00:00",
           "title": "BMW zeigt erstmals M5 E39 Touring öffentlich in einem Video - Auto Motor und Sport"
         }
       ]
@@ -7170,32 +7194,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T07:40:27+00:00",
           "title": "Genesis G90: Luxuslimousine mit neuem Gesicht - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "8cda313831b2654fe5732882",
-      "topic": "F1",
-      "title": "GM 8,3-Liter-Duramax-Motor: 7 irre Technik-Details des Diesel-Giganten - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1VGVDdmVkRRbkl4RGg5SUJTdVJwODdBRTBwYmtXTjd3M3AyU1picGtmdnQ3N3F4SjFqLWtkN3dxdFVkNDd4blgyX0cxclc0N2lHbzhubS1hdWRFcDVKekhnd3NQdk5EUmF6UnROQmUtRnFZajdvUmtmM0FNUGRtSkZhaml6VUhqRUVycVhwUHBSLW5fMWNRMmVKNW5RZnFrSFg4c1Nsc2tyTHZPV3UtSQ?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "GM 8,3-Liter-Duramax-Motor: 7 irre Technik-Details des Diesel-Giganten Auto Motor und Sport",
-      "published_utc": "2026-12-11T06:06:06+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1VGVDdmVkRRbkl4RGg5SUJTdVJwODdBRTBwYmtXTjd3M3AyU1picGtmdnQ3N3F4SjFqLWtkN3dxdFVkNDd4blgyX0cxclc0N2lHbzhubS1hdWRFcDVKekhnd3NQdk5EUmF6UnROQmUtRnFZajdvUmtmM0FNUGRtSkZhaml6VUhqRUVycVhwUHBSLW5fMWNRMmVKNW5RZnFrSFg4c1Nsc2tyTHZPV3UtSQ?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T06:06:06+00:00",
-          "title": "GM 8,3-Liter-Duramax-Motor: 7 irre Technik-Details des Diesel-Giganten - Auto Motor und Sport"
         }
       ]
     },
@@ -7390,7 +7388,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Partnerschaft mit China: Renault verkauft jetzt Geely-Modelle Auto Motor und Sport",
-      "published_utc": "2026-12-11T09:51:12+00:00",
+      "published_utc": "2026-12-11T12:40:27+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7403,7 +7401,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T09:51:12+00:00",
+          "published_utc": "2026-12-11T12:40:27+00:00",
           "title": "Partnerschaft mit China: Renault verkauft jetzt Geely-Modelle - Auto Motor und Sport"
         }
       ]
@@ -7416,7 +7414,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "BMW-Vorstand: \"E-Autos werden nur über die Lieferkette nachhaltig\" Auto Motor und Sport",
-      "published_utc": "2026-12-11T06:24:16+00:00",
+      "published_utc": "2026-12-11T10:23:56+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7429,7 +7427,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T06:24:16+00:00",
+          "published_utc": "2026-12-11T10:23:56+00:00",
           "title": "BMW-Vorstand: \"E-Autos werden nur über die Lieferkette nachhaltig\" - Auto Motor und Sport"
         }
       ]
@@ -7624,7 +7622,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "20 Prozent weniger Bonus: Mercedes-Benz-Vorstand spart 2026 Auto Motor und Sport",
-      "published_utc": "2026-12-11T04:30:59+00:00",
+      "published_utc": "2026-12-11T10:45:27+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7637,7 +7635,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T04:30:59+00:00",
+          "published_utc": "2026-12-11T10:45:27+00:00",
           "title": "20 Prozent weniger Bonus: Mercedes-Benz-Vorstand spart 2026 - Auto Motor und Sport"
         }
       ]
@@ -7676,7 +7674,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Iveco LMV BR2: So wird aus dem Husar ein Guaicurus Auto Motor und Sport",
-      "published_utc": "2026-12-11T00:06:12+00:00",
+      "published_utc": "2026-12-11T08:18:01+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7689,8 +7687,34 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T00:06:12+00:00",
+          "published_utc": "2026-12-11T08:18:01+00:00",
           "title": "Iveco LMV BR2: So wird aus dem Husar ein Guaicurus - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "8faca5ae3fb221186405c9e6",
+      "topic": "F1",
+      "title": "Formel 1: Dieser F1-Star kündigt sein Karriereende für 2029 an - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTNnTXhNMm9WaFN2bjJWWVJfQTlRdElYUF8tM1dRM3J4M1ZkcldEZlBnblZuZnlsdzctcndxZm1mMTJJakUxb0hPTm9UQVlEc1lMUl9seURQMEpQTmdpNDZFcFM3WWFGSFdmUWxtWHZVS2xhOFZZVmkxcjFDdzBTVWlR?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Formel 1: Dieser F1-Star kündigt sein Karriereende für 2029 an Auto Motor und Sport",
+      "published_utc": "2026-12-11T11:05:27+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTNnTXhNMm9WaFN2bjJWWVJfQTlRdElYUF8tM1dRM3J4M1ZkcldEZlBnblZuZnlsdzctcndxZm1mMTJJakUxb0hPTm9UQVlEc1lMUl9seURQMEpQTmdpNDZFcFM3WWFGSFdmUWxtWHZVS2xhOFZZVmkxcjFDdzBTVWlR?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T11:05:27+00:00",
+          "title": "Formel 1: Dieser F1-Star kündigt sein Karriereende für 2029 an - Auto Motor und Sport"
         }
       ]
     },
@@ -7807,7 +7831,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Norris has been a great Champion – and surely will be again Formula 1",
-      "published_utc": "2026-12-11T11:34:55+00:00",
+      "published_utc": "2026-12-11T11:35:28+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7820,7 +7844,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T11:34:55+00:00",
+          "published_utc": "2026-12-11T11:35:28+00:00",
           "title": "Norris has been a great Champion – and surely will be again - Formula 1"
         }
       ]
@@ -9098,12 +9122,90 @@
           "title": "Labaune Noël / \"Cazal\" | 37 Rallye Automobile Monte-Carlo 1968 - eWRC-results.com"
         }
       ]
+    },
+    {
+      "id": "68e97cc131147c1a9ad60aa2",
+      "topic": "WRC",
+      "title": "Ponsignon A. G. / Renaldo J. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlFtRmZqcm1ZNGV1blVMeEU3MUFTRmpqYnE5S2drLThidHY1b1BVa1lsTU5pWkN0NExIdFl6N2s2Z0JfbHFKRUwtcHc1Rl84VXFxeENhcTRrNjdvRWtINjNjWEVVOXVPZW9LYnlFX2hZMUZVSlhpbGp6Qmd1VU85WkhseVE3Zk5jMVJMOTBB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ponsignon A. G. / Renaldo J. | 21 Rallye Automobile Monte-Carlo 1951 eWRC-results.com",
+      "published_utc": "2026-12-11T10:08:05+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlFtRmZqcm1ZNGV1blVMeEU3MUFTRmpqYnE5S2drLThidHY1b1BVa1lsTU5pWkN0NExIdFl6N2s2Z0JfbHFKRUwtcHc1Rl84VXFxeENhcTRrNjdvRWtINjNjWEVVOXVPZW9LYnlFX2hZMUZVSlhpbGp6Qmd1VU85WkhseVE3Zk5jMVJMOTBB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T10:08:05+00:00",
+          "title": "Ponsignon A. G. / Renaldo J. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9734d2454aed4581a250ee71",
+      "topic": "WRC",
+      "title": "Joly Jean-Paul / Tristan | 32 Rallye Automobile Monte-Carlo 1963 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV2xKdEpBOHJLMnBPWjVsSHdKTXM5dUVnZHcyaWhtQlBkSU4zbmJCZGNuWE9meGpXLXR0UEhKQ3JnbUF4SnBGSmNNTEkzMHRVZHRhYkxvdExfTkdzU0o5NXpuOXp5Rm9KbW1JTnJtRHhCam1MenFhRFBmSElQUGpzbkVBaWpkUmRwTlNZRFZ3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Joly Jean-Paul / Tristan | 32 Rallye Automobile Monte-Carlo 1963 eWRC-results.com",
+      "published_utc": "2026-12-10T18:50:45+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV2xKdEpBOHJLMnBPWjVsSHdKTXM5dUVnZHcyaWhtQlBkSU4zbmJCZGNuWE9meGpXLXR0UEhKQ3JnbUF4SnBGSmNNTEkzMHRVZHRhYkxvdExfTkdzU0o5NXpuOXp5Rm9KbW1JTnJtRHhCam1MenFhRFBmSElQUGpzbkVBaWpkUmRwTlNZRFZ3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T18:50:45+00:00",
+          "title": "Joly Jean-Paul / Tristan | 32 Rallye Automobile Monte-Carlo 1963 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "4dfb9de2d9fb9c171f771f37",
+      "topic": "F1",
+      "title": "Red Bull Racing Castore Merchandise, Red Bull Racing Castore Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPalBLZ3d3Ulk4YzFuMGY5QnBGZGlUczNPZDFJTWVqY2REMnY0X1FFejNkemlqZVRjQU5DaVVJSzRyN0VHcnl1MGdsNmtHUzhBUGkycWVfOURUUVFac3J2WUNKeFZydk1meklpTnpvRkpwNjJJYUVzVGJTczFsYmhLLXRvNnhKUlJyczhoVWYxMHQ4bjFUR0VPRTVTbXpGRU1OUWNxQUR6a2ZabjU3NDl0azNuNkxsQ0Z4Y2g2bGQ5TEVnVzhMa3lzeFRWTEpkSHhSVWQ4TzZ5V2dMVExBdDNqY1NqWGtrb2ta?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Red Bull Racing Castore Merchandise, Red Bull Racing Castore Apparel, Clothing F1 Store",
+      "published_utc": "2026-12-11T08:34:03+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPalBLZ3d3Ulk4YzFuMGY5QnBGZGlUczNPZDFJTWVqY2REMnY0X1FFejNkemlqZVRjQU5DaVVJSzRyN0VHcnl1MGdsNmtHUzhBUGkycWVfOURUUVFac3J2WUNKeFZydk1meklpTnpvRkpwNjJJYUVzVGJTczFsYmhLLXRvNnhKUlJyczhoVWYxMHQ4bjFUR0VPRTVTbXpGRU1OUWNxQUR6a2ZabjU3NDl0azNuNkxsQ0Z4Y2g2bGQ5TEVnVzhMa3lzeFRWTEpkSHhSVWQ4TzZ5V2dMVExBdDNqY1NqWGtrb2ta?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:34:03+00:00",
+          "title": "Red Bull Racing Castore Merchandise, Red Bull Racing Castore Apparel, Clothing - F1 Store"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 17,
-    "partial": 7,
+    "ok": 16,
+    "partial": 8,
     "deferred": 2,
     "skipped": 7
   }

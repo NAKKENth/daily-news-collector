@@ -1,5 +1,7 @@
-# WRC / 2026-12-11 / 候補 51–53
+# WRC / 2026-12-11 / 候補 51–55
 
+- [Sportity – Rhames Donington Rally 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5McG10T3dGbU1jRWRQOFBHWnR6aWFKTTd6MGEwVjhQWjVWalNiUW90TUliWWhoYU1EMXFhVC1ZZ2VGc2xkcHhpdTg3Qk0zcTVEbHFqaTZNX3RhTW9pTE40aHNxd2RtMnRpVGR6bXY0eXR2dzR1ZEIyeE40WHF5dw?oc=5) — eWRC results｜要確認｜2026-12-11T04:38:59+00:00 UTC｜discovery_index
+- [Sytema Luke - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxeWxxZVZ5ZUFuN2xoM2lIVV9WY25PNUQ1dEV2Yml3SzFQTUc3YzNqOHoweENXbmxweUJucmJUWjVjREVuc243SVRodHEtUHpMdk9seUZQLTF1T3YxR2dB?oc=5) — eWRC results｜要確認｜2026-12-10T21:41:15+00:00 UTC｜discovery_index
 - [Tosetto Paolo Maria / Angeli Alessio | 27 Prealpi Master Show 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnFCUzFXVURWT1Z3SU5faHF0OURmc09rQUxwel9LM3pucEI2V1FyOUdGX19lcmE2NnloRWNOZkZlWUFoLVBzQnJvWkFhdlhtUS0tZkk2eTlxVC1Nd3MzaFhqWVNGQ2ZQMjdZZmxhaWpuNWw2d1l2WTNZNzRWZlppUXFB?oc=5) — eWRC results｜要確認｜2026-12-11T05:42:18+00:00 UTC｜discovery_index
 - [What Tänak expects from a new-look WRC in 2027 - WRC.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVk5WlY1V2dJcGk0LUxWajRxZzhFZkNBdmhJbFJyNlkwSHl5bnByWVRTNGNSdnY0S0ZRMGtLbGpieHdtZ0lvVExvRGkzTmNmSEMxM3NtcF80TEdEX01rRGd6WFQtYVBZZVdXYnlPX1QtTVgwLVo5c1VwMjZoMjFrUw?oc=5) — WRC Official｜要確認｜2026-12-11T09:34:11+00:00 UTC｜discovery_index
 - [プロジェクト・ラリー・ワンがニューマシンを実戦投入。来季WRC参戦へ向け「非常に満足。高い信頼性の証明ができた」 - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83VHBGQTE4NUtMNjVrRkhmTV9pbUtERFRsRWZaVzE5RkdxN1RYaHNwSkMya1l3dUFNVU9mZ0dtbjFxZXhLeVYzaEc4aw?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T07:41:00+00:00 UTC｜discovery_index

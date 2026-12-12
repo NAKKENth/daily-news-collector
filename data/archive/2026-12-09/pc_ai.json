@@ -318,32 +318,6 @@
       ]
     },
     {
-      "id": "ba027d60bc403517ba5a29c9",
-      "topic": "ai",
-      "title": "Get started with Centralized Management | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Get started with Centralized Management | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-08T19:33:41+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T19:33:41+00:00",
-          "title": "Get started with Centralized Management | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
       "id": "fb587eac30d23b918971a0a3",
       "topic": "ai",
       "title": "Upload files to Claude | Claude Help Center - Claude Help Center",
@@ -2921,7 +2895,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Anthropic bars Claude use for new methods to break encryption Reuters",
-      "published_utc": "2026-12-08T18:16:00+00:00",
+      "published_utc": "2026-12-09T08:53:52+00:00",
       "date_jst": "2026-12-09",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2934,7 +2908,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T18:16:00+00:00",
+          "published_utc": "2026-12-09T08:53:52+00:00",
           "title": "Anthropic bars Claude use for new methods to break encryption - Reuters"
         }
       ]
@@ -5741,6 +5715,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T19:09:00+00:00",
           "title": "French startup Alatyr targets first data centre in space by 2030 - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "e7d09711a7ad7a5b42272696",
+      "topic": "pc",
+      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US House to consider bill with new China tech curbs amid Nvidia scandal Reuters",
+      "published_utc": "2026-12-09T11:19:47+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T11:19:47+00:00",
+          "title": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters"
         }
       ]
     },

@@ -1923,32 +1923,6 @@
       ]
     },
     {
-      "id": "18a7a23c93608cda4800f82d",
-      "topic": "F1",
-      "title": "Aston Martin explains unexpected Lance Stroll test inclusion - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUExXaW1pcW9fU0JIaGZiSVVoald2RTA4RVlKRHJCMWNwRENrTk1xX20yRy0yemNKRXR5ejNxc0FzZTJhQ2hVcHl6MF8yRHlxSnVILU1hR1FfbmRNME1pbDZFa3h4Y2Q1ZlU5WElDS0wtUHEtXzFFS0ZqNnJRM1VjbkVQbUtSXzA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Aston Martin explains unexpected Lance Stroll test inclusion PlanetF1",
-      "published_utc": "2026-12-10T05:54:06+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUExXaW1pcW9fU0JIaGZiSVVoald2RTA4RVlKRHJCMWNwRENrTk1xX20yRy0yemNKRXR5ejNxc0FzZTJhQ2hVcHl6MF8yRHlxSnVILU1hR1FfbmRNME1pbDZFa3h4Y2Q1ZlU5WElDS0wtUHEtXzFFS0ZqNnJRM1VjbkVQbUtSXzA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T05:54:06+00:00",
-          "title": "Aston Martin explains unexpected Lance Stroll test inclusion - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "6b9ece73abe868c6b239693b",
       "topic": "F1",
       "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty - PlanetF1",
@@ -7679,6 +7653,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T09:03:48+00:00",
           "title": "F1 2026 season driver ratings part 1 – Isack Hadjar falls outside top 10 - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "78674b96ab6e22d28f8a4c39",
+      "topic": "F1",
+      "title": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ09NZ3pNeW9tZExyWVlPQ3IxSHQyZnFRazFQTXZmck4tc2RvX05rN2RhZDh1R1JjRFRIeFgzdkxvOXF5NktuT3V2UDV4bHdZQUxJcVBMU1lmTDFrV2I1MExEeEUxOWJ3dTh1Z3hJMjNFb1NvQy1nQnhkeFZYc3M5bFloWkxIdw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim PlanetF1",
+      "published_utc": "2026-12-10T14:29:33+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ09NZ3pNeW9tZExyWVlPQ3IxSHQyZnFRazFQTXZmck4tc2RvX05rN2RhZDh1R1JjRFRIeFgzdkxvOXF5NktuT3V2UDV4bHdZQUxJcVBMU1lmTDFrV2I1MExEeEUxOWJ3dTh1Z3hJMjNFb1NvQy1nQnhkeFZYc3M5bFloWkxIdw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:29:33+00:00",
+          "title": "Sergio Perez makes F1 retirement announcement in Cadillac contract claim - PlanetF1"
         }
       ]
     },

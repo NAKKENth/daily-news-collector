@@ -1,6 +1,5 @@
-# racing_games / 2026-12-06 / 候補 51–90
+# racing_games / 2026-12-06 / 候補 51–89
 
-- [Karting Villafranca 2026-12-06 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ON1diQTc2T2V1RGVmOGhoM2VnUlA3cXMyOVdIN05SYllwenpJdlRud29KYUFWSkVlLUNVcUlUaWZTMzQxQmVscXVROUpPODI4Z3d4V1BhSzdHbzJ0bWtJdHloOTNWV0JlM2ZOag?oc=5) — OverTake｜要確認｜2026-12-06T09:48:40+00:00 UTC｜discovery_index｜同一話題候補 932caccb7879
 - [Lancia Delta S4 MOMO - overtake.gg](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mRXhaazIzaDl2cF9MWnp4eW9ZQnhpWkhBRWQyajZNX29wbEZMVlVtQ1gtR0dEZF9ucW8tWEc4RnhjS194UmlzbzBkWU5hSnBuVkJPUGxpX0RGZ2RoTUxZd2hNc3RJS2RsWXpkcWtB?oc=5) — OverTake｜要確認｜2026-12-06T08:48:58+00:00 UTC｜discovery_index
 - [Morgan Super 3 Confirmed for AC EVO v0.10 - overtake.gg](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSW1mY0l1U0dDcDdnaVZqZFJIcnlfR2ZROE1ydzIyVl95aFNfeFBwbTVBYTdLbWdLX0RlSS1Ub1hGbEZtSjl3RHQ0bnY0bkQtSVhyYnBkTFk?oc=5) — OverTake｜要確認｜2026-12-05T18:30:17+00:00 UTC｜discovery_index｜同一話題候補 3094568a6a5d
 - [Morgan Super 3 Confirmed for AC EVO v0.10 - overtake.gg](https://news.google.com/rss/articles/CBMimgFBVV95cUxNeUJqWEI2Rm1lOXhYX29Od09jWVlLVEZEcGZGeF9RVkVSaFZZN2NYUGxKeGpqTFQ5elNaSG1VSjh0SUpBQmxRNUtVaUFnTGNUMld2eVN6b1JUN3JTVU1SbzYxUlpiMUNBTEpJNXRFTldOaFB0a1VVdEhaWmtPcWF1VlVTSTIyczV6N2lsVWNlUjZUUXBhdEU4M213?oc=5) — OverTake｜要確認｜2026-12-05T18:30:17+00:00 UTC｜discovery_index｜同一話題候補 3094568a6a5d

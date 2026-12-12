@@ -1,5 +1,6 @@
 # pc / 2026-12-09 / 候補 101–150
 
+- [Huawei Mate 100 Pro e Pro Max podem trocar o formato alongado por ecrãs mais largos](https://tugatech.com.pt/t95771-huawei-mate-100-pro-e-pro-max-podem-trocar-o-formato-alongado-por-ecras-mais-largos) — VideoCardz｜要確認｜2026-12-08T16:36:09+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs](https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs) — TechPowerUp｜要確認｜2026-12-09T01:49:53+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K With 28 Cores Spotted At Geekbench Paired With An MSI Z990 Motherboard](https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench) — Wccftech｜要確認｜2026-12-08T15:09:41+00:00 UTC｜feed_published
 - [Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak](https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release) — Tom’s Hardware｜要確認｜2026-12-08T16:09:46+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed) — TechCrunch｜要確認｜2026-12-08T17:00:38+00:00 UTC｜feed_published
 - [USB 3.2 Gen 2対応のCFexpressカードリーダー「RW515」など、Lexarのカードリーダーが2製品](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163034.html) — AKIBA PC Hotline｜要確認｜2026-12-09T06:05:00+00:00 UTC｜article_metadata
 - [USB Type-Cで動く3ポートの小型スイッチングハブ、バッファローから](https://pc.watch.impress.co.jp/docs/news/2163148.html) — PC Watch｜要確認｜2026-12-09T03:20:46+00:00 UTC｜article_metadata
-- [Upgrade how you read Tom’s Hardware with our new free app and ad-free reading experience](https://www.tomshardware.com/tech-industry/upgrade-how-you-read-toms-hardware-with-our-new-free-app-and-ad-free-reading-experience-subscribe-to-premium-to-unlock-a-wider-array-of-features-and-benefits) — Tom’s Hardware｜要確認｜2026-12-09T11:00:00+00:00 UTC｜feed_published
