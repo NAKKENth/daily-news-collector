@@ -1,0 +1,5 @@
+# racing_games / 2026-12-12 / 候補 51–53
+
+- [Wreckfest 2 - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE12alZpcU9LcWxub0lLeGUzaHFhRDNjb0VNeHgzXzIwY2Y3UlFxSDJaME1mVmV2aklSeTVfMkFfX3A4dm9ZYXh0V0pFNkZPcmZUb185d1VOdGdvWDU1RmFkMktGR0ZqZw?oc=5) — Steam racing updates｜要確認｜2026-12-11T18:43:39+00:00 UTC｜discovery_index
+- [Xbox is Combining Playground Games and Turn 10 Into 1 Studio - Steam](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcnB1Q3M3ZFpaRUxkNmg3eEY1NjFaX3o3bXR5bkN5RXJORDk4R3VsVW5JY3l6SEY3MFFzWFhBSEZnU1B5OVc4ak9EUE5tVjM1Q2VLRXMzbEYwNWZMMnpZdGhwWllPWHVtNWtGLUM3OWFpN1ZGOWtHRTduRmdVQno3dFhPbnE2aHpEU0c5cXhn?oc=5) — Steam racing updates｜要確認｜2026-12-12T07:04:42+00:00 UTC｜discovery_index
+- [iRacing® Studios NASCAR 26 - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MFNkWmdlMVNMczVRUWkzQmsyQWhmckJlcld5eF9qMWxCY2FBdVBvcGdXMUpUZUVWVVVybGwxZkc1UHpQUW1EY2U4cFkwVGVUcnZpSlRzTF9Hdm9TeEZzN0VSTGdfajRsUmZHUHA0MkRlTHg5QTZxNg?oc=5) — Steam racing updates｜要確認｜2026-12-11T15:38:12+00:00 UTC｜discovery_index

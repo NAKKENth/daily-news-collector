@@ -1,6 +1,14 @@
-# ai | 2026-12-12 JST | 2026-12-12T19:35:15+00:00 | 候補のみ
-## discovery (133)
+# ai | 2026-12-12 JST | 2026-12-12T21:32:55+00:00 | 候補のみ
+## discovery (143)
 ### models
+C0190 GPT-6.3 Astra vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:41 discovery_index | 見出し検索・詳細JSON参照
+C0197 GPT-6.3 Astra vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
+C0159 GPT-6.3 Astra vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
+C0161 GPT-6.3 Astra vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
+C0198 GPT-6.3 Astra vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
+C0188 GPT-6.3 Astra vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:45 discovery_index | 見出し検索・詳細JSON参照
+C0178 GPT-6.3 Astra vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
+C0184 GPT-6.3 Astra vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
 C0165 GPT-6.3 Astra vs Hermes 4 - Llama-3.1 405B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:41 discovery_index | 見出し検索・詳細JSON参照
 C0163 GPT-6.3 Astra vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:45 discovery_index | 見出し検索・詳細JSON参照
 C0173 GPT-6.3 Astra vs Inkling - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
@@ -14,6 +22,7 @@ C0195 GPT-6.3 Astra vs Nova 2.0 Lite - Release Intelligence, Performance & Price
 C0196 GPT-6.3 Astra vs Nova 2.0 Omni - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
 C0194 GPT-6.3 Astra vs Nova 2.0 Pro Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
 C0168 GPT-6.3 Astra vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
+C0279 GPT-6.3 Astra vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
 C0183 GPT-6.3 Astra vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
 C0158 GPT-6.3 Astra vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:43 discovery_index | 見出し検索・詳細JSON参照
 C0186 GPT-6.3 Astra vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/12 13:41 discovery_index | 見出し検索・詳細JSON参照
@@ -24,6 +33,7 @@ C0122 GPT-6.3 Astra vs. Beam 1.0: comparação de inteligência, desempenho e pr
 C0128 GPT-6.3 Astra vs. DeepSeek V4 Pro 0813: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0118 GPT-6.3 Astra vs. DeepSeek V4.1 Flash 1017: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:11 discovery_index | 見出し検索・詳細JSON参照
 C0116 GPT-6.3 Astra vs. ERNIE 5.5 Flash Preview: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索・詳細JSON参照
+C0281 GPT-6.3 Astra vs. Exaone 4.0 1.2B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:39 discovery_index | 見出し検索・詳細JSON参照
 C0125 GPT-6.3 Astra vs. Exaone 4.0 1.2B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0203 GPT-6.3 Astra vs. EXAONE 4.5 33B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0150 GPT-6.3 Astra vs. Gemma 4 12B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
@@ -51,9 +61,11 @@ C0111 GPT-6.3 Astra vs. Inkling: comparação de inteligência, desempenho e pre
 C0131 GPT-6.3 Astra vs. K2 Horizon 375B A23B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索・詳細JSON参照
 C0094 GPT-6.3 Astra vs. Kimi K3.1 Pro: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索・詳細JSON参照
 C0099 GPT-6.3 Astra vs. Ling 3.2 Flash: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
+C0280 GPT-6.3 Astra vs. MiniCPM5-1B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:37 discovery_index | 見出し検索・詳細JSON参照
 C0086 GPT-6.3 Astra vs. MiniCPM5-1B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索・詳細JSON参照
 C0095 GPT-6.3 Astra vs. MiniMax-M4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索・詳細JSON参照
 C0108 GPT-6.3 Astra vs. Mistral Large 4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:03 discovery_index | 見出し検索・詳細JSON参照
+C0282 GPT-6.3 Astra vs. Mistral Small 4: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:39 discovery_index | 見出し検索・詳細JSON参照
 C0115 GPT-6.3 Astra vs. Mistral Small 4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0136 GPT-6.3 Astra vs. Muse Ember 1.1: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索・詳細JSON参照
 C0200 GPT-6.3 Astra vs. Muse Ember 1.1：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:28 discovery_index | 見出し検索・詳細JSON参照
@@ -67,6 +79,7 @@ C0223 GPT-6.3 Astra vs. Nova 2.0 Pro Preview：发布智能、性能与价格对
 C0089 GPT-6.3 Astra vs. NVIDIA Nemotron 3 Nano 30B A3B: comparação de lançamentos | Artificial Analysis | 12/12 07:10 discovery_index | 見出し検索・詳細JSON参照
 C0106 GPT-6.3 Astra vs. NVIDIA Nemotron Nano 12B v2 VL: comparação de lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0126 GPT-6.3 Astra vs. NVIDIA Nemotron Nano 9B V2: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索・詳細JSON参照
+C0285 GPT-6.3 Astra vs. Qwen3.5 0.8B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:39 discovery_index | 見出し検索・詳細JSON参照
 C0123 GPT-6.3 Astra vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索・詳細JSON参照
 C0104 GPT-6.3 Astra vs. Qwen3.5 122B A10B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0134 GPT-6.3 Astra vs. Qwen3.5 2B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:10 discovery_index | 見出し検索・詳細JSON参照
@@ -76,10 +89,12 @@ C0120 GPT-6.3 Astra vs. Qwen3.5 4B: comparação de inteligência, desempenho e 
 C0272 GPT-6.3 Astra vs. Qwen3.5 9B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:37 discovery_index | 見出し検索・詳細JSON参照
 C0119 GPT-6.3 Astra vs. Qwen3.5 9B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索・詳細JSON参照
 C0132 GPT-6.3 Astra vs. Qwen4 35B A3B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索・詳細JSON参照
+C0284 GPT-6.3 Astra vs. Qwen4 Max: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:39 discovery_index | 見出し検索・詳細JSON参照
 C0133 GPT-6.3 Astra vs. Qwen4 Max: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:08 discovery_index | 見出し検索・詳細JSON参照
 C0271 GPT-6.3 Astra vs. Solar Mini 4.5: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:39 discovery_index | 見出し検索・詳細JSON参照
 C0097 GPT-6.3 Astra vs. Solar Mini 4.5: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:01 discovery_index | 見出し検索・詳細JSON参照
 C0208 GPT-6.3 Astra vs. Solar Mini 4.5：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:27 discovery_index | 見出し検索・詳細JSON参照
+C0283 GPT-6.3 Astra vs. Step 5: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 07:13 discovery_index | 見出し検索・詳細JSON参照
 C0092 GPT-6.3 Astra vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 07:00 discovery_index | 見出し検索・詳細JSON参照
 C0112 GPT-6.3 Astra vs. Tencent Hy4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/12 06:59 discovery_index | 見出し検索・詳細JSON参照
 C0147 GPT-6.3 Astra 模型：智能、性能与价格对比 | Artificial Analysis | 12/12 05:04 discovery_index | 見出し検索・詳細JSON参照

@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-12 JST | 対象日と日時不明
-生成 2026-12-12T19:35:15+00:00 / 候補 184件
+生成 2026-12-12T21:32:55+00:00 / 候補 184件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-gamers-nexus:empty, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-openai:partial, pc_ai-reuters-ai:deferred, pc_ai-samsung-semiconductor:empty, pc_ai-sk-hynix:empty, pc_ai-techpowerup:ok cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (18)
 ### processors
@@ -27,8 +27,8 @@ C0018 120Hz駆動のIPSパネルを採用した24.5インチビジネスモニ�
 C0109 Atomic Heart: The CUBE Confirms Support for the Entire NVIDIA DLSS Suite (Including DLSS 5), Already Visible in the New Trailer Aired at The Game Awards | Wccftech | 12/12 22:00 article_metadata | https://wccftech.com/atomic-heart-the-cube-nvidia-dlss-5-support-tga-2026-trailer
 C0146 BIOS Firmware and RAS Validation Lead in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/12 08:27 discovery_index | 見出し検索・詳細JSON参照
 C0072 GIGABYTE Teases AORUS Z990I PRO, a Mini-ITX Board for Intel Nova Lake-S | TechPowerUp | 12/12 08:09 feed_published | https://www.techpowerup.com/355739/gigabyte-teases-aorus-z990i-pro-a-mini-itx-board-for-intel-nova-lake-s
-C0030 Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update | Wccftech | 12/12 00:12 feed_published | https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update
-C0110 HP Shows EliteBook X Flip G3i With An 8-Core Intel Nova Lake Engineering Sample, Even Though Mobile Chips Aren’t Due Until Second Half Of 2027 | Wccftech | 12/12 21:53 feed_published | https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu
+C0030 Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update | Wccftech | 12/12 00:12 article_metadata | https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update
+C0110 HP Shows EliteBook X Flip G3i With An 8-Core Intel Nova Lake Engineering Sample, Even Though Mobile Chips Aren’t Due Until Second Half Of 2027 | Wccftech | 12/12 21:53 article_metadata | https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu
 C0075 Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場 | PC Watch | 12/12 09:28 feed_published | https://pc.watch.impress.co.jp/docs/news/2164296.html
 C0107 PC版『FF7 リベレーション』の動作スペック公開。4K＠60FPSはGeForce RTX 5070 Tiが必要に | NichePCGamer | 12/12 08:35 feed_published | https://www.nichepcgamer.com/archives/post-134831.html
 
@@ -70,7 +70,7 @@ C0069 Discord's Rebuilt Rust Client Enters Nitro Early Access on Desktop and Mob
 C0013 Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution | Tom’s Hardware | 12/12 02:27 feed_published | https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china
 C0081 Fallout-Serie: In Staffel 3 kommt im Sommer 2027 auch der Liberty Prime | ComputerBase | 12/12 16:30 feed_published | https://www.computerbase.de/news/gaming/fallout-serie-in-staffel-3-kommt-im-sommer-2027-auch-der-liberty-prime.100784
 C0111 Free AI Image Upscaler RePixel Runs A Powerful 4-Billion-Parameter AI Model On Just 8 GB Of VRAM, No Subscriptions Required | Wccftech | 12/12 21:22 feed_published | https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required
-C0019 GALLERIA×イラストレーター「LAM」のコラボPCが登場、期間限定で直筆サイン入りも | AKIBA PC Hotline | 12/12 00:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164231.html
+C0019 GALLERIA×イラストレーター「LAM」のコラボPCが登場、期間限定で直筆サイン入りも | AKIBA PC Hotline | 12/12 00:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164231.html
 C0071 Geoff Keighley's Mysterious SOUL Tech Was a Judas Reveal All Along | TechPowerUp | 12/12 08:30 feed_published | https://www.techpowerup.com/355740/geoff-keighleys-mysterious-soul-tech-was-a-judas-reveal-all-along
 C0031 GIGABYTE Teases Its First AORUS-Branded Intel Z990 Mini-ITX Motherboard Ahead Of January 5 Reveal, Featuring A Modular M.2 Daughterboard | Wccftech | 12/12 00:03 article_metadata | https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954
 C0023 Godot 4.8 Brings Texture Streaming to Rein In VRAM, and Makes .NET 10 Mandatory for C# Projects | Hardware Busters | 12/12 01:08 feed_published | https://hwbusters.com/news/godot-4-8-brings-texture-streaming-to-rein-in-vram-and-makes-net-10-mandatory-for-c-projects
@@ -97,13 +97,13 @@ C0070 Thermal Grizzly's WireView II Phanteks Edition Adds Passive Load Balancing
 C0090 U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial | Tom’s Hardware | 12/12 20:35 feed_published | https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration
 C0089 Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill | Tom’s Hardware | 12/12 21:05 feed_published | https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav
 C0086 Unreal Engine 5.9: Sieben Tage, 700 Codeänderungen und jede Menge KI | ComputerBase | 12/12 17:43 feed_published | https://www.computerbase.de/news/gaming/unreal-engine-5-9-sieben-tage-700-codeaenderungen-und-jede-menge-ki.100782
-C0020 「2026年アキバの10大ニュース」読者投票 | AKIBA PC Hotline | 12/12 00:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sp/2163848.html
+C0020 「2026年アキバの10大ニュース」読者投票 | AKIBA PC Hotline | 12/12 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sp/2163848.html
 C0060 【やじうまミニレビュー】「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた | PC Watch | 12/12 06:03 feed_published | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html
 C0084 【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch | PC Watch | 12/12 11:37 feed_published | https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html
 C0085 【今すぐ読みたい！人気記事】若者は知らないかもしれない、おじさんおすすめのフリーソフト - PC Watch | PC Watch | 12/12 11:36 feed_published | https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html
 C0105 タスクマネージャーのCPUクロックが動かない不具合。ベースクロックに固定される。Windows11にて発生。KB5143899やKB5143579、KB5135566などのインストール後に ［Update 1］ | NichePCGamer | 12/12 10:31 feed_published | https://www.nichepcgamer.com/archives/post-134843.html
-C0017 大口径200mmファン2基搭載のミドルタワーケース「Torrent 2」がFractal Designから、計6モデル | AKIBA PC Hotline | 12/12 00:15 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164239.html
-C0098 安く、快適に！ この時代にまだ値段が下がる2.5GbE対応機器は狙い目の投資先 各ジャンルでお値打ち12製品をピックアップ text by 石川 ひさよし | AKIBA PC Hotline | 12/12 10:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2164140.html
+C0017 大口径200mmファン2基搭載のミドルタワーケース「Torrent 2」がFractal Designから、計6モデル | AKIBA PC Hotline | 12/12 00:15 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164239.html
+C0098 安く、快適に！ この時代にまだ値段が下がる2.5GbE対応機器は狙い目の投資先 | AKIBA PC Hotline | 12/12 10:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2164140.html
 
 ## discovery (102)
 ### processors
@@ -171,7 +171,7 @@ C0142 MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents | ROCm™ Blogs | 
 C0003 NVIDIA Holiday | NVIDIA | 12/12 00:46 discovery_index | 見出し検索・詳細JSON参照
 C0043 NVIDIA Minerva NVLink API User Guide | NVIDIA | 12/12 03:48 discovery_index | 見出し検索・詳細JSON参照
 C0127 NVIDIA Node Tuning Operator Helm Chart | NVIDIA | 12/12 14:05 discovery_index | 見出し検索・詳細JSON参照
-C0080 Nvidia trades chip sales for rentals, taking on risks of aging hardware | Reuters | 12/12 05:31 discovery_index | 見出し検索・詳細JSON参照
+C0080 Nvidia trades chip sales for rentals, taking on risks of aging hardware | Reuters | 12/12 21:33 discovery_index | 見出し検索・詳細JSON参照
 C0044 NVLink Management | NVIDIA | 12/12 01:27 discovery_index | 見出し検索・詳細JSON参照
 C0172 Office sign-in dialog stays blank with script error "'Diag' is undefined": all scripts under odc.officeapps.live.com/odc/stat/ return HTTP 503 | Microsoft Learn | 12/12 23:38 discovery_index | 見出し検索・詳細JSON参照
 C0164 Optimizing SLMs on Intel® Xeon® Processors: A Llama.cpp Performance Study | Intel | 12/12 14:45 discovery_index | 見出し検索・詳細JSON参照

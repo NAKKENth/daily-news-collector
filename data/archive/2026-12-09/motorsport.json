@@ -188,6 +188,32 @@
       ]
     },
     {
+      "id": "e508a4782fde051ef4817ec3",
+      "topic": "F1",
+      "title": "Charles Leclerc News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Zk9LQVFvSGFoSVE3QlVUbW9zRGhtYjNRbzBHLV9PS3Y5b1JHS1o4bWhqZ3VQeFFNb0ZkdWhEV1BFaWhLU3BlNUVIUlRTN0tDRnI3Tmg5M05PeU5qNG5saTNn?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Charles Leclerc News & Rumours PlanetF1",
+      "published_utc": "2026-12-09T02:22:57+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Zk9LQVFvSGFoSVE3QlVUbW9zRGhtYjNRbzBHLV9PS3Y5b1JHS1o4bWhqZ3VQeFFNb0ZkdWhEV1BFaWhLU3BlNUVIUlRTN0tDRnI3Tmg5M05PeU5qNG5saTNn?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T02:22:57+00:00",
+          "title": "Charles Leclerc News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "00482423e6c1c987d0a318aa",
       "topic": "F1",
       "title": "George Russell News & Rumours - PlanetF1",
@@ -4631,6 +4657,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e63916719338",
       "sources": [
         {
           "url": "https://dirtfish.com/rally/wrc/the-woman-whos-seen-rallying-from-every-angle",
@@ -10991,32 +11018,6 @@
       ]
     },
     {
-      "id": "5a322ce4fd46422606f76849",
-      "topic": "NASCAR",
-      "title": "Wood Brothers through the years - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSGc3QXVtMDhiNTJFZTkxTDBXODVjYmI3UlRHLXNhT2QwOGRqZFRiMnl3LXJHb0dlZHNlcmRUNHZEUDNXVkphbE4wU2M0aERveERzUFlvZDFDai1Obks0c016X2REaFU5VzgxV2ZncGo?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Wood Brothers through the years NASCAR.com",
-      "published_utc": "2026-12-09T14:40:41+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSGc3QXVtMDhiNTJFZTkxTDBXODVjYmI3UlRHLXNhT2QwOGRqZFRiMnl3LXJHb0dlZHNlcmRUNHZEUDNXVkphbE4wU2M0aERveERzUFlvZDFDai1Obks0c016X2REaFU5VzgxV2ZncGo?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T14:40:41+00:00",
-          "title": "Wood Brothers through the years - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "28cc6abceb279d1bd4dd5b6c",
       "topic": "F1",
       "title": "Lance Stroll F1 F1 Team Apparel , Lance Stroll Formula 1 F1 Team Apparel - F1 Store",
@@ -11482,6 +11483,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T22:55:45+00:00",
           "title": "Lt. col. alexander prevendar - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "0e98489afd5e0f4ae2f0a649",
+      "topic": "WRC",
+      "title": "The woman who’s seen rallying from every angle - DirtFish",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVURNSzBhQ0NkUHktS25CN2lSVWpPMm1MX2xXWXBiVkZwLW84Tkt6MldKWHZ0QWtYc3hVWlE2ajhQLXUxZC10WTN5THB6emV5MDFpZlVQSmx5djQtR3FPR2o3NWFrVUdNeUJRSkNlQkFDRmdCVXk1Xzc0OHdWYWR5VDNKRQ?oc=5",
+      "source": "DirtFish",
+      "publisher": "DirtFish",
+      "description": "The woman who’s seen rallying from every angle DirtFish",
+      "published_utc": "2026-12-09T09:26:02+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e63916719338",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVURNSzBhQ0NkUHktS25CN2lSVWpPMm1MX2xXWXBiVkZwLW84Tkt6MldKWHZ0QWtYc3hVWlE2ajhQLXUxZC10WTN5THB6emV5MDFpZlVQSmx5djQtR3FPR2o3NWFrVUdNeUJRSkNlQkFDRmdCVXk1Xzc0OHdWYWR5VDNKRQ?oc=5",
+          "source": "DirtFish",
+          "publisher": "DirtFish",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T09:26:02+00:00",
+          "title": "The woman who’s seen rallying from every angle - DirtFish"
         }
       ]
     }

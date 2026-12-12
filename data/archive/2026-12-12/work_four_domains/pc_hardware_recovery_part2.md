@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-12 JST | 2026-12-12T19:35:15+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-12 JST | 2026-12-12T21:32:55+00:00 | 候補のみ
 ## discovery (323)
 ### pc_technology
 R0066 Engineer, ELV Commissioning | Micron | 12/09 18:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09

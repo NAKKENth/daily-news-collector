@@ -270,32 +270,6 @@
       ]
     },
     {
-      "id": "e96b361b273c951a45c8f58d",
-      "topic": "racing_games",
-      "title": "F1® 25 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "F1® 25 Steam",
-      "published_utc": "2026-12-09T17:50:22+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T17:50:22+00:00",
-          "title": "F1® 25 - Steam"
-        }
-      ]
-    },
-    {
       "id": "8bdb260a5cf7bc6397e6df10",
       "topic": "racing_games",
       "title": "FFB-HUB (previously called LMUFFB) for RaceRoom 0.8.200 - overtake.gg",
@@ -1308,7 +1282,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Belleforet Moto Arena (Korea) - Kart & Technical Circuit (2026-12-10 update) 1.6 overtake.gg",
-      "published_utc": "2026-12-09T17:16:00+00:00",
+      "published_utc": "2026-12-10T08:00:00+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1321,7 +1295,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T17:16:00+00:00",
+          "published_utc": "2026-12-10T08:00:00+00:00",
           "title": "Belleforet Moto Arena (Korea) - Kart & Technical Circuit (2026-12-10 update) 1.6 - overtake.gg"
         }
       ]
@@ -4653,6 +4627,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T08:00:00+00:00",
           "title": "Stuck On Me - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bff85cdd7301afa6328b4410",
+      "topic": "racing_games",
+      "title": "Karting Genk - Home of Champions 0.93 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oQ2p4bE5DcFU3TVNmcjN1MjVkS0RqUl94RHV0SDF3clVac0hqZHJpSHk2bmxxUTVXNlJRVks5YjJFVjlGTjJaSE5iTk1OaVc3cmtBRmVmYktqUWI3S1g4a0lSZGZOVlB3cXg2TG9pdEg1N19hUURCX3gwNA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Karting Genk - Home of Champions 0.93 overtake.gg",
+      "published_utc": "2026-12-09T20:52:22+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oQ2p4bE5DcFU3TVNmcjN1MjVkS0RqUl94RHV0SDF3clVac0hqZHJpSHk2bmxxUTVXNlJRVks5YjJFVjlGTjJaSE5iTk1OaVc3cmtBRmVmYktqUWI3S1g4a0lSZGZOVlB3cXg2TG9pdEg1N19hUURCX3gwNA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T20:52:22+00:00",
+          "title": "Karting Genk - Home of Champions 0.93 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "97d9a5af8e232ef4bdbad99f",
+      "topic": "racing_games",
+      "title": "Lancia Rally 037 Evo 2 | Grifone 1.13 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWERBeDV2d0U1a2VKNHBvcUJ1ZG9UbEh6VUxvdmYtd3FBZm5VU3d5dTJ0WnBMS3RFZVhMRmc3YlRGODFqV3pTNUpwbXJXeFp3X1FUdXVJdHZYYUgtU1RabzRZSkVZN2tzSFRWM2dFZ3JvRWhRcExhbkhpTQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Lancia Rally 037 Evo 2 | Grifone 1.13 overtake.gg",
+      "published_utc": "2026-12-10T14:26:20+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWERBeDV2d0U1a2VKNHBvcUJ1ZG9UbEh6VUxvdmYtd3FBZm5VU3d5dTJ0WnBMS3RFZVhMRmc3YlRGODFqV3pTNUpwbXJXeFp3X1FUdXVJdHZYYUgtU1RabzRZSkVZN2tzSFRWM2dFZ3JvRWhRcExhbkhpTQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:26:20+00:00",
+          "title": "Lancia Rally 037 Evo 2 | Grifone 1.13 - overtake.gg"
         }
       ]
     }

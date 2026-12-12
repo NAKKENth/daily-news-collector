@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-10 / 候補 1–20
+# NASCAR / 2026-12-10 / 候補 1–21
 
 - [NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5) — NASCAR Official｜優先｜2026-12-10T05:01:14+00:00 UTC｜discovery_index
 - [今季初RSC王者獲得のブロック・フィーニーが電撃的複数年契約。RFKからNASCARカップシリーズ参戦へ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lanpsaFVNZE1RZ1JhVlA2VWhxODVSWURkQXpwaFNaQk1ZdHM4V2h6aHFueGkyWXZJclN1TGZFQXp5c083WnhvMGI4SWFCbTA?oc=5) — AUTOSPORT web｜優先｜2026-12-10T06:49:00+00:00 UTC｜discovery_index
@@ -20,3 +20,4 @@
 - [Ty Gibbs Archives - NASCAR.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5) — NASCAR Official｜要確認｜2026-12-10T14:56:47+00:00 UTC｜discovery_index
 - [William Byron Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5) — NASCAR Official｜要確認｜2026-12-10T09:17:45+00:00 UTC｜discovery_index
 - [Wood Brothers Racing 2026 season in review - NASCAR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0x2VGwzdUZvU24zT2FULTFsN3k1YWswMEdwTFkwVWJqMThOeUwtb3lfdDdGUXBwT1Brajhid0tRdmVYSmpWMU16UkdOdTdfdVprTE1SV0hZWnpSWE9teGVzd29ieUlZUHR2ZHFYaUNBWFVRXy1FVTg3VFljdVI5cDVndXNXcks0SFRaUkxzWkxBQQ?oc=5) — NASCAR Official｜要確認｜2026-12-10T13:53:41+00:00 UTC｜discovery_index
+- [Wood Brothers through the years - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSGc3QXVtMDhiNTJFZTkxTDBXODVjYmI3UlRHLXNhT2QwOGRqZFRiMnl3LXJHb0dlZHNlcmRUNHZEUDNXVkphbE4wU2M0aERveERzUFlvZDFDai1Obks0c016X2REaFU5VzgxV2ZncGo?oc=5) — NASCAR Official｜要確認｜2026-12-10T08:00:00+00:00 UTC｜discovery_index

@@ -6,59 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "4bb09f4e438ada7b39e1ceb6",
-      "topic": "tws",
-      "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Bluetooth® High Data Throughput communications guide Bluetooth® Technology Website",
-      "published_utc": "2026-12-10T15:46:37+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpUMHh6RWxnMGUwTFVJRXdvNGtib3R4Wjd5M19PU0Rod190Z0RLWFEzSzNkR0hCMFVnRlBxUi1KY2REb09nRDZTZTVsYkc5WWdNSXN0cThWMHZpOW10WTZPRjlrd2pNOFItOWUxTUN4QWN5bzNseUh5TUk3TjQxa2Rjb0NIWGVWYmVNWDZFN0lGN2ZBYVRz?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T15:46:37+00:00",
-          "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "5db7f7e63c8a769351e8470d",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-11T06:15:53+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "8a3eab521609",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T06:15:53+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "344cfbb9203b18829db4c472",
       "topic": "tws",
       "title": "Working Group events calendar - Bluetooth - Bluetooth® Technology Website",
@@ -99,7 +46,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "8a3eab521609",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Jem5uVEtiLXgyMUdDS25Gc2JoTXR6b3p4emtWcjNnbjQ3OXNNbWNoeHU5dlNWNW41RnJ6YzdKakwtdnEzcjVUN3l2T3RzZGZCQ0tGM0dyWXB2SHExbHoxMHpNTnlpYW91SzRPbw?oc=5",
@@ -134,6 +80,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T22:14:35+00:00",
           "title": "JBL Live 680NC | Wireless on-ear Noise Cancelling headphones - JBL"
+        }
+      ]
+    },
+    {
+      "id": "ac47a00e2f06d4c72fb320dd",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
+      "published_utc": "2026-12-10T15:06:32+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:06:32+00:00",
+          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
         }
       ]
     },
@@ -4578,6 +4550,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T09:29:55+00:00",
           "title": "Cable for Softears Twilight - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fc12035490fea8d809cd9253",
+      "topic": "tws",
+      "title": "Peanuts Native 0.2.0 brings Red Dead Redemption and 43 other Switch games to Android - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSHgyQWxRTXpwQnVDSFpjOVRPZWFkcENNYTV6TnZHYW9IcUhPUlMzaGRSSDNNQmFxWkFPU2VhMXBXMUdrdzZ3S2l5eXhVSkRadi1FUTdHcHMxVTFfdmtaazBGd2VZYjlJS3NOMzBmdjVsNGI5anpiZVFMaExYX1E3SHFsbTREdHNNRHlV?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Peanuts Native 0.2.0 brings Red Dead Redemption and 43 other Switch games to Android Android Authority",
+      "published_utc": "2026-12-11T09:41:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSHgyQWxRTXpwQnVDSFpjOVRPZWFkcENNYTV6TnZHYW9IcUhPUlMzaGRSSDNNQmFxWkFPU2VhMXBXMUdrdzZ3S2l5eXhVSkRadi1FUTdHcHMxVTFfdmtaazBGd2VZYjlJS3NOMzBmdjVsNGI5anpiZVFMaExYX1E3SHFsbTREdHNNRHlV?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:41:00+00:00",
+          "title": "Peanuts Native 0.2.0 brings Red Dead Redemption and 43 other Switch games to Android - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "90a718c811b841423e358ea0",
+      "topic": "tws",
+      "title": "Apple Watch Series 12 is back to its $299 record low - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MlhvcE4wUmtYU0s0dXBTZlRuQk56SW5YMTVfaHZ5X3F1SVVTdEdQcFZtRm5na2Mwc0VkdUM0T2tZS0tjVFJlSTh6QnJsckFmSFVidnZzeDZmV2ZuM3NTaGphTGFHOW9oZEVObHYxVFdEWFhoNnlXR2ZCOXI?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Apple Watch Series 12 is back to its $299 record low Android Authority",
+      "published_utc": "2026-12-10T17:01:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MlhvcE4wUmtYU0s0dXBTZlRuQk56SW5YMTVfaHZ5X3F1SVVTdEdQcFZtRm5na2Mwc0VkdUM0T2tZS0tjVFJlSTh6QnJsckFmSFVidnZzeDZmV2ZuM3NTaGphTGFHOW9oZEVObHYxVFdEWFhoNnlXR2ZCOXI?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T17:01:00+00:00",
+          "title": "Apple Watch Series 12 is back to its $299 record low - Android Authority"
         }
       ]
     }

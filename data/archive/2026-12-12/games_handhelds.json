@@ -144,7 +144,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "Farming Simulator 22 Steam",
-      "published_utc": "2026-12-11T16:36:16+00:00",
+      "published_utc": "2026-12-11T19:37:22+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -157,7 +157,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T16:36:16+00:00",
+          "published_utc": "2026-12-11T19:37:22+00:00",
           "title": "Farming Simulator 22 - Steam"
         }
       ]
@@ -274,7 +274,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Arma Reforger - Rally Steam",
-      "published_utc": "2026-12-12T10:45:05+00:00",
+      "published_utc": "2026-12-11T18:35:31+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -287,8 +287,60 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T10:45:05+00:00",
+          "published_utc": "2026-12-11T18:35:31+00:00",
           "title": "Arma Reforger - Rally - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c1df8c9f2a1edcc9cbf1d6b2",
+      "topic": "racing_games",
+      "title": "Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2M1AxQXZOM0dQSEQydWVJSnhSckF2RFh2VGp4bUJScXA0RkJUMFJleDZkM1doSE5leVlpdGVMOHRtLWMzWE9Pcmw5RXpmUy1sRVIwWGZVZ0Vjb1U3SVNpQlBudnNPcnNPRm9Z?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5 Steam",
+      "published_utc": "2026-12-11T21:25:29+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2M1AxQXZOM0dQSEQydWVJSnhSckF2RFh2VGp4bUJScXA0RkJUMFJleDZkM1doSE5leVlpdGVMOHRtLWMzWE9Pcmw5RXpmUy1sRVIwWGZVZ0Vjb1U3SVNpQlBudnNPcnNPRm9Z?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:25:29+00:00",
+          "title": "Forza Horizon 5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e96b361b273c951a45c8f58d",
+      "topic": "racing_games",
+      "title": "F1® 25 on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1® 25 on Steam Steam",
+      "published_utc": "2026-12-11T20:10:51+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aUYzbkVKTDNRbGItVDRQU3Fvd0RRTE1OT2hzMFV3ZERIdmxodkRxR3d1OTBSR19wUlNxNlQzNVZVV1B2VEpNX1NTNnFTUV9HTHVOekl2R2JicDhQN1E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T20:10:51+00:00",
+          "title": "F1® 25 on Steam - Steam"
         }
       ]
     },
@@ -605,6 +657,32 @@
       ]
     },
     {
+      "id": "8166b50068b45428b741d9b4",
+      "topic": "racing_games",
+      "title": "RaceRoom Racing Experience - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "RaceRoom Racing Experience Steam",
+      "published_utc": "2026-12-11T19:40:49+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EUUFRalBGSkdYZnVTc0NOQXZjWWVGckttWGF1QlJld21YSlQ5S1NQZThMZGYxMjFWR2VnTnBhSEFPMVZHc2pfSlB0aWJldWxvVU5YRHB0RVo2VVpsX04xXzdEM29rTmVQV1IybVMxSnRuajZ1SnR4Nw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T19:40:49+00:00",
+          "title": "RaceRoom Racing Experience - Steam"
+        }
+      ]
+    },
+    {
       "id": "fdedb3278933c712eb2124d0",
       "topic": "racing_games",
       "title": "Road Rash™: 30th Anniversary Edition - Steam",
@@ -846,7 +924,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Need for Speed™ Payback Steam",
-      "published_utc": "2026-12-12T10:22:07+00:00",
+      "published_utc": "2026-12-11T18:55:07+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -859,7 +937,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T10:22:07+00:00",
+          "published_utc": "2026-12-11T18:55:07+00:00",
           "title": "Need for Speed™ Payback - Steam"
         }
       ]
@@ -950,7 +1028,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "The Riftbreaker Steam",
-      "published_utc": "2026-12-12T09:48:50+00:00",
+      "published_utc": "2026-12-11T18:56:26+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -963,7 +1041,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T09:48:50+00:00",
+          "published_utc": "2026-12-11T18:56:26+00:00",
           "title": "The Riftbreaker - Steam"
         }
       ]
@@ -1069,6 +1147,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T17:08:51+00:00",
           "title": "Forza Horizon 5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1722cd6740a0df6ec6c7d28b",
+      "topic": "racing_games",
+      "title": "Save 75% on Wreckfest on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Save 75% on Wreckfest on Steam Steam",
+      "published_utc": "2026-12-11T20:22:05+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90NU1kNjVYb3NYdHVqSHFuSkJwTXhucWdWR2ZncTRnMG5DUDBlalo3OHFkMkdiY3dvYkFDc2JPUUJUZWZKQmpFUGFhb2loWG9Qbk4xd0lCTzl3dmNheVlkQXB3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T20:22:05+00:00",
+          "title": "Save 75% on Wreckfest on Steam - Steam"
         }
       ]
     },
@@ -1385,6 +1489,32 @@
       ]
     },
     {
+      "id": "44c8034df4943bb6e992aa26",
+      "topic": "racing_games",
+      "title": "Need for Speed™ Most Wanted - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qVXFSdlpEdXVUdUJSWjFkQjdsUjVDekVScllackVlWnhTWmtLNnBQSGNuRldwUGo5SG52ajJtdmVRaXhIMXR0MkJXOUxxZmN2SjFrb0JHd3RweWQyODBxZTMwdzY5UWNIaDJENWdqX1pNQVJpQVJYX0ZB?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Need for Speed™ Most Wanted Steam",
+      "published_utc": "2026-12-11T19:38:06+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qVXFSdlpEdXVUdUJSWjFkQjdsUjVDekVScllackVlWnhTWmtLNnBQSGNuRldwUGo5SG52ajJtdmVRaXhIMXR0MkJXOUxxZmN2SjFrb0JHd3RweWQyODBxZTMwdzY5UWNIaDJENWdqX1pNQVJpQVJYX0ZB?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T19:38:06+00:00",
+          "title": "Need for Speed™ Most Wanted - Steam"
+        }
+      ]
+    },
+    {
       "id": "97ea5ab3a55438813e73e876",
       "topic": "handhelds",
       "title": "Assassin's Creed® Odyssey - Steam",
@@ -1548,7 +1678,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "CarX Street on Steam Steam",
-      "published_utc": "2026-12-11T15:20:02+00:00",
+      "published_utc": "2026-12-11T18:42:16+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1561,7 +1691,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T15:20:02+00:00",
+          "published_utc": "2026-12-11T18:42:16+00:00",
           "title": "CarX Street on Steam - Steam"
         }
       ]
@@ -2817,6 +2947,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T07:04:42+00:00",
           "title": "Xbox is Combining Playground Games and Turn 10 Into 1 Studio - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ad62fb8c32c62074190d0d41",
+      "topic": "racing_games",
+      "title": "Drift Legends 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSDBDSW9rRm44bEh5ZTY4X25OMlJ3TWZYbXNfVHl2Sk9OUGhwVFpkem5rXzhnSWVCNmhYZXdKdHlOSWcwaUk1NnhFYTM4ZVoycWZqV3k4MUYtOWJ1TjRBTThUZHpseG9Fa0Rv?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Drift Legends 2 Steam",
+      "published_utc": "2026-12-11T20:06:29+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSDBDSW9rRm44bEh5ZTY4X25OMlJ3TWZYbXNfVHl2Sk9OUGhwVFpkem5rXzhnSWVCNmhYZXdKdHlOSWcwaUk1NnhFYTM4ZVoycWZqV3k4MUYtOWJ1TjRBTThUZHpseG9Fa0Rv?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T20:06:29+00:00",
+          "title": "Drift Legends 2 - Steam"
         }
       ]
     }

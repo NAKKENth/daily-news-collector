@@ -3085,6 +3085,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "4acec37ebd94",
       "sources": [
         {
           "url": "https://dirtfish.com/rally/wrc/super-license-system-added-to-wrc-from-2027",
@@ -3115,6 +3116,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "f5d4bd493adf",
       "sources": [
         {
           "url": "https://dirtfish.com/rally/erc/mcrae-targets-erc-return-for-2027",
@@ -10544,6 +10546,32 @@
       ]
     },
     {
+      "id": "5a322ce4fd46422606f76849",
+      "topic": "NASCAR",
+      "title": "Wood Brothers through the years - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSGc3QXVtMDhiNTJFZTkxTDBXODVjYmI3UlRHLXNhT2QwOGRqZFRiMnl3LXJHb0dlZHNlcmRUNHZEUDNXVkphbE4wU2M0aERveERzUFlvZDFDai1Obks0c016X2REaFU5VzgxV2ZncGo?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Wood Brothers through the years NASCAR.com",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSGc3QXVtMDhiNTJFZTkxTDBXODVjYmI3UlRHLXNhT2QwOGRqZFRiMnl3LXJHb0dlZHNlcmRUNHZEUDNXVkphbE4wU2M0aERveERzUFlvZDFDai1Obks0c016X2REaFU5VzgxV2ZncGo?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Wood Brothers through the years - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "6977f4d8c323e488d12a4fe6",
       "topic": "F1",
       "title": "‘I didn’t like that it was dragged out’ – Lawson on contract | F1 Beyond The Grid - Formula 1",
@@ -10800,6 +10828,112 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T00:36:44+00:00",
           "title": "Formula 1 Miami Elements Sweatshirt - Unisex - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "19f075d5620989486c4d8d0d",
+      "topic": "WRC",
+      "title": "Super license system added to WRC from 2027 - DirtFish",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVhuNVl6a2FlWVpyYkhVdGJxNXk1YzdEcmRIQXMtRWZscmJTRnRFSy1vdkNGRndwTHBfek9JQ3lhcUVXeVQzTko2ZWdpb01uejVrdGR6b2RPS1hwSGFldW5QZUc2WVVTdGw4VkR2dk1ITUE3ZlFVWjZTVklobWdZeA?oc=5",
+      "source": "DirtFish",
+      "publisher": "DirtFish",
+      "description": "Super license system added to WRC from 2027 DirtFish",
+      "published_utc": "2026-12-10T11:54:19+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "4acec37ebd94",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVhuNVl6a2FlWVpyYkhVdGJxNXk1YzdEcmRIQXMtRWZscmJTRnRFSy1vdkNGRndwTHBfek9JQ3lhcUVXeVQzTko2ZWdpb01uejVrdGR6b2RPS1hwSGFldW5QZUc2WVVTdGw4VkR2dk1ITUE3ZlFVWjZTVklobWdZeA?oc=5",
+          "source": "DirtFish",
+          "publisher": "DirtFish",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T11:54:19+00:00",
+          "title": "Super license system added to WRC from 2027 - DirtFish"
+        }
+      ]
+    },
+    {
+      "id": "7a3bcd4a851fac8f2edd15d3",
+      "topic": "WRC",
+      "title": "McRae targets ERC return for 2027 - DirtFish",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Jb0hSc1c1ZVpWOGJmM0xJZWRWcF9xOUcyV2x1LWNINjJHb1pFTF8wRlBtWmdqRUV3UlpZa2d6ZXc5WlB1MWhUWnJYalNWQXJpM2JuTWF5Y1g3aHh0dGVhUW9oaGpQMXJEZmpQNTJnUEVZSVE?oc=5",
+      "source": "DirtFish",
+      "publisher": "DirtFish",
+      "description": "McRae targets ERC return for 2027 DirtFish",
+      "published_utc": "2026-12-10T09:00:30+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "f5d4bd493adf",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Jb0hSc1c1ZVpWOGJmM0xJZWRWcF9xOUcyV2x1LWNINjJHb1pFTF8wRlBtWmdqRUV3UlpZa2d6ZXc5WlB1MWhUWnJYalNWQXJpM2JuTWF5Y1g3aHh0dGVhUW9oaGpQMXJEZmpQNTJnUEVZSVE?oc=5",
+          "source": "DirtFish",
+          "publisher": "DirtFish",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:00:30+00:00",
+          "title": "McRae targets ERC return for 2027 - DirtFish"
+        }
+      ]
+    },
+    {
+      "id": "f1b89afbd18779974b55064c",
+      "topic": "F1",
+      "title": "Max Verstappen Mens Drinkware - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmJIWGJwQ3ZSVXB5OC11UnIzeVdSQzNCV3BBSlR1Z0M2MzE4d1U4d0V6RmpfcGY5eGt5QnpNd1dEcl9wbDcwSXdVU2F1SHEzQWtnQUNmUGVwWXQyZmNiSzV5QTNvUXRZMUFhbHNFNEFSUS1qNDJfZGd2czc1NXJlMWFjekhXM19JZnQ2NGNWQzFnbUxtYWUwQTkzb0FMOWZHZnhLdXlfWlk4Uk9wQXhkenVHWFlxUWIwQlZLRXFCR1FkUQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Max Verstappen Mens Drinkware F1 Store",
+      "published_utc": "2026-12-09T22:46:05+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmJIWGJwQ3ZSVXB5OC11UnIzeVdSQzNCV3BBSlR1Z0M2MzE4d1U4d0V6RmpfcGY5eGt5QnpNd1dEcl9wbDcwSXdVU2F1SHEzQWtnQUNmUGVwWXQyZmNiSzV5QTNvUXRZMUFhbHNFNEFSUS1qNDJfZGd2czc1NXJlMWFjekhXM19JZnQ2NGNWQzFnbUxtYWUwQTkzb0FMOWZHZnhLdXlfWlk4Uk9wQXhkenVHWFlxUWIwQlZLRXFCR1FkUQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T22:46:05+00:00",
+          "title": "Max Verstappen Mens Drinkware - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "1ed23a61538a02adff137def",
+      "topic": "F1",
+      "title": "Pirelli Las Vegas USA Podium Cap - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRFZkUFBqb0x3OE9pa3JUajM3MUZRWjJ3SHotRWFsb3lhUDFid0hFODVrMDI0aU1XSWZzMW5hbjlhLWJjTnJHUHo3NUZzS0lOLUpzZU5lV3NEOW5qTWxNdERMdmoxR1dRZVM3QWlzaXVvWnRnSmZLV25MOHo0WTllVnY4OGY2WVUwdTV5SjZtQ3UwZUhVLWtqTTR0cDRQSG5kTkZlb1FsaTkwSzViS05HeTE2eDMtQ3dUVGNzNUFYdXowQ3NPeVhEcFRUWk43MnkwRTFFaGlCRXJkU3YybEhQbjdzTWpSQVRMaFY3WDRKNkNyTFF0SzlFaE82Q3lsWFU?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Pirelli Las Vegas USA Podium Cap F1 Store",
+      "published_utc": "2026-12-10T06:32:37+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRFZkUFBqb0x3OE9pa3JUajM3MUZRWjJ3SHotRWFsb3lhUDFid0hFODVrMDI0aU1XSWZzMW5hbjlhLWJjTnJHUHo3NUZzS0lOLUpzZU5lV3NEOW5qTWxNdERMdmoxR1dRZVM3QWlzaXVvWnRnSmZLV25MOHo0WTllVnY4OGY2WVUwdTV5SjZtQ3UwZUhVLWtqTTR0cDRQSG5kTkZlb1FsaTkwSzViS05HeTE2eDMtQ3dUVGNzNUFYdXowQ3NPeVhEcFRUWk43MnkwRTFFaGlCRXJkU3YybEhQbjdzTWpSQVRMaFY3WDRKNkNyTFF0SzlFaE82Q3lsWFU?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T06:32:37+00:00",
+          "title": "Pirelli Las Vegas USA Podium Cap - F1 Store"
         }
       ]
     }

@@ -1,5 +1,6 @@
-# racing_games / 2026-12-09 / 候補 101–116
+# racing_games / 2026-12-09 / 候補 101–117
 
+- [WATCH: Assetto Corsa EVO’s free roam is better with friends - Traxion.GG](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNlJyZDJ6RkhpZzhoRURXS1Jnbkx4VllQc0RvSnNnOF94X1dJUmU0UktadGk5aHlfUk1hQ0xCNzl0QUJqcGtXOU12MThaMGpiNHktTDBwR1lwY0tuWEUzR1lvaFo3Vm9BYzRsbVh4WTZnTlhuVVBpRDFRY1luQXpvUUNmNA?oc=5) — Traxion｜要確認｜2026-12-09T10:13:23+00:00 UTC｜discovery_index｜同一話題候補 20ba7c9f614c
 - [Winning Post DREAMS - Steam](https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZE1EajJ1RzFkdlRQaFJDdDFqc0JZUzJsblJuLWtURUFTQVU1YzdxbHVuVUx2V1l5TU5HMWtWbGdZX2RGMnpSSVFORVdtRlVIYkpHeXFYNEEyam8wOFhOSVNTNUpVUmpxQWd2d3ZpMXo?oc=5) — Steam racing updates｜要確認｜2026-12-08T15:39:22+00:00 UTC｜discovery_index
 - [Winning Post DREAMS - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTFA5ZlB0OThESFZRdHNXaWFTM29GZXpUcGZHbVZMT09PTXIzdWpIV1EzbnBDVE9hSVhGemw5bVJwRlFjTGEyV3RudkpKVmxTYWNPLURDTUUya1IzREM0NUJKcU5OVTJ0ZFpTMF9JU2twU3Z4dzhEYUp6Qk9OOA?oc=5) — Steam racing updates｜要確認｜2026-12-08T15:41:06+00:00 UTC｜discovery_index
 - [Winning Post DREAMS - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE02VmRDXzU1aEpjRFpaY0MyRU0tcXZuY1dXOW90MlZudkZnRFZwMGQ1TXZOZDg5TklFajgwRFNKeDBLNkNRVDBKbXU4WkJ1SWhydzFUczVaNXNJQlpCT1paTEY3ZDlNWmFQNDJRT012SXI5SFBPLTdEU29tSWoxUQ?oc=5) — Steam racing updates｜要確認｜2026-12-08T15:41:06+00:00 UTC｜discovery_index
