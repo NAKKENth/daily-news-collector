@@ -1,6 +1,5 @@
 # pc / 2026-12-11 / 候補 51–100
 
-- [Control Resonant Gets Steam Demo and Massive Update with New Cosmetics, Easier Story Mode, and Photo Mode](https://www.techpowerup.com/355683/control-resonant-gets-steam-demo-and-massive-update-with-new-cosmetics-easier-story-mode-and-photo-mode) — TechPowerUp｜要確認｜2026-12-10T17:57:26+00:00 UTC｜feed_published
 - [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries) — Ars Technica｜要確認｜2026-12-10T21:02:53+00:00 UTC｜article_metadata
 - [Crystal Dynamics Reveals Lord of the Rings Legolas Game At The Game Awards](https://www.techpowerup.com/355712/crystal-dynamics-reveals-lord-of-the-rings-legolas-game-at-the-game-awards) — TechPowerUp｜要確認｜2026-12-11T03:12:30+00:00 UTC｜feed_published
 - [DEVONthink 4.5 ganha pesquisa ao estilo Spotlight no Mac e multiplica a velocidade](https://tugatech.com.pt/t95873-devonthink-4-5-ganha-pesquisa-ao-estilo-spotlight-no-mac-e-multiplica-a-velocidade) — VideoCardz｜要確認｜2026-12-11T10:16:06+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Only 60% of Memory Orders Are Being Filled Despite Falling Spot Prices](https://www.techpowerup.com/355697/only-60-of-memory-orders-are-being-filled-despite-falling-spot-prices) — TechPowerUp｜要確認｜2026-12-10T22:32:20+00:00 UTC｜feed_published
 - [PC-88の『ザナドゥ』が41年越しでX68000に移植！　実機で見比べるレトロPC配信＜ソーサリアンも＞【12月14日(月)21時配信】](https://akiba-pc.watch.impress.co.jp/docs/sp/2164010.html) — AKIBA PC Hotline｜要確認｜2026-12-11T04:00:00+00:00 UTC｜article_metadata
 - [PCの大掃除、どこまでやってる？液晶・キーボードからグリス落とし、ケーブル整理まで、編集部愛用の掃除グッズをライブで紹介【12月11日(金)22時配信】](https://akiba-pc.watch.impress.co.jp/docs/sp/2164122.html) — AKIBA PC Hotline｜要確認｜2026-12-11T07:30:00+00:00 UTC｜article_metadata
+- [PC閉じても作業継続。Google Workspaceに「Geminiエージェント」](https://pc.watch.impress.co.jp/docs/news/2163969.html) — PC Watch｜要確認｜2026-12-11T03:07:19+00:00 UTC｜article_metadata

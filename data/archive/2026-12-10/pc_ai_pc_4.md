@@ -1,5 +1,6 @@
 # pc / 2026-12-10 / 候補 151–200
 
+- [Xenoblade Chronicles 3 Switch 2 Edition Sets the Stage for What’s Next for Monolith Soft in Solid, if Unspectacular, Fashion](https://wccftech.com/xenoblade-chronicles-3-nintendo-switch-2-edition-hands-on) — Wccftech｜要確認｜2026-12-10T12:00:00+00:00 UTC｜feed_published
 - [gradeon氏主催イベント「TEAM GRADEON」で披露されたMOD PCがオリオスペックで展示中](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163413.html) — AKIBA PC Hotline｜要確認｜2026-12-10T01:30:00+00:00 UTC｜article_metadata
 - [「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成](https://pc.watch.impress.co.jp/docs/news/2163822.html) — PC Watch｜要確認｜2026-12-10T11:08:33+00:00 UTC｜feed_published
 - [「プロ生ちゃん」15周年記念のステッカーがオリオスペックで配布中！](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163392.html) — AKIBA PC Hotline｜要確認｜2026-12-10T05:05:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Embedded Software - System Test Architect in Hyderabad, India | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JcUg4NHBJQi1QYXFnMGxNa0Z4bk9CMC1NeDZ4UUpsdGZYZml1dU5BYW5qNlhzUEZzMmtkbEpESGg4ZUZlMWtYV1ZRSlVtLVdzaXNUZjNQTHBJdTBBaDM0a01DcHlXbDBJcE5N?oc=5) — AMD｜要確認｜2026-12-10T03:32:06+00:00 UTC｜discovery_index
 - [Embedders in NVIDIA NeMo Agent Toolkit - NVIDIA Docs](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFdnenBDMUFUSmEyNHlIYWdTU00tb1ItNU9OUFltVG1XNnpqVC04aFZJQlVvNGNxY1pjN01nQTh1V0dKX2lLcDBrXzVDUGlseUJBaU80MVJJOE9nWEh4eHk0YlF1X0REcXJKejFPTE5iR2ViajBuSjQtSzUwMmZRelYtaWY?oc=5) — NVIDIA｜要確認｜2026-12-09T22:21:07+00:00 UTC｜discovery_index
 - [Frigate NVR - Microsoft Marketplace](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjV6b3JzOUE4Qi1jRXY5UmxwWnNzYTRFSm5DVGpxTDlOdk56RUxkOUJ0amJrMGhENkc0MU5paFBKaUJqRVY2dmlxT3c4M09tMHUyQ1pTTERLTUxuLWE0RV9GdUVDUzlOVlVIejlRVU1WVHBrSXQwRzVzRUpEWTZtSm01RGwtSlRnOHo4?oc=5) — Microsoft Windows｜要確認｜2026-12-09T18:54:39+00:00 UTC｜discovery_index
-- [Fused NVFP4 Quantize-Dequantize (QDQ) - NVIDIA Docs](https://news.google.com/rss/articles/CBMicEFVX3lxTE44WGY2ODF1MU1zd0VoU3RVamlubkhHQzhXS3VqTkx6OV9IX1VvVXM3Zkx5aGd5NDFGMDY5MjJQUV8zLWotdWkxbW9PaTZVcFhpZHdIZmJvQVRQdTBVVkZXZzFVZDhLZGl6aER0OVphSWg?oc=5) — NVIDIA｜要確認｜2026-12-10T07:16:27+00:00 UTC｜discovery_index

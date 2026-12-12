@@ -7,7 +7,7 @@
 - [2026 tech gift guide for Apple users](https://9to5mac.com/2026/12/11/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended) — 9to5Mac AirPods｜要確認｜2026-12-11T15:00:08+00:00 UTC｜feed_published
 - [Brooks Glycerin Max 3 Running Shoe Review](https://www.rtings.com/running-shoes/reviews/brooks/glycerin-max-3) — RTINGS Headphones｜要確認｜2026-12-11T19:21:59+00:00 UTC｜feed_published
 - [Don&#8217;t buy someone AirPods this Christmas until you know these 3 things](https://www.soundguys.com/buying-airpods-for-christmas-167417) — SoundGuys｜要確認｜2026-12-12T10:00:32+00:00 UTC｜article_metadata
-- [Saucony Endorphin Azura+ Review](https://www.rtings.com/running-shoes/reviews/saucony/endorphin-azura-plus) — RTINGS Headphones｜要確認｜2026-12-11T21:06:29+00:00 UTC｜feed_published
+- [Saucony Endorphin Azura+ Running Shoe Review](https://www.rtings.com/running-shoes/reviews/saucony/endorphin-azura-plus) — RTINGS Headphones｜要確認｜2026-12-11T21:06:29+00:00 UTC｜feed_published
 - [Sonos Arc Ultra Dolby Atmos soundbar falls to $849](https://www.soundguys.com/sonos-arc-ultra-price-drop-167476) — SoundGuys｜要確認｜2026-12-11T17:37:02+00:00 UTC｜article_metadata
 - [水月雨ハイエンドイヤフォン「世界樹」初展示、パンダ「シャンシャン」TWS、final「PORTA」に“もふもふカバー”](https://av.watch.impress.co.jp/docs/news/2164306.html) — AV Watch Audio｜要確認｜2026-12-12T06:32:17+00:00 UTC｜article_metadata
 - [Ambassadors - JBL Newsroom](https://news.google.com/rss/articles/CBMiV0FVX3lxTE05VWlTUUJzMEkzQjRVa0RhMENHNFhHZENWMGZiWlVUXzUtSDFtd2FickRvTlFNenk5UUl4TVJCRFBCeDc3ckNxUmVmaEFjTkxvX3BiLTFCVQ?oc=5) — JBL｜要確認｜2026-12-12T00:49:43+00:00 UTC｜discovery_index

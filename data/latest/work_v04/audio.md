@@ -1,10 +1,10 @@
 # audio preflight v0.4 | 2026-12-12 JST
-生成: 2026-12-12T21:32:55+00:00
+生成: 2026-12-12T22:26:29+00:00
 候補 128行 / 見出しグループ 123 / 同一見出し整理 5行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-sony-audio:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (35)
 ### wired
@@ -64,7 +64,7 @@ C0101 Headfonia Best of Year – 2026 Awards – Pt. 3 | Headfonia | 12/12 07:30
 C0021 2026 tech gift guide for Apple users | 9to5Mac AirPods | 12/12 00:00 feed_published | https://9to5mac.com/2026/12/11/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended
 C0019 Brooks Glycerin Max 3 Running Shoe Review | RTINGS Headphones | 12/12 04:21 feed_published | https://www.rtings.com/running-shoes/reviews/brooks/glycerin-max-3
 C0080 Don’t buy someone AirPods this Christmas until you know these 3 things | SoundGuys | 12/12 19:00 article_metadata | https://www.soundguys.com/buying-airpods-for-christmas-167417
-C0022 Saucony Endorphin Azura+ Review | RTINGS Headphones | 12/12 06:06 feed_published | https://www.rtings.com/running-shoes/reviews/saucony/endorphin-azura-plus
+C0022 Saucony Endorphin Azura+ Running Shoe Review | RTINGS Headphones | 12/12 06:06 feed_published | https://www.rtings.com/running-shoes/reviews/saucony/endorphin-azura-plus
 C0020 Sonos Arc Ultra Dolby Atmos soundbar falls to $849 | SoundGuys | 12/12 02:37 article_metadata | https://www.soundguys.com/sonos-arc-ultra-price-drop-167476
 
 ## discovery (73)

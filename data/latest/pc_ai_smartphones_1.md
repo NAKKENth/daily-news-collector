@@ -16,7 +16,7 @@
 - [iPhone Duo Diary: This purchase decision is simple, but not easy](https://9to5mac.com/2026/12/11/iphone-duo-diary-this-purchase-decision-is-simple-but-not-easy) — 9to5Mac｜要確認｜2026-12-11T17:00:00+00:00 UTC｜feed_published
 - [vivo S70 Flagship Edition's key specs confirmed ahead of launch](https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php) — GSMArena｜要確認｜2026-12-12T03:31:02+00:00 UTC｜feed_published
 - [「監督なんて偉くない」 中日新監督・工藤公康氏が語る、勝ち続ける組織のつくり方](https://www.itmedia.co.jp/business/articles/2612/12/news004.html) — ITmedia Mobile｜要確認｜2026-12-11T22:00:00+00:00 UTC｜feed_published
-- [スーパーカブから電動化まで――ホンダ社長交代で振り返る歴代9人の舵取り](https://monoist.itmedia.co.jp/mn/articles/2612/12/news009.html) — ITmedia Mobile｜要確認｜2026-12-11T22:00:00+00:00 UTC｜feed_published
+- [スーパーカブから電動化まで――ホンダ社長交代で振り返る歴代9人の舵取り：1週間を凝縮！ 今週の製造業ニュース](https://monoist.itmedia.co.jp/mn/articles/2612/12/news009.html) — ITmedia Mobile｜要確認｜2026-12-11T22:00:00+00:00 UTC｜article_metadata
 - [ダムフォン「INFOBAR ZERO」の予約が好調 誰が何を目的に買うのか？](https://www.itmedia.co.jp/mobile/articles/2612/12/news013.html) — ITmedia Mobile｜要確認｜2026-12-12T04:00:00+00:00 UTC｜feed_published
 - [他社が値上げ・改悪に走るなか、なぜ「11万円のブラックカード」が一番売れるのか？](https://www.itmedia.co.jp/business/articles/2612/12/news015.html) — ITmedia Mobile｜要確認｜2026-12-11T22:00:00+00:00 UTC｜feed_published
 - [鏡面ステンレスの個性派PCケースが2万円切りでデビュー！ 曲面OLED水冷の草分け「PANORAMA」には進化版V2も店頭に](https://www.itmedia.co.jp/pcuser/articles/2612/12/news011.html) — ITmedia Mobile｜要確認｜2026-12-11T21:00:00+00:00 UTC｜feed_published

@@ -501,6 +501,32 @@
       ]
     },
     {
+      "id": "2f1a167ef2f5d4344d4631bc",
+      "topic": "handhelds",
+      "title": "Battlefield™ REDSEC - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2U3k2QWFIYmhNSkVaYXFSZlVFalp5V3BSNThlYno1aVhiOXY2WVlqQkUtTzFpMGpWaVNvUDYxNC1TZUJNalhpZHk4RTN0RllRR2lGa0VvVi1EYXdBajQ4STk4RzYtY3ZpS2R2QzlTVQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Battlefield™ REDSEC Steam",
+      "published_utc": "2026-12-11T22:10:59+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2U3k2QWFIYmhNSkVaYXFSZlVFalp5V3BSNThlYno1aVhiOXY2WVlqQkUtTzFpMGpWaVNvUDYxNC1TZUJNalhpZHk4RTN0RllRR2lGa0VvVi1EYXdBajQ4STk4RzYtY3ZpS2R2QzlTVQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T22:10:59+00:00",
+          "title": "Battlefield™ REDSEC - Steam"
+        }
+      ]
+    },
+    {
       "id": "08998f12a43fccd32e4a2500",
       "topic": "racing_games",
       "title": "Blue Archive - Steam",
@@ -683,6 +709,32 @@
       ]
     },
     {
+      "id": "57161a90a6cfee3a1f888c78",
+      "topic": "racing_games",
+      "title": "The Crew Motorfest - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Crew Motorfest Steam",
+      "published_utc": "2026-12-11T22:11:50+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T22:11:50+00:00",
+          "title": "The Crew Motorfest - Steam"
+        }
+      ]
+    },
+    {
       "id": "fdedb3278933c712eb2124d0",
       "topic": "racing_games",
       "title": "Road Rash™: 30th Anniversary Edition - Steam",
@@ -820,7 +872,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "OMSI 2: Steam Edition on Steam Steam",
-      "published_utc": "2026-12-11T18:40:32+00:00",
+      "published_utc": "2026-12-11T21:41:38+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -833,7 +885,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T18:40:32+00:00",
+          "published_utc": "2026-12-11T21:41:38+00:00",
           "title": "OMSI 2: Steam Edition on Steam - Steam"
         }
       ]
@@ -846,7 +898,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "FPV SkyDive : FPV Drone Simulator Steam",
-      "published_utc": "2026-12-11T16:36:15+00:00",
+      "published_utc": "2026-12-11T19:37:22+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -859,7 +911,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T16:36:15+00:00",
+          "published_utc": "2026-12-11T19:37:22+00:00",
           "title": "FPV SkyDive : FPV Drone Simulator - Steam"
         }
       ]
@@ -1028,7 +1080,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "The Riftbreaker Steam",
-      "published_utc": "2026-12-11T18:56:26+00:00",
+      "published_utc": "2026-12-11T22:10:59+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1041,7 +1093,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T18:56:26+00:00",
+          "published_utc": "2026-12-11T22:10:59+00:00",
           "title": "The Riftbreaker - Steam"
         }
       ]
@@ -1173,6 +1225,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T20:22:05+00:00",
           "title": "Save 75% on Wreckfest on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "de5124037f5f678c97f91645",
+      "topic": "racing_games",
+      "title": "Trackmania - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jS1EwMEQ5dlF6dVJZZkNzSVlSd2doMlNjTUFyN1Z4bU5SOUZ5cUVtVDl6ZEFjU0NJaWFhTjRYWU5WZFktZUdOY2ZTSjg0WFdHU2ItT0JzRUk1RmNGTWVtVWxrck4?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Trackmania Steam",
+      "published_utc": "2026-12-11T20:26:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jS1EwMEQ5dlF6dVJZZkNzSVlSd2doMlNjTUFyN1Z4bU5SOUZ5cUVtVDl6ZEFjU0NJaWFhTjRYWU5WZFktZUdOY2ZTSjg0WFdHU2ItT0JzRUk1RmNGTWVtVWxrck4?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T20:26:40+00:00",
+          "title": "Trackmania - Steam"
         }
       ]
     },
@@ -1418,7 +1496,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "BlazBlue Centralfiction Steam",
-      "published_utc": "2026-12-11T18:39:50+00:00",
+      "published_utc": "2026-12-11T21:29:49+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1431,7 +1509,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T18:39:50+00:00",
+          "published_utc": "2026-12-11T21:29:49+00:00",
           "title": "BlazBlue Centralfiction - Steam"
         }
       ]
@@ -1860,7 +1938,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "GOALS Steam",
-      "published_utc": "2026-12-12T10:14:36+00:00",
+      "published_utc": "2026-12-11T20:22:56+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1873,7 +1951,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T10:14:36+00:00",
+          "published_utc": "2026-12-11T20:22:56+00:00",
           "title": "GOALS - Steam"
         }
       ]
@@ -3011,8 +3089,8 @@
   ],
   "health": {
     "partial": 8,
-    "ok": 13,
-    "empty": 11,
+    "ok": 12,
+    "empty": 12,
     "skipped": 9,
     "manual": 4
   }

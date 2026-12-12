@@ -5646,7 +5646,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes Reuters",
-      "published_utc": "2026-12-09T21:46:00+00:00",
+      "published_utc": "2026-12-09T21:52:57+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5659,7 +5659,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T21:46:00+00:00",
+          "published_utc": "2026-12-09T21:52:57+00:00",
           "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters"
         }
       ]
@@ -9093,6 +9093,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T10:23:07+00:00",
           "title": "Australia calls for global response to wave of AI-fuelled hacks - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "62a05c04f1f4740384e5b1b6",
+      "topic": "ai",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch Reuters",
+      "published_utc": "2026-12-10T01:23:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T01:23:00+00:00",
+          "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters"
         }
       ]
     },
@@ -14327,6 +14353,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T10:55:39+00:00",
           "title": "Indian central bank issues guidelines on financial sector AI adoption - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2cdad69bd55e9ff43863ec32",
+      "topic": "pc",
+      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US lawmakers blast Nvidia despite new move to fight chip smuggling Reuters",
+      "published_utc": "2026-12-10T11:04:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T11:04:00+00:00",
+          "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling - Reuters"
         }
       ]
     },

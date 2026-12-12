@@ -608,6 +608,32 @@
       ]
     },
     {
+      "id": "8722685eecf9d01bfaae9f65",
+      "topic": "racing_games",
+      "title": "Need for Speed: Most Wanted - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NU0JFakpUTDFLcnhwaUtZVURXM0I0ODBJRVI3V1ZsSlBIRWNCNFdYWEJkQk16R2NJRVA2ZDd1akFCb0NxbjlSQVBKelVQV09XNFk2eTdZVzFGOUN4NW1PYVZJTjh0UmVFd3BURlNB?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Need for Speed: Most Wanted PCGamingWiki",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NU0JFakpUTDFLcnhwaUtZVURXM0I0ODBJRVI3V1ZsSlBIRWNCNFdYWEJkQk16R2NJRVA2ZDd1akFCb0NxbjlSQVBKelVQV09XNFk2eTdZVzFGOUN4NW1PYVZJTjh0UmVFd3BURlNB?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Need for Speed: Most Wanted - PCGamingWiki"
+        }
+      ]
+    },
+    {
       "id": "f68963c0cb7bdd0be0ef25a5",
       "topic": "handhelds",
       "title": "Microsoft Flight Simulator 2024 - Steam",
@@ -4679,6 +4705,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T14:26:20+00:00",
           "title": "Lancia Rally 037 Evo 2 | Grifone 1.13 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "57c988514784262503c1b1b1",
+      "topic": "racing_games",
+      "title": "Sign In To Get Personalized News - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3c5d3JzanNYUFphWmJCQ3M4RUxqdWxuTXc2SlRPUWljdWQxemU5WEU3UjNrZXNSQTN1YW5KbGtQdEZSdWphZ3U2X1BXWFZzbkdaTzNkak1EdnUtVTB1RWtIcU5HdC01ZElydGtjY1BTaERvVHNxdXZWRTE4QVpmTERudTlfS1ZFRVE4?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sign In To Get Personalized News Steam",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3c5d3JzanNYUFphWmJCQ3M4RUxqdWxuTXc2SlRPUWljdWQxemU5WEU3UjNrZXNSQTN1YW5KbGtQdEZSdWphZ3U2X1BXWFZzbkdaTzNkak1EdnUtVTB1RWtIcU5HdC01ZElydGtjY1BTaERvVHNxdXZWRTE4QVpmTERudTlfS1ZFRVE4?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Sign In To Get Personalized News - Steam"
         }
       ]
     }

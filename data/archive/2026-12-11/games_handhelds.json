@@ -502,32 +502,6 @@
       ]
     },
     {
-      "id": "57161a90a6cfee3a1f888c78",
-      "topic": "racing_games",
-      "title": "The Crew Motorfest - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "The Crew Motorfest Steam",
-      "published_utc": "2026-12-10T22:02:33+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T22:02:33+00:00",
-          "title": "The Crew Motorfest - Steam"
-        }
-      ]
-    },
-    {
       "id": "e8bcb6bd39160b2eb40d5c65",
       "topic": "handhelds",
       "title": "Call of Duty®: WWII - Steam",
@@ -4496,6 +4470,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T13:08:57+00:00",
           "title": "NASCAR 26 - Season Pass - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a2aa5d92e53feefc55e73caa",
+      "topic": "racing_games",
+      "title": "Besiege Together - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkl1a2lLZ1JsbVJHTlVyVjc4cWNTSWVueTMwa2xYRXhsRUVKeDBSZV9SZmNkT2VYR2RTYmMzRE5DSldtY3IyVVJ5LXVhRnFEZWxxaDZBT2dRa2ZQWDFDeFpmdXBCaHlCbG02U1Rvcmh1cEtuVGc2SmQ2RndpT0ZKbXh6TlZ6QXJmWlo3NGxFSDNCZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Besiege Together Steam",
+      "published_utc": "2026-12-11T01:46:08+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkl1a2lLZ1JsbVJHTlVyVjc4cWNTSWVueTMwa2xYRXhsRUVKeDBSZV9SZmNkT2VYR2RTYmMzRE5DSldtY3IyVVJ5LXVhRnFEZWxxaDZBT2dRa2ZQWDFDeFpmdXBCaHlCbG02U1Rvcmh1cEtuVGc2SmQ2RndpT0ZKbXh6TlZ6QXJmWlo3NGxFSDNCZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T01:46:08+00:00",
+          "title": "Besiege Together - Steam"
         }
       ]
     }
