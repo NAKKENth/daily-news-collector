@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-09 / 候補 1–35
+# other_motorsport / 2026-12-09 / 候補 1–34
 
 - [Agostini responds to Rossi and his "vulgar remarks" about Marquez](https://www.autosport.com/motogp/news/agostini-responds-to-rossi-and-his-vulgar-statements-about-marquez/10881688) — Autosport all｜要確認｜2026-12-09T08:28:22+00:00 UTC｜feed_published
 - [Fan Voting for second wave of new Autosport Awards opens](https://www.autosport.com/autosport-awards/news/fan-voting-for-second-wave-of-new-autosport-awards-opens/10881331) — Autosport all｜要確認｜2026-12-08T15:01:12+00:00 UTC｜feed_published
@@ -15,7 +15,6 @@
 - [【WEEKLY ROUND UP】Team USAはホセヴァー＆パストラーナ／SVG＆マクラフランは“聖典”での共演に意欲 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wa1FEOXlRSjc5aGJWcFBvdzVLY0Y3MS1LcldmWmJpWFRpc0x0YzFOOS1MYWYyQURxb2RLWVdYY1djbUkwWGtVX2tCcmpWMGs?oc=5) — AUTOSPORT web｜要確認｜2026-12-09T06:54:00+00:00 UTC｜discovery_index
 - [【タイム結果】2026年FIA F2アブダビ・ポストシーズンテスト1日目／12月9日 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yTm1JemxobXpFYzFVUl90eXZuNnFJRkkwR3BKUEhfV3JaTnhuUlkycmdCQmgtNDRnc0Zxang2MG5nX3pqRjk2dWJuZWUtUGc?oc=5) — AUTOSPORT web｜要確認｜2026-12-09T14:22:00+00:00 UTC｜discovery_index
 - [【タイム結果】総合トップはレッドブルのハジャー、岩佐も4番手。平川は21番手／2026年F1アブダビテスト - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sU3pMNGY2Y2QxdkgxZ1JIZHA3TUhTYXhPeGZvd3hzY2lzS1RnUHptWmwwSUxkRERqUzNRX1l4dmRWRzkwQ19J?oc=5) — AUTOSPORT web｜要確認｜2026-12-08T15:20:00+00:00 UTC｜discovery_index
-- [【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5) — AUTOSPORT web｜要確認｜2026-12-09T10:00:00+00:00 UTC｜discovery_index
 - [【写真2】ロマン・ビリンスキー（ハイテック） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xRXRpd1hOZ2ZubWNqMExna3hWbU1XN1RBV1pnQVR6T0dHMFN5UkdGcl95Qy1JbHZ1STRUd0tQeTR6MGZYa295MXM0cXBKYnJEdGFuRHBTMA?oc=5) — AUTOSPORT web｜要確認｜2026-12-09T09:14:00+00:00 UTC｜discovery_index
 - [【写真2】岩佐歩夢（KCMG） - autosport web](https://news.google.com/rss/articles/CBMicEFVX3lxTE5vS1dvaEVGZmRBZWpsN28yNmNMdXM0SzNjZUxlZy01NFE4XzZGYlBQR0hCTXF2NzE2UE9LSjBtTDJ0bllGTERwS2NNTjdVcUVPdFdJcmxNY3d2dk9jQWs1N0plMGU4UE9IeFRHdG1YOXI?oc=5) — AUTOSPORT web｜要確認｜2026-12-09T10:40:00+00:00 UTC｜discovery_index
 - [【写真3】宮田莉朋（VANTELIN TEAM TOM’S） - autosport web](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hcU8tUjd0RWR5ajdsRWRJRkd0WEdGdy1yTVIzMjlwaHFRbVc0M3RSbVhoZC1DNW5pcDdzamItZjQySGduUkc1Sk52OGxGcnhNN0lib3ExbHBySG1VV1FIQjdDY0tIYUEyay0xaVZSWQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-09T11:30:00+00:00 UTC｜discovery_index

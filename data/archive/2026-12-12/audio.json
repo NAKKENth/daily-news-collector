@@ -2731,8 +2731,8 @@
           "title": "Apple explains why the new Custom EQ feature on AirPods is so simple"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple"
     },
     {
       "id": "af554856806e95d5db9b28d2",
@@ -3255,6 +3255,214 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-12T11:00:36+00:00",
           "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中"
+        }
+      ]
+    },
+    {
+      "id": "1d4a983ecd11ea680f0a3002",
+      "topic": "tws",
+      "title": "How do I return an order? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDlMVmxheTROcjJtVWFZcTdvOVQyU1Rsa05YeTJMVXRzaHFUd0JsNWVKY0R6Q0cwdkZaQVRPZXNuelZQb2tnWVZFY1BXbDY3enBhYjVIaGt1TnNfZVlpdnplYkF0Nk9ER1F4UWd1QlFCdF9VX1ItR2lJMHNrd0M5Z0F3d1BwcE0?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "How do I return an order? JBL",
+      "published_utc": "2026-12-12T08:12:10+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDlMVmxheTROcjJtVWFZcTdvOVQyU1Rsa05YeTJMVXRzaHFUd0JsNWVKY0R6Q0cwdkZaQVRPZXNuelZQb2tnWVZFY1BXbDY3enBhYjVIaGt1TnNfZVlpdnplYkF0Nk9ER1F4UWd1QlFCdF9VX1ItR2lJMHNrd0M5Z0F3d1BwcE0?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:12:10+00:00",
+          "title": "How do I return an order? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "517184b21c0d13071988c492",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUERpUkdMRFFLdjlmejNyZldteUxqNTU5MjNQNkg3bXdwNnFkVmtsZjFIWFhFc2haLUd2NmgxZHJlN0pmeGdEUFB5Q1M3d19ULUl4LTc0bTN1SG9QVlBMNlN4c3o5OG9WVm9uR01MT3NIaVUwbVFySE45UlJoMnpiTUFzblFlU0ZGLTRVcUVYR3NoYU1F?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-12-12T14:43:26+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUERpUkdMRFFLdjlmejNyZldteUxqNTU5MjNQNkg3bXdwNnFkVmtsZjFIWFhFc2haLUd2NmgxZHJlN0pmeGdEUFB5Q1M3d19ULUl4LTc0bTN1SG9QVlBMNlN4c3o5OG9WVm9uR01MT3NIaVUwbVFySE45UlJoMnpiTUFzblFlU0ZGLTRVcUVYR3NoYU1F?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T14:43:26+00:00",
+          "title": "Product Registration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "965e1fee31cc48eb7896e2e4",
+      "topic": "wired",
+      "title": "Supra Excalibur USB Audio Cable 1 Meter - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMS00ZjdDR3Q0WXJBS1UxTHVTd3RfQl9zT051VElvRk5keXVFZGtZemtZdk5oeENkQ3hXYlp2d041X3J5Q1ZwOGRrZkxjZFF5ZlNIQ245NFpETG43SzdRZ1lSNkhuNWZFakJTYW9hd2NaZFA1cTAyZXRTSU5jcUFtdFBzLWRvRkg0dHhZ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Supra Excalibur USB Audio Cable 1 Meter Head-Fi.org",
+      "published_utc": "2026-12-12T02:41:59+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMS00ZjdDR3Q0WXJBS1UxTHVTd3RfQl9zT051VElvRk5keXVFZGtZemtZdk5oeENkQ3hXYlp2d041X3J5Q1ZwOGRrZkxjZFF5ZlNIQ245NFpETG43SzdRZ1lSNkhuNWZFakJTYW9hd2NaZFA1cTAyZXRTSU5jcUFtdFBzLWRvRkg0dHhZ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T02:41:59+00:00",
+          "title": "Supra Excalibur USB Audio Cable 1 Meter - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4dd1bca0d96c75fcb93b0c7c",
+      "topic": "wired",
+      "title": "(PD)EVO ONE COPPER - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSHNPTHdpakMwZ2RIdlVYeVR3dkN4dm1lY1RwVlM5NkFJNHpKWVAyaEpEMEQxb2hPTkR5VE5oWE9iTEdpNDhfSUZoVXJTQ1hpcHpDakxfSkQ0blM3RnF2RktLeFJhV2E0eWxjQWpB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "(PD)EVO ONE COPPER Head-Fi.org",
+      "published_utc": "2026-12-12T09:38:58+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSHNPTHdpakMwZ2RIdlVYeVR3dkN4dm1lY1RwVlM5NkFJNHpKWVAyaEpEMEQxb2hPTkR5VE5oWE9iTEdpNDhfSUZoVXJTQ1hpcHpDakxfSkQ0blM3RnF2RktLeFJhV2E0eWxjQWpB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T09:38:58+00:00",
+          "title": "(PD)EVO ONE COPPER - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "dd5dc3eb320a233ff1c555f7",
+      "topic": "wired",
+      "title": "Hedd Audio Heddphone D1 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sdzRrbTlGQ093WEJZSHhCbXUwakxXUTFBTy00bUFnUVcyb1BrUXpvbnQ4YkxFVzdlVFI4Y2FQNG9QVkZhbUFvNDRLUmdURENtSWt0WXIzR0hhLS1FaEhEQi1FSm1Dd0tYV3F0b09MM2pPUjNvWWc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Hedd Audio Heddphone D1 Head-Fi.org",
+      "published_utc": "2026-12-12T06:38:14+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sdzRrbTlGQ093WEJZSHhCbXUwakxXUTFBTy00bUFnUVcyb1BrUXpvbnQ4YkxFVzdlVFI4Y2FQNG9QVkZhbUFvNDRLUmdURENtSWt0WXIzR0hhLS1FaEhEQi1FSm1Dd0tYV3F0b09MM2pPUjNvWWc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T06:38:14+00:00",
+          "title": "Hedd Audio Heddphone D1 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4967d83ee83650da56ef5e6d",
+      "topic": "wired",
+      "title": "Kiwi Ears Orchestra II – Excellent Condition – $225 Shipped - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmRvTGgzUGVFSVZMeWw2RllRZUNaTk1xWm9kWWV6aV9Lbi0tVk00N04tNXdnaFZRWFh4ZkladDJzTm80TGc1SUhTcTFSeDlzVmdManhYRmtXOExLVXlHTlRrWmNtMDJvOE9hRHlNallmWXRGVjBwMmt6QzNoZlo1LVRwRXJwUVloSVkzM0dBY0FoRl95eGY3NGdRQ2JBU3dLYUZxTEJxVWExRjZ0VGUzeFRLSkp6N0pkUUE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Kiwi Ears Orchestra II – Excellent Condition – $225 Shipped Head-Fi.org",
+      "published_utc": "2026-12-11T21:33:59+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmRvTGgzUGVFSVZMeWw2RllRZUNaTk1xWm9kWWV6aV9Lbi0tVk00N04tNXdnaFZRWFh4ZkladDJzTm80TGc1SUhTcTFSeDlzVmdManhYRmtXOExLVXlHTlRrWmNtMDJvOE9hRHlNallmWXRGVjBwMmt6QzNoZlo1LVRwRXJwUVloSVkzM0dBY0FoRl95eGY3NGdRQ2JBU3dLYUZxTEJxVWExRjZ0VGUzeFRLSkp6N0pkUUE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:33:59+00:00",
+          "title": "Kiwi Ears Orchestra II – Excellent Condition – $225 Shipped - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "5799b4eb99d79aa52ae185da",
+      "topic": "wired",
+      "title": "OMNE Audio Hendeka : mini review - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRnZOemVqTHZLRnFVWUY0eTl5bFFfN2dwMHZ2NDdWMW5FbzhzQ29Pb0NrcV9xMEFnMkYzVk5RVExXZHdoMUZCLTd0bVBrWXB2d0NtVWdlY1dtXzRUaHZGaG1GeU5pSkZEUk9XRjVWd3VYclVGNVBBU3BB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "OMNE Audio Hendeka : mini review Head-Fi.org",
+      "published_utc": "2026-12-11T23:50:22+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRnZOemVqTHZLRnFVWUY0eTl5bFFfN2dwMHZ2NDdWMW5FbzhzQ29Pb0NrcV9xMEFnMkYzVk5RVExXZHdoMUZCLTd0bVBrWXB2d0NtVWdlY1dtXzRUaHZGaG1GeU5pSkZEUk9XRjVWd3VYclVGNVBBU3BB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T23:50:22+00:00",
+          "title": "OMNE Audio Hendeka : mini review - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "92643a3928fbfb44726748c8",
+      "topic": "wired",
+      "title": "Stax 007a - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VMF93TG00Yk0wX0Y3VGNIeDRoczhxb0xBQVBIUThsaU1nU3ZSclVSTkRyQ1p5T1pCYmZTeDlqdlhwUXdtS0FLcWR5aGxIX2hNaEE5TWZTd1E2cC1MRE82a2Fadw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Stax 007a Head-Fi.org",
+      "published_utc": "2026-12-12T03:36:59+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VMF93TG00Yk0wX0Y3VGNIeDRoczhxb0xBQVBIUThsaU1nU3ZSclVSTkRyQ1p5T1pCYmZTeDlqdlhwUXdtS0FLcWR5aGxIX2hNaEE5TWZTd1E2cC1MRE82a2Fadw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T03:36:59+00:00",
+          "title": "Stax 007a - Head-Fi.org"
         }
       ]
     }

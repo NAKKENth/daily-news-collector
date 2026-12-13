@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-12 JST | 2026-12-13T01:59:16+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-12 JST | 2026-12-13T08:17:54+00:00 | 候補のみ
 ## discovery (324)
 ### pc_technology
 R0106 Does OpenVINO™ Toolkit Support the Risc-v (Riscv64) Architecture? | Intel | 12/09 02:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09

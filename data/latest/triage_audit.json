@@ -729,15 +729,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "272be489977a98fa33b370fe",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- JBL",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMDJxczRaQWpYNDdUS2w3RllsTmZVa0ljby04TjlJMmRmYks4UzJCc2lFbHZ5UVlNM3R3YWdXMU92Y0FNanNzWkJtUkFJQXFxaDY1aGxIZjlJS3lZZ05FeXo2eFBuRVR1dVpuNUJ2NHVSN0NGdWd6T2ZES0JWNHhPUEhFdmozMnZ6dmloeW8wa044SE00WXlrQlhuczI5d0xXM3dKdlBFOGRFckpxWWdGMVNtOU40b3J3bkIxUjBWV01rZmtW?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "cb9f249a8edacd1d66efbcb3",
     "group": "audio",
     "topic": "tws",
@@ -1015,5 +1006,14 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUpHTzhYZXBjSjc4VWlvREx0T2FkYXo2b3liSWc0eWlrY01CdVp3c0Z3RjFjdzVOMjlxU0FTY0U2U2dEUURCT3dodVpRTW1qZ08zTGJfWHhtYjlheVprRHo4N1BBaldLUE5CM3cwVDVhaWhDVWJVS0pxekVvRWh2MFJyeV93Y1pBeUR6OGFlNEFzUFJYMklSLUppRmVDTG5aRDNCXy1rZVhwZ0MwbUV0SGFUR3lnTDFaaFE?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "418b30bb7f428290b7a4abfe",
+    "group": "games_handhelds",
+    "topic": "racing_games",
+    "title": "CarX Street – Stream: Wangan Chase and Key Giveaway – novinky - Steam",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaExNZlhtTVdZaDB1cFVsbV9LU1JkUjJNSG00Tlg3LXA3OTFGRzZEUm9qQldUR0JTa29URXpGR3Fpd1I3Z0hqNENKUGliMEwxT2w2eTNPWEpnOE5TY2wwWFRCUDJDcjdtU0Q3Zl8tR3J1ME9vR3JCNzJQRmRtOUhuTXZTdWhLdw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
   }
 ]

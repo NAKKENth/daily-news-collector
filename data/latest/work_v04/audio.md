@@ -1,15 +1,15 @@
 # audio preflight v0.4 | 2026-12-12 JST
-生成: 2026-12-13T01:59:16+00:00
-候補 128行 / 見出しグループ 123 / 同一見出し整理 5行。候補のみ。
+生成: 2026-12-13T08:17:54+00:00
+候補 136行 / 見出しグループ 131 / 同一見出し整理 5行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-phile-web:ok cap, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:empty, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (35)
 ### wired
 C0035 (price reduced) Drop THX AAA 789 headphone amplifier | Head-Fi.org | 12/12 03:44 discovery_index | 見出し検索
-C0120 DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-6
+C0128 DUNU PRS 6 | 1DD+4BA+1 MEMS Tribrid IEMs | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/dunu-prs-6
 C0037 First Flahship Iem Purchase Recommendations | Head-Fi.org | 12/12 00:05 discovery_index | 見出し検索
 C0008 Headphone Cable - shenzhenaudio | shenzhenaudio | 12/12 03:02 discovery_index | 見出し検索
 C0117 Headphones | JBL Newsroom | 12/12 10:05 discovery_index | 見出し検索
@@ -29,7 +29,7 @@ C0083 ＜ポタフェス＞水月雨、13ドライバー超旗艦イヤホン「
 ### portable_dac
 C0090 Cheap USB Dongle / Amp | Audio Science Review (ASR) Forum | 12/12 21:32 discovery_index | 見出し検索
 C0009 dac | Audio Science Review (ASR) Forum | 12/12 09:26 discovery_index | 見出し検索
-C0124 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x
+C0132 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x
 C0016 DUNU Presents DTC 500X Retro-Gaming Inspired High-Resolution Portable DAC/AMP | HiFiGo | 12/12 04:14 article_metadata | https://hifigo.com/blogs/news/dunu-presents-dtc-500x-retro-gaming-inspired-high-resolution-portable-dac-amp
 C0034 ETA Semi Closed Headphones and ifi Signature DAC/Amp | Head-Fi.org | 12/12 03:32 discovery_index | 見出し検索
 ### tws
@@ -44,18 +44,18 @@ C0048 水月雨ハイエンドイヤフォン「世界樹」初展示、パン�
 C0050 ＜ポタフェス＞オーディオテクニカ、完全ワイヤレス「ATH-TWX9MK3」や密閉型ヘッドホン「ATH-AWX7000」などフラグシップ製品をプッシュ | PHILE WEB | 12/12 13:22 article_metadata | https://www.phileweb.com/news/d-av/202612/12/66620.html
 C0052 ＜ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール | PHILE WEB | 12/12 15:59 article_metadata | https://www.phileweb.com/news/d-av/202612/12/66622.html
 ### bluetooth_dac
-C0127 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
+C0135 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
 C0088 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available!-FIIO---BORN FOR MUSIC | FiiO | 12/12 12:31 discovery_index | 見出し検索
 
 ## direct (16)
 ### wired
-C0128 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-cd-transport | 別候補はaudit参照 | 調査束 v03:fb45bc4ee1a0
+C0136 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-cd-transport | 別候補はaudit参照 | 調査束 v03:fb45bc4ee1a0
 C0077 AIAIAI、バッテリも内蔵したポータブルワイヤレス・モニタースピーカー | AV Watch Audio | 12/12 17:12 article_metadata | https://av.watch.impress.co.jp/docs/news/2164313.html
 C0119 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/12 20:00 feed_published | http://www.phileweb.com/news/hobby/202612/13/8804.html
-C0122 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro
-C0123 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/cayin-n6pro
-C0121 HiFiGo Christmas Early Bird Savings Pass | HiFiGo | 日時不明 unknown | https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass
-C0125 Linsoul Christmas Gift Card 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/linsoul-christmas-gift-card-2026
+C0130 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-n6pro
+C0131 Cayin N6Pro | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/cayin-n6pro
+C0129 HiFiGo Christmas Early Bird Savings Pass | HiFiGo | 日時不明 unknown | https://hifigo.com/products/hifigo-christmas-early-bird-savings-pass
+C0133 Linsoul Christmas Gift Card 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/linsoul-christmas-gift-card-2026
 C0078 SGENEから“ガラス振動板DD + BA”で2万円台「Ruri 瑠璃」登場。試聴した | AV Watch Audio | 12/12 16:54 article_metadata | https://av.watch.impress.co.jp/docs/news/2164312.html
 C0047 ポタフェス開幕。新ウォークマンからBrise Works卓上アンプ、Campfire「Solaris Eclipse」 | AV Watch Audio | 12/12 16:30 article_metadata | https://av.watch.impress.co.jp/docs/news/2164309.html
 C0080 ＜ポタフェス＞デノン、大規模なレコード再生体験ブースを展開／ビクター、ニッパーグッズの物販が初登場 | PHILE WEB | 12/12 18:38 feed_published | http://www.phileweb.com/news/d-av/202612/12/66628.html
@@ -68,10 +68,11 @@ C0079 Don’t buy someone AirPods this Christmas until you know these 3 things |
 C0021 Saucony Endorphin Azura+ Running Shoe Review | RTINGS Headphones | 12/12 06:06 feed_published | https://www.rtings.com/running-shoes/reviews/saucony/endorphin-azura-plus
 C0019 Sonos Arc Ultra Dolby Atmos soundbar falls to $849 | SoundGuys | 12/12 02:37 article_metadata | https://www.soundguys.com/sonos-arc-ultra-price-drop-167476
 
-## discovery (72)
+## discovery (80)
 ### wired
 C0040 (Final PD) L&P LP6 Ti 199 | Head-Fi.org | 12/12 03:44 discovery_index | 見出し検索
 C0107 (PD) EVO ONE TI | Head-Fi.org | 12/12 18:38 discovery_index | 見出し検索
+C0123 (PD)EVO ONE COPPER | Head-Fi.org | 12/12 18:38 discovery_index | 見出し検索
 C0101 53KU 5U4G GEC Fat Bottle Rectifier | Head-Fi.org | 12/12 21:39 discovery_index | 見出し検索
 C0103 [Final PD] Viking Weave Fehu 8 Core mini XLR to XLR | Head-Fi.org | 12/12 03:32 discovery_index | 見出し検索
 C0073 [PD] ES Lab ES-2a w/ Upgraded Stax 925S Cable (Classic Brown) | Head-Fi.org | 12/12 09:26 discovery_index | 見出し検索
@@ -92,18 +93,23 @@ C0102 Fiio FD5 in-ears | Head-Fi.org | 12/12 18:38 discovery_index | 見出し�
 C0057 FlipEars Arion Limited Edition | Head-Fi.org | 12/12 15:23 discovery_index | 見出し検索
 C0109 Fosi Audio DISC Nano Review | Headfonics | 12/12 19:51 discovery_index | 見出し検索
 C0070 Grand Orivety Eminency | Head-Fi.org | 12/12 01:59 discovery_index | 見出し検索
+C0124 Hedd Audio Heddphone D1 | Head-Fi.org | 12/12 15:38 discovery_index | 見出し検索
 C0069 Hifiman HE1000 V2 Non-stealth HEKv2 | Head-Fi.org | 12/12 12:36 discovery_index | 見出し検索
 C0042 Home for the holidays | What’s in your listening rotation? | Head-Fi.org | 12/12 00:59 discovery_index | 見出し検索
+C0125 Kiwi Ears Orchestra II – Excellent Condition – $225 Shipped | Head-Fi.org | 12/12 06:33 discovery_index | 見出し検索
 C0058 Matrix X-Sabre Pro MQA | Head-Fi.org | 12/12 11:41 discovery_index | 見出し検索
 C0076 Meze Empyrean I / II | Head-Fi.org | 12/12 06:34 discovery_index | 見出し検索
 C0065 Noble FoKus Prestige Encore - New in Box | Head-Fi.org | 12/12 06:34 discovery_index | 見出し検索
+C0126 OMNE Audio Hendeka : mini review | Head-Fi.org | 12/12 08:50 discovery_index | 見出し検索
 C0105 PMG Audio APX ME (107 of 200) | Head-Fi.org | 12/12 15:23 discovery_index | 見出し検索
 C0104 Raal Silver Multi Strand Coaxial Windings RCD + Star8 Silver RCD-XLR cable 32Ohm | Head-Fi.org | 12/12 19:44 discovery_index | 見出し検索
 C0002 Register - shenzhenaudio | shenzhenaudio | 12/12 03:02 discovery_index | 見出し検索
 C0036 SAEQ Armageddon | Head-Fi.org | 12/12 03:32 discovery_index | 見出し検索
 C0066 Sale ! Audio-Technica ATH-WP900 2024 | Head-Fi.org | 12/12 09:35 discovery_index | 見出し検索
 C0075 Sennheiser HD 620S barely used | Head-Fi.org | 12/12 06:46 discovery_index | 見出し検索
+C0127 Stax 007a | Head-Fi.org | 12/12 12:36 discovery_index | 見出し検索
 C0054 Stax SR-007S | Head-Fi.org | 12/12 16:02 discovery_index | 見出し検索
+C0122 Supra Excalibur USB Audio Cable 1 Meter | Head-Fi.org | 12/12 11:41 discovery_index | 見出し検索
 C0060 Tripowin Granvia dual 3.5mm to 3.5mm connector - 2m cable | Head-Fi.org | 12/12 09:35 discovery_index | 見出し検索
 C0041 VALORIA ACOUSTIC Official Impression Thread | Head-Fi.org | 12/12 00:49 discovery_index | 見出し検索
 C0056 WTB - HIFIMAN Ananda | Head-Fi.org | 12/12 09:47 discovery_index | 見出し検索
@@ -127,6 +133,7 @@ C0095 Ambassadors | JBL Newsroom | 12/12 09:49 discovery_index | 見出し検索
 C0004 Bluetooth® High Data Throughput communications guide | Bluetooth® Technology Website | 12/12 21:08 discovery_index | 見出し検索
 C0110 Galaxy Buds4 Pro vs Galaxy Buds3 Pro: Which one should you choose? | samsung.com | 12/12 18:00 discovery_index | 見出し検索
 C0111 Google is shutting down the Nest app: Do these 3 things before January 25 - | Android Authority | 12/12 19:00 discovery_index | 見出し検索
+C0120 How do I return an order? | JBL | 12/12 17:12 discovery_index | 見出し検索
 C0113 I tested YouTube's mobile data usage, and one setting mattered more than any other | Android Authority | 12/12 22:00 discovery_index | 見出し検索
 C0093 JBL Charge 6 | JBL | 12/12 15:13 discovery_index | 見出し検索
 C0096 JBL Live 460NC | JBL | 12/12 09:32 discovery_index | 見出し検索
@@ -137,6 +144,7 @@ C0098 OnePlus server down? | OnePlus Community | 12/12 19:33 discovery_index | �
 C0092 Product Detail | Bose | 12/12 01:26 discovery_index | 見出し検索
 C0032 Product Detail | Bose | 12/12 01:49 discovery_index | 見出し検索
 C0031 Product Detail | Bose | 12/12 01:53 discovery_index | 見出し検索
+C0121 Product Registration | JBL | 12/12 23:43 discovery_index | 見出し検索
 C0024 Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets | Android Authority | 12/12 06:06 discovery_index | 見出し検索
 C0091 Regional UPF – Bangalore India - Bluetooth | Bluetooth® Technology Website | 12/12 14:51 discovery_index | 見出し検索
 C0044 Running iOS on your Android phone is now as simple as sideloading an APK | Android Authority | 12/12 03:28 discovery_index | 見出し検索
