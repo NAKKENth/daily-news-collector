@@ -970,32 +970,6 @@
       ]
     },
     {
-      "id": "a45dfe0faffb21fcafb258b3",
-      "topic": "racing_games",
-      "title": "TURBO-HUD 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "TURBO-HUD 1.1 overtake.gg",
-      "published_utc": "2026-12-09T13:53:23+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T13:53:23+00:00",
-          "title": "TURBO-HUD 1.1 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "65ea71d3abc3f70507393230",
       "topic": "handhelds",
       "title": "PS2 Handheld Uses Chips From PS2 Slim & No Emulation",
@@ -5015,6 +4989,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T09:58:01+00:00",
           "title": "Super V8 ESSO Fantasy Skin - History - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "3bf1af41409c786e6c867ec0",
+      "topic": "racing_games",
+      "title": "PitSetup - track-specific baseline setups for every car - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkFmc3R5Wm9QQzZVX2NBdEtjWnNTOUQweVVUMVk2MDFPcmpFdlNabkhkNXZObGUxdmZ0Q1M2X3F6SEt3NmE1SWJrSlNteWQ0TFVxUGNSWVFsTXdINWhhNDFQcGE5cmlaQVJtLTlrZklvZjRkc2RGc3NqVl8yWW5KV3Ytc0p6UmVlOUhfVkphTTRNLW5PMHFfRWFsZXpXYWZBLVNF?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "PitSetup - track-specific baseline setups for every car - Updates overtake.gg",
+      "published_utc": "2026-12-09T14:25:49+00:00",
+      "date_jst": "2026-12-09",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkFmc3R5Wm9QQzZVX2NBdEtjWnNTOUQweVVUMVk2MDFPcmpFdlNabkhkNXZObGUxdmZ0Q1M2X3F6SEt3NmE1SWJrSlNteWQ0TFVxUGNSWVFsTXdINWhhNDFQcGE5cmlaQVJtLTlrZklvZjRkc2RGc3NqVl8yWW5KV3Ytc0p6UmVlOUhfVkphTTRNLW5PMHFfRWFsZXpXYWZBLVNF?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T14:25:49+00:00",
+          "title": "PitSetup - track-specific baseline setups for every car - Updates - overtake.gg"
         }
       ]
     }

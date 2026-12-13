@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-12 JST | 見逃し回収
-生成 2026-12-13T08:17:54+00:00 / 候補 364件
+生成 2026-12-13T13:42:49+00:00 / 候補 364件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -47,9 +47,9 @@ R0166 NVIDIA ConnectX-8 SuperNIC Firmware Release Notes v40.51.2014 (2026 LTS U1
 R0135 Intel Server Board S1200SPL - BIOS update | Intel Community | 12/08 04:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0125 Release Notes for SQL Server Management Studio (SSMS) | Microsoft Learn | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0066 CVE-2026-142748 – Security Patch Management on Azure App Service | Microsoft Learn | 12/09 19:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0049 Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations | Microsoft Community Hub | 12/10 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0037 Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 | Microsoft Community Hub | 12/10 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0050 US lawmakers blast Nvidia despite new move to fight chip smuggling | Reuters | 12/10 20:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0050 Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations | Microsoft Community Hub | 12/10 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0038 Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 | Microsoft Community Hub | 12/10 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0037 Taiwan says it is in contact with Nvidia over review of deliveries | Reuters | 12/10 20:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
 
 ## direct (0)
 

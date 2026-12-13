@@ -1,12 +1,13 @@
 # F1 / 2026-12-12 / 候補 51–100
 
+- [Herta confirms: Formula 1 dream abandoned after Cadillac departure](https://www.gpblog.com/en/news/cadillac-confirms-formula-1-dream-abandoned-after-cadillac-departure) — GPblog｜要確認｜2026-12-11T17:00:00+00:00 UTC｜article_metadata
 - [Honda Racing Season Finale 2026がスタート！ ライダーが六本木に集まりファンと交流。2日目は四輪ドライバーが集結へ](https://jp.motorsport.com/motogp/news/Honda-2026-season-finale-day1/10882370) — Motorsport JP｜要確認｜2026-12-12T08:05:46+00:00 UTC｜feed_published
 - [Honda cambia CEO. E sull&#8217;elettrico avanza con cautela](https://www.formulapassion.it/auto/auto-news/honda-nuovo-ceo-strategia-elettrico-ibrido) — FormulaPassion｜要確認｜2026-12-11T18:45:00+00:00 UTC｜article_metadata
-- [Honda vaihtaa F1-johtajaa – seuraaja aloittaa tammikuussa](https://www.rallit.fi/honda-vaihtaa-f1-johtajaa-seuraaja-aloittaa-tammikuussa) — Rallit｜要確認｜2026-12-12T10:02:00+00:00 UTC｜feed_published
+- [Honda vaihtaa F1-johtajaa – seuraaja aloittaa tammikuussa](https://www.rallit.fi/honda-vaihtaa-f1-johtajaa-seuraaja-aloittaa-tammikuussa) — Rallit｜要確認｜2026-12-12T10:02:00+00:00 UTC｜article_metadata
 - [Isack Hadjar 'head into next year' after Red Bull 'pain' feeling](https://racingnews365.com/isack-hadjar-head-into-next-year-after-red-bull-pain-feeling) — RacingNews365｜要確認｜2026-12-11T19:00:00+00:00 UTC｜article_metadata
 - [LIVE: 2026 FIA Awards Ceremony](https://racingnews365.com/live-2026-fia-awards-ceremony) — RacingNews365｜要確認｜2026-12-12T11:30:00+00:00 UTC｜article_metadata
 - [La FIA respinge il ricorso McLaren: Norris è penalizzato, la Red Bull resta terza nel Costruttori](https://www.formulapassion.it/f1/f1-news/fia-respinge-ricorso-mclaren-norris-penalizzato-red-bull-resta-terza-costruttori) — FormulaPassion｜要確認｜2026-12-12T09:55:00+00:00 UTC｜article_metadata
-- [La leggenda della Ferrari 499P – VIDEO](https://www.formulapassion.it/video/leggenda-ferrari-499p) — FormulaPassion｜要確認｜2026-12-12T11:00:00+00:00 UTC｜feed_published
+- [La leggenda della Ferrari 499P &#8211; VIDEO](https://www.formulapassion.it/video/leggenda-ferrari-499p) — FormulaPassion｜要確認｜2026-12-12T11:00:00+00:00 UTC｜article_metadata
 - [Lando Norris uses Lewis Hamilton to underline brutal reality of F1 title defence](https://racingnews365.com/lando-norris-uses-lewis-hamilton-to-underline-brutal-reality-of-f1-title-defence) — RacingNews365｜要確認｜2026-12-12T05:30:00+00:00 UTC｜article_metadata
 - [Marc Marquez's tribute event in Barcelona postponed for safety reasons](https://www.gpblog.com/en/motogp/marc-marquezs-tribute-in-barcelona-postponed-for-safety-reasons) — GPblog｜要確認｜2026-12-11T15:30:00+00:00 UTC｜article_metadata
 - [Masi, Latifi, Wheatley&#8230;cosa fanno oggi i protagonisti del GP di Abu Dhabi 2021?](https://www.formulapassion.it/f1/f1-news/masi-latifi-wheatley-cosa-fanno-oggi-i-protagonisti-del-gp-di-abu-dhabi-2021) — FormulaPassion｜要確認｜2026-12-12T10:52:42+00:00 UTC｜article_metadata
@@ -24,7 +25,7 @@
 - [McLaren rivoluziona il suo vivaio. Tra i nuovi arrivi una figlia d&#8217;arte: Ella Hakkinen](https://www.formulapassion.it/f1/f1-news/mclaren-rivoluziona-suo-vivaio-tra-nuovi-arrivi-figlia-arte-ella-hakkinen) — FormulaPassion｜要確認｜2026-12-12T07:00:00+00:00 UTC｜article_metadata
 - [McLaren sells 2027 F1 car - before it has raced a single lap](https://www.gpblog.com/en/news/mclaren-sells-2027-f1-car-before-it-has-raced-a-single-lap) — GPblog｜要確認｜2026-12-11T16:00:00+00:00 UTC｜article_metadata
 - [McLaren's Abu Dhabi right of review rejected](https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387) — Motorsport EN F1｜要確認｜2026-12-12T09:01:47+00:00 UTC｜feed_published
-- [McLaren's bid to overturn Norris's penalty fails](https://www.the-race.com/formula-1/mclarens-bid-to-overturn-norriss-penalty-fails) — The Race｜要確認｜2026-12-12T09:39:05+00:00 UTC｜feed_published
+- [McLaren's bid to overturn Norris's penalty fails](https://www.the-race.com/formula-1/mclarens-bid-to-overturn-norriss-penalty-fails) — The Race｜要確認｜2026-12-12T09:39:05+00:00 UTC｜article_metadata
 - [Mercedes said to 'still be favorites' for 2027 amid Verstappen's late surge](https://www.gpblog.com/en/news/mercedes-tipped-to-still-be-favorites-for-2027-despite-red-bulls-rise) — GPblog｜要確認｜2026-12-12T07:15:00+00:00 UTC｜article_metadata
 - [Nissan, progetto pilota di mobilità autonoma](https://www.formulapassion.it/auto/auto-news/nissan-progetto-mobilita-autonoma-giappone-tokyo) — FormulaPassion｜要確認｜2026-12-12T12:45:00+00:00 UTC｜article_metadata
 - [Oscar Piastri takes scissors to McLaren team member's beard in "end of season weight saving"](https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440) — Motorsport EN F1｜要確認｜2026-12-12T14:05:02+00:00 UTC｜feed_published
@@ -40,7 +41,7 @@
 - [Verstappen salta il Galà FIA di Shangai: assente per &#8220;ragioni personali&#8221;](https://www.formulapassion.it/f1/f1-news/verstappen-salta-il-gala-fia-di-shangai-assente-per-ragioni-personali) — FormulaPassion｜要確認｜2026-12-12T09:02:11+00:00 UTC｜article_metadata
 - [Verstappen's Daytona teammates share new helmets with the Dutchman's cheeky verdict](https://www.gpblog.com/en/news/verstappens-teammates-reveal-new-helmets-as-dutchman-drops-cheeky-verdict) — GPblog｜要確認｜2026-12-11T23:00:00+00:00 UTC｜article_metadata
 - [Was the FIA right to reject McLaren's Right of Review?](https://racingnews365.com/was-the-fia-right-to-reject-mclarens-right-of-review) — RacingNews365｜要確認｜2026-12-12T13:20:00+00:00 UTC｜article_metadata
-- [When did Formula 1 become so fashionable?](https://www.the-race.com/business/when-did-formula-1-become-so-fashionable) — The Race｜要確認｜2026-12-11T17:48:42+00:00 UTC｜feed_published
+- [When did Formula 1 become so fashionable?](https://www.the-race.com/business/when-did-formula-1-become-so-fashionable) — The Race｜要確認｜2026-12-11T17:48:42+00:00 UTC｜article_metadata
 - [Why Herta turned down 2027 Cadillac F1 reserve offer](https://www.the-race.com/formula-1/why-herta-turned-down-2027-cadillac-f1-reserve-offer) — The Race｜要確認｜2026-12-11T15:15:35+00:00 UTC｜feed_published
 - [Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer](https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108) — Motorsport EN F1｜要確認｜2026-12-11T15:00:04+00:00 UTC｜feed_published
 - [もっと良いエンジンがあればな……ハミルトンが振り返る2026年「僕らがチャンピオンだったかも」](https://jp.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882366) — Motorsport JP｜要確認｜2026-12-12T03:25:47+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [フェラーリ、ランキング2位に満足せず。2027年に向けて改善すべき箇所は”明確”……バスール代表「速さだけでなく安定性が重要」](https://jp.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10882143) — Motorsport JP｜要確認｜2026-12-11T23:11:19+00:00 UTC｜feed_published
 - [マクラーレン、ランキング4位が確定。アブダビGPペナルティの再審請求は却下に](https://jp.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882397) — Motorsport JP｜要確認｜2026-12-12T09:26:14+00:00 UTC｜feed_published
 - [モレイラ、マルケス引退を前日に知るも「そうだろうなと思っていた」トレーニング仲間の肉体限界を察する](https://jp.motorsport.com/motogp/news/Moreira-said-marc-retire-is-not-surprised/10882394) — Motorsport JP｜要確認｜2026-12-12T10:27:16+00:00 UTC｜feed_published
-- [次期PU規則のブーストはこうすべき！ サインツJr.が提言「コーナー立ち上がりでパワーを使えるようにすれば、“自分の力”で追い抜きできる」](https://jp.motorsport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878948) — Motorsport JP｜要確認｜2026-12-12T11:00:38+00:00 UTC｜feed_published

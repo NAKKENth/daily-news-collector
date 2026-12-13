@@ -58,6 +58,32 @@
       ]
     },
     {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-11T07:52:20+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T07:52:20+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "23b01d76538b683c10130de9",
       "topic": "F1",
       "title": "Red Bull hire Gwen Lagrue from Mercedes to lead Junior Programme in 2027 - Formula 1",
@@ -110,28 +136,28 @@
       ]
     },
     {
-      "id": "539babba8103fc51bf0079ae",
+      "id": "ac843f8b5dde94fec9b073d9",
       "topic": "F1",
-      "title": "Mercedes: News, Results, Standings, Schedule - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ib0YweGdVSHRrX1htMFRZS1FnOWNFTDNUNzVsQWRJSkRNQ1Z1SXRFUXJrSzFvTzBxUUdiM2paTU1JbVpKTGhXSQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mercedes: News, Results, Standings, Schedule PlanetF1",
-      "published_utc": "2026-12-11T13:47:59+00:00",
+      "title": "F1 team-mate 2026 head-to-head: Qualifying, Race, Sprint latest scores, results from Formula 1 season - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM05tWFRvQkQwUzhFZm0xbW12RmdrOVhaZDRvU2NfMmoxanhTdDBoaVBueklJVVFMbFBibXJYSDQzd1dSU3M5R3o1ZGNoWGFJT1pJS3ZYRDlrVnBscEF2REg2WjA5ZDM4SmhyNGZJdjRISy1aN0ptZlR3eVV3aVpaUlRLLS1QZXRQeHdQeGpLWEtQVFJOLTdQQkFEUGpqZlU4blhja0w3SExZd0ZtYjhwZXQ0OHVWWkRxck1pT1ItM3lJNDRNZ2JzeWp1SlFGVzRCeFVSSkU0QQ?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 team-mate 2026 head-to-head: Qualifying, Race, Sprint latest scores, results from Formula 1 season Sky Sports",
+      "published_utc": "2026-12-11T08:00:00+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ib0YweGdVSHRrX1htMFRZS1FnOWNFTDNUNzVsQWRJSkRNQ1Z1SXRFUXJrSzFvTzBxUUdiM2paTU1JbVpKTGhXSQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM05tWFRvQkQwUzhFZm0xbW12RmdrOVhaZDRvU2NfMmoxanhTdDBoaVBueklJVVFMbFBibXJYSDQzd1dSU3M5R3o1ZGNoWGFJT1pJS3ZYRDlrVnBscEF2REg2WjA5ZDM4SmhyNGZJdjRISy1aN0ptZlR3eVV3aVpaUlRLLS1QZXRQeHdQeGpLWEtQVFJOLTdQQkFEUGpqZlU4blhja0w3SExZd0ZtYjhwZXQ0OHVWWkRxck1pT1ItM3lJNDRNZ2JzeWp1SlFGVzRCeFVSSkU0QQ?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T13:47:59+00:00",
-          "title": "Mercedes: News, Results, Standings, Schedule - PlanetF1"
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "F1 team-mate 2026 head-to-head: Qualifying, Race, Sprint latest scores, results from Formula 1 season - Sky Sports"
         }
       ]
     },
@@ -2705,6 +2731,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "9973e09c97bc",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45NmtYMzBwdkVqeV9xY2loaElLeFRlMlhlZ2dyLThkUE9FLWRzbGcyU3J6Q3Fxd0tkVXVpQ2ZSTlJVQVVzSnYyVlZ2UFo5QmNSdWt6VVJVM2wyZW9lbTJacVhqVGdtOXpLbi1yUA?oc=5",
@@ -6450,11 +6477,11 @@
     {
       "id": "4d4f5a1803d9a5763ef3bbfe",
       "topic": "WRC",
-      "title": "Shekhar Mehta Memorial Rally 2026 - eWRC-results.com",
+      "title": "Final results – Shekhar Mehta Memorial Rally 2026 - eWRC-results.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcTZSWGRpM3Q2WlNRREhuM19GcHB5dzJGQ2djT2picDJMVVZFYmNkWEFNMWhKOUdKSlc0cWx1YlBPZUlCRFBfQ1lDTzBHYXFkbTVnN0ZDREUwblgyN094RFByemxVUXEwOUJNUjd3SlRlZEFwa2xKVmVRcXBzckRteDNnS0RLbmFWMWJZNi1R?oc=5",
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
-      "description": "Shekhar Mehta Memorial Rally 2026 eWRC-results.com",
+      "description": "Final results – Shekhar Mehta Memorial Rally 2026 eWRC-results.com",
       "published_utc": "2026-12-11T06:28:02+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
@@ -6469,7 +6496,7 @@
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T06:28:02+00:00",
-          "title": "Shekhar Mehta Memorial Rally 2026 - eWRC-results.com"
+          "title": "Final results – Shekhar Mehta Memorial Rally 2026 - eWRC-results.com"
         }
       ]
     },
@@ -9674,6 +9701,32 @@
       ]
     },
     {
+      "id": "facf14874bfbac9189a88b45",
+      "topic": "F1",
+      "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Jbk1fZVMtMFR3NkxSS2c4c1c5czh5emY2RlZXdkpKQ29JTU52YmdLZjJ0dWVTYXBtQThJR3hvNlRQRjF0WDZMVHdkUU9HVVhkN21IekRGRHB4bG1yYVhrNjRybWhTU0VrVUg5Zg?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 Formula 1",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Jbk1fZVMtMFR3NkxSS2c4c1c5czh5emY2RlZXdkpKQ29JTU52YmdLZjJ0dWVTYXBtQThJR3hvNlRQRjF0WDZMVHdkUU9HVVhkN21IekRGRHB4bG1yYVhrNjRybWhTU0VrVUg5Zg?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "5cb7b24490598bd8a9fb086b",
       "topic": "F1",
       "title": "Destination Baku: An F1 fan’s guide - Formula 1",
@@ -10686,6 +10739,163 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T06:55:00+00:00",
           "title": "【写真5】現場写真日記（1） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "333ab07dbfec932eae2af401",
+      "topic": "IndyCar",
+      "title": "V8 power units - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wR3NXbzV3ZEkyVDJFQndSVkxVeC13VkFXVjZoeW16TXR0Rm9GRUVXTXI3czE5eFJsNEhtNWFnWGpuMG5hMnpjcThQbnhCaHJNWXc?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "V8 power units RACER - Racing News",
+      "published_utc": "2026-12-11T03:23:33+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wR3NXbzV3ZEkyVDJFQndSVkxVeC13VkFXVjZoeW16TXR0Rm9GRUVXTXI3czE5eFJsNEhtNWFnWGpuMG5hMnpjcThQbnhCaHJNWXc?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:23:33+00:00",
+          "title": "V8 power units - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "5efef5c9b3dca1245b20c80e",
+      "topic": "IndyCar",
+      "title": "2027 driver-in-the-loop simulator - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT0VkSDZNaWVrQTVzcjNsc0Z2X2hib3NZUDZxQTBvZUw3SmNlRkRiQ0NXa2xxUkVKODVISmZLNHZnVEdoSXFjUXNMaXpPRzBYWW4tcERkZ0dlQ0d5UEQ2bEpFU3dDb0MwMEpB?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "2027 driver-in-the-loop simulator RACER - Racing News",
+      "published_utc": "2026-12-10T17:42:51+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "9973e09c97bc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT0VkSDZNaWVrQTVzcjNsc0Z2X2hib3NZUDZxQTBvZUw3SmNlRkRiQ0NXa2xxUkVKODVISmZLNHZnVEdoSXFjUXNMaXpPRzBYWW4tcERkZ0dlQ0d5UEQ2bEpFU3dDb0MwMEpB?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T17:42:51+00:00",
+          "title": "2027 driver-in-the-loop simulator - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "11a62b51718fc97edb5435d3",
+      "topic": "F1",
+      "title": "Williams Racing New Era Carlos Sainz 9FORTY Cap - Unisex - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa3JpQ09TSklRMGFRZGV5eTBsT2hlWGNfbWowUTNneVBIWjdRaWtKN29wTXFxQzNjUVA1cm02Sm44dHRtNUtRQ0FDOXFPcWplNmVQeVFYaXU2VnY1TFQ4czctdm5HUk5mcXRmclRMVlJFUnlzbDBoUnNXX0NCbjc1a3FHZEc0bU9GSU1fQV9tNVZLcTlfZXk5ZE1UM3BDVllXWVFGaVZYMV9sMUNDRzJuWWVha1ZReFlQZHdzMkNJTzd0SzlGeFlqalNfYzRnamoycXpMZFo2cFhYWlc1aVZZejN4Z2hUMnVZcGtnaw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Williams Racing New Era Carlos Sainz 9FORTY Cap - Unisex F1 Store",
+      "published_utc": "2026-12-11T01:53:44+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa3JpQ09TSklRMGFRZGV5eTBsT2hlWGNfbWowUTNneVBIWjdRaWtKN29wTXFxQzNjUVA1cm02Sm44dHRtNUtRQ0FDOXFPcWplNmVQeVFYaXU2VnY1TFQ4czctdm5HUk5mcXRmclRMVlJFUnlzbDBoUnNXX0NCbjc1a3FHZEc0bU9GSU1fQV9tNVZLcTlfZXk5ZE1UM3BDVllXWVFGaVZYMV9sMUNDRzJuWWVha1ZReFlQZHdzMkNJTzd0SzlGeFlqalNfYzRnamoycXpMZFo2cFhYWlc1aVZZejN4Z2hUMnVZcGtnaw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T01:53:44+00:00",
+          "title": "Williams Racing New Era Carlos Sainz 9FORTY Cap - Unisex - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "eb9aa2a814a8d8688e4265d3",
+      "topic": "F1",
+      "title": "Oracle Red Bull Racing American Varsity Jacket - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNUJXMzNZOEdpaFhJYmEwaDJJZmsxXy1ITWVzNmtuUmh6VFRJWGtRYTg0UjNaR19rbmgtM3VEZ3psLTNjREJQdkFIUEFkVXRTOGFYb2NKZDhOUWFELUNFajRFeXJicnYwV0prbl9lQ2tWc2Nvbm4tLVlrR29WbVh1UTg3bXJ5TTd5Mi1JQXFGQkFUY25DMlYwY2pfZTE0Y3NkWDFNTTFZS3NKRnhRbVk0MmpVZ3d0U3dlOXdzejVRRFhsdnUxbW1EdDZkNmh1TlJzTFZGd3dIa0pQa1BUaVZwaUJtaEpxTjI0STRSMl9EOG0zVVhTNENQUUstaTNZOTN6bVJhdWZIS1NjX05YRmx2SFZaa1pzMEQxT2k0VA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Oracle Red Bull Racing American Varsity Jacket F1 Store",
+      "published_utc": "2026-12-11T14:48:38+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNUJXMzNZOEdpaFhJYmEwaDJJZmsxXy1ITWVzNmtuUmh6VFRJWGtRYTg0UjNaR19rbmgtM3VEZ3psLTNjREJQdkFIUEFkVXRTOGFYb2NKZDhOUWFELUNFajRFeXJicnYwV0prbl9lQ2tWc2Nvbm4tLVlrR29WbVh1UTg3bXJ5TTd5Mi1JQXFGQkFUY25DMlYwY2pfZTE0Y3NkWDFNTTFZS3NKRnhRbVk0MmpVZ3d0U3dlOXdzejVRRFhsdnUxbW1EdDZkNmh1TlJzTFZGd3dIa0pQa1BUaVZwaUJtaEpxTjI0STRSMl9EOG0zVVhTNENQUUstaTNZOTN6bVJhdWZIS1NjX05YRmx2SFZaa1pzMEQxT2k0VA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T14:48:38+00:00",
+          "title": "Oracle Red Bull Racing American Varsity Jacket - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "8a46756b153bc0b5a32373f1",
+      "topic": "F1",
+      "title": "Formula 1 Merchandise Mitchell & Ness Austin Sweatshirt - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPX2dyeHducjBqWWJNSW9XdFN4cWZ5RTlCclJ5LVlSdTVUOW9feHJXbllEb0ZTcEdoZU5wd1VyeXhnRXJDRy00ZVREVkJvVnJJWl9pVkxBMmVRUDJxb0U5X3F5cW96Rnk4aFh0anN4NGhYWjZKT2hyM2ZEbGpwX2xmc0dwY2ZNdVY2UHcxZFZjakpMTmRqd1JRUlE3MXRVQjlDNzN6TDl4WWN2aHA4QVQ5R1VfYW1vcmFZLWxhV3JxT3ZrQUpKZFNXSVhsbWQwNXpCQkh4YzJSNTV1dzNzQTRGQkhsMkhoNGFaNjVjU1JjWFdzaFNCbHF5ckZreXpGYmV0Nm9XNE9lVk5neC1fVklNVVhVTnZQdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Formula 1 Merchandise Mitchell & Ness Austin Sweatshirt F1 Store",
+      "published_utc": "2026-12-11T04:00:15+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPX2dyeHducjBqWWJNSW9XdFN4cWZ5RTlCclJ5LVlSdTVUOW9feHJXbllEb0ZTcEdoZU5wd1VyeXhnRXJDRy00ZVREVkJvVnJJWl9pVkxBMmVRUDJxb0U5X3F5cW96Rnk4aFh0anN4NGhYWjZKT2hyM2ZEbGpwX2xmc0dwY2ZNdVY2UHcxZFZjakpMTmRqd1JRUlE3MXRVQjlDNzN6TDl4WWN2aHA4QVQ5R1VfYW1vcmFZLWxhV3JxT3ZrQUpKZFNXSVhsbWQwNXpCQkh4YzJSNTV1dzNzQTRGQkhsMkhoNGFaNjVjU1JjWFdzaFNCbHF5ckZreXpGYmV0Nm9XNE9lVk5neC1fVklNVVhVTnZQdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T04:00:15+00:00",
+          "title": "Formula 1 Merchandise Mitchell & Ness Austin Sweatshirt - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "1ede125fd8e759b8b55a47ca",
+      "topic": "F1",
+      "title": "Scuderia Ferrari 2026 Team Charles Leclerc Trucker Cap - Red - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUDJ2dWUwU0ZPc0VTY1JSRlo0N0x4SXpFN1pQVUxJdlhfLUs1NEJZWjBiRWUwY1ZCdXkyWkU1REgzYmNfQmhiWUdVVEg5ZTcwR1ZSQktIM0ZnR0JSQ1ZLck0ySWlOSFlqTWZ1YktNUEhyLTB2cThoekk4Wmx2dzZkd3F0eEJQbzNEcm42ZkJGc1FVMS1PSU9ZSmlNbmtHLW5EZmhTT2EteGNpVHVYQnhFd05wcTNMQ0RhZVhUai1neWRrRkFBbDZvLWVfYnpocjBmbEZOcmVGZHRPV3Jhb1hXX2FqeGMxdEhhRlpqX1lGNkpWMFZNZFN0bE52a3AtaVJqRmNwaHpzdlN1RUNVVDhMUw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Scuderia Ferrari 2026 Team Charles Leclerc Trucker Cap - Red Formula 1",
+      "published_utc": "2026-12-11T06:34:28+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUDJ2dWUwU0ZPc0VTY1JSRlo0N0x4SXpFN1pQVUxJdlhfLUs1NEJZWjBiRWUwY1ZCdXkyWkU1REgzYmNfQmhiWUdVVEg5ZTcwR1ZSQktIM0ZnR0JSQ1ZLck0ySWlOSFlqTWZ1YktNUEhyLTB2cThoekk4Wmx2dzZkd3F0eEJQbzNEcm42ZkJGc1FVMS1PSU9ZSmlNbmtHLW5EZmhTT2EteGNpVHVYQnhFd05wcTNMQ0RhZVhUai1neWRrRkFBbDZvLWVfYnpocjBmbEZOcmVGZHRPV3Jhb1hXX2FqeGMxdEhhRlpqX1lGNkpWMFZNZFN0bE52a3AtaVJqRmNwaHpzdlN1RUNVVDhMUw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:34:28+00:00",
+          "title": "Scuderia Ferrari 2026 Team Charles Leclerc Trucker Cap - Red - Formula 1"
         }
       ]
     }

@@ -6,34 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "17e0f90b4ee0ee91563e8e1c",
-      "topic": "racing_games",
-      "title": "DiRT Rally 2.0 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1anJMYndGaXZOaWdkbjI0MHR6SGJKZkdieldpcHB2eE1OZklON3pST240MEptb0RUVnM0MnFvbHJYMnplWXFGRC11V3BjY2k2ejVLeXBiTWRDd0V0RDNOU3h3eEJQWTA?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "DiRT Rally 2.0 Steam",
-      "published_utc": "2026-12-10T12:54:53+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1anJMYndGaXZOaWdkbjI0MHR6SGJKZkdieldpcHB2eE1OZklON3pST240MEptb0RUVnM0MnFvbHJYMnplWXFGRC11V3BjY2k2ejVLeXBiTWRDd0V0RDNOU3h3eEJQWTA?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T12:54:53+00:00",
-          "title": "DiRT Rally 2.0 - Steam"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "092e8cafa710faaed133500f",
       "topic": "handhelds",
       "title": "HITMAN World of Assassination - Steam",
@@ -240,6 +212,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T18:42:56+00:00",
           "title": "Warhammer 40,000: Rogue Trader - Steam"
+        }
+      ]
+    },
+    {
+      "id": "230c205839eae36b9d4d6699",
+      "topic": "racing_games",
+      "title": "Toyota AE86 Super N2 | 18 Breakable Parts 0.9.7 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdXFaSkl1SThOSVloVlZNQXRBd3dlOVhKVG9lZlJtUjlfRXlBSXozQ1JZakRQWE9teU9EWDdkZ0VGak5mclJzNzZBeUhRWHFDZm5tcUFrRXRoMFZVa3VRTWV0VmNLU1FBb19wR1RRa2swMWFXNm8xQWdHdjRDSG11Q0FKOWNFSkE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Toyota AE86 Super N2 | 18 Breakable Parts 0.9.7 overtake.gg",
+      "published_utc": "2026-12-09T17:19:41+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdXFaSkl1SThOSVloVlZNQXRBd3dlOVhKVG9lZlJtUjlfRXlBSXozQ1JZakRQWE9teU9EWDdkZ0VGak5mclJzNzZBeUhRWHFDZm5tcUFrRXRoMFZVa3VRTWV0VmNLU1FBb19wR1RRa2swMWFXNm8xQWdHdjRDSG11Q0FKOWNFSkE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T17:19:41+00:00",
+          "title": "Toyota AE86 Super N2 | 18 Breakable Parts 0.9.7 - overtake.gg"
         }
       ]
     },
@@ -946,32 +944,6 @@
       ]
     },
     {
-      "id": "4efec6d3c2090f8c1de83b8c",
-      "topic": "racing_games",
-      "title": "Save 20% on Horse Racing Manager on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R2llR0xGSE9udjJES0FkRGw0UkpPNDN6YVktR1BPaXc3ZUxlUFNmU2RoVTloMmpnenVyWVFlUGwwR0RHdS1tMmxHeDJsdm1KY2g1Y0poaHRIQW9TTFk4MGREN213MG5Tb05WeWNVT1Y1UQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Save 20% on Horse Racing Manager on Steam Steam",
-      "published_utc": "2026-12-09T19:09:07+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R2llR0xGSE9udjJES0FkRGw0UkpPNDN6YVktR1BPaXc3ZUxlUFNmU2RoVTloMmpnenVyWVFlUGwwR0RHdS1tMmxHeDJsdm1KY2g1Y0poaHRIQW9TTFk4MGREN213MG5Tb05WeWNVT1Y1UQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T19:09:07+00:00",
-          "title": "Save 20% on Horse Racing Manager on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "85055c49574e4e1674e5cff6",
       "topic": "handhelds",
       "title": "Save 20% on Planet Zoo 2 on Steam - Steam",
@@ -1491,7 +1463,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) 1.1 overtake.gg",
-      "published_utc": "2026-12-09T17:26:03+00:00",
+      "published_utc": "2026-12-10T08:00:00+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1504,7 +1476,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T17:26:03+00:00",
+          "published_utc": "2026-12-10T08:00:00+00:00",
           "title": "Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) 1.1 - overtake.gg"
         }
       ]
@@ -2598,6 +2570,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "931778d4a340",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWU1KZFlVQWJpdGsySW40Nk9naUJDbEdhUUZScGxKU0s2MmFfTDRNWUlnTXUzWjY5OWdETkxWUlp1NE5RZzVXRE1BVFpRVHdEVG5rWVZfUjFCMmMwdThRTjg5cnpPQ01YUm5KeS1WZEpGTXkwY3Y5MmR1UDBla05oNzI4NThSVGlXVEt1NVlzbw?oc=5",
@@ -2676,6 +2649,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "24b3546d0634",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVU2QUNkOS1YaG5HSlNwMkx2Ni1rNDlxbG53U1RBbndqcjFZZU1VSldjVWQwcHFXOWhOOThzT0dXLTNqajZCWDVvQnlJbDVZOVdKVElxN0VSV3EteWdzdWhma1pKaGNQaExPT25IY2VrOENNcm03dHNHeHZ2bk5CSndaNWEtX1hKU09SRGZqeThrNWhFZ2wxeHdBc1JQdTNPVFJCZWI1WEp0alhkZVpGN3hRSQ?oc=5",
@@ -3897,6 +3871,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T08:30:49+00:00",
           "title": "point of interest - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "923679c6eb806471a5440435",
+      "topic": "racing_games",
+      "title": "HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzRVYURucC02OWZqUEVtdkVIc2JWOFpNTU1IQjdJMW91dEowbk5ISHBCdDFlazV3cmhNbjQ5QVVRTHlMSUN6OVhyR2dTU2VSU29sMGJQYi03d1g2MFl4LV9Eb0YxbXZTa1V3VThSWU1vckxUTGdUUkdwTzdwUUM2RlNxXzRYaURzTE8zWURscHM1azRiNXFfMFlxNTluU1ZCTE0ySFRtaWZBREZWX2RRYWtpRUFZLXVYa3ZiRA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 overtake.gg",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "24b3546d0634",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzRVYURucC02OWZqUEVtdkVIc2JWOFpNTU1IQjdJMW91dEowbk5ISHBCdDFlazV3cmhNbjQ5QVVRTHlMSUN6OVhyR2dTU2VSU29sMGJQYi03d1g2MFl4LV9Eb0YxbXZTa1V3VThSWU1vckxUTGdUUkdwTzdwUUM2RlNxXzRYaURzTE8zWURscHM1azRiNXFfMFlxNTluU1ZCTE0ySFRtaWZBREZWX2RRYWtpRUFZLXVYa3ZiRA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "HMG Driving Experience Center - Hyundai Technoring (Korea) (2026-12-10 update) 3.1 - overtake.gg"
         }
       ]
     },
@@ -5251,6 +5252,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T10:45:21+00:00",
           "title": "F1 2026 Broadcast Graphics - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9c303e04fac61c430984c0a5",
+      "topic": "racing_games",
+      "title": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) - History - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNek5SYnIxdDNGWHlOVFBtbWswMTFDYlNNcENyU0RqdUt5LVgwMWNyVk8yWXNWZ2Z5VlBaWE10THFtYjlIS0R4M1B2Q2hZQnl0ejl6cHNnNUk4OGloNkN5Nk83WDNDQlFmTWNNcVlrSEdBUGdiYXpkbE5ta0Y0OGpIQ0g2UEZfaFFLNlZvZUdOV1VOcDZSeGZheHJLWkNlZExxaW55OFpJNXFLZTJzM0U1djAxSzl4bTFGMDBiM1BYV0xYdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) - History overtake.gg",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNek5SYnIxdDNGWHlOVFBtbWswMTFDYlNNcENyU0RqdUt5LVgwMWNyVk8yWXNWZ2Z5VlBaWE10THFtYjlIS0R4M1B2Q2hZQnl0ejl6cHNnNUk4OGloNkN5Nk83WDNDQlFmTWNNcVlrSEdBUGdiYXpkbE5ta0Y0OGpIQ0g2UEZfaFFLNlZvZUdOV1VOcDZSeGZheHJLWkNlZExxaW55OFpJNXFLZTJzM0U1djAxSzl4bTFGMDBiM1BYV0xYdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) - History - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "7291b8777d9c7b7408c7c7d2",
+      "topic": "racing_games",
+      "title": "Kawasaki Racing Team (FULL TEAM PACKAGE) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlpjSzNvUVFfQUo4RjE0LV9xamdyLURON2E3ZnR1YXltczE3REFnVkxKRjU2U0NyOFRwdVprb1djaVRaWV9PcDRhMG9hSjlQSmlrcXlnX01qQzRTU24xQ2Y0UDNBLXE4WXJTV0RxUzNNZTZhdFFnU3lvVFhYTmJXdTV5eWE3UQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Kawasaki Racing Team (FULL TEAM PACKAGE) 1.0 overtake.gg",
+      "published_utc": "2026-12-10T12:49:57+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "931778d4a340",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlpjSzNvUVFfQUo4RjE0LV9xamdyLURON2E3ZnR1YXltczE3REFnVkxKRjU2U0NyOFRwdVprb1djaVRaWV9PcDRhMG9hSjlQSmlrcXlnX01qQzRTU24xQ2Y0UDNBLXE4WXJTV0RxUzNNZTZhdFFnU3lvVFhYTmJXdTV5eWE3UQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:49:57+00:00",
+          "title": "Kawasaki Racing Team (FULL TEAM PACKAGE) 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cbbd32c9126b5961bd1eeffa",
+      "topic": "racing_games",
+      "title": "Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYV8wZHNFM0RyRkRGWWVvVUMza3B1a1BPeTFlbnhZZFBMMjc2Q0s3bmVNWnhqSkhXTGtmYkFoMzUyMkRhbk92bktlWVEyQ0YxdDZtQndBZWlqT0h6SUxNbl94Rm83SzlHRS1DYkhvdHpMWWZBemhHQnlZWHpGZ09ON2JYdEJnOFF5alBISDlMNldOa3Zzak1LWHJGT3gtQlVMN0pmT0RLdDJTUFktZHJDWkNQb0VQQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) - Reviews overtake.gg",
+      "published_utc": "2026-12-09T20:44:47+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYV8wZHNFM0RyRkRGWWVvVUMza3B1a1BPeTFlbnhZZFBMMjc2Q0s3bmVNWnhqSkhXTGtmYkFoMzUyMkRhbk92bktlWVEyQ0YxdDZtQndBZWlqT0h6SUxNbl94Rm83SzlHRS1DYkhvdHpMWWZBemhHQnlZWHpGZ09ON2JYdEJnOFF5alBISDlMNldOa3Zzak1LWHJGT3gtQlVMN0pmT0RLdDJTUFktZHJDWkNQb0VQQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T20:44:47+00:00",
+          "title": "Nowon Battle Drift Kart (Korea) - Indoor Kart Circuit (2026-12-10 update) - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "3df11cb0ce37d2ef4f6a85d7",
+      "topic": "racing_games",
+      "title": "ZeroNoise 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16QUMtLXREeUV4UXFVNm8wcjl1MTJXLXkzQ2RBcUlWTU53WnhYS0pZZmJENmhDMXh6aHMzWGxtOUR5clJyaW5MR1FOck41dWRlRkZMYWM1X2pkcjlxWTE1U2FOSGNhR2x4?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ZeroNoise 1.0.0 overtake.gg",
+      "published_utc": "2026-12-09T17:11:34+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16QUMtLXREeUV4UXFVNm8wcjl1MTJXLXkzQ2RBcUlWTU53WnhYS0pZZmJENmhDMXh6aHMzWGxtOUR5clJyaW5MR1FOck41dWRlRkZMYWM1X2pkcjlxWTE1U2FOSGNhR2x4?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T17:11:34+00:00",
+          "title": "ZeroNoise 1.0.0 - overtake.gg"
         }
       ]
     }

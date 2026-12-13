@@ -1,11 +1,11 @@
 # pc_hardware | 2026-12-12 JST | 対象日と日時不明
-生成 2026-12-13T08:17:54+00:00 / 候補 183件
+生成 2026-12-13T13:42:49+00:00 / 候補 183件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
 収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (18)
+## priority (19)
 ### processors
 C0027 Core Ultra 9 4970K BFC Leaks On Geekbench, Obtains Up To 58% Higher Multi-Core Performance Against Top-End Intel & AMD x86 Counterparts, Losing Only Ryzen 9 9950X3D & M5 Max | Wccftech | 12/12 02:08 article_metadata | https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core
 C0023 GeForce RTX 3070 Tiの再販は大手3社のみか | NichePCGamer | 12/12 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134824.html
@@ -21,6 +21,7 @@ C0113 Snapdragon 8 Elite Extreme Gen 7 Reportedly Drops On-Package Memory For A 
 C0107 A Routine Baidu Bug Report Just Exposed Its Hidden Stash Of 6,144 NVIDIA B300 GPUs, Scrubbed Within 3 Minutes But Still Caught | Wccftech | 12/12 23:02 article_metadata | https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught
 ### windows
 C0025 This is Microsoft’s new Windows 11 wallpaper | The Verge | 12/12 03:10 article_metadata | https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper
+C0114 Windows 11 Task Manager Bug Is Displaying Severely Underclocked CPU Speeds, But That Doesn’t Mean Your PC Is Underperforming In The Slightest | Wccftech | 12/12 18:17 article_metadata | https://wccftech.com/windows-11-task-manager-bug-displays-underclocked-cpu-speeds
 ### displays
 C0017 120Hz駆動のIPSパネルを採用した24.5インチビジネスモニター「PRO MP251P12」がMSIから | AKIBA PC Hotline | 12/12 00:10 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164245.html
 ### pc_technology
@@ -32,7 +33,7 @@ C0109 HP Shows EliteBook X Flip G3i With An 8-Core Intel Nova Lake Engineering S
 C0074 Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場 | PC Watch | 12/12 09:28 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164296.html
 C0106 PC版『FF7 リベレーション』の動作スペック公開。4K＠60FPSはGeForce RTX 5070 Tiが必要に | NichePCGamer | 12/12 08:35 feed_published | https://www.nichepcgamer.com/archives/post-134831.html
 
-## direct (63)
+## direct (62)
 ### processors
 C0112 Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU | Wccftech | 12/12 20:49 article_metadata | https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu
 C0028 Final Fantasy VII Rebirth Path Tracing Mod Hits Stable 60 FPS on RTX 5090 At 4K, But Eats a Massive 20 GB of VRAM That Would Lock Out Most GPUs | Wccftech | 12/12 00:56 article_metadata | https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-60-fps-on-rtx-5090-20-gb-vram
@@ -41,13 +42,12 @@ C0105 Nova Lake Core Ultra 9 4970K BFCがGeekbenchに掲載。大容量キャッ
 C0111 Amazon Customer Picks Up A $1,100 4TB Samsung 990 PRO SSD From A Locker, Only To Discover A Peeled Security Seal And An Empty Plastic Tray Inside | Wccftech | 12/12 21:17 article_metadata | https://wccftech.com/amazon-customer-empty-1100-samsung-990-pro-4tb-ssd
 ### semiconductors
 C0090 Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations | Tom’s Hardware | 12/12 20:05 feed_published | https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp
-C0092 SMIC-Mitbegründer: Der Rückstand zu TSMC beträgt mindestens fünf bis sechs Jahre | ComputerBase | 12/12 23:22 feed_published | https://www.computerbase.de/news/wirtschaft/smic-mitbegruender-der-rueckstand-zu-tsmc-betraegt-mindestens-fuenf-bis-sechs-jahre.100779
+C0092 SMIC-Mitbegründer: Der Rückstand zu TSMC beträgt mindestens fünf bis sechs Jahre | ComputerBase | 12/12 23:22 article_metadata | https://www.computerbase.de/news/wirtschaft/smic-mitbegruender-der-rueckstand-zu-tsmc-betraegt-mindestens-fuenf-bis-sechs-jahre.100779
 C0021 TSMC Posts Its Best November Ever at NT$561.9 Billion, Up 63.5% as AI Orders Keep Coming | Hardware Busters | 12/12 04:08 article_metadata | https://hwbusters.com/news/tsmc-posts-its-best-november-ever-at-nt561-9-billion-up-63-5-as-ai-orders-keep-coming
 ### ai_hardware
 C0011 Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them | Tom’s Hardware | 12/12 02:49 feed_published | https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin
 ### windows
 C0015 Windows 11 despede-se do clássico fundo Bloom: novas coleções oficiais chegam à loja | TugaTech | VideoCardz | 12/12 03:35 feed_published | https://tugatech.com.pt/t95881-windows-11-despede-se-do-classico-fundo-bloom-novas-colecoes-oficiais-chegam-a-loja
-C0114 Windows 11 Task Manager Bug Is Displaying Severely Underclocked CPU Speeds, But That Doesn’t Mean Your PC Is Underperforming In The Slightest | Wccftech | 12/12 18:17 feed_published | https://wccftech.com/windows-11-task-manager-bug-displays-underclocked-cpu-speeds
 ### displays
 C0183 AIAIAI、バッテリも内蔵したポータブルワイヤレス・モニタースピーカー | AV Watch Audio | 12/12 17:12 article_metadata | https://av.watch.impress.co.jp/docs/news/2164313.html
 ### pc_peripherals
@@ -75,28 +75,28 @@ C0018 GALLERIA×イラストレーター「LAM」のコラボPCが登場、期�
 C0070 Geoff Keighley's Mysterious SOUL Tech Was a Judas Reveal All Along | TechPowerUp | 12/12 08:30 feed_published | https://www.techpowerup.com/355740/geoff-keighleys-mysterious-soul-tech-was-a-judas-reveal-all-along
 C0030 GIGABYTE Teases Its First AORUS-Branded Intel Z990 Mini-ITX Motherboard Ahead Of January 5 Reveal, Featuring A Modular M.2 Daughterboard | Wccftech | 12/12 00:03 article_metadata | https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954
 C0022 Godot 4.8 Brings Texture Streaming to Rein In VRAM, and Makes .NET 10 Mandatory for C# Projects | Hardware Busters | 12/12 01:08 article_metadata | https://hwbusters.com/news/godot-4-8-brings-texture-streaming-to-rein-in-vram-and-makes-net-10-mandatory-for-c-projects
-C0086 Gratisspiel: Epic spendiert Skull and Bones in der Deluxe Edition | ComputerBase | 12/12 17:00 feed_published | https://www.computerbase.de/news/gaming/gratisspiel-epic-spendiert-skull-and-bones-in-der-deluxe-edition.100785
+C0086 Gratisspiel: Epic spendiert Skull and Bones in der Deluxe Edition | ComputerBase | 12/12 17:00 article_metadata | https://www.computerbase.de/news/gaming/gratisspiel-epic-spendiert-skull-and-bones-in-der-deluxe-edition.100785
 C0072 GTA 6 Dominates The Game Awards 2026, Here Are All the Winners | TechPowerUp | 12/12 07:49 feed_published | https://www.techpowerup.com/355738/gta-6-dominates-the-game-awards-2026-here-are-all-the-winners
 C0102 IEEE Approves 802.3dj, Doubling Ethernet to 1.6 Tb/s With 200G Lanes | Hardware Busters | 12/12 16:08 article_metadata | https://hwbusters.com/news/ieee-approves-802-3dj-doubling-ethernet-to-1-6-tb-s-with-200g-lanes
 C0081 Im Test vor 15 Jahren: Musikstreaming war Luxus und Spotify noch nicht da | ComputerBase | 12/12 16:00 article_metadata | https://www.computerbase.de/news/audio-video-foto/im-test-vor-15-jahren-musikstreaming-war-luxus-und-spotify-noch-nicht-da.100767
 C0061 Jogos Santa Casa sofrem ciberataque no site e na app antes do Euromilhões | VideoCardz | 12/12 04:06 feed_published | https://tugatech.com.pt/t95885-jogos-santa-casa-sofrem-ciberataque-no-site-e-na-app-antes-do-euromilhoes
 C0014 Linux-based media player brings native Dolby Vision and HDR10+ to PCs for 4K viewing | Tom’s Hardware | 12/12 00:01 feed_published | https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through
 C0115 Mark Zuckerberg’s Estimated $80 Billion Metaverse Bet Draws Mockery From SpaceX Investor Steve Jurvetson, Who Says Meta Loses Talent Like Crazy | Wccftech | 12/12 06:39 article_metadata | https://wccftech.com/mark-zuckerbergs-estimated-80-billion-metaverse-bet-draws-mockery-from-spacex-investor-steve-jurvetson-who-says-meta-loses-talent-like-crazy
-C0075 Microsoft IIS sob ataque: falha crítica obriga a correção urgente e CISA dá prazo curto | TugaTech | VideoCardz | 12/12 07:08 feed_published | https://tugatech.com.pt/t95891-microsoft-iis-sob-ataque-falha-critica-obriga-a-correcao-urgente-e-cisa-da-prazo-curto
+C0075 Microsoft IIS sob ataque: falha crítica obriga a correção urgente e CISA dá prazo curto | VideoCardz | 12/12 07:08 feed_published | https://tugatech.com.pt/t95891-microsoft-iis-sob-ataque-falha-critica-obriga-a-correcao-urgente-e-cisa-da-prazo-curto
 C0067 MSI's RTX 5070 Doctor Doom Edition Arrives Ahead of Avengers: Doomsday | TechPowerUp | 12/12 10:17 feed_published | https://www.techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday
 C0103 MS、更新プログラムのインストールに失敗する不具合を調査中。KB5143899、KB5143579、KB5135566で発生 | NichePCGamer | 12/12 12:32 feed_published | https://www.nichepcgamer.com/archives/post-134861.html
 C0020 Panasonic S65C TV Review | RTINGS Monitor | 12/12 04:03 feed_published | https://www.rtings.com/tv/reviews/panasonic/s65c
 C0082 Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸 | PC Watch | 12/12 11:54 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164299.html
-C0091 Ransomware Chaos cai na dark web: polícia alemã confirma ligação ao grupo BlackSuit | TugaTech | VideoCardz | 12/12 18:24 feed_published | https://tugatech.com.pt/t95892-ransomware-chaos-cai-na-dark-web-policia-alema-confirma-ligacao-ao-grupo-blacksuit
+C0091 Ransomware Chaos cai na dark web: polícia alemã confirma ligação ao grupo BlackSuit | VideoCardz | 12/12 18:24 feed_published | https://tugatech.com.pt/t95892-ransomware-chaos-cai-na-dark-web-policia-alema-confirma-ligacao-ao-grupo-blacksuit
 C0024 Rubrik Virtual Vault Puts Immutable Backups on Customer-Owned S3 Storage for VMware and Nutanix AHV | StorageReview | 12/12 03:42 feed_published | https://www.storagereview.com/news/rubrik-virtual-vault-s3-object-lock-vmware-nutanix-ahv
 C0078 Ryanair trava alterações online nas reservas após fuga de dados num parceiro | VideoCardz | 12/12 06:54 feed_published | https://tugatech.com.pt/t95888-ryanair-trava-alteracoes-online-nas-reservas-apos-fuga-de-dados-num-parceiro
 C0062 Star Wars: Knights of the Old Republic Remake afinal não estreia no Xbox Game Pass | VideoCardz | 12/12 03:59 feed_published | https://tugatech.com.pt/t95884-star-wars-knights-of-the-old-republic-remake-afinal-nao-estreia-no-xbox-game-pass
 C0065 The Witcher 4 Gets a New Cinematic Trailer at The Game Awards | TechPowerUp | 12/12 06:34 feed_published | https://www.techpowerup.com/355710/the-witcher-4-gets-a-new-cinematic-trailer-at-the-game-awards
-C0026 The Witcher 4’s Lady Gaga Character Aurelia Vanderhoff Is Not a Regular Vampire but a Creature New to the Franchise; CDPR Wants Players to Become Hunters | Wccftech | 12/12 02:35 feed_published | https://wccftech.com/the-witcher-4-lady-gaga-aurelia-vanderhoff-not-vampire-new-creature
+C0026 The Witcher 4’s Lady Gaga Character Aurelia Vanderhoff Is Not a Regular Vampire but a Creature New to the Franchise; CDPR Wants Players to Become Hunters | Wccftech | 12/12 02:35 article_metadata | https://wccftech.com/the-witcher-4-lady-gaga-aurelia-vanderhoff-not-vampire-new-creature
 C0069 Thermal Grizzly's WireView II Phanteks Edition Adds Passive Load Balancing for 16-Pin Connectors | TechPowerUp | 12/12 08:58 feed_published | https://www.techpowerup.com/355741/thermal-grizzlys-wireview-ii-phanteks-edition-adds-passive-load-balancing-for-16-pin-connectors
 C0089 U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial | Tom’s Hardware | 12/12 20:35 feed_published | https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration
 C0088 Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill | Tom’s Hardware | 12/12 21:05 feed_published | https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav
-C0085 Unreal Engine 5.9: Sieben Tage, 700 Codeänderungen und jede Menge KI | ComputerBase | 12/12 17:43 feed_published | https://www.computerbase.de/news/gaming/unreal-engine-5-9-sieben-tage-700-codeaenderungen-und-jede-menge-ki.100782
+C0085 Unreal Engine 5.9: Sieben Tage, 700 Codeänderungen und jede Menge KI | ComputerBase | 12/12 17:43 article_metadata | https://www.computerbase.de/news/gaming/unreal-engine-5-9-sieben-tage-700-codeaenderungen-und-jede-menge-ki.100782
 C0083 WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 | PC Watch | 12/12 11:37 article_metadata | https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html
 C0019 「2026年アキバの10大ニュース」読者投票 | AKIBA PC Hotline | 12/12 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sp/2163848.html
 C0059 「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた | PC Watch | 12/12 06:03 article_metadata | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html

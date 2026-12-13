@@ -2,15 +2,15 @@
 
 - [2027年にWRC復帰のカッレ・ロバンペラが、ラリー・デュ・デボリュイで優勝](https://www.rallyplus.net/130166) — RALLY PLUS｜優先｜2026-12-12T00:00:40+00:00 UTC｜article_metadata
 - [FIA Season WRC 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxb2ZQQnpQbkRLcWVCb0k5N0FrQ1NRN0J4bHpWWjYxMTVmdTc4ZzdadUN3XzA0ZXlrVHFKS0p3X0VSa0NieWRaQnJnQ1pfektzZDl6YW02eUc0UQ?oc=5) — eWRC results｜優先｜2026-12-11T15:28:56+00:00 UTC｜discovery_index
-- [2026 JRCAアワードは豊田自動織機 Racing Teamが受賞](https://www.rallyplus.net/130196) — RALLY PLUS｜要確認｜2026-12-12T08:16:31+00:00 UTC｜feed_published
+- [2026 JRCAアワードは豊田自動織機 Racing Teamが受賞](https://www.rallyplus.net/130196) — RALLY PLUS｜要確認｜2026-12-12T08:16:31+00:00 UTC｜article_metadata
 - [Acropolis Rally underlines its value with remarkable economic figures](https://rallyjournal.com/acropolis-rally-underlines-its-value-with-remarkable-economic-figures) — RallyJournal｜要確認｜2026-12-12T11:15:00+00:00 UTC｜article_metadata
 - [FIA steps up WRC policing with new stewards panel](https://rallyjournal.com/fia-steps-up-wrc-policing-with-new-stewards-panel) — RallyJournal｜要確認｜2026-12-12T09:15:00+00:00 UTC｜article_metadata
-- [FIA:lta merkittävä uudistus rallin MM-sarjan tuomaritoimintaan](https://www.rallit.fi/fialta-merkittava-uudistus-rallin-mm-sarjan-tuomaritoimintaan) — Rallit｜要確認｜2026-12-12T09:15:00+00:00 UTC｜feed_published
-- [Ford asetti kovan vaatimuksen kauden 2027 kuljettajalle](https://www.rallit.fi/ford-asetti-kovan-vaatimuksen-kauden-2027-kuljettajalle) — Rallit｜要確認｜2026-12-12T06:45:00+00:00 UTC｜feed_published
+- [FIA:lta merkittävä uudistus rallin MM-sarjan tuomaritoimintaan](https://www.rallit.fi/fialta-merkittava-uudistus-rallin-mm-sarjan-tuomaritoimintaan) — Rallit｜要確認｜2026-12-12T09:15:00+00:00 UTC｜article_metadata
+- [Ford asetti kovan vaatimuksen kauden 2027 kuljettajalle](https://www.rallit.fi/ford-asetti-kovan-vaatimuksen-kauden-2027-kuljettajalle) — Rallit｜要確認｜2026-12-12T06:45:00+00:00 UTC｜article_metadata
 - [Ford sets exacting requirement for its 2027 driver](https://rallyjournal.com/ford-sets-exacting-requirement-for-its-2027-driver) — RallyJournal｜要確認｜2026-12-12T06:45:00+00:00 UTC｜article_metadata
-- [Joutuuko McLaren luopumaan Mercedes-moottoreista? ”Emme ole työstäneet suunnitelmaa B”](https://www.rallit.fi/joutuuko-mclaren-luopumaan-mercedes-moottoreista-emme-ole-tyostaneet-suunnitelmaa-b) — Rallit｜要確認｜2026-12-12T14:00:00+00:00 UTC｜feed_published
-- [Kreikan MM-ralli on melkoinen rahasampo – järjestäjät julkistivat hurjat luvut](https://www.rallit.fi/kreikan-mm-ralli-on-melkoinen-rahasampo-jarjestajat-julkistivat-hurjat-luvut) — Rallit｜要確認｜2026-12-12T11:30:00+00:00 UTC｜feed_published
-- [TGR WRCチャレンジプログラムの松下拓未とヤスパー・バヘルが仏のラリー・デュ・デボリュイに参戦](https://www.rallyplus.net/130159) — RALLY PLUS｜要確認｜2026-12-12T02:00:54+00:00 UTC｜feed_published
+- [Joutuuko McLaren luopumaan Mercedes-moottoreista? ”Emme ole työstäneet suunnitelmaa B”](https://www.rallit.fi/joutuuko-mclaren-luopumaan-mercedes-moottoreista-emme-ole-tyostaneet-suunnitelmaa-b) — Rallit｜要確認｜2026-12-12T14:00:00+00:00 UTC｜article_metadata
+- [Kreikan MM-ralli on melkoinen rahasampo – järjestäjät julkistivat hurjat luvut](https://www.rallit.fi/kreikan-mm-ralli-on-melkoinen-rahasampo-jarjestajat-julkistivat-hurjat-luvut) — Rallit｜要確認｜2026-12-12T11:30:00+00:00 UTC｜article_metadata
+- [TGR WRCチャレンジプログラムの松下拓未とヤスパー・バヘルが仏のラリー・デュ・デボリュイに参戦](https://www.rallyplus.net/130159) — RALLY PLUS｜要確認｜2026-12-12T02:00:54+00:00 UTC｜article_metadata
 - [The most political and emotional season in WRC history](https://dirtfish.com/rally/wrc/the-most-political-and-emotional-season-in-wrc-history) — DirtFish｜要確認｜2026-12-12T11:40:16+00:00 UTC｜article_metadata
 - [Andolfi Fabio / Gonella Nicolò | 29 Rallye National de Balagne 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM19QNm50NTNVNzhfaXVRc1NJNC00Qk1CMm9nbjFidXRTSkdqMWtPU1VoZGExQ2dlRWhXbDZLNVBNZ1AyTkxjUG9IcnRyRFdENDFxOGZkMkdkOUtRRk80MVRoOHhsU1pPRm9FYlJfVmtENHBGWm1yVUhQY2djYkZ5eW4tZnNlTktnMVdR?oc=5) — eWRC results｜要確認｜2026-12-12T09:48:50+00:00 UTC｜discovery_index
 - [Anton Andreas - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OamhuVDNidnFJTm56LWFVeHFlNkZJSGItM2xEdkdOSDBLMkR6Z3BYNW1CbDhnZ0lQTFhlVGZjOXZjYldaSGFLdElWY1ZZbmNRaXN3VE9qSnZaWWJkenF2VzNB?oc=5) — eWRC results｜要確認｜2026-12-12T05:49:36+00:00 UTC｜discovery_index
