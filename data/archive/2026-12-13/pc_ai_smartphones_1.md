@@ -1,0 +1,14 @@
+# smartphones / 2026-12-13 / 候補 1–12
+
+- [Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo](https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo) — 9to5Mac｜優先｜2026-12-12T21:33:21+00:00 UTC｜feed_published
+- [スマホのバッテリー容量はついに1万2000mAhを突破　HONORから「WIN RT2」が登場：山根康宏の海外モバイル探訪記](https://www.itmedia.co.jp/mobile/articles/2612/13/news003.html) — ITmedia Mobile｜優先｜2026-12-12T21:00:00+00:00 UTC｜article_metadata
+- [Android Auto's new redesign is available in a limited beta](https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php) — GSMArena｜要確認｜2026-12-12T22:02:02+00:00 UTC｜feed_published
+- [Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works](https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php) — GSMArena｜要確認｜2026-12-13T03:01:02+00:00 UTC｜feed_published
+- [Huawei Pura X Max camera samples: A walk through Istanbul](https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php) — GSMArena｜要確認｜2026-12-13T13:37:02+00:00 UTC｜feed_published
+- [MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に](https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html) — ITmedia Mobile｜要確認｜2026-12-12T21:00:00+00:00 UTC｜feed_published
+- [Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026](https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php) — GSMArena｜要確認｜2026-12-13T05:31:01+00:00 UTC｜feed_published
+- [The Samsung Galaxy S26 is down to $705](https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php) — GSMArena｜要確認｜2026-12-12T19:32:02+00:00 UTC｜article_metadata
+- [Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?](https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php) — GSMArena｜要確認｜2026-12-13T11:02:02+00:00 UTC｜feed_published
+- [Wochenrück- und Ausblick: Noctua-Lüfter, Smartphone-Kameras und Linus’ WLAN](https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w50.100781) — ComputerBase｜要確認｜2026-12-13T07:00:00+00:00 UTC｜feed_published
+- [「INFOBAR ZERO」の購入をためらう理由 予備回線に最適でも「日常で使いこなしたい」本音](https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html) — ITmedia Mobile｜要確認｜2026-12-13T01:00:00+00:00 UTC｜feed_published
+- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad 2 \[EU/GLO ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pNHktNk5FVTdVWnlOSGgtb1h6bTBMMjA2ek93YUJFVDVNaHVuLURtMzhtdkFOdGxYcWhZYUdCaDZQTUlOTUdQWlRoWjhmaEpNWll3TUE1SXNXTXp6UTRRQ3J2dzNtNnc?oc=5) — OnePlus Audio｜要確認｜2026-12-13T12:42:52+00:00 UTC｜discovery_index

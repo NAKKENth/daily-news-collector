@@ -244,32 +244,6 @@
       ]
     },
     {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-10T09:33:51+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T09:33:51+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
-    },
-    {
       "id": "073921b1975c0317794b7d42",
       "topic": "ai",
       "title": "The Verge’s guide to affordable holiday gifts under $25",
@@ -738,6 +712,32 @@
       ]
     },
     {
+      "id": "9465df1426d08aa7d22073c3",
+      "topic": "ai",
+      "title": "Enabling and using the desktop extension allowlist - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNExKRk9UWHBZWHVrTjNCUWVpN1ZnbTNIMlhCMkZNU1BGekctaktxQklkQW51SG02X3JxUldzbWljU0FsZ2VSVzEyS3BOemhFUmFmMmtYZ0gyeV9PcUxjay04bHVsUlBLU25uT3hkeFVHci1KZVpzVVBJLXEzenpqUHhSZG9KRVNLQkVTRVY2blNaUGRwNVFxLWhwUl9nZ2c?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Enabling and using the desktop extension allowlist Claude Help Center",
+      "published_utc": "2026-12-09T22:58:42+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNExKRk9UWHBZWHVrTjNCUWVpN1ZnbTNIMlhCMkZNU1BGekctaktxQklkQW51SG02X3JxUldzbWljU0FsZ2VSVzEyS3BOemhFUmFmMmtYZ0gyeV9PcUxjay04bHVsUlBLU25uT3hkeFVHci1KZVpzVVBJLXEzenpqUHhSZG9KRVNLQkVTRVY2blNaUGRwNVFxLWhwUl9nZ2c?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T22:58:42+00:00",
+          "title": "Enabling and using the desktop extension allowlist - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "2be67f5cc2deecbdb15ed595",
       "topic": "pc",
       "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
@@ -790,6 +790,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T22:34:10+00:00",
           "title": "Manage usage credits for Team and seat-based Enterprise plans | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "7ef7513798277d11e119e535",
+      "topic": "ai",
+      "title": "Claude Enterprise Admin API reference guide - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEJBQXJGWHZ4UHpKMF9zdXNibGtjSWZYcURrbUJVSjl5eGY2UzZhd3VlQ055djd0NDZac0pIYmNOQXpabzB3cTJ0SExUQzZsdFVIUm1zT1NJOFFUamljeTFFZnFSYWdnaE1TSjVrejhRa0I4MzNTMk10QTEzUTZaWDl5SzVfUTZXXzNHZW5oa1pXZTk1WHc?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Claude Enterprise Admin API reference guide Claude Help Center",
+      "published_utc": "2026-12-09T23:48:16+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEJBQXJGWHZ4UHpKMF9zdXNibGtjSWZYcURrbUJVSjl5eGY2UzZhd3VlQ055djd0NDZac0pIYmNOQXpabzB3cTJ0SExUQzZsdFVIUm1zT1NJOFFUamljeTFFZnFSYWdnaE1TSjVrejhRa0I4MzNTMk10QTEzUTZaWDl5SzVfUTZXXzNHZW5oa1pXZTk1WHc?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:48:16+00:00",
+          "title": "Claude Enterprise Admin API reference guide - Claude Help Center"
         }
       ]
     },
@@ -15246,32 +15272,6 @@
       ]
     },
     {
-      "id": "2b0cdd9d386539cb092548cd",
-      "topic": "pc",
-      "title": "NVIDIA Reflex 2 with Frame Warp Now in THE FINALS - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdV9IRHM4YVE5TkZTLUZxLTcxV1BwVnFJMGgxSmVnT0ZSelFMUVQ0ZTBmeFlIOEVaaGN1bjJPZFViUTNyaTAzbGdCZGdDVjljeWp6elJzNEU4dF9DcGJIdFlHSU9UNUFieVRWby1UUkV1Vm9uU3JLUUJHckdJZ3NlRjBDUXZGVTJGSVcwNTYxZ2k5Zk9BT25DQnpFMjFfSTExbWZUYW5WVUczMExKbDE4?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA Reflex 2 with Frame Warp Now in THE FINALS NVIDIA",
-      "published_utc": "2026-12-10T10:32:34+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdV9IRHM4YVE5TkZTLUZxLTcxV1BwVnFJMGgxSmVnT0ZSelFMUVQ0ZTBmeFlIOEVaaGN1bjJPZFViUTNyaTAzbGdCZGdDVjljeWp6elJzNEU4dF9DcGJIdFlHSU9UNUFieVRWby1UUkV1Vm9uU3JLUUJHckdJZ3NlRjBDUXZGVTJGSVcwNTYxZ2k5Zk9BT25DQnpFMjFfSTExbWZUYW5WVUczMExKbDE4?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T10:32:34+00:00",
-          "title": "NVIDIA Reflex 2 with Frame Warp Now in THE FINALS - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "c26c8536ab35b679af9d16f6",
       "topic": "pc",
       "title": "SEC Filings Details - NVIDIA Investor Relations",
@@ -16204,6 +16204,370 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T08:17:00+00:00",
           "title": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "c7e825ad51c12fc0a7974f22",
+      "topic": "pc",
+      "title": "Principal Strategic Category Analyst - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVFRVUNrcWZrSmNwaW9fVXAxQU9QQ0xleVlic0xwU1FDdGpacFp4TFdqaktLSkpnb19zX3lGQ0N1X243QlVSbDlTMzFPT2tCenhvb2hKUW13MnNINnJKblNzUzNPOTdzWEczSTRkd2o2cTdVYzRZVVpkYkhlTnExaXlLbE1YY2RHZmxfVUhxeWpBNldyWDRjelM3QmpoRW1wZ0kyeXVvckJEMkVQQk11SlNBSFVURzlvQ1Z5SVlSd1g2RlJWUkNjT3JzdG9CU204SmdjbUdn?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Principal Strategic Category Analyst Micron",
+      "published_utc": "2026-12-09T21:47:49+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVFRVUNrcWZrSmNwaW9fVXAxQU9QQ0xleVlic0xwU1FDdGpacFp4TFdqaktLSkpnb19zX3lGQ0N1X243QlVSbDlTMzFPT2tCenhvb2hKUW13MnNINnJKblNzUzNPOTdzWEczSTRkd2o2cTdVYzRZVVpkYkhlTnExaXlLbE1YY2RHZmxfVUhxeWpBNldyWDRjelM3QmpoRW1wZ0kyeXVvckJEMkVQQk11SlNBSFVURzlvQ1Z5SVlSd1g2RlJWUkNjT3JzdG9CU204SmdjbUdn?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:47:49+00:00",
+          "title": "Principal Strategic Category Analyst - Micron"
+        }
+      ]
+    },
+    {
+      "id": "eb219d9166e6ad2f18c76265",
+      "topic": "pc",
+      "title": "Developing Deterministic Edge AI Performance in NEMA TS2 Thermal Environments - Intel",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSkltRTg0U2Z4OGFJVm0xcUc4dW9IWm9YSW1GdjZSV2tuUDc5eGs0dUtiU1Bnd1g0anlIN2tqeXlCX2E1LVlhTXMwWEsxWDZrU1dOZ0Z0TUp3X3pGUXZkM1RuZEpydU9jUmNwWE8yalJyM0d2V09lX3FQZGJ3RHptaXlHQWVqbnA1alFRbDUtTUM4TktOVGxWNGs0UWttSUhnOGtxeG9HMVRtRmJsdzdHR1RKSGItcG94YlY1bzhPRnFHSUtPT2prTTFFNFNPZE5wel9nQUljWE5IOFN6WEE?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Developing Deterministic Edge AI Performance in NEMA TS2 Thermal Environments Intel",
+      "published_utc": "2026-12-10T13:16:37+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSkltRTg0U2Z4OGFJVm0xcUc4dW9IWm9YSW1GdjZSV2tuUDc5eGs0dUtiU1Bnd1g0anlIN2tqeXlCX2E1LVlhTXMwWEsxWDZrU1dOZ0Z0TUp3X3pGUXZkM1RuZEpydU9jUmNwWE8yalJyM0d2V09lX3FQZGJ3RHptaXlHQWVqbnA1alFRbDUtTUM4TktOVGxWNGs0UWttSUhnOGtxeG9HMVRtRmJsdzdHR1RKSGItcG94YlY1bzhPRnFHSUtPT2prTTFFNFNPZE5wel9nQUljWE5IOFN6WEE?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T13:16:37+00:00",
+          "title": "Developing Deterministic Edge AI Performance in NEMA TS2 Thermal Environments - Intel"
+        }
+      ]
+    },
+    {
+      "id": "52618dbd6189c1b777ccfa78",
+      "topic": "pc",
+      "title": "PerformaCode - Intel",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjVkRmpmRlBING1hdmRIb01kWkE2aE5NcmZEUUg3aHBlNGJMSEN2YmNLZkRYM2tjeEIxWDZEN1Q2MW81bDNPVWpEMy14ckdQdDl1WFBWOElsWUFZc2JTQlIwR2JiU09taEF4bVFnQ19rRWpxSVZMcjFFdFB5UE1Hc0FTZmJqUnhnSExtNTBERC1WY0szcEE?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "PerformaCode Intel",
+      "published_utc": "2026-12-10T14:42:37+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjVkRmpmRlBING1hdmRIb01kWkE2aE5NcmZEUUg3aHBlNGJMSEN2YmNLZkRYM2tjeEIxWDZEN1Q2MW81bDNPVWpEMy14ckdQdDl1WFBWOElsWUFZc2JTQlIwR2JiU09taEF4bVFnQ19rRWpxSVZMcjFFdFB5UE1Hc0FTZmJqUnhnSExtNTBERC1WY0szcEE?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:42:37+00:00",
+          "title": "PerformaCode - Intel"
+        }
+      ]
+    },
+    {
+      "id": "4c3637f7bb14a52fb7f76d10",
+      "topic": "pc",
+      "title": "HEIF Image Extension - Microsoft Apps - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WbjlQb1JaQ1h2MGdXamVWSVF4VDJPUW9DOEZCZThKOUJvN0NVWHMtbjlwV2V6cWYwSEVGV0RaU1I2V1M4MEpPSXBGMVhfTzJydzdsa3pSTElCQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "HEIF Image Extension - Microsoft Apps Microsoft Store",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WbjlQb1JaQ1h2MGdXamVWSVF4VDJPUW9DOEZCZThKOUJvN0NVWHMtbjlwV2V6cWYwSEVGV0RaU1I2V1M4MEpPSXBGMVhfTzJydzdsa3pSTElCQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "HEIF Image Extension - Microsoft Apps - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "c1c9609816f98b1354cc9fc1",
+      "topic": "pc",
+      "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake - Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY0VyRUVuSXp0N1VXMG10WWRkRXBlaV9OZk9vQ0NLZC1HUzlDXzdjUFZkTENRT1BPdkx6ODB2LXAwTWtWSTFCSHJZYWlaZ2JjbThXMVJEaW0tZ0xKcWJpNU52TnNhX2tkbjMyMjZXNFh4MkIxckUya0VqblYzZGVDaDR5QkFBTzdBUmlUdkpsRFQ4bS1UbFhiOHgzYy1INVNGV293MzR1ejRoY1Awa0w0a1JDRlBrQVRGZ0VVbUdMWEU4dDdTa3FkYmZScFNiTmQtUTFnUGtpUVdDUEpQMjAzeW5wZ3I3RzRZbmh2NzJR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Source",
+      "description": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake Microsoft Source",
+      "published_utc": "2026-12-10T08:58:07+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY0VyRUVuSXp0N1VXMG10WWRkRXBlaV9OZk9vQ0NLZC1HUzlDXzdjUFZkTENRT1BPdkx6ODB2LXAwTWtWSTFCSHJZYWlaZ2JjbThXMVJEaW0tZ0xKcWJpNU52TnNhX2tkbjMyMjZXNFh4MkIxckUya0VqblYzZGVDaDR5QkFBTzdBUmlUdkpsRFQ4bS1UbFhiOHgzYy1INVNGV293MzR1ejRoY1Awa0w0a1JDRlBrQVRGZ0VVbUdMWEU4dDdTa3FkYmZScFNiTmQtUTFnUGtpUVdDUEpQMjAzeW5wZ3I3RzRZbmh2NzJR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Source",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:58:07+00:00",
+          "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake - Microsoft Source"
+        }
+      ]
+    },
+    {
+      "id": "0641f3eb9c0ea3317987e0b4",
+      "topic": "pc",
+      "title": "Help prevent risky changes before they happen with Microsoft Entra resource policy - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOREtWY0NmcG5pbTZaT2stSm83ZGctbnZ3RVlsZ2l3aHhuTmNoYm9IRmZqd2N5SlY2czBZS29wQ2FpZFowMDZxRktVbEw1VFdOeTFyN1FEV21iY2EwWElDZEpBb29mZ2VGRTE4VFNjeXE1S0hNN195YjR0a19Kc2ZCekdpQTl5NWJLMUxHTmd1Umd0N2x3dU9aeEFHNnMtVnFsMmlyX0QzZmFFdEFMalRJWUFiSzlUVVYzNC1PaTg3c2dtQU1TMlpUTlY4QWQwU1dvMFgzSXIyQ20ybW94bnQxYnBMZWo?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Help prevent risky changes before they happen with Microsoft Entra resource policy Microsoft Community Hub",
+      "published_utc": "2026-12-09T21:32:14+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOREtWY0NmcG5pbTZaT2stSm83ZGctbnZ3RVlsZ2l3aHhuTmNoYm9IRmZqd2N5SlY2czBZS29wQ2FpZFowMDZxRktVbEw1VFdOeTFyN1FEV21iY2EwWElDZEpBb29mZ2VGRTE4VFNjeXE1S0hNN195YjR0a19Kc2ZCekdpQTl5NWJLMUxHTmd1Umd0N2x3dU9aeEFHNnMtVnFsMmlyX0QzZmFFdEFMalRJWUFiSzlUVVYzNC1PaTg3c2dtQU1TMlpUTlY4QWQwU1dvMFgzSXIyQ20ybW94bnQxYnBMZWo?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:32:14+00:00",
+          "title": "Help prevent risky changes before they happen with Microsoft Entra resource policy - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "720acd09847819325eb6a92c",
+      "topic": "pc",
+      "title": "PC boot loop no display after windows update? How to fix - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR1AwT09SY1dnN3h6YlhTMGFxWm44RTVCNXJ5VFEwNUJIbVBSWkwtVnV0OE81VUNLWGZfZzRiZWRLcXd3aTlKVVdXOEhraUluTHBJd2NWdmdacDNnMDM1SmYyUzJYZkY3cnJqLWxqb3ZzMzBrdzRxWks2bEUya3RQSkJ6QlQ0cUdNRkV4bzBNdnl2ZVlPeVdVSTRyb1YzM3N5VUZCUzM4R25FTXVabmtrTE1rZlhVNUVWNk80Z0VLTGJlanNHUjRTaE9OTHE5Y3FZUkZKS1F5LTVvdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "PC boot loop no display after windows update? How to fix Microsoft Community Hub",
+      "published_utc": "2026-12-10T12:56:56+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR1AwT09SY1dnN3h6YlhTMGFxWm44RTVCNXJ5VFEwNUJIbVBSWkwtVnV0OE81VUNLWGZfZzRiZWRLcXd3aTlKVVdXOEhraUluTHBJd2NWdmdacDNnMDM1SmYyUzJYZkY3cnJqLWxqb3ZzMzBrdzRxWks2bEUya3RQSkJ6QlQ0cUdNRkV4bzBNdnl2ZVlPeVdVSTRyb1YzM3N5VUZCUzM4R25FTXVabmtrTE1rZlhVNUVWNk80Z0VLTGJlanNHUjRTaE9OTHE5Y3FZUkZKS1F5LTVvdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:56:56+00:00",
+          "title": "PC boot loop no display after windows update? How to fix - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "c06e2610eab75bc70318444d",
+      "topic": "pc",
+      "title": "Having issues with Macro's and the Object Name not working or missing information. - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUkMybFBiY0ExVjJwZW02cGcwUmU0d0xNZEZMdkRJSS1FdlFpVHY5Qm03eVNuQ0VOdlUwQURFUktabHREeUI4RTVnWVhld3JUWW1VMGM2S3BXaHhnWGdrOHRUOF95dTNSa1BVd1JfRkk2NzVvTXZTbTBHZ0VRWEtkckozc1dDRTFZRHlTdzlKc1VMYUNJdEFldWdvSlVtQ3k0X3UxTVVZbEhqd3MzRDRWWjFRWTFkZ1NTZnU5NDJ2S3JiYXdCSmlxbFNlTDRkQ2V0UHZqRlNBVllySVk?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Having issues with Macro's and the Object Name not working or missing information. Microsoft Community Hub",
+      "published_utc": "2026-12-10T14:55:23+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUkMybFBiY0ExVjJwZW02cGcwUmU0d0xNZEZMdkRJSS1FdlFpVHY5Qm03eVNuQ0VOdlUwQURFUktabHREeUI4RTVnWVhld3JUWW1VMGM2S3BXaHhnWGdrOHRUOF95dTNSa1BVd1JfRkk2NzVvTXZTbTBHZ0VRWEtkckozc1dDRTFZRHlTdzlKc1VMYUNJdEFldWdvSlVtQ3k0X3UxTVVZbEhqd3MzRDRWWjFRWTFkZ1NTZnU5NDJ2S3JiYXdCSmlxbFNlTDRkQ2V0UHZqRlNBVllySVk?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:55:23+00:00",
+          "title": "Having issues with Macro's and the Object Name not working or missing information. - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "4cc169cad8eed344da4a7fdd",
+      "topic": "pc",
+      "title": "Tacivo - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Z3F1c3ZGekZndGpYQ21TakxvYkVmSGRWY3Fqam9XWGU1T0N0RG04OWlTYjVwT0RKM1pCYjdIR0tFOGE2VHA3N2U2Y3lnMEhGZzN1dUFPaF9Ldw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Tacivo Microsoft Store",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Z3F1c3ZGekZndGpYQ21TakxvYkVmSGRWY3Fqam9XWGU1T0N0RG04OWlTYjVwT0RKM1pCYjdIR0tFOGE2VHA3N2U2Y3lnMEhGZzN1dUFPaF9Ldw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Tacivo - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "7d2d8b3cdf5e5aef9208ccea",
+      "topic": "pc",
+      "title": "Veilwaste - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56NVFXTW1mYTQzRFdNWTdDZmdUelVVRHpvVTdsOU9IUDRzNjVBTGtXU3FEMFJrSUUwcHlFbkY4Q1RrUDBieFg2eWpZNzNnNkZxVUZSU3N3VmotZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Veilwaste Microsoft Store",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56NVFXTW1mYTQzRFdNWTdDZmdUelVVRHpvVTdsOU9IUDRzNjVBTGtXU3FEMFJrSUUwcHlFbkY4Q1RrUDBieFg2eWpZNzNnNkZxVUZSU3N3VmotZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Veilwaste - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "afd2344b4eafa5b94e70dbd8",
+      "topic": "pc",
+      "title": "Monetize and Curate 2026 Year-End Highlights - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmNuZm9BekNQNnpkM3hPcG83ZVlhQ3pEMWNISnJNYk84WWhfVkF1WDRSSHpfVzF5Zmx0Tl9DYnA4V3Y3RVdqdkx3V3BYOEVraFVPR1ZHTEczUU5PS2xYU3VPMnJNdG9xUlZia0xNVmJLblNyQTdDSjkwVHhLT2U5Q0ZPdFU0NkZfejExSGpRSEFIY2g2dko3azJFWHBfZU9wTW5rTjJB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Monetize and Curate 2026 Year-End Highlights Microsoft",
+      "published_utc": "2026-12-10T14:59:37+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmNuZm9BekNQNnpkM3hPcG83ZVlhQ3pEMWNISnJNYk84WWhfVkF1WDRSSHpfVzF5Zmx0Tl9DYnA4V3Y3RVdqdkx3V3BYOEVraFVPR1ZHTEczUU5PS2xYU3VPMnJNdG9xUlZia0xNVmJLblNyQTdDSjkwVHhLT2U5Q0ZPdFU0NkZfejExSGpRSEFIY2g2dko3azJFWHBfZU9wTW5rTjJB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:59:37+00:00",
+          "title": "Monetize and Curate 2026 Year-End Highlights - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "03dcc6421c3e106f17cf143b",
+      "topic": "pc",
+      "title": "Red Dirt Chess - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1dmFjdGZQY0lpbGd4dHp6RzRZNmFmc3ZRb2ZxUGN2VE1VOFN2UXF0WkNZUk9Eanp2SjJfUDB0cGFuSGIzbzFyOWdNVGVza0lHV2M0eEV3X2FvQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Red Dirt Chess Microsoft Store",
+      "published_utc": "2026-12-10T13:54:49+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1dmFjdGZQY0lpbGd4dHp6RzRZNmFmc3ZRb2ZxUGN2VE1VOFN2UXF0WkNZUk9Eanp2SjJfUDB0cGFuSGIzbzFyOWdNVGVza0lHV2M0eEV3X2FvQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T13:54:49+00:00",
+          "title": "Red Dirt Chess - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "87907b914743f6d69c3463b8",
+      "topic": "pc",
+      "title": "Phrasal Verbs: Learn English - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0teU5tVHMyc2xOQ0g4UGo1RnNnczVwRHpRbG94RGFmU1hSeXRzZWxOWW5BU2ZpOHhVRkpXcGR2UmN0VmQyME94TUp2bHRoRDFnSWVBbWhYWWp5QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Phrasal Verbs: Learn English Microsoft Store",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0teU5tVHMyc2xOQ0g4UGo1RnNnczVwRHpRbG94RGFmU1hSeXRzZWxOWW5BU2ZpOHhVRkpXcGR2UmN0VmQyME94TUp2bHRoRDFnSWVBbWhYWWp5QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Phrasal Verbs: Learn English - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "54d7431d0207dd94431f1d2e",
+      "topic": "ai",
+      "title": "OneLogin SSO/SCIM email mismatch - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejc3aUpYQTR3WnVvVEVUNlgyZTM4dlZNQWh3UVRFcGRJWnB5emhDOEtRbGk0OEVnUjd3LVpGVTAzQVdFUHJINXFJaG5iZVF4LU84dzZjV0RMcHhkamkyaXQ0ZkdtWDBEZ2tKTzEyUW5jd2gtb09oTVA4RVhyeGJHZmdUaThIRXc?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "OneLogin SSO/SCIM email mismatch Claude Help Center",
+      "published_utc": "2026-12-09T23:40:16+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejc3aUpYQTR3WnVvVEVUNlgyZTM4dlZNQWh3UVRFcGRJWnB5emhDOEtRbGk0OEVnUjd3LVpGVTAzQVdFUHJINXFJaG5iZVF4LU84dzZjV0RMcHhkamkyaXQ0ZkdtWDBEZ2tKTzEyUW5jd2gtb09oTVA4RVhyeGJHZmdUaThIRXc?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:40:16+00:00",
+          "title": "OneLogin SSO/SCIM email mismatch - Claude Help Center"
         }
       ]
     }

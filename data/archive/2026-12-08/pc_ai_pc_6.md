@@ -1,6 +1,5 @@
-# pc / 2026-12-08 / 候補 251–280
+# pc / 2026-12-08 / 候補 251–279
 
-- [Technical support contact - Micron Technology - Micron](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNGw4aFE2RFRLUUdUTE1ZY19uaC1pRE1tTzM3czF6SUVNb3FfXzNiaEVlLVd6QlNISmpULWlJWUVDQkhuS2NVY3Z4cG5DR2JhcWVjalJKeVFBSFZjMkk1NDMxQlhmNVBNb01pQXRB?oc=5) — Micron｜要確認｜2026-12-08T03:45:09+00:00 UTC｜discovery_index
 - [Technology Demonstration Manager in Austin, Texas | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdVNSVlB6YVp2UklzOFZOWjhUa3JFdnVpTHN4UVhOMkgwUUxoNUQxYThMQVVTSjNjT2pFVm90VVNFRldwMGhNVjRsekR5U29QSl8tTG9wVE4?oc=5) — AMD｜要確認｜2026-12-07T22:47:36+00:00 UTC｜discovery_index
 - [TicTacBee - تنزيل وتثبيت على Windows | Microsoft Store مجاناً - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTFBod3ZNUDExdDlyODAxTjNuVTdZd1NWSXlLRFRkTTE5ZnpCeVpYQ0JrMlNmU1JwdDZhd0hWYkFOck15VHNHRGpDdlh2UFlVejRCd1BucGVCT0xVM1dXVkVVUWxBdC1BQWY0cWFhQk1R?oc=5) — Microsoft Windows｜要確認｜2026-12-08T10:30:58+00:00 UTC｜discovery_index
 - [Title: NVIDIA API works in PowerShell but returns 401 in Cline IDE - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUV9VR2lZWEJzUnZHcUI0WDNnd1M1ZE1FR3ZRbVhxTGpNX2V0ckE1ZUxRczhGcmVUQXlMV2p4THVDUF83VE9QMXVrOUo3YmlNUk5QNjJJbmxGZmpRal9JR0Zsa2JLeVY2UV95TDNkdE9nZE5MNkhJQVU3UmJzWVpabDBDeEgyUks5MWxNTjdUNE9fVGc2UUdFRUdDdTZqTURJRGlTd21BMTZZTnJ4U3Rv?oc=5) — NVIDIA｜要確認｜2026-12-08T07:11:45+00:00 UTC｜discovery_index

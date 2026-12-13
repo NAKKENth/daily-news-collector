@@ -1,7 +1,5 @@
-# handhelds / 2026-12-08 / 候補 51–62
+# handhelds / 2026-12-08 / 候補 51–60
 
-- [Sky: Children of the Light - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTFBINVBwM29ldklKdnJ5Qm5UVi10d0R4eUc4RXFJaFowNHJBOFE2UkhHVW11QVBPU0dLS2hMNFRWR1JjeXdVRFpWNDVDbFFYQVU3UGRrd25tZnhDRzQzdzBNbnVRdXlXRHN2Vl9DRU5SWnp4RmdoUm4tXw?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T15:32:09+00:00 UTC｜discovery_index
-- [SpaceEngine - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUZ3A2MVVWOGFmT0Z3NmZ2enJYZl92d0gzYTE2b0hwNTVhUThZaWRnWGhrVmlyMU44WVlXNG5EaVAySjhmM2JaRVR3NWR1cWtNcHhTaS03WnhjY2lwWDk3M0ZwVGc?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T19:04:46+00:00 UTC｜discovery_index
 - [Stellar Blade™ - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUklkcWhoZ0xlLWw2Y1VkNlFrWkNKRGZSOFd4b0plc2U1UWFlZHdMRUpmaTFoZElBc3ZSSVlaTjh6aERoTFliLUV3MFpyRXQ1b0pjUDhjRjg3WUE1dktJYTB0LWVMWHZp?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T16:58:41+00:00 UTC｜discovery_index
 - [Studio Ephua: Choose Wisely Festival 2026 - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzd3NNS2hLa1dZM3p5X0liVmZoYTY3SVpxRUp5YWNvLTBhYlZZR0Z5MTNScF9idHVqR0laMU9FcmJ6S3dfVnllQ1kxOGVTcUF5Nk1tdmRfeENhcTBrZVVnWExRMjdhOTRiNkE?oc=5) — Valve Steam Deck｜要確認｜2026-12-07T21:48:41+00:00 UTC｜discovery_index｜同一話題候補 940ee2088e8e
 - [Studio Ephua: Choose Wisely Festival 2026 - Steam](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX2tsbjk2NmRsV0VaWTBETFkyNXVxYjNLTUU2WDhGdVZCSS1MMnZlLUV4NUxCd1RaNFZJeHMtcFZISl8xSjQzUVFrWTB1VDBpaVB6QmxNY1Q3SGZ0YjdZZGdVTTh5NFBCY0FUVU1uQ3Z2eVhxVjFCMVFXN1ptY2lTQmhB?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T05:20:48+00:00 UTC｜discovery_index｜同一話題候補 940ee2088e8e

@@ -1,7 +1,5 @@
-# handhelds / 2026-12-10 / 候補 51–74
+# handhelds / 2026-12-10 / 候補 51–72
 
-- [Save 25% on Solarpunk - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOTk0SGNkTnNaTlR3Z0RlNXdnaHl5V3hjX0dLUUtRQkhfaHZtaUUzSGdmV2hEZ1VVak9qQTZKS1BiWVgxWXNBYWg0bVVwZVpOM0R2RXIwbTZ1c1c4SkpTdV9EYw?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T16:37:08+00:00 UTC｜discovery_index
-- [Save 40% on ROUTINE on Steam - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LY1dCZEx5OXg1OEFKMkM5R0FsWnhjaHkyTE5lVGh1THpuU0ZTV05mcHhaamJ1b3VycF9peHJhWXJfZ05jdno1alJtakd1Y3Q5MWRJV2RCNzlrMXk0VXRN?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T16:53:41+00:00 UTC｜discovery_index
 - [Save 40% on RV There Yet? on Steam - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YNUNHYUIyMUc5clc5V2tBdUxhdlgxcW85a0hXNnpIa0RkbHVzakxGUkxuXzZySnExQWJsY1cyd09zWURDWElNeXBweEU1c05vdHB5X3RoREdpdkJsa0FJbFZpSTdjdk0?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T19:33:18+00:00 UTC｜discovery_index
 - [Save 72% on Gloomhaven on Steam - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aT2JNQTJaRU1VdmJEZF9RZXd0bEl2UlNIcERNYUdVTlI2S2lDVkRiVUZnVVJwSXRfc1FBcUo2RGIwNElhRTdQZXZQM1AtZDhqTGZJWFlkSzVKUzFVNVR0S2h6OA?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T18:16:52+00:00 UTC｜discovery_index
 - [Save 72% on Wartales on Steam - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LSnItTWRZX2dETWRYbmttdnRHWE03bzNybFBzblRhRjU2dF80QkY2MnlydlV1dHlOLXJoT0JWU1pkYTJ4OGNXMnNMTldha2dRSzFtdXhNVUpLNlNXdXQwNGJ3?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T18:10:38+00:00 UTC｜discovery_index

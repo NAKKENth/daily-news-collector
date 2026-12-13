@@ -60,32 +60,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "a0bccfccb5752681206feba3",
-      "topic": "handhelds",
-      "title": "Don't Starve Together - Steam",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwQUJVNHpSdHh1YmxkY1gyS1RtZ0djUUV4V3R4cmEwSDlGbFdLSVJQNkVndGxZOEJNWlpZWlE4ekc3THlYSDVqOHk5WkVrb1NyWTh6LU9hVlM3TXBIYUtKc2pmelh1MkZfZlRDUmpRc3I?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Don't Starve Together Steam",
-      "published_utc": "2026-12-09T18:50:40+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwQUJVNHpSdHh1YmxkY1gyS1RtZ0djUUV4V3R4cmEwSDlGbFdLSVJQNkVndGxZOEJNWlpZWlE4ekc3THlYSDVqOHk5WkVrb1NyWTh6LU9hVlM3TXBIYUtKc2pmelh1MkZfZlRDUmpRc3I?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T18:50:40+00:00",
-          "title": "Don't Starve Together - Steam"
-        }
-      ]
-    },
-    {
       "id": "b5243d2f0420c4cff645a5e9",
       "topic": "racing_games",
       "title": "Slow Roads on Steam - Steam",
@@ -316,6 +290,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T19:02:04+00:00",
           "title": "DARK SOULS™ III - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3c8454f12472d3622d7ac063",
+      "topic": "handhelds",
+      "title": "Hood Warfare 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRkJkRk44TC10OFRuUlVBa3IwY04zc0s4S3JQRFN0djhmdVFUX29ZM3ZtRmJnZnVwNWxWRUlfaHRUSUJwUDZMbkVqVk5ndngtTVlwcW9XcWIxb3F3NHc0MFlNaG1XZnhQREE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hood Warfare 2 Steam",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRkJkRk44TC10OFRuUlVBa3IwY04zc0s4S3JQRFN0djhmdVFUX29ZM3ZtRmJnZnVwNWxWRUlfaHRUSUJwUDZMbkVqVk5ndngtTVlwcW9XcWIxb3F3NHc0MFlNaG1XZnhQREE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Hood Warfare 2 - Steam"
         }
       ]
     },
@@ -684,32 +684,6 @@
       ]
     },
     {
-      "id": "6daf7be80879d19d3f42725f",
-      "topic": "handhelds",
-      "title": "MapleStory - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "MapleStory Steam",
-      "published_utc": "2026-12-09T18:52:37+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbEJ5Q3BsVHljM2NfazVyZlhocUpMcUVTcWowZ0JydFRjSHVBSkhJYlZlWjFEWl9sM2s2NlFsNGZpVnVjUXg4V215UG0tM2JGTVc5SEMtSlJUMC02MFVHMmhNSQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T18:52:37+00:00",
-          "title": "MapleStory - Steam"
-        }
-      ]
-    },
-    {
       "id": "c0bae7421a1525cee778493d",
       "topic": "handhelds",
       "title": "Grand Theft Auto: Vice City – The Definitive Edition - Steam",
@@ -1070,6 +1044,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T17:34:42+00:00",
           "title": "Oxygen Not Included - Steam"
+        }
+      ]
+    },
+    {
+      "id": "473feeb3ce63ddffeb3b5d5d",
+      "topic": "racing_games",
+      "title": "Mount Pindus Touge Pass 0.10.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zTnJFS1ByZVduRVVvQ21yR0plZHRwcjJwTG95MWtaS0lSZ1NWTXZpM3ZITHU1bmZ4X3Y3eF9xdVRZOERSX0RkMWluLVBYVnBnejdPLXRjUzhHREFGQmVDXzdPRU9VWW5BYUpqNUZ2NlA1UQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mount Pindus Touge Pass 0.10.0 overtake.gg",
+      "published_utc": "2026-12-10T08:18:50+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zTnJFS1ByZVduRVVvQ21yR0plZHRwcjJwTG95MWtaS0lSZ1NWTXZpM3ZITHU1bmZ4X3Y3eF9xdVRZOERSX0RkMWluLVBYVnBnejdPLXRjUzhHREFGQmVDXzdPRU9VWW5BYUpqNUZ2NlA1UQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:18:50+00:00",
+          "title": "Mount Pindus Touge Pass 0.10.0 - overtake.gg"
         }
       ]
     },
@@ -1699,32 +1699,6 @@
       ]
     },
     {
-      "id": "3f05ea861a17e7a6927002bd",
-      "topic": "handhelds",
-      "title": "Cult of the Lamb - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWHlXVHFKTk1sdUpZNzVoeGEzSmY1MFZCdTNCaHBmRzBONV9LOXhFUklpME0zb0VUYy1TNzUxV3NfMHNfNGRBVGs0Y0VpcER0LW5RLVpLbFRYMk1Pb05hTHE4bks3Um82X1BXZw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Cult of the Lamb Steam",
-      "published_utc": "2026-12-09T17:37:26+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCWHlXVHFKTk1sdUpZNzVoeGEzSmY1MFZCdTNCaHBmRzBONV9LOXhFUklpME0zb0VUYy1TNzUxV3NfMHNfNGRBVGs0Y0VpcER0LW5RLVpLbFRYMk1Pb05hTHE4bks3Um82X1BXZw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T17:37:26+00:00",
-          "title": "Cult of the Lamb - Steam"
-        }
-      ]
-    },
-    {
       "id": "fc4af3a3ac186f7cdbd85665",
       "topic": "racing_games",
       "title": "Gran Turismo 30th Anniversary DualSense Hands-On: Better in Person",
@@ -1795,7 +1769,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "c6854a00eef1",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV2VLQzI5d0xvTUtYcTB3anBaY01ZLVlPUXpKdWd3QWxSNVlJRjNfVGFVS2Q3M042YU0wS3I3aGdsd3llN3I2dDRJbjJzVkp2VjVHOElKVnRLNERONTE1c21DUkpXdGJONnBUYVVPLXNScnlxeTYxcXE1dzhaVG5KM1IwTzgzOUJPbEVZVlFleHpjSDAwNmYwVjFmYXVQMDFLdFRBN2ZRd3hDeFMxSnpPdW0tOWh5UE02N1c1a3A5WUh0cEwzR2s4N0I0NHlSNjVz?oc=5",
@@ -2962,11 +2935,11 @@
     {
       "id": "f0b9ffcf226dca35b346a538",
       "topic": "handhelds",
-      "title": "Courtyard - Steam",
+      "title": "COURTYARD - Steam",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zM1BFeFE4T0x2bTFpVWxQVGFKd2FJMkpKZzczck1nXy1INzd1YkxPbVVuM2xaVG9ab2pORzBYWlJnQzJPbE5pTnJZT1JKaDZkczdGN0RDWVUzSEJPX0cxVHlmSQ?oc=5",
       "source": "Valve Steam Deck",
       "publisher": "Steam",
-      "description": "Courtyard Steam",
+      "description": "COURTYARD Steam",
       "published_utc": "2026-12-10T00:43:31+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
@@ -2981,7 +2954,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T00:43:31+00:00",
-          "title": "Courtyard - Steam"
+          "title": "COURTYARD - Steam"
         }
       ]
     },
@@ -3164,32 +3137,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T18:34:05+00:00",
           "title": "Dragon Gold - Steam"
-        }
-      ]
-    },
-    {
-      "id": "6c94207ea00ea355039c15a7",
-      "topic": "handhelds",
-      "title": "SEND MORE MEN - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GMXNIMjFKb0k0d2ljUUJmWnpyTVBkZnZTYXdta1diWkJtUVNOWTg2RG92RlExRWthMXBCeVZqYXlPY2Rmek9fb1ZQdl9vSlFueGRaUTg1MlctREprTmY3OU9KWTZMd0lj?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "SEND MORE MEN Steam",
-      "published_utc": "2026-12-10T08:00:00+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GMXNIMjFKb0k0d2ljUUJmWnpyTVBkZnZTYXdta1diWkJtUVNOWTg2RG92RlExRWthMXBCeVZqYXlPY2Rmek9fb1ZQdl9vSlFueGRaUTg1MlctREprTmY3OU9KWTZMd0lj?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T08:00:00+00:00",
-          "title": "SEND MORE MEN - Steam"
         }
       ]
     },
@@ -3804,7 +3751,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "#52 Ford GT40 - BOAC 500 1967 - Reviews overtake.gg",
-      "published_utc": "2026-12-10T10:58:47+00:00",
+      "published_utc": "2026-12-10T10:55:07+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3817,7 +3764,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T10:58:47+00:00",
+          "published_utc": "2026-12-10T10:55:07+00:00",
           "title": "#52 Ford GT40 - BOAC 500 1967 - Reviews - overtake.gg"
         }
       ]
@@ -3942,6 +3889,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1842a0859032",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDFBajBTdlFXOFAtZzZmQnYzWWpkMWR3NGF4Q2NCamlTTmpxaHpfSjd2T3p3aTdvQ3gzOHpKUElfanNjdXN4MmFSaU1CLURBVjlWSFg5SlJqa0VtYVB2N1JyUmdOS1ZKSGg4VWFHTEdXcG9maW5CSjN0Z2FJTThDZ19acFVKLWUzbnE5Z2Y4U3lrcEhxVnU0M3dnTWNuNWhRNmUxZVZYM21KQUVYSkxKeElkMGNOVmJx?oc=5",
@@ -3950,33 +3898,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T17:13:59+00:00",
           "title": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) 1.2 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "0484f035045f25b21369b848",
-      "topic": "racing_games",
-      "title": "AC Server Wrapper – set up AssettoServer in a few clicks, with AI that races you 0.6.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkJFaEI4MUY0RnJsdXJQa0FnbVZvMUQxbW5tdzhleDMwOFFhaE9fTFhSZzN3QUZTaF9hZUpjYnA3WE9HN3ZxNGVNVFZMOGxobTVSX3ZmSWVEN0xpS1ZZRGxDVDN1RU5XYjF1SV9XdDczTzJCMUVpV0l6Wk5HVG43Nk5Pa2xvbUNxcHpfOGZPMTQwWEE2SVNTYTQ2bE5HSS1PZ1FhakZtd281NTlrQkZ2VXB5NU5MMFMxSUg1TnVkTEtXbndDQnhn?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "AC Server Wrapper – set up AssettoServer in a few clicks, with AI that races you 0.6.0 overtake.gg",
-      "published_utc": "2026-12-09T20:14:51+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "c6854a00eef1",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkJFaEI4MUY0RnJsdXJQa0FnbVZvMUQxbW5tdzhleDMwOFFhaE9fTFhSZzN3QUZTaF9hZUpjYnA3WE9HN3ZxNGVNVFZMOGxobTVSX3ZmSWVEN0xpS1ZZRGxDVDN1RU5XYjF1SV9XdDczTzJCMUVpV0l6Wk5HVG43Nk5Pa2xvbUNxcHpfOGZPMTQwWEE2SVNTYTQ2bE5HSS1PZ1FhakZtd281NTlrQkZ2VXB5NU5MMFMxSUg1TnVkTEtXbndDQnhn?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T20:14:51+00:00",
-          "title": "AC Server Wrapper – set up AssettoServer in a few clicks, with AI that races you 0.6.0 - overtake.gg"
         }
       ]
     },
@@ -4628,6 +4549,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T08:00:00+00:00",
           "title": "Drunken Goddess Reflux - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f219a55ad3a0522215bc5389",
+      "topic": "handhelds",
+      "title": "Resilient Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BTENPTk41TTVqRm1INy1wenY0ZDNhOWZzdS00ZkxEbGtGVURRNFVoaVJ0YXdIQXJuSWZyMmM2TjBsZmg5ekxUV3J5UG5meHhPYnBkS1pScXFzQ2FsdUhMZzlEZmpzTVNNNnc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Resilient Demo Steam",
+      "published_utc": "2026-12-09T19:27:24+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BTENPTk41TTVqRm1INy1wenY0ZDNhOWZzdS00ZkxEbGtGVURRNFVoaVJ0YXdIQXJuSWZyMmM2TjBsZmg5ekxUV3J5UG5meHhPYnBkS1pScXFzQ2FsdUhMZzlEZmpzTVNNNnc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T19:27:24+00:00",
+          "title": "Resilient Demo - Steam"
         }
       ]
     },
@@ -5357,6 +5304,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T17:11:34+00:00",
           "title": "ZeroNoise 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b3e7f66d5b71d5888ce3ce8a",
+      "topic": "racing_games",
+      "title": "Fiat 131 Abarth | Michael Baltes 1.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZaVV1S0I4VHdHd2dqOEJGNFRVOFRpZjItY2F4dFVabGRVMFFETVVId2tLQ2RKX1hlWTl0QlJkTlo4OWdvMTAtMnBRS2Uyekk1MVl6aU14S3AyQmpCc05NU1lyd1dUUjFRa29FVVpSZXlULWw0YUZUNVJrVQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Fiat 131 Abarth | Michael Baltes 1.2 overtake.gg",
+      "published_utc": "2026-12-10T14:20:30+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZaVV1S0I4VHdHd2dqOEJGNFRVOFRpZjItY2F4dFVabGRVMFFETVVId2tLQ2RKX1hlWTl0QlJkTlo4OWdvMTAtMnBRS2Uyekk1MVl6aU14S3AyQmpCc05NU1lyd1dUUjFRa29FVVpSZXlULWw0YUZUNVJrVQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T14:20:30+00:00",
+          "title": "Fiat 131 Abarth | Michael Baltes 1.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0ecbc09c9709c355da826a00",
+      "topic": "racing_games",
+      "title": "Engine Sound Studio 0.8 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ocG1XbEpEQ2lJc2plQnhoek1fd3AwdVlCcDZfVFIxX3VNUjl0WXRPWExaM2VZYmlpSWFGV1Utc1JOOUNyUlRuN2JrT1Rxd183YXlORDd1Q28ybFdYSl9Rd1haeGlrNmY3cUNNUw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Engine Sound Studio 0.8 overtake.gg",
+      "published_utc": "2026-12-10T05:53:16+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ocG1XbEpEQ2lJc2plQnhoek1fd3AwdVlCcDZfVFIxX3VNUjl0WXRPWExaM2VZYmlpSWFGV1Utc1JOOUNyUlRuN2JrT1Rxd183YXlORDd1Q28ybFdYSl9Rd1haeGlrNmY3cUNNUw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T05:53:16+00:00",
+          "title": "Engine Sound Studio 0.8 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cf7ce3dac92924d266cc7d8a",
+      "topic": "racing_games",
+      "title": "Swatow Street Circuit (Shantou, China) - Day & Night Standalone 1.1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmlfWDJhMlBBTUpJd1FXWXFFaHRva2NxTHRLLTZ0ci1OaTNjN0VYYW9CcUd5ZkViTGxBcHNWYVctYWdhaE5mSXlZTm9BaDFSWXlkTFNhbk9VdUZXUVlPVUcwOTNxRWgzRV9ETHg2QUtzcHRZWktWTDZQX24tRUdKX2J0Vmotdk12VGFkTDVUR2NwVFB5Smhqc2ctckNLZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Swatow Street Circuit (Shantou, China) - Day & Night Standalone 1.1.0 overtake.gg",
+      "published_utc": "2026-12-10T05:15:45+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmlfWDJhMlBBTUpJd1FXWXFFaHRva2NxTHRLLTZ0ci1OaTNjN0VYYW9CcUd5ZkViTGxBcHNWYVctYWdhaE5mSXlZTm9BaDFSWXlkTFNhbk9VdUZXUVlPVUcwOTNxRWgzRV9ETHg2QUtzcHRZWktWTDZQX24tRUdKX2J0Vmotdk12VGFkTDVUR2NwVFB5Smhqc2ctckNLZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T05:15:45+00:00",
+          "title": "Swatow Street Circuit (Shantou, China) - Day & Night Standalone 1.1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "413fbcb64130556ef3e7d0f2",
+      "topic": "racing_games",
+      "title": "Rafael Camara's 2026 Haas Helmet! ACSPRH V2 3.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdTFRZ2NtWjAtUjlZZG9jZU5YZGtpRmhQUHBvbjZvOC0zc0hEaU9zZlhnQXNwb3JXUllSV1dIelpyOFZfRlZuUUhfcUt0dmdFRU5sLUI5R3hWZmh2MlpfYzQtS0ZrMGd5Mk05VEU3elEzR1VfRHE2Y2VfLTIycHpUd1Y2S0wxV2Y3M3c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Rafael Camara's 2026 Haas Helmet! ACSPRH V2 3.0 overtake.gg",
+      "published_utc": "2026-12-10T01:04:49+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdTFRZ2NtWjAtUjlZZG9jZU5YZGtpRmhQUHBvbjZvOC0zc0hEaU9zZlhnQXNwb3JXUllSV1dIelpyOFZfRlZuUUhfcUt0dmdFRU5sLUI5R3hWZmh2MlpfYzQtS0ZrMGd5Mk05VEU3elEzR1VfRHE2Y2VfLTIycHpUd1Y2S0wxV2Y3M3c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T01:04:49+00:00",
+          "title": "Rafael Camara's 2026 Haas Helmet! ACSPRH V2 3.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "fe17495266444f41e223ffd8",
+      "topic": "racing_games",
+      "title": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) 1.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTdHY2JSeGp3UzFiRzE3Q0c0OFRITTJ3M0tZaHUyWFk0Q1BOcGpnRmZuNEllMURYVnI1V0pJU1J6TTVXeWFETTNsYmlaMDR1Nm1mTnZmSGxIaWItS3BYaFl0WndFN2RCRmRPYUNiY182SlBmaU1PdnVxaGRKYXhEcV9rLTd6T2JGZmotalFvWUtydmFoR21meUJ3dTJNQmpvZ1JPWnF5U0hULV9uV000MlQ0Z2Q4ZWJCVS1QbTlCZEE2QQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) 1.2 overtake.gg",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1842a0859032",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTdHY2JSeGp3UzFiRzE3Q0c0OFRITTJ3M0tZaHUyWFk0Q1BOcGpnRmZuNEllMURYVnI1V0pJU1J6TTVXeWFETTNsYmlaMDR1Nm1mTnZmSGxIaWItS3BYaFl0WndFN2RCRmRPYUNiY182SlBmaU1PdnVxaGRKYXhEcV9rLTd6T2JGZmotalFvWUtydmFoR21meUJ3dTJNQmpvZ1JPWnF5U0hULV9uV000MlQ0Z2Q4ZWJCVS1QbTlCZEE2QQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) 1.2 - overtake.gg"
         }
       ]
     }

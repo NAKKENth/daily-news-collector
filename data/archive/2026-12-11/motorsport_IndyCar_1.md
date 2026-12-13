@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-11 / 候補 1–41
+# IndyCar / 2026-12-11 / 候補 1–42
 
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-11T07:52:20+00:00 UTC｜discovery_index
 - [2026 nhra top fuel - RACER - Racing News](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Paks4bnJBbk8tOU5WaEkxbmtkajVmOXpMRDlNaUJXMVlRdnJBVXRpU2YwWWhpZ2pjQ2diU0NQS2NMazdwREtUVV9kUWRZeDgxSmdpQ241eEl5Q1U?oc=5) — RACER｜要確認｜2026-12-11T03:23:33+00:00 UTC｜discovery_index
@@ -33,6 +33,7 @@
 - [Notes: Sunoco Adds Lightning Bolt to Kyffin Simpson’s Livery - INDYCAR.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ec1NPaGFuaWNFWTZuR2ZTRkppYTVrakpsSXBYbVNRc09FVVdPRVFoQUJBZ29LblkwUzF5ZVkzM1pSN194ZlptXzItejhLOURSSzR0cGVEV1ZFLTg2M2JXZXdIVDF5NEk?oc=5) — IndyCar Official｜要確認｜2026-12-10T21:53:38+00:00 UTC｜discovery_index
 - [ORECA appointed engine supplier to FIA F2 and F3 - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDRaMVMya05uWkhsNDIyQ3hGZUhtZHhHS05KVHlpUi13R1BVUlFxcm1DWk9lODRIaldhM2xHZmZrWmE3YnJtcGNvbVZoMTNXNzExT3drYU5CNGpaVmtrNTdPZEJabHRRak1nT2JxajREYTRHQzlCekQxTmNNelV4UlBGQQ?oc=5) — RACER｜要確認｜2026-12-11T13:22:00+00:00 UTC｜discovery_index
 - [Panoz dp-01 - RACER - Racing News](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UaW5jeUpJWTZpaV9keWU4dm8wd3U0SmZ5V0NDeWVUeWpvcUVRYlpDbE1hemd4dUdOTVpST1hVNDA1UDlmSzlSaFJzYw?oc=5) — RACER｜要確認｜2026-12-10T18:48:37+00:00 UTC｜discovery_index
+- [Panoz dp-01 - RACER - Racing News](https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4Q1NkV21KOEhYaTE1cll0MEhhRzBNV1RWNDFkVWVFTTNhVzlINUl5SGcyblRNcS1oTlJGY1JzUjdsY2gzNk51U3VoNWs?oc=5) — RACER｜要確認｜2026-12-10T18:48:37+00:00 UTC｜discovery_index
 - [The Numbers Game: Teams Target Impressive Digits in 2027 - INDYCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9GMDBpZ250V080bHJHLWhPaS1BdHFQV3ZkRkxxaUd3elhGdXJmWXFWZm00elNYU3VOeHFqNWVhcnBaVmR6NWxxcWZ0NVN1aFNPQmRDVjJqdjd3eGpPc0ktOWFCekJuTGkyWFZrWndMcTF0X1E?oc=5) — IndyCar Official｜要確認｜2026-12-11T05:37:47+00:00 UTC｜discovery_index
 - [V8 power units - RACER - Racing News](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LdlZyeXlqRlA0OUtLeUtmTC1FamN2dzJtY09kNkdfUnVCU0FVLVB0NHh2WXJkeDRDQWlsUWRjMlY4WWUtWnQ0Mzd1ZWF0OEw1aE9N?oc=5) — RACER｜要確認｜2026-12-11T03:23:33+00:00 UTC｜discovery_index
 - [V8 power units - RACER - Racing News](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wR3NXbzV3ZEkyVDJFQndSVkxVeC13VkFXVjZoeW16TXR0Rm9GRUVXTXI3czE5eFJsNEhtNWFnWGpuMG5hMnpjcThQbnhCaHJNWXc?oc=5) — RACER｜要確認｜2026-12-11T03:23:33+00:00 UTC｜discovery_index

@@ -136,36 +136,6 @@
       ]
     },
     {
-      "id": "cf3d2803cf1a2cfad345cae7",
-      "topic": "pc",
-      "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き",
-      "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに申し込むと、500円分 […]",
-      "published_utc": "2026-12-10T16:27:27+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-10T16:27:27+00:00",
-          "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/07",
-      "article_modified_raw": "2026/12/07",
-      "enrichment": "url_only"
-    },
-    {
       "id": "7a33ca7bc062721f95fd2b4a",
       "topic": "ai",
       "title": "View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center",
@@ -348,6 +318,32 @@
       ]
     },
     {
+      "id": "021965cf4d786766700d8721",
+      "topic": "pc",
+      "title": "Hermes Agent - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNU3hUeTlNS1JwWmQxd0hDYVh5SE9lX2FENmlzbS1HUTFPUmoyMlZ5eDdrTUcxZjM3VHd1Q2hlYTl4UHJfck5fSWZNcHNUeFV1UkwxMnJfM3pHTVl6VWpBWXlUOXhDYlpnQThfRmNR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Hermes Agent - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNU3hUeTlNS1JwWmQxd0hDYVh5SE9lX2FENmlzbS1HUTFPUmoyMlZ5eDdrTUcxZjM3VHd1Q2hlYTl4UHJfck5fSWZNcHNUeFV1UkwxMnJfM3pHTVl6VWpBWXlUOXhDYlpnQThfRmNR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Hermes Agent - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
       "id": "cc9d9bfcd721b5bc29b5ef78",
       "topic": "pc",
       "title": "Spotlight Sessions - NVIDIA - NVIDIA",
@@ -400,32 +396,6 @@
       ]
     },
     {
-      "id": "50ba6faabdade67805abbd22",
-      "topic": "ai",
-      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-11T13:18:08+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T13:18:08+00:00",
-          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "97c588e1a0e707a12bd6cba4",
       "topic": "ai",
       "title": "Claude Code power user tips | Claude Help Center - Claude Help Center",
@@ -448,32 +418,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T19:52:00+00:00",
           "title": "Claude Code power user tips | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "e842159a2149c459e26c90aa",
-      "topic": "ai",
-      "title": "Claude Enterprise consumption guide | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVkyeTh6M3BDZ1liZktkcE5aSE44NVdhZHBZMVE3OWlsT2lDRms2YVJTbEJRTXozYzlwb1llNjRwSDZpUlY2Yjl4UlBVM0FLM21ERG05VzRwN2dQdDhDeVBPUklXYlNVT1pBbEVQUm5QQzN1QUlZZ2JtVHF1Qk1OSHJHMzlCRXhFRWdj?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Claude Enterprise consumption guide | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-10T21:55:32+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVkyeTh6M3BDZ1liZktkcE5aSE44NVdhZHBZMVE3OWlsT2lDRms2YVJTbEJRTXozYzlwb1llNjRwSDZpUlY2Yjl4UlBVM0FLM21ERG05VzRwN2dQdDhDeVBPUklXYlNVT1pBbEVQUm5QQzN1QUlZZ2JtVHF1Qk1OSHJHMzlCRXhFRWdj?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T21:55:32+00:00",
-          "title": "Claude Enterprise consumption guide | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -686,32 +630,6 @@
       ]
     },
     {
-      "id": "448685747aae3757426adc99",
-      "topic": "ai",
-      "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Rosalind Academic Plan | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-11T06:34:10+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T06:34:10+00:00",
-          "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "3a13a5b8cad707e584624ad4",
       "topic": "ai",
       "title": "ChatGPT Business plugin credit promotions | OpenAI Help Center - OpenAI Help Center",
@@ -738,14 +656,14 @@
       ]
     },
     {
-      "id": "1ee993283a593ca24713d2ee",
+      "id": "a2093997d5766bf9a38eaea9",
       "topic": "ai",
-      "title": "Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2JXVDdnMDFDWUhWczV4UDJXZ0tfbHhpU3d5ZzBvM1ZZcVpmWUJDQWJFdDd3Y0xQaUhrNzY4T3ZiSmU3Si1XVnYyX2VYN001LXFKRUF5N191cHNFTkR0Y0tZcVQ4aVlCTkpHbnNrWFpUd0dIODg4X1dmOW9WVVduYW9YbGt0dnFKTjlnUENEQkkza0VWOXRZU0tJU19WX0x0Nkd3YUl6S09JMngxMnc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-10T16:16:19+00:00",
+      "title": "Manage plugins for your organization | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3Q0ZGpOYWFWMEQzSzdUdF9FOFlHMnF6V0pvRF82Z0xwTFBFQm1UbXhudXpER0pweU1WOUVMNF9sMklSWlZBaDVIdVY3b3ZTRjN5NUxNNHlpQ3otdENLc2ZFTXBTY0RVZG9ZSFFkM0FJVlJfOEVRMFJ4WWQ3MTBNMHc3YV9TM0E5WWxXaA?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Manage plugins for your organization | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-11T00:25:27+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -754,38 +672,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2JXVDdnMDFDWUhWczV4UDJXZ0tfbHhpU3d5ZzBvM1ZZcVpmWUJDQWJFdDd3Y0xQaUhrNzY4T3ZiSmU3Si1XVnYyX2VYN001LXFKRUF5N191cHNFTkR0Y0tZcVQ4aVlCTkpHbnNrWFpUd0dIODg4X1dmOW9WVVduYW9YbGt0dnFKTjlnUENEQkkza0VWOXRZU0tJU19WX0x0Nkd3YUl6S09JMngxMnc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3Q0ZGpOYWFWMEQzSzdUdF9FOFlHMnF6V0pvRF82Z0xwTFBFQm1UbXhudXpER0pweU1WOUVMNF9sMklSWlZBaDVIdVY3b3ZTRjN5NUxNNHlpQ3otdENLc2ZFTXBTY0RVZG9ZSFFkM0FJVlJfOEVRMFJ4WWQ3MTBNMHc3YV9TM0E5WWxXaA?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T16:16:19+00:00",
-          "title": "Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "99fbc4100a992fa617af2727",
-      "topic": "ai",
-      "title": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjAzV3F2cmhLakk1X2pBRTA0VEh0TEdVbFB1R1d2akF0UmxZX0lRM012aW84b1JXOVJLenZEcEo3ZzlBQVhIY3JIYWRiUWJIUTBtZGxPaW9yaS1scmxTYmtTZDJVU1M5T2p3QktFRjBGSkpMdUNGcy1WdG1fMERabWk3YmU5U3pNRE5FWlhoWkVVZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-11T14:57:32+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjAzV3F2cmhLakk1X2pBRTA0VEh0TEdVbFB1R1d2akF0UmxZX0lRM012aW84b1JXOVJLenZEcEo3ZzlBQVhIY3JIYWRiUWJIUTBtZGxPaW9yaS1scmxTYmtTZDJVU1M5T2p3QktFRjBGSkpMdUNGcy1WdG1fMERabWk3YmU5U3pNRE5FWlhoWkVVZw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T14:57:32+00:00",
-          "title": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-11T00:25:27+00:00",
+          "title": "Manage plugins for your organization | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -870,11 +762,11 @@
     {
       "id": "1f49777fd66d17f8f4f2ee7a",
       "topic": "pc",
-      "title": "December 2026 announcements - Microsoft Learn",
+      "title": "December 2026 announcements - Partner Center announcements - Microsoft Learn",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
       "source": "Microsoft Windows",
       "publisher": "Microsoft Learn",
-      "description": "December 2026 announcements Microsoft Learn",
+      "description": "December 2026 announcements - Partner Center announcements Microsoft Learn",
       "published_utc": "2026-12-11T09:34:22+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
@@ -889,7 +781,7 @@
           "publisher": "Microsoft Learn",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T09:34:22+00:00",
-          "title": "December 2026 announcements - Microsoft Learn"
+          "title": "December 2026 announcements - Partner Center announcements - Microsoft Learn"
         }
       ]
     },
@@ -1083,7 +975,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Launching your first ChatGPT Ads campaign (video) | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-11T06:07:47+00:00",
+      "published_utc": "2026-12-11T13:54:21+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1096,7 +988,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T06:07:47+00:00",
+          "published_utc": "2026-12-11T13:54:21+00:00",
           "title": "Launching your first ChatGPT Ads campaign (video) | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1161,7 +1053,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Ads overview for advertisers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-11T07:15:55+00:00",
+      "published_utc": "2026-12-11T13:37:34+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1174,7 +1066,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T07:15:55+00:00",
+          "published_utc": "2026-12-11T13:37:34+00:00",
           "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1254,6 +1146,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T23:46:25+00:00",
           "title": "Assign a program to custom roles on Enterprise plans - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "0fc4b64155ca868d0863d3e5",
+      "topic": "pc",
+      "title": "FORMATNUMBER function - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaktCWUczVm9FRW1zVFBGd01fQnFvYkphZ0JsVG15UGVzYnJ4a05EcU9mMUpQQnctclFDRXh3eVNyYU1OMWVWdDBsaUNMbmZ0UjduejJ2bU9KNjNTQjBGN3VQdTFNa0ZhNjlOeVB5ZXY3SktwaDZJZXcxbnBFQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "FORMATNUMBER function Microsoft Support",
+      "published_utc": "2026-12-11T08:14:40+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaktCWUczVm9FRW1zVFBGd01fQnFvYkphZ0JsVG15UGVzYnJ4a05EcU9mMUpQQnctclFDRXh3eVNyYU1OMWVWdDBsaUNMbmZ0UjduejJ2bU9KNjNTQjBGN3VQdTFNa0ZhNjlOeVB5ZXY3SktwaDZJZXcxbnBFQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:14:40+00:00",
+          "title": "FORMATNUMBER function - Microsoft Support"
         }
       ]
     },
@@ -4780,7 +4698,7 @@
       "source": "Microsoft Windows",
       "publisher": "Microsoft Support",
       "description": "December 10, 2026—Hotpatch KB5143588 (OS Build 26100.33922) Out-of-band Microsoft Support",
-      "published_utc": "2026-12-10T19:22:47+00:00",
+      "published_utc": "2026-12-10T18:46:59+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4793,7 +4711,7 @@
           "source": "Microsoft Windows",
           "publisher": "Microsoft Support",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T19:22:47+00:00",
+          "published_utc": "2026-12-10T18:46:59+00:00",
           "title": "December 10, 2026—Hotpatch KB5143588 (OS Build 26100.33922) Out-of-band - Microsoft Support"
         }
       ]
@@ -4813,6 +4731,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "bb278a341fc4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXy1FLUl6NjNMLTVsenA5alJydXNoUVU4Y0UzT0dfS1A1SkdhRTFjLWh3OHZzUHFhSHhIMHlXckxSWVY1Y3NaUmk5Q2E1aEZlREJSa3NJYWFMTDZIczR5YkJ6T09DWUtKZE1Va0hENklyeWhuSFZYNExUek1mUUxUeG93dlBHUWhPSkh2VnRIbWd4UUtVdjBqSkVsV2NyZ3B2ckFnSVRnNk1XZElCNWlNVU9Ya1VoN05yWGZr?oc=5",
@@ -9396,32 +9315,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "d3a867f187603c5ff034a352",
-      "topic": "pc",
-      "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元",
-      "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 4～7冊: 5％還元 […]",
-      "published_utc": "2026-12-10T22:26:30+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-10T22:26:30+00:00",
-          "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元"
-        }
-      ]
-    },
-    {
       "id": "19ae306472925a39aa797ccd",
       "topic": "ai",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -11796,6 +11689,32 @@
       ]
     },
     {
+      "id": "7c32165111b68a456f87042c",
+      "topic": "ai",
+      "title": "Creating ads in Ads Manager | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiSG9UUXdjbDJidW8xX18tenF3bUFuZXpVMm9weHR2c2NUbkxLcHFFdU8zNlVwSWVQOXpnN0Rfajl4dl9GbFNRaGNSMnlnUWNWRm4zUTlMeWZ0TnBLNUZVeW1XLXMtbjZZanptejcxSzE2cGNGcHdNOXNwdlk?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating ads in Ads Manager | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-11T13:43:24+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiSG9UUXdjbDJidW8xX18tenF3bUFuZXpVMm9weHR2c2NUbkxLcHFFdU8zNlVwSWVQOXpnN0Rfajl4dl9GbFNRaGNSMnlnUWNWRm4zUTlMeWZ0TnBLNUZVeW1XLXMtbjZZanptejcxSzE2cGNGcHdNOXNwdlk?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T13:43:24+00:00",
+          "title": "Creating ads in Ads Manager | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "7373f4980f533f6753cfab1c",
       "topic": "ai",
       "title": "How to use Link by Stripe with Claude Duet | Claude Help Center - Claude Help Center",
@@ -11974,32 +11893,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T19:13:32+00:00",
           "title": "Micron's First Quarter 2027 Financial Call - Micron Investor Relations"
-        }
-      ]
-    },
-    {
-      "id": "3497c9ca0267cd0f3bd89bd7",
-      "topic": "pc",
-      "title": "Atomic Heart - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "Atomic Heart - NVIDIA NVIDIA",
-      "published_utc": "2026-12-11T07:09:50+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T07:09:50+00:00",
-          "title": "Atomic Heart - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -13000,7 +12893,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak Trusted Access requirements OpenAI Help Center",
-      "published_utc": "2026-12-11T05:20:34+00:00",
+      "published_utc": "2026-12-11T13:13:43+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -13013,7 +12906,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T05:20:34+00:00",
+          "published_utc": "2026-12-11T13:13:43+00:00",
           "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center"
         }
       ]
@@ -13197,6 +13090,631 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T08:00:00+00:00",
           "title": "Nex N3-Flash-Previewの知能、性能、料金の分析 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "265ba076e27a50902a553760",
+      "topic": "pc",
+      "title": "Manual Account Verification Request – Lebanon (+961) & Public API Endpoints Access (build.nvidia.com) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUHhnaHkxaDZhWGNWUmVIcGZVUmhVcVU2ckJMNXZkZThoeF9PMnVpMXBIVGI5T3Y2b2hMSG9CR2pHQlI0cXR4OHYyM21MdTBUSlNrYUI5UUs1MzJhWS0xSnBCT2lZSWkzNmZjYnJyR2ZnMkRvQmQzODBBejVhWU51MlBVVEVfTHNDY0xuOFNFUnlKX05FaWxDeG5EVUh5Z3NDMkF5bVEtWmhGZkNnNE1sZm12b05DN0VFcjhtSEV6X1Fzd2VUUlJSWi1jMGl4Rll0WWFJ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request – Lebanon (+961) & Public API Endpoints Access (build.nvidia.com) NVIDIA Developer Forums",
+      "published_utc": "2026-12-11T13:54:50+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUHhnaHkxaDZhWGNWUmVIcGZVUmhVcVU2ckJMNXZkZThoeF9PMnVpMXBIVGI5T3Y2b2hMSG9CR2pHQlI0cXR4OHYyM21MdTBUSlNrYUI5UUs1MzJhWS0xSnBCT2lZSWkzNmZjYnJyR2ZnMkRvQmQzODBBejVhWU51MlBVVEVfTHNDY0xuOFNFUnlKX05FaWxDeG5EVUh5Z3NDMkF5bVEtWmhGZkNnNE1sZm12b05DN0VFcjhtSEV6X1Fzd2VUUlJSWi1jMGl4Rll0WWFJ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T13:54:50+00:00",
+          "title": "Manual Account Verification Request – Lebanon (+961) & Public API Endpoints Access (build.nvidia.com) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "d9a6a7df71fbd44f142e39f0",
+      "topic": "pc",
+      "title": "Interface Errors and State - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEs2dVBiLTVHNmtGNm9KMTlkYkhHZVNpcWtFUWV1R2VBaWg3dFZwdE9IMUgtdkdNaVJTLVZFVm8xeTZHeEpkX01zVnlyd2FVYjFYVWNaaC1Nb19wSzFhSjBUNHJkT1ZMTFB6NTZzc1ExN1hhUk9kQUR0QnZGM3c5Qg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Interface Errors and State NVIDIA",
+      "published_utc": "2026-12-11T14:16:18+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEs2dVBiLTVHNmtGNm9KMTlkYkhHZVNpcWtFUWV1R2VBaWg3dFZwdE9IMUgtdkdNaVJTLVZFVm8xeTZHeEpkX01zVnlyd2FVYjFYVWNaaC1Nb19wSzFhSjBUNHJkT1ZMTFB6NTZzc1ExN1hhUk9kQUR0QnZGM3c5Qg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T14:16:18+00:00",
+          "title": "Interface Errors and State - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "d4f5e31cad3b484487ca8c31",
+      "topic": "pc",
+      "title": "Omniverse Base Container - Ubuntu 26 (aarch64) - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFY1Qk5IRW5NV3VrU3NQdUN4cHMzYzlld1NYaFBiR09HWVRuUHk5QTZFWjJfRzFXclBDaG8zd3p6OHNTRUtaZk12akFqVFJydW51M0xWYTBXd1ExRkNLZ1FxZ3JaSjlRVWtmTVF6ek1maDk5ZV9xbFQ0UFhuOHV2V1UzR3E3OWMzLU1DTENNSWFlNW9zWUE0ZVp6Yw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Omniverse Base Container - Ubuntu 26 (aarch64) NVIDIA",
+      "published_utc": "2026-12-11T06:47:42+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFY1Qk5IRW5NV3VrU3NQdUN4cHMzYzlld1NYaFBiR09HWVRuUHk5QTZFWjJfRzFXclBDaG8zd3p6OHNTRUtaZk12akFqVFJydW51M0xWYTBXd1ExRkNLZ1FxZ3JaSjlRVWtmTVF6ek1maDk5ZV9xbFQ0UFhuOHV2V1UzR3E3OWMzLU1DTENNSWFlNW9zWUE0ZVp6Yw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:47:42+00:00",
+          "title": "Omniverse Base Container - Ubuntu 26 (aarch64) - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "98c15233c714b925de8a611b",
+      "topic": "pc",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3lKR2NuVGI5WjNUSFV4RDhpNV9MbVg2QW1JamhOUXl4c3RqZGpsR3pqR1FrbmVrX1JLVlpBcjRreE8xZFd5ZGhudVhtVnQ0UnpVT3A4clgySzZWT2JNRHU5QUVQQWNMdU9zb2NxRFV0LTduUklfZFNxQVZFV2tlbkVrMXNfRk41SmpRZWdfcmtGTlV0T2laM3AweE9QdFRhZUVxTlFEenkwUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026 Microsoft",
+      "published_utc": "2026-12-11T02:00:19+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3lKR2NuVGI5WjNUSFV4RDhpNV9MbVg2QW1JamhOUXl4c3RqZGpsR3pqR1FrbmVrX1JLVlpBcjRreE8xZFd5ZGhudVhtVnQ0UnpVT3A4clgySzZWT2JNRHU5QUVQQWNMdU9zb2NxRFV0LTduUklfZFNxQVZFV2tlbkVrMXNfRk41SmpRZWdfcmtGTlV0T2laM3AweE9QdFRhZUVxTlFEenkwUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T02:00:19+00:00",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "ca72d139183d6b9ecf45de98",
+      "topic": "pc",
+      "title": "FreeLLMAPI - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmQjhRdEk0aUJoMlVsVHdRUjd4LXNLeDA0NFAtVGVMOE1jeXVSRGF5d05NLW5aNmJLUERCcnNla1AwcW1iTkVwWUpwcW4xNnd4MzlXUDRUbjVYQzhRTVl0dTN6MkVlZERQY0g3STVn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "FreeLLMAPI Microsoft Store",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmQjhRdEk0aUJoMlVsVHdRUjd4LXNLeDA0NFAtVGVMOE1jeXVSRGF5d05NLW5aNmJLUERCcnNla1AwcW1iTkVwWUpwcW4xNnd4MzlXUDRUbjVYQzhRTVl0dTN6MkVlZERQY0g3STVn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "FreeLLMAPI - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "db61ac03e1adb5a2247666c0",
+      "topic": "pc",
+      "title": "Upgrade to Exchange Server SE CU1 Product Key - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1k1OGRpNDNjSXF0QnZ5Smw2cHJ6WWN3OGpGQnRBM1RSSHFBWFhvdlNkVjlmdDlZeTZvelJ0SmllQmZyNXZSYUJUZGlRWEp3aVBDelU0RkFNa1NIRU9JS3pvSi1tc3NiaGludjNLQlA1V2NJazFxUVlSa1hOVmdELXczUkJJT3dZMHBJcFRLWWZxRUZOVEVR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Upgrade to Exchange Server SE CU1 Product Key Microsoft Learn",
+      "published_utc": "2026-12-10T18:45:50+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1k1OGRpNDNjSXF0QnZ5Smw2cHJ6WWN3OGpGQnRBM1RSSHFBWFhvdlNkVjlmdDlZeTZvelJ0SmllQmZyNXZSYUJUZGlRWEp3aVBDelU0RkFNa1NIRU9JS3pvSi1tc3NiaGludjNLQlA1V2NJazFxUVlSa1hOVmdELXczUkJJT3dZMHBJcFRLWWZxRUZOVEVR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T18:45:50+00:00",
+          "title": "Upgrade to Exchange Server SE CU1 Product Key - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "6c51ee4bf18dfbe7208835c6",
+      "topic": "pc",
+      "title": "Missing Shared Calendar Permissions Option - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDRFZ2VienoyQ3ZSSWN5Ty1URzFud1c3RVhZUXptRzFJU3dDU2NvTUZZSXp1akcxdmNfREhnTGVRX3dzTkxwMUNTYmJNd1puMm5FSWE1ektVRDVIZEx4NXc1WkNMSnhpQ3gxQ1lKaUFRQ1dzcHBDU2tsU25faS1Wa1AtRkZ1NG80MWhraTVfRWpLeXd5MkZ6SjA1RVExTFA5SlpPQVNGVUhVLVVVV25LUnlTbw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Missing Shared Calendar Permissions Option Microsoft Community Hub",
+      "published_utc": "2026-12-10T15:00:06+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDRFZ2VienoyQ3ZSSWN5Ty1URzFud1c3RVhZUXptRzFJU3dDU2NvTUZZSXp1akcxdmNfREhnTGVRX3dzTkxwMUNTYmJNd1puMm5FSWE1ektVRDVIZEx4NXc1WkNMSnhpQ3gxQ1lKaUFRQ1dzcHBDU2tsU25faS1Wa1AtRkZ1NG80MWhraTVfRWpLeXd5MkZ6SjA1RVExTFA5SlpPQVNGVUhVLVVVV25LUnlTbw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:00:06+00:00",
+          "title": "Missing Shared Calendar Permissions Option - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "5721175e1c2f94e40da13617",
+      "topic": "pc",
+      "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNW5SU3R2MzU2ajVfdjdDand0bXhUb0J4bTNnSUcwaUhacVpiTlhMYmg1WWJVTjFmUFJ3VnpWUjBQSTFBUTA5dlJkUDlaODlKYWJJT2NjV1lsM2dKTHl2NTI2VWZmZHJkVURNVWFNblBBZFJZV2loQVpLSVNMWFUwRmlNSjJWWUM5SW9NV2NsanVtNGtWM25OZGFrT3hzOHRmV2lnTXZWM05yMEIwTnFlQ0tXWFU5N1I2Z185U1k4b21YaWFoQWZIcmJoblQtSkVJ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Released: Exchange Subscription Edition (SE) Cumulative Update 1 Microsoft Community Hub",
+      "published_utc": "2026-12-11T07:03:03+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "bb278a341fc4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNW5SU3R2MzU2ajVfdjdDand0bXhUb0J4bTNnSUcwaUhacVpiTlhMYmg1WWJVTjFmUFJ3VnpWUjBQSTFBUTA5dlJkUDlaODlKYWJJT2NjV1lsM2dKTHl2NTI2VWZmZHJkVURNVWFNblBBZFJZV2loQVpLSVNMWFUwRmlNSjJWWUM5SW9NV2NsanVtNGtWM25OZGFrT3hzOHRmV2lnTXZWM05yMEIwTnFlQ0tXWFU5N1I2Z185U1k4b21YaWFoQWZIcmJoblQtSkVJ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T07:03:03+00:00",
+          "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "bd054cac16b798e2a245ad1e",
+      "topic": "pc",
+      "title": "Antigravity Remote Pro - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvRlE1aUY2OWhXXzNUQzdHMFYxS0tqVHlrTmZWajZJNVdCV0tFWHJtbExHYm5KNkNNbGFKaTlUV3FqNVF4dTkzbEhhbGl1WVp5SEpaWVdKdkRrLThGaU5hTkhSUnVUbHd3OTlPc0wyc2gtTXF3ajdqWQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Antigravity Remote Pro - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvRlE1aUY2OWhXXzNUQzdHMFYxS0tqVHlrTmZWajZJNVdCV0tFWHJtbExHYm5KNkNNbGFKaTlUV3FqNVF4dTkzbEhhbGl1WVp5SEpaWVdKdkRrLThGaU5hTkhSUnVUbHd3OTlPc0wyc2gtTXF3ajdqWQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Antigravity Remote Pro - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "14a7f034340fa428472729d8",
+      "topic": "pc",
+      "title": "OrbitalMusicPro - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wbHk1NG5CX0M0dmkxSjMtRTU4V0ViaFFqd0FQQzhwYmVRa1puOHlCQVV2MXVmLXZsRnFCVWkzVTFOZmlfV1MzaUFEYlNEUEN3Q3NCdmVSeHhYbV9ZTVhqQkI1MHZFeFRqcUlxOXduVQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "OrbitalMusicPro - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wbHk1NG5CX0M0dmkxSjMtRTU4V0ViaFFqd0FQQzhwYmVRa1puOHlCQVV2MXVmLXZsRnFCVWkzVTFOZmlfV1MzaUFEYlNEUEN3Q3NCdmVSeHhYbV9ZTVhqQkI1MHZFeFRqcUlxOXduVQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "OrbitalMusicPro - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "fdd255815aa4a7b03f0d27af",
+      "topic": "pc",
+      "title": "LocalFlow Share - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VdXRZVTNDSmh4RVFvYUVFRllQNWhWS3YtOFhGblppd1dmdEpCNjM3OFNyeTYzaHRaV1JfRlBIeXRwWHRjeWZhMkE2U3BOekFXeU1FeWJZcW5jZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "LocalFlow Share Microsoft Store",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VdXRZVTNDSmh4RVFvYUVFRllQNWhWS3YtOFhGblppd1dmdEpCNjM3OFNyeTYzaHRaV1JfRlBIeXRwWHRjeWZhMkE2U3BOekFXeU1FeWJZcW5jZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "LocalFlow Share - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "834d7c9d42273f6878fcb2ea",
+      "topic": "pc",
+      "title": "Microsoft Account Login - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEQyWU9XUjJMbEgtS2FraDJSOVNRN3luUXdhTmlFa0d4cjVoSUtuUHdQSkxVLUJ2Z2FTdGZNZzc1TlgweUdPeGVxRmgxODdBZlAwWDMwU2pqaEFSY0JIWkdEN1FjNlFnM3lnektVUUhXY2hwTlVybzY4WTg5aTRCN1lEbXhfNDZxaF96U2gtSzhTU3Z3SXNSOWZLbW8tdzVEOGNqS3ZTMXRfR292Z05V?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Microsoft Account Login Microsoft Community Hub",
+      "published_utc": "2026-12-11T06:07:52+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEQyWU9XUjJMbEgtS2FraDJSOVNRN3luUXdhTmlFa0d4cjVoSUtuUHdQSkxVLUJ2Z2FTdGZNZzc1TlgweUdPeGVxRmgxODdBZlAwWDMwU2pqaEFSY0JIWkdEN1FjNlFnM3lnektVUUhXY2hwTlVybzY4WTg5aTRCN1lEbXhfNDZxaF96U2gtSzhTU3Z3SXNSOWZLbW8tdzVEOGNqS3ZTMXRfR292Z05V?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:07:52+00:00",
+          "title": "Microsoft Account Login - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "414c9ec6e2a4bdb271e608c4",
+      "topic": "pc",
+      "title": "Not able to activate MS Authenticator - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFpoNFRVMnVnOTNjM3Buc1dOdFNjSVphWm1BMDNGOXVDNnRVdW9IWUhzN0NkbUY5a3hDN0Npb0lURThVWGg4T0s1cm1ad1Q4eEhLaHhWalZuWVVZWFQ3YTB3WGhFTzRINENMNERHakdKTVFGUEVyT24wUHJyYl85OW9id0pTMUMwbkZsMkZubDdEWGVKNEJadWszUTg0Zw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Not able to activate MS Authenticator Microsoft Learn",
+      "published_utc": "2026-12-11T14:39:30+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFpoNFRVMnVnOTNjM3Buc1dOdFNjSVphWm1BMDNGOXVDNnRVdW9IWUhzN0NkbUY5a3hDN0Npb0lURThVWGg4T0s1cm1ad1Q4eEhLaHhWalZuWVVZWFQ3YTB3WGhFTzRINENMNERHakdKTVFGUEVyT24wUHJyYl85OW9id0pTMUMwbkZsMkZubDdEWGVKNEJadWszUTg0Zw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T14:39:30+00:00",
+          "title": "Not able to activate MS Authenticator - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "659104477ccb5751f1290253",
+      "topic": "pc",
+      "title": "Exchange SE PrepareSchema causes Active Directory replication failure on Windows Server 2025 schema master - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMU03TXFOek1UbWgzWDc2SlNBUHoxVEk4OWlMamR5S1lEQUVGOFl1cmE3czU0aV9URGlPV045aWVvNVBXd2Q2UjF1VHQyd1k4X2Y1SHVhMWhyQmhWdXdEcTRmdWZaVEJSR0RUaEZLSGVBZUhKUVhXTDZLVGQ0UTlMVURaOHdxQTQx?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Exchange SE PrepareSchema causes Active Directory replication failure on Windows Server 2025 schema master Microsoft Support",
+      "published_utc": "2026-12-10T19:25:15+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMU03TXFOek1UbWgzWDc2SlNBUHoxVEk4OWlMamR5S1lEQUVGOFl1cmE3czU0aV9URGlPV045aWVvNVBXd2Q2UjF1VHQyd1k4X2Y1SHVhMWhyQmhWdXdEcTRmdWZaVEJSR0RUaEZLSGVBZUhKUVhXTDZLVGQ0UTlMVURaOHdxQTQx?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T19:25:15+00:00",
+          "title": "Exchange SE PrepareSchema causes Active Directory replication failure on Windows Server 2025 schema master - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "4665852bbe3800884a322cfa",
+      "topic": "pc",
+      "title": "Surface Laptop, 13-inch (2nd Edition) Collateral Kit - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFhiVUxxT2w3X1dub0lPQWtaWGN2ZkhhU3RaSmNlR2Jta3B0cE5Kd1lDSDJaUVFleHNXNkVxV0liRkxqbjFkekIzYVlQQV9lai1ISG5RX2VaSUVraFBMT1NJQnFKbG5neG1ibzBJSzRNQkw5dFdfaXRORjNyc2JTWjdSYVBnVnlLUjd4TVNYUkFZcE9FYVZDSE04MEg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Surface Laptop, 13-inch (2nd Edition) Collateral Kit Microsoft",
+      "published_utc": "2026-12-11T03:58:14+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFhiVUxxT2w3X1dub0lPQWtaWGN2ZkhhU3RaSmNlR2Jta3B0cE5Kd1lDSDJaUVFleHNXNkVxV0liRkxqbjFkekIzYVlQQV9lai1ISG5RX2VaSUVraFBMT1NJQnFKbG5neG1ibzBJSzRNQkw5dFdfaXRORjNyc2JTWjdSYVBnVnlLUjd4TVNYUkFZcE9FYVZDSE04MEg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:58:14+00:00",
+          "title": "Surface Laptop, 13-inch (2nd Edition) Collateral Kit - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "dcb000bc5ff9d24821281699",
+      "topic": "pc",
+      "title": "Share the Moment: Listen Together with Shared Audio - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmd6SnY0UTFEN2hxdENyc01Ncm1kQXhCb2x3QVBqS3JuQldsbk1UT29ITU52RjRLODBKX1Z1UVZDX0kyVzREaXV4T09ieDVRaXpMMEl1VURqc2lhWEhOTW1NSE1VQWZUZGJJYlpXX21wT3RPQkxLQTZzelM4LXdBOWdxeF9WR1JRbDIyOFlSblVsNVNkT3JsZWhhRHktS2pVakk2Z19DTFA5ZE40dE5WTDJxTzNtV3hrWGE0aG5UaE94dW5JbXZVbFJvZHRIdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Share the Moment: Listen Together with Shared Audio Microsoft Community Hub",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmd6SnY0UTFEN2hxdENyc01Ncm1kQXhCb2x3QVBqS3JuQldsbk1UT29ITU52RjRLODBKX1Z1UVZDX0kyVzREaXV4T09ieDVRaXpMMEl1VURqc2lhWEhOTW1NSE1VQWZUZGJJYlpXX21wT3RPQkxLQTZzelM4LXdBOWdxeF9WR1JRbDIyOFlSblVsNVNkT3JsZWhhRHktS2pVakk2Z19DTFA5ZE40dE5WTDJxTzNtV3hrWGE0aG5UaE94dW5JbXZVbFJvZHRIdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Share the Moment: Listen Together with Shared Audio - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "324bb453823c8a92b31fa860",
+      "topic": "pc",
+      "title": "Mic and audio issue - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZExHYlN3ZVlYYnJ1VVNFZkF1LW9nbjBNOERIekJwVjVTdkZNZVdGVnBtalpaQUYxbTVVeFI0TGdTbnhBalRrZ0ZGZXBwcm9WWG51VkRGWGM3N1ZiNlNDdTgwQ3BZM09IRVZ4WEhEOFpVZXAxYndsemRLTE9KTGEzUXV4TlpPWW9fTHJ5YXZn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Mic and audio issue Microsoft Community Hub",
+      "published_utc": "2026-12-11T09:11:15+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZExHYlN3ZVlYYnJ1VVNFZkF1LW9nbjBNOERIekJwVjVTdkZNZVdGVnBtalpaQUYxbTVVeFI0TGdTbnhBalRrZ0ZGZXBwcm9WWG51VkRGWGM3N1ZiNlNDdTgwQ3BZM09IRVZ4WEhEOFpVZXAxYndsemRLTE9KTGEzUXV4TlpPWW9fTHJ5YXZn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:11:15+00:00",
+          "title": "Mic and audio issue - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "320e49b05222a83577892c27",
+      "topic": "pc",
+      "title": "ImageLeaf PRO Photo Studio - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmNTFPQlM1SFpYLVc0TUozNVZhX0Jab3RLWVRnMC1La3lRc21INDB6VGhrMzFScjlna2UwNmJQZTZjYUpNWUtKVkVHWjB6Sl94YnJOT3NlZWhmQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ImageLeaf PRO Photo Studio Microsoft Store",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmNTFPQlM1SFpYLVc0TUozNVZhX0Jab3RLWVRnMC1La3lRc21INDB6VGhrMzFScjlna2UwNmJQZTZjYUpNWUtKVkVHWjB6Sl94YnJOT3NlZWhmQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "ImageLeaf PRO Photo Studio - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "fdae14464780c5ba96e80f7b",
+      "topic": "pc",
+      "title": "Missing event logging providers on Exchange Server 2019 on Windows Server 2022 - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjJvVVNYc1dpNEFDQjdtTG5VN3pDZGN3RTNlclJ5TXYwZzE1anhlaUY2YmgxeUJuTmltdXRVNnNubFVVclctNDlGN2RJUXZaaHpEZGZ3V2JHN2RhbTd0TXcxbG80SXpUdEEtU3JMUVBXaFE3dVpIcVNYbWZIcUFvY01FWnNTSnEt?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Missing event logging providers on Exchange Server 2019 on Windows Server 2022 Microsoft Support",
+      "published_utc": "2026-12-10T18:45:01+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjJvVVNYc1dpNEFDQjdtTG5VN3pDZGN3RTNlclJ5TXYwZzE1anhlaUY2YmgxeUJuTmltdXRVNnNubFVVclctNDlGN2RJUXZaaHpEZGZ3V2JHN2RhbTd0TXcxbG80SXpUdEEtU3JMUVBXaFE3dVpIcVNYbWZIcUFvY01FWnNTSnEt?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T18:45:01+00:00",
+          "title": "Missing event logging providers on Exchange Server 2019 on Windows Server 2022 - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "b66d86302304e6b79bd08ebd",
+      "topic": "pc",
+      "title": "Games on PC for Cloud enabled | Microsoft Store - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGhJUndFMDRlQ1FXMzd5VlE2TWNBSGhwc3ZTaHJIdzk5MHJCbHpBanc3bXdMd1dkZ2RUZEQzcHZTX2x0X1JwMk9iakdCTk9paE1tZjRaMzlHbnhRREFwVGZmS21fcUI4WGxHb3ROV2ZDX2lPUHVTc0FTNHZSYktlUWxXRmtZOFRxTThvTE9ob1ZYUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Games on PC for Cloud enabled | Microsoft Store Microsoft",
+      "published_utc": "2026-12-11T06:08:25+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGhJUndFMDRlQ1FXMzd5VlE2TWNBSGhwc3ZTaHJIdzk5MHJCbHpBanc3bXdMd1dkZ2RUZEQzcHZTX2x0X1JwMk9iakdCTk9paE1tZjRaMzlHbnhRREFwVGZmS21fcUI4WGxHb3ROV2ZDX2lPUHVTc0FTNHZSYktlUWxXRmtZOFRxTThvTE9ob1ZYUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T06:08:25+00:00",
+          "title": "Games on PC for Cloud enabled | Microsoft Store - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "8955c7253e609ae791233d0e",
+      "topic": "pc",
+      "title": "Update Details - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUVzQXM1V3lOd0dsZ1VDRTVGSHUxYktIZ2UxWGs1dU1KY05XZndXaVhFc2EtYUtJQUJPbGhpOEFiSGR1X1N4Sml6SFU5cG1NX2JreWFZdzRuRE9QeWhkVDVCNFFGQ2dIQzRIV1RSX2UtNTk3anlsUFdfd3FnbEU0Y2FrTU1RMlJKTkQtSWRxM1lZay1DUU1wTm5fal9LT19KdDR6Rkd2ajJLdkZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Update Details Microsoft Update Catalog",
+      "published_utc": "2026-12-10T20:01:44+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUVzQXM1V3lOd0dsZ1VDRTVGSHUxYktIZ2UxWGs1dU1KY05XZndXaVhFc2EtYUtJQUJPbGhpOEFiSGR1X1N4Sml6SFU5cG1NX2JreWFZdzRuRE9QeWhkVDVCNFFGQ2dIQzRIV1RSX2UtNTk3anlsUFdfd3FnbEU0Y2FrTU1RMlJKTkQtSWRxM1lZay1DUU1wTm5fal9LT19KdDR6Rkd2ajJLdkZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T20:01:44+00:00",
+          "title": "Update Details - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "0f89d6545bf1d2fec1f39504",
+      "topic": "pc",
+      "title": "Axtegrity Consulting - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORHlVRnJ3UmNrczROckFUTFVYWWl5ZHhMQWhXczFWODdNQk5IWExVanhLeHhkc3J5RkxKUU5nb1JOUXpNNU9FLWxERkNLeHZsdHk0VEJRSTRHTDY3MzNmdEJNMEFiSWo1czA2Z0NWWjQ1djNkSnJseGI0TTYzR3lDNVNjZHV0eHVxemx1SmhzVUw5WDFSQWZRUFg3LWgzWExDWXpwcV9PTUNQVXlpWFdQeldRcHJ1aVp4TC1lYVprdzR6c1ljNXF6M05uZVNMTTR2Q2JubUt3Yw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Axtegrity Consulting Microsoft Marketplace",
+      "published_utc": "2026-12-10T15:45:11+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORHlVRnJ3UmNrczROckFUTFVYWWl5ZHhMQWhXczFWODdNQk5IWExVanhLeHhkc3J5RkxKUU5nb1JOUXpNNU9FLWxERkNLeHZsdHk0VEJRSTRHTDY3MzNmdEJNMEFiSWo1czA2Z0NWWjQ1djNkSnJseGI0TTYzR3lDNVNjZHV0eHVxemx1SmhzVUw5WDFSQWZRUFg3LWgzWExDWXpwcV9PTUNQVXlpWFdQeldRcHJ1aVp4TC1lYVprdzR6c1ljNXF6M05uZVNMTTR2Q2JubUt3Yw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T15:45:11+00:00",
+          "title": "Axtegrity Consulting - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "9f30a7b1162ffe5e3a23948a",
+      "topic": "pc",
+      "title": "Most played games - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVFJNlJaNmhjaktLeHV1em1GeEdSal84U3VPNTBEcUlvLTJPUEhRQWNxRUNvai1TOVloOEp2UnMxOElpcU16dGJsNVVvaXRoc2Q4eV9VNlpySDRrYUVwcXNoSmYtMWhIQ2ZNbklfTGJoLV9mdTlqNEZXS3o1LWZxUkYyU1hNeGdZOW5ENmhSWFZUb3A0SUtSSi13S1RHanVE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Most played games Microsoft",
+      "published_utc": "2026-12-11T12:32:14+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVFJNlJaNmhjaktLeHV1em1GeEdSal84U3VPNTBEcUlvLTJPUEhRQWNxRUNvai1TOVloOEp2UnMxOElpcU16dGJsNVVvaXRoc2Q4eV9VNlpySDRrYUVwcXNoSmYtMWhIQ2ZNbklfTGJoLV9mdTlqNEZXS3o1LWZxUkYyU1hNeGdZOW5ENmhSWFZUb3A0SUtSSi13S1RHanVE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T12:32:14+00:00",
+          "title": "Most played games - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "864d5c2034a48a1f71b67328",
+      "topic": "ai",
+      "title": "Claude Code communications kit | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUk1YU9aN09MUE5OYzBraEJOb3pRTmdrMXZxbTZfc00xMnN6ODBEanNER3ZyT1lZVkdfT2tPbWJyTWlvNTB1dXdwZEhOM3BPZGFYaWM3cXE2d2FUbzRHekhBckx6TDRkSGpxclZPdmpLbVV3anZjSlRTMFV4ajQ1RHp5X1Y?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Claude Code communications kit | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-10T22:02:36+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUk1YU9aN09MUE5OYzBraEJOb3pRTmdrMXZxbTZfc00xMnN6ODBEanNER3ZyT1lZVkdfT2tPbWJyTWlvNTB1dXdwZEhOM3BPZGFYaWM3cXE2d2FUbzRHekhBckx6TDRkSGpxclZPdmpLbVV3anZjSlRTMFV4ajQ1RHp5X1Y?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T22:02:36+00:00",
+          "title": "Claude Code communications kit | Claude Help Center - Claude Help Center"
         }
       ]
     }

@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "be67ea9fc3f668a6515000be",
-      "topic": "pc",
-      "title": "T - http ://go.microsoft.com - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "T - http ://go.microsoft.com Microsoft",
-      "published_utc": "2026-12-09T07:00:02+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmUwUncxXzRndG5BM0I0cGkwZEZjeVFUa3dnUTlfT1cwdnhod0F0cmFvaFE5c0p2QVF1eW92NHlxaFJtLTltZ3d4QmdoazVna1pkaDFjTk9YZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T07:00:02+00:00",
-          "title": "T - http ://go.microsoft.com - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "fbf09d1cd7a58a6f7c157a94",
       "topic": "ai",
       "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
@@ -15502,32 +15476,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T10:00:45+00:00",
           "title": "How OpenAI handles data in consumer services | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "2cd54d998ccd40f97cc891f8",
-      "topic": "ai",
-      "title": "Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYy1YQWYxVlJ1bDYyVFBucER6OU14RFhEdVVrWmhJaGtZc05BbTNYeVFPQWVORmQ2OEVQTG1ISWpJOG9TOGRDRFdxMW90OTFhYlBUUDJ0eURuNFlCa3o2dEQxV0VhdnM5MjlZajNhcFk5ckFsckxncWhfTEdNaktKdTg2RURaVXpXdTNuVWxvTlhhVnBuaFcwUjQ3ckZSR3AwdXJQMWcyOGxpQzRtM0xrcVV1T2lzTEp4YTdwcXl0dmg2bVlfa3VSWUtCbGItUQ?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning Claude Help Center",
-      "published_utc": "2026-12-08T19:07:28+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYy1YQWYxVlJ1bDYyVFBucER6OU14RFhEdVVrWmhJaGtZc05BbTNYeVFPQWVORmQ2OEVQTG1ISWpJOG9TOGRDRFdxMW90OTFhYlBUUDJ0eURuNFlCa3o2dEQxV0VhdnM5MjlZajNhcFk5ckFsckxncWhfTEdNaktKdTg2RURaVXpXdTNuVWxvTlhhVnBuaFcwUjQ3ckZSR3AwdXJQMWcyOGxpQzRtM0xrcVV1T2lzTEp4YTdwcXl0dmg2bVlfa3VSWUtCbGItUQ?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T19:07:28+00:00",
-          "title": "Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning - Claude Help Center"
         }
       ]
     },

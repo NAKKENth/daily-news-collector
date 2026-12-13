@@ -1,6 +1,5 @@
-# tws / 2026-12-11 / 候補 51–55
+# tws / 2026-12-11 / 候補 51–54
 
-- [Working Group events calendar - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SN0RYR094UXNOMTdLTDhDWWVadUotZEU1UnltNkxKQUdrRFdRQ09XT1ZVaDZuVFB6Vi1vQW1DZ2I1bG1NYmFWaU9rSkRuSkZ0UGQ5eXlmNFVUWnowdjRrOUhHa0pWc2s?oc=5) — Bluetooth SIG｜要確認｜2026-12-10T17:41:07+00:00 UTC｜discovery_index
 - [Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone - Android Authority](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xNHZ5Z3hjS0ZQdlVlcEo5Ry1lZjJiZkJ6Vjh5Zm5nYW5PUF9wY251MWZ3RXFTNlozNTRrR0ZFUWIxMF9nQkNKb094T0xpMWREX28xNzE1TEQtWGhNTWxmTkVYWjN2NGp6MFE?oc=5) — Android Authority TWS｜要確認｜2026-12-11T06:46:00+00:00 UTC｜discovery_index
 - [YouTube launches dedicated books hub that includes free audiobooks - Android Authority](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JWmFRY1I2aTA3T0tjQmRHS1FHcExiSTM0d3h4Y2JONGRDYnF1Y19vdkM0Tm5VRFBjdXJEN1RWSEV1WlBteENGMDhlcWxNOWljcTB6cEZwQ1NtOU1NS1p6Y2U0OVdOLUVGVF9N?oc=5) — Android Authority TWS｜要確認｜2026-12-10T21:28:00+00:00 UTC｜discovery_index
 - [YouTube now lets US viewers buy products from ads without leaving the app - Android Authority](https://news.google.com/rss/articles/CBMifEFVX3lxTE9KbWx2SUU4aFhJWHFwM1lzRDRYMEdDa0tIam5LRmR0NVJwX3ltSE9adUljUVQ5ZXFFQ1QzOHEyY3hPTThkWEc2NkROXzd6eGZNU3lreTd3YUpJNjZTZWtGUms4SHUwSUVNNExTclNDQWpqSEVIZi1YbVZoZzA?oc=5) — Android Authority TWS｜要確認｜2026-12-11T08:16:00+00:00 UTC｜discovery_index
