@@ -1,6 +1,5 @@
-# pc / 2026-12-12 / 候補 151–192
+# pc / 2026-12-12 / 候補 151–191
 
-- [Prepare Hosts for Docker Swarm - NVIDIA](https://news.google.com/rss/articles/CBMihgFBVV95cUxOMy1GMUE2S1czaUphaUFtclRFZWJ2OWIxODVKeF9aX2VkQ29ReHFPSHdZUEVaelVRbzg1a0Y1NEphTjRkZmRjS2tYY2xwZFJpTjVRaUFPakR5RUJGdGljd1ZGY3AwNXRNMmRaakpDN01FX1hmcWtXTVRXVUw3LWxQanUtcUFMdw?oc=5) — NVIDIA｜要確認｜2026-12-11T18:49:55+00:00 UTC｜discovery_index
 - [Prepare Switches for HFT - NVIDIA](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5dEl5UXFsYXg1UzV4OHl4ZlRWZUpoTFpPZ1R6aTFzM2RvWGxIaTBoQWxoQ0FNMzFuUnNiSlNWVkJpcmhJZ3B4ZHdoVFN2cUZ4dkYxSWVSREd6RkhKbGFtTDhvSGxIYWdzRjVSRXhnRk9TNG1pZ0F4NXBpV2hpUQ?oc=5) — NVIDIA｜要確認｜2026-12-11T18:49:56+00:00 UTC｜discovery_index
 - [Professor-X Dashboard - NVIDIA](https://news.google.com/rss/articles/CBMiekFVX3lxTE84dk93cmw3NVcyaHExTjNkTTBBSklpN2JrcUZ3RDFxRHo0VXpXdXJURlB3b0NPdDRZeU1KWVpZRGRIenpPbmd2d2RPNkxlWVhvUXd4ZUVETHhoWUI1dFFZV1c3S3FJTEtaeGRVOUI4TUgweF9jbG9hQlR3?oc=5) — NVIDIA｜要確認｜2026-12-11T18:48:02+00:00 UTC｜discovery_index
 - [R6 is offline on Geforce Now - NVIDIA](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNGdNa1A1S3VMWENVd2pieXQwbndZbEUtOHZTeXk1RFZPUzRlSEpyVFBVUVZNZjJfWFd0VzA3X2ZabDRaT3NTNG1jNzRnUk1FYmx3VEpoSFhQUkw4b3BCdVdfSDBhWF9FbFctampBLWpSb3NHVGp4cXBrcDhrSmxOamp5RkFDbzlXX0Rwa29YSnZ3a2Jfdm9lSWp0M3FOQUxkOGc?oc=5) — NVIDIA｜要確認｜2026-12-12T06:13:48+00:00 UTC｜discovery_index

@@ -1,6 +1,8 @@
-# motorsport | 2026-12-12 JST | 2026-12-12T22:26:29+00:00 | 候補のみ
-## discovery (134)
+# motorsport | 2026-12-12 JST | 2026-12-13T01:59:16+00:00 | 候補のみ
+## discovery (136)
 ### F1
+C0272 VW Golf R mit 48 Volt: Zusatz-Verdichter kommt, Spitzenleistung bleibt | Auto Motor und Sport | 12/12 13:03 discovery_index | 見出し検索
+C0264 VW Käfer "Herbie" von 1962 trägt eine Disney-Plakette – reicht das als Filmbeleg? | Auto Motor und Sport | 12/12 22:09 discovery_index | 見出し検索
 C0009 What do the different colored tires mean in F1? | RACER - Racing News | 12/12 04:21 discovery_index | 見出し検索
 C0059 What GianPiero Lambiase will miss about Max Verstappen as 11-year duo ends | PlanetF1 | 12/12 03:55 discovery_index | 見出し検索
 C0158 What struck me most about Antonelli just hours after his title win | Formula 1 | 12/12 21:19 discovery_index | 見出し検索
@@ -29,6 +31,7 @@ C0085 Why riding a Mustang at Daytona gives Campbell a leg up in his fresh start
 C0282 Daytona International Speedway Gift Cards | NASCAR Shop | 12/12 22:35 discovery_index | 見出し検索
 C0171 Erik Jones NASCAR Summer Gear, Erik Jones Apparel, Shorts, Tank Tops, Hats | NASCAR Shop | 12/12 06:44 discovery_index | 見出し検索
 C0283 Jeff Gordon Logo Brands 50" x 60" Frosty Fleece Throw Blanket | NASCAR Shop | 12/12 22:35 discovery_index | 見出し検索
+C0320 Jimmie Johnson Archives | NASCAR.com | 12/12 09:40 discovery_index | 見出し検索
 C0284 Logo Brands Jeff Gordon 34oz. Quencher Bottle | NASCAR Shop | 12/12 22:35 discovery_index | 見出し検索
 C0108 Men's Chase Elliott Classic Ink Navy NAPA Tri-Blend Lifestyle T-Shirt | NASCAR Shop | 12/12 06:43 discovery_index | 見出し検索
 ### Dakar

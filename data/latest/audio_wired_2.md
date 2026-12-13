@@ -1,5 +1,6 @@
-# wired / 2026-12-12 / 候補 51–66
+# wired / 2026-12-12 / 候補 51–67
 
+- [Tripowin Granvia dual 3.5mm to 3.5mm connector - 2m cable - Head-Fi.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3oySFNUX09WN3ItaGMyZC1yUXdRMmZTbXJKendRcklpQndOX2FUY3pmTkYwVm51UURuYl8zR2pGYVVnenhvSXlmYTM2ZUxrdkstSVdaTGJEcW1ZUlJFLVlCakluRTdnelE2YU9XdkFrakJyNWtkc1BUbHFic0JjalhSc2J1R2R6UnJ0MURTbGFqUUNBTjZjMW90bmRWVjhr?oc=5) — Head-Fi｜要確認｜2026-12-12T00:35:18+00:00 UTC｜discovery_index
 - [VALORIA ACOUSTIC Official Impression Thread - Head-Fi.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzVzZkhpOTVoT3BMc2pwaEE1Qmg4cGtRMHlYdmxiYVFiM0Uzajh2RkRBSXdKSWJkMmNWZVZvNFhKQU1fRWd3aHl3aTA1QnktTjJGQ2VlRUdRZUk0cmY0MTNZaERQVGh1Yk90ZEpHeXkzQ2J1b19sWHFqa01CUlNrRmZFMGJKUWw2cXRR?oc=5) — Head-Fi｜要確認｜2026-12-11T15:49:38+00:00 UTC｜discovery_index
 - [WTB - HIFIMAN Ananda - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE1MdC1GNmFTcEw3aElBN19naThKV2FKaXRUZWVjQ09lMnZRNjZ1VHVJdHNQUWJXRXlTN3Z0OWVyNnl0LU5rQ2ZQUTUxUVdhWVN4bnZmV2QyVUVOR0pUSnJNZGtsTkp0N3JuLWdxYXJUZw?oc=5) — Head-Fi｜要確認｜2026-12-12T00:47:23+00:00 UTC｜discovery_index
 - [WTB Ice Lab Lumira - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTFBnOW5NeGxrTkh3ZG83NXFodVZFTGRYQXlzSWc2eHk5a2RWOV9ZZms2anAyMng0VmpQMnNJWmxseUZ1TkVkM29HaUxaU3E1Ums5UElkRVdoX1RselVzd3pHc1Z5MTJjODhVTHpwc2dPTQ?oc=5) — Head-Fi｜要確認｜2026-12-12T00:47:23+00:00 UTC｜discovery_index

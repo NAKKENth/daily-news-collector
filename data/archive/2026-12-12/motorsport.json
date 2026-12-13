@@ -1068,16 +1068,16 @@
     {
       "id": "a62f2c30c428fa292b1bb985",
       "topic": "F1",
-      "title": "Antonelli, che show in Malesia: “Quello che abbiamo fatto nel 2026 è stato surreale” – VIDEO",
+      "title": "Antonelli, che show in Malesia: &#8220;Quello che abbiamo fatto nel 2026 è stato surreale&#8221; &#8211; VIDEO",
       "url": "https://www.formulapassion.it/f1/f1-news/kimi-antonelli-che-show-in-malesia-quello-che-abbiamo-fatto-nel-2026-e-stato-surreale-video",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Kimi Antonelli ha regalato donut per le strade di Kuala Lumpur, in Malesia, al volante della Mercedes W13 nell'evento con lo sponsor Petronas",
       "published_utc": "2026-12-11T15:38:12+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1085,11 +1085,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/kimi-antonelli-che-show-in-malesia-quello-che-abbiamo-fatto-nel-2026-e-stato-surreale-video",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T15:38:12+00:00",
-          "title": "Antonelli, che show in Malesia: “Quello che abbiamo fatto nel 2026 è stato surreale” – VIDEO"
+          "title": "Antonelli, che show in Malesia: &#8220;Quello che abbiamo fatto nel 2026 è stato surreale&#8221; &#8211; VIDEO"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T15:38:12+00:00",
+      "article_modified_raw": "2026-12-11T15:38:40+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3f2cabff3ebd27b1ca02eb26",
@@ -1184,12 +1188,12 @@
       "url": "https://www.gpblog.com/en/news/aston-martins-new-team-boss-aims-to-build-on-successful-red-bull-partnership-with-newey",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Entering the 2027 Formula 1 season, Jonathan Wheatley will serve as Aston Martin's team principal. The Briton explained that Adrian Newey's presence was important in his decision to join the Silverstone-based outfit. On Thursday, as GPblog previously reported in an exclusive article, it was confirme...",
+      "description": "Entering the 2027 Formula 1 season, Jonathan Wheatley will serve as Aston Martin's team principal. The Briton explained that Adrian Newey's presence was important in his decision to join the Silversto...",
       "published_utc": "2026-12-11T19:00:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1197,11 +1201,15 @@
           "url": "https://www.gpblog.com/en/news/aston-martins-new-team-boss-aims-to-build-on-successful-red-bull-partnership-with-newey",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T19:00:00+00:00",
           "title": "Aston Martin's new team boss aims to build on successful Red Bull partnership with Newey"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T19:00:00.000Z",
+      "article_modified_raw": "2026-12-11T19:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f73d0cc64132b49cc76f58c3",
@@ -1240,12 +1248,12 @@
       "url": "https://www.gpblog.com/en/news/cadillac-confirms-formula-1-dream-abandoned-after-cadillac-departure",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Colton Herta turned down a reserve role at Cadillac because the team could not guarantee him a future race seat and now admits that his Formula 1 dream is over. Cadillac has spared no expense in recent months in its efforts to help Herta obtain a super licence. That did not earn him a place in Formu...",
+      "description": "Colton Herta turned down a reserve role at Cadillac because the team could not guarantee him a future race seat and now admits that his Formula 1 dream is over. Cadillac has spared no expense in recen...",
       "published_utc": "2026-12-11T17:00:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1253,11 +1261,15 @@
           "url": "https://www.gpblog.com/en/news/cadillac-confirms-formula-1-dream-abandoned-after-cadillac-departure",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T17:00:00+00:00",
           "title": "Herta confirms: Formula 1 dream abandoned after Cadillac departure"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T17:00:00.000Z",
+      "article_modified_raw": "2026-12-11T17:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ea7f2ae9ba6201bbc921653f",
@@ -1292,12 +1304,12 @@
       "url": "https://www.gpblog.com/en/motogp/marc-marquezs-tribute-in-barcelona-postponed-for-safety-reasons",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "The tribute to Marc Marquez at the Circuit de Barcelona-Catalunya on Saturday, December 12, has been postponed. More than 50,000 people were in the virtual queue for the event, which had a maximum capacity of 10,000 visitors. Marquez was due to ride a lap of the circuit on Saturday in a procession...",
+      "description": "The tribute to Marc Marquez at the Circuit de Barcelona-Catalunya on Saturday, December 12, has been postponed. More than 50,000 people were in the virtual queue for the event, which had a maximum cap...",
       "published_utc": "2026-12-11T15:30:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1305,11 +1317,15 @@
           "url": "https://www.gpblog.com/en/motogp/marc-marquezs-tribute-in-barcelona-postponed-for-safety-reasons",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-11T15:30:00+00:00",
           "title": "Marc Marquez's tribute event in Barcelona postponed for safety reasons"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-11T15:30:00.000Z",
+      "article_modified_raw": "2026-12-11T15:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d6a87087a9f721d2d0f598c8",
@@ -5214,16 +5230,16 @@
     {
       "id": "19bc9c0c140f605095e416fa",
       "topic": "F1",
-      "title": "Caso Norris, la McLaren contesta il metro di giudizio FIA: “O cedi la posizione o prendi penalità”",
+      "title": "Caso Norris, la McLaren contesta il metro di giudizio FIA: &#8220;O cedi la posizione o prendi penalità&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/caso-norris-la-mclaren-contesta-il-metro-di-giudizio-fia-o-cedi-la-posizione-o-prendi-penalita",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il comunicato della scuderia di Woking che sottolinea le storture delle linee guida e del metro di giudizio applicato dal collegio dei commissari a Yas Marina",
+      "description": "La McLaren non ci sta dopo il rigetto ricorso al Diritto di Revisione contro la penalità inflitta dalla FIA a Lando Norris ad Abu Dhabi",
       "published_utc": "2026-12-12T12:00:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5231,11 +5247,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/caso-norris-la-mclaren-contesta-il-metro-di-giudizio-fia-o-cedi-la-posizione-o-prendi-penalita",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T12:00:00+00:00",
-          "title": "Caso Norris, la McLaren contesta il metro di giudizio FIA: “O cedi la posizione o prendi penalità”"
+          "title": "Caso Norris, la McLaren contesta il metro di giudizio FIA: &#8220;O cedi la posizione o prendi penalità&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T12:00:00+00:00",
+      "article_modified_raw": "2026-12-12T12:00:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "20dc42665b862aaf0d7e0853",
@@ -5244,12 +5264,12 @@
       "url": "https://www.formulapassion.it/f1/f1-news/fia-global-kart-2027-nuova-generazione-kart-low-cost-kimi-antonelli-ambasciatore",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il fresco campione del mondo sponsorizza la nuova iniziativa FIA che promette di più che dimezzare il costo d'ingresso dei giovani nel motorsport",
+      "description": "La FIA rende i kart più accessibili: dal 2027 costi più che dimezzati per i Global Kart pronti per le corse. Kimi Antonelli ambasciatore",
       "published_utc": "2026-12-12T11:15:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5257,11 +5277,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/fia-global-kart-2027-nuova-generazione-kart-low-cost-kimi-antonelli-ambasciatore",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T11:15:00+00:00",
           "title": "FIA Global Kart, arriva nel 2027 la nuova generazione di kart a costo ridotto: Antonelli ambasciatore"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T11:15:00+00:00",
+      "article_modified_raw": "2026-12-12T11:20:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "af166044e2e68ff471a8c3c0",
@@ -5352,12 +5376,12 @@
       "url": "https://www.formulapassion.it/f1/f1-news/fia-respinge-ricorso-mclaren-norris-penalizzato-red-bull-resta-terza-costruttori",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La Federazione respinge l'appello della scuderia di Woking al Diritto di Revisione della penalità inflitta a Lando dopo la fine del GP di Abu Dhabi",
+      "description": "La FIA ha comunicato la decisione finale sul Diritto di Revisione della McLaren contro la penalità inflitta a Norris ad Abu Dhabi",
       "published_utc": "2026-12-12T09:55:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5365,11 +5389,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/fia-respinge-ricorso-mclaren-norris-penalizzato-red-bull-resta-terza-costruttori",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T09:55:00+00:00",
           "title": "La FIA respinge il ricorso McLaren: Norris è penalizzato, la Red Bull resta terza nel Costruttori"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T09:55:00+00:00",
+      "article_modified_raw": "2026-12-12T10:45:49+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b8f6be3a2f1c812b134ba4db",
@@ -5456,16 +5484,16 @@
     {
       "id": "5f1b367840009cd7342f702c",
       "topic": "F1",
-      "title": "FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1 – Rivivi la diretta",
+      "title": "FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1 &#8211; Rivivi la diretta",
       "url": "https://www.formulapassion.it/f1/f1-news/fia-awards-2026-kimi-antonelli-riceve-il-premio-da-campione-del-mondo-f1-diretta-dalle-13-00",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La diretta streaming integrale della manifestazione che vedrà il 20enne italiano incoronato per la prima volta campione del mondo di F1",
+      "description": "La FIA assegna come da tradizione i premi di fine stagione: a Shanghai la cerimonia di premiazione di Andrea Kimi Antonelli come campione F1",
       "published_utc": "2026-12-12T08:00:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5473,25 +5501,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/fia-awards-2026-kimi-antonelli-riceve-il-premio-da-campione-del-mondo-f1-diretta-dalle-13-00",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T08:00:00+00:00",
-          "title": "FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1 – Rivivi la diretta"
+          "title": "FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1 &#8211; Rivivi la diretta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T08:00:00+00:00",
+      "article_modified_raw": "2026-12-12T15:32:30+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1cd58aba96da20ba8689ff63",
       "topic": "F1",
-      "title": "Dall’Austria con furore, Marko: “I figli di Berger e Wolff sono sulla strada giusta verso la F1, vedremo quando avranno 14 anni”",
+      "title": "Dall&#8217;Austria con furore, Marko: &#8220;I figli di Berger e Wolff sono sulla strada giusta verso la F1, vedremo quando avranno 14 anni&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/marko-figli-wolff-berger-strada-giusta-f1-kart-vedremo-14-anni",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ex Red Bull attende al varco due rampolli molto veloci",
+      "description": "Secondo Helmut Marko i figli di Toto Wolff e di Gerard Berger sono sulla strada giusta per la F1 a giudicare dai risultati nei kart",
       "published_utc": "2026-12-12T07:00:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5499,11 +5531,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/marko-figli-wolff-berger-strada-giusta-f1-kart-vedremo-14-anni",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T07:00:00+00:00",
-          "title": "Dall’Austria con furore, Marko: “I figli di Berger e Wolff sono sulla strada giusta verso la F1, vedremo quando avranno 14 anni”"
+          "title": "Dall&#8217;Austria con furore, Marko: &#8220;I figli di Berger e Wolff sono sulla strada giusta verso la F1, vedremo quando avranno 14 anni&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T07:00:00+00:00",
+      "article_modified_raw": "2026-12-12T07:01:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9fbe03ca8293fc180993a792",
@@ -6082,12 +6118,12 @@
       "url": "https://www.gpblog.com/en/news/f1s-2027-schedule-causes-a-late-night-problem-for-some-fans",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Formula 1’s 2027 calendar offers fans 10 Sprint weekends and several more conventional European start times, but the schedule still contains a serious late-night test for UK viewers. The FIA has published session start times for all 24 rounds of the 2027 season. The calendar begins in Bahrain on 14...",
+      "description": "Formula 1’s 2027 calendar offers fans 10 Sprint weekends and several more conventional European start times, but the schedule still contains a serious late-night test for UK viewers. The FIA has publ...",
       "published_utc": "2026-12-12T06:00:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6095,11 +6131,15 @@
           "url": "https://www.gpblog.com/en/news/f1s-2027-schedule-causes-a-late-night-problem-for-some-fans",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T06:00:00+00:00",
           "title": "F1’s 2027 schedule causes a late-night problem for some fans"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T06:00:00.000Z",
+      "article_modified_raw": "2026-12-12T06:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9ecb444ceac98c4367665d82",
@@ -6455,9 +6495,9 @@
       "description": "McLaren's Right of Review was rejected by the F1 stewards - but was it the correct call?",
       "published_utc": "2026-12-12T13:20:00+00:00",
       "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6465,11 +6505,15 @@
           "url": "https://racingnews365.com/was-the-fia-right-to-reject-mclarens-right-of-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T13:20:00+00:00",
           "title": "Was the FIA right to reject McLaren's Right of Review?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T14:20:00+01:00",
+      "article_modified_raw": "2026-12-12T11:08:40+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c5b8ec34a67463ec30bd1afc",
@@ -8544,6 +8588,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T09:21:28+00:00",
           "title": "One Drive To Get Back On Track - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "3fea77b08724f26e594c48c0",
+      "topic": "NASCAR",
+      "title": "Jimmie Johnson Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZl9KRXg3Tl8xbjdIRjJFX2Nja3NsZVlUa0k2dlduNVBCVjBlMFdkMUNkb0l4ajNzQ0tkUWZiUWJvRk9GYW9DNG1Bc2N1TjV2NjU4emZ6aHdYXzJIYXlXWS1XZHpJMHlnYXVheVc0dDEtYzRV?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Jimmie Johnson Archives NASCAR.com",
+      "published_utc": "2026-12-12T00:40:05+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZl9KRXg3Tl8xbjdIRjJFX2Nja3NsZVlUa0k2dlduNVBCVjBlMFdkMUNkb0l4ajNzQ0tkUWZiUWJvRk9GYW9DNG1Bc2N1TjV2NjU4emZ6aHdYXzJIYXlXWS1XZHpJMHlnYXVheVc0dDEtYzRV?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T00:40:05+00:00",
+          "title": "Jimmie Johnson Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "6be4e4674cb62a3361872054",
+      "topic": "F1",
+      "title": "Enzo Ferrari: The Photographic Biography - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPczZQVGdMdGllSHZJYmJVekxuMUFkLVhHNG9qak5ka3dGOFpCamNfSjhydDBHR1pyLTZlSS12NExvc3g2aUZvSldsQlBBQ1dablVKeVo0U29IaUtRb3RWRTlMbUFOemg0ZVBuMTQ2V0k1eFk3UkJoUjBxU3NaUEEwWndybTV3YTMzbGdkTktmV081aEdnV0tvZGtXdVRGRFNWZ3J0enlCUy1Ga0dQekFMMUtQdUg5dy1hVjRmRWg2MlNJdzFXS3lkaUJ0ZHpYUQ?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Enzo Ferrari: The Photographic Biography RaceFans",
+      "published_utc": "2026-12-11T21:27:33+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPczZQVGdMdGllSHZJYmJVekxuMUFkLVhHNG9qak5ka3dGOFpCamNfSjhydDBHR1pyLTZlSS12NExvc3g2aUZvSldsQlBBQ1dablVKeVo0U29IaUtRb3RWRTlMbUFOemg0ZVBuMTQ2V0k1eFk3UkJoUjBxU3NaUEEwWndybTV3YTMzbGdkTktmV081aEdnV0tvZGtXdVRGRFNWZ3J0enlCUy1Ga0dQekFMMUtQdUg5dy1hVjRmRWg2MlNJdzFXS3lkaUJ0ZHpYUQ?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:27:33+00:00",
+          "title": "Enzo Ferrari: The Photographic Biography - RaceFans"
         }
       ]
     }

@@ -32,33 +32,6 @@
       ]
     },
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3237 - nv2a/vk: Disable blending when logic op enabled (@abaire) * #3235 - build: Update Roswell test to check hard FPU path (@abaire) * #2813 - Fix build on FreeBSD 15+ with native inotify, and make a few more FreeBSD-friendly tweaks while at it (@kreinholz) * #3216 - nv2a: Load vsh constants when setting PGRAPH ctx (@abaire) *",
-      "published_utc": "2026-12-11T18:20:03+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-11T18:20:03+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "c9fc5dc37fc391985f98bd0a",
       "topic": "handhelds",
       "title": "Path of Exile 2 - Steam",
@@ -3088,9 +3061,11 @@
     }
   ],
   "health": {
-    "partial": 8,
-    "ok": 12,
-    "empty": 12,
+    "deferred": 5,
+    "partial": 4,
+    "empty": 11,
+    "ok": 11,
+    "failed": 1,
     "skipped": 9,
     "manual": 4
   }

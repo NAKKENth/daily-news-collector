@@ -63,15 +63,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "a1237e8ee824ec3ab0377f53",
     "group": "motorsport",
     "topic": "NASCAR",
@@ -1015,5 +1006,14 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzZ1QnJJZUdpbm9rd3l3TWlmdE1lamdxR04xcERVRDZ1U08xQ2xoXzZlQ193NUhCZE1jU0hNSHJEUVZXR0N1Tk5DZUk1QXVPU1A3eFJHNTg4M3ZJU3pfcXBKNjFnSzVPTW5Hek8tV25XMFFFYzJST2NBUHBfV19lb3lxYVdYZ1g4V21zMWtwRG82N2x1MVAzb1E0a0habFlUTmVsb0Jza2tXRHJEVU10UU5VU3dsemwwVU1ScFBqeU45d0ZfR2R2Qm9xQzdFeUY0bFE?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "07c0a149404efad0ea9cd052",
+    "group": "audio",
+    "topic": "portable_dac",
+    "title": "KEF Coda W: can't control the speaker's volume over USB - Audio Science Review (ASR) Forum",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUpHTzhYZXBjSjc4VWlvREx0T2FkYXo2b3liSWc0eWlrY01CdVp3c0Z3RjFjdzVOMjlxU0FTY0U2U2dEUURCT3dodVpRTW1qZ08zTGJfWHhtYjlheVprRHo4N1BBaldLUE5CM3cwVDVhaWhDVWJVS0pxekVvRWh2MFJyeV93Y1pBeUR6OGFlNEFzUFJYMklSLUppRmVDTG5aRDNCXy1rZVhwZ0MwbUV0SGFUR3lnTDFaaFE?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

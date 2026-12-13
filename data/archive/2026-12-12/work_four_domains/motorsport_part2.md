@@ -1,6 +1,8 @@
-# motorsport | 2026-12-12 JST | 2026-12-12T22:26:29+00:00 | 候補のみ
-## discovery (135)
+# motorsport | 2026-12-12 JST | 2026-12-13T01:59:16+00:00 | 候補のみ
+## discovery (137)
 ### F1
+C0125 Sternzeichen Wassermann: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索・詳細JSON参照
+C0129 Sternzeichen Widder: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索・詳細JSON参照
 C0124 Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/12 14:17 discovery_index | 見出し検索・詳細JSON参照
 C0004 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/12 11:22 discovery_index | 見出し検索・詳細JSON参照
 C0276 The Official Home of Formula 1® Racing | Formula 1 | 12/12 21:58 discovery_index | 見出し検索・詳細JSON参照
@@ -38,6 +40,7 @@ C0085 Why riding a Mustang at Daytona gives Campbell a leg up in his fresh start
 C0282 Daytona International Speedway Gift Cards | NASCAR Shop | 12/12 22:35 discovery_index | 見出し検索・詳細JSON参照
 C0171 Erik Jones NASCAR Summer Gear, Erik Jones Apparel, Shorts, Tank Tops, Hats | NASCAR Shop | 12/12 06:44 discovery_index | 見出し検索・詳細JSON参照
 C0283 Jeff Gordon Logo Brands 50" x 60" Frosty Fleece Throw Blanket | NASCAR Shop | 12/12 22:35 discovery_index | 見出し検索・詳細JSON参照
+C0320 Jimmie Johnson Archives | NASCAR.com | 12/12 09:40 discovery_index | 見出し検索・詳細JSON参照
 C0284 Logo Brands Jeff Gordon 34oz. Quencher Bottle | NASCAR Shop | 12/12 22:35 discovery_index | 見出し検索・詳細JSON参照
 C0108 Men's Chase Elliott Classic Ink Navy NAPA Tri-Blend Lifestyle T-Shirt | NASCAR Shop | 12/12 06:43 discovery_index | 見出し検索・詳細JSON参照
 ### Dakar

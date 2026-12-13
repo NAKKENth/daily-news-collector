@@ -4,6 +4,6 @@
 
 - [bluetooth_dac 1–2件](audio_bluetooth_dac_1.md)
 - [portable_dac 1–16件](audio_portable_dac_1.md)
-- [tws 1–44件](audio_tws_1.md)
+- [tws 1–43件](audio_tws_1.md)
 - [wired 1–50件](audio_wired_1.md)
-- [wired 51–66件](audio_wired_2.md)
+- [wired 51–67件](audio_wired_2.md)

@@ -137,32 +137,6 @@
       ]
     },
     {
-      "id": "29062b528c2303cbcf58f7c6",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Oa2xuU00yVW8xdi1tYm9yVjdSaWQzZ3pwR0E4RHEyNmxTZHZORXJ4c2FJWnlBRUFnRUE3QVBOUWs5ZFk0WGxGN2dqYUhxWVVSOC1SNV9hYnRuYlBYaE1iTE11Mmw5Z1p0MUZUdw?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-12T14:04:12+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Oa2xuU00yVW8xdi1tYm9yVjdSaWQzZ3pwR0E4RHEyNmxTZHZORXJ4c2FJWnlBRUFnRUE3QVBOUWs5ZFk0WGxGN2dqYUhxWVVSOC1SNV9hYnRuYlBYaE1iTE11Mmw5Z1p0MUZUdw?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T14:04:12+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "bc069de7eb4069951ea8db54",
       "topic": "tws",
       "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -588,8 +562,8 @@
           "title": "2026 tech gift guide for Apple users"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/11/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended"
     },
     {
       "id": "01a4123098b8ebd92f2b970c",
@@ -3255,6 +3229,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T07:48:34+00:00",
           "title": "Are shipping charges applied if I return my order? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "cd9c0376b8963651bf4836d9",
+      "topic": "wired",
+      "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中",
+      "url": "http://www.phileweb.com/news/hobby/202612/13/8804.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "サブスクリプション型音楽配信サービス「amazon music Unlimited」を3ヶ月無料で体験できるキャンペーンが実施されている。",
+      "published_utc": "2026-12-12T11:00:36+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/13/8804.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-12T11:00:36+00:00",
+          "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中"
         }
       ]
     }
