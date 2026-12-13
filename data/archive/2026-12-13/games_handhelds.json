@@ -39,7 +39,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "DiRT Rally 2.0 Steam",
-      "published_utc": "2026-12-12T18:31:37+00:00",
+      "published_utc": "2026-12-12T20:28:24+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +52,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T18:31:37+00:00",
+          "published_utc": "2026-12-12T20:28:24+00:00",
           "title": "DiRT Rally 2.0 - Steam"
         }
       ],
@@ -796,7 +796,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "over the hill Steam",
-      "published_utc": "2026-12-12T16:54:56+00:00",
+      "published_utc": "2026-12-12T19:49:42+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -809,7 +809,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T16:54:56+00:00",
+          "published_utc": "2026-12-12T19:49:42+00:00",
           "title": "over the hill - Steam"
         }
       ]
@@ -952,7 +952,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Screw Drivers Steam",
-      "published_utc": "2026-12-13T09:41:52+00:00",
+      "published_utc": "2026-12-12T17:22:31+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -965,7 +965,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T09:41:52+00:00",
+          "published_utc": "2026-12-12T17:22:31+00:00",
           "title": "Screw Drivers - Steam"
         }
       ]
@@ -1019,6 +1019,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T17:33:19+00:00",
           "title": "Grim Dawn - Steam"
+        }
+      ]
+    },
+    {
+      "id": "48312ab2e2728957947ffe67",
+      "topic": "racing_games",
+      "title": "American Truck Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByQlRfT3JUZS04Q2d3NWdtNnpoZW03cGZ6R3dQNHNYel9PWk5TbEphLTZMVEtzd3NqYXhOS3B6dlNDNTYtQXlmX3F1a3VoTEdVZmJmc252UGtWQ0ZzRXVTdV9yY0x2TDhGNG44ak1TQnFINDFUZWc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "American Truck Simulator Steam",
+      "published_utc": "2026-12-12T20:04:19+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByQlRfT3JUZS04Q2d3NWdtNnpoZW03cGZ6R3dQNHNYel9PWk5TbEphLTZMVEtzd3NqYXhOS3B6dlNDNTYtQXlmX3F1a3VoTEdVZmJmc252UGtWQ0ZzRXVTdV9yY0x2TDhGNG44ak1TQnFINDFUZWc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T20:04:19+00:00",
+          "title": "American Truck Simulator - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7890acca0dc7041466c2edf0",
+      "topic": "racing_games",
+      "title": "Car Flipper - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVzI3Z2ltNXJqZ1VJN2lxdTlja0p5dmJCRE13d2lPaHU2NlY3bjdzT2pMcHlZQjFKcTF4dXlFU3VYMnBvRUx2VWFzWG5RaWg1b3Q4YjVUWGRyd28xRi0zOE95UkF2UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Flipper Steam",
+      "published_utc": "2026-12-12T18:35:12+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVzI3Z2ltNXJqZ1VJN2lxdTlja0p5dmJCRE13d2lPaHU2NlY3bjdzT2pMcHlZQjFKcTF4dXlFU3VYMnBvRUx2VWFzWG5RaWg1b3Q4YjVUWGRyd28xRi0zOE95UkF2UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:35:12+00:00",
+          "title": "Car Flipper - Steam"
         }
       ]
     },
@@ -1439,6 +1491,32 @@
       ]
     },
     {
+      "id": "87eb3798b4714032a85532a9",
+      "topic": "racing_games",
+      "title": "Garfield Kart - Furious Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ROVR6dGRIMkxOVVNIU1RoVDk3cHZ3TUUtTFJSaHdYLXE5LXlrOVdfSE9pWG9VUW1ONElNTGVSYWVCcnA4bnVCVWF3M0Eza0RmU2RRWkhRRHVXQURHSWM0VHg0VVhqY0tlSEZLbHpqd2YwTkxrdDh2cDlQNXY?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Garfield Kart - Furious Racing Steam",
+      "published_utc": "2026-12-12T19:48:28+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ROVR6dGRIMkxOVVNIU1RoVDk3cHZ3TUUtTFJSaHdYLXE5LXlrOVdfSE9pWG9VUW1ONElNTGVSYWVCcnA4bnVCVWF3M0Eza0RmU2RRWkhRRHVXQURHSWM0VHg0VVhqY0tlSEZLbHpqd2YwTkxrdDh2cDlQNXY?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T19:48:28+00:00",
+          "title": "Garfield Kart - Furious Racing - Steam"
+        }
+      ]
+    },
+    {
       "id": "9e2a9a86b685214fbd61f69d",
       "topic": "handhelds",
       "title": "AYANEO Just Put a microSD Slot in a Telescopic Controller",
@@ -1801,7 +1879,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "DSX Steam",
-      "published_utc": "2026-12-12T17:54:56+00:00",
+      "published_utc": "2026-12-12T20:53:37+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1814,7 +1892,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T17:54:56+00:00",
+          "published_utc": "2026-12-12T20:53:37+00:00",
           "title": "DSX - Steam"
         }
       ]
@@ -2902,6 +2980,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "730c78245aaf",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDE1cHFLOFJxYnUyVDRObkQ3S3FUWlFEMERwQ0kwNURabzRpbWU1YmRfa1ZGOXBwb2VQOXo2ZVgzMkFSOGQwN2h3bXBSTWR6eG9MS05RQ2dvdU50NFpzVHh0YnFEWlJGOVljaWdJZUIzX3RKM3JtUEUwZjdlRGh0NkhMVGpreHRyNXdTQVVvaVVDU1hkSnduSUNNUzZVYUE0RktnOC1mRE0wdw?oc=5",
@@ -2969,6 +3048,111 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "eaeff5b34408a34bb620bec8",
+      "topic": "racing_games",
+      "title": "Stories From Featured Curators - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEZJX0diaTk0TmMzTGcxc0ZxY0w3QTBHUnl3bTNJbDE1RjVaOGszVWFLWlpYOWJ2Ql8xZ0lnWlNLQW0xaWMyYlEyZTl1NlgzWDk1SkFDb3RoWm5pcHQxekVvMGthenVyZk43SEJqd25qcGFELWN6VER6TWVIdDNVQkY5M1kzbjlLUHJVUXktZWdzclVp?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Stories From Featured Curators Steam",
+      "published_utc": "2026-12-13T13:19:46+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEZJX0diaTk0TmMzTGcxc0ZxY0w3QTBHUnl3bTNJbDE1RjVaOGszVWFLWlpYOWJ2Ql8xZ0lnWlNLQW0xaWMyYlEyZTl1NlgzWDk1SkFDb3RoWm5pcHQxekVvMGthenVyZk43SEJqd25qcGFELWN6VER6TWVIdDNVQkY5M1kzbjlLUHJVUXktZWdzclVp?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T13:19:46+00:00",
+          "title": "Stories From Featured Curators - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e776fd8d2e0dd6275db60c3e",
+      "topic": "racing_games",
+      "title": "rFactor 2 Store - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeTAtcUEzTEtESURINzJfUFNqZmwwRjVubE52RVJ0SWs1NTJrNlRSdGNyTDh6ekVORmpKWTczd2xDTU1fMERLUTNqUW9TcnVrY0E3eXFNWXktSWN5WnhPX0xlV2JmSFZvMUNGcVNWMFIxS01zSno3REdR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "rFactor 2 Store Steam",
+      "published_utc": "2026-12-13T05:39:14+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeTAtcUEzTEtESURINzJfUFNqZmwwRjVubE52RVJ0SWs1NTJrNlRSdGNyTDh6ekVORmpKWTczd2xDTU1fMERLUTNqUW9TcnVrY0E3eXFNWXktSWN5WnhPX0xlV2JmSFZvMUNGcVNWMFIxS01zSno3REdR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T05:39:14+00:00",
+          "title": "rFactor 2 Store - Steam"
+        }
+      ]
+    },
+    {
+      "id": "94014320dedef4cf22024fed",
+      "topic": "racing_games",
+      "title": "Clima Estadistico - Historical weather lottery for Pure (BETA) 0.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWVMa2l5bk9sSHFuLU8zeS1VMVVVZEhlOHhQRkh1UkhFeERPOFkwM0dGc3I1Q2dqMW5KcXlKV2FReHRjR0hvQTExN0IyR2piUzVrZElIUXRaTHZpUkFZUGo3cmdWTHpHZW5JU2ViRl9ITDBtYjZQS1E0N0hrWHJIck44ekhha3pLVmt3WVh1OVRUNTBRZTh2N1Fic1JtWXli?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Clima Estadistico - Historical weather lottery for Pure (BETA) 0.4 overtake.gg",
+      "published_utc": "2026-12-12T23:05:57+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "730c78245aaf",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWVMa2l5bk9sSHFuLU8zeS1VMVVVZEhlOHhQRkh1UkhFeERPOFkwM0dGc3I1Q2dqMW5KcXlKV2FReHRjR0hvQTExN0IyR2piUzVrZElIUXRaTHZpUkFZUGo3cmdWTHpHZW5JU2ViRl9ITDBtYjZQS1E0N0hrWHJIck44ekhha3pLVmt3WVh1OVRUNTBRZTh2N1Fic1JtWXli?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T23:05:57+00:00",
+          "title": "Clima Estadistico - Historical weather lottery for Pure (BETA) 0.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "521568499bd31ed1a80a59bc",
+      "topic": "racing_games",
+      "title": "Benetton livery,gloves and race suit my team (Swofty) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2pSc2xBb2Q3aHo5NklZbWkzRXNzN0pHWEJ1SV95Um1mOGJGTW5yWmZNODdEcXpNWWdDWTJFR1l5cEpweVo5Nlc5dVdQOUZSLXphQUVYcmozRVpPZ2EyWlh6VjA0QVlaZFMtVmJWZkxxckFsMFh1M2tpOEgtYmhPWmNrRVdzbjRDdnZBbmxqVjNYTHBGb1Zv?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Benetton livery,gloves and race suit my team (Swofty) 1.0 overtake.gg",
+      "published_utc": "2026-12-13T00:38:10+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2pSc2xBb2Q3aHo5NklZbWkzRXNzN0pHWEJ1SV95Um1mOGJGTW5yWmZNODdEcXpNWWdDWTJFR1l5cEpweVo5Nlc5dVdQOUZSLXphQUVYcmozRVpPZ2EyWlh6VjA0QVlaZFMtVmJWZkxxckFsMFh1M2tpOEgtYmhPWmNrRVdzbjRDdnZBbmxqVjNYTHBGb1Zv?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T00:38:10+00:00",
+          "title": "Benetton livery,gloves and race suit my team (Swofty) 1.0 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],

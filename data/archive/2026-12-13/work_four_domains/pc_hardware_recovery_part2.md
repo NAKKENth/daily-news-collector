@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-13 JST | 2026-12-13T19:34:09+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-13 JST | 2026-12-13T21:26:03+00:00 | 候補のみ
 ## discovery (276)
 ### pc_technology
 R0035 Update Details | Microsoft Update Catalog | 12/11 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11

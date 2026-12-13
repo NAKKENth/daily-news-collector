@@ -924,6 +924,32 @@
       ]
     },
     {
+      "id": "d430f991cef59b4d5b795551",
+      "topic": "ai",
+      "title": "Customizing your appearance settings | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTBQNGNsMGtlY3VXSW5MRkpRRWk5dndWTDdnRUQ4SVpBUWFMY19zdXV6WEtuOEZCYTljYlF5ZmoxVTVUUHlpMUxMTU5YOXFhby1yTFc2TUc1NW1QYWt4OTI1VXJlQ1Npc2tJS2ZaUkFjNzgxRzdGbEtiLTVMMF9jamFHZk5kT3Fubld3?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Customizing your appearance settings | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-09T22:46:57+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTBQNGNsMGtlY3VXSW5MRkpRRWk5dndWTDdnRUQ4SVpBUWFMY19zdXV6WEtuOEZCYTljYlF5ZmoxVTVUUHlpMUxMTU5YOXFhby1yTFc2TUc1NW1QYWt4OTI1VXJlQ1Npc2tJS2ZaUkFjNzgxRzdGbEtiLTVMMF9jamFHZk5kT3Fubld3?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T22:46:57+00:00",
+          "title": "Customizing your appearance settings | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "89e8728f0e1dbd84031114ac",
       "topic": "pc",
       "title": "ENTITY function - Microsoft Support",
@@ -9149,6 +9175,32 @@
       ]
     },
     {
+      "id": "53e468918c32569f57276698",
+      "topic": "ai",
+      "title": "US SEC proposes changes to broker-dealer rules for crypto assets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnNGUWpLU0ZYOXFfVkE4V245Z3NSUDhTTVMtUzd3ZzE3ZC1ZbXNUcW43eEhaVEdBYXBsLURTSERwdlFINHhydXBmRERqWHk5Rks5MEdUYUg1alQyeHdxQmQxTzlyZm9mQ3RiSGpGdTFYN1N4a3c4S1kweEw2ckVVOWdtMU9RWGVKZjl1N3UwYkV3UktwZlVmS1BfcXZVRnM2LTEtQWtzMW9QejN5RUZv?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US SEC proposes changes to broker-dealer rules for crypto assets Reuters",
+      "published_utc": "2026-12-10T02:25:07+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnNGUWpLU0ZYOXFfVkE4V245Z3NSUDhTTVMtUzd3ZzE3ZC1ZbXNUcW43eEhaVEdBYXBsLURTSERwdlFINHhydXBmRERqWHk5Rks5MEdUYUg1alQyeHdxQmQxTzlyZm9mQ3RiSGpGdTFYN1N4a3c4S1kweEw2ckVVOWdtMU9RWGVKZjl1N3UwYkV3UktwZlVmS1BfcXZVRnM2LTEtQWtzMW9QejN5RUZv?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T02:25:07+00:00",
+          "title": "US SEC proposes changes to broker-dealer rules for crypto assets - Reuters"
+        }
+      ]
+    },
+    {
       "id": "1dcd2283293c5275c2217401",
       "topic": "ai",
       "title": "Humanoid robot soldier wows China air show, but combat use may be years away - Reuters",
@@ -9156,7 +9208,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Humanoid robot soldier wows China air show, but combat use may be years away Reuters",
-      "published_utc": "2026-12-10T01:47:00+00:00",
+      "published_utc": "2026-12-10T08:14:47+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9169,7 +9221,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T01:47:00+00:00",
+          "published_utc": "2026-12-10T08:14:47+00:00",
           "title": "Humanoid robot soldier wows China air show, but combat use may be years away - Reuters"
         }
       ]
@@ -15565,7 +15617,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "COMMENTARY: AI is forcing the Fed to break things Reuters",
-      "published_utc": "2026-12-10T11:46:14+00:00",
+      "published_utc": "2026-12-10T07:15:36+00:00",
       "date_jst": "2026-12-10",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -15578,7 +15630,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T11:46:14+00:00",
+          "published_utc": "2026-12-10T07:15:36+00:00",
           "title": "COMMENTARY: AI is forcing the Fed to break things - Reuters"
         }
       ]
@@ -16092,6 +16144,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
+      "possible_event_id": "45a0ac7ed963",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTJLYnRDbVNyUDNEQVJhSkhPSEJhTjd2S21GWG9KTjRmaXBHZkNWUERadVFFN2R2UmZ2SFA0SmROTDBNV2cyN0ZYVUNWY2VFb2pPbDF2RWFjUFM1SGtkSGxaWnYyWXhFUFR3ZllUUmFhdWZRWlRWTzJBWnBoYnYxbUVQRmY?oc=5",
@@ -16568,6 +16621,215 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T23:40:16+00:00",
           "title": "OneLogin SSO/SCIM email mismatch - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "919a603a37d9577b46f78b5a",
+      "topic": "ai",
+      "title": "November US container imports were second-highest on record, Descartes says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGhfLThmTUhobVQ2WFctdldwSUlnSEZ6UjVCSnZPb2dSYTk1U2IwbXk3LUJsdl80d2RvbE12MFVhUGRBWWctcEJqQ1hudll0MktFSUhtTk8tN20yWTdSQnZ1cnRKaVl2Vk1heUhpeElHVjdRUkt6S1dlSVB2bWhkdXF5UWlBMnRSVnNtdUV2V1FKbUJTTVk5NF9WTEc4clhJTkt6NnJOM3lKdThzV1l6ZUFHNXRuZVhVam9FZ052aG1CZ1NFWjVPWlJ0MDA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "November US container imports were second-highest on record, Descartes says Reuters",
+      "published_utc": "2026-12-10T10:05:44+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGhfLThmTUhobVQ2WFctdldwSUlnSEZ6UjVCSnZPb2dSYTk1U2IwbXk3LUJsdl80d2RvbE12MFVhUGRBWWctcEJqQ1hudll0MktFSUhtTk8tN20yWTdSQnZ1cnRKaVl2Vk1heUhpeElHVjdRUkt6S1dlSVB2bWhkdXF5UWlBMnRSVnNtdUV2V1FKbUJTTVk5NF9WTEc4clhJTkt6NnJOM3lKdThzV1l6ZUFHNXRuZVhVam9FZ052aG1CZ1NFWjVPWlJ0MDA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T10:05:44+00:00",
+          "title": "November US container imports were second-highest on record, Descartes says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "c824b4275c0cd8342cbf34f3",
+      "topic": "ai",
+      "title": "Fed's Warsh signals dot plot's days are numbered - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Fed's Warsh signals dot plot's days are numbered Reuters",
+      "published_utc": "2026-12-09T23:15:23+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:15:23+00:00",
+          "title": "Fed's Warsh signals dot plot's days are numbered - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2ec39ec1184452fc10d839a6",
+      "topic": "ai",
+      "title": "Muse Ember 1.1 vs. Hermes 4 - Llama-3.1 70B：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnJFbFJoS1liaWlVTFQ5UVF3bHMwSTVyU3h2dkhwbVlsaFJNWWF0VmtEeTBtU0lYQXM1bmNDM2JlSEN1UUVYTWtJMWxpS1RwZ2dVZ2xURzExaTVROU95U214bWg3aE41bUtVeFJMT2NBdVFfaE9nVjhzcXFhV2xTRVU1VTdGaWFmRVdwS1FpWUlHZUstdEIw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Ember 1.1 vs. Hermes 4 - Llama-3.1 70B：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-09T21:43:08+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnJFbFJoS1liaWlVTFQ5UVF3bHMwSTVyU3h2dkhwbVlsaFJNWWF0VmtEeTBtU0lYQXM1bmNDM2JlSEN1UUVYTWtJMWxpS1RwZ2dVZ2xURzExaTVROU95U214bWg3aE41bUtVeFJMT2NBdVFfaE9nVjhzcXFhV2xTRVU1VTdGaWFmRVdwS1FpWUlHZUstdEIw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:43:08+00:00",
+          "title": "Muse Ember 1.1 vs. Hermes 4 - Llama-3.1 70B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "7f5dae5875ca248ea9e40cd4",
+      "topic": "ai",
+      "title": "Muse Ember 1.1 vs. Solar Mini 4.5：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0ZoRHcxSkJGWXdmWEZxSUh2b1czUUZENUtTT1cwdzFaMW9LaVB6SFlFZng1RHY2ZnZnX2JvVU9qN2QzQlZBb3lzTVB1eXZGMUdIU1hfLWRmRDZab1EtNHd3UjA4VjE2TVh6Q0lYQkh3Vkg0dHJ4VG1seHNUME1Wdmtkem0xY2hPb2JQXw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Ember 1.1 vs. Solar Mini 4.5：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-09T21:44:52+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0ZoRHcxSkJGWXdmWEZxSUh2b1czUUZENUtTT1cwdzFaMW9LaVB6SFlFZng1RHY2ZnZnX2JvVU9qN2QzQlZBb3lzTVB1eXZGMUdIU1hfLWRmRDZab1EtNHd3UjA4VjE2TVh6Q0lYQkh3Vkg0dHJ4VG1seHNUME1Wdmtkem0xY2hPb2JQXw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:44:52+00:00",
+          "title": "Muse Ember 1.1 vs. Solar Mini 4.5：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "20d6894a6ad0c70056954c4f",
+      "topic": "ai",
+      "title": "Muse Ember 1.1 vs. Gemma 4 12B：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUpYSENrREd5NHItX3ZjUmRuM2ZMc3psRTF1dXlCdXl3Z3hSSUdQWVEyajJ2N2JEdWZpMDZjRkJvZmRoR1EybUNGVC01N0NzRk5NenhEeU9faGo2R05SNnpCdVFOVEVsUU8tbjVHX0ZDQ2hFWThYUEVZbUNnV1JZUklsOHlFRG1l?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Ember 1.1 vs. Gemma 4 12B：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-09T21:28:16+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUpYSENrREd5NHItX3ZjUmRuM2ZMc3psRTF1dXlCdXl3Z3hSSUdQWVEyajJ2N2JEdWZpMDZjRkJvZmRoR1EybUNGVC01N0NzRk5NenhEeU9faGo2R05SNnpCdVFOVEVsUU8tbjVHX0ZDQ2hFWThYUEVZbUNnV1JZUklsOHlFRG1l?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T21:28:16+00:00",
+          "title": "Muse Ember 1.1 vs. Gemma 4 12B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "591b0adc8b65ba9f5a9c14f8",
+      "topic": "ai",
+      "title": "Join an organization via invite link - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUR3ZVVCMmtlQTUtM3ZNc2pUSUdrU09xWnI5ZWRWSUVyN3dBU1hzaHNiZUtvd2pvbWJNb0FWanNMeUF4Nndwd0s5ZUVzMHFRZUhoaERwdF85WTlkYjVZdHpUcGd5aW95U1M0ZXBOM3NieFBXRVFfenl2QkZaeHFvMzlneFlOR2NvNzJjZg?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Join an organization via invite link Claude Help Center",
+      "published_utc": "2026-12-09T23:26:20+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUR3ZVVCMmtlQTUtM3ZNc2pUSUdrU09xWnI5ZWRWSUVyN3dBU1hzaHNiZUtvd2pvbWJNb0FWanNMeUF4Nndwd0s5ZUVzMHFRZUhoaERwdF85WTlkYjVZdHpUcGd5aW95U1M0ZXBOM3NieFBXRVFfenl2QkZaeHFvMzlneFlOR2NvNzJjZg?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:26:20+00:00",
+          "title": "Join an organization via invite link - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "eb243f6d512c2e5cf265d265",
+      "topic": "ai",
+      "title": "Claude Code usage analytics | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN21KMnZQVzhLa2ZLQWNSZGhpLUdJQkVuYWwxYjNZcVlySWd6eDdhUkdGbXVGbnZTcl9FLXc1RkJJSmZfU1hXRmtXcWVuUTVyd3RSSHBtaUpTeUJEZjQ5ckozbGc5aktjQmNaSmVuQnhZM1llZXVsVkVPcDF0Y0QtSg?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Claude Code usage analytics | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-09T22:53:43+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN21KMnZQVzhLa2ZLQWNSZGhpLUdJQkVuYWwxYjNZcVlySWd6eDdhUkdGbXVGbnZTcl9FLXc1RkJJSmZfU1hXRmtXcWVuUTVyd3RSSHBtaUpTeUJEZjQ5ckozbGc5aktjQmNaSmVuQnhZM1llZXVsVkVPcDF0Y0QtSg?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T22:53:43+00:00",
+          "title": "Claude Code usage analytics | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "33c550c94d52b6e92fd4b943",
+      "topic": "smartphones",
+      "title": "Smartphone For AC - Presets Pack 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVVuT3U4WXQ4YVR0ZTdZLXotVGcxRmtXS3IybkQ0STczRDNLSnVtTzlBVTlHUU85cFRmYTd1aVpaSnA5UGR0WEI1MExFWDZDNzBESGhZMkdfdklZY0g1R2ZiemZFMlVNcm1ES2dBbU50akIxV2diOXFkWDNDNlpaT014T0I?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Smartphone For AC - Presets Pack 1.0 overtake.gg",
+      "published_utc": "2026-12-10T11:36:33+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "possible_event_id": "45a0ac7ed963",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVVuT3U4WXQ4YVR0ZTdZLXotVGcxRmtXS3IybkQ0STczRDNLSnVtTzlBVTlHUU85cFRmYTd1aVpaSnA5UGR0WEI1MExFWDZDNzBESGhZMkdfdklZY0g1R2ZiemZFMlVNcm1ES2dBbU50akIxV2diOXFkWDNDNlpaT014T0I?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T11:36:33+00:00",
+          "title": "Smartphone For AC - Presets Pack 1.0 - overtake.gg"
         }
       ]
     }

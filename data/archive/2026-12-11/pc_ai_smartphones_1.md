@@ -1,4 +1,4 @@
-# smartphones / 2026-12-11 / 候補 1–39
+# smartphones / 2026-12-11 / 候補 1–41
 
 - [9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more](https://9to5mac.com/2026/12/10/daily-december-10-2026) — 9to5Mac｜優先｜2026-12-10T17:19:57+00:00 UTC｜feed_published
 - [A new Gmail app for iPhone and iPad wants to calm your inbox](https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox) — 9to5Mac｜優先｜2026-12-10T15:38:42+00:00 UTC｜feed_published
@@ -36,6 +36,8 @@
 - [日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959) — ITmedia Mobile｜要確認｜2026-12-11T07:00:00+00:00 UTC｜feed_published
 - [海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴](https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html) — ITmedia Mobile｜要確認｜2026-12-11T03:33:00+00:00 UTC｜feed_published
 - [無停電電源装置1407台をリコール：リコール製品情報](https://monoist.itmedia.co.jp/mn/articles/2612/11/news062.html) — ITmedia Mobile｜要確認｜2026-12-11T03:00:00+00:00 UTC｜article_metadata
+- [Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer - Android Authority](https://news.google.com/rss/articles/CBMidkFVX3lxTE9xUUNFWDZPMWdMbXJUT2RobFlualZtckVjcGI3c1FmWEZGLXFZTG1mTWQ5amk5b0ozT0tlSWN6X0F1NWNFS2hSRVpscURwOGRSSE9nbEw2QzV4ckdHWWY1UFZIU0VWYzB6YzFfblZ5N0hUby1kaHc?oc=5) — Android Authority TWS｜要確認｜2026-12-11T11:27:00+00:00 UTC｜discovery_index
+- [Here’s an early preview of Samsung One UI 9.5's WhatsApp call recording feature - Android Authority](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmNqYTkwYlZvSnRwczhmS2J2cTZHeDg0VmZrMmhfd0dHYmFwQ2x5MkxKZnYyQm5Kd0gyUlhPLXFZQi1NS1BfRHJVMGV4NEdoSVhSZzlpWGNZUGdyaDdSYnktZUl0T2tYUXdhZlZGckZIV3EwOEpDa2dVc0RPNVUzc2FXVzRkYnNZbGVySw?oc=5) — Android Authority TWS｜要確認｜2026-12-11T13:48:00+00:00 UTC｜discovery_index
 - [SMS & OTPs completely broken after ColorOS 17 - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zbXAwS0prcWxmb1FBcGJUQUxZVC0wUFNlWm5LOExEQXZlam9BcmNIdTRkYlM5dERFdTQxNW1QNlVZajlpSGp0dFFUbDRHRlRSajY2aUxzT2lIUDZHNlpkLVRFUlA4cEk?oc=5) — OnePlus Audio｜要確認｜2026-12-10T18:38:31+00:00 UTC｜discovery_index
 - [The Pixel 11 Pro/Pro XL is the Android Authority Editor's Choice winner for best phone of 2026 - Android Authority](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXlOeWFrMVk3MmFQTzJod01wbmlORFYwc2RmUTBoWW5SNHloTi0xck1uYzJvVXd2SXZNOURILXBVcWFRZ21iakRMN1lyeW8zOC1pZzFnOEZ4TC1UZ3U1YTMyb05vSllhRGl6Q283MVgzbF9fRGJPcnMtd0VPRnQ4Mmo4MEotZENZRl9sWG8xdExiWWhE?oc=5) — Android Authority TWS｜要確認｜2026-12-11T12:00:00+00:00 UTC｜discovery_index
 - [This free and open-source app lets you use your Galaxy Watch 7 with an iPhone - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTE4xWVVDRk5ZVXJfby03VnFCMjd0TnlYaXk5WWVDckJoUEI4ZGcybWotcmNDaTJGZ3IxS0pzMTkteTV2VmpGQkNfVXFzcHNCV21YNVJLRGQxbi0yS1dKaUZHNnVkZWdVeFVfT2dTT19YUTY1b2VOS0VrdQ?oc=5) — Android Authority TWS｜要確認｜2026-12-11T12:55:00+00:00 UTC｜discovery_index

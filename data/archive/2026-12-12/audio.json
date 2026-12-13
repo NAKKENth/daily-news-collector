@@ -295,33 +295,6 @@
       ]
     },
     {
-      "id": "133c03d8c2f7afe2548abfd1",
-      "topic": "tws",
-      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZFBKVG1mS21QbEtUVmdlN05jYnFmMlJJaTBYRVIzTUFvXzVIVkFmWnBtcDYyd0M0T2RpR1NPdXdhMjdMQ1AtVGdEbk5MekdPeEpYV3RPU2wybEFXOHdRY3RyS1doY0hEZDlmcTZ2aGNZNV9i?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-12T11:51:17+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4a853d0df81d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZFBKVG1mS21QbEtUVmdlN05jYnFmMlJJaTBYRVIzTUFvXzVIVkFmWnBtcDYyd0M0T2RpR1NPdXdhMjdMQ1AtVGdEbk5MekdPeEpYV3RPU2wybEFXOHdRY3RyS1doY0hEZDlmcTZ2aGNZNV9i?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T11:51:17+00:00",
-          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "0175dc8f334aea416d1453ff",
       "topic": "portable_dac",
       "title": "margo - Audio Science Review (ASR) Forum",
@@ -3539,6 +3512,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T16:39:08+00:00",
           "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "310b7ba4229c541423c951fd",
+      "topic": "tws",
+      "title": "Samsung is prepping the Galaxy Buds 4 series for sleep detection - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWtmaTVfNU1QckRFbmRzQ0VQYlE5TnMzMDA4YmhHcVdWSy00VjBTeWExVkFrQW0xc3NacHdMWFZzRXNOYV9MeHl5N292RUpRWTdodlpnY0NNOW1icC13aU54a1JaVjhqRFBHMlc2OThRaFFFN2lPanV5emt5Nlc1RVB1ZE8wWXFES2xz?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Samsung is prepping the Galaxy Buds 4 series for sleep detection Android Authority",
+      "published_utc": "2026-12-11T15:33:00+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWtmaTVfNU1QckRFbmRzQ0VQYlE5TnMzMDA4YmhHcVdWSy00VjBTeWExVkFrQW0xc3NacHdMWFZzRXNOYV9MeHl5N292RUpRWTdodlpnY0NNOW1icC13aU54a1JaVjhqRFBHMlc2OThRaFFFN2lPanV5emt5Nlc1RVB1ZE8wWXFES2xz?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T15:33:00+00:00",
+          "title": "Samsung is prepping the Galaxy Buds 4 series for sleep detection - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "2abc6a3c1eea2f770955e4f5",
+      "topic": "portable_dac",
+      "title": "audient id 14 mkll - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWprZzI5SjBVc1BuUllrbGI3Uy03Sk9SWnd6WGU3cjZoUEQxVUNtZ3VEMmozYzltRmxMRFRiT0pZanhzYWVHcmJNWGFSM003MXdkMGg0bC1idnZSS1VsNkFOR0VHcHpEa1pqVDB4Z211bGxmMlEwS0FoZkI1dXNFSUE0dEl2UWQ4VVVCTA?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "audient id 14 mkll Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-12T12:52:28+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWprZzI5SjBVc1BuUllrbGI3Uy03Sk9SWnd6WGU3cjZoUEQxVUNtZ3VEMmozYzltRmxMRFRiT0pZanhzYWVHcmJNWGFSM003MXdkMGg0bC1idnZSS1VsNkFOR0VHcHpEa1pqVDB4Z211bGxmMlEwS0FoZkI1dXNFSUE0dEl2UWQ4VVVCTA?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T12:52:28+00:00",
+          "title": "audient id 14 mkll - Audio Science Review (ASR) Forum"
         }
       ]
     }

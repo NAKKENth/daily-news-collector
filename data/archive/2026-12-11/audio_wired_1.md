@@ -14,6 +14,7 @@
 - [【12月下旬発売予定】Campfire Audioから初代Andromedaの響きを受け継ぐ5基のBAドライバーの有線イヤホン Andromeda 5 が登場！](https://e-earphone.blog/?p=1564219) — e earphone｜優先｜2026-12-11T02:00:00+00:00 UTC｜feed_published
 - [【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！](https://e-earphone.blog/?p=1564558) — e earphone｜優先｜2026-12-11T02:01:00+00:00 UTC｜feed_published
 - [【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！](https://e-earphone.blog/?p=1564293) — e earphone｜優先｜2026-12-11T02:00:00+00:00 UTC｜feed_published
+- [headphone amp - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiekFVX3lxTE5rc1haQWtvbzNlaWc0cE5wdkNRNVFZbWc1ZnlfR28xaEFrZUt0aEEtQnUzQmhoMTFkV1JmaWVPVU9Md3BsUG53TTFqZ2ZDYi01YnBGdUdsSUJDTF9Hc0hDemhwVm94RDFhcm9SWnRWemxfOUxLdHM5V21n?oc=5) — Audio Science Review｜優先｜2026-12-11T11:46:52+00:00 UTC｜discovery_index
 - [Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも](http://www.phileweb.com/news/hobby/202612/11/8800.html) — PHILE WEB｜要確認｜2026-12-11T02:47:49+00:00 UTC｜feed_published
 - [Audio Getting Smaller](https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems) — xMEMS｜要確認｜2026-12-10T20:00:00+00:00 UTC｜feed_published
 - [B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催](http://www.phileweb.com/news/audio/202612/11/28519.html) — PHILE WEB｜要確認｜2026-12-11T03:27:21+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示](http://www.phileweb.com/news/d-av/202612/11/66605.html) — PHILE WEB｜要確認｜2026-12-11T08:17:09+00:00 UTC｜feed_published
 - [＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」](http://www.phileweb.com/news/d-av/202612/11/66618.html) — PHILE WEB｜要確認｜2026-12-11T12:26:22+00:00 UTC｜feed_published
 - [＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」](http://www.phileweb.com/news/d-av/202612/11/66616.html) — PHILE WEB｜要確認｜2026-12-11T10:47:57+00:00 UTC｜feed_published
-- [＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も](http://www.phileweb.com/news/d-av/202612/11/66611.html) — PHILE WEB｜要確認｜2026-12-11T10:00:32+00:00 UTC｜feed_published

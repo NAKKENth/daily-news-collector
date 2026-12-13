@@ -3361,6 +3361,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0f11dedc9739",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BWkZMNUJJYU1kMmFZaFY5a0lIbEZCRFZ3WDVRa0F5Uk44NjlYWTJmeG80ZUxDdzVVNVZnTE1Oa2o1Zw?oc=5",
@@ -4100,6 +4101,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T19:59:18+00:00",
           "title": "JBL Tour Pro 3 | True Wireless Noise Cancelling earbuds with Smart Charging Case™ - JBL"
+        }
+      ]
+    },
+    {
+      "id": "a36bb81cfbfa043d4de5fe9d",
+      "topic": "tws",
+      "title": "Oura’s patent dispute that got Ultrahuman’s Ring Air banned in the US just lost its teeth - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX242cERGVXFPT2FZeXkxeExYblJ1MTdGSkhVU3lKWGNXVVZPWmJoX0c3eGR5OHNfb0lLaTFDSFl0U2VDbHp2QU44SW14T3hINW1GWmhuMFdtSjB3aHZRa1JONjQ4RnZmRXpTYVJtLTE3b3RFVzg1SVBqdE1lcTd4QUJKOVhseUdTcFhIWHhhQQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Oura’s patent dispute that got Ultrahuman’s Ring Air banned in the US just lost its teeth Android Authority",
+      "published_utc": "2026-12-10T12:40:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX242cERGVXFPT2FZeXkxeExYblJ1MTdGSkhVU3lKWGNXVVZPWmJoX0c3eGR5OHNfb0lLaTFDSFl0U2VDbHp2QU44SW14T3hINW1GWmhuMFdtSjB3aHZRa1JONjQ4RnZmRXpTYVJtLTE3b3RFVzg1SVBqdE1lcTd4QUJKOVhseUdTcFhIWHhhQQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T12:40:00+00:00",
+          "title": "Oura’s patent dispute that got Ultrahuman’s Ring Air banned in the US just lost its teeth - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "079eb2f1490a5bdff05a7d45",
+      "topic": "tws",
+      "title": "OPPO teases its potential DJI Osmo Pocket rival with a 1-inch sensor and dual cameras - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTi1ncWtOaHktSHhUMDFsTzVvS1JhZ1F4QjU3R0oxZTlKV01YNlZyTl9XVFI0SDFqa1dtUXJ2aHppWEdldEZ3VjA1cm8zbjFrcWJqX0ZqcF9idHBuT1gyUEcxcWdwTGd1YWNxSmhvSmh2U29Cb3BqZmhXM2ZYbW8?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "OPPO teases its potential DJI Osmo Pocket rival with a 1-inch sensor and dual cameras Android Authority",
+      "published_utc": "2026-12-10T09:07:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTi1ncWtOaHktSHhUMDFsTzVvS1JhZ1F4QjU3R0oxZTlKV01YNlZyTl9XVFI0SDFqa1dtUXJ2aHppWEdldEZ3VjA1cm8zbjFrcWJqX0ZqcF9idHBuT1gyUEcxcWdwTGd1YWNxSmhvSmh2U29Cb3BqZmhXM2ZYbW8?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:07:00+00:00",
+          "title": "OPPO teases its potential DJI Osmo Pocket rival with a 1-inch sensor and dual cameras - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "67753c09b21b6a2e88629c53",
+      "topic": "tws",
+      "title": "PPSSPP v2.0 is here with classic PSP UI, better non-Snapdragon support, and more - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95YUdDVjFlMzJ6WWdTakVnWE9tbEQ5S3FDWHd4cnlqLThwSDRLRFVzWk5fdkItZldZMF9zVWpOYUsxa3pHZXdLNUF6ZDkteVZ1YklNNW9VRXBneTNJbGg1RElWOFYzNWt3RE1TNEVpdnN5LXRHMXJFaUp2UV8zUQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "PPSSPP v2.0 is here with classic PSP UI, better non-Snapdragon support, and more Android Authority",
+      "published_utc": "2026-12-10T09:51:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95YUdDVjFlMzJ6WWdTakVnWE9tbEQ5S3FDWHd4cnlqLThwSDRLRFVzWk5fdkItZldZMF9zVWpOYUsxa3pHZXdLNUF6ZDkteVZ1YklNNW9VRXBneTNJbGg1RElWOFYzNWt3RE1TNEVpdnN5LXRHMXJFaUp2UV8zUQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:51:00+00:00",
+          "title": "PPSSPP v2.0 is here with classic PSP UI, better non-Snapdragon support, and more - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "f6438e664206f9f4ee874e6c",
+      "topic": "tws",
+      "title": "Mood-boosting ambient edge lighting - JBL",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52N3BjWm5sQUI1WV9LN21nYkZvbmFJTFByTE03MlgwY1dlNktaSVpqVnVTRDdyNS1rWFlHUEpPX1lodktZVVo2TlZvZGV5LWJ3SkhvcG1wSV9IYklSMTBTNldHNy1Dd1J3V1VXWnhIMFhnTHJl?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Mood-boosting ambient edge lighting JBL",
+      "published_utc": "2026-12-09T23:16:25+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0f11dedc9739",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52N3BjWm5sQUI1WV9LN21nYkZvbmFJTFByTE03MlgwY1dlNktaSVpqVnVTRDdyNS1rWFlHUEpPX1lodktZVVo2TlZvZGV5LWJ3SkhvcG1wSV9IYklSMTBTNldHNy1Dd1J3V1VXWnhIMFhnTHJl?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-09T23:16:25+00:00",
+          "title": "Mood-boosting ambient edge lighting - JBL"
         }
       ]
     }

@@ -1,5 +1,6 @@
-# wired / 2026-12-11 / 候補 51–93
+# wired / 2026-12-11 / 候補 51–94
 
+- [＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も](http://www.phileweb.com/news/d-av/202612/11/66611.html) — PHILE WEB｜要確認｜2026-12-11T10:00:32+00:00 UTC｜feed_published
 - [＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能](http://www.phileweb.com/news/d-av/202612/11/66606.html) — PHILE WEB｜要確認｜2026-12-11T08:30:03+00:00 UTC｜feed_published
 - [＜ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場](http://www.phileweb.com/news/d-av/202612/11/66617.html) — PHILE WEB｜要確認｜2026-12-11T11:58:31+00:00 UTC｜feed_published
 - [＜ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能](http://www.phileweb.com/news/d-av/202612/11/66608.html) — PHILE WEB｜要確認｜2026-12-11T08:47:08+00:00 UTC｜feed_published

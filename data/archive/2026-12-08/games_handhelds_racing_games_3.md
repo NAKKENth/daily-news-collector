@@ -1,5 +1,4 @@
-# racing_games / 2026-12-08 / 候補 101–103
+# racing_games / 2026-12-08 / 候補 101–102
 
-- [What's Up With Le Mans Ultimate's Singleplayer Plans? - overtake.gg](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkw5SHdndzdWaW0xcWRRZDZhU25NVmlZQmhkaXdzOVoyT2xxelVjdkt1MHQ1WVY4c1VTUHk4a21HZkdXM1JtdGVKT1RCMWZUX1JLNjl6eWdXVmQ0R1lkSlpqUzREbkI4d2xNa0JtWk9iYXdMQjc5VllFbTF3c3hCYnFtdEtrVXpvbnUwVV96NkcxYm5QbUE?oc=5) — OverTake｜要確認｜2026-12-07T18:30:17+00:00 UTC｜discovery_index
 - [hyundai REDBULL by SKOON 2026-12-07 - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTE52bzNiMk1hUDhoSlNILVBRTHp1Tk5UdTd1Y0pSLXBCUU4tMFFoLWx4bDZNZDlfRUFtenhVcnZIMGVPVkhkcjJlemlyakZFR3JjdGxvSTNaTUVFbnB6MFVPTGxtN0ZFUF93Ry1HWWZ6eWNrUms?oc=5) — OverTake｜要確認｜2026-12-07T16:37:06+00:00 UTC｜discovery_index
 - [november winners - overtake.gg](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YemxZeEVWVjFXUkRIYXRpYUxubG4ySUJUaFRsWXpDdGJUV09HSUdWVERKZG84c0FoajVEUDZDZnA1SkFodXhqSW5QQjhhRVFlbXpybUMtNDc5Zw?oc=5) — OverTake｜要確認｜2026-12-08T12:08:08+00:00 UTC｜discovery_index
