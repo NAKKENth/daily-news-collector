@@ -1,5 +1,7 @@
-# wired / 2026-12-11 / 候補 51–94
+# wired / 2026-12-11 / 候補 51–96
 
+- [＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」](http://www.phileweb.com/news/d-av/202612/11/66618.html) — PHILE WEB｜要確認｜2026-12-11T12:26:22+00:00 UTC｜feed_published
+- [＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」](http://www.phileweb.com/news/d-av/202612/11/66616.html) — PHILE WEB｜要確認｜2026-12-11T10:47:57+00:00 UTC｜feed_published
 - [＜ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も](http://www.phileweb.com/news/d-av/202612/11/66611.html) — PHILE WEB｜要確認｜2026-12-11T10:00:32+00:00 UTC｜feed_published
 - [＜ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能](http://www.phileweb.com/news/d-av/202612/11/66606.html) — PHILE WEB｜要確認｜2026-12-11T08:30:03+00:00 UTC｜feed_published
 - [＜ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場](http://www.phileweb.com/news/d-av/202612/11/66617.html) — PHILE WEB｜要確認｜2026-12-11T11:58:31+00:00 UTC｜feed_published

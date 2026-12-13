@@ -1,10 +1,10 @@
 # audio preflight v0.4 | 2026-12-13 JST
-生成: 2026-12-13T21:26:03+00:00
-候補 85行 / 見出しグループ 84 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-13T22:22:55+00:00
+候補 86行 / 見出しグループ 84 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-phile-web:ok cap, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (13)
 ### wired
@@ -16,19 +16,19 @@ C0022 SEALED Crinear Reference IEM | Head-Fi.org | 12/13 03:45 discovery_index |
 C0031 Topping L70 BALANCED NFCA HEADPHONE AMPLIFIER / PREAMPLIFIER BLACK | Head-Fi.org | 12/13 07:03 discovery_index | 見出し検索
 C0064 ＜ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 | PHILE WEB | 12/13 23:13 article_metadata | https://www.phileweb.com/news/d-av/202612/13/66632.html
 ### portable_dac
-C0081 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x
+C0082 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x
 ### tws
 C0011 AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon [Update: Gone] | MacRumors | 12/13 01:58 article_metadata | https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price
 C0010 Motorola's next earbuds have built-in cameras, here's what they look like | GSMArena | 12/13 02:02 article_metadata | https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php
 C0074 Noble FoKus Prestige Encore - New in Box TWS | Head-Fi.org | 12/13 17:40 discovery_index | 見出し検索
 C0061 Sony Earbuds & In-Ear Headphones | Sony Electronics | 12/13 08:16 discovery_index | 見出し検索
 ### bluetooth_dac
-C0084 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
+C0085 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
 
 ## direct (5)
 ### wired
-C0085 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-cd-transport | 別候補はaudit参照 | 調査束 v03:fb45bc4ee1a0
-C0082 Linsoul Christmas Gift Card 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/linsoul-christmas-gift-card-2026
+C0086 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/d-a-omega-t-pro-cd-transport | 別候補はaudit参照 | 調査束 v03:fb45bc4ee1a0
+C0083 Linsoul Christmas Gift Card 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/linsoul-christmas-gift-card-2026
 C0059 【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート | e earphone | 12/13 18:30 feed_published | https://e-earphone.blog/?p=1564695
 C0060 【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ | e earphone | 12/13 18:27 feed_published | https://e-earphone.blog/?p=1564714
 ### portable_dac
@@ -36,6 +36,7 @@ C0065 2026 Best gear – Readers’ Choice Awards | Headfonia | 12/13 07:30 arti
 
 ## discovery (66)
 ### wired
+C0070 Does anyone else still play from folder? | Head-Fi.org | 12/13 21:15 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:b181bfda8402
 C0018 (PD) Signal Projects Lynx XLR Interconnects 1m | Head-Fi.org | 12/13 04:03 discovery_index | 見出し検索
 C0033 2x Fosi Audio ZA3 amplifier (pair for dual mono) | Head-Fi.org | 12/13 06:45 discovery_index | 見出し検索
 C0052 64 Audio Tia Trio | Head-Fi.org | 12/13 09:43 discovery_index | 見出し検索
@@ -52,7 +53,6 @@ C0042 Craft Ears Leszy | Head-Fi.org | 12/13 06:45 discovery_index | 見出し�
 C0021 Craftears leszy | Head-Fi.org | 12/13 03:43 discovery_index | 見出し検索
 C0001 DACs & amps - Linsoul Audio | Linsoul Audio | 12/13 22:44 discovery_index | 見出し検索
 C0076 Denafrips Venus 15th | Head-Fi.org | 12/13 21:49 discovery_index | 見出し検索
-C0070 Does anyone else still play from folder? | Head-Fi.org | 12/13 21:15 discovery_index | 見出し検索
 C0053 Fosi Audio C1 - my perspective (review) | Head-Fi.org | 12/13 10:28 discovery_index | 見出し検索
 C0019 Help me pick my first Hifiman | Head-Fi.org | 12/13 02:33 discovery_index | 見出し検索
 C0049 Hifiman Goldenwave Prelude Amp 110V version | Head-Fi.org | 12/13 09:45 discovery_index | 見出し検索

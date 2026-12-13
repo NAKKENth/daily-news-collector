@@ -19,6 +19,7 @@
 - [Audio Getting Smaller](https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems) — xMEMS｜要確認｜2026-12-10T20:00:00+00:00 UTC｜feed_published
 - [B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催](http://www.phileweb.com/news/audio/202612/11/28519.html) — PHILE WEB｜要確認｜2026-12-11T03:27:21+00:00 UTC｜feed_published
 - [B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催](http://www.phileweb.com/news/audio/202612/11/28520.html) — PHILE WEB｜要確認｜2026-12-11T03:36:00+00:00 UTC｜feed_published
+- [BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか](http://www.phileweb.com/review/column/202612/14/3253.html) — PHILE WEB｜要確認｜2026-12-11T10:45:28+00:00 UTC｜feed_published
 - [Blog: 2026 Guangzhou International Headphone Expo](https://www.headfonia.com/2026-guangzhou-international-headphone-expo) — Headfonia｜要確認｜2026-12-10T22:30:10+00:00 UTC｜feed_published
 - [Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始](https://e-earphone.blog/?p=1563152) — e earphone｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
 - [FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催](http://www.phileweb.com/news/d-av/202612/11/66609.html) — PHILE WEB｜要確認｜2026-12-11T09:15:17+00:00 UTC｜feed_published
@@ -41,6 +42,7 @@
 - [【12/18(金)発売】Cayinより真空管搭載ポータブルCDプレーヤー『CP6』と専用ケース『CP6専用キャリングケース』がそれぞれ登場！](https://e-earphone.blog/?p=1564292) — e earphone｜要確認｜2026-12-11T01:30:00+00:00 UTC｜feed_published
 - [【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場](https://e-earphone.blog/?p=1564504) — e earphone｜要確認｜2026-12-11T02:00:00+00:00 UTC｜feed_published
 - [【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！](https://e-earphone.blog/?p=1564371) — e earphone｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
+- [【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感](http://www.phileweb.com/review/article/202612/14/6779.html) — PHILE WEB｜要確認｜2026-12-11T10:36:16+00:00 UTC｜feed_published
 - [アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続](http://www.phileweb.com/news/audio/202612/11/28524.html) — PHILE WEB｜要確認｜2026-12-11T08:42:46+00:00 UTC｜feed_published
 - [クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売](http://www.phileweb.com/news/hobby/202612/11/8797.html) — PHILE WEB｜要確認｜2026-12-11T02:00:18+00:00 UTC｜feed_published
 - [デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く](http://www.phileweb.com/review/article/202612/11/6774.html) — PHILE WEB｜要確認｜2026-12-10T16:40:58+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン](http://www.phileweb.com/news/audio/202612/11/28522.html) — PHILE WEB｜要確認｜2026-12-11T03:45:39+00:00 UTC｜feed_published
 - [今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開](https://av.watch.impress.co.jp/docs/news/2164169.html) — AV Watch Audio｜要確認｜2026-12-11T09:06:24+00:00 UTC｜article_metadata
 - [＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示](http://www.phileweb.com/news/d-av/202612/11/66605.html) — PHILE WEB｜要確認｜2026-12-11T08:17:09+00:00 UTC｜feed_published
-- [＜ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」](http://www.phileweb.com/news/d-av/202612/11/66618.html) — PHILE WEB｜要確認｜2026-12-11T12:26:22+00:00 UTC｜feed_published
-- [＜ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」](http://www.phileweb.com/news/d-av/202612/11/66616.html) — PHILE WEB｜要確認｜2026-12-11T10:47:57+00:00 UTC｜feed_published

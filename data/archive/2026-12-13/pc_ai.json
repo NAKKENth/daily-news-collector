@@ -169,7 +169,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Custom GPT retirement and migration FAQ | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-12T18:27:00+00:00",
+      "published_utc": "2026-12-12T21:32:01+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,7 +182,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T18:27:00+00:00",
+          "published_utc": "2026-12-12T21:32:01+00:00",
           "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -559,7 +559,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T14:16:22+00:00",
+      "published_utc": "2026-12-13T05:18:33+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -572,7 +572,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T14:16:22+00:00",
+          "published_utc": "2026-12-13T05:18:33+00:00",
           "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -585,7 +585,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T13:29:48+00:00",
+      "published_utc": "2026-12-13T05:32:01+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -598,7 +598,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T13:29:48+00:00",
+          "published_utc": "2026-12-13T05:32:01+00:00",
           "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -611,7 +611,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Dots privacy, security, and safety FAQs | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-12T18:39:46+00:00",
+      "published_utc": "2026-12-12T21:42:16+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -624,7 +624,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T18:39:46+00:00",
+          "published_utc": "2026-12-12T21:42:16+00:00",
           "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -812,6 +812,32 @@
       ]
     },
     {
+      "id": "06914d5eb9d8608b92d08a08",
+      "topic": "ai",
+      "title": "Response speed and usage resets in Work and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd05oRFhIejZONUwwVmt4Z0FHZWNUT2ppbkExSGFyMzJOZTZrTGp5ZUVCOV9JS2o0VTJRaDFoZXNHZnlndENUOGRuc2xrM1NTMTlkYmEtMVlXS2xsdG1MdmthWjFnTkRod3lnMmdpaHM3YW10LXRhY1RPTkVEVFFEZW5tdVh1OUZ2eWNtSXVVcnczYkVzQ3NwbERR?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Response speed and usage resets in Work and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-13T06:27:27+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd05oRFhIejZONUwwVmt4Z0FHZWNUT2ppbkExSGFyMzJOZTZrTGp5ZUVCOV9JS2o0VTJRaDFoZXNHZnlndENUOGRuc2xrM1NTMTlkYmEtMVlXS2xsdG1MdmthWjFnTkRod3lnMmdpaHM3YW10LXRhY1RPTkVEVFFEZW5tdVh1OUZ2eWNtSXVVcnczYkVzQ3NwbERR?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:27:27+00:00",
+          "title": "Response speed and usage resets in Work and Codex | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "1ee993283a593ca24713d2ee",
       "topic": "ai",
       "title": "Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center - OpenAI Help Center",
@@ -975,7 +1001,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-12T19:59:35+00:00",
+      "published_utc": "2026-12-12T22:58:31+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -988,7 +1014,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T19:59:35+00:00",
+          "published_utc": "2026-12-12T22:58:31+00:00",
           "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1124,40 +1150,14 @@
       ]
     },
     {
-      "id": "7b2a6028da7e680a240d3822",
-      "topic": "pc",
-      "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-      "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, images, audio, and video . Its Advanced Business Plan lifetime subscription costs $69.97 (reg. $540) during this sale. 1min.AI puts doz",
-      "published_utc": "2026-12-13T06:37:44+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-13T06:37:44+00:00",
-          "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI"
-        }
-      ]
-    },
-    {
       "id": "345d91cc3a74ea95239f7bcb",
       "topic": "pc",
       "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
       "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99) and installs the desktop suite on a single PC . This is a one-time purchase of the 2021 desktop su",
-      "published_utc": "2026-12-13T00:20:39+00:00",
+      "description": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99) and installs the desktop suite on a single...",
+      "published_utc": "2026-12-13T01:32:47+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1170,10 +1170,14 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-13T00:20:39+00:00",
+          "published_utc": "2026-12-13T01:32:47+00:00",
           "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "2b0cdd9d386539cb092548cd",
@@ -1235,7 +1239,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T14:15:27+00:00",
+      "published_utc": "2026-12-13T05:16:37+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1248,7 +1252,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T14:15:27+00:00",
+          "published_utc": "2026-12-13T05:16:37+00:00",
           "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1261,7 +1265,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T00:19:57+00:00",
+      "published_utc": "2026-12-13T06:05:16+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1274,34 +1278,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T00:19:57+00:00",
+          "published_utc": "2026-12-13T06:05:16+00:00",
           "title": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "3e9cab346f2ed7ccd8444d79",
-      "topic": "ai",
-      "title": "Harry and Meghan among millions whose passport data may have been breached - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Harry and Meghan among millions whose passport data may have been breached Reuters",
-      "published_utc": "2026-12-12T15:35:47+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T15:35:47+00:00",
-          "title": "Harry and Meghan among millions whose passport data may have been breached - Reuters"
         }
       ]
     },
@@ -1340,12 +1318,12 @@
       "url": "https://www.computerbase.de/news/apps/psp-emulator-ppsspp-2-0-unterstuetzt-installation-der-original-firmware.100789",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "PPSSPP 2.0 unterstützt erstmals die Installation der originalen Firmware der PlayStation Portable. Über die Originaloberfläche des Handhelds XrossMediaBar, lassen sich damit UMD-Videos abspielen und Spiele der ersten PlayStation emulieren. Zudem soll die CPU-Emulation auf dem PC und unter Android nun synchron laufen.",
+      "description": "Der PSP-Emulator PPSSPP unterstützt mit Version 2.0 erstmals die Installation der originalen Firmware der PlayStation Portable.",
       "published_utc": "2026-12-12T17:42:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1353,11 +1331,15 @@
           "url": "https://www.computerbase.de/news/apps/psp-emulator-ppsspp-2-0-unterstuetzt-installation-der-original-firmware.100789",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T17:42:00+00:00",
           "title": "PSP-Emulator: PPSSPP 2.0 unterstützt Installation der Origi­nal-Firmware"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T18:42:00+01:00",
+      "article_modified_raw": "2026-12-12T18:42:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2e718ffefd966dc29b4a116c",
@@ -1392,7 +1374,7 @@
       "url": "https://www.techpowerup.com/355755/modder-gets-gta-vice-city-running-on-gta-6s-in-game-phone",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "GTA 6 hasn't even officially launched on PC (or even been announced), and we already have modders pushing the boundaries. You can now run the original GTA Vice City on the in-game phone inside GTA 6; at least that's what BunnyRabbit did over on X . In the four-minute clip posted on December 10, you can see GTA Vice City booting and loading on the i",
+      "description": "GTA 6 hasn't even officially launched on PC (or even been announced), and we already have modders pushing the boundaries. You can now run the original GTA Vice City on the in-game phone inside GTA 6; at least that's what BunnyRabbit did over on X. In the four-minute clip posted on December 10,...",
       "published_utc": "2026-12-12T19:09:27+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -1409,7 +1391,11 @@
           "published_utc": "2026-12-12T19:09:27+00:00",
           "title": "Modder Gets GTA Vice City Running On GTA 6's In-Game Phone"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "153c295604beebca83bf5d35",
@@ -1418,7 +1404,7 @@
       "url": "https://www.techpowerup.com/355754/final-fantasy-vii-revelation-pc-requirements-revealed",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Square Enix has posted the official PC requirements for Final Fantasy VII Revelation on X a few hours after the game's latest trailer at The Game Awards. According to the specs, the 200 GB game size estimate that was floating around earlier looks like it was on the low side. Every tier asks for 250 GB or more of free SSD space, 16 GB of RAM, and Wi",
+      "description": "Square Enix has posted the official PC requirements for Final Fantasy VII Revelation on X a few hours after the game's latest trailer at The Game Awards. According to the specs, the 200 GB game size estimate that was floating around earlier looks like it was on the low side. Every tier asks for...",
       "published_utc": "2026-12-12T18:37:36+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -1435,7 +1421,11 @@
           "published_utc": "2026-12-12T18:37:36+00:00",
           "title": "Final Fantasy VII Revelation PC Requirements Revealed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "4114d95007ebd118e690f3f1",
@@ -1470,16 +1460,16 @@
     {
       "id": "24f81675bb9caac9c429cddb",
       "topic": "pc",
-      "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling",
+      "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage,",
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.",
+      "description": "The company sees no ceiling for HDD pricing.",
       "published_utc": "2026-12-12T19:05:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1487,11 +1477,15 @@
           "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T19:05:00+00:00",
-          "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling"
+          "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage,"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T19:05:00+00:00",
+      "article_modified_raw": "2026-12-12T19:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5777a312b99daa7a5bddc932",
@@ -1552,16 +1546,16 @@
     {
       "id": "628b92ab5d3020fcb30f263e",
       "topic": "pc",
-      "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives",
+      "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives — flash prices drop, testing memory speeds on Zen 5, AI memory offloading and Qwen4 goes local",
       "url": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "We run through everything you might have missed on our Premium subscription service, including extensive tests around the best memory speeds for AM5 CPUs, an exploration of whether flash prices are going to get lower, and much more.",
+      "description": "Uncorking the memory bottleneck",
       "published_utc": "2026-12-12T16:05:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1569,11 +1563,15 @@
           "url": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T16:05:00+00:00",
-          "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives"
+          "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives — flash prices drop, testing memory speeds on Zen 5, AI memory offloading and Qwen4 goes local"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T16:05:00+00:00",
+      "article_modified_raw": "2026-12-12T16:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1cdecb4a4221df55e1be47c7",
@@ -1872,32 +1870,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "a945bff9f5c1ebe9c2eec710",
-      "topic": "ai",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "source": "The Verge",
-      "publisher": "The Verge",
-      "description": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
-      "published_utc": "2026-12-12T18:00:00+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-          "source": "The Verge",
-          "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-12T18:00:00+00:00",
-          "title": "I tested a bunch of Switch 2 screen protectors, and these are the best"
-        }
-      ]
-    },
-    {
       "id": "f273d244cc4f40072fed0ba7",
       "topic": "ai",
       "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -1960,12 +1932,12 @@
       "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
+      "description": "Alex Ridha, better known as Boys Noize, sits down to answer The Verge’s Weekend Questionnaire.",
       "published_utc": "2026-12-12T16:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1973,11 +1945,15 @@
           "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T16:00:00+00:00",
           "title": "Boys Noize on his tech obsessions and investing in yourself"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T16:00:00+00:00",
+      "article_modified_raw": "2026-12-12T16:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f26365e7c6190c1deb3a0047",
@@ -1986,12 +1962,12 @@
       "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
+      "description": "Elon Musk faces an increasingly expensive AI gamble.",
       "published_utc": "2026-12-12T15:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1999,11 +1975,15 @@
           "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T15:00:00+00:00",
           "title": "Why the SpaceX-Tesla merger fell apart"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T15:00:00+00:00",
+      "article_modified_raw": "2026-12-12T15:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2a41f6f9b0ef771a65c93944",
@@ -2318,12 +2298,12 @@
       "url": "https://www.computerbase.de/news/gaming/eve-online-und-vanguard-gehackt-datendiebstahl-legt-identitaet-von-spielern-offen.100790",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Über den Anmeldedienst von EVE Online und EVE Vanguard hat ein Angreifer für die meisten Spielerkonten E-Mail-Adressen, Benutzernamen und Charakternamen erbeutet. In einigen Fällen lassen sich die Spielfiguren den Klarnamen der Spieler zuordnen. Passwörter und Zahlungsdaten sollen vom Datendiebstahl nicht betroffen gewesen sein.",
+      "description": "Über den Anmeldedienst von EVE Online und EVE Vanguard wurden für Spielerkonten E-Mail-Adressen, Benutzernamen und Charakternamen erbeutet.",
       "published_utc": "2026-12-12T19:55:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2331,11 +2311,15 @@
           "url": "https://www.computerbase.de/news/gaming/eve-online-und-vanguard-gehackt-datendiebstahl-legt-identitaet-von-spielern-offen.100790",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T19:55:00+00:00",
           "title": "EVE Online und Vanguard gehackt: Datendiebstahl legt Identi­tät von Spielern offen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T20:55:00+01:00",
+      "article_modified_raw": "2026-12-12T20:55:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "839e78bf2bb6fae9f287f66f",
@@ -2374,12 +2358,12 @@
       "url": "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Google moves Gemini Notebook chat to Gemini 4, citing 93% fewer hallucinations, 33% faster complex queries and a web search off switch.",
+      "description": "Gemini Notebook chat now runs on Gemini 4 for Google AI subscribers, and everyone can switch off web search. Decisions API routing arrives in the coming weeks.",
       "published_utc": "2026-12-12T20:41:19+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -2387,11 +2371,15 @@
           "url": "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T20:41:19+00:00",
           "title": "Gemini Notebook gets Gemini 4 with 93% fewer hallucinations"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T20:41:19.000+00:00",
+      "article_modified_raw": "2026-12-12T20:41:19.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e130e08bbea820badee77c24",
@@ -2422,16 +2410,16 @@
     {
       "id": "e6bca1d70ef05df49d62edd7",
       "topic": "pc",
-      "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
+      "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase — power requests risk driving homeowner's utility prices much higher",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.",
+      "description": "Who's going to pay for all that investment?",
       "published_utc": "2026-12-12T20:05:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2439,37 +2427,15 @@
           "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T20:05:00+00:00",
-          "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase"
+          "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase — power requests risk driving homeowner's utility prices much higher"
         }
-      ]
-    },
-    {
-      "id": "596fabd4b4cc9a0fbd0b2b59",
-      "topic": "pc",
-      "title": "Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
-      "source": "Tom’s Hardware",
-      "publisher": "Tom’s Hardware",
-      "description": "The 27-inch QHD OLED monitor for Asus offers a 280 Hz refresh rate, 0.03ms response time, and impressive HDR performance.",
-      "published_utc": "2026-12-12T19:40:00+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
-          "source": "Tom’s Hardware",
-          "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-12T19:40:00+00:00",
-          "title": "Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off"
-        }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T20:05:00+00:00",
+      "article_modified_raw": "2026-12-12T20:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1f30bde7ff75503b3affc61a",
@@ -2708,16 +2674,16 @@
     {
       "id": "75f05ab13a967ffe254a3040",
       "topic": "smartphones",
-      "title": "Android Auto's new redesign is available in a limited beta",
+      "title": "Android Auto&#039;s new redesign is available in a limited beta",
       "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Back in May this year, Google showed a teaser for a major UI overhaul of Android Auto, dubbed by some Cielo (although we can't say for sure that name will officially stick). Well, eager users can technically now test the pretty new UX if they want to and meet certain criteria. We'll cover that in a bit, but first, what's actually new? Well, for one",
+      "description": "If you meet certain criteria on both the phone and car sides, you can try out the Cielo redesign right now. Back in May this year, Google showed a teaser...",
       "published_utc": "2026-12-12T22:02:02+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2725,11 +2691,15 @@
           "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T22:02:02+00:00",
-          "title": "Android Auto's new redesign is available in a limited beta"
+          "title": "Android Auto&#039;s new redesign is available in a limited beta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T23:02:02+01:00",
+      "article_modified_raw": "2026-12-12T23:02:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8d834f1162e23deb49218ca8",
@@ -3201,7 +3171,9 @@
           "published_utc": "2026-12-12T23:56:47+00:00",
           "title": "ASRock Makes Triple 8-Pin CPU Power Connectors Standard Across Its Z990 ATX Lineup"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup"
     },
     {
       "id": "4ee2d73e31fa0b6d19f8c9f4",
@@ -3210,7 +3182,7 @@
       "url": "https://www.techpowerup.com/355758/cd-projekt-red-insists-nothing-in-the-witcher-4s-latest-trailer-is-artificial",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Many fans were a bit disappointed that CD Projekt Red went with another cinematic trailer at The Game Awards , instead of showing real gameplay for The Witcher 4. However, CDPR has since defended the trailer in its media run, saying that the footage is a fair look at what the game itself will be like. Speaking to Find Your Next Game (FYNG), cinemat",
+      "description": "Many fans were a bit disappointed that CD Projekt Red went with another cinematic trailer at The Game Awards, instead of showing real gameplay for The Witcher 4. However, CDPR has since defended the trailer in its media run, saying that the footage is a fair look at what the game itself will be...",
       "published_utc": "2026-12-12T23:28:48+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3227,7 +3199,11 @@
           "published_utc": "2026-12-12T23:28:48+00:00",
           "title": "CD Projekt Red Insists Nothing in The Witcher 4's Latest Trailer Is \"Artificial\""
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "67a7c2e75bf4b52b0a715525",
@@ -3236,7 +3212,7 @@
       "url": "https://www.techpowerup.com/355756/next-3dmark-path-traced-benchmark-will-ship-with-a-lighter-1440p-version",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company plans to ship two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440. The lighter test also gets a few visual tweaks, although UL says it remains \"heavily path-traced and very dem",
+      "description": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company plans to ship two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440. The lighter test also gets a few visual tweaks, although...",
       "published_utc": "2026-12-12T23:01:21+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3253,7 +3229,11 @@
           "published_utc": "2026-12-12T23:01:21+00:00",
           "title": "Next 3DMark Path-Traced Benchmark Will Ship With a Lighter 1440p Version"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "2116da30f842ced902397f23",
@@ -3262,24 +3242,28 @@
       "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Claude's desktop app shows a Beta option to merge Chat and Code, with Local, Cloud and SSH modes in one composer. OpenAI made a similar move.",
+      "description": "A Merge Chat and Code option in Claude desktop's Beta new look puts Chat, Local, Cloud and SSH modes in one composer. Anthropic has not announced it.",
       "published_utc": "2026-12-12T23:41:24+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
         {
           "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T23:41:24+00:00",
           "title": "Anthropic prepares to merge Chat and Code in Claude"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T23:41:24.000+00:00",
+      "article_modified_raw": "2026-12-12T23:53:31.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "207b9ca34ccb39893cd599ee",
@@ -3310,32 +3294,6 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
-    },
-    {
-      "id": "76362a19885e401af46ea070",
-      "topic": "ai",
-      "title": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens Reuters",
-      "published_utc": "2026-12-13T01:00:07+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T01:00:07+00:00",
-          "title": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens - Reuters"
-        }
-      ]
     },
     {
       "id": "e983509050c6dda881fd3ca8",
@@ -3682,12 +3640,12 @@
       "url": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "You voted for the best phones of 2026 and the results are in. In total, the polls collected 7,832 votes. There were upsets in two out of the three categories – flagship, foldable and compact – as two models surged in popularity after round 1. Without further ado, let’s hand out the awards together. Reader’s Choice: Best Flagship of 2026 The Oppo Fi",
+      "description": "There were upsets in two out of the three categories as the early leaders got upstaged. You voted for the best phones of 2026 and the results are in. In...",
       "published_utc": "2026-12-13T05:31:01+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -3695,25 +3653,29 @@
           "url": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T05:31:01+00:00",
           "title": "Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T06:31:01+01:00",
+      "article_modified_raw": "2026-12-13T06:31:01+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f0283a639118de170596d038",
       "topic": "smartphones",
-      "title": "Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works",
+      "title": "Here&#039;s how Samsung One UI 9.5&#039;s WhatsApp voice call recording feature works",
       "url": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last month, we learned that One UI 9.5 could allow Samsung smartphone users to record voice calls in third-party VoIP apps such as WhatsApp and Telegram. Samsung has already rolled out two One UI 9.5 beta builds for the Galaxy S26 series, but neither enables this call-recording feature, as it's still under development. However, thanks to the folks ",
+      "description": "It also supports call recording on Google Meet, Facebook Messenger, Telegram, and Instagram. Last month, we learned that One UI 9.5 could allow Samsung...",
       "published_utc": "2026-12-13T03:01:02+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -3721,11 +3683,15 @@
           "url": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T03:01:02+00:00",
-          "title": "Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works"
+          "title": "Here&#039;s how Samsung One UI 9.5&#039;s WhatsApp voice call recording feature works"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T04:01:02+01:00",
+      "article_modified_raw": "2026-12-13T04:01:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "50262581aa9269a8bca937ad",
@@ -3764,12 +3730,12 @@
       "url": "https://www.computerbase.de/news/gaming/game-awards-2026-zombies-star-wars-und-sci-fi-in-der-pipeline.100794",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Randnotizen oder nächster Hyper? Teil der Game Awards 2026 waren fünf spannende (Wieder-)Ankündigungen mit Zombies, Star Wars, Herr der Ringe und Sci-Fi. Fast vergessene Titel tauchten dabei neben einigen überraschenden Fortsetzungen auf. Allen gemein: Sie könnten richtig gut werden.",
+      "description": "Randnotizen oder nächster Hyper? Teil der Game Awards 2026 waren viele (Wieder-)Ankündigungen mit Zombies, Star Wars und Sci-Fi.",
       "published_utc": "2026-12-13T12:30:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3777,11 +3743,15 @@
           "url": "https://www.computerbase.de/news/gaming/game-awards-2026-zombies-star-wars-und-sci-fi-in-der-pipeline.100794",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T12:30:00+00:00",
           "title": "Game Awards 2026: Zombies, Star Wars und Sci-Fi in der Pipeline"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T13:30:00+01:00",
+      "article_modified_raw": "2026-12-13T13:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9798df109d7a170018ae4694",
@@ -3790,12 +3760,12 @@
       "url": "https://www.computerbase.de/artikel/tastaturen/anvil-native-1800-he-review.100313",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "399 Euro für eine Tastatur. Startpreis! Mit Extras kostet Anvils Native 1800 HE sogar 548 Euro. Abgehoben, überteuert, überflüssig, man hört den Aufschrei bis hier. Aber darum geht es nicht. Bei Luxus kauft man immer auch das Gefühl. Das Gefühl, bis in die Fingerspitzen etwas Besonderes vor sich zu haben.",
+      "description": "399 bis 548 Euro für eine Tastatur. Abgehoben, überteuert, überflüssig, man hört den Aufschrei bis hier. Na und? Es geht ums Gefühl.",
       "published_utc": "2026-12-13T12:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3803,11 +3773,15 @@
           "url": "https://www.computerbase.de/artikel/tastaturen/anvil-native-1800-he-review.100313",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T12:00:00+00:00",
           "title": "Anvil Native 1800 HE im Test: 548 Euro teure Tastatur lässt Gefühle kochen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T13:00:00+01:00",
+      "article_modified_raw": "2026-12-13T13:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9529fd552e8beadbd234ec8e",
@@ -3868,12 +3842,12 @@
       "url": "https://www.computerbase.de/news/apps/droiddeck-snapdragon-npu-uebernimmt-frame-generation-und-upscaling-auf-android.100787",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Während die NPU in Desktop-PCs für Spieler bislang kaum genutzt wird, haben die Entwickler von DroidDeck gleich zwei Aufgaben für den KI-Beschleuniger in Snapdragon-Chips gefunden. Die jüngste Version der Android-App nutzt die NPU für Frame Generation und Upscaling in PC-Spielen.",
+      "description": "DroidDeck erschließt die NPU von Snapdragon-Chips für PC-Spiele, bringt Save States und integriert über 400 Fan-Portierungen.",
       "published_utc": "2026-12-13T09:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3881,11 +3855,15 @@
           "url": "https://www.computerbase.de/news/apps/droiddeck-snapdragon-npu-uebernimmt-frame-generation-und-upscaling-auf-android.100787",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T09:00:00+00:00",
           "title": "DroidDeck: Snapdragon-NPU übernimmt Frame Generation und Upscaling auf Android"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T10:00:00+01:00",
+      "article_modified_raw": "2026-12-13T10:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4756cfa590180fa15a741ca1",
@@ -3894,12 +3872,12 @@
       "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "We were in Istanbul earlier this week for the global launch of Huawei's Pura X Max. It's been a while since the phone launched in China, but it's only now making its way overseas. We've had the opportunity to spend several weeks with the device, and our full review is already up. Still, taking a phone out on a trip is a rather different experience ",
+      "description": "The Huawei Pura X Max sets a high bar for camera performance among wide foldables. We were in Istanbul earlier this week for the global launch of Huawei's...",
       "published_utc": "2026-12-13T13:37:02+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3907,11 +3885,15 @@
           "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T13:37:02+00:00",
           "title": "Huawei Pura X Max camera samples: A walk through Istanbul"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T14:37:02+01:00",
+      "article_modified_raw": "2026-12-13T14:37:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eae014fbaef4abfe625e055b",
@@ -3920,12 +3902,12 @@
       "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "We ran two polls for the Xiaomi 18 Pro and the 18 Pro Max. The first one was after the Pro pair was announced in China and was won by the larger phone. The second poll was after the steep global pricing was unveiled and the smaller, cheaper 18 Pro took the win. But did it win because it was smaller or because it was cheaper? Hold on to that thought",
+      "description": "This model is cheaper and while it loses two features, they may be the two least important features. We ran two polls for the Xiaomi 18 Pro and the 18 Pro...",
       "published_utc": "2026-12-13T11:02:02+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3933,11 +3915,15 @@
           "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T11:02:02+00:00",
           "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T12:02:02+01:00",
+      "article_modified_raw": "2026-12-13T12:02:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2874e7f13e2aa5136d628ebf",
@@ -4050,16 +4036,16 @@
     {
       "id": "558c472390e00468c8655344",
       "topic": "pc",
-      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+      "description": "An OpenAI researcher caught the line before it was changed.",
       "published_utc": "2026-12-13T12:05:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -4067,11 +4053,15 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T12:05:00+00:00",
-          "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs"
+          "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T12:05:00+00:00",
+      "article_modified_raw": "2026-12-13T12:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1d261560c4e6057ebfe9dda6",
@@ -4106,16 +4096,16 @@
     {
       "id": "74b1b4981121fe4f6ac014ba",
       "topic": "pc",
-      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond — fake admin keys slow attacks 2.5x and cut success by 21%",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
+      "description": "AI LLMs can get distracted, too.",
       "published_utc": "2026-12-13T11:05:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4123,20 +4113,24 @@
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T11:05:00+00:00",
-          "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond"
+          "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond — fake admin keys slow attacks 2.5x and cut success by 21%"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T11:05:00+00:00",
+      "article_modified_raw": "2026-12-13T11:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b861852953dfa941a1564a63",
       "topic": "pc",
-      "title": "Jogos de MS-DOS e Windows 95 sem complicações: Geardox junta 3dfx Voodoo, RetroArch e IA",
+      "title": "Jogos de MS-DOS e Windows 95 sem complicações: Geardox junta 3dfx Voodoo, RetroArch e IA | TugaTech",
       "url": "https://tugatech.com.pt/t95900-jogos-de-ms-dos-e-windows-95-sem-complicacoes-geardox-junta-3dfx-voodoo-retroarch-e-ia",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Geardox chegou ao GitHub pelas mãos do programador Nacho Sánchez \"DrHelius\" Ginés como um emulador open-source de PCs 386, 486 e Pentium para MS-DOS, Windows 3.1 e Windows 95. Segundo o Tom's Hardware, a ferramenta automatiza as configurações da computação clássica e integra opções de depuração acessíveis a agentes de IA.",
+      "description": "O Geardox chegou ao GitHub pelas mãos do programador Nacho Sánchez \"DrHelius\" Ginés como um emulador open-source de PCs 386, 486 e Pentium para MS-DOS, Windows",
       "published_utc": "2026-12-13T10:37:08+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -4151,18 +4145,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T10:37:08+00:00",
-          "title": "Jogos de MS-DOS e Windows 95 sem complicações: Geardox junta 3dfx Voodoo, RetroArch e IA"
+          "title": "Jogos de MS-DOS e Windows 95 sem complicações: Geardox junta 3dfx Voodoo, RetroArch e IA | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "4986035784e48fec2fc929e5",
       "topic": "pc",
-      "title": "Extensão oculta no Chrome desvia transferências bancárias e falsifica o ecrã do banco",
+      "title": "Extensão oculta no Chrome desvia transferências bancárias e falsifica o ecrã do banco | TugaTech",
       "url": "https://tugatech.com.pt/t95899-extensao-oculta-no-chrome-desvia-transferencias-bancarias-e-falsifica-o-ecra-do-banco",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um kit chamado WalletLink usa uma extensão maliciosa no Chrome e no Microsoft Edge, em Windows, para alterar o destinatário e, por vezes, o montante de transferências feitas pela vítima. Segundo a empresa de prevenção de fraude Cleafy, o esquema já visa contas particulares e empresariais de 14 aplicações bancárias em Itália e na Alemanha.",
+      "description": "Um kit chamado WalletLink usa uma extensão maliciosa no Chrome e no Microsoft Edge, em Windows, para alterar o destinatário e, por vezes, o montante de transfer",
       "published_utc": "2026-12-13T10:27:08+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -4177,9 +4175,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T10:27:08+00:00",
-          "title": "Extensão oculta no Chrome desvia transferências bancárias e falsifica o ecrã do banco"
+          "title": "Extensão oculta no Chrome desvia transferências bancárias e falsifica o ecrã do banco | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0e84e32fd400b629df2fc0d1",
@@ -5144,12 +5146,12 @@
       "url": "https://www.computerbase.de/news/gaming/free-game-claimer-browser-erweiterung-sammelt-gratis-spiele-ein.100793",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Jeden Donnerstag lockt der Epic Games Store mit neuen Gratis-Spielen, doch nicht jeder denkt daran, sie auch einzusammeln. Die quelloffene Browser-Erweiterung Free Game Claimer übernimmt das bei Epic, Steam und weiteren Plattformen. Seit diesem Wochenende funktioniert sie auch unter Android.",
+      "description": "Eine quelloffene Browser-Erweiterung sammelt Gratis-Spiele bei Steam, Epic Games und anderen Plattformen vollautomatisch ein.",
       "published_utc": "2026-12-13T14:31:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5157,11 +5159,15 @@
           "url": "https://www.computerbase.de/news/gaming/free-game-claimer-browser-erweiterung-sammelt-gratis-spiele-ein.100793",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T14:31:00+00:00",
           "title": "Free Game Claimer: Tool sammelt Gratis-Spiele bei Steam und Epic automatisch ein"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T15:31:00+01:00",
+      "article_modified_raw": "2026-12-13T15:31:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a626a4e15cbe24bbe60b1a25",
@@ -5312,11 +5318,11 @@
     {
       "id": "feed8e8d3f1b8e30a51f50e1",
       "topic": "pc",
-      "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito",
+      "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito | TugaTech",
       "url": "https://tugatech.com.pt/t95901-threads-importa-os-amigos-chegados-do-instagram-para-partilhas-num-circulo-restrito",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Threads passa a permitir publicações visíveis apenas para uma lista de até 50 pessoas através do Threads Friends. Connor Hayes, responsável pela rede social na Meta, anunciou no Threads esta ferramenta que replica o conceito dos amigos chegados do Instagram.",
+      "description": "O Threads passa a permitir publicações visíveis apenas para uma lista de até 50 pessoas através do Threads Friends. Connor Hayes, responsável pela rede social n",
       "published_utc": "2026-12-13T14:02:06+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -5331,9 +5337,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T14:02:06+00:00",
-          "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito"
+          "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "7b8c10c3bb4f1dca3b9de7a1",
@@ -5696,16 +5706,16 @@
     {
       "id": "6ae85d5ca1004b42ecf99bfe",
       "topic": "smartphones",
-      "title": "「INFOBAR ZERO」の購入をためらう理由 予備回線に最適でも「日常で使いこなしたい」本音",
+      "title": "「INFOBAR ZERO」の購入をためらう理由　予備回線に最適でも「日常で使いこなしたい」本音（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "KDDIが発売する携帯電話「INFOBAR ZERO」は、23年ぶりにアクリルタイルキーを復活させつつ、Web閲覧などの通信機能を省いた異色の“ダムフォン”だ。価格は3万2780円と手頃でデザインも魅力的だが、LINE非対応や防水・防塵の非対応など日常使いには高いハードルがある。予備回線としての活用法も含め、購入すべきかじっくり吟味する。",
       "published_utc": "2026-12-13T01:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5713,11 +5723,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T01:00:00+00:00",
-          "title": "「INFOBAR ZERO」の購入をためらう理由 予備回線に最適でも「日常で使いこなしたい」本音"
+          "title": "「INFOBAR ZERO」の購入をためらう理由　予備回線に最適でも「日常で使いこなしたい」本音（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T10:00:00+09:00",
+      "article_modified_raw": "2026-12-13T10:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bddc096ca45d3d876ba5fcb1",
@@ -5782,16 +5796,16 @@
     {
       "id": "81e9cf76b226f4054408fa59",
       "topic": "smartphones",
-      "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に",
+      "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新　暗号解読利用を禁止に：週末の「気になるニュース」一気読み！（1/3 ページ）",
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "うっかり見逃していたけれど、ちょっと気になる――そんなニュースを週末に“一気読み”する連載。今回は、12月6日週を中心に公開された主なニュースを一気にチェックしましょう！",
       "published_utc": "2026-12-12T21:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5799,11 +5813,15 @@
           "url": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T21:00:00+00:00",
-          "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に"
+          "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新　暗号解読利用を禁止に：週末の「気になるニュース」一気読み！（1/3 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T06:00:00+09:00",
+      "article_modified_raw": "2026-12-13T06:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "de4276fa9e82114d706e9d13",
@@ -5902,12 +5920,12 @@
       "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]",
+      "description": "We tested the DJI Osmo Pocket 4P against the Insta360 Luna Ultra, but neither were better for our reviewer than the existing Osmo Pocket 3.",
       "published_utc": "2026-12-13T14:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5915,11 +5933,15 @@
           "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T14:00:00+00:00",
           "title": "Why I’m returning the hottest cameras of the year"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T14:00:00+00:00",
+      "article_modified_raw": "2026-12-13T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4153536802932ca050bc496a",
@@ -5928,12 +5950,12 @@
       "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]",
+      "description": "Dunesday may seem like another Barbenheimer moment, but it represents something very different.﻿",
       "published_utc": "2026-12-13T13:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5941,11 +5963,15 @@
           "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T13:00:00+00:00",
           "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T13:00:00+00:00",
+      "article_modified_raw": "2026-12-13T13:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c3f8e458fa6848c51c5929c0",
@@ -5954,12 +5980,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Spa",
+      "description": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
       "published_utc": "2026-12-12T19:13:02+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5967,11 +5993,15 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T19:13:02+00:00",
           "title": "Researchers derailed AI cyberattacks with video games"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T19:13:02+00:00",
+      "article_modified_raw": "2026-12-12T19:13:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "73652899b8bad56eaad3bcdc",

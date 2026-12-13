@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-13 / 候補 1–10
+# other_motorsport / 2026-12-13 / 候補 1–11
 
 - [The key details of the Aston Martin Valkyrie evo update for 2027](https://www.autosport.com/wec/news/the-key-details-of-the-aston-martin-valkyrie-evo-update-for-2027/10882563) — Autosport all｜要確認｜2026-12-13T12:30:03+00:00 UTC｜feed_published
 - [2026年は日本で活動したインド人ドライバーのアクシャイ・ボーラが突然の引退を発表 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxRC1aY3dEZ2hRS2VxTDZLdFJXSHQ2cnRQNEczOG43UG5BaUNCWWtIcmx2U0p6RjRRcWxoOExTV0FGa3lxbUd2b1ZhSk15Z3M?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T08:36:00+00:00 UTC｜discovery_index
@@ -10,3 +10,4 @@
 - [ホンダ／HRC、2026年型F1パワーユニット『RA626H』を搭載イメージとともに一般向け初公開。六本木で注目集める - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE04RWdfRGJVVk9mWXdYVHlCVUhUczdhVTFSR01NZlJaVTJtdjdFUlZiZ3EyT25UbjdVZS0tUGhWTXFYS0VZS3c0?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T02:18:00+00:00 UTC｜discovery_index
 - [宮澤氷魚 ニュース - autosport web](https://news.google.com/rss/articles/CBMib0FVX3lxTFBXQnlZU1dLMXludWFFNlRHT1g3M2pxSnN2a25yZU1pR1dHQlJDSEhIbkl2cUJsVU9lcnRBNDVGcTA0V2V4Tm1yOUlPcUVWZjluZmhveWRLRWF0dHVfOUxFaVV4Z09qeXRMdmRISy1VQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T06:59:52+00:00 UTC｜discovery_index
 - [怪訝な変顔／帰郷し母校へ／withニンニク【レースアンバサダーSNSピックアップ】 - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jWEY5aTRab1YwYUMtQkg3ZGhlSVpsQlp3Tjh6OGVjQXJDUFA4VHIzZGhqZWhTUHVOaDgtYlctX0dCLXl0ZDJHRFFFTDNWa01SSkE?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T08:00:00+00:00 UTC｜discovery_index
+- [第8戦モンツァ6時間 ニュース - autosport web](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmpEZXNvUmtqZkw1UXhzTXI3b243cV83RUZIaTlMZUtpM2t0Zk13b3VEWlNaT1hHQW1pblp3SHoydFY4MmczMHh6c2Q4WG1jRm5lVHFOYlB6WWZqdWtwYUN6c25ISzQ3U2Nvd0ZVd2VWV2hCY093Y0ZNMldxXzcxSzJSS1dDWEpQcDQyWnNmOE4wZlg2RHIxdE1EcFhjQ3NEMnh2MWpRU3p4dUU?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T00:01:32+00:00 UTC｜discovery_index

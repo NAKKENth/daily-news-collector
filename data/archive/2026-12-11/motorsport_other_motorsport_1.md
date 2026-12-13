@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-11 / 候補 1–31
+# other_motorsport / 2026-12-11 / 候補 1–33
 
 - [ORECA replaces Mecachrome as F2 and F3 engine supplier](https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332) — Autosport all｜要確認｜2026-12-11T10:55:00+00:00 UTC｜feed_published
 - [2030 IMSA ニュース - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE82dWV4Skw1UzFhVVBmVnZrYmtiMEtXYXo2OXVwSzJLVGwtU09qNmIxb0ZsUE80dlJZbjRrYnBTTFc2VHUtaWkybzl4NA?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T03:02:56+00:00 UTC｜discovery_index
@@ -21,6 +21,8 @@
 - [【写真3】現場写真日記（1） - autosport web](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FM3dWZGxOQXlHcGVvY0w2c2JkOUZ0RmlJQlRhTzRUZ3REZXpiWUtwR1piUDFDZE1BWjVvaWh2THpQa040aFdicGlZNTNTSUI5OVJYX0NaTjVtbnVyYlpvdnZCbjM?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T06:55:00+00:00 UTC｜discovery_index
 - [【写真5】宮田莉朋（ARTグランプリ／TGR-DC） - autosport web](https://news.google.com/rss/articles/CBMieEFVX3lxTE1nX1pZb083Q2N2YnhOS3BpZl9HYUlUWUw3YmNJUi1KaGN4TUhLUEtiSWJnckdTR0NRV3pLRG9NWUktMldNdWNUa2hGeC1DdDgzZ3hxd2NTXzhTTVhPQWdBWDI5dzBzZW13akwwT3BxdVNDWm5UOXNkTA?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T10:53:00+00:00 UTC｜discovery_index
 - [【写真5】現場写真日記（1） - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaVnVNNFFUeU9uYTVhS2p1djk1OWZTTVRORnlIbVFTTVlaQTVqRVZwaG9xSVdqSkZJODlabFVqMUwwU0V4Sk9LSHU0SDdNSDRNUFk4Sm95UUxHc3lvRnZ4Q19R?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T06:55:00+00:00 UTC｜discovery_index
+- [【写真6】現場写真日記（1） - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBleTJqXzV3UjhhekR2VkNPT0pFanF4OWRLa2czdS1GMlZFdDhBT0lTSmR6ZF9rX3g2SXFxZkJqYXJfdGFIem9EZTdLMDVDX1Y1NFR5ektsdGVLbW5qR2hHWVFn?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T06:55:00+00:00 UTC｜discovery_index
+- [【写真9】現場写真日記（1） - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUkJuZEdxNzNjU1MwMDlsejhMTmF2VDJPYnhRdTN3a1lFTVJkMlc5WEU0MkVyS3BwVUoyMVVXVmpITzVmcE9leEtzbEhDdFA4clpYZDIzUHpCR1V3VVptd2d3?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T06:55:00+00:00 UTC｜discovery_index
 - [アストンマーティンF1、ウィートリーのチーム代表就任を発表。ニューウェイは技術面に専念 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLb3ZwbEd0OEwxQS10WjFuSXliR3BNYkNvZUNnZHJXM3pvdzBTLVRSNGtuS2pEVmlqekc2a01MeWZhMmx2TkpJ?oc=5) — AUTOSPORT web｜要確認｜2026-12-10T18:53:00+00:00 UTC｜discovery_index
 - [キャデラック、新型SUV『ヴィスティック』を導入。新たな時代を象徴する3列シートフルサイズBEV第2弾 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWWlRwUGQtWENDZ01HY0pnZ3JyN1FpdjhfRDAyZHJ6SFlUXzZoVTAwcVcwZkZNUkVWMXQxWFBfZWJBVFJVWm9qSw?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T05:32:00+00:00 UTC｜discovery_index
 - [ジルテールが新人日の午前最速、鈴木斗輝哉、加藤大翔が続く。中村仁は130Rでクラッシュも無事／SF鈴鹿テスト - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KRTV1Qk9xeG1yR2NyeXZ4MFpMci1CV0d6R2NWSjVQRDlKZnpIV3JzaUZvd21PMVBrUkdCN1lZUkFYVWRNenY2MFJlNjk0N1V2VVIxZmV3?oc=5) — AUTOSPORT web｜要確認｜2026-12-11T03:03:00+00:00 UTC｜discovery_index

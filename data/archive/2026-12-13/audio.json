@@ -1840,6 +1840,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b181bfda8402",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXMxYlE3UGt4ZnJiT1JRcVo1Yk9DbWk1X29DX2FvTjlYQWc1cVYycEhCUUJ6eHBiVXAyek94QnRfNmUzVVEwRldqdTdsM2I4bFNBekVYSVRha1JlNzlaS0dGYzdJVUM0NW95V3hITm51ZzF4ZS1QVEZsc05zTko2MjN6dUtBWWROdks4SzJvMG9vZTNybVZn?oc=5",
@@ -2108,6 +2109,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T14:47:53+00:00",
           "title": "Member Summit + UPF Testing: Denver 2027 - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
+      "id": "58194fe0c74d219ed0ca746d",
+      "topic": "wired",
+      "title": "Does anyone else still play from folder? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmo4cE1LM0RELV8tU0E0SFFPZFlxS2hZZGs2bXd3TU80eEFpM3ZnZVVGeWFqV1VLRmcwUUEzQU5tTF9TZmdobk1ORDZfUktUMnFLcGpsSGNibU1XQ1pJNUxMX3hfMG5FOTNUM21QNXp2Xzh2VXcxLW9vQTd5ZFJQSVVTc2hhdw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Does anyone else still play from folder? Head-Fi.org",
+      "published_utc": "2026-12-13T12:15:57+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b181bfda8402",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmo4cE1LM0RELV8tU0E0SFFPZFlxS2hZZGs2bXd3TU80eEFpM3ZnZVVGeWFqV1VLRmcwUUEzQU5tTF9TZmdobk1ORDZfUktUMnFLcGpsSGNibU1XQ1pJNUxMX3hfMG5FOTNUM21QNXp2Xzh2VXcxLW9vQTd5ZFJQSVVTc2hhdw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T12:15:57+00:00",
+          "title": "Does anyone else still play from folder? - Head-Fi.org"
         }
       ]
     }

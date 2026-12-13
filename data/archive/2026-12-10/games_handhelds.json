@@ -5191,6 +5191,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "c8c1066264e4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0Q0Z3NuS3NWZjROcXlFWGxnMHEyU19Kb095ckpxdEpmWkI4bTRQbnFuM0JRaksyNW9QeFFLNmVla0hqZG1BM2pWWHhWQTdRQXJYWlh4SGlUSFgtekg2cWpZajY1c2hPXzdYblpLZWFKbU1WVEx4X2dNeGI5bWdQLVRCMFZwMTJZ?oc=5",
@@ -5435,6 +5436,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T08:00:00+00:00",
           "title": "BMW Driving Center Korea (Yeongjongdo) - True-to-Scale Rebuild (2026-12-10 update) 1.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "20dd887efecc54eeb161ccc0",
+      "topic": "racing_games",
+      "title": "Buttracers - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Y19jU1dUOWdFbTJCRkRhUXptTWgtbW9ZV3ZXaEdpeU1fSzhqaTBGQ3JRWHlhSHpBQllTeTNJSFdTX0g0OTRZa3pFUEFGcUxMS0RubXNybWVWRnpPcXNIZ0xkd0M?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Buttracers Steam",
+      "published_utc": "2026-12-10T08:00:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Y19jU1dUOWdFbTJCRkRhUXptTWgtbW9ZV3ZXaEdpeU1fSzhqaTBGQ3JRWHlhSHpBQllTeTNJSFdTX0g0OTRZa3pFUEFGcUxMS0RubXNybWVWRnpPcXNIZ0xkd0M?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T08:00:00+00:00",
+          "title": "Buttracers - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6d7cbef1d2d8cde8f205bdfa",
+      "topic": "racing_games",
+      "title": "F1 2026 Broadcast Graphics - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UdU5neW5RVmxaSDUtSHZ1eGRNdU5Fc3cxOWdFV1JDdmN0eG4zZjRETjBaU2pSMDQ3ekw5YS1HazVZU3VPcUlQUU9GY2FqRTVoUkVqWUNXakE0ZWZlaTRDYnZSYnMwbWY4Mm9tQXRiOWcwT0RJTWdlYXY1LU0tMlE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Broadcast Graphics - Reviews overtake.gg",
+      "published_utc": "2026-12-10T03:49:06+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "c8c1066264e4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UdU5neW5RVmxaSDUtSHZ1eGRNdU5Fc3cxOWdFV1JDdmN0eG4zZjRETjBaU2pSMDQ3ekw5YS1HazVZU3VPcUlQUU9GY2FqRTVoUkVqWUNXakE0ZWZlaTRDYnZSYnMwbWY4Mm9tQXRiOWcwT0RJTWdlYXY1LU0tMlE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T03:49:06+00:00",
+          "title": "F1 2026 Broadcast Graphics - Reviews - overtake.gg"
         }
       ]
     }
