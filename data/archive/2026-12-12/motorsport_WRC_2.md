@@ -1,5 +1,6 @@
-# WRC / 2026-12-12 / 候補 51–84
+# WRC / 2026-12-12 / 候補 51–85
 
+- [Hobbs K. - eWRC-results.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FMTBxbmpVX1pfUENBRUF4Y0lOSDZhMEYwa1lpWlhibmF1Rl9LRVRsV0JlbnNUVFdSU0g4X3E1YlI1VjlvY3NBaFp1elNIMTR4Uk5iZE85UjF1MEE?oc=5) — eWRC results｜要確認｜2026-12-11T16:24:29+00:00 UTC｜discovery_index
 - [Italy Sprint 2026 – Results · Risultati - eWRC-results.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE93NzZxMjlJOEplNG5NR0ZmMUZqLTFSejJfVmNFdGF1d3BFenpFUDB4LUgxLUNhdThJaERKS1ZTUm1TamdkTDdjWHZ6WFp4LXQtYnFMc1p6aHkzTzBRYndvT3NnVHg4NVo2eGpHbw?oc=5) — eWRC results｜要確認｜2026-12-12T11:07:39+00:00 UTC｜discovery_index
 - [Johannessen Dag / Johannessen Frede | 36 Rallye Automobile Monte-Carlo 1967 - eWRC-results.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaE85N0tPSG9HYjBKcUtJXzN4S1d6VFg2Z19faWkzTENvdTlOLUlXY0xVOFN1LU1nMGxKTXNNQ0xBa1p0RU9KVXB2cUk1VXE5ZHN4N1ZacGZ0bUJBYjF2UDRnR2tDZXhFWjUwRzJER2dSMzkxazlJbzZBejlRMWJqcy12bS1oV1h5S3FUdg?oc=5) — eWRC results｜要確認｜2026-12-11T16:08:19+00:00 UTC｜discovery_index
 - [Khaled Ahmad / Mazkour Omar | 1 Cyprus Motorsport Restart in Memory of Dimis Mavropoulos 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTFmTlByV0hoaFdBM2oyaFJGV3hxQzFQdkJLYVJfbmNDeS1JdXl3V1N3MndRR25acTRscERkaERxWEJmOE12bEZ2S0Izb2N4VWZQYXRjYmNwZWlYMzd5YVdGLU50MEhTeDBHOGRic0hxSHZMcWh6amdrbWJwa2k1TWJJZ1BNMjFvdV9UTHFjX2tKVWNLY2JRVGEzMTVzbVNnYTZrNVotUlhBYlNlY0YxaWxHTQ?oc=5) — eWRC results｜要確認｜2026-12-11T21:48:11+00:00 UTC｜discovery_index

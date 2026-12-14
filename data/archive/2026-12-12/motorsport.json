@@ -502,32 +502,6 @@
       ]
     },
     {
-      "id": "1e5dabeeb1a12b9953ab3596",
-      "topic": "F1",
-      "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com PlanetF1",
-      "published_utc": "2026-12-12T07:37:06+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T07:37:06+00:00",
-          "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "89f766c8abf75ff870303af6",
       "topic": "F1",
       "title": "Abu Dhabi Grand Prix: Latest news, results, standings and schedules - PlanetF1",
@@ -7226,7 +7200,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Parken in München könnte zehnmal teurer werden Auto Motor und Sport",
-      "published_utc": "2026-12-12T06:06:02+00:00",
+      "published_utc": "2026-12-12T10:04:46+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7239,7 +7213,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T06:06:02+00:00",
+          "published_utc": "2026-12-12T10:04:46+00:00",
           "title": "Parken in München könnte zehnmal teurer werden - Auto Motor und Sport"
         }
       ]
@@ -9608,6 +9582,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T15:51:52+00:00",
           "title": "F1: Mercedes team-mates do donuts in the streets of Malaysia! - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "4bd1dc29ed2554a814402034",
+      "topic": "WRC",
+      "title": "Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3JtdGRENzVGUkZnZTBtYkhZN0R2cUl6MEhkMUZodDRybkxuamdUMVJWaVlKZldhMENubTdBTWFtTlFMRUFHZUoyNjZ5NG1QanNLUHdqb3l0VFZoMzh6MVk3NmFxUnlRMW9ucWdWZFFxR19hYjdZNVhkbTJETUJLM1d0ZEtxTlByQXBYcUR3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 eWRC-results.com",
+      "published_utc": "2026-12-12T05:35:11+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3JtdGRENzVGUkZnZTBtYkhZN0R2cUl6MEhkMUZodDRybkxuamdUMVJWaVlKZldhMENubTdBTWFtTlFMRUFHZUoyNjZ5NG1QanNLUHdqb3l0VFZoMzh6MVk3NmFxUnlRMW9ucWdWZFFxR19hYjdZNVhkbTJETUJLM1d0ZEtxTlByQXBYcUR3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T05:35:11+00:00",
+          "title": "Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 - eWRC-results.com"
         }
       ]
     }

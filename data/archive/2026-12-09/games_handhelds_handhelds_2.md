@@ -1,6 +1,5 @@
-# handhelds / 2026-12-09 / 候補 51–56
+# handhelds / 2026-12-09 / 候補 51–55
 
-- [The Incident at Galley House - Steam](https://news.google.com/rss/articles/CBMifEFVX3lxTFBhWjMzY3hTX3RsaGp2M21qU1N0Y2pFbmxEVm5ZOWRPYV9Oek5QV20wenUtQmxZd204ZmNEU2xIY1FISko2MjhwTVpOV0ZJa1B6amRqUnBrZFBPbFhRVk1xZVpLMjdobTctMWVMYXNYUVppeXAzTmZtbzQwbEg?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T18:31:33+00:00 UTC｜discovery_index
 - [The Isle - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ybmMxcHRxTFZjMnZPdThmOElqYVNBdDFqVEhtaHJSR0o3SUVOU2lNdXdOZU44OTlaQTdoT0Zid0NFWkFSamdVamFHTUZ0NnpOUkcxR0J2eG1DSldrQy15eA?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T20:52:42+00:00 UTC｜discovery_index
 - [Thrifty Business - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ENlRrdWRxVXJEU2pSVkR1SUlweXFkQ2R2VnVmXzZBd3BRX2JrcG80RFRaU1FvQUEyTjRkUTA0cTJVSEhtOTJ0ejhrZFNIVGtfME1MaHZBT2tQb3Q1ZkdGWUR6VldaMzZhRVc1eg?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T18:34:52+00:00 UTC｜discovery_index
 - [Tiny Miners - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1b2ZOOFZGS1BsX1FkM2phVG16clZBdG54d3pKSVc1WDJXaEFjT1hiUFcwMHZsQTVsbHp3ekgyNzZPOS1pa2hOQkNUZjBtVUVla19vV1o1d2NIbTBBdjc4VFhJNnZxUQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T15:02:15+00:00 UTC｜discovery_index

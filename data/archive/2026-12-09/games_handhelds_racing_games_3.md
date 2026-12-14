@@ -1,6 +1,5 @@
-# racing_games / 2026-12-09 / 候補 101–124
+# racing_games / 2026-12-09 / 候補 101–123
 
-- [Super V8 ESSO Fantasy Skin V.1 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE5PNGY0WDdvcTZSckJrZmE1Vm9hX3NHbkk4ODhzSU9PXzJ6Ynl4RXczYTNtd091MFFvb2tOU3J3dGtMdmFWNGZHM0dmQnZTTl9RRnB0NEtHbk5sY1oxaXNXVFRGanlLQURhLVJIS1NqSkJsRFdHZnc?oc=5) — OverTake｜要確認｜2026-12-09T06:48:50+00:00 UTC｜discovery_index
 - [Super V8 HSV TOLL V.1 - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTFBoVnFweWlpQkxZT0cxaWRJSHBFQ2JNTmZPY3FZV3JjMENJS09TTFhBa2xuOEF5a1VuRnlNVS1NTV9kcDgtUk9jTjlyT3MzaE0wbWpWUFJXQjJmMWRGMWEyY3hMY2FHVkpXYXhxUXMyaUxHWFk?oc=5) — OverTake｜要確認｜2026-12-09T05:00:34+00:00 UTC｜discovery_index
 - [Super V8 HSV TOLL V.1 - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQko5Wi1GcVZ3eE1rQnJ4azh5aUFaQnFhc3Ftd1hTcmFGT1pxQnRyS0dwYzh0c1lFcGtpN3B6RWU1enI2OTBqZWktU1ZrY0xkTkpMRU1BX0ZCYl9GT2h0TGhCLVliOWtuUnc?oc=5) — OverTake｜要確認｜2026-12-09T04:08:34+00:00 UTC｜discovery_index
 - [Tor Kielce Replay Cameras .90 - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE1LMkc2Y3F6cS0xTndUZWVfY05qYlBmM3pxM1hSQTlkLTdTZWYxSG5VY2FURGEyU2tyclZpTGNFZHZTT2c3Ukg3SEtMRzlfdnBTR0RLV01QTW85VVZ3MmNrWUt5b29wdjhJNUVfT2ZZcXBvRDgx?oc=5) — OverTake｜要確認｜2026-12-09T10:07:28+00:00 UTC｜discovery_index

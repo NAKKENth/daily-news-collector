@@ -524,8 +524,8 @@
           "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488"
     },
     {
       "id": "d07c627588c1cb05d678c3be",
@@ -610,8 +610,8 @@
           "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/1088"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0ae5c3dd9043cb07cddd76a5",
@@ -786,16 +786,16 @@
     {
       "id": "9f4a6600e7fa6a9441c00ee5",
       "topic": "F1",
-      "title": "Gabarrini: “Non andare in Aprilia è stata una scelta molto difficile. Pecco ha bisogno di un taglio netto”",
+      "title": "Gabarrini: &#8220;Non andare in Aprilia è stata una scelta molto difficile. Pecco ha bisogno di un taglio netto&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/gabarrini-non-andare-in-aprilia-scelta-molto-difficile-pecco-bisogno-taglio-netto",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il capotecnico Ducati ha raccontato di aver ricevuto un'offerta da Noale",
       "published_utc": "2026-12-12T18:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -803,11 +803,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/gabarrini-non-andare-in-aprilia-scelta-molto-difficile-pecco-bisogno-taglio-netto",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T18:00:00+00:00",
-          "title": "Gabarrini: “Non andare in Aprilia è stata una scelta molto difficile. Pecco ha bisogno di un taglio netto”"
+          "title": "Gabarrini: &#8220;Non andare in Aprilia è stata una scelta molto difficile. Pecco ha bisogno di un taglio netto&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T18:00:00+00:00",
+      "article_modified_raw": "2026-12-12T18:00:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6198d66cf712592f2b6eaad8",
@@ -2650,6 +2654,58 @@
       ]
     },
     {
+      "id": "31b7003b072ad70b5eeea4a4",
+      "topic": "F1",
+      "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVRxS3lYY1JmeXRJRWpXTkpwY2NLRjl6RXpkcnJFMnF2UFN3R1hMYktDeFhkQmpFTXpvWFp2MmhGbG0xaUpMdHZrYXhOc0k5T1IyRjlUWW4tOXdqblI4UWpiWnk1cVdreHlkY25QMF9MQjk3djYyUEVQYkYtSkNMTTFn?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory PlanetF1",
+      "published_utc": "2026-12-13T07:10:40+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVRxS3lYY1JmeXRJRWpXTkpwY2NLRjl6RXpkcnJFMnF2UFN3R1hMYktDeFhkQmpFTXpvWFp2MmhGbG0xaUpMdHZrYXhOc0k5T1IyRjlUWW4tOXdqblI4UWpiWnk1cVdreHlkY25QMF9MQjk3djYyUEVQYkYtSkNMTTFn?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T07:10:40+00:00",
+          "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "f3ae33a6e33c3430689cc2f3",
+      "topic": "F1",
+      "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJxUkk5VDYxUF82LTZhUkFWQUxtN3dDamdUTkVoMWFyWkpsQmdtOGt2QVlaVzRWSlB5R2pWOUQ5eV84ZVRmNl8xc21nMTNsVUswc1RzMUVyTnJHNm5YbkNqU19YQXZCUTFfb3l5ZXhZT1h5QzBKbF93Z0tuY0hIRXgzSTlGM00zMG5FMHVhLU0zWlhzc2J1Sm82UFNuZ0gzWVFmcTZR?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises PlanetF1",
+      "published_utc": "2026-12-13T06:04:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJxUkk5VDYxUF82LTZhUkFWQUxtN3dDamdUTkVoMWFyWkpsQmdtOGt2QVlaVzRWSlB5R2pWOUQ5eV84ZVRmNl8xc21nMTNsVUswc1RzMUVyTnJHNm5YbkNqU19YQXZCUTFfb3l5ZXhZT1h5QzBKbF93Z0tuY0hIRXgzSTlGM00zMG5FMHVhLU0zWlhzc2J1Sm82UFNuZ0gzWVFmcTZR?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:04:32+00:00",
+          "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "8c867e8b2d1e7897a4474317",
       "topic": "F1",
       "title": "Max Verstappen beaten by non-F1 star in greatest driver debate - PlanetF1",
@@ -3888,32 +3944,6 @@
       ]
     },
     {
-      "id": "93f2e7bb2bc276e655167d71",
-      "topic": "F1",
-      "title": "George Russell reveals Niki Lauda inspiration for F1 2027 fightback - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WNE1Lc0tMcDBlTTZiWklkSUxLMlF3YXFVX3Jmdmw5MnJEYmpPd0NwS2lUcUlfYjE5N2htaHVJQk5HWGE1cXRCZXZuZWwwcHBCWERPTEtYOXNfQW5fNkJfQmQ1enFLWEhhTnl0bTFiQk4tTGkyZ1E?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell reveals Niki Lauda inspiration for F1 2027 fightback PlanetF1",
-      "published_utc": "2026-12-13T12:10:40+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WNE1Lc0tMcDBlTTZiWklkSUxLMlF3YXFVX3Jmdmw5MnJEYmpPd0NwS2lUcUlfYjE5N2htaHVJQk5HWGE1cXRCZXZuZWwwcHBCWERPTEtYOXNfQW5fNkJfQmQ1enFLWEhhTnl0bTFiQk4tTGkyZ1E?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T12:10:40+00:00",
-          "title": "George Russell reveals Niki Lauda inspiration for F1 2027 fightback - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "b6fffa1bc5b90afa6a0f358d",
       "topic": "F1",
       "title": "BMW iX mit bis zu 701 Kilometern: Welche Version bietet welche Reichweite? - Auto Motor und Sport",
@@ -4224,22 +4254,22 @@
           "title": "The key details of the Aston Martin Valkyrie evo update for 2027"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/wec/news/the-key-details-of-the-aston-martin-valkyrie-evo-update-for-2027/10882563"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b77713dc21f434b1349349e7",
       "topic": "F1",
-      "title": "Marquez, che festa a Cervera per il 10° titolo. E spunta una capretta…",
+      "title": "Marquez, che festa a Cervera per il 10° titolo. E spunta una capretta&#8230;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-che-festa-a-cervera-per-il-10-titolo-e-spunta-una-capretta",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Lo spagnolo è tornato a casa, nel suo paese natale in Catalogna, per festeggiare la conquista dello storico titolo 2026",
       "published_utc": "2026-12-13T14:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4247,11 +4277,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-che-festa-a-cervera-per-il-10-titolo-e-spunta-una-capretta",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T14:00:00+00:00",
-          "title": "Marquez, che festa a Cervera per il 10° titolo. E spunta una capretta…"
+          "title": "Marquez, che festa a Cervera per il 10° titolo. E spunta una capretta&#8230;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T14:00:00+00:00",
+      "article_modified_raw": "2026-12-13T14:00:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "26cb4d2479fcb5eb713b4def",
@@ -5166,8 +5200,8 @@
           "title": "レッドブル、シーズン終盤の好調に隠された深刻な”パフォーマンス低下”問題。オフシーズンに解決できるか？"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-in-f1s-off-season/10882367"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7b33ba9f9c82369955e1cace",
@@ -5222,8 +5256,8 @@
           "title": "マクラーレン、2030年以降もメルセデス製PUの使用を希望？ ブラウンCEO「強力なカスタマーチームを持つことは、彼らにとってプラスになるはず」"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882181"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4f1a1d4a94a4ed54851ef837",
@@ -6120,32 +6154,6 @@
       ]
     },
     {
-      "id": "3e83b75582ab5e8bd904be8c",
-      "topic": "F1",
-      "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’ - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPXzhYcnRLM1NBNldKeUdPWldSUGwwd2MzM0FJeXNrd0g3eWlVYlRJQ2RqdG0tTkM2dWQ1aDQ1SHJxa0UyRkY4V05zeWJUd2xoaWpDS3MxTzNvclFiaW9iLURTV3d4dnNTS2dob09NbDVaZXFpUlBNR2N6UjV4Uk1QaC1MOA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’ PlanetF1",
-      "published_utc": "2026-12-13T10:30:11+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPXzhYcnRLM1NBNldKeUdPWldSUGwwd2MzM0FJeXNrd0g3eWlVYlRJQ2RqdG0tTkM2dWQ1aDQ1SHJxa0UyRkY4V05zeWJUd2xoaWpDS3MxTzNvclFiaW9iLURTV3d4dnNTS2dob09NbDVaZXFpUlBNR2N6UjV4Uk1QaC1MOA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T10:30:11+00:00",
-          "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’ - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "86ae4089e84fc63f0158983b",
       "topic": "F1",
       "title": "Warum Citroën in Köln Autos gebaut hat - Auto Motor und Sport",
@@ -6770,32 +6778,6 @@
       ]
     },
     {
-      "id": "e2ca1ff05bc7a90c5e66f379",
-      "topic": "F1",
-      "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wYWRub2F1WHpVVG1NdENQM25hS1hiSEFZYnJfWS1CUXJ5T1pvV1Z0M1VBREc5bWQ4Z2hmNk5SNlNFWGRtTjkwcGwwa1A3dkZDcVpjdng3R1J1dldiT212UU96N0ZMWEFzdmZXTEFQVkhyR2xLcHFJXw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared PlanetF1",
-      "published_utc": "2026-12-13T08:46:47+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wYWRub2F1WHpVVG1NdENQM25hS1hiSEFZYnJfWS1CUXJ5T1pvV1Z0M1VBREc5bWQ4Z2hmNk5SNlNFWGRtTjkwcGwwa1A3dkZDcVpjdng3R1J1dldiT212UU96N0ZMWEFzdmZXTEFQVkhyR2xLcHFJXw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T08:46:47+00:00",
-          "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "9b3b9fecf6199deb7efe2a2a",
       "topic": "F1",
       "title": "Oracle Red Bull Racing Max Verstappen Funko Pop - F1 Store",
@@ -6872,13 +6854,65 @@
           "title": "【写真2】【F1参戦メーカーのフラッグシップモデル】 - autosport web"
         }
       ]
+    },
+    {
+      "id": "a41f2576048887d88df9cf76",
+      "topic": "WRC",
+      "title": "Szeja Jarosław / Szeja Marcin | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVdPUEhuNklRQmNnellQb1hqZzhTa1pBdS1EU1VNakhuX0hXbklMLU83SE9ZbkZhei1IX3R4N1NEeEV6Rm10VTFfS2VZU1p4NlRrU2ctdlpKMkNsV1h3ZXVzcF9LWkdBNFRlRUFGblNvdDlFNDE1R3BoUEs4Nm01RloxS29lQ2JmS2tPc2tSaEJFdjRpSGZDUG81R21WSVRK?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Szeja Jarosław / Szeja Marcin | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T02:51:42+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVdPUEhuNklRQmNnellQb1hqZzhTa1pBdS1EU1VNakhuX0hXbklMLU83SE9ZbkZhei1IX3R4N1NEeEV6Rm10VTFfS2VZU1p4NlRrU2ctdlpKMkNsV1h3ZXVzcF9LWkdBNFRlRUFGblNvdDlFNDE1R3BoUEs4Nm01RloxS29lQ2JmS2tPc2tSaEJFdjRpSGZDUG81R21WSVRK?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T02:51:42+00:00",
+          "title": "Szeja Jarosław / Szeja Marcin | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a72f7306593f4abfa6952c84",
+      "topic": "WRC",
+      "title": "Cutro Nadia / Recalt Miguel | Rally de San Luis 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pUmVJUTVMM09SamJyT25URlRZVElSanlNVnJMeEMxLWdVdHZ1NVQ1ZDlkYWo4Y0laS3R6bFdPdmtjaWFPT2o3UXZ1d3hPbTZOSXVaVjlqam1Xc0hiNTNsWERvN29nQ0l5dkhQQy15U0t6Zng3VFZTZFdkUDQzUkE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Cutro Nadia / Recalt Miguel | Rally de San Luis 2026 eWRC-results.com",
+      "published_utc": "2026-12-12T21:53:37+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pUmVJUTVMM09SamJyT25URlRZVElSanlNVnJMeEMxLWdVdHZ1NVQ1ZDlkYWo4Y0laS3R6bFdPdmtjaWFPT2o3UXZ1d3hPbTZOSXVaVjlqam1Xc0hiNTNsWERvN29nQ0l5dkhQQy15U0t6Zng3VFZTZFdkUDQzUkE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T21:53:37+00:00",
+          "title": "Cutro Nadia / Recalt Miguel | Rally de San Luis 2026 - eWRC-results.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 15,
-    "partial": 8,
-    "deferred": 2,
+    "ok": 9,
+    "deferred": 12,
+    "partial": 4,
     "empty": 1,
     "skipped": 7
   }

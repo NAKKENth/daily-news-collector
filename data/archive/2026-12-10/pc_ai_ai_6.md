@@ -1,6 +1,5 @@
-# ai / 2026-12-10 / 候補 251–265
+# ai / 2026-12-10 / 候補 251–264
 
-- [Use plugins in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Hb1VBZHdNeFA5Y0ZVNThGZThoX3g1RTBlVUR1TElUOHVxb3FZb0VOeXhRbUdZckJINjdvN2tBaWlkVElDdVd6OWtGNVRaWVRKUDB5djBZeUFnallHckw3QWdEXzFzdUhmZm1MQTk4REw3T04wTUxsNA?oc=5) — Claude Help｜要確認｜2026-12-09T22:55:54+00:00 UTC｜discovery_index
 - [Use skills in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMid0FVX3lxTFBidnYyZDE4eGVEWndDcl9lTzh5dGg2UGVZYXJheGxRM1ZnbWpFVlJSVGJIdllEWUFmT0w2NDIyb2c0SE1Zb0ZGY0QzdWxucmpkU0YtWnpVSjduSU85TW1Ma0RTSnBJVTMzcHFXbHNiaGQzbnhjbWtB?oc=5) — Claude Help｜要確認｜2026-12-09T22:54:44+00:00 UTC｜discovery_index
 - [Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5) — Reuters AI｜要確認｜2026-12-10T10:54:00+00:00 UTC｜discovery_index
 - [Wall Street loses ground after Fed raises rates, flags more hikes - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5) — Reuters AI｜要確認｜2026-12-09T19:30:37+00:00 UTC｜discovery_index
