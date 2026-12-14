@@ -1,0 +1,6 @@
+# portable_dac / 2026-12-14 / 候補 1–4
+
+- [オーディオ福袋「MUSIN福袋2027」12/18から販売。ポータブルDACアンプが当たるキャンペーンも](https://www.phileweb.com/news/d-av/202612/14/66635.html) — PHILE WEB｜要確認｜2026-12-14T09:32:21+00:00 UTC｜article_metadata
+- [Campfire Relay DAC + Portable Mag Wallet - Head-Fi.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaFRieDhTYlVMZy1YOHZ4VG9hQ2NpekRRdnVlUE9DbW0xUDJpWUFRVVRlS0U2UTh5RUUwWC1ibTVINmctSHB0RHdQbnJwUUtiWWJTemhJZGRGa2VRVE1NclBraE5oMGlWNTFfX0lUWWZqcl9aTUZxQTBBNTE3SHQyRW1DN3A4Yk41d0E?oc=5) — Head-Fi｜要確認｜2026-12-14T03:53:27+00:00 UTC｜discovery_index
+- [DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo](https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5) — HiFiGo｜要確認｜2026-12-13T15:01:26+00:00 UTC｜discovery_index
+- [SMSL VMV D1R ROHM BD34302EKV Digital to Analog Convertor (DAC) - shenzhenaudio](https://news.google.com/rss/articles/CBMimwFBVV95cUxNci1jWlVjNWdpZHB1QU9lTzVXa1VvT0Y5Yk1jdmdjUzF3dTR1ZnVLc3pNSUxMc19zZkxhbFdEb2MyOFhqaW51SWhCNWlsSkZublEteDNIb0NtZ090SlFpSjZEVEM2MkFwbk51dEJPZV9ac0VMU3pDYWx5aWt4RWtOLTQyUTlBVFFrNUNDRGdwcE5nVlNtRUczVThENA?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-13T22:44:46+00:00 UTC｜discovery_index

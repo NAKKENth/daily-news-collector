@@ -1,6 +1,5 @@
-# NASCAR / 2026-12-10 / 候補 1–21
+# NASCAR / 2026-12-10 / 候補 1–20
 
-- [NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5) — NASCAR Official｜優先｜2026-12-10T05:01:14+00:00 UTC｜discovery_index
 - [今季初RSC王者獲得のブロック・フィーニーが電撃的複数年契約。RFKからNASCARカップシリーズ参戦へ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lanpsaFVNZE1RZ1JhVlA2VWhxODVSWURkQXpwaFNaQk1ZdHM4V2h6aHFueGkyWXZJclN1TGZFQXp5c083WnhvMGI4SWFCbTA?oc=5) — AUTOSPORT web｜優先｜2026-12-10T06:49:00+00:00 UTC｜discovery_index
 - [Analysis: Broc Feeney’s NASCAR leap emphasizes SVG’s influence Down Under - NASCAR.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnFMMmlxb2RTQk90U3Jkb0VvMXE3OFJEbVJrMXRBelBXNkVxX3JiYUFLUHMzRGdES1l2M3NZdEhJYlNjcFl5dGVER203SzJTMXZxLVY5QXpLaC04WFZRZ3I3MDg2NXlqOU96dXdwSzNlUWltcExlbk5iYzJsUEVyYXR2QTBSNzlMRi15UVNTcWFXYXNtaXJwWmNuTk4xVnI4ZmdGekIzNVk1c1JZTVdXT3MtcTVKTUlka1dLX08xVQ?oc=5) — NASCAR Official｜要確認｜2026-12-09T19:08:13+00:00 UTC｜discovery_index
 - [Austin Cindric Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZVFJaHpGMXpVV0Q4M1VZYjlOb3NhcmZLaVFYcV9iYUVIXzRVZUNsY3hLdEJJS2dRMjhYWXh3VWdkb1hXX3o2ZDE1U2g1TmNqd2MwN3F4VzlOQ3NsRTdXME9zZHl1RzhWR3p3OTFzWDNLd25k?oc=5) — NASCAR Official｜要確認｜2026-12-10T06:38:57+00:00 UTC｜discovery_index

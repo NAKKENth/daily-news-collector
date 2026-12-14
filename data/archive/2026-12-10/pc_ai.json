@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "0de34794d384bee699d86283",
-      "topic": "pc",
-      "title": "NVIDIA Holiday - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA Holiday NVIDIA",
-      "published_utc": "2026-12-10T12:33:12+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T12:33:12+00:00",
-          "title": "NVIDIA Holiday - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "7de7f34760d1ac87d69e2c20",
       "topic": "ai",
       "title": "Setting up a Sponsored Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center",
@@ -12712,32 +12686,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T18:18:06+00:00",
           "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics | NVIDIA Technical Blog - NVIDIA Developer"
-        }
-      ]
-    },
-    {
-      "id": "04c64cae4e0274cdaac8a71d",
-      "topic": "pc",
-      "title": "API Reference | Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rSGdHUTlDLUV1QldXWG5KOVBFUDFHSmp1bWNaejQzQ0g1QXR3NkFDZ2d2S0dLQV9hcmVpS2pIcVdUdmlObUFrZkplaHVkZG5wR3pqd2RETEhMWUJOMnk3QmdkM0FpbldYNTNCc1p3RDJvRVFyeHJRdg?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "API Reference | Perplexity Decider v1.3 Model by Perplexity-ai NVIDIA",
-      "published_utc": "2026-12-10T08:41:44+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rSGdHUTlDLUV1QldXWG5KOVBFUDFHSmp1bWNaejQzQ0g1QXR3NkFDZ2d2S0dLQV9hcmVpS2pIcVdUdmlObUFrZkplaHVkZG5wR3pqd2RETEhMWUJOMnk3QmdkM0FpbldYNTNCc1p3RDJvRVFyeHJRdg?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T08:41:44+00:00",
-          "title": "API Reference | Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA"
         }
       ]
     },

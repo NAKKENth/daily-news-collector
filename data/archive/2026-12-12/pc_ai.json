@@ -240,32 +240,6 @@
       ]
     },
     {
-      "id": "efcbe4f0fc778b9a07afe8f2",
-      "topic": "pc",
-      "title": "Community Forums - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "Community Forums AMD",
-      "published_utc": "2026-12-12T11:20:45+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T11:20:45+00:00",
-          "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
       "id": "be8f50c23a6f753df132f1b0",
       "topic": "pc",
       "title": "NVIDIA Holiday - NVIDIA",
@@ -290,36 +264,6 @@
           "title": "NVIDIA Holiday - NVIDIA"
         }
       ]
-    },
-    {
-      "id": "cf3d2803cf1a2cfad345cae7",
-      "topic": "pc",
-      "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き",
-      "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに申し込むと、500円分 […]",
-      "published_utc": "2026-12-12T02:12:27+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-12T02:12:27+00:00",
-          "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/07",
-      "article_modified_raw": "2026/12/07",
-      "enrichment": "url_only"
     },
     {
       "id": "10348de9a3307b1ba61bba74",
@@ -942,32 +886,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T11:01:01+00:00",
           "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "0d31a0ae272254ca0e1d9391",
-      "topic": "pc",
-      "title": "GTC DC - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IemdPMlFmM0dEeldWZTRCdkdKaW9HVl9GLXZhdGxFRzF4V2xQM0ZMcjhPdzNmTU9qOVJoOGNlZUtHeElPbVNZMDN1bUg5d0ZickJlcnUzRGtvVTA4YXRkVU1USEpQTU1ZN0lzRGhHWmE3bkZzd3QwVVZR?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "GTC DC - NVIDIA NVIDIA",
-      "published_utc": "2026-12-12T13:07:47+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IemdPMlFmM0dEeldWZTRCdkdKaW9HVl9GLXZhdGxFRzF4V2xQM0ZMcjhPdzNmTU9qOVJoOGNlZUtHeElPbVNZMDN1bUg5d0ZickJlcnUzRGtvVTA4YXRkVU1USEpQTU1ZN0lzRGhHWmE3bkZzd3QwVVZR?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T13:07:47+00:00",
-          "title": "GTC DC - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -2440,32 +2358,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-11T15:03:45+00:00",
           "title": "GeForce RTX 3070 Tiの再販は大手3社のみか"
-        }
-      ]
-    },
-    {
-      "id": "d3a867f187603c5ff034a352",
-      "topic": "pc",
-      "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元",
-      "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 4～7冊: 5％還元 […]",
-      "published_utc": "2026-12-12T03:31:30+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-12T03:31:30+00:00",
-          "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元"
         }
       ]
     },
@@ -14792,6 +14684,370 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T23:57:24+00:00",
           "title": "Public vulnerability reporting - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "899d58e461bdd59f3d7dbc16",
+      "topic": "pc",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog - NVIDIA Developer",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXRYTXRTNnV5TmNfNXZLNmZ4bXdVTWJDeF9RRjlVZHFJSlJGd3ZyUjVqajkzR0FSZllFWmZ5cFlIckNKNllybDJ3RGp6TjlVRW1lZDBtMUFLN3A3dW9fS1F5bzFBZ2M0d0xxYW4xUDV4RVlKUEJBZnNURi0yVURqVXlxSldSZXljV3pHUWJybWZIeUU5WXRUV2VkMS03cVE5YXFEd3AwNlRkNjBKcWZJcEljbTU?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer",
+      "description": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog NVIDIA Developer",
+      "published_utc": "2026-12-11T22:51:41+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXRYTXRTNnV5TmNfNXZLNmZ4bXdVTWJDeF9RRjlVZHFJSlJGd3ZyUjVqajkzR0FSZllFWmZ5cFlIckNKNllybDJ3RGp6TjlVRW1lZDBtMUFLN3A3dW9fS1F5bzFBZ2M0d0xxYW4xUDV4RVlKUEJBZnNURi0yVURqVXlxSldSZXljV3pHUWJybWZIeUU5WXRUV2VkMS03cVE5YXFEd3AwNlRkNjBKcWZJcEljbTU?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T22:51:41+00:00",
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog - NVIDIA Developer"
+        }
+      ]
+    },
+    {
+      "id": "7e0024e962083584ff61048d",
+      "topic": "pc",
+      "title": "Validate Link Operational State - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYllibDUwRF9fc0puNnRrUVdhQmZ1MzF4ZkdZVjFadm1kZEg3UGJJOUtuZVcySlNIYjVBUjEwSm1LNnpBQkw4bkxGaHVIbzQzNk1oNnJJSjh5ZXFvazBQUzN2X1dvTk5qb1Fta2JHUDBYWk80eUdpQ19NSGcteEt0VHY1d0ZyLXM?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Validate Link Operational State NVIDIA",
+      "published_utc": "2026-12-11T18:49:56+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYllibDUwRF9fc0puNnRrUVdhQmZ1MzF4ZkdZVjFadm1kZEg3UGJJOUtuZVcySlNIYjVBUjEwSm1LNnpBQkw4bkxGaHVIbzQzNk1oNnJJSjh5ZXFvazBQUzN2X1dvTk5qb1Fta2JHUDBYWk80eUdpQ19NSGcteEt0VHY1d0ZyLXM?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T18:49:56+00:00",
+          "title": "Validate Link Operational State - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "700f06686a21aad028ffa973",
+      "topic": "pc",
+      "title": "Request to enable Public API Endpoints – HTTP 401 Invalid JWT serialization - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdExiU255WmNTR0h2eG9xcVg4TllvbkVVX3ZkS3NyOENmM1AtQVg2cWJPQVhyaEs0RGdyOFh1eFBhSXl4YmR6VHZfMHJJMDd5X3FqYndKek9yS1Y5ZWtWWHpqY2ZnRjdZODhYYlpTb29kRWpDZXgtYi02UzRKXzAzZWdVcDFSb08wSVpiQXdPemNfOGRCd2FyUjB3dWI2djNOY25VUl9EVDlta1JWZ2FoMXZBM2ZFTmE3Nmc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Request to enable Public API Endpoints – HTTP 401 Invalid JWT serialization NVIDIA Developer Forums",
+      "published_utc": "2026-12-11T21:22:34+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdExiU255WmNTR0h2eG9xcVg4TllvbkVVX3ZkS3NyOENmM1AtQVg2cWJPQVhyaEs0RGdyOFh1eFBhSXl4YmR6VHZfMHJJMDd5X3FqYndKek9yS1Y5ZWtWWHpqY2ZnRjdZODhYYlpTb29kRWpDZXgtYi02UzRKXzAzZWdVcDFSb08wSVpiQXdPemNfOGRCd2FyUjB3dWI2djNOY25VUl9EVDlta1JWZ2FoMXZBM2ZFTmE3Nmc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:22:34+00:00",
+          "title": "Request to enable Public API Endpoints – HTTP 401 Invalid JWT serialization - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "d30af7d39db52f647b6a280f",
+      "topic": "pc",
+      "title": "Senior Forward Deployed Engineer, Post-Training | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JekQzWnBfaFZPcVdSMExkOHVIYm1wbG1nemROSDAyV1NGZjhwdVhNZkN1bjZ1WThNZTB5VnZ1Uk9mS2Z1amlHQ1F3NktUZXZOY0lhMFVQODFvbExzUVBUT3NwdE9QYS1YR25Nb29oYU9BaUtmb1dpTS1jaHU?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Forward Deployed Engineer, Post-Training | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-12-12T09:06:41+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JekQzWnBfaFZPcVdSMExkOHVIYm1wbG1nemROSDAyV1NGZjhwdVhNZkN1bjZ1WThNZTB5VnZ1Uk9mS2Z1amlHQ1F3NktUZXZOY0lhMFVQODFvbExzUVBUT3NwdE9QYS1YR25Nb29oYU9BaUtmb1dpTS1jaHU?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T09:06:41+00:00",
+          "title": "Senior Forward Deployed Engineer, Post-Training | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "12ed4c806a01cdc5f42b247f",
+      "topic": "pc",
+      "title": "Manual Account Verification - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3b1I2R1NsMEkzZWJueGd6LVhpSVNPTF9Kc09CaHRZanIzaWRFLWRoRS1LRmJLNVJuYmF5Uzh0bHJvaDhCb3lnWWc1dERNSWtqV1d6bnpBR0VUeU5SRVAxa2FmbXBfNFVLWnQ3d2ZrQkNtWklvOUlFenVmeTQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification NVIDIA Developer Forums",
+      "published_utc": "2026-12-12T08:24:39+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3b1I2R1NsMEkzZWJueGd6LVhpSVNPTF9Kc09CaHRZanIzaWRFLWRoRS1LRmJLNVJuYmF5Uzh0bHJvaDhCb3lnWWc1dERNSWtqV1d6bnpBR0VUeU5SRVAxa2FmbXBfNFVLWnQ3d2ZrQkNtWklvOUlFenVmeTQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:24:39+00:00",
+          "title": "Manual Account Verification - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "4f36ddea32856bd75a11d2a5",
+      "topic": "pc",
+      "title": "North-South DPU RoCE Metrics - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGJpMXBUTjlNYmFTQmlHSVhHWWpFVE1aOU91bzZ2Zlc3MlZNUUVMd2luWTE2N0U5VjZ5YnhGUWtWbmZiMGdYRko5c2JaUUE5Wk4xT1Y3TlRESFJ6bFlBOFlQeHlydWJ3U1lad1NtbXphN1Y3WlQ5cXV3bzRvM2pYYWd3Zw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "North-South DPU RoCE Metrics NVIDIA",
+      "published_utc": "2026-12-11T18:49:57+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGJpMXBUTjlNYmFTQmlHSVhHWWpFVE1aOU91bzZ2Zlc3MlZNUUVMd2luWTE2N0U5VjZ5YnhGUWtWbmZiMGdYRko5c2JaUUE5Wk4xT1Y3TlRESFJ6bFlBOFlQeHlydWJ3U1lad1NtbXphN1Y3WlQ5cXV3bzRvM2pYYWd3Zw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T18:49:57+00:00",
+          "title": "North-South DPU RoCE Metrics - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "ae41784d2cb7b7a9b0f02e26",
+      "topic": "pc",
+      "title": "Key API - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oTklJS3B2ZDl0bVZzMUZMTjFjR3djYmh6TW1kTFNNYk9lRkRNQTRnR1l6RDI4eG1kb2JRTno5YTc0cEd2ZjB4RGlIZkY5Rk5NblhqZUpmbEVGREU3a25hZXF3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Key API NVIDIA Developer Forums",
+      "published_utc": "2026-12-12T11:31:58+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oTklJS3B2ZDl0bVZzMUZMTjFjR3djYmh6TW1kTFNNYk9lRkRNQTRnR1l6RDI4eG1kb2JRTno5YTc0cEd2ZjB4RGlIZkY5Rk5NblhqZUpmbEVGREU3a25hZXF3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T11:31:58+00:00",
+          "title": "Key API - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "552e419e9b115f2107f7a4a7",
+      "topic": "pc",
+      "title": "Switch systemd Service and Process Metrics - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUi1SZlB0MFlDUHVaRFhXSHhTQVVsb2RQVFZOX1JrZUhLWWUzbEtBR0JWbGJnc3JRYWZ6YTJ5bGczZUhVRGlqRkU5MTVnNHVyY3JhbFRKR0xFaEhBM2QzUmstdTV4RF94enQtRG9GejhGUVFWcHBNdmV3TG1FRnRHOUw5ZnFaZjI3MDFWQmQxcDJLemdFM1E?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Switch systemd Service and Process Metrics NVIDIA",
+      "published_utc": "2026-12-11T16:46:45+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUi1SZlB0MFlDUHVaRFhXSHhTQVVsb2RQVFZOX1JrZUhLWWUzbEtBR0JWbGJnc3JRYWZ6YTJ5bGczZUhVRGlqRkU5MTVnNHVyY3JhbFRKR0xFaEhBM2QzUmstdTV4RF94enQtRG9GejhGUVFWcHBNdmV3TG1FRnRHOUw5ZnFaZjI3MDFWQmQxcDJLemdFM1E?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T16:46:45+00:00",
+          "title": "Switch systemd Service and Process Metrics - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "50c6cbf83def7d3178919f27",
+      "topic": "pc",
+      "title": "DPS-DSX-Agent - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mZEs2bjYxSjNnUFJVOVZjU0E4LW9tUzJfSGhTTXQ4eXhRc25YMEQyZGMwcHZpYzVIZ09tYXExNDVfbzhHMnZzd2FQaVVnb1ZxeGtOaHpZZk1KUmRUdmszNEdZSHQ1SkI0ekN6a0xrenBCa0EyMXRPa2ZOaw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "DPS-DSX-Agent NVIDIA",
+      "published_utc": "2026-12-12T05:05:22+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mZEs2bjYxSjNnUFJVOVZjU0E4LW9tUzJfSGhTTXQ4eXhRc25YMEQyZGMwcHZpYzVIZ09tYXExNDVfbzhHMnZzd2FQaVVnb1ZxeGtOaHpZZk1KUmRUdmszNEdZSHQ1SkI0ekN6a0xrenBCa0EyMXRPa2ZOaw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T05:05:22+00:00",
+          "title": "DPS-DSX-Agent - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "2543e83cf1c60716421a7a9e",
+      "topic": "pc",
+      "title": "Manual Account Verification Request – \"Please contact support to verify your account access\" on build.nvidia.com - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMnI1c0ZocHhYRDlYVm9fM3MtbHk4TmhuMHhXaHVfOGtNRGc3bUJMQm44dWZMd2prU2pxR0FPYlJCRGFQWEFXNlM4bkowdzZBb3BPZGkwSFFvN0V5dVJXeGdleFJzeHphanQtQW1Gd2hvY2lYTGZETUluT2h3Tm90SjV4TzRHWkpCUkdXU09vcWxmd1M3UDNUR0tkN3R0akRkZk5wdG16ak9pYXhTbXU4QlBYRU5YNlpOZ1U2NWo5bGJjbGN1WEF3bW12bEZVX2hVMEg5eFFRcDY1ZWZUUWhPN2x5ZEhqMXVH?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request – \"Please contact support to verify your account access\" on build.nvidia.com NVIDIA Developer Forums",
+      "published_utc": "2026-12-11T21:44:23+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMnI1c0ZocHhYRDlYVm9fM3MtbHk4TmhuMHhXaHVfOGtNRGc3bUJMQm44dWZMd2prU2pxR0FPYlJCRGFQWEFXNlM4bkowdzZBb3BPZGkwSFFvN0V5dVJXeGdleFJzeHphanQtQW1Gd2hvY2lYTGZETUluT2h3Tm90SjV4TzRHWkpCUkdXU09vcWxmd1M3UDNUR0tkN3R0akRkZk5wdG16ak9pYXhTbXU4QlBYRU5YNlpOZ1U2NWo5bGJjbGN1WEF3bW12bEZVX2hVMEg5eFFRcDY1ZWZUUWhPN2x5ZEhqMXVH?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:44:23+00:00",
+          "title": "Manual Account Verification Request – \"Please contact support to verify your account access\" on build.nvidia.com - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "7819b0eff37c10722f7677f7",
+      "topic": "pc",
+      "title": "Log Insights - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrS0lSNkhOd3hCb040YVRlZU9QWThZMlRhSWlCZENsM3l5X2l3UUd0empEbFlUYXFXYWZBclo4UldjTVdBb0doSDQxSnQ2TEdBRzFETGFNbGhOVGlzQUN5aWh6bGJrZnVVWDd2UjZR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Log Insights NVIDIA",
+      "published_utc": "2026-12-11T18:48:02+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrS0lSNkhOd3hCb040YVRlZU9QWThZMlRhSWlCZENsM3l5X2l3UUd0empEbFlUYXFXYWZBclo4UldjTVdBb0doSDQxSnQ2TEdBRzFETGFNbGhOVGlzQUN5aWh6bGJrZnVVWDd2UjZR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T18:48:02+00:00",
+          "title": "Log Insights - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "bd01ffd1aa0b30186e12f50d",
+      "topic": "pc",
+      "title": "ReWiND: Speculative Decoding at 4M Tokens with Existing Short-Context Drafters on a Single AMD Instinct™ MI355X Node - ROCm™ Blogs",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3dncUQtdHlkMmxnTGFva01ENHNBNTQ1MmVQUmVFb0F1dmg3bk40ZjNuMjJ0ZDd0LVdGbklqVWphSExNQnVzTmk1eGFXRFZOUlY3ZkxLemIyVW11bDhWQ1lReFc3dmkxWHFET1ZqY09jM25TUnFVeFFZZThLY2JKTnQ3REk?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm™ Blogs",
+      "description": "ReWiND: Speculative Decoding at 4M Tokens with Existing Short-Context Drafters on a Single AMD Instinct™ MI355X Node ROCm™ Blogs",
+      "published_utc": "2026-12-11T16:47:54+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3dncUQtdHlkMmxnTGFva01ENHNBNTQ1MmVQUmVFb0F1dmg3bk40ZjNuMjJ0ZDd0LVdGbklqVWphSExNQnVzTmk1eGFXRFZOUlY3ZkxLemIyVW11bDhWQ1lReFc3dmkxWHFET1ZqY09jM25TUnFVeFFZZThLY2JKTnQ3REk?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm™ Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T16:47:54+00:00",
+          "title": "ReWiND: Speculative Decoding at 4M Tokens with Existing Short-Context Drafters on a Single AMD Instinct™ MI355X Node - ROCm™ Blogs"
+        }
+      ]
+    },
+    {
+      "id": "1095ee2fbf3cd5a9723f45f7",
+      "topic": "pc",
+      "title": "How do I contact sales direct by phone or email in the US in order to resolve the problem below? - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTzBTVzNHRHhYSzUyZXk2cFNabVM5SWdEU0lYbklfWEtBX0VKVGJ6MEpsa0FqU2pSRWI3ZlhVWW1BZVlvcnA4TlBkWWZhS1pXaU9MUkxZSnROVmt0YkRFTmpGMWF6aXFGUk50LWtDMjNpTGUxSmQ5SXpWaEZZblZua094dkhXUjE3dlhEWml5cDdSUW1nandzMERjYk5RVWR2TU9jOFdkNTNLdm13X1N3dGhRcjI5YXpMckMxMDVBNl9HVDF4QjkzeTBlQmQ2dnMtZXFIbWQtN3RLaklHbENLa2hqZzJXdEQyNHR3QUV4eC1RdUJzVVcwNjBOSG1mY0oyQ3c?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "How do I contact sales direct by phone or email in the US in order to resolve the problem below? AMD",
+      "published_utc": "2026-12-12T08:00:00+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTzBTVzNHRHhYSzUyZXk2cFNabVM5SWdEU0lYbklfWEtBX0VKVGJ6MEpsa0FqU2pSRWI3ZlhVWW1BZVlvcnA4TlBkWWZhS1pXaU9MUkxZSnROVmt0YkRFTmpGMWF6aXFGUk50LWtDMjNpTGUxSmQ5SXpWaEZZblZua094dkhXUjE3dlhEWml5cDdSUW1nandzMERjYk5RVWR2TU9jOFdkNTNLdm13X1N3dGhRcjI5YXpMckMxMDVBNl9HVDF4QjkzeTBlQmQ2dnMtZXFIbWQtN3RLaklHbENLa2hqZzJXdEQyNHR3QUV4eC1RdUJzVVcwNjBOSG1mY0oyQ3c?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:00:00+00:00",
+          "title": "How do I contact sales direct by phone or email in the US in order to resolve the problem below? - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a4d86d9e7b085fb116917ee3",
+      "topic": "pc",
+      "title": "I am using LDPC decoder with 648 length in wifi 802 in 41 beats (128 bus) option after after one codeword transimission i am getting interuppt which leads to wrong decoding How to rectify this? - AMD",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOdnR6LXRiOTlneXE2Zlp3NDZxcTFidkxVeGlVSEZWMmJYSENJWTJwNG1PSTJvSG9GMl9RWmE5c0lPeUZvRWExaXhBQzkzTXoxdVJPMFhvc20yN2J1UWVGU2dMRS1GdjBaM0MzdWh2ZVZhekdjcjhLQjVTZ1BLeWlKQk8wNUpDejZfa3lBdzZVaTZXVHRBVEkxV294dUxYeFFaVW5oMTBPM1VkTTZJUlZqTF9ManJva2pZS3M0UndOU1hQbVcwSFdfclpSb2hZYVZ1czBwOHJlSlQydEJGOHhrZjVTZ1BSNHhaNXpVSmhJOWZLSnduNnFjQkktOVlTSVMzX0ZCWHRUVVNtQlczZHNSSFY4X1lqRGlNeUtWS1hKa010MzNnMldiQlF4N01iRHhxU242c3A1UTkyQ2ZHM2dlLXVRREhhMkpMc3J1aUdXYTZVdnl2bGhUR0Z1M051VmZNOXJpaElHWElWQU0xM3VVcy1XZW9HOE1kOXgwTDZnMG4?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "I am using LDPC decoder with 648 length in wifi 802 in 41 beats (128 bus) option after after one codeword transimission i am getting interuppt which leads to wrong decoding How to rectify this? AMD",
+      "published_utc": "2026-12-12T08:00:00+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOdnR6LXRiOTlneXE2Zlp3NDZxcTFidkxVeGlVSEZWMmJYSENJWTJwNG1PSTJvSG9GMl9RWmE5c0lPeUZvRWExaXhBQzkzTXoxdVJPMFhvc20yN2J1UWVGU2dMRS1GdjBaM0MzdWh2ZVZhekdjcjhLQjVTZ1BLeWlKQk8wNUpDejZfa3lBdzZVaTZXVHRBVEkxV294dUxYeFFaVW5oMTBPM1VkTTZJUlZqTF9ManJva2pZS3M0UndOU1hQbVcwSFdfclpSb2hZYVZ1czBwOHJlSlQydEJGOHhrZjVTZ1BSNHhaNXpVSmhJOWZLSnduNnFjQkktOVlTSVMzX0ZCWHRUVVNtQlczZHNSSFY4X1lqRGlNeUtWS1hKa010MzNnMldiQlF4N01iRHhxU242c3A1UTkyQ2ZHM2dlLXVRREhhMkpMc3J1aUdXYTZVdnl2bGhUR0Z1M051VmZNOXJpaElHWElWQU0xM3VVcy1XZW9HOE1kOXgwTDZnMG4?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:00:00+00:00",
+          "title": "I am using LDPC decoder with 648 length in wifi 802 in 41 beats (128 bus) option after after one codeword transimission i am getting interuppt which leads to wrong decoding How to rectify this? - AMD"
         }
       ]
     }

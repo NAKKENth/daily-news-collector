@@ -86,33 +86,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3212 - nv2a: Suppress degenerate triangles in geometry shader (@abaire) * #3221 - ubuntu-win64-cross: Install curl in toolchain images (@NginxL) * #3237 - nv2a/vk: Disable blending when logic op enabled (@abaire) * #3235 - build: Update Roswell test to check hard FPU path (@abaire) * #2813 - Fix build on FreeBSD 15+ with native ",
-      "published_utc": "2026-12-12T22:43:02+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-12T22:43:02+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "64302ecc27e5d5d2e3a089bd",
       "topic": "handhelds",
       "title": "Split Fiction - Steam",
@@ -1465,6 +1438,32 @@
       ]
     },
     {
+      "id": "c0840063cf5c7cf19e827bc9",
+      "topic": "racing_games",
+      "title": "Formation lap & Safety Car Start mod 0.41 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnFvQURFMmthQ0RjWXJTX0JpWWJxYU5Iemg1VlVGVlBCVGdKWEZHV0FHVWZKYVBUZ3lKWXduM29VWkR1bmx0M3prNnAybWw1UnNzemNoakc1eGQ1dnZnX0tfMXdDNm1KNmdobTRUUjdHMXJfcVhveTNfR3phOGZYSQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Formation lap & Safety Car Start mod 0.41 overtake.gg",
+      "published_utc": "2026-12-13T10:33:23+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnFvQURFMmthQ0RjWXJTX0JpWWJxYU5Iemg1VlVGVlBCVGdKWEZHV0FHVWZKYVBUZ3lKWXduM29VWkR1bmx0M3prNnAybWw1UnNzemNoakc1eGQ1dnZnX0tfMXdDNm1KNmdobTRUUjdHMXJfcVhveTNfR3phOGZYSQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T10:33:23+00:00",
+          "title": "Formation lap & Safety Car Start mod 0.41 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "4961e6800fa93571fb783d80",
       "topic": "handhelds",
       "title": "Disco Elysium - The Final Cut - Steam",
@@ -1539,6 +1538,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T07:38:50+00:00",
           "title": "Rideshare \"Stimulator\" Demo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a02c70632d394626726b15d2",
+      "topic": "racing_games",
+      "title": "IRIS 20/20 - Ultra Realistic PPFilter - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2RFSndpZUtLR2RFeTRfc3hPZHdlVVlJQlNhZFJrMGlud2ZrTzVSSC1ZQVZCS3c2eXpuNTVpaXNDdWt3cklJMFhDalNmX2hlSFNHX2xwcWdWYXZFdUVXMU5QSHRXQzliZm9IaEpFNklsdDhhSGN2MzAyU3JHTXEySmttOTBqZEhPc3dB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "IRIS 20/20 - Ultra Realistic PPFilter - Reviews overtake.gg",
+      "published_utc": "2026-12-12T22:35:58+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2RFSndpZUtLR2RFeTRfc3hPZHdlVVlJQlNhZFJrMGlud2ZrTzVSSC1ZQVZCS3c2eXpuNTVpaXNDdWt3cklJMFhDalNmX2hlSFNHX2xwcWdWYXZFdUVXMU5QSHRXQzliZm9IaEpFNklsdDhhSGN2MzAyU3JHTXEySmttOTBqZEhPc3dB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T22:35:58+00:00",
+          "title": "IRIS 20/20 - Ultra Realistic PPFilter - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0484f035045f25b21369b848",
+      "topic": "racing_games",
+      "title": "AC Server Wrapper – set up AssettoServer in a few clicks, with AI that races you 0.6.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkJFaEI4MUY0RnJsdXJQa0FnbVZvMUQxbW5tdzhleDMwOFFhaE9fTFhSZzN3QUZTaF9hZUpjYnA3WE9HN3ZxNGVNVFZMOGxobTVSX3ZmSWVEN0xpS1ZZRGxDVDN1RU5XYjF1SV9XdDczTzJCMUVpV0l6Wk5HVG43Nk5Pa2xvbUNxcHpfOGZPMTQwWEE2SVNTYTQ2bE5HSS1PZ1FhakZtd281NTlrQkZ2VXB5NU5MMFMxSUg1TnVkTEtXbndDQnhn?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AC Server Wrapper – set up AssettoServer in a few clicks, with AI that races you 0.6.2 overtake.gg",
+      "published_utc": "2026-12-12T23:55:53+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkJFaEI4MUY0RnJsdXJQa0FnbVZvMUQxbW5tdzhleDMwOFFhaE9fTFhSZzN3QUZTaF9hZUpjYnA3WE9HN3ZxNGVNVFZMOGxobTVSX3ZmSWVEN0xpS1ZZRGxDVDN1RU5XYjF1SV9XdDczTzJCMUVpV0l6Wk5HVG43Nk5Pa2xvbUNxcHpfOGZPMTQwWEE2SVNTYTQ2bE5HSS1PZ1FhakZtd281NTlrQkZ2VXB5NU5MMFMxSUg1TnVkTEtXbndDQnhn?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T23:55:53+00:00",
+          "title": "AC Server Wrapper – set up AssettoServer in a few clicks, with AI that races you 0.6.2 - overtake.gg"
         }
       ]
     },
@@ -3675,6 +3726,188 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T13:54:51+00:00",
           "title": "Hot Wheels Infinite Rush Revealed And It Launches This September - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cafc34a1e716a5a3544c2378",
+      "topic": "racing_games",
+      "title": "Advanced Lighting Controls (Signals Cancel + High Beams) 1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZG02a3JLUnhpQ09idGFsLXRWWm9qR0I1ZHZzcnhGYUxHNEFUeWp5OFdMaFdiejRJOTBJc1NWYTk5MVNEN1BoYm5nNXgteVVrb3JOVnhsZThlWVA3V0t6QWgtR3RxcEU5ZzdJbjhzWXdvWkEwRmVXdGYzRnd5VUo3WW5VUHM0c0g3ZmFZbmg5UXJYNGNIa1hfVQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Advanced Lighting Controls (Signals Cancel + High Beams) 1.1 overtake.gg",
+      "published_utc": "2026-12-13T12:53:53+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZG02a3JLUnhpQ09idGFsLXRWWm9qR0I1ZHZzcnhGYUxHNEFUeWp5OFdMaFdiejRJOTBJc1NWYTk5MVNEN1BoYm5nNXgteVVrb3JOVnhsZThlWVA3V0t6QWgtR3RxcEU5ZzdJbjhzWXdvWkEwRmVXdGYzRnd5VUo3WW5VUHM0c0g3ZmFZbmg5UXJYNGNIa1hfVQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T12:53:53+00:00",
+          "title": "Advanced Lighting Controls (Signals Cancel + High Beams) 1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9a5e9837e3c80b86535d7cd6",
+      "topic": "racing_games",
+      "title": "RBR32 SimHub Dashboard 5.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QV3BtTEpYdDYtQ040NmxaSGtHZkh2blYxRVhyT3hkX0JlVFlZNURGLUlOcXZvSkJTQU1aakJtbHpIOUVWZXFmYW5OZWo3ajFKc0tYbjdIWHpES3lkRV9GTWV1QlhqLURiLVQ2RzhieFg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RBR32 SimHub Dashboard 5.4 overtake.gg",
+      "published_utc": "2026-12-12T18:54:29+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QV3BtTEpYdDYtQ040NmxaSGtHZkh2blYxRVhyT3hkX0JlVFlZNURGLUlOcXZvSkJTQU1aakJtbHpIOUVWZXFmYW5OZWo3ajFKc0tYbjdIWHpES3lkRV9GTWV1QlhqLURiLVQ2RzhieFg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:54:29+00:00",
+          "title": "RBR32 SimHub Dashboard 5.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "eea34701f23cab9bc104edff",
+      "topic": "racing_games",
+      "title": "ART F2 2026 | Formula RSS 2 v6 2024 V1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tbGJvMGl4S0VzT09Pd19hY3VYRlJzVHpwb2doMFd4SndXY2Mzb1M4N21UN3RaczhqY1dZU19KUDYxWjByektpSEN0NjBmZklBM3RxN21FbXJVNGttNFBUU254d2I0bFh3ZWh0aUhyVVBMalJMTzBESjFGbExXVTg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ART F2 2026 | Formula RSS 2 v6 2024 V1.1 overtake.gg",
+      "published_utc": "2026-12-12T16:52:39+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tbGJvMGl4S0VzT09Pd19hY3VYRlJzVHpwb2doMFd4SndXY2Mzb1M4N21UN3RaczhqY1dZU19KUDYxWjByektpSEN0NjBmZklBM3RxN21FbXJVNGttNFBUU254d2I0bFh3ZWh0aUhyVVBMalJMTzBESjFGbExXVTg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T16:52:39+00:00",
+          "title": "ART F2 2026 | Formula RSS 2 v6 2024 V1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "772c9a6e9bfe33ea446bdace",
+      "topic": "racing_games",
+      "title": "Autódromo Internacional de Termas de Río Hondo for F1 25 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEV3Y0tMRHhJRkg1RlZxWS10RDg0WXdsMHNjMHZCUG5kVzF5MXlGLU9EbU5MQ0tsckc1bmNmb09yZG9yVVdUNDlZT1o0RVItNDBTTENhR3ZPZlg0a0ptQVdSMzFwQkdyYzdyVHpraklVQkIxVHV4Z2ZHTXZ6R2hISVMzSXBvWnZIV2NwOVZJTElvSVYtVDFCMndTNW1keG5nSVFHM1ExdjFaaGc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Autódromo Internacional de Termas de Río Hondo for F1 25 1.0.0 overtake.gg",
+      "published_utc": "2026-12-13T14:13:24+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEV3Y0tMRHhJRkg1RlZxWS10RDg0WXdsMHNjMHZCUG5kVzF5MXlGLU9EbU5MQ0tsckc1bmNmb09yZG9yVVdUNDlZT1o0RVItNDBTTENhR3ZPZlg0a0ptQVdSMzFwQkdyYzdyVHpraklVQkIxVHV4Z2ZHTXZ6R2hISVMzSXBvWnZIV2NwOVZJTElvSVYtVDFCMndTNW1keG5nSVFHM1ExdjFaaGc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T14:13:24+00:00",
+          "title": "Autódromo Internacional de Termas de Río Hondo for F1 25 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "dc1b41b5a0f307a923a04917",
+      "topic": "racing_games",
+      "title": "Renault Clio Fictional Skinpack (16 Liveries) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0pjc1otN3dFeDlhWU55ZUxmS1VIZENxNWJPYmo5Qk5JZGlEMDRzOXNoQ0FxUFBxdzJmcjJNcG1PY0RFdm9Damxzcy1EdEExb3JTcjBOUGcweC1kRk50OVoyUWw5ZDZPb1NjX2RaS0EzWUQ4MmNNYW4wcm9TWDFOTkN0OGFTcXZvWHYyeQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Renault Clio Fictional Skinpack (16 Liveries) 1.0 overtake.gg",
+      "published_utc": "2026-12-13T05:31:08+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0pjc1otN3dFeDlhWU55ZUxmS1VIZENxNWJPYmo5Qk5JZGlEMDRzOXNoQ0FxUFBxdzJmcjJNcG1PY0RFdm9Damxzcy1EdEExb3JTcjBOUGcweC1kRk50OVoyUWw5ZDZPb1NjX2RaS0EzWUQ4MmNNYW4wcm9TWDFOTkN0OGFTcXZvWHYyeQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T05:31:08+00:00",
+          "title": "Renault Clio Fictional Skinpack (16 Liveries) 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9ed841feeab3bebd98a4dceb",
+      "topic": "racing_games",
+      "title": "Alpine A525 Sound Mod 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kNm01cDNma3BPWUVaZ3JYUzhYa2hqbUN0NFRINmVMN0VGNmVtZUY1NHBQUUYwMDU2c1lTQjcwaGZYT1NwTE9CMHRzX1YzZjIyWWtGSXZfTkY4R0NYbUxNQzBZcDNDZTlQa3ZGblRyaw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Alpine A525 Sound Mod 1.0 overtake.gg",
+      "published_utc": "2026-12-13T14:31:40+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kNm01cDNma3BPWUVaZ3JYUzhYa2hqbUN0NFRINmVMN0VGNmVtZUY1NHBQUUYwMDU2c1lTQjcwaGZYT1NwTE9CMHRzX1YzZjIyWWtGSXZfTkY4R0NYbUxNQzBZcDNDZTlQa3ZGblRyaw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T14:31:40+00:00",
+          "title": "Alpine A525 Sound Mod 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "3439e575595b8d9e3106e08d",
+      "topic": "racing_games",
+      "title": "MotoGP 21 career companion v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mSDcyYl83QlRtUG9wenpQMGhiRXhJd0dHa0ptUkhRZHNXaDNUbjcyM2hlODFhXzNnVmR3Z1pyVEVMMjl2ekNpMWJLcjRtX0hQMXBnOWlZQlAtY2J6NU0ySkNiQjFza0duRjQ0SS1iVTdoeWpTMlE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "MotoGP 21 career companion v1.0 overtake.gg",
+      "published_utc": "2026-12-13T09:12:05+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mSDcyYl83QlRtUG9wenpQMGhiRXhJd0dHa0ptUkhRZHNXaDNUbjcyM2hlODFhXzNnVmR3Z1pyVEVMMjl2ekNpMWJLcjRtX0hQMXBnOWlZQlAtY2J6NU0ySkNiQjFza0duRjQ0SS1iVTdoeWpTMlE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T09:12:05+00:00",
+          "title": "MotoGP 21 career companion v1.0 - overtake.gg"
         }
       ]
     }
