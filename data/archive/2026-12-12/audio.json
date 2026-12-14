@@ -138,33 +138,6 @@
       ]
     },
     {
-      "id": "e3bbd665618e7e32e45ef249",
-      "topic": "tws",
-      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCN1NSaFozT2ltTzd5ZjlhVThrYUdfRml1NjJhQ216czZLXzlyWjFGd2FTMUdPMUs1WU9PR1dkS0dTYjdYcDltVG55TmhQcWhkOUw3ZXZyMU1MZGV6R0ozeFJjekNhN0JtMk16NkZkT3V6NlNWdElZOFpETzQ?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-12T12:34:37+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4a853d0df81d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCN1NSaFozT2ltTzd5ZjlhVThrYUdfRml1NjJhQ216czZLXzlyWjFGd2FTMUdPMUs1WU9PR1dkS0dTYjdYcDltVG55TmhQcWhkOUw3ZXZyMU1MZGV6R0ozeFJjekNhN0JtMk16NkZkT3V6NlNWdElZOFpETzQ?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T12:34:37+00:00",
-          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "0175dc8f334aea416d1453ff",
       "topic": "portable_dac",
       "title": "margo - Audio Science Review (ASR) Forum",
@@ -205,7 +178,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "4a853d0df81d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vRDNRUnBRWURETjUxZ0tucFhpMnhUdGpJMGVlT09jQTcxV3I5dVBxTnZ1em43MTRGU3N6cURseGV6eFJXS0FRYXFzVzRvU3JPZjJxYk5RWDhLMmlVRXI0SnY3SzBoMkducDNTdUN0cnlJUmJfMFpnMVhnT3g?oc=5",
@@ -1171,6 +1143,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "66e89ee5bbb7",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66621.html",
@@ -1209,6 +1182,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "1127c84c9809",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66620.html",
@@ -1247,6 +1221,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "473488b1179d",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66623.html",
@@ -1285,6 +1260,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "22dc668c1862",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66622.html",
@@ -2037,6 +2013,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5cf304d9b13e",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66628.html",
@@ -2063,6 +2040,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "d394621d7a20",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66624.html",
@@ -2089,6 +2067,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fbe6c575a30a",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66625.html",
@@ -2115,6 +2094,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "5fa14d52e7bb",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66629.html",
@@ -2141,6 +2121,7 @@
       "date_quality": "feed_published",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "4325d99eb48d",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66626.html",
@@ -2179,6 +2160,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "9d29eabc8d14",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66627.html",
@@ -2205,6 +2187,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "9fe32ae43cd4",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66630.html",
@@ -2231,6 +2214,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "202b263fdb07",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/12/66631.html",
@@ -3465,32 +3449,6 @@
       ]
     },
     {
-      "id": "98d62e2da8652eaa18d02ff5",
-      "topic": "tws",
-      "title": "Legendary JBL sound that hits harder with AI Sound Boost - JBL UK",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5",
-      "source": "JBL",
-      "publisher": "JBL UK",
-      "description": "Legendary JBL sound that hits harder with AI Sound Boost JBL UK",
-      "published_utc": "2026-12-12T04:33:22+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5",
-          "source": "JBL",
-          "publisher": "JBL UK",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T04:33:22+00:00",
-          "title": "Legendary JBL sound that hits harder with AI Sound Boost - JBL UK"
-        }
-      ]
-    },
-    {
       "id": "bc8dac423df79a614add6dec",
       "topic": "wired",
       "title": "IEMs, which ones do you think are beautiful? - Head-Fi.org",
@@ -3514,6 +3472,408 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T19:43:40+00:00",
           "title": "IEMs, which ones do you think are beautiful? - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "aa21fd21e30b777b61ef27f6",
+      "topic": "tws",
+      "title": "ポタフェス＞オーディオテクニカ、完全ワイヤレス「ATH-TWX9MK3」や密閉型ヘッドホン「ATH-AWX7000」などフラグシップ製品をプッシュ - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HMmx0d0JYRUdLY2hpSVZNdzh5cG1oTHp6RjFJOEJzRVZuQlVGaERUeFk0STVNRVhkemZGWXVWX0wtcUhSemt0YlhkbkRkWnNSRktpakd6V25HVjdYYVNrVjVEVnFudw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞オーディオテクニカ、完全ワイヤレス「ATH-TWX9MK3」や密閉型ヘッドホン「ATH-AWX7000」などフラグシップ製品をプッシュ PHILE WEB",
+      "published_utc": "2026-12-12T04:22:46+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "1127c84c9809",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HMmx0d0JYRUdLY2hpSVZNdzh5cG1oTHp6RjFJOEJzRVZuQlVGaERUeFk0STVNRVhkemZGWXVWX0wtcUhSemt0YlhkbkRkWnNSRktpakd6V25HVjdYYVNrVjVEVnFudw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T04:22:46+00:00",
+          "title": "ポタフェス＞オーディオテクニカ、完全ワイヤレス「ATH-TWX9MK3」や密閉型ヘッドホン「ATH-AWX7000」などフラグシップ製品をプッシュ - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "c1254d9b367e5b53ee438104",
+      "topic": "wired",
+      "title": "ポタフェス＞JBL、有名プロゲーマー大集合。豪華賞品も／AKG、EC販売限定ヘッドホンが実機体験できる - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1laHdsUGZVV05razdnMjV3aFBjXzhXUktwWGpfRjZtZUJ2UFdSVk1VYW5ZRWszbHJuN2d0cklXWnl6YnQ2TTZmMnl5d3p0VVpsRi16b1VRa1J1bE1Fems1UUk3c2JrUQ?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞JBL、有名プロゲーマー大集合。豪華賞品も／AKG、EC販売限定ヘッドホンが実機体験できる PHILE WEB",
+      "published_utc": "2026-12-12T07:05:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "473488b1179d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1laHdsUGZVV05razdnMjV3aFBjXzhXUktwWGpfRjZtZUJ2UFdSVk1VYW5ZRWszbHJuN2d0cklXWnl6YnQ2TTZmMnl5d3p0VVpsRi16b1VRa1J1bE1Fems1UUk3c2JrUQ?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T07:05:40+00:00",
+          "title": "ポタフェス＞JBL、有名プロゲーマー大集合。豪華賞品も／AKG、EC販売限定ヘッドホンが実機体験できる - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "be822c37ec9d9212fc22e78b",
+      "topic": "wired",
+      "title": "ポタフェス＞水月雨、13ドライバー超旗艦イヤホン「世界樹」世界初披露／EDIFIERの新旗艦ヘッドホンやパイオニアのゲーミングスピーカーも - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WX2x2S0NWNThQRnVzVmNxVGJHaE5pZXhIVG9yek5ENWV0MGo0bDkzMjRFbHc3T3R5UHRSM0p6cWFCNjdHb3ZNSUUxSTQzM3VUNGt4djJVc243Zk50bnRTNEROYk9kdw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞水月雨、13ドライバー超旗艦イヤホン「世界樹」世界初披露／EDIFIERの新旗艦ヘッドホンやパイオニアのゲーミングスピーカーも PHILE WEB",
+      "published_utc": "2026-12-12T10:18:08+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "5fa14d52e7bb",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WX2x2S0NWNThQRnVzVmNxVGJHaE5pZXhIVG9yek5ENWV0MGo0bDkzMjRFbHc3T3R5UHRSM0p6cWFCNjdHb3ZNSUUxSTQzM3VUNGt4djJVc243Zk50bnRTNEROYk9kdw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T10:18:08+00:00",
+          "title": "ポタフェス＞水月雨、13ドライバー超旗艦イヤホン「世界樹」世界初披露／EDIFIERの新旗艦ヘッドホンやパイオニアのゲーミングスピーカーも - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "44ff347ea483416e58f1bf3b",
+      "topic": "wired",
+      "title": "ポタフェス＞ヤマハ、FOSTEX、SHURE、クロスゾーンの個性豊かなヘッドホン・イヤホンをじっくり試聴 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0d3dWNUtHaEV6bmk2Ynd0eEZSc0xwT0NRQldlbUdtMlZlYzlpb2VENnNWS2c1S2FBMXRXTTgxb05vS3p2dUgxeVNtVzY4R1lNZ3AzbWF2TnNwV2hhSU5kMjVHTF9NQQ?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞ヤマハ、FOSTEX、SHURE、クロスゾーンの個性豊かなヘッドホン・イヤホンをじっくり試聴 PHILE WEB",
+      "published_utc": "2026-12-12T07:59:22+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "d394621d7a20",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0d3dWNUtHaEV6bmk2Ynd0eEZSc0xwT0NRQldlbUdtMlZlYzlpb2VENnNWS2c1S2FBMXRXTTgxb05vS3p2dUgxeVNtVzY4R1lNZ3AzbWF2TnNwV2hhSU5kMjVHTF9NQQ?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T07:59:22+00:00",
+          "title": "ポタフェス＞ヤマハ、FOSTEX、SHURE、クロスゾーンの個性豊かなヘッドホン・イヤホンをじっくり試聴 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "bcd3a405d7d66259f0de1279",
+      "topic": "wired",
+      "title": "ポタフェス＞Campfire Audioの今冬発売新製品がスタンバイ／Unique Melodyの旗艦ポータブルシステム「PP6 Pro」が来日 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEQVdxZmpzelR3QTRseVI2MXgwS0Vpa1lPV3pncHNZdDRnSzhDUUJOekZFLTBrTl83cU84YUY5dFFKUkRMaklZUWtBZDZ4azU5T1UtMU8xRm5kczE3ZGRtSlFMdzBoZw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞Campfire Audioの今冬発売新製品がスタンバイ／Unique Melodyの旗艦ポータブルシステム「PP6 Pro」が来日 PHILE WEB",
+      "published_utc": "2026-12-12T08:30:25+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fbe6c575a30a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEQVdxZmpzelR3QTRseVI2MXgwS0Vpa1lPV3pncHNZdDRnSzhDUUJOekZFLTBrTl83cU84YUY5dFFKUkRMaklZUWtBZDZ4azU5T1UtMU8xRm5kczE3ZGRtSlFMdzBoZw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:30:25+00:00",
+          "title": "ポタフェス＞Campfire Audioの今冬発売新製品がスタンバイ／Unique Melodyの旗艦ポータブルシステム「PP6 Pro」が来日 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "c77a312e4064d9bea7f729f7",
+      "topic": "wired",
+      "title": "ポタフェス＞Skullcandyは“震える”最新作「Crusher 1080 ANC」／YBAのDACをZMF headphonesのヘッドホンで味わう - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udXdBUmtpcEpBU1Q1NVFid0lMcTFSWUlUY0JwMW9KRnVBRWVqa0toZXY3LVlzSFAyd0pIYnEweHRtWTVad3NEcFBadjhjRVZsTDN1bnpQcEdSSFZyUlFJQ25MWlJUdw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞Skullcandyは“震える”最新作「Crusher 1080 ANC」／YBAのDACをZMF headphonesのヘッドホンで味わう PHILE WEB",
+      "published_utc": "2026-12-12T09:17:26+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "9d29eabc8d14",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udXdBUmtpcEpBU1Q1NVFid0lMcTFSWUlUY0JwMW9KRnVBRWVqa0toZXY3LVlzSFAyd0pIYnEweHRtWTVad3NEcFBadjhjRVZsTDN1bnpQcEdSSFZyUlFJQ25MWlJUdw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T09:17:26+00:00",
+          "title": "ポタフェス＞Skullcandyは“震える”最新作「Crusher 1080 ANC」／YBAのDACをZMF headphonesのヘッドホンで味わう - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "cf9a99fdc5b83ff2e12becb4",
+      "topic": "wired",
+      "title": "ポタフェス＞LETSHUOER、開発中イヤホン「Orbit」「Serenade6」参考出展／GRADO展示ラインナップ拡充 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Md2E3WGZNV0tIZmJ4eHhESm1UVlFQTVlfeWg1Um5ndWY1S2NuOXFSdXJxc18xTnNVTzBMekFlLXdqc3ZUbTNVd2xTUFpEdXRxZUNBNFNtM2FReDBNajYtdk5ablhSZw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞LETSHUOER、開発中イヤホン「Orbit」「Serenade6」参考出展／GRADO展示ラインナップ拡充 PHILE WEB",
+      "published_utc": "2026-12-12T08:18:01+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "4325d99eb48d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Md2E3WGZNV0tIZmJ4eHhESm1UVlFQTVlfeWg1Um5ndWY1S2NuOXFSdXJxc18xTnNVTzBMekFlLXdqc3ZUbTNVd2xTUFpEdXRxZUNBNFNtM2FReDBNajYtdk5ablhSZw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:18:01+00:00",
+          "title": "ポタフェス＞LETSHUOER、開発中イヤホン「Orbit」「Serenade6」参考出展／GRADO展示ラインナップ拡充 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "7ad62f4141705fb12b8c6879",
+      "topic": "wired",
+      "title": "ポタフェス＞ブリスオーディオ、試作機の参考展示多数。「FUGAKU」も試聴可能／ラディウス、NC搭載USB-Cイヤホン「HP-NE40C」が登場 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUTE2aV9uUGQyUjdNMEVpRjlSRHh5T00walBEQmRTby1MQURwTTliZmNxWjNhMWptTUdyTGlMWTNaQ1VsdGtXaXljM0dJMzlkb2NONkllMDMzamREWG03Z2pGdjlRZw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞ブリスオーディオ、試作機の参考展示多数。「FUGAKU」も試聴可能／ラディウス、NC搭載USB-Cイヤホン「HP-NE40C」が登場 PHILE WEB",
+      "published_utc": "2026-12-12T12:03:35+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "202b263fdb07",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUTE2aV9uUGQyUjdNMEVpRjlSRHh5T00walBEQmRTby1MQURwTTliZmNxWjNhMWptTUdyTGlMWTNaQ1VsdGtXaXljM0dJMzlkb2NONkllMDMzamREWG03Z2pGdjlRZw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T12:03:35+00:00",
+          "title": "ポタフェス＞ブリスオーディオ、試作機の参考展示多数。「FUGAKU」も試聴可能／ラディウス、NC搭載USB-Cイヤホン「HP-NE40C」が登場 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "f781c09b72363f76dca0f567",
+      "topic": "wired",
+      "title": "LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GbER0RnBuS25TRmxzS1hURHA3dDF3ZmFCLUlqbkhoUkl0eWJYUmtZbUlWa1QtU211TWoyekFVWTBPNGhjTjg1RkFnb01oWElmd2djeDREVTVzRE50ejZSX3l6ZEVKdw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 PHILE WEB",
+      "published_utc": "2026-12-11T15:00:00+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GbER0RnBuS25TRmxzS1hURHA3dDF3ZmFCLUlqbkhoUkl0eWJYUmtZbUlWa1QtU211TWoyekFVWTBPNGhjTjg1RkFnb01oWElmd2djeDREVTVzRE50ejZSX3l6ZEVKdw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T15:00:00+00:00",
+          "title": "LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "6380913a78a1076409e857ed",
+      "topic": "wired",
+      "title": "＜ポタフェス＞ソニー最新ウォークマン3機種が集結。復刻ヘッドホン「MDR-3R」展示も - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Iamt1Sk1CQUlNNEphU0dDUmhwTzctWlhxUmNfY2h0dzlNSWFfYVk1Ri1aWF9BX21PVlY5MW5HN3JNVjlvaHFhTkJoRUQ2aGVDN1lRVEduTzNqQkZYdkdQamp4Zk54dw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "＜ポタフェス＞ソニー最新ウォークマン3機種が集結。復刻ヘッドホン「MDR-3R」展示も PHILE WEB",
+      "published_utc": "2026-12-12T06:36:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "66e89ee5bbb7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Iamt1Sk1CQUlNNEphU0dDUmhwTzctWlhxUmNfY2h0dzlNSWFfYVk1Ri1aWF9BX21PVlY5MW5HN3JNVjlvaHFhTkJoRUQ2aGVDN1lRVEduTzNqQkZYdkdQamp4Zk54dw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T06:36:40+00:00",
+          "title": "＜ポタフェス＞ソニー最新ウォークマン3機種が集結。復刻ヘッドホン「MDR-3R」展示も - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "e2f0a054689b26b7b2207c9d",
+      "topic": "wired",
+      "title": "ポタフェス＞北欧デザインのヘッドホンブランド「KAIKU」日本上陸へ／ddHiFiが提案するキューブ型アンプ＆USBコンディショナー - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bWs0X29SbUkxQUNZZXR6aVdWdmlPblBqWXc2cVRmQkJJUm5HWVBPSlZ5am5Sb2UxbU5UX0hpOXZ5NlI4N3FvdGFKYll3eUtTUU9ONXFacjgwN2N3Q2JZNVhYUkgwdw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞北欧デザインのヘッドホンブランド「KAIKU」日本上陸へ／ddHiFiが提案するキューブ型アンプ＆USBコンディショナー PHILE WEB",
+      "published_utc": "2026-12-12T12:09:51+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "9fe32ae43cd4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bWs0X29SbUkxQUNZZXR6aVdWdmlPblBqWXc2cVRmQkJJUm5HWVBPSlZ5am5Sb2UxbU5UX0hpOXZ5NlI4N3FvdGFKYll3eUtTUU9ONXFacjgwN2N3Q2JZNVhYUkgwdw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T12:09:51+00:00",
+          "title": "ポタフェス＞北欧デザインのヘッドホンブランド「KAIKU」日本上陸へ／ddHiFiが提案するキューブ型アンプ＆USBコンディショナー - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "3234f07bbddc24f9cb79afab",
+      "topic": "wired",
+      "title": "ポタフェス＞デノン、大規模なレコード再生体験ブースを展開／ビクター、ニッパーグッズの物販が初登場 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3OC1DWXo5T0lfWm93VjVpcmM4bVdxTC1YWFQtdVB3d3ctUFpiNUpwNUE5TEZiZTY2TjV6UWg3UkJRRURLaXk0UTNXaW85RG1Da19NaVBQNWZBX0JDTElVQ2l0YzRWZw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞デノン、大規模なレコード再生体験ブースを展開／ビクター、ニッパーグッズの物販が初登場 PHILE WEB",
+      "published_utc": "2026-12-12T09:38:41+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5cf304d9b13e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3OC1DWXo5T0lfWm93VjVpcmM4bVdxTC1YWFQtdVB3d3ctUFpiNUpwNUE5TEZiZTY2TjV6UWg3UkJRRURLaXk0UTNXaW85RG1Da19NaVBQNWZBX0JDTElVQ2l0YzRWZw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T09:38:41+00:00",
+          "title": "ポタフェス＞デノン、大規模なレコード再生体験ブースを展開／ビクター、ニッパーグッズの物販が初登場 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "d9765cfd434ce6dd19be0aa6",
+      "topic": "tws",
+      "title": "ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tS2U1Yk5MY3ZsYjJ6cmRjUzRRSGJYNDd3SXZSemt4S2dKQ0p0WDhqTmo5MlZCZ241YWR3YmJSbzVnUVBMTjl5eU9ONDJ2Zlp0OFJMT2lQMExzaW16b1Q0SHQyeWZndw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール PHILE WEB",
+      "published_utc": "2026-12-12T06:59:47+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "22dc668c1862",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tS2U1Yk5MY3ZsYjJ6cmRjUzRRSGJYNDd3SXZSemt4S2dKQ0p0WDhqTmo5MlZCZ241YWR3YmJSbzVnUVBMTjl5eU9ONDJ2Zlp0OFJMT2lQMExzaW16b1Q0SHQyeWZndw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T06:59:47+00:00",
+          "title": "ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "801a95ef19168015ca5ef522",
+      "topic": "portable_dac",
+      "title": "amplifiers - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fTlRvNTg2eGFwMVFvbGZRTEZzaDNaZm9BZWdYNUJNck1EeDVnWTR0dF8tR0hKWDlBLWlKeUJISTd4a0lNQmo0Z3Vxem1RTWNva2dJR1V3R3dUdVpQcmxfVnhPa01WLVhXN0xSWkRBVWc2Q3Yza1E?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "amplifiers Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T23:35:41+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fTlRvNTg2eGFwMVFvbGZRTEZzaDNaZm9BZWdYNUJNck1EeDVnWTR0dF8tR0hKWDlBLWlKeUJISTd4a0lNQmo0Z3Vxem1RTWNva2dJR1V3R3dUdVpQcmxfVnhPa01WLVhXN0xSWkRBVWc2Q3Yza1E?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T23:35:41+00:00",
+          "title": "amplifiers - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "e47f868493e8ba00a4a61eb3",
+      "topic": "tws",
+      "title": "JBL TT350 Classic - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XSnBoRHowNzc1cndkTmdiSzhockpsNk5KQVJvTnVOMkZlNXB1X3J3djVPeUFuM2t3bjN2TkR3UHd5VTZCYXo2TDc1M1ZoV0ZPOEE?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL TT350 Classic JBL",
+      "published_utc": "2026-12-12T10:27:36+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XSnBoRHowNzc1cndkTmdiSzhockpsNk5KQVJvTnVOMkZlNXB1X3J3djVPeUFuM2t3bjN2TkR3UHd5VTZCYXo2TDc1M1ZoV0ZPOEE?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T10:27:36+00:00",
+          "title": "JBL TT350 Classic - JBL"
         }
       ]
     }

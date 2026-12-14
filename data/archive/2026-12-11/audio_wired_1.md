@@ -1,11 +1,11 @@
 # wired / 2026-12-11 / 候補 1–50
 
-- [Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」](https://www.phileweb.com/news/d-av/202612/11/66599.html) — PHILE WEB｜優先｜2026-12-11T02:00:00+00:00 UTC｜article_metadata
+- [Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」](https://www.phileweb.com/news/d-av/202612/11/66599.html) — PHILE WEB｜優先｜2026-12-11T02:00:00+00:00 UTC｜article_metadata｜同一話題候補 071ca55b499c
 - [HIFIMAN、Wi-Fi対応平面磁界ヘッドホンのエントリーモデル「HE6 WiFi」](https://www.phileweb.com/news/d-av/202612/11/66585.html) — PHILE WEB｜優先｜2026-12-10T15:00:00+00:00 UTC｜article_metadata
 - [ICE LAB、ダイナミック＋平面磁界で有機的な音色を奏でる3ドライバーハイブリッドイヤホン「Lumira」](https://www.phileweb.com/news/d-av/202612/11/66587.html) — PHILE WEB｜優先｜2026-12-10T15:00:00+00:00 UTC｜article_metadata
 - [LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売](http://www.phileweb.com/news/d-av/202612/12/66615.html) — PHILE WEB｜優先｜2026-12-11T10:47:49+00:00 UTC｜feed_published
-- [Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」](https://www.phileweb.com/news/d-av/202612/11/66600.html) — PHILE WEB｜優先｜2026-12-11T04:35:51+00:00 UTC｜article_metadata
-- [iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載](https://www.phileweb.com/news/d-av/202612/11/66595.html) — PHILE WEB｜優先｜2026-12-11T01:00:00+00:00 UTC｜article_metadata
+- [Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」](https://www.phileweb.com/news/d-av/202612/11/66600.html) — PHILE WEB｜優先｜2026-12-11T04:35:51+00:00 UTC｜article_metadata｜同一話題候補 ba74f516423a
+- [iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載](https://www.phileweb.com/news/d-av/202612/11/66595.html) — PHILE WEB｜優先｜2026-12-11T01:00:00+00:00 UTC｜article_metadata｜同一話題候補 f2d92f4b852a
 - [【12/11(金)情報解禁】HIFIMANよりWiFiによるハイレゾ・ロスレス対応ヘッドホン『HE6 WiFi』登場予定](https://e-earphone.blog/?p=1564529) — e earphone｜優先｜2026-12-11T01:00:00+00:00 UTC｜feed_published
 - [【12/12(土)発売】ICE LABから精密設計4層リアチャンバー構造の有線イヤホン『LUMIRA』登場！](https://e-earphone.blog/?p=1564206) — e earphone｜優先｜2026-12-11T01:30:00+00:00 UTC｜feed_published
 - [【12/18(金)発売】MEE audioから音量制限付きキッズイヤホン『KidJamz Air』登場！カラバリ3色がどれもかわいい](https://e-earphone.blog/?p=1564135) — e earphone｜優先｜2026-12-11T01:00:00+00:00 UTC｜feed_published
@@ -15,27 +15,28 @@
 - [【2026/12/25・2027/01/14発売】AVIOTからブランド初となるイヤーカフ型イヤホン TE-C1&TE-C1 ピエール中野コラボモデル が登場！](https://e-earphone.blog/?p=1564558) — e earphone｜優先｜2026-12-11T02:01:00+00:00 UTC｜feed_published
 - [【2027年1月下旬発売予定】Campfire Audioから歴代Solarisの響きを受け継ぐ5ドライバー搭載有線イヤホン Solaris Eclipse が登場！](https://e-earphone.blog/?p=1564293) — e earphone｜優先｜2026-12-11T02:00:00+00:00 UTC｜feed_published
 - [headphone amp - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiekFVX3lxTE5rc1haQWtvbzNlaWc0cE5wdkNRNVFZbWc1ZnlfR28xaEFrZUt0aEEtQnUzQmhoMTFkV1JmaWVPVU9Md3BsUG53TTFqZ2ZDYi01YnBGdUdsSUJDTF9Hc0hDemhwVm94RDFhcm9SWnRWemxfOUxLdHM5V21n?oc=5) — Audio Science Review｜優先｜2026-12-11T11:46:52+00:00 UTC｜discovery_index
-- [Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも](http://www.phileweb.com/news/hobby/202612/11/8800.html) — PHILE WEB｜要確認｜2026-12-11T02:47:49+00:00 UTC｜feed_published
+- [欧米で爆売れ中のヘッドホン、aune audio「AR3000」「AR5000MK2」をレビュー｜佐々木喜洋「この価格で、そこまでやる？」 - PHILE WEB](https://news.google.com/rss/articles/CBMieEFVX3lxTFBoalExQ0dfQk4xdUlEd3hDTjhoRGpENXNRdEpCT3paRmczQ1hra3pGTjV4RmY0c1ZOYXo3MEhtN1hGNExWSzNwSHZJNUgxLXl2cDNpdHJpay1RWlVNQUdUTER5NGVjUXZmcWQ4RTY5ZWl2eVI3T0lGUw?oc=5) — PHILE WEB｜優先｜2026-12-10T22:00:21+00:00 UTC｜discovery_index
+- [Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも](http://www.phileweb.com/news/hobby/202612/11/8800.html) — PHILE WEB｜要確認｜2026-12-11T02:47:49+00:00 UTC｜feed_published｜同一話題候補 646e69eb3f89
 - [Audio Getting Smaller](https://embeddedcomputing.com/application/consumer/smartphones-and-wearables/embedded-executive-audio-getting-smaller-xmems) — xMEMS｜要確認｜2026-12-10T20:00:00+00:00 UTC｜feed_published
-- [B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催](http://www.phileweb.com/news/audio/202612/11/28519.html) — PHILE WEB｜要確認｜2026-12-11T03:27:21+00:00 UTC｜feed_published
-- [B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催](http://www.phileweb.com/news/audio/202612/11/28520.html) — PHILE WEB｜要確認｜2026-12-11T03:36:00+00:00 UTC｜feed_published
+- [B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催](http://www.phileweb.com/news/audio/202612/11/28519.html) — PHILE WEB｜要確認｜2026-12-11T03:27:21+00:00 UTC｜feed_published｜同一話題候補 9da7c41d471d
+- [B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催](http://www.phileweb.com/news/audio/202612/11/28520.html) — PHILE WEB｜要確認｜2026-12-11T03:36:00+00:00 UTC｜feed_published｜同一話題候補 8f913ab23e13
 - [BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか](http://www.phileweb.com/review/column/202612/14/3253.html) — PHILE WEB｜要確認｜2026-12-11T10:45:28+00:00 UTC｜feed_published
 - [Blog: 2026 Guangzhou International Headphone Expo](https://www.headfonia.com/2026-guangzhou-international-headphone-expo) — Headfonia｜要確認｜2026-12-10T22:30:10+00:00 UTC｜feed_published
 - [Daruma Audio 有線イヤホン「天籟（てんらい）」シリーズ3モデル、12月12日10時よりミミゴトでプロジェクト開始](https://e-earphone.blog/?p=1563152) — e earphone｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
-- [FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催](http://www.phileweb.com/news/d-av/202612/11/66609.html) — PHILE WEB｜要確認｜2026-12-11T09:15:17+00:00 UTC｜feed_published
-- [LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」](http://www.phileweb.com/news/hobby/202612/11/8802.html) — PHILE WEB｜要確認｜2026-12-11T06:48:54+00:00 UTC｜feed_published
-- [NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力](http://www.phileweb.com/review/article/202612/11/6778.html) — PHILE WEB｜要確認｜2026-12-10T16:33:20+00:00 UTC｜feed_published
-- [NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成](http://www.phileweb.com/news/d-av/202612/11/66610.html) — PHILE WEB｜要確認｜2026-12-11T09:47:04+00:00 UTC｜feed_published
-- [NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念](http://www.phileweb.com/news/d-av/202612/11/66601.html) — PHILE WEB｜要確認｜2026-12-11T01:51:12+00:00 UTC｜feed_published
+- [FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催](http://www.phileweb.com/news/d-av/202612/11/66609.html) — PHILE WEB｜要確認｜2026-12-11T09:15:17+00:00 UTC｜feed_published｜同一話題候補 d92a38f24ebe
+- [LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」](http://www.phileweb.com/news/hobby/202612/11/8802.html) — PHILE WEB｜要確認｜2026-12-11T06:48:54+00:00 UTC｜feed_published｜同一話題候補 f67508e23520
+- [NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力](http://www.phileweb.com/review/article/202612/11/6778.html) — PHILE WEB｜要確認｜2026-12-10T16:33:20+00:00 UTC｜feed_published｜同一話題候補 9a9b2787e9ec
+- [NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成](http://www.phileweb.com/news/d-av/202612/11/66610.html) — PHILE WEB｜要確認｜2026-12-11T09:47:04+00:00 UTC｜feed_published｜同一話題候補 0cfb7775b2aa
+- [NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念](http://www.phileweb.com/news/d-av/202612/11/66601.html) — PHILE WEB｜要確認｜2026-12-11T01:51:12+00:00 UTC｜feed_published｜同一話題候補 dd7fdb0fbf02
 - [VGP 2027 Awards: THIEAUDIO Clairvoyance MKII Wins Gold, 5 More IEMs Honored](https://www.linsoul.com/blogs/news/vgp-2027-awards-thieaudio-clairvoyance-mkii-gold) — Linsoul｜要確認｜2026-12-11T07:10:25+00:00 UTC｜article_metadata
 - [What CES 2027 Is Really Telling Us About the Future of Technology](https://xmems.com/blog/what-ces-2027-is-really-telling-us-about-the-future-of-technology) — xMEMS｜要確認｜2026-12-10T18:14:50+00:00 UTC｜feed_published
-- [XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定](http://www.phileweb.com/news/d-av/202612/11/66602.html) — PHILE WEB｜要確認｜2026-12-11T03:08:53+00:00 UTC｜feed_published
+- [XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定](http://www.phileweb.com/news/d-av/202612/11/66602.html) — PHILE WEB｜要確認｜2026-12-11T03:08:53+00:00 UTC｜feed_published｜同一話題候補 b7d9c0fde0fc
 - [ZiiGaat x Jay Audio Seraphim – Little Aural Angels??](https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels) — Linsoul｜要確認｜2026-12-11T07:37:19+00:00 UTC｜article_metadata｜同一話題候補 6a9977a978d4
 - [e☆イヤホンが作った純A級シングルエンド特化アンプ。final、USB-C化有線イヤフォンなど](https://av.watch.impress.co.jp/docs/news/2164215.html) — AV Watch Audio｜要確認｜2026-12-11T10:10:00+00:00 UTC｜article_metadata
 - [iFi Audio、DAC内蔵のUSB-Cイヤフォンケーブル。約1.4万円](https://av.watch.impress.co.jp/docs/news/2164083.html) — AV Watch Audio｜要確認｜2026-12-11T08:00:00+00:00 UTC｜article_metadata
 - [「ポタフェス 2026冬 秋葉原」総力レポート中。記事一覧はこちら](https://www.phileweb.com/topic?%EF%BF%BD%DD%A5%EF%BF%BD%EF%BF%BD%D5%A5%EF%BF%BD%EF%BF%BD%EF%BF%BD2026%EF%BF%BD%EF%BF%BD=) — PHILE WEB｜要確認｜2026-12-11T10:26:24+00:00 UTC｜feed_published
-- [『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開](http://www.phileweb.com/news/hobby/202612/11/8799.html) — PHILE WEB｜要確認｜2026-12-11T02:35:44+00:00 UTC｜feed_published
-- [『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送](http://www.phileweb.com/news/hobby/202612/11/8798.html) — PHILE WEB｜要確認｜2026-12-11T02:12:02+00:00 UTC｜feed_published
+- [『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開](http://www.phileweb.com/news/hobby/202612/11/8799.html) — PHILE WEB｜要確認｜2026-12-11T02:35:44+00:00 UTC｜feed_published｜同一話題候補 47d06898f20b
+- [『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送](http://www.phileweb.com/news/hobby/202612/11/8798.html) — PHILE WEB｜要確認｜2026-12-11T02:12:02+00:00 UTC｜feed_published｜同一話題候補 3ce87582d8b7
 - [【#ポタフェス 2026冬 秋葉原】いよいよ明日から開催！ポタフェス情報まとめ【開催まであと1日】](https://e-earphone.blog/?p=1563831) — e earphone｜要確認｜2026-12-11T00:00:00+00:00 UTC｜feed_published
 - [【#ポタフェス 2026冬 秋葉原】前日プレスデー最速レポート！](https://e-earphone.blog/?p=1564368) — e earphone｜要確認｜2026-12-11T08:00:00+00:00 UTC｜feed_published
 - [【12/11(金)受注開始】AUDMAから独自の回路『ELISA』搭載の超本格DAC/AMPが据え置き『Maestro HPA1』『Maestro HPA1 Luxury』＆ポータブル『Brioso PHPA1』の3機種登場！](https://e-earphone.blog/?p=1564172) — e earphone｜要確認｜2026-12-11T01:30:00+00:00 UTC｜feed_published
@@ -43,10 +44,9 @@
 - [【12/18(金)発売】LEPIC GAMINGからクッション性抜群のSWITCH 2ポーチ『PITA STANDING POUCH for SWITCH 2』が登場](https://e-earphone.blog/?p=1564504) — e earphone｜要確認｜2026-12-11T02:00:00+00:00 UTC｜feed_published
 - [【12/18(金)発売】NOBUNAGA Labsから国産天然木・桜を採用した限定ケーブルが『玉兎 極 LIMITED EDITION』(MMCX)＆『CERES-Omega LIMITED EDITION』(カスタムIEM 2PIN) で登場！](https://e-earphone.blog/?p=1564371) — e earphone｜要確認｜2026-12-11T03:00:00+00:00 UTC｜feed_published
 - [【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感](http://www.phileweb.com/review/article/202612/14/6779.html) — PHILE WEB｜要確認｜2026-12-11T10:36:16+00:00 UTC｜feed_published
-- [アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続](http://www.phileweb.com/news/audio/202612/11/28524.html) — PHILE WEB｜要確認｜2026-12-11T08:42:46+00:00 UTC｜feed_published
-- [クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売](http://www.phileweb.com/news/hobby/202612/11/8797.html) — PHILE WEB｜要確認｜2026-12-11T02:00:18+00:00 UTC｜feed_published
+- [アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続](http://www.phileweb.com/news/audio/202612/11/28524.html) — PHILE WEB｜要確認｜2026-12-11T08:42:46+00:00 UTC｜feed_published｜同一話題候補 6beb35f91b5d
+- [クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売](http://www.phileweb.com/news/hobby/202612/11/8797.html) — PHILE WEB｜要確認｜2026-12-11T02:00:18+00:00 UTC｜feed_published｜同一話題候補 37f7da1270b4
 - [デジタルオーディオの“若獅子”、Eversolo本社訪問記。製品哲学とスピーディな開発体制を最高技術責任者に訊く](http://www.phileweb.com/review/article/202612/11/6774.html) — PHILE WEB｜要確認｜2026-12-10T16:40:58+00:00 UTC｜feed_published
-- [フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル](http://www.phileweb.com/news/audio/202612/11/28523.html) — PHILE WEB｜要確認｜2026-12-11T07:40:41+00:00 UTC｜feed_published
-- [マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン](http://www.phileweb.com/news/audio/202612/11/28522.html) — PHILE WEB｜要確認｜2026-12-11T03:45:39+00:00 UTC｜feed_published
+- [フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル](http://www.phileweb.com/news/audio/202612/11/28523.html) — PHILE WEB｜要確認｜2026-12-11T07:40:41+00:00 UTC｜feed_published｜同一話題候補 9f040d609eca
+- [マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン](http://www.phileweb.com/news/audio/202612/11/28522.html) — PHILE WEB｜要確認｜2026-12-11T03:45:39+00:00 UTC｜feed_published｜同一話題候補 0b6c7bf11959
 - [今週末はポタフェス秋葉原。TRINITYからステップアップ、1万円以下「THREE STARS」。SAINT XIII「BRAVER」公開](https://av.watch.impress.co.jp/docs/news/2164169.html) — AV Watch Audio｜要確認｜2026-12-11T09:06:24+00:00 UTC｜article_metadata
-- [＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示](http://www.phileweb.com/news/d-av/202612/11/66605.html) — PHILE WEB｜要確認｜2026-12-11T08:17:09+00:00 UTC｜feed_published

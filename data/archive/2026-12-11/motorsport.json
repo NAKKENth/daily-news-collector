@@ -2870,6 +2870,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "0bcdf808c4fe",
       "sources": [
         {
           "url": "https://autoracer.it/dalla-pole-alla-delusione-in-gara-hadjar-paga-un-problema-ricorrente-red-bull-e-fissa-un-obiettivo-per-il-2027",
@@ -2900,6 +2901,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "35f56f03b720",
       "sources": [
         {
           "url": "https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia",
@@ -11210,6 +11212,60 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T10:02:21+00:00",
           "title": "Unabhängig von China: Dieser E-Motor kommt ohne seltene Erden aus - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "bf610d684a92b3bfca8188fe",
+      "topic": "F1",
+      "title": "Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027 - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2ltRTlGenY2RlJLQzNDVVdXbFNWbWZkNkcxeXNPNU9HdFoyZ1MwNkFDSHVnRGtXR3phVGtSODI3UjhPVjc4UkxZYXd2d0szUHl1MHFMWnhoVks0MzhidFE5ZmVfcjZfSnNBWllUTGpIbkVUbDZkT0ozd3VnbkVaRHlmQ1g3V1JGQWstaXJMUmlHd0tpMWdtQk5tU3B0VEJCU1RlTlhvTWRfNlE2d2N2WUhFOGo5eFQ3TlgwVlRoSlFBSmNCSlN4TUxKdDU?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027 AutoRacer.it",
+      "published_utc": "2026-12-11T13:19:24+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "0bcdf808c4fe",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2ltRTlGenY2RlJLQzNDVVdXbFNWbWZkNkcxeXNPNU9HdFoyZ1MwNkFDSHVnRGtXR3phVGtSODI3UjhPVjc4UkxZYXd2d0szUHl1MHFMWnhoVks0MzhidFE5ZmVfcjZfSnNBWllUTGpIbkVUbDZkT0ozd3VnbkVaRHlmQ1g3V1JGQWstaXJMUmlHd0tpMWdtQk5tU3B0VEJCU1RlTlhvTWRfNlE2d2N2WUhFOGo5eFQ3TlgwVlRoSlFBSmNCSlN4TUxKdDU?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T13:19:24+00:00",
+          "title": "Dalla pole alla delusione in gara: Hadjar paga un problema ricorrente Red Bull e fissa un obiettivo per il 2027 - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "cc4a2ff3b72f163d5ebd0331",
+      "topic": "F1",
+      "title": "F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2JZTU8zaWVrNkJnQU5rbDQtZElwUnZUVVp3dVZMWmxISVdPbUY2N04wNW5teWdQeVJmbEotdm5vaVlnbHV4dzd0eDc4NVFoNzUwNjN2VnMwVGFEVGdfZGVUdnhoeWlSclpyaFZMV3NZYUxiY1NOcGJEWWdkQ2RNcUx1ajZhZ0JXTFVGQVVRRQ?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA AutoRacer.it",
+      "published_utc": "2026-12-11T08:53:24+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "35f56f03b720",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2JZTU8zaWVrNkJnQU5rbDQtZElwUnZUVVp3dVZMWmxISVdPbUY2N04wNW5teWdQeVJmbEotdm5vaVlnbHV4dzd0eDc4NVFoNzUwNjN2VnMwVGFEVGdfZGVUdnhoeWlSclpyaFZMV3NZYUxiY1NOcGJEWWdkQ2RNcUx1ajZhZ0JXTFVGQVVRRQ?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:53:24+00:00",
+          "title": "F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA - AutoRacer.it"
         }
       ]
     }

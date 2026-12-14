@@ -1,0 +1,8 @@
+# wired / 2026-12-11 / 候補 151–156
+
+- [山之内 正 - PHILE WEB](https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZHJQdVVMVzBNYnB3c25NbHF2N2p1MFRqQ0pTQ0NKbFNvX0hkSnFhN2pzZnA4RGxOWVp6YzFPWk9sbEZER1FHX0RNVVMwVTVuTXJTb1dxQkRkNkhJOTQ2VDZOWGVDU2dzSW84?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
+- [特定商取引法に基づく表記 - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uN056UFg5c0FpV0lkaC1yRGVaeFBKblFmMGJqSjF5X3pudTFTTlYzemtKakNpeVVBMVNraFJlUFo5TkRXTkQ2akRRM0lxLV85UGNBX1JNZUoxS25zWU9YSkE2aUwtQQ?oc=5) — PHILE WEB｜要確認｜2026-12-11T08:00:00+00:00 UTC｜discovery_index
+- [米サイバー軍がサイバー攻撃の標的に。2つの内部用ネットワークに侵入される - Gadget Gate](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zQ3psbTZTNko5RlVOa0dBZkVad20tbEZ5bXVjLXNkY2pXS1lSYS1Kb2lod2Z3SkZyc0VYSkpFVWRfTGtiNVlQYW1GdDZXeHVPNFE?oc=5) — PHILE WEB｜要確認｜2026-12-11T07:45:00+00:00 UTC｜discovery_index
+- [遠藤義人 - PHILE WEB](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndC1Ld2Y1UWdrSU5qMDZ1QmVpR0N3dFZGaGpCaldPZUl3VUNWbG9CY3c3NDVyclh1VXJrTlByR0g3emFpdWxXM0Rma3V3NXdPQUVTaUppM0tMbjRQYTd1NTZ5WQ?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
+- [野村ケンジ - PHILE WEB](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3ZGpaXzFBSDgtekx0ZWE3c1lGZExTYlBEdXdXQjNsM3dJX0s1YUcxMWRwZko5MEM3V01vNDNhRE92d3VQTVFrbzhqeUJrdTk4eGlXYWpWcmJnSC1MUUd3VnNMUQ?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
+- [＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示 - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mcmdJNk1yT2pTZ1Q1TUNvdWdiYjlFSmpIc1ZjOGJjWUNQRUxNaXZlZEpCd3Q4a0FXOFA0WEFoUW1kd2R5SW9vd1dMVmFvckdTZmNINThVRkowdVZGb2xOdmpOM3M2dw?oc=5) — PHILE WEB｜要確認｜2026-12-11T08:17:09+00:00 UTC｜discovery_index｜同一話題候補 0d3dd2d99d67

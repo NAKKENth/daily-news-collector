@@ -1,8 +1,7 @@
-# smartphones / 2026-12-10 / 候補 51–59
+# smartphones / 2026-12-10 / 候補 51–58
 
 - [自社にPFASは潜んでいる？　製品、工程、設備、非製品領域、4つの要チェック領域：PFASの基礎知識と最新動向（3）（1/9 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/10/news014.html) — ITmedia Mobile｜要確認｜2026-12-09T22:00:00+00:00 UTC｜article_metadata
 - [誕生30周年のHHKB、生みの親と初代開発陣が今だから明かす秘話 33万円記念モデルの裏側と次世代へのバトン継承](https://www.itmedia.co.jp/pcuser/articles/2612/10/news030.html) — ITmedia Mobile｜要確認｜2026-12-10T05:00:00+00:00 UTC｜feed_published
-- [OxygenOS 16.0.5.1302 for the OnePlus 11 \[NA ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNGduMFhIREhwemhIQ1ZsWXkxb0VsVjlIMGRvaVlXc3J2VVVWNTNjX2Q5S29JSXhUOUlQQUZBWjFsYms3elhYWEFvVXlJWDFxSUZUWkozT0N5QXZ4bzVtVGpDdlpGcjQ?oc=5) — OnePlus Audio｜要確認｜2026-12-10T11:16:19+00:00 UTC｜discovery_index
 - [Smartphone For AC - Presets Pack 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTJLYnRDbVNyUDNEQVJhSkhPSEJhTjd2S21GWG9KTjRmaXBHZkNWUERadVFFN2R2UmZ2SFA0SmROTDBNV2cyN0ZYVUNWY2VFb2pPbDF2RWFjUFM1SGtkSGxaWnYyWXhFUFR3ZllUUmFhdWZRWlRWTzJBWnBoYnYxbUVQRmY?oc=5) — OverTake｜要確認｜2026-12-10T11:36:33+00:00 UTC｜discovery_index｜同一話題候補 45a0ac7ed963
 - [Smartphone For AC - Presets Pack 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVVuT3U4WXQ4YVR0ZTdZLXotVGcxRmtXS3IybkQ0STczRDNLSnVtTzlBVTlHUU85cFRmYTd1aVpaSnA5UGR0WEI1MExFWDZDNzBESGhZMkdfdklZY0g1R2ZiemZFMlVNcm1ES2dBbU50akIxV2diOXFkWDNDNlpaT014T0I?oc=5) — OverTake｜要確認｜2026-12-10T11:36:33+00:00 UTC｜discovery_index｜同一話題候補 45a0ac7ed963
 - [Smartphone For AC - Presets Pack 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYzRYZ3RjMHQ4UU5DcmI2NXJwbDM5SEE2LVZhQjFDblB0TnZNX0c5cDB4aUZxSE1zcE9MaUdXZWZYcWUxZ2ZzdmRsSFBzY2JhVzIxRmNVVDNHVEttODUzQjFISGZqM3lvQl9QQU13VkNmLXhRazNEelRiVQ?oc=5) — OverTake｜要確認｜2026-12-10T11:36:33+00:00 UTC｜discovery_index｜同一話題候補 45a0ac7ed963

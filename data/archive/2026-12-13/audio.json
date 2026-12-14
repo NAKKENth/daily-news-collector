@@ -188,28 +188,28 @@
       ]
     },
     {
-      "id": "133c03d8c2f7afe2548abfd1",
+      "id": "13a45028ee21fbd74d744cce",
       "topic": "tws",
-      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZFBKVG1mS21QbEtUVmdlN05jYnFmMlJJaTBYRVIzTUFvXzVIVkFmWnBtcDYyd0M0T2RpR1NPdXdhMjdMQ1AtVGdEbk5MekdPeEpYV3RPU2wybEFXOHdRY3RyS1doY0hEZDlmcTZ2aGNZNV9i?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-13T12:22:14+00:00",
+      "title": "Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DNjViSktabnJWYndxWDRYUFh2SXQxTFd1d2JDd1BJNjY4ZnVCMzhjOUp6ZGI1TGprMVhxWjZjdjhQVnpXVDZHVWR1SWx5Ykl4eGtScmpOdkd2Q1VFOUdwMkxpVmlQMVk?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 OnePlus Community",
+      "published_utc": "2026-12-12T23:27:37+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZFBKVG1mS21QbEtUVmdlN05jYnFmMlJJaTBYRVIzTUFvXzVIVkFmWnBtcDYyd0M0T2RpR1NPdXdhMjdMQ1AtVGdEbk5MekdPeEpYV3RPU2wybEFXOHdRY3RyS1doY0hEZDlmcTZ2aGNZNV9i?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DNjViSktabnJWYndxWDRYUFh2SXQxTFd1d2JDd1BJNjY4ZnVCMzhjOUp6ZGI1TGprMVhxWjZjdjhQVnpXVDZHVWR1SWx5Ykl4eGtScmpOdkd2Q1VFOUdwMkxpVmlQMVk?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T12:22:14+00:00",
-          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
+          "published_utc": "2026-12-12T23:27:37+00:00",
+          "title": "Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 - OnePlus Community"
         }
       ]
     },
@@ -1668,6 +1668,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "5646fee05e2e",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/13/66632.html",
@@ -2136,6 +2137,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T21:54:26+00:00",
           "title": "Magico S5's and Monoblock Amp Incompatibility Issue - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "98d62e2da8652eaa18d02ff5",
+      "topic": "tws",
+      "title": "Legendary JBL sound that hits harder with AI Sound Boost - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Legendary JBL sound that hits harder with AI Sound Boost JBL UK",
+      "published_utc": "2026-12-12T15:11:58+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T15:11:58+00:00",
+          "title": "Legendary JBL sound that hits harder with AI Sound Boost - JBL UK"
+        }
+      ]
+    },
+    {
+      "id": "9d9dd6fc316ec6f822d76cf9",
+      "topic": "wired",
+      "title": "ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sMHhnMWJ6UmtOTkRReDRUZU16ekM3YzhrejNMWTNFbDZSWF96M05iRnRCYTYxY3ctWDl2ZkY3Z3U3T1VEUzdEQXBPLXVaY2pCSmNKTmVHRzJCMEdtTWptTTM2b012QQ?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 PHILE WEB",
+      "published_utc": "2026-12-13T14:13:17+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "5646fee05e2e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sMHhnMWJ6UmtOTkRReDRUZU16ekM3YzhrejNMWTNFbDZSWF96M05iRnRCYTYxY3ctWDl2ZkY3Z3U3T1VEUzdEQXBPLXVaY2pCSmNKTmVHRzJCMEdtTWptTTM2b012QQ?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T14:13:17+00:00",
+          "title": "ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "96dc8c4c5b33fec5070b238c",
+      "topic": "wired",
+      "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lYWNNMlhOTXI1czIyakpHRmJZMVVMX1kzLWtSdGlUZ3hnZkxPSnk3QWlmcUVkbEtXV292TTctVEFEYjFjNjBORFl5T3RHSXNJVHp1N3lwbXBwZXhkS05hQUVhcnlyUQ?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 PHILE WEB",
+      "published_utc": "2026-12-13T01:00:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lYWNNMlhOTXI1czIyakpHRmJZMVVMX1kzLWtSdGlUZ3hnZkxPSnk3QWlmcUVkbEtXV292TTctVEFEYjFjNjBORFl5T3RHSXNJVHp1N3lwbXBwZXhkS05hQUVhcnlyUQ?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T01:00:00+00:00",
+          "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 - PHILE WEB"
         }
       ]
     }

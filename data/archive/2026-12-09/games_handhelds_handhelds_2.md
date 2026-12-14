@@ -1,7 +1,4 @@
-# handhelds / 2026-12-09 / 候補 51–55
+# handhelds / 2026-12-09 / 候補 51–52
 
-- [The Isle - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ybmMxcHRxTFZjMnZPdThmOElqYVNBdDFqVEhtaHJSR0o3SUVOU2lNdXdOZU44OTlaQTdoT0Zid0NFWkFSamdVamFHTUZ0NnpOUkcxR0J2eG1DSldrQy15eA?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T20:52:42+00:00 UTC｜discovery_index
-- [Thrifty Business - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ENlRrdWRxVXJEU2pSVkR1SUlweXFkQ2R2VnVmXzZBd3BRX2JrcG80RFRaU1FvQUEyTjRkUTA0cTJVSEhtOTJ0ejhrZFNIVGtfME1MaHZBT2tQb3Q1ZkdGWUR6VldaMzZhRVc1eg?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T18:34:52+00:00 UTC｜discovery_index
-- [Tiny Miners - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1b2ZOOFZGS1BsX1FkM2phVG16clZBdG54d3pKSVc1WDJXaEFjT1hiUFcwMHZsQTVsbHp3ekgyNzZPOS1pa2hOQkNUZjBtVUVla19vV1o1d2NIbTBBdjc4VFhJNnZxUQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T15:02:15+00:00 UTC｜discovery_index
 - [Warhammer Survivors on Steam - Steam](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kZndDcDlCLWMza0ZVWVhQTTlFYjhVSkhiVlVpdi1DbVZpNFhpSXdBMG9OdGhCTzR5MXdrbGdHb0FVZDF0QjNKeFpoUEhqaWV0eFU5Uzk4VXdzTVAxY0E0LWdDNWJNNERjNG9TSm1RZ1U?oc=5) — Valve Steam Deck｜要確認｜2026-12-08T21:12:35+00:00 UTC｜discovery_index
 - [履歴死ョ - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVlhZ09oY3FPYko4TTRScGFqWldIR3kteDNFZUYxNUxfWVBuVzZxb2gwTmdHRWtrNTg5Uk5xSlZZRjdQZ2VScno1cldEX253Y01XdTFxdjRpcG9DYWxHLWRESUFtNV9ic01qV0RsYmZRYTczXzRqOVc0VlZLTThwS0xSRURWQ1U?oc=5) — Valve Steam Deck｜要確認｜2026-12-09T08:00:00+00:00 UTC｜discovery_index

@@ -1,6 +1,7 @@
 # F1 / 2026-12-14 / 候補 51–100
 
-- [David Coulthard points to full circle after Mercedes missed out on Max Verstappen](https://racingnews365.com/coulthard-on-mercedes-verstappen) — RacingNews365｜要確認｜2026-12-14T09:10:00+00:00 UTC｜feed_published
+- [Da Gilberti a Vasseur: tutti i team principal della storia della Ferrari](https://www.formulapassion.it/f1/f1-storia/da-gilberti-a-vasseur-tutti-team-principal-della-storia-ferrari) — FormulaPassion｜要確認｜2026-12-14T12:38:42+00:00 UTC｜feed_published
+- [David Coulthard points to full circle after Mercedes missed out on Max Verstappen](https://racingnews365.com/coulthard-on-mercedes-verstappen) — RacingNews365｜要確認｜2026-12-14T09:10:00+00:00 UTC｜article_metadata
 - [Dimissioni Vasseur, Ryanair: “Ci candideremmo, ma…”](https://www.formulapassion.it/f1/f1-news/dimissioni-vasseur-solletica-ferrari-ci-candideremmo-ma-preferiamo-progetti-che-decollano) — FormulaPassion｜要確認｜2026-12-14T11:30:00+00:00 UTC｜feed_published
 - [Dimissioni Vasseur, Turrini: “Imbarazzante gestione del dualismo Hamilton-Leclerc”](https://www.formulapassion.it/f1/f1-news/dimissioni-vasseur-turrini-gestione-imbarazzante-dualismo-hamilton-leclerc-ora-datemi-rivola) — FormulaPassion｜要確認｜2026-12-14T12:45:00+00:00 UTC｜feed_published
 - [Ducati's pursuit of Marc Marquez's replacement takes another twist](https://www.gpblog.com/en/motogp/raul-fernandez-instagram-ducati-marc-marquez-replacement) — GPblog｜要確認｜2026-12-14T13:10:00+00:00 UTC｜feed_published
@@ -25,6 +26,7 @@
 - [Lewis Hamilton gets new team-mate after tensions run high - On This Day](https://racingnews365.com/lewis-hamilton-gets-new-team-mate-after-tensions-run-high-on-this-day) — RacingNews365｜要確認｜2026-12-14T14:00:00+00:00 UTC｜feed_published
 - [Liam Lawson makes Racing Bulls prediction after impressive F1 season](https://racingnews365.com/liam-lawson-makes-racing-bulls-prediction-after-impressive-f1-season) — RacingNews365｜要確認｜2026-12-13T18:10:00+00:00 UTC｜feed_published
 - [Long-time F1 broadcaster set to give up rights as Red Bull make major change - RacingNews365 Review](https://racingnews365.com/long-time-f1-broadcaster-set-to-give-up-rights-as-red-bull-make-major-change-racingnews365-review) — RacingNews365｜要確認｜2026-12-13T21:00:00+00:00 UTC｜feed_published
+- [Marko delivers early verdict on Toto Wolff's son's chances of reaching F1](https://www.gpblog.com/en/news/marko-delivers-early-verdict-on-toto-wolffs-sons-chances-of-reaching-f1) — GPblog｜要確認｜2026-12-14T07:15:00+00:00 UTC｜article_metadata
 - [Max Verstappen teases 'lots of things' as Red Bull eye 2027 progress](https://racingnews365.com/max-verstappen-teases-lots-of-things-as-red-bull-eye-2027-progress) — RacingNews365｜要確認｜2026-12-14T05:30:00+00:00 UTC｜feed_published
 - [Nico Rosberg makes 'super scary' admission after life-changing F1 decision](https://racingnews365.com/nico-rosberg-makes-super-scary-admission-after-life-changing-f1-decision) — RacingNews365｜要確認｜2026-12-13T15:35:00+00:00 UTC｜feed_published
 - [Piastri and Russell handed ominous 'one strike' warning after troubled 2026](https://www.gpblog.com/en/news/piastri-and-russell-handed-ominous-one-strike-warning-after-troubled-2026) — GPblog｜要確認｜2026-12-13T23:01:00+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [ノリスのシケインショートカットはペナルティのまま。再審請求却下のマクラーレン、裁定の一貫性に疑問「根本的な疑問が未解決のまま残された」](https://jp.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882663) — Motorsport JP｜要確認｜2026-12-14T03:20:14+00:00 UTC｜feed_published
 - [ハミルトン、F1以外のカテゴリー参戦には興味も「今はF1のタイトル獲得に全集中！」](https://jp.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882552) — Motorsport JP｜要確認｜2026-12-13T22:11:48+00:00 UTC｜feed_published
 - [フェラーリ、フレデリック・バスール代表が”個人的な理由”で電撃辞任すると発表！ 2027年シーズンに向け暗雲？](https://jp.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882699) — Motorsport JP｜要確認｜2026-12-14T09:43:27+00:00 UTC｜feed_published
-- [ホンダ期待の野村勇斗がTEAM MUGEN岩佐号をドライブ「ポテンシャルはすごく高いけど、そこまで持っていくのが難しい」](https://jp.motorsport.com/super-formula/news/2026-sf-rookie-test-nomura-day2/10882121) — Motorsport JP｜要確認｜2026-12-14T07:36:53+00:00 UTC｜feed_published
-- [マルク・マルケス、故郷で親しい関係者と10度目のタイトル祝賀会を実施。会場にはヤギ現る](https://jp.motorsport.com/motogp/news/marc-marquez-finally-celebrates-his-10th-title-in-cervera-with-ducati/10882664) — Motorsport JP｜要確認｜2026-12-14T08:26:12+00:00 UTC｜feed_published

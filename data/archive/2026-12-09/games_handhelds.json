@@ -34,32 +34,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "578936c060868d35244bb9cd",
-      "topic": "handhelds",
-      "title": "Arknights: Endfield - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvR2dHcXRqb2QteloxZTJhaTNmVEZMc0MwaHRaNlFEWmhhRFE5ZmcyM0Z6dVkxVFhMVC1aQU1qajNxekZEQk42Y2lnZndnMXR2Qm0wRlk4TThJM2dsTk9ZSXJ6cHZLbGh5cURUR29TOA?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Arknights: Endfield Steam",
-      "published_utc": "2026-12-08T21:05:12+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvR2dHcXRqb2QteloxZTJhaTNmVEZMc0MwaHRaNlFEWmhhRFE5ZmcyM0Z6dVkxVFhMVC1aQU1qajNxekZEQk42Y2lnZndnMXR2Qm0wRlk4TThJM2dsTk9ZSXJ6cHZLbGh5cURUR29TOA?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T21:05:12+00:00",
-          "title": "Arknights: Endfield - Steam"
-        }
-      ]
-    },
-    {
       "id": "60ee9fc80ce4a32b6bc68640",
       "topic": "handhelds",
       "title": "Red Dead Redemption - Steam",
@@ -528,32 +502,6 @@
       ]
     },
     {
-      "id": "9822519badf263b8b2409910",
-      "topic": "handhelds",
-      "title": "Granblue Fantasy: Relink - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MV0VwMVJaTlNRb1NMZDJRRWZRbmpGSHFla2Y1UkdIakkyQlpZSDJhSE9kX1U4dV9SaUpSaWF3aktEQk04RlpGRktKWWRzNF9MbU9zaUpyQXcxTzFnLXZXSzVocWN4MnBkaXF6MFNLSElKUHpo?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Granblue Fantasy: Relink Steam",
-      "published_utc": "2026-12-08T18:51:11+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MV0VwMVJaTlNRb1NMZDJRRWZRbmpGSHFla2Y1UkdIakkyQlpZSDJhSE9kX1U4dV9SaUpSaWF3aktEQk04RlpGRktKWWRzNF9MbU9zaUpyQXcxTzFnLXZXSzVocWN4MnBkaXF6MFNLSElKUHpo?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T18:51:11+00:00",
-          "title": "Granblue Fantasy: Relink - Steam"
-        }
-      ]
-    },
-    {
       "id": "39bfba8b7b541d799357dc32",
       "topic": "handhelds",
       "title": "GoreBox - Steam",
@@ -628,32 +576,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-08T19:49:56+00:00",
           "title": "Hunt: Showdown 1896 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "1a48cbc6f9bc10b0fdf0a103",
-      "topic": "handhelds",
-      "title": "Guild Wars 2® - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMTNxdEFjUEZydXZMYVYxUTJqUlhjOWRMV2w2ampZYVlscGd2MjJFRl9QQU5xTUtEYjZoV1lHWkJ2UkZGSFlSeDZnNVBhM1ZjNmVDeDV5YUJBTW1Oam4zRTdEZE9qbzQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Guild Wars 2® Steam",
-      "published_utc": "2026-12-08T18:41:48+00:00",
-      "date_jst": "2026-12-09",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMTNxdEFjUEZydXZMYVYxUTJqUlhjOWRMV2w2ampZYVlscGd2MjJFRl9QQU5xTUtEYjZoV1lHWkJ2UkZGSFlSeDZnNVBhM1ZjNmVDeDV5YUJBTW1Oam4zRTdEZE9qbzQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-08T18:41:48+00:00",
-          "title": "Guild Wars 2® - Steam"
         }
       ]
     },

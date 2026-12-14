@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "5db7f7e63c8a769351e8470d",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-13T17:29:18+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T17:29:18+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "999194b93c9d0527d01f0821",
       "topic": "tws",
       "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
@@ -110,6 +84,33 @@
       ]
     },
     {
+      "id": "133c03d8c2f7afe2548abfd1",
+      "topic": "tws",
+      "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZFBKVG1mS21QbEtUVmdlN05jYnFmMlJJaTBYRVIzTUFvXzVIVkFmWnBtcDYyd0M0T2RpR1NPdXdhMjdMQ1AtVGdEbk5MekdPeEpYV3RPU2wybEFXOHdRY3RyS1doY0hEZDlmcTZ2aGNZNV9i?oc=5",
+      "source": "Bluetooth SIG",
+      "publisher": "Bluetooth® Technology Website",
+      "description": "Supply chain & logistics blueprint - Bluetooth Bluetooth® Technology Website",
+      "published_utc": "2026-12-14T13:09:49+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4a853d0df81d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZFBKVG1mS21QbEtUVmdlN05jYnFmMlJJaTBYRVIzTUFvXzVIVkFmWnBtcDYyd0M0T2RpR1NPdXdhMjdMQ1AtVGdEbk5MekdPeEpYV3RPU2wybEFXOHdRY3RyS1doY0hEZDlmcTZ2aGNZNV9i?oc=5",
+          "source": "Bluetooth SIG",
+          "publisher": "Bluetooth® Technology Website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T13:09:49+00:00",
+          "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website"
+        }
+      ]
+    },
+    {
       "id": "3afeaa6e336b915a7843d6ba",
       "topic": "tws",
       "title": "Supply chain & logistics blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -124,6 +125,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4a853d0df81d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lWEdQTHQ5eEFEQktYcXJfZUxaZGVwazdyWjhYcWQ4YU14VW8xYWNjTF9wRnFULThsQmNhanFKaU0wSzB4S1gzbHFzOHllS3c2ME9CcTRqU25zTmpiamNsMVJud3d5YXZWVmYxeHJZel9mN3Y1dkRtaA?oc=5",
@@ -574,6 +576,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6470509d5fd6",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/audio/202612/14/28526.html",
@@ -595,7 +598,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-14T13:16:32+09:00",
       "article_modified_raw": "2026-12-14T13:16:32+09:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/audio/202612/14/28526.html (Caused by ConnectTimeoutError(<HTTPConnec"
     },
     {
       "id": "f1710eb518afb07c86ff21d8",
@@ -612,6 +616,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5cf71877051c",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/audio/202612/14/28527.html",
@@ -633,7 +638,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-14T16:37:16+09:00",
       "article_modified_raw": "2026-12-14T16:37:16+09:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/audio/202612/14/28527.html (Caused by ConnectTimeoutError(<HTTPConnec"
     },
     {
       "id": "9b408124da477919b59dd705",
@@ -851,7 +857,7 @@
       "source": "JBL",
       "publisher": "JBL",
       "description": "JBL Go 5 JBL",
-      "published_utc": "2026-12-14T04:10:25+00:00",
+      "published_utc": "2026-12-14T09:18:42+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -864,7 +870,7 @@
           "source": "JBL",
           "publisher": "JBL",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T04:10:25+00:00",
+          "published_utc": "2026-12-14T09:18:42+00:00",
           "title": "JBL Go 5 - JBL"
         }
       ]
@@ -1552,7 +1558,7 @@
     {
       "id": "e529a9e3131cc236198e2b09",
       "topic": "tws",
-      "title": "ASICS GEL-NIMBUS 29 Review",
+      "title": "ASICS GEL-NIMBUS 29 Running Shoe Review",
       "url": "https://www.rtings.com/running-shoes/reviews/asics/gel-nimbus-29",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1571,7 +1577,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T13:56:47+00:00",
-          "title": "ASICS GEL-NIMBUS 29 Review"
+          "title": "ASICS GEL-NIMBUS 29 Running Shoe Review"
         },
         {
           "url": "https://www.rtings.com/running-shoes/reviews/asics/gel-nimbus-29",
@@ -1602,6 +1608,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "706f88d5d93c",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/14/66634.html",
@@ -1623,7 +1630,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-14T18:00:00+09:00",
       "article_modified_raw": "2026-12-14T17:20:30+09:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/d-av/202612/14/66634.html (Caused by ConnectTimeoutError(<HTTPConnect"
     },
     {
       "id": "4e57bc13a1478d521f9b97a1",
@@ -1640,6 +1648,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "43edf350fd56",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/audio/202612/14/28528.html",
@@ -1661,7 +1670,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-14T18:37:49+09:00",
       "article_modified_raw": "2026-12-14T18:37:49+09:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/audio/202612/14/28528.html (Caused by ConnectTimeoutError(<HTTPConnec"
     },
     {
       "id": "2ce13362f4c47bc95bf70658",
@@ -1678,6 +1688,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "9f294ec34012",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/d-av/202612/14/66635.html",
@@ -1699,7 +1710,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-14T18:32:21+09:00",
       "article_modified_raw": "2026-12-14T18:32:21+09:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/d-av/202612/14/66635.html (Caused by ConnectTimeoutError(<HTTPConnect"
     },
     {
       "id": "9e41d159dc72403b7856da30",
@@ -1728,61 +1740,9 @@
       ]
     },
     {
-      "id": "675ef1649f05db7c9c7849e3",
-      "topic": "tws",
-      "title": "Galaxy Buds 3 Pro, Buds 4 Pro get new software updates - SamMobile",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3B2Nm1Oekk0a0czd2V4VWFkVlg2cnNYRzlYbkxOSmtRbXZ6ZDI2SlJ5TGNiMWFfcVFNWGFYaXZjNWxfMVRid1VPOThrUUQxYUFXeUg1NzF6Z3ZSeWNiejlNSG1LRC04Y1RjTFhJenhCMzBoV015bWRLVnlyQkZoVjlZUDdXWVEzaGo4SEJ3?oc=5",
-      "source": "SamMobile",
-      "publisher": "SamMobile",
-      "description": "Galaxy Buds 3 Pro, Buds 4 Pro get new software updates SamMobile",
-      "published_utc": "2026-12-14T10:13:00+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3B2Nm1Oekk0a0czd2V4VWFkVlg2cnNYRzlYbkxOSmtRbXZ6ZDI2SlJ5TGNiMWFfcVFNWGFYaXZjNWxfMVRid1VPOThrUUQxYUFXeUg1NzF6Z3ZSeWNiejlNSG1LRC04Y1RjTFhJenhCMzBoV015bWRLVnlyQkZoVjlZUDdXWVEzaGo4SEJ3?oc=5",
-          "source": "SamMobile",
-          "publisher": "SamMobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T10:13:00+00:00",
-          "title": "Galaxy Buds 3 Pro, Buds 4 Pro get new software updates - SamMobile"
-        }
-      ]
-    },
-    {
-      "id": "88f10a8e7862b5bf39d7600a",
-      "topic": "tws",
-      "title": "Samsung's 3-in-1 Qi2.2 charger can charge Galaxy Buds, Watches, and phones - SamMobile",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ndHFacUdsTTBlZDlScFlvVEpTcm1fc3RjaUVlQ2FWTkNWQXhfanlrVDg3c2VYZVl5N09ZRzdIZ3k5MDZfTmw3ZkwteXJ6MlRCUGNfQ1NCa3ZfUDFtNk1GZnFvQmd0MjAyUXloWXQ5OXhZVWlFeGViaElESzd6QTZ3V29JQ29GSHJ6UHFB?oc=5",
-      "source": "SamMobile",
-      "publisher": "SamMobile",
-      "description": "Samsung's 3-in-1 Qi2.2 charger can charge Galaxy Buds, Watches, and phones SamMobile",
-      "published_utc": "2026-12-14T11:36:00+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON29ndHFacUdsTTBlZDlScFlvVEpTcm1fc3RjaUVlQ2FWTkNWQXhfanlrVDg3c2VYZVl5N09ZRzdIZ3k5MDZfTmw3ZkwteXJ6MlRCUGNfQ1NCa3ZfUDFtNk1GZnFvQmd0MjAyUXloWXQ5OXhZVWlFeGViaElESzd6QTZ3V29JQ29GSHJ6UHFB?oc=5",
-          "source": "SamMobile",
-          "publisher": "SamMobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:36:00+00:00",
-          "title": "Samsung's 3-in-1 Qi2.2 charger can charge Galaxy Buds, Watches, and phones - SamMobile"
-        }
-      ]
-    },
-    {
       "id": "64b3d7556cda1b2871a4d1de",
       "topic": "tws",
-      "title": "Skechers Aero Elite Review",
+      "title": "Skechers Aero Elite Running Shoe Review",
       "url": "https://www.rtings.com/running-shoes/reviews/skechers/aero-elite",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1801,7 +1761,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T14:36:22+00:00",
-          "title": "Skechers Aero Elite Review"
+          "title": "Skechers Aero Elite Running Shoe Review"
         },
         {
           "url": "https://www.rtings.com/running-shoes/reviews/skechers/aero-elite",
@@ -1841,7 +1801,9 @@
           "published_utc": "2026-12-14T11:05:20+00:00",
           "title": "【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/audio/202612/15/28521.html (Caused by ConnectTimeoutError(<HTTPConnec"
     },
     {
       "id": "9804ab836ada918bdf9ca35d",
@@ -2052,6 +2014,489 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T11:30:00+00:00",
           "title": "Apple HomeView vs Google Nest Hub: An Android user's verdict after weeks of use - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "a861f66b91e973cbfab80211",
+      "topic": "tws",
+      "title": "Samsung&#8217;s 3-in-1 Qi2.2 charger can charge Galaxy Buds, Watches, and phones",
+      "url": "https://www.sammobile.com/news/samsung-qi2-2-3-in-1-charger-galaxy-buds-watch-phones",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "Samsung's upcoming 3-in-1 Qi2.2 wireless charger (EP-N2530) hits the FCC with 25W speeds, hinting at native Qi2 magnets for the Galaxy S27.",
+      "published_utc": "2026-12-14T11:35:57+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.sammobile.com/news/samsung-qi2-2-3-in-1-charger-galaxy-buds-watch-phones",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-14T11:35:57+00:00",
+          "title": "Samsung&#8217;s 3-in-1 Qi2.2 charger can charge Galaxy Buds, Watches, and phones"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T11:35:57+00:00",
+      "article_modified_raw": "2026-12-14T11:36:03+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2e286ad7155684f4086d4acf",
+      "topic": "tws",
+      "title": "Galaxy Buds 3 Pro, Buds 4 Pro get new software updates",
+      "url": "https://www.sammobile.com/news/galaxy-buds-3-pro-buds-4-pro-get-new-software-updates",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "Samsung has new software updates for the Galaxy Buds 3 Pro and the Galaxy Buds 4 Pro. Here are more details.",
+      "published_utc": "2026-12-14T10:13:50+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.sammobile.com/news/galaxy-buds-3-pro-buds-4-pro-get-new-software-updates",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-14T10:13:50+00:00",
+          "title": "Galaxy Buds 3 Pro, Buds 4 Pro get new software updates"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T10:13:50+00:00",
+      "article_modified_raw": "2026-12-14T10:13:56+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "130f38a3b7fc942e5e0dc63f",
+      "topic": "wired",
+      "title": "トップウイング、3基板構成に刷新したオプティカルLANアイソレーター上位機「OPT ISO BOX R」 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CSjhPdEpLTUI4QUdaVVlzOW5kck12RlNUcXl3OGlYeUtmYUlMWEpwaEhoRVlBWEpoeThKcEJSTXlHbm5zWG14WFB2bFUtWWNnMzNDWEVuWTJrRldOLUlUVHdJcFJJdnM?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "トップウイング、3基板構成に刷新したオプティカルLANアイソレーター上位機「OPT ISO BOX R」 PHILE WEB",
+      "published_utc": "2026-12-14T07:37:16+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5cf71877051c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CSjhPdEpLTUI4QUdaVVlzOW5kck12RlNUcXl3OGlYeUtmYUlMWEpwaEhoRVlBWEpoeThKcEJSTXlHbm5zWG14WFB2bFUtWWNnMzNDWEVuWTJrRldOLUlUVHdJcFJJdnM?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T07:37:16+00:00",
+          "title": "トップウイング、3基板構成に刷新したオプティカルLANアイソレーター上位機「OPT ISO BOX R」 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "2befae8b1240413e2cd80458",
+      "topic": "wired",
+      "title": "BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyazh4YmJCbmZWMXFNYmJpUmFaOFE3TUZfT25mWko5RnRJSXNqMFp4M2RmRzBsTlhZMzFEZ0ZtbDBlOWtEc0hLcDNxemtya2JtR2Jxdm53TGZvamdCVnY4RlR1bk8xMFNJbWc?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか PHILE WEB",
+      "published_utc": "2026-12-13T21:30:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyazh4YmJCbmZWMXFNYmJpUmFaOFE3TUZfT25mWko5RnRJSXNqMFp4M2RmRzBsTlhZMzFEZ0ZtbDBlOWtEc0hLcDNxemtya2JtR2Jxdm53TGZvamdCVnY4RlR1bk8xMFNJbWc?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:30:00+00:00",
+          "title": "BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "2439bbab56485d62b137b9ce",
+      "topic": "wired",
+      "title": "【動画】令和に「ポータブルCDプレーヤー」が人気再燃!? 個性派ぞろいの10機種を大検証｜動画シリーズ「オーディオ聴き記」 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IVm5CSDRmMVkxSDVZRTJyOU1LbFpmeUYtNVFDTVkwVkhmTFpxYmRhcDNxamlXTGh5NTVLcEtOUHJ3anJsXzJqVHFiZzdmaWJrM0pUMDN0YUtnc3EtWV8weWExcElvZw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "【動画】令和に「ポータブルCDプレーヤー」が人気再燃!? 個性派ぞろいの10機種を大検証｜動画シリーズ「オーディオ聴き記」 PHILE WEB",
+      "published_utc": "2026-12-14T09:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "706f88d5d93c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IVm5CSDRmMVkxSDVZRTJyOU1LbFpmeUYtNVFDTVkwVkhmTFpxYmRhcDNxamlXTGh5NTVLcEtOUHJ3anJsXzJqVHFiZzdmaWJrM0pUMDN0YUtnc3EtWV8weWExcElvZw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:00:00+00:00",
+          "title": "【動画】令和に「ポータブルCDプレーヤー」が人気再燃!? 個性派ぞろいの10機種を大検証｜動画シリーズ「オーディオ聴き記」 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "f85d9d1809966d637d8fffee",
+      "topic": "wired",
+      "title": "久石 譲、新レーベル「MUSIC FUTURE」設立。プロデューサーとして世界への音楽発信を目指す - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QU1drNE45QzRUWEVPNlFrU0NRcTZkZlJ3OGMtcVpfaUo4YzFCUHg4a3Bualk5NmxyaU1ySzVZeUR4cHctZk5NX3Jyak0yaWR5MmZnVHBnOVNYdEhxcFU5UDZVNFAtZw?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "久石 譲、新レーベル「MUSIC FUTURE」設立。プロデューサーとして世界への音楽発信を目指す PHILE WEB",
+      "published_utc": "2026-12-14T09:37:49+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "43edf350fd56",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QU1drNE45QzRUWEVPNlFrU0NRcTZkZlJ3OGMtcVpfaUo4YzFCUHg4a3Bualk5NmxyaU1ySzVZeUR4cHctZk5NX3Jyak0yaWR5MmZnVHBnOVNYdEhxcFU5UDZVNFAtZw?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:37:49+00:00",
+          "title": "久石 譲、新レーベル「MUSIC FUTURE」設立。プロデューサーとして世界への音楽発信を目指す - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "8bb9719d05ca5ec4708f4bd5",
+      "topic": "wired",
+      "title": "【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMlhBNFN2WWFiQ1lmbHpQQUh1aFhSYWV6a3EtQ01lXzhmQm40eEpxTHNBbVJoUkQxS0Z3QUNmQllHRmE5QXVsTUpSbVYzRTdSNG5DUWNSVDcyMmlqaE42clNlQjRwMHJzOXg0?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感 PHILE WEB",
+      "published_utc": "2026-12-13T21:30:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMlhBNFN2WWFiQ1lmbHpQQUh1aFhSYWV6a3EtQ01lXzhmQm40eEpxTHNBbVJoUkQxS0Z3QUNmQllHRmE5QXVsTUpSbVYzRTdSNG5DUWNSVDcyMmlqaE42clNlQjRwMHJzOXg0?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:30:00+00:00",
+          "title": "【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "66a71ce95b815415fa8a6bf0",
+      "topic": "portable_dac",
+      "title": "オーディオ福袋「MUSIN福袋2027」12/18から販売。ポータブルDACアンプが当たるキャンペーンも - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xLURoMlE3Skt4YlFNN2xicmxRNWhKR1NrbkZiMFliQV9YRVQ1UmdzelY1TzN2NXZaMkR1Wk5ObGY4V0wzZnp4Ty1RY3hSb3lNV0JPTDM5eHNySmZZVTVYNXFNaThDQQ?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "オーディオ福袋「MUSIN福袋2027」12/18から販売。ポータブルDACアンプが当たるキャンペーンも PHILE WEB",
+      "published_utc": "2026-12-14T09:32:21+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "9f294ec34012",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xLURoMlE3Skt4YlFNN2xicmxRNWhKR1NrbkZiMFliQV9YRVQ1UmdzelY1TzN2NXZaMkR1Wk5ObGY4V0wzZnp4Ty1RY3hSb3lNV0JPTDM5eHNySmZZVTVYNXFNaThDQQ?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:32:21+00:00",
+          "title": "オーディオ福袋「MUSIN福袋2027」12/18から販売。ポータブルDACアンプが当たるキャンペーンも - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "09fe6bbc2bc4b3dd134b8fcf",
+      "topic": "wired",
+      "title": "AIAIAI、USB-C充電対応／カラバリ追加のポータブルワイヤレスモニタースピーカー「UNIT-4」 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DbXBJYVB4TDNwWV9YVFVRUFRFUWtRcm1Wc1o4WlNYZDB4LWdJNW5lVDZLN1hwR1RRS0xsYzZPdk4zUklFcC03SkI4RkNIc2lkRlpaRFc2Q05rTURmdXhNa2pYcWphQVE?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "AIAIAI、USB-C充電対応／カラバリ追加のポータブルワイヤレスモニタースピーカー「UNIT-4」 PHILE WEB",
+      "published_utc": "2026-12-14T04:16:32+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6470509d5fd6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DbXBJYVB4TDNwWV9YVFVRUFRFUWtRcm1Wc1o4WlNYZDB4LWdJNW5lVDZLN1hwR1RRS0xsYzZPdk4zUklFcC03SkI4RkNIc2lkRlpaRFc2Q05rTURmdXhNa2pYcWphQVE?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T04:16:32+00:00",
+          "title": "AIAIAI、USB-C充電対応／カラバリ追加のポータブルワイヤレスモニタースピーカー「UNIT-4」 - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "32c9b951937ddd4777c9b951",
+      "topic": "wired",
+      "title": "トピック - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wbWFMaUhwQzN4ek1ZREJPc0hrLTVWTUFEZG1EREE0S1hBRFA4NU5KV19PM0NnbXRnWUJrMGwzdW1UakpWT1RmNWw5bXMwa2V5TmdF?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "トピック PHILE WEB",
+      "published_utc": "2026-12-14T02:52:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wbWFMaUhwQzN4ek1ZREJPc0hrLTVWTUFEZG1EREE0S1hBRFA4NU5KV19PM0NnbXRnWUJrMGwzdW1UakpWT1RmNWw5bXMwa2V5TmdF?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:52:00+00:00",
+          "title": "トピック - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "7909ab0055ba45c8eb73f429",
+      "topic": "wired",
+      "title": "【特別対談】タオック×ビクタースタジオ、キーマン達が語る、その音作りとTAOC製品の魅力 (1/6) - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWWw5WEc2NUZUWE84OGhiZTh2c3hZck1ITTdWd2haU1NndE9abjlMOC12SkI4ZzctcERTUnFYZ3VxZTJ6ZnVES1dUWHdHVzdmdmZGOVpJdVFGa0wxUXJqeXpIcGtPWlZQWjZHQmZB?oc=5",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "【特別対談】タオック×ビクタースタジオ、キーマン達が語る、その音作りとTAOC製品の魅力 (1/6) PHILE WEB",
+      "published_utc": "2026-12-13T21:30:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWWw5WEc2NUZUWE84OGhiZTh2c3hZck1ITTdWd2haU1NndE9abjlMOC12SkI4ZzctcERTUnFYZ3VxZTJ6ZnVES1dUWHdHVzdmdmZGOVpJdVFGa0wxUXJqeXpIcGtPWlZQWjZHQmZB?oc=5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:30:00+00:00",
+          "title": "【特別対談】タオック×ビクタースタジオ、キーマン達が語る、その音作りとTAOC製品の魅力 (1/6) - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "f69359dea2fd003c96a78e9a",
+      "topic": "wired",
+      "title": "Looking for a warm, musical headphone amplifier. - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHJNZml2Zzdha211cjRZbGo0U1hjVUd1a2FjR3ZZZzdaR3ZlVEsyX21TdExPMG5US1NONF9reml0S1FqSDhGa25Yb0pHWDhYQVRvSFd3NTlia1J6YUQ1Yi1qdU5nUTRTeHBpbXQ4N29GRm5sSDNkand1NDNNZEItbUxpVTh1MW1uY3l3NG5CYzB3Vm4zTDY4cldoMFdLSUVVaUFDb3lrdFpEUFdWTm9YVk93?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Looking for a warm, musical headphone amplifier. Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T11:54:39+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "94276f2c2916",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHJNZml2Zzdha211cjRZbGo0U1hjVUd1a2FjR3ZZZzdaR3ZlVEsyX21TdExPMG5US1NONF9reml0S1FqSDhGa25Yb0pHWDhYQVRvSFd3NTlia1J6YUQ1Yi1qdU5nUTRTeHBpbXQ4N29GRm5sSDNkand1NDNNZEItbUxpVTh1MW1uY3l3NG5CYzB3Vm4zTDY4cldoMFdLSUVVaUFDb3lrdFpEUFdWTm9YVk93?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:54:39+00:00",
+          "title": "Looking for a warm, musical headphone amplifier. - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "d48dd01dd63c987f7ec7d921",
+      "topic": "portable_dac",
+      "title": "Studio monitors for music major son (12'x12' room) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0xuNklEV25QYkg2TlNfWEhfTUFHZGo1VUhVT0FpWnBSdWJvdmNQdFlfbkNBeU9NaWZPWW1tbEc4MlRxbF9BNnljV3dtUml0TEI3VUprMndOcXM5TGJCNk5IR1J5aXhnOEp3Y19EN2E5anBFd052cVdmRm1CaHhBVE5xYVVwc0k1WjlKb1E3cTBhOWQzQm91TFFPNE9DUE4taXotWS1tZXNOSW8xZS1oR0pn?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Studio monitors for music major son (12'x12' room) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-13T21:25:53+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0xuNklEV25QYkg2TlNfWEhfTUFHZGo1VUhVT0FpWnBSdWJvdmNQdFlfbkNBeU9NaWZPWW1tbEc4MlRxbF9BNnljV3dtUml0TEI3VUprMndOcXM5TGJCNk5IR1J5aXhnOEp3Y19EN2E5anBFd052cVdmRm1CaHhBVE5xYVVwc0k1WjlKb1E3cTBhOWQzQm91TFFPNE9DUE4taXotWS1tZXNOSW8xZS1oR0pn?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:25:53+00:00",
+          "title": "Studio monitors for music major son (12'x12' room) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "50a2f7afe6ba03dea37579c5",
+      "topic": "wired",
+      "title": "Looking for a warm, musical headphone amplifier. - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQUFHNGR0REFwaVBJTUJTZjN2Xy1kNkFVVlBrbWJOd3A1Q0F1Nzg5QlU0aTVQTHNKNFlaQWt2ekVXdVZuVWNXalZYTEVSQnFfbHR2ZUxxYXlka05PcnA5d3JXMndHQ04xZWFDaGQyaVBCOTRLOE5iZFdpaUVVR0toamZDNTRVdlM4NXJxaS1BS1lVTHdFQXMyQWhwcFRGMWxNN0d2Z0sxdjdIc0JrcS1Rd0tZRkhoN1A3eVFVcmNiUWpoQQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Looking for a warm, musical headphone amplifier. Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T11:54:39+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "94276f2c2916",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQUFHNGR0REFwaVBJTUJTZjN2Xy1kNkFVVlBrbWJOd3A1Q0F1Nzg5QlU0aTVQTHNKNFlaQWt2ekVXdVZuVWNXalZYTEVSQnFfbHR2ZUxxYXlka05PcnA5d3JXMndHQ04xZWFDaGQyaVBCOTRLOE5iZFdpaUVVR0toamZDNTRVdlM4NXJxaS1BS1lVTHdFQXMyQWhwcFRGMWxNN0d2Z0sxdjdIc0JrcS1Rd0tZRkhoN1A3eVFVcmNiUWpoQQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:54:39+00:00",
+          "title": "Looking for a warm, musical headphone amplifier. - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "9db026901d3d3ff7e5ded913",
+      "topic": "portable_dac",
+      "title": "pcbuilder - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmlfaHFsMzQ2Z19fbEhDRGZadGRISHdNRDZhSjNjd1Nvam5xeW5ENEJiQlBpOVdYaXQtUkFiWnFBSDV3TGl1RkhGYlFZSFF6S1VtY18zM0lEbzZpcTlMZjkyZ0xQRkJ4Rk9EVFFMZXBRclUtcU9ZR3ZZenh5NTNtUlBR?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "pcbuilder Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T13:51:26+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmlfaHFsMzQ2Z19fbEhDRGZadGRISHdNRDZhSjNjd1Nvam5xeW5ENEJiQlBpOVdYaXQtUkFiWnFBSDV3TGl1RkhGYlFZSFF6S1VtY18zM0lEbzZpcTlMZjkyZ0xQRkJ4Rk9EVFFMZXBRclUtcU9ZR3ZZenh5NTNtUlBR?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T13:51:26+00:00",
+          "title": "pcbuilder - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "76083c9673f325b132988f67",
+      "topic": "portable_dac",
+      "title": "Luxsin B9 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnNtZXdHNFg4VmpJaGVXZS1qMnYxVl8yMS1jS3BhWVpLLURUbERrTFl5anhEaGJJSEVVOUFBNTU3WThtMnlBeHJqYjQ1WWdXU0RGR0NfaDRISTdUeTZPSGt5MnQwMXp0ZmVaNzZtNzlLY0dTTEZSMk51MndTcUh0YWJrY3lPbTRFOFFIT3dQX0c?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Luxsin B9 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T13:29:12+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnNtZXdHNFg4VmpJaGVXZS1qMnYxVl8yMS1jS3BhWVpLLURUbERrTFl5anhEaGJJSEVVOUFBNTU3WThtMnlBeHJqYjQ1WWdXU0RGR0NfaDRISTdUeTZPSGt5MnQwMXp0ZmVaNzZtNzlLY0dTTEZSMk51MndTcUh0YWJrY3lPbTRFOFFIT3dQX0c?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T13:29:12+00:00",
+          "title": "Luxsin B9 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "1dd961d3a0d5db1bad600b42",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWhJVEhnSHJvd25LdGF4Tmp3RGZWVkNpYVpSeGdUdlBjaG14T2dnaC02eTB1R2tNWmFnVUFGVFhyOE9Vbk10QTJmWVduSVlQamc0Uks2RXBHczRsZXlzTy16emdqcEN3dEJPOU93b0pUY0FwQlVrZkJnQTllUS1UbWhEdkF3UlNzcmtkU0NZdmhzUzA?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-12-14T04:05:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWhJVEhnSHJvd25LdGF4Tmp3RGZWVkNpYVpSeGdUdlBjaG14T2dnaC02eTB1R2tNWmFnVUFGVFhyOE9Vbk10QTJmWVduSVlQamc0Uks2RXBHczRsZXlzTy16emdqcEN3dEJPOU93b0pUY0FwQlVrZkJnQTllUS1UbWhEdkF3UlNzcmtkU0NZdmhzUzA?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T04:05:43+00:00",
+          "title": "Product Registration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "65a2697f0e6919ac841f80b3",
+      "topic": "tws",
+      "title": "ACCENTUM Clip - Sennheiser Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFR2bm9PVngtRlZTS0ljMHl6N1lYWkpFTXRmWlpwb0g4c21rSUJHVUR6d1g0OE5MV1VITy1UU0lvWk9KYlBHMUh4MU5PaldWVFpxczhlR2dPU2VFZEQteVJxRU9sVW5YRFlzaXVZRzhYRkNBdEFoVG1WSmo2Qnd5OHh6OVp6SWQ0R1liODIwbnhXeDM0MGdDYlhPck5UYl9qM0ZCWEF3?oc=5",
+      "source": "Sennheiser",
+      "publisher": "Sennheiser Malaysia",
+      "description": "ACCENTUM Clip Sennheiser Malaysia",
+      "published_utc": "2026-12-14T03:09:53+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFR2bm9PVngtRlZTS0ljMHl6N1lYWkpFTXRmWlpwb0g4c21rSUJHVUR6d1g0OE5MV1VITy1UU0lvWk9KYlBHMUh4MU5PaldWVFpxczhlR2dPU2VFZEQteVJxRU9sVW5YRFlzaXVZRzhYRkNBdEFoVG1WSmo2Qnd5OHh6OVp6SWQ0R1liODIwbnhXeDM0MGdDYlhPck5UYl9qM0ZCWEF3?oc=5",
+          "source": "Sennheiser",
+          "publisher": "Sennheiser Malaysia",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T03:09:53+00:00",
+          "title": "ACCENTUM Clip - Sennheiser Malaysia"
         }
       ]
     }

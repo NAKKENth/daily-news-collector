@@ -6,28 +6,54 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "63edffaa0faf08706e91fde4",
-      "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft",
-      "published_utc": "2026-12-13T12:33:35+00:00",
+      "id": "6be95d95447ab72f48538241",
+      "topic": "ai",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T19:47:56+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T12:33:35+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft"
+          "published_utc": "2026-12-12T19:47:56+00:00",
+          "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "dc914a105aa13a646a556133",
+      "topic": "ai",
+      "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T19:23:24+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T19:23:24+00:00",
+          "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -39,7 +65,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T13:39:46+00:00",
+      "published_utc": "2026-12-12T19:35:21+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +78,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T13:39:46+00:00",
+          "published_utc": "2026-12-12T19:35:21+00:00",
           "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -80,6 +106,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T03:58:40+00:00",
           "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "10348de9a3307b1ba61bba74",
+      "topic": "ai",
+      "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T18:20:16+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:20:16+00:00",
+          "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "39d1fa9538d4c79b83c48ef8",
+      "topic": "ai",
+      "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzU2eXpCVGpLbE92cU9rWlYwbGtnWjk0MDlBRFRVVmVHaUNuVDBpaW5mY1h5cjRGOE44YlpZSFdzMnVBYThXdEMzTXJuRzVETlItWmgzRHBETmJ4MWwxWkN1S1hKamw2eElfQ2xNWkxJeFNRS2J3ZzV2eDM0ODRIUWpnbjZOMDFyNTk5eA?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "Custom GPT retirement and migration FAQ | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T18:40:21+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzU2eXpCVGpLbE92cU9rWlYwbGtnWjk0MDlBRFRVVmVHaUNuVDBpaW5mY1h5cjRGOE44YlpZSFdzMnVBYThXdEMzTXJuRzVETlItWmgzRHBETmJ4MWwxWkN1S1hKamw2eElfQ2xNWkxJeFNRS2J3ZzV2eDM0ODRIUWpnbjZOMDFyNTk5eA?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:40:21+00:00",
+          "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -162,58 +240,6 @@
       ]
     },
     {
-      "id": "3bc47abb7978f3ebe0a4752d",
-      "topic": "pc",
-      "title": "Developer technologies - Microsoft Q&A - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Developer technologies - Microsoft Q&A Microsoft",
-      "published_utc": "2026-12-12T18:53:41+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzMzZQSnBpM25TSUNLRTlENEdDWGtMVWxkWDA5cDA2cW14X2JsT1VtRjJ0Rk8tLTZNMDJLRkFzWl9mUkloNGI1NzR2UmdyRGY3VERjLWVNc201R2JBV0RNV2t0bE9ScXNqSDlPOV9GY0tmMUNpZXNyVFBRcGlVZw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T18:53:41+00:00",
-          "title": "Developer technologies - Microsoft Q&A - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-12T18:56:55+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T18:56:55+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
-    },
-    {
       "id": "3f5106ebc4ede0c414fa51fe",
       "topic": "pc",
       "title": "business - Microsoft - Microsoft",
@@ -292,6 +318,110 @@
       ]
     },
     {
+      "id": "cd480e3525942c9d49cd6a5d",
+      "topic": "smartphones",
+      "title": "OxygenOS 16.0.5.1302 for the OnePlus 11 [NA ADDED] - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNGduMFhIREhwemhIQ1ZsWXkxb0VsVjlIMGRvaVlXc3J2VVVWNTNjX2Q5S29JSXhUOUlQQUZBWjFsYms3elhYWEFvVXlJWDFxSUZUWkozT0N5QXZ4bzVtVGpDdlpGcjQ?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "OxygenOS 16.0.5.1302 for the OnePlus 11 [NA ADDED] OnePlus Community",
+      "published_utc": "2026-12-13T12:39:42+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNGduMFhIREhwemhIQ1ZsWXkxb0VsVjlIMGRvaVlXc3J2VVVWNTNjX2Q5S29JSXhUOUlQQUZBWjFsYms3elhYWEFvVXlJWDFxSUZUWkozT0N5QXZ4bzVtVGpDdlpGcjQ?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T12:39:42+00:00",
+          "title": "OxygenOS 16.0.5.1302 for the OnePlus 11 [NA ADDED] - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "4ee6bc3b15ffd1821e9e5e75",
+      "topic": "ai",
+      "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T20:28:01+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T20:28:01+00:00",
+          "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "9b3c82864fe5e94bf59f2229",
+      "topic": "ai",
+      "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUlvYlhqSGxqLUJtNU1pbEp2M3FPQmlsaHRPQTNpX3p0V3NlMTRfTkE1bExFWmVCWWcyemJEMU1vWDF4am9fOFdQdXFlRWJ1dEh0Mnh0aHhUSnhNMVJ4TjdBMTduZXU4WF92NWxvU0ZRdGRsRWdoQ251U29nQ1ZzdXBhaUFtSHBfM1FZQzJCQQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Back to School offer for students | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T20:32:52+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUlvYlhqSGxqLUJtNU1pbEp2M3FPQmlsaHRPQTNpX3p0V3NlMTRfTkE1bExFWmVCWWcyemJEMU1vWDF4am9fOFdQdXFlRWJ1dEh0Mnh0aHhUSnhNMVJ4TjdBMTduZXU4WF92NWxvU0ZRdGRsRWdoQ251U29nQ1ZzdXBhaUFtSHBfM1FZQzJCQQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T20:32:52+00:00",
+          "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "74d45de7141844543355f160",
+      "topic": "ai",
+      "title": "Using your ChatGPT balance - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEMTdrQWtVZ3ZVREp2QXR4N2xJck9aM0Z6d2tFbmU4UGZYTEdYdEExalZqOUtfSEFnVUVNcm0tQjZ4REhFRXltaUFfWWM4VjNJQUdiNDdSdnZVMUVCeGhiTFVQSVowYVVER1d1ZlNyc2FQbUNDZGJldUVCWQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using your ChatGPT balance OpenAI Help Center",
+      "published_utc": "2026-12-12T16:03:09+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEMTdrQWtVZ3ZVREp2QXR4N2xJck9aM0Z6d2tFbmU4UGZYTEdYdEExalZqOUtfSEFnVUVNcm0tQjZ4REhFRXltaUFfWWM4VjNJQUdiNDdSdnZVMUVCeGhiTFVQSVowYVVER1d1ZlNyc2FQbUNDZGJldUVCWQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T16:03:09+00:00",
+          "title": "Using your ChatGPT balance - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "394451f198a5a601d6474f8e",
       "topic": "ai",
       "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -299,7 +429,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T13:31:32+00:00",
+      "published_utc": "2026-12-12T19:37:30+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -312,20 +442,20 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T13:31:32+00:00",
+          "published_utc": "2026-12-12T19:37:30+00:00",
           "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
     {
-      "id": "bba2a2d31579c2d898670a70",
+      "id": "33a51612b6e2af3b6356ca6c",
       "topic": "ai",
-      "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
+      "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2FyWWNPeFVEemtaVVZ2d3JIX3M0NG1wQ2h0ZGJjWEh6RWFweGJNRHFMZkNfajNJREFrY3FybW1DZHQtX2RrdHAxSGRvUUdGTmJKcDJSeUdpOFp5cHltcThhYnU0UVE3Q2ptdWZnaHRSX096YUtidDRneXNITWt5cS11UDQ1blVSWXc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T12:37:24+00:00",
+      "description": "Dots privacy, security, and safety FAQs | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T18:52:13+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -334,12 +464,64 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2FyWWNPeFVEemtaVVZ2d3JIX3M0NG1wQ2h0ZGJjWEh6RWFweGJNRHFMZkNfajNJREFrY3FybW1DZHQtX2RrdHAxSGRvUUdGTmJKcDJSeUdpOFp5cHltcThhYnU0UVE3Q2ptdWZnaHRSX096YUtidDRneXNITWt5cS11UDQ1blVSWXc?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T12:37:24+00:00",
-          "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-12T18:52:13+00:00",
+          "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "47805e932fedba83a9560d6a",
+      "topic": "ai",
+      "title": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T18:56:17+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:56:17+00:00",
+          "title": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "fa036e08bb26569c3ca3fa87",
+      "topic": "ai",
+      "title": "OpenAI Academy courses | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BRmctS1dxa3ZDOVk4SXYybXc2RUl0Ry1RcDFLaDNMaGhGbFdoNW5rU0xLOVhwUVNvTTA4Z0pBaTV1V1lER0tTNFQ2X1VNdnk4VERiMEhIV3M1eVBHT3BVWmRhMjA4ZS0xQ0xCMXQ0aHktem5rZlE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "OpenAI Academy courses | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T17:49:10+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BRmctS1dxa3ZDOVk4SXYybXc2RUl0Ry1RcDFLaDNMaGhGbFdoNW5rU0xLOVhwUVNvTTA4Z0pBaTV1V1lER0tTNFQ2X1VNdnk4VERiMEhIV3M1eVBHT3BVWmRhMjA4ZS0xQ0xCMXQ0aHktem5rZlE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T17:49:10+00:00",
+          "title": "OpenAI Academy courses | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -552,6 +734,32 @@
       ]
     },
     {
+      "id": "db2fe5c118c241f9cfb6a7cf",
+      "topic": "ai",
+      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-12T20:32:53+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T20:32:53+00:00",
+          "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "0c6399744bb44f406fee874a",
       "topic": "ai",
       "title": "Corporate network controls in ChatGPT Enterprise | OpenAI Help Center - OpenAI Help Center",
@@ -604,6 +812,32 @@
       ]
     },
     {
+      "id": "0ea562d9c4b3167358107142",
+      "topic": "pc",
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2VDOUN1N2FYZzBaTzQ5Zmw0ZlFLUk9SR0JoVnNzLS1FWW9UcHExZjkwWTY1UWdFQTljSDZkYWFnbmdNc1VzLVh3ZlljY3ROcUt3a1QtdEtJSWlENk5NU3JkSHhKMEdYaEZNWXJCeGFvdnlrakItN2pVdndXaUNHajZmWDEwMkZ1RDNkb2U3RU9pYlRDajh0MHRhaW5XOC1LY1VfUTdxRmFOcDhvVGlHZkZxTGlDSzhYS2RCYm5wVHlXNjdnNGxmTjVyTFphdk96WGMtaXJyaVVMeEk?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations Microsoft Community Hub",
+      "published_utc": "2026-12-13T08:00:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2VDOUN1N2FYZzBaTzQ5Zmw0ZlFLUk9SR0JoVnNzLS1FWW9UcHExZjkwWTY1UWdFQTljSDZkYWFnbmdNc1VzLVh3ZlljY3ROcUt3a1QtdEtJSWlENk5NU3JkSHhKMEdYaEZNWXJCeGFvdnlrakItN2pVdndXaUNHajZmWDEwMkZ1RDNkb2U3RU9pYlRDajh0MHRhaW5XOC1LY1VfUTdxRmFOcDhvVGlHZkZxTGlDSzhYS2RCYm5wVHlXNjdnNGxmTjVyTFphdk96WGMtaXJyaVVMeEk?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:00:00+00:00",
+          "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
       "id": "98db715dedf383b117734244",
       "topic": "ai",
       "title": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -626,32 +860,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T17:37:04+00:00",
           "title": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "27f51e958ca4d893220ba93b",
-      "topic": "ai",
-      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T13:27:30+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T13:27:30+00:00",
-          "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6573,32 +6781,6 @@
       ]
     },
     {
-      "id": "c2e851b6ecc4f25b6c4bfd6e",
-      "topic": "ai",
-      "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
-      "published_utc": "2026-12-13T11:26:00+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T11:26:00+00:00",
-          "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters"
-        }
-      ]
-    },
-    {
       "id": "f2359d5375457a429a1c16d7",
       "topic": "ai",
       "title": "Trump signs bill to avert government shutdown - Reuters",
@@ -6829,6 +7011,318 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T03:55:57+00:00",
           "title": "Product Manager - Semi Custom Silicon Solutions in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "19f72adcd51d525923d10b72",
+      "topic": "pc",
+      "title": "EDCO Telecomunicaciones - Intel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmJ1dGdfbXVkenZZTm9NckZjX1IwS2pmLXNtdjZxZVFBNWp0Sll4dDRWaWI1QlcxZThRUWF1X1pyajFFMmFuR2VrbTFNcUxtUnpSVzJzNjZoV3E5LXg4WnNUUFdRMnlsclJ6TWhqTVE1UzE1b1p2LVZua1V1aHB4X09LajJKdldzeXRaaVN6OGU0bV9EUW9RVnBoN1dMNlVkU0VNUU1mZ3VXa1VIWW83RkpFclRZZw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "EDCO Telecomunicaciones Intel",
+      "published_utc": "2026-12-13T12:46:19+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmJ1dGdfbXVkenZZTm9NckZjX1IwS2pmLXNtdjZxZVFBNWp0Sll4dDRWaWI1QlcxZThRUWF1X1pyajFFMmFuR2VrbTFNcUxtUnpSVzJzNjZoV3E5LXg4WnNUUFdRMnlsclJ6TWhqTVE1UzE1b1p2LVZua1V1aHB4X09LajJKdldzeXRaaVN6OGU0bV9EUW9RVnBoN1dMNlVkU0VNUU1mZ3VXa1VIWW83RkpFclRZZw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T12:46:19+00:00",
+          "title": "EDCO Telecomunicaciones - Intel"
+        }
+      ]
+    },
+    {
+      "id": "307f813d94d2d82951731ec3",
+      "topic": "pc",
+      "title": "Torres de Eldoria - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00akVOdlpldUdPYXlWSW1UbTZEZU9jUkNzYkkwaWxlUUJnVmFnRnlEVzBndWIyVktnM21wVXM4eVlfenlnb2FoZjR6a0ZPVWpseTRLMUtucko3SnBHdG4wakdHcTNidG9HN0s2dWVB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Torres de Eldoria Microsoft Store",
+      "published_utc": "2026-12-12T18:35:50+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00akVOdlpldUdPYXlWSW1UbTZEZU9jUkNzYkkwaWxlUUJnVmFnRnlEVzBndWIyVktnM21wVXM4eVlfenlnb2FoZjR6a0ZPVWpseTRLMUtucko3SnBHdG4wakdHcTNidG9HN0s2dWVB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:35:50+00:00",
+          "title": "Torres de Eldoria - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "df65648baa0d3dc816311200",
+      "topic": "pc",
+      "title": "Line: 232 script error when signing in excel - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzlEV2JhcWxrS25VQ3IwRUpWaDhCZjk5Q3JFU1FHOGFXcjNCWFpLamVIaVBYWE9CdU83RElJNEk4WlhRam40QjV0dnFSS3FBTzRIam9CcEduZDk4eU5JSGgtb2JVSjBFRWtRVWtUWlVhM3N1ejUzM3JRU2xHRTAxV2pPNFZNdUpXbHRUSzZ4LUE5T2I2LXJ0X1lGeDB3T1NlNXM5Smh3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Line: 232 script error when signing in excel Microsoft Learn",
+      "published_utc": "2026-12-12T15:44:29+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzlEV2JhcWxrS25VQ3IwRUpWaDhCZjk5Q3JFU1FHOGFXcjNCWFpLamVIaVBYWE9CdU83RElJNEk4WlhRam40QjV0dnFSS3FBTzRIam9CcEduZDk4eU5JSGgtb2JVSjBFRWtRVWtUWlVhM3N1ejUzM3JRU2xHRTAxV2pPNFZNdUpXbHRUSzZ4LUE5T2I2LXJ0X1lGeDB3T1NlNXM5Smh3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T15:44:29+00:00",
+          "title": "Line: 232 script error when signing in excel - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "eec1f5e47bc2681bd59e4c04",
+      "topic": "pc",
+      "title": "Lumberjack Simulator 3D - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVWMxdTNGenlzbEZTbFRSWmhqWXF5Q3RVMXlpdG41MTZtVEpKZllvMkstQ2hJRW5SRjJUbjZMaG93TldLMW1EemxxR0FEYVYxLXVHVW55UlN6NUJxQW8wQ1gwZ3ZzYUkwOFl1dEVn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Lumberjack Simulator 3D Microsoft Store",
+      "published_utc": "2026-12-12T22:47:12+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kVWMxdTNGenlzbEZTbFRSWmhqWXF5Q3RVMXlpdG41MTZtVEpKZllvMkstQ2hJRW5SRjJUbjZMaG93TldLMW1EemxxR0FEYVYxLXVHVW55UlN6NUJxQW8wQ1gwZ3ZzYUkwOFl1dEVn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T22:47:12+00:00",
+          "title": "Lumberjack Simulator 3D - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "cd208997bc8859b2ff43adf0",
+      "topic": "pc",
+      "title": "Sound muted every time I turn my pc off and on - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTU1yTy1BVklCYldXSl9VM3pMdDFBT0tuQ3c4UFNRT2lkZENNamltLVFCNlBOeEdoVWlnZE40VW9oOWRRYjAxTHJrWUdLMnVQeFFxVU5wRVZrTUdZVGNJcXNGam9QTHdzMWxHRTN2MVI2R0xDV0ZIbWdLVE9vMGhRUHJ6YWNFUElvRjl5dmx1bGZtMXJjRnhoZEJrVkxucU5vZ25JbTV6V0djdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Sound muted every time I turn my pc off and on Microsoft Learn",
+      "published_utc": "2026-12-12T16:41:34+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTU1yTy1BVklCYldXSl9VM3pMdDFBT0tuQ3c4UFNRT2lkZENNamltLVFCNlBOeEdoVWlnZE40VW9oOWRRYjAxTHJrWUdLMnVQeFFxVU5wRVZrTUdZVGNJcXNGam9QTHdzMWxHRTN2MVI2R0xDV0ZIbWdLVE9vMGhRUHJ6YWNFUElvRjl5dmx1bGZtMXJjRnhoZEJrVkxucU5vZ25JbTV6V0djdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T16:41:34+00:00",
+          "title": "Sound muted every time I turn my pc off and on - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "4d7cfc8b61c2066ad31e8da9",
+      "topic": "pc",
+      "title": "New apps - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rd3BIZm9ObVJzaTByZ3YycG5UOU5DYzJTcUFPQlU3TXlNR1ZQSXNxT3RsdVYyWGIxVnVvZnFVOXZEZFZaMDFRUEtHWkd3WTE0ZnhjVzFuTDBYVlNENXhnMkd5dEFnanVkOER3SQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "New apps Microsoft",
+      "published_utc": "2026-12-13T08:50:23+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rd3BIZm9ObVJzaTByZ3YycG5UOU5DYzJTcUFPQlU3TXlNR1ZQSXNxT3RsdVYyWGIxVnVvZnFVOXZEZFZaMDFRUEtHWkd3WTE0ZnhjVzFuTDBYVlNENXhnMkd5dEFnanVkOER3SQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:50:23+00:00",
+          "title": "New apps - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "41bf48c48b7516565513e95e",
+      "topic": "pc",
+      "title": "Unwanted automatic corporate account authentication in Word and Excel despite an active Microsoft 365 Personal subscription - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOclRqRXBXWmplVGFlbU9OVXZOX1hDR3JHNk96OEk2LTJfeV9CcHdoOV9kQUtFQWFKYjktZFJoRmFJOWpPQXBwNG5qVlpNRHJ5bW5SU2ZEakNCNUVlZ05wbHFGUGFXcVJGMUE2dE5ocWtabEFseWhtRE5QV1BKNnZXUlcxeVgxR0U3bnYwdHVzS1BqU1lPWDI4ZVhZQkR3Qjk0MTNQUk1tSG5Ma2lPRTdj?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Unwanted automatic corporate account authentication in Word and Excel despite an active Microsoft 365 Personal subscription Microsoft Learn",
+      "published_utc": "2026-12-13T04:11:52+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOclRqRXBXWmplVGFlbU9OVXZOX1hDR3JHNk96OEk2LTJfeV9CcHdoOV9kQUtFQWFKYjktZFJoRmFJOWpPQXBwNG5qVlpNRHJ5bW5SU2ZEakNCNUVlZ05wbHFGUGFXcVJGMUE2dE5ocWtabEFseWhtRE5QV1BKNnZXUlcxeVgxR0U3bnYwdHVzS1BqU1lPWDI4ZVhZQkR3Qjk0MTNQUk1tSG5Ma2lPRTdj?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T04:11:52+00:00",
+          "title": "Unwanted automatic corporate account authentication in Word and Excel despite an active Microsoft 365 Personal subscription - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "5fb161f1945915ae6161089e",
+      "topic": "pc",
+      "title": "Activate Azure for Students - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVpvQmZNMHJNOXQ3Wkc3Q3lpRHUtV1NBRS1uQWNiTlpySU8yUTBwYWtEVWlBbGJLYnNWdHk4Vkt6bEdBRWhNWm8tLXVISTNlb2VQYmVfS1hZckJzeF90bGFCTFJpSnA4WURCQU9CZzhtVFFGdUJ2V2Q4Y3R2QURXay1uMGhHd3BfdzItcHFIMXk?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Activate Azure for Students Microsoft Learn",
+      "published_utc": "2026-12-12T15:46:10+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVpvQmZNMHJNOXQ3Wkc3Q3lpRHUtV1NBRS1uQWNiTlpySU8yUTBwYWtEVWlBbGJLYnNWdHk4Vkt6bEdBRWhNWm8tLXVISTNlb2VQYmVfS1hZckJzeF90bGFCTFJpSnA4WURCQU9CZzhtVFFGdUJ2V2Q4Y3R2QURXay1uMGhHd3BfdzItcHFIMXk?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T15:46:10+00:00",
+          "title": "Activate Azure for Students - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "78f749a95805af9b01115d53",
+      "topic": "pc",
+      "title": "Excel LTSC 2021 – Ctrl + Mouse Wheel Zoom Not Working Even After Complete PC Replacement - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1RiZlp2VVVsbm5oNDh2M1BnTDkwN1dIYWVtc2JSeVV0anpjTGNKN0hjaG1VSjNpZ1F6M0ZKMmVKQllTenpaRHNBRnhfZkpnd0trS2t6MG9VczF5TUJzb0hGSkZCdUdmdlVCb2FiRXZiZV8zbnRUVGRYU2tyV29XTVN2ZHIyYjdReVQ0ZFQzSllITUtQMC1BVVZSam1CakZJNWtHUld5UWM1T1FaaEE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Excel LTSC 2021 – Ctrl + Mouse Wheel Zoom Not Working Even After Complete PC Replacement Microsoft Learn",
+      "published_utc": "2026-12-13T06:56:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1RiZlp2VVVsbm5oNDh2M1BnTDkwN1dIYWVtc2JSeVV0anpjTGNKN0hjaG1VSjNpZ1F6M0ZKMmVKQllTenpaRHNBRnhfZkpnd0trS2t6MG9VczF5TUJzb0hGSkZCdUdmdlVCb2FiRXZiZV8zbnRUVGRYU2tyV29XTVN2ZHIyYjdReVQ0ZFQzSllITUtQMC1BVVZSam1CakZJNWtHUld5UWM1T1FaaEE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:56:00+00:00",
+          "title": "Excel LTSC 2021 – Ctrl + Mouse Wheel Zoom Not Working Even After Complete PC Replacement - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "e627982547bb182d5c3ac966",
+      "topic": "pc",
+      "title": "Series 3 & Series 34 Exam Prep - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IS1FaMWhfTU11VVY5d1RaaFdnX19uOWxNVHc2TGcwcmx5ODQxX01qeTJPNTRaRW56UWhQc0N0emFPVV8ydGNOSXRVTHhqU2txa3l6Y29WZC1SUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Series 3 & Series 34 Exam Prep Microsoft Store",
+      "published_utc": "2026-12-13T12:28:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IS1FaMWhfTU11VVY5d1RaaFdnX19uOWxNVHc2TGcwcmx5ODQxX01qeTJPNTRaRW56UWhQc0N0emFPVV8ydGNOSXRVTHhqU2txa3l6Y29WZC1SUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T12:28:00+00:00",
+          "title": "Series 3 & Series 34 Exam Prep - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "bb4f49b7a23e6999e331c5a7",
+      "topic": "pc",
+      "title": "WinRAR Ultimate Guide - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5seGY3Yi15Q0hpRUdaUXdxWGNrSktJY1oxekxQUnVpQVZXQ2E1WmN0ZVZFTk13SnJ3azBpQl9ZYkg4WFJRMm1aRnV2MENHb0VaV1NiZGlIZ3FkQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "WinRAR Ultimate Guide Microsoft Store",
+      "published_utc": "2026-12-13T11:39:14+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5seGY3Yi15Q0hpRUdaUXdxWGNrSktJY1oxekxQUnVpQVZXQ2E1WmN0ZVZFTk13SnJ3azBpQl9ZYkg4WFJRMm1aRnV2MENHb0VaV1NiZGlIZ3FkQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T11:39:14+00:00",
+          "title": "WinRAR Ultimate Guide - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "60c5ba7c3bd6f0a04e99c70e",
+      "topic": "ai",
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters",
+      "published_utc": "2026-12-13T09:15:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T09:15:00+00:00",
+          "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters"
         }
       ]
     }

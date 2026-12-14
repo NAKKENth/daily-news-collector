@@ -1,4 +1,4 @@
-# smartphones / 2026-12-13 / 候補 1–13
+# smartphones / 2026-12-13 / 候補 1–14
 
 - [Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo](https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo) — 9to5Mac｜優先｜2026-12-12T21:33:21+00:00 UTC｜feed_published
 - [スマホのバッテリー容量はついに1万2000mAhを突破　HONORから「WIN RT2」が登場：山根康宏の海外モバイル探訪記](https://www.itmedia.co.jp/mobile/articles/2612/13/news003.html) — ITmedia Mobile｜優先｜2026-12-12T21:00:00+00:00 UTC｜article_metadata
@@ -12,4 +12,5 @@
 - [Wochenrück- und Ausblick: Noctua-Lüfter, Smartphone-Kameras und Linus’ WLAN](https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w50.100781) — ComputerBase｜要確認｜2026-12-13T07:00:00+00:00 UTC｜article_metadata
 - [「INFOBAR ZERO」の購入をためらう理由　予備回線に最適でも「日常で使いこなしたい」本音（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html) — ITmedia Mobile｜要確認｜2026-12-13T01:00:00+00:00 UTC｜article_metadata
 - [I tested the iPhone 18 Pro Max's 60W charging, and Google's Pixel looks embarrassingly slow - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5NUwzdEU3NzZUNXBjQmgtRlNqdGFVcnpZS25LSThqTFAyZHBKdi12d0tWZ2NFSFY1UnRVVndycmxFLTltZzQzWEhidzBHcklpRW5lQ2dRYUt5T3IzTTM2N1VpXzRaQnR2Y05lSjVvMEtRQWVPdVRGLQ?oc=5) — Android Authority TWS｜要確認｜2026-12-13T12:00:00+00:00 UTC｜discovery_index
+- [OxygenOS 16.0.5.1302 for the OnePlus 11 \[NA ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNGduMFhIREhwemhIQ1ZsWXkxb0VsVjlIMGRvaVlXc3J2VVVWNTNjX2Q5S29JSXhUOUlQQUZBWjFsYms3elhYWEFvVXlJWDFxSUZUWkozT0N5QXZ4bzVtVGpDdlpGcjQ?oc=5) — OnePlus Audio｜要確認｜2026-12-13T12:39:42+00:00 UTC｜discovery_index
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad 2 \[EU/GLO ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pNHktNk5FVTdVWnlOSGgtb1h6bTBMMjA2ek93YUJFVDVNaHVuLURtMzhtdkFOdGxYcWhZYUdCaDZQTUlOTUdQWlRoWjhmaEpNWll3TUE1SXNXTXp6UTRRQ3J2dzNtNnc?oc=5) — OnePlus Audio｜要確認｜2026-12-13T12:42:52+00:00 UTC｜discovery_index

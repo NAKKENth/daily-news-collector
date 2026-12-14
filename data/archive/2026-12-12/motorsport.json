@@ -242,32 +242,6 @@
       ]
     },
     {
-      "id": "8064ab8a81794f0b056a44af",
-      "topic": "F1",
-      "title": "Aston Martin News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zaU5reTAtalhtdVpzajhuR3JYV1cyUENZNzhvbnpYNU9nQ3otME9yMzd0SEo0OTFHMDl1NFVqM0ZfMG9SaTFRMHM1VF9PdUdUVVBESGFGbDFpb0k?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Aston Martin News & Rumours PlanetF1",
-      "published_utc": "2026-12-12T03:18:19+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zaU5reTAtalhtdVpzajhuR3JYV1cyUENZNzhvbnpYNU9nQ3otME9yMzd0SEo0OTFHMDl1NFVqM0ZfMG9SaTFRMHM1VF9PdUdUVVBESGFGbDFpb0k?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T03:18:19+00:00",
-          "title": "Aston Martin News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "e508a4782fde051ef4817ec3",
       "topic": "F1",
       "title": "Charles Leclerc News & Rumours - PlanetF1",
@@ -290,32 +264,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T16:27:42+00:00",
           "title": "Charles Leclerc News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-12-12T08:46:50+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T08:46:50+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
         }
       ]
     },
@@ -2993,6 +2941,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "909db3b13da5",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsekNkY2Y3ZFFHTzFmNGJmQ0R4QTBrLURsZ1p6NGFfV2JkT1BGT3NxN2drMXJrLWVoVmluaF96RGlnNWdydjF6VXJiZ0laZWV3ekpsQWFOSkh1bnJlbldsb3plMzQtcmpCVDA2NWJmOTI?oc=5",
@@ -3543,6 +3492,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "082ca55eb75f",
       "sources": [
         {
           "url": "https://autoracer.it/mclaren-risponde-decisione-fia-questioni-fondamentali-senza-risposta",
@@ -3573,6 +3523,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "b4575b02dbf4",
       "sources": [
         {
           "url": "https://autoracer.it/ufficiale-respinto-ricorso-mclaren-penalita-norris-red-bull-p3-mondiale-costruttori",
@@ -4485,32 +4436,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T11:15:40+00:00",
           "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat - RaceFans"
-        }
-      ]
-    },
-    {
-      "id": "3c718117d15bebf4f04de03b",
-      "topic": "F1",
-      "title": "McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTB4SW1lLU10WEFGaDAzZzRFN0VTczUxd2NRNzVsUnhRRWZENXVsU0FYUmpNalNLS0NLMUZWOUtYOW53emtfNVREXzBtNHpaZHFDc3VrMnFhSGNDbEVOcU1WcGQ4VVprRnZGNVRFX3lPMWN5WEJDcXdxNzJTSWg5Q2MtS2ZJY2tOdDBWSkpVd2VQNlVGdkJMU0FSMFRqaTlMaGx1RFRQbEw2eXlCYXNIQkg3QTRRQndaeXU0bmNNdmcyZw?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship Sky Sports",
-      "published_utc": "2026-12-12T09:34:21+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTB4SW1lLU10WEFGaDAzZzRFN0VTczUxd2NRNzVsUnhRRWZENXVsU0FYUmpNalNLS0NLMUZWOUtYOW53emtfNVREXzBtNHpaZHFDc3VrMnFhSGNDbEVOcU1WcGQ4VVprRnZGNVRFX3lPMWN5WEJDcXdxNzJTSWg5Q2MtS2ZJY2tOdDBWSkpVd2VQNlVGdkJMU0FSMFRqaTlMaGx1RFRQbEw2eXlCYXNIQkg3QTRRQndaeXU0bmNNdmcyZw?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T09:34:21+00:00",
-          "title": "McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship - Sky Sports"
         }
       ]
     },
@@ -7122,7 +7047,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Drei Isofix-Sitze? Beim Citroën Berlingo III gehen sie rein! Auto Motor und Sport",
-      "published_utc": "2026-12-12T06:04:21+00:00",
+      "published_utc": "2026-12-12T09:03:59+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7135,7 +7060,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T06:04:21+00:00",
+          "published_utc": "2026-12-12T09:03:59+00:00",
           "title": "Drei Isofix-Sitze? Beim Citroën Berlingo III gehen sie rein! - Auto Motor und Sport"
         }
       ]
@@ -9608,6 +9533,191 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T11:04:00+00:00",
           "title": "【写真2】マックス・フェルスタッペン（レッドブル） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "9af4fbf7b0ea18130d430e4b",
+      "topic": "F1",
+      "title": "McLaren risponde alla decisione FIA \"Rimangono due questioni fondamentali senza risposta\" - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTE9LNEdBckJqVzFUR3BfdDh6RFQ3UnJuNDdkSExONUpnZ0RTeHpmREV3Zm1Jby10aXJ1VGFYQzBlY1RERzlael9tdWs2Si1TNTBLNktnRXE0UXl1MURzNUlVRHk1aUhaWmJlZkxZWmN4S2NLTlZmREZFeWkwVC1mUWpGd3pJc1BFSmpjVmM0SGNmYVVz?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "McLaren risponde alla decisione FIA \"Rimangono due questioni fondamentali senza risposta\" AutoRacer.it",
+      "published_utc": "2026-12-12T11:48:53+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "082ca55eb75f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTE9LNEdBckJqVzFUR3BfdDh6RFQ3UnJuNDdkSExONUpnZ0RTeHpmREV3Zm1Jby10aXJ1VGFYQzBlY1RERzlael9tdWs2Si1TNTBLNktnRXE0UXl1MURzNUlVRHk1aUhaWmJlZkxZWmN4S2NLTlZmREZFeWkwVC1mUWpGd3pJc1BFSmpjVmM0SGNmYVVz?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T11:48:53+00:00",
+          "title": "McLaren risponde alla decisione FIA \"Rimangono due questioni fondamentali senza risposta\" - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "63d6b80cfe6f04ddcc696e50",
+      "topic": "F1",
+      "title": "UFFICIALE: Respinto il ricorso McLaren per la penalità di Norris, Red Bull mantiene la P3 nel Mondiale Costruttori - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0ktRmg2VnU0TzdEVWtqbU1fRTktbWNpbjdid0JpTnEwTVdBYUwtWUlBdFhGTmhJRlQydkpXX21wOExkVzl1eW0tRXhFQkw3cGJQSGtOdkhRS0dkdDBhTkVvekxaMFFjV2tYWmZOaEFLNUpDVk9PUFJqQUtQLW9qX0dDQk1aVTdVdHhTME5tbjdsTm1vdlBVMFNMdld1NDNBamVPeVV3OGI?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "UFFICIALE: Respinto il ricorso McLaren per la penalità di Norris, Red Bull mantiene la P3 nel Mondiale Costruttori AutoRacer.it",
+      "published_utc": "2026-12-12T09:13:25+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "b4575b02dbf4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0ktRmg2VnU0TzdEVWtqbU1fRTktbWNpbjdid0JpTnEwTVdBYUwtWUlBdFhGTmhJRlQydkpXX21wOExkVzl1eW0tRXhFQkw3cGJQSGtOdkhRS0dkdDBhTkVvekxaMFFjV2tYWmZOaEFLNUpDVk9PUFJqQUtQLW9qX0dDQk1aVTdVdHhTME5tbjdsTm1vdlBVMFNMdld1NDNBamVPeVV3OGI?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T09:13:25+00:00",
+          "title": "UFFICIALE: Respinto il ricorso McLaren per la penalità di Norris, Red Bull mantiene la P3 nel Mondiale Costruttori - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "1c1006d2f5bcbadc2ea9c923",
+      "topic": "IndyCar",
+      "title": "Gm technical center - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RaWN2MGFEMDlFaU9XZjhTYmtjNjJpLWRQcmZmUlliOGpWRWhkSWM3TWxKM1NnM0JtNEc5NFB1YTJhZ2xKa3BLNHZJZGszLWttUksyeUdQYzRtUQ?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Gm technical center RACER - Racing News",
+      "published_utc": "2026-12-11T18:13:38+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RaWN2MGFEMDlFaU9XZjhTYmtjNjJpLWRQcmZmUlliOGpWRWhkSWM3TWxKM1NnM0JtNEc5NFB1YTJhZ2xKa3BLNHZJZGszLWttUksyeUdQYzRtUQ?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T18:13:38+00:00",
+          "title": "Gm technical center - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "c04281d37ba2fb3d7926662e",
+      "topic": "WRC",
+      "title": "Final results · Resultados – Rallye Villa de Teror 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFNCNk55Sl9uUU9zeXJNYkNZeU5Uby1KOVZuT1hOSmp4ZDM0RDJGVFVBX1M2WWhoZUQ4TFRfSlRwSUFPdk5TZHhCTFBOY3VuVDhFeDB0LV9aRmVacDFGRUFjRmN6eU9Jbkk4UTRYZUlpVHhSZFJ3VlAzZVliZXFzbjNESjU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results · Resultados – Rallye Villa de Teror 2026 eWRC-results.com",
+      "published_utc": "2026-12-12T08:00:00+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFNCNk55Sl9uUU9zeXJNYkNZeU5Uby1KOVZuT1hOSmp4ZDM0RDJGVFVBX1M2WWhoZUQ4TFRfSlRwSUFPdk5TZHhCTFBOY3VuVDhFeDB0LV9aRmVacDFGRUFjRmN6eU9Jbkk4UTRYZUlpVHhSZFJ3VlAzZVliZXFzbjNESjU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:00:00+00:00",
+          "title": "Final results · Resultados – Rallye Villa de Teror 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "51ee091e858345439b029200",
+      "topic": "WRC",
+      "title": "FIA Season W2RC - Masters 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UVpabDJwY3lzcFdNeTN5eDloVDNkcXRhM2ZXXzdpd25NOTMzcDlOTDNtbXZOa0pXOUFyNF9tSWVwS3UyUDc0SzBTNE56U1kxT1dOZmh2YzJSZmVjMVlLMFYwY2M4SHdicWc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season W2RC - Masters 2027 eWRC-results.com",
+      "published_utc": "2026-12-12T11:35:51+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "909db3b13da5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UVpabDJwY3lzcFdNeTN5eDloVDNkcXRhM2ZXXzdpd25NOTMzcDlOTDNtbXZOa0pXOUFyNF9tSWVwS3UyUDc0SzBTNE56U1kxT1dOZmh2YzJSZmVjMVlLMFYwY2M4SHdicWc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T11:35:51+00:00",
+          "title": "FIA Season W2RC - Masters 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "705542a7082c99db8223e7da",
+      "topic": "WRC",
+      "title": "Novák Miloslav / Michálek Jaromír | 43 Kowax Valašská Rally ValMez 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlJhbHBFZmxuXzVaSjlIWENqRTRJaE0taXEtNDRMdnFfLXV1X0R4cmtWSHJLUm9GTmNfYVotXzhheVFwV3JHWWM2SGp3SWN1MmpuTHZoWVNTQ29uZC1mNktJcTNtSTRWbjhEcGUtdWx1UWlmTGRCeElmX0xldnFES2dnMVRKeEJraXVVVg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Novák Miloslav / Michálek Jaromír | 43 Kowax Valašská Rally ValMez 2026 eWRC-results.com",
+      "published_utc": "2026-12-11T15:23:19+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlJhbHBFZmxuXzVaSjlIWENqRTRJaE0taXEtNDRMdnFfLXV1X0R4cmtWSHJLUm9GTmNfYVotXzhheVFwV3JHWWM2SGp3SWN1MmpuTHZoWVNTQ29uZC1mNktJcTNtSTRWbjhEcGUtdWx1UWlmTGRCeElmX0xldnFES2dnMVRKeEJraXVVVg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T15:23:19+00:00",
+          "title": "Novák Miloslav / Michálek Jaromír | 43 Kowax Valašská Rally ValMez 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a05ff130b3daac6228f2cb0b",
+      "topic": "WRC",
+      "title": "Dejoie René / Michel André | 26 Rallye Automobile Monte-Carlo 1956 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWlrTlRYZGVDZ0JjUUY0YWVfWHZSb19aak1EY1dkTklXdXFrRUxfV184Nk5zaWt0V2hlX2Q2Wm9RV3RrTWJXdWNpQlBGM3Nmb1BhaVZzbVZ5RFQzVUZlSWR2TkJvVlNaZ2dkb19KOGhYMU9jY21PQzczdDBQQ0RxOWVxVlpoa3BnMk5VRkh3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dejoie René / Michel André | 26 Rallye Automobile Monte-Carlo 1956 eWRC-results.com",
+      "published_utc": "2026-12-11T17:47:42+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWlrTlRYZGVDZ0JjUUY0YWVfWHZSb19aak1EY1dkTklXdXFrRUxfV184Nk5zaWt0V2hlX2Q2Wm9RV3RrTWJXdWNpQlBGM3Nmb1BhaVZzbVZ5RFQzVUZlSWR2TkJvVlNaZ2dkb19KOGhYMU9jY21PQzczdDBQQ0RxOWVxVlpoa3BnMk5VRkh3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T17:47:42+00:00",
+          "title": "Dejoie René / Michel André | 26 Rallye Automobile Monte-Carlo 1956 - eWRC-results.com"
         }
       ]
     }
