@@ -13,7 +13,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "When is the earliest Antonelli could win the title? Formula 1",
-      "published_utc": "2026-12-13T06:49:24+00:00",
+      "published_utc": "2026-12-13T14:53:25+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -26,7 +26,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T06:49:24+00:00",
+          "published_utc": "2026-12-13T14:53:25+00:00",
           "title": "When is the earliest Antonelli could win the title? - Formula 1"
         }
       ]
@@ -106,6 +106,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T02:16:32+00:00",
           "title": "Mercedes: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "77e68b55832b5650800eaeb6",
+      "topic": "IndyCar",
+      "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What are ‘undercut’ and ‘overcut’? RACER - Racing News",
+      "published_utc": "2026-12-13T00:42:04+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T00:42:04+00:00",
+          "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News"
         }
       ]
     },
@@ -266,6 +292,32 @@
       ]
     },
     {
+      "id": "c63e877a59d619337e59c74c",
+      "topic": "F1",
+      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
+      "published_utc": "2026-12-13T13:40:39+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T13:40:39+00:00",
+          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "86d5a67bd7846935b8d9aec6",
       "topic": "IndyCar",
       "title": "ARCO To Serve as Primary Partner for Conor Daly, DRR in 2027 - INDYCAR.com",
@@ -288,6 +340,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T15:27:33+00:00",
           "title": "ARCO To Serve as Primary Partner for Conor Daly, DRR in 2027 - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "60bedc357e0b8328b463736b",
+      "topic": "other_motorsport",
+      "title": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン autosport web",
+      "published_utc": "2026-12-13T10:32:04+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T10:32:04+00:00",
+          "title": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web"
         }
       ]
     },
@@ -325,7 +403,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Nissan Skyline V38 ist geplant – für Deutschland fehlt bislang eine Zusage Auto Motor und Sport",
-      "published_utc": "2026-12-13T11:22:10+00:00",
+      "published_utc": "2026-12-13T03:22:10+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,34 +416,8 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T11:22:10+00:00",
+          "published_utc": "2026-12-13T03:22:10+00:00",
           "title": "Nissan Skyline V38 ist geplant – für Deutschland fehlt bislang eine Zusage - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "e7b971bc0993fe7b46b11105",
-      "topic": "F1",
-      "title": "Why the Monaco Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkxGc3BMeFdiSWZvUEZITUZSTFhrV3BGTHJkWmR1b3ZSS2ZHWU9CMC1xLVk3N2taVFcyQ2U0el9PenIwOVZGdjhQNENmcnZQejUtbUFBNU52SUdrN29RRlpZVmlKcF84YmdwQzg1dG5oQU9fTk9qZTlZQU51Ukotb19CNm52R2VhcDNwWm9NLWhsTzRDeDRqZmg5MkZLVUt1WkxGTlM0S29XdHMyaERLWGs4bUx4aE81T2o2Ml80ZmwyWThuaGlTMDhha3c?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Monaco Grand Prix is special Formula 1",
-      "published_utc": "2026-12-13T00:04:06+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkxGc3BMeFdiSWZvUEZITUZSTFhrV3BGTHJkWmR1b3ZSS2ZHWU9CMC1xLVk3N2taVFcyQ2U0el9PenIwOVZGdjhQNENmcnZQejUtbUFBNU52SUdrN29RRlpZVmlKcF84YmdwQzg1dG5oQU9fTk9qZTlZQU51Ukotb19CNm52R2VhcDNwWm9NLWhsTzRDeDRqZmg5MkZLVUt1WkxGTlM0S29XdHMyaERLWGs4bUx4aE81T2o2Ml80ZmwyWThuaGlTMDhha3c?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T00:04:06+00:00",
-          "title": "Why the Monaco Grand Prix is special - Formula 1"
         }
       ]
     },
@@ -396,6 +448,58 @@
       ]
     },
     {
+      "id": "8b9e7ad82159ad0a779bfb1e",
+      "topic": "F1",
+      "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him Formula 1",
+      "published_utc": "2026-12-13T08:10:28+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:10:28+00:00",
+          "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "5cb7b24490598bd8a9fb086b",
+      "topic": "F1",
+      "title": "Destination Baku: An F1 fan’s guide - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWdETVBaT1VCQkFWVTVhckNjWFJjRVlTOTZ5dnVnbkNrQ2w4UENGWEhsODBKWlBxTDNwaloyeWN6WkRMLURpTy1rN2pZZ3BBN29ncDFRczRWMng5QXVZa0h2anhPa2c0MFRzY0dkQ21DOF8zbkxBRW9yTnZpTUhKd2UyQS1iYzNVdlBFdXJ3M1F2SmM5bzZSRzZBcWxsOG1l?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Destination Baku: An F1 fan’s guide Formula 1",
+      "published_utc": "2026-12-13T10:17:31+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWdETVBaT1VCQkFWVTVhckNjWFJjRVlTOTZ5dnVnbkNrQ2w4UENGWEhsODBKWlBxTDNwaloyeWN6WkRMLURpTy1rN2pZZ3BBN29ncDFRczRWMng5QXVZa0h2anhPa2c0MFRzY0dkQ21DOF8zbkxBRW9yTnZpTUhKd2UyQS1iYzNVdlBFdXJ3M1F2SmM5bzZSRzZBcWxsOG1l?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T10:17:31+00:00",
+          "title": "Destination Baku: An F1 fan’s guide - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "6f6ca109ddf692360805a046",
       "topic": "F1",
       "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
@@ -420,8 +524,8 @@
           "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d07c627588c1cb05d678c3be",
@@ -506,8 +610,8 @@
           "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/1088"
     },
     {
       "id": "0ae5c3dd9043cb07cddd76a5",
@@ -1126,32 +1230,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "fe70e15a12d6b544a1fd8025",
-      "topic": "F1",
-      "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmZWVkRTOGcxdE1Od2JRSFdIZnVQWWl2dEl3RE5XU2x3bUVvbF9sOXdCWkNjWldTQ3FpamVJWE1DVHhOWGtFeHhXcGlGbEVkdkdsUVQzR2c1YU5ic0xQRlRwWThkeVNsbjhXODA3WjY0T2x0UkdTNUxVWXU3alRuNjY3dDc1X3J2UjZj?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory PlanetF1",
-      "published_utc": "2026-12-13T06:01:21+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmZWVkRTOGcxdE1Od2JRSFdIZnVQWWl2dEl3RE5XU2x3bUVvbF9sOXdCWkNjWldTQ3FpamVJWE1DVHhOWGtFeHhXcGlGbEVkdkdsUVQzR2c1YU5ic0xQRlRwWThkeVNsbjhXODA3WjY0T2x0UkdTNUxVWXU3alRuNjY3dDc1X3J2UjZj?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T06:01:21+00:00",
-          "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "8e7a2c340ea142d2caf28c3b",
       "topic": "F1",
       "title": "McLaren to hold FIA talks after final decision on Lando Norris $95m penalty - PlanetF1",
@@ -1237,7 +1315,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Max Verstappen misses FIA gala as absence explained PlanetF1",
-      "published_utc": "2026-12-13T05:27:10+00:00",
+      "published_utc": "2026-12-12T16:35:26+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1250,7 +1328,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T05:27:10+00:00",
+          "published_utc": "2026-12-12T16:35:26+00:00",
           "title": "Max Verstappen misses FIA gala as absence explained - PlanetF1"
         }
       ]
@@ -1575,7 +1653,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form PlanetF1",
-      "published_utc": "2026-12-12T21:56:14+00:00",
+      "published_utc": "2026-12-13T07:59:50+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1588,7 +1666,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T21:56:14+00:00",
+          "published_utc": "2026-12-13T07:59:50+00:00",
           "title": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form - PlanetF1"
         }
       ]
@@ -2572,58 +2650,6 @@
       ]
     },
     {
-      "id": "31b7003b072ad70b5eeea4a4",
-      "topic": "F1",
-      "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVRxS3lYY1JmeXRJRWpXTkpwY2NLRjl6RXpkcnJFMnF2UFN3R1hMYktDeFhkQmpFTXpvWFp2MmhGbG0xaUpMdHZrYXhOc0k5T1IyRjlUWW4tOXdqblI4UWpiWnk1cVdreHlkY25QMF9MQjk3djYyUEVQYkYtSkNMTTFn?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory PlanetF1",
-      "published_utc": "2026-12-13T04:41:01+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVRxS3lYY1JmeXRJRWpXTkpwY2NLRjl6RXpkcnJFMnF2UFN3R1hMYktDeFhkQmpFTXpvWFp2MmhGbG0xaUpMdHZrYXhOc0k5T1IyRjlUWW4tOXdqblI4UWpiWnk1cVdreHlkY25QMF9MQjk3djYyUEVQYkYtSkNMTTFn?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T04:41:01+00:00",
-          "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "f3ae33a6e33c3430689cc2f3",
-      "topic": "F1",
-      "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJxUkk5VDYxUF82LTZhUkFWQUxtN3dDamdUTkVoMWFyWkpsQmdtOGt2QVlaVzRWSlB5R2pWOUQ5eV84ZVRmNl8xc21nMTNsVUswc1RzMUVyTnJHNm5YbkNqU19YQXZCUTFfb3l5ZXhZT1h5QzBKbF93Z0tuY0hIRXgzSTlGM00zMG5FMHVhLU0zWlhzc2J1Sm82UFNuZ0gzWVFmcTZR?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises PlanetF1",
-      "published_utc": "2026-12-13T06:04:32+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJxUkk5VDYxUF82LTZhUkFWQUxtN3dDamdUTkVoMWFyWkpsQmdtOGt2QVlaVzRWSlB5R2pWOUQ5eV84ZVRmNl8xc21nMTNsVUswc1RzMUVyTnJHNm5YbkNqU19YQXZCUTFfb3l5ZXhZT1h5QzBKbF93Z0tuY0hIRXgzSTlGM00zMG5FMHVhLU0zWlhzc2J1Sm82UFNuZ0gzWVFmcTZR?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T06:04:32+00:00",
-          "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "8c867e8b2d1e7897a4474317",
       "topic": "F1",
       "title": "Max Verstappen beaten by non-F1 star in greatest driver debate - PlanetF1",
@@ -2657,7 +2683,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Rund 20.000 Euro trennen diese Testwagen – kann der Kia EV5 das rechtfertigen? Auto Motor und Sport",
-      "published_utc": "2026-12-13T12:05:58+00:00",
+      "published_utc": "2026-12-13T04:10:30+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2670,7 +2696,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T12:05:58+00:00",
+          "published_utc": "2026-12-13T04:10:30+00:00",
           "title": "Rund 20.000 Euro trennen diese Testwagen – kann der Kia EV5 das rechtfertigen? - Auto Motor und Sport"
         }
       ]
@@ -3415,8 +3441,8 @@
           "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\""
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "272088d3d362d2c682b64496",
@@ -3791,7 +3817,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Carlos Sainz leaps to James Vowles defence over big Williams disappointment PlanetF1",
-      "published_utc": "2026-12-13T06:41:26+00:00",
+      "published_utc": "2026-12-13T11:44:32+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3804,7 +3830,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T06:41:26+00:00",
+          "published_utc": "2026-12-13T11:44:32+00:00",
           "title": "Carlos Sainz leaps to James Vowles defence over big Williams disappointment - PlanetF1"
         }
       ]
@@ -3817,7 +3843,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "FIA confirms F1 stewarding change among General Assembly announcements PlanetF1",
-      "published_utc": "2026-12-13T05:39:13+00:00",
+      "published_utc": "2026-12-13T10:29:32+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3830,7 +3856,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T05:39:13+00:00",
+          "published_utc": "2026-12-13T10:29:32+00:00",
           "title": "FIA confirms F1 stewarding change among General Assembly announcements - PlanetF1"
         }
       ]
@@ -3869,7 +3895,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "George Russell reveals Niki Lauda inspiration for F1 2027 fightback PlanetF1",
-      "published_utc": "2026-12-13T05:07:05+00:00",
+      "published_utc": "2026-12-13T12:10:40+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3882,7 +3908,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T05:07:05+00:00",
+          "published_utc": "2026-12-13T12:10:40+00:00",
           "title": "George Russell reveals Niki Lauda inspiration for F1 2027 fightback - PlanetF1"
         }
       ]
@@ -4260,16 +4286,16 @@
     {
       "id": "fa59f0e6194362c767c5ca20",
       "topic": "F1",
-      "title": "Domenicali: “Marquez sa ammettere gli errori e non dare solo colpe alla moto. Non è una cosa diffusa tra i campioni”",
+      "title": "Domenicali: &#8220;Marquez sa ammettere gli errori e non dare solo colpe alla moto. Non è una cosa diffusa tra i campioni&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/domenicali-marquez-sa-ammettere-gli-errori-e-non-dare-solo-colpe-alla-moto-non-e-una-cosa-diffusa-tra-i-campioni",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "L'a.d. di Ducati Corse ha parlato al quotidiano Il Foglio della stagione che si è da poco conclusa, celebrando il titolo vinto da Marquez",
       "published_utc": "2026-12-13T11:15:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4277,11 +4303,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/domenicali-marquez-sa-ammettere-gli-errori-e-non-dare-solo-colpe-alla-moto-non-e-una-cosa-diffusa-tra-i-campioni",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T11:15:00+00:00",
-          "title": "Domenicali: “Marquez sa ammettere gli errori e non dare solo colpe alla moto. Non è una cosa diffusa tra i campioni”"
+          "title": "Domenicali: &#8220;Marquez sa ammettere gli errori e non dare solo colpe alla moto. Non è una cosa diffusa tra i campioni&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T11:15:00+00:00",
+      "article_modified_raw": "2026-12-13T11:24:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "44dd462929b946dd9151799d",
@@ -4380,12 +4410,12 @@
       "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-fia-elimina-limiti-eta-ben-sulayem-puo-candidarsi-presidente-a-vita",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il limite di età, precedentemente fissato a 75 anni, è stato abolito nell'ultimo Consiglio Generale della Federazione tenutosi a Shanghai",
+      "description": "Precedentemente fissato a 75 anni, il limite è stato ufficialmente abolito nell'ultimo Consiglio Generale della Federazione",
       "published_utc": "2026-12-13T09:17:15+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4393,25 +4423,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-fia-elimina-limiti-eta-ben-sulayem-puo-candidarsi-presidente-a-vita",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T09:17:15+00:00",
           "title": "Ufficiale: la FIA elimina i limiti di età. Ben Sulayem può rimanere Presidente a vita"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T09:17:15+00:00",
+      "article_modified_raw": "2026-12-13T09:17:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f7099f506dd2599680e0b280",
       "topic": "F1",
-      "title": "Russell rilancia la sfida ad Antonelli: “Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027”",
+      "title": "Russell rilancia la sfida ad Antonelli: &#8220;Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/russell-rilancia-la-sfida-ad-antonelli-kimi-straordinario-ma-io-voglio-tornare-piu-forte-e-lottare-nel-2027",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "L'inglese nonostante il terzo posto finale nel Mondiale è il grande deluso di questa stagione",
       "published_utc": "2026-12-13T09:13:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4419,11 +4453,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/russell-rilancia-la-sfida-ad-antonelli-kimi-straordinario-ma-io-voglio-tornare-piu-forte-e-lottare-nel-2027",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T09:13:00+00:00",
-          "title": "Russell rilancia la sfida ad Antonelli: “Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027”"
+          "title": "Russell rilancia la sfida ad Antonelli: &#8220;Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T09:13:00+00:00",
+      "article_modified_raw": "2026-12-13T09:27:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "95e5286f0e426f7f24807f0e",
@@ -4488,16 +4526,16 @@
     {
       "id": "4ace4189565dc21851959b76",
       "topic": "F1",
-      "title": "Dovizioso: “Ogura impressionante, non suda, non fa fatica, quindi ha tanto talento”",
+      "title": "Dovizioso: &#8220;Ogura impressionante, non suda, non fa fatica, quindi ha tanto talento&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/dovizioso-ogura-impressionante-non-suda-non-fa-fatica-tanto-talento-debutto-yamaha",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il collaudatore Yamaha ha potuto osservare da vicino il debutto del pilota nipponico in sella alla M1",
+      "description": "Il collaudatore Yamaha Andrea Dovizioso ha potuto osservare da vicino il debutto di Ai Ogura in sella alla M1",
       "published_utc": "2026-12-13T07:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4505,11 +4543,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/dovizioso-ogura-impressionante-non-suda-non-fa-fatica-tanto-talento-debutto-yamaha",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:00:00+00:00",
-          "title": "Dovizioso: “Ogura impressionante, non suda, non fa fatica, quindi ha tanto talento”"
+          "title": "Dovizioso: &#8220;Ogura impressionante, non suda, non fa fatica, quindi ha tanto talento&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T07:00:00+00:00",
+      "article_modified_raw": "2026-12-13T07:05:25+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d2fb5f2a42a745c743044141",
@@ -4544,16 +4586,16 @@
     {
       "id": "26ed4660343bb12eae91f245",
       "topic": "F1",
-      "title": "Rivalità tra compagni di squadra, Wolff schietto: “I piloti sono ragazzini traumatizzati”",
+      "title": "Rivalità tra compagni di squadra, Wolff schietto: &#8220;I piloti sono ragazzini traumatizzati&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/wolff-rivalita-tra-compagni-di-squadra-piloti-sono-ragazzini-traumatizzati",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Dopo i duelli vista tra Hamilton e Leclerc, il team principal della Mercedes ha espresso il suo pensiero sulle rivalità tra i piloti e la gestione di questi ultimi",
+      "description": "Il team principal della Mercedes si è soffermato sulle rivalità interne tra i piloti, come quella vista quest'anno in casa Ferrari",
       "published_utc": "2026-12-13T07:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4561,25 +4603,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/wolff-rivalita-tra-compagni-di-squadra-piloti-sono-ragazzini-traumatizzati",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:00:00+00:00",
-          "title": "Rivalità tra compagni di squadra, Wolff schietto: “I piloti sono ragazzini traumatizzati”"
+          "title": "Rivalità tra compagni di squadra, Wolff schietto: &#8220;I piloti sono ragazzini traumatizzati&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T07:00:00+00:00",
+      "article_modified_raw": "2026-12-13T07:05:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eb3fcfd21df0f46cb0767316",
       "topic": "F1",
-      "title": "Daytona sì, Indy no, Verstappen: “Conosco bene le conseguenze dell’incidente con cui convive mio suocero Nelson Piquet”",
+      "title": "Daytona sì, Indy no, Verstappen: &#8220;Conosco bene le conseguenze dell&#8217;incidente con cui convive mio suocero Nelson Piquet&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/verstappen-500-miglia-indianapolis-no-troppi-rischi-suocero-nelson-piquet-incidente-insegna-conseguenze",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il quattro volte iridato è deciso sul fatto di non voler partecipare alla famosa gara statunitense, prendendo invece in considerazione altri campionati",
+      "description": "Max Verstappen non correrà mai la 500 miglia di Indianapolis perché è troppo pericolosa come insegna il suocero Nelson Piquet",
       "published_utc": "2026-12-13T07:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4587,11 +4633,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/verstappen-500-miglia-indianapolis-no-troppi-rischi-suocero-nelson-piquet-incidente-insegna-conseguenze",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:00:00+00:00",
-          "title": "Daytona sì, Indy no, Verstappen: “Conosco bene le conseguenze dell’incidente con cui convive mio suocero Nelson Piquet”"
+          "title": "Daytona sì, Indy no, Verstappen: &#8220;Conosco bene le conseguenze dell&#8217;incidente con cui convive mio suocero Nelson Piquet&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T07:00:00+00:00",
+      "article_modified_raw": "2026-12-13T07:05:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9b0987554f42af7b0fc9a2dc",
@@ -5004,8 +5054,8 @@
           "title": "日本の”元祖”公道レース『A1市街地グランプリ』第2回目が島根県・江津駅前で開催。手に汗握る激戦の30周を笹原右京が制す"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/general/news/general-2026-a1-sigaiti-grandprix-gotsu-report/10882540"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "bbdb62e2b16545ade3753871",
@@ -5116,8 +5166,8 @@
           "title": "レッドブル、シーズン終盤の好調に隠された深刻な”パフォーマンス低下”問題。オフシーズンに解決できるか？"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-in-f1s-off-season/10882367"
     },
     {
       "id": "7b33ba9f9c82369955e1cace",
@@ -6077,7 +6127,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’ PlanetF1",
-      "published_utc": "2026-12-13T10:42:06+00:00",
+      "published_utc": "2026-12-13T10:30:11+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6090,7 +6140,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T10:42:06+00:00",
+          "published_utc": "2026-12-13T10:30:11+00:00",
           "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’ - PlanetF1"
         }
       ]
@@ -6129,7 +6179,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Kleinwagen im Crashtest: Alle sind günstig, zwei sind gefährlich Auto Motor und Sport",
-      "published_utc": "2026-12-13T05:46:14+00:00",
+      "published_utc": "2026-12-13T13:45:30+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6142,7 +6192,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T05:46:14+00:00",
+          "published_utc": "2026-12-13T13:45:30+00:00",
           "title": "Kleinwagen im Crashtest: Alle sind günstig, zwei sind gefährlich - Auto Motor und Sport"
         }
       ]
@@ -6718,13 +6768,117 @@
           "title": "Dal Col Nicola / D'Agostino Melania | 27 Prealpi Master Show 2026 - eWRC-results.com"
         }
       ]
+    },
+    {
+      "id": "e2ca1ff05bc7a90c5e66f379",
+      "topic": "F1",
+      "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wYWRub2F1WHpVVG1NdENQM25hS1hiSEFZYnJfWS1CUXJ5T1pvV1Z0M1VBREc5bWQ4Z2hmNk5SNlNFWGRtTjkwcGwwa1A3dkZDcVpjdng3R1J1dldiT212UU96N0ZMWEFzdmZXTEFQVkhyR2xLcHFJXw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared PlanetF1",
+      "published_utc": "2026-12-13T08:46:47+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wYWRub2F1WHpVVG1NdENQM25hS1hiSEFZYnJfWS1CUXJ5T1pvV1Z0M1VBREc5bWQ4Z2hmNk5SNlNFWGRtTjkwcGwwa1A3dkZDcVpjdng3R1J1dldiT212UU96N0ZMWEFzdmZXTEFQVkhyR2xLcHFJXw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:46:47+00:00",
+          "title": "Lewis Hamilton casts F1 2026 verdict after Ferrari breakthrough declared - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "9b3b9fecf6199deb7efe2a2a",
+      "topic": "F1",
+      "title": "Oracle Red Bull Racing Max Verstappen Funko Pop - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNT2hMbEFheVFVTjcyQk01UXF3YnpSdnpQLTVXV1hERURKMzllalMwUTNONTlPNnpsY085NVhBblR2RmxDbENHdXdqd3pSM283OTJpT1JzdV9wRjlSbHV4c2U4VzhPeFhFTnNLWFVnUjhobHVVejAtQXlPRndnX1c2SFUtcW9SUlAzS2h5M0JfOHF2NUxSb29BTzZDY2JoakZPS3ViOVMwZzB6bENfU2p6RC1tVEl0TlM2b3N2YV9FXzR0S0tlQ0g0SUVtVkdnak1ST1BscVNIUk00SjR1Qmwzb2I4SzZfNmp0aXlTQ0x0akpMY29xU1oxZFgtXzhTclpUR1ZNM0pRd1JyZjd3UUxNNFhLUGtSSk4xMWVNZzRLTQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Oracle Red Bull Racing Max Verstappen Funko Pop F1 Store",
+      "published_utc": "2026-12-12T20:04:20+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNT2hMbEFheVFVTjcyQk01UXF3YnpSdnpQLTVXV1hERURKMzllalMwUTNONTlPNnpsY085NVhBblR2RmxDbENHdXdqd3pSM283OTJpT1JzdV9wRjlSbHV4c2U4VzhPeFhFTnNLWFVnUjhobHVVejAtQXlPRndnX1c2SFUtcW9SUlAzS2h5M0JfOHF2NUxSb29BTzZDY2JoakZPS3ViOVMwZzB6bENfU2p6RC1tVEl0TlM2b3N2YV9FXzR0S0tlQ0g0SUVtVkdnak1ST1BscVNIUk00SjR1Qmwzb2I4SzZfNmp0aXlTQ0x0akpMY29xU1oxZFgtXzhTclpUR1ZNM0pRd1JyZjd3UUxNNFhLUGtSSk4xMWVNZzRLTQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T20:04:20+00:00",
+          "title": "Oracle Red Bull Racing Max Verstappen Funko Pop - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "68d06625306fd8d6d9015665",
+      "topic": "other_motorsport",
+      "title": "Moto GP フォト - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qUER3SUk4WTNPRFBRWk9Xc0ZmSjQ4SmN1OHZuTjNialNRRWhFNG9Xd0pEWjkwd3FiQzVFdGNhemd1YV9QSElmdUJWQVpuQ0U1ZFB3VFdhQQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "Moto GP フォト autosport web",
+      "published_utc": "2026-12-13T12:35:43+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qUER3SUk4WTNPRFBRWk9Xc0ZmSjQ4SmN1OHZuTjNialNRRWhFNG9Xd0pEWjkwd3FiQzVFdGNhemd1YV9QSElmdUJWQVpuQ0U1ZFB3VFdhQQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T12:35:43+00:00",
+          "title": "Moto GP フォト - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "f8e0d2331bb6127f6a96c52c",
+      "topic": "other_motorsport",
+      "title": "【写真2】【F1参戦メーカーのフラッグシップモデル】 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQlNmNU1NdnpfWDdPaTUzUVE1b2N0dGVNMlFHZnFjNXYxUS04ckFxYm9KUy1zWGlPMTNYb3VDSEZ5VkJkOVJDZUhrTE5Db2Qxa25FZVZDZHdOdnJWVjhkbUJB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真2】【F1参戦メーカーのフラッグシップモデル】 autosport web",
+      "published_utc": "2026-12-13T10:22:12+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQlNmNU1NdnpfWDdPaTUzUVE1b2N0dGVNMlFHZnFjNXYxUS04ckFxYm9KUy1zWGlPMTNYb3VDSEZ5VkJkOVJDZUhrTE5Db2Qxa25FZVZDZHdOdnJWVjhkbUJB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T10:22:12+00:00",
+          "title": "【写真2】【F1参戦メーカーのフラッグシップモデル】 - autosport web"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 8,
-    "deferred": 16,
-    "partial": 1,
+    "ok": 15,
+    "partial": 8,
+    "deferred": 2,
     "empty": 1,
     "skipped": 7
   }

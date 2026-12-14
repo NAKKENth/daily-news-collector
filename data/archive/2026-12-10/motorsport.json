@@ -214,32 +214,6 @@
       ]
     },
     {
-      "id": "77e68b55832b5650800eaeb6",
-      "topic": "IndyCar",
-      "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "What are ‘undercut’ and ‘overcut’? RACER - Racing News",
-      "published_utc": "2026-12-09T21:54:43+00:00",
-      "date_jst": "2026-12-10",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-09T21:54:43+00:00",
-          "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News"
-        }
-      ]
-    },
-    {
       "id": "df44098665d861d0a50aa024",
       "topic": "IndyCar",
       "title": "What is ground effect? - RACER - Racing News",
@@ -11534,6 +11508,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-09T23:40:29+00:00",
           "title": "Scuderia Ferrari 2026 Lewis Hamilton Special Edition Monza Cap - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "af3ca4cbceaa6545df664f47",
+      "topic": "other_motorsport",
+      "title": "【写真3】岩佐歩夢（KCMG） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42dXRTYjlnYWVjNzlQM0d0dGRYSjFDWmh5LU1ZWnNBU0NsYVF5bTIzNjVOdkRDeWdzN3pvaTRmajlDbnQxMnkwNDhOc2luVEtaaHlCU1pxYnZXbi1BNlJhVUdXUjAxX1NBZ1FwM0UwM3U?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】岩佐歩夢（KCMG） autosport web",
+      "published_utc": "2026-12-10T09:34:00+00:00",
+      "date_jst": "2026-12-10",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42dXRTYjlnYWVjNzlQM0d0dGRYSjFDWmh5LU1ZWnNBU0NsYVF5bTIzNjVOdkRDeWdzN3pvaTRmajlDbnQxMnkwNDhOc2luVEtaaHlCU1pxYnZXbi1BNlJhVUdXUjAxX1NBZ1FwM0UwM3U?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T09:34:00+00:00",
+          "title": "【写真3】岩佐歩夢（KCMG） - autosport web"
         }
       ]
     }

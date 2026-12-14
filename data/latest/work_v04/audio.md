@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-13 JST
-生成: 2026-12-14T01:59:58+00:00
-候補 86行 / 見出しグループ 84 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-14T08:45:58+00:00
+候補 87行 / 見出しグループ 85 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:failed, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:deferred, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (13)
+## priority (14)
 ### wired
 C0013 A custom, minimalistic, one stage OTL headphone amp | Head-Fi.org | 12/13 00:47 discovery_index | 見出し検索
 C0051 General IEM reccs :D | Head-Fi.org | 12/13 13:44 discovery_index | 見出し検索
@@ -17,6 +17,7 @@ C0031 Topping L70 BALANCED NFCA HEADPHONE AMPLIFIER / PREAMPLIFIER BLACK | Head-
 C0064 ＜ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 | PHILE WEB | 12/13 23:13 article_metadata | https://www.phileweb.com/news/d-av/202612/13/66632.html
 ### portable_dac
 C0082 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 日時不明 unknown | https://hifigo.com/products/dunu-dtc-500x
+C0087 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155829.html
 ### tws
 C0011 AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon [Update: Gone] | MacRumors | 12/13 01:58 article_metadata | https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price
 C0010 Motorola's next earbuds have built-in cameras, here's what they look like | GSMArena | 12/13 02:02 article_metadata | https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php
@@ -83,6 +84,7 @@ C0023 ZMF Verite Open Stabilized "Voltron" | Head-Fi.org | 12/13 02:12 discovery
 ### portable_dac
 C0020 Jeff Rowland Aeris DAC | Head-Fi.org | 12/13 03:43 discovery_index | 見出し検索
 C0078 Lyrion, local, and USB audio | Audio Science Review (ASR) Forum | 12/13 23:10 discovery_index | 見出し検索
+C0081 Magico S5's and Monoblock Amp Incompatibility Issue | Audio Science Review (ASR) Forum | 12/13 06:54 discovery_index | 見出し検索
 C0032 Musician Draco R2R DAC | Head-Fi.org | 12/13 07:03 discovery_index | 見出し検索
 C0047 Topping E30 dac | Head-Fi.org | 12/13 15:49 discovery_index | 見出し検索
 C0062 Worth Upgrading Benchmark DAC1? | Audio Science Review (ASR) Forum | 12/13 19:22 discovery_index | 見出し検索
@@ -94,7 +96,6 @@ C0063 How do I return an order? | JBL | 12/13 02:55 discovery_index | 見出し�
 C0026 JBL Charge 6 | JBL | 12/13 09:45 discovery_index | 見出し検索
 C0009 JBL Tour One M3 | JBL | 12/13 22:12 discovery_index | 見出し検索
 C0006 Member Summit + UPF Testing: Bellevue 2026 - Bluetooth | Bluetooth® Technology Website | 12/13 01:44 discovery_index | 見出し検索
-C0080 Member Summit + UPF Testing: Denver 2027 - Bluetooth | Bluetooth® Technology Website | 12/13 23:47 discovery_index | 見出し検索
 C0015 Product Detail | Bose | 12/13 03:19 discovery_index | 見出し検索
 C0014 Product Detail | Bose | 12/13 03:42 discovery_index | 見出し検索
 C0025 Product Detail | Bose | 12/13 03:46 discovery_index | 見出し検索

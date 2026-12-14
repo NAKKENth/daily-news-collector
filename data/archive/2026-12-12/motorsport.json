@@ -138,6 +138,32 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
+      "id": "9d18ef400d7d0075cf824a9b",
+      "topic": "NASCAR",
+      "title": "AJ Allmendinger Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "AJ Allmendinger Archives NASCAR.com",
+      "published_utc": "2026-12-11T21:55:46+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:55:46+00:00",
+          "title": "AJ Allmendinger Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "e47c36a719c18d597e6697b1",
       "topic": "F1",
       "title": "What do the different colored tires mean in F1? - RACER - Racing News",
@@ -212,58 +238,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T11:17:46+00:00",
           "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "6fe9e490e8f281d89c0755c7",
-      "topic": "F1",
-      "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break Formula 1",
-      "published_utc": "2026-12-11T19:24:35+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T19:24:35+00:00",
-          "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "44b963907c443ceb07de46ac",
-      "topic": "F1",
-      "title": "Latest F1 News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Latest F1 News PlanetF1",
-      "published_utc": "2026-12-11T18:53:15+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T18:53:15+00:00",
-          "title": "Latest F1 News - PlanetF1"
         }
       ]
     },
@@ -394,32 +368,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T13:52:14+00:00",
           "title": "Why the Las Vegas Grand Prix is special - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "c63e877a59d619337e59c74c",
-      "topic": "F1",
-      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
-      "published_utc": "2026-12-12T10:03:13+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T10:03:13+00:00",
-          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
         }
       ]
     },
@@ -681,32 +629,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T04:57:46+00:00",
           "title": "Colton Herta Returning to Indy 500 in Fourth Team Penske Entry - INDYCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "60bedc357e0b8328b463736b",
-      "topic": "other_motorsport",
-      "title": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5",
-      "source": "AUTOSPORT web",
-      "publisher": "autosport web",
-      "description": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン autosport web",
-      "published_utc": "2026-12-11T22:03:34+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbkFtLU43bjVkVUVidkR5ZVNGeXVBaVY2LVQtM1R2aG5sQU93VlRhM0hwS3dZWE1XdTE0TERwdktuMklERkZwZlZabEZDalUtb2NsaXpaYlcxb2hlNm5mSU4tRzQ5X09kVWJSZ2pB?oc=5",
-          "source": "AUTOSPORT web",
-          "publisher": "autosport web",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T22:03:34+00:00",
-          "title": "【写真1】エラ・ハッキネン＆ミカ・ハッキネン - autosport web"
         }
       ]
     },
@@ -4281,32 +4203,6 @@
       ]
     },
     {
-      "id": "8b9e7ad82159ad0a779bfb1e",
-      "topic": "F1",
-      "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him Formula 1",
-      "published_utc": "2026-12-11T22:58:06+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T22:58:06+00:00",
-          "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "c293b1e22d6296605d7efb10",
       "topic": "F1",
       "title": "Competition - F1 - Formula 1",
@@ -6985,6 +6881,32 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "fe70e15a12d6b544a1fd8025",
+      "topic": "F1",
+      "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmZWVkRTOGcxdE1Od2JRSFdIZnVQWWl2dEl3RE5XU2x3bUVvbF9sOXdCWkNjWldTQ3FpamVJWE1DVHhOWGtFeHhXcGlGbEVkdkdsUVQzR2c1YU5ic0xQRlRwWThkeVNsbjhXODA3WjY0T2x0UkdTNUxVWXU3alRuNjY3dDc1X3J2UjZj?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory PlanetF1",
+      "published_utc": "2026-12-12T08:15:26+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmZWVkRTOGcxdE1Od2JRSFdIZnVQWWl2dEl3RE5XU2x3bUVvbF9sOXdCWkNjWldTQ3FpamVJWE1DVHhOWGtFeHhXcGlGbEVkdkdsUVQzR2c1YU5ic0xQRlRwWThkeVNsbjhXODA3WjY0T2x0UkdTNUxVWXU3alRuNjY3dDc1X3J2UjZj?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:15:26+00:00",
+          "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "ee6148fde5ecb074fb6effec",
       "topic": "F1",
       "title": "FIA makes final decision on $95million Lando Norris penalty - PlanetF1",
@@ -9582,6 +9504,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T22:14:47+00:00",
           "title": "Merceano José / Pereira Francisco | 5 Rali de Tavira - Encivil 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2a7a77e53eebbf65ac52710d",
+      "topic": "F1",
+      "title": "Brand Unknown Beach Towels Swim & Beach - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON0E1TTJGLWxOdFVhbFUzcVpHNXVCWEY0N2duWTlhb1QwUm8ySUFRS1BWTDgxcExQekhIbzd0dDV1YW94QjJnLXktRkFaWm0xQ2hEaHJQT21VUXdISmQyUlpTSXlJaHFONDI5R0JVZFRjY3ZDdUVLanZxNEloa1ptM2JfdkgyWmdyZWVfNGZjMUlaaUtXbG52Sy1BQ3Z3Z2dPRFlqSFZEWVFuNnJQTnJoMUJLX3ZWVEZzUFFLUVBEMzJUU2xHbHdxWnFNRllYNUhKeFVHNDV3UEF5c1NaOWs4SG1NSQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Brand Unknown Beach Towels Swim & Beach F1 Store",
+      "published_utc": "2026-12-11T21:07:29+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON0E1TTJGLWxOdFVhbFUzcVpHNXVCWEY0N2duWTlhb1QwUm8ySUFRS1BWTDgxcExQekhIbzd0dDV1YW94QjJnLXktRkFaWm0xQ2hEaHJQT21VUXdISmQyUlpTSXlJaHFONDI5R0JVZFRjY3ZDdUVLanZxNEloa1ptM2JfdkgyWmdyZWVfNGZjMUlaaUtXbG52Sy1BQ3Z3Z2dPRFlqSFZEWVFuNnJQTnJoMUJLX3ZWVEZzUFFLUVBEMzJUU2xHbHdxWnFNRllYNUhKeFVHNDV3UEF5c1NaOWs4SG1NSQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:07:29+00:00",
+          "title": "Brand Unknown Beach Towels Swim & Beach - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "1cd47d330314d408f88aef7b",
+      "topic": "F1",
+      "title": "F1 Alex Albon Mens Button-Up Shirts, Formula 1 Sweaters, Shirts - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZ4eWh5bG11aVo0NV9SNEtUZVRjWlkxZTRWSjZuemRzdUVURDI2ZzJXY3BnUkN2Q2oxUFJTa0QyNFZYbGlSYnF4RjJfdXdBWnJWcEpCYjNyWm1Zbk44UkZvdHFXdkJ0YUFIbm45Q2ZoazItcGRmXzN6NDJHOUpzY1dVVHZpemI1YVZYTXdELUhUVkRUUmJ1ZnpPLU1EZE1fcHBuWng4c19iSXRaT2UtYUpyLW9oUW1UQkdRLWVZNA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "F1 Alex Albon Mens Button-Up Shirts, Formula 1 Sweaters, Shirts F1 Store",
+      "published_utc": "2026-12-12T04:59:17+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZ4eWh5bG11aVo0NV9SNEtUZVRjWlkxZTRWSjZuemRzdUVURDI2ZzJXY3BnUkN2Q2oxUFJTa0QyNFZYbGlSYnF4RjJfdXdBWnJWcEpCYjNyWm1Zbk44UkZvdHFXdkJ0YUFIbm45Q2ZoazItcGRmXzN6NDJHOUpzY1dVVHZpemI1YVZYTXdELUhUVkRUUmJ1ZnpPLU1EZE1fcHBuWng4c19iSXRaT2UtYUpyLW9oUW1UQkdRLWVZNA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T04:59:17+00:00",
+          "title": "F1 Alex Albon Mens Button-Up Shirts, Formula 1 Sweaters, Shirts - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "9d53da0d42df0966dbfb310b",
+      "topic": "F1",
+      "title": "Max Verstappen RB22 2026 Season Car – 1:18 Model - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQ3psSkdOLTY4aV9ESG9BYlluNnVaRjFWVHdQTEo2Z2lFSmV3VF8xZnMxSzJrSmlvaWpZQzFzTE9ldExzSTc5bHJYQzc0cXl6SW16d3I3UG55Q216bmQ4N2lzVlg0enJIcTBZX0M1YmtFSEFhMG1SaUE2MDZ0NjNuQkkwRG1XSE41MEVYVmZMOG5zOS13b0ZjbzFKaG5zcWg2M25hT240MTE2Y3RELU5vM1I0WW5Pel8xaTBBX1JqazdEWGxaYlpfRnY5Q2UwRVBGbFNyRTE5MXJqMldJUmoxazNyZlJYVGc3allkSjNjbTBzSW1BSndLZW8zWGhIcmUwVFBCTnpVdVRiV2ViLVg2c0lqMG1QUC1xUTZwREVhNTFPZ0E?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Max Verstappen RB22 2026 Season Car – 1:18 Model F1 Store",
+      "published_utc": "2026-12-11T17:01:28+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQ3psSkdOLTY4aV9ESG9BYlluNnVaRjFWVHdQTEo2Z2lFSmV3VF8xZnMxSzJrSmlvaWpZQzFzTE9ldExzSTc5bHJYQzc0cXl6SW16d3I3UG55Q216bmQ4N2lzVlg0enJIcTBZX0M1YmtFSEFhMG1SaUE2MDZ0NjNuQkkwRG1XSE41MEVYVmZMOG5zOS13b0ZjbzFKaG5zcWg2M25hT240MTE2Y3RELU5vM1I0WW5Pel8xaTBBX1JqazdEWGxaYlpfRnY5Q2UwRVBGbFNyRTE5MXJqMldJUmoxazNyZlJYVGc3allkSjNjbTBzSW1BSndLZW8zWGhIcmUwVFBCTnpVdVRiV2ViLVg2c0lqMG1QUC1xUTZwREVhNTFPZ0E?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T17:01:28+00:00",
+          "title": "Max Verstappen RB22 2026 Season Car – 1:18 Model - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "64970236fcf68a7387f49ecc",
+      "topic": "F1",
+      "title": "F1: Mercedes team-mates do donuts in the streets of Malaysia! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnppWHBFNVF1WWl3QWpscnJzQmhwWmZtNF9oMVdtUzEwZ292SVh6bmZWQlZKZzI2Rk5aNHZMOGdtZ1I2RlZNeEpfU1JQamh3REdLOGlweWxVU2ZZdnY1U3VueFMwaTVzUkVFaHVTZ2pFTXNCeHBocDFMSkVpTENYVUpZNF94N1l1Yld6UjUtYWgtUQ?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1: Mercedes team-mates do donuts in the streets of Malaysia! Sky Sports",
+      "published_utc": "2026-12-11T15:51:52+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnppWHBFNVF1WWl3QWpscnJzQmhwWmZtNF9oMVdtUzEwZ292SVh6bmZWQlZKZzI2Rk5aNHZMOGdtZ1I2RlZNeEpfU1JQamh3REdLOGlweWxVU2ZZdnY1U3VueFMwaTVzUkVFaHVTZ2pFTXNCeHBocDFMSkVpTENYVUpZNF94N1l1Yld6UjUtYWgtUQ?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T15:51:52+00:00",
+          "title": "F1: Mercedes team-mates do donuts in the streets of Malaysia! - Sky Sports"
         }
       ]
     }

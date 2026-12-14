@@ -1,6 +1,5 @@
 # F1 / 2026-12-12 / 候補 51–100
 
-- [Herta confirms: Formula 1 dream abandoned after Cadillac departure](https://www.gpblog.com/en/news/cadillac-confirms-formula-1-dream-abandoned-after-cadillac-departure) — GPblog｜要確認｜2026-12-11T17:00:00+00:00 UTC｜article_metadata
 - [Honda Racing Season Finale 2026がスタート！ ライダーが六本木に集まりファンと交流。2日目は四輪ドライバーが集結へ](https://jp.motorsport.com/motogp/news/Honda-2026-season-finale-day1/10882370) — Motorsport JP｜要確認｜2026-12-12T08:05:46+00:00 UTC｜feed_published
 - [Honda cambia CEO. E sull&#8217;elettrico avanza con cautela](https://www.formulapassion.it/auto/auto-news/honda-nuovo-ceo-strategia-elettrico-ibrido) — FormulaPassion｜要確認｜2026-12-11T18:45:00+00:00 UTC｜article_metadata
 - [Honda vaihtaa F1-johtajaa – seuraaja aloittaa tammikuussa](https://www.rallit.fi/honda-vaihtaa-f1-johtajaa-seuraaja-aloittaa-tammikuussa) — Rallit｜要確認｜2026-12-12T10:02:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [フェラーリ、ランキング2位に満足せず。2027年に向けて改善すべき箇所は”明確”……バスール代表「速さだけでなく安定性が重要」](https://jp.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10882143) — Motorsport JP｜要確認｜2026-12-11T23:11:19+00:00 UTC｜feed_published
 - [マクラーレン、ランキング4位が確定。アブダビGPペナルティの再審請求は却下に](https://jp.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882397) — Motorsport JP｜要確認｜2026-12-12T09:26:14+00:00 UTC｜feed_published
 - [モレイラ、マルケス引退を前日に知るも「そうだろうなと思っていた」トレーニング仲間の肉体限界を察する](https://jp.motorsport.com/motogp/news/Moreira-said-marc-retire-is-not-surprised/10882394) — Motorsport JP｜要確認｜2026-12-12T10:27:16+00:00 UTC｜feed_published
+- [次期PU規則のブーストはこうすべき！ サインツJr.が提言「コーナー立ち上がりでパワーを使えるようにすれば、“自分の力”で追い抜きできる」](https://jp.motorsport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878948) — Motorsport JP｜要確認｜2026-12-12T11:00:38+00:00 UTC｜feed_published

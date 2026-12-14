@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-11 / 候補 1–18
+# portable_dac / 2026-12-11 / 候補 1–19
 
 - [Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」](https://www.phileweb.com/news/d-av/202612/11/66598.html) — PHILE WEB｜優先｜2026-12-11T02:00:00+00:00 UTC｜article_metadata
 - [Campfire、OLEDディスプレイ搭載で音の調整も楽しめるポータブルDAC「Relay 2」](https://av.watch.impress.co.jp/docs/news/2163805.html) — AV Watch Audio｜優先｜2026-12-11T02:00:00+00:00 UTC｜article_metadata
@@ -18,3 +18,4 @@
 - [acm8816 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMickFVX3lxTFB2cXZXMUVfa0syTVpTR2JLcVZOdldBZjM1UFFhb21xSDNLSGZxNXlTNzRKRXBNSEs5eWhCakh5TDJkQnBQYU1sM3VNOTdTY2tSZVNYZV9IVmRiTEppY25ZVFdmb0ZXTHhlTFdJVFAwUEFrQQ?oc=5) — Audio Science Review｜要確認｜2026-12-10T21:47:28+00:00 UTC｜discovery_index
 - [cs4308p - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMickFVX3lxTE5QMlVEc05PRUg3QXozaUFTaHBnWUdTTEs1dXQ3N2tJQ1ByREczQVAzZjRLeE82RE1HMFNidlZuLURsdlVxNkE1OFc2WjQ0aWxIeUdWUUJPQldGRmF5UGpEZmVSNTVhTFRTS3RpNy1sTE1lUQ?oc=5) — Audio Science Review｜要確認｜2026-12-11T09:07:23+00:00 UTC｜discovery_index
 - [e1da cosmos adciso - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEtldUhueW1BMWN2X2psb3JCNlFYLVBMaGRzVE9RVXlBODN6a0E4NWVkdjdiTXY2UzU2bUE5cFpLUWItNE9pOG15bE9RX3NncVl4RDZ2blppY2ExM0I2VnVfai1zLXVxX05qSGV3RWdMVWhmdFhGWnRXWjNobE1MWA?oc=5) — Audio Science Review｜要確認｜2026-12-11T09:07:22+00:00 UTC｜discovery_index
+- [hypex - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DRjNpZkpEdTVucDJaOXVJTnpwdjlnWTBFMXA0eUY5YVVhZTlDQXRGUGVJbWRGZ0xIZWdYRE5HVUZTODRYbXphTHk3M005V0VWcUpRLXdfMFFqWmJLbVRxZlFfRFJoVHMzREtTMTdUTQ?oc=5) — Audio Science Review｜要確認｜2026-12-11T14:04:09+00:00 UTC｜discovery_index

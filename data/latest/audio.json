@@ -2087,32 +2087,6 @@
       ]
     },
     {
-      "id": "f420ae0a3330e9226a2566cb",
-      "topic": "tws",
-      "title": "Member Summit + UPF Testing: Denver 2027 - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkUDR2Q1hzZkQ3eXdPb0RZMFRscWZSZ09KT1FfamhSbEV4YnQ5aHJsMG5yOTZVZzVZenNaaTZYQXFqbWNBcU82Njdvd2Q4M1BGYlJMaDJwZ2ZzcWN2MkpqWXQtSUJDeE9iT052SHE3V3VTNmgzLWV3cUttTQ?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Member Summit + UPF Testing: Denver 2027 - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-13T14:47:53+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkUDR2Q1hzZkQ3eXdPb0RZMFRscWZSZ09KT1FfamhSbEV4YnQ5aHJsMG5yOTZVZzVZenNaaTZYQXFqbWNBcU82Njdvd2Q4M1BGYlJMaDJwZ2ZzcWN2MkpqWXQtSUJDeE9iT052SHE3V3VTNmgzLWV3cUttTQ?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T14:47:53+00:00",
-          "title": "Member Summit + UPF Testing: Denver 2027 - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "58194fe0c74d219ed0ca746d",
       "topic": "wired",
       "title": "Does anyone else still play from folder? - Head-Fi.org",
@@ -2136,6 +2110,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T12:15:57+00:00",
           "title": "Does anyone else still play from folder? - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1918ffbaa09f7c2505830c51",
+      "topic": "portable_dac",
+      "title": "Magico S5's and Monoblock Amp Incompatibility Issue - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1VMR2F0d0RpTnBtRF91QV9sMW1YYUJ0U28yZTZuNVJzM295RGlNOWtVcVB4akFTbzRqelpPWXVlb05NVHZNVWFBWjZGQkdxSjhPQlUycGpPc1Z1NFZlOTNxc1V3V2Y1Sm8xcGNrdzFXcDdSUEJlc1VXRlJ2WlhLdlUtTnJhaTVsMTdoNkdPa3B0OExrM2xzS21QMDFJaGtkcEFEb0R3QXJaZWVQR3pONmZHb0VyMmc?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Magico S5's and Monoblock Amp Incompatibility Issue Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-12T21:54:26+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1VMR2F0d0RpTnBtRF91QV9sMW1YYUJ0U28yZTZuNVJzM295RGlNOWtVcVB4akFTbzRqelpPWXVlb05NVHZNVWFBWjZGQkdxSjhPQlUycGpPc1Z1NFZlOTNxc1V3V2Y1Sm8xcGNrdzFXcDdSUEJlc1VXRlJ2WlhLdlUtTnJhaTVsMTdoNkdPa3B0OExrM2xzS21QMDFJaGtkcEFEb0R3QXJaZWVQR3pONmZHb0VyMmc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T21:54:26+00:00",
+          "title": "Magico S5's and Monoblock Amp Incompatibility Issue - Audio Science Review (ASR) Forum"
         }
       ]
     }
@@ -2288,13 +2288,42 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "ceb79cd492ee636cd5b6dc78",
+      "topic": "portable_dac",
+      "title": "FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14",
+      "url": "https://www.fiio.com/newsinfo/1155829.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1155829.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "ok": 7,
-    "partial": 14,
-    "deferred": 15,
-    "failed": 1,
+    "partial": 24,
+    "ok": 8,
+    "deferred": 5,
     "empty": 1,
     "skipped": 4,
     "manual": 2

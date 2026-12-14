@@ -1,6 +1,5 @@
-# pc / 2026-12-12 / 候補 201–219
+# pc / 2026-12-12 / 候補 201–218
 
-- [Use the UI - NVIDIA](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwdDBIZWhPVjhpeFdyX3lBMFVXYnJ6b1dzQU5IS0RuUWtPMjdTMXQzb0N1U1M3NnQtVmFEb3R4NlhsVjhhWUtqR0lSc1hoeEtoUVJZRUd3TWVYNDMzVHRIdEJXU2Z4MnRQX3Bn?oc=5) — NVIDIA｜要確認｜2026-12-11T18:52:07+00:00 UTC｜discovery_index
 - [Validate GPU Health - NVIDIA](https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVlBuLWdvOFBPMEZoUUVPYTNkTTRzNEFobHdGdEpVaDdEMTBiOFR5TVBEdjJ2bUV3YzZxVGRDenZqUldFa2FPQ1lGOS1nT3Jvam13QTJKcTFQWHhuV2hiZHA4c0dTSi1Zb0JsVlhWdnMyeUVRdndn?oc=5) — NVIDIA｜要確認｜2026-12-11T18:48:02+00:00 UTC｜discovery_index
 - [Validate NVLink Health - NVIDIA](https://news.google.com/rss/articles/CBMie0FVX3lxTE1KWlBuY3lBN3BTalRMd3VCUHZ1a3pIcXRsOUVtSURVdkw2UmhibU5rT3ZYeVVlU0VVem1uNklUVElDTVhUWG51X2RyTko4OE9TMkcyR2R3cTNBZlMtR251azhrUld6VS1US1pha3kxdnkyclpWMzRyTWt5NA?oc=5) — NVIDIA｜要確認｜2026-12-11T18:48:02+00:00 UTC｜discovery_index
 - [Validate Physical-Layer Error Rates - NVIDIA](https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEpEYnJpbGJETTZobllVYVBqOENaRDNnTjZlU0x6bU5oUXgxTVN3Tkc4WHR4NFktOUNqWG1qOVhVVlZpWmI0VmRpb2l5SDFfOFVoMjE4eEJEVGdOSVVpclRJbU56ZTlnZk9QYmlsWEE3cFk4OWk5OXl5MXJRSFQzVDYtQmlXdmtPYl9VeA?oc=5) — NVIDIA｜要確認｜2026-12-11T18:46:03+00:00 UTC｜discovery_index

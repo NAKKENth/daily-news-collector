@@ -424,32 +424,6 @@
       ]
     },
     {
-      "id": "bafb56bf781d2952599e3a65",
-      "topic": "racing_games",
-      "title": "Happy Wheels on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-11T04:59:17+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T04:59:17+00:00",
-          "title": "Happy Wheels on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "4668ce1a0e4fbd61f144d4c6",
       "topic": "handhelds",
       "title": "tModLoader - Steam",
@@ -576,6 +550,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T18:26:13+00:00",
           "title": "Escape the Backrooms - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cf6990c994b73ff44841f715",
+      "topic": "racing_games",
+      "title": "Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVmJQSmtzWGlTWS1UWkI1a19jdFlzVFMtWnVqNmIwT1RENUlKODZQdmE0MFpPbV9sSjZ6aVpwMkhPUnhBT1RUR1FDWEQyU1FwUjlDSDJfbHE4VEtrWUJkTmZUNXlnYkNxTW5sWTViN1ZLNGhaN19WN2lEZGo?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5 Steam",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVmJQSmtzWGlTWS1UWkI1a19jdFlzVFMtWnVqNmIwT1RENUlKODZQdmE0MFpPbV9sSjZ6aVpwMkhPUnhBT1RUR1FDWEQyU1FwUjlDSDJfbHE4VEtrWUJkTmZUNXlnYkNxTW5sWTViN1ZLNGhaN19WN2lEZGo?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Forza Horizon 5 - Steam"
         }
       ]
     },
@@ -814,6 +814,32 @@
       ]
     },
     {
+      "id": "07288d453f5bbd8161d89696",
+      "topic": "racing_games",
+      "title": "Toyota Racing v1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlVWZMN0dBZ3N3czJxWUJNTTFsMlljZktzUmZLU0ZRaUg4X2pmMUhhTkZkbW8zZTQ0THhPSjZvUTV6aDhGTXB6SXBhcDkwNTVTRFhFX2pfbDJHbWdOT2FZV052Smc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Toyota Racing v1.1 overtake.gg",
+      "published_utc": "2026-12-11T04:26:02+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlVWZMN0dBZ3N3czJxWUJNTTFsMlljZktzUmZLU0ZRaUg4X2pmMUhhTkZkbW8zZTQ0THhPSjZvUTV6aDhGTXB6SXBhcDkwNTVTRFhFX2pfbDJHbWdOT2FZV052Smc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T04:26:02+00:00",
+          "title": "Toyota Racing v1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "e91fdf19292a3114801c6250",
       "topic": "racing_games",
       "title": "Need for Speed™ - Steam",
@@ -914,32 +940,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T17:08:41+00:00",
           "title": "Buy LEGO Batman: Legacy of the Dark Knight - Steam"
-        }
-      ]
-    },
-    {
-      "id": "635bc015a9390cdbc4a262f0",
-      "topic": "racing_games",
-      "title": "Test Drive Unlimited Solar Crown - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb0pDWnN2N0ZjNDVkTFF2dEZJZkF4aGdiQ2t0cXdJdFZUbGVYOW1UU2RBLXdPSkJPZlRQOHhTWkU0aXBKY3VCaWhxLXRTV05JR3JZaXlEdHlwckFCa1dlWHZnYjYyQ1VFQndDUGFaYTZaSHp2WHNZT3FxT2pKUHh4ejdR?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Test Drive Unlimited Solar Crown Steam",
-      "published_utc": "2026-12-10T22:41:49+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb0pDWnN2N0ZjNDVkTFF2dEZJZkF4aGdiQ2t0cXdJdFZUbGVYOW1UU2RBLXdPSkJPZlRQOHhTWkU0aXBKY3VCaWhxLXRTV05JR3JZaXlEdHlwckFCa1dlWHZnYjYyQ1VFQndDUGFaYTZaSHp2WHNZT3FxT2pKUHh4ejdR?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T22:41:49+00:00",
-          "title": "Test Drive Unlimited Solar Crown - Steam"
         }
       ]
     },
@@ -1678,32 +1678,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T20:51:35+00:00",
           "title": "F1 2026 Track Sponsor REWORK - SINGAPORE GP - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "1e510b65c86f3cc86db17f9e",
-      "topic": "racing_games",
-      "title": "2027 IMSA Verstappen #03 Livery 1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKcGx6R3F4eTN2c2ZXTzBOOFZzX0ZqUkpxRk4ybDlkdmgtcUY3cWRJenVkU05oa1Y3QnAtQ3RBQ25YU1JjTzNUVmZ6dzN4eE8wWHctN0g0YnRPZ0VqQW0tYUZpcGx5dnRpNzZMajM5LWVnRUlLMGdPVGNiYw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "2027 IMSA Verstappen #03 Livery 1.0 overtake.gg",
-      "published_utc": "2026-12-10T20:34:14+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKcGx6R3F4eTN2c2ZXTzBOOFZzX0ZqUkpxRk4ybDlkdmgtcUY3cWRJenVkU05oa1Y3QnAtQ3RBQ25YU1JjTzNUVmZ6dzN4eE8wWHctN0g0YnRPZ0VqQW0tYUZpcGx5dnRpNzZMajM5LWVnRUlLMGdPVGNiYw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-10T20:34:14+00:00",
-          "title": "2027 IMSA Verstappen #03 Livery 1.0 - overtake.gg"
         }
       ]
     },
@@ -3773,32 +3747,6 @@
       ]
     },
     {
-      "id": "c2a91275cd232ec806a857f2",
-      "topic": "racing_games",
-      "title": "Takeover 2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkwtcWxwbmpFWDZTSlFJM0hndjJnYjhFWm5SQUxoeU1wbnh6Q1VmQVZReDlRVTdod0hMMlRqYzYwQTZuNVFsR3pVMXNlS0llNlR5V0VJVEZvTnc1TGdLcXNGMUQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Takeover 2 Steam",
-      "published_utc": "2026-12-11T14:16:48+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkwtcWxwbmpFWDZTSlFJM0hndjJnYjhFWm5SQUxoeU1wbnh6Q1VmQVZReDlRVTdod0hMMlRqYzYwQTZuNVFsR3pVMXNlS0llNlR5V0VJVEZvTnc1TGdLcXNGMUQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T14:16:48+00:00",
-          "title": "Takeover 2 - Steam"
-        }
-      ]
-    },
-    {
       "id": "9ef5943d0e20adecab8b08e5",
       "topic": "racing_games",
       "title": "iRacing® Studios NASCAR 26 - Patch Notes - December 10 - Steam",
@@ -3925,32 +3873,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T18:20:54+00:00",
           "title": "WRC 2015, Citroen DS3 and VW Polo 1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "c612557208f9ec941cb1a754",
-      "topic": "racing_games",
-      "title": "T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFQ5SnQtTV9mM1BuSEQySzRYVkVadFdETkhUV0h0SU5DWHJXc2tvM2xOYlZSRmlTWTJJaVlMSkRTR3JOZzZsc3FHdVV1TnplNkFpaHZkUW1wVG9QV1dwWW1ERVJTLTRiU3dqcE5ZUWVLRW93QkhrUXdZRjgtSmNWT2dRM3BjeTRE?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 1 overtake.gg",
-      "published_utc": "2026-12-11T11:45:36+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFQ5SnQtTV9mM1BuSEQySzRYVkVadFdETkhUV0h0SU5DWHJXc2tvM2xOYlZSRmlTWTJJaVlMSkRTR3JOZzZsc3FHdVV1TnplNkFpaHZkUW1wVG9QV1dwWW1ERVJTLTRiU3dqcE5ZUWVLRW93QkhrUXdZRjgtSmNWT2dRM3BjeTRE?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T11:45:36+00:00",
-          "title": "T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 1 - overtake.gg"
         }
       ]
     },
@@ -4359,6 +4281,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "c34287fbc444",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0lLS2VGVkxyeXRWSFJjczA0aHE1cVdxVURWd3paODdHWmNYT29yRXplNE1rbGY1YjNoZi1temVmRlYwVjhyYUpFNG5jVHVVdHktRk5aYWZzRmlrb1A4RzhlVDduSnk5cFQybGZ2WTBjSlA0am9GQ2ZTWHp4UEl6VU5Id255UQ?oc=5",
@@ -4888,6 +4811,163 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T22:04:49+00:00",
           "title": "Gran Turismo 5 Helmets For VRC-RHP - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "69f66a6d7bbd9f69a8c1dbf7",
+      "topic": "racing_games",
+      "title": "Forza Horizon 5: Hot Wheels - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UakhTNEp2WVJGUUUzVk0wV0M5YWZYVWpmMDFHN2N6a1ZiRnFXcVVHTmd3dXNHMHRLN1RNZUEwLTNjQy1fWjZXaTVFTmhQVGJ3N0tMTmxGSVpwTXV4NDdEUFloSVhwdTlXc3Blc1JNd3MycHoyRnF0VGlB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5: Hot Wheels Steam",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UakhTNEp2WVJGUUUzVk0wV0M5YWZYVWpmMDFHN2N6a1ZiRnFXcVVHTmd3dXNHMHRLN1RNZUEwLTNjQy1fWjZXaTVFTmhQVGJ3N0tMTmxGSVpwTXV4NDdEUFloSVhwdTlXc3Blc1JNd3MycHoyRnF0VGlB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Forza Horizon 5: Hot Wheels - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fb17145c039b60bfe885751f",
+      "topic": "racing_games",
+      "title": "Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCeWVFSDBZcTBKY2c3MmI5VFpIRlZObXpTVkFkUjNEdV9yaUNyWWVCc01lNXNBQXVHQTJ6N3JMb3NWam9mTHQ5dUlELXB5ZlNBN0xURklrT1JPWnRWWDZBV3ZxTk9jLWxQX3I2S2N1Y0FWWG9FQUl6NGdHWGg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5 Steam",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCeWVFSDBZcTBKY2c3MmI5VFpIRlZObXpTVkFkUjNEdV9yaUNyWWVCc01lNXNBQXVHQTJ6N3JMb3NWam9mTHQ5dUlELXB5ZlNBN0xURklrT1JPWnRWWDZBV3ZxTk9jLWxQX3I2S2N1Y0FWWG9FQUl6NGdHWGg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Forza Horizon 5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d38a189393a4db5a09f9554b",
+      "topic": "racing_games",
+      "title": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWcwdUxRc3RnLXlWQzdfM3pvM2Rqemk5UWY0X2dVWnY0WHllNzhZb1pIYUpQaUlvekI0cHFjczNBOGVtdDRDenZHQlhOcUZQQ0lxank0bHhfQ3JlS0FNZTNZMS1uLW9sOHVuZllsNVkzNnJ2MUpVTG05TUVpMERna0tFV3pRcmZDSmc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards Steam",
+      "published_utc": "2026-12-11T11:52:10+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "c34287fbc444",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWcwdUxRc3RnLXlWQzdfM3pvM2Rqemk5UWY0X2dVWnY0WHllNzhZb1pIYUpQaUlvekI0cHFjczNBOGVtdDRDenZHQlhOcUZQQ0lxank0bHhfQ3JlS0FNZTNZMS1uLW9sOHVuZllsNVkzNnJ2MUpVTG05TUVpMERna0tFV3pRcmZDSmc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T11:52:10+00:00",
+          "title": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b10e3510ee6254348a9146c3",
+      "topic": "racing_games",
+      "title": "T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQV9Ma3JpOWVzeW9pNnFtS3V3bHpvbktOcjhYcGxQT2hJNWZfUm00dTg4Z25tVGVyajIzTEluTHF4S091akpRX1NKOXN1Q0czbDIzSkpXdVJ2cmxCZ0lVZEpiZDZqdmtiRlU3TGVLUUhjOEdkSWpTNmE1WGJ2bjJxZXluZlBNczJRMHVOS0RPWm41Zw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 - Updates overtake.gg",
+      "published_utc": "2026-12-11T11:45:36+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQV9Ma3JpOWVzeW9pNnFtS3V3bHpvbktOcjhYcGxQT2hJNWZfUm00dTg4Z25tVGVyajIzTEluTHF4S091akpRX1NKOXN1Q0czbDIzSkpXdVJ2cmxCZ0lVZEpiZDZqdmtiRlU3TGVLUUhjOEdkSWpTNmE1WGJ2bjJxZXluZlBNczJRMHVOS0RPWm41Zw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T11:45:36+00:00",
+          "title": "T78 190E Evo2 - DTM 92 - Diebels Zakspeed #28 - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "64ac729ea730343d0e7feb8b",
+      "topic": "racing_games",
+      "title": "Resources by elpopo664 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zd1FmVlNsYjhHeGRuSGRReVJCTm5LaF9aRWNFRW9JTDhaU0w2d1ZjTGU4eGR6ZTRMZk5ucllRM2FJWXF4LUFzM295Nko3MjZlTktaX3FXRVdoT01mTzdKQi1Na2pYTm1zWk10eA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Resources by elpopo664 overtake.gg",
+      "published_utc": "2026-12-10T18:47:23+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zd1FmVlNsYjhHeGRuSGRReVJCTm5LaF9aRWNFRW9JTDhaU0w2d1ZjTGU4eGR6ZTRMZk5ucllRM2FJWXF4LUFzM295Nko3MjZlTktaX3FXRVdoT01mTzdKQi1Na2pYTm1zWk10eA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-10T18:47:23+00:00",
+          "title": "Resources by elpopo664 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "544424b2914537db8f1751ee",
+      "topic": "racing_games",
+      "title": "speedpark - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvbjBKTWZxcEQwVkpFTFpaOXA3cmo2ejNpc0M1MGNXREswSC1rek1QYUpRdmJrenA1Tk1NVG1iSFBSbG9hS0xKelFmbkhnd2NR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "speedpark overtake.gg",
+      "published_utc": "2026-12-11T09:48:09+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvbjBKTWZxcEQwVkpFTFpaOXA3cmo2ejNpc0M1MGNXREswSC1rek1QYUpRdmJrenA1Tk1NVG1iSFBSbG9hS0xKelFmbkhnd2NR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T09:48:09+00:00",
+          "title": "speedpark - overtake.gg"
         }
       ]
     }

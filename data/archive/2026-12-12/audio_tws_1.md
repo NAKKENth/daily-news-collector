@@ -1,4 +1,4 @@
-# tws / 2026-12-12 / 候補 1–46
+# tws / 2026-12-12 / 候補 1–47
 
 - [ ＜ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール](https://www.phileweb.com/news/d-av/202612/12/66622.html) — PHILE WEB｜優先｜2026-12-12T06:59:47+00:00 UTC｜article_metadata
 - [Apple explains why the new Custom EQ feature on AirPods is so simple](https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple) — 9to5Mac AirPods｜優先｜2026-12-11T21:01:33+00:00 UTC｜feed_published
@@ -22,6 +22,7 @@
 - [JBL Charge 6 - JBL](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XZlluR3ZuQWo4aXRnZ296V0Z1M2hBYjE1ckNMZFB4Z3Q3eXRONUxJbnRpMkVyWjM5UnZNMTBqSDkxd1Y0d3ZJM0pfUHBCNUJYRlFtdUw3UlAtY1NOSkNWS0tKS09jZWRVNElj?oc=5) — JBL｜要確認｜2026-12-12T06:13:07+00:00 UTC｜discovery_index
 - [JBL Live 460NC - JBL](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KbWl1NTlXbUR6aW5MVWYyMXQ1YmtFRFcyOVVnZkt2N01ZbFpqUGJhNFZmZ0h6UWN6b0ZGMnRIMThJaWRhSlphSXJuOUtQaEVSUUdkbU9hbXFuUU85bjhubjdDSmZwZ0I2cTJ2TnBlZXMwZnExZHRiU2h3?oc=5) — JBL｜要確認｜2026-12-12T00:32:39+00:00 UTC｜discovery_index
 - [JBL PRX908 - JBL](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Z1BCSF9lRzhUYmVwUzdZMGlSY2hpZTZiZ3N0LS11THpWc3FBNEhwZzJUVlNRc2RScldDc3NNUkZ6ZnRCelBVTlJJZTRaQjlNSjJFUGRhZUNpdVE?oc=5) — JBL｜要確認｜2026-12-12T04:31:20+00:00 UTC｜discovery_index
+- [Legendary JBL sound that hits harder with AI Sound Boost - JBL UK](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5) — JBL｜要確認｜2026-12-12T04:33:22+00:00 UTC｜discovery_index
 - [Login to OnePlus account is not working & I don't know when it will Logout. - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZDRfUVFaakdLcVlCVlV0WmtCalpmUmd2NW9sWE5lMFNpX012b0JTUGl3eGpGZDBZaXlpaml4My00ZEVqQkR1a2lLOTBTOFlHcUk0ZnlXeUNwWUlFdk5fSUVkbTZZc2c?oc=5) — OnePlus Audio｜要確認｜2026-12-12T10:34:01+00:00 UTC｜discovery_index
 - [Nord ce6 control panel - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZR3haQUxYYVlqYU1kMWowSFRmekM4ZWNac25nY2ZnT1JxRllVbWNDeTNzQ3FfeTJjNG5udHpwV3JXWmhSdWlTcDdUaVQxTDQtMV90ek1FN1o0TkNrdmdhUDVCVjM5ZVk?oc=5) — OnePlus Audio｜要確認｜2026-12-11T18:36:37+00:00 UTC｜discovery_index
 - [Nothing Phone 3 512GB is back to $599 with $200 off - Android Authority](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtNjJOUkJwYkpweGNwQTlkQmxaUVBUUTF4REtxcWFoYjBLNG82UVd4QTVTOUJUbGRQeDhiTHlmQzJTc2JmUm1yRWZNRFJXWEFmcUdwUDM3VklHQ2dsZ2pLWjJUdV9tSndsZUNDQXV3VEtPVHJHTE5n?oc=5) — Android Authority TWS｜要確認｜2026-12-11T16:30:00+00:00 UTC｜discovery_index

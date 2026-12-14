@@ -1,4 +1,4 @@
-# wired / 2026-12-10 / 候補 51–78
+# wired / 2026-12-10 / 候補 51–79
 
 - [Closed: Fiio DM15 R2R Desktop/Portable CD Transport - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzRqc25CLXZ4Z29DVi1xek9yTnYwaUNfR19nYi1nZ0lTdVBMN1F5V2Z3RzNtajhueGstV05wdnI0YXRWRXctSVl2TFoyU3hxWHJYWVRDb1NjUl91NXMzY0hCUllQaHFCQ2M1TjREd1BsbFRPQl9ueGNlem5HaDNISzVoMnZxVVNaa2lVcV94VkY?oc=5) — Head-Fi｜要確認｜2026-12-09T21:20:52+00:00 UTC｜discovery_index
 - [Head(amame) Pro w/ Case and Stand - Head-Fi.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW1ZZDA4bFJKZ2pQclBWb183Ynl4by1vY0lSWlBVN05Ia0hsYmdQWms0ZHgyaDhCdnlHaGFZXzdQN3pNa1l1NUhCT1RkZ09ITzgyRjJ3NGlxY0huSGstcTlyam1CSXlRMHVYbjNsaHpaRE8xQjc5ZWRXUGpoVmlweg?oc=5) — Head-Fi｜要確認｜2026-12-10T12:26:49+00:00 UTC｜discovery_index
@@ -28,3 +28,4 @@
 - [Westone Mach 60 + Sogno I/O -iFi GO pod Wireless Bundle - Head-Fi.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkpkU0JCelp3MVY5QVBPeTc4Z2cyM3h5QmtFOHp6ZUZaV3hzTmk4ZmkzTzVhck11TGRWV2pPZjFFTGtSNGVfWHdYS3QtOHd4eWNzcXEya1JyRWQyeXJ1YjczckEtWkx6dGxqLXFjTm5kUmllV1NiV3RxdHRrbk1ZTWZGemE2cy15a0EtQWlYRUdZQ0g2dXBaeGFxVjY?oc=5) — Head-Fi｜要確認｜2026-12-10T08:00:00+00:00 UTC｜discovery_index
 - [Xenns Mangird Top Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TaXZJVkNDTTdfUnZUSzRUcklibUhvTWhMVDRyLUFQU0gzTVRWdWs1SWFLRkpOUUhnUGppN1RDaDJ2X3hzQlhNQjNaRmhfeGlXQ01lRGtlNEFnYmxHT2tOZWJfTUlPMG01d3ZmekJWQTVRNzg?oc=5) — Head-Fi｜要確認｜2026-12-09T23:09:39+00:00 UTC｜discovery_index
 - [\[PD\] Audirect 4.4mm interconnect cable - Head-Fi.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMy13aGhpLWZIbGdNY21RRmliekY4dXpsTDZhVWdhQnM4RkJuenhSXzQtem5wajVHeUx5YmZ5UHJFUDQ1MU5fTW1oWnJtR21RVUxDVjRZVl9GOVBSYXFUYl9kWWllWDhLTFNwMG5DTzlHQnRINXFEdFRBakRpSmVGaFdHbEdzbjA?oc=5) — Head-Fi｜要確認｜2026-12-10T09:26:05+00:00 UTC｜discovery_index
+- [marmuraedition - Head-Fi.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ncDlHelpSekxFNjNDVVNiZTdwQ1hMd2Y2Smx2cWVQTGFtSldIcDRPcUhyX29EZ2tLTlRLRTM1T3ZzVVFWNUhBbmZXdWJ6Si1sMy1RaFFiNA?oc=5) — Head-Fi｜要確認｜2026-12-10T14:11:52+00:00 UTC｜discovery_index

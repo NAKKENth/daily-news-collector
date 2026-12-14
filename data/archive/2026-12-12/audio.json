@@ -1005,6 +1005,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ecf7da6a8935",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlJTMkZYbkRzUlJaN2hrbWh6cnIzcVZhbXY2NFN6bS1FM0U1RmYtaS1ETDRBbV9VSjJPUDRPS2R6ZmNaN2dVaWtEcXFIMl9YOEo4S1ZkS3ZScE4zbmFUVGtlc3dJTnlldk5zQVVpVjA1YlZKNEVDN0drN0lSeTJqc0hQRkdxSnh4cHc?oc=5",
@@ -3204,32 +3205,6 @@
       ]
     },
     {
-      "id": "cd9c0376b8963651bf4836d9",
-      "topic": "wired",
-      "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中",
-      "url": "http://www.phileweb.com/news/hobby/202612/13/8804.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "サブスクリプション型音楽配信サービス「amazon music Unlimited」を3ヶ月無料で体験できるキャンペーンが実施されている。",
-      "published_utc": "2026-12-12T11:00:36+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "http://www.phileweb.com/news/hobby/202612/13/8804.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-12T11:00:36+00:00",
-          "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中"
-        }
-      ]
-    },
-    {
       "id": "1d4a983ecd11ea680f0a3002",
       "topic": "tws",
       "title": "How do I return an order? - JBL",
@@ -3590,6 +3565,85 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-12T11:58:37+00:00",
           "title": "【特別対談】タオック×ビクタースタジオ、キーマン達が語る、その音作りとTAOC製品の魅力"
+        }
+      ]
+    },
+    {
+      "id": "851e52744b2edf81f427f472",
+      "topic": "portable_dac",
+      "title": "Teac PD-301 CD Player Review (NTTY) | Page 2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREVhMDdTVnlwbHlKM2tseS1oYVFkQm9VMzN4Vkhia0JDOS0wSmdHdWYxNlRnenVIRmc2ZVJ5Rmc2SXVWSWVyM21BSDlmVHJvVkVDUHduZG42N21WelRZSnk4WXRUb2VQMHZWbTlTamx3Ql9oT08xVkJoOEhsZkNwSS1QZlNBVGJzdVhKaVZsWkVXQ3RZamZwczl2RmNEMlozMzltVUk4NGo?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Teac PD-301 CD Player Review (NTTY) | Page 2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T17:33:52+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREVhMDdTVnlwbHlKM2tseS1oYVFkQm9VMzN4Vkhia0JDOS0wSmdHdWYxNlRnenVIRmc2ZVJ5Rmc2SXVWSWVyM21BSDlmVHJvVkVDUHduZG42N21WelRZSnk4WXRUb2VQMHZWbTlTamx3Ql9oT08xVkJoOEhsZkNwSS1QZlNBVGJzdVhKaVZsWkVXQ3RZamZwczl2RmNEMlozMzltVUk4NGo?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T17:33:52+00:00",
+          "title": "Teac PD-301 CD Player Review (NTTY) | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "98d62e2da8652eaa18d02ff5",
+      "topic": "tws",
+      "title": "Legendary JBL sound that hits harder with AI Sound Boost - JBL UK",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL UK",
+      "description": "Legendary JBL sound that hits harder with AI Sound Boost JBL UK",
+      "published_utc": "2026-12-12T04:33:22+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL UK",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T04:33:22+00:00",
+          "title": "Legendary JBL sound that hits harder with AI Sound Boost - JBL UK"
+        }
+      ]
+    },
+    {
+      "id": "bc8dac423df79a614add6dec",
+      "topic": "wired",
+      "title": "IEMs, which ones do you think are beautiful? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQay12OUhoU2hYd2lRT1dFLV90ajBpVUVoSVBTdGRrdnp3MkwzS00tbHROQzhoQjYzRUVydEwtSXpON3JnZWNYUjUyRFdoVG9XT2ZGSVJBMnEzeUZ5aG5vZ0c5Umt5YmNWYXlDaXRiYjNFQkZzc0MybnNXMFA3S1h3aDJSdDZmSGlYWHpKUEtlcnV0TjdIa0dDVlBUNA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "IEMs, which ones do you think are beautiful? Head-Fi.org",
+      "published_utc": "2026-12-11T19:43:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ecf7da6a8935",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQay12OUhoU2hYd2lRT1dFLV90ajBpVUVoSVBTdGRrdnp3MkwzS00tbHROQzhoQjYzRUVydEwtSXpON3JnZWNYUjUyRFdoVG9XT2ZGSVJBMnEzeUZ5aG5vZ0c5Umt5YmNWYXlDaXRiYjNFQkZzc0MybnNXMFA3S1h3aDJSdDZmSGlYWHpKUEtlcnV0TjdIa0dDVlBUNA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T19:43:40+00:00",
+          "title": "IEMs, which ones do you think are beautiful? - Head-Fi.org"
         }
       ]
     }
