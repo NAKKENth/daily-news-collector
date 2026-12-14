@@ -25,8 +25,8 @@
 - [ハイエンドGPUの排熱対策に――200mmファン2基搭載のPCケース「Torrent 2」シリーズが店頭に](https://www.itmedia.co.jp/pcuser/articles/2612/14/news057.html) — ITmedia Mobile｜要確認｜2026-12-14T06:30:00+00:00 UTC｜feed_published
 - [ヒヤリハット報告で「PayPay」自動付与！　安藤ハザマ×L is Bの安全DX新戦略：LUC2026（1/2 ページ）](https://built.itmedia.co.jp/bt/articles/2612/14/news075.html) — ITmedia Mobile｜要確認｜2026-12-14T09:51:00+00:00 UTC｜article_metadata
 - [初代iPodの衝撃とiPhone 4の試練、サブスクからAIの時代へ 「音楽の聴き方」で振り返るモバイルの進化](https://www.itmedia.co.jp/mobile/articles/2612/12/news001.html) — ITmedia Mobile｜要確認｜2026-12-14T01:00:00+00:00 UTC｜feed_published
-- [化学メーカーの大幅増益は、世界景気の回復を意味するのか](https://monoist.itmedia.co.jp/mn/articles/2612/14/news005.html) — ITmedia Mobile｜要確認｜2026-12-13T22:00:00+00:00 UTC｜feed_published
-- [品質を高めるはずの治具／装置が、逆に品質不良を生む理由](https://monoist.itmedia.co.jp/mn/articles/2612/14/news003.html) — ITmedia Mobile｜要確認｜2026-12-14T00:00:00+00:00 UTC｜feed_published
+- [化学メーカーの大幅増益は、世界景気の回復を意味するのか：ごりおの化学素材業界最前線レポート（7）（1/3 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/14/news005.html) — ITmedia Mobile｜要確認｜2026-12-13T22:00:00+00:00 UTC｜article_metadata
+- [品質を高めるはずの治具／装置が、逆に品質不良を生む理由：製品リコールを生む品質不良の原因と対策（9）（1/2 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/14/news003.html) — ITmedia Mobile｜要確認｜2026-12-14T00:00:00+00:00 UTC｜article_metadata
 - [多重下請けはもう必要ない 人月商売をやめたSHIFT、AI駆動開発で「プログラマー不要」と言い切る理由](https://www.itmedia.co.jp/business/articles/2612/14/news014.html) — ITmedia Mobile｜要確認｜2026-12-13T23:30:00+00:00 UTC｜feed_published
 - [経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは](https://www.itmedia.co.jp/business/articles/2612/14/news017.html) — ITmedia Mobile｜要確認｜2026-12-13T22:00:00+00:00 UTC｜feed_published
 - [EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5pVnVWX015ZVdLQ1RTdWE2MGhRTUdXREpDbTZvY0RtWU9hSnJCdkJ4WXdJaDRCMEhZckd2Ykh2Q2x6X3doRC05aU9YYnYzZ0ZMQjhBVDhhNnN3bDFEb3lzY0hfTGZEVWVhWUZfUzFuYmlCOTM4dnVaWUVwLTRKTkJsSGRrRWIwVzJxSnF6dXJKeFR4blpzbDI2SEtWeGZxMDFLVnkwS20?oc=5) — OverTake｜要確認｜2026-12-14T02:10:51+00:00 UTC｜discovery_index

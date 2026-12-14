@@ -1,5 +1,6 @@
-# wired / 2026-12-11 / 候補 151–156
+# wired / 2026-12-11 / 候補 151–157
 
+- [佐々木 喜洋 - PHILE WEB](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNYU9ZSjZINW5XOUNlQzZCcU1qNHBNcHlpb0ZvYnJZRmdGV095aS13anZWd3cyRjRNa3RfT2JXN0RiZ2x0MS1ETndSU1Rpc0NxekNTN0N2S3RwNGRWSHdVcS1kbENSM2Ja?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
 - [山之内 正 - PHILE WEB](https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZHJQdVVMVzBNYnB3c25NbHF2N2p1MFRqQ0pTQ0NKbFNvX0hkSnFhN2pzZnA4RGxOWVp6YzFPWk9sbEZER1FHX0RNVVMwVTVuTXJTb1dxQkRkNkhJOTQ2VDZOWGVDU2dzSW84?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
 - [特定商取引法に基づく表記 - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uN056UFg5c0FpV0lkaC1yRGVaeFBKblFmMGJqSjF5X3pudTFTTlYzemtKakNpeVVBMVNraFJlUFo5TkRXTkQ2akRRM0lxLV85UGNBX1JNZUoxS25zWU9YSkE2aUwtQQ?oc=5) — PHILE WEB｜要確認｜2026-12-11T08:00:00+00:00 UTC｜discovery_index
 - [米サイバー軍がサイバー攻撃の標的に。2つの内部用ネットワークに侵入される - Gadget Gate](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zQ3psbTZTNko5RlVOa0dBZkVad20tbEZ5bXVjLXNkY2pXS1lSYS1Kb2lod2Z3SkZyc0VYSkpFVWRfTGtiNVlQYW1GdDZXeHVPNFE?oc=5) — PHILE WEB｜要確認｜2026-12-11T07:45:00+00:00 UTC｜discovery_index

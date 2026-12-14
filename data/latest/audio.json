@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "999194b93c9d0527d01f0821",
-      "topic": "tws",
-      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
-      "published_utc": "2026-12-14T08:28:12+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T08:28:12+00:00",
-          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
-        }
-      ]
-    },
-    {
       "id": "da1390ad9f2dec4db1d12e44",
       "topic": "tws",
       "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
@@ -398,18 +372,18 @@
       ]
     },
     {
-      "id": "7ae80d5c48857fd5f193a952",
+      "id": "830e1bba415715189f1f0d96",
       "topic": "wired",
       "title": "“プロデューサー気分”も味わえるBluetoothスピーカー。JBL「BandBox Solo」のAI機能で遊ぼう！",
-      "url": "http://www.phileweb.com/review/article/202612/14/6781.html",
+      "url": "https://www.phileweb.com/review/article/202612/14/6781.html",
       "source": "PHILE WEB",
       "publisher": "PHILE WEB",
       "description": "音響デバイスという点でホームオーディオと楽器用プロオーディオは近しい。今回の「ザ・良音計画」だが、主役はJBL……でもギターアンプだ！……とも言い切れない個性派にして話題のAIスマートギターアンプ＆Bluetoothスピーカー「BandBox Solo」だ！",
-      "published_utc": "2026-12-13T18:45:23+00:00",
+      "published_utc": "2026-12-13T21:30:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -420,8 +394,20 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T18:45:23+00:00",
           "title": "“プロデューサー気分”も味わえるBluetoothスピーカー。JBL「BandBox Solo」のAI機能で遊ぼう！"
+        },
+        {
+          "url": "https://www.phileweb.com/review/article/202612/14/6781.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-13T21:30:00+00:00",
+          "title": "“プロデューサー気分”も味わえるBluetoothスピーカー。JBL「BandBox Solo」のAI機能で遊ぼう！"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T06:30:00+09:00",
+      "article_modified_raw": "2026-12-15T00:05:18+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0661d718ac77ce979d22e637",
@@ -524,6 +510,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4f96a5a92922",
       "sources": [
         {
           "url": "http://www.phileweb.com/news/hobby/202612/18/8807.html",
@@ -536,18 +523,18 @@
       ]
     },
     {
-      "id": "37de31e1f1b1ec25770059b3",
+      "id": "ca85e025418c564907115f7d",
       "topic": "wired",
       "title": "『5 - 嵐という時間 -』はなぜ「1本の映画」として必見なのか。是枝裕和×分福が映し出す“人間の記録”",
-      "url": "http://www.phileweb.com/review/column/202612/14/3270.html",
+      "url": "https://www.phileweb.com/review/column/202612/14/3270.html",
       "source": "PHILE WEB",
       "publisher": "PHILE WEB",
       "description": "12月15日（火）より、Prime VideoにてPrime Original映画『5 - 嵐という時間 -』の世界独占配信がスタートする。配信開始を目前に控えた今、嵐という存在の大きさと、本作が持つ「映画」としての特別な意味を改めて考える。",
-      "published_utc": "2026-12-14T07:58:14+00:00",
+      "published_utc": "2026-12-14T08:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -558,8 +545,20 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T07:58:14+00:00",
           "title": "『5 - 嵐という時間 -』はなぜ「1本の映画」として必見なのか。是枝裕和×分福が映し出す“人間の記録”"
+        },
+        {
+          "url": "https://www.phileweb.com/review/column/202612/14/3270.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "『5 - 嵐という時間 -』はなぜ「1本の映画」として必見なのか。是枝裕和×分福が映し出す“人間の記録”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:00:00+09:00",
+      "article_modified_raw": "2026-12-14T16:58:14+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e9c32c83122fec5c7f49e458",
@@ -642,18 +641,18 @@
       "enrichment_error": "HTTPConnectionPool(host='www.phileweb.com', port=80): Max retries exceeded with url: /news/audio/202612/14/28527.html (Caused by ConnectTimeoutError(<HTTPConnec"
     },
     {
-      "id": "9b408124da477919b59dd705",
+      "id": "302f88baa45df6953f5a6b53",
       "topic": "wired",
       "title": "コール徳島店、「第5回Monthly撮影会」を12/24開催。今回のテーマは「城跡フォトウォーク」",
-      "url": "http://www.phileweb.com/news/d-camera/202612/14/1386.html",
+      "url": "https://www.phileweb.com/news/d-camera/202612/14/1386.html",
       "source": "PHILE WEB",
       "publisher": "PHILE WEB",
       "description": "コール徳島店が8月よりスタートした「Monthly撮影会」の12月開催が、クリスマスイブの24日（木）に決定した。毎回テーマを掲げており、今回のテーマは「城跡フォトウォーク」だ。",
       "published_utc": "2026-12-14T02:15:11+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -664,22 +663,34 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T02:15:11+00:00",
           "title": "コール徳島店、「第5回Monthly撮影会」を12/24開催。今回のテーマは「城跡フォトウォーク」"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-camera/202612/14/1386.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-14T02:15:11+00:00",
+          "title": "コール徳島店、「第5回Monthly撮影会」を12/24開催。今回のテーマは「城跡フォトウォーク」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T11:15:11+09:00",
+      "article_modified_raw": "2026-12-14T11:15:11+09:00",
+      "enrichment": "article_metadata"
     },
     {
-      "id": "26a2a7403ce1e7dce3d4ca54",
+      "id": "5f41607c0230bfc4f9607a8b",
       "topic": "wired",
       "title": "Prime Videoや配送特典などを家族と共有可能に。「Amazonファミリー」日本でも提供開始",
-      "url": "http://www.phileweb.com/news/hobby/202612/14/8806.html",
+      "url": "https://www.phileweb.com/news/hobby/202612/14/8806.html",
       "source": "PHILE WEB",
       "publisher": "PHILE WEB",
       "description": "Amazonは、プライム会員特典の一部を同居する家族と追加料金なしで共有できる新サービス「Amazonファミリー」を、本日12月14日より日本でも提供開始した。",
       "published_utc": "2026-12-14T06:18:39+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -690,8 +701,20 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T06:18:39+00:00",
           "title": "Prime Videoや配送特典などを家族と共有可能に。「Amazonファミリー」日本でも提供開始"
+        },
+        {
+          "url": "https://www.phileweb.com/news/hobby/202612/14/8806.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-14T06:18:39+00:00",
+          "title": "Prime Videoや配送特典などを家族と共有可能に。「Amazonファミリー」日本でも提供開始"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T15:18:39+09:00",
+      "article_modified_raw": "2026-12-14T15:18:39+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3490463ec6b97df158cd1852",
@@ -2499,6 +2522,193 @@
           "title": "ACCENTUM Clip - Sennheiser Malaysia"
         }
       ]
+    },
+    {
+      "id": "08ef47b3f75cb608041c85a0",
+      "topic": "wired",
+      "title": "Activo Scoop - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZHdUTnZLeTFoRkVmd3h2Mlg3a1c5ZHgtaGxral94bnl2Qy1WWTctSmMtdGdidUFCTFRfdDZYQzdSSVliSVZCNHo2V3JMb0t2LUtLSmhhNzJKV3JXcW9vXzIzYjlSUDhjMUpr?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Activo Scoop - Reviews Head-Fi.org",
+      "published_utc": "2026-12-14T06:21:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZHdUTnZLeTFoRkVmd3h2Mlg3a1c5ZHgtaGxral94bnl2Qy1WWTctSmMtdGdidUFCTFRfdDZYQzdSSVliSVZCNHo2V3JMb0t2LUtLSmhhNzJKV3JXcW9vXzIzYjlSUDhjMUpr?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T06:21:43+00:00",
+          "title": "Activo Scoop - Reviews - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a395c53992a96bc1d313f41b",
+      "topic": "wired",
+      "title": "Faith Audio Labs E800 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51NzVPRV9BY0F5N1lmX1ljUThJeTNJbnFVSTJqZEJhYk1DTTJQXy14THFHZk5rVjJPdzVZc1lMSEl4MkNMckdvbTd2Q1E5NmMyNTNIeE16bU9BSTh1ZkdJbUJubDZldXJySWRPcXVn?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Faith Audio Labs E800 Head-Fi.org",
+      "published_utc": "2026-12-14T11:08:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51NzVPRV9BY0F5N1lmX1ljUThJeTNJbnFVSTJqZEJhYk1DTTJQXy14THFHZk5rVjJPdzVZc1lMSEl4MkNMckdvbTd2Q1E5NmMyNTNIeE16bU9BSTh1ZkdJbUJubDZldXJySWRPcXVn?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:08:00+00:00",
+          "title": "Faith Audio Labs E800 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "9c6b9f872a2ca4bf79a3acbe",
+      "topic": "wired",
+      "title": "Shure SRH1540 (Bal Cable; Spare Pads) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2ZsR0NyTGRWSmx6MXdfcG82LUFCM0o4TTRhbnoyMlAyZVdUVVAwMXUwOURLWFpSbUU3d2xwaUFaN0NvT2thX1Y5TWhXT042em53OXkwbUZLOHptb3Rnd2h0NnJHU0ZoQTZFN21tR3VrOHFuT0tZSXh4MnlyTHFFRWc1OEY?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Shure SRH1540 (Bal Cable; Spare Pads) Head-Fi.org",
+      "published_utc": "2026-12-14T07:28:56+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2ZsR0NyTGRWSmx6MXdfcG82LUFCM0o4TTRhbnoyMlAyZVdUVVAwMXUwOURLWFpSbUU3d2xwaUFaN0NvT2thX1Y5TWhXT042em53OXkwbUZLOHptb3Rnd2h0NnJHU0ZoQTZFN21tR3VrOHFuT0tZSXh4MnlyTHFFRWc1OEY?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T07:28:56+00:00",
+          "title": "Shure SRH1540 (Bal Cable; Spare Pads) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "40cda6da608b64a141e7229e",
+      "topic": "wired",
+      "title": "Original First Batch Sennheiser Orpheus Set: HE-90 + HEV-90 - Serviced - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTI3YnVLckFGeWd6Smo1ODljdHVtMnVSOTQ2dkd1TWN6X3V2akYtdEFtTHY0SVNNM3lLSXNMaW9IYXBscXRoY0FDTk5HeGEwTUI2UkdjZ3NtU2JuZVVnWmRTVnROZU9JZ3luTTdaZU5aNldhOVgxbm9zU3JlRkV0aS1xakZVbVZRRmlTNEFUeWQtOXptNkJGUkpvMEFERTNVWjRSVGxTUUpINnRia1E?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Original First Batch Sennheiser Orpheus Set: HE-90 + HEV-90 - Serviced Head-Fi.org",
+      "published_utc": "2026-12-14T09:53:49+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTI3YnVLckFGeWd6Smo1ODljdHVtMnVSOTQ2dkd1TWN6X3V2akYtdEFtTHY0SVNNM3lLSXNMaW9IYXBscXRoY0FDTk5HeGEwTUI2UkdjZ3NtU2JuZVVnWmRTVnROZU9JZ3luTTdaZU5aNldhOVgxbm9zU3JlRkV0aS1xakZVbVZRRmlTNEFUeWQtOXptNkJGUkpvMEFERTNVWjRSVGxTUUpINnRia1E?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:53:49+00:00",
+          "title": "Original First Batch Sennheiser Orpheus Set: HE-90 + HEV-90 - Serviced - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "24c1be86350e6e1f1d8f6d08",
+      "topic": "wired",
+      "title": "7th Acoustics supernova - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJUGY4MHNyZGo4bmdZeXNuZ0pRdEI5Q2NMM0pITWhuUGI5VThzY3lyWmthekNSUFR3ZmotT1J1SjNHWWd3UFhiUU9WVGRvMWRLZXBfZHM5b2YtYkloOGh1UWljNEdhVzZUSDJ6OUgwa1B6MF9jcnc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "7th Acoustics supernova Head-Fi.org",
+      "published_utc": "2026-12-14T14:17:47+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJUGY4MHNyZGo4bmdZeXNuZ0pRdEI5Q2NMM0pITWhuUGI5VThzY3lyWmthekNSUFR3ZmotT1J1SjNHWWd3UFhiUU9WVGRvMWRLZXBfZHM5b2YtYkloOGh1UWljNEdhVzZUSDJ6OUgwa1B6MF9jcnc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T14:17:47+00:00",
+          "title": "7th Acoustics supernova - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "48c087ff525c1729e0106a73",
+      "topic": "wired",
+      "title": "Double posting - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HbDVHSFF0MlNnd1RKTUE2S3FRTzMtaGhLT2R6MW5HOGVRTHQzd2dhT0VaUDJ1bVpONUE0QUxLOFRpbUE4SDh5R21zTFJpc3dTajFENTlFMVNGNV8tdHNhYzF1Qmw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Double posting Head-Fi.org",
+      "published_utc": "2026-12-14T13:35:56+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HbDVHSFF0MlNnd1RKTUE2S3FRTzMtaGhLT2R6MW5HOGVRTHQzd2dhT0VaUDJ1bVpONUE0QUxLOFRpbUE4SDh5R21zTFJpc3dTajFENTlFMVNGNV8tdHNhYzF1Qmw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T13:35:56+00:00",
+          "title": "Double posting - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "52c06a4a4690caa9d19c037d",
+      "topic": "wired",
+      "title": "NHK、受信料未払いで愛知のホテル事業者を提訴。未収金額は約190万円",
+      "url": "https://www.phileweb.com/news/hobby/202612/14/8807.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "NHKは、本日12月14日（月）、宿泊施設を経営する事業所1社に対し、受信契約に基づく受信料の支払いを求める民事訴訟を名古屋地方裁判所に提起した。",
+      "published_utc": "2026-12-14T07:44:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4f96a5a92922",
+      "sources": [
+        {
+          "url": "https://www.phileweb.com/news/hobby/202612/14/8807.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-14T07:44:43+00:00",
+          "title": "NHK、受信料未払いで愛知のホテル事業者を提訴。未収金額は約190万円"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:44:43+09:00",
+      "article_modified_raw": "2026-12-14T17:23:42+09:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [
@@ -2594,11 +2804,11 @@
     }
   ],
   "health": {
-    "partial": 22,
-    "ok": 7,
-    "deferred": 8,
+    "partial": 16,
+    "ok": 11,
+    "deferred": 9,
     "empty": 1,
-    "skipped": 4,
+    "skipped": 5,
     "manual": 2
   }
 }

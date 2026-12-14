@@ -251,7 +251,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Finances in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T13:38:17+00:00",
+      "published_utc": "2026-12-14T01:43:36+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -264,34 +264,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T13:38:17+00:00",
+          "published_utc": "2026-12-14T01:43:36+00:00",
           "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "bba2a2d31579c2d898670a70",
-      "topic": "ai",
-      "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T23:40:21+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T23:40:21+00:00",
-          "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -537,7 +511,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Setting up a Business Agent in Ads Manager | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T00:30:04+00:00",
+      "published_utc": "2026-12-14T11:44:46+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -550,7 +524,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T00:30:04+00:00",
+          "published_utc": "2026-12-14T11:44:46+00:00",
           "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -926,11 +900,11 @@
     {
       "id": "c37132c4949389a42a7093b6",
       "topic": "pc",
-      "title": "Popular biblioteca orjson do Python acumula falhas críticas sem correção há meses",
+      "title": "Popular biblioteca orjson do Python acumula falhas críticas sem correção há meses | TugaTech",
       "url": "https://tugatech.com.pt/t95905-popular-biblioteca-orjson-do-python-acumula-falhas-criticas-sem-correcao-ha-meses",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Cinco vulnerabilidades críticas descobertas em julho continuam sem correção na orjson, uma biblioteca open-source em Python com mais de 238 milhões de transferências mensais. Segundo o relatório divulgado esta semana pela Trail of Bits, os erros permitem executar código arbitrário, elevar privilégios e aceder a dados sensíveis em aplicações Web e A",
+      "description": "Cinco vulnerabilidades críticas descobertas em julho continuam sem correção na orjson, uma biblioteca open-source em Python com mais de 238 milhões de transferê",
       "published_utc": "2026-12-13T15:37:06+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
@@ -945,18 +919,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T15:37:06+00:00",
-          "title": "Popular biblioteca orjson do Python acumula falhas críticas sem correção há meses"
+          "title": "Popular biblioteca orjson do Python acumula falhas críticas sem correção há meses | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "5fa4d77cd43023e4e74ca678",
       "topic": "pc",
-      "title": "Netflix tira o Mundial masculino à Fox nos EUA: todos os jogos passam para o streaming",
+      "title": "Netflix tira o Mundial masculino à Fox nos EUA: todos os jogos passam para o streaming | TugaTech",
       "url": "https://tugatech.com.pt/t95906-netflix-tira-o-mundial-masculino-a-fox-nos-eua-todos-os-jogos-passam-para-o-streaming",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Netflix assegurou os direitos de transmissão nos Estados Unidos dos Mundiais masculinos da FIFA de 2030 e 2034, num contrato avaliado entre 3,5 e 4 mil milhões de dólares (cerca de 3,24 a 3,71 mil milhões de euros). Segundo avança a Bloomberg, a plataforma superou as propostas da Fox e da Amazon.",
+      "description": "A Netflix assegurou os direitos de transmissão nos Estados Unidos dos Mundiais masculinos da FIFA de 2030 e 2034, num contrato avaliado entre 3,5 e 4 mil milhõe",
       "published_utc": "2026-12-13T15:36:13+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
@@ -971,18 +949,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T15:36:13+00:00",
-          "title": "Netflix tira o Mundial masculino à Fox nos EUA: todos os jogos passam para o streaming"
+          "title": "Netflix tira o Mundial masculino à Fox nos EUA: todos os jogos passam para o streaming | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "5001c241760085af052a90e8",
       "topic": "pc",
-      "title": "Como consegue a Xiaomi vender de panelas de arroz a carros elétricos sem fabricar tudo?",
+      "title": "Como consegue a Xiaomi vender de panelas de arroz a carros elétricos sem fabricar tudo? | TugaTech",
       "url": "https://tugatech.com.pt/t95907-como-consegue-a-xiaomi-vender-de-panelas-de-arroz-a-carros-eletricos-sem-fabricar-tudo",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A resposta está num modelo híbrido que combina fábricas próprias, parceiros especializados e subcontratação dentro da rede industrial chinesa. Essa estrutura permite à Xiaomi abastecer o mercado com televisores, trotinetes elétricas, purificadores de ar e 185.055 carros elétricos entregues só na primeira metade de 2026, a par dos habituais smartpho",
+      "description": "A resposta está num modelo híbrido que combina fábricas próprias, parceiros especializados e subcontratação dentro da rede industrial chinesa. Essa estrutura pe",
       "published_utc": "2026-12-13T15:35:06+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
@@ -997,18 +979,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T15:35:06+00:00",
-          "title": "Como consegue a Xiaomi vender de panelas de arroz a carros elétricos sem fabricar tudo?"
+          "title": "Como consegue a Xiaomi vender de panelas de arroz a carros elétricos sem fabricar tudo? | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "f4271a600aecc89cf6301510",
       "topic": "pc",
-      "title": "Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing",
+      "title": "Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing | TugaTech",
       "url": "https://tugatech.com.pt/t95903-gumtree-sofre-intrusao-dados-de-contas-foram-copiados-e-ha-alerta-de-phishing",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um acesso temporário não autorizado a parte dos sistemas da Gumtree expôs nomes, endereços de email e palavras-passe protegidas com hash. Num subconjunto das contas afetadas, os atacantes copiaram ainda números de telefone. A plataforma de classificados locais começou a avisar os utilizadores por email a 11 de dezembro de 2026.",
+      "description": "Um acesso temporário não autorizado a parte dos sistemas da Gumtree expôs nomes, endereços de email e palavras-passe protegidas com hash. Num subconjunto das co",
       "published_utc": "2026-12-13T15:27:07+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
@@ -1023,18 +1009,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T15:27:07+00:00",
-          "title": "Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing"
+          "title": "Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "1cb2f324dfe1adb71631f4da",
       "topic": "pc",
-      "title": "Palavras-passe roubadas que expiram em minutos? VERIMORPH quer travar ataques com IA",
+      "title": "Palavras-passe roubadas que expiram em minutos? VERIMORPH quer travar ataques com IA | TugaTech",
       "url": "https://tugatech.com.pt/t95902-palavras-passe-roubadas-que-expiram-em-minutos-verimorph-quer-travar-ataques-com-ia",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Cortar a validade de uma credencial exposta para 3,6 minutos e reduzir o sucesso de um invasor para menos de 2% é a meta do VERIMORPH. No estudo publicado no ResearchGate, Isuru Senarath, CEO da Cameron Digital University, propõe inutilizar palavras-passe e chaves API roubadas durante um ciberataque.",
+      "description": "Cortar a validade de uma credencial exposta para 3,6 minutos e reduzir o sucesso de um invasor para menos de 2% é a meta do VERIMORPH. No estudo publicado no Re",
       "published_utc": "2026-12-13T15:25:25+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
@@ -1049,18 +1039,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T15:25:25+00:00",
-          "title": "Palavras-passe roubadas que expiram em minutos? VERIMORPH quer travar ataques com IA"
+          "title": "Palavras-passe roubadas que expiram em minutos? VERIMORPH quer travar ataques com IA | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "1c8f86e5f100ce998f00f04b",
       "topic": "pc",
-      "title": "Rato de bolso da Nakabayashi pesa menos do que modelos gaming e dura mais de dois meses",
+      "title": "Rato de bolso da Nakabayashi pesa menos do que modelos gaming e dura mais de dois meses | TugaTech",
       "url": "https://tugatech.com.pt/t95904-rato-de-bolso-da-nakabayashi-pesa-menos-do-que-modelos-gaming-e-dura-mais-de-dois-meses",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Digio² MUS-BKT263 pesa apenas 30 gramas e oferece até 69 dias de autonomia longe da tomada. Segundo avança o Notebookcheck, a fabricante japonesa Nakabayashi reduziu este rato sem fios circular para cerca de metade do tamanho de um modelo convencional, com foco no transporte no bolso e no uso em espaços reduzidos.",
+      "description": "O Digio² MUS-BKT263 pesa apenas 30 gramas e oferece até 69 dias de autonomia longe da tomada. Segundo avança o Notebookcheck, a fabricante japonesa Nakabayashi",
       "published_utc": "2026-12-13T15:24:06+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
@@ -1075,9 +1069,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T15:24:06+00:00",
-          "title": "Rato de bolso da Nakabayashi pesa menos do que modelos gaming e dura mais de dois meses"
+          "title": "Rato de bolso da Nakabayashi pesa menos do que modelos gaming e dura mais de dois meses | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "f9ba9a0155fee365f710ed12",
@@ -1227,9 +1225,9 @@
       "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "published_utc": "2026-12-13T19:33:17+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -1237,25 +1235,29 @@
           "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T19:33:17+00:00",
           "title": "Claude users’ biggest request is AI safety"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T19:33:17+00:00",
+      "article_modified_raw": "2026-12-14T18:16:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7d0839eabd320d14f8f08fb0",
       "topic": "ai",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it&#8217;s &#8216;just the tip of the iceberg&#8217;",
       "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "A 60-person Washington, D.C., group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
       "published_utc": "2026-12-13T18:46:34+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1263,11 +1265,15 @@
           "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T18:46:34+00:00",
-          "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’"
+          "title": "The quiet DC outfit that helped crack open Megaspeed says it&#8217;s &#8216;just the tip of the iceberg&#8217;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T18:46:34+00:00",
+      "article_modified_raw": "2026-12-14T18:56:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "92ec9d898d697eb4f4e49b90",
@@ -1279,9 +1285,9 @@
       "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "published_utc": "2026-12-13T17:05:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1289,11 +1295,15 @@
           "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T17:05:00+00:00",
           "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T17:05:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4b7bbeddb761dc168173a054",
@@ -1331,9 +1341,9 @@
       "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "published_utc": "2026-12-13T15:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1341,11 +1351,15 @@
           "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T15:00:00+00:00",
           "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T15:00:00+00:00",
+      "article_modified_raw": "2026-12-14T19:00:34+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f1fd5ae5d6bc3b241263cf17",
@@ -1458,12 +1472,12 @@
       "url": "https://wccftech.com/intel-arrow-lake-cpu-sales-surge-by-579-in-november-according-to-amazon-us-data",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "While Intel Arrow Lake couldn't beat its competitors from AMD, the process family did its best last month. Amazon US November 2026 CPU Sales Data Records 6,450 Shipped Units of Intel Arrow Lake, a Staggering Jump Over October's 950 Units November was a crazy month for Intel and probably one of the best for its Arrow Lake series. Black Friday and Cy",
+      "description": "Intel Arrow Lake processors surged 578.9% in November 2026, selling 6,450 units due to Black Friday deals as AMD maintained 80% market share.",
       "published_utc": "2026-12-13T18:55:23+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -1471,11 +1485,15 @@
           "url": "https://wccftech.com/intel-arrow-lake-cpu-sales-surge-by-579-in-november-according-to-amazon-us-data",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T18:55:23+00:00",
           "title": "Intel Arrow Lake CPU Sales Surge By 579% In November, According To Amazon US Data, Marking One Of The Biggest Jumps In Intel Processor Sales"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T18:55:23+00:00",
+      "article_modified_raw": "2026-12-13T18:56:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4f14574dca239942a295cf23",
@@ -1484,12 +1502,12 @@
       "url": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "DDR5 memory kits are becoming more expensive even though the chips have become cheaper. DRAMeXchange Data Reveals a 10% Drop in 16 Gb DDR5 Chip, but Retail Memory Kit Prices Continue to Grow It has been over a year since the chaos in the DRAM market began. After a long time, it appears that DDR5 memory chip prices are finally showing signs of cooli",
+      "description": "DDR5 chip prices fell 10.6% to $54.83, but retail 16 GB kits remain high at $244, complicating market relief until 2027.",
       "published_utc": "2026-12-13T18:17:32+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -1497,25 +1515,29 @@
           "url": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T18:17:32+00:00",
           "title": "Despite DDR5 Spot Prices Dropping By 10%, Retail RAM Prices Continue To Soar With 64 GB Kit Jumping By $124 In Japan"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T18:17:32+00:00",
+      "article_modified_raw": "2026-12-13T18:42:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "307a5ed875a90c502941078f",
       "topic": "pc",
-      "title": "AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randomly Generated Numbers As Real Data, Even Flagging A Nobel Prize Winner’s Study",
+      "title": "AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randomly Generated Numbers As Real Data, Even Flagging A Nobel Prize Winner&#8217;s Study",
       "url": "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Artificial intelligence may be making it easier than ever to fabricate scientific data, but it could also become academia's most powerful weapon against research misconduct. Research integrity startup Blacklight has published the findings of a large-scale investigation that identified 500 scientific papers containing seemingly real experimental dat",
+      "description": "AI-powered scientific fraud detection flags 500 papers containing randomly generated data, while an RTX 5090 helps screen eight million studies.",
       "published_utc": "2026-12-13T18:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1523,25 +1545,29 @@
           "url": "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T18:00:00+00:00",
-          "title": "AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randomly Generated Numbers As Real Data, Even Flagging A Nobel Prize Winner’s Study"
+          "title": "AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randomly Generated Numbers As Real Data, Even Flagging A Nobel Prize Winner&#8217;s Study"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T18:00:00+00:00",
+      "article_modified_raw": "2026-12-13T16:21:21+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b18f1e81f092aaf0013b4f04",
       "topic": "ai",
-      "title": "Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process",
+      "title": "Homeowner Uses Anthropic&#8217;s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process",
       "url": "https://wccftech.com/homeowner-uses-anthropics-claude-ai-to-slash-his-property-taxes-by-1400-avoiding-hefty-fees-in-the-process",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "While much of the conversation surrounding artificial intelligence (AI) revolves around its coding capabilities, benchmark scores, and potential to replace jobs, some of its most compelling applications involve solving everyday problems. In the latest example, a homeowner reportedly used Anthropic's Claude AI chatbot to successfully challenge his p",
+      "description": "A homeowner used Claude AI to challenge his property valuation, reducing its assessed value by nearly $100,000 and saving $1,400 in property taxes.",
       "published_utc": "2026-12-13T15:58:35+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -1549,11 +1575,15 @@
           "url": "https://wccftech.com/homeowner-uses-anthropics-claude-ai-to-slash-his-property-taxes-by-1400-avoiding-hefty-fees-in-the-process",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T15:58:35+00:00",
-          "title": "Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process"
+          "title": "Homeowner Uses Anthropic&#8217;s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T15:58:35+00:00",
+      "article_modified_raw": "2026-12-13T15:58:40+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "90f309e35fbb61bfe4560d90",
@@ -1562,12 +1592,12 @@
       "url": "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Just when we thought the recent wave of SSD-wearing software bugs couldn't get any worse, Google's Antigravity AI coding tool has seemingly joined the fray. Multiple developers are reporting excessive disk writes caused by the company's agentic coding platform, with one user claiming that their SSD has already burned through 20% of its rated endura",
+      "description": "Google's Antigravity AI coding tool is reportedly generating excessive SSD writes, with one developer recording a staggering 210 TB of write activity.",
       "published_utc": "2026-12-13T15:08:21+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1575,11 +1605,15 @@
           "url": "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T15:08:21+00:00",
           "title": "Google’s Antigravity AI Coding Tool Is Reportedly Wearing Down SSDs, With One User Recording A Staggering 210TB Of Writes"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T15:08:21+00:00",
+      "article_modified_raw": "2026-12-13T15:08:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "23e620e85c5ee1c865312257",
@@ -1718,16 +1752,16 @@
     {
       "id": "cad779712c0376cb4f2545dc",
       "topic": "pc",
-      "title": "【西川和久の不定期コラム】同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測",
+      "title": "同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測",
       "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
-      "description": "",
+      "description": "結構前から「Qwen4がオープンで出るぞ出るぞ……」といわれながら、クローズド(API)版の「Qwen4-Max」が出て以来、なかなかリリースされなかった。12月に入ってやっと「Qwen4-35B-A3B」が公開されたので、いろいろな特化型エンジンを試したレポートをお届けしたい。",
       "published_utc": "2026-12-13T21:04:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1735,11 +1769,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T21:04:00+00:00",
-          "title": "【西川和久の不定期コラム】同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測"
+          "title": "同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T06:04:00+09:00",
+      "article_modified_raw": "2026-12-14T07:52:33+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1a3afb48710053b93712f45f",
@@ -1881,9 +1919,9 @@
       "description": "日本レジストリサービス(JPRS)は12月13日、「JPRSサーバー証明書発行サービス」で発行したサーバー証明書の一部が12月19日から順次失効すると発表した。対象は、11月5日23時より前に発行された有効な証明書すべてで、利用者は12月19日0時までに証明書を再発行し、新しい証明書に入れ替える必要がある。",
       "published_utc": "2026-12-14T00:54:38+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1891,11 +1929,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2164403.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T00:54:38+00:00",
           "title": "JPRSの一部サーバー証明書が12月19日から順次失効。セコムの番号生成に不備"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T09:54:38+09:00",
+      "article_modified_raw": "2026-12-14T11:02:32+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f35cdb37ae936a4081faaf91",
@@ -1907,9 +1949,9 @@
       "description": "Amazonにおいて、GMKtecのミニPC「M5S」が直近価格から1万9,061円引きで、5万6,232円にて購入可能となっている。",
       "published_utc": "2026-12-14T00:37:55+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1917,11 +1959,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2164402.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T00:37:55+00:00",
           "title": "GMKtecのRyzen搭載ミニPCがAmazonで約1万9千円オフ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T09:37:55+09:00",
+      "article_modified_raw": "2026-12-14T09:37:56+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4c1a59f4281adb3aa27fdce5",
@@ -2379,9 +2425,9 @@
       "description": "Intelのハンドヘルド向けプロセッサを搭載した、Predatorブランド初のポータブルゲーミングPCが国内でも発売される。日本エイサーは、8型のポータブルゲーミングPC「Predator Atlas 8」3モデルを12月21日に発売する。価格はすべてオープンプライス。",
       "published_utc": "2026-12-14T05:33:50+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2389,11 +2435,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2164560.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T05:33:50+00:00",
           "title": "80Whで最大24時間！8型携帯ゲーミングPC「Predator Atlas 8」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T14:33:50+09:00",
+      "article_modified_raw": "2026-12-14T14:33:51+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "744aeed41ac6ebeea06350bc",
@@ -2405,9 +2455,9 @@
       "description": "手元のPCで、ボーカル入りの楽曲を1曲まるごと生成できるようになる。ACE Musicは12月11日、音楽生成AIモデル「ACE Music V1 Flash」のオープンウェイト(モデルの重み)をHugging Faceで公開した。ライセンスは重みが独自のACE Music v1 Flash Community License Agreement、コードがApache License 2.0。",
       "published_utc": "2026-12-14T04:13:31+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2415,11 +2465,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2164501.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T04:13:31+00:00",
           "title": "歌入り10分の曲をVRAM 8GBで作れる、ACE Music V1 Flash公開"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T13:13:31+09:00",
+      "article_modified_raw": "2026-12-14T13:13:32+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0023360ef6d2487b23306d6f",
@@ -2457,9 +2511,9 @@
       "description": "Googleドライブに保存されたHTMLファイルをプレビュー表示したり、Googleサイトを使って編集できるようになった。Googleが12月10日に発表したもので、Google Workspaceおよび個人のGoogleアカウント向けに順次展開が行なわれている。",
       "published_utc": "2026-12-14T02:53:20+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2467,11 +2521,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2164456.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T02:53:20+00:00",
           "title": "GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T11:53:20+09:00",
+      "article_modified_raw": "2026-12-14T11:53:21+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "960e06ad3bb602c3c463fcb2",
@@ -4006,32 +4064,6 @@
       ]
     },
     {
-      "id": "a94ee26cecd7627a4ac30fb8",
-      "topic": "ai",
-      "title": "Trump gathers world leaders in south Florida for G20 summit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Trump gathers world leaders in south Florida for G20 summit Reuters",
-      "published_utc": "2026-12-14T13:03:00+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T13:03:00+00:00",
-          "title": "Trump gathers world leaders in south Florida for G20 summit - Reuters"
-        }
-      ]
-    },
-    {
       "id": "d51c631c8ec64547255bdd72",
       "topic": "ai",
       "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights - Reuters",
@@ -4211,7 +4243,11 @@
           "published_utc": "2026-12-14T00:00:00+00:00",
           "title": "At CodeRabbit, a designer turns ideas into software with Codex"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "f9bec8c10161e84db79e5790",
@@ -4451,9 +4487,9 @@
       "description": "2本のLANケーブルをつないで延長できる10GBASE-T対応のRJ45中継アダプタ「中町1丁目 SHIELD（型番：AR-LJ1S）」が、あきばお～八號店に入荷。エアリア「世田谷電器」ブランドの製品で、価格は500円。",
       "published_utc": "2026-12-14T04:30:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4461,11 +4497,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164320.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T04:30:00+00:00",
           "title": "金属筐体を採用した10GBASE-T対応のLANケーブル延長アダプタがエアリアから"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T13:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "964d0ec7f8b29d170831285e",
@@ -4507,9 +4547,9 @@
       "description": "M4世代以降のMac miniの底面に設置できるUSB Type-C接続のドッキングステーション「M4搭載MacMini用 USB-Cドッキングステーション NVMe」が秋葉館に入荷。",
       "published_utc": "2026-12-14T04:05:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4517,11 +4557,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164319.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T04:05:00+00:00",
           "title": "本体を載せたまま底面の電源ボタンが押せる！M4以降のMac miniにフィットする拡張ドックが入荷"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T13:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9bbec8a7b0dc6654707692a6",
@@ -4950,12 +4994,12 @@
       "url": "https://hwbusters.com/news/us-computer-prices-climb-10-5-in-a-year-the-steepest-rise-on-record-as-ai-soaks-up-memory",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "US consumer prices for computers and peripherals rose 10.5% in the year to November, the steepest annual climb on record for the category. The cause The post US Computer Prices Climb 10.5% in a Year, the Steepest Rise on Record, as AI Soaks Up Memory appeared first on Hardware Busters .",
+      "description": "US computer prices rose 10.5% in the year to November, the biggest annual jump on record, as AI data centres soak up DRAM and NAND supply.",
       "published_utc": "2026-12-14T07:08:34+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4963,11 +5007,15 @@
           "url": "https://hwbusters.com/news/us-computer-prices-climb-10-5-in-a-year-the-steepest-rise-on-record-as-ai-soaks-up-memory",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T07:08:34+00:00",
           "title": "US Computer Prices Climb 10.5% in a Year, the Steepest Rise on Record, as AI Soaks Up Memory"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T07:08:34+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7fa9ed92199c587f88f8236a",
@@ -4976,12 +5024,12 @@
       "url": "https://hwbusters.com/software/fastfilesync-vs-freefilesync",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A grounded Windows benchmark and architecture comparison of FastFileSync v1.5.1 vs FreeFileSync 14.13 — covering NVMe/HDD speedups, the Recycle Bin OS ceiling, the AI-first CLI, and why FastFileSync stays private. The post FastFileSync vs FreeFileSync — Why I Built My Own Sync Tool appeared first on Hardware Busters .",
+      "description": "FastFileSync vs FreeFileSync on Windows. See the SSD and hard drive benchmarks, the Recycle Bin tie, and why I built a private sync tool for automation.",
       "published_utc": "2026-12-13T19:51:36+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4989,11 +5037,15 @@
           "url": "https://hwbusters.com/software/fastfilesync-vs-freefilesync",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T19:51:36+00:00",
           "title": "FastFileSync vs FreeFileSync — Why I Built My Own Sync Tool"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T19:51:36+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3d60ca7a169706f6a01f336b",
@@ -5488,16 +5540,16 @@
     {
       "id": "1b36297102f37928fc12292b",
       "topic": "smartphones",
-      "title": "品質を高めるはずの治具／装置が、逆に品質不良を生む理由",
+      "title": "品質を高めるはずの治具／装置が、逆に品質不良を生む理由：製品リコールを生む品質不良の原因と対策（9）（1/2 ページ）",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news003.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "設計品質と量産品質の構造を整理し、品質不良が生まれるメカニズムを体系的に考察する連載「製品リコールを生む品質不良の原因と対策」。第9回では、製造ラインで使用する治具や装置が品質不良の原因となるケースを具体例から示すとともに、量産試作や定期的な監査における確認のポイントを解説する。",
       "published_utc": "2026-12-14T00:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5505,11 +5557,15 @@
           "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news003.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T00:00:00+00:00",
-          "title": "品質を高めるはずの治具／装置が、逆に品質不良を生む理由"
+          "title": "品質を高めるはずの治具／装置が、逆に品質不良を生む理由：製品リコールを生む品質不良の原因と対策（9）（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T09:00:00+09:00",
+      "article_modified_raw": "2026-12-14T09:09:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "71dd0867786d48594222bc71",
@@ -5566,16 +5622,16 @@
     {
       "id": "7376072e89b136b4acd7aa2f",
       "topic": "pc",
-      "title": "半導体後工程の超精密接続技術 「ワイヤボンディング」と「フリップチップ」",
+      "title": "半導体後工程の超精密接続技術　「ワイヤボンディング」と「フリップチップ」：いまさら聞けない 半導体後工程（5）（1/2 ページ）",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news011.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "本連載では、半導体の高性能化において重要性が増す半導体製造の後工程を中心に解説する。前回は、ダイボンディング工程の役割などを紹介した。今回は、ダイボンディングによって固定されたチップと外部回路を髪の毛より細い金属線で接続する「ワイヤボンディング」などについて説明する。",
       "published_utc": "2026-12-13T23:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -5583,11 +5639,15 @@
           "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news011.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T23:00:00+00:00",
-          "title": "半導体後工程の超精密接続技術 「ワイヤボンディング」と「フリップチップ」"
+          "title": "半導体後工程の超精密接続技術　「ワイヤボンディング」と「フリップチップ」：いまさら聞けない 半導体後工程（5）（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T08:00:00+09:00",
+      "article_modified_raw": "2026-12-14T08:15:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "69c4f23f51be78de56227edc",
@@ -5644,16 +5704,16 @@
     {
       "id": "005e457ba441287a7cef384b",
       "topic": "smartphones",
-      "title": "化学メーカーの大幅増益は、世界景気の回復を意味するのか",
+      "title": "化学メーカーの大幅増益は、世界景気の回復を意味するのか：ごりおの化学素材業界最前線レポート（7）（1/3 ページ）",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news005.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "化学メーカーに勤務しつつ、化学や素材の業界における動向を中心に、化学メーカーの事業戦略、石油化学、半導体材料などについてSNSで情報発信しているごりお氏の連載。第7回は、「化学メーカーの大幅増益は、世界景気の回復を意味するのか」について、解説します。",
       "published_utc": "2026-12-13T22:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5661,11 +5721,15 @@
           "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news005.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T22:00:00+00:00",
-          "title": "化学メーカーの大幅増益は、世界景気の回復を意味するのか"
+          "title": "化学メーカーの大幅増益は、世界景気の回復を意味するのか：ごりおの化学素材業界最前線レポート（7）（1/3 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T07:00:00+09:00",
+      "article_modified_raw": "2026-12-14T07:02:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ff65c0bd530a4adc44a21117",
@@ -5759,9 +5823,9 @@
       "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "published_utc": "2026-12-13T21:51:05+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5769,11 +5833,15 @@
           "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T21:51:05+00:00",
           "title": "In 2027, Apple could launch smart glasses and so many iPhones"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T21:51:05+00:00",
+      "article_modified_raw": "2026-12-14T17:49:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bee7a6b20eb6903cec787548",
@@ -5785,9 +5853,9 @@
       "description": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
       "published_utc": "2026-12-13T20:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5795,11 +5863,15 @@
           "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T20:00:00+00:00",
           "title": "The best apps to make new friends right now"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T20:00:00+00:00",
+      "article_modified_raw": "2026-12-14T17:54:50+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5ae7ea8eb62014b1a416e268",
@@ -5990,16 +6062,16 @@
     {
       "id": "84ef7f6ccf6e0aaceda9bfb4",
       "topic": "pc",
-      "title": "Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake’s 6400 MT/s On Mainstream Q970 Boards",
+      "title": "Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake&#8217;s 6400 MT/s On Mainstream Q970 Boards",
       "url": "https://wccftech.com/intel-nova-lake-s-desktop-cpus-natively-support-ddr5-8000-csodimm-memory",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Intel's Q970 (900-series) chipset block diagram has leaked out, pointing to DDR5-8000 support for the desktop platform. Intel Nova Lake-S 65W Desktop CPUs Support 8000 MT/s CSODIMM & 5600 MT/s SODIMM Support Natively The first block diagram of Intel's 900-series chipset has appeared on ADLINK's webpage, giving us a preview of the platform. The leak",
+      "description": "Intel's Q970 (900-series) chipset block diagram has leaked out, pointing to DDR5-8000 support for the desktop platform.",
       "published_utc": "2026-12-14T11:40:09+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -6007,11 +6079,15 @@
           "url": "https://wccftech.com/intel-nova-lake-s-desktop-cpus-natively-support-ddr5-8000-csodimm-memory",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T11:40:09+00:00",
-          "title": "Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake’s 6400 MT/s On Mainstream Q970 Boards"
+          "title": "Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake&#8217;s 6400 MT/s On Mainstream Q970 Boards"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T11:40:09+00:00",
+      "article_modified_raw": "2026-12-14T11:42:09+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "df80f01cbf63c86261b976ec",
@@ -7418,32 +7494,6 @@
       ]
     },
     {
-      "id": "01fe2715d48b89f0cef1a0d1",
-      "topic": "ai",
-      "title": "Five questions US lawmakers are likely to ask Lutnick - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnZXM0JBVlBydkhZMW1wdk9TZENXMER1TmdsYl80eWtsaUt5a2E0VDF2VWhvOXo5am43eWN0ZkN2NmdDSkFWS280cVR2X251UGVOeHBCa28tTkVHN1lEbmhibXFRTWxvUWt4dDRycWxRSW02Q2N1MjdJYkltMEVreEN1ajVKb0p0TlNqYjU4dFZ6VVB6cjFPcVRYcHdMbm8?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Five questions US lawmakers are likely to ask Lutnick Reuters",
-      "published_utc": "2026-12-14T11:39:53+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnZXM0JBVlBydkhZMW1wdk9TZENXMER1TmdsYl80eWtsaUt5a2E0VDF2VWhvOXo5am43eWN0ZkN2NmdDSkFWS280cVR2X251UGVOeHBCa28tTkVHN1lEbmhibXFRTWxvUWt4dDRycWxRSW02Q2N1MjdJYkltMEVreEN1ajVKb0p0TlNqYjU4dFZ6VVB6cjFPcVRYcHdMbm8?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:39:53+00:00",
-          "title": "Five questions US lawmakers are likely to ask Lutnick - Reuters"
-        }
-      ]
-    },
-    {
       "id": "b64df9498bc60b7be9d642c1",
       "topic": "ai",
       "title": "Stellantis to make only 51,000 Fiat 500s this year, union says - Reuters",
@@ -7536,6 +7586,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "AI候補",
+      "possible_event_id": "a4f8a4c1d391",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQaHlyQm51Rk1GaGNDbVlVTFAxdnJqeGJNZVduQVRISDdHaE1BQ2Y1cEg3WkxsMERLcGd5c3l3S2ctYV9qV3J6dkpYdTI0ODlCQjBZdVhfZUF2aUNOajhEVGxrd0hYWjU3UU1jbmRMT1JibWp4NFdHYnJVVkVMQ0kzbmw1ZlZJalJ2WFR6SnlvUVNVZHRoMEE2dUNvNV9DY19qVXBlUGJkZWIyZlJOak1tWURzdlZXdkFuLUJ6Vk5YaVYzNzY1RU92WVRxN3FnR3RVUk03V1pIQm54Y2s2TUg2SEx4ZlY0Yk5lV1dmUnZTWTZNTmF0TUdVcm1ZZGI5aERTTndLRGM1WXFxdHZQckpzOS0zNTVQTVQzOE1DR250NF9uQQ?oc=5",
@@ -7570,6 +7621,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T22:31:40+00:00",
           "title": "Managing access to personal ChatGPT workspaces - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "6d20c9a21fc996641f1c9d1e",
+      "topic": "ai",
+      "title": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister Reuters",
+      "published_utc": "2026-12-14T04:10:17+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T04:10:17+00:00",
+          "title": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "33050b5d9c7f3a0494292cd0",
+      "topic": "ai",
+      "title": "ChatGPT Rate Card (Plus and Pro plans) - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1M2eG5zcW5hMEo3RVlfbjFIVUhjbHJsUEJIYXY4OTB5eDFYMWZnUldDS1BwbEtiWDhfYXBBalZOT3p3Nkt4aE85WjV6TTVLQnlmWjA5N2FUaWZvWF9OOElkcUwxLVRfZnJGMmJ3SE8tSjJjUGRxRTl0MU9MWTkzX0YtNXlleF9r?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Rate Card (Plus and Pro plans) OpenAI Help Center",
+      "published_utc": "2026-12-14T00:25:27+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "a4f8a4c1d391",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1M2eG5zcW5hMEo3RVlfbjFIVUhjbHJsUEJIYXY4OTB5eDFYMWZnUldDS1BwbEtiWDhfYXBBalZOT3p3Nkt4aE85WjV6TTVLQnlmWjA5N2FUaWZvWF9OOElkcUwxLVRfZnJGMmJ3SE8tSjJjUGRxRTl0MU9MWTkzX0YtNXlleF9r?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:25:27+00:00",
+          "title": "ChatGPT Rate Card (Plus and Pro plans) - OpenAI Help Center"
         }
       ]
     }
@@ -8653,12 +8757,120 @@
           "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "bb0b6230fa05f1b208e987cd",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-14T21:29:42+00:00 → 今回観測 2026-12-14T22:22:54+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "8edb29a7183cad03facd8dc0",
+      "topic": "ai",
+      "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-14T21:29:42+00:00 → 今回観測 2026-12-14T22:22:54+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b1569d09984b",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "cb6579e250ecde8185a8aa16",
+      "topic": "ai",
+      "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-14T21:29:42+00:00 → 今回観測 2026-12-14T22:22:54+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b0982c6aa970",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "31e4cec3553d9ec8add20139",
+      "topic": "ai",
+      "title": "Claude Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source": "Claude Help",
+      "publisher": "Claude Help",
+      "description": "前回観測 2026-12-14T21:29:42+00:00 → 今回観測 2026-12-14T22:22:54+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "2be941971443",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "source": "Claude Help",
+          "publisher": "Claude Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 15,
+    "ok": 13,
     "partial": 6,
-    "skipped": 22,
+    "skipped": 24,
     "manual": 3
   }
 }

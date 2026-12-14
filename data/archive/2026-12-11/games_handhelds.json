@@ -3489,11 +3489,11 @@
     {
       "id": "cce80d14a8a739cd460c122b",
       "topic": "racing_games",
-      "title": "#35 The Smallest Cog 1.0 - overtake.gg",
+      "title": "#35 The Smallest Cog 1.01 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52bGQ2SWhlLWNtdFdGaVBBbjg2TTlpRjBnSDgxWEJFRnY0TzJnSHhBM3o3TnU0Z1VQRWw2MGlSZWJfSHFaSDRkbXMyN0xuOXJmdjYzZEd5T1dlUEpwM2puWFhObVBmekJjZElxUg?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "#35 The Smallest Cog 1.0 overtake.gg",
+      "description": "#35 The Smallest Cog 1.01 overtake.gg",
       "published_utc": "2026-12-11T00:28:07+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
@@ -3508,7 +3508,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T00:28:07+00:00",
-          "title": "#35 The Smallest Cog 1.0 - overtake.gg"
+          "title": "#35 The Smallest Cog 1.01 - overtake.gg"
         }
       ]
     },
@@ -5101,6 +5101,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T06:13:44+00:00",
           "title": "GGST Additional Character 20 - Ragna the Bloodedge - Steam"
+        }
+      ]
+    },
+    {
+      "id": "80e429450bd50f029496c537",
+      "topic": "racing_games",
+      "title": "Hardpack Rally Demo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbUVQVnRWdHpqM2I3TTZRc2xpQlgyRWRiRDFZX1czR1pEbC1zVG1ubmJqWmtQOWhBdE1RZTRKVUk0WUpTdFBDdkZhYmhKVXZXQVJBX3hyR2gzTDhDZFhfa25mdndXbjVxZzBEUktFN0E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Hardpack Rally Demo Steam",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbUVQVnRWdHpqM2I3TTZRc2xpQlgyRWRiRDFZX1czR1pEbC1zVG1ubmJqWmtQOWhBdE1RZTRKVUk0WUpTdFBDdkZhYmhKVXZXQVJBX3hyR2gzTDhDZFhfa25mdndXbjVxZzBEUktFN0E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Hardpack Rally Demo - Steam"
         }
       ]
     }

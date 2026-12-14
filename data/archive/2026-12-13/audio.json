@@ -136,6 +136,32 @@
       ]
     },
     {
+      "id": "999194b93c9d0527d01f0821",
+      "topic": "tws",
+      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
+      "published_utc": "2026-12-13T08:00:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:00:00+00:00",
+          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
+        }
+      ]
+    },
+    {
       "id": "7e44c54201d76620b2234688",
       "topic": "tws",
       "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth - Bluetooth® Technology Website",
@@ -2208,6 +2234,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "16c2e59c0d4d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lYWNNMlhOTXI1czIyakpHRmJZMVVMX1kzLWtSdGlUZ3hnZkxPSnk3QWlmcUVkbEtXV292TTctVEFEYjFjNjBORFl5T3RHSXNJVHp1N3lwbXBwZXhkS05hQUVhcnlyUQ?oc=5",
@@ -2218,6 +2245,37 @@
           "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 - PHILE WEB"
         }
       ]
+    },
+    {
+      "id": "22837b0877711025b887ed6a",
+      "topic": "wired",
+      "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中",
+      "url": "https://www.phileweb.com/news/hobby/202612/13/8804.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "サブスクリプション型音楽配信サービス「amazon music Unlimited」を3ヶ月無料で体験できるキャンペーンが実施されている。",
+      "published_utc": "2026-12-13T01:00:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "16c2e59c0d4d",
+      "sources": [
+        {
+          "url": "https://www.phileweb.com/news/hobby/202612/13/8804.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-13T01:00:00+00:00",
+          "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T10:00:00+09:00",
+      "article_modified_raw": "2026-12-12T20:00:36+09:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

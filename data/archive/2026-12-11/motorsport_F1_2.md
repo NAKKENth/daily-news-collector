@@ -1,5 +1,6 @@
 # F1 / 2026-12-11 / 候補 51–100
 
+- [F1, Hankook guarda al prossimo bando gomme, Pirelli aspetta la FIA](https://autoracer.it/f1-hankook-guarda-al-prossimo-bando-gomme-pirelli-aspetta-la-fia) — AutoRacer｜要確認｜2026-12-11T08:50:36+00:00 UTC｜article_metadata｜同一話題候補 35f56f03b720
 - [F1, Matteo Bobbi al fianco di Antonelli e ambassador Mercedes da gennaio](https://autoracer.it/f1-matteo-bobbi-al-fianco-di-antonelli-e-ambassador-mercedes-da-gennaio) — AutoRacer｜要確認｜2026-12-10T18:57:52+00:00 UTC｜article_metadata
 - [F1-tallin miljoonajahdissa uusi käänne – aiempi ennakkotapaus antaa toivoa](https://www.rallit.fi/f1-tallin-miljoonajahdissa-uusi-kaanne-aiempi-ennakkotapaus-antaa-toivoa) — Rallit｜要確認｜2026-12-11T12:04:00+00:00 UTC｜article_metadata
 - [F1は2030年からまたまた新時代へ。V8エンジン復活が正式決定……FIA世界モータースポーツ評議会で承認受ける](https://jp.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10882110) — Motorsport JP｜要確認｜2026-12-11T01:25:48+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [ドゥーハンが再び鈴鹿に。沈黙破る。昨年3度クラッシュのSFテストでは「リスク管理」を徹底……今季KONDOと契約に至らなかった経緯も明かす](https://jp.motorsport.com/super-formula/news/2026-sf-rookie-test-doohan-day3/10882158) — Motorsport JP｜要確認｜2026-12-11T10:36:38+00:00 UTC｜feed_published
 - [フェラーリ、”薄氷を踏むような”チームオーダー成功。ごくスムーズにも思えたが……ドライバー無線から見えるモノ](https://jp.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-ferrari-team-order-frustration/10881394) — Motorsport JP｜要確認｜2026-12-10T23:04:32+00:00 UTC｜feed_published
 - [マルケスのタイトル獲得記念イベントが延期に。5万人超の応募で安全面を懸念、2027年カタルニアGP開催時に実施へ](https://jp.motorsport.com/motogp/news/marc-marquezs-title-celebration-in-barcelona-postponed-after-50000-ticket-requests/10881950) — Motorsport JP｜要確認｜2026-12-11T03:08:47+00:00 UTC｜feed_published
-- [今週末は六本木でホンダのモータースポーツ感謝イベント。注目したいふたつのコンテンツ……サプライズあるか？](https://jp.motorsport.com/f1/news/f1-2026-HondaRacingSeasonFinale-osusume-contents/10882117) — Motorsport JP｜要確認｜2026-12-11T03:15:49+00:00 UTC｜feed_published

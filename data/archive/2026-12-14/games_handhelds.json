@@ -169,7 +169,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Sonic Racing: CrossWorlds Steam",
-      "published_utc": "2026-12-13T18:07:12+00:00",
+      "published_utc": "2026-12-13T16:26:11+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,7 +182,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:07:12+00:00",
+          "published_utc": "2026-12-13T16:26:11+00:00",
           "title": "Sonic Racing: CrossWorlds - Steam"
         }
       ]
@@ -344,32 +344,6 @@
       ]
     },
     {
-      "id": "519e19b8c113b789656a352e",
-      "topic": "racing_games",
-      "title": "Save 30% on STAR WARS: Galactic Racer - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuSmYtVHR1WnZZR0I4MzhUVmNSa09nWDJmUjl2V1p2MzgwVkc2TkduSmtRREpRXzFaWmRnWDBOaGhxUV9rcW9Zb1I2RFFGZFJ5WTJJdFh6elhEcWF4TjI2ZXM3TXZwejhtMXB6SHZZQkwxdkZFaWNz?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Save 30% on STAR WARS: Galactic Racer Steam",
-      "published_utc": "2026-12-13T15:57:52+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuSmYtVHR1WnZZR0I4MzhUVmNSa09nWDJmUjl2V1p2MzgwVkc2TkduSmtRREpRXzFaWmRnWDBOaGhxUV9rcW9Zb1I2RFFGZFJ5WTJJdFh6elhEcWF4TjI2ZXM3TXZwejhtMXB6SHZZQkwxdkZFaWNz?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T15:57:52+00:00",
-          "title": "Save 30% on STAR WARS: Galactic Racer - Steam"
-        }
-      ]
-    },
-    {
       "id": "12ce6230d955ee4f65519c66",
       "topic": "racing_games",
       "title": "Ahorra un 75 % en «Resident Evil 5 - Steam",
@@ -500,6 +474,32 @@
       ]
     },
     {
+      "id": "af0b2271574f3957c3eb5087",
+      "topic": "racing_games",
+      "title": "Aston Martin DBR1/3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HYmtsRXM2QlNqTndsZlN0ZVdOdHh4SmJRNE4wYmktc0I0VGM2ZF82RVhseDJxQkc1eUFpVFJialZucGhUdnB1UTFmVW4xVDNxY1AtQ1VfVzZlOXhzTU83SnZZTnVjZ0xVdmt0Rw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Aston Martin DBR1/3 overtake.gg",
+      "published_utc": "2026-12-13T20:19:01+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HYmtsRXM2QlNqTndsZlN0ZVdOdHh4SmJRNE4wYmktc0I0VGM2ZF82RVhseDJxQkc1eUFpVFJialZucGhUdnB1UTFmVW4xVDNxY1AtQ1VfVzZlOXhzTU83SnZZTnVjZ0xVdmt0Rw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T20:19:01+00:00",
+          "title": "Aston Martin DBR1/3 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "a0ec5fd01aca8e3ddd2b6e60",
       "topic": "handhelds",
       "title": "SILENT HILL: Townfall - Steam",
@@ -611,7 +611,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-13T17:39:30+00:00",
+      "published_utc": "2026-12-13T20:42:09+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -624,7 +624,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T17:39:30+00:00",
+          "published_utc": "2026-12-13T20:42:09+00:00",
           "title": "Happy Wheels on Steam - Steam"
         }
       ]
@@ -637,7 +637,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-12-13T19:11:16+00:00",
+      "published_utc": "2026-12-13T22:13:13+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -650,7 +650,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T19:11:16+00:00",
+          "published_utc": "2026-12-13T22:13:13+00:00",
           "title": "Assetto Corsa EVO - Steam"
         }
       ]
@@ -715,7 +715,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "The Crew Motorfest Steam",
-      "published_utc": "2026-12-14T10:25:49+00:00",
+      "published_utc": "2026-12-13T16:33:22+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -728,7 +728,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T10:25:49+00:00",
+          "published_utc": "2026-12-13T16:33:22+00:00",
           "title": "The Crew Motorfest - Steam"
         }
       ]
@@ -1124,6 +1124,32 @@
       ]
     },
     {
+      "id": "3b70555bddb4942df9f04829",
+      "topic": "racing_games",
+      "title": "Screw Drivers - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wVFFjejNSNzFZeWczV2hZMlBzdlVHRFo0TkQtdElFU1R1T3c1ZEkzSkVWWU0xSzhuWTZ2S2NmN3Z1V18zSTlfQ3R5MWZkck5MelVTbVJrZmw1SmxpR2FVYUxqMjN3MEdX?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Screw Drivers Steam",
+      "published_utc": "2026-12-13T20:03:33+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wVFFjejNSNzFZeWczV2hZMlBzdlVHRFo0TkQtdElFU1R1T3c1ZEkzSkVWWU0xSzhuWTZ2S2NmN3Z1V18zSTlfQ3R5MWZkck5MelVTbVJrZmw1SmxpR2FVYUxqMjN3MEdX?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T20:03:33+00:00",
+          "title": "Screw Drivers - Steam"
+        }
+      ]
+    },
+    {
       "id": "9822519badf263b8b2409910",
       "topic": "handhelds",
       "title": "Granblue Fantasy: Relink - Steam",
@@ -1313,7 +1339,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "My Winter Car Steam",
-      "published_utc": "2026-12-13T17:49:20+00:00",
+      "published_utc": "2026-12-13T20:50:55+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1326,7 +1352,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T17:49:20+00:00",
+          "published_utc": "2026-12-13T20:50:55+00:00",
           "title": "My Winter Car - Steam"
         }
       ]
@@ -1488,6 +1514,32 @@
       ]
     },
     {
+      "id": "4efec6d3c2090f8c1de83b8c",
+      "topic": "racing_games",
+      "title": "Horse Racing Manager - Steam",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R2llR0xGSE9udjJES0FkRGw0UkpPNDN6YVktR1BPaXc3ZUxlUFNmU2RoVTloMmpnenVyWVFlUGwwR0RHdS1tMmxHeDJsdm1KY2g1Y0poaHRIQW9TTFk4MGREN213MG5Tb05WeWNVT1Y1UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Horse Racing Manager Steam",
+      "published_utc": "2026-12-13T19:32:19+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R2llR0xGSE9udjJES0FkRGw0UkpPNDN6YVktR1BPaXc3ZUxlUFNmU2RoVTloMmpnenVyWVFlUGwwR0RHdS1tMmxHeDJsdm1KY2g1Y0poaHRIQW9TTFk4MGREN213MG5Tb05WeWNVT1Y1UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T19:32:19+00:00",
+          "title": "Horse Racing Manager - Steam"
+        }
+      ]
+    },
+    {
       "id": "0d685c3e8ef891b433b532a9",
       "topic": "handhelds",
       "title": "Prince of Persia The Lost Crown - Steam",
@@ -1573,7 +1625,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "CarX Street on Steam Steam",
-      "published_utc": "2026-12-13T16:07:24+00:00",
+      "published_utc": "2026-12-13T19:15:57+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1586,7 +1638,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:07:24+00:00",
+          "published_utc": "2026-12-13T19:15:57+00:00",
           "title": "CarX Street on Steam - Steam"
         }
       ]
@@ -1744,6 +1796,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T20:06:17+00:00",
           "title": "DARK SOULS™: REMASTERED - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c2a91275cd232ec806a857f2",
+      "topic": "racing_games",
+      "title": "Takeover 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkwtcWxwbmpFWDZTSlFJM0hndjJnYjhFWm5SQUxoeU1wbnh6Q1VmQVZReDlRVTdod0hMMlRqYzYwQTZuNVFsR3pVMXNlS0llNlR5V0VJVEZvTnc1TGdLcXNGMUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Takeover 2 Steam",
+      "published_utc": "2026-12-13T20:17:36+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkwtcWxwbmpFWDZTSlFJM0hndjJnYjhFWm5SQUxoeU1wbnh6Q1VmQVZReDlRVTdod0hMMlRqYzYwQTZuNVFsR3pVMXNlS0llNlR5V0VJVEZvTnc1TGdLcXNGMUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T20:17:36+00:00",
+          "title": "Takeover 2 - Steam"
         }
       ]
     },
@@ -3581,6 +3659,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T17:29:35+00:00",
           "title": "Mina the Hollower - Steam"
+        }
+      ]
+    },
+    {
+      "id": "65c80fa8cb7f5727fb38ae01",
+      "topic": "racing_games",
+      "title": "F1 1961 - 1965 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9seVpuQTdFM2NVYlpjNUlkX1VMRFZZU3RRY0hOWFlfTlJhVlBDcnNfMlRqN2NlRW8tR3BzbnhfbmFHcG9BLXBvR3ZfVlNmbUgtMTZWR1BpdlNUSmUxd1lfUTdETQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 1961 - 1965 overtake.gg",
+      "published_utc": "2026-12-13T22:35:22+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9seVpuQTdFM2NVYlpjNUlkX1VMRFZZU3RRY0hOWFlfTlJhVlBDcnNfMlRqN2NlRW8tR3BzbnhfbmFHcG9BLXBvR3ZfVlNmbUgtMTZWR1BpdlNUSmUxd1lfUTdETQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T22:35:22+00:00",
+          "title": "F1 1961 - 1965 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9db685a8e5248b67f28399e1",
+      "topic": "racing_games",
+      "title": "AeroWings 0.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUVRucmV2WGt3N1ZlSHA1aHBYYmpELXUyaXRCQU9MREdGTGtDc3J6eGJOVjVlX2w5MFZIeEk5Ul94QVFWVlJFZGgzQ3JodHFUNFZUSDNYUUZBQzlib0NQTFZNbjhzbm55?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AeroWings 0.5 overtake.gg",
+      "published_utc": "2026-12-14T05:26:14+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUVRucmV2WGt3N1ZlSHA1aHBYYmpELXUyaXRCQU9MREdGTGtDc3J6eGJOVjVlX2w5MFZIeEk5Ul94QVFWVlJFZGgzQ3JodHFUNFZUSDNYUUZBQzlib0NQTFZNbjhzbm55?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T05:26:14+00:00",
+          "title": "AeroWings 0.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8f4ca6ef0ecc56d5ee90d060",
+      "topic": "racing_games",
+      "title": "Telemetry Unmasked - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PRWlXbGg5c25KQ1VlVjdlSDNJUkJXSGFGRkcyZm9QeDh3OEdWaVJwbzgxMjBWdUZSMFMtYVZHR3hMRlFWdFIwa0F1UERXeGo5V2lPcE1IbGVTbi1KaloyTjFvc2JBY0lMbjNnY3R3MXByN3JS?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Telemetry Unmasked overtake.gg",
+      "published_utc": "2026-12-13T19:59:50+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PRWlXbGg5c25KQ1VlVjdlSDNJUkJXSGFGRkcyZm9QeDh3OEdWaVJwbzgxMjBWdUZSMFMtYVZHR3hMRlFWdFIwa0F1UERXeGo5V2lPcE1IbGVTbi1KaloyTjFvc2JBY0lMbjNnY3R3MXByN3JS?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T19:59:50+00:00",
+          "title": "Telemetry Unmasked - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b36a2b896b0b67af3cf3020c",
+      "topic": "racing_games",
+      "title": "ACEVO Boundary Break - Freeroam Boundary Removal 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdTE4QzJnLWM2SlVMYXQ5VjhkcVAtVWl4Q1czU3NjT3dIeENNU1l4OVRxek43blY3bVl0bl9mV3VaczlBTVI1eHdhaThPaVByVzRsSFBlNk5XcEcwdlItOVlKNW9RU3RHaUhGWWQ2bFNwbXo1OWZUY0w4aFhsbDdxTGNjUTg5MXlNRkdjcFhEdkpQT1piZnRYeXB3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ACEVO Boundary Break - Freeroam Boundary Removal 1.0.0 overtake.gg",
+      "published_utc": "2026-12-14T10:31:38+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdTE4QzJnLWM2SlVMYXQ5VjhkcVAtVWl4Q1czU3NjT3dIeENNU1l4OVRxek43blY3bVl0bl9mV3VaczlBTVI1eHdhaThPaVByVzRsSFBlNk5XcEcwdlItOVlKNW9RU3RHaUhGWWQ2bFNwbXo1OWZUY0w4aFhsbDdxTGNjUTg5MXlNRkdjcFhEdkpQT1piZnRYeXB3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T10:31:38+00:00",
+          "title": "ACEVO Boundary Break - Freeroam Boundary Removal 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8ded929b6a6b90dd358a64ba",
+      "topic": "racing_games",
+      "title": "AeroWings 0.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HVnFaV2ZBanZuZml4aUpjR3V5VTdVMGVLRGRkYjV0MWhWNjdPbUtmLW56bzRYQzkteHJEQi1VcE42UjYxZmViZjNBVWNuak9hNlM4bmhLblBRZUNxd3p3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AeroWings 0.5 overtake.gg",
+      "published_utc": "2026-12-14T05:26:14+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HVnFaV2ZBanZuZml4aUpjR3V5VTdVMGVLRGRkYjV0MWhWNjdPbUtmLW56bzRYQzkteHJEQi1VcE42UjYxZmViZjNBVWNuak9hNlM4bmhLblBRZUNxd3p3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T05:26:14+00:00",
+          "title": "AeroWings 0.5 - overtake.gg"
         }
       ]
     }

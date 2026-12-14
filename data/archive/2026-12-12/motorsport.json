@@ -4076,32 +4076,6 @@
       ]
     },
     {
-      "id": "c293b1e22d6296605d7efb10",
-      "topic": "F1",
-      "title": "Competition - F1 - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Y2pxT3UyQ3hSNUlSY0VYZ0tiVm1yWElLNlc2cThnZGlCLW4yWkxQcGdtTHF4VnM3ZTRQSW5GR1NPUjc3c0Z6V3NqUzVhN2tOQ2hyeTdmXzdXVVdTczVQbm8tdnZLVFRlRzlRWFVuVHdDczY3SDFGMTQ5UUtjeXc?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Competition - F1 Formula 1",
-      "published_utc": "2026-12-12T02:58:12+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Y2pxT3UyQ3hSNUlSY0VYZ0tiVm1yWElLNlc2cThnZGlCLW4yWkxQcGdtTHF4VnM3ZTRQSW5GR1NPUjc3c0Z6V3NqUzVhN2tOQ2hyeTdmXzdXVVdTczVQbm8tdnZLVFRlRzlRWFVuVHdDczY3SDFGMTQ5UUtjeXc?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T02:58:12+00:00",
-          "title": "Competition - F1 - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "94107e82b5664e43a083dbb6",
       "topic": "F1",
       "title": "The story of the 2026 F1 season - Formula 1",
@@ -9718,6 +9692,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T17:47:42+00:00",
           "title": "Dejoie René / Michel André | 26 Rallye Automobile Monte-Carlo 1956 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0056fac47253c7c94dfedd9e",
+      "topic": "IndyCar",
+      "title": "Back Like They Never Left - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcnc1M0dIR3k4TFYwTThVNGNELVZxbGs5Uk1EYVhJd2lpRzFZWVhmY3Y2QUVjNkR6UEhEb3kyM0k0TXhDaG91Q2xrUkE0R05ZZzJNT0pFLU9zdWlDYWh2bENTMERGUHZTdndDVWFaQ1Q4ZjhqZWV6djB3?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Back Like They Never Left INDYCAR.com",
+      "published_utc": "2026-12-12T08:00:00+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcnc1M0dIR3k4TFYwTThVNGNELVZxbGs5Uk1EYVhJd2lpRzFZWVhmY3Y2QUVjNkR6UEhEb3kyM0k0TXhDaG91Q2xrUkE0R05ZZzJNT0pFLU9zdWlDYWh2bENTMERGUHZTdndDVWFaQ1Q4ZjhqZWV6djB3?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T08:00:00+00:00",
+          "title": "Back Like They Never Left - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "8551b19d03ab9d3436b7debb",
+      "topic": "F1",
+      "title": "Haas F1 Racing Teamwear , Haas F1 Teamwear - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVk2cW14WmJvaDRYeGg5SVVFdy1ybGsxNVUzdW5pVEtlYmVOd2ZlZnRYRGZ1enpIa2JKS1ZKYXVDbEE2ZzFTandMeUpXZzV1UFFWZzhIaXc0WDN0RnBBMUMxbUJRcnpmNVJZdXlWSHdyZnJrQ3ltUU9JekVfRkRiZVdqSEZLYzZhSUVkNGI3RXZxWE5uSVk5bFowNUVBaFQ0cTcxdmVLQUpTUE90dXZPeTU3ZVJjRkJMNUx4UVpjaml5ekl3SGF2VWliS0tXX1JTV3c?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Haas F1 Racing Teamwear , Haas F1 Teamwear F1 Store",
+      "published_utc": "2026-12-11T20:10:43+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVk2cW14WmJvaDRYeGg5SVVFdy1ybGsxNVUzdW5pVEtlYmVOd2ZlZnRYRGZ1enpIa2JKS1ZKYXVDbEE2ZzFTandMeUpXZzV1UFFWZzhIaXc0WDN0RnBBMUMxbUJRcnpmNVJZdXlWSHdyZnJrQ3ltUU9JekVfRkRiZVdqSEZLYzZhSUVkNGI3RXZxWE5uSVk5bFowNUVBaFQ0cTcxdmVLQUpTUE90dXZPeTU3ZVJjRkJMNUx4UVpjaml5ekl3SGF2VWliS0tXX1JTV3c?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T20:10:43+00:00",
+          "title": "Haas F1 Racing Teamwear , Haas F1 Teamwear - F1 Store"
         }
       ]
     }

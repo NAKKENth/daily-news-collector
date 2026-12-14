@@ -1,5 +1,6 @@
 # wired / 2026-12-13 / 候補 1–50
 
+- [amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中](https://www.phileweb.com/news/hobby/202612/13/8804.html) — PHILE WEB｜要確認｜2026-12-13T01:00:00+00:00 UTC｜article_metadata｜同一話題候補 16c2e59c0d4d
 - [【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート](https://e-earphone.blog/?p=1564695) — e earphone｜要確認｜2026-12-13T09:30:00+00:00 UTC｜feed_published
 - [【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！](https://e-earphone.blog/?p=1564714) — e earphone｜要確認｜2026-12-13T09:27:02+00:00 UTC｜feed_published
 - [＜ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」](https://www.phileweb.com/news/d-av/202612/13/66632.html) — PHILE WEB｜要確認｜2026-12-13T14:13:17+00:00 UTC｜article_metadata｜同一話題候補 5646fee05e2e
@@ -49,4 +50,3 @@
 - [Tangzu Xuan Wu Gate II - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE5IcWEyYWxEUExkZ2VKbVVhMzhtWnpZdGFqdmhNdTByNFhrM0QtWmRaSlVWbkFpaEQ4dk5tSjZIaksta1pNMUZCQmdRZThBQkg3NEVLVUpOeDVjQjhCRF9OQUQ1Z0N3bHVQbnJPUTc4WUowb1lm?oc=5) — Head-Fi｜要確認｜2026-12-13T12:49:39+00:00 UTC｜discovery_index
 - [Tangzu Xuanwu Gate II - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZUNIYzAwSll6QXNMcGV0MlVXWVFBY29YemFjVk9DM1RGTHFPVm9ieFJSN0VXRWVKaDE0NldhWnJSRUo2WGhBMnFjaDVyZW5WUmYwYXI0Ni0tVWJ3WTFMYkEwTFcxaVlwc0NoY2dJeXRTX3M?oc=5) — Head-Fi｜要確認｜2026-12-13T12:39:34+00:00 UTC｜discovery_index
 - [Thieaudio x Elise Audio Vera - Head-Fi.org](https://news.google.com/rss/articles/CBMifEFVX3lxTE50VlR3ci1kWkI4SnJjNVlMaGpobVA4LUxaY05XeXlzTlVtRlBraHdudGRDU2xHVFlnbmVhbmhKenA3TEtfa1BibHVZbzBnSUYwbFdLTDdRMlVMRW94N24xSFN5OXFqUldvR3c3Z0FOWkNtZVdxRjFXVDBWWkY?oc=5) — Head-Fi｜要確認｜2026-12-12T21:45:18+00:00 UTC｜discovery_index
-- [Topping L70 BALANCED NFCA HEADPHONE AMPLIFIER / PREAMPLIFIER BLACK - Head-Fi.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWtFQlI4SVRaVDJ6UU91MVhGTEZubmF1emxEejZnNjVXSmx4bDJPdGh4cnFSeDRvTWEzSlVkdU5IR1B1UF9lZlNxVG5JVWNjaGdqNWRndzhLdjBPRnpXZG9DZF9lNnppNVk2MGZNWG5EczJjQTE3WHJibnJKclJraDA4anBfM1I1OVZsdy1KSEl2R2xDWW9FTWtZRkZzTFNLNEdrZzBMZ3phS0hk?oc=5) — Head-Fi｜要確認｜2026-12-12T22:03:25+00:00 UTC｜discovery_index

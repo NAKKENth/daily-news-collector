@@ -1,5 +1,6 @@
-# wired / 2026-12-12 / 候補 51–74
+# wired / 2026-12-12 / 候補 51–75
 
+- [SAEQ Armageddon - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zOHBkTDlrQ1Q3M3VJamIwdnRnYzU1QzhmaWpObENXTHVKallJUDNuVmRqRnN0TVFTZzgxRWk1TGxWekNzUk12OGN5dnE0T0Nkb2xCWFZjX3ZaZEs2YXBjSGh1Q2R0NEVpRXR3?oc=5) — Head-Fi｜要確認｜2026-12-11T18:32:25+00:00 UTC｜discovery_index
 - [Sale ! Audio-Technica ATH-WP900 2024 - Head-Fi.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmRINWJKN3hfWm1rd1dyZ1NadGFqbmZkOThRQm9xUVIzbi0xUjIzQjlTbDFqVEZzZEp5WGtyU2xkZXN4WWp1OXcxbkxCZTNBZm1xQ2pTNUhlRzVyczNSbEJRb0FoNGNoRmZtaV9jbTZIekhwVWVYM01Sc1BiSm1zYk02c1I?oc=5) — Head-Fi｜要確認｜2026-12-12T00:35:18+00:00 UTC｜discovery_index
 - [Sennheiser HD 620S barely used - Head-Fi.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE5tbzhDaGZtRmF0RlZ4bDNuMFdLZG5WVW8tQlZqTU1Ca2dhR283enBhLVYyWTYxaVVxaXMxOVVES3RMb3NsWWZDa2REMzdQb2NtVG16MVR4NUVnV2J3ajVyQjlLcDlJLV85T3lUQW80Vy10Wl9IRTNDOExfT243MnM?oc=5) — Head-Fi｜要確認｜2026-12-11T21:46:02+00:00 UTC｜discovery_index
 - [Stax 007a - Head-Fi.org](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VMF93TG00Yk0wX0Y3VGNIeDRoczhxb0xBQVBIUThsaU1nU3ZSclVSTkRyQ1p5T1pCYmZTeDlqdlhwUXdtS0FLcWR5aGxIX2hNaEE5TWZTd1E2cC1MRE82a2Fadw?oc=5) — Head-Fi｜要確認｜2026-12-12T03:36:59+00:00 UTC｜discovery_index
