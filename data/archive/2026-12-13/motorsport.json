@@ -708,16 +708,16 @@
     {
       "id": "6198d66cf712592f2b6eaad8",
       "topic": "F1",
-      "title": "FIA Awards, Wolff regala un pistone della Mercedes a Ben Sulayem – VIDEO",
+      "title": "FIA Awards, Wolff regala un pistone della Mercedes a Ben Sulayem &#8211; VIDEO",
       "url": "https://www.formulapassion.it/f1/f1-news/fia-awards-wolff-regala-un-pistone-della-mercedes-a-ben-sulayem-video",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Nei FIA Awards, Toto Wolff premia a sorpresa il presidente Ben Sulayem con un pistone del motore Mercedes vittorioso a Singapore l'anno scorso",
+      "description": "Nei FIA Awards, Toto Wolff premia a sorpresa il presidente Ben Sulayem con un pistone del motore Mercedes vittorioso a Singapore nel 2025",
       "published_utc": "2026-12-12T16:08:51+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -725,11 +725,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/fia-awards-wolff-regala-un-pistone-della-mercedes-a-ben-sulayem-video",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T16:08:51+00:00",
-          "title": "FIA Awards, Wolff regala un pistone della Mercedes a Ben Sulayem – VIDEO"
+          "title": "FIA Awards, Wolff regala un pistone della Mercedes a Ben Sulayem &#8211; VIDEO"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T16:08:51+00:00",
+      "article_modified_raw": "2026-12-12T16:09:45+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d3d5b4cbf1a93fafa778a8e6",
@@ -3439,8 +3443,8 @@
           "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579"
     },
     {
       "id": "60feddbe27f8ef9249f2a253",
@@ -4312,16 +4316,16 @@
     {
       "id": "98fffed7abe29af6f2c10e0d",
       "topic": "F1",
-      "title": "Norris si sfoga contro il regolamento 2026: “Io odio le batterie. L’anno prossimo andrà meglio, ma non vedo l’ora arrivi il 2030”",
+      "title": "Norris si sfoga contro il regolamento 2026: &#8220;Io odio le batterie. L&#8217;anno prossimo andrà meglio, ma non vedo l&#8217;ora arrivi il 2030&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/norris-si-sfoga-contro-il-regolamento-2026-io-odio-le-batterie-lanno-prossimo-andra-meglio-ma-non-vedo-lora-arrivi-il-2030",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Ad Abu Dhabi l'inglese della McLaren aveva messo in chiaro in maniera netta il suo pensiero sull'attuale struttura delle power unit",
       "published_utc": "2026-12-13T10:01:30+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4329,11 +4333,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/norris-si-sfoga-contro-il-regolamento-2026-io-odio-le-batterie-lanno-prossimo-andra-meglio-ma-non-vedo-lora-arrivi-il-2030",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T10:01:30+00:00",
-          "title": "Norris si sfoga contro il regolamento 2026: “Io odio le batterie. L’anno prossimo andrà meglio, ma non vedo l’ora arrivi il 2030”"
+          "title": "Norris si sfoga contro il regolamento 2026: &#8220;Io odio le batterie. L&#8217;anno prossimo andrà meglio, ma non vedo l&#8217;ora arrivi il 2030&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T10:01:30+00:00",
+      "article_modified_raw": "2026-12-13T10:15:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "59f46df822093f4d926e1346",
@@ -4420,16 +4428,16 @@
     {
       "id": "95e5286f0e426f7f24807f0e",
       "topic": "F1",
-      "title": "Mercedes in festa a Shangai, Wolff: “Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo”",
+      "title": "Mercedes in festa a Shangai, Wolff: &#8220;Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/mercedes-in-festa-a-shangai-wolff-vedere-kimi-incoronato-e-speciale-ma-nel-2027-gli-avversari-daranno-il-massimo",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Serata di festa Quella andata in scena ieri a Shanghai, con il tradizionale Galà FIA di fine stagione, è stata la festa per eccellenza per la Mercedes. La scuderia di Brackley ha potuto celebrare un’annata storica, conclusa con il titolo Mondiale Piloti vinto da Kimi Antonelli, il terzo posto di George Russell e la nona...",
+      "description": "Serata di festa Quella andata in scena ieri a Shanghai, con il tradizionale Galà FIA di fine stagione, è stata la festa per eccellenza per la Mercedes. La",
       "published_utc": "2026-12-13T08:47:10+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4437,11 +4445,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/mercedes-in-festa-a-shangai-wolff-vedere-kimi-incoronato-e-speciale-ma-nel-2027-gli-avversari-daranno-il-massimo",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T08:47:10+00:00",
-          "title": "Mercedes in festa a Shangai, Wolff: “Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo”"
+          "title": "Mercedes in festa a Shangai, Wolff: &#8220;Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T08:47:10+00:00",
+      "article_modified_raw": "2026-12-13T08:56:17+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7dab9c25d7fd6ba015c5dc11",
@@ -4450,12 +4462,12 @@
       "url": "https://www.formulapassion.it/f1/f1-news/historic-minardi-day-porte-aperte-imola-anche-2027-18-19-settembre",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Confermate le prossime date di uno degli appuntamenti più amati dagli appassionati di storia delle quattro ruote",
+      "description": "Uno degli appuntamenti più amati dagli appassionati di storia del motorsport si terrà ancora una volta all'autodromo di Imola",
       "published_utc": "2026-12-13T07:34:47+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4463,11 +4475,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/historic-minardi-day-porte-aperte-imola-anche-2027-18-19-settembre",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:34:47+00:00",
           "title": "Historic Minardi Day: porte aperte a Imola il 18 e 19 settembre 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T07:34:47+00:00",
+      "article_modified_raw": "2026-12-13T07:42:35+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ace4189565dc21851959b76",
@@ -4498,16 +4514,16 @@
     {
       "id": "d2fb5f2a42a745c743044141",
       "topic": "F1",
-      "title": "Patrese: “Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton”",
+      "title": "Patrese: &#8220;Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/patrese-con-una-macchina-veloce-ferrari-scelga-tra-leclerc-e-hamilton",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Secondo Riccardo Patrese, Ferrari dovrebbe subito stabilire gerarchie chiare tra i due piloti",
+      "description": "Secondo Riccardo Patrese, qualora Ferrari fosse veloce nel 2027 dovrebbe subito scegliere su chi puntare tra Leclerc e Hamilton",
       "published_utc": "2026-12-13T07:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4515,11 +4531,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/patrese-con-una-macchina-veloce-ferrari-scelga-tra-leclerc-e-hamilton",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:00:00+00:00",
-          "title": "Patrese: “Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton”"
+          "title": "Patrese: &#8220;Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T07:00:00+00:00",
+      "article_modified_raw": "2026-12-13T07:05:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "26ed4660343bb12eae91f245",
@@ -4576,16 +4596,16 @@
     {
       "id": "9b0987554f42af7b0fc9a2dc",
       "topic": "F1",
-      "title": "Lambiase in McLaren, Brown non si nasconde: “C’è anche un vantaggio ‘collaterale’ nell’averlo con noi”",
+      "title": "Lambiase in McLaren, Brown non si nasconde: &#8220;C&#8217;è anche un vantaggio &#8216;collaterale&#8217; nell&#8217;averlo con noi&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/lambiase-in-mclaren-brown-non-si-nasconde-ce-anche-un-vantaggio-collaterale-nellaverlo-con-noi",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il manager americano ha ammesso una certa soddisfazione nell'aver 'spezzato' la coppia che l'ingegnere italo-inglese formava con Verstappen",
       "published_utc": "2026-12-13T07:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4593,11 +4613,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/lambiase-in-mclaren-brown-non-si-nasconde-ce-anche-un-vantaggio-collaterale-nellaverlo-con-noi",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:00:00+00:00",
-          "title": "Lambiase in McLaren, Brown non si nasconde: “C’è anche un vantaggio ‘collaterale’ nell’averlo con noi”"
+          "title": "Lambiase in McLaren, Brown non si nasconde: &#8220;C&#8217;è anche un vantaggio &#8216;collaterale&#8217; nell&#8217;averlo con noi&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T07:00:00+00:00",
+      "article_modified_raw": "2026-12-13T07:05:40+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "92fabee4b8399ce62f77f424",
@@ -4696,12 +4720,12 @@
       "url": "https://www.gpblog.com/en/news/kimi-antonelli-faces-social-media-backlash-after-sending-political-message",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Kimi Antonelli has become the latest F1 driver to become targeted by social media trolls after sending a video message to a political festival in Rome where he greeted Italian Prime Minister Giorgia Meloni.The Mercedes driver’s video was shown at Atreju, the festival in Rome on December 12, while An...",
+      "description": "Kimi Antonelli has become the latest F1 driver to become targeted by social media trolls after sending a video message to a political festival in Rome where he greeted Italian Prime Minister Giorgia M...",
       "published_utc": "2026-12-13T09:45:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4709,11 +4733,15 @@
           "url": "https://www.gpblog.com/en/news/kimi-antonelli-faces-social-media-backlash-after-sending-political-message",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T09:45:00+00:00",
           "title": "Kimi Antonelli faces social media backlash after sending political message"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T09:45:00.000Z",
+      "article_modified_raw": "2026-12-13T09:45:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ab80243dc8c2b71a1c9f0078",
@@ -4722,12 +4750,12 @@
       "url": "https://www.gpblog.com/en/news/toto-wolff-catches-ben-sulayem-off-guard-with-hilarious-fia-gala-gift",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Toto Wolff turned up at the FIA Gala in Shanghai with a little something for Mohammed Ben Sulayem. The Mercedes boss even arranged for a message to be engraved on it, poking fun at the FIA president over the events of the past season. Wolff was called onto the stage to collect Mercedes' ninth constr...",
+      "description": "Toto Wolff turned up at the FIA Gala in Shanghai with a little something for Mohammed Ben Sulayem. The Mercedes boss even arranged for a message to be engraved on it, poking fun at the FIA president o...",
       "published_utc": "2026-12-13T08:30:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4735,11 +4763,15 @@
           "url": "https://www.gpblog.com/en/news/toto-wolff-catches-ben-sulayem-off-guard-with-hilarious-fia-gala-gift",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T08:30:00+00:00",
           "title": "Toto Wolff catches Ben Sulayem off guard with hilarious FIA Gala gift"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T08:30:00.000Z",
+      "article_modified_raw": "2026-12-13T08:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d0e776e4b9ba7f868e1e4618",
@@ -4778,12 +4810,12 @@
       "url": "https://www.gpblog.com/en/news/marko-channels-verstappens-infamous-russell-rant-in-brutal-horner-dig",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Helmut Marko was asked about Christian Horner's autobiography again this week. His answer? He has not read a single page of it, nor does he plan to. In explaining why, the Austrian even brought up Max Verstappen's infamous feud with George Russell. Horner's book, Drive, has been on sale since 22 Oct...",
+      "description": "Helmut Marko was asked about Christian Horner's autobiography again this week. His answer? He has not read a single page of it, nor does he plan to. In explaining why, the Austrian even brought up Max...",
       "published_utc": "2026-12-13T06:01:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4791,11 +4823,15 @@
           "url": "https://www.gpblog.com/en/news/marko-channels-verstappens-infamous-russell-rant-in-brutal-horner-dig",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T06:01:00+00:00",
           "title": "Marko channels Verstappen's infamous Russell rant in brutal Horner dig"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T06:01:00.000Z",
+      "article_modified_raw": "2026-12-13T06:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dc13d236df39fc2122d4ab3b",
@@ -4834,12 +4870,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-is-not-the-only-f1-driver-tempted-by-the-daytona-24-hours",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen is not the only Formula 1 driver with an eye on endurance racing. Liam Lawson has now revealed that he would love to take part in the Daytona 24 Hours, although the Racing Bulls driver is not quite as keen as the Dutchman to go racing elsewhere in the middle of an F1 season. Verstappe...",
+      "description": "Max Verstappen is not the only Formula 1 driver with an eye on endurance racing. Liam Lawson has now revealed that he would love to take part in the Daytona 24 Hours, although the Racing Bulls driver...",
       "published_utc": "2026-12-12T23:01:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4847,11 +4883,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-is-not-the-only-f1-driver-tempted-by-the-daytona-24-hours",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T23:01:00+00:00",
           "title": "Verstappen is not the only F1 driver eyeing Daytona 24 Hours participation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T23:01:00.000Z",
+      "article_modified_raw": "2026-12-12T23:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4c184dfd50e5994bc0706444",
@@ -5132,8 +5172,8 @@
           "title": "マクラーレン、2030年以降もメルセデス製PUの使用を希望？ ブラウンCEO「強力なカスタマーチームを持つことは、彼らにとってプラスになるはず」"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882181"
     },
     {
       "id": "4f1a1d4a94a4ed54851ef837",
@@ -6624,6 +6664,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T00:01:32+00:00",
           "title": "第8戦モンツァ6時間 ニュース - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "a6e16f090de9f850b588fe8d",
+      "topic": "WRC",
+      "title": "Prevedello Meliza / Brizio Marcelo | Rally de San Luis 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MdXF0MzNkR0xqS3dPeGVXd1h6MjF3V2NoN09LUXFhYnBNVWZsRDA4S2hQRUloM3RSMmxkQ0R4eXdSaEZQS082bEMwYkRlN3hJbWE3T0FGci1IWTVPMm54Z0ZHTjZJSmRrLWVRQXAzT1F2bVhuUHRTYmwySFNXTFk?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Prevedello Meliza / Brizio Marcelo | Rally de San Luis 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T08:13:05+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MdXF0MzNkR0xqS3dPeGVXd1h6MjF3V2NoN09LUXFhYnBNVWZsRDA4S2hQRUloM3RSMmxkQ0R4eXdSaEZQS082bEMwYkRlN3hJbWE3T0FGci1IWTVPMm54Z0ZHTjZJSmRrLWVRQXAzT1F2bVhuUHRTYmwySFNXTFk?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:13:05+00:00",
+          "title": "Prevedello Meliza / Brizio Marcelo | Rally de San Luis 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a3ace3bd0db67caa40fe4bce",
+      "topic": "WRC",
+      "title": "Dal Col Nicola / D'Agostino Melania | 27 Prealpi Master Show 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUXcwUi0tRmRxbWloNTFqSnVFN3NYWmxOZzhIN1BMVXJjZEwwSlNlQjJWYkVzckFtdFprV1lwVW5SUDctN1hZV1BJYmY3VmlCcUJaczhBak5Vd2R2akdlMXhEbnJCbDRzal9WLWxpZmp2TjdHSGtqNm9WcjRoX2taM2Nn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dal Col Nicola / D'Agostino Melania | 27 Prealpi Master Show 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T08:22:51+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUXcwUi0tRmRxbWloNTFqSnVFN3NYWmxOZzhIN1BMVXJjZEwwSlNlQjJWYkVzckFtdFprV1lwVW5SUDctN1hZV1BJYmY3VmlCcUJaczhBak5Vd2R2akdlMXhEbnJCbDRzal9WLWxpZmp2TjdHSGtqNm9WcjRoX2taM2Nn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:22:51+00:00",
+          "title": "Dal Col Nicola / D'Agostino Melania | 27 Prealpi Master Show 2026 - eWRC-results.com"
         }
       ]
     }

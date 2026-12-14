@@ -1,7 +1,11 @@
-# motorsport | 2026-12-13 JST | 2026-12-13T22:22:55+00:00 | 候補のみ
-## audit (51)
+# motorsport | 2026-12-13 JST | 2026-12-14T01:59:58+00:00 | 候補のみ
+## audit (53)
 ### WRC
+C0086 Moretti Luigi / Soavi Serena | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0240 Pellegrin Damien / Lopez Thomas | 43 Rallye National Cigalois 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0074 Photos – Rallye National Cigalois 2026 | eWRC-results.com | 12/13 06:45 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0083 Pietri Jean-Claude / Muselli Jean-François | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0246 Prevedello Meliza / Brizio Marcelo | Rally de San Luis 2026 | eWRC-results.com | 12/13 17:13 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0217 Pujol Creus Jose | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0093 Quintino Miguel Ángel / García González Carlos Javier | 45 Rallye Villa de Teror 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0081 Ratajczyk Michał / Szcześniak Jędrzej | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

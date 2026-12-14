@@ -1150,36 +1150,6 @@
       ]
     },
     {
-      "id": "345d91cc3a74ea95239f7bcb",
-      "topic": "pc",
-      "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
-      "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "Microsoft sells its current Office apps through Microsoft 365, a subscription you renew to keep the apps working. One way to avoid the renewal is Microsoft Office Professional 2021 for Windows. A lifetime license costs a one-time $29.97 (reg. $219.99) and installs the desktop suite on a single...",
-      "published_utc": "2026-12-13T01:32:47+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-13T01:32:47+00:00",
-          "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
       "id": "2b0cdd9d386539cb092548cd",
       "topic": "pc",
       "title": "Reflex 2 with Frame Warp Available Now in THE FINALS - NVIDIA - NVIDIA",
@@ -1348,12 +1318,12 @@
       "url": "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Nach Ryanair, Wizz Air und Jet2 meldet auch LOT Polish Airlines einen Datendiebstahl. Während Angreifer bei den drei Billigfluggesellschaften persönliche Daten von mehr als 575.000 Passagieren erbeuteten, ist bei der polnischen Fluggesellschaft bislang unklar, wie viele Menschen betroffen sind.",
+      "description": "Nachdem bei Ryanair, Wizz Air und Jet2 Daten von 575.000 Passagieren erbeutet wurden, meldet auch LOT Polish Airlines einen Datendiebstahl.",
       "published_utc": "2026-12-12T16:45:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1361,11 +1331,15 @@
           "url": "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T16:45:00+00:00",
           "title": "Cyberangriffe auf Airlines: Unbefugte Zugriffe bei Ryanair, Wizz Air, Jet2 und LOT"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T17:45:00+01:00",
+      "article_modified_raw": "2026-12-12T17:45:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "baf25db7e27453f566c8587b",
@@ -1374,7 +1348,7 @@
       "url": "https://www.techpowerup.com/355755/modder-gets-gta-vice-city-running-on-gta-6s-in-game-phone",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "GTA 6 hasn't even officially launched on PC (or even been announced), and we already have modders pushing the boundaries. You can now run the original GTA Vice City on the in-game phone inside GTA 6; at least that's what BunnyRabbit did over on X. In the four-minute clip posted on December 10,...",
+      "description": "GTA 6 hasn't even officially launched on PC (or even been announced), and we already have modders pushing the boundaries. You can now run the original GTA Vice City on the in-game phone inside GTA 6; at least that's what BunnyRabbit did over on X . In the four-minute clip posted on December 10, you can see GTA Vice City booting and loading on the i",
       "published_utc": "2026-12-12T19:09:27+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -1404,7 +1378,7 @@
       "url": "https://www.techpowerup.com/355754/final-fantasy-vii-revelation-pc-requirements-revealed",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Square Enix has posted the official PC requirements for Final Fantasy VII Revelation on X a few hours after the game's latest trailer at The Game Awards. According to the specs, the 200 GB game size estimate that was floating around earlier looks like it was on the low side. Every tier asks for...",
+      "description": "Square Enix has posted the official PC requirements for Final Fantasy VII Revelation on X a few hours after the game's latest trailer at The Game Awards. According to the specs, the 200 GB game size estimate that was floating around earlier looks like it was on the low side. Every tier asks for 250 GB or more of free SSD space, 16 GB of RAM, and Wi",
       "published_utc": "2026-12-12T18:37:36+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -1490,16 +1464,16 @@
     {
       "id": "5777a312b99daa7a5bddc932",
       "topic": "pc",
-      "title": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more",
+      "title": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more — runs in Chrome and Firefox without asking for credentials",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "GitHub user spin311 built this tool to automatically claim free Epic Games and decided to share it with the world.",
+      "description": "Time to grow your library of free games.",
       "published_utc": "2026-12-12T16:40:31+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1507,11 +1481,15 @@
           "url": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T16:40:31+00:00",
-          "title": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more"
+          "title": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more — runs in Chrome and Firefox without asking for credentials"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T16:40:31+00:00",
+      "article_modified_raw": "2026-12-12T16:40:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c658931288c17f182da27284",
@@ -1906,12 +1884,12 @@
       "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "description": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed.",
       "published_utc": "2026-12-12T17:20:14+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1919,11 +1897,15 @@
           "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T17:20:14+00:00",
           "title": "Ledger tells Taproot users to move funds"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T17:20:14+00:00",
+      "article_modified_raw": "2026-12-12T17:20:14+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a4fa45ec24231583998c83cd",
@@ -2272,12 +2254,12 @@
       "url": "https://www.computerbase.de/news/gaming/mech-tig-viel-action-armored-core-prisoners-vigil-laesst-robos-kaempfen.100256",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "From Software ist zurück. Nicht mit einem Souls-Spiel, sondern dieser anderen Serie, die das Studio betreut: Das Mecha-Spiel Armored Core. Prisoner's Vigil verspricht erneut zügige Action in Kampfanzügen – nur größer und vielfältiger als zuvor. Das sieht nach mech-tig viel Action aus.",
+      "description": "From Software ist zurück und zwar mit dieser anderen Serie, die das Studio betreut: Armored Core verspricht mech-tige Action.",
       "published_utc": "2026-12-12T20:33:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2285,11 +2267,15 @@
           "url": "https://www.computerbase.de/news/gaming/mech-tig-viel-action-armored-core-prisoners-vigil-laesst-robos-kaempfen.100256",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T20:33:00+00:00",
           "title": "Armored Core Prisoner's Vigil: From Software ist mit mech-tig viel Action zurück"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T21:33:00+01:00",
+      "article_modified_raw": "2026-12-12T21:33:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "484fea9c3ada735937a143c0",
@@ -2384,16 +2370,16 @@
     {
       "id": "e130e08bbea820badee77c24",
       "topic": "pc",
-      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones — 347 DroneAware nodes log 63,000+ detections posted to publicly available live maps",
       "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
+      "description": "People are starting to track delivery drone activity themselves to show the number of buzzers disturbing the peace.",
       "published_utc": "2026-12-12T21:05:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2401,11 +2387,15 @@
           "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-12T21:05:00+00:00",
-          "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones"
+          "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones — 347 DroneAware nodes log 63,000+ detections posted to publicly available live maps"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-12T21:05:00+00:00",
+      "article_modified_raw": "2026-12-12T21:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e6bca1d70ef05df49d62edd7",
@@ -3098,7 +3088,7 @@
       "url": "https://www.techpowerup.com/355762/open-source-browser-extension-claims-your-free-epic-and-steam-games-for-you",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Someone has built a free browser extension that does your weekly free game hunting for you. It's called Free Game Claimer , built by a developer who goes by spin311 on GitHub. It costs absolutely nothing, is open source, and works in Chrome and Firefox, including Firefox for Android. On the Epic Games Store, it grabs the weekly freebies, 100% off d",
+      "description": "Someone has built a free browser extension that does your weekly free game hunting for you. It's called Free Game Claimer, built by a developer who goes by spin311 on GitHub. It costs absolutely nothing, is open source, and works in Chrome and Firefox, including Firefox for Android. On the Epic...",
       "published_utc": "2026-12-13T01:09:59+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3115,7 +3105,11 @@
           "published_utc": "2026-12-13T01:09:59+00:00",
           "title": "Open-Source Browser Extension Claims Your Free Epic and Steam Games for You"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d87e0758c690281bb1f9f991",
@@ -3154,7 +3148,7 @@
       "url": "https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "ASRock has confirmed on X that every ATX motherboard in its Z990 lineup will come standard with three 8-pin CPU power connectors. That's one more than most enthusiast boards carry today. The company says the extra input is there for next-gen builds and future upgrades, but based on recent rumors, we might not have to wait that long for the third co",
+      "description": "ASRock has confirmed on X that every ATX motherboard in its Z990 lineup will come standard with three 8-pin CPU power connectors. That's one more than most enthusiast boards carry today. The company says the extra input is there for next-gen builds and future upgrades, but based on recent rumors,...",
       "published_utc": "2026-12-12T23:56:47+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3172,7 +3166,10 @@
           "title": "ASRock Makes Triple 8-Pin CPU Power Connectors Standard Across Its Z990 ATX Lineup"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup"
     },
     {
@@ -3182,7 +3179,7 @@
       "url": "https://www.techpowerup.com/355758/cd-projekt-red-insists-nothing-in-the-witcher-4s-latest-trailer-is-artificial",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Many fans were a bit disappointed that CD Projekt Red went with another cinematic trailer at The Game Awards, instead of showing real gameplay for The Witcher 4. However, CDPR has since defended the trailer in its media run, saying that the footage is a fair look at what the game itself will be...",
+      "description": "Many fans were a bit disappointed that CD Projekt Red went with another cinematic trailer at The Game Awards , instead of showing real gameplay for The Witcher 4. However, CDPR has since defended the trailer in its media run, saying that the footage is a fair look at what the game itself will be like. Speaking to Find Your Next Game (FYNG), cinemat",
       "published_utc": "2026-12-12T23:28:48+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3212,7 +3209,7 @@
       "url": "https://www.techpowerup.com/355756/next-3dmark-path-traced-benchmark-will-ship-with-a-lighter-1440p-version",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company plans to ship two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440. The lighter test also gets a few visual tweaks, although...",
+      "description": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company plans to ship two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440. The lighter test also gets a few visual tweaks, although UL says it remains \"heavily path-traced and very dem",
       "published_utc": "2026-12-12T23:01:21+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3588,12 +3585,12 @@
       "url": "https://www.computerbase.de/news/netzpolitik/mutmasslich-ki-gestuetzte-cyberangriffe-maryland-ruft-notstand-aus-und-setzt-nationalgarde-ein.100791",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Nach einer Serie von Cyberangriffen auf Maryland, bei denen nach Angaben der dortigen Regierung künstliche Intelligenz zum Einsatz gekommen sein soll, hat Gouverneur Wes Moore den Notstand ausgerufen. Das Portal der Arbeitslosenversicherung bleibt vorerst offline. Wann Betroffene wieder Anträge stellen können, ist noch offen.",
+      "description": "Nach einer Serie von Cyberangriffen auf Maryland mittels KI hat Gouverneur Wes Moore den Notstand ausgerufen.",
       "published_utc": "2026-12-13T08:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3601,11 +3598,15 @@
           "url": "https://www.computerbase.de/news/netzpolitik/mutmasslich-ki-gestuetzte-cyberangriffe-maryland-ruft-notstand-aus-und-setzt-nationalgarde-ein.100791",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T08:00:00+00:00",
           "title": "Mutmaßlich KI-gestützte Cyberangriffe: Mary­land ruft Notstand aus und setzt Natio­nal­garde ein"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T09:00:00+01:00",
+      "article_modified_raw": "2026-12-13T09:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9f963bafa7735629dee759bf",
@@ -3614,12 +3615,12 @@
       "url": "https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w50.100781",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Im wöchentlichen Rückblick auf die vergangenen sieben Tage steht heute die 50. Woche 2026 im Fokus. Es sind 90 News/Notizen und 4 Tests erschienen. Welche davon haben die ComputerBase-Leser besonders interessiert? Was empfiehlt sich als Wochenendlektüre?",
+      "description": "In der 50. Woche 2026 sind 90 News/Notizen und 4 Tests erschienen. Welche davon haben die ComputerBase-Leser besonders interessiert?",
       "published_utc": "2026-12-13T07:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -3627,11 +3628,15 @@
           "url": "https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w50.100781",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T07:00:00+00:00",
           "title": "Wochenrück- und Ausblick: Noctua-Lüfter, Smartphone-Kameras und Linus’ WLAN"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T08:00:00+01:00",
+      "article_modified_raw": "2026-12-13T08:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "38739eaff5c28e65c6db6690",
@@ -3790,12 +3795,12 @@
       "url": "https://www.computerbase.de/news/gaming/game-of-the-year-ihr-nominiert-eure-eigenen-spiele-des-jahres.100691",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Die Spiele des Jahres sind gekürt! – oder? Bei den Game Awards hatten Spieler selbst wenig zu sagen. Auf ComputerBase sieht das heute anders aus: Diesen Sonntag sammeln wir eure Nominierungen in zehn verschiedenen Kategorien. In zwei Wochen gibt es dann die Endabstimmung.",
+      "description": "Die Spiele des Jahres sind gekürt! – oder? Bei den Game Awards hatten Spieler wenig zu sagen. Auf ComputerBase sieht das heute anders aus.",
       "published_utc": "2026-12-13T11:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3803,11 +3808,15 @@
           "url": "https://www.computerbase.de/news/gaming/game-of-the-year-ihr-nominiert-eure-eigenen-spiele-des-jahres.100691",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T11:00:00+00:00",
           "title": "Game of the Year?!: Ihr nominiert eure eigenen Spiele des Jahres!"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T12:00:00+01:00",
+      "article_modified_raw": "2026-12-13T12:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2db8db754cae9329a174084e",
@@ -3816,12 +3825,12 @@
       "url": "https://www.computerbase.de/news/gaming/mass-effect-like-exodus-lockt-mit-demo-und-niedrigen-anforderungen.100792",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Exodus kommt von ehemaligen BioWare-Entwicklern. Kein Wunder: Es sieht aus wie ein Mass-Effect-Like. Das verspricht genau das zu sein, was sich Fans des nun geschlossenen EA-Studios wünschen. Licht ins Hoffnungs-Dunkel bringt eine Demo mit relativ niedrige Systemanforderungen.",
+      "description": "Ist Exodus das ersehnte Mass-Effect-Spiel? Eine Demo mit niedrigen Systemanforderungen bittet zum ausprobieren.",
       "published_utc": "2026-12-13T09:39:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3829,11 +3838,15 @@
           "url": "https://www.computerbase.de/news/gaming/mass-effect-like-exodus-lockt-mit-demo-und-niedrigen-anforderungen.100792",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T09:39:00+00:00",
           "title": "Mass-Effect-like: Exodus lockt mit Demo und niedrigen Anforderungen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T10:39:00+01:00",
+      "article_modified_raw": "2026-12-13T10:39:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "74da88a3b285bdc4c6d9aa56",
@@ -3932,7 +3945,7 @@
       "url": "https://www.techpowerup.com/355766/this-week-in-gaming-week-51",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Welcome to the second to last full week of this year and what is likely to be the last week of anything interesting being released this year. We kick off with this week's major release as always, which is a tactical action RTS with three different factions. This week's regular releases starts with a cops vs. bad guys game with a twist, a colonisati",
+      "description": "Welcome to the second to last full week of this year and what is likely to be the last week of anything interesting being released this year. We kick off with this week's major release as always, which is a tactical action RTS with three different factions. This week's regular releases starts...",
       "published_utc": "2026-12-13T11:19:52+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -3949,21 +3962,25 @@
           "published_utc": "2026-12-13T11:19:52+00:00",
           "title": "This Week in Gaming (Week 51)"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "3b92e0bed7041679e9815863",
       "topic": "pc",
-      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+      "title": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
+      "description": "Also expects memory to stay in short supply for the next 10 years.",
       "published_utc": "2026-12-13T13:30:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3971,11 +3988,15 @@
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T13:30:00+00:00",
-          "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC"
+          "title": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T13:30:00+00:00",
+      "article_modified_raw": "2026-12-13T13:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "487b92a23343f3ac14bf4315",
@@ -4010,16 +4031,16 @@
     {
       "id": "3c85b840417005d2c11dc7b8",
       "topic": "pc",
-      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve — resellers already ask a steep premium despite no-profiteering warnings, desirable brick building kits join recent additions like rice cookers, sneakers, handbags and",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+      "description": "For non-employees, these difficult-to-resist trinkets are all over Taiwan’s online marketplaces, but sell for a significant premium.",
       "published_utc": "2026-12-13T12:35:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4027,11 +4048,15 @@
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T12:35:00+00:00",
-          "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve"
+          "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve — resellers already ask a steep premium despite no-profiteering warnings, desirable brick building kits join recent additions like rice cookers, sneakers, handbags and"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T12:35:00+00:00",
+      "article_modified_raw": "2026-12-13T12:35:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "558c472390e00468c8655344",
@@ -5292,16 +5317,16 @@
     {
       "id": "3cbe495f3e0d67afe6a1a018",
       "topic": "pc",
-      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
+      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026 — 610 AI-driven interceptors use nets, blasts, and collisions to finish off 400-UAV assault with triple-layer defense",
       "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A video from Airshow China 2026 captures a simulated assault on a strategic Chinese facility by a 400-strong drone swarm being countered by a throng of 610 interceptor drones.",
+      "description": "Recording shows interceptors deployed after surveillance, direct fire, and electronic countermeasures had thinned down the enemy swarm.",
       "published_utc": "2026-12-13T14:00:00+00:00",
       "date_jst": "2026-12-13",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5309,20 +5334,24 @@
           "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T14:00:00+00:00",
-          "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026"
+          "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026 — 610 AI-driven interceptors use nets, blasts, and collisions to finish off 400-UAV assault with triple-layer defense"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T14:00:00+00:00",
+      "article_modified_raw": "2026-12-13T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "feed8e8d3f1b8e30a51f50e1",
       "topic": "pc",
-      "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito | TugaTech",
+      "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito",
       "url": "https://tugatech.com.pt/t95901-threads-importa-os-amigos-chegados-do-instagram-para-partilhas-num-circulo-restrito",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Threads passa a permitir publicações visíveis apenas para uma lista de até 50 pessoas através do Threads Friends. Connor Hayes, responsável pela rede social n",
+      "description": "O Threads passa a permitir publicações visíveis apenas para uma lista de até 50 pessoas através do Threads Friends. Connor Hayes, responsável pela rede social na Meta, anunciou no Threads esta ferramenta que replica o conceito dos amigos chegados do Instagram.",
       "published_utc": "2026-12-13T14:02:06+00:00",
       "date_jst": "2026-12-13",
       "timestamp_basis": "source_feed_published",
@@ -5337,7 +5366,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-13T14:02:06+00:00",
-          "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito | TugaTech"
+          "title": "Threads importa os amigos chegados do Instagram para partilhas num círculo restrito"
         }
       ],
       "discovery_url": null,

@@ -1,13 +1,15 @@
 # ai | 2026-12-13 JST | 対象日と日時不明
-生成 2026-12-13T22:22:55+00:00 / 候補 173件
+生成 2026-12-14T01:59:58+00:00 / 候補 176件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補 failed https://chatgpt.com/pricing/
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
 
-## priority (131)
+## priority (134)
 ### services
 C0036 Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center | OpenAI Help Center | 12/13 15:05 discovery_index | 見出し検索・詳細JSON参照
 C0035 Analyze uploaded videos with Video Understanding | OpenAI Help Center | OpenAI Help Center | 12/13 14:16 discovery_index | 見出し検索・詳細JSON参照
@@ -32,6 +34,7 @@ C0167 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0009 ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center | OpenAI Help Center | 12/13 08:24 discovery_index | 見出し検索・詳細JSON参照
 C0141 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0147 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0176 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0033 Corporate network controls in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/13 13:44 discovery_index | 見出し検索・詳細JSON参照
 C0005 Custom GPT retirement and migration FAQ | OpenAI Help Center | OpenAI Help Center | 12/13 06:32 discovery_index | 見出し検索・詳細JSON参照
 C0017 Dots privacy, security, and safety FAQs | OpenAI Help Center | OpenAI Help Center | 12/13 06:42 discovery_index | 見出し検索・詳細JSON参照
@@ -84,6 +87,7 @@ C0168 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0169 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0172 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0173 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0174 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0050 OpenAI’s GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5 | Wccftech | 12/13 01:27 article_metadata | https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5
 ### agents
 C0010 Managing usage with GPT-6 Astra in Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/13 04:31 discovery_index | 見出し検索・詳細JSON参照
@@ -97,6 +101,7 @@ C0140 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確
 C0146 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0161 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0171 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0175 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0145 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0160 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0170 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -155,7 +160,7 @@ C0128 Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch | 12/1
 C0130 Dune vs. Avengers is a fight for the soul of blockbuster movies | The Verge | 12/13 22:00 article_metadata | https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend
 C0123 El Niños can trigger disease outbreaks. Can surveillance get ahead of it? | Ars Technica | 12/13 21:05 article_metadata | https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it
 C0127 Google may have paused its work with data labeling startup Mercor | TechCrunch | 12/13 05:50 article_metadata | https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor
-C0047 Ledger tells Taproot users to move funds | The Verge | 12/13 02:20 feed_published | https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
+C0047 Ledger tells Taproot users to move funds | The Verge | 12/13 02:20 article_metadata | https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
 C0131 Researchers derailed AI cyberattacks with video games | The Verge | 12/13 04:13 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
 C0045 Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game | TechCrunch | 12/13 01:12 article_metadata | https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game
 C0044 The best apps for tracking your reading and discovering new books | TechCrunch | 12/13 01:35 article_metadata | https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books

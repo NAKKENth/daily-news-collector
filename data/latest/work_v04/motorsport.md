@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-13 JST
-生成: 2026-12-13T22:22:55+00:00
-候補 245行 / 見出しグループ 244 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-14T01:59:58+00:00
+候補 247行 / 見出しグループ 246 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:partial, motorsport-dailysportscar:skipped, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:partial, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-gt-official:empty, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (34)
 ### F1
@@ -62,36 +62,36 @@ C0033 End of an era for F1 as two broadcasting giants prepare to walk away | GPb
 C0067 F1:n juniorisarjoissa iso muutos – yli 20 vuotta jatkunut yhteistyö päättyy | Rallit | 12/13 16:40 article_metadata | https://www.rallit.fi/f1n-juniorisarjoissa-iso-muutos-yli-20-vuotta-jatkunut-yhteistyo-paattyy
 C0203 Ferrari in the midst of a historic low point in its illustrious F1 history | RacingNews365 | 12/13 16:20 article_metadata | https://racingnews365.com/ferrari-in-the-midst-of-a-historic-low-point-in-its-illustrious-f1-history
 C0124 Ferrari vs Mercedes: la Macarena compensava il FTM, il 2026 si chiude con 18 KW di distacco | AutoRacer | 12/13 18:24 article_metadata | https://autoracer.it/ferrari-vs-mercedes-macarena-compensava-ftm-chiude-con-25-cv-da-mercedes
-C0027 FIA Awards, Wolff regala un pistone della Mercedes a Ben Sulayem – VIDEO | FormulaPassion | 12/13 01:08 feed_published | https://www.formulapassion.it/f1/f1-news/fia-awards-wolff-regala-un-pistone-della-mercedes-a-ben-sulayem-video
+C0027 FIA Awards, Wolff regala un pistone della Mercedes a Ben Sulayem – VIDEO | FormulaPassion | 12/13 01:08 article_metadata | https://www.formulapassion.it/f1/f1-news/fia-awards-wolff-regala-un-pistone-della-mercedes-a-ben-sulayem-video
 C0026 Gabarrini: “Non andare in Aprilia è stata una scelta molto difficile. Pecco ha bisogno di un taglio netto” | FormulaPassion | 12/13 03:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/gabarrini-non-andare-in-aprilia-scelta-molto-difficile-pecco-bisogno-taglio-netto
 C0020 Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut | Motorsport EN F1 | 12/13 02:01 feed_published | https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486
-C0166 Historic Minardi Day: porte aperte a Imola il 18 e 19 settembre 2027 | FormulaPassion | 12/13 16:34 feed_published | https://www.formulapassion.it/f1/f1-news/historic-minardi-day-porte-aperte-imola-anche-2027-18-19-settembre
+C0166 Historic Minardi Day: porte aperte a Imola il 18 e 19 settembre 2027 | FormulaPassion | 12/13 16:34 article_metadata | https://www.formulapassion.it/f1/f1-news/historic-minardi-day-porte-aperte-imola-anche-2027-18-19-settembre
 C0126 How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar | Motorsport EN F1 | 12/13 22:00 feed_published | https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100
 C0030 Kim Kardashian reveals what made Lewis Hamilton more than just a friend | GPblog | 12/13 04:01 article_metadata | https://www.gpblog.com/en/lifestyle/kardashian-reveals-key-reason-for-taking-hamilton-romance-to-next-level
-C0175 Kimi Antonelli faces social media backlash after sending political message | GPblog | 12/13 18:45 feed_published | https://www.gpblog.com/en/news/kimi-antonelli-faces-social-media-backlash-after-sending-political-message
-C0171 Lambiase in McLaren, Brown non si nasconde: “C’è anche un vantaggio ‘collaterale’ nell’averlo con noi” | FormulaPassion | 12/13 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/lambiase-in-mclaren-brown-non-si-nasconde-ce-anche-un-vantaggio-collaterale-nellaverlo-con-noi
+C0175 Kimi Antonelli faces social media backlash after sending political message | GPblog | 12/13 18:45 article_metadata | https://www.gpblog.com/en/news/kimi-antonelli-faces-social-media-backlash-after-sending-political-message
+C0171 Lambiase in McLaren, Brown non si nasconde: “C’è anche un vantaggio ‘collaterale’ nell’averlo con noi” | FormulaPassion | 12/13 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/lambiase-in-mclaren-brown-non-si-nasconde-ce-anche-un-vantaggio-collaterale-nellaverlo-con-noi
 C0036 Liam Lawson shares 'not helpful' reaction to Red Bull return | RacingNews365 | 12/13 04:00 article_metadata | https://racingnews365.com/liam-lawson-shares-not-helpful-reaction-to-red-bull-return
-C0178 Marko channels Verstappen's infamous Russell rant in brutal Horner dig | GPblog | 12/13 15:01 feed_published | https://www.gpblog.com/en/news/marko-channels-verstappens-infamous-russell-rant-in-brutal-horner-dig
+C0178 Marko channels Verstappen's infamous Russell rant in brutal Horner dig | GPblog | 12/13 15:01 article_metadata | https://www.gpblog.com/en/news/marko-channels-verstappens-infamous-russell-rant-in-brutal-horner-dig
 C0157 Marquez, che festa a Cervera per il 10° titolo. E spunta una capretta… | FormulaPassion | 12/13 23:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/marquez-che-festa-a-cervera-per-il-10-titolo-e-spunta-una-capretta
 C0028 Maserati, supporto cinese per le elettriche del futuro | FormulaPassion | 12/13 00:45 article_metadata | https://www.formulapassion.it/auto/auto-news/maserati-elettriche-supporto-cinese-tecnologia-piattaforma
 C0205 McLaren deliver ominous Oscar Piastri message after solving F1 'headache' | RacingNews365 | 12/13 14:30 article_metadata | https://racingnews365.com/mclaren-deliver-ominous-oscar-piastri-message-after-solving-f1-headache
 C0181 McLaren points to Hadjar after FIA case, but that’s unfair | GPblog | 12/13 06:30 article_metadata | https://www.gpblog.com/en/analysis/mclaren-points-to-hadjar-after-fia-case-but-thats-unfair
 C0202 Mercedes declare 'game on again' in Red Bull engine battle reset | RacingNews365 | 12/13 17:15 article_metadata | https://racingnews365.com/mercedes-declare-game-on-again-in-red-bull-engine-battle-reset
-C0165 Mercedes in festa a Shangai, Wolff: “Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo” | FormulaPassion | 12/13 17:47 feed_published | https://www.formulapassion.it/f1/f1-news/mercedes-in-festa-a-shangai-wolff-vedere-kimi-incoronato-e-speciale-ma-nel-2027-gli-avversari-daranno-il-massimo
+C0165 Mercedes in festa a Shangai, Wolff: “Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo” | FormulaPassion | 12/13 17:47 article_metadata | https://www.formulapassion.it/f1/f1-news/mercedes-in-festa-a-shangai-wolff-vedere-kimi-incoronato-e-speciale-ma-nel-2027-gli-avversari-daranno-il-massimo
 C0162 Nissan, maxi investimenti in tre stabilimenti USA | FormulaPassion | 12/13 18:45 article_metadata | https://www.formulapassion.it/auto/auto-news/nissan-investimenti-stabilimenti-usa-produzione
-C0161 Norris si sfoga contro il regolamento 2026: “Io odio le batterie. L’anno prossimo andrà meglio, ma non vedo l’ora arrivi il 2030” | FormulaPassion | 12/13 19:01 feed_published | https://www.formulapassion.it/f1/f1-news/norris-si-sfoga-contro-il-regolamento-2026-io-odio-le-batterie-lanno-prossimo-andra-meglio-ma-non-vedo-lora-arrivi-il-2030
+C0161 Norris si sfoga contro il regolamento 2026: “Io odio le batterie. L’anno prossimo andrà meglio, ma non vedo l’ora arrivi il 2030” | FormulaPassion | 12/13 19:01 article_metadata | https://www.formulapassion.it/f1/f1-news/norris-si-sfoga-contro-il-regolamento-2026-io-odio-le-batterie-lanno-prossimo-andra-meglio-ma-non-vedo-lora-arrivi-il-2030
 C0037 Oscar Piastri slumps after torrid F1 season as final 2026 driver ratings revealed | RacingNews365 | 12/13 03:00 article_metadata | https://racingnews365.com/oscar-piastri-slumps-after-torrid-f1-season-as-final-2026-driver-ratings-revealed
-C0168 Patrese: “Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton” | FormulaPassion | 12/13 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/patrese-con-una-macchina-veloce-ferrari-scelga-tra-leclerc-e-hamilton
+C0168 Patrese: “Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton” | FormulaPassion | 12/13 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/patrese-con-una-macchina-veloce-ferrari-scelga-tra-leclerc-e-hamilton
 C0201 Red Bull warned of extra element they will 'miss' from Gianpiero Lambiase | RacingNews365 | 12/13 18:10 article_metadata | https://racingnews365.com/red-bull-warned-of-extra-element-they-will-miss-from-gianpiero-lambiase
 C0169 Rivalità tra compagni di squadra, Wolff schietto: “I piloti sono ragazzini traumatizzati” | FormulaPassion | 12/13 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/wolff-rivalita-tra-compagni-di-squadra-piloti-sono-ragazzini-traumatizzati
 C0164 Russell rilancia la sfida ad Antonelli: “Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027” | FormulaPassion | 12/13 18:13 feed_published | https://www.formulapassion.it/f1/f1-news/russell-rilancia-la-sfida-ad-antonelli-kimi-straordinario-ma-io-voglio-tornare-piu-forte-e-lottare-nel-2027
 C0017 Russell terzo nel mondiale: “mai avuto una stagione così, la mia motivazione per l’anno prossimo è chiara” | AutoRacer | 12/13 00:01 article_metadata | https://autoracer.it/russell-terzo-nel-mondiale-mai-avuto-una-stagione-cosi-la-mia-motivazione-per-lanno-prossimo-e-chiara
 C0032 Surprise duo wins '100 KM dei Campioni' at Valentino Rossi's ranch | GPblog | 12/13 02:46 article_metadata | https://www.gpblog.com/en/motogp/surprise-duo-wins-100-km-dei-campioni-at-valentino-rossis-ranch
 C0195 Top 10 fastest pit stops of the 2026 F1 season | RacingNews365 | 12/13 23:40 article_metadata | https://racingnews365.com/top-10-fastest-pit-stops-of-the-2026-f1-season
-C0176 Toto Wolff catches Ben Sulayem off guard with hilarious FIA Gala gift | GPblog | 12/13 17:30 feed_published | https://www.gpblog.com/en/news/toto-wolff-catches-ben-sulayem-off-guard-with-hilarious-fia-gala-gift
+C0176 Toto Wolff catches Ben Sulayem off guard with hilarious FIA Gala gift | GPblog | 12/13 17:30 article_metadata | https://www.gpblog.com/en/news/toto-wolff-catches-ben-sulayem-off-guard-with-hilarious-fia-gala-gift
 C0021 Toto Wolff hands gift to FIA president at prize giving ceremony in China | Motorsport EN F1 | 12/13 01:00 feed_published | https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478
 C0163 Ufficiale: la FIA elimina i limiti di età. Ben Sulayem può rimanere Presidente a vita | FormulaPassion | 12/13 18:17 feed_published | https://www.formulapassion.it/f1/f1-news/ufficiale-fia-elimina-limiti-eta-ben-sulayem-puo-candidarsi-presidente-a-vita
-C0180 Verstappen is not the only F1 driver eyeing Daytona 24 Hours participation | GPblog | 12/13 08:01 feed_published | https://www.gpblog.com/en/news/verstappen-is-not-the-only-f1-driver-tempted-by-the-daytona-24-hours
+C0180 Verstappen is not the only F1 driver eyeing Daytona 24 Hours participation | GPblog | 12/13 08:01 article_metadata | https://www.gpblog.com/en/news/verstappen-is-not-the-only-f1-driver-tempted-by-the-daytona-24-hours
 C0196 What was the biggest disappointment of the 2026 F1 season? | RacingNews365 | 12/13 22:45 article_metadata | https://racingnews365.com/what-was-the-biggest-disappointment-of-the-2026-f1-season
 C0018 Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears” | Motorsport EN F1 | 12/13 04:00 feed_published | https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104
 C0191 「タイトルを獲った時は、引退したくなかった」10度王者マルク・マルケス、電撃引退発表前の心境 | Motorsport JP | 12/13 10:08 feed_published | https://jp.motorsport.com/motogp/news/marc-marquez-when-i-won-the-title-i-didnt-want-to-retire-but-i-had-already-made-my-decision/10882129
@@ -220,7 +220,7 @@ C0211 宮澤氷魚 ニュース | autosport web | 12/13 15:59 discovery_index | 
 C0207 怪訝な変顔／帰郷し母校へ／withニンニク【レースアンバサダーSNSピックアップ】 | autosport web | 12/13 17:00 discovery_index | 見出し検索
 C0245 第8戦モンツァ6時間 ニュース | autosport web | 12/13 09:01 discovery_index | 見出し検索
 
-## audit (51)
+## audit (53)
 ### WRC
 C0222 Avbelj Boštjan / Andrejka Damijan | 27 Prealpi Master Show 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
 C0214 Belluer Franck | eWRC-results.com | 12/13 08:40 discovery_index | 見出し検索
@@ -229,6 +229,7 @@ C0237 Byśkiniewicz Łukasz / Jastrzębski Łukasz | 64 Avia Unimot Rajd Barbór
 C0087 Ceccaldi Battistu / Pedaggi Thomas | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
 C0079 Chorbiński Michał / Chrzanowski Adam | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
 C0238 Chorbiński Michał / Chrzanowski Adam | 64 Avia Unimot Rajd Barbórka 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
+C0247 Dal Col Nicola / D'Agostino Melania | 27 Prealpi Master Show 2026 | eWRC-results.com | 12/13 17:22 discovery_index | 見出し検索
 C0139 Entry list · Engagés – Rallye Naional du Poitou 1967 | eWRC-results.com | 12/13 21:21 discovery_index | 見出し検索
 C0090 FIA Season RRWC - Master 2027 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
 C0092 FIA Season RRWC 2027 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
@@ -248,6 +249,7 @@ C0086 Moretti Luigi / Soavi Serena | 29 Rallye National de Balagne 2026 | eWRC-r
 C0240 Pellegrin Damien / Lopez Thomas | 43 Rallye National Cigalois 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索
 C0074 Photos – Rallye National Cigalois 2026 | eWRC-results.com | 12/13 06:45 discovery_index | 見出し検索
 C0083 Pietri Jean-Claude / Muselli Jean-François | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
+C0246 Prevedello Meliza / Brizio Marcelo | Rally de San Luis 2026 | eWRC-results.com | 12/13 17:13 discovery_index | 見出し検索
 C0217 Pujol Creus Jose | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索
 C0093 Quintino Miguel Ángel / García González Carlos Javier | 45 Rallye Villa de Teror 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索
 C0081 Ratajczyk Michał / Szcześniak Jędrzej | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索
