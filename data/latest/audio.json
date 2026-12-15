@@ -442,12 +442,12 @@
       "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or […]",
+      "description": "The Beats 360 headphones are $249 ($101 off) at many retailers. The Apple Watch SE and Fire TV Stick 4K are also on sale.",
       "published_utc": "2026-12-14T18:17:55+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "オーディオへ再分類",
       "sources": [
@@ -455,11 +455,15 @@
           "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T18:17:55+00:00",
           "title": "The sweat-resistant Beats 360 headphones are back to their best price"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T18:17:55+00:00",
+      "article_modified_raw": "2026-12-14T18:17:55+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "45163a2569469588b12d8170",
@@ -3478,6 +3482,58 @@
           "title": "Can I cancel my order? - JBL"
         }
       ]
+    },
+    {
+      "id": "2e4b3ac1698b60222e40b5d1",
+      "topic": "wired",
+      "title": "TANGZU Xuan Wu Gate II - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0RW5femxHSDRkSjFUTGNmeWVKNkxNOEdDemVfazA4S3BwUXdkMTI1ZTI5N2ZkSE14SmRDQVFZQnZqZW8yb2l4RVhKZkJwcVcyb0s0ZXh3eDhHQjN1emx2Qlc0M1RYSHdVVkk5OWY4MVRCQzFy?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "TANGZU Xuan Wu Gate II Head-Fi.org",
+      "published_utc": "2026-12-15T01:37:58+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0RW5femxHSDRkSjFUTGNmeWVKNkxNOEdDemVfazA4S3BwUXdkMTI1ZTI5N2ZkSE14SmRDQVFZQnZqZW8yb2l4RVhKZkJwcVcyb0s0ZXh3eDhHQjN1emx2Qlc0M1RYSHdVVkk5OWY4MVRCQzFy?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T01:37:58+00:00",
+          "title": "TANGZU Xuan Wu Gate II - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d5d58b2d6ccf020c4049afa4",
+      "topic": "wired",
+      "title": "ZMF Ori 3 for a Verite Closed - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wYW9odUxVeGlqdHU1c3YzeVZ6M1VkZlVzak5WajBEV05YWG1pTF9EZ1luWWt2QlRtU0lUenJuU2lNTWlhSkM4TUJxazFwY2lhUGhMbnhfMmp3cndfMlNueWVidV9ES0FVQ3hoQ1BYZ1dJemUyamM3VDVhMWJSdw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ZMF Ori 3 for a Verite Closed Head-Fi.org",
+      "published_utc": "2026-12-15T13:10:40+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wYW9odUxVeGlqdHU1c3YzeVZ6M1VkZlVzak5WajBEV05YWG1pTF9EZ1luWWt2QlRtU0lUenJuU2lNTWlhSkM4TUJxazFwY2lhUGhMbnhfMmp3cndfMlNueWVidV9ES0FVQ3hoQ1BYZ1dJemUyamM3VDVhMWJSdw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:10:40+00:00",
+          "title": "ZMF Ori 3 for a Verite Closed - Head-Fi.org"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3629,10 +3685,10 @@
     }
   ],
   "health": {
-    "partial": 24,
-    "ok": 8,
-    "deferred": 5,
-    "empty": 1,
+    "partial": 13,
+    "ok": 9,
+    "deferred": 14,
+    "empty": 2,
     "skipped": 4,
     "manual": 2
   }

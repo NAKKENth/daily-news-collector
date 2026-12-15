@@ -943,7 +943,9 @@
           "published_utc": "2026-12-14T16:00:19+00:00",
           "title": "Baker, Stallion Join Forces for Two-Car TCR Effort in 2027"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/impc/baker-stallion-join-forces-for-two-car-tcr-effort-in-2027"
     },
     {
       "id": "b202762707e5ff90934ccb81",
@@ -999,7 +1001,9 @@
           "published_utc": "2026-12-14T15:00:02+00:00",
           "title": "Ducati selects Fernandez to replace retired Marquez"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757"
     },
     {
       "id": "4d1df855047c41ed3b82cf5f",
@@ -1206,12 +1210,12 @@
       "url": "https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "IDEC Sport has announced its full driver line-up for the 2027 European Le Mans Series season, with three new signings joining the French squad next year. Valerio Rinicella, Giammarco Pradel and Matteo Quintarelli will share the #18 ORECA 07 – Gibson in LMP2 Pro, whilst Paul Lafargue, Paul-Loup Chatin and Vladislav Lomko will race the […] The post I",
+      "description": "IDEC Sport has announced its full driver line-up for the 2027 European Le Mans Series season, with three new signings joining the French squad next year.",
       "published_utc": "2026-12-14T18:24:33+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1219,25 +1223,29 @@
           "url": "https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T18:24:33+00:00",
           "title": "IDEC Sport Finalises 2027 Roster"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T19:24:33+01:00",
+      "article_modified_raw": "2026-12-15T08:30:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3add6552de4fbeeaf5cf4904",
       "topic": "WEC",
-      "title": "Dienst & Salikhov Crowned GTWC Europe Bronze Cup Champions",
+      "title": "Dienst &#038; Salikhov Crowned GTWC Europe Bronze Cup Champions",
       "url": "https://www.dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Winward Racing’s Marvin Dienst and Rinat Salikhov have been crowned GT World Challenge Europe Bronze Cup Drivers’ Champions, following a post-season change to the 2026 standings. At the final round at Portimão, Kessel Racing’s professional driver Dennis Marschall initially appeared to have won the title. However, Marschall has subsequently had his ",
+      "description": "Winward Racing's Marvin Dienst and Rinat Salikhov have been crowned GT World Challenge Europe Bronze Cup Drivers' Champions, following a post-season change",
       "published_utc": "2026-12-14T15:32:34+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1245,11 +1253,15 @@
           "url": "https://www.dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:32:34+00:00",
-          "title": "Dienst & Salikhov Crowned GTWC Europe Bronze Cup Champions"
+          "title": "Dienst &#038; Salikhov Crowned GTWC Europe Bronze Cup Champions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:32:34+01:00",
+      "article_modified_raw": "2026-12-15T08:22:16+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3bf94d72a2dd79022921048c",
@@ -1258,12 +1270,12 @@
       "url": "https://www.formulapassion.it/auto/auto-elettriche/bmw-m3-elettrica-debutto-autonomia-potenza",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Con una potenza di sistema di circa 625 kW (850 CV) e una coppia di sistema di 1.200 Nm, farà il suo debutto al CES di Las Vegas",
+      "description": "Con una potenza di circa 625 kW e una coppia di sistema di 1.200 Nm, la nuova BMW M3 elettrica farà il suo debutto al CES di Las Vegas",
       "published_utc": "2026-12-14T18:45:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1271,11 +1283,15 @@
           "url": "https://www.formulapassion.it/auto/auto-elettriche/bmw-m3-elettrica-debutto-autonomia-potenza",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T18:45:00+00:00",
           "title": "BMW M3 elettrica, manca sempre meno"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T18:45:00+00:00",
+      "article_modified_raw": "2026-12-14T18:45:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "af8e4de98bb611e605831bca",
@@ -1362,12 +1378,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/nissan-skyline-la-berlina-gt-continua-a-vivere",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Sotto il cofano nasconde un motore V6 biturbo da 3,0 litri combinato con la trazione posteriore e volendo con un cambio manuale a 6 marce",
+      "description": "La nuova Nissan Skyline gode di motore V6 biturbo da 3,0 litri, trazione posteriore e volendo un cambio manuale a 6 marce",
       "published_utc": "2026-12-14T16:45:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1375,11 +1391,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/nissan-skyline-la-berlina-gt-continua-a-vivere",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T16:45:00+00:00",
           "title": "Nissan Skyline, la berlina GT continua a vivere"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:45:00+00:00",
+      "article_modified_raw": "2026-12-14T16:45:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d6d422c5db704b71b1f1a9ac",
@@ -1391,9 +1411,9 @@
       "description": "In un libro il romanzo dell’epopea della massima categoria automobilistica: fatti veri, narrazione da bella lettura",
       "published_utc": "2026-12-14T16:32:04+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1401,11 +1421,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/dentro-il-box-la-formula-1-come-non-lavete-mai-letta-dallaltra-parte-del-muretto",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T16:32:04+00:00",
           "title": "“Dentro il box: la Formula 1 come non l’avete mai letta, dall’altra parte del muretto”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:32:04+00:00",
+      "article_modified_raw": "2026-12-14T16:52:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d37e7cc128b4b7a6fb72405c",
@@ -1440,12 +1464,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/fiat-500-tagli-produzione-mirafiori-mercato-vendite",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Stellantis stima di produrre quest'anno poco più di 51.000 unità del modello, circa la metà di quanto inizialmente previsto",
+      "description": "Stellantis stima di produrre quest'anno poco più di 51.000 unità di Fiat 500, circa la metà di quanto inizialmente previsto",
       "published_utc": "2026-12-14T15:42:19+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1453,11 +1477,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/fiat-500-tagli-produzione-mirafiori-mercato-vendite",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:42:19+00:00",
           "title": "Fiat 500, produzione dimezzata rispetto alle stime"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T15:42:19+00:00",
+      "article_modified_raw": "2026-12-14T15:42:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6f0623a28172e13dca167185",
@@ -1521,9 +1549,9 @@
       "description": "Cadillac had a change in leadership midway through its maiden F1 season.",
       "published_utc": "2026-12-14T19:00:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1531,11 +1559,15 @@
           "url": "https://racingnews365.com/major-cadillac-signing-gets-withheld-verdict-from-sergio-perez",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T19:00:00+00:00",
           "title": "Major Cadillac signing gets withheld verdict from Sergio Perez"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T20:00:00+01:00",
+      "article_modified_raw": "2026-12-14T16:53:25+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a7a6d68d648d74bd314d2dae",
@@ -1547,9 +1579,9 @@
       "description": "Liam Lawson has shared how he managed to better unlock his abilities in Formula 1 this year, after a superb season for Racing Bulls.",
       "published_utc": "2026-12-14T18:10:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1557,11 +1589,15 @@
           "url": "https://racingnews365.com/liam-lawson-reveals-changes-made-to-unleash-his-full-f1-potential",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T18:10:00+00:00",
           "title": "Liam Lawson reveals changes made to 'unleash' his full F1 potential"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T19:10:00+01:00",
+      "article_modified_raw": "2026-12-15T08:03:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9142642bc22bf049ef0546ad",
@@ -2095,7 +2131,9 @@
           "published_utc": "2026-12-14T21:02:32+00:00",
           "title": "Flynt Schuring, Job, Rogers Join as Porsche Contracted Drivers"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6c7fb39e3762f71962e9ec0f",
@@ -2147,7 +2185,9 @@
           "published_utc": "2026-12-14T20:38:31+00:00",
           "title": "Flying Lizard Enters BMW for Daytona Season Opener"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7378e5bdf10152f1cfab6df6",
@@ -2173,7 +2213,9 @@
           "published_utc": "2026-12-14T19:52:58+00:00",
           "title": "IDEC Sport Recruits Lomko, Pradel, Quintarelli"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c7180d21a4263ccfde56e78d",
@@ -2990,7 +3032,11 @@
           "published_utc": "2026-12-14T15:31:59+00:00",
           "title": "Ferrari, la dirigenza ha incontrato il personale con i piloti. Vigna: “Prenderemo la decisione più giusta per il futuro”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "7fb46208551f3d2cb4846273",
@@ -3389,12 +3435,12 @@
       "url": "https://rallyjournal.com/rally-legends-son-shares-sobering-update-ahead-of-second-spinal-surgery",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Fabio Schwarz, who was seriously injured at Rally Sardinia, has provided an update on his second back operation. Artikkeli Rally legend’s son shares sobering update ahead of second spinal surgery julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Fabio Schwarz, who was seriously injured at Rally Sardinia, has provided an update on his second back operation.",
       "published_utc": "2026-12-15T06:50:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3402,11 +3448,15 @@
           "url": "https://rallyjournal.com/rally-legends-son-shares-sobering-update-ahead-of-second-spinal-surgery",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T06:50:00+00:00",
           "title": "Rally legend’s son shares sobering update ahead of second spinal surgery"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T06:50:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "397aee915f349dd5395332c4",
@@ -5711,7 +5761,11 @@
           "published_utc": "2026-12-15T13:18:53+00:00",
           "title": "Wolff sulla stagione di Russell: “Può comunque andare fiero del terzo posto”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "9ca0414c234226008b931d23",
@@ -5737,7 +5791,11 @@
           "published_utc": "2026-12-15T08:47:16+00:00",
           "title": "Ferrari, Elkann a cena coi piloti il giorno prima delle dimissioni di Vasseur"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "15b8f4895d5a92aff56769f0",
@@ -5776,12 +5834,12 @@
       "url": "https://dirtfish.com/rally/wrc/spending-wrc-off-season-co-driving-your-dad",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Fishing, camping or hiking are all great things to do with your dad, but they don’t deliver the same kind of adrenaline hit. Instead, after... Read more The post Spending WRC off-season co-driving your dad appeared first on DirtFish .",
+      "description": "WRC – Eoin Treacy's not taken any vacation from rallying, contesting the week-long Silver Fern Rally alongside his father Allen",
       "published_utc": "2026-12-15T09:20:11+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5789,11 +5847,15 @@
           "url": "https://dirtfish.com/rally/wrc/spending-wrc-off-season-co-driving-your-dad",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:20:11+00:00",
           "title": "Spending WRC off-season co-driving your dad"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:20:11+00:00",
+      "article_modified_raw": "2026-12-15T09:20:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a2876e7028a6ea05c730c6f0",
@@ -5977,7 +6039,9 @@
           "published_utc": "2026-12-15T13:00:01+00:00",
           "title": "Tate, Brian Pritt Join Round 3 Racing for Next Year"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "3c570e94bb8415af89f2c48f",
@@ -6029,7 +6093,9 @@
           "published_utc": "2026-12-15T09:00:22+00:00",
           "title": "Viessmann Acquires Minority Stake in United Autosports"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "9b888001d03cea80f204e116",
@@ -6064,12 +6130,12 @@
       "url": "https://rallyjournal.com/three-hospitalised-after-two-major-crashes-at-french-rally",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Two separate accidents at the 43rd Rallye Cigalois Moderne in France over the weekend resulted in three competitors being taken to hospital. Artikkeli Three hospitalised after two major crashes at French rally julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Two separate accidents at the 43rd Rallye Cigalois Moderne in France over the weekend resulted in three competitors being taken to hospital.",
       "published_utc": "2026-12-15T11:21:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6077,25 +6143,29 @@
           "url": "https://rallyjournal.com/three-hospitalised-after-two-major-crashes-at-french-rally",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T11:21:00+00:00",
           "title": "Three hospitalised after two major crashes at French rally"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T11:21:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "95655a2baf83ffb4a2b378dd",
       "topic": "WRC",
-      "title": "WRC veteran’s patience tested as he considers other options",
+      "title": "WRC veteran&#8217;s patience tested as he considers other options",
       "url": "https://rallyjournal.com/wrc-veterans-patience-tested-as-he-considers-other-options",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Hayden Paddon's future in the WRC remains unresolved. Artikkeli WRC veteran’s patience tested as he considers other options julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Hayden Paddon's future in the WRC remains unresolved.",
       "published_utc": "2026-12-15T09:50:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6103,11 +6173,15 @@
           "url": "https://rallyjournal.com/wrc-veterans-patience-tested-as-he-considers-other-options",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:50:00+00:00",
-          "title": "WRC veteran’s patience tested as he considers other options"
+          "title": "WRC veteran&#8217;s patience tested as he considers other options"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:50:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5dfecbdb98352590a8930e71",
@@ -8845,7 +8919,9 @@
           "published_utc": "2026-12-15T13:53:06+00:00",
           "title": "INSIGHT: Why Genesis Felt ‘Satisfied’ & ‘Frustrated’ in Year 1"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.substack.com/p/insight-why-genesis-feels-satisfied"
     },
     {
       "id": "06d5d7646388d2edfe59cf37",
@@ -8899,7 +8975,9 @@
           "published_utc": "2026-12-15T11:34:07+00:00",
           "title": "Reynolds makes shock switch to Dick Johnson Racing for Supercars 2027"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "437a739a35c1d475b2ea8908",
@@ -8932,16 +9010,16 @@
     {
       "id": "5863fbb80808328e1e06bbb9",
       "topic": "F1",
-      "title": "BYD torna all’attacco di JLR: il Defender nel mirino",
+      "title": "BYD torna all&#8217;attacco di JLR: il Defender nel mirino",
       "url": "https://www.formulapassion.it/auto/auto-news/byd-jlr-causa-tribunale-defender-ti7",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'azienda cinese ha intentato una causa presso l'Alta Corte britannica per chiedere l'annullamento dei diritti di design che tutelano il Defender",
+      "description": "BYD ha intentato una causa presso l'Alta Corte britannica per chiedere l'annullamento dei diritti di design che tutelano il Defender",
       "published_utc": "2026-12-15T14:45:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8949,11 +9027,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/byd-jlr-causa-tribunale-defender-ti7",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T14:45:00+00:00",
-          "title": "BYD torna all’attacco di JLR: il Defender nel mirino"
+          "title": "BYD torna all&#8217;attacco di JLR: il Defender nel mirino"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T14:45:00+00:00",
+      "article_modified_raw": "2026-12-15T14:45:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c076f94d4d6b7632e0264677",
@@ -9010,16 +9092,16 @@
     {
       "id": "f555968df590e35f56aac793",
       "topic": "F1",
-      "title": "Il futuro dell’Europa è elettrico. La politica tira dritto",
+      "title": "Il futuro dell&#8217;Europa è elettrico. La politica tira dritto",
       "url": "https://www.formulapassion.it/auto/auto-news/auto-elettriche-futuro-mercato-europa-strategia",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "\"Il futuro dell'Europa e quello delle nostre auto è elettrico\", ha ribadito il commissario UE al clima Wopke Hoekstra",
+      "description": "\"Il futuro dell'Europa e quello delle nostre auto è elettrico\", ha detto il commissario UE al clima Wopke Hoekstra",
       "published_utc": "2026-12-15T12:45:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9027,11 +9109,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/auto-elettriche-futuro-mercato-europa-strategia",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T12:45:00+00:00",
-          "title": "Il futuro dell’Europa è elettrico. La politica tira dritto"
+          "title": "Il futuro dell&#8217;Europa è elettrico. La politica tira dritto"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T12:45:00+00:00",
+      "article_modified_raw": "2026-12-15T12:45:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0b6e6e280031426fc272a996",
@@ -9609,7 +9695,9 @@
           "published_utc": "2026-12-15T10:58:30+00:00",
           "title": "ホンダ、2030年以降のF1継続参戦に向け、開発準備もスタート。HRC安田新社長「最終採決はまだだが、経営陣と話し合っている」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6514946ffff36fe1e83375c4",
@@ -9661,7 +9749,9 @@
           "published_utc": "2026-12-15T09:07:27+00:00",
           "title": "ホンダF1のPU開発責任者、深尾LPLが2027年シーズンに向けた開発状況を説明「アストンマーティンとこれまで以上の頻度で会話……エンジンのパワーと信頼性は上がっている」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "a4dfbc28c6f694d4b2b38775",
@@ -9743,7 +9833,9 @@
           "published_utc": "2026-12-15T07:43:33+00:00",
           "title": "マクラーレン、”まだ走っていない”2027年F1マシンが14億円で落札。オーナーへの引き渡しは数年後！"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/Culture1/news/mclaren-sells-2027-f1-car-for-seven-figure-sum-before-it-has-turned-a-wheel/1088287"
     },
     {
       "id": "56488fa18e71fa726d1ca72a",
@@ -9795,7 +9887,9 @@
           "published_utc": "2026-12-15T03:17:53+00:00",
           "title": "”最古の風洞”をまだ使わなければ……レッドブル、新型風洞の稼働時期が2027年後半にずれ込む見込み。メキーズ代表「まだ非常に長い道のり」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "df9dc329f53657de6a26d9bb",
@@ -9847,7 +9941,9 @@
           "published_utc": "2026-12-15T02:33:18+00:00",
           "title": "【徹底予想】バスール辞任のフェラーリ、次なるチーム代表は誰だ！？ 6人の候補をリストアップ"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d887a8d31986de26c5310a0c",
@@ -9899,7 +9995,9 @@
           "published_utc": "2026-12-14T23:09:50+00:00",
           "title": "フェルスタッペンの元相棒が、マクラーレンに持ち込む教訓「彼の技をできるだけデータベースに蓄積してきたつもり」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ccf6bf96fa98d54ed599d1ac",
@@ -9934,12 +10032,12 @@
       "url": "https://www.dailysportscar.com/2026/12/15/double-header-format-confirmed-for-24h-nurburgring-prologue.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "The ADAC has announced the timetable for the 2027 24 Hours of Nürburgring and its associated races, including the brand-new 24H Nürburgring Prologue. The Prologue, which was initially set to feature one four-hour race when it was first was announced as part of the now-cancelled 24H Nürburgring Series, will instead be made up of two […] The post Dou",
+      "description": "Double-Header Format Confirmed For 24H Nürburgring Prologue",
       "published_utc": "2026-12-15T13:28:56+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9947,11 +10045,15 @@
           "url": "https://www.dailysportscar.com/2026/12/15/double-header-format-confirmed-for-24h-nurburgring-prologue.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:28:56+00:00",
           "title": "Double-Header Format Confirmed For 24H Nürburgring Prologue"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T14:28:56+01:00",
+      "article_modified_raw": "2026-12-15T14:28:56+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1297782a8129a978c5a2df35",
@@ -9986,12 +10088,12 @@
       "url": "https://www.dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Boutsen VDS has announced that it is calling time on its participation in GT World Challenge Europe, with the Belgian squad set to focus on other activities such as its historic programme in 2027. The team, which was previously known as Boutsen Ginion Racing, has been a regular presence in SRO GT3 competition since the […] The post Boutsen VDS Exit",
+      "description": "Boutsen VDS Exits GTWC Europe",
       "published_utc": "2026-12-15T11:25:17+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9999,11 +10101,15 @@
           "url": "https://www.dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T11:25:17+00:00",
           "title": "Boutsen VDS Exits GTWC Europe"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T12:25:17+01:00",
+      "article_modified_raw": "2026-12-15T12:25:17+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "203b83fd7cc57b700a7e6050",
@@ -10012,12 +10118,12 @@
       "url": "https://www.dailysportscar.com/2026/12/15/honda-announces-2027-gt500-drivers.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Honda Racing Corporation (HRC) has announced its GT500 driver line-ups for the 2027 Autobacs SUPER GT Series – which will now definitively represent Honda’s top programme in sports car racing following its withdrawal from IMSA GTP. The manufacturer will once again field five Honda HRC Prelude-GTs, which were introduced last season and won five of [",
+      "description": "Honda Announces 2027 GT500 Drivers",
       "published_utc": "2026-12-15T09:40:30+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10025,11 +10131,15 @@
           "url": "https://www.dailysportscar.com/2026/12/15/honda-announces-2027-gt500-drivers.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:40:30+00:00",
           "title": "Honda Announces 2027 GT500 Drivers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T10:40:30+01:00",
+      "article_modified_raw": "2026-12-15T13:52:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "036b0211966c5ffc564cf83a",
@@ -10064,12 +10174,12 @@
       "url": "https://www.dailysportscar.com/2026/12/14/13-autosport-to-contest-bathurst-12-hour.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Corvette Racing customer team 13 Autosport will make its debut at the Bathurst 12 Hour next year, with an entry into the Bronze Cup class. Orey Fidani, Matt Bell and Lars Kern will pilot the #13 Z06 GT3.R in a continuation of the Canadian team’s regular IMSA Michelin Endurance Cup and 24 Hours of Le […] The post 13 Autosport To Contest Bathurst 12 ",
+      "description": "Corvette Racing customer team 13 Autosport will make its debut at the Bathurst 12 Hour next year, with an entry into the Bronze Cup class.....",
       "published_utc": "2026-12-14T21:00:16+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10077,11 +10187,15 @@
           "url": "https://www.dailysportscar.com/2026/12/14/13-autosport-to-contest-bathurst-12-hour.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T21:00:16+00:00",
           "title": "13 Autosport To Contest Bathurst 12 Hour"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T22:00:16+01:00",
+      "article_modified_raw": "2026-12-15T08:27:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "39729699b0e3762f2f315043",
@@ -10228,16 +10342,16 @@
     {
       "id": "c092088146bc90e7b9e5dce5",
       "topic": "F1",
-      "title": "Add the 2027 F1 calendar to your agenda with one click",
+      "title": "F1 calendar 2027 download | With one click in your agenda",
       "url": "https://racingnews365.com/add-the-2027-f1-calendar-to-your-agenda-with-one-click",
       "source": "RacingNews365",
       "publisher": "RacingNews365",
-      "description": "Don't miss any of the Formula 1 action in 2027 thanks to this handy F1 calendar which can be easily loaded onto your smartphone or PC.",
+      "description": "Download the 2027 F1 calendar to the agenda of your mobile phone, iPad or computer and never miss a race",
       "published_utc": "2026-12-15T11:00:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10245,11 +10359,15 @@
           "url": "https://racingnews365.com/add-the-2027-f1-calendar-to-your-agenda-with-one-click",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T11:00:00+00:00",
-          "title": "Add the 2027 F1 calendar to your agenda with one click"
+          "title": "F1 calendar 2027 download | With one click in your agenda"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T12:00:00+01:00",
+      "article_modified_raw": "2026-12-15T20:11:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b94a3a638806bfa9af0c0566",
@@ -10321,9 +10439,9 @@
       "description": "The end of the F1 season marks a particularly busy period for brake supplier Brembo - in 2027, however, the Italian manufacturer faces an even greater challenge.",
       "published_utc": "2026-12-15T09:10:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10331,11 +10449,15 @@
           "url": "https://racingnews365.com/brembo-in-race-against-time-to-deliver-key-f1-innovation",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:10:00+00:00",
           "title": "Brembo in race against time to deliver key F1 innovation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T10:10:00+01:00",
+      "article_modified_raw": "2026-12-15T13:57:04+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "31782ae4b908f67f819f7e01",
@@ -10347,9 +10469,9 @@
       "description": "Ferrari has been instructed to listen to Lewis Hamilton's opinion during the process of finding its next F1 team principal after the shock departure of Fred Vasseur.",
       "published_utc": "2026-12-15T08:15:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10357,11 +10479,15 @@
           "url": "https://racingnews365.com/ferrari-handed-clear-lewis-hamilton-instruction-over-fred-vasseur-replacement",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T08:15:00+00:00",
           "title": "Ferrari told to 'listen' to Lewis Hamilton over Fred Vasseur replacement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:15:00+01:00",
+      "article_modified_raw": "2026-12-15T17:14:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ad39caa9e274be16947893b7",
@@ -10399,9 +10525,9 @@
       "description": "Max Verstappen was notably emotional at the final round of the season in Abu Dhabi.",
       "published_utc": "2026-12-15T06:25:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10409,11 +10535,15 @@
           "url": "https://racingnews365.com/max-verstappen-emotional-display-justified-a-weird-way-to-end-the-year",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T06:25:00+00:00",
           "title": "Max Verstappen emotional display justified: 'A weird way to end the year'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T07:25:00+01:00",
+      "article_modified_raw": "2026-12-15T10:30:26+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9d81d24148d5aa84536252bd",

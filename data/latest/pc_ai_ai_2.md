@@ -1,5 +1,7 @@
 # ai / 2026-12-15 / 候補 51–100
 
+- [Apple Home Collection: First impressions of LG’s thermostat and indoor camera](https://9to5mac.com/2026/12/15/apple-home-collection-first-impressions-of-lgs-thermostat-and-indoor-camera) — 9to5Mac｜要確認｜2026-12-15T14:00:14+00:00 UTC｜feed_published
+- [Apple Intelligence to get more powerful servers in 2027, per report](https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report) — 9to5Mac｜要確認｜2026-12-15T02:09:36+00:00 UTC｜feed_published
 - [Apple TV announces new psychological thriller starring and directed by Idris Elba](https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba) — 9to5Mac｜要確認｜2026-12-14T22:49:57+00:00 UTC｜feed_published
 - [Apple Watch blood oxygen workaround will remain after Supreme Court decision](https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision) — 9to5Mac｜要確認｜2026-12-14T15:27:49+00:00 UTC｜feed_published
 - [Apple asked to explain White House ballroom donation in potential corruption investigation](https://9to5mac.com/2026/12/15/apple-asked-to-explain-white-house-ballroom-donation-in-potential-corruption-investigation) — 9to5Mac｜要確認｜2026-12-15T12:48:57+00:00 UTC｜feed_published
@@ -11,7 +13,7 @@
 - [Apple shares 10 things to try with Siri AI after updating to iOS 27.3](https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3) — 9to5Mac｜要確認｜2026-12-14T18:51:20+00:00 UTC｜feed_published
 - [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability) — The Verge｜要確認｜2026-12-14T18:32:19+00:00 UTC｜feed_published
 - [Apple’s messy compliance with Russia sanctions hits developers who left country](https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country) — Ars Technica｜要確認｜2026-12-14T21:18:21+00:00 UTC｜feed_published
-- [Are those mods California-compliant? Ars visits SEMA's emissions lab.](https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab) — Ars Technica｜要確認｜2026-12-14T19:42:07+00:00 UTC｜feed_published
+- [Are those mods California-compliant? Ars visits SEMA's emissions lab.](https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab) — Ars Technica｜要確認｜2026-12-14T19:42:07+00:00 UTC｜article_metadata
 - [Claude now builds custom widgets on iOS and Android](https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android) — TestingCatalog｜要確認｜2026-12-14T21:58:33+00:00 UTC｜feed_published
 - [Claude now lets you create widgets on iOS and Android](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android) — TechCrunch｜要確認｜2026-12-15T12:24:20+00:00 UTC｜feed_published
 - [ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs) — TechCrunch｜要確認｜2026-12-14T19:20:57+00:00 UTC｜feed_published
@@ -21,6 +23,7 @@
 - [Elon Musk Teases 1.8T-Parameter Looped Grok Model As Bill Ackman Says He “Wouldn’t Bet Against Elon On Any Aspect Of His Business”](https://wccftech.com/elon-musk-teases-1-8t-parameter-looped-grok-model-as-bill-ackman-says-he-wouldnt-bet-against-elon-on-any-aspect-of-his-business) — Wccftech｜要確認｜2026-12-14T17:33:45+00:00 UTC｜feed_published
 - [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools) — TechCrunch｜要確認｜2026-12-15T14:00:00+00:00 UTC｜feed_published
 - [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent) — The Verge｜要確認｜2026-12-14T17:00:00+00:00 UTC｜feed_published
+- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model) — Google DeepMind｜要確認｜2026-12-15T09:55:26+00:00 UTC｜feed_published
 - [Google prepares Immersive Audio Overviews on Gemini Notebook](https://www.testingcatalog.com/google-prepares-immersive-audio-overviews-on-gemini-notebook) — TestingCatalog｜要確認｜2026-12-15T01:07:42+00:00 UTC｜feed_published
 - [Google prepares Lyria 4 music model and Gemini Decision 2](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2) — TestingCatalog｜要確認｜2026-12-15T08:41:11+00:00 UTC｜article_metadata
 - [Google’s Gemini agent could win because it’s already everywhere](https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere) — 9to5Google｜要確認｜2026-12-15T12:00:00+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus) — TechCrunch｜要確認｜2026-12-15T01:06:42+00:00 UTC｜feed_published
 - [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out) — TechCrunch｜要確認｜2026-12-15T00:46:47+00:00 UTC｜feed_published
 - [Publishers say Meta planned book-scanning operation to train AI on millions of titles](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) — The Verge｜要確認｜2026-12-14T15:27:04+00:00 UTC｜feed_published
-- [R.I.P. Lee Majors: Remembering our Six Million Dollar Man](https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man) — Ars Technica｜要確認｜2026-12-14T21:00:25+00:00 UTC｜feed_published
-- [Shine Fusion raises over $300M for its unorthodox path to fusion power](https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power) — TechCrunch｜要確認｜2026-12-15T11:00:00+00:00 UTC｜feed_published
-- [SpaceX's next Starship flight will shut main engines down 1 second earlier](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster) — Ars Technica｜要確認｜2026-12-14T21:28:02+00:00 UTC｜feed_published

@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-15 JST | 2026-12-15T21:35:59+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-15 JST | 2026-12-15T22:29:27+00:00 | 候補のみ
 ## discovery (463)
 ### racing_games
 R0108 Inje Speedium (Korea) - Full / Night Race / Winter (2026-12-12 update) 2.1 | overtake.gg | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12

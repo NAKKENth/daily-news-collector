@@ -1,6 +1,8 @@
-# motorsport | 2026-12-15 JST | 2026-12-15T21:35:59+00:00 | 候補のみ
+# motorsport | 2026-12-15 JST | 2026-12-15T22:29:27+00:00 | 候補のみ
 ## discovery (154)
 ### F1
+C0408 Kfz-Steuerbefreiung: PS-starke Autos sollen weniger zahlen | Auto Motor und Sport | 12/15 18:04 discovery_index | 見出し検索
+C0002 Kings of Leon complete star-studded line-up for Abu Dhabi GP | Formula 1 | 12/15 08:53 discovery_index | 見出し検索
 C0412 Kontrollaktion gegen Drogen und Alkohol: Vorsicht mit dem Weihnachtsmarkt-Glühwein | Auto Motor und Sport | 12/15 22:28 discovery_index | 見出し検索
 C0017 Lando Norris News, Results, Career, Biography & Standings | PlanetF1 | 12/15 08:30 discovery_index | 見出し検索
 C0077 Lando Norris, Zal Brown, Mclaren, Madring, 2026 | RaceFans | 12/15 01:29 discovery_index | 見出し検索

@@ -1,6 +1,8 @@
-# motorsport | 2026-12-15 JST | 2026-12-15T21:35:59+00:00 | 候補のみ
+# motorsport | 2026-12-15 JST | 2026-12-15T22:29:27+00:00 | 候補のみ
 ## discovery (165)
 ### F1
+C0095 McLaren highlights Andrea Stella leadership importance amid Ferrari speculation | PlanetF1 | 12/15 00:40 discovery_index | 見出し検索・詳細JSON参照
+C0243 McLaren Lando Norris Driver T-Shirt - Unisex | F1 Store | 12/15 06:15 discovery_index | 見出し検索・詳細JSON参照
 C0241 McLaren Lando Norris Funko POP | F1 Store | 12/15 02:28 discovery_index | 見出し検索・詳細JSON参照
 C0434 McLaren Lando Norris Special Edition Singapore Baseball Cap - Unisex | Formula 1 | 12/15 16:10 discovery_index | 見出し検索・詳細JSON参照
 C0415 Mercedes-AMG GLC 53 hat 2 echte Gänge – wozu dann virtuelle Schaltungen? | Auto Motor und Sport | 12/15 09:00 discovery_index | 見出し検索・詳細JSON参照

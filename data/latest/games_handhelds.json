@@ -3852,10 +3852,11 @@
     }
   ],
   "health": {
-    "partial": 8,
-    "ok": 17,
-    "empty": 11,
-    "skipped": 5,
+    "partial": 5,
+    "ok": 13,
+    "deferred": 5,
+    "empty": 9,
+    "skipped": 9,
     "manual": 4
   }
 }

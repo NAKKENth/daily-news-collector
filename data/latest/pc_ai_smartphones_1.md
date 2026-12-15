@@ -36,7 +36,7 @@
 - [「iPhone Duo」にケースを付けたら画面端が押しにくい？ 「左端を移動」で表示をずらす設定方法と、オン／オフの差を検証](https://www.itmedia.co.jp/mobile/articles/2612/15/news005.html) — ITmedia Mobile｜要確認｜2026-12-14T21:00:00+00:00 UTC｜feed_published
 - [タブレットに駆逐されなかったノートPC、今度こそ“AI”に役割を奪われるのか？――「慣れ」と「互換性」から解くPCの未来](https://www.itmedia.co.jp/pcuser/articles/2612/15/news059.html) — ITmedia Mobile｜要確認｜2026-12-15T03:00:00+00:00 UTC｜feed_published
 - [ドラッグストア「セイムス」、アプリ会員を2022年の「60万→320万人」まで増やせたワケ 何を変えた？](https://www.itmedia.co.jp/business/articles/2612/14/news077.html) — ITmedia Mobile｜要確認｜2026-12-15T06:15:00+00:00 UTC｜feed_published
-- [三井不が「LaLa arena NAGOYA」の建設現場を公開、施工BIMやPCa段床など大林組の新技術を多数導入](https://built.itmedia.co.jp/bt/articles/2612/15/news089.html) — ITmedia Mobile｜要確認｜2026-12-15T10:48:00+00:00 UTC｜feed_published
+- [三井不が「LaLa arena NAGOYA」の建設現場を公開、施工BIMやPCa段床など大林組の新技術を多数導入：プロジェクト（1/3 ページ）](https://built.itmedia.co.jp/bt/articles/2612/15/news089.html) — ITmedia Mobile｜要確認｜2026-12-15T10:48:00+00:00 UTC｜article_metadata
 - [周囲の雑音を抑えて声を届ける 折りたためる通話用ヘッドセット「HP Poly Focus 625 Fold」を試す](https://www.itmedia.co.jp/pcuser/articles/2612/15/news066.html) — ITmedia Mobile｜要確認｜2026-12-15T08:25:00+00:00 UTC｜feed_published
 - [日系8社の自動車生産が3カ月連続で減少、中国市場低迷にタイ洪水の影響が加わる](https://monoist.itmedia.co.jp/mn/articles/2612/15/news018.html) — ITmedia Mobile｜要確認｜2026-12-15T00:00:00+00:00 UTC｜feed_published
 - [血圧測定できるスマートウォッチ「HUAWEI WATCH D3」登場 薄型軽量化し、運動前後の測定にも対応](https://www.itmedia.co.jp/mobile/articles/2612/15/news064.html) — ITmedia Mobile｜要確認｜2026-12-15T04:15:00+00:00 UTC｜feed_published

@@ -1,6 +1,8 @@
-# games_mobile_audio | 2026-12-15 JST | 2026-12-15T21:35:59+00:00 | 候補のみ
-## discovery (204)
+# games_mobile_audio | 2026-12-15 JST | 2026-12-15T22:29:27+00:00 | 候補のみ
+## discovery (206)
 ### wired
+C0326 Elysian Annihilator 2023 Titanium | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照
+C0254 ISN Sora | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照
 C0241 LF Bifrost 2/64 Card | Head-Fi.org | 12/15 01:00 discovery_index | 見出し検索・詳細JSON参照
 C0257 Modded Modi Multibit | Head-Fi.org | 12/15 08:07 discovery_index | 見出し検索・詳細JSON参照
 C0324 Nipo N2 | Head-Fi.org | 12/15 19:42 discovery_index | 見出し検索・詳細JSON参照
@@ -8,9 +10,11 @@ C0242 PD Aune BX2 Magnum and BP1 Power Supply Bundle | Head-Fi.org | 12/15 01:34
 C0216 Register - shenzhenaudio | shenzhenaudio | 12/15 01:01 discovery_index | 見出し検索・詳細JSON参照
 C0255 Schiit Kara | Head-Fi.org | 12/15 08:07 discovery_index | 見出し検索・詳細JSON参照
 C0321 Sennheiser HD800S | Head-Fi.org | 12/15 22:10 discovery_index | 見出し検索・詳細JSON参照
+C0341 TANGZU Xuan Wu Gate II | Head-Fi.org | 12/15 10:37 discovery_index | 見出し検索・詳細JSON参照
 C0275 TOPPING Groove Phono Preamplifier | shenzhenaudio | 12/15 21:10 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:b6a40873e4ce
 C0317 TRI LIMBO | Head-Fi.org | 12/15 17:47 discovery_index | 見出し検索・詳細JSON参照
 C0318 ultrasone ddf | Head-Fi.org | 12/15 10:39 discovery_index | 見出し検索・詳細JSON参照
+C0342 ZMF Ori 3 for a Verite Closed | Head-Fi.org | 12/15 22:10 discovery_index | 見出し検索・詳細JSON参照
 C0235 【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定 | PHILE WEB | 12/15 02:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:25aa17578d65
 ### portable_dac
 C0291 Behringer Truth B2031P Review (ObjectAudio) | Audio Science Review (ASR) Forum | 12/15 05:33 discovery_index | 見出し検索・詳細JSON参照

@@ -6,8 +6,8 @@
 - [Google&#8217;s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct) — TechCrunch｜優先｜2026-12-14T17:00:00+00:00 UTC｜article_metadata
 - [Google、「Gemini Live」をAIエージェントに進化　会話終了後も作業を継続、日本でも無料提供](https://www.itmedia.co.jp/news/article/2612/15/2000004030) — ITmedia Mobile｜優先｜2026-12-15T01:18:52+00:00 UTC｜article_metadata
 - [Google、予定管理や買い物など日々のタスクを代行する「Gemini agent」](https://pc.watch.impress.co.jp/docs/news/2164946.html) — PC Watch｜優先｜2026-12-15T07:43:05+00:00 UTC｜article_metadata
-- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) — The Verge｜優先｜2026-12-14T19:00:00+00:00 UTC｜feed_published
-- [OpenAI launches Skydive for real-time computer use on Mac](https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac) — TestingCatalog｜優先｜2026-12-14T21:28:24+00:00 UTC｜feed_published
+- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) — The Verge｜優先｜2026-12-14T19:00:00+00:00 UTC｜article_metadata
+- [OpenAI launches Skydive for real-time computer use on Mac](https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac) — TestingCatalog｜優先｜2026-12-14T21:28:24+00:00 UTC｜article_metadata
 - [OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt) — 9to5Mac｜優先｜2026-12-14T19:33:08+00:00 UTC｜feed_published
 - [OpenAI teases mysterious Skydive announcement today: ‘Dive in’](https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in) — 9to5Mac｜優先｜2026-12-14T16:34:58+00:00 UTC｜feed_published
 - [OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更](https://www.itmedia.co.jp/news/article/2612/15/2000004027) — ITmedia Mobile｜優先｜2026-12-14T22:25:53+00:00 UTC｜article_metadata
@@ -31,6 +31,8 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -42,11 +44,9 @@
 - ["Zombie Planets" appear to harbor life, but that may be an illusion](https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion) — Ars Technica｜要確認｜2026-12-14T15:38:29+00:00 UTC｜feed_published
 - [9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors](https://9to5mac.com/2026/12/14/daily-december-14-2026) — 9to5Mac｜要確認｜2026-12-15T00:28:43+00:00 UTC｜feed_published
 - [A fresh wave of AI-led hacks hit dozens of US government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites) — TechCrunch｜要確認｜2026-12-14T16:38:52+00:00 UTC｜feed_published
-- [A majestic Aslan is front and center in new Magician's Nephew trailer](https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer) — Ars Technica｜要確認｜2026-12-15T14:32:10+00:00 UTC｜feed_published
-- [A month after declaring "Code Red," Microsoft suffers another outage](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage) — Ars Technica｜要確認｜2026-12-14T19:47:27+00:00 UTC｜feed_published
+- [A majestic Aslan is front and center in new Magician's Nephew trailer](https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer) — Ars Technica｜要確認｜2026-12-15T14:32:10+00:00 UTC｜article_metadata
+- [A month after declaring "Code Red," Microsoft suffers another outage](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage) — Ars Technica｜要確認｜2026-12-14T19:47:27+00:00 UTC｜article_metadata
 - [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — OpenAI｜要確認｜2026-12-15T06:00:00+00:00 UTC｜feed_published
 - [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise) — TechCrunch｜要確認｜2026-12-14T19:13:47+00:00 UTC｜feed_published
 - [Apple @ Work: Tusker’s Kush Patel on why IT teams are building AI clusters out of Macs](https://9to5mac.com/2026/12/15/tuskers-kush-patel-on-why-it-teams-are-building-ai-clusters-out-of-macs) — 9to5Mac｜要確認｜2026-12-15T11:00:00+00:00 UTC｜feed_published
 - [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview) — The Verge｜要確認｜2026-12-14T17:37:01+00:00 UTC｜feed_published
-- [Apple Home Collection: First impressions of LG’s thermostat and indoor camera](https://9to5mac.com/2026/12/15/apple-home-collection-first-impressions-of-lgs-thermostat-and-indoor-camera) — 9to5Mac｜要確認｜2026-12-15T14:00:14+00:00 UTC｜feed_published
-- [Apple Intelligence to get more powerful servers in 2027, per report](https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report) — 9to5Mac｜要確認｜2026-12-15T02:09:36+00:00 UTC｜feed_published
