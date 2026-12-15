@@ -1,25 +1,26 @@
-# pc_ai | 2026-12-14 JST | 2026-12-14T22:22:54+00:00 | 候補のみ
-## direct (140)
+# pc_ai | 2026-12-14 JST | 2026-12-15T01:57:59+00:00 | 候補のみ
+## direct (141)
 ### pc
+C0115 Vice City statt Büro: AOK zählte zum GTA-VI-Launch mehr Krankmeldungen | ComputerBase | 12/14 22:39 feed_published | https://www.computerbase.de/news/gaming/vice-city-statt-buero-aok-zaehlte-zum-gta-vi-launch-mehr-krankmeldungen.100809
+C0145 Wi-Fi público: 10 erros de segurança a evitar para proteger dados e contas | VideoCardz | 12/14 19:35 feed_published | https://tugatech.com.pt/t95933-wi-fi-publico-10-erros-de-seguranca-a-evitar-para-proteger-dados-e-contas
+C0161 Wikipedia owner says hardware costs have tripled in one year, pushing $13 million | Tom’s Hardware | 12/14 23:47 feed_published | https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers
 C0147 Windows 10 LTSC 2021 e Server 2016 perdem suporte a 13 de janeiro de 2027 | VideoCardz | 12/14 19:07 feed_published | https://tugatech.com.pt/t95929-windows-10-ltsc-2021-e-server-2016-perdem-suporte-a-13-de-janeiro-de-2027
 C0143 Windows 11: como apagar a pasta Windows.old para recuperar vários GB de espaço | VideoCardz | 12/14 19:39 feed_published | https://tugatech.com.pt/t95932-windows-11-como-apagar-a-pasta-windows-old-para-recuperar-varios-gb-de-espaco
-C0088 Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正 | PC Watch | 12/14 16:28 feed_published | https://pc.watch.impress.co.jp/docs/news/2164609.html
+C0087 Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正 | PC Watch | 12/14 16:28 feed_published | https://pc.watch.impress.co.jp/docs/news/2164609.html
 C0142 WooCommerce 11.3.2 corrige falhas de segurança nas versões 9.8.7 a 11.3.1 | VideoCardz | 12/14 19:49 feed_published | https://tugatech.com.pt/t95934-woocommerce-11-3-2-corrige-falhas-de-seguranca-nas-versoes-9-8-7-a-11-3-1
 C0211 WordやExcelなどMicrosoft 365アプリが勝手にサインアウトされる不具合。対処方法・回避策あり | NichePCGamer | 12/14 15:00 feed_published | https://www.nichepcgamer.com/archives/post-134911.html
 C0164 “バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」 | AKIBA PC Hotline | 12/14 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163813.html
-C0043 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 | NichePCGamer | 12/14 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
-C0094 【本日みつけたお買い得品】15.6型モバイルモニターが保護カバー付きで6,999円！ | PC Watch | 12/14 11:44 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html
-C0073 【本日みつけたお買い得品】REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミングもお買い得 | PC Watch | 12/14 09:16 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html
+C0042 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 | NichePCGamer | 12/14 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
 C0174 ふもコレ×VTuber「甘狼このみ・小廻こま」コラボアイテムの予約受付中、サンプル展示もスタート | AKIBA PC Hotline | 12/14 09:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163638.html
 C0171 タッチパッド搭載で折りたたみデザインの薄型Bluetoothキーボード、カラーは2色 | AKIBA PC Hotline | 12/14 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164268.html
 C0176 ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Wii Uやゲームキューブ対応のUSB Type-C電源変換ケーブル、秋葉原UDXの商業ゾーンがオープン ほか | AKIBA PC Hotline | 12/14 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164271.html
 C0180 全球最輕，ASUS Googlebook 14 無縫串聯 Android | BenchLife | 12/14 12:15 article_metadata | https://benchlife.info/asus-googlebook-14
 C0197 半導体を「供給される国」にならないために 甘利氏と小林氏が語る日本の戦略：SEMICON Japan 2026で対談（1/2 ページ） | ITmedia Mobile | 12/14 12:00 article_metadata | https://eetimes.itmedia.co.jp/ee/articles/2612/14/news048.html
 C0206 半導体後工程の超精密接続技術 「ワイヤボンディング」と「フリップチップ」：いまさら聞けない 半導体後工程（5）（1/2 ページ） | ITmedia Mobile | 12/14 08:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/14/news011.html
-C0065 同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測 | PC Watch | 12/14 06:04 article_metadata | https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html
+C0064 同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測 | PC Watch | 12/14 06:04 article_metadata | https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html
 C0172 曲面ガラスを採用したピラーレスPCケース「Vector U100R」がLian Liから、カラーは2色 | AKIBA PC Hotline | 12/14 10:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164311.html
 C0169 本体を載せたまま底面の電源ボタンが押せる！M4以降のMac miniにフィットする拡張ドックが入荷 | AKIBA PC Hotline | 12/14 13:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164319.html
-C0091 歌入り10分の曲をVRAM 8GBで作れる、ACE Music V1 Flash公開 | PC Watch | 12/14 13:13 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164501.html
+C0090 歌入り10分の曲をVRAM 8GBで作れる、ACE Music V1 Flash公開 | PC Watch | 12/14 13:13 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164501.html
 C0165 猫をモチーフにした可愛らしいキーキャップセット「XVX House Cat Themed MAO Profile」 | AKIBA PC Hotline | 12/14 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163361.html
 C0168 白いキーキャップセットをモチーフにしたという240W給電対応のUSB Type-Cケーブル「XX Cable」 | AKIBA PC Hotline | 12/14 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163373.html
 C0170 軽量ゲーミングマウス「VARO V1」にブラックとパープルの新色 | AKIBA PC Hotline | 12/14 12:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163412.html
@@ -28,42 +29,43 @@ C0167 金属筐体を採用した10GBASE-T対応のLANケーブル延長アダ�
 C0163 9to5Mac Overtime 094: A proof of concept | 9to5Mac | 12/14 06:41 feed_published | https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept
 C0178 AI vultures devour remains of bankrupt companies and feast on employee data | Ars Technica | 12/14 21:00 article_metadata | https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data
 C0189 Android 版 Chrome でアドレスバーやツールバーが下に出るときの対処法。設定から上に戻す方法 | HelenTech | 12/14 21:14 article_metadata | https://helentech.jp/how-to-chrome-android-bottom-toolbar-address-bar-top-94757
-C0054 Boox’s Picco takes the tiny e-reader crown | The Verge | 12/14 00:00 feed_published | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
+C0053 Boox’s Picco takes the tiny e-reader crown | The Verge | 12/14 00:00 feed_published | https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
 C0191 Google Pixel の「Now Playing」、新機能「Deep Dive」を開発中か。曲の詳細やライブ予定、統計を表示 | HelenTech | 12/14 15:36 article_metadata | https://helentech.jp/news-pixel-now-playing-deep-dive-apk-94744
 C0187 Google の開発者向けツール「apksim」、Mac や Linux でエミュレータなしに Android アプリを実行 | HelenTech | 12/14 22:42 article_metadata | https://helentech.jp/news-android-cli-apksim-simulator-in-development-94771
 C0188 Google、Pixel の Bluetooth に SBC の「デュアルチャンネル」を追加。機能はまだ無効 | HelenTech | 12/14 21:51 article_metadata | https://helentech.jp/news-pixel-android-18-sbc-dual-channel-in-development-94768
 C0213 In 2027, Apple could launch smart glasses and so many iPhones | TechCrunch | 12/14 06:51 article_metadata | https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones
 C0162 John Ternus highlights two things he uses Siri AI for | 9to5Mac | 12/14 23:41 feed_published | https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for
 C0131 Muse to get Meeting bot, Games, and video editing features | TestingCatalog | 12/14 19:54 feed_published | https://www.testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features
-C0052 My favorite albums of 2026 | The Verge | 12/14 00:30 feed_published | https://www.theverge.com/entertainment/1055235/best-albums-of-2026
-C0051 Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 12/14 00:34 feed_published | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
-C0050 Researchers found that video games like Tetris can hinder AI cyberattacks | TechCrunch | 12/14 00:00 article_metadata | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks
-C0053 Sega wants players to vote on what franchise to bring back in 2027 | The Verge | 12/14 00:28 feed_published | https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
-C0048 TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off | TechCrunch | 12/14 02:05 article_metadata | https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off
+C0051 My favorite albums of 2026 | The Verge | 12/14 00:30 feed_published | https://www.theverge.com/entertainment/1055235/best-albums-of-2026
+C0050 Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays | The Verge | 12/14 00:34 feed_published | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
+C0282 Preserving human understanding in the age of superintelligence | OpenAI | 12/14 21:00 feed_published | https://openai.com/index/preserving-human-understanding
+C0049 Researchers found that video games like Tetris can hinder AI cyberattacks | TechCrunch | 12/14 00:00 article_metadata | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks
+C0052 Sega wants players to vote on what franchise to bring back in 2027 | The Verge | 12/14 00:28 feed_published | https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
+C0047 TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off | TechCrunch | 12/14 02:05 article_metadata | https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off
 C0214 The best apps to make new friends right now | TechCrunch | 12/14 05:00 article_metadata | https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help
-C0047 The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ | TechCrunch | 12/14 03:46 article_metadata | https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg
+C0046 The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ | TechCrunch | 12/14 03:46 article_metadata | https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg
 C0177 The Soviet space program was born there—now it's part of NASA's new Moon program | Ars Technica | 12/14 23:59 article_metadata | https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program
-C0215 There’s more to the AI viking slop that’s circulating on the internet | TechCrunch | 12/14 01:00 feed_published | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet
-C0049 There’s more to the AI viking slop that’s circulating the internet | TechCrunch | 12/14 01:00 feed_published | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet
+C0215 There’s more to the AI Viking slop that’s circulating on the internet | TechCrunch | 12/14 01:00 article_metadata | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet
+C0048 There’s more to the AI viking slop that’s circulating the internet | TechCrunch | 12/14 01:00 feed_published | https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet
 ### smartphones
 C0200 28兆円市場の建設入札のリアル、「不調・不落の偏り」と「情報の分散」から読み解く【新連載】：データ×AIで変わる建設入札の新常識（1/2 ページ） | ITmedia Mobile | 12/14 10:00 article_metadata | https://built.itmedia.co.jp/bt/articles/2612/14/news010.html
 C0208 49歳新社長に託された「ホンダの逆襲」 破談後も日産と「車の頭脳」を分け合うワケ | ITmedia Mobile | 12/14 07:00 feed_published | https://www.itmedia.co.jp/business/articles/2612/14/news030.html
-C0099 Galaxy S27 Ultra pode acabar com a maior queixa do ecrã de privacidade da Samsung | VideoCardz | 12/14 15:48 feed_published | https://tugatech.com.pt/t95914-galaxy-s27-ultra-pode-acabar-com-a-maior-queixa-do-ecra-de-privacidade-da-samsung
+C0098 Galaxy S27 Ultra pode acabar com a maior queixa do ecrã de privacidade da Samsung | VideoCardz | 12/14 15:48 feed_published | https://tugatech.com.pt/t95914-galaxy-s27-ultra-pode-acabar-com-a-maior-queixa-do-ecra-de-privacidade-da-samsung
 C0122 Gurman: Apple is kicking off 2027 with new entry-level iPhones, base iPad and updated MacBook Air and Neo models | GSMArena | 12/14 21:19 feed_published | https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php
-C0028 Huawei launches EMUI 16 beta program testing | GSMArena | 12/14 03:31 feed_published | https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php
-C0078 iPhone 21 Pro and Pro Max could get a Galaxy S26 Ultra-style privacy display | GSMArena | 12/14 07:49 feed_published | https://www.gsmarena.com/iphone_21_pro_and_pro_max_could_get_a_galaxy_s26_ultrastyle_privacy_display-news-75888.php
-C0083 Leaked patent hints that Samsung is experimenting with motor-assisted hinges again | GSMArena | 12/14 16:00 feed_published | https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php
+C0027 Huawei launches EMUI 16 beta program testing | GSMArena | 12/14 03:31 feed_published | https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php
+C0077 iPhone 21 Pro and Pro Max could get a Galaxy S26 Ultra-style privacy display | GSMArena | 12/14 07:49 feed_published | https://www.gsmarena.com/iphone_21_pro_and_pro_max_could_get_a_galaxy_s26_ultrastyle_privacy_display-news-75888.php
+C0082 Leaked patent hints that Samsung is experimenting with motor-assisted hinges again | GSMArena | 12/14 16:00 feed_published | https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php
 C0201 Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性 | ITmedia Mobile | 12/14 09:32 feed_published | https://www.itmedia.co.jp/news/article/2612/14/2000003989
 C0194 Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中 | ITmedia Mobile | 12/14 15:16 feed_published | https://www.itmedia.co.jp/news/article/2612/14/2000004007
 C0125 OnePlus Turbo 7 series is going official later this week | GSMArena | 12/14 18:12 feed_published | https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php
 C0123 Realme 17 Ultra design and color options revealed | GSMArena | 12/14 20:17 feed_published | https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php
 C0120 RetroFold für das iPhone Duo: Kostenloser PS1-Emulator kommt ohne BIOS-Datei aus | ComputerBase | 12/14 18:02 feed_published | https://www.computerbase.de/news/gaming/retrofold-fuer-das-iphone-duo-kostenloser-ps1-emulator-kommt-ohne-bios-datei-aus.100803
-C0085 Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified | GSMArena | 12/14 13:33 feed_published | https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php
-C0029 Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro | GSMArena | 12/14 01:01 feed_published | https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php
+C0084 Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified | GSMArena | 12/14 13:33 feed_published | https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php
+C0028 Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro | GSMArena | 12/14 01:01 feed_published | https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php
 C0205 SHIFTが「年収600万円以下」の採用をやめたワケ 年収に「300万円上乗せ」して採用したい人材は | ITmedia Mobile | 12/14 08:30 feed_published | https://www.itmedia.co.jp/business/articles/2612/14/news015.html
 C0121 Ulefone Armor 35 Pro with a 1.2km laser rangefinder goes on sale from $429.99 | GSMArena | 12/14 22:21 feed_published | https://www.gsmarena.com/ulefone_armor_35_pro_with_a_12km_laser_rangefinder_goes_on_sale_from_42999-news-75834.php
-C0086 WhatsApp starts testing call screening feature | GSMArena | 12/14 11:47 feed_published | https://www.gsmarena.com/whatsapp_call_screening_android_beta_users-news-75895.php
-C0062 Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review | GSMArena | 12/14 06:01 feed_published | https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php
+C0085 WhatsApp starts testing call screening feature | GSMArena | 12/14 11:47 feed_published | https://www.gsmarena.com/whatsapp_call_screening_android_beta_users-news-75895.php
+C0061 Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review | GSMArena | 12/14 06:01 feed_published | https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php
 C0193 ハイエンドGPUの排熱対策に――200mmファン2基搭載のPCケース「Torrent 2」シリーズが店頭に | ITmedia Mobile | 12/14 15:30 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/14/news057.html
 C0192 ヒヤリハット報告で「PayPay」自動付与！ 安藤ハザマ×L is Bの安全DX新戦略：LUC2026（1/2 ページ） | ITmedia Mobile | 12/14 18:51 article_metadata | https://built.itmedia.co.jp/bt/articles/2612/14/news075.html
 C0199 初代iPodの衝撃とiPhone 4の試練、サブスクからAIの時代へ 「音楽の聴き方」で振り返るモバイルの進化 | ITmedia Mobile | 12/14 10:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/12/news001.html
@@ -71,7 +73,7 @@ C0209 化学メーカーの大幅増益は、世界景気の回復を意味す�
 C0204 多重下請けはもう必要ない 人月商売をやめたSHIFT、AI駆動開発で「プログラマー不要」と言い切る理由 | ITmedia Mobile | 12/14 08:30 feed_published | https://www.itmedia.co.jp/business/articles/2612/14/news014.html
 C0210 経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは | ITmedia Mobile | 12/14 07:00 feed_published | https://www.itmedia.co.jp/business/articles/2612/14/news017.html
 
-## discovery (74)
+## discovery (76)
 ### pc
 C0257 [Arc A770 16GB] Random Hard System Freeze in Games When Resizable BAR is Enabled (Works Fine with ReBAR Disabled) | Intel Community | 12/14 16:14 discovery_index | 見出し検索
 C0114 [News] Broadcom, TOPPAN Reportedly Eye 2027 Glass Substrate Pilot Line, Pressuring Samsung Electro-Mechanics | TrendForce | 12/14 14:14 discovery_index | 見出し検索
@@ -114,7 +116,7 @@ C0270 PERSISTENT SYSTEMS LIMITED | Microsoft Marketplace | 12/14 23:41 discovery
 C0271 Released: December 2026 Exchange Server Security Updates | Microsoft Community Hub | 12/14 20:26 discovery_index | 見出し検索
 C0246 Request for Lantiq FALC ON hardware documentation | Intel Community | 12/14 21:05 discovery_index | 見出し検索
 C0235 Request to enable "Public API Endpoints" for Personal Organization (HTTP 401 Invalid JWT) | NVIDIA Developer Forums | 12/14 03:46 discovery_index | 見出し検索
-C0060 Request to Enable Public API Endpoints Entitlement – Temzy hermes Org Hello NVIDIA Support Team,ni | NVIDIA Developer Forums | 12/14 00:31 discovery_index | 見出し検索
+C0059 Request to Enable Public API Endpoints Entitlement – Temzy hermes Org Hello NVIDIA Support Team,ni | NVIDIA Developer Forums | 12/14 00:31 discovery_index | 見出し検索
 C0247 Running a 16,384-Atom 3D Molecular Dynamics Simulation on an Intel i5-1240P (Iris Xe 80 EUs) with oneAPI SYCL | Intel Community | 12/14 16:09 discovery_index | 見出し検索
 C0266 Shadow Fist Kung Fu | Microsoft | 12/14 19:44 discovery_index | 見出し検索
 C0263 Shop the Microsoft Store | Microsoft | 12/14 04:29 discovery_index | 見出し検索
@@ -126,27 +128,29 @@ C0226 Weekly Radar 014: MLCC Suppliers Diverge on 1Q27 Pricing | TrendForce | 12
 C0264 wholagged - Windows官方下载 | 微软应用商店 | Microsoft | 12/14 20:52 discovery_index | 見出し検索
 ### ai
 C0273 AI needs public trust to make a profit, Bank of England's Bailey says | Reuters | 12/14 22:37 discovery_index | 見出し検索
-C0282 At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister | Reuters | 12/14 13:10 discovery_index | 見出し検索
-C0104 Australian prime minister urges human control of AI amid wave of cyberattacks | Reuters | 12/14 12:41 discovery_index | 見出し検索
+C0280 At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister | Reuters | 12/14 13:10 discovery_index | 見出し検索
+C0103 Australian prime minister urges human control of AI amid wave of cyberattacks | Reuters | 12/14 12:41 discovery_index | 見出し検索
 C0153 Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets | Reuters | 12/14 12:10 discovery_index | 見出し検索
 C0107 COMMENTARY: Don't rule out Asian chipmakers just yet | Reuters | 12/14 08:36 discovery_index | 見出し検索
-C0066 Fed's Kashkari says he is not seeing signs AI industry is a bubble | Reuters | 12/14 01:46 discovery_index | 見出し検索
+C0104 Doubt abounds in Asia's once-hot AI trade as governments step in | Reuters | 12/14 08:32 discovery_index | 見出し検索
+C0065 Fed's Kashkari says he is not seeing signs AI industry is a bubble | Reuters | 12/14 01:46 discovery_index | 見出し検索
 C0108 GE Aerospace to revise approach to fix engine issue for Boeing 777X | Reuters | 12/14 12:41 discovery_index | 見出し検索
+C0285 HSBC, Oppenheimer expect 20% gain for S&P 500 by end of 2027 on earnings optimism | Reuters | 12/14 23:31 discovery_index | 見出し検索
 C0151 Japan data centre demand set to double by 2030 amid AI boom, JLL says | Reuters | 12/14 15:13 discovery_index | 見出し検索
 C0106 Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users | Reuters | 12/14 22:28 discovery_index | 見出し検索
 C0152 Microsoft outage hits India's IndiGo, disrupting hundreds of flights | Reuters | 12/14 21:52 discovery_index | 見出し検索
-C0275 PODCAST: Serbia blasts, Louisiana Republicans and AI mathematics | Reuters | 12/14 17:38 discovery_index | 見出し検索
-C0067 Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop | Reuters | 12/14 16:36 discovery_index | 見出し検索
-C0276 Qatar tells some Asian, European buyers that LNG flows will increase in 2027, sources say | Reuters | 12/14 21:00 discovery_index | 見出し検索
-C0103 South Korea to launch free homegrown AI service taking on foreign rivals | Reuters | 12/14 16:07 discovery_index | 見出し検索
-C0277 Stellantis to make only 51,000 Fiat 500s this year, union says | Reuters | 12/14 20:38 discovery_index | 見出し検索
-C0278 Trump says he may veto defense spending bill if it restricts military action in Iran | Reuters | 12/14 17:17 discovery_index | 見出し検索
-C0025 UK's Burnham arrives at G20 with AI aims, challenge to Putin | Reuters | 12/14 09:33 discovery_index | 見出し検索
-C0274 UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI | Reuters | 12/14 23:43 discovery_index | 見出し検索
+C0274 PODCAST: Serbia blasts, Louisiana Republicans and AI mathematics | Reuters | 12/14 17:38 discovery_index | 見出し検索
+C0066 Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop | Reuters | 12/14 16:36 discovery_index | 見出し検索
+C0275 Qatar tells some Asian, European buyers that LNG flows will increase in 2027, sources say | Reuters | 12/14 21:00 discovery_index | 見出し検索
+C0102 South Korea to launch free homegrown AI service taking on foreign rivals | Reuters | 12/14 16:07 discovery_index | 見出し検索
+C0276 Stellantis to make only 51,000 Fiat 500s this year, union says | Reuters | 12/14 20:38 discovery_index | 見出し検索
+C0277 Trump says he may veto defense spending bill if it restricts military action in Iran | Reuters | 12/14 17:17 discovery_index | 見出し検索
+C0024 UK's Burnham arrives at G20 with AI aims, challenge to Putin | Reuters | 12/14 09:33 discovery_index | 見出し検索
 C0154 Weakened Trump goes to G20 in Florida in search of win | Reuters | 12/14 13:35 discovery_index | 見出し検索
 C0109 What to expect from this week's G20 summit | Reuters | 12/14 01:48 discovery_index | 見出し検索
 ### smartphones
 C0238 EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.1.0 | overtake.gg | 12/14 11:10 discovery_index | 見出し検索
+C0286 Galaxy S27 Pro leak reveals how far its cameras could stick out | Android Authority | 12/14 18:10 discovery_index | 見出し検索
 C0241 iOS 28 could help the iPhone Duo close the multitasking gap with the Galaxy Z Fold 8 | Android Authority | 12/14 21:30 discovery_index | 見出し検索
 C0240 Samsung’s Privacy Display could get 40% brighter on the Galaxy S27 Ultra | Android Authority | 12/14 17:00 discovery_index | 見出し検索
 

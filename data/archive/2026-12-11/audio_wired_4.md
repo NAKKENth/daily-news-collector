@@ -1,5 +1,7 @@
-# wired / 2026-12-11 / 候補 151–157
+# wired / 2026-12-11 / 候補 151–159
 
+- [ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XR1Z0aWtpQkZLNjYyTDc2SGJYa1dlcUlpR3FVNC1Xa1ZJeTczLXRMZmhhTGloTC1keGhXc0duankyaEtnakJPMGZqMG5MV2JHUlZUU2toVnliUGpQRlNpMmtsQ1VUZw?oc=5) — PHILE WEB｜要確認｜2026-12-11T10:17:09+00:00 UTC｜discovery_index｜同一話題候補 81f655bb7925
+- [マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン - PHILE WEB](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnYzhuZFo1aUxKa3pBSDNyQldsZk0yV1hsdHRyWDItbHpuUHNzSzFwM2ZGRUFfMU8zQllOQ1JwaXZUNDFiWVdtXzlBTDZPR05vRlVRZnROMk9SSnRHVFUtTmRoemNoOVk?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:43:53+00:00 UTC｜discovery_index｜同一話題候補 0b6c7bf11959
 - [佐々木 喜洋 - PHILE WEB](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNYU9ZSjZINW5XOUNlQzZCcU1qNHBNcHlpb0ZvYnJZRmdGV095aS13anZWd3cyRjRNa3RfT2JXN0RiZ2x0MS1ETndSU1Rpc0NxekNTN0N2S3RwNGRWSHdVcS1kbENSM2Ja?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
 - [山之内 正 - PHILE WEB](https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZHJQdVVMVzBNYnB3c25NbHF2N2p1MFRqQ0pTQ0NKbFNvX0hkSnFhN2pzZnA4RGxOWVp6YzFPWk9sbEZER1FHX0RNVVMwVTVuTXJTb1dxQkRkNkhJOTQ2VDZOWGVDU2dzSW84?oc=5) — PHILE WEB｜要確認｜2026-12-11T03:33:00+00:00 UTC｜discovery_index
 - [特定商取引法に基づく表記 - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uN056UFg5c0FpV0lkaC1yRGVaeFBKblFmMGJqSjF5X3pudTFTTlYzemtKakNpeVVBMVNraFJlUFo5TkRXTkQ2akRRM0lxLV85UGNBX1JNZUoxS25zWU9YSkE2aUwtQQ?oc=5) — PHILE WEB｜要確認｜2026-12-11T08:00:00+00:00 UTC｜discovery_index

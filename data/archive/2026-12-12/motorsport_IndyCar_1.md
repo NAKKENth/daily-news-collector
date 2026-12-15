@@ -1,5 +1,7 @@
-# IndyCar / 2026-12-12 / 候補 1–23
+# IndyCar / 2026-12-12 / 候補 1–25
 
+- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-12T05:57:18+00:00 UTC｜discovery_index
+- [Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUldQWkRJaEZrT3JKYkNVT0hVRTRydUFBaVRPVlZiWEs5UHoyWDVOQUNuZ0FTMlRvYTJLV3NLWmV1YVFaZTNCTWZKeG5IOS1PSUE4Y0lCenE3M3ZOWTQ3VmJJYmVzeU44?oc=5) — IndyCar Official｜優先｜2026-12-12T00:35:47+00:00 UTC｜discovery_index
 - [Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot](https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339) — Motorsport EN F1｜要確認｜2026-12-11T19:36:56+00:00 UTC｜feed_published
 - [52 years in a box: A 1974 Triumph Trident that never left the crate - RACER - Racing News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWlN1LXJXR0VzMUNjbFJEQ0hYVkZCaHpYaVpMZFlwQXBYMDZMWEVPY2VZOTNOaFY5c2lBcGd3QnkycEdHQmJwVF9ZaEl1QUl4ajZpX0M5NzltaTRlN3VaT0g1OVAyY2M2dDZxZWYtb3RiVlkyYldnd3g1ZlcyVEtpbUJHM1BCd2E4WmJHZWZpVWktM0ktRVJiQlpGSQ?oc=5) — RACER｜要確認｜2026-12-11T20:13:00+00:00 UTC｜discovery_index
 - [Andretti Global Unveils State-of-the-Art Headquarters - INDYCAR.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsLTZKQXkwZlVCNWttbFkyNFZaNUZqVnNrZUwtS3lLWklhSzBmRkFaaFJ2Ui1leUhLZUdDd043blZPNE1ickljTTVIcVhod2VUUXhZOW44WE81aXp0NlZkeHI5YnE4bnN6NmNCMA?oc=5) — IndyCar Official｜要確認｜2026-12-12T08:00:00+00:00 UTC｜discovery_index

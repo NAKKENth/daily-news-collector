@@ -6970,7 +6970,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Morning Bid: AI, AI, AI... so who pays for it? Reuters",
-      "published_utc": "2026-12-11T06:00:10+00:00",
+      "published_utc": "2026-12-11T05:57:00+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6983,7 +6983,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T06:00:10+00:00",
+          "published_utc": "2026-12-11T05:57:00+00:00",
           "title": "Morning Bid: AI, AI, AI... so who pays for it? - Reuters"
         }
       ]
@@ -14571,6 +14571,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T02:35:00+00:00",
           "title": "Thai opposition leader targeted by Paragon spyware, watchdog says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "ee6d74f496acae592971e686",
+      "topic": "ai",
+      "title": "African health agency board meets to decide fate of under-fire director - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUN0bW1MQkZ5VW9fR2xPcGMtQkt3SzNZTXFBdm96bW93dFkzaUh2S0dHS1JobGVsemtLZ2JEb3dNZ0p1RDNUdXpweEZMRmNlNUpITlZCNmFsa2dYUE5Ya1ZYdGRrUDBnYkhxbVJ5NUxLUUJUU0lsaXZLV2RvQ3NuNzM0bEpPMlVDQ0FGNTd1YTlsWU4xS21FNnpobDdGZ2dDQ3p2TzlnZnlwZmhvc3BPMmVGQkNkbHdJN3ZEUENxZ09NMkFfNnhZOWYyNWkzbVlpUzJB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "African health agency board meets to decide fate of under-fire director Reuters",
+      "published_utc": "2026-12-11T14:10:37+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUN0bW1MQkZ5VW9fR2xPcGMtQkt3SzNZTXFBdm96bW93dFkzaUh2S0dHS1JobGVsemtLZ2JEb3dNZ0p1RDNUdXpweEZMRmNlNUpITlZCNmFsa2dYUE5Ya1ZYdGRrUDBnYkhxbVJ5NUxLUUJUU0lsaXZLV2RvQ3NuNzM0bEpPMlVDQ0FGNTd1YTlsWU4xS21FNnpobDdGZ2dDQ3p2TzlnZnlwZmhvc3BPMmVGQkNkbHdJN3ZEUENxZ09NMkFfNnhZOWYyNWkzbVlpUzJB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T14:10:37+00:00",
+          "title": "African health agency board meets to decide fate of under-fire director - Reuters"
         }
       ]
     }

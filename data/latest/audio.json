@@ -138,32 +138,6 @@
       ]
     },
     {
-      "id": "13cf50ff59c8dfb056fada6e",
-      "topic": "tws",
-      "title": "JBL Charge 6 - JBL",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16S2d1SHBIT0wzd0RzcFRXd2lZM2NmNl8zS3RHS3BJcjd1QzlYaTdTT3pLRzNlay1OUDZRU3IxRUR1YlBxLV8yOGZERVlFUWl2c0E2NUhud0tEVnFqdFRlaFhhX1lNWVNST21Dd1pCanA0MDNfZWNj?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "JBL Charge 6 JBL",
-      "published_utc": "2026-12-14T05:15:59+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16S2d1SHBIT0wzd0RzcFRXd2lZM2NmNl8zS3RHS3BJcjd1QzlYaTdTT3pLRzNlay1OUDZRU3IxRUR1YlBxLV8yOGZERVlFUWl2c0E2NUhud0tEVnFqdFRlaFhhX1lNWVNST21Dd1pCanA0MDNfZWNj?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T05:15:59+00:00",
-          "title": "JBL Charge 6 - JBL"
-        }
-      ]
-    },
-    {
       "id": "cd9c0376b8963651bf4836d9",
       "topic": "wired",
       "title": "amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中",
@@ -869,32 +843,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T07:01:02+00:00",
           "title": "HiBy W4 - Bluetooth/USB-C DAC & Amplifier - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "1fd45f8e4989aad1b3fa3165",
-      "topic": "tws",
-      "title": "JBL Go 5 - JBL",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CeFB3bkJmMDNBdndTZG5zaVhHZWNBNGJDdDFoYVVpaDZiYXVXRkxzTmlBblBTa2plb3UwOXpCLTFqSUtfdXdMUVN5azY1c2ZUVm5LSU9TR1VfWC1KeVg2X1JwNTl2WUVTaVZWaW1JdWdHVkZk?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "JBL Go 5 JBL",
-      "published_utc": "2026-12-14T09:18:42+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CeFB3bkJmMDNBdndTZG5zaVhHZWNBNGJDdDFoYVVpaDZiYXVXRkxzTmlBblBTa2plb3UwOXpCLTFqSUtfdXdMUVN5azY1c2ZUVm5LSU9TR1VfWC1KeVg2X1JwNTl2WUVTaVZWaW1JdWdHVkZk?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T09:18:42+00:00",
-          "title": "JBL Go 5 - JBL"
         }
       ]
     },
@@ -2709,6 +2657,111 @@
       "article_published_raw": "2026-12-14T16:44:43+09:00",
       "article_modified_raw": "2026-12-14T17:23:42+09:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "58824d0420f374548253b9d8",
+      "topic": "tws",
+      "title": "scrcpy 5.1 fixes apps not opening in Android 17 desktop mode - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGtacG9Dd0t6N0syWlByUHdqOHhwREhHaWh3V1NyRFlkenFrUWNHTkU3RWFlTXNrQnByYUxJYzMzTUhkMV9tSmRJY05FQUpFbVc1Yk1Xbnp6Nk5EOC14ZFBHT3Y0bkYxWmhUU0ZTektjSklYT1VpSFNTd2YwT1dBck9sOUU5YU44eTVTZWt1amk?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "scrcpy 5.1 fixes apps not opening in Android 17 desktop mode Android Authority",
+      "published_utc": "2026-12-14T12:06:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGtacG9Dd0t6N0syWlByUHdqOHhwREhHaWh3V1NyRFlkenFrUWNHTkU3RWFlTXNrQnByYUxJYzMzTUhkMV9tSmRJY05FQUpFbVc1Yk1Xbnp6Nk5EOC14ZFBHT3Y0bkYxWmhUU0ZTektjSklYT1VpSFNTd2YwT1dBck9sOUU5YU44eTVTZWt1amk?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T12:06:00+00:00",
+          "title": "scrcpy 5.1 fixes apps not opening in Android 17 desktop mode - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "7a2104fca1a0125286b7522c",
+      "topic": "tws",
+      "title": "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV000UlhERC1SNTZjQl9sV0h0akl5UmNFVlVkM3R6LWlhNHFkZVRfTFNMWW9LS2piOWZKNWhMWGNQdEJpN0x2UV9nai05SlV4dUwyak45akh6aFp4MEtFWDRRM0dEaDBPVGFnMUVCSmdCTHF2R0xiQm5FVG5WS0thSzQtYw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027 Android Authority",
+      "published_utc": "2026-12-14T11:32:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV000UlhERC1SNTZjQl9sV0h0akl5UmNFVlVkM3R6LWlhNHFkZVRfTFNMWW9LS2piOWZKNWhMWGNQdEJpN0x2UV9nai05SlV4dUwyak45akh6aFp4MEtFWDRRM0dEaDBPVGFnMUVCSmdCTHF2R0xiQm5FVG5WS0thSzQtYw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:32:00+00:00",
+          "title": "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027 - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "2f434373385e84521fa1f3af",
+      "topic": "wired",
+      "title": "Looking for a warm, musical headphone amplifier. - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXlWQzI1X1pVRy1NSlVCcWpzd2wxS01XT3duVkl0NTZLRGt2NnptaFVSYnVKZUgzeFp2OTVlclpoWU5IbHpHRXlXYUF0bldoZnB0MlFVZHRmUVVNMkxzZnpSMm83Q0xMZW8xdjBCeW9NZzJtZ3RuR3dKU05mUnV2WmdGbVIzdE90S2dTTWx1QXI0aVBpMGhPSTVURUthcGJ6RHBxaTNQLWNIMHl6Z3dhN3JILUVYQmdLZGlyRC1pblBZdw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Looking for a warm, musical headphone amplifier. Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T11:54:39+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "94276f2c2916",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXlWQzI1X1pVRy1NSlVCcWpzd2wxS01XT3duVkl0NTZLRGt2NnptaFVSYnVKZUgzeFp2OTVlclpoWU5IbHpHRXlXYUF0bldoZnB0MlFVZHRmUVVNMkxzZnpSMm83Q0xMZW8xdjBCeW9NZzJtZ3RuR3dKU05mUnV2WmdGbVIzdE90S2dTTWx1QXI0aVBpMGhPSTVURUthcGJ6RHBxaTNQLWNIMHl6Z3dhN3JILUVYQmdLZGlyRC1pblBZdw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:54:39+00:00",
+          "title": "Looking for a warm, musical headphone amplifier. - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "8fc9bfcf6340f1c0162f8a09",
+      "topic": "tws",
+      "title": "Can I control my JBL Cove A1 with a home automation system, like Control4 or Crestron ? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1JGQkR4Wmt3dnJSX2NRUGVoYV8wVmpTeEdMUzBDNnNXNHUwR3R5a2licW5YazNKWS1tX0tONk10VmZVbzNXTFB4WTY1ZEhhR2U4OEJ6Y3B2QlNiRmZSZGpuQ0ZIVjVwX1BGclNfNlRvWlJlbDhqQmxhQWFuUVp0Z0pmRW1ZY2R2b0xOTHZFRDJhbEZyWWtmU3hVY0tYWVdPYy1ZS1NwajM0d0k?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Can I control my JBL Cove A1 with a home automation system, like Control4 or Crestron ? JBL",
+      "published_utc": "2026-12-14T02:05:33+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1JGQkR4Wmt3dnJSX2NRUGVoYV8wVmpTeEdMUzBDNnNXNHUwR3R5a2licW5YazNKWS1tX0tONk10VmZVbzNXTFB4WTY1ZEhhR2U4OEJ6Y3B2QlNiRmZSZGpuQ0ZIVjVwX1BGclNfNlRvWlJlbDhqQmxhQWFuUVp0Z0pmRW1ZY2R2b0xOTHZFRDJhbEZyWWtmU3hVY0tYWVdPYy1ZS1NwajM0d0k?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:05:33+00:00",
+          "title": "Can I control my JBL Cove A1 with a home automation system, like Control4 or Crestron ? - JBL"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2804,9 +2857,9 @@
     }
   ],
   "health": {
-    "partial": 16,
-    "ok": 11,
-    "deferred": 9,
+    "partial": 24,
+    "ok": 8,
+    "deferred": 4,
     "empty": 1,
     "skipped": 5,
     "manual": 2

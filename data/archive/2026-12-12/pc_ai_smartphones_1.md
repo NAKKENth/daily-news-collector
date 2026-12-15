@@ -1,4 +1,4 @@
-# smartphones / 2026-12-12 / 候補 1–22
+# smartphones / 2026-12-12 / 候補 1–23
 
 - [MS、スマートフォン連携アプリ等で通話できない不具合を修正。Windows11にKB5143899やKB5143901を緊急リリース](https://www.nichepcgamer.com/archives/post-134850.html) — NichePCGamer｜優先｜2026-12-12T02:13:31+00:00 UTC｜feed_published
 - [New iPhone Duo ad arrives as supply catches up just in time for the holidays](https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php) — GSMArena｜優先｜2026-12-11T17:41:02+00:00 UTC｜article_metadata
@@ -22,3 +22,4 @@
 - [鏡面ステンレスの個性派PCケースが2万円切りでデビュー！ 曲面OLED水冷の草分け「PANORAMA」には進化版V2も店頭に](https://www.itmedia.co.jp/pcuser/articles/2612/12/news011.html) — ITmedia Mobile｜要確認｜2026-12-11T21:00:00+00:00 UTC｜feed_published
 - [I tested three of the best flagship phone batteries, and I'd pick the Pixel 11 Pro XL - Android Authority](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hTWtpQmdCNnFlVF80OVNFVWhaWFA4b1NQM1FHRWxNSEtIYVI0VEh0YUFTa1dJdWhqSVdnTkZMalFpaUpKOE8zZDFVNlJBdTAyckFMNkt4VC13dnNzSndQdWxidXZfSy1fa1NSQnhPRmRIR3VXTXhLUmNRYVdwUUE?oc=5) — Android Authority TWS｜要確認｜2026-12-12T11:00:00+00:00 UTC｜discovery_index
 - [Network problem with ColorOS 17 - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9heXQ4Z0pnbktzUWVjNlFrbWRoWjBhNkFHY0l6THFaUUh4NVY5T2hSMXdFNU9COGxCWlMyS2JNNWZCb2pUb0RfbDVkWElmeGZDVkdzMjZoOGRHSUVQVUFzaWppR3lkRGc?oc=5) — OnePlus Audio｜要確認｜2026-12-12T00:22:31+00:00 UTC｜discovery_index
+- [Pixel 11 Pro XL 1TB hits a record low with $450 off - Android Authority](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpNTVtNjNqX085RjE0NFNiclAyeGU3cW9Wamw0VmlnYzdDbkZHQnRCTzUxaFo3bE92cmU4N0ZZeVBDS0VjUkJ0S0FDRmNFcWU1ekpaUERpYm5wRmE1eEF1OXg5Z3VRaWpuRTAzMU1LVmYwY3ZrM0VFaENRT2lidw?oc=5) — Android Authority TWS｜要確認｜2026-12-11T15:36:00+00:00 UTC｜discovery_index

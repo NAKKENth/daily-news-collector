@@ -1,14 +1,14 @@
 # pc / 2026-12-14 / 候補 101–150
 
+- [Wi-Fi público: 10 erros de segurança a evitar para proteger dados e contas](https://tugatech.com.pt/t95933-wi-fi-publico-10-erros-de-seguranca-a-evitar-para-proteger-dados-e-contas) — VideoCardz｜要確認｜2026-12-14T10:35:27+00:00 UTC｜feed_published
+- [Wikipedia owner says hardware costs have tripled in one year, pushing $13 million](https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers) — Tom’s Hardware｜要確認｜2026-12-14T14:47:31+00:00 UTC｜feed_published
+- [Windows 10 LTSC 2021 e Server 2016 perdem suporte a 13 de janeiro de 2027](https://tugatech.com.pt/t95929-windows-10-ltsc-2021-e-server-2016-perdem-suporte-a-13-de-janeiro-de-2027) — VideoCardz｜要確認｜2026-12-14T10:07:12+00:00 UTC｜feed_published
 - [Windows 11: como apagar a pasta Windows.old para recuperar vários GB de espaço](https://tugatech.com.pt/t95932-windows-11-como-apagar-a-pasta-windows-old-para-recuperar-varios-gb-de-espaco) — VideoCardz｜要確認｜2026-12-14T10:39:13+00:00 UTC｜feed_published
 - [Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正](https://pc.watch.impress.co.jp/docs/news/2164609.html) — PC Watch｜要確認｜2026-12-14T07:28:19+00:00 UTC｜feed_published
 - [WooCommerce 11.3.2 corrige falhas de segurança nas versões 9.8.7 a 11.3.1](https://tugatech.com.pt/t95934-woocommerce-11-3-2-corrige-falhas-de-seguranca-nas-versoes-9-8-7-a-11-3-1) — VideoCardz｜要確認｜2026-12-14T10:49:07+00:00 UTC｜feed_published
 - [WordやExcelなどMicrosoft 365アプリが勝手にサインアウトされる不具合。対処方法・回避策あり](https://www.nichepcgamer.com/archives/post-134911.html) — NichePCGamer｜要確認｜2026-12-14T06:00:48+00:00 UTC｜feed_published
 - [“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163813.html) — AKIBA PC Hotline｜要確認｜2026-12-14T06:05:00+00:00 UTC｜article_metadata
 - [【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899](https://www.nichepcgamer.com/archives/post-134867.html) — NichePCGamer｜要確認｜2026-12-13T16:00:24+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】15.6型モバイルモニターが保護カバー付きで6,999円！](https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html) — PC Watch｜要確認｜2026-12-14T02:44:34+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】32GBメモリ/1TB SSDのGeForce RTX 5060ゲーミングノートが5万円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html) — PC Watch｜要確認｜2026-12-14T01:29:56+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミングもお買い得](https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html) — PC Watch｜要確認｜2026-12-14T00:16:58+00:00 UTC｜feed_published
 - [ふもコレ×VTuber「甘狼このみ・小廻こま」コラボアイテムの予約受付中、サンプル展示もスタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163638.html) — AKIBA PC Hotline｜要確認｜2026-12-14T00:30:00+00:00 UTC｜article_metadata
 - [タッチパッド搭載で折りたたみデザインの薄型Bluetoothキーボード、カラーは2色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164268.html) — AKIBA PC Hotline｜要確認｜2026-12-14T02:30:00+00:00 UTC｜article_metadata
 - [ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Wii Uやゲームキューブ対応のUSB Type-C電源変換ケーブル、秋葉原UDXの商業ゾーンがオープン ほか](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164271.html) — AKIBA PC Hotline｜要確認｜2026-12-13T23:05:00+00:00 UTC｜article_metadata

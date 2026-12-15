@@ -1,6 +1,5 @@
-# IndyCar / 2026-12-11 / 候補 1–43
+# IndyCar / 2026-12-11 / 候補 1–42
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-11T07:52:20+00:00 UTC｜discovery_index
 - [2026 nhra top fuel - RACER - Racing News](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Paks4bnJBbk8tOU5WaEkxbmtkajVmOXpMRDlNaUJXMVlRdnJBVXRpU2YwWWhpZ2pjQ2diU0NQS2NMazdwREtUVV9kUWRZeDgxSmdpQ241eEl5Q1U?oc=5) — RACER｜要確認｜2026-12-11T03:23:33+00:00 UTC｜discovery_index
 - [2027 driver-in-the-loop simulator - RACER - Racing News](https://news.google.com/rss/articles/CBMibEFVX3lxTE45NmtYMzBwdkVqeV9xY2loaElLeFRlMlhlZ2dyLThkUE9FLWRzbGcyU3J6Q3Fxd0tkVXVpQ2ZSTlJVQVVzSnYyVlZ2UFo5QmNSdWt6VVJVM2wyZW9lbTJacVhqVGdtOXpLbi1yUA?oc=5) — RACER｜要確認｜2026-12-10T17:42:51+00:00 UTC｜discovery_index｜同一話題候補 9973e09c97bc
 - [2027 driver-in-the-loop simulator - RACER - Racing News](https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT0VkSDZNaWVrQTVzcjNsc0Z2X2hib3NZUDZxQTBvZUw3SmNlRkRiQ0NXa2xxUkVKODVISmZLNHZnVEdoSXFjUXNMaXpPRzBYWW4tcERkZ0dlQ0d5UEQ2bEpFU3dDb0MwMEpB?oc=5) — RACER｜要確認｜2026-12-10T17:42:51+00:00 UTC｜discovery_index｜同一話題候補 9973e09c97bc

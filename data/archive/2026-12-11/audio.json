@@ -3482,6 +3482,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "91aaa7d2abaf",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObGZkLWxqT29xTXhSTFlPaDBzZDI5c05lcHpFSXRiWE5mUktKUm83dUhSVWhxM0oxOWNfand3MGNfMG1LRjRORzkzWG1VeGF2T2JvNndORGZ0Z2dKSU9nMjJlZVJPbUxBaEJESi1Va1dkNlJmU2FuV2RWdFVkalUzMXpyUHBjWDRZOWphb2V2QXE1eEl1U2VYMHBJNDVNX2tnZXA0STlrRExpaGZiTXZXell4cDRYNzhOVFZITHR6SzBhV2c0Zy0wbnJiVl9zVFZVVVRRVU9ncHNtQQ?oc=5",
@@ -4845,32 +4846,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T21:09:00+00:00",
           "title": "Google adds native HTML viewing in Drive and editing in Sites - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "3e5ee0762adc4aca1f8324d5",
-      "topic": "tws",
-      "title": "JBL PartyBox Stage 320 - JBL",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90NVUyWm5DSnFfOTBFUy04RnQ3WlhLUHZ4cFp6N1E3NlFwODE3dGQyLWNwMC1UX2xJd3ZwVXRTanNQeHo5ekRXMVlRR24xWEhaN2hEUzlR?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "JBL PartyBox Stage 320 JBL",
-      "published_utc": "2026-12-11T11:22:49+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90NVUyWm5DSnFfOTBFUy04RnQ3WlhLUHZ4cFp6N1E3NlFwODE3dGQyLWNwMC1UX2xJd3ZwVXRTanNQeHo5ekRXMVlRR24xWEhaN2hEUzlR?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T11:22:49+00:00",
-          "title": "JBL PartyBox Stage 320 - JBL"
         }
       ]
     },
@@ -6620,6 +6595,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T03:33:00+00:00",
           "title": "トピック - PHILE WEB"
+        }
+      ]
+    },
+    {
+      "id": "92f8ec39f997f4db175fed47",
+      "topic": "bluetooth_dac",
+      "title": "SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMGh2LXFyQ0hncTZsYjJqbTNnX3ZfY0lQUWRuWlN5aHBteU1mQXY0d1ZtaHZDYTU5cVdqTnNZeHVENlQ1bE1MQVV3RnVwcFAxRkNweU5PQWVxXzZLMGxmSVpQUF8wUVFSMkN4MV80dm1hRXcxbVlVTWNfX3lRamhJWDlOckhTa3M0X1NnYWZsRnlBUkVOWU42MTFEbk5VQkh6ZTNJaDZhUlRpcTR4MmFHWnNQTjhEM005MzlLR3ZyNXAtWkxNbEtxVXdLM1gwSDI5VnpIRWtDSzZvSl9JTXRVUzdkTHlGamR1X0E?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-11T03:46:52+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "91aaa7d2abaf",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMGh2LXFyQ0hncTZsYjJqbTNnX3ZfY0lQUWRuWlN5aHBteU1mQXY0d1ZtaHZDYTU5cVdqTnNZeHVENlQ1bE1MQVV3RnVwcFAxRkNweU5PQWVxXzZLMGxmSVpQUF8wUVFSMkN4MV80dm1hRXcxbVlVTWNfX3lRamhJWDlOckhTa3M0X1NnYWZsRnlBUkVOWU42MTFEbk5VQkh6ZTNJaDZhUlRpcTR4MmFHWnNQTjhEM005MzlLR3ZyNXAtWkxNbEtxVXdLM1gwSDI5VnpIRWtDSzZvSl9JTXRVUzdkTHlGamR1X0E?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T03:46:52+00:00",
+          "title": "SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "7055a2d6ce888a02e866f1f6",
+      "topic": "wired",
+      "title": "RESERVED - Audio-gd HE9 mk3 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XQ04wRDZWUm82eFZ6d0Q0VWpCcHNLNmI0V2FSOE1HX2JTcTIxQ0tmRnQtTHJWN0o5MHcwcURXeEtVYUJQSnpzc2UxVHpWSlVRLWJXVGNCcmRIUm9ucWZsTzM4Ymw2VFVTbWV2Zm9mNEJxeXRmM0NGVQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "RESERVED - Audio-gd HE9 mk3 Head-Fi.org",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XQ04wRDZWUm82eFZ6d0Q0VWpCcHNLNmI0V2FSOE1HX2JTcTIxQ0tmRnQtTHJWN0o5MHcwcURXeEtVYUJQSnpzc2UxVHpWSlVRLWJXVGNCcmRIUm9ucWZsTzM4Ymw2VFVTbWV2Zm9mNEJxeXRmM0NGVQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "RESERVED - Audio-gd HE9 mk3 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "67179e06064fdaffd0af5ccd",
+      "topic": "wired",
+      "title": "Meze Empyrean 2 / II [RESERVED] - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWNlg2d201VHk2RkRNZDlKNU1scmdySHloUS1POWlKU2ZJUm9TdHlwMWNRakhmS05ibklUSjU3ajZJVUx1Q3ExTWtOWFBoMVBsQnVSWXN2Z1BIOE9hMkJuNnRyUDRZbklhRmduVWJUNmRUa1BuR1BuRzQ1NA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Meze Empyrean 2 / II [RESERVED] Head-Fi.org",
+      "published_utc": "2026-12-11T08:00:00+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWNlg2d201VHk2RkRNZDlKNU1scmdySHloUS1POWlKU2ZJUm9TdHlwMWNRakhmS05ibklUSjU3ajZJVUx1Q3ExTWtOWFBoMVBsQnVSWXN2Z1BIOE9hMkJuNnRyUDRZbklhRmduVWJUNmRUa1BuR1BuRzQ1NA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T08:00:00+00:00",
+          "title": "Meze Empyrean 2 / II [RESERVED] - Head-Fi.org"
         }
       ]
     }

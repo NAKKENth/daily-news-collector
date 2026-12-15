@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-14 JST | 2026-12-14T22:22:54+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-14 JST | 2026-12-15T01:57:59+00:00 | 候補のみ
 ## discovery (298)
 ### pc_technology
 R0038 I am using LDPC decoder with 648 length in wifi 802 in 41 beats (128 bus) option after after one codeword transimission i am getting interuppt which leads to wrong decoding How to rectify this? | AMD | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12

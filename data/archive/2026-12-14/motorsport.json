@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-14T02:17:35+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:17:35+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d426940256d98cdfad84c081",
       "topic": "F1",
       "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
@@ -162,6 +188,32 @@
       ]
     },
     {
+      "id": "13da19116ee19d54217389ab",
+      "topic": "F1",
+      "title": "Destination Monaco: An F1 fan’s guide - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkVqYTY2TlZxLV96LU5FRFF5bms3NmRNZXluRVNsT3Z2V25QWWJIRkNSTTVaZTVRLXNNaVJBWXROaWJNU1AwM3hIOVhSWmYyTnVfSjExX2Vja1VzLVZWM3YxZHR5SWJFNE9xcnJZX2lxbF9nZjhlMlJjWDQ5T0xkMmZCS0dobUFaSG9kUmJUTERWa3VUcDZRc3FseFBKR2t4c3Fr?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Destination Monaco: An F1 fan’s guide Formula 1",
+      "published_utc": "2026-12-14T08:37:53+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkVqYTY2TlZxLV96LU5FRFF5bms3NmRNZXluRVNsT3Z2V25QWWJIRkNSTTVaZTVRLXNNaVJBWXROaWJNU1AwM3hIOVhSWmYyTnVfSjExX2Vja1VzLVZWM3YxZHR5SWJFNE9xcnJZX2lxbF9nZjhlMlJjWDQ5T0xkMmZCS0dobUFaSG9kUmJUTERWa3VUcDZRc3FseFBKR2t4c3Fr?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:37:53+00:00",
+          "title": "Destination Monaco: An F1 fan’s guide - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "bb4be59c9ec86070b6dc23fd",
       "topic": "F1",
       "title": "How long do the drivers’ current contracts last? - Formula 1",
@@ -266,6 +318,32 @@
       ]
     },
     {
+      "id": "2025f1eb25cd2d95dd376d93",
+      "topic": "F1",
+      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-14T13:39:57+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T13:39:57+00:00",
+          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "693d40ceca65663d15cf69d9",
       "topic": "NASCAR",
       "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com",
@@ -273,7 +351,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "NASCAR Cup Series latest news | News and Results from NASCAR NASCAR.com",
-      "published_utc": "2026-12-14T10:51:24+00:00",
+      "published_utc": "2026-12-14T04:51:24+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -286,7 +364,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T10:51:24+00:00",
+          "published_utc": "2026-12-14T04:51:24+00:00",
           "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com"
         }
       ]
@@ -299,7 +377,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com PlanetF1",
-      "published_utc": "2026-12-14T14:46:24+00:00",
+      "published_utc": "2026-12-14T14:47:45+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -312,7 +390,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T14:46:24+00:00",
+          "published_utc": "2026-12-14T14:47:45+00:00",
           "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1"
         }
       ]
@@ -496,6 +574,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T01:58:55+00:00",
           "title": "Formula 1 Singapore Grand Prix: what makes the race special and why you should see it - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "f3ae33a6e33c3430689cc2f3",
+      "topic": "F1",
+      "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJxUkk5VDYxUF82LTZhUkFWQUxtN3dDamdUTkVoMWFyWkpsQmdtOGt2QVlaVzRWSlB5R2pWOUQ5eV84ZVRmNl8xc21nMTNsVUswc1RzMUVyTnJHNm5YbkNqU19YQXZCUTFfb3l5ZXhZT1h5QzBKbF93Z0tuY0hIRXgzSTlGM00zMG5FMHVhLU0zWlhzc2J1Sm82UFNuZ0gzWVFmcTZR?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises PlanetF1",
+      "published_utc": "2026-12-14T08:22:26+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJxUkk5VDYxUF82LTZhUkFWQUxtN3dDamdUTkVoMWFyWkpsQmdtOGt2QVlaVzRWSlB5R2pWOUQ5eV84ZVRmNl8xc21nMTNsVUswc1RzMUVyTnJHNm5YbkNqU19YQXZCUTFfb3l5ZXhZT1h5QzBKbF93Z0tuY0hIRXgzSTlGM00zMG5FMHVhLU0zWlhzc2J1Sm82UFNuZ0gzWVFmcTZR?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:22:26+00:00",
+          "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises - PlanetF1"
         }
       ]
     },
@@ -734,16 +838,16 @@
     {
       "id": "b6da65c340864db69cb69667",
       "topic": "F1",
-      "title": "Processo Ferrari, anatomia di una stagione incompiuta: I Doppiati F1 Podcast – VIDEO",
+      "title": "Processo Ferrari, anatomia di una stagione incompiuta: I Doppiati F1 Podcast &#8211; VIDEO",
       "url": "https://www.formulapassion.it/f1/f1-news/processo-ferrari-anatomia-di-una-stagione-incompiuta-leclerc-hamilton-vasseur-i-doppiati-f1-podcast-video",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Sventolate le bandiere blu, I Doppiati sono in diretta su YouTube, Spotify e Apple Podcast per l'analisi della stagione della Ferrari tra alti e (molti) bassi",
+      "description": "Sventolate le bandiere blu, I Doppiati sono in diretta su YouTube, Spotify e Apple Podcast per l'analisi della stagione della Ferrari",
       "published_utc": "2026-12-13T19:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -751,11 +855,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/processo-ferrari-anatomia-di-una-stagione-incompiuta-leclerc-hamilton-vasseur-i-doppiati-f1-podcast-video",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T19:00:00+00:00",
-          "title": "Processo Ferrari, anatomia di una stagione incompiuta: I Doppiati F1 Podcast – VIDEO"
+          "title": "Processo Ferrari, anatomia di una stagione incompiuta: I Doppiati F1 Podcast &#8211; VIDEO"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T19:00:00+00:00",
+      "article_modified_raw": "2026-12-13T19:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c3c0699d4a38afa194874f4e",
@@ -786,16 +894,16 @@
     {
       "id": "d16e6b843b6307fd40d727b6",
       "topic": "F1",
-      "title": "Russell cita Lauda e sogna la rinascita: “Il discorso di Niki sarà la mia ispirazione nel 2027”",
+      "title": "Russell cita Lauda e sogna la rinascita: &#8220;Il discorso di Niki sarà la mia ispirazione nel 2027&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/russell-cita-lauda-sogna-rinascita-discorso-di-niki-sara-mia-ispirazione-2027",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "L'inglese durante il Galà di Shanghai ha riesumato un vecchio discorso del campione austriaco per darsi la carica in vista del 2027",
       "published_utc": "2026-12-13T16:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -803,11 +911,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/russell-cita-lauda-sogna-rinascita-discorso-di-niki-sara-mia-ispirazione-2027",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T16:00:00+00:00",
-          "title": "Russell cita Lauda e sogna la rinascita: “Il discorso di Niki sarà la mia ispirazione nel 2027”"
+          "title": "Russell cita Lauda e sogna la rinascita: &#8220;Il discorso di Niki sarà la mia ispirazione nel 2027&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T16:00:00+00:00",
+      "article_modified_raw": "2026-12-13T16:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "26939d12d90967eded6e6ed3",
@@ -876,12 +988,12 @@
       "url": "https://www.gpblog.com/en/news/ralf-schumacher-links-bizarre-lawrence-stroll-dining-ritual-to-aston-martins-woes",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Ralf Schumacher believes Aston Martin's problems start with Lawrence Stroll. The former F1 driver has even brought up a story about the Canadian billionaire's visits to a beach club in Saint-Tropez to explain why he thinks the team will struggle to succeed under his leadership. Money is hardly an is...",
+      "description": "Ralf Schumacher believes Aston Martin's problems start with Lawrence Stroll. The former F1 driver has even brought up a story about the Canadian billionaire's visits to a beach club in Saint-Tropez to...",
       "published_utc": "2026-12-13T19:01:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -889,11 +1001,15 @@
           "url": "https://www.gpblog.com/en/news/ralf-schumacher-links-bizarre-lawrence-stroll-dining-ritual-to-aston-martins-woes",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T19:01:00+00:00",
           "title": "Ralf Schumacher lifts lid on Stroll's alleged demands when dining out"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T19:01:00.000Z",
+      "article_modified_raw": "2026-12-13T19:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "429821648d5c3eba34ca1ee1",
@@ -932,12 +1048,12 @@
       "url": "https://www.gpblog.com/en/news/russell-watches-as-fia-takes-his-trophy-during-painful-awards-ceremony",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Even at the FIA Gala in Shanghai, George Russell couldn’t catch a break. Due to a blunder by the organizers, the Mercedes driver had to step onto the podium twice to collect his trophy for finishing third in the world championship. It was certainly not George Russell’s year. He started the F1 seaso...",
+      "description": "George Russell had to hand over his trophy for third place in the F1 World Championship during the FIA gala in Shanghai.",
       "published_utc": "2026-12-13T17:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -945,11 +1061,15 @@
           "url": "https://www.gpblog.com/en/news/russell-watches-as-fia-takes-his-trophy-during-painful-awards-ceremony",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T17:00:00+00:00",
           "title": "Russell watches as FIA takes his trophy during painful awards ceremony"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T17:00:00.000Z",
+      "article_modified_raw": "2026-12-13T17:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d0d3af7a5c20c32c43549e89",
@@ -988,12 +1108,12 @@
       "url": "https://www.gpblog.com/en/news/world-champion-antonelli-adds-tv-pundit-to-his-inner-circle-for-2027",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Kimi Antonelli is adding a familiar TV face to his support team for his title defence to help him cope with the media pressure and scrutiny of being F1 world champion. Antonelli is understood to have recruited Sky F1 Italy pundit Matteo Bobbi, who will take on a formal role in Antonelli's inner circ...",
+      "description": "Kimi Antonelli is adding a familiar TV face to his support team for his title defence to help him cope with the media pressure and scrutiny of being F1 world champion. Antonelli is understood to have...",
       "published_utc": "2026-12-13T15:45:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1001,11 +1121,15 @@
           "url": "https://www.gpblog.com/en/news/world-champion-antonelli-adds-tv-pundit-to-his-inner-circle-for-2027",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T15:45:00+00:00",
           "title": "World champion Antonelli adds TV pundit to his inner circle for 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T15:45:00.000Z",
+      "article_modified_raw": "2026-12-13T15:45:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f83d8ef99d893fd2727758e4",
@@ -1077,9 +1201,9 @@
       "description": "Cadillac spent the 2026 season working with Colton Herta in a bid to secure a full-time American driver within the team - but does it now have an even clearer option?",
       "published_utc": "2026-12-13T19:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1087,11 +1211,15 @@
           "url": "https://racingnews365.com/the-solution-to-cadillacs-f1-driver-problem-may-be-solving-itself",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T19:00:00+00:00",
           "title": "Cadillac's American F1 driver problem could have a natural solution"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T20:00:00+01:00",
+      "article_modified_raw": "2026-12-13T10:14:17+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1aa33c52935d1373830c3cfd",
@@ -1103,9 +1231,9 @@
       "description": "Liam Lawson enjoyed a successful F1 campaign with Racing Bulls this year and has theorised that he will have another strong run in 2027.",
       "published_utc": "2026-12-13T18:10:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1113,11 +1241,15 @@
           "url": "https://racingnews365.com/liam-lawson-makes-racing-bulls-prediction-after-impressive-f1-season",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T18:10:00+00:00",
           "title": "Liam Lawson makes Racing Bulls prediction after impressive F1 season"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T19:10:00+01:00",
+      "article_modified_raw": "2026-12-14T08:38:46+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "abd1cf89be1010c97a9ed491",
@@ -1189,9 +1321,9 @@
       "description": "It has been a decade since Nico Rosberg shocked the motorsport world.",
       "published_utc": "2026-12-13T15:35:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1199,11 +1331,15 @@
           "url": "https://racingnews365.com/nico-rosberg-makes-super-scary-admission-after-life-changing-f1-decision",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T15:35:00+00:00",
           "title": "Nico Rosberg makes 'super scary' admission after life-changing F1 decision"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T16:35:00+01:00",
+      "article_modified_raw": "2026-12-13T16:53:01+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3e83b75582ab5e8bd904be8c",
@@ -2148,7 +2284,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Wie sinnvoll sind 1.070 PS im E-SUV? Lucid Gravity GT-S im Test Auto Motor und Sport",
-      "published_utc": "2026-12-14T10:05:52+00:00",
+      "published_utc": "2026-12-14T06:04:23+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2161,7 +2297,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T10:05:52+00:00",
+          "published_utc": "2026-12-14T06:04:23+00:00",
           "title": "Wie sinnvoll sind 1.070 PS im E-SUV? Lucid Gravity GT-S im Test - Auto Motor und Sport"
         }
       ]
@@ -2174,7 +2310,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "H&R Gewindefahrwerk für 5er BMW Auto Motor und Sport",
-      "published_utc": "2026-12-13T21:26:16+00:00",
+      "published_utc": "2026-12-13T23:15:12+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2187,7 +2323,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T21:26:16+00:00",
+          "published_utc": "2026-12-13T23:15:12+00:00",
           "title": "H&R Gewindefahrwerk für 5er BMW - Auto Motor und Sport"
         }
       ]
@@ -5021,7 +5157,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Vasseur tritt zurück: Holt Ferrari jetzt Christian Horner? Auto Motor und Sport",
-      "published_utc": "2026-12-14T06:05:10+00:00",
+      "published_utc": "2026-12-14T10:01:31+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5034,7 +5170,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T06:05:10+00:00",
+          "published_utc": "2026-12-14T10:01:31+00:00",
           "title": "Formel 1: Vasseur tritt zurück: Holt Ferrari jetzt Christian Horner? - Auto Motor und Sport"
         }
       ]
@@ -5177,7 +5313,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neuer Maserati Quattroporte: Ganz anders als erwartet Auto Motor und Sport",
-      "published_utc": "2026-12-14T03:03:56+00:00",
+      "published_utc": "2026-12-14T13:45:30+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5190,7 +5326,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T03:03:56+00:00",
+          "published_utc": "2026-12-14T13:45:30+00:00",
           "title": "Neuer Maserati Quattroporte: Ganz anders als erwartet - Auto Motor und Sport"
         }
       ]
@@ -5255,7 +5391,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Streit um F1-Partnerschaft mit Drohnenhersteller Auto Motor und Sport",
-      "published_utc": "2026-12-14T06:14:41+00:00",
+      "published_utc": "2026-12-14T13:15:33+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5268,7 +5404,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T06:14:41+00:00",
+          "published_utc": "2026-12-14T13:15:33+00:00",
           "title": "Streit um F1-Partnerschaft mit Drohnenhersteller - Auto Motor und Sport"
         }
       ]
@@ -5296,6 +5432,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T12:55:30+00:00",
           "title": "Vier Milliarden US-Dollar investiert – was ist Faraday Futures Autogeschäft noch wert? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "c8cdfc9227f9c97f85c43394",
+      "topic": "F1",
+      "title": "Unabhängig von China: Dieser E-Motor kommt ohne seltene Erden aus - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOG1lc2lRUE5JU3Fvcm9VWXVSczBsRVRuVXMxRmdiWDJoOEN3N05ndjd3bDJfT0psUjZIU2wtdjBZZ1BNNVdCcTFsNDRLSnlOVjlQRVZJanF4ODRUTlF2WHRKQVpGeGVkbGdRODVQQTByYUR4dDlpbEVlZkptdUVtbUo1UkJEa2FnZ2JWMEpLeW9tNzRMMHRaUlNWeDhOcXhyU1E4bTlocE4wd0VDenpvaDBNTmRhYTJsOFFWVGRHRGgzTnFGczdwLW5zN3VTMDl5UEpOV2dUdw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Unabhängig von China: Dieser E-Motor kommt ohne seltene Erden aus Auto Motor und Sport",
+      "published_utc": "2026-12-14T12:10:30+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOG1lc2lRUE5JU3Fvcm9VWXVSczBsRVRuVXMxRmdiWDJoOEN3N05ndjd3bDJfT0psUjZIU2wtdjBZZ1BNNVdCcTFsNDRLSnlOVjlQRVZJanF4ODRUTlF2WHRKQVpGeGVkbGdRODVQQTByYUR4dDlpbEVlZkptdUVtbUo1UkJEa2FnZ2JWMEpLeW9tNzRMMHRaUlNWeDhOcXhyU1E4bTlocE4wd0VDenpvaDBNTmRhYTJsOFFWVGRHRGgzTnFGczdwLW5zN3VTMDl5UEpOV2dUdw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T12:10:30+00:00",
+          "title": "Unabhängig von China: Dieser E-Motor kommt ohne seltene Erden aus - Auto Motor und Sport"
         }
       ]
     },
@@ -6030,28 +6192,32 @@
     {
       "id": "4361c08022a7b006c8e23ecd",
       "topic": "F1",
-      "title": "Piastri and Russell handed ominous 'one strike' warning after troubled 2026",
+      "title": "Coulthard delivers worrying verdict on two of F1's biggest names",
       "url": "https://www.gpblog.com/en/news/piastri-and-russell-handed-ominous-one-strike-warning-after-troubled-2026",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "David Coulthard has singled out two drivers when looking back at the 2026 season, with the former McLaren and Red Bull driver also drawing on his own experiences of racing against some of the biggest names in the sport. There were quite a few surprises in 2026, particularly when it came to the pecki...",
+      "description": "David Coulthard has singled out two drivers when looking back at the 2026 season, with the former McLaren and Red Bull driver also drawing on his own experiences of racing against some of the biggest...",
       "published_utc": "2026-12-13T23:01:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
           "url": "https://www.gpblog.com/en/news/piastri-and-russell-handed-ominous-one-strike-warning-after-troubled-2026",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T23:01:00+00:00",
-          "title": "Piastri and Russell handed ominous 'one strike' warning after troubled 2026"
+          "title": "Coulthard delivers worrying verdict on two of F1's biggest names"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T23:01:00.000Z",
+      "article_modified_raw": "2026-12-13T23:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2ab53f9a4db349833b2826ca",
@@ -6060,12 +6226,12 @@
       "url": "https://www.gpblog.com/en/news/russell-tipped-to-fear-for-his-f1-future-in-stark-comparison-with-leclerc",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "While Charles Leclerc's future at Ferrari has been a topic of conversation for some time, Nelson Piquet Jr reckons it is George Russell who should be more worried about where he will be racing in a few years' time. Russell was the more experienced of the two Mercedes drivers going into the 2026 seas...",
+      "description": "While Charles Leclerc's future at Ferrari has been a topic of conversation for some time, Nelson Piquet Jr reckons it is George Russell who should be more worried about where he will be racing in a fe...",
       "published_utc": "2026-12-13T21:30:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6073,11 +6239,15 @@
           "url": "https://www.gpblog.com/en/news/russell-tipped-to-fear-for-his-f1-future-in-stark-comparison-with-leclerc",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T21:30:00+00:00",
           "title": "'Leclerc has a lot more self-confidence and talent than Russell'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T21:30:00.000Z",
+      "article_modified_raw": "2026-12-13T21:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9b3a9ac99353bd2858ebdecf",
@@ -6202,16 +6372,16 @@
     {
       "id": "b6942888b444eba5f1e1a18e",
       "topic": "F1",
-      "title": "Vasseur out, Ecclestone: “Fred, te lo avevo detto! Hamilton e Leclerc volevano sbarazzarsi di te”",
+      "title": "Vasseur out, Ecclestone: &#8220;Fred, te lo avevo detto! Hamilton e Leclerc volevano sbarazzarsi di te&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/vasseur-out-ecclestone-fred-te-lo-avevo-detto-hamilton-e-leclerc-volevano-sbarazzarsi-di-te",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Per Bernie Ecclestone, Charles Leclerc e Lewis Hamilton hanno lavorato dietro le quinte per estromettere Fred Vasseur",
       "published_utc": "2026-12-14T13:42:10+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6219,11 +6389,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/vasseur-out-ecclestone-fred-te-lo-avevo-detto-hamilton-e-leclerc-volevano-sbarazzarsi-di-te",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T13:42:10+00:00",
-          "title": "Vasseur out, Ecclestone: “Fred, te lo avevo detto! Hamilton e Leclerc volevano sbarazzarsi di te”"
+          "title": "Vasseur out, Ecclestone: &#8220;Fred, te lo avevo detto! Hamilton e Leclerc volevano sbarazzarsi di te&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T13:42:10+00:00",
+      "article_modified_raw": "2026-12-14T13:43:21+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6764a39321f45d1c28b4bc86",
@@ -6254,16 +6428,16 @@
     {
       "id": "054a5e0384a5c9866d461f84",
       "topic": "F1",
-      "title": "Dimissioni Vasseur, Turrini: “Imbarazzante gestione del dualismo Hamilton-Leclerc”",
+      "title": "Dimissioni Vasseur, Turrini: &#8220;Imbarazzante gestione del dualismo Hamilton-Leclerc&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/dimissioni-vasseur-turrini-gestione-imbarazzante-dualismo-hamilton-leclerc-ora-datemi-rivola",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'autorevole giornalista ha commentato la notizia del giorno",
+      "description": "'Ora datemi Rivola' titola Leo Turrini sul suo blog dove ha sottolineato le gravi mancanze dal suo punto di vista della gestione Vasseur",
       "published_utc": "2026-12-14T12:45:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6271,25 +6445,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/dimissioni-vasseur-turrini-gestione-imbarazzante-dualismo-hamilton-leclerc-ora-datemi-rivola",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T12:45:00+00:00",
-          "title": "Dimissioni Vasseur, Turrini: “Imbarazzante gestione del dualismo Hamilton-Leclerc”"
+          "title": "Dimissioni Vasseur, Turrini: &#8220;Imbarazzante gestione del dualismo Hamilton-Leclerc&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T12:45:00+00:00",
+      "article_modified_raw": "2026-12-14T12:52:12+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4aa80f6100aa7a2c4c911903",
       "topic": "F1",
-      "title": "Da Gilberti a Vasseur: tutti i team principal della storia della Ferrari",
+      "title": "Da Giberti a Vasseur: tutti i team principal della storia della Ferrari",
       "url": "https://www.formulapassion.it/f1/f1-storia/da-gilberti-a-vasseur-tutti-team-principal-della-storia-ferrari",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "I Direttori Sportivi della Rossa, con Benedetto Vigna che occupa attualmente questo incarico ad interim dopo le dimissioni del francese",
+      "description": "Tutti coloro che hanno ricoperto l'incarico di Direttore Sportivo della Ferrari nella storia della F1",
       "published_utc": "2026-12-14T12:38:42+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6297,11 +6475,15 @@
           "url": "https://www.formulapassion.it/f1/f1-storia/da-gilberti-a-vasseur-tutti-team-principal-della-storia-ferrari",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T12:38:42+00:00",
-          "title": "Da Gilberti a Vasseur: tutti i team principal della storia della Ferrari"
+          "title": "Da Giberti a Vasseur: tutti i team principal della storia della Ferrari"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T12:38:42+00:00",
+      "article_modified_raw": "2026-12-14T20:09:38+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8e5e465b24d178bb12925376",
@@ -6433,9 +6615,9 @@
       "description": "La Scuderia è al centro dell'ennesima rivoluzione e i candidati al ruolo di team principal sono svariati, con tanti cavalli di ritorno",
       "published_utc": "2026-12-14T10:40:03+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6443,11 +6625,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/tutti-i-papabili-per-il-dopo-vasseur-horner-coletta-rivola-i-favoriti-ma-occhio-alle-sorprese",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T10:40:03+00:00",
           "title": "Tutti i papabili per il dopo Vasseur: Horner, Coletta, Rivola i favoriti. Ma occhio alle sorprese"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T10:40:03+00:00",
+      "article_modified_raw": "2026-12-14T10:53:39+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5d3e036fa1eea033919d3e0f",
@@ -6609,9 +6795,9 @@
       "description": "Fred Vasseur's four-year stint at the helm of Ferrari was filled with moments to be proud of and moments to forget.",
       "published_utc": "2026-12-14T10:30:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6619,11 +6805,15 @@
           "url": "https://racingnews365.com/the-highs-and-lows-of-fred-vasseurs-reign-as-ferrari-f1-boss",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T10:30:00+00:00",
           "title": "The highs and lows of Fred Vasseur's reign as Ferrari F1 boss"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T11:30:00+01:00",
+      "article_modified_raw": "2026-12-14T18:22:24+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b5dfebbb8931fea2bcf00082",
@@ -6811,9 +7001,9 @@
       "description": "Max Verstappen knows where he wants better performance from his car next season.",
       "published_utc": "2026-12-14T05:30:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6821,11 +7011,15 @@
           "url": "https://racingnews365.com/max-verstappen-teases-lots-of-things-as-red-bull-eye-2027-progress",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T05:30:00+00:00",
           "title": "Max Verstappen teases 'lots of things' as Red Bull eye 2027 progress"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T06:30:00+01:00",
+      "article_modified_raw": "2026-12-14T08:39:11+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cd6b5fa3d0a3e21c9276b64f",
@@ -6837,9 +7031,9 @@
       "description": "Catch up on the biggest news stories of the day with the RacingNews365 Review!",
       "published_utc": "2026-12-13T21:00:00+00:00",
       "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6847,11 +7041,15 @@
           "url": "https://racingnews365.com/long-time-f1-broadcaster-set-to-give-up-rights-as-red-bull-make-major-change-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-13T21:00:00+00:00",
           "title": "Long-time F1 broadcaster set to give up rights as Red Bull make major change - RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-13T22:00:00+01:00",
+      "article_modified_raw": "2026-12-14T08:38:58+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "afa0a2c2e79cfac5b22e670f",
@@ -6861,7 +7059,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "Takuma Sato Joins DRR for 2027 Indianapolis 500 INDYCAR.com",
-      "published_utc": "2026-12-14T14:47:06+00:00",
+      "published_utc": "2026-12-14T14:45:41+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6874,7 +7072,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T14:47:06+00:00",
+          "published_utc": "2026-12-14T14:45:41+00:00",
           "title": "Takuma Sato Joins DRR for 2027 Indianapolis 500 - INDYCAR.com"
         }
       ]
@@ -8883,32 +9081,6 @@
       ]
     },
     {
-      "id": "0ff6da97f3e6c939d0fe54e1",
-      "topic": "F1",
-      "title": "David Coulthard's warning to George Russell and Oscar Piastri after F1 2026 disappointments - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLURHR0VkWW9fb3FDM0ZPMkF3bmhLQkxiTXVnaFBvLWRQYjBrWVlQTTlfQTdVQ2FlQXNXSHJ4V1AwT01CdWU5aC15d1ZGd0RfM0VCNkwzcUpHODVCd29PaVJaMHp0WlpjbVVPUTJEWkJyME1GMkpVQjFsalQ3QTZ5NzJZanFSTHZrRGp2OHNVd1l2MHl6?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "David Coulthard's warning to George Russell and Oscar Piastri after F1 2026 disappointments PlanetF1",
-      "published_utc": "2026-12-14T11:04:58+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLURHR0VkWW9fb3FDM0ZPMkF3bmhLQkxiTXVnaFBvLWRQYjBrWVlQTTlfQTdVQ2FlQXNXSHJ4V1AwT01CdWU5aC15d1ZGd0RfM0VCNkwzcUpHODVCd29PaVJaMHp0WlpjbVVPUTJEWkJyME1GMkpVQjFsalQ3QTZ5NzJZanFSTHZrRGp2OHNVd1l2MHl6?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:04:58+00:00",
-          "title": "David Coulthard's warning to George Russell and Oscar Piastri after F1 2026 disappointments - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "2b9a9d0026f4e7c854dbd8fd",
       "topic": "F1",
       "title": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict - PlanetF1",
@@ -8916,7 +9088,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict PlanetF1",
-      "published_utc": "2026-12-14T12:15:18+00:00",
+      "published_utc": "2026-12-14T12:15:38+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8929,7 +9101,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T12:15:18+00:00",
+          "published_utc": "2026-12-14T12:15:38+00:00",
           "title": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict - PlanetF1"
         }
       ]
@@ -8984,32 +9156,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T05:31:20+00:00",
           "title": "Sternzeichen Wassermann: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "b30e6dfc9751c01059144e13",
-      "topic": "F1",
-      "title": "V8-Umbau zieht Rattenschwanz nach sich: Jaguar E-Type Restomod - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3lNV1FIay1hWlhTQURGVTZDNy0tck5XSllNTjVnUDJQQ3U1SWpETzB4cGJEUkFjTTVEZVJ0OGF6UWFwRTJVZGIxaTk5UjlZRFpKVVJyYjI1YnV4ZHRpWTB4VmRQNUlmTUNkelBxOHlwWUxmSTc5YlZ5ajRzSEhIdk43NWVLS29XLUsyM0czamNHQnYzZXVPZEwwUmhMZ1JmQklSdUk3OVRndw?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "V8-Umbau zieht Rattenschwanz nach sich: Jaguar E-Type Restomod Auto Motor und Sport",
-      "published_utc": "2026-12-14T03:51:18+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3lNV1FIay1hWlhTQURGVTZDNy0tck5XSllNTjVnUDJQQ3U1SWpETzB4cGJEUkFjTTVEZVJ0OGF6UWFwRTJVZGIxaTk5UjlZRFpKVVJyYjI1YnV4ZHRpWTB4VmRQNUlmTUNkelBxOHlwWUxmSTc5YlZ5ajRzSEhIdk43NWVLS29XLUsyM0czamNHQnYzZXVPZEwwUmhMZ1JmQklSdUk3OVRndw?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T03:51:18+00:00",
-          "title": "V8-Umbau zieht Rattenschwanz nach sich: Jaguar E-Type Restomod - Auto Motor und Sport"
         }
       ]
     },
@@ -9244,6 +9390,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T06:57:37+00:00",
           "title": "Kording Klaus - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7abba71c5f82af7afc964291",
+      "topic": "F1",
+      "title": "Oracle Red Bull Racing New Era Isack Hadjar 9SEVENTY Cap - Navy - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNejNIUV84WnhuUTAyY0NhczBEbmVIMzJRXzZwOEQ4akJzbjZIZ24tX1owbmpmRFdPUFVmX24tVkJzRWtqc2ExLXVDbmNUUm9ickREVi0tTTllbkZmVHRhb0tNNGI1MUVxMG96SlZiaEQ0MWNhcTktdTdiYXp6eW10WlltaEZkN3YxYi1FZ2ItYmhyZWFlM3psdkxpeHJ0ZnhmNmFGd011Z2V1RjBvQk5BbGRybF9TZEE1c3RkZnVIRkZ1cVBMQ1dQS3poUUc5Q2hUMk9fZ1ZnSVFVQnFrRm9GOWxJTzZISVNTLXF4M0Y3d3JpcmZMY3E3U2RTZ2RJV2JKOW5EbEgwbVR3WWJocDJsSQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Oracle Red Bull Racing New Era Isack Hadjar 9SEVENTY Cap - Navy F1 Store",
+      "published_utc": "2026-12-13T21:07:22+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNejNIUV84WnhuUTAyY0NhczBEbmVIMzJRXzZwOEQ4akJzbjZIZ24tX1owbmpmRFdPUFVmX24tVkJzRWtqc2ExLXVDbmNUUm9ickREVi0tTTllbkZmVHRhb0tNNGI1MUVxMG96SlZiaEQ0MWNhcTktdTdiYXp6eW10WlltaEZkN3YxYi1FZ2ItYmhyZWFlM3psdkxpeHJ0ZnhmNmFGd011Z2V1RjBvQk5BbGRybF9TZEE1c3RkZnVIRkZ1cVBMQ1dQS3poUUc5Q2hUMk9fZ1ZnSVFVQnFrRm9GOWxJTzZISVNTLXF4M0Y3d3JpcmZMY3E3U2RTZ2RJV2JKOW5EbEgwbVR3WWJocDJsSQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:07:22+00:00",
+          "title": "Oracle Red Bull Racing New Era Isack Hadjar 9SEVENTY Cap - Navy - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "a168916e4302a6a7f01a2ab6",
+      "topic": "F1",
+      "title": "Unleash the Lion Terry Short - Light Brown - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOamk5UHZuN25PSDJteTk4TDZXbVdSWTFrNFQtcW5FbkJ2V0pKVmtOT0hvWkYyVHlUY1ZxdUlQSDZxRVNxLWRMT0NlSE1WY2l0ZUNpSE40LUtEWGFTdExBYUxyYjBLVjZMd1JvQ3BwOVhYeHFiYWlVcUJiYmpPX0FuQnp4TnB1SS1saVJuSVRVdjdrSm9HcUxBdDhvR1RsblNDZnZMOEpPRWZQVWE3SnZ0MDlrN045eV84WHoyVFo2TmJRbThqQnFzbm4yZVFzb1lvbmoyN3hqazZwSHRzX1dINmhoZUZ3bW9SejNpcGNNaVJ2cGtyMXZGOFFB?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Unleash the Lion Terry Short - Light Brown Formula 1",
+      "published_utc": "2026-12-14T02:00:20+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOamk5UHZuN25PSDJteTk4TDZXbVdSWTFrNFQtcW5FbkJ2V0pKVmtOT0hvWkYyVHlUY1ZxdUlQSDZxRVNxLWRMT0NlSE1WY2l0ZUNpSE40LUtEWGFTdExBYUxyYjBLVjZMd1JvQ3BwOVhYeHFiYWlVcUJiYmpPX0FuQnp4TnB1SS1saVJuSVRVdjdrSm9HcUxBdDhvR1RsblNDZnZMOEpPRWZQVWE3SnZ0MDlrN045eV84WHoyVFo2TmJRbThqQnFzbm4yZVFzb1lvbmoyN3hqazZwSHRzX1dINmhoZUZ3bW9SejNpcGNNaVJ2cGtyMXZGOFFB?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:00:20+00:00",
+          "title": "Unleash the Lion Terry Short - Light Brown - Formula 1"
         }
       ]
     }

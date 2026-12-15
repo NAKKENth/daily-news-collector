@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-12T05:57:18+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T05:57:18+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "8e46aa7a10618509d344a908",
       "topic": "F1",
       "title": "The 2026 Qualifying and race head-to-heads - Formula 1",
@@ -212,6 +238,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T11:17:46+00:00",
           "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "cfa27e13aa118d733722357a",
+      "topic": "F1",
+      "title": "Keith Collantine - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Keith Collantine RaceFans",
+      "published_utc": "2026-12-12T11:15:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T11:15:40+00:00",
+          "title": "Keith Collantine - RaceFans"
         }
       ]
     },
@@ -3299,7 +3351,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ex-Top-Gear-Moderator warnt: China ist Europa bei Autos 5 Jahre voraus Auto Motor und Sport",
-      "published_utc": "2026-12-12T12:36:01+00:00",
+      "published_utc": "2026-12-12T06:34:42+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3312,7 +3364,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T12:36:01+00:00",
+          "published_utc": "2026-12-12T06:34:42+00:00",
           "title": "Ex-Top-Gear-Moderator warnt: China ist Europa bei Autos 5 Jahre voraus - Auto Motor und Sport"
         }
       ]
@@ -9429,6 +9481,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T05:35:11+00:00",
           "title": "Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e6842909bb331177fe1189f4",
+      "topic": "IndyCar",
+      "title": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUldQWkRJaEZrT3JKYkNVT0hVRTRydUFBaVRPVlZiWEs5UHoyWDVOQUNuZ0FTMlRvYTJLV3NLWmV1YVFaZTNCTWZKeG5IOS1PSUE4Y0lCenE3M3ZOWTQ3VmJJYmVzeU44?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 INDYCAR.com",
+      "published_utc": "2026-12-12T00:35:47+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUldQWkRJaEZrT3JKYkNVT0hVRTRydUFBaVRPVlZiWEs5UHoyWDVOQUNuZ0FTMlRvYTJLV3NLWmV1YVFaZTNCTWZKeG5IOS1PSUE4Y0lCenE3M3ZOWTQ3VmJJYmVzeU44?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T00:35:47+00:00",
+          "title": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com"
         }
       ]
     },

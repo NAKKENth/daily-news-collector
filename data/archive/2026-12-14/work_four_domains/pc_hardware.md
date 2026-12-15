@@ -1,11 +1,11 @@
 # pc_hardware | 2026-12-14 JST | 対象日と日時不明
-生成 2026-12-14T22:22:54+00:00 / 候補 177件
+生成 2026-12-15T01:57:59+00:00 / 候補 177件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
 収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (28)
+## priority (29)
 ### processors
 C0123 AMD Radeon RX 9000シリーズ、値上げが少し延期 ［Update 1］ | NichePCGamer | 12/14 14:08 feed_published | https://www.nichepcgamer.com/archives/post-134904.html
 C0024 AMD Software: Adrenalin Edition 26.10.60公開。Ryzen 8000G / 8000GEシリーズの新モデルをサポート | NichePCGamer | 12/14 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134885.html
@@ -32,15 +32,16 @@ C0073 マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノー�
 ### pc_technology
 C0075 (PR) ESGAMING Introduces ENKIDO NEO High-Airflow ATX PC Case | TechPowerUp | 12/14 19:30 feed_published | https://www.techpowerup.com/355787/esgaming-introduces-enkido-neo-high-airflow-atx-pc-case
 C0096 (PR) PALIT Announces Its First Mini PC Powered by NVIDIA RTX Spark | TechPowerUp | 12/14 23:52 feed_published | https://www.techpowerup.com/355794/palit-announces-its-first-mini-pc-powered-by-nvidia-rtx-spark
+C0037 32GBメモリ/1TB SSDのGeForce RTX 5060ゲーミングノートが5万円オフ | PC Watch | 12/14 10:29 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html
 C0031 AMD Software: Adrenalin Edition 26.10.60 Driver Release Notes | AMD | 12/14 02:42 discovery_index | 見出し検索・詳細JSON参照
 C0039 GMKtecのRyzen搭載ミニPCがAmazonで約1万9千円オフ | PC Watch | 12/14 09:37 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164402.html
-C0072 Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から | PC Watch | 12/14 19:14 feed_published | https://pc.watch.impress.co.jp/docs/news/2164712.html
+C0072 Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から | PC Watch | 12/14 19:14 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164712.html
 C0032 GUNNIR Puts Intel's Arc Pro B70 on an MXM Board for Compact Systems | TechPowerUp | 12/14 06:03 feed_published | https://www.techpowerup.com/355775/gunnir-puts-intels-arc-pro-b70-on-an-mxm-board-for-compact-systems
 C0157 Looking for Intel SS4000-E Firmware 1.4 Build 710 – BCFv14b710.zip | Intel Community | 12/14 16:13 discovery_index | 見出し検索・詳細JSON参照
 C0158 Update driver pc restart loop | Intel Community | 12/14 08:21 discovery_index | 見出し検索・詳細JSON参照
 C0119 Windows 11に臨時更新 Bluetoothヘッドセットの不具合で | ITmedia Mobile | 12/14 13:30 article_metadata | https://www.itmedia.co.jp/pcuser/articles/2612/14/news062.html
 
-## direct (94)
+## direct (96)
 ### processors
 C0082 Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC | Tom’s Hardware | 12/14 20:05 feed_published | https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare
 C0044 FIA Lets F1 Teams Bring GPUs Into Aero Simulations From 2028 | TechPowerUp | 12/14 07:20 feed_published | https://www.techpowerup.com/355777/fia-lets-f1-teams-bring-gpus-into-aero-simulations-from-2028
@@ -64,7 +65,9 @@ C0009 Bloom-Ableger: Windows 11 erhält einen Schwung neuer Wallpaper | Computer
 C0090 Windows 10 LTSC 2021 e Server 2016 perdem suporte a 13 de janeiro de 2027 | VideoCardz | 12/14 19:07 feed_published | https://tugatech.com.pt/t95929-windows-10-ltsc-2021-e-server-2016-perdem-suporte-a-13-de-janeiro-de-2027
 C0087 Windows 11: como apagar a pasta Windows.old para recuperar vários GB de espaço | VideoCardz | 12/14 19:39 feed_published | https://tugatech.com.pt/t95932-windows-11-como-apagar-a-pasta-windows-old-para-recuperar-varios-gb-de-espaco
 ### displays
+C0055 15.6型モバイルモニターが保護カバー付きで6,999円！ | PC Watch | 12/14 11:44 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html
 C0176 AIAIAI、USB-C充電対応／カラバリ追加のポータブルワイヤレスモニタースピーカー「UNIT-4」 | PHILE WEB | 12/14 13:16 article_metadata | https://www.phileweb.com/news/audio/202612/14/28526.html | 調査束 v03:6470509d5fd6
+C0040 REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミングもお買い得 | PC Watch | 12/14 09:16 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html
 ### pc_peripherals
 C0099 “バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」 | AKIBA PC Hotline | 12/14 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163813.html
 C0105 タッチパッド搭載で折りたたみデザインの薄型Bluetoothキーボード、カラーは2色 | AKIBA PC Hotline | 12/14 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164268.html
@@ -80,11 +83,11 @@ C0004 Audible 3か月分4500円が297円！さらに500円分のアマギフ付�
 C0094 Character.AI insolvent: Wenn intimste Gesprä­che mit der KI zum Verkauf stehen | ComputerBase | 12/14 23:40 feed_published | https://www.computerbase.de/news/apps/character-ai-insolvent-wenn-intimste-gespraeche-mit-der-ki-zum-verkauf-stehen.100810
 C0017 Como consegue a Xiaomi vender de panelas de arroz a carros elétricos sem fabricar tudo? | TugaTech | VideoCardz | 12/14 00:35 feed_published | https://tugatech.com.pt/t95907-como-consegue-a-xiaomi-vender-de-panelas-de-arroz-a-carros-eletricos-sem-fabricar-tudo
 C0080 Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit | Tom’s Hardware | 12/14 20:45 feed_published | https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot
-C0045 Drupal 11.5 troca o tema de administração e leva o ramo 11 para suporte de longo prazo | VideoCardz | 12/14 08:06 feed_published | https://tugatech.com.pt/t95910-drupal-11-5-troca-o-tema-de-administracao-e-leva-o-ramo-11-para-suporte-de-longo-prazo
+C0045 Drupal 11.5 troca o tema de administração e leva o ramo 11 para suporte de longo prazo | TugaTech | VideoCardz | 12/14 08:06 feed_published | https://tugatech.com.pt/t95910-drupal-11-5-troca-o-tema-de-administracao-e-leva-o-ramo-11-para-suporte-de-longo-prazo
 C0078 Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32 | Tom’s Hardware | 12/14 21:50 feed_published | https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth
 C0115 ESGAMING ENKIDO NEO ATX Case Opens Up the PSU Shroud With 360° Mesh | Hardware Busters | 12/14 17:38 article_metadata | https://hwbusters.com/news/esgaming-enkido-neo-atx-case-360-mesh-psu-shroud
-C0014 EVE Online sofre fuga de dados: invasor pode ligar personagens secretas a nomes reais | VideoCardz | 12/14 00:37 feed_published | https://tugatech.com.pt/t95908-eve-online-sofre-fuga-de-dados-invasor-pode-ligar-personagens-secretas-a-nomes-reais
-C0061 Facebook, Instagram e WhatsApp em baixo: falha mundial trava feeds e mensagens na Meta | VideoCardz | 12/14 15:37 feed_published | https://tugatech.com.pt/t95911-facebook-instagram-e-whatsapp-em-baixo-falha-mundial-trava-feeds-e-mensagens-na-meta
+C0014 EVE Online sofre fuga de dados: invasor pode ligar personagens secretas a nomes reais | TugaTech | VideoCardz | 12/14 00:37 feed_published | https://tugatech.com.pt/t95908-eve-online-sofre-fuga-de-dados-invasor-pode-ligar-personagens-secretas-a-nomes-reais
+C0061 Facebook, Instagram e WhatsApp em baixo: falha mundial trava feeds e mensagens na Meta | TugaTech | VideoCardz | 12/14 15:37 feed_published | https://tugatech.com.pt/t95911-facebook-instagram-e-whatsapp-em-baixo-falha-mundial-trava-feeds-e-mensagens-na-meta
 C0117 FastFileSync vs FreeFileSync — Why I Built My Own Sync Tool | Hardware Busters | 12/14 04:51 article_metadata | https://hwbusters.com/software/fastfilesync-vs-freefilesync
 C0043 Fenris Creations Confirms EVE Online and EVE Vanguard Account Data Breach | TechPowerUp | 12/14 08:28 feed_published | https://www.techpowerup.com/355779/fenris-creations-confirms-eve-online-and-eve-vanguard-account-data-breach
 C0054 GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も | PC Watch | 12/14 11:53 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164456.html
@@ -100,8 +103,8 @@ C0093 Kaspersky: abuso digital em Portugal altera a vida de 54% das vítimas e 4
 C0008 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/14 00:59 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
 C0111 Logitech 攜手三麗鷗跨界聯名，四大人氣角色陪你打造療癒工作桌面 | BenchLife | 12/14 12:55 article_metadata | https://benchlife.info/logitech-sanrio-2026
 C0069 Magenta AI Assistant: Telekom integriert KI-Dolmetscher direkt ins Netz | ComputerBase | 12/14 19:33 feed_published | https://www.computerbase.de/news/apps/magenta-ai-assistant-telekom-integriert-ki-dolmetscher-direkt-ins-netz.100806
-C0060 Microsoft Azure recupera após falha global de 11 horas causada por corrupção de memória | VideoCardz | 12/14 15:47 feed_published | https://tugatech.com.pt/t95912-microsoft-azure-recupera-apos-falha-global-de-11-horas-causada-por-corrupcao-de-memoria
-C0050 Muse、応答しろ！ずっと「ウォーミングアップ中」で障害発生か | PC Watch | 12/14 14:40 feed_published | https://pc.watch.impress.co.jp/docs/news/2164573.html
+C0060 Microsoft Azure recupera após falha global de 11 horas causada por corrupção de memória | TugaTech | VideoCardz | 12/14 15:47 feed_published | https://tugatech.com.pt/t95912-microsoft-azure-recupera-apos-falha-global-de-11-horas-causada-por-corrupcao-de-memoria
+C0050 Muse、応答しろ！ずっと「ウォーミングアップ中」で障害発生か | PC Watch | 12/14 14:40 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164573.html
 C0021 NAS向け2.5インチSSD「SANDISK NAS 600」に2TBモデル | AKIBA PC Hotline | 12/14 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164258.html
 C0016 Netflix tira o Mundial masculino à Fox nos EUA: todos os jogos passam para o streaming | TugaTech | VideoCardz | 12/14 00:36 feed_published | https://tugatech.com.pt/t95906-netflix-tira-o-mundial-masculino-a-fox-nos-eua-todos-os-jogos-passam-para-o-streaming
 C0128 Nioh 3 Will Conclude With The 10-Hour-Long Bloody Insurrection Expansion, But A Sequel Would Need A New Turning Point Within Its FromSoftware-Inspired Roots | Wccftech | 12/14 21:22 feed_published | https://wccftech.com/nioh-3-10-hour-long-bloody-insurrection-sequel-turning-point-fromsoftware-roots
@@ -202,9 +205,4 @@ C0172 Vicki Batka | Microsoft Source | 12/14 15:25 discovery_index | 見出し�
 C0133 Weekly Radar 014: MLCC Suppliers Diverge on 1Q27 Pricing | TrendForce | 12/14 19:00 discovery_index | 見出し検索・詳細JSON参照
 C0167 wholagged - Windows官方下载 | 微软应用商店 | Microsoft | 12/14 20:52 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (3)
-### displays
-C0055 【本日みつけたお買い得品】15.6型モバイルモニターが保護カバー付きで6,999円！ | PC Watch | 12/14 11:44 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html | retail_or_referral_promotion
-C0040 【本日みつけたお買い得品】REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミングもお買い得 | PC Watch | 12/14 09:16 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html | retail_or_referral_promotion
-### pc_technology
-C0037 【本日みつけたお買い得品】32GBメモリ/1TB SSDのGeForce RTX 5060ゲーミングノートが5万円オフ | PC Watch | 12/14 10:29 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html | retail_or_referral_promotion
+## audit (0)

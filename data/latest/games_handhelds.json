@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "447569fcae71824683cba255",
+      "topic": "racing_games",
+      "title": "9 Kings - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "9 Kings Steam",
+      "published_utc": "2026-12-13T23:47:01+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T23:47:01+00:00",
+          "title": "9 Kings - Steam"
+        }
+      ]
+    },
+    {
       "id": "55ef7be5cb3b175f126624b1",
       "topic": "handhelds",
       "title": "DRAGON BALL: Sparking! ZERO - Steam",
@@ -169,7 +195,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Sonic Racing: CrossWorlds Steam",
-      "published_utc": "2026-12-13T16:26:11+00:00",
+      "published_utc": "2026-12-13T22:22:21+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,7 +208,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:26:11+00:00",
+          "published_utc": "2026-12-13T22:22:21+00:00",
           "title": "Sonic Racing: CrossWorlds - Steam"
         }
       ]
@@ -340,6 +366,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T18:16:18+00:00",
           "title": "Save 30% on Phasmophobia on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c1df8c9f2a1edcc9cbf1d6b2",
+      "topic": "racing_games",
+      "title": "Forza Horizon 5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2M1AxQXZOM0dQSEQydWVJSnhSckF2RFh2VGp4bUJScXA0RkJUMFJleDZkM1doSE5leVlpdGVMOHRtLWMzWE9Pcmw5RXpmUy1sRVIwWGZVZ0Vjb1U3SVNpQlBudnNPcnNPRm9Z?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Horizon 5 Steam",
+      "published_utc": "2026-12-14T00:53:07+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2M1AxQXZOM0dQSEQydWVJSnhSckF2RFh2VGp4bUJScXA0RkJUMFJleDZkM1doSE5leVlpdGVMOHRtLWMzWE9Pcmw5RXpmUy1sRVIwWGZVZ0Vjb1U3SVNpQlBudnNPcnNPRm9Z?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:53:07+00:00",
+          "title": "Forza Horizon 5 - Steam"
         }
       ]
     },
@@ -611,7 +663,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-13T20:42:09+00:00",
+      "published_utc": "2026-12-13T23:42:14+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -624,7 +676,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T20:42:09+00:00",
+          "published_utc": "2026-12-13T23:42:14+00:00",
           "title": "Happy Wheels on Steam - Steam"
         }
       ]
@@ -637,7 +689,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Assetto Corsa EVO Steam",
-      "published_utc": "2026-12-13T22:13:13+00:00",
+      "published_utc": "2026-12-14T01:17:25+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -650,8 +702,34 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T22:13:13+00:00",
+          "published_utc": "2026-12-14T01:17:25+00:00",
           "title": "Assetto Corsa EVO - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bec8fbdde5e0ee0ba51b2fad",
+      "topic": "racing_games",
+      "title": "F1® 25: 2026 Season Pack - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpN0hjV2x6MDl6eU5uY2RDSXZrNnd0NFd5aE8zZTU1MlRXWEFBcjByVUVzN0prOE1HREVvSDVTMzZTbEZXMUdMZ3hrMFVZbjBOdjQ2V0JCMDFDLUdGOVVIalktM0dxeFd0czd6RE51TmNpMWww?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1® 25: 2026 Season Pack Steam",
+      "published_utc": "2026-12-13T23:46:16+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpN0hjV2x6MDl6eU5uY2RDSXZrNnd0NFd5aE8zZTU1MlRXWEFBcjByVUVzN0prOE1HREVvSDVTMzZTbEZXMUdMZ3hrMFVZbjBOdjQ2V0JCMDFDLUdGOVVIalktM0dxeFd0czd6RE51TmNpMWww?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T23:46:16+00:00",
+          "title": "F1® 25: 2026 Season Pack - Steam"
         }
       ]
     },
@@ -734,6 +812,32 @@
       ]
     },
     {
+      "id": "cf38a4ec13759a3ef30754e6",
+      "topic": "racing_games",
+      "title": "MiniRacingOnline - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa1RwbzZMcjJYNUs4dlE1N2J5X1RSbU0zRElaeWprV3d6Mm9KSzRPc3BkcTY5VGZyZ1lLTnFlWXloajZrNWdncS16QkNsNWJpY2JibXZsSVlKSmpteWNMcHZRRjl0Q0Q3N09Edg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "MiniRacingOnline Steam",
+      "published_utc": "2026-12-13T21:12:40+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa1RwbzZMcjJYNUs4dlE1N2J5X1RSbU0zRElaeWprV3d6Mm9KSzRPc3BkcTY5VGZyZ1lLTnFlWXloajZrNWdncS16QkNsNWJpY2JibXZsSVlKSmpteWNMcHZRRjl0Q0Q3N09Edg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:12:40+00:00",
+          "title": "MiniRacingOnline - Steam"
+        }
+      ]
+    },
+    {
       "id": "885b63d355a9c76cdbc29129",
       "topic": "racing_games",
       "title": "iRacing - Steam",
@@ -756,6 +860,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T19:51:58+00:00",
           "title": "iRacing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0b1f3e44b767d0bc1795c546",
+      "topic": "racing_games",
+      "title": "The Crew™ 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Crew™ 2 Steam",
+      "published_utc": "2026-12-14T00:22:18+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:22:18+00:00",
+          "title": "The Crew™ 2 - Steam"
         }
       ]
     },
@@ -819,7 +949,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "EA SPORTS FC™ 25 Steam",
-      "published_utc": "2026-12-13T18:50:57+00:00",
+      "published_utc": "2026-12-13T21:53:19+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -832,7 +962,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:50:57+00:00",
+          "published_utc": "2026-12-13T21:53:19+00:00",
           "title": "EA SPORTS FC™ 25 - Steam"
         }
       ]
@@ -845,7 +975,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Train Sim World® 7 Steam",
-      "published_utc": "2026-12-13T16:32:21+00:00",
+      "published_utc": "2026-12-13T22:35:48+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -858,7 +988,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:32:21+00:00",
+          "published_utc": "2026-12-13T22:35:48+00:00",
           "title": "Train Sim World® 7 - Steam"
         }
       ]
@@ -886,6 +1016,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T19:49:12+00:00",
           "title": "The Lord of the Rings: Return to Moria™ - Steam"
+        }
+      ]
+    },
+    {
+      "id": "207800656ca858fc2de83360",
+      "topic": "handhelds",
+      "title": "Mafia: Definitive Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Mafia: Definitive Edition Steam",
+      "published_utc": "2026-12-13T22:28:31+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T22:28:31+00:00",
+          "title": "Mafia: Definitive Edition - Steam"
         }
       ]
     },
@@ -1254,6 +1410,32 @@
       ]
     },
     {
+      "id": "79e58ca1ec0284b846ce8c50",
+      "topic": "racing_games",
+      "title": "Tokyo Xtreme Racer - Steam",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiS0QzbVBnUGV6NkVwZUk5cDBSdTZvSU93MHBXZEgydVNhUmhnMkEzT2s0UUh2SWFVZ3JOeUluS2w0RkRJR1dlQWs4bGxsRWpGYU0yaWlieVpjdzlnVXB6SW5ZQWpVYmo0NzBRX0w4cw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Tokyo Xtreme Racer Steam",
+      "published_utc": "2026-12-13T20:16:59+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiS0QzbVBnUGV6NkVwZUk5cDBSdTZvSU93MHBXZEgydVNhUmhnMkEzT2s0UUh2SWFVZ3JOeUluS2w0RkRJR1dlQWs4bGxsRWpGYU0yaWlieVpjdzlnVXB6SW5ZQWpVYmo0NzBRX0w4cw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T20:16:59+00:00",
+          "title": "Tokyo Xtreme Racer - Steam"
+        }
+      ]
+    },
+    {
       "id": "8ba237c3fdfd49756bee4efd",
       "topic": "racing_games",
       "title": "Need for Speed™ Unbound - Steam",
@@ -1287,7 +1469,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "American Truck Simulator Steam",
-      "published_utc": "2026-12-13T20:19:50+00:00",
+      "published_utc": "2026-12-13T23:26:54+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1300,7 +1482,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T20:19:50+00:00",
+          "published_utc": "2026-12-13T23:26:54+00:00",
           "title": "American Truck Simulator - Steam"
         }
       ]
@@ -1339,7 +1521,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "My Winter Car Steam",
-      "published_utc": "2026-12-13T20:50:55+00:00",
+      "published_utc": "2026-12-13T21:50:06+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1352,7 +1534,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T20:50:55+00:00",
+          "published_utc": "2026-12-13T21:50:06+00:00",
           "title": "My Winter Car - Steam"
         }
       ]
@@ -1495,7 +1677,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "Need for Speed™ Most Wanted Steam",
-      "published_utc": "2026-12-14T11:02:07+00:00",
+      "published_utc": "2026-12-13T23:06:41+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1508,7 +1690,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:02:07+00:00",
+          "published_utc": "2026-12-13T23:06:41+00:00",
           "title": "Need for Speed™ Most Wanted - Steam"
         }
       ]
@@ -1666,6 +1848,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T18:46:04+00:00",
           "title": "FINAL FANTASY XIV Online - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f49f66e4fce2d6414af800d0",
+      "topic": "racing_games",
+      "title": "Save 50% on Teardown on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80a0xoN3VPYnJsMHJTV3JmZ21tX3lpT1RPSV9DZkZ4RnZ5X2k5SVVYdEM3UnFpTDRBcmU1QjA1WkJVMnhNNWZINTJwbEpHcExsRG56bEttX0hmZ2ZHU1RvOC1B?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Save 50% on Teardown on Steam Steam",
+      "published_utc": "2026-12-14T01:41:03+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80a0xoN3VPYnJsMHJTV3JmZ21tX3lpT1RPSV9DZkZ4RnZ5X2k5SVVYdEM3UnFpTDRBcmU1QjA1WkJVMnhNNWZINTJwbEpHcExsRG56bEttX0hmZ2ZHU1RvOC1B?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T01:41:03+00:00",
+          "title": "Save 50% on Teardown on Steam - Steam"
         }
       ]
     },
@@ -1885,7 +2093,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "DSX Steam",
-      "published_utc": "2026-12-13T21:29:03+00:00",
+      "published_utc": "2026-12-14T00:27:01+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1898,7 +2106,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T21:29:03+00:00",
+          "published_utc": "2026-12-14T00:27:01+00:00",
           "title": "DSX - Steam"
         }
       ]
@@ -2410,7 +2618,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "Gas Station Simulator Steam",
-      "published_utc": "2026-12-13T16:29:46+00:00",
+      "published_utc": "2026-12-13T22:50:08+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2423,7 +2631,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:29:46+00:00",
+          "published_utc": "2026-12-13T22:50:08+00:00",
           "title": "Gas Station Simulator - Steam"
         }
       ]
@@ -2549,6 +2757,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "92d7e4dba775",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05MGxuNjdNd25Ib185NDV2NHBIZnJ0WU0yUEdwQTllSld1NlV3VWhyaDhrX0RrRWtwUFpDNFR1TTA3bW11SzAwcmYyNzJoSm8xN3pIMjJUVXljSFJqM0FGSkxCVjNxZFlpakc3NEFDOUpxYW1sNHhSQ1QxWHVodEU?oc=5",
@@ -2904,58 +3113,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T12:37:47+00:00",
           "title": "Ken Miles Trophy: American Muscle Heads to Riverside in rFactor 2 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "78c9ea0a9e24d35e9cb6d281",
-      "topic": "racing_games",
-      "title": "2022 Goodsmile Racing Miku Livery | RSS Formula E GEN4 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbVpNbE10WngzRnk3Vzh5WjN0YUd3bWdZMW1YVWN0YmxFUDJlWEd2LUNVcmlYQ193Z2dPbWRQY2hGSlMtemdUSDRqUEF5NGRsa19KVzNQdVNSbVZ4UENwSmxWVC11ZDkwVzFNQzlRTF9EQkdHTFVDSEJrQndLYS1UTHFURUJ4dnlnLUtFVHRfQ1FQMTRZSzFENw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "2022 Goodsmile Racing Miku Livery | RSS Formula E GEN4 1.1 overtake.gg",
-      "published_utc": "2026-12-13T16:56:19+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbVpNbE10WngzRnk3Vzh5WjN0YUd3bWdZMW1YVWN0YmxFUDJlWEd2LUNVcmlYQ193Z2dPbWRQY2hGSlMtemdUSDRqUEF5NGRsa19KVzNQdVNSbVZ4UENwSmxWVC11ZDkwVzFNQzlRTF9EQkdHTFVDSEJrQndLYS1UTHFURUJ4dnlnLUtFVHRfQ1FQMTRZSzFENw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:56:19+00:00",
-          "title": "2022 Goodsmile Racing Miku Livery | RSS Formula E GEN4 1.1 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "17483341e87c4e224756a05a",
-      "topic": "racing_games",
-      "title": "Multi Function Display v0.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ramlzd2hNRkFtS29vR1VVdkZEWWFNaGYxNUxta2h0ZGluc3BTczV4WUZ3QzZicVNGQ3h2Y3R6dmxZdWMwbTN3ZWhTOTBYNGRZQW1LdkxnSUc2ZVdjdThyYldaYkZkTVJscnYwdXFuQ0M?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Multi Function Display v0.1 overtake.gg",
-      "published_utc": "2026-12-13T20:41:41+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ramlzd2hNRkFtS29vR1VVdkZEWWFNaGYxNUxta2h0ZGluc3BTczV4WUZ3QzZicVNGQ3h2Y3R6dmxZdWMwbTN3ZWhTOTBYNGRZQW1LdkxnSUc2ZVdjdThyYldaYkZkTVJscnYwdXFuQ0M?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T20:41:41+00:00",
-          "title": "Multi Function Display v0.1 - overtake.gg"
         }
       ]
     },
@@ -3791,6 +3948,397 @@
           "title": "AeroWings 0.5 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "6d37ead8303a385c59302a70",
+      "topic": "racing_games",
+      "title": "Screenshot_supercars_classics_vy_ak_rt_bathurst_13-11-126-20-1-50.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTFYWjJnZUpPQkljc1VlVEhSMUZYRUJvQk9CVmF6eEVDRlBNSXV6d24tV1Z6ZXNMMVZ0TGhTRi04QzlINjcxZjRzcVRJaFJTZERrYkVUVlBFZHF4NUJHdGc4V0p4N2tMNGtiZ040RnMwXzh6TTF4Rmtlc1BXRG9BWGlfbWoyMXlBSEttNDFXbUo1cWhXczNSRXlPMkdfaVZaX3k4cmszNEdlSk9hWGNkWW5rSkp3dw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_supercars_classics_vy_ak_rt_bathurst_13-11-126-20-1-50.webp GTPlanet",
+      "published_utc": "2026-12-14T02:38:01+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTFYWjJnZUpPQkljc1VlVEhSMUZYRUJvQk9CVmF6eEVDRlBNSXV6d24tV1Z6ZXNMMVZ0TGhTRi04QzlINjcxZjRzcVRJaFJTZERrYkVUVlBFZHF4NUJHdGc4V0p4N2tMNGtiZ040RnMwXzh6TTF4Rmtlc1BXRG9BWGlfbWoyMXlBSEttNDFXbUo1cWhXczNSRXlPMkdfaVZaX3k4cmszNEdlSk9hWGNkWW5rSkp3dw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:38:01+00:00",
+          "title": "Screenshot_supercars_classics_vy_ak_rt_bathurst_13-11-126-20-1-50.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "d77b3487bfc53513998b5614",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_rj_monza_10-11-126-14-48-33.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FXNFI3ZEkyMWRXMEhRaTJoOFRMVGR5U3llSXV0VDUxeUdpcE93ZzNvSUtBLTFhTGptY3AtVUV2TXRzYWM3YlN2emYwYldJYTdFbmM1S2p6SW9TMXA5TUJmVUxESk9iRUVEOWlEY29mNlFpcXR3MEZuQTFGNXJBaURNR2hlWC1IZ0dsUlI0dVRsc2tWYU0tQ3pvZEtlLXVlbHlZakNQRndMSGs?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_rj_monza_10-11-126-14-48-33.webp GTPlanet",
+      "published_utc": "2026-12-14T00:55:22+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FXNFI3ZEkyMWRXMEhRaTJoOFRMVGR5U3llSXV0VDUxeUdpcE93ZzNvSUtBLTFhTGptY3AtVUV2TXRzYWM3YlN2emYwYldJYTdFbmM1S2p6SW9TMXA5TUJmVUxESk9iRUVEOWlEY29mNlFpcXR3MEZuQTFGNXJBaURNR2hlWC1IZ0dsUlI0dVRsc2tWYU0tQ3pvZEtlLXVlbHlZakNQRndMSGs?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:55:22+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_rj_monza_10-11-126-14-48-33.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "04383c85a0ce6cefdc549830",
+      "topic": "racing_games",
+      "title": "Screenshot_supercars_classics_vy_ak_rt_bathurst_13-11-126-20-0-35.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1BaRHRUU3dHVEN3WE1ES2N1SEJFSjhfNjJMcHZhNDBjNUdES2YwUjhjRzhrQUVmX2RfbVF6OWZrLVNFVjZuZDNvNWpfQzljQm5pRmxRRzBha1FTNl9vRm1kMTNQVHRLYzFCRTB1dmxrNkRjM0ZXLTVnOU9JOXQ3NVp5Q2Nkb2xwbGlYbFdyZWt1SjJwM1Zna3JQZmZ6V0hJOEV0eDZZX3pfV0tUbGkzT1JLX3lTdw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_supercars_classics_vy_ak_rt_bathurst_13-11-126-20-0-35.webp GTPlanet",
+      "published_utc": "2026-12-14T02:38:01+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1BaRHRUU3dHVEN3WE1ES2N1SEJFSjhfNjJMcHZhNDBjNUdES2YwUjhjRzhrQUVmX2RfbVF6OWZrLVNFVjZuZDNvNWpfQzljQm5pRmxRRzBha1FTNl9vRm1kMTNQVHRLYzFCRTB1dmxrNkRjM0ZXLTVnOU9JOXQ3NVp5Q2Nkb2xwbGlYbFdyZWt1SjJwM1Zna3JQZmZ6V0hJOEV0eDZZX3pfV0tUbGkzT1JLX3lTdw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:38:01+00:00",
+          "title": "Screenshot_supercars_classics_vy_ak_rt_bathurst_13-11-126-20-0-35.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "296e70e2a0f6bd8d65ea0359",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 Livery Editor - General Discussion Thread - GTPlanet - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGJZcy1lYjh5ZlR1VkFDRDFnMVlwTlpZTk95cFNzOUNvV0VkTWdLWm5wMExWWE9CTU9xMkhMa2FrWTVGbUdXWE1zMGl6a1N4TGVzMlM0ZjBma2tHNkRfa2VtRHljVnNlYUpWNXFHWU9ZdDk2UkdYMHZHOTFyXzBlcmlodUJLVnowbGNlZTgyZWdsbm82MHN3Nk4weExieWpiRGNqUEhjNkdaOFljejBrTzVLcjE?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gran Turismo 7 Livery Editor - General Discussion Thread - GTPlanet GTPlanet",
+      "published_utc": "2026-12-13T16:31:20+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGJZcy1lYjh5ZlR1VkFDRDFnMVlwTlpZTk95cFNzOUNvV0VkTWdLWm5wMExWWE9CTU9xMkhMa2FrWTVGbUdXWE1zMGl6a1N4TGVzMlM0ZjBma2tHNkRfa2VtRHljVnNlYUpWNXFHWU9ZdDk2UkdYMHZHOTFyXzBlcmlodUJLVnowbGNlZTgyZWdsbm82MHN3Nk4weExieWpiRGNqUEhjNkdaOFljejBrTzVLcjE?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T16:31:20+00:00",
+          "title": "Gran Turismo 7 Livery Editor - General Discussion Thread - GTPlanet - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "ded3fbbd9868829f6c6e8c80",
+      "topic": "racing_games",
+      "title": "[WIP / Open Source] ac2evo — Free AC1 to Assetto Corsa EVO (0.10.0+) Car Mod Converter (Official .kspkg / SDK Pipeline) - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQU93c1JETTR6NzlmQ2VubmpCem9uenBWTjFvUFVVQWFlWXN6XzRVa0tZMmtVVFBBSjltQ0NyeGJsVktnSVN0RlJoM3BfSTNLYkdBRGNVU2Q3SVBpQ3dSRWF1NlVtQmZac0ZwQ2xFX2xWekJsbG1OSUVlZldLTElsT21UUzB0cDJWUC1tNE9Jc0hLRF9IYzEwNEVrOWk1LWpTdVNyeUdyTFJiVFJocS01OVk4b0tFZGFwcXMtVjdEUDRsQXRFRGIwTU0zaWNmZXcwcldmWmxPcF8xd1lhSFBrNFg2SjNoeFhXc05Hb2t4VlRLQV9Y?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "[WIP / Open Source] ac2evo — Free AC1 to Assetto Corsa EVO (0.10.0+) Car Mod Converter (Official .kspkg / SDK Pipeline) GTPlanet",
+      "published_utc": "2026-12-14T02:54:57+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQU93c1JETTR6NzlmQ2VubmpCem9uenBWTjFvUFVVQWFlWXN6XzRVa0tZMmtVVFBBSjltQ0NyeGJsVktnSVN0RlJoM3BfSTNLYkdBRGNVU2Q3SVBpQ3dSRWF1NlVtQmZac0ZwQ2xFX2xWekJsbG1OSUVlZldLTElsT21UUzB0cDJWUC1tNE9Jc0hLRF9IYzEwNEVrOWk1LWpTdVNyeUdyTFJiVFJocS01OVk4b0tFZGFwcXMtVjdEUDRsQXRFRGIwTU0zaWNmZXcwcldmWmxPcF8xd1lhSFBrNFg2SjNoeFhXc05Hb2t4VlRLQV9Y?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:54:57+00:00",
+          "title": "[WIP / Open Source] ac2evo — Free AC1 to Assetto Corsa EVO (0.10.0+) Car Mod Converter (Official .kspkg / SDK Pipeline) - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "adc1b01c5faacb7de3ac03fb",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_rj_monza_10-11-126-14-45-57.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2xaN3E0T3cyZFdWc2VfakQyTElrWW1hTUNaWHNtUTVfc0lTWFZmcGw3WVVpeVdMWWZTbFN6azBadTFublN3YjMxXzNlc09EdGg5MVA4cUFralRLTW5JVy1WLXFTZzJEbEpZa0VkcS0tZUNlaTUzYkc4VkZOV1AyeTZlWGFHdGtJNE1WTkx2dGRXSVBmRmxpQXJFWDNSUGl3cXRXemJ1Z1RXSDA?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_rj_monza_10-11-126-14-45-57.webp GTPlanet",
+      "published_utc": "2026-12-14T00:55:22+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2xaN3E0T3cyZFdWc2VfakQyTElrWW1hTUNaWHNtUTVfc0lTWFZmcGw3WVVpeVdMWWZTbFN6azBadTFublN3YjMxXzNlc09EdGg5MVA4cUFralRLTW5JVy1WLXFTZzJEbEpZa0VkcS0tZUNlaTUzYkc4VkZOV1AyeTZlWGFHdGtJNE1WTkx2dGRXSVBmRmxpQXJFWDNSUGl3cXRXemJ1Z1RXSDA?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:55:22+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_rj_monza_10-11-126-14-45-57.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "0025f31d1556bd55eb3e3971",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-25-10.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWW5yYkhkQklnQXJJdElMdUtUSnJHUm05YzVka2tEOHhtNUQzNjNIZVRfTmQ3OU40b1ZySDh6aDJrcS1JbVRWcGE4VjVTc2EyNVk5R2FjMnVlc2RIbzBrYXVWOE9EcjhMa1V2WTJ5WVBBZWVWaVdTVEtlc01pWUdzd1FTQnc1emN2c0FscG4xQ0x2bGN3U1VGM1FXN19SbDd3NEpwcDZHY0F3Tnlick85Sm0xajg?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-25-10.webp GTPlanet",
+      "published_utc": "2026-12-14T10:26:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWW5yYkhkQklnQXJJdElMdUtUSnJHUm05YzVka2tEOHhtNUQzNjNIZVRfTmQ3OU40b1ZySDh6aDJrcS1JbVRWcGE4VjVTc2EyNVk5R2FjMnVlc2RIbzBrYXVWOE9EcjhMa1V2WTJ5WVBBZWVWaVdTVEtlc01pWUdzd1FTQnc1emN2c0FscG4xQ0x2bGN3U1VGM1FXN19SbDd3NEpwcDZHY0F3Tnlick85Sm0xajg?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T10:26:43+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-25-10.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "54c7b4fa7b8efca88b53cce0",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-46-40.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObUNVVUdQVDljZzZoV3RCb0YxdnBUendwRk5seDVGWjNEeThCRE9XUDFNM2xkLWpyYUkxbHVvQkVIenZ6WE5rRExUYkdraThmMGIxeHpheFF2Yko2R01ZLS1pS05DR2V0TVZ0NHk4dGllcVdGREtldEVZV3l2cG9veTNYX2VlUXQzNkltbERKWTZNbE1EbHNCd3J4a3pTVTg0UEgyZEM4OGRRREFsaGhoYjhNamg?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-46-40.webp GTPlanet",
+      "published_utc": "2026-12-14T10:26:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObUNVVUdQVDljZzZoV3RCb0YxdnBUendwRk5seDVGWjNEeThCRE9XUDFNM2xkLWpyYUkxbHVvQkVIenZ6WE5rRExUYkdraThmMGIxeHpheFF2Yko2R01ZLS1pS05DR2V0TVZ0NHk4dGllcVdGREtldEVZV3l2cG9veTNYX2VlUXQzNkltbERKWTZNbE1EbHNCd3J4a3pTVTg0UEgyZEM4OGRRREFsaGhoYjhNamg?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T10:26:43+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-46-40.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "1ccd888b1f4728476a40f444",
+      "topic": "racing_games",
+      "title": "Iron Sharpens Iron Racing — GT7 League (PS5, Clean Racing, All Levels) - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNENmdXdjZWd1a3JGZUk4NWozSmh5ejdXTEl4MFJwZmNLTTdtbVktZjNwNGdIckU4ck5kdUs1TlJ3cjJRQzJJRjdTTnNqQ0gtMnRRRkl0VnliQVR6THpDQVUzcVJQTHRlQXBrUUFWSzZGM0ZiVC1wSGdleGh1bWZmNWxKMmRVRjFsaFowNEVFVFRsdlpPYjhRWkFXd2pOcnAtT3pmU3hOMmJKMERDMDJCOHc1Z1pyaldnWjBVdmln?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Iron Sharpens Iron Racing — GT7 League (PS5, Clean Racing, All Levels) GTPlanet",
+      "published_utc": "2026-12-14T09:12:07+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNENmdXdjZWd1a3JGZUk4NWozSmh5ejdXTEl4MFJwZmNLTTdtbVktZjNwNGdIckU4ck5kdUs1TlJ3cjJRQzJJRjdTTnNqQ0gtMnRRRkl0VnliQVR6THpDQVUzcVJQTHRlQXBrUUFWSzZGM0ZiVC1wSGdleGh1bWZmNWxKMmRVRjFsaFowNEVFVFRsdlpPYjhRWkFXd2pOcnAtT3pmU3hOMmJKMERDMDJCOHc1Z1pyaldnWjBVdmln?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:12:07+00:00",
+          "title": "Iron Sharpens Iron Racing — GT7 League (PS5, Clean Racing, All Levels) - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "ba742ab29b8976b831f80501",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-31-20.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWg2SllKSVh4X3JZYkpzUDFfZi1kbGNObW5NbExxMUdlMlRkaVdkYXNWcjRNdU9zeDU5LTdVRjJhTEdpajdzSTZWUVJoOXhVcTZCRGRkblpHd2pqQzlqOWZSOGxyTUFuS0VfUk5HVDVDYWxyMnRzNk52elJVMXc5SlEwQm5xMzBHSU5NVkZsMkh6ZzdMZDJQT1FJSzB1X2ZhQzJXNFpDdXlIZlR1bzdPZnNURzI?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-31-20.webp GTPlanet",
+      "published_utc": "2026-12-14T10:26:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWg2SllKSVh4X3JZYkpzUDFfZi1kbGNObW5NbExxMUdlMlRkaVdkYXNWcjRNdU9zeDU5LTdVRjJhTEdpajdzSTZWUVJoOXhVcTZCRGRkblpHd2pqQzlqOWZSOGxyTUFuS0VfUk5HVDVDYWxyMnRzNk52elJVMXc5SlEwQm5xMzBHSU5NVkZsMkh6ZzdMZDJQT1FJSzB1X2ZhQzJXNFpDdXlIZlR1bzdPZnNURzI?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T10:26:43+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_ks_nordschleife_11-11-126-16-31-20.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "3c8cd5f4f3a0f1048d7f5643",
+      "topic": "racing_games",
+      "title": "1. FC Miltach 1923 livery for Peugeot 306 II Maxi Kit Car 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHl6UEhwY3VnczhrQ3JsY3QyQWJkVG1IZGtYV3NKSEdINDZoNU9vWldtZlVvdFJQY0duTldHTE9VTUllVl9ZakEwTWVnbUhIcXJIdEQ5MTVfY0hwb3hRTElmdWJlUFo1S2d6OGE5cmNOYklaUTF4UGpiYVNua0xJLWl1MndoM2xWSExhUzk4MC1XcDEyQm9IWWFmMExqdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1. FC Miltach 1923 livery for Peugeot 306 II Maxi Kit Car 1.0 overtake.gg",
+      "published_utc": "2026-12-13T21:40:34+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHl6UEhwY3VnczhrQ3JsY3QyQWJkVG1IZGtYV3NKSEdINDZoNU9vWldtZlVvdFJQY0duTldHTE9VTUllVl9ZakEwTWVnbUhIcXJIdEQ5MTVfY0hwb3hRTElmdWJlUFo1S2d6OGE5cmNOYklaUTF4UGpiYVNua0xJLWl1MndoM2xWSExhUzk4MC1XcDEyQm9IWWFmMExqdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:40:34+00:00",
+          "title": "1. FC Miltach 1923 livery for Peugeot 306 II Maxi Kit Car 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b370523b17469ebdfbbb39dd",
+      "topic": "racing_games",
+      "title": "Perasma Platani - WRC Greece 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhX3EzWUU4QjRObndpM3p4SFB1TlVJSU9yU0pVTHJVeXJKSEJNWHRFM0c1d3ZreXg2SFdlczB2VVltMmlUX19mSi1JemNycDNtbTNhejhrT0hQRlQ3NnEtcExheG9Xa2JUWUcxbDEyTi1ZX2VpZ3c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Perasma Platani - WRC Greece 1 overtake.gg",
+      "published_utc": "2026-12-13T23:43:31+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "92d7e4dba775",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhX3EzWUU4QjRObndpM3p4SFB1TlVJSU9yU0pVTHJVeXJKSEJNWHRFM0c1d3ZreXg2SFdlczB2VVltMmlUX19mSi1JemNycDNtbTNhejhrT0hQRlQ3NnEtcExheG9Xa2JUWUcxbDEyTi1ZX2VpZ3c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T23:43:31+00:00",
+          "title": "Perasma Platani - WRC Greece 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e85bce6f5812e11620452ae0",
+      "topic": "racing_games",
+      "title": "1935 - Mercedes-Benz W25 A-B Grands prix v1.00 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWpib2tDOWxRNFNpR0tMSnpMbkJodzFIdkNxdXg0Q3JxZ3dZMmliWHZjdDVVVHFoWXBwbzBOX2wzbjExeTQ1c29RQThubnZIWDBibmZmRGhETlNZUVVVbHdYbE44eGkzZE9rbWpSamVEODNJM0x1dm9nZkNqR0NwVmJtV1pFdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1935 - Mercedes-Benz W25 A-B Grands prix v1.00 overtake.gg",
+      "published_utc": "2026-12-13T20:16:23+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWpib2tDOWxRNFNpR0tMSnpMbkJodzFIdkNxdXg0Q3JxZ3dZMmliWHZjdDVVVHFoWXBwbzBOX2wzbjExeTQ1c29RQThubnZIWDBibmZmRGhETlNZUVVVbHdYbE44eGkzZE9rbWpSamVEODNJM0x1dm9nZkNqR0NwVmJtV1pFdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T20:16:23+00:00",
+          "title": "1935 - Mercedes-Benz W25 A-B Grands prix v1.00 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "741c54826944d83fa342e2fb",
+      "topic": "racing_games",
+      "title": "Vorgestellte Neuigkeiten: Steam-News-Hub - Steam",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUFQZHV6c3dEUHNDSk1QZl93R2tEaklBSWRMa3V3OUwxc0pxZGRuYmdFVFZJMUlobHJnSmdFRVVlLWx2TnRWUTFob0YzWjNHdDMwOWpWMnRKelNVYThTVUxZYUg2aGdtQnNQMV9haTlqMEZHemtBeVVDSGpHLW5iaHdoUkFfRkc3V0liSDBfY29GTGRnN2lfVk1nUEo2anNXa0pRM2Y1TW9reERDRkM5Skl0NWJGUW8?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Vorgestellte Neuigkeiten: Steam-News-Hub Steam",
+      "published_utc": "2026-12-14T10:47:44+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUFQZHV6c3dEUHNDSk1QZl93R2tEaklBSWRMa3V3OUwxc0pxZGRuYmdFVFZJMUlobHJnSmdFRVVlLWx2TnRWUTFob0YzWjNHdDMwOWpWMnRKelNVYThTVUxZYUg2aGdtQnNQMV9haTlqMEZHemtBeVVDSGpHLW5iaHdoUkFfRkc3V0liSDBfY29GTGRnN2lfVk1nUEo2anNXa0pRM2Y1TW9reERDRkM5Skl0NWJGUW8?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T10:47:44+00:00",
+          "title": "Vorgestellte Neuigkeiten: Steam-News-Hub - Steam"
+        }
+      ]
+    },
+    {
+      "id": "43a6b0a2e09e8981da7898cc",
+      "topic": "racing_games",
+      "title": "Save 75% on F1® Manager 2024 on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12bVEwcVVLRnJkSDZ3RThLVTNRM0FLZnl6WTBrWjJVdTRORzlEM2hJQzhYRkZzWkxGLTZiZ2NsbHBBQWtBM2RJN2lESW4tM1hJWkc4aUVEMnBQQWU1SGwwY2ZyQ3ZCYmJvOTFr?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Save 75% on F1® Manager 2024 on Steam Steam",
+      "published_utc": "2026-12-13T23:50:35+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12bVEwcVVLRnJkSDZ3RThLVTNRM0FLZnl6WTBrWjJVdTRORzlEM2hJQzhYRkZzWkxGLTZiZ2NsbHBBQWtBM2RJN2lESW4tM1hJWkc4aUVEMnBQQWU1SGwwY2ZyQ3ZCYmJvOTFr?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T23:50:35+00:00",
+          "title": "Save 75% on F1® Manager 2024 on Steam - Steam"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3856,8 +4404,8 @@
     }
   ],
   "health": {
-    "partial": 8,
-    "ok": 15,
+    "partial": 9,
+    "ok": 14,
     "empty": 9,
     "skipped": 9,
     "manual": 4

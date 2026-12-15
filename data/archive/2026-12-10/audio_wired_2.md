@@ -1,6 +1,5 @@
-# wired / 2026-12-10 / 候補 51–79
+# wired / 2026-12-10 / 候補 51–78
 
-- [Closed: Fiio DM15 R2R Desktop/Portable CD Transport - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzRqc25CLXZ4Z29DVi1xek9yTnYwaUNfR19nYi1nZ0lTdVBMN1F5V2Z3RzNtajhueGstV05wdnI0YXRWRXctSVl2TFoyU3hxWHJYWVRDb1NjUl91NXMzY0hCUllQaHFCQ2M1TjREd1BsbFRPQl9ueGNlem5HaDNISzVoMnZxVVNaa2lVcV94VkY?oc=5) — Head-Fi｜要確認｜2026-12-09T21:20:52+00:00 UTC｜discovery_index
 - [Head(amame) Pro w/ Case and Stand - Head-Fi.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOW1ZZDA4bFJKZ2pQclBWb183Ynl4by1vY0lSWlBVN05Ia0hsYmdQWms0ZHgyaDhCdnlHaGFZXzdQN3pNa1l1NUhCT1RkZ09ITzgyRjJ3NGlxY0huSGstcTlyam1CSXlRMHVYbjNsaHpaRE8xQjc5ZWRXUGpoVmlweg?oc=5) — Head-Fi｜要確認｜2026-12-10T12:26:49+00:00 UTC｜discovery_index
 - [HiFiGo Christmas Early Bird Savings Pass - HiFiGo](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PRnkzOU1oRzEwUVB2NXZ1Q25BeVhzYUdDUWJiNUc4dkwxcG9IeUl4WnJJVnBxdndRWHBuV2E5OEJ2RTJJQURQcTgwX0FCXzVtT245ZlZ5Tko4ODl4UnpqYm1MNUlMUk5kMDI4MEtnV0R4bGtIY1RF?oc=5) — HiFiGo｜要確認｜2026-12-10T10:27:30+00:00 UTC｜discovery_index
 - [HiFiMan Arya V2 (non-stealth) - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE11bUZtYklUcmMzUVB0REpQTXNGQWM2TGVuOXMxVnJqZGRkNWkyWHk5VUZtaDJGUDljZGFXc3NncjVXUUVONVd3NTI0MEo4WDlBWHgyNjBiWVpJSzJ0TVJBeVlDOUI0U1RDbVhuVFJNUmZIU3lkb1BKYUtacw?oc=5) — Head-Fi｜要確認｜2026-12-10T06:25:13+00:00 UTC｜discovery_index

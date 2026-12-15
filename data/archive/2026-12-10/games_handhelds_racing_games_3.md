@@ -1,6 +1,5 @@
-# racing_games / 2026-12-10 / 候補 101–124
+# racing_games / 2026-12-10 / 候補 101–123
 
-- [SF-25 with Peroni 2.0 Ferrari 法拉利 - History - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0NkVzlMby1VVDRkYXVRY200ZW1pbTRYY3lDb3NGV3JWS2NwdmNtTzdfSXVLZUxNclp6VjF5YWN4S3R4dHFjbXd4d21vNENvWkFSbXRQaVk2bGUzVnBYaWViWlFGUkIwMnNkMnBMaTZpVGNtN1JYSEdiay1aQXdnbE45Q1lZOHJDU2FjTDdrNUtWN3lveUh2RlExYmJZTVlJYkdzcWd2MHk?oc=5) — OverTake｜要確認｜2026-12-09T15:17:27+00:00 UTC｜discovery_index
 - [Save 30% on STAR WARS: Galactic Racer™ on Steam - Steam](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EUGw5bkZ6dHBGUWNKU3BpODhJdVlvcEhzVi02WkRkamhKU1VpWmZVRHdNUC1idUZzekxWUFJvUlQ2TlJNUEhzMUliY05oMXU1VXNKMw?oc=5) — Steam racing updates｜要確認｜2026-12-10T12:26:25+00:00 UTC｜discovery_index
 - [Setup Assistant 1.29 - overtake.gg](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnUF8wS0ZJT2s2SzBEZUlueHZuSnl1WG44YVNvMUFRLVZaQ2hOY3VKWEw3VWN5ZWxDWkhYQ1ZBSGdZSVRIX1FVenowbm9LQlliazBqblFpbncySXhVM1owN3dlWUw1WUE?oc=5) — OverTake｜要確認｜2026-12-10T10:52:55+00:00 UTC｜discovery_index
 - [Sign In To Get Personalized News - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3c5d3JzanNYUFphWmJCQ3M4RUxqdWxuTXc2SlRPUWljdWQxemU5WEU3UjNrZXNSQTN1YW5KbGtQdEZSdWphZ3U2X1BXWFZzbkdaTzNkak1EdnUtVTB1RWtIcU5HdC01ZElydGtjY1BTaERvVHNxdXZWRTE4QVpmTERudTlfS1ZFRVE4?oc=5) — Steam racing updates｜要確認｜2026-12-10T08:00:00+00:00 UTC｜discovery_index

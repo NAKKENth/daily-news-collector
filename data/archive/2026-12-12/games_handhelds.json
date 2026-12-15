@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "447569fcae71824683cba255",
-      "topic": "racing_games",
-      "title": "9 Kings - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "9 Kings Steam",
-      "published_utc": "2026-12-12T04:06:49+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T04:06:49+00:00",
-          "title": "9 Kings - Steam"
-        }
-      ]
-    },
-    {
       "id": "c61171bf4e49fb36474007f9",
       "topic": "handhelds",
       "title": "Tomb Raider Game of the Year - Steam",
@@ -730,32 +704,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T17:32:38+00:00",
           "title": "Dragon's Dogma 2 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "207800656ca858fc2de83360",
-      "topic": "handhelds",
-      "title": "Mafia: Definitive Edition - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Mafia: Definitive Edition Steam",
-      "published_utc": "2026-12-12T13:58:56+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T13:58:56+00:00",
-          "title": "Mafia: Definitive Edition - Steam"
         }
       ]
     },
@@ -1644,6 +1592,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "890f068ffa69",
       "sources": [
         {
           "url": "https://www.gtplanet.net/gran-turismo-7-holiday-login-bonuses-return-for-2026-20261211",
@@ -2784,6 +2733,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c14511bc0343",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdklEaWxEY1NlWG5wY3hSWHlfRGJITzFITlFmMWkwT1BzVEZqdHpOcUFkV29YOUc3ZnotZVY5eC1MSl9DSHJHSEF1OVpsczJTcGVzWTUtWVYzSmZKdmhkc2ktMURVbkFOMVpnd2F2WENKRXhYNDZKTmwzNFF6bGtsSGtwSXU2U1dy?oc=5",
@@ -3494,6 +3444,634 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T17:53:20+00:00",
           "title": "AMS2 QVFR - Quad views foveated rendering + DLSS, DLAA, DLSS5, FSR mod for Automobilista 2 VR - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "469a8257bb3912b5ac955f33",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 Holiday Login Bonuses Return for 2026 - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUUxMTRwMHN2eEozMU5EWmgzQWZnQlh4QzVnRW1xVkxKVXUteWxnUGtKb000OXlRQTRkWXFFcXdyTGlzbGVKejF5WTB0NVFfQ1VsTGFVYkxVbkdMS1lFbHlnTy1rZ3ozbzRJcEZvY1RUU1IzOFB4M2JmOXcyMkE5QmZzc01aT1l5MHJfYjYtMGc?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gran Turismo 7 Holiday Login Bonuses Return for 2026 GTPlanet",
+      "published_utc": "2026-12-11T21:34:37+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "890f068ffa69",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUUxMTRwMHN2eEozMU5EWmgzQWZnQlh4QzVnRW1xVkxKVXUteWxnUGtKb000OXlRQTRkWXFFcXdyTGlzbGVKejF5WTB0NVFfQ1VsTGFVYkxVbkdMS1lFbHlnTy1rZ3ozbzRJcEZvY1RUU1IzOFB4M2JmOXcyMkE5QmZzc01aT1l5MHJfYjYtMGc?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:34:37+00:00",
+          "title": "Gran Turismo 7 Holiday Login Bonuses Return for 2026 - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "a0b64be300424c5a17b5d2bc",
+      "topic": "peripherals",
+      "title": "Moza R5 Pro vs. R5S Pro Racing Simulator: Specs and Prices Compared - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGRHaFZfbzVUUlNJS25DVmNNUVVNNnNiSkNQQXdlaFFRbGEzd1pTbUtfQXVsNE9HVjRUWFJzSVg1cTAwbEwyOU9ady0yWFhoa2JRTC1HTGR4R0tuZjlUZHFuLXZDQWRncDhJZ0hpYU9KZEgxNG02Nk9rYjRrY1FZbmI5OTdiQk1pOHBBS0VvSlhjaUR1ajdIZkV0LVZjT0s5bTMzcQ?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Moza R5 Pro vs. R5S Pro Racing Simulator: Specs and Prices Compared GTPlanet",
+      "published_utc": "2026-12-12T02:50:38+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGRHaFZfbzVUUlNJS25DVmNNUVVNNnNiSkNQQXdlaFFRbGEzd1pTbUtfQXVsNE9HVjRUWFJzSVg1cTAwbEwyOU9ady0yWFhoa2JRTC1HTGR4R0tuZjlUZHFuLXZDQWRncDhJZ0hpYU9KZEgxNG02Nk9rYjRrY1FZbmI5OTdiQk1pOHBBS0VvSlhjaUR1ajdIZkV0LVZjT0s5bTMzcQ?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T02:50:38+00:00",
+          "title": "Moza R5 Pro vs. R5S Pro Racing Simulator: Specs and Prices Compared - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "cada2bb97e813c2756d1ad7c",
+      "topic": "peripherals",
+      "title": "Moza R16 Ultra vs. R16S Ultra Direct Drive Wheel Base: Specs and Prices Compared - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWI1aFNEcDRXaHlDSWlacUIwNmpaX25RcWdmWGxidXM5Ql8xa0hwVFBkWm4zQkJiTzA5djdFdTZrdy1DUVBsbVZQdlFxemctdjFOVDFJWkIxUElBMnNkWDNEYXJESVkwaFBXRlRWZ2lrTHNIbkxRMDJLbnZ3N0k4RWZHVk5OajUxRjdMWS15bTJmVzFfSWVvNG52UkZBN01PQ3Frdk1jdTZ5MVl5RnFMRktqS19WWDg5Z181NDd6MA?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Moza R16 Ultra vs. R16S Ultra Direct Drive Wheel Base: Specs and Prices Compared GTPlanet",
+      "published_utc": "2026-12-12T02:50:38+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWI1aFNEcDRXaHlDSWlacUIwNmpaX25RcWdmWGxidXM5Ql8xa0hwVFBkWm4zQkJiTzA5djdFdTZrdy1DUVBsbVZQdlFxemctdjFOVDFJWkIxUElBMnNkWDNEYXJESVkwaFBXRlRWZ2lrTHNIbkxRMDJLbnZ3N0k4RWZHVk5OajUxRjdMWS15bTJmVzFfSWVvNG52UkZBN01PQ3Frdk1jdTZ5MVl5RnFMRktqS19WWDg5Z181NDd6MA?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T02:50:38+00:00",
+          "title": "Moza R16 Ultra vs. R16S Ultra Direct Drive Wheel Base: Specs and Prices Compared - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "afee2c4ede3110177c300632",
+      "topic": "peripherals",
+      "title": "Moza R16 Ultra vs. R16S Ultra Racing Simulator: Specs and Prices Compared - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWVhbHhrSXhmRVdWNjc0Q0NZUXljckpXdW5GNWh0NGhCQTNNSUhqTndEanF4Q3NQaF85VTRyTWNmXzNFcDRsTjNsS0ZUcHhvS2hmSUdWNFhFc1d6eHlWZHBrM3lSYTJYTjNYM0M0U1lxQXNYVHh1M0RVQ0VmSnpsalFGV3RvNzUwZFpGTFkwQ21pVi1QdmtsVmpfUmpxTV9HSXdjWnU4dG1IcTl0Q2FiN2ktb2Nxdw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Moza R16 Ultra vs. R16S Ultra Racing Simulator: Specs and Prices Compared GTPlanet",
+      "published_utc": "2026-12-12T02:50:38+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWVhbHhrSXhmRVdWNjc0Q0NZUXljckpXdW5GNWh0NGhCQTNNSUhqTndEanF4Q3NQaF85VTRyTWNmXzNFcDRsTjNsS0ZUcHhvS2hmSUdWNFhFc1d6eHlWZHBrM3lSYTJYTjNYM0M0U1lxQXNYVHh1M0RVQ0VmSnpsalFGV3RvNzUwZFpGTFkwQ21pVi1QdmtsVmpfUmpxTV9HSXdjWnU4dG1IcTl0Q2FiN2ktb2Nxdw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T02:50:38+00:00",
+          "title": "Moza R16 Ultra vs. R16S Ultra Racing Simulator: Specs and Prices Compared - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "559956672855b943251d05a4",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 Holiday Login Bonuses Return for 2026 - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHR4N3A4Z01nTTRQM1ZGc0pjcGo5US1QZTc2aXViVFFzVTh0d2N4MWlzRjRoM3JpRWF2NmhnOG5tajhqekEwdFZidzVsb2NSMkIteG1TNmJCY1BKdl9EY3NWRGptVUkyYkJzSEVWUWdHdk9odkUzSENHZnVFUlhIMmhJZmtwYWpnVGctN1J1cTlPelFDY0xRNkh5R0FIcldv?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gran Turismo 7 Holiday Login Bonuses Return for 2026 GTPlanet",
+      "published_utc": "2026-12-11T21:34:38+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "890f068ffa69",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHR4N3A4Z01nTTRQM1ZGc0pjcGo5US1QZTc2aXViVFFzVTh0d2N4MWlzRjRoM3JpRWF2NmhnOG5tajhqekEwdFZidzVsb2NSMkIteG1TNmJCY1BKdl9EY3NWRGptVUkyYkJzSEVWUWdHdk9odkUzSENHZnVFUlhIMmhJZmtwYWpnVGctN1J1cTlPelFDY0xRNkh5R0FIcldv?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T21:34:38+00:00",
+          "title": "Gran Turismo 7 Holiday Login Bonuses Return for 2026 - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "a498169e99e537f17ee90c67",
+      "topic": "racing_games",
+      "title": "Gray Ghost Trail, replay cameras (camtool2) .90 - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlFmeWoydUd5Qk9tUXFxSzloYUhobkVTTmQ0RkFyVUZvRFlXdGJCaGE0clZ2LVIwMDJKdlp2QW5vSmlQRk1wa09YTWY4QU5MMDBOSlFWSllQNWJ2Z2RkZ09Qdkk3U1pzNHRiZDlDQ24tWFlKWEVxU010aENDbVctUldrV0g1OXhRYUdZR2R3MlU?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gray Ghost Trail, replay cameras (camtool2) .90 GTPlanet",
+      "published_utc": "2026-12-11T17:53:52+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c14511bc0343",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlFmeWoydUd5Qk9tUXFxSzloYUhobkVTTmQ0RkFyVUZvRFlXdGJCaGE0clZ2LVIwMDJKdlp2QW5vSmlQRk1wa09YTWY4QU5MMDBOSlFWSllQNWJ2Z2RkZ09Qdkk3U1pzNHRiZDlDQ24tWFlKWEVxU010aENDbVctUldrV0g1OXhRYUdZR2R3MlU?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T17:53:52+00:00",
+          "title": "Gray Ghost Trail, replay cameras (camtool2) .90 - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "82a390e6b368ce9f3cc15800",
+      "topic": "racing_games",
+      "title": "Gran Turismo™ 7_Weekly Races 11122026.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHZRY1BQamZwSjV1N0ZRZ1dMSE45SG1rUWVzUDR5YWs5N1ZLZ2RaNXR5dW5IV2d6TjR6cVZZa3RwekxKaVM2MDVUVE5SSEwtOVNHVUNJVWRvOGxreHktelYwRDJmLW1mR3U4WmpyYkE2VGYyVHlWRlV2UG9TSGVUdkt3QkcwWHcwQTF6T2ZUeWp6MndoV3FBVjV6NA?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gran Turismo™ 7_Weekly Races 11122026.webp GTPlanet",
+      "published_utc": "2026-12-11T19:44:32+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHZRY1BQamZwSjV1N0ZRZ1dMSE45SG1rUWVzUDR5YWs5N1ZLZ2RaNXR5dW5IV2d6TjR6cVZZa3RwekxKaVM2MDVUVE5SSEwtOVNHVUNJVWRvOGxreHktelYwRDJmLW1mR3U4WmpyYkE2VGYyVHlWRlV2UG9TSGVUdkt3QkcwWHcwQTF6T2ZUeWp6MndoV3FBVjV6NA?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T19:44:32+00:00",
+          "title": "Gran Turismo™ 7_Weekly Races 11122026.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "da77adc62c8c899e198a37f4",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-47-10.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2NSRXVUX3ktQTI3S1ItbnJFN19MOGFtQjRzRk8tZHZRUzhvMWF1RDNEUEVtVzJkSk94VHRkdDVrWXBZblpPel9Bd1RwZjhMbWFDUS00TDhXOEkyWG5lS2E1N0VlR05NRnM3YVVVNlVJR24td3pTcHdJSkc2dVNONm4xS0hnaUIxSnN1OVhwQmZGdDRCUDJqNkpLMndQZC05RVBLdlM1Wm5URF9BSnpVd3pOZU5zU05COEFEY3pn?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-47-10.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2NSRXVUX3ktQTI3S1ItbnJFN19MOGFtQjRzRk8tZHZRUzhvMWF1RDNEUEVtVzJkSk94VHRkdDVrWXBZblpPel9Bd1RwZjhMbWFDUS00TDhXOEkyWG5lS2E1N0VlR05NRnM3YVVVNlVJR24td3pTcHdJSkc2dVNONm4xS0hnaUIxSnN1OVhwQmZGdDRCUDJqNkpLMndQZC05RVBLdlM1Wm5URF9BSnpVd3pOZU5zU05COEFEY3pn?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-47-10.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "021bdc9d3fc50b747591b9e9",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-41-47.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWZZMktFTXF6SFdrNTFyNGVSYzhjME5YTW42cElOdU0ySndBeTljYUtwRWFzcU0tTGE3SGs0Xzgxb3ZQckJObDV4S3JaVXBkV0otNUNwRzFZbnUzUExLUWlZQ3psNk1fdS1xZEtITHczZ3l6Z0hRSXMtX3RzdXc2cUdxZ296RlBBNnJ2Rm9JRlVkaXEtS1lDeS02WEgzdHBKbFNQdFNlZXh6emZvVmt1Z1dfR2c2RVAzRW1nX2Fn?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-41-47.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWZZMktFTXF6SFdrNTFyNGVSYzhjME5YTW42cElOdU0ySndBeTljYUtwRWFzcU0tTGE3SGs0Xzgxb3ZQckJObDV4S3JaVXBkV0otNUNwRzFZbnUzUExLUWlZQ3psNk1fdS1xZEtITHczZ3l6Z0hRSXMtX3RzdXc2cUdxZ296RlBBNnJ2Rm9JRlVkaXEtS1lDeS02WEgzdHBKbFNQdFNlZXh6emZvVmt1Z1dfR2c2RVAzRW1nX2Fn?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-41-47.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "7d206578208dd584411ff3e1",
+      "topic": "racing_games",
+      "title": "SNAIL Race Combos - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tYkhwRWZKVWdWT013NWFhMzJCWDFmalVicksybWZNTFpkT2l5ekZvcnZyNXpfb0c3QVBISXF2N0w3WGJZNEFkREZsNm12NXp3VVdTNmFscE1LMWJCay0wMUt5d05la2VSQXdUbWRhNA?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "SNAIL Race Combos GTPlanet",
+      "published_utc": "2026-12-11T15:52:09+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tYkhwRWZKVWdWT013NWFhMzJCWDFmalVicksybWZNTFpkT2l5ekZvcnZyNXpfb0c3QVBISXF2N0w3WGJZNEFkREZsNm12NXp3VVdTNmFscE1LMWJCay0wMUt5d05la2VSQXdUbWRhNA?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T15:52:09+00:00",
+          "title": "SNAIL Race Combos - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "eeb3bc0c2a51f919b20a3e34",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-56-39.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFVFa0x1QWMzYllfbmlOVUpkbDYwREtOTkR6NmV5bGR3a290eG1tTFk4a2dCYUlWZnZtREpMV1pmUkVzMXEtSV90TDNNc3Q4Wk0teWdRaVN0aEExeGNvQWJiZWNaTDRFbTJkZ1ppYVhOVjdNZEE3Y3FGTF9GNjBjc21iUlRSNXJlXzl4VFBnRmhqX0lnOUlQMVVvNUhZYnJuOF9kTE1KM1dXcVhDTks5NW50XzRFb2NRZno3SXN3?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-56-39.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFVFa0x1QWMzYllfbmlOVUpkbDYwREtOTkR6NmV5bGR3a290eG1tTFk4a2dCYUlWZnZtREpMV1pmUkVzMXEtSV90TDNNc3Q4Wk0teWdRaVN0aEExeGNvQWJiZWNaTDRFbTJkZ1ppYVhOVjdNZEE3Y3FGTF9GNjBjc21iUlRSNXJlXzl4VFBnRmhqX0lnOUlQMVVvNUhZYnJuOF9kTE1KM1dXcVhDTks5NW50XzRFb2NRZno3SXN3?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-56-39.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "afc1dd0c59e3d691558d585c",
+      "topic": "racing_games",
+      "title": "Bring some of family mode into Missions? - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3hRcDhGZ2RCWXFPUUY4SlFvcXYwbjA1XzdXaFplZ1o0YXBEUlJwbkR5OENvSzdiRFFFZndRbXFIZVZ4UTh5VFBHNkVqb1htUEZzWmROOEJudGZUczkwVUg4Vm5yYkY1UGpqTzZSU1FsdDlGODB3SV9DRU9UNGw0Q2xJRFpqZjAtRTZBUVp5NA?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Bring some of family mode into Missions? GTPlanet",
+      "published_utc": "2026-12-11T18:11:27+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3hRcDhGZ2RCWXFPUUY4SlFvcXYwbjA1XzdXaFplZ1o0YXBEUlJwbkR5OENvSzdiRFFFZndRbXFIZVZ4UTh5VFBHNkVqb1htUEZzWmROOEJudGZUczkwVUg4Vm5yYkY1UGpqTzZSU1FsdDlGODB3SV9DRU9UNGw0Q2xJRFpqZjAtRTZBUVp5NA?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T18:11:27+00:00",
+          "title": "Bring some of family mode into Missions? - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "afb0838fb241957c975577c3",
+      "topic": "racing_games",
+      "title": "A third transmission option: Automatic with Manual Override - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLUNVUl9qX1RGSDRXVkZ4dW1hell0MVpsVnhxS290RmNTaWFKbWFJekVhb0RFSllpdHZEVGJBdXIwcGVmMTFIV09PZjNNcWFfUDc4SWhTeGtLZXM5c1RtYWdlSkJkdGJVYUVYYldYT01BcGdtZFI5VVFGbW1VUjlVdHRDOWxLeHBQY1ZTR3lUMFJqOXVVUjBKR1RSemFhZTFzVkVXYUE1WG4?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "A third transmission option: Automatic with Manual Override GTPlanet",
+      "published_utc": "2026-12-12T00:43:49+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLUNVUl9qX1RGSDRXVkZ4dW1hell0MVpsVnhxS290RmNTaWFKbWFJekVhb0RFSllpdHZEVGJBdXIwcGVmMTFIV09PZjNNcWFfUDc4SWhTeGtLZXM5c1RtYWdlSkJkdGJVYUVYYldYT01BcGdtZFI5VVFGbW1VUjlVdHRDOWxLeHBQY1ZTR3lUMFJqOXVVUjBKR1RSemFhZTFzVkVXYUE1WG4?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T00:43:49+00:00",
+          "title": "A third transmission option: Automatic with Manual Override - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "aeb9d4ec1f0f02b0ae230b31",
+      "topic": "racing_games",
+      "title": "ImJayden14K's Gran Turismo 4 Spec-II HD Expansion Textures Mod v1.0 - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk9wVWY5MjNEZ0ctdWJKdWpRdmE3NWQ5ZlRIV0YwRUtMQ0ZDbFhzLWR6eWVSR196YTdsczRxSktxREhMcklmOXJndUs1NnVtRzh4SzJadG1WWnFfMGExMzJUZVZBZDNCYXlxYjNOdmJoTGlhTkZ0S2RXZTJMWnN5VzZaSUhqU2NyWXAyT1RHSHpFdU5vUnNNRXNCaUM1cTNCOEVZQmlkVDFhUnN4Q2s5RXpsbw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "ImJayden14K's Gran Turismo 4 Spec-II HD Expansion Textures Mod v1.0 GTPlanet",
+      "published_utc": "2026-12-12T13:55:23+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk9wVWY5MjNEZ0ctdWJKdWpRdmE3NWQ5ZlRIV0YwRUtMQ0ZDbFhzLWR6eWVSR196YTdsczRxSktxREhMcklmOXJndUs1NnVtRzh4SzJadG1WWnFfMGExMzJUZVZBZDNCYXlxYjNOdmJoTGlhTkZ0S2RXZTJMWnN5VzZaSUhqU2NyWXAyT1RHSHpFdU5vUnNNRXNCaUM1cTNCOEVZQmlkVDFhUnN4Q2s5RXpsbw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:55:23+00:00",
+          "title": "ImJayden14K's Gran Turismo 4 Spec-II HD Expansion Textures Mod v1.0 - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "dc0e1dc7e6cf9b70dffd86af",
+      "topic": "racing_games",
+      "title": "Comics, anyone? - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sMUM3SlVsZ0NtaWlGTXZadmVDYzBuWVc4aThVMWpkSmtSTE1yNWZQcGN2VjNoVXNHbXdTSEJ5cmFXUWtmbUNvSnU2dVkyczRDX0QyaVNESnB3NDBXUjhrcVlkNm9zU0VRQVFkUg?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Comics, anyone? GTPlanet",
+      "published_utc": "2026-12-11T22:04:39+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sMUM3SlVsZ0NtaWlGTXZadmVDYzBuWVc4aThVMWpkSmtSTE1yNWZQcGN2VjNoVXNHbXdTSEJ5cmFXUWtmbUNvSnU2dVkyczRDX0QyaVNESnB3NDBXUjhrcVlkNm9zU0VRQVFkUg?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T22:04:39+00:00",
+          "title": "Comics, anyone? - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "95c9845b6e67ffe2d7596e73",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-58-16.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS09HbXNjZ3NZYUVyY21mV3B2b01rdUI1ajNxZUVYVGVJeHZ2V1NHNktmTzB6MS1ycnptcjVzN0ZGRXgzQ1JFTng4dHNPbHBka3N1WTZvZW1ONDlWZ0FYZGdNZGViVTdPNmt5N3VUajhZM01mbXdjczBsdVVSaDBPdjFVVmx0NEthV2k1OEhDN3lCRHJVczQxRElBWEtCNDN3YXFrOGx1bUhaeDBEUmFVV0N6Y0xuRmRSWDNNVnl3?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-58-16.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS09HbXNjZ3NZYUVyY21mV3B2b01rdUI1ajNxZUVYVGVJeHZ2V1NHNktmTzB6MS1ycnptcjVzN0ZGRXgzQ1JFTng4dHNPbHBka3N1WTZvZW1ONDlWZ0FYZGdNZGViVTdPNmt5N3VUajhZM01mbXdjczBsdVVSaDBPdjFVVmx0NEthV2k1OEhDN3lCRHJVczQxRElBWEtCNDN3YXFrOGx1bUhaeDBEUmFVV0N6Y0xuRmRSWDNNVnl3?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-58-16.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "66fa1db3eff0cb57c8fe6e5d",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-53-18.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZU1RRzU4dHpOZC1iUDZLdENRa1hvOTlYNFlCeVMxdEw3TUpGQ1BsQXoyM2FjV0pQT2NjaDdRd3ItNVBIcGhTVEpCM0lrODNaUW1JdjBCZndxNU96blNZYU56R2otUk9RWHZ2bExWQ25NSVFRWFR1TDk2ODIzWXB5YnJERGg0MmVqVlc2R2cwOHJSYUZQZG5TZzhUVnJ0VkxsVWs2NHhPVEN6b0xBQ2Z0WjRXOWJUS1l5ZHhhRUtR?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-53-18.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZU1RRzU4dHpOZC1iUDZLdENRa1hvOTlYNFlCeVMxdEw3TUpGQ1BsQXoyM2FjV0pQT2NjaDdRd3ItNVBIcGhTVEpCM0lrODNaUW1JdjBCZndxNU96blNZYU56R2otUk9RWHZ2bExWQ25NSVFRWFR1TDk2ODIzWXB5YnJERGg0MmVqVlc2R2cwOHJSYUZQZG5TZzhUVnJ0VkxsVWs2NHhPVEN6b0xBQ2Z0WjRXOWJUS1l5ZHhhRUtR?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-53-18.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "a129ef2b888536cb2eafeb33",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-55-15.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEFsbk5Sd0o4WnFibzFPY2x2YTllUEVCNU03dktfT3lGaWg2UUtFWFJTaENMRTVscTdIbFkwYTlkbWZYbFkxMUs5eVlQZEZwdGp3UFVFeEphQmtIM3JvYlNwUnJMT1owTjhNY1BTQ3otcE94STlISEV4YnNWelVoVk8xWXhsdEtuZTU4aDVGXzcyclRVcllZRHR3WERYZlNRT2xjem94Q09OSlZRLTlDLVNmM0o3Zy1JZXFieGRR?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-55-15.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEFsbk5Sd0o4WnFibzFPY2x2YTllUEVCNU03dktfT3lGaWg2UUtFWFJTaENMRTVscTdIbFkwYTlkbWZYbFkxMUs5eVlQZEZwdGp3UFVFeEphQmtIM3JvYlNwUnJMT1owTjhNY1BTQ3otcE94STlISEV4YnNWelVoVk8xWXhsdEtuZTU4aDVGXzcyclRVcllZRHR3WERYZlNRT2xjem94Q09OSlZRLTlDLVNmM0o3Zy1JZXFieGRR?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-55-15.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "2fe93bcd8d4f3d0c620bb82a",
+      "topic": "racing_games",
+      "title": "Gray Ghost Trail, replay cameras (camtool2) .90 - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXFRZExwU2lBVTA4UWZvR19lX1JFRDRrX3V0STJQdmJxQy1XMTh2dEtjODdyTDNwbmFJR1NaaVJ5QU5hZzhLdXVoc0FKQkIwQU1vR0N4NEdjWWcwZTRWaXJFam8xZnV2QVk2ZVFBZGR2WFo1QVJ3UU5MdGR2M0ZJQmRQVTl4blhxeDYtRWJGeHN4aDZkNjJpZVZB?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gray Ghost Trail, replay cameras (camtool2) .90 GTPlanet",
+      "published_utc": "2026-12-11T17:53:52+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c14511bc0343",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXFRZExwU2lBVTA4UWZvR19lX1JFRDRrX3V0STJQdmJxQy1XMTh2dEtjODdyTDNwbmFJR1NaaVJ5QU5hZzhLdXVoc0FKQkIwQU1vR0N4NEdjWWcwZTRWaXJFam8xZnV2QVk2ZVFBZGR2WFo1QVJ3UU5MdGR2M0ZJQmRQVTl4blhxeDYtRWJGeHN4aDZkNjJpZVZB?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T17:53:52+00:00",
+          "title": "Gray Ghost Trail, replay cameras (camtool2) .90 - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "4718c54984ce126f4e07a352",
+      "topic": "racing_games",
+      "title": "Gray Ghost Trail, replay cameras (camtool2) - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb28wRm9PX2ZweVU1N0NyWVNBcGFuU01MY0FwME9kS3M5Zld6aFpIZXBrZ3hPaHROang5d3ExY1RoN0dEckJnNExWNEFSdjBvUklWOHFpX3RUQzBIaDAycEtEa1BOeGJvRnRLeFNyMXhLNi1PMTN0c19PMURfY1VLMWdrNFM2NlowSm5wZUdGOWc?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gray Ghost Trail, replay cameras (camtool2) GTPlanet",
+      "published_utc": "2026-12-11T17:53:52+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb28wRm9PX2ZweVU1N0NyWVNBcGFuU01MY0FwME9kS3M5Zld6aFpIZXBrZ3hPaHROang5d3ExY1RoN0dEckJnNExWNEFSdjBvUklWOHFpX3RUQzBIaDAycEtEa1BOeGJvRnRLeFNyMXhLNi1PMTN0c19PMURfY1VLMWdrNFM2NlowSm5wZUdGOWc?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T17:53:52+00:00",
+          "title": "Gray Ghost Trail, replay cameras (camtool2) - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "904439609afad9b3781324aa",
+      "topic": "racing_games",
+      "title": "Autumn Ring, Sugo Circuit, and More - GTPlanet - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZMNE9DNDlSMFl6NWdFc3NiNUFocTNrQkw1VGo5YkJCdGQ0VmV4N2pJSmU4dVlZVDZwTXozSEpna1BFUnhKazNkXzcyVGd3LUtKM3kxVEZUTmhSNndnQ05VMkdOVEJsTVVCd2prd3NQWVVoeVBQYnVZU0JMeU9jYTVmcWczT3Jhd29kVVJneFBRdEZoNlVuWTV2T0U4WmNqa1BmLW53b3FiLXZST09JNnhDYTdQd1F5cmhsS0lR?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Autumn Ring, Sugo Circuit, and More - GTPlanet GTPlanet",
+      "published_utc": "2026-12-11T18:48:31+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZMNE9DNDlSMFl6NWdFc3NiNUFocTNrQkw1VGo5YkJCdGQ0VmV4N2pJSmU4dVlZVDZwTXozSEpna1BFUnhKazNkXzcyVGd3LUtKM3kxVEZUTmhSNndnQ05VMkdOVEJsTVVCd2prd3NQWVVoeVBQYnVZU0JMeU9jYTVmcWczT3Jhd29kVVJneFBRdEZoNlVuWTV2T0U4WmNqa1BmLW53b3FiLXZST09JNnhDYTdQd1F5cmhsS0lR?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T18:48:31+00:00",
+          "title": "Autumn Ring, Sugo Circuit, and More - GTPlanet - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "a1980274ca69b66665e425b5",
+      "topic": "racing_games",
+      "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-44-20.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1ZndWxZdmJOTXNEMFhFcTIwR1JNd3VTcThoLXpLZ25hdUwwNTh1TFh2anA5eUg0OU84d2ZnZERwSXcxSXpKektQUS14cXcwaHQ5NGplQWM0RWFlUzJuamhuZmJYRjJhaFRMT1dtOGVubHpuODhJV3R3b0NQX0ZKeE9rejExb2p5MmdsbnJld2pWNF9Wb1AwOHNKVWFsaEtjQXgzbGNnMVlaV185LVhSVTZ0MVJjVVpuUWZpTlVR?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-44-20.webp GTPlanet",
+      "published_utc": "2026-12-12T13:46:40+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1ZndWxZdmJOTXNEMFhFcTIwR1JNd3VTcThoLXpLZ25hdUwwNTh1TFh2anA5eUg0OU84d2ZnZERwSXcxSXpKektQUS14cXcwaHQ5NGplQWM0RWFlUzJuamhuZmJYRjJhaFRMT1dtOGVubHpuODhJV3R3b0NQX0ZKeE9rejExb2p5MmdsbnJld2pWNF9Wb1AwOHNKVWFsaEtjQXgzbGNnMVlaV185LVhSVTZ0MVJjVVpuUWZpTlVR?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T13:46:40+00:00",
+          "title": "Screenshot_hpd_arx_03b_lemans_g333_goodwood_hillclimb_5-11-126-12-44-20.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "e73566344c721d295162c546",
+      "topic": "racing_games",
+      "title": "F1 Race HUD V2.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iQzJxMHR2WGxlUGc4SzJIRDVXWi1YVHVzLUJoLWJPbEh0bkxXQmp5U0YydmZydXBMS3dFUG11VkFpTGJsMUFVZXZIdFVVSVFuQnI5Yk1MbHJiZVRIUkZkbDBR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 Race HUD V2.0.0 overtake.gg",
+      "published_utc": "2026-12-12T05:44:23+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iQzJxMHR2WGxlUGc4SzJIRDVXWi1YVHVzLUJoLWJPbEh0bkxXQmp5U0YydmZydXBMS3dFUG11VkFpTGJsMUFVZXZIdFVVSVFuQnI5Yk1MbHJiZVRIUkZkbDBR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T05:44:23+00:00",
+          "title": "F1 Race HUD V2.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e530f628c5d26025f6bf0b2f",
+      "topic": "racing_games",
+      "title": "Nissan Skyline 2000GT-R (KPGC10) Hakosuka - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFBRZWYyRncwdzFDYmhLT0VKdm5FMl9VcFg4VGRET01XTWN4OFdmb29rMWtlSHNJMGhHNmJLRC1OY29ibm5WMnU5NlpPWmlHUHhsWUtRUU11a2F4WHptOHR6QVhvcXVJeXBEdjE4VW1DdEE0UDZtNXFqU2FuaFZHZ2NOYkR4eFVSQ2R6b3dRc1k?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Nissan Skyline 2000GT-R (KPGC10) Hakosuka - Updates overtake.gg",
+      "published_utc": "2026-12-12T11:10:39+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFBRZWYyRncwdzFDYmhLT0VKdm5FMl9VcFg4VGRET01XTWN4OFdmb29rMWtlSHNJMGhHNmJLRC1OY29ibm5WMnU5NlpPWmlHUHhsWUtRUU11a2F4WHptOHR6QVhvcXVJeXBEdjE4VW1DdEE0UDZtNXFqU2FuaFZHZ2NOYkR4eFVSQ2R6b3dRc1k?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T11:10:39+00:00",
+          "title": "Nissan Skyline 2000GT-R (KPGC10) Hakosuka - Updates - overtake.gg"
         }
       ]
     }

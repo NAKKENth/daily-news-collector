@@ -320,6 +320,32 @@
       ]
     },
     {
+      "id": "f876c554f83a00858cf77235",
+      "topic": "racing_games",
+      "title": "AMS2 Track Randomizer 1.21 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOUXRvRG1kaU1mSjY1aTk1d2NZMVpPWm4tWi1GVGR4NU5RSk9BZ2Y1MHFBeklKRFNjN2xjQWxZaWJqUXF3TlFCN1ZrdGh5QXo3aldCQkFrMmFVclN1UWtpdTJrYnE2cklPaFRlUFZwUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AMS2 Track Randomizer 1.21 overtake.gg",
+      "published_utc": "2026-12-12T21:25:54+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOUXRvRG1kaU1mSjY1aTk1d2NZMVpPWm4tWi1GVGR4NU5RSk9BZ2Y1MHFBeklKRFNjN2xjQWxZaWJqUXF3TlFCN1ZrdGh5QXo3aldCQkFrMmFVclN1UWtpdTJrYnE2cklPaFRlUFZwUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T21:25:54+00:00",
+          "title": "AMS2 Track Randomizer 1.21 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "263a255f5f02a69e2d77d5c0",
       "topic": "handhelds",
       "title": "Outer Wilds - Steam",
@@ -840,32 +866,6 @@
       ]
     },
     {
-      "id": "79e58ca1ec0284b846ce8c50",
-      "topic": "racing_games",
-      "title": "Tokyo Xtreme Racer - Steam",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiS0QzbVBnUGV6NkVwZUk5cDBSdTZvSU93MHBXZEgydVNhUmhnMkEzT2s0UUh2SWFVZ3JOeUluS2w0RkRJR1dlQWs4bGxsRWpGYU0yaWlieVpjdzlnVXB6SW5ZQWpVYmo0NzBRX0w4cw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Tokyo Xtreme Racer Steam",
-      "published_utc": "2026-12-13T12:10:55+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiS0QzbVBnUGV6NkVwZUk5cDBSdTZvSU93MHBXZEgydVNhUmhnMkEzT2s0UUh2SWFVZ3JOeUluS2w0RkRJR1dlQWs4bGxsRWpGYU0yaWlieVpjdzlnVXB6SW5ZQWpVYmo0NzBRX0w4cw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T12:10:55+00:00",
-          "title": "Tokyo Xtreme Racer - Steam"
-        }
-      ]
-    },
-    {
       "id": "7890acca0dc7041466c2edf0",
       "topic": "racing_games",
       "title": "Car Flipper - Steam",
@@ -1122,32 +1122,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T19:15:28+00:00",
           "title": "Big Walk - Steam"
-        }
-      ]
-    },
-    {
-      "id": "f49f66e4fce2d6414af800d0",
-      "topic": "racing_games",
-      "title": "Save 50% on Teardown on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80a0xoN3VPYnJsMHJTV3JmZ21tX3lpT1RPSV9DZkZ4RnZ5X2k5SVVYdEM3UnFpTDRBcmU1QjA1WkJVMnhNNWZINTJwbEpHcExsRG56bEttX0hmZ2ZHU1RvOC1B?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Save 50% on Teardown on Steam Steam",
-      "published_utc": "2026-12-12T22:16:15+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80a0xoN3VPYnJsMHJTV3JmZ21tX3lpT1RPSV9DZkZ4RnZ5X2k5SVVYdEM3UnFpTDRBcmU1QjA1WkJVMnhNNWZINTJwbEpHcExsRG56bEttX0hmZ2ZHU1RvOC1B?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T22:16:15+00:00",
-          "title": "Save 50% on Teardown on Steam - Steam"
         }
       ]
     },
@@ -1616,6 +1590,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "e85052c35574",
       "sources": [
         {
           "url": "https://www.gtplanet.net/yamauchi-wants-to-keep-wheel-tuning-simple-in-gran-turismo-20261212",
@@ -3407,6 +3382,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "740977a5c558",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QV3BtTEpYdDYtQ040NmxaSGtHZkh2blYxRVhyT3hkX0JlVFlZNURGLUlOcXZvSkJTQU1aakJtbHpIOUVWZXFmYW5OZWo3ajFKc0tYbjdIWHpES3lkRV9GTWV1QlhqLURiLVQ2RzhieFg?oc=5",
@@ -3755,6 +3731,346 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T09:33:04+00:00",
           "title": "Hot Wheels Infinite Rush Revealed And It Launches This September - Steam"
+        }
+      ]
+    },
+    {
+      "id": "09e19c50e0e76172a715f92e",
+      "topic": "racing_games",
+      "title": "Yamauchi Wants to Keep Wheel Tuning Simple in Gran Turismo - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlF4T1hUUTdLQmctN1pSZG5fcU1GUkVKWkc3dkptTkhhd0UwYzBoQUx3Q0hjb3pJLVY5U0JndW1vMFVadVhwZHoxSmpFeUFETTRxOTU3QnkzMm50dlQtbWlrZ2FrdUVNSVYwTzlYaVNtUUxtdHVZMFMzbkpSckQwdi1zRkJCcXFqQXZMTzZMUms1MmNxMHFWag?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Yamauchi Wants to Keep Wheel Tuning Simple in Gran Turismo GTPlanet",
+      "published_utc": "2026-12-12T19:36:34+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "e85052c35574",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlF4T1hUUTdLQmctN1pSZG5fcU1GUkVKWkc3dkptTkhhd0UwYzBoQUx3Q0hjb3pJLVY5U0JndW1vMFVadVhwZHoxSmpFeUFETTRxOTU3QnkzMm50dlQtbWlrZ2FrdUVNSVYwTzlYaVNtUUxtdHVZMFMzbkpSckQwdi1zRkJCcXFqQXZMTzZMUms1MmNxMHFWag?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T19:36:34+00:00",
+          "title": "Yamauchi Wants to Keep Wheel Tuning Simple in Gran Turismo - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "d16c99c1866f1ed56e2d1e26",
+      "topic": "racing_games",
+      "title": "Screenshot_mercy_alps_13-11-126-1-2-52.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjZ5QkxzRF9DdVBzR2gxVjJMcXRCaFB0WGJYUmZTSGN1bEFnSzBPRk9JeFdXZGZWRmNjMEF4MEFfOUdDX1o3cy1iQ1RmRkhzbTVSS1A1SG5nb0FXTG9CMnlXdzZ3WG1iQWVWTW1zTVZZRXppdC1ZMjA3RDdWSG9CQnF2bmM2a0JmcnBLaHVfajdXUQ?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_mercy_alps_13-11-126-1-2-52.webp GTPlanet",
+      "published_utc": "2026-12-13T06:28:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjZ5QkxzRF9DdVBzR2gxVjJMcXRCaFB0WGJYUmZTSGN1bEFnSzBPRk9JeFdXZGZWRmNjMEF4MEFfOUdDX1o3cy1iQ1RmRkhzbTVSS1A1SG5nb0FXTG9CMnlXdzZ3WG1iQWVWTW1zTVZZRXppdC1ZMjA3RDdWSG9CQnF2bmM2a0JmcnBLaHVfajdXUQ?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:28:32+00:00",
+          "title": "Screenshot_mercy_alps_13-11-126-1-2-52.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "11c22596e51880d1642800ae",
+      "topic": "racing_games",
+      "title": "Screenshot_fofo_alps_13-11-126-0-58-10.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2FKUmhmS2FtWXBnN0RTQzR5OUlDRVdRUTdoV3lIaXp1cXlxN2tEMDBNVUVwVi1QWmJwUVJ1TkszNnJMbGQ3SmFuQnlSelNuNk1ZTWRIMWk5ODJMbWZ5N3lSZWc5R2FoRjl5ekxxc3RpNnhlTk1DakNSX2RVcExvY3pxMkJhS0hGaTgyd2c0QmkwZw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_fofo_alps_13-11-126-0-58-10.webp GTPlanet",
+      "published_utc": "2026-12-13T06:28:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2FKUmhmS2FtWXBnN0RTQzR5OUlDRVdRUTdoV3lIaXp1cXlxN2tEMDBNVUVwVi1QWmJwUVJ1TkszNnJMbGQ3SmFuQnlSelNuNk1ZTWRIMWk5ODJMbWZ5N3lSZWc5R2FoRjl5ekxxc3RpNnhlTk1DakNSX2RVcExvY3pxMkJhS0hGaTgyd2c0QmkwZw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:28:32+00:00",
+          "title": "Screenshot_fofo_alps_13-11-126-0-58-10.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "85ad14bba698e62f3c1b924c",
+      "topic": "racing_games",
+      "title": "Gt7 feature request - independent driver nationality flag selection - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXpBSExzVDNJMEpTYWtqTGNHZkl5bXplUktJd3oyUFNsdWkxb3p0TEdtRDNlemtTTUk0WGZfWUNITms4dGlaTDRrNDdsSGlobWZNYVFJejBKZGtCRll0TDRQR08tVDJQU1hPRGNuS3lhc2h1b2M0VENyU0pPR2ZlOE9iRy0yTEExWWdpSG1ZV1VQdTZSQVk3US1CMHNZbkxJQTQ4Q21DUWhhVEJheVJpWW13?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gt7 feature request - independent driver nationality flag selection GTPlanet",
+      "published_utc": "2026-12-13T03:07:43+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXpBSExzVDNJMEpTYWtqTGNHZkl5bXplUktJd3oyUFNsdWkxb3p0TEdtRDNlemtTTUk0WGZfWUNITms4dGlaTDRrNDdsSGlobWZNYVFJejBKZGtCRll0TDRQR08tVDJQU1hPRGNuS3lhc2h1b2M0VENyU0pPR2ZlOE9iRy0yTEExWWdpSG1ZV1VQdTZSQVk3US1CMHNZbkxJQTQ4Q21DUWhhVEJheVJpWW13?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T03:07:43+00:00",
+          "title": "Gt7 feature request - independent driver nationality flag selection - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "129a50915181a98f6fb19742",
+      "topic": "racing_games",
+      "title": "Screenshot_mercy_alps_13-11-126-1-0-18.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk5sOVBwOFpvN3FrdDBuWVlHemFDNUtiOUQxRTU4T05LY3pDdVlvVGRqSW90d2F3aVhVd0N5Yk1FMmpBeEt2dW8zdWxyVndYUkVXSkh3SVhsUWFNV051am16RjVTeGZHdkVEdHIxNl9iOXAzREZuaFlMS0VEVFE4NHJlZVFPcUFtYTdCZzdXUHRDQQ?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_mercy_alps_13-11-126-1-0-18.webp GTPlanet",
+      "published_utc": "2026-12-13T06:28:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk5sOVBwOFpvN3FrdDBuWVlHemFDNUtiOUQxRTU4T05LY3pDdVlvVGRqSW90d2F3aVhVd0N5Yk1FMmpBeEt2dW8zdWxyVndYUkVXSkh3SVhsUWFNV051am16RjVTeGZHdkVEdHIxNl9iOXAzREZuaFlMS0VEVFE4NHJlZVFPcUFtYTdCZzdXUHRDQQ?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:28:32+00:00",
+          "title": "Screenshot_mercy_alps_13-11-126-1-0-18.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "205f3e2848458d98307a8516",
+      "topic": "racing_games",
+      "title": "Screenshot_mercy_alps_13-11-126-1-2-4.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1ZocS0yYWM4cWl6TE9sQXN1QjdXRTNhTG9iSm1Sakd2d2RtX3c4VjN3ZDFmS2Z3bmlvZEN1M0JGTGwtM2t1SGtIVmNGZGhNSkdyMzMtVHZDU29iSWhPbXJWLXhQY3RaMnVvbGE5TkJtcWgxLXV1b1VBcmtQRW9EVkdNZFQ3WHE2cnQtLVVLTnk?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_mercy_alps_13-11-126-1-2-4.webp GTPlanet",
+      "published_utc": "2026-12-13T06:28:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1ZocS0yYWM4cWl6TE9sQXN1QjdXRTNhTG9iSm1Sakd2d2RtX3c4VjN3ZDFmS2Z3bmlvZEN1M0JGTGwtM2t1SGtIVmNGZGhNSkdyMzMtVHZDU29iSWhPbXJWLXhQY3RaMnVvbGE5TkJtcWgxLXV1b1VBcmtQRW9EVkdNZFQ3WHE2cnQtLVVLTnk?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:28:32+00:00",
+          "title": "Screenshot_mercy_alps_13-11-126-1-2-4.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "5e21d172c7cba359d4a7abf4",
+      "topic": "racing_games",
+      "title": "Screenshot_mercy_alps_13-11-126-0-45-26.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenhTdUNYSEhmOWtMejhneVBmamV5bjJwQmNIWi1obXFpdnlEeEFoM1lMOTNMZEdzMDJRbTVLTnRVb0MxZkhzQlRyTm1kTU55RnpsRmphMnozbm4zOEh5MkRaMmtaUDEwU2tYOXZucXlBQlp0bXZZTkhsV0YyU2Q0NWpBckZMMzVRTkJpV1otS1c3eFU?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_mercy_alps_13-11-126-0-45-26.webp GTPlanet",
+      "published_utc": "2026-12-13T06:28:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenhTdUNYSEhmOWtMejhneVBmamV5bjJwQmNIWi1obXFpdnlEeEFoM1lMOTNMZEdzMDJRbTVLTnRVb0MxZkhzQlRyTm1kTU55RnpsRmphMnozbm4zOEh5MkRaMmtaUDEwU2tYOXZucXlBQlp0bXZZTkhsV0YyU2Q0NWpBckZMMzVRTkJpV1otS1c3eFU?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:28:32+00:00",
+          "title": "Screenshot_mercy_alps_13-11-126-0-45-26.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "ee5278d3b5641714ef4a203b",
+      "topic": "racing_games",
+      "title": "Screenshot_flat_alps_13-11-126-0-59-20.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0VIa0w2dW1kZVRQa2RBVFBWMG1EU0R5cHl0MVdqT3ZWM00xZHp4YzJhV21ycHpSUjRRNXdac3dPeDhmVVJsUk4ycWpQcnp2amVsXzlRaVhoTGgwQ0ZmVUhwLU12VU9yOU45X2tNdmxyQ2x2a0NROC1Tbkt1Z0ZnNFV5ckZyTjNicmRLX3FLbjVhZw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_flat_alps_13-11-126-0-59-20.webp GTPlanet",
+      "published_utc": "2026-12-13T06:28:32+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0VIa0w2dW1kZVRQa2RBVFBWMG1EU0R5cHl0MVdqT3ZWM00xZHp4YzJhV21ycHpSUjRRNXdac3dPeDhmVVJsUk4ycWpQcnp2amVsXzlRaVhoTGgwQ0ZmVUhwLU12VU9yOU45X2tNdmxyQ2x2a0NROC1Tbkt1Z0ZnNFV5ckZyTjNicmRLX3FLbjVhZw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:28:32+00:00",
+          "title": "Screenshot_flat_alps_13-11-126-0-59-20.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "8f684fd4e743ad0a052bc583",
+      "topic": "racing_games",
+      "title": "GT Sophy with Proper Difficulty Levels - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdEJSek5pTVUyMms4RzUxUjMzVlBDZW9RR2MzMWp0UUdTWUlVaTJXX1FsMFBoTnZqS2hvNy12cnJReV9uUHEyWmxRRDFSVU42ZjFKeUpFWUVyaTloQ3BUdGpYN2ZMZGkyTHp4MWI0U1JJMEtLSDV3MWdYdHltZ2tMc0doT1dMYVliTXU1RzFn?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "GT Sophy with Proper Difficulty Levels GTPlanet",
+      "published_utc": "2026-12-13T09:55:34+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdEJSek5pTVUyMms4RzUxUjMzVlBDZW9RR2MzMWp0UUdTWUlVaTJXX1FsMFBoTnZqS2hvNy12cnJReV9uUHEyWmxRRDFSVU42ZjFKeUpFWUVyaTloQ3BUdGpYN2ZMZGkyTHp4MWI0U1JJMEtLSDV3MWdYdHltZ2tMc0doT1dMYVliTXU1RzFn?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T09:55:34+00:00",
+          "title": "GT Sophy with Proper Difficulty Levels - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "5136976d263ce7b921ae2f27",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 Livery Editor - GTPlanet - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXFjTnEyaV8yeXlraWM5UDVmYlh4dGxWSlQyRjUxcDhCZnBvYzZ3eWVhS1JCWi1JOC1zTE1iVUw5anFhUWVzMGkyQzVjS1BHTldXWnZleVpZMFpCX3UzSlJiQjJ1WjJ1Yk5HbGZWai1JMXJYUFdJQllHUUQtTm84cGtKY1FlTnZ5Qk12YjZiMzhJT2pQTkNkTGpPRG9fS3VKTzBzOW5MbTVlcWd1N0Fyblp4cmI?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gran Turismo 7 Livery Editor - GTPlanet GTPlanet",
+      "published_utc": "2026-12-12T16:35:49+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXFjTnEyaV8yeXlraWM5UDVmYlh4dGxWSlQyRjUxcDhCZnBvYzZ3eWVhS1JCWi1JOC1zTE1iVUw5anFhUWVzMGkyQzVjS1BHTldXWnZleVpZMFpCX3UzSlJiQjJ1WjJ1Yk5HbGZWai1JMXJYUFdJQllHUUQtTm84cGtKY1FlTnZ5Qk12YjZiMzhJT2pQTkNkTGpPRG9fS3VKTzBzOW5MbTVlcWd1N0Fyblp4cmI?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T16:35:49+00:00",
+          "title": "Gran Turismo 7 Livery Editor - GTPlanet - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "2381e940298aa4fc313549f9",
+      "topic": "racing_games",
+      "title": "Autumn Ring, Sugo Circuit, and More - GTPlanet - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjFTc0p5RllfY2NwNnpLQlNLYjRJSlFCZ29TQWtlaEJKa3NnWXJzMmpqN3hhWnBaRTY5aU9SNVBMdjFUZ3N0bnRDUlJWREcxcHdMejBqZGw5MTA4V0ZFUTZfcV8yU252eTR6T0MweEJrZm1BX2p0MVVFeUtrdDlWc0x2VU5KVThWR2RKM2RzTzVJUW11dm90VHNabk1aME1xdVlDLUZhY2JOU3FfTkc4UzgtSGNfRmlwc1g4ZGdn?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Autumn Ring, Sugo Circuit, and More - GTPlanet GTPlanet",
+      "published_utc": "2026-12-12T22:15:16+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjFTc0p5RllfY2NwNnpLQlNLYjRJSlFCZ29TQWtlaEJKa3NnWXJzMmpqN3hhWnBaRTY5aU9SNVBMdjFUZ3N0bnRDUlJWREcxcHdMejBqZGw5MTA4V0ZFUTZfcV8yU252eTR6T0MweEJrZm1BX2p0MVVFeUtrdDlWc0x2VU5KVThWR2RKM2RzTzVJUW11dm90VHNabk1aME1xdVlDLUZhY2JOU3FfTkc4UzgtSGNfRmlwc1g4ZGdn?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T22:15:16+00:00",
+          "title": "Autumn Ring, Sugo Circuit, and More - GTPlanet - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "54d49248c81140885ad43ea1",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 - GTPlanet - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXBQRm9FdXhodldhTGRsa2FxbnRiSm9TQTdyeUViT0xtQmM1b1lmUlE1UDhYWEx2NmRxOVNZa0ttSFhDQnprTURtSFJsZTRnWUZJWUFHc0djNnMzeEdkRGU5cEFMUzFNQjFvNFA2WFFkckdtX1k3WFpGRnVwTFdXMTNnS2toUHFUQmZjaWhrZC1McmxHXzZjbUNhZEVGendwQXkzWGZOTU9yeE1J?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Gran Turismo 7 - GTPlanet GTPlanet",
+      "published_utc": "2026-12-13T13:28:34+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXBQRm9FdXhodldhTGRsa2FxbnRiSm9TQTdyeUViT0xtQmM1b1lmUlE1UDhYWEx2NmRxOVNZa0ttSFhDQnprTURtSFJsZTRnWUZJWUFHc0djNnMzeEdkRGU5cEFMUzFNQjFvNFA2WFFkckdtX1k3WFpGRnVwTFdXMTNnS2toUHFUQmZjaWhrZC1McmxHXzZjbUNhZEVGendwQXkzWGZOTU9yeE1J?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T13:28:34+00:00",
+          "title": "Gran Turismo 7 - GTPlanet - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "ee64e6ce2559ec09dd8d1b50",
+      "topic": "racing_games",
+      "title": "RBR32 SimHub Dashboard 5.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14RHdiLXdLcmYzaGhCM2lNWWZ0MFRmRWNhelZvRzBsbnpqSm1ISUQ5eklaeDFUcFJfYV84YXJEVFlSWkZLaThyQ0NmaUkxc3hYWXpvZXpFd1MtQmZla1Q1NEFUUHh3aXEzMlBkZzg4X1U?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RBR32 SimHub Dashboard 5.4 overtake.gg",
+      "published_utc": "2026-12-12T18:53:49+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "740977a5c558",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14RHdiLXdLcmYzaGhCM2lNWWZ0MFRmRWNhelZvRzBsbnpqSm1ISUQ5eklaeDFUcFJfYV84YXJEVFlSWkZLaThyQ0NmaUkxc3hYWXpvZXpFd1MtQmZla1Q1NEFUUHh3aXEzMlBkZzg4X1U?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T18:53:49+00:00",
+          "title": "RBR32 SimHub Dashboard 5.4 - overtake.gg"
         }
       ]
     }

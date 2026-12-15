@@ -1,4 +1,4 @@
-# handhelds / 2026-12-12 / 候補 1–41
+# handhelds / 2026-12-12 / 候補 1–40
 
 - [AYANEO&#8217;s Next Handheld is a B.Duck Pocket ACE](https://retrohandhelds.gg/ayaneos-next-handheld-is-a-b-duck-pocket-ace) — Retro Handhelds｜優先｜2026-12-11T18:32:58+00:00 UTC｜article_metadata
 - [Anbernic RG 47G1 First Impressions: An Anbernic Lovechild](https://retrohandhelds.gg/anbernic-rg-47g1-first-impressions) — Retro Handhelds｜優先｜2026-12-11T17:32:51+00:00 UTC｜article_metadata
@@ -20,7 +20,6 @@
 - [Escape Simulator: Museum DLC - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVG1zX0R2SmNTZ19KWUV6S2djWFJTVi1feEtESzdONzB5Sm1LUmw3ZzQ5WkV3ejhOZXdZTEZxc3JCbXdLTVAxanFqZW1LLUI1eHVINTQ3SkxjSHBYcm9KMjFJazM0cTBVQUVkS2xNUHNBWExWaHZ5VUNvRQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-11T17:04:55+00:00 UTC｜discovery_index
 - [HITLER BACKROOMS - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQzB2R1ZDS1VzVnZ1RHJMaDJ5YUFnblVuem9FZ2VlMl9vNzdSS0JsMW9RODkyLVRUS2JGXzM0aVJyQkZpTUFNNVE4YTlWZHFzX3I0N0VSSml2NkJVSjl5aXpiRnowSUIzQzBsTA?oc=5) — Valve Steam Deck｜要確認｜2026-12-11T18:04:18+00:00 UTC｜discovery_index
 - [Loose Ends: A Space Station Wiring Game - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVWN2UklDVnlLRHZnYkZza2lzbmpNTWN3OU80a045UzdIVjJ4Z2ZnRnVwSEhsdW10XzkyTDBiTTM2eXU4ZWI4VjVPanpQRHdMdGFCcHRBb1Z1TEJzVTJrTGgtT0xUNFY1TFdmamIzamlhUm1KQ3Mtd1BNRlhaWWFaVFIwdmlSNVF0Z1E?oc=5) — Valve Steam Deck｜要確認｜2026-12-11T20:30:17+00:00 UTC｜discovery_index
-- [Mafia: Definitive Edition - Steam](https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcjZfWDlsWUtyMzhYYXhCUHdCVUpxdWdVVHI5aTBERlJOdjhic00tX2RtXzVYYmM0bGJJYWxFcGc3UmtLS05LaTRqTFBTakg5NXNJbGppZUE2eUdZUmVXQ2J6eGFTQTJjcjNPUkZ6bnRjajE5eGNv?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T13:58:56+00:00 UTC｜discovery_index
 - [Magic: The Gathering Arena - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTzBCcWtHQXhhaEdhUk50MUdhMnAtSVQ5d0xiN2NDVnVlWnV0M2NkTlgzM2tPUUVKWWw1d24yRHpqLWwxa1JnZkR1RDFWYmw0TE9faU9vNV9yTS0yRXBQMmVvV1IwXzV3eGx5U1NKTWFlOUtYUUhHeg?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T13:51:47+00:00 UTC｜discovery_index
 - [Mortal Kombat 1 - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE5NbURkM3pCaWsydTNaT2NGb3NlZ25nRlE4eVptVk9qUHRLOVhnWGZXeHM0R29Sakg5eWxrNjVTbnQtM191SmlPR0M0QTN5NEJ6T0kwS0hZckNYRDNvN0syQ1hJUjQwWXRadW9V?oc=5) — Valve Steam Deck｜要確認｜2026-12-11T16:12:29+00:00 UTC｜discovery_index
 - [NOCTUARIA - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kT0p4bDJqWnNNXzFWWEdRX3g0SHZiTmUzTjV4cEtnRGhybUt2MnhoVlZGYnBpUUQwTlNVcmRCNGtabENtTVJrY1lXcmFvU09NRUhzTUxZbWI5Z0p2THVEU0JEVQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-11T16:33:13+00:00 UTC｜discovery_index

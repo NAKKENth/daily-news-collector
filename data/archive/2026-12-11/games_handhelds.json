@@ -242,32 +242,6 @@
       ]
     },
     {
-      "id": "c1df8c9f2a1edcc9cbf1d6b2",
-      "topic": "racing_games",
-      "title": "Forza Horizon 5 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2M1AxQXZOM0dQSEQydWVJSnhSckF2RFh2VGp4bUJScXA0RkJUMFJleDZkM1doSE5leVlpdGVMOHRtLWMzWE9Pcmw5RXpmUy1sRVIwWGZVZ0Vjb1U3SVNpQlBudnNPcnNPRm9Z?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Forza Horizon 5 Steam",
-      "published_utc": "2026-12-11T08:00:00+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2M1AxQXZOM0dQSEQydWVJSnhSckF2RFh2VGp4bUJScXA0RkJUMFJleDZkM1doSE5leVlpdGVMOHRtLWMzWE9Pcmw5RXpmUy1sRVIwWGZVZ0Vjb1U3SVNpQlBudnNPcnNPRm9Z?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T08:00:00+00:00",
-          "title": "Forza Horizon 5 - Steam"
-        }
-      ]
-    },
-    {
       "id": "edf6be34f57d2a5e2dd0e61c",
       "topic": "handhelds",
       "title": "Hogwarts Legacy - Steam",
@@ -1818,6 +1792,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "72053686eea3",
       "sources": [
         {
           "url": "https://www.gtplanet.net/mozas-ps5-wheels-launch-at-469-with-pureforce-in-gran-turismo-7-20261210",
@@ -5127,6 +5102,346 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T08:00:00+00:00",
           "title": "Hardpack Rally Demo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fefa6c7c83e4b2321365bb4a",
+      "topic": "peripherals",
+      "title": "MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNlhaeXBuaVVwb1h2eGJWR0hBYTlGbzJxZ25hTTBGaTN5SWdnQ1dQVjJWdDk2bjFvRVJ1UjZTSC1zOVhicFFVQkFnZVRuRzhOcDBkMmIwbWJBRVFvYlJUQlhhX0V6azZ4RHBkaVR6bHJzVVpQVTJZaUxSVXNHTF9VSXN3ZDZPNlpzZG9xV25Sa2dYODRoanlCWmNHdXNnYkk?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 GTPlanet",
+      "published_utc": "2026-12-11T02:23:52+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "72053686eea3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNlhaeXBuaVVwb1h2eGJWR0hBYTlGbzJxZ25hTTBGaTN5SWdnQ1dQVjJWdDk2bjFvRVJ1UjZTSC1zOVhicFFVQkFnZVRuRzhOcDBkMmIwbWJBRVFvYlJUQlhhX0V6azZ4RHBkaVR6bHJzVVpQVTJZaUxSVXNHTF9VSXN3ZDZPNlpzZG9xV25Sa2dYODRoanlCWmNHdXNnYkk?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T02:23:52+00:00",
+          "title": "MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "53022bf8f096c5a4b1965546",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-17-30.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZENxcFFrbmkwcjdkd1ZNeWFCN3lLTjhjcEtzRWRoOW5TRXdKUEp4VVd2YnF1N1ZsblFpeWxPZDNuNHJFcmZYLXlMbS01Y1hNYmNZa2tOTEU2bFdOdi1NblZOLVhzXzRVSFdfYXQ3cVQ4aWJYQkxMbTZiVmlFbHJiR3NaczEtVEluSG9PNFdRc3lWZGswd3pqUHVZblJiNDFXYVI4NVdETnFmX2xHdVRUN1ZSWWR6MVk?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-17-30.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZENxcFFrbmkwcjdkd1ZNeWFCN3lLTjhjcEtzRWRoOW5TRXdKUEp4VVd2YnF1N1ZsblFpeWxPZDNuNHJFcmZYLXlMbS01Y1hNYmNZa2tOTEU2bFdOdi1NblZOLVhzXzRVSFdfYXQ3cVQ4aWJYQkxMbTZiVmlFbHJiR3NaczEtVEluSG9PNFdRc3lWZGswd3pqUHVZblJiNDFXYVI4NVdETnFmX2xHdVRUN1ZSWWR6MVk?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-17-30.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "ea7e13e4ac28462d96f41c04",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-13-25.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUc3aWJfVi1tYTdCeGw5U1l0Ql9xTHdMTlRZUTZ1d3lFcWJRemVMeTVnRDg3X1AwbXlwaml4OGh5ZmpEcGFYQUNZUk51WVhiS1ZBZkN3QlljbkdXeWxSc0xmX1dRaVhOSVRpdVJhZlFweEJXTFYxV3JMa3NMc25xcV9mNjRDSUgxV3BYZVlKR3pXTGpNM3p3TWg4ajFRdDRvd2xQM25aeUJfMTdYaTlnZlBIdnhvT3c?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-13-25.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUc3aWJfVi1tYTdCeGw5U1l0Ql9xTHdMTlRZUTZ1d3lFcWJRemVMeTVnRDg3X1AwbXlwaml4OGh5ZmpEcGFYQUNZUk51WVhiS1ZBZkN3QlljbkdXeWxSc0xmX1dRaVhOSVRpdVJhZlFweEJXTFYxV3JMa3NMc25xcV9mNjRDSUgxV3BYZVlKR3pXTGpNM3p3TWg4ajFRdDRvd2xQM25aeUJfMTdYaTlnZlBIdnhvT3c?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-13-25.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "c12b80ab7c136e282919e42d",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-24-7.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVklwQ0JFblhiYnFQWHpoTE5WcjdGTTk2NDl1UDZFVkVUTFhFX0xGRDFTbUYxZE4zc1BHaTZnQkdhaHFoa3pTbEdoTUl6Q0xxTUZuQ0NndGlMcGJ4YkE4ZUdCRlNjSE9mLVJDeHNvUk5yZ2trV0R1alpWY1pGOXlCcDFqVlIxbHk0SjEwZExzTjdMRU8xSTNJZTA4eVZkbWoybFJaazZCTXNkVzluV2NxUlhYMmJRUQ?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-24-7.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVklwQ0JFblhiYnFQWHpoTE5WcjdGTTk2NDl1UDZFVkVUTFhFX0xGRDFTbUYxZE4zc1BHaTZnQkdhaHFoa3pTbEdoTUl6Q0xxTUZuQ0NndGlMcGJ4YkE4ZUdCRlNjSE9mLVJDeHNvUk5yZ2trV0R1alpWY1pGOXlCcDFqVlIxbHk0SjEwZExzTjdMRU8xSTNJZTA4eVZkbWoybFJaazZCTXNkVzluV2NxUlhYMmJRUQ?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-24-7.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "8f4b5d09f96a10244ed4334a",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-27-16.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRyX0dVLUM5b2VjcnM1WHY5SE9tblJGNlZDVm80VjVLVzBJQWJ4bkZYcHVNUVFBaml4VjJySUJITUdXcUdGWHM0NjEtNVV5ZmFfLWFHdnlVWDFocFYtaWJaNW4zNGpBZmY5R2JHREU1VVJoSzlPLUs4WEhRWE1yaG5YbTlHcW5ORHpwWUQ2dHN6bUMzTVFPRDJod2Z6UTI3X1BwZGNRM3RqREF4eG5LeThuVTAzNkU?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-27-16.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWRyX0dVLUM5b2VjcnM1WHY5SE9tblJGNlZDVm80VjVLVzBJQWJ4bkZYcHVNUVFBaml4VjJySUJITUdXcUdGWHM0NjEtNVV5ZmFfLWFHdnlVWDFocFYtaWJaNW4zNGpBZmY5R2JHREU1VVJoSzlPLUs4WEhRWE1yaG5YbTlHcW5ORHpwWUQ2dHN6bUMzTVFPRDJod2Z6UTI3X1BwZGNRM3RqREF4eG5LeThuVTAzNkU?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-27-16.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "987d2b7cd6be946d9fbbf5bc",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-21-29.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGlCc2NRU2xoaDNibWVoV1MyckJEdmZkSVhxOS0wOTZkckUyaGxQbGVNNmVyY0ZDZ3NyYTJhQTVoVWxvMDBobElZVzc4cUlna2MxWXdJMWR5a3dXcnNjYi1BbXNGTkdfbVF5MEthQVI1cTI1N0ZXX2UxcUZuY21jR3dMSDdNU2l5ZGJQQlJZamdmRXc4X2dIVUE2T251eU83Rm9RcHYtTENXWUFOQlFKbE4xZzNnS3M?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-21-29.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGlCc2NRU2xoaDNibWVoV1MyckJEdmZkSVhxOS0wOTZkckUyaGxQbGVNNmVyY0ZDZ3NyYTJhQTVoVWxvMDBobElZVzc4cUlna2MxWXdJMWR5a3dXcnNjYi1BbXNGTkdfbVF5MEthQVI1cTI1N0ZXX2UxcUZuY21jR3dMSDdNU2l5ZGJQQlJZamdmRXc4X2dIVUE2T251eU83Rm9RcHYtTENXWUFOQlFKbE4xZzNnS3M?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-21-29.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "f0c354aa5c038243a7a6d330",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-19-51.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0hpc29HRmVfWFhYNjQ1MU93MlVYMkhHWUlubURjU25wS0NZQUlGa0pDMjV0SHZoVXF4NWJOeFlQVTBuWHNURVdHUXZpcktyS1NKVklkUTRySW5sOEZDSk45bXN2bUVzcVlOYm5OQnpMWjZoMlBROVdha2ZnMHZmMTl1VkgzYnhSRnpKamlmc0Z5cnMtdFR6cjFNYVVFUHBaMlhPZkJ6N2FDZGpTM3VHRGhuR0ZGVUU?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-19-51.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0hpc29HRmVfWFhYNjQ1MU93MlVYMkhHWUlubURjU25wS0NZQUlGa0pDMjV0SHZoVXF4NWJOeFlQVTBuWHNURVdHUXZpcktyS1NKVklkUTRySW5sOEZDSk45bXN2bUVzcVlOYm5OQnpMWjZoMlBROVdha2ZnMHZmMTl1VkgzYnhSRnpKamlmc0Z5cnMtdFR6cjFNYVVFUHBaMlhPZkJ6N2FDZGpTM3VHRGhuR0ZGVUU?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-19-51.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "d0b914b30b0d65970df4471b",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-16-37.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXVNQlp6T2hXZVlFUzJiSnY4ekFiRTl5TFFEUEt0eHVMWVRFRHlQQ1Z6bWk5cTVxakdsZVdrNldFV3pMajN4czQ2WFlTc1psTW9hY3U1NWF6dURabHhySF9KbW9NTWI1UGJ0T3pTbXVJOVh2TGVEa2h4YUtUaldqUFNLMjVLTTdGbzM4RE9FLTRhcmcxN1VXdHNoSWFqc2NZUHNfdlp4di04YVptcmNXWlA3UEtHbWs?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-16-37.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXVNQlp6T2hXZVlFUzJiSnY4ekFiRTl5TFFEUEt0eHVMWVRFRHlQQ1Z6bWk5cTVxakdsZVdrNldFV3pMajN4czQ2WFlTc1psTW9hY3U1NWF6dURabHhySF9KbW9NTWI1UGJ0T3pTbXVJOVh2TGVEa2h4YUtUaldqUFNLMjVLTTdGbzM4RE9FLTRhcmcxN1VXdHNoSWFqc2NZUHNfdlp4di04YVptcmNXWlA3UEtHbWs?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-16-37.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "4226243da66ad78cae94eb70",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-10-2.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXdHaUJYRG85Nm9GM09OZXVwMFcxOWpYNUhWczlLcUM4emJRR2JFUUVCTmFnMElEYVRTSEM3NkwwZjdiYloyanhkNktpbUdod29rVjZPdGRlWUNIUU9oNGZsSjljWGVkQWZWOWk3QzZLdzdhT2VnM1NYb0hHcEZ5YktxSENTVDhiQlBDaXZib0xYR19SZjZnaDQ2VTc1SnlsQ2ZxNEF5OGh5MDVfdlB5YkY2OWJNdw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-10-2.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXdHaUJYRG85Nm9GM09OZXVwMFcxOWpYNUhWczlLcUM4emJRR2JFUUVCTmFnMElEYVRTSEM3NkwwZjdiYloyanhkNktpbUdod29rVjZPdGRlWUNIUU9oNGZsSjljWGVkQWZWOWk3QzZLdzdhT2VnM1NYb0hHcEZ5YktxSENTVDhiQlBDaXZib0xYR19SZjZnaDQ2VTc1SnlsQ2ZxNEF5OGh5MDVfdlB5YkY2OWJNdw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-10-2.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "59059698d15237dbbf9caa75",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-29-7.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEtNdW56VVNMNTJtMkVGd2h6TGdKdktrYmtvQy16UTB4M1VsOS1sZk9ON2FkeHJFYjlQSWVOV0R1eWJWWjRnd3BTZFhmM09MU2gxWWpTM1N2dlU0T2hPQjJ2RHFrcmNCbmZSdFdabmRtbncxZDJoNTZtdzNLZG9XSVBPSEtPZzBvM0xTd1dfZDFJTDV1dkVPNTdZdTd2SlFHMy1NclNjRlppVlFCNUdEMHZJREdNUQ?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-29-7.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEtNdW56VVNMNTJtMkVGd2h6TGdKdktrYmtvQy16UTB4M1VsOS1sZk9ON2FkeHJFYjlQSWVOV0R1eWJWWjRnd3BTZFhmM09MU2gxWWpTM1N2dlU0T2hPQjJ2RHFrcmNCbmZSdFdabmRtbncxZDJoNTZtdzNLZG9XSVBPSEtPZzBvM0xTd1dfZDFJTDV1dkVPNTdZdTd2SlFHMy1NclNjRlppVlFCNUdEMHZJREdNUQ?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-29-7.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "505adc60eea19fe20afbe5a5",
+      "topic": "racing_games",
+      "title": "GT5 Native PC Port Is Here - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdnBKNHF1TDZiYjNNX04wM3dlQnRCWWlOWG9Mc3MzSzh6S24zdzlnbExOSURDT2RjZWc2VTlSLXRITjdsVGRjWjBmYVZCUFFSRVhORHFRSHhOY1F4ZmxiYlRTdVZ1RENuWXNNc1ZoaW1BdW5oQ0FnXy1yNmktZw?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "GT5 Native PC Port Is Here GTPlanet",
+      "published_utc": "2026-12-11T13:36:11+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdnBKNHF1TDZiYjNNX04wM3dlQnRCWWlOWG9Mc3MzSzh6S24zdzlnbExOSURDT2RjZWc2VTlSLXRITjdsVGRjWjBmYVZCUFFSRVhORHFRSHhOY1F4ZmxiYlRTdVZ1RENuWXNNc1ZoaW1BdW5oQ0FnXy1yNmktZw?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T13:36:11+00:00",
+          "title": "GT5 Native PC Port Is Here - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "06909be625a6bdd5ad15889c",
+      "topic": "racing_games",
+      "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-22-48.webp - GTPlanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHVxZUNZNWZoMTZJUHVuWDVldktNWlpmNWpLYm1CRkdmajdZVUNHRUFYa0RCcGFMUHllZ1lZMFlPV2hTakxpdU5pbE51eHNpWVFQMmNhaHgtdG5fM2IyOWx0VXRNNGJ3WjBYUXdOUjE4aWR1QW1QckRRdVo1bVpYd1lBbVBxRE5vRkdaeFJ0ZzNvNmdzQmxkSV80MHBXZXJBYnVYdTVvTmVZWlNaNFI2UXYwckdqbWM?oc=5",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-22-48.webp GTPlanet",
+      "published_utc": "2026-12-11T05:58:04+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHVxZUNZNWZoMTZJUHVuWDVldktNWlpmNWpLYm1CRkdmajdZVUNHRUFYa0RCcGFMUHllZ1lZMFlPV2hTakxpdU5pbE51eHNpWVFQMmNhaHgtdG5fM2IyOWx0VXRNNGJ3WjBYUXdOUjE4aWR1QW1QckRRdVo1bVpYd1lBbVBxRE5vRkdaeFJ0ZzNvNmdzQmxkSV80MHBXZXJBYnVYdTVvTmVZWlNaNFI2UXYwckdqbWM?oc=5",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T05:58:04+00:00",
+          "title": "Screenshot_ks_abarth500_assetto_corse_knutstorp_10-11-126-22-22-48.webp - GTPlanet"
+        }
+      ]
+    },
+    {
+      "id": "7b588f0837b7d15b0a7d7c17",
+      "topic": "racing_games",
+      "title": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards - Steam",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GUW5lSW12RVdSVEZGTm9ZUEJBaWt2My1qeEd3Yk1SSUlKV2R2c2NUOGZaVEpWYW9vbWEwY2Q1ZjI2QWgyakJ6bW9FTFd0cHlvcEZla2oweVFRd3RLOTROQUpFTHU3ZExnUWwzME5pYUxraWNKcF9MMWhJVzRWcE0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards Steam",
+      "published_utc": "2026-12-11T11:52:10+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "c34287fbc444",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GUW5lSW12RVdSVEZGTm9ZUEJBaWt2My1qeEd3Yk1SSUlKV2R2c2NUOGZaVEpWYW9vbWEwY2Q1ZjI2QWgyakJ6bW9FTFd0cHlvcEZla2oweVFRd3RLOTROQUpFTHU3ZExnUWwzME5pYUxraWNKcF9MMWhJVzRWcE0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T11:52:10+00:00",
+          "title": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards - Steam"
         }
       ]
     }
