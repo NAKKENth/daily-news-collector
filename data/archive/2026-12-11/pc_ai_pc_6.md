@@ -1,7 +1,5 @@
-# pc / 2026-12-11 / 候補 251–295
+# pc / 2026-12-11 / 候補 251–293
 
-- [Posts by Ghadeer Ahmed H Alabandi - ROCm™ Blogs](https://news.google.com/rss/articles/CBMid0FVX3lxTE14YmtTQ1h3QXQ0akZaZUktVkh4V1J3ZFY4ZU42ZFNTUWY4dVhLTjAyd0VlYlRLTlR4ZlpmVWM1QnM4eEhaWW4wYzdDY0g1RWhzcHpzV0w3c1Q0Tk8tU2RFaHFSdnBwV0d2TUF2YldWRlItNjFkZW1n?oc=5) — AMD｜要確認｜2026-12-11T00:33:09+00:00 UTC｜discovery_index
-- [Posts by Mahzabeen Islam - ROCm™ Blogs](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xRkFmZlllWU9FVC0zZDlEVW5uSEc4VXBiUDA1MzFnMEJLSzd1cnJ6RkRJcl9GN1haMTVONDZjclVNeEl0b1VMNWtYYmlrOERoTVZTcEpoRzhMd290dFl3bVY1UlVTX1RyYmZV?oc=5) — AMD｜要確認｜2026-12-11T03:31:30+00:00 UTC｜discovery_index
 - [Posts by Preetesh Shah - ROCm™ Blogs](https://news.google.com/rss/articles/CBMiaEFVX3lxTE53YU85WUZfM3hqcDljZ1BUdnZ4Q1YwSzM3ZGxJdkNncS03cXMtSXQwaUdaQjZyYmJJaVpDQWtSeHk5WlFXdHV2aEJOUmM2MTU2a3BzZUh2Yk5uQkJFZTdQRl9nNG12Nnpy?oc=5) — AMD｜要確認｜2026-12-10T19:33:10+00:00 UTC｜discovery_index
 - [Posts by Saleel Kudchadker - ROCm™ Blogs](https://news.google.com/rss/articles/CBMibkFVX3lxTE13XzgtaGJRdDdDT2pGTTI3RGdXcWVXVENiNFlZTVdya2lWNlNOdVk4OGVIVTU0T0RVai1lYlhSdm1peEluajN2WG5IMkVFYmtEWGhILURqRU1NT1Z4a2gwU2Q0YnVaS3JkWWYteGdn?oc=5) — AMD｜要確認｜2026-12-11T08:32:58+00:00 UTC｜discovery_index
 - [Posts by Shweta Khatri - ROCm™ Blogs](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUbGdFbkp1S2tmQXRhV3BwcnVFUjZLQlN0cWhGUmg1ZU9BMGJ2OGxvNEVQS2hDOTRnQUdIRG42el9xTmtxYS1CdEpOblB0UFV6OTJFYlF0T2ZqY2g1M2lmcTNCbzc5c05w?oc=5) — AMD｜要確認｜2026-12-11T00:33:09+00:00 UTC｜discovery_index

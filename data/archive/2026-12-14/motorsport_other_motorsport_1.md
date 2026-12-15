@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-14 / 候補 1–46
+# other_motorsport / 2026-12-14 / 候補 1–47
 
 - [FIA F2とFIA F3、2027年よりオレカがエンジン供給開始と突如発表。メカクロームに別れ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DLVJqRm4yN3ZfeFAybHMtRWxIMVVTVmJqNDBjdHlzdGJCaG1qUGp5V2VtN3JaNGZUQ1g3dUdRSzRRbDUwR1NIa19ZNnlxc1E?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T14:53:46+00:00 UTC｜discovery_index
 - [SFルーキーテスト2番手の卜部和久が抱くWEC／耐久レースへの関心「自分なりに準備はしている」 - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lcDY2N1M0QkRTTDVqMU42ZktYN0J0S3VlR1pweVdTb1VVOWR4czZLV0p0U21YVHh1NmtYbkYySmE5bEYwMHE2cUNKMDBzcW1JWDJ2MXRB?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T00:25:00+00:00 UTC｜discovery_index
@@ -17,6 +17,7 @@
 - [【写真2】2026IMSAデイトナ公認テスト - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZdFp5OHI0ajJwZVFteUxWQ1pSMFAxWlg0Ync1OUk4Qy1KalhOVWtQTVZfS3hUWGJOZjM0RVF6TkZxeDUwV250Y19fYXJiZ0t4a2g0RzZCNA?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T22:24:00+00:00 UTC｜discovery_index
 - [【写真2】りー海夏澄（REALIZE KONDO RACING） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUbF9mUTVxQ2F2OGMzTHl2U1dmQU9GS2dIM3VFWDNiT2VIQXhVWllOSEUyZWhLejhUMy1oMXB1RzlPN3RzeUZZWHRqV19GekNvME5BY284Yw?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T04:29:00+00:00 UTC｜discovery_index
 - [【写真2】ホンダHRC渡辺社長インタビュー（2） - autosport web](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82eVozeWMtMnJYdWR3SHdxMXhhVXY3UW8yRng1OFlfQWJ4OE8zY3QwZ1NJYmFEaGRPczhkeUFWd0pEQzNzMEFhekZLai1MVzJ4LTVIbVlxZWVyLWt3VDktZzB0MEY?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T06:03:00+00:00 UTC｜discovery_index
+- [【写真2】小山美姫（KCMG） - autosport web](https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQVBxakV3VjRXSEtVeUFFakZzN0tRMW82UDdZc1lkQ1M0bXIzZHRQZFY4bFNzMVFsMWhBTEdsUGx5STJMcTY1czJVR1Z2eWRqRHpXaHRnLVpNNEtNYWxoVld3d3dmaG5WdWRTVlFraWI?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T06:48:00+00:00 UTC｜discovery_index
 - [【写真2】現場写真日記（2） - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JZEtac0pjTEJpaWxSTTZBTGd5bV9jU0JodUp2ZkN6VHJjMVhHVTlwMHJtZ3lmVFRNaTJ5Tmp5TVFJcUxHMTFVY05Zd1hqYkJxWjRRMWZxaDNJZUZWUlQ1TWpB?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T09:20:00+00:00 UTC｜discovery_index
 - [【写真3】ホンダHRC渡辺社長インタビュー（1） - autosport web](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NRGhYWHdvbW5mYjZpWG41VFNLMFZpU3BRbW1xcFJxS2hObFZsOW5rNm9acy1ySVRxaHBDcVd4QWk0MFNPZEc1bXI2Z2pJZnk0ZjJWSzltVDNzcHZweUlfN1dmQ0E?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T05:17:00+00:00 UTC｜discovery_index
 - [【写真3】ホンダHRC渡辺社長インタビュー（2） - autosport web](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxbVBuUFFuNm1SNVBBM2M4MjBJS0VzQTFzWnVDUXlWMVBVOC00cE1LMHhiMXpDelp0ODd3bmgyWTNFWWhXZUJhQktVckpCUXFyNmV5RzRXc3FsNU0wYU9NZjlWcFM?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T06:03:00+00:00 UTC｜discovery_index

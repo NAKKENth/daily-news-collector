@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "709f9ad3a60fa06930104734",
-      "topic": "pc",
-      "title": "Agentic Coding - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "Agentic Coding - NVIDIA Build NVIDIA",
-      "published_utc": "2026-12-11T13:57:02+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T13:57:02+00:00",
-          "title": "Agentic Coding - NVIDIA Build - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "5136200f3261bff07d6bb43b",
       "topic": "ai",
       "title": "Retiring Advanced and Standard Voice in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -678,32 +652,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-10T19:50:45+00:00",
           "title": "Schedule recurring tasks in Claude Cowork | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "1f49777fd66d17f8f4f2ee7a",
-      "topic": "pc",
-      "title": "December 2026 announcements - Partner Center announcements - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "December 2026 announcements - Partner Center announcements Microsoft Learn",
-      "published_utc": "2026-12-11T09:34:22+00:00",
-      "date_jst": "2026-12-11",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9oV3pDRGVzb0loLWttNzUtRUljWTA0VkZNeVBuazBLZXF0aUMtWDEzVUo1dUNCLXZnNWhRQXVYY0M3cXBLNWptOWlhLUNhblB1dTRwMVY2MkRlWnJyNFdNckdlSzVHdFZTbVpfTllmdkZjNmx5elRIZjFQbEYzUG5n?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T09:34:22+00:00",
-          "title": "December 2026 announcements - Partner Center announcements - Microsoft Learn"
         }
       ]
     },

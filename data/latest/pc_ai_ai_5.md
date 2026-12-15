@@ -1,0 +1,35 @@
+# ai / 2026-12-15 / 候補 201–233
+
+- [Use live artifacts in Claude Cowork | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnluLWV1aUQ1UVI0WDRMNlZmZVZ4VEFyS0Z2SnZQcTZTYTRfS3BfSlZCYjRnR2hBejBXRXNFN1QxN2FJX05MTE5SNUdDcnoxcmV6blh0cks4c1FiRHd2U2pjVVBmM0xPUnJ4cTRCaGxpQlhJWlRxcXBIbGl4WXNGbXpmaVYtUENPYWxj?oc=5) — Claude Help｜要確認｜2026-12-15T00:14:29+00:00 UTC｜discovery_index
+- [Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5) — OpenAI Help｜要確認｜2026-12-15T01:52:09+00:00 UTC｜discovery_index
+- [Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5) — Reuters AI｜要確認｜2026-12-15T01:05:42+00:00 UTC｜discovery_index
+- [What is Copilot Managed Runtime - Microsoft Learn](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwTFlXYm9veUdJUGstRGMybG5ZRUN1LTJLUlExY3RxRE5sckRXSjkySnlYekQzQkY0U1dMSnlLNzAyODlPenhzZkNGbVVod20zTkRfcnl6QUVQNmdBQ2pMZmZWbVJtaUVHdUxyUk1leENWT2VR?oc=5) — Microsoft Windows｜要確認｜2026-12-15T02:37:51+00:00 UTC｜discovery_index
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
+- [Gemini Apps limits & feature availability：ページ変更を観測（要差分確認）](https://support.google.com/gemini/answer/16275805?hl=en) — Google AI｜要確認｜日時不明 UTC｜observed_change
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

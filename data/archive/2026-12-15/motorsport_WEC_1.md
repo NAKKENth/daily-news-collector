@@ -1,0 +1,23 @@
+# WEC / 2026-12-15 / 候補 1–21
+
+- [13 Autosport Reveals Livery for Bathurst 12H Effort](https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort) — Sportscar365｜要確認｜2026-12-14T21:00:40+00:00 UTC｜feed_published
+- [13 Autosport To Contest Bathurst 12 Hour](https://www.dailysportscar.com/2026/12/14/13-autosport-to-contest-bathurst-12-hour.html) — DailySportscar｜要確認｜2026-12-14T21:00:16+00:00 UTC｜feed_published
+- [Baker, Stallion Join Forces for Two-Car TCR Effort in 2027](https://sportscar365.com/imsa/impc/baker-stallion-join-forces-for-two-car-tcr-effort-in-2027) — Sportscar365｜要確認｜2026-12-14T16:00:19+00:00 UTC｜feed_published
+- [Boutsen VDS Exits GTWC Europe](https://www.dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html) — DailySportscar｜要確認｜2026-12-15T11:25:17+00:00 UTC｜feed_published
+- [Boutsen VDS Exits GTWC Europe After 15 Seasons](https://sportscar365.com/sro/world-challenge-europe/boutsen-vds-exits-gtwc-europe-after-15-seasons) — Sportscar365｜要確認｜2026-12-15T12:08:41+00:00 UTC｜feed_published
+- [Dienst & Salikhov Crowned GTWC Europe Bronze Cup Champions](https://www.dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html) — DailySportscar｜要確認｜2026-12-14T15:32:34+00:00 UTC｜feed_published
+- [Double-Header Format Confirmed For 24H Nürburgring Prologue](https://www.dailysportscar.com/2026/12/15/double-header-format-confirmed-for-24h-nurburgring-prologue.html) — DailySportscar｜要確認｜2026-12-15T13:28:56+00:00 UTC｜feed_published
+- [Flying Lizard Enters BMW for Daytona Season Opener](https://sportscar365.com/imsa/impc/flying-lizard-enters-daytona-season-opener-with-bmw) — Sportscar365｜要確認｜2026-12-14T20:38:31+00:00 UTC｜feed_published
+- [Flynt Schuring, Job, Rogers Join as Porsche Contracted Drivers](https://sportscar365.com/industry/flynt-schuring-job-rogers-promoted-to-porsche-contracted-drivers) — Sportscar365｜要確認｜2026-12-14T21:02:32+00:00 UTC｜feed_published
+- [Honda Announces 2027 GT500 Drivers](https://www.dailysportscar.com/2026/12/15/honda-announces-2027-gt500-drivers.html) — DailySportscar｜要確認｜2026-12-15T09:40:30+00:00 UTC｜feed_published
+- [Honda Reveals 2027 Drivers, More HRC Involvement in No. 8](https://sportscar365.com/other-series/super-gt/honda-reveals-2027-drivers-more-hrc-involvement-in-no-8) — Sportscar365｜要確認｜2026-12-15T08:30:33+00:00 UTC｜feed_published
+- [IDEC Sport Finalises 2027 Roster](https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html) — DailySportscar｜要確認｜2026-12-14T18:24:33+00:00 UTC｜feed_published
+- [IDEC Sport Recruits Lomko, Pradel, Quintarelli](https://sportscar365.com/lemans/elms/idec-sport-recruits-lomko-pradel-quintarelli) — Sportscar365｜要確認｜2026-12-14T19:52:58+00:00 UTC｜feed_published
+- [INSIGHT: Why Genesis Felt ‘Satisfied’ & ‘Frustrated’ in Year 1](https://sportscar365.substack.com/p/insight-why-genesis-feels-satisfied) — Sportscar365｜要確認｜2026-12-15T13:53:06+00:00 UTC｜feed_published
+- [Leinders: Optimum Keeping GT3 Car Options Open for 2028](https://sportscar365.com/sro/world-challenge-europe/leinders-optimum-keeping-car-options-open-for-2028) — Sportscar365｜要確認｜2026-12-15T13:30:16+00:00 UTC｜feed_published
+- [Salikhov, Dienst Inherit Combined Bronze Cup Title](https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title) — Sportscar365｜要確認｜2026-12-14T16:54:45+00:00 UTC｜feed_published
+- [Tate, Brian Pritt Join Round 3 Racing for Next Year](https://sportscar365.com/imsa/mustang-challenge-na/tate-brian-pritt-join-round-3-racing-for-2027) — Sportscar365｜要確認｜2026-12-15T13:00:01+00:00 UTC｜feed_published
+- [VPX Planning Expanded Aston Martin Vantage GT4 Entry](https://sportscar365.com/sro/gt4-america/vpx-plans-expanded-aston-martin-entry-for-2027) — Sportscar365｜要確認｜2026-12-14T16:00:59+00:00 UTC｜feed_published
+- [Viessmann Acquires Minority Stake in United Autosports](https://sportscar365.com/lemans/elms/viessmann-acquires-minority-stake-in-united-autosports) — Sportscar365｜要確認｜2026-12-15T09:00:22+00:00 UTC｜feed_published
+- [Viessmann Sports Group Named Strategic Shareholder Of United Autosports](https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html) — DailySportscar｜要確認｜2026-12-15T13:14:37+00:00 UTC｜feed_published
+- [Øgaard Joins Selected Car Racing For Spa 24H](https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html) — DailySportscar｜要確認｜2026-12-15T08:24:57+00:00 UTC｜feed_published

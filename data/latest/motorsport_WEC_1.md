@@ -1,12 +1,23 @@
-# WEC / 2026-12-14 / 候補 1–10
+# WEC / 2026-12-15 / 候補 1–21
 
-- [Champions Crowned at SRO Awards in New York City](https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city) — Sportscar365｜要確認｜2026-12-13T17:21:37+00:00 UTC｜feed_published
-- [Doonan: IMSA Still “Closely Involved” in 2030 Regs Process](https://sportscar365.com/imsa/iwsc/doonan-imsa-still-closely-involved-in-2030-regs-process) — Sportscar365｜要確認｜2026-12-14T12:00:34+00:00 UTC｜feed_published
-- [Eng Joins Aston Martin Racing](https://www.dailysportscar.com/2026/12/14/eng-joins-aston-martin-racing.html) — DailySportscar｜要確認｜2026-12-14T09:28:43+00:00 UTC｜article_metadata
-- [Eng Joins Aston Martin as Factory Driver for 2027](https://sportscar365.com/sro/world-challenge-europe/eng-joins-aston-martin-as-factory-driver-for-2027) — Sportscar365｜要確認｜2026-12-14T09:00:52+00:00 UTC｜feed_published
-- [GT News Notebook](https://www.dailysportscar.com/2026/12/14/gt-news-notebook-28.html) — DailySportscar｜要確認｜2026-12-14T14:43:25+00:00 UTC｜article_metadata
-- [JTR Confirms Two Full-Season Porsche GT4 Entries](https://sportscar365.com/imsa/impc/jtr-confirms-two-full-season-porsche-gt4-entries) — Sportscar365｜要確認｜2026-12-14T12:45:46+00:00 UTC｜feed_published
-- [SRO Champions Celebrated In New York](https://www.dailysportscar.com/2026/12/13/sro-champions-celebrated-in-new-york.html) — DailySportscar｜要確認｜2026-12-13T16:31:03+00:00 UTC｜article_metadata
-- [Triarsi Commits to Endurance Cup; Factory Lineup in GTD Pro](https://sportscar365.com/imsa/iwsc/triarsi-commits-to-full-endurance-cup-with-ferrari) — Sportscar365｜要確認｜2026-12-14T11:59:42+00:00 UTC｜feed_published
-- [Watch Sights & Sounds from IMSA-Sanctioned Daytona Test](https://sportscar365.com/videos/watch-the-sights-sounds-from-imsa-sanctioned-daytona-test) — Sportscar365｜要確認｜2026-12-14T05:01:24+00:00 UTC｜feed_published
-- [Epic Imola overtake earns Fleming FIA ‘Action of the Year’ award - FIA WEC](https://news.google.com/rss/articles/CBMioAFBVV95cUxPREN4TkZLcHEwN1BNTW15YXZNMmdyUUdHYmpIM2laUEg3c1VJVG5tUDVqeHBtSmRhX3lLdW5vS28yRkhPYlR5cXZzWDBpcFVzMXZ1THRPbE9aWmNETFZocjZtSXdKNVU2MFV4VlZSY0xnLVFVUnRPZXVUVUZjeE1MS1QtQUtDSC10VjVyX1ByYkMwTWVHSHo1N0FKOWFZQUN6?oc=5) — FIA WEC｜要確認｜2026-12-14T11:00:00+00:00 UTC｜discovery_index
+- [13 Autosport Reveals Livery for Bathurst 12H Effort](https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort) — Sportscar365｜要確認｜2026-12-14T21:00:40+00:00 UTC｜feed_published
+- [13 Autosport To Contest Bathurst 12 Hour](https://www.dailysportscar.com/2026/12/14/13-autosport-to-contest-bathurst-12-hour.html) — DailySportscar｜要確認｜2026-12-14T21:00:16+00:00 UTC｜feed_published
+- [Baker, Stallion Join Forces for Two-Car TCR Effort in 2027](https://sportscar365.com/imsa/impc/baker-stallion-join-forces-for-two-car-tcr-effort-in-2027) — Sportscar365｜要確認｜2026-12-14T16:00:19+00:00 UTC｜feed_published
+- [Boutsen VDS Exits GTWC Europe](https://www.dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html) — DailySportscar｜要確認｜2026-12-15T11:25:17+00:00 UTC｜feed_published
+- [Boutsen VDS Exits GTWC Europe After 15 Seasons](https://sportscar365.com/sro/world-challenge-europe/boutsen-vds-exits-gtwc-europe-after-15-seasons) — Sportscar365｜要確認｜2026-12-15T12:08:41+00:00 UTC｜feed_published
+- [Dienst & Salikhov Crowned GTWC Europe Bronze Cup Champions](https://www.dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html) — DailySportscar｜要確認｜2026-12-14T15:32:34+00:00 UTC｜feed_published
+- [Double-Header Format Confirmed For 24H Nürburgring Prologue](https://www.dailysportscar.com/2026/12/15/double-header-format-confirmed-for-24h-nurburgring-prologue.html) — DailySportscar｜要確認｜2026-12-15T13:28:56+00:00 UTC｜feed_published
+- [Flying Lizard Enters BMW for Daytona Season Opener](https://sportscar365.com/imsa/impc/flying-lizard-enters-daytona-season-opener-with-bmw) — Sportscar365｜要確認｜2026-12-14T20:38:31+00:00 UTC｜feed_published
+- [Flynt Schuring, Job, Rogers Join as Porsche Contracted Drivers](https://sportscar365.com/industry/flynt-schuring-job-rogers-promoted-to-porsche-contracted-drivers) — Sportscar365｜要確認｜2026-12-14T21:02:32+00:00 UTC｜feed_published
+- [Honda Announces 2027 GT500 Drivers](https://www.dailysportscar.com/2026/12/15/honda-announces-2027-gt500-drivers.html) — DailySportscar｜要確認｜2026-12-15T09:40:30+00:00 UTC｜feed_published
+- [Honda Reveals 2027 Drivers, More HRC Involvement in No. 8](https://sportscar365.com/other-series/super-gt/honda-reveals-2027-drivers-more-hrc-involvement-in-no-8) — Sportscar365｜要確認｜2026-12-15T08:30:33+00:00 UTC｜feed_published
+- [IDEC Sport Finalises 2027 Roster](https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html) — DailySportscar｜要確認｜2026-12-14T18:24:33+00:00 UTC｜feed_published
+- [IDEC Sport Recruits Lomko, Pradel, Quintarelli](https://sportscar365.com/lemans/elms/idec-sport-recruits-lomko-pradel-quintarelli) — Sportscar365｜要確認｜2026-12-14T19:52:58+00:00 UTC｜feed_published
+- [INSIGHT: Why Genesis Felt ‘Satisfied’ & ‘Frustrated’ in Year 1](https://sportscar365.substack.com/p/insight-why-genesis-feels-satisfied) — Sportscar365｜要確認｜2026-12-15T13:53:06+00:00 UTC｜feed_published
+- [Leinders: Optimum Keeping GT3 Car Options Open for 2028](https://sportscar365.com/sro/world-challenge-europe/leinders-optimum-keeping-car-options-open-for-2028) — Sportscar365｜要確認｜2026-12-15T13:30:16+00:00 UTC｜feed_published
+- [Salikhov, Dienst Inherit Combined Bronze Cup Title](https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title) — Sportscar365｜要確認｜2026-12-14T16:54:45+00:00 UTC｜feed_published
+- [Tate, Brian Pritt Join Round 3 Racing for Next Year](https://sportscar365.com/imsa/mustang-challenge-na/tate-brian-pritt-join-round-3-racing-for-2027) — Sportscar365｜要確認｜2026-12-15T13:00:01+00:00 UTC｜feed_published
+- [VPX Planning Expanded Aston Martin Vantage GT4 Entry](https://sportscar365.com/sro/gt4-america/vpx-plans-expanded-aston-martin-entry-for-2027) — Sportscar365｜要確認｜2026-12-14T16:00:59+00:00 UTC｜feed_published
+- [Viessmann Acquires Minority Stake in United Autosports](https://sportscar365.com/lemans/elms/viessmann-acquires-minority-stake-in-united-autosports) — Sportscar365｜要確認｜2026-12-15T09:00:22+00:00 UTC｜feed_published
+- [Viessmann Sports Group Named Strategic Shareholder Of United Autosports](https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html) — DailySportscar｜要確認｜2026-12-15T13:14:37+00:00 UTC｜feed_published
+- [Øgaard Joins Selected Car Racing For Spa 24H](https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html) — DailySportscar｜要確認｜2026-12-15T08:24:57+00:00 UTC｜feed_published

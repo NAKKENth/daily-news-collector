@@ -1,11 +1,10 @@
-# smartphones / 2026-12-12 / 候補 1–23
+# smartphones / 2026-12-12 / 候補 1–22
 
 - [MS、スマートフォン連携アプリ等で通話できない不具合を修正。Windows11にKB5143899やKB5143901を緊急リリース](https://www.nichepcgamer.com/archives/post-134850.html) — NichePCGamer｜優先｜2026-12-12T02:13:31+00:00 UTC｜feed_published
 - [New iPhone Duo ad arrives as supply catches up just in time for the holidays](https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php) — GSMArena｜優先｜2026-12-11T17:41:02+00:00 UTC｜article_metadata
 - [150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship?](https://www.notebookcheck.net/150-hours-with-the-Bambu-Lab-H3C-Is-it-worth-upgrading-to-the-nine-toolhead-flagship.1475721.0.html) — Notebookcheck mobile｜要確認｜2026-12-12T10:22:00+00:00 UTC｜feed_published
 - [49歳新社長に託された「ホンダの逆襲」　破談後も日産と「車の頭脳」を分け合うワケ（1/4 ページ）](https://www.itmedia.co.jp/business/articles/2612/12/news016.html) — ITmedia Mobile｜要確認｜2026-12-11T23:15:00+00:00 UTC｜article_metadata
 - [Google Fitbit Air gets 12 new sports modes and improved tracking](https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php) — GSMArena｜要確認｜2026-12-12T01:01:02+00:00 UTC｜article_metadata
-- [Height-adjustable and rainbow light for the home office: Maidesite Rainbow review](https://www.notebookcheck.net/Height-adjustable-and-rainbow-light-for-the-home-office-Maidesite-Rainbow-review.1475790.0.html) — Notebookcheck mobile｜要確認｜2026-12-12T10:19:00+00:00 UTC｜feed_published
 - [Huawei MatePad Air Z hands-on](https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php) — GSMArena｜要確認｜2026-12-12T14:01:02+00:00 UTC｜article_metadata
 - [Motorola Signature 27 gets taken apart on video, here&#039;s how repairable it is](https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php) — GSMArena｜要確認｜2026-12-12T06:07:02+00:00 UTC｜article_metadata
 - [New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max](https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php) — GSMArena｜要確認｜2026-12-11T16:51:02+00:00 UTC｜article_metadata

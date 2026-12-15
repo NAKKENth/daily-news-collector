@@ -65,7 +65,7 @@
       "source": "AMD",
       "publisher": "AMD",
       "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-13T20:29:04+00:00",
+      "published_utc": "2026-12-14T14:07:33+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +78,7 @@
           "source": "AMD",
           "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T20:29:04+00:00",
+          "published_utc": "2026-12-14T14:07:33+00:00",
           "title": "export-compliance-review - AMD - AMD"
         }
       ]
@@ -114,32 +114,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "8a5317a0eb77f815bc13be5a",
-      "topic": "ai",
-      "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using College Planner in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T09:25:28+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T09:25:28+00:00",
-          "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "ab915c0ad48344a6ed98cfea",
       "topic": "ai",
       "title": "Healthcare model configurations in the OpenAI API | OpenAI Help Center - OpenAI Help Center",
@@ -162,32 +136,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T08:54:22+00:00",
           "title": "Healthcare model configurations in the OpenAI API | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-13T18:03:08+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:03:08+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
         }
       ]
     },
@@ -218,14 +166,14 @@
       ]
     },
     {
-      "id": "50ba6faabdade67805abbd22",
+      "id": "394451f198a5a601d6474f8e",
       "topic": "ai",
-      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
+      "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T13:50:52+00:00",
+      "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-13T16:48:29+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -234,38 +182,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T13:50:52+00:00",
-          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "662da95a8140ee9e81006a06",
-      "topic": "ai",
-      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T10:25:27+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T10:25:27+00:00",
-          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-13T16:48:29+00:00",
+          "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -298,11 +220,11 @@
     {
       "id": "0d31a0ae272254ca0e1d9391",
       "topic": "pc",
-      "title": "GTC DC - NVIDIA - NVIDIA",
+      "title": "Spotlight Sessions - NVIDIA - NVIDIA",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IemdPMlFmM0dEeldWZTRCdkdKaW9HVl9GLXZhdGxFRzF4V2xQM0ZMcjhPdzNmTU9qOVJoOGNlZUtHeElPbVNZMDN1bUg5d0ZickJlcnUzRGtvVTA4YXRkVU1USEpQTU1ZN0lzRGhHWmE3bkZzd3QwVVZR?oc=5",
       "source": "NVIDIA",
       "publisher": "NVIDIA",
-      "description": "GTC DC - NVIDIA NVIDIA",
+      "description": "Spotlight Sessions - NVIDIA NVIDIA",
       "published_utc": "2026-12-14T13:48:15+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
@@ -317,7 +239,7 @@
           "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T13:48:15+00:00",
-          "title": "GTC DC - NVIDIA - NVIDIA"
+          "title": "Spotlight Sessions - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -344,32 +266,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T16:55:40+00:00",
           "title": "Exporting data from a ChatGPT Edu workspace | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "7fc606143c9656859bac7364",
-      "topic": "ai",
-      "title": "Launching campaigns in Ads Manager | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaE5pSGxpa3VQYUZzWGdjTVhCMWFlVjdQZUFMQkJiY2IxajRIS2QzX3duUExGck5NUHZ1blM5YTdWMV9KT1pISzlVenhSdGYzZmJJeXNaeF9xZ0dvNHVJek10Z21HSHBMdVNSV0YwY3BKdVloWFhWeUllN1VNMjJhdmZLQ0hUUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Launching campaigns in Ads Manager | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T06:42:01+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaE5pSGxpa3VQYUZzWGdjTVhCMWFlVjdQZUFMQkJiY2IxajRIS2QzX3duUExGck5NUHZ1blM5YTdWMV9KT1pISzlVenhSdGYzZmJJeXNaeF9xZ0dvNHVJek10Z21HSHBMdVNSV0YwY3BKdVloWFhWeUllN1VNMjJhdmZLQ0hUUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T06:42:01+00:00",
-          "title": "Launching campaigns in Ads Manager | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -459,7 +355,7 @@
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
       "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 4～7冊: 5％還元 […]",
-      "published_utc": "2026-12-13T15:59:30+00:00",
+      "published_utc": "2026-12-14T05:59:30+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -472,8 +368,34 @@
           "source": "NichePCGamer",
           "publisher": "NichePCGamer",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-13T15:59:30+00:00",
+          "published_utc": "2026-12-14T05:59:30+00:00",
           "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元"
+        }
+      ]
+    },
+    {
+      "id": "27f51e958ca4d893220ba93b",
+      "topic": "ai",
+      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-13T16:54:33+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T16:54:33+00:00",
+          "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1072,32 +994,6 @@
       ]
     },
     {
-      "id": "fc9aa0d6351d72ab0de89afc",
-      "topic": "pc",
-      "title": "50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中",
-      "url": "https://www.nichepcgamer.com/archives/post-134875.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、Kindle本を購入すると50％がポイント還元される『Kindle本Amazonマンガ年末7DAYS祭』が開催されています。人気のマンガが日替わりで50％ポイント還元という非常にお得なキャンペーンとなっ […]",
-      "published_utc": "2026-12-14T05:07:02+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134875.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-14T05:07:02+00:00",
-          "title": "50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中"
-        }
-      ]
-    },
-    {
       "id": "20acf91bcecaaa79c2d4c629",
       "topic": "ai",
       "title": "Claude users’ biggest request is AI safety",
@@ -1524,32 +1420,6 @@
       ]
     },
     {
-      "id": "cfeea5d1c4d54bd8bf2254ba",
-      "topic": "pc",
-      "title": "AMD Software: Adrenalin Edition 26.10.60 Driver Release Notes - AMD",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0l0enZKU2pYN3hxdlR2a2hxeVpBc1lFXzNKUTlIMGlib3pkRGxqU3U4YXQ0N1JVSWo0Mm5DSDZmeVljcm4taU1IU0ozSk5IUS1CekRhbDhhRmdNY08xeDFFUzc3dzVzMTkxaTVPYTBMN3dlaFpxUTJMcldaYnc3RkFHS1kySk1FN2M3NzZLZW1GZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "AMD Software: Adrenalin Edition 26.10.60 Driver Release Notes AMD",
-      "published_utc": "2026-12-13T17:42:07+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0l0enZKU2pYN3hxdlR2a2hxeVpBc1lFXzNKUTlIMGlib3pkRGxqU3U4YXQ0N1JVSWo0Mm5DSDZmeVljcm4taU1IU0ozSk5IUS1CekRhbDhhRmdNY08xeDFFUzc3dzVzMTkxaTVPYTBMN3dlaFpxUTJMcldaYnc3RkFHS1kySk1FN2M3NzZLZW1GZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T17:42:07+00:00",
-          "title": "AMD Software: Adrenalin Edition 26.10.60 Driver Release Notes - AMD"
-        }
-      ]
-    },
-    {
       "id": "56aff8677c2763c42d18d58c",
       "topic": "smartphones",
       "title": "Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review",
@@ -1688,32 +1558,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T16:46:35+00:00",
           "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "c2e851b6ecc4f25b6c4bfd6e",
-      "topic": "ai",
-      "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
-      "published_utc": "2026-12-14T07:36:44+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T07:36:44+00:00",
-          "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters"
         }
       ]
     },
@@ -2717,7 +2561,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "South Korea to launch free homegrown AI service taking on foreign rivals Reuters",
-      "published_utc": "2026-12-14T07:07:54+00:00",
+      "published_utc": "2026-12-14T05:10:00+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2730,7 +2574,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T07:07:54+00:00",
+          "published_utc": "2026-12-14T05:10:00+00:00",
           "title": "South Korea to launch free homegrown AI service taking on foreign rivals - Reuters"
         }
       ]
@@ -2821,7 +2665,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users Reuters",
-      "published_utc": "2026-12-14T04:59:00+00:00",
+      "published_utc": "2026-12-14T13:28:49+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2834,7 +2678,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T04:59:00+00:00",
+          "published_utc": "2026-12-14T13:28:49+00:00",
           "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users - Reuters"
         }
       ]
@@ -4054,6 +3898,32 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "35de9501caf6d474d900a78a",
+      "topic": "ai",
+      "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Wall Street indexes fall 1% as AI concerns persist Reuters",
+      "published_utc": "2026-12-14T11:11:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:11:00+00:00",
+          "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters"
+        }
+      ]
     },
     {
       "id": "7ffd1f9a59ed5fc18609e348",
@@ -5808,17 +5678,17 @@
     {
       "id": "b9b97e61b4890c07d3c60f8d",
       "topic": "pc",
-      "title": "AMD Radeon RX 9000シリーズ、値上げが少し延期 ［Update 1］",
+      "title": "AMD Radeon RX 9000シリーズ、値上げが少し延期",
       "url": "https://www.nichepcgamer.com/archives/post-134904.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "AMD Radeon RX 9000シリーズの値上げが少し延期された模様です。 中国サプライチェーンの情報筋は以下のように述べています。 AMD製品を扱うグラボメーカー(AIB)各社は、現在の価格動...",
+      "description": "AMD Radeon RX 9000シリーズの値上げが少し延期された模様です。 [shudoxxx] 中国サプライチェーンの情報筋は以下のように述べています。 AMD製品を扱うグラボメーカー(AIB)各社は、現在の価格動 […]",
       "published_utc": "2026-12-14T05:08:45+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "priority",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -5827,7 +5697,7 @@
           "publisher": "NichePCGamer",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T05:08:45+00:00",
-          "title": "AMD Radeon RX 9000シリーズ、値上げが少し延期 ［Update 1］"
+          "title": "AMD Radeon RX 9000シリーズ、値上げが少し延期"
         }
       ],
       "discovery_url": null,
@@ -7764,32 +7634,6 @@
       ]
     },
     {
-      "id": "650f58991b3d71c49c219842",
-      "topic": "ai",
-      "title": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDF6WHlWbkRjWU9jWXFBMngwckdjeXNQUUFISGhSLXBrNnJaTHRFLURtS1ZfQWFxc0sxSjNlaVpISkZDSXFVSzEyY3FwUXhldmtacl96Wm96VzhyS0VxNi14MEZxVWViNHl2Z3B6WURiTVFHWUM1YVhzU2h3YUE4N2FDRFctT3ZKcFQwX2RZR3A1clR4OFVhVlNpV1JlTjEwS0RoSA?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) Reuters",
-      "published_utc": "2026-12-14T11:25:00+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDF6WHlWbkRjWU9jWXFBMngwckdjeXNQUUFISGhSLXBrNnJaTHRFLURtS1ZfQWFxc0sxSjNlaVpISkZDSXFVSzEyY3FwUXhldmtacl96Wm96VzhyS0VxNi14MEZxVWViNHl2Z3B6WURiTVFHWUM1YVhzU2h3YUE4N2FDRFctT3ZKcFQwX2RZR3A1clR4OFVhVlNpV1JlTjEwS0RoSA?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:25:00+00:00",
-          "title": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters"
-        }
-      ]
-    },
-    {
       "id": "ba6b0c71a382b13863d7c834",
       "topic": "ai",
       "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
@@ -7812,6 +7656,578 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T09:17:48+00:00",
           "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "f567ac5006fd526b7f8f1f4d",
+      "topic": "pc",
+      "title": "Intern - HBM Manufacturing Operations Improvement Technician - Micron",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORTllaktiZjcwTFVHV18xeGQybFo1bkVoSzBKRGtYdHZBakdESmRLZjdOdHcxdU9hb0phcjFDd2xTQl84Q2I3dktiazFxYjZpV0hKSUVReXk5UlhDaXA2OVFPcE9HdnYxRXFkcVNUSWxUY2hmYnkxMTloOUNNNmVnN3ZDTXF3dm5rV2lhOVNpelFIY19Wck5wa0s1WkxlV0RHWHhTbWFzZ1hLUjNNNG1ZY0E4dTJtdmtNS041bkQ0LXYxODJQTTBvdjR0VTdFaTlPXzFCckJFUnN3ZnZO?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern - HBM Manufacturing Operations Improvement Technician Micron",
+      "published_utc": "2026-12-14T06:29:50+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORTllaktiZjcwTFVHV18xeGQybFo1bkVoSzBKRGtYdHZBakdESmRLZjdOdHcxdU9hb0phcjFDd2xTQl84Q2I3dktiazFxYjZpV0hKSUVReXk5UlhDaXA2OVFPcE9HdnYxRXFkcVNUSWxUY2hmYnkxMTloOUNNNmVnN3ZDTXF3dm5rV2lhOVNpelFIY19Wck5wa0s1WkxlV0RHWHhTbWFzZ1hLUjNNNG1ZY0E4dTJtdmtNS041bkQ0LXYxODJQTTBvdjR0VTdFaTlPXzFCckJFUnN3ZnZO?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T06:29:50+00:00",
+          "title": "Intern - HBM Manufacturing Operations Improvement Technician - Micron"
+        }
+      ]
+    },
+    {
+      "id": "3190769bf636949989c0e13e",
+      "topic": "pc",
+      "title": "Senior SRE Engineer | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXY1MFduT3k3aHNuSDJLakJNa2VwZHpZay1CNXVaeXA2cHJuZFMxcTlrX1hiRm1zV1B2T3BmNXlSM0lJVDZnRGlLcXRuNGlNTW5tdTd4STNYamNEXzJSdmJ3ZExMa3hWZ05NRmVrYVlHaDJBVW9tZWJzSFNGeF9VYVNqdVRDSF9qZ1BlMzJRODZzeWlzOUF2YVVuWGkxcXc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior SRE Engineer | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-12-13T16:44:28+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXY1MFduT3k3aHNuSDJLakJNa2VwZHpZay1CNXVaeXA2cHJuZFMxcTlrX1hiRm1zV1B2T3BmNXlSM0lJVDZnRGlLcXRuNGlNTW5tdTd4STNYamNEXzJSdmJ3ZExMa3hWZ05NRmVrYVlHaDJBVW9tZWJzSFNGeF9VYVNqdVRDSF9qZ1BlMzJRODZzeWlzOUF2YVVuWGkxcXc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T16:44:28+00:00",
+          "title": "Senior SRE Engineer | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "fddceb358e8fd48ff2c94d43",
+      "topic": "pc",
+      "title": "Playground - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LdnNaVlpxR01kUGotS2VCbVppVWF4ejFBc3VrUEl5Um1mcGJPUDhxRU5kUkRMcUowU19rSVRROC1xc1hLR2VsQ1Awa3FoeEFWVms0dzY0VnBUQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Playground NVIDIA",
+      "published_utc": "2026-12-13T21:54:03+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LdnNaVlpxR01kUGotS2VCbVppVWF4ejFBc3VrUEl5Um1mcGJPUDhxRU5kUkRMcUowU19rSVRROC1xc1hLR2VsQ1Awa3FoeEFWVms0dzY0VnBUQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:54:03+00:00",
+          "title": "Playground - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "5235ab00a2cd00ee597b8ec2",
+      "topic": "pc",
+      "title": "Request for NVIDIA NGX Application ID / Project ID – Santra Custom Rendering Engine - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSFJ5RWczY0RrdmYtM0xEZnFtc2N3WkRhcksya1lWSXlkU1hGMklmUzlMaGtJTmhCS19RQlI3aWpDbUZCS3ZINXRZbVJuWlpEUzFmSlNVQ2tITkZKRFNjMndUQlpaaXFyUzNfUkh2dlNTblB4UllQQWFCWWtreHZrWkpNRENpSTI4ZVExMTNKYUZfMlJydlhzTFRPbnBFSnFfSlI3ZmV5Y1BEWE5TSDBSOS15NFpnU09WaWVqSE9jOGRodw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Request for NVIDIA NGX Application ID / Project ID – Santra Custom Rendering Engine NVIDIA Developer Forums",
+      "published_utc": "2026-12-13T21:32:33+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSFJ5RWczY0RrdmYtM0xEZnFtc2N3WkRhcksya1lWSXlkU1hGMklmUzlMaGtJTmhCS19RQlI3aWpDbUZCS3ZINXRZbVJuWlpEUzFmSlNVQ2tITkZKRFNjMndUQlpaaXFyUzNfUkh2dlNTblB4UllQQWFCWWtreHZrWkpNRENpSTI4ZVExMTNKYUZfMlJydlhzTFRPbnBFSnFfSlI3ZmV5Y1BEWE5TSDBSOS15NFpnU09WaWVqSE9jOGRodw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:32:33+00:00",
+          "title": "Request for NVIDIA NGX Application ID / Project ID – Santra Custom Rendering Engine - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "30a63f3fc8d50e93d8f7b7e5",
+      "topic": "pc",
+      "title": "403 issue - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15bVpqUF9yUlI5b1NCQkdfQzdqOTNFOXJsR2FLeExDTVZadHVvMkRjaGdJZzYwMWQ3T2pwUS1mOERlMkNhd0Q5eGdFSWpEM0EySE1UV3BYYk5GWnhwV0JKQkdXaFc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "403 issue NVIDIA Developer Forums",
+      "published_utc": "2026-12-13T19:45:11+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15bVpqUF9yUlI5b1NCQkdfQzdqOTNFOXJsR2FLeExDTVZadHVvMkRjaGdJZzYwMWQ3T2pwUS1mOERlMkNhd0Q5eGdFSWpEM0EySE1UV3BYYk5GWnhwV0JKQkdXaFc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T19:45:11+00:00",
+          "title": "403 issue - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "30697062e28e93c8ab8ac1b5",
+      "topic": "pc",
+      "title": "Senior Software Technical Program Manager | NVIDIA Corporation - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHk0VVM5WHZCdFNZSFdnVktwa0h4SDJGdjVvc2tWMmhnUnA1RmdTT3dqRXhzQjhtMHNQYVVJWDlXLXpwZkVkdFRiVHBhb2FSNFpuZGN3OUZ3RVZPczByb1dvaFlMTDUwX2FoeHVZR3lIZE9qOW1WNTk3cWFUSnFaVXczNFRCbWlJYVQ5d01fNnBDTTRvd0lRbldBTFNMcW8?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Software Technical Program Manager | NVIDIA Corporation NVIDIA",
+      "published_utc": "2026-12-13T22:23:15+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHk0VVM5WHZCdFNZSFdnVktwa0h4SDJGdjVvc2tWMmhnUnA1RmdTT3dqRXhzQjhtMHNQYVVJWDlXLXpwZkVkdFRiVHBhb2FSNFpuZGN3OUZ3RVZPczByb1dvaFlMTDUwX2FoeHVZR3lIZE9qOW1WNTk3cWFUSnFaVXczNFRCbWlJYVQ5d01fNnBDTTRvd0lRbldBTFNMcW8?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T22:23:15+00:00",
+          "title": "Senior Software Technical Program Manager | NVIDIA Corporation - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "d0f0de93ed33e28624a2e4ac",
+      "topic": "pc",
+      "title": "AMD Mid-Range SoCs - AMD",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjFVZ0N4UWcxZFlZZnd6TlY1czhHUXZLS012UkFnbmYyV1VWRzFYdnR6Zy14TW92SHJQTENIU1ppWDBUSmVCTWVRWTdobWVQSXBqdzl1ZDVtc1hxaUloNlBUZXNKU1kxMWpFNndCNGpsS0g3azVOR0VWN1NjUkIySA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AMD Mid-Range SoCs AMD",
+      "published_utc": "2026-12-14T00:20:53+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjFVZ0N4UWcxZFlZZnd6TlY1czhHUXZLS012UkFnbmYyV1VWRzFYdnR6Zy14TW92SHJQTENIU1ppWDBUSmVCTWVRWTdobWVQSXBqdzl1ZDVtc1hxaUloNlBUZXNKU1kxMWpFNndCNGpsS0g3azVOR0VWN1NjUkIySA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:20:53+00:00",
+          "title": "AMD Mid-Range SoCs - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d83428dd726263f541e82585",
+      "topic": "pc",
+      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "c85e726855f2d4c01de2e46a",
+      "topic": "pc",
+      "title": "Outlook Classic Gmail OAuth fails with localhost:8011 ERR_CONNECTION_REFUSED - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2Ixd2JScmcwNldlV2VUT0gwaFVXc1V6NldBMzVvMC1aTVdNeG5GYTVyd0lsajdEZDlnNzdDZWJXWjBUR2VVaGVoUTJlcV9aMVlkRGhGUG53OGJHeFF3N3pPOXQtaWFrVVRUeVItV1dOTFh5c0dPdmRjNTh5ajl2aTZpeTBQNmRGUHFmeWhVSmthM1hoOWJTQnFoSTA1ZHprbVRYeTgtdkliVjFSbnpybGZmM2J2RUVJaHdXbnAxZXpNbHVaMlNFMUo2MGl3QXZ6TzlFTDhLdlNtU0JYcEN3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Outlook Classic Gmail OAuth fails with localhost:8011 ERR_CONNECTION_REFUSED Microsoft Community Hub",
+      "published_utc": "2026-12-13T16:05:55+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2Ixd2JScmcwNldlV2VUT0gwaFVXc1V6NldBMzVvMC1aTVdNeG5GYTVyd0lsajdEZDlnNzdDZWJXWjBUR2VVaGVoUTJlcV9aMVlkRGhGUG53OGJHeFF3N3pPOXQtaWFrVVRUeVItV1dOTFh5c0dPdmRjNTh5ajl2aTZpeTBQNmRGUHFmeWhVSmthM1hoOWJTQnFoSTA1ZHprbVRYeTgtdkliVjFSbnpybGZmM2J2RUVJaHdXbnAxZXpNbHVaMlNFMUo2MGl3QXZ6TzlFTDhLdlNtU0JYcEN3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T16:05:55+00:00",
+          "title": "Outlook Classic Gmail OAuth fails with localhost:8011 ERR_CONNECTION_REFUSED - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "2bfc70640e18964b1443173b",
+      "topic": "pc",
+      "title": "CONSUME Evolution - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YZWFLYjg5eG81OWRzZ2U5anp1VElyOEloX2J0NGF2TmVlUVMwY1VleHo2U0tmaXFMWUF3ZVIzZEdvSi1xalJCMWFwUWkyd2M0ZHdFUWJubk1VXzJHUjdtRER0REZnVmNfUUhkTnp3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "CONSUME Evolution Microsoft Store",
+      "published_utc": "2026-12-14T09:46:20+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YZWFLYjg5eG81OWRzZ2U5anp1VElyOEloX2J0NGF2TmVlUVMwY1VleHo2U0tmaXFMWUF3ZVIzZEdvSi1xalJCMWFwUWkyd2M0ZHdFUWJubk1VXzJHUjdtRER0REZnVmNfUUhkTnp3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:46:20+00:00",
+          "title": "CONSUME Evolution - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "93ef0b21a412447269602053",
+      "topic": "pc",
+      "title": "issue of word app - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVJZU0JGemp1NElBQ1RYMW5PUmQ1T1R2WHNGSG1RTDdlVHBJbC1wX1hoN0V4NXhKRWhMQUVKVkVSRWE0MmduZW9Ed09zTUppWUJYbU5aTWFqaGYwV01wYUFoTmhHZWlyX0pTVnNSSlotV3QzWk5XZ3luX2hWZHI4OWlOUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "issue of word app Microsoft Learn",
+      "published_utc": "2026-12-14T12:42:14+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVJZU0JGemp1NElBQ1RYMW5PUmQ1T1R2WHNGSG1RTDdlVHBJbC1wX1hoN0V4NXhKRWhMQUVKVkVSRWE0MmduZW9Ed09zTUppWUJYbU5aTWFqaGYwV01wYUFoTmhHZWlyX0pTVnNSSlotV3QzWk5XZ3luX2hWZHI4OWlOUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T12:42:14+00:00",
+          "title": "issue of word app - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "2ab2c610ff50dd7d91398882",
+      "topic": "pc",
+      "title": "Microsoft Office - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHpmcC03eDdOa2lIY0IxVVhhQUVBMWhkdmhxN3A1WklQVWpzbVdjc3N6ekE1YlFXUHo5TDZMZUtaQW1tZU10SExrVndyMVJPZHMySlNtckdCLUo1NGQyeGMtVVFQN0t4dXdUYXNMNTRGWWRhZEhuNlNLTTdtb1BBaTdn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microsoft Office Microsoft Learn",
+      "published_utc": "2026-12-14T03:16:47+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHpmcC03eDdOa2lIY0IxVVhhQUVBMWhkdmhxN3A1WklQVWpzbVdjc3N6ekE1YlFXUHo5TDZMZUtaQW1tZU10SExrVndyMVJPZHMySlNtckdCLUo1NGQyeGMtVVFQN0t4dXdUYXNMNTRGWWRhZEhuNlNLTTdtb1BBaTdn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T03:16:47+00:00",
+          "title": "Microsoft Office - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "3f788894e52268075506250e",
+      "topic": "pc",
+      "title": "Microsoft account has been compromised - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmpSWFltZFF5bDRKR1d6Y0o4WUhBTFZIY3RVS1k2Z2trMGVrdGJWNV9MQ1BJYm81TE5JTGVCUEpCa2F6NGw5SjVpYkNxSHRmLThydk1IeVdVaVgwWU53S2lGZmtCRWJrVjFUZUxNeHlMLTRGa0FxVVpJUGFGbmVqRXhYQVFIemlQdFdicTNzTGdYT3pRb2g4RGhOT3JuRmc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microsoft account has been compromised Microsoft Learn",
+      "published_utc": "2026-12-14T13:52:07+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmpSWFltZFF5bDRKR1d6Y0o4WUhBTFZIY3RVS1k2Z2trMGVrdGJWNV9MQ1BJYm81TE5JTGVCUEpCa2F6NGw5SjVpYkNxSHRmLThydk1IeVdVaVgwWU53S2lGZmtCRWJrVjFUZUxNeHlMLTRGa0FxVVpJUGFGbmVqRXhYQVFIemlQdFdicTNzTGdYT3pRb2g4RGhOT3JuRmc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T13:52:07+00:00",
+          "title": "Microsoft account has been compromised - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "d978847bb83158b7160c2def",
+      "topic": "pc",
+      "title": "Your 8 or 9 of December Windows Update (or its attached Servicing Stack Update) broke Audio Service - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHd1ZXJUcFF5T3lfaV9SR3BLYWZOZHF1RllHRHM1OVBXLUVTSS1aX2sxT3B1cnl3cDJGMVhESUs2bE5TdktLOC1UeF9TU3U2LUE5YzVGTFVJam91V2oySDlhX3ZrcUE3YVc1TWNHaWxxWGVzcmNra2c1dlUtWjRSeDdINGp4WVJMU2VjdFktdGpTTjMzbnJnNklpMnBMV2YyWV9zR3d3b0VPRDlJSl84?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Your 8 or 9 of December Windows Update (or its attached Servicing Stack Update) broke Audio Service Microsoft Learn",
+      "published_utc": "2026-12-13T23:00:08+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHd1ZXJUcFF5T3lfaV9SR3BLYWZOZHF1RllHRHM1OVBXLUVTSS1aX2sxT3B1cnl3cDJGMVhESUs2bE5TdktLOC1UeF9TU3U2LUE5YzVGTFVJam91V2oySDlhX3ZrcUE3YVc1TWNHaWxxWGVzcmNra2c1dlUtWjRSeDdINGp4WVJMU2VjdFktdGpTTjMzbnJnNklpMnBMV2YyWV9zR3d3b0VPRDlJSl84?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T23:00:08+00:00",
+          "title": "Your 8 or 9 of December Windows Update (or its attached Servicing Stack Update) broke Audio Service - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "ec087acfbccfb6b9272be9cb",
+      "topic": "pc",
+      "title": "Games on PC for Ray Tracing | Microsoft Store - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZC1WYTR4b0ptaU1HWFVwa0Vxdl90S1JGaUNjOGVVRHcwVm5WckkzdEEyYmkya0FXdmlMR3p6MjNHaWo5dmtDR3pqWFpyeFpRWjJmcTQyZW5TamdZX3ZSNW9wQVRUTXdMUkExVUEyTEJnYWFDLXozT3RyTmtLbWdKR1JaTENjVE5NVEdraXd3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Games on PC for Ray Tracing | Microsoft Store Microsoft",
+      "published_utc": "2026-12-14T12:14:15+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZC1WYTR4b0ptaU1HWFVwa0Vxdl90S1JGaUNjOGVVRHcwVm5WckkzdEEyYmkya0FXdmlMR3p6MjNHaWo5dmtDR3pqWFpyeFpRWjJmcTQyZW5TamdZX3ZSNW9wQVRUTXdMUkExVUEyTEJnYWFDLXozT3RyTmtLbWdKR1JaTENjVE5NVEdraXd3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T12:14:15+00:00",
+          "title": "Games on PC for Ray Tracing | Microsoft Store - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "ebaf67fa29bea79c80de28f5",
+      "topic": "pc",
+      "title": "My Microsoft word is not opening - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVU91S21uSWRXNkd4QjAyTWRsU1BEWXFRNWdIOW11eTIwQ1g3UFk2emRaZi13bFdDWUF6NXVzTWZ5dDRxSDYydXhtLXNLSzNqNmJTbENmWDdUTDFQX1Zjai1EcDhWZ205RTBVWHFmZXN2Tk5NT0pod2ZqRHB2S2lPaWRRbG9MeXlrbEhnZ1daM2JmZk5mTW1V?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "My Microsoft word is not opening Microsoft Learn",
+      "published_utc": "2026-12-14T07:06:32+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVU91S21uSWRXNkd4QjAyTWRsU1BEWXFRNWdIOW11eTIwQ1g3UFk2emRaZi13bFdDWUF6NXVzTWZ5dDRxSDYydXhtLXNLSzNqNmJTbENmWDdUTDFQX1Zjai1EcDhWZ205RTBVWHFmZXN2Tk5NT0pod2ZqRHB2S2lPaWRRbG9MeXlrbEhnZ1daM2JmZk5mTW1V?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T07:06:32+00:00",
+          "title": "My Microsoft word is not opening - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "689df4cbdd00cfbd0b0e574b",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTGQzVkVhcDhfRzd5aUJZSlAzZzc5WXJHNFJXS3JndV94MWJnSjlrT0lNNFEtZ1ZhdWZ5NEUxX0VqMFNPdjdZWkxjUmt5RUpjbUc3b284dXBvQmt3QlRIVTUzckt4YVlGOUFMQUVSUWRIRVFrV0JLZklRWjdQTVE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-14T09:17:07+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTGQzVkVhcDhfRzd5aUJZSlAzZzc5WXJHNFJXS3JndV94MWJnSjlrT0lNNFEtZ1ZhdWZ5NEUxX0VqMFNPdjdZWkxjUmt5RUpjbUc3b284dXBvQmt3QlRIVTUzckt4YVlGOUFMQUVSUWRIRVFrV0JLZklRWjdQTVE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:17:07+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "4ebfb0fa9e2325c8f1344663",
+      "topic": "pc",
+      "title": "Trending games - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXpGQjc0V0NyM05qbXpMMUllMk5FTGlvZ1hQYnhHQWNfZ0VMc1ZUZkdmYmpQRm9SWlBSRTBYWS1HYzAwOFJIbGN2SUJ4SnpVSjJKSmc1UEI2czNGT3NrOUszR0R3OXBFOWJscTkwNjZ1Wkk2QU9sbHhFcTFMckYzejE1T3U3aTdv?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Trending games Microsoft",
+      "published_utc": "2026-12-14T01:27:49+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXpGQjc0V0NyM05qbXpMMUllMk5FTGlvZ1hQYnhHQWNfZ0VMc1ZUZkdmYmpQRm9SWlBSRTBYWS1HYzAwOFJIbGN2SUJ4SnpVSjJKSmc1UEI2czNGT3NrOUszR0R3OXBFOWJscTkwNjZ1Wkk2QU9sbHhFcTFMckYzejE1T3U3aTdv?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T01:27:49+00:00",
+          "title": "Trending games - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "a5c86fe159cff78ea408c48b",
+      "topic": "pc",
+      "title": "V-Tutor White Label Tutoring Software - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xWFVvU2l1T3dGVlE5eEZyemRYU0lzRDk3N3BmaEJvRExxNG1KZFViRGljUEpyb2V1bVgzN1NlcmxCb2ZOTWJfMkJjd2MydXIyMklzOUsxaE9CUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "V-Tutor White Label Tutoring Software Microsoft Store",
+      "published_utc": "2026-12-14T02:45:14+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xWFVvU2l1T3dGVlE5eEZyemRYU0lzRDk3N3BmaEJvRExxNG1KZFViRGljUEpyb2V1bVgzN1NlcmxCb2ZOTWJfMkJjd2MydXIyMklzOUsxaE9CUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:45:14+00:00",
+          "title": "V-Tutor White Label Tutoring Software - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "27a74977d22aa7a4083e9522",
+      "topic": "ai",
+      "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say Reuters",
+      "published_utc": "2026-12-14T08:50:32+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:50:32+00:00",
+          "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2604f731987407f1d807b3c0",
+      "topic": "ai",
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
+      "published_utc": "2026-12-13T21:19:14+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:19:14+00:00",
+          "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "20b3d5246d689f01f2a3efc7",
+      "topic": "ai",
+      "title": "DeepSeek V4.1 Flash 1214 - Intelligence, Performance & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdjBZUVRRRDl6UWprZjZwS0xYcU9oSG16TUVpU1dwZVFLSHBzRW9CWEl1Q0NPcXFvNDd6Ny1QWnFqUnVONUF6UWYzQ2stYnUzQlYyRUw1ajlpbHBoaGpIYXg0R3RCYTQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "DeepSeek V4.1 Flash 1214 - Intelligence, Performance & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdjBZUVRRRDl6UWprZjZwS0xYcU9oSG16TUVpU1dwZVFLSHBzRW9CWEl1Q0NPcXFvNDd6Ny1QWnFqUnVONUF6UWYzQ2stYnUzQlYyRUw1ajlpbHBoaGpIYXg0R3RCYTQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "DeepSeek V4.1 Flash 1214 - Intelligence, Performance & Price Analysis - Artificial Analysis"
         }
       ]
     }

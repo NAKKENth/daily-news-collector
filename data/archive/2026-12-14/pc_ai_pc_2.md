@@ -10,7 +10,7 @@
 - [Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake&#8217;s 6400 MT/s On Mainstream Q970 Boards](https://wccftech.com/intel-nova-lake-s-desktop-cpus-natively-support-ddr5-8000-csodimm-memory) — Wccftech｜要確認｜2026-12-14T11:40:09+00:00 UTC｜article_metadata
 - [JPRSの一部サーバー証明書が12月19日から順次失効。セコムの番号生成に不備](https://pc.watch.impress.co.jp/docs/news/2164403.html) — PC Watch｜要確認｜2026-12-14T00:54:38+00:00 UTC｜article_metadata
 - [Kaspersky: abuso digital em Portugal altera a vida de 54% das vítimas e 41% não agem | TugaTech](https://tugatech.com.pt/t95926-kaspersky-abuso-digital-em-portugal-altera-a-vida-de-54-das-vitimas-e-41-nao-agem) — VideoCardz｜要確認｜2026-12-14T09:45:08+00:00 UTC｜feed_published
-- [Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元](https://www.nichepcgamer.com/archives/post-134778.html) — NichePCGamer｜要確認｜2026-12-13T15:59:30+00:00 UTC｜feed_published
+- [Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元](https://www.nichepcgamer.com/archives/post-134778.html) — NichePCGamer｜要確認｜2026-12-14T05:59:30+00:00 UTC｜feed_published
 - [Logitech 攜手三麗鷗跨界聯名，四大人氣角色陪你打造療癒工作桌面](https://benchlife.info/logitech-sanrio-2026) — BenchLife｜要確認｜2026-12-14T03:55:18+00:00 UTC｜article_metadata
 - [Magenta AI Assistant: Telekom integriert KI-Dolmetscher direkt ins Netz](https://www.computerbase.de/news/apps/magenta-ai-assistant-telekom-integriert-ki-dolmetscher-direkt-ins-netz.100806) — ComputerBase｜要確認｜2026-12-14T10:33:00+00:00 UTC｜article_metadata
 - [Microsoft Azure recupera após falha global de 11 horas causada por corrupção de memória | TugaTech](https://tugatech.com.pt/t95912-microsoft-azure-recupera-apos-falha-global-de-11-horas-causada-por-corrupcao-de-memoria) — VideoCardz｜要確認｜2026-12-14T06:47:24+00:00 UTC｜feed_published
