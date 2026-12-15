@@ -1,4 +1,4 @@
-# handhelds / 2026-12-13 / 候補 1–43
+# handhelds / 2026-12-13 / 候補 1–42
 
 - [nightly-20261213](https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261213) — ROCKNIX nightly｜優先｜2026-12-13T09:36:34+00:00 UTC｜github_event
 - [AYANEO Just Put a microSD Slot in a Telescopic Controller](https://retrohandhelds.gg/ayaneo-just-put-a-microsd-slot-in-a-telescopic-controller) — Retro Handhelds｜要確認｜2026-12-12T17:00:11+00:00 UTC｜article_metadata
@@ -29,7 +29,6 @@
 - [Phoenix Wright: Ace Attorney Trilogy - Steam](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVpxNUdXZmI2clBtbW5pcUZMTk5kSXhYdnFadTN4eVFpT0x0aktheGprM3UzSjJpQTF5NFpmYUFiZ3U1RDBjc0NoX014ODh5THFtclBRYlRpQUFWYzVXVUI1ajZzSm42MlZfaE5oRGc4bXpMWWt1OTVnZW41V3M3aGZmTDE?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T19:12:22+00:00 UTC｜discovery_index
 - [Portside: Cruise Manager - Steam](https://news.google.com/rss/articles/CBMidkFVX3lxTE1LSjQxT3I3TVVFX3I4Z1NXZUNpZkxDMFFfQ3FtMl84RkhkNjFqNmJndGdwa21CVTNpeGJfRWFZYlhjUkkwNkp5aUV0eTQzYk52ZVFCZ0RTOXZad0R4STNaenozNzhSdzZibVZ0VzhNTTY4S01FNlE?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T18:46:44+00:00 UTC｜discovery_index
 - [Rest in Order: Cozy Tomb Tidy Up - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaW5Eamk4YzZDcjBPckRwUnBXWVYxQXNEam9haWxiS0liVHZyUUpjSlFsUzhLZHpmVWV5VmR5RkNLWllPT2VOMlJSZVhBUmc3a203Y1djRVZaWktBUlV6NUtTVHh3NmZrNkJRMHRvajNydU5wdUdIMncwdWNJRU4wMA?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T04:13:48+00:00 UTC｜discovery_index
-- [RoadCraft - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44emxxVDkxdVY3SkhmS2dlMmFENlNDekx0QThHeEhGQ3U5Z1g5d3hxWWZOR1gyNUtzZWZvZnZMa0lvSmhJMTBGSmVJMHJhM2lKZ1I0MFBCcmtBTC1vaGJhMU1xSQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T17:40:48+00:00 UTC｜discovery_index
 - [RuneScape: Dragonwilds - Steam](https://news.google.com/rss/articles/CBMic0FVX3lxTE41Yk5XUWExd3dEQ0ZzV2tLMHRGUzZFVFVmRnlHQ2ppendnVjMxdEZwMkw4VldTV21yTm01a2p1dVMzRFJ5bnpubmd4RGpMSXNtRnhzN29veHhGakV4V3M3QnJjTmk1QUZDY3JZdk8xS2R6TUE?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T15:29:44+00:00 UTC｜discovery_index
 - [SEND MORE MEN - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GMXNIMjFKb0k0d2ljUUJmWnpyTVBkZnZTYXdta1diWkJtUVNOWTg2RG92RlExRWthMXBCeVZqYXlPY2Rmek9fb1ZQdl9vSlFueGRaUTg1MlctREprTmY3OU9KWTZMd0lj?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T08:00:00+00:00 UTC｜discovery_index
 - [Save 34% on Cairn on Steam - Steam](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6UjJyMWZscE1MMGNDMnFwQTVqRGJxVjNjQ0o1TWRVWjExRWtERThwcmFCeEQyOVYtLUk3eDd2OC1uY0xBbm9TS1dmMDRkWTVvN1ZxdG1ob0pPYjNnekE?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T19:21:27+00:00 UTC｜discovery_index

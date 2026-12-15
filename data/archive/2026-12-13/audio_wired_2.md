@@ -1,6 +1,5 @@
-# wired / 2026-12-13 / 候補 51–58
+# wired / 2026-12-13 / 候補 51–57
 
-- [Thieaudio x Elise Audio Vera - Head-Fi.org](https://news.google.com/rss/articles/CBMifEFVX3lxTE50VlR3ci1kWkI4SnJjNVlMaGpobVA4LUxaY05XeXlzTlVtRlBraHdudGRDU2xHVFlnbmVhbmhKenA3TEtfa1BibHVZbzBnSUYwbFdLTDdRMlVMRW94N24xSFN5OXFqUldvR3c3Z0FOWkNtZVdxRjFXVDBWWkY?oc=5) — Head-Fi｜要確認｜2026-12-12T21:45:18+00:00 UTC｜discovery_index
 - [Topping L70 BALANCED NFCA HEADPHONE AMPLIFIER / PREAMPLIFIER BLACK - Head-Fi.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWtFQlI4SVRaVDJ6UU91MVhGTEZubmF1emxEejZnNjVXSmx4bDJPdGh4cnFSeDRvTWEzSlVkdU5IR1B1UF9lZlNxVG5JVWNjaGdqNWRndzhLdjBPRnpXZG9DZF9lNnppNVk2MGZNWG5EczJjQTE3WHJibnJKclJraDA4anBfM1I1OVZsdy1KSEl2R2xDWW9FTWtZRkZzTFNLNEdrZzBMZ3phS0hk?oc=5) — Head-Fi｜要確認｜2026-12-12T22:03:25+00:00 UTC｜discovery_index
 - [USB Interface - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-12T15:19:13+00:00 UTC｜discovery_index
 - [ZMF Atrium Open (Bimblebox) - B Stock - Head-Fi.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWE5vdzZGX1J0eXJock12UFpHMVEwQi1RMGc2d1RUN1J5dzYyMmZtTldsa0FXQW0xR3FGOGhTd2hMLWxIRnFndzFQOU9xSHV0cDNjWWxuN240ZUtPUTBOczFROGdkd2ZDSGQtNUxqcXV5R3ZIbE5SVF9oSVRUdUlWazRtZw?oc=5) — Head-Fi｜要確認｜2026-12-13T06:49:17+00:00 UTC｜discovery_index

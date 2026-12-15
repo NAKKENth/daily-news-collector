@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "447569fcae71824683cba255",
-      "topic": "racing_games",
-      "title": "9 Kings - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "9 Kings Steam",
-      "published_utc": "2026-12-12T04:06:49+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ODFRS2pqaFBZWXgxNUdiUXU0dzBTMk1zLWpZY3h5RXpOaUMzTVRsakN3QjRHSGdzSk5ZZ0Q2UmxQM3hsMnRnWHhRSHQwcUVaZXZ0N2Y2R1pmVkgybV9lUg?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T04:06:49+00:00",
-          "title": "9 Kings - Steam"
-        }
-      ]
-    },
-    {
       "id": "c61171bf4e49fb36474007f9",
       "topic": "handhelds",
       "title": "Tomb Raider Game of the Year - Steam",
@@ -3790,6 +3764,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T14:24:08+00:00",
           "title": "F1 26 Companion App - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "20127bb96bc9bc0f29bc008a",
+      "topic": "racing_games",
+      "title": "BILSTEIN N24 AND NLS PACK 2026-12-12 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qZGdxNk8tcU9YeU0tcldtQnBLcFlROEUwRG5WZ0tScFdMREliWDBqY1A5VVMxV0x1VEZNbWpxQk5LSkl4RW1vN3JfQUV1OUdnUjBFQXR5VGltdUhqXzU5dkpCdHRCY2VKSjUxU2NJWHNLNktaaGpoZFFJMTFFZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "BILSTEIN N24 AND NLS PACK 2026-12-12 overtake.gg",
+      "published_utc": "2026-12-12T01:32:55+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "785d899e3bb1",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qZGdxNk8tcU9YeU0tcldtQnBLcFlROEUwRG5WZ0tScFdMREliWDBqY1A5VVMxV0x1VEZNbWpxQk5LSkl4RW1vN3JfQUV1OUdnUjBFQXR5VGltdUhqXzU5dkpCdHRCY2VKSjUxU2NJWHNLNktaaGpoZFFJMTFFZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T01:32:55+00:00",
+          "title": "BILSTEIN N24 AND NLS PACK 2026-12-12 - overtake.gg"
         }
       ]
     }

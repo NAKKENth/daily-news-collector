@@ -1,6 +1,10 @@
-# pc_hardware | 2026-12-15 JST | 2026-12-15T19:47:15+00:00 | 候補のみ
+# pc_hardware | 2026-12-15 JST | 2026-12-15T21:35:59+00:00 | 候補のみ
 ## discovery (144)
 ### pc_technology
+C0267 December 14, 2026—Hotpatch KB5144098 (OS Build 26300.10191, 26200.10191 and 26100.10191) Out-of-band | Microsoft Support | 12/15 07:55 discovery_index | 見出し検索・詳細JSON参照
+C0007 December 2026 announcements - Partner Center announcements | Microsoft Learn | 12/15 19:17 discovery_index | 見出し検索・詳細JSON参照
+C0004 Developer technologies - Microsoft Q&A | Microsoft | 12/15 02:23 discovery_index | 見出し検索・詳細JSON参照
+C0191 DGX Spark warranty case stalled after RMA referral | NVIDIA Developer Forums | 12/15 04:02 discovery_index | 見出し検索・詳細JSON参照
 C0050 Director, Responsible AI in San Jose, California | Advanced Micro Devices, Inc | AMD | 12/15 02:28 discovery_index | 見出し検索・詳細JSON参照
 C0048 Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt | NVIDIA Technical Blog | NVIDIA Developer | 12/15 02:03 discovery_index | 見出し検索・詳細JSON参照
 C0232 Edge & Enterprise System Solution Architect. in MARKHAM, Canada | Advanced Micro Devices, Inc | AMD | 12/15 19:37 discovery_index | 見出し検索・詳細JSON参照

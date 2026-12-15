@@ -9,15 +9,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "e6e723bee931510a5491936b",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOa1FKZTR0MDNweklhN1daUmhPMEJENWZtTzJGN1g2SVBoTC1QWE9XVEtPRUZKeVFyWFpyR0dqNXQ0aHQ2cm9BRzcxQ05TSXdRMDRJRmFQSVdfMW1sZURYT0xmSi1nQUwzVDdxYnhBRHhOdDlTZkZFSm1ueU5Id3Z6QmFJbGhramtBemdwWEFjMEotRVdQajNWYzQ4eEozcDd3QWkwWTg5LXBKbXM4Vk9uRUhOVVk3Z0JEem5oeEp5VTR5NTROdUFNRllieFo1aF9ZNVB5aXc2LXdZM290V25DVlhxeUE1aHQ3YUtoQXdsdU1CQVcyU2VMeEU0emJFUWdVcG5yaGIzZUFSWVBxZHBEU0pYb2pwTWc2d1BNQVVDRk1xWGpwa0xreDl4eEZjTUVsN3pEQWZYNktsb1dBZzhRWnJCZUdxRndVY28yZ0ZXdFJDOWZSNmNvTVRnYjc0dWpJbGFlVWNyaFN2czRsa0VSemFyMm80dXc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "c1ad7655e6e14a2ec1ca2553",
     "group": "pc_ai",
     "topic": "pc",
@@ -81,15 +72,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c800f40b2bd6fbfc07d933a8",
-    "group": "audio",
-    "topic": "tws",
-    "title": "Member login - Bluetooth - Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DR3IyNFVtbFFOWDBSTFBuYkFWSzR6QlV4M05IYjE4Y2NVeFVyczBFRDRET3U2dnZiQmNkMFA1NEtVeVVrTXVNRzlzOGVZYmJjLWQ4N1V1RG5YVWttckI4cTZ1TTU?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "a382c2f90d0e994f36499afc",
     "group": "motorsport",
     "topic": "NASCAR",
@@ -115,6 +97,15 @@
     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9a8bea1a41d29f2e40622b05",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Shop Bose Portable Smart Speaker - Bose",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGpSRnlxNDZGbTJxZUlCR0hGeTljZDJzdnB5X3QzRVRDY2VFSkJWV285djZoR0RCMHJWbklPY2FCb2lPb2VkZXB3VGxsQ3BkRGdzU21UUkN4bTJEUDNmT0Nrbmp4T0J2amc4dEh2YUVBc3hpeUtGMloyVExXM2llV0d5X0twY1IxbDRQbmZLbng?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   },
   {
     "id": "7dff06ee12612f28268c8e92",
@@ -167,6 +158,15 @@
     "topic": "tws",
     "title": "- JBL",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMm5hYVNTblRZN0hfX3B1a04zRERhWUJrcjFFR0tFckxiX2ZLVzhHVXhvNEFTNDhzVU85RWV0RGxjNzhGckFrOTA5X1h0c3BsalpmaTlvSHRCWkdxVG1ma1ZCc09oVkp4Y3VwT0ZnV21aVk03YUFxMEp5dzVzaTMwWDJGenVObklrXzZZTmZZNTRtSlNQYVVINkdUQzdFWlhXTWxHQ2lINEM3djVTa1dNTEh5Z1lmNlc5dXJEb0MtOA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "990de3517d80362eb8e54a22",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "- Claude Help Center",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWVlUGpMejJZM3VxbjRIZ1B0WHBVZjZBQ01EVXZLcjluR2lKdi1JMGtxb3VRcTlfNGJjYUJsRVlQVTNtUldLZlVyNDNNRmVrRXNTYm9qaXp1VnRfRWVENWR6V21LRnMtT2pCdjFVcURra216Z0t6SDR0RHBJN3lmQjJIblRMbld2?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -248,6 +248,15 @@
     "topic": "tws",
     "title": "- JBL",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNCdW9hay1YeTcxZUgzbmtaY093T0M2VXQtc0RaTEJhWlp6YVM0SHhmSTZrTkFxOXlNR29CWWxDRGdld0dOazFlX2JDVG1POGV4RExLTDUzdmVVY1pGSlZzd1psM1M2ZGJUeEFueFZzQS1pOWxsazFVVDUxVlRTZnA2RGJwVS1FdFFkMzBxOWR1VkdoMDhtd1VYdDY4anJxQ2owUlpGeHNzVS1WWE82Z3B0TUZaV05Bdnc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "553469265c58c3a42cc5b12f",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXVfVW9vdWdmcnd3OVZmd1lLMGd0Uk9yRDJDVE1DNkdFd3ExZ0Zfb1pTX0ZwUmNSeUtZdDBRSnI1eE1lY3ZXQ083bk1vTW5nWmdISWNObExkWWpnT3hESHd1X2ZCX0I3TGNLMlBTQUphQ2M0cjQ0ZXE5ME1HSV8wUGRUekNKU1ZfaEFYVzJpd2RIOU8zbjJtVGlsTkRNblRyM2RXTTBLdW1wMVNsMjFJTjM2V3NpbXRDcEFxYVU5WmowamdTMFE?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -2210,6 +2219,51 @@
     "topic": "wired",
     "title": "- MusicTeck",
     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOXzdiNmliclFpUVRnNER1TEsyRUpVNHFWakgwbUlhOEk5bE1CMy1raDRQOVpFOW5XSmNsZHkxajFBOUs1VHFZWFZyMFBubzZTMWdPdmtsSUpSbUVIZVJLS3VGdXd3a3JfcDFnSzdCdjlxVzJvUWJ4MnlqVUdUcHdndDUySFVJd0ZEaDVUVzEwNy13Ny1JTGZ2NWhHcklMNVBXOVdVUnpPSDlTdWlPNlp1VzJ2VjF1b2Y1REsxM1phd2FQQTA2QlRhb3RES1dlZmZFSEtsV2FLcmVnbTdvUjM0NTNrRlAwb1ZmYk9QNEUzOWdpVnVsSjgtXzlZZmlYbHZZWWxIb0dSQTRiNVBPMHZJaDZ3aHloY0VjSExobGNjOHFyek1OWWY1aVh2Y3ZHTWphRm1HUUlHVzEwZHJ4WDVsS0liQk9RNDFIaFRjOXNQbko2QkNSUUY4ZEYzNDctTXVqRmIyWnlR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c2024c41f39af48a4e437ec8",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGExVTlEZkVtMnFEQjNMOG9DaFp5RXBnanJaWXlwT1Y2UjJKczJFX3hCeVRNNkNzaHpManFtLUlNcEM5cGw1eHJsb1FPYW1NWDFZNkxkVm9Ucmg0a1hMVVRaeHJ4ZGgwVXhsbmptUmkyNHBaZVhpRGdYZUw2RzVIVXd4ZUVqei1MNV9IcEhDeTQ4MEdxVy1XcEZZejRncUlfREIyRU5seTZoei1GNlE0X2loVk1WN25vOWhqWXZ3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "baadea676674fefe90154880",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Google Photos is bringing one of its best mobile features to the web - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NUVlrdUVJREFiN1NROUZKNGlaZ05DTmZES0ZMalFISzNxQ1kwUVFIYVE5U3E2Y1NOYTdRUEtLa1NSMVM5VHprY20tYUgyQjNYd083T3A1eW1mRkpFdDlvWVdUVzNTOU5uTlN4aU1zMHBxRUJUVng0NTZPd3dXYUU?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "767c5655411863e859b77328",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Nothing Headphone A is back to its lowest price, now 45% off - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uSC1qRVNidV9RRzg1VnBXem5aVmpQUWlNS1FWTXZCOUhNaWxHV1Nqalc0NTV1alo2VFgwN0JNdXlCN1ZTRXdPZUpLYWdXZ2Y1STJwLUZNUVoya3RkU1RFNlMxbkhvSjVPLVpzMHZ5OXJ2LVU4UVE?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "75009d82c0c179d7a3b0332e",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOY0paZTM4ZFFIeUJhVElpNnoxVlNST1UwdWx3S2MzLUlqb25MNjBJR2tRa19MdjVYbm4tTVhndFJUdTNoZDBrMVR6ajJNbFdiVzAyVmMyQ2VoRTZIcEFBOGlhUmhteU1tdGJrUHRHVEZQZG1iSnd1QWVhdjZhdy1JcDJQbDlYYzJ0THNLanhhRzBoTGh6bkNBYUpSS1ByTklJRjJBR3Z5d0hoQlZaS3ZSWG5JcXVvanZUdVFmOHA4bVBXaGQ3S2g2SktWS2hPNHFDNEJmZFg3cTZnQ2N3MXVXd3N2eHlHaC1aYldSWGN0VnhoVU5MV0JWM3VXZ2dIT1hEUlV3REpqSEhpRTUxU192TVhiTWJZZ1ZuNm81ODAwMA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d1601d0449c60aa1f4398e68",
+    "group": "audio",
+    "topic": "tws",
+    "title": "- JBL",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLWJKNVZ5Z01RU01EbXM5eEVxXzB5WXRWWkp4TXRncFBBMHlyTktJQUh5WlNkS0JNUERhTzZtbHBNckkzT2h2UklaUFBmekgwM3NoVUVfb0RILUthTWZLZ1djUVQ3RTQxdjdpb19zaUtwbUFxd2hMcG53MlVCSEd6a255R091elBhaVJ6S0RvTzBsVC1mT3A5MWx5UTh5anA1UV9sc2RaeW1jZGFBYmljcm91Y19XcHR2aEg0SDA4RXZ2RHY2djJBSQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   }

@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-15 JST | 2026-12-15T19:47:15+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-15 JST | 2026-12-15T21:35:59+00:00 | 候補のみ
 ## discovery (303)
 ### pc_technology
 R0109 Update Details | Microsoft Update Catalog | 12/12 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12

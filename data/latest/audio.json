@@ -136,32 +136,6 @@
       ]
     },
     {
-      "id": "5db7f7e63c8a769351e8470d",
-      "topic": "tws",
-      "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Automotive blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-15T04:35:49+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KM3Q0SWZ6QXhEek83QldOdGF3Y3JTNy1Fc3RIaUJtRlE4VXM2WndXZk1vOXlucF9rcEpRTTRPajJvNWgyNzBFX1V2SFZ3WkdnTjExM1V3eXZXcTBHdkJkSVQ1c2o?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T04:35:49+00:00",
-          "title": "Automotive blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "88bf00b50e283966b499c694",
       "topic": "wired",
       "title": "Audio Cable - shenzhenaudio - shenzhenaudio",
@@ -210,6 +184,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T16:01:26+00:00",
           "title": "Headphone Cable - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "ac47a00e2f06d4c72fb320dd",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
+      "published_utc": "2026-12-14T18:52:36+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:52:36+00:00",
+          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
         }
       ]
     },
@@ -408,16 +408,16 @@
     {
       "id": "eb2fa8346f27b5b16d2c5be2",
       "topic": "tws",
-      "title": "Score $72 off Sony’s ULT Field 1, a rugged stocking stuffer",
+      "title": "Score $72 off Sony&#8217;s ULT Field 1, a rugged stocking stuffer",
       "url": "https://www.soundguys.com/sony-ult-field-1-smoke-blue-deal-167541",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Sony's ULT Field 1 is half price on Amazon in Smoke Blue, a tough little speaker for gifts.",
+      "description": "Sony's ULT Field 1 Bluetooth speaker is $68 on Amazon in Smoke Blue, with IP67 protection, shockproofing, and 12 hours of battery.",
       "published_utc": "2026-12-14T17:22:37+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -425,11 +425,15 @@
           "url": "https://www.soundguys.com/sony-ult-field-1-smoke-blue-deal-167541",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T17:22:37+00:00",
-          "title": "Score $72 off Sony’s ULT Field 1, a rugged stocking stuffer"
+          "title": "Score $72 off Sony&#8217;s ULT Field 1, a rugged stocking stuffer"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:22:37+00:00",
+      "article_modified_raw": "2026-12-14T17:22:37+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1f1daf5976b01e6a20916a9d",
@@ -544,7 +548,7 @@
     {
       "id": "043387cfed6798bde2277611",
       "topic": "tws",
-      "title": "Ninja Nutri Power BQ401 Review",
+      "title": "Ninja Nutri Power BQ401 Blender Review",
       "url": "https://www.rtings.com/blender/reviews/ninja/nutri-power-bq401",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -563,7 +567,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T19:49:40+00:00",
-          "title": "Ninja Nutri Power BQ401 Review"
+          "title": "Ninja Nutri Power BQ401 Blender Review"
         },
         {
           "url": "https://www.rtings.com/blender/reviews/ninja/nutri-power-bq401",
@@ -621,6 +625,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5813b347d1fc",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0dvRDB6VmVqWV84SU5IX3JMY1ZOcjI2Y2FQdVlqWGFkOEtiMVViNW5QV3VhTjZCdUtYQXJXZjJRWGZ3bFhhUEVvSFJ0RTFiNnJzaFNoWGxQbk5KZTJIMGdFQlBqOFlGdUQ4TmE2dGNVcU90RGNJZEktXzhJamt2YWJxTlVXaDFValpSdzIyZW1zaENONk1admJEUVQyZ1VRSnpnOF8waEZ0dzRyY19KdEVvaU44UURTNXAyVnlwMGtjVGM?oc=5",
@@ -1609,7 +1614,7 @@
     {
       "id": "e5d89b89fa6bfd7601f8b6a5",
       "topic": "tws",
-      "title": "HP DeskJet 4355 Review",
+      "title": "HP DeskJet 4355 Printer Review",
       "url": "https://www.rtings.com/printer/reviews/hp/deskjet-4355",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1628,7 +1633,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T13:50:02+00:00",
-          "title": "HP DeskJet 4355 Review"
+          "title": "HP DeskJet 4355 Printer Review"
         },
         {
           "url": "https://www.rtings.com/printer/reviews/hp/deskjet-4355",
@@ -1685,16 +1690,16 @@
     {
       "id": "fbfc20b2047ae8db384b67cc",
       "topic": "tws",
-      "title": "I tried the Dubbing AI Voice Changing Earbuds, and my coworkers couldn’t tell it was me",
+      "title": "I tried the Dubbing AI Voice Changing Earbuds, and my coworkers couldn&#8217;t tell it was me",
       "url": "https://www.soundguys.com/dubbing-ai-voice-changing-earbuds-review-167361",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "These USB-C earbuds put a live AI voice changer on your phone.",
+      "description": "I tested the Dubbing AI Voice Changing Earbuds. Here's how convincing the live voice changer really is for calls and game chats.",
       "published_utc": "2026-12-15T10:00:07+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1702,11 +1707,15 @@
           "url": "https://www.soundguys.com/dubbing-ai-voice-changing-earbuds-review-167361",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T10:00:07+00:00",
-          "title": "I tried the Dubbing AI Voice Changing Earbuds, and my coworkers couldn’t tell it was me"
+          "title": "I tried the Dubbing AI Voice Changing Earbuds, and my coworkers couldn&#8217;t tell it was me"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T10:00:07+00:00",
+      "article_modified_raw": "2026-12-14T21:21:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a627f8d3e0be52e4fb0c4b68",
@@ -3182,6 +3191,293 @@
           "title": "Samsung Galaxy Buds 3 Pro Keep Disconnecting – Anyone Else Experiencing This? - samsung.com"
         }
       ]
+    },
+    {
+      "id": "69ddbe001b7bac7e2f857c98",
+      "topic": "wired",
+      "title": "ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】",
+      "url": "http://www.phileweb.com/review/article/202612/16/6782.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "未来を見据えたポート構成に加え、 優れた音質追求設計が施されたネットワーク・スイッチ、トップウイング「OPT REF SW」が オーディオアクセサリー銘機賞2027グランプリに見事輝いた。その効果を検証するために、自宅環境に同機を導入した5人の評論家によるレポートを全2回にわたりお届けする。まず今回は、オーディオ評論家の土方久明氏と石原 俊氏のレポートをご紹介しよう。",
+      "published_utc": "2026-12-15T08:05:31+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/16/6782.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-15T08:05:31+00:00",
+          "title": "ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】"
+        }
+      ]
+    },
+    {
+      "id": "8dd26254b2abbebfa07bc11a",
+      "topic": "tws",
+      "title": "Galaxy Buds 4 and 4 Pro could soon pause music when you fall asleep - SamMobile",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UNHYyMGhzQUVmZkRNMHF1LUxhRjhpZEN1RDgtNGo5eFljZENfYnhRbERTNy1yNGFPRWl4QTYzSGVBMjh2NUN6bWFOc1RtbkdnTl9Lajk4Skg2MXhrVkxxQ3BLQTdkNHpOMmFXbVhXU2hwd0s0bW5TT2hxUWNNUQ?oc=5",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "Galaxy Buds 4 and 4 Pro could soon pause music when you fall asleep SamMobile",
+      "published_utc": "2026-12-15T02:52:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UNHYyMGhzQUVmZkRNMHF1LUxhRjhpZEN1RDgtNGo5eFljZENfYnhRbERTNy1yNGFPRWl4QTYzSGVBMjh2NUN6bWFOc1RtbkdnTl9Lajk4Skg2MXhrVkxxQ3BLQTdkNHpOMmFXbVhXU2hwd0s0bW5TT2hxUWNNUQ?oc=5",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T02:52:00+00:00",
+          "title": "Galaxy Buds 4 and 4 Pro could soon pause music when you fall asleep - SamMobile"
+        }
+      ]
+    },
+    {
+      "id": "1d9d6bee58551506d9edc979",
+      "topic": "tws",
+      "title": "Samsung Galaxy Buds 4 drop to a record-low price on Amazon - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1hBdGliZm1Ed0dTRDBoZ3lqeDZKZHoyVjJSUjJJaFhSMlBmbkl2WV9FWXUxZkFhbHRHOFYweExSNWtWTklaRHpyR0JNTjVPLWxDUl85OHpNMmQzY2diR3I1ZWg4VW1nZVF0aWJyeDdVc0RJTDhOenpmOXE2OTRaNg?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Samsung Galaxy Buds 4 drop to a record-low price on Amazon Android Authority",
+      "published_utc": "2026-12-15T14:35:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1hBdGliZm1Ed0dTRDBoZ3lqeDZKZHoyVjJSUjJJaFhSMlBmbkl2WV9FWXUxZkFhbHRHOFYweExSNWtWTklaRHpyR0JNTjVPLWxDUl85OHpNMmQzY2diR3I1ZWg4VW1nZVF0aWJyeDdVc0RJTDhOenpmOXE2OTRaNg?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T14:35:00+00:00",
+          "title": "Samsung Galaxy Buds 4 drop to a record-low price on Amazon - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "74bbdf7997b8105a84ceaff4",
+      "topic": "tws",
+      "title": "Snapdragon 8 Elite Gen 6 prices leak, suggests it could cost up to $350 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDd5WU1jNVRnVTY4VGJBV3VTT2tUSW52T0JqU0t3di1xdVVEcUxMZjJ2aXdqNFNaejM5QzRPcEtEQmVLWXNZVjJyVW91QUJZNU9SSGpiNnVOTEVlVklhRkc5eVAySEZtZndzN3l5NnNKWDBsSnQtUVhUQkppWmd3dXpjM0pGT2tINmpIVjBlVThuRkZSRF8xVnRlNGdid1NrZzB1a0Fna0Q?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Snapdragon 8 Elite Gen 6 prices leak, suggests it could cost up to $350 Android Authority",
+      "published_utc": "2026-12-15T12:47:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDd5WU1jNVRnVTY4VGJBV3VTT2tUSW52T0JqU0t3di1xdVVEcUxMZjJ2aXdqNFNaejM5QzRPcEtEQmVLWXNZVjJyVW91QUJZNU9SSGpiNnVOTEVlVklhRkc5eVAySEZtZndzN3l5NnNKWDBsSnQtUVhUQkppWmd3dXpjM0pGT2tINmpIVjBlVThuRkZSRF8xVnRlNGdid1NrZzB1a0Fna0Q?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T12:47:00+00:00",
+          "title": "Snapdragon 8 Elite Gen 6 prices leak, suggests it could cost up to $350 - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "0c23917760d8062a65ceec46",
+      "topic": "portable_dac",
+      "title": "I am changing to PC and a miniDSP but which one ? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNE9yVjMwU0RkLVc5b3NKNC16bGhyYzFaS1FFTVJqZ29DMEZzVGJIa1BzVDhYVXE4cWVCUXpMZEhMbHBtTzRXc2RZZENTeVVmTHdMMkNFZF90RVh1WU8wSUJZbWY2Tks4M0hOUWJKRmprWWNkekxQNmpXenFxWGtCZWJjSk41aHRvay1JN20wRWVDb3FQay1IVlRJV0t6Qm45S3dZM1laVnc4bDhtM1M0S0xWSQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "I am changing to PC and a miniDSP but which one ? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T18:17:38+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5813b347d1fc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNE9yVjMwU0RkLVc5b3NKNC16bGhyYzFaS1FFTVJqZ29DMEZzVGJIa1BzVDhYVXE4cWVCUXpMZEhMbHBtTzRXc2RZZENTeVVmTHdMMkNFZF90RVh1WU8wSUJZbWY2Tks4M0hOUWJKRmprWWNkekxQNmpXenFxWGtCZWJjSk41aHRvay1JN20wRWVDb3FQay1IVlRJV0t6Qm45S3dZM1laVnc4bDhtM1M0S0xWSQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:17:38+00:00",
+          "title": "I am changing to PC and a miniDSP but which one ? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "2b8254b5dd1dfc86297f6b35",
+      "topic": "tws",
+      "title": "Product Detail - Bose",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUw3NDdLOGpQOE45b0JuRWdEYVdGWU1pOTVCMWd6MGJnTS1RVVVLTFU5MjJmMXpVa1ZwMWFCX2ZjajVCWFk2UF85UmdRRHhBLS01Wlh6VktidWx3bl9jZGRUS3BQdU9kYVU4VlNWcXZScFYxQUNaT28wRVc4Y25DSEkwZ0ZaaXBZY0RidVB2d3lQLV8w?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Product Detail Bose",
+      "published_utc": "2026-12-15T08:01:26+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUw3NDdLOGpQOE45b0JuRWdEYVdGWU1pOTVCMWd6MGJnTS1RVVVLTFU5MjJmMXpVa1ZwMWFCX2ZjajVCWFk2UF85UmdRRHhBLS01Wlh6VktidWx3bl9jZGRUS3BQdU9kYVU4VlNWcXZScFYxQUNaT28wRVc4Y25DSEkwZ0ZaaXBZY0RidVB2d3lQLV8w?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:01:26+00:00",
+          "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "13433c1fecb430e61cc02cc7",
+      "topic": "tws",
+      "title": "JBL Tune 730BT - JBL",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObExqRlBQNlMxT0N3U0ljanBOdi1Qa1ZabXBiY1B6Vm1zaFlpS2NSNTJOcVN4Y2V0QkpHdWtiZkoxSnBXRnpsTnFuYTNxUnRwZ1lMS1hsZmYyOUJOMk5yZFFwbFJCUHBEM3ZGdTFiYzIxMmwwYjJNMzRlTnhDd3lmOEJfeW5WTFhKZE0yLXZvTnhtZGZ2a3RQZm55bw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Tune 730BT JBL",
+      "published_utc": "2026-12-15T10:48:12+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObExqRlBQNlMxT0N3U0ljanBOdi1Qa1ZabXBiY1B6Vm1zaFlpS2NSNTJOcVN4Y2V0QkpHdWtiZkoxSnBXRnpsTnFuYTNxUnRwZ1lMS1hsZmYyOUJOMk5yZFFwbFJCUHBEM3ZGdTFiYzIxMmwwYjJNMzRlTnhDd3lmOEJfeW5WTFhKZE0yLXZvTnhtZGZ2a3RQZm55bw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:48:12+00:00",
+          "title": "JBL Tune 730BT - JBL"
+        }
+      ]
+    },
+    {
+      "id": "42e4daf1cf2ce9c2f3c961c0",
+      "topic": "tws",
+      "title": "JBL Boombox 3 Wi-Fi - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1BGaGNwbzdFcURyVHZzeGUyU19hc1NqQTY3OUMxc0FiWWlwYzBGZXFyN2xHTDB4S0ZoX1VHQ3BWdWZnVllyNUFaUWlZS1RhTmFTOGo1WHQ0LTF5U3puRmJxbTFwUWpFdml5UHhVMWs2LVpTRWo3WFFVaDd6NTFzSXBKS092cmI5Y2VPeW5jSDhiUC1LRXBmbkJKVExXeDhGSEctX3M5WnhkQQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Boombox 3 Wi-Fi JBL",
+      "published_utc": "2026-12-15T08:02:42+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1BGaGNwbzdFcURyVHZzeGUyU19hc1NqQTY3OUMxc0FiWWlwYzBGZXFyN2xHTDB4S0ZoX1VHQ3BWdWZnVllyNUFaUWlZS1RhTmFTOGo1WHQ0LTF5U3puRmJxbTFwUWpFdml5UHhVMWs2LVpTRWo3WFFVaDd6NTFzSXBKS092cmI5Y2VPeW5jSDhiUC1LRXBmbkJKVExXeDhGSEctX3M5WnhkQQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:02:42+00:00",
+          "title": "JBL Boombox 3 Wi-Fi - JBL"
+        }
+      ]
+    },
+    {
+      "id": "b2b6e9748382eff91f4e8135",
+      "topic": "tws",
+      "title": "How do I return an order? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnVCaDFiSXdOQklFVFhnT21Ta0RVOVNVMGNOS2JLai1Eem9rTnM1RndGUTR3Qk42MzVhMExDT0JCNmNWM0o3QV85cm1WNzhIaWRZcVJXeUFTQjZXb1Nrc1NMcU04ck03Y0RTaTdQRmg1dHFXOUJWem43Y3lFc2tCV0NVY0JJUHM?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "How do I return an order? JBL",
+      "published_utc": "2026-12-15T06:54:40+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnVCaDFiSXdOQklFVFhnT21Ta0RVOVNVMGNOS2JLai1Eem9rTnM1RndGUTR3Qk42MzVhMExDT0JCNmNWM0o3QV85cm1WNzhIaWRZcVJXeUFTQjZXb1Nrc1NMcU04ck03Y0RTaTdQRmg1dHFXOUJWem43Y3lFc2tCV0NVY0JJUHM?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:54:40+00:00",
+          "title": "How do I return an order? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "b9b031dc03c9d73b96264fc0",
+      "topic": "tws",
+      "title": "What are refurbished products? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPajFBYUxMVnVWTF83UTFEbkJzd1Y2eWtOWTZqT3FPcXVSUWdiYVZnYW1fVWR2eHNjZTRiMmJwRjFrbGdEeVNoTjc3QnZvSlJZNlJYRzRRR2RlMHVvdkZDVG5VSE11a2NOSTE3bGFTSXNzUmZRYzBpWng5YWNFdzhXZ1MxZVo5TERKQk5peS13?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "What are refurbished products? JBL",
+      "published_utc": "2026-12-14T16:47:18+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPajFBYUxMVnVWTF83UTFEbkJzd1Y2eWtOWTZqT3FPcXVSUWdiYVZnYW1fVWR2eHNjZTRiMmJwRjFrbGdEeVNoTjc3QnZvSlJZNlJYRzRRR2RlMHVvdkZDVG5VSE11a2NOSTE3bGFTSXNzUmZRYzBpWng5YWNFdzhXZ1MxZVo5TERKQk5peS13?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T16:47:18+00:00",
+          "title": "What are refurbished products? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "3c08a8e3e36294c8c989ed51",
+      "topic": "tws",
+      "title": "Can I cancel my order? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEI5cGVReThKVWRhNzJSUDhURjVxOHRiLU1iam9JdVFmSi1vcEdIeEY2cDRnRW00a2V6ZlRtaTlrOU51MExzQUlIOXdRRnZ3NnFteW5xQ05jSVNUVDZCV0NiUnFoLVdfTW9mYmNrM25JelQ3eEVtUlZZMDYtbTRJVTl1cw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Can I cancel my order? JBL",
+      "published_utc": "2026-12-14T18:17:12+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEI5cGVReThKVWRhNzJSUDhURjVxOHRiLU1iam9JdVFmSi1vcEdIeEY2cDRnRW00a2V6ZlRtaTlrOU51MExzQUlIOXdRRnZ3NnFteW5xQ05jSVNUVDZCV0NiUnFoLVdfTW9mYmNrM25JelQ3eEVtUlZZMDYtbTRJVTl1cw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:17:12+00:00",
+          "title": "Can I cancel my order? - JBL"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3333,10 +3629,11 @@
     }
   ],
   "health": {
-    "partial": 16,
-    "ok": 13,
-    "deferred": 11,
-    "empty": 2,
+    "partial": 24,
+    "ok": 8,
+    "deferred": 5,
+    "empty": 1,
+    "skipped": 4,
     "manual": 2
   }
 }

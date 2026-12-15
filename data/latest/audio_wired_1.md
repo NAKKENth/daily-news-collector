@@ -16,6 +16,7 @@
 - [【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ](https://e-earphone.blog/?p=1564430) — e earphone｜要確認｜2026-12-15T02:00:00+00:00 UTC｜feed_published
 - [【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定](https://www.phileweb.com/news/audio/202612/15/28521.html) — PHILE WEB｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata｜同一話題候補 25aa17578d65
 - [ウェルフロートの新世代オーディオボード「TYPE II」。パワーアンプやネットワークプレーヤーにて効果を徹底検証！](http://www.phileweb.com/review/article/202612/15/6761.html) — PHILE WEB｜要確認｜2026-12-14T17:15:50+00:00 UTC｜feed_published
+- [ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】](http://www.phileweb.com/review/article/202612/16/6782.html) — PHILE WEB｜要確認｜2026-12-15T08:05:31+00:00 UTC｜feed_published
 - [ローム、小型DACに混載ワイヤーボンディングなど最上位の技術凝縮。「BD34353MWV」を聴いた](https://av.watch.impress.co.jp/docs/topic/2164342.html) — AV Watch Audio｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata
 - [仕舞い込んだCDが復活！マランツの一体型オーディオ「MCR 60n」で、懐かしのアルバム再生や推し活が捗った](https://av.watch.impress.co.jp/docs/topic/special/2164350.html) — AV Watch Audio｜要確認｜2026-12-14T23:00:00+00:00 UTC｜article_metadata
 - [山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能 - PHILE WEB](https://www.phileweb.com/news/audio/202612/15/28531.html) — PHILE WEB｜要確認｜2026-12-15T08:40:19+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [campfire audio andromeda 5 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZWVMYjBaSFBZQkxIaG9ERDFSek5QUkc5VjRBMjU2WkhoZ05rNERuZEFkY1RpRUZ6ZnNDbDlQVTYxb0drMk9fVHg3alF0bnkwU0ZyVzMyUmFQdy1oMHBiUHBpLXZ0V3c?oc=5) — Head-Fi｜要確認｜2026-12-15T00:33:35+00:00 UTC｜discovery_index
 - [ultrasone ddf - Head-Fi.org](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNm9MR0wwV1V6MWQ2S2xBMTV6WmFiWFJfWWZfOEtaZFdlNVhkMDZVaklNdEhuX1lGcXhGUXpwZldsaC1JRG45Z0Ewcl9qRXQ2ekhVWXFB?oc=5) — Head-Fi｜要確認｜2026-12-15T01:39:57+00:00 UTC｜discovery_index
 - [【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定 - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE51VFFEVS1MOEp3MEotN21iTWdYTGR0bkpLRkFhN3FidUVzVXVDdmltTWtkbFV3VVRXcm1SYW53ektqcGpHQzkxN092ZXBsS0xpVzFtR1dVRnlmaENScms5dl92RFZSZw?oc=5) — PHILE WEB｜要確認｜2026-12-14T17:00:00+00:00 UTC｜discovery_index｜同一話題候補 25aa17578d65
-- [IOAUDIO PITTORE 2DD+4BA In-Ear Headphone](https://shenzhenaudio.com/products/ioaudio-pittore-2dd-4ba-in-ear-headphone) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 334e4bb7c677

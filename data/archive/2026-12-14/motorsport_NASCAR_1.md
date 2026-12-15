@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-14 / 候補 1–9
+# NASCAR / 2026-12-14 / 候補 1–10
 
 - [NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5) — NASCAR Official｜優先｜2026-12-14T04:51:24+00:00 UTC｜discovery_index
 - [Austin Cindric Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZVFJaHpGMXpVV0Q4M1VZYjlOb3NhcmZLaVFYcV9iYUVIXzRVZUNsY3hLdEJJS2dRMjhYWXh3VWdkb1hXX3o2ZDE1U2g1TmNqd2MwN3F4VzlOQ3NsRTdXME9zZHl1RzhWR3p3OTFzWDNLd25k?oc=5) — NASCAR Official｜要確認｜2026-12-14T06:51:36+00:00 UTC｜discovery_index
@@ -8,4 +8,5 @@
 - [Daniel Suárez - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yX3AwOXJLYVBPdTYwdkI1N1RSWGJQQkdsQXpIZ1pUMEFHdVRHUTAzSVd1c2lmNHJuU0ZILV9jQ2xCS0N6Zk92dzNUZk50WVN5YUg4VHlKWWU?oc=5) — NASCAR Official｜要確認｜2026-12-14T13:28:48+00:00 UTC｜discovery_index
 - [Joey Logano Archives - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5) — NASCAR Official｜要確認｜2026-12-14T02:17:35+00:00 UTC｜discovery_index
 - [Kyle Larson Archives - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5) — NASCAR Official｜要確認｜2026-12-14T03:34:45+00:00 UTC｜discovery_index
+- [William Byron Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5) — NASCAR Official｜要確認｜2026-12-14T05:38:57+00:00 UTC｜discovery_index
 - [Zane Smith Archives - NASCAR.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE5zS214OXFtZ1FiaFR0ekJVWjIxMUhMNFJVV2E5VjVMNDhCM2VhLVBrWThNTmhHdFBJNEtCZVJMMG9IcTY3QUYzc3JtUy12T21GQjdzd3ZUM2NnOF9jeTR5cDM1T0VxY0hkWGlUZ1dYUQ?oc=5) — NASCAR Official｜要確認｜2026-12-14T08:24:48+00:00 UTC｜discovery_index

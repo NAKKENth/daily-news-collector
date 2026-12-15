@@ -110,6 +110,32 @@
       ]
     },
     {
+      "id": "25f781dfbcbf6cee17987c7d",
+      "topic": "NASCAR",
+      "title": "William Byron Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "William Byron Archives NASCAR.com",
+      "published_utc": "2026-12-14T05:38:57+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T05:38:57+00:00",
+          "title": "William Byron Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "5f15ebf2eb66f46222118892",
       "topic": "NASCAR",
       "title": "Chase Briscoe Archives - NASCAR.com",
@@ -470,32 +496,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T04:51:24+00:00",
           "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "1e5dabeeb1a12b9953ab3596",
-      "topic": "F1",
-      "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com PlanetF1",
-      "published_utc": "2026-12-14T14:49:03+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T14:49:03+00:00",
-          "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1"
         }
       ]
     },
@@ -9878,6 +9878,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T06:48:00+00:00",
           "title": "【写真2】小山美姫（KCMG） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "427db3dc77de43922f7ece3d",
+      "topic": "WRC",
+      "title": "FIA Season RRWC - Stock 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95ck1NdHllTTNTMkliZ3YwYWYxTmpFT092N1hZbnVReU0ydHJiWDQtN3M3Tm0zb3o4R1lVdkhIbVpCTlFnenZSMlVCVG1nd2xreEMyX3pqTDRPTmswZld2ck9UemVfVVdwSU9RS09R?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season RRWC - Stock 2027 eWRC-results.com",
+      "published_utc": "2026-12-14T02:03:04+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95ck1NdHllTTNTMkliZ3YwYWYxTmpFT092N1hZbnVReU0ydHJiWDQtN3M3Tm0zb3o4R1lVdkhIbVpCTlFnenZSMlVCVG1nd2xreEMyX3pqTDRPTmswZld2ck9UemVfVVdwSU9RS09R?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:03:04+00:00",
+          "title": "FIA Season RRWC - Stock 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "11f6a6a5300c6ca7cf85de66",
+      "topic": "WRC",
+      "title": "FIM Season RRWC - Rally2 Bikes 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FMGhHZWk4U2V4aWUxamU0MXFIY2pYVG1uXzE2TEdtdTlucm5NRnRaekhoUUs3cjlKSk52QlhaWkNxQU5EamhBdzZhMGN5MDRmcFp5WUJDcmo4X2NLVkh1ZGkxYnh5WEhSejFiZ2VaM00?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIM Season RRWC - Rally2 Bikes 2027 eWRC-results.com",
+      "published_utc": "2026-12-14T04:57:16+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FMGhHZWk4U2V4aWUxamU0MXFIY2pYVG1uXzE2TEdtdTlucm5NRnRaekhoUUs3cjlKSk52QlhaWkNxQU5EamhBdzZhMGN5MDRmcFp5WUJDcmo4X2NLVkh1ZGkxYnh5WEhSejFiZ2VaM00?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T04:57:16+00:00",
+          "title": "FIM Season RRWC - Rally2 Bikes 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "bd87a875f6a620efa006e1e4",
+      "topic": "WRC",
+      "title": "FIA Season RRWC - Challenger 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRjU5RGM3TzFSOU82azhvRjhkT3B1SGtfWHc3bE91c21WQmNiaDhDMzhoTFFCMEZtb3k5T2lUSHREQlVKbHZqOGd6eU5ocDBkemRnamNvTXBIZllRTnpuN3NuZ1JwMGlkcnJRQ0M1MkJfbVN5?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season RRWC - Challenger 2027 eWRC-results.com",
+      "published_utc": "2026-12-14T01:38:52+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRjU5RGM3TzFSOU82azhvRjhkT3B1SGtfWHc3bE91c21WQmNiaDhDMzhoTFFCMEZtb3k5T2lUSHREQlVKbHZqOGd6eU5ocDBkemRnamNvTXBIZllRTnpuN3NuZ1JwMGlkcnJRQ0M1MkJfbVN5?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T01:38:52+00:00",
+          "title": "FIA Season RRWC - Challenger 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c9244e3b1662eccb082aa86d",
+      "topic": "WRC",
+      "title": "FIM Season RRWC - Bikes 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HVzlwTlY5X3FKMjZzUy04c1NIMHAxTGw0eGlLTzRWYlEyUy1GeEdrWm5NejhIWXEtSFhvOC1ueVpnVGlxcWlRaE9zam9JLXVyajFMS0dqRTBROUx6V2QxS1RUdHcxbGs?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIM Season RRWC - Bikes 2027 eWRC-results.com",
+      "published_utc": "2026-12-14T05:37:24+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HVzlwTlY5X3FKMjZzUy04c1NIMHAxTGw0eGlLTzRWYlEyUy1GeEdrWm5NejhIWXEtSFhvOC1ueVpnVGlxcWlRaE9zam9JLXVyajFMS0dqRTBROUx6V2QxS1RUdHcxbGs?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T05:37:24+00:00",
+          "title": "FIM Season RRWC - Bikes 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "378d9c182dc3e09fc3fbbd2e",
+      "topic": "other_motorsport",
+      "title": "「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nOURSWXdrWExRZnJrZ1dVNXh5S0kxUHpYT0tFQnZhTFN6LVphVC1sV3RfYTRpZUdad2U5cmMtckMzVzJXeGFB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） autosport web",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nOURSWXdrWExRZnJrZ1dVNXh5S0kxUHpYT0tFQnZhTFN6LVphVC1sV3RfYTRpZUdad2U5cmMtckMzVzJXeGFB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） - autosport web"
         }
       ]
     }

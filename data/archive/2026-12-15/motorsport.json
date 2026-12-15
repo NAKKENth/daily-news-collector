@@ -162,6 +162,32 @@
       ]
     },
     {
+      "id": "ecc13ac771d0c5058646ef47",
+      "topic": "NASCAR",
+      "title": "Richard Childress Racing Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WWY4bmpTRlpPb0NmQUR2MS0yZ0wzVWpKbDNpUW1pM3NsS1hLSVBIRWh1OGd6RXdiVUNoTlB4N3V3Q0NJcGNQak9maWhNREZjei1UOEJIdjF3Q2xHaWR5MzlsTFdxUlFfM1Z2dFhhTjVPX0VJT093bmlQOWZlams?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Richard Childress Racing Archives NASCAR.com",
+      "published_utc": "2026-12-15T04:17:07+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WWY4bmpTRlpPb0NmQUR2MS0yZ0wzVWpKbDNpUW1pM3NsS1hLSVBIRWh1OGd6RXdiVUNoTlB4N3V3Q0NJcGNQak9maWhNREZjei1UOEJIdjF3Q2xHaWR5MzlsTFdxUlFfM1Z2dFhhTjVPX0VJT093bmlQOWZlams?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:17:07+00:00",
+          "title": "Richard Childress Racing Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "c0b1f7152d2d96ac30c2fcdc",
       "topic": "F1",
       "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1",
@@ -340,6 +366,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T22:08:31+00:00",
           "title": "Haas News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "8ba5440faf3b87f39311a59a",
+      "topic": "NASCAR",
+      "title": "Teams Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Teams Archives NASCAR.com",
+      "published_utc": "2026-12-14T20:14:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T20:14:00+00:00",
+          "title": "Teams Archives - NASCAR.com"
         }
       ]
     },
@@ -757,7 +809,9 @@
           "published_utc": "2026-12-14T16:22:29+00:00",
           "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f232d4f52fdb007f7b2d87d9",
@@ -783,7 +837,9 @@
           "published_utc": "2026-12-14T15:48:24+00:00",
           "title": "How Rafael Nadal helped Isack Hadjar understand his competitive F1 mindset"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/isack-hadjar-admits-hes-more-addicted-to-competition-than-driving-an-f1-car-inspired-by-"
     },
     {
       "id": "0fe7a7f2401f304224ddcf09",
@@ -899,9 +955,9 @@
       "description": "After Fred Vasseur's sudden Ferrari exit, who will lead Ferrari now?",
       "published_utc": "2026-12-14T17:30:08+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -909,11 +965,15 @@
           "url": "https://www.the-race.com/formula-1/the-options-ferrari-has-to-replace-fred-vasseur",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T17:30:08+00:00",
           "title": "The options Ferrari has to replace Vasseur"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:30:08.000Z",
+      "article_modified_raw": "2026-12-14T17:43:33.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "86c453c49afea11ec856fe6e",
@@ -1034,12 +1094,12 @@
       "url": "https://www.gpblog.com/en/opinion/fred-vasseurs-shock-ferrari-exit-our-writers-have-their-say",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "After four seasons in charge, Fred Vasseur has resigned as Ferrari team principal with immediate effect. Off the back of a turbulent season that saw Ferrari finish P2 in the 2026 constructors’ standings, GPblog’s writers have had their say on Vasseur’s shock exit and what it may mean for the Scuderi...",
+      "description": "After four seasons in charge, Fred Vasseur has resigned as Ferrari team principal with immediate effect. Off the back of a turbulent season that saw Ferrari finish P2 in the 2026 constructors’ standin...",
       "published_utc": "2026-12-14T17:15:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1047,11 +1107,15 @@
           "url": "https://www.gpblog.com/en/opinion/fred-vasseurs-shock-ferrari-exit-our-writers-have-their-say",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T17:15:00+00:00",
           "title": "Fred Vasseur's shock Ferrari exit: Our writers have their say"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:15:00.000Z",
+      "article_modified_raw": "2026-12-14T17:15:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1a315ec448308355f4b8b221",
@@ -1086,12 +1150,12 @@
       "url": "https://www.gpblog.com/en/news/this-is-why-fred-vasseur-decided-to-leave-ferrari",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "The ongoing clashes between Charles Leclerc and Lewis Hamilton are said to have played a part in Frederic Vasseur’s decision to step down as Ferrari team principal, GPblog understands. During the Abu Dhabi Grand Prix weekend, Fred Vasseur was still adamant that he would remain Ferrari team principal...",
+      "description": "According to GPblog, clashes between Lewis Hamilton and Charles Leclerc, along with health problems and disappointing results, contributed to Vasseur's departure from Ferrari.",
       "published_utc": "2026-12-14T15:55:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1099,11 +1163,15 @@
           "url": "https://www.gpblog.com/en/news/this-is-why-fred-vasseur-decided-to-leave-ferrari",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:55:00+00:00",
           "title": "This is why Fred Vasseur decided to leave Ferrari"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T15:55:00.000Z",
+      "article_modified_raw": "2026-12-14T15:55:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "107360d9ce955d838c856898",
@@ -1583,9 +1651,9 @@
       "description": "Ferrari confirmed on Monday morning that Fred Vasseur has left his team principal role.",
       "published_utc": "2026-12-14T15:40:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1593,11 +1661,15 @@
           "url": "https://racingnews365.com/mercedes-send-farewell-message-as-fierce-rival-fred-vasseur-leaves-ferrari",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:40:00+00:00",
           "title": "Mercedes send farewell message as fierce rival Fred Vasseur leaves Ferrari"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:40:00+01:00",
+      "article_modified_raw": "2026-12-14T18:23:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "92a0b4cf203de04d5d032bd0",
@@ -1606,12 +1678,12 @@
       "url": "https://racingnews365.com/multiple-names-in-the-running-after-ferrari-resignation-shock-2",
       "source": "RacingNews365",
       "publisher": "RacingNews365",
-      "description": "Join RacingNews365's Ian Parkes, Sam Coop and Nick Golding as they discuss the bombshell resignation of Ferrari team principal Fred Vasseur, McLaren’s failed Right of Review and Aston Martin signing its own new team boss. Vasseur’s resignation is a dominant talking point in this week’s podcast, looking at why he may have decided to step away from F",
+      "description": "Join RacingNews365's Ian Parkes, Sam Coop and Nick Golding as they discuss the bombshell resignation of Ferrari team principal Fred Vasseur, McLaren’s failed Right of Review and Aston Martin signing its own new team boss.Vasseur’s resignation is a dominant talking point in this week’s podcast, looking at why he may have decided to step away from Fe",
       "published_utc": "2026-12-14T15:15:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "possible_event_id": "7bd06ba212c6",
@@ -1620,11 +1692,15 @@
           "url": "https://racingnews365.com/multiple-names-in-the-running-after-ferrari-resignation-shock-2",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:15:00+00:00",
           "title": "Multiple names in the running after Ferrari resignation shock"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:15:00+01:00",
+      "article_modified_raw": "2026-12-14T16:13:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "369a84c545589fb9d2a660f4",
@@ -1636,9 +1712,9 @@
       "description": "The latest episode of the RacingNews365 Podcast is LIVE!",
       "published_utc": "2026-12-14T15:00:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "possible_event_id": "7bd06ba212c6",
@@ -1647,11 +1723,15 @@
           "url": "https://racingnews365.com/multiple-names-in-the-running-after-ferrari-resignation-shock",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:00:00+00:00",
           "title": "Multiple names in the running after Ferrari resignation shock"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T16:00:00+01:00",
+      "article_modified_raw": "2026-12-14T16:43:37+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d8e0a4153c3839a490181401",
@@ -2311,7 +2391,7 @@
       "source": "WRC Official",
       "publisher": "WRC.com",
       "description": "New WRC1 classification and Super Licence introduced for 2027 WRC.com",
-      "published_utc": "2026-12-14T15:26:18+00:00",
+      "published_utc": "2026-12-14T15:31:15+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2324,7 +2404,7 @@
           "source": "WRC Official",
           "publisher": "WRC.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T15:26:18+00:00",
+          "published_utc": "2026-12-14T15:31:15+00:00",
           "title": "New WRC1 classification and Super Licence introduced for 2027 - WRC.com"
         }
       ]
@@ -3338,9 +3418,9 @@
       "description": "Ferrari's big engine deficit is obscuring a very real victory of Fred Vasseur's tenure",
       "published_utc": "2026-12-15T06:56:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3348,11 +3428,15 @@
           "url": "https://www.the-race.com/formula-1/why-ferrari-engine-weakness-hides-vasseurs-biggest-success",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T06:56:00+00:00",
           "title": "Ferrari's engine weakness hid biggest Vasseur success"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T06:56:00.000Z",
+      "article_modified_raw": "2026-12-15T11:33:50.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3e8476447f629b2b085e2872",
@@ -3466,7 +3550,7 @@
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
       "description": "Sweden Season Sweden Junior 2027 eWRC-results.com",
-      "published_utc": "2026-12-15T05:51:15+00:00",
+      "published_utc": "2026-12-15T11:58:33+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3479,7 +3563,7 @@
           "source": "eWRC results",
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:51:15+00:00",
+          "published_utc": "2026-12-15T11:58:33+00:00",
           "title": "Sweden Season Sweden Junior 2027 - eWRC-results.com"
         }
       ]
@@ -3570,7 +3654,7 @@
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
       "description": "Sweden Season Sweden 2027 eWRC-results.com",
-      "published_utc": "2026-12-15T05:51:14+00:00",
+      "published_utc": "2026-12-15T11:58:36+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3583,7 +3667,7 @@
           "source": "eWRC results",
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:51:14+00:00",
+          "published_utc": "2026-12-15T11:58:36+00:00",
           "title": "Sweden Season Sweden 2027 - eWRC-results.com"
         }
       ]
@@ -3934,7 +4018,7 @@
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
       "description": "Norway Season Norway Cup 2027 eWRC-results.com",
-      "published_utc": "2026-12-15T05:51:15+00:00",
+      "published_utc": "2026-12-15T05:51:16+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3947,7 +4031,7 @@
           "source": "eWRC results",
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:51:15+00:00",
+          "published_utc": "2026-12-15T05:51:16+00:00",
           "title": "Norway Season Norway Cup 2027 - eWRC-results.com"
         }
       ]
@@ -5130,7 +5214,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Paul Bracq (1933-2026): Die wichtigsten BMW und Mercedes des Designers Auto Motor und Sport",
-      "published_utc": "2026-12-15T11:15:36+00:00",
+      "published_utc": "2026-12-15T09:28:03+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5143,7 +5227,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T11:15:36+00:00",
+          "published_utc": "2026-12-15T09:28:03+00:00",
           "title": "Paul Bracq (1933-2026): Die wichtigsten BMW und Mercedes des Designers - Auto Motor und Sport"
         }
       ]
@@ -5183,7 +5267,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Toyota/Lexus Airbag-Rückruf: Takata und kein Ende Auto Motor und Sport",
-      "published_utc": "2026-12-15T06:19:52+00:00",
+      "published_utc": "2026-12-15T12:20:04+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5196,7 +5280,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T06:19:52+00:00",
+          "published_utc": "2026-12-15T12:20:04+00:00",
           "title": "Toyota/Lexus Airbag-Rückruf: Takata und kein Ende - Auto Motor und Sport"
         }
       ]
@@ -5735,7 +5819,9 @@
           "published_utc": "2026-12-15T12:01:41+00:00",
           "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b1f11781ad508cfe35c0ac3f",
@@ -8675,7 +8761,9 @@
           "published_utc": "2026-12-15T14:00:10+00:00",
           "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7580eee413b2c25ebde1c3ab",
@@ -9160,12 +9248,12 @@
       "url": "https://www.gpblog.com/en/news/hamilton-shares-emotional-farewell-message-after-vasseurs-ferrari-exit",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Lewis Hamilton has reacted to Frederic Vasseur's departure on social media with an emotional message. On Monday, it was announced that Vasseur would leave Ferrari with immediate effect. Hamilton has had a long-standing relationship with the French team boss. The two had already worked together in th...",
+      "description": "Lewis Hamilton has reacted to Frederic Vasseur's departure on social media with an emotional message. On Monday, it was announced that Vasseur would leave Ferrari with immediate effect. Hamilton has h...",
       "published_utc": "2026-12-15T14:20:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9173,11 +9261,15 @@
           "url": "https://www.gpblog.com/en/news/hamilton-shares-emotional-farewell-message-after-vasseurs-ferrari-exit",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T14:20:00+00:00",
           "title": "Hamilton shares emotional farewell message after Vasseur's Ferrari exit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T14:20:00.000Z",
+      "article_modified_raw": "2026-12-15T14:20:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7e6093f660603242d229a57e",
@@ -9186,12 +9278,12 @@
       "url": "https://www.gpblog.com/en/news/brundle-reveals-what-happened-when-he-urged-horner-to-take-ferrari-job",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Martin Brundle has revealed he urged Christian Horner to go for the Ferrari team principal job in a WhatsApp message, only for the former Red Bull boss to read it immediately and leave him without a reply. Horner is among the names that have been linked with Ferrari as the Scuderia look for a succes...",
+      "description": "Martin Brundle has revealed he urged Christian Horner to go for the Ferrari team principal job in a WhatsApp message, only for the former Red Bull boss to read it immediately and leave him without a r...",
       "published_utc": "2026-12-15T13:30:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9199,11 +9291,15 @@
           "url": "https://www.gpblog.com/en/news/brundle-reveals-what-happened-when-he-urged-horner-to-take-ferrari-job",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:30:00+00:00",
           "title": "Brundle reveals what happened when he urged Horner to take Ferrari job"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T13:30:00.000Z",
+      "article_modified_raw": "2026-12-15T13:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "64dc331a458efd4207ab78a6",
@@ -9294,12 +9390,12 @@
       "url": "https://www.gpblog.com/en/news/hamiltons-past-response-to-horner-joining-ferrari-takes-on-new-meaning",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Among the names linked with the Ferrari job following Frederic Vasseur's resignation is that of Christian Horner. The former Red Bull team principal has known Lewis Hamilton for more than 20 years, but the two have never worked together. So, what has the Ferrari driver had to say about him in the pa...",
+      "description": "Among the names linked with the Ferrari job following Frederic Vasseur's resignation is that of Christian Horner. The former Red Bull team principal has known Lewis Hamilton for more than 20 years, bu...",
       "published_utc": "2026-12-15T06:01:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9307,11 +9403,15 @@
           "url": "https://www.gpblog.com/en/news/hamiltons-past-response-to-horner-joining-ferrari-takes-on-new-meaning",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T06:01:00+00:00",
           "title": "Hamilton's past response to Horner joining Ferrari takes on new meaning"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T06:01:00.000Z",
+      "article_modified_raw": "2026-12-15T06:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b1c8828f80af0723b37e0744",
@@ -9406,12 +9506,12 @@
       "url": "https://www.gpblog.com/en/news/ferrari-thrown-into-turmoil-as-vasseur-walks-away-from-maranello-f1-today",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "From Ferrari losing their team principal just eight days into the off-season to John Elkann's words to the Scuderia's employees, here are the main F1 stories from Monday, 14 December. There will be a new man in charge of Ferrari in 2027. Vasseur, who joined the Scuderia in January 2023, will not be...",
+      "description": "From Ferrari losing their team principal just eight days into the off-season to John Elkann's words to the Scuderia's employees, here are the main F1 stories from Monday, 14 December. There will be a...",
       "published_utc": "2026-12-14T20:15:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9419,11 +9519,15 @@
           "url": "https://www.gpblog.com/en/news/ferrari-thrown-into-turmoil-as-vasseur-walks-away-from-maranello-f1-today",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T20:15:00+00:00",
           "title": "Ferrari thrown into disarray as Vasseur hands in his resignation - F1 Today"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T20:15:00.000Z",
+      "article_modified_raw": "2026-12-14T20:15:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9ba9584c76aae98e7887453e",
@@ -10576,6 +10680,32 @@
       ]
     },
     {
+      "id": "48bedde3433513bb7485dbb5",
+      "topic": "Super Formula",
+      "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EWFFVQVVXWDRWT1J2QnplWjM5YnVaaTJoMERHZ1A4N3d2ZDNKUFNmaVlob1JVOEpqeXZySTR0c3JHaUg3OGlYSGRfZGpQVUtWZ0prQkFBNkpqbHdaRERuU0t3OGdvYk1za2lsdFFBMnQyX0pFbGx2OA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Jack Doohan issues Haas F1 2027 status update after Super Formula test PlanetF1",
+      "published_utc": "2026-12-15T10:55:30+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EWFFVQVVXWDRWT1J2QnplWjM5YnVaaTJoMERHZ1A4N3d2ZDNKUFNmaVlob1JVOEpqeXZySTR0c3JHaUg3OGlYSGRfZGpQVUtWZ0prQkFBNkpqbHdaRERuU0t3OGdvYk1za2lsdFFBMnQyX0pFbGx2OA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:55:30+00:00",
+          "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "d1be7f6a2850208da7a7b266",
       "topic": "F1",
       "title": "EU-Parlament stimmt gegen Verbrenner-Aus: Nach 2035 gibt es noch Diesel, Benziner & Hybride - Auto Motor und Sport",
@@ -10635,7 +10765,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ab 4. Januar 2027 sollen Stellantis-Werke ruhen – Jeep Wrangler besonders betroffen Auto Motor und Sport",
-      "published_utc": "2026-12-15T14:57:52+00:00",
+      "published_utc": "2026-12-15T14:29:59+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10648,7 +10778,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T14:57:52+00:00",
+          "published_utc": "2026-12-15T14:29:59+00:00",
           "title": "Ab 4. Januar 2027 sollen Stellantis-Werke ruhen – Jeep Wrangler besonders betroffen - Auto Motor und Sport"
         }
       ]
@@ -10687,7 +10817,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neuer Alfa Romeo Giulietta: Zurück in die Kompaktklasse Auto Motor und Sport",
-      "published_utc": "2026-12-15T10:50:19+00:00",
+      "published_utc": "2026-12-15T06:18:00+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10700,7 +10830,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T10:50:19+00:00",
+          "published_utc": "2026-12-15T06:18:00+00:00",
           "title": "Neuer Alfa Romeo Giulietta: Zurück in die Kompaktklasse - Auto Motor und Sport"
         }
       ]
@@ -10739,7 +10869,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Micro Microverdi: Dieser Mini-E-SUV ist 4 Autos Auto Motor und Sport",
-      "published_utc": "2026-12-15T00:10:16+00:00",
+      "published_utc": "2026-12-15T14:10:16+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10752,7 +10882,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T00:10:16+00:00",
+          "published_utc": "2026-12-15T14:10:16+00:00",
           "title": "Micro Microverdi: Dieser Mini-E-SUV ist 4 Autos - Auto Motor und Sport"
         }
       ]
@@ -10810,6 +10940,32 @@
       ]
     },
     {
+      "id": "e907ed60eb83680f7c87f68c",
+      "topic": "F1",
+      "title": "Der Motor im Porsche 911 Carrera 3.2: Vom 3.0 SC zum wohl besten Boxer - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTl2OVVmQWhYeFB4OGlzbko2UG1rV3ZxSUlwVjk3Qk9YcDlhN05HM1dfc1ltZy1mSHdDN2t5TkMwcUltalVuVG1nR3N2OE41R0xidEtmVG14ZXFyN2dVUkh3aXAxZ3I4MUxmU1Y0SXpxV1ZyQ1Rtc2dobHZ1V3FmM2xMTURfTUVfdU9XeHZmQkxmYjZfYlYtaXY1TlpJWWgyY0I3bm1jdVNwOFltY3B5cjhmdUs3amt2OENV?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Der Motor im Porsche 911 Carrera 3.2: Vom 3.0 SC zum wohl besten Boxer Auto Motor und Sport",
+      "published_utc": "2026-12-15T04:08:34+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTl2OVVmQWhYeFB4OGlzbko2UG1rV3ZxSUlwVjk3Qk9YcDlhN05HM1dfc1ltZy1mSHdDN2t5TkMwcUltalVuVG1nR3N2OE41R0xidEtmVG14ZXFyN2dVUkh3aXAxZ3I4MUxmU1Y0SXpxV1ZyQ1Rtc2dobHZ1V3FmM2xMTURfTUVfdU9XeHZmQkxmYjZfYlYtaXY1TlpJWWgyY0I3bm1jdVNwOFltY3B5cjhmdUs3amt2OENV?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:08:34+00:00",
+          "title": "Der Motor im Porsche 911 Carrera 3.2: Vom 3.0 SC zum wohl besten Boxer - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
       "id": "7fc983b10561dd8e0b5b00a7",
       "topic": "F1",
       "title": "Aus für M113 bei der Bundeswehr: Das kann der Nachfolger als 6x6 besser - Auto Motor und Sport",
@@ -10817,7 +10973,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Aus für M113 bei der Bundeswehr: Das kann der Nachfolger als 6x6 besser Auto Motor und Sport",
-      "published_utc": "2026-12-15T08:30:11+00:00",
+      "published_utc": "2026-12-15T13:12:08+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10830,7 +10986,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T08:30:11+00:00",
+          "published_utc": "2026-12-15T13:12:08+00:00",
           "title": "Aus für M113 bei der Bundeswehr: Das kann der Nachfolger als 6x6 besser - Auto Motor und Sport"
         }
       ]
@@ -10869,7 +11025,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "3D-Effekt auf starrer Fläche: Mercedes-Patent für Displays Auto Motor und Sport",
-      "published_utc": "2026-12-15T14:57:52+00:00",
+      "published_utc": "2026-12-15T14:29:58+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10882,7 +11038,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T14:57:52+00:00",
+          "published_utc": "2026-12-15T14:29:58+00:00",
           "title": "3D-Effekt auf starrer Fläche: Mercedes-Patent für Displays - Auto Motor und Sport"
         }
       ]
@@ -10973,7 +11129,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Mögliche Vasseur-Nachfolger: Welche Optionen bleiben Ferrari? Auto Motor und Sport",
-      "published_utc": "2026-12-14T23:45:25+00:00",
+      "published_utc": "2026-12-15T12:45:25+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10986,7 +11142,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T23:45:25+00:00",
+          "published_utc": "2026-12-15T12:45:25+00:00",
           "title": "Formel 1: Mögliche Vasseur-Nachfolger: Welche Optionen bleiben Ferrari? - Auto Motor und Sport"
         }
       ]
@@ -11534,6 +11690,968 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T13:53:00+00:00",
           "title": "Hynes and Symonds depart Cadillac - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "0fcd02824928637f3b4c42be",
+      "topic": "WRC",
+      "title": "Final results · Resultados – Baja TT Dehesa Extremadura - RFEDA 2022 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWs3aU0yQ0x2cVo1MThHNW5sZzJST3c2T2U4b3dOOUF6UG5wVlB0YU12cFpkWG90WU84M3A0cm1YdnBzOUhKNi15YkZaR1NFU3d0Q2FKTWZkcUJlVVNKVGFvVXFWdmtWbXEyalpVYWlKTW5PWWZSaHhRbFloM2FKTUdDVXQ3dHFkUm5meDFIcE9xUDQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results · Resultados – Baja TT Dehesa Extremadura - RFEDA 2022 eWRC-results.com",
+      "published_utc": "2026-12-15T13:49:58+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWs3aU0yQ0x2cVo1MThHNW5sZzJST3c2T2U4b3dOOUF6UG5wVlB0YU12cFpkWG90WU84M3A0cm1YdnBzOUhKNi15YkZaR1NFU3d0Q2FKTWZkcUJlVVNKVGFvVXFWdmtWbXEyalpVYWlKTW5PWWZSaHhRbFloM2FKTUdDVXQ3dHFkUm5meDFIcE9xUDQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:49:58+00:00",
+          "title": "Final results · Resultados – Baja TT Dehesa Extremadura - RFEDA 2022 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6b39b1c50bef47606ef56a34",
+      "topic": "WRC",
+      "title": "Mahle Eberhard / Ott Roland | 29 Rallye Automobile Monte-Carlo 1960 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVERiT19NdnpTWlVWUzRlcTg3R3o1TG83TmNyRTVaNHdvUnRuY2ZpcUVKWlZhYmlwRk5JN3ZVa3NXaE1OY3VwOGZmOGpWZENGXzZqZWpjc0pnV1dzeDhqOU1JdG9mMWdraDg4bWxLb2V0T012VERFU004Z1A2Qy0zb1E4R0xIQkx5YzhzaQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Mahle Eberhard / Ott Roland | 29 Rallye Automobile Monte-Carlo 1960 eWRC-results.com",
+      "published_utc": "2026-12-14T23:24:16+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVERiT19NdnpTWlVWUzRlcTg3R3o1TG83TmNyRTVaNHdvUnRuY2ZpcUVKWlZhYmlwRk5JN3ZVa3NXaE1OY3VwOGZmOGpWZENGXzZqZWpjc0pnV1dzeDhqOU1JdG9mMWdraDg4bWxLb2V0T012VERFU004Z1A2Qy0zb1E4R0xIQkx5YzhzaQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T23:24:16+00:00",
+          "title": "Mahle Eberhard / Ott Roland | 29 Rallye Automobile Monte-Carlo 1960 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e48d3987cd97171c4140ad9e",
+      "topic": "WRC",
+      "title": "Penalty – Rally del Guairá 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14QUNOWnN1RkgyOGJROGh5dzF0TUdiQUN6MmhUUkRPUTZBX3pyREpjOFpWeHVVQ09XSXJsN2tZaWw3ZVFIdnN0ZG1qcGdyUjRUVHFfdno1UUlEaTdZbnNqUE1kSE15MUMxcGJwWWVidTJzZHdKY0E?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Penalty – Rally del Guairá 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T09:47:25+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14QUNOWnN1RkgyOGJROGh5dzF0TUdiQUN6MmhUUkRPUTZBX3pyREpjOFpWeHVVQ09XSXJsN2tZaWw3ZVFIdnN0ZG1qcGdyUjRUVHFfdno1UUlEaTdZbnNqUE1kSE15MUMxcGJwWWVidTJzZHdKY0E?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T09:47:25+00:00",
+          "title": "Penalty – Rally del Guairá 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cb2f161a5bf69e4661328cf3",
+      "topic": "WRC",
+      "title": "Entry list – Rally de Paraguarí 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnTUxsemptOV83Z3R6QmRfVkpDRnlPMFJrMDlzMHJxeDljbTh6cERweURUVlR4a0xVbFgxRVBWbjVqbkZtUHBlQmFRMU83Tl80c2t5MzJJTDJicExHOGJfVWFzMGNJRlFEQjNRbEFIZzFJUURKd3R6bQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rally de Paraguarí 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:04:03+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnTUxsemptOV83Z3R6QmRfVkpDRnlPMFJrMDlzMHJxeDljbTh6cERweURUVlR4a0xVbFgxRVBWbjVqbkZtUHBlQmFRMU83Tl80c2t5MzJJTDJicExHOGJfVWFzMGNJRlFEQjNRbEFIZzFJUURKd3R6bQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:04:03+00:00",
+          "title": "Entry list – Rally de Paraguarí 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c6eabac31c21aed629c0a6b5",
+      "topic": "WRC",
+      "title": "Entry list – Rally day Two Castles - Due Castelli 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmh6ZHFRUWpIYmhUOTd0SHRVSkY3cTNEelNwOUNtWko3ODNkd1duWHVmNFM1OU8xTHk4X3JhVkVGcGhGMElhTzZaVDB4WTFVcFdQcjRueWl5c0FPQWp6b2dWSmY1ZVZmYXNILXRWcFNLbElpT3FLd1gyYmhLaWF2aGhnTVRLTlhTdTJQQjNB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rally day Two Castles - Due Castelli 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:04:03+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmh6ZHFRUWpIYmhUOTd0SHRVSkY3cTNEelNwOUNtWko3ODNkd1duWHVmNFM1OU8xTHk4X3JhVkVGcGhGMElhTzZaVDB4WTFVcFdQcjRueWl5c0FPQWp6b2dWSmY1ZVZmYXNILXRWcFNLbElpT3FLd1gyYmhLaWF2aGhnTVRLTlhTdTJQQjNB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:04:03+00:00",
+          "title": "Entry list – Rally day Two Castles - Due Castelli 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "bf870aef8a3cf7df726fbf02",
+      "topic": "WRC",
+      "title": "Entry list – Rally de Cordillera 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfdFlrU1pkMnpQbEw2cC1QendhQ241dWZnbVhXVDR1TlhrNFZoaDViclJZLVJJbmFpYkRxUHlob1drRjZCR00weDBzdFM4eFFmU001QlFoeDdrTDdiQ2ZtMzVKTG9BVUxFQVhYLUs1V0xBOVJpd2pwRWNR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rally de Cordillera 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:04:03+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfdFlrU1pkMnpQbEw2cC1QendhQ241dWZnbVhXVDR1TlhrNFZoaDViclJZLVJJbmFpYkRxUHlob1drRjZCR00weDBzdFM4eFFmU001QlFoeDdrTDdiQ2ZtMzVKTG9BVUxFQVhYLUs1V0xBOVJpd2pwRWNR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:04:03+00:00",
+          "title": "Entry list – Rally de Cordillera 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0d6b51fe0cf69214b87c8c3a",
+      "topic": "WRC",
+      "title": "Entry list – Rally Trans Itapúa 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxVXlTbnA0SDRmZ3hfSkh3aUtxWVpDdHUtM3FTTDRVa1lKWHY3R25uUktUNGZMTWZXVXE4SGhzaVVzeG91WnhSbG5sRFVsXzBIRGttQlhMMWxHeFFCbXZiRU84LXNtYzVxR1FCZW13dEMyeGtTLTZSYw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rally Trans Itapúa 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:04:03+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxVXlTbnA0SDRmZ3hfSkh3aUtxWVpDdHUtM3FTTDRVa1lKWHY3R25uUktUNGZMTWZXVXE4SGhzaVVzeG91WnhSbG5sRFVsXzBIRGttQlhMMWxHeFFCbXZiRU84LXNtYzVxR1FCZW13dEMyeGtTLTZSYw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:04:03+00:00",
+          "title": "Entry list – Rally Trans Itapúa 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1d6bed5397543c77c4df191a",
+      "topic": "WRC",
+      "title": "Entry list – Zagreb Delta Rally 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yQUNIOXhiV2JkRURUUGFPZHNJT1RlWWJac2RMYjQwbXRXZk55RG1ESjNSTURYTUpfWV9ydS1IeU0yak12OGZpMGg5NVhvU0NmX29Ddmw5WTJmUzJtUmpJNTdWV0tzM0ZpSkFsMUYzZi1Pdm1CR1FSYg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Zagreb Delta Rally 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:04:04+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yQUNIOXhiV2JkRURUUGFPZHNJT1RlWWJac2RMYjQwbXRXZk55RG1ESjNSTURYTUpfWV9ydS1IeU0yak12OGZpMGg5NVhvU0NmX29Ddmw5WTJmUzJtUmpJNTdWV0tzM0ZpSkFsMUYzZi1Pdm1CR1FSYg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:04:04+00:00",
+          "title": "Entry list – Zagreb Delta Rally 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "fe4cc114656b35289eb1d07c",
+      "topic": "WRC",
+      "title": "Entry list – Rally de Caaguazú 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42ekV0TlVXNFMwR1B2aUtGV1pKMy1BdU1fWTFBek11dURGVnM3MFZVWWV2dVpROXF0cDVnVVhTZ0hmM3h0R1Rna1Z4cUhuREdvSnVDRzhQTHlmMV9vX3ZBR3ZPZ3J0RFAzV1NVSm1QdUxqYjJnSGFR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rally de Caaguazú 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:06:02+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42ekV0TlVXNFMwR1B2aUtGV1pKMy1BdU1fWTFBek11dURGVnM3MFZVWWV2dVpROXF0cDVnVVhTZ0hmM3h0R1Rna1Z4cUhuREdvSnVDRzhQTHlmMV9vX3ZBR3ZPZ3J0RFAzV1NVSm1QdUxqYjJnSGFR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:06:02+00:00",
+          "title": "Entry list – Rally de Caaguazú 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8f555eb966884d593c56e192",
+      "topic": "WRC",
+      "title": "Entry list – Rally Show Santa Domenica 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdk9nRWdIT1E3SlRLQkVDYjdBVnNteWllUXB1bk96R1RCcVBGX2NJWGNjbEVkWVpMZGwtVHB3NTZwQVNkQjVHU1c5aktqVDlwTnh6ejZKUFk0YzdnQk5RaUxValIyV0NWTC1kTFl5YnN5dUhPaGNuMTNLMjJHX0JwYUR3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rally Show Santa Domenica 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T00:04:03+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdk9nRWdIT1E3SlRLQkVDYjdBVnNteWllUXB1bk96R1RCcVBGX2NJWGNjbEVkWVpMZGwtVHB3NTZwQVNkQjVHU1c5aktqVDlwTnh6ejZKUFk0YzdnQk5RaUxValIyV0NWTC1kTFl5YnN5dUhPaGNuMTNLMjJHX0JwYUR3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:04:03+00:00",
+          "title": "Entry list – Rally Show Santa Domenica 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "67df56f1f7dff6c76a228d7d",
+      "topic": "WRC",
+      "title": "Penalty – Rally de Cordillera 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yUjJpekJlRkxyTndBVVZqalRKb2N2bkF1MEVwbGVfQlVOZW1sYU03dG5pM1dkUm5DTXlCaTBfMVFBaTJ1bnBfRmZ0bTJVbVJuX0JpZ0RxZjJ3MHA1YUpIczh3Z200dlB1SUFuSmozNWxvNV9JaDR6MXNn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Penalty – Rally de Cordillera 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T05:49:04+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yUjJpekJlRkxyTndBVVZqalRKb2N2bkF1MEVwbGVfQlVOZW1sYU03dG5pM1dkUm5DTXlCaTBfMVFBaTJ1bnBfRmZ0bTJVbVJuX0JpZ0RxZjJ3MHA1YUpIczh3Z200dlB1SUFuSmozNWxvNV9JaDR6MXNn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:49:04+00:00",
+          "title": "Penalty – Rally de Cordillera 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d3c45e61bef94aeda9e58703",
+      "topic": "WRC",
+      "title": "Léger Christophe - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDSjVXUUtLbkxXdjh1UWZFc1M5SU9OZUxuLTdrRmlfd1BBNHBhMkNrdHdSZlhpc0pJUTFyX3NHa3NmRUR3bDc2NThWckJPekFJdDE4U3pacWpBZk5fUU9zMFFvSkpmUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Léger Christophe eWRC-results.com",
+      "published_utc": "2026-12-15T05:51:10+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDSjVXUUtLbkxXdjh1UWZFc1M5SU9OZUxuLTdrRmlfd1BBNHBhMkNrdHdSZlhpc0pJUTFyX3NHa3NmRUR3bDc2NThWckJPekFJdDE4U3pacWpBZk5fUU9zMFFvSkpmUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:51:10+00:00",
+          "title": "Léger Christophe - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "eb177921064c9be03ce10e89",
+      "topic": "WRC",
+      "title": "Entry list – Shaoguan \"Huajiaban\" Rally 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHhBXzZVRWNmRjh4UllsZEJydk9ZMGFiZWZneUduYUJCcTF5UGxuMjFFeHg0bVJweGNzTFJBTXNSeVRaVHNnQVh5ang5MnQtWFZDQzVpLTJMNW5OS25NeGhXMkhmT1NGVWVDUWpWYVQ1UWd4Q3NKMkVleXhZQnRVMg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Shaoguan \"Huajiaban\" Rally 2026 eWRC-results.com",
+      "published_utc": "2026-12-15T07:27:15+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHhBXzZVRWNmRjh4UllsZEJydk9ZMGFiZWZneUduYUJCcTF5UGxuMjFFeHg0bVJweGNzTFJBTXNSeVRaVHNnQVh5ang5MnQtWFZDQzVpLTJMNW5OS25NeGhXMkhmT1NGVWVDUWpWYVQ1UWd4Q3NKMkVleXhZQnRVMg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T07:27:15+00:00",
+          "title": "Entry list – Shaoguan \"Huajiaban\" Rally 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d3b1b4571c71111b3d64bdd6",
+      "topic": "WRC",
+      "title": "Paulsen | 2 Rallye Automobile Monte-Carlo 1912 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGVKa3BKSGVTcjFBeUdzS0tjeFFhWHZ6LXA4MjU3MmpUTVQ0UklpX0R6dDRvdU5qVmFiQlNXeU41NzZhRE54S1VycFVIOHpwd1ZmQUw1QWlVencwUDh3N2Z3UXhIaG5kQ2xScjh6UlNQVXZsUUI1WHRjZldXVkg0MTBtLXdNVUVLRTFqLVZ3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Paulsen | 2 Rallye Automobile Monte-Carlo 1912 eWRC-results.com",
+      "published_utc": "2026-12-14T22:27:12+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGVKa3BKSGVTcjFBeUdzS0tjeFFhWHZ6LXA4MjU3MmpUTVQ0UklpX0R6dDRvdU5qVmFiQlNXeU41NzZhRE54S1VycFVIOHpwd1ZmQUw1QWlVencwUDh3N2Z3UXhIaG5kQ2xScjh6UlNQVXZsUUI1WHRjZldXVkg0MTBtLXdNVUVLRTFqLVZ3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T22:27:12+00:00",
+          "title": "Paulsen | 2 Rallye Automobile Monte-Carlo 1912 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "45c707222c2aaff64523a61b",
+      "topic": "WRC",
+      "title": "Reverter Estanislao / Reverter Toñín | 27 Rallye Automobile Monte-Carlo 1958 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEVqbnRWVXotZG1RcjhTVF9DVHZQZzEzMlVKcmFWdU1pYXJIR3BkdzZlOHVndEFQeTF3VEd4RWVsdWdiZ0JGYlVpTHhTanRUcnFLVUE4RFJFbVBNUnFKSmNRaTVGQ1JKRDBjXzZOanVHZVA5VXRVenN3OFVucUZnTE83a0NwV1loZGxzMA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Reverter Estanislao / Reverter Toñín | 27 Rallye Automobile Monte-Carlo 1958 eWRC-results.com",
+      "published_utc": "2026-12-15T00:56:44+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEVqbnRWVXotZG1RcjhTVF9DVHZQZzEzMlVKcmFWdU1pYXJIR3BkdzZlOHVndEFQeTF3VEd4RWVsdWdiZ0JGYlVpTHhTanRUcnFLVUE4RFJFbVBNUnFKSmNRaTVGQ1JKRDBjXzZOanVHZVA5VXRVenN3OFVucUZnTE83a0NwV1loZGxzMA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:56:44+00:00",
+          "title": "Reverter Estanislao / Reverter Toñín | 27 Rallye Automobile Monte-Carlo 1958 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0568b9ca829180450506c28c",
+      "topic": "WRC",
+      "title": "FIA Season SARC 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jVFAzYXlzWVB4b3pjQmlmNl92TEpwS2F4QjlfZGFEUTVzQVUwOGQtTEQ2b08yeTBncnB6NHdBNmR1ZTVubWNTTFZRaTZIbW94ZV9DbERoN2pDTGRRNFMw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season SARC 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T08:51:21+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jVFAzYXlzWVB4b3pjQmlmNl92TEpwS2F4QjlfZGFEUTVzQVUwOGQtTEQ2b08yeTBncnB6NHdBNmR1ZTVubWNTTFZRaTZIbW94ZV9DbERoN2pDTGRRNFMw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:51:21+00:00",
+          "title": "FIA Season SARC 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a0419de0718447556545d0fb",
+      "topic": "WRC",
+      "title": "Dufour L. / Gesseleff S. | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalFGbVpra3NUejFVQ3VENllRR2JXWnRrT2R4M1ZnbEZpTTlLSXNPSGttZGEzSFJKMFhqN21tWE05MFlxcU91SEhsSjU2UGd1ZWQ0MklXLUhpVkhwMFVGQlpvb0VzNU85UGoxZUVudEx1VElBWl9LTkhZdmREVjJOaG5zNEEtOU5XNHlBSW53?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dufour L. / Gesseleff S. | 22 Rallye Automobile Monte-Carlo 1952 eWRC-results.com",
+      "published_utc": "2026-12-15T03:19:22+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalFGbVpra3NUejFVQ3VENllRR2JXWnRrT2R4M1ZnbEZpTTlLSXNPSGttZGEzSFJKMFhqN21tWE05MFlxcU91SEhsSjU2UGd1ZWQ0MklXLUhpVkhwMFVGQlpvb0VzNU85UGoxZUVudEx1VElBWl9LTkhZdmREVjJOaG5zNEEtOU5XNHlBSW53?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T03:19:22+00:00",
+          "title": "Dufour L. / Gesseleff S. | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c01f9bfcc24b500d0fa0d5a3",
+      "topic": "WRC",
+      "title": "FIA Season Master SARC 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GVW81bEtrZkhxLVFwdWE3UWlPd0pmUVFDUnR6dThUaXVLWTBZaDVaM3BKVU9CWXc1OXk3Rm4zT1NtakllYTVOM3d0T2ZnWUd3SnZ2YzJaazN6U2RDbGpJSFZudHBHbTNw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season Master SARC 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T10:03:26+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GVW81bEtrZkhxLVFwdWE3UWlPd0pmUVFDUnR6dThUaXVLWTBZaDVaM3BKVU9CWXc1OXk3Rm4zT1NtakllYTVOM3d0T2ZnWUd3SnZ2YzJaazN6U2RDbGpJSFZudHBHbTNw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:03:26+00:00",
+          "title": "FIA Season Master SARC 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ea59ea5a7dae830dfe86035d",
+      "topic": "WRC",
+      "title": "Heick Oswald | 19 Rallye Automobile Monte-Carlo 1949 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1hHWUJrN05YamxvUVM0NFFiS3FrZ0l5aXc5QThETUxGMzhoME1jODEwZzUwTDNMa1E4cEZ2ZG1jaHFZX0Ffcm5SaWUxSF9IZmJ1TjFMcFZ6d3k5OEwwWHFxVVBTM3dHajZZSzNtcjBJVnc0ZnVDSVcyREdYZXhDc0Z4NWlKbDRIZmwzQTVn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Heick Oswald | 19 Rallye Automobile Monte-Carlo 1949 eWRC-results.com",
+      "published_utc": "2026-12-14T17:18:13+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1hHWUJrN05YamxvUVM0NFFiS3FrZ0l5aXc5QThETUxGMzhoME1jODEwZzUwTDNMa1E4cEZ2ZG1jaHFZX0Ffcm5SaWUxSF9IZmJ1TjFMcFZ6d3k5OEwwWHFxVVBTM3dHajZZSzNtcjBJVnc0ZnVDSVcyREdYZXhDc0Z4NWlKbDRIZmwzQTVn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T17:18:13+00:00",
+          "title": "Heick Oswald | 19 Rallye Automobile Monte-Carlo 1949 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f9714344fcfc8735fe526609",
+      "topic": "WRC",
+      "title": "Croatia Season Croatia 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RmdzTm1uQS1VanhMT2lvYldJVGRDdlRKSFlOTWMzY0RUVHpsdmZUWnhGbnVPV1U1cnVPaVYwaXhoZFIxeDRRN1p2VVBIREJXMUxJYlZ5dTZ1TFNzQUxQREswQ0tNUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Croatia Season Croatia 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T07:03:10+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RmdzTm1uQS1VanhMT2lvYldJVGRDdlRKSFlOTWMzY0RUVHpsdmZUWnhGbnVPV1U1cnVPaVYwaXhoZFIxeDRRN1p2VVBIREJXMUxJYlZ5dTZ1TFNzQUxQREswQ0tNUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T07:03:10+00:00",
+          "title": "Croatia Season Croatia 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1def29770dca2e919fa67690",
+      "topic": "WRC",
+      "title": "Bravard Roger | 12 Rallye Automobile Monte-Carlo 1933 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG05b3Zkc041OVNsVmg0QXNPTGJKR2JKcGtlNUs0RXh5THlVenh4NVN5TVJJbi0xRjZtVWpDc0VpUWEteUhfRTlaTTVhUlRhbTU2RkdHMm1uWEVWakpOQjhFaXNFbHBsMFdMYUJqT1oyNDFNRXdHTU1jak5nYkZrTFExT1VWOGR0ODhBcWhn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bravard Roger | 12 Rallye Automobile Monte-Carlo 1933 eWRC-results.com",
+      "published_utc": "2026-12-14T22:33:01+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG05b3Zkc041OVNsVmg0QXNPTGJKR2JKcGtlNUs0RXh5THlVenh4NVN5TVJJbi0xRjZtVWpDc0VpUWEteUhfRTlaTTVhUlRhbTU2RkdHMm1uWEVWakpOQjhFaXNFbHBsMFdMYUJqT1oyNDFNRXdHTU1jak5nYkZrTFExT1VWOGR0ODhBcWhn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T22:33:01+00:00",
+          "title": "Bravard Roger | 12 Rallye Automobile Monte-Carlo 1933 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "68004a2c85ad597df79de463",
+      "topic": "WRC",
+      "title": "Levy Maurice / Levy Robert | 26 Rallye Automobile Monte-Carlo 1956 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2p4dnJTb2lNbXJNMUlhNXFISGItazBjckFiR05yd3FkTklIekJGTGNGVWVYaGVPZTE2SUNnWmFTZktLMzlEemxmbkxXVnZ6REFOcVZaTnV5cVNrSzl1RE5HQ0llb1pYbGFIRElia2JUS1dyNjZzWlZwczRiM21ubGNWVDg3X2s0QjhBMWZR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Levy Maurice / Levy Robert | 26 Rallye Automobile Monte-Carlo 1956 eWRC-results.com",
+      "published_utc": "2026-12-14T21:26:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2p4dnJTb2lNbXJNMUlhNXFISGItazBjckFiR05yd3FkTklIekJGTGNGVWVYaGVPZTE2SUNnWmFTZktLMzlEemxmbkxXVnZ6REFOcVZaTnV5cVNrSzl1RE5HQ0llb1pYbGFIRElia2JUS1dyNjZzWlZwczRiM21ubGNWVDg3X2s0QjhBMWZR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T21:26:00+00:00",
+          "title": "Levy Maurice / Levy Robert | 26 Rallye Automobile Monte-Carlo 1956 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9dc5b35d411db077274c893a",
+      "topic": "WRC",
+      "title": "FIA Season SARC4 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaTk1NjkxR0EwZFhVeU9jZGhfeXNXdmkzWWJ2bmZpYW9yUFA4bXo3RDdnakUtMEx5TXgzbWxwWWhPN3RHbmo2dnUxYzg3OTh0RE16dC1qSl9vQmE4NEFERQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season SARC4 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T10:06:01+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaTk1NjkxR0EwZFhVeU9jZGhfeXNXdmkzWWJ2bmZpYW9yUFA4bXo3RDdnakUtMEx5TXgzbWxwWWhPN3RHbmo2dnUxYzg3OTh0RE16dC1qSl9vQmE4NEFERQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:06:01+00:00",
+          "title": "FIA Season SARC4 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ca7b69a804991f8ea8247138",
+      "topic": "WRC",
+      "title": "Hall of Fame - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMmREMVlRQ2RCSGoyWkNfRlViZG1neTU1VlJJb3U4eVNROWNabUdDNGVWZWxOR3hRYUVVODFqQW1YS3BsMEZqV2FOemZua3ZDakpGRnFZS0dBal9DUVFya18zR0F6QVEzbXQzTUl1aHBrSXAzUTF2Tk1uVkppbmM?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Hall of Fame eWRC-results.com",
+      "published_utc": "2026-12-15T13:01:55+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMmREMVlRQ2RCSGoyWkNfRlViZG1neTU1VlJJb3U4eVNROWNabUdDNGVWZWxOR3hRYUVVODFqQW1YS3BsMEZqV2FOemZua3ZDakpGRnFZS0dBal9DUVFya18zR0F6QVEzbXQzTUl1aHBrSXAzUTF2Tk1uVkppbmM?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:01:55+00:00",
+          "title": "Hall of Fame - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1d8f78a4711746d816263438",
+      "topic": "WRC",
+      "title": "FIA Season SARC3 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM3N3SFdzTXJvSFFEcWF5T1Zpc05tY2NyOWZMdEFzeHpiLWxQRE9BbjVQZnJmZmYxQXZYNzlscmxHYTU5b3RILS1lbFJ1bUh1QW9kam4xd0RpMFVEZENSMQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season SARC3 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T08:51:21+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM3N3SFdzTXJvSFFEcWF5T1Zpc05tY2NyOWZMdEFzeHpiLWxQRE9BbjVQZnJmZmYxQXZYNzlscmxHYTU5b3RILS1lbFJ1bUh1QW9kam4xd0RpMFVEZENSMQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:51:21+00:00",
+          "title": "FIA Season SARC3 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "befb19d42a515cebeeec36c2",
+      "topic": "WRC",
+      "title": "Croatia Season Croatia Historic 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5abzN2RUZia2NCV01ZQzBMSGFJYnU5b1FqVGstYkJLZlllQU5WTC1yRzlmcGFjS1VqRjFXLW9xWHAyUVFSdU9oT0xLZTFkX0pUMUg1Z0ZyZzdtaWJ1dHhWMW9GdEJFWFN0NEcxR194SEpTOGVS?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Croatia Season Croatia Historic 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T05:56:16+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5abzN2RUZia2NCV01ZQzBMSGFJYnU5b1FqVGstYkJLZlllQU5WTC1yRzlmcGFjS1VqRjFXLW9xWHAyUVFSdU9oT0xLZTFkX0pUMUg1Z0ZyZzdtaWJ1dHhWMW9GdEJFWFN0NEcxR194SEpTOGVS?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:56:16+00:00",
+          "title": "Croatia Season Croatia Historic 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0ce0eee323015b1f72d0216f",
+      "topic": "WRC",
+      "title": "Austria Challenge 2027 – Results · Ergebnisse - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yaGhiamdMWm43eW95RzVFYnV6XzE4YXBDM1VDYmhQc0JDdVhsNmtuOC1yVURBWl9jaGg3dUJtcW1Gc0k4ZlExOEpDU0Q4OXJzNWxlNGQxRDZ3d2RvaFhnMGd4azBtTE9BSDhjYXlLQi1xc1Bf?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Austria Challenge 2027 – Results · Ergebnisse eWRC-results.com",
+      "published_utc": "2026-12-15T05:00:59+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yaGhiamdMWm43eW95RzVFYnV6XzE4YXBDM1VDYmhQc0JDdVhsNmtuOC1yVURBWl9jaGg3dUJtcW1Gc0k4ZlExOEpDU0Q4OXJzNWxlNGQxRDZ3d2RvaFhnMGd4azBtTE9BSDhjYXlLQi1xc1Bf?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:00:59+00:00",
+          "title": "Austria Challenge 2027 – Results · Ergebnisse - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3b53b9fc390960c4a59e9852",
+      "topic": "WRC",
+      "title": "Arnaboldi - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZkUtSVJjV3JZTHBLLWgxNnUyeUVOc3ByaFU1eHNGYlhlMnhiUFB0RHRhd051WTZIVW5mSmRvam5TUmZreTNsSjZjQnBTRXA3NmdacXMxb2s1RkdqOXc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Arnaboldi eWRC-results.com",
+      "published_utc": "2026-12-15T13:11:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZkUtSVJjV3JZTHBLLWgxNnUyeUVOc3ByaFU1eHNGYlhlMnhiUFB0RHRhd051WTZIVW5mSmRvam5TUmZreTNsSjZjQnBTRXA3NmdacXMxb2s1RkdqOXc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:11:00+00:00",
+          "title": "Arnaboldi - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "795680ddc269c6b8aa067fb0",
+      "topic": "WRC",
+      "title": "AVIN Rally Molon Lave - Cross Country 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjdBMTVvcVhSUUp6Z0FiZlEtSmZveXhTSWZFWk82MnVLcW9XR1haMUhiVDdzMDhLRGRkU2dLcEowVXhkdlVITUlTMWpzQWxZUV92cVJQdFgyNXpBVmtEV2drb2k1REl0SFJGYmp5d3JfUTZjLUpxRWVLT29zWUJ3aVJ3NUdrT3JXanRuZGdlMW5qeXhBQ2Rz?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "AVIN Rally Molon Lave - Cross Country 2026 eWRC-results.com",
+      "published_utc": "2026-12-15T00:50:30+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjdBMTVvcVhSUUp6Z0FiZlEtSmZveXhTSWZFWk82MnVLcW9XR1haMUhiVDdzMDhLRGRkU2dLcEowVXhkdlVITUlTMWpzQWxZUV92cVJQdFgyNXpBVmtEV2drb2k1REl0SFJGYmp5d3JfUTZjLUpxRWVLT29zWUJ3aVJ3NUdrT3JXanRuZGdlMW5qeXhBQ2Rz?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:50:30+00:00",
+          "title": "AVIN Rally Molon Lave - Cross Country 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c714671407e95d58c1717077",
+      "topic": "WRC",
+      "title": "Campos - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51VnlnVHFiNDNsNkl5dTNLMEk3XzdRcVJPWU5jVGFWZW1jZE1BMWYxd2JxeUwyMTZOMTdCaTB1bUlZWVBqdExNSE5yVUpZaEtWTjdCVjAzWDlCQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Campos eWRC-results.com",
+      "published_utc": "2026-12-15T13:11:02+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51VnlnVHFiNDNsNkl5dTNLMEk3XzdRcVJPWU5jVGFWZW1jZE1BMWYxd2JxeUwyMTZOMTdCaTB1bUlZWVBqdExNSE5yVUpZaEtWTjdCVjAzWDlCQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:11:02+00:00",
+          "title": "Campos - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cb29a09442c4c588a0471723",
+      "topic": "WRC",
+      "title": "Biazzo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oVDhNLU9ONmFtTlkwcm1aaHBQSzc1QjhJLTE3b3FwT1lvaGZCS2I1ZEhSWXU5N2o3aHFfQUsxdFN6cFAwdnZpRUcwV1dBODRndlZtNV9PUVlqZw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Biazzo eWRC-results.com",
+      "published_utc": "2026-12-15T13:11:05+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oVDhNLU9ONmFtTlkwcm1aaHBQSzc1QjhJLTE3b3FwT1lvaGZCS2I1ZEhSWXU5N2o3aHFfQUsxdFN6cFAwdnZpRUcwV1dBODRndlZtNV9PUVlqZw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:11:05+00:00",
+          "title": "Biazzo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5ebe5150298e6ae0d5df9e26",
+      "topic": "WRC",
+      "title": "FIA Season Mitropa Club 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZDJmN1VXVkhaQUxlTEkyUU4xaTdsNm5ZN0ItS0EyNFdubXA3YjdHSVdxTVdpRlBZM292VFJiUnhicHVqTEM1Tk9SYjZjanIxOWFENDhtR1FyRDFsM2VvZ3Y0YlRHREZETHc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season Mitropa Club 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T10:44:14+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZDJmN1VXVkhaQUxlTEkyUU4xaTdsNm5ZN0ItS0EyNFdubXA3YjdHSVdxTVdpRlBZM292VFJiUnhicHVqTEM1Tk9SYjZjanIxOWFENDhtR1FyRDFsM2VvZ3Y0YlRHREZETHc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:44:14+00:00",
+          "title": "FIA Season Mitropa Club 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3048c92602aa2ca182d9d06f",
+      "topic": "WRC",
+      "title": "Bertani - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSmVyVnkxYzB4T1F3ZXMyNU1aSnFMOGVIX0IxN3dMYzRwRWN6cXZRVk5rSHdtNkRyQl95SEVNQ1NfUjJmVkdvQzUtTjZxV0c2SDBack9UVGVMOEU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bertani eWRC-results.com",
+      "published_utc": "2026-12-15T13:10:59+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSmVyVnkxYzB4T1F3ZXMyNU1aSnFMOGVIX0IxN3dMYzRwRWN6cXZRVk5rSHdtNkRyQl95SEVNQ1NfUjJmVkdvQzUtTjZxV0c2SDBack9UVGVMOEU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:10:59+00:00",
+          "title": "Bertani - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6ce2cf5dd256d5218ffa37ff",
+      "topic": "WRC",
+      "title": "Jäger Werner / Möller Erich | 4 Internationale Rallye Wartburg 1959 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZER4cnQxNVM4eXUtRy1rZnA3eDNGWFZWbzdaODkzaFJBdEpjYXV6TzRpRUhXRXRpOTdUenRSdnlEb2lzdGZfZC13NFlaclRkYjNhUElvQVpkLTNMZmpNcEpLejNIc2w5VVBYVmZfU29ET1NZSTg4X1BrMTVnTTNaZDdtMUluNkM4NzRmanNXaw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Jäger Werner / Möller Erich | 4 Internationale Rallye Wartburg 1959 eWRC-results.com",
+      "published_utc": "2026-12-15T01:20:34+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZER4cnQxNVM4eXUtRy1rZnA3eDNGWFZWbzdaODkzaFJBdEpjYXV6TzRpRUhXRXRpOTdUenRSdnlEb2lzdGZfZC13NFlaclRkYjNhUElvQVpkLTNMZmpNcEpLejNIc2w5VVBYVmZfU29ET1NZSTg4X1BrMTVnTTNaZDdtMUluNkM4NzRmanNXaw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T01:20:34+00:00",
+          "title": "Jäger Werner / Möller Erich | 4 Internationale Rallye Wartburg 1959 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "33793476e5653f231b3efc40",
+      "topic": "WRC",
+      "title": "Barnouin - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90ZW9oaXFVcjVSY2lfTjc0c3BYWEZZVWt3M3NjRTBQdWdMU0U1T25VNWZJUFNpTXAtNlBpSjd4RkNsMC1VMlFIaUtlZlVYTFVvb3UyRVEzcEd3SEhx?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Barnouin eWRC-results.com",
+      "published_utc": "2026-12-15T13:11:02+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90ZW9oaXFVcjVSY2lfTjc0c3BYWEZZVWt3M3NjRTBQdWdMU0U1T25VNWZJUFNpTXAtNlBpSjd4RkNsMC1VMlFIaUtlZlVYTFVvb3UyRVEzcEd3SEhx?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:11:02+00:00",
+          "title": "Barnouin - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "4abc47eb22fd8d9636075b1b",
+      "topic": "WRC",
+      "title": "Austrian Rally Trophy 2027 – Results · Ergebnisse - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wRmR2UVV6Q1k4dFQ5Z0dUV19CN3lJQXRGajYxQTNqTlR6TlV2T2RaNUxCc1ZjREJMSUlCQWREYkdmYjI4d2liVDAwaGhrMnBWemVqYkpTTUpxVzJJdV9PMlJuY1lRUmZ0ZjAxWnhrd3MzN1JsRDF5NDJobw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Austrian Rally Trophy 2027 – Results · Ergebnisse eWRC-results.com",
+      "published_utc": "2026-12-15T04:20:58+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wRmR2UVV6Q1k4dFQ5Z0dUV19CN3lJQXRGajYxQTNqTlR6TlV2T2RaNUxCc1ZjREJMSUlCQWREYkdmYjI4d2liVDAwaGhrMnBWemVqYkpTTUpxVzJJdV9PMlJuY1lRUmZ0ZjAxWnhrd3MzN1JsRDF5NDJobw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:20:58+00:00",
+          "title": "Austrian Rally Trophy 2027 – Results · Ergebnisse - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "fc2fbe79fb773d8a39bcc401",
+      "topic": "F1",
+      "title": "Ferrari F1 Brand Unknown Merchandise, Scuderia Ferrari Brand Unknown Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVURqMVVsZ2tKanY1Wm1ZR280UHM1N0trNVE2OFJsd180Z2xpTXFVNGVweFlWWVpVLVdnd2N4RzFCUGh6VW9xV1puTEpGLVYycTJzWDgtRnU3WkUyMzg0bnp3OHZfR1ZzWm1ROUVfSHltUmpwZXJYU1ZUby1wTTNQZHV6OXdmQkV4WGxzS0hKQktlY0ZiYWtSa2dkbmVieVdFbEhXNHE2VkUxcFhITDZ2c0VzTmxGcTlSZGE3QnN3WDNwNnYzbnNXTmhDZDBrdlZ0Z0hFeUJvSElVNGdURGFURmdIOTZqc0Jq?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Ferrari F1 Brand Unknown Merchandise, Scuderia Ferrari Brand Unknown Apparel, Clothing F1 Store",
+      "published_utc": "2026-12-14T23:20:55+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVURqMVVsZ2tKanY1Wm1ZR280UHM1N0trNVE2OFJsd180Z2xpTXFVNGVweFlWWVpVLVdnd2N4RzFCUGh6VW9xV1puTEpGLVYycTJzWDgtRnU3WkUyMzg0bnp3OHZfR1ZzWm1ROUVfSHltUmpwZXJYU1ZUby1wTTNQZHV6OXdmQkV4WGxzS0hKQktlY0ZiYWtSa2dkbmVieVdFbEhXNHE2VkUxcFhITDZ2c0VzTmxGcTlSZGE3QnN3WDNwNnYzbnNXTmhDZDBrdlZ0Z0hFeUJvSElVNGdURGFURmdIOTZqc0Jq?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T23:20:55+00:00",
+          "title": "Ferrari F1 Brand Unknown Merchandise, Scuderia Ferrari Brand Unknown Apparel, Clothing - F1 Store"
         }
       ]
     }

@@ -1,7 +1,8 @@
-# other_motorsport / 2026-12-14 / 候補 1–47
+# other_motorsport / 2026-12-14 / 候補 1–48
 
 - [FIA F2とFIA F3、2027年よりオレカがエンジン供給開始と突如発表。メカクロームに別れ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DLVJqRm4yN3ZfeFAybHMtRWxIMVVTVmJqNDBjdHlzdGJCaG1qUGp5V2VtN3JaNGZUQ1g3dUdRSzRRbDUwR1NIa19ZNnlxc1E?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T14:53:46+00:00 UTC｜discovery_index
 - [SFルーキーテスト2番手の卜部和久が抱くWEC／耐久レースへの関心「自分なりに準備はしている」 - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lcDY2N1M0QkRTTDVqMU42ZktYN0J0S3VlR1pweVdTb1VVOWR4czZLV0p0U21YVHh1NmtYbkYySmE5bEYwMHE2cUNKMDBzcW1JWDJ2MXRB?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T00:25:00+00:00 UTC｜discovery_index
+- [「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nOURSWXdrWExRZnJrZ1dVNXh5S0kxUHpYT0tFQnZhTFN6LVphVC1sV3RfYTRpZUdad2U5cmMtckMzVzJXeGFB?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T08:00:00+00:00 UTC｜discovery_index
 - [「彼らならできると信じている」残るメンバーへのエールと、“勝てるチーム”の重要性／ホンダHRC渡辺社長インタビュー（2） - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nVG1Na1IyQzFsOUxLNFZvbXVVUnE3VDdUUk1YRXVzY2RFdU1mZHktdHpaR3F4TXpnOXlIWi1UZmhUSlc3UG8w?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T09:04:00+00:00 UTC｜discovery_index
 - [【写真10】現場写真日記（2） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zaGhRblhNZTBNUlg5M0lnTVNhelRTM2NXQ05qajczSE82MENFNVJfWGdMUjREU2RXNWZUdVlpaFo0Nk1OTS1hVDJsNTZuN3lQZUhJck4wRQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T09:20:00+00:00 UTC｜discovery_index
 - [【写真12】現場写真日記（2） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ccm9KQVV1bXNuRHR6WXFUXy1XZWNlc3RIeTVHa2k5dEtzOU1MVFM1VVVjYzgtemZ1WTU0Rm9obkp0YmVfU1J1VVZQTW5sT3BOX3QtNkpoWQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T09:20:00+00:00 UTC｜discovery_index

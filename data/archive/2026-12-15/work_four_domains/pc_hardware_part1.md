@@ -1,18 +1,18 @@
 # pc_hardware | 2026-12-15 JST | 対象日と日時不明
-生成 2026-12-15T19:47:15+00:00 / 候補 282件
+生成 2026-12-15T21:35:59+00:00 / 候補 282件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:empty, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (30)
 ### processors
-C0019 (PR) Noctua and Thermal Grizzly Present a Wired Version of the WireView Pro II Noctua Edition GPU Monitoring Device | TechPowerUp | 12/15 03:36 feed_published | https://www.techpowerup.com/355800/noctua-and-thermal-grizzly-present-a-wired-version-of-the-wireview-pro-ii-noctua-edition-gpu-monitoring-device
 C0015 AMD Radeon: BSI warnt vor Schwachstellen im Video-BIOS, Updates stehen bereit | ComputerBase | 12/15 03:50 article_metadata | https://www.computerbase.de/news/grafikkarten/amd-radeon-bsi-warnt-vor-schwachstellen-im-video-bios-updates-stehen-bereit.100817
 C0153 AMD Reveals Serious Security Flaws Affecting Radeon RX 5000, RX 6000 & RX 7000 GPUs, But Older Cards Won’t Receive Fixes | Wccftech | 12/15 22:34 article_metadata | https://wccftech.com/amd-reveals-serious-security-flaws-affecting-radeon-rx-5000-rx-6000-rx-7000-gpus-but-older-cards-wont-receive-fixes
 C0011 GeForce RTX - NVIDIA | NVIDIA | 12/15 06:33 discovery_index | 見出し検索・詳細JSON参照
 C0035 GeForce RTX 5000シリーズ卸価格、再び下落へ。ただし、底は近いか | NichePCGamer | 12/15 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134901.html
 C0136 GIGABYTE、MSI 與 Palit 會「再」推 NVIDIA GeForce RTX 3070 Ti 8GB 顯示卡 | BenchLife | 12/15 10:34 feed_published | https://benchlife.info/nvdia-geforce-rtx-3070-ti-8gb-with-ga102-will-have-gigabyte-msi-palit
+C0019 Noctua and Thermal Grizzly Present a Wired Version of the WireView Pro II Noctua Edition GPU Monitoring Device | TechPowerUp | 12/15 03:36 feed_published | https://www.techpowerup.com/355800/noctua-and-thermal-grizzly-present-a-wired-version-of-the-wireview-pro-ii-noctua-edition-gpu-monitoring-device
 C0006 R6 is offline on Geforce Now | NVIDIA | 12/15 11:55 discovery_index | 見出し検索・詳細JSON参照
 C0074 VRAMShare: Zehn Jahre alte Radeon wird zur VRAM-Erweiterung einer RTX 3080 | ComputerBase | 12/15 14:00 feed_published | https://www.computerbase.de/news/grafikkarten/vramshare-macht-es-moeglich-geforce-und-radeon-teilen-sich-ihren-grafikspeicher.100819
 ### memory_storage
@@ -24,17 +24,17 @@ C0073 Samsung V-NAND: Weil V10 humpelt, erhalten V8 und V9 ein High-Speed-Upgrad
 C0036 Seagate FireCuda Forge 20TB Review: An $899 Hybrid Drive That Ships Without Its SSD | StorageReview | 12/15 04:14 feed_published | https://www.storagereview.com/review/seagate-firecuda-forge-20tb-review
 C0033 Solidigm Fits 2.5 Tb Into a 240-Layer PLC NAND Die, Out-Storing 332-Layer QLC | Hardware Busters | 12/15 04:08 feed_published | https://hwbusters.com/news/solidigm-fits-2-5-tb-into-a-240-layer-plc-nand-die-out-storing-332-layer-qlc
 ### semiconductors
-C0021 (PR) Global Semiconductor Revenue Forecast to Reach $1.9 Trillion in 2026 | TechPowerUp | 12/15 02:07 feed_published | https://www.techpowerup.com/355798/global-semiconductor-revenue-forecast-to-reach-usd-1-9-trillion-in-2026
+C0021 Global Semiconductor Revenue Forecast to Reach $1.9 Trillion in 2026 | TechPowerUp | 12/15 02:07 feed_published | https://www.techpowerup.com/355798/global-semiconductor-revenue-forecast-to-reach-usd-1-9-trillion-in-2026
 ### ai_hardware
 C0146 Giga Computing GAIFA Goes Live With GigatokeN Bare-Metal and GPU Leasing on NVIDIA GB300 NVL72 and HGX B300 | StorageReview | 12/15 06:00 feed_published | https://www.storagereview.com/news/giga-computing-gaifa-gigatoken-bare-metal-gpu-leasing-gb300-nvl72-hgx-b300
 C0100 Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers | Tom’s Hardware | 12/15 20:55 feed_published | https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business
-C0159 Trump Said China Will Have “A Very Good Chip Pretty Soon” — Hygon’s New 3,000W DCU-4G Matches NVIDIA B300’s 288GB HBM3E With 60% Of Its Compute | Wccftech | 12/15 19:50 feed_published | https://wccftech.com/trump-said-china-will-have-a-very-good-chip-pretty-soon-hygons-new-3000w-dcu-4g-matches-nvidia-b300s-288gb-hbm3e-with-60-of-its-compute
+C0159 Trump Said China Will Have “A Very Good Chip Pretty Soon” — Hygon’s New 3,000W DCU-4G Matches NVIDIA B300’s 288GB HBM3E With 60% Of Its Compute | Wccftech | 12/15 19:50 article_metadata | https://wccftech.com/trump-said-china-will-have-a-very-good-chip-pretty-soon-hygons-new-3000w-dcu-4g-matches-nvidia-b300s-288gb-hbm3e-with-60-of-its-compute
 ### windows
 C0098 Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2 | Tom’s Hardware | 12/15 21:47 feed_published | https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections
 ### displays
 C0040 MSI Extends Triple-Mode Functionality To Its $179 IPS Monitor That Can Display up To 500 Hz At HD Resolution | Wccftech | 12/15 03:42 article_metadata | https://wccftech.com/msi-launches-27-inch-ips-triple-mode-monitor
 ### pc_technology
-C0072 Asus ProArt GR1X Mini-PC Review - Nvidia's RTX Spark debut in a desktop | Notebookcheck mobile | 12/15 08:34 feed_published | https://www.notebookcheck.net/Asus-ProArt-GR1X-Mini-PC-Review-Nvidia-s-RTX-Spark-debut-in-a-desktop.1449871.0.html
+C0072 Asus ProArt GR1X Mini-PC Review - Nvidia's RTX Spark debut in a desktop | Notebookcheck mobile | 12/15 08:34 article_metadata | https://www.notebookcheck.net/Asus-ProArt-GR1X-Mini-PC-Review-Nvidia-s-RTX-Spark-debut-in-a-desktop.1449871.0.html
 C0076 ChatGPTがMacをリアルタイム操作する「Skydive」、従来比10倍超の速さ | PC Watch | 12/15 12:24 feed_published | https://pc.watch.impress.co.jp/docs/news/2164839.html
 C0221 Firmware Engineering Manager, Data Center BIOS in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/15 18:47 discovery_index | 見出し検索・詳細JSON参照
 C0193 LaunchPad - NVIDIA | NVIDIA | 12/15 21:37 discovery_index | 見出し検索・詳細JSON参照
@@ -203,7 +203,3 @@ C0259 Covenix AI Solutions LLC | Intel | 12/15 07:02 discovery_index | 見出し
 C0248 Crash on blender 5.3 after updating addon | Intel Community | 12/15 14:28 discovery_index | 見出し検索・詳細JSON参照
 C0282 Crumple Rumble : A Funny Stickman Fighting Game | Microsoft Store | 12/15 20:31 discovery_index | 見出し検索・詳細JSON参照
 C0226 Data Fields - Variables | ROCm Docs | 12/15 14:48 discovery_index | 見出し検索・詳細JSON参照
-C0267 December 14, 2026—Hotpatch KB5144098 (OS Build 26300.10191, 26200.10191 and 26100.10191) Out-of-band | Microsoft Support | 12/15 07:55 discovery_index | 見出し検索・詳細JSON参照
-C0007 December 2026 announcements - Partner Center announcements | Microsoft Learn | 12/15 19:17 discovery_index | 見出し検索・詳細JSON参照
-C0004 Developer technologies - Microsoft Q&A | Microsoft | 12/15 02:23 discovery_index | 見出し検索・詳細JSON参照
-C0191 DGX Spark warranty case stalled after RMA referral | NVIDIA Developer Forums | 12/15 04:02 discovery_index | 見出し検索・詳細JSON参照

@@ -9421,6 +9421,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "f3654d396ce9",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUldQWkRJaEZrT3JKYkNVT0hVRTRydUFBaVRPVlZiWEs5UHoyWDVOQUNuZ0FTMlRvYTJLV3NLWmV1YVFaZTNCTWZKeG5IOS1PSUE4Y0lCenE3M3ZOWTQ3VmJJYmVzeU44?oc=5",
@@ -9744,6 +9745,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T20:10:43+00:00",
           "title": "Haas F1 Racing Teamwear , Haas F1 Teamwear - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "589669dedc31ffcbc39a6697",
+      "topic": "IndyCar",
+      "title": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPYUt6Qi1pcEJOaGNYUlQ5TVFsTG1MNXN2R3VvQXFjVkNGWERvblJsVGFjNExmTDNyeW5RczBOOVRxWjRyVU1BSklPcWpjeDZQZGE1X2JjSC1LWDE2cG84d0VyemlKV3M?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 INDYCAR.com",
+      "published_utc": "2026-12-12T05:19:04+00:00",
+      "date_jst": "2026-12-12",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "f3654d396ce9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPYUt6Qi1pcEJOaGNYUlQ5TVFsTG1MNXN2R3VvQXFjVkNGWERvblJsVGFjNExmTDNyeW5RczBOOVRxWjRyVU1BSklPcWpjeDZQZGE1X2JjSC1LWDE2cG84d0VyemlKV3M?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T05:19:04+00:00",
+          "title": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com"
         }
       ]
     }

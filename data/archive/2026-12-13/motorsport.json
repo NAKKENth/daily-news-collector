@@ -2279,6 +2279,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "103bc1223679",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HOGIzZURobzdtVlluQVRLQWR3X2Z3czZlZ1dSdi1LTkFTTDFKeHBfRm1BUDVxaFZTeHZudzhjSU5xZHFiaUJ5MU5sNWhGX1BLeXVPZDA0LWgwOXFHdmhmaXQyOVFHNkNB?oc=5",
@@ -7116,6 +7117,189 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T08:00:00+00:00",
           "title": "Snowy NASCAR tracks from the 2026-27 offseason - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "10a7130f0541beaf12a64a22",
+      "topic": "WRC",
+      "title": "SS8 Cros 2 results · Résultats ES8 – Rallye National Cigalois 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHJVZVo2d3gxVEZyMTVFSVlvcjhldnlGRXlvTzNLczl3N294YXl5Y05scXlsOUxWYVZlSDNqdDZrN3FVbUJMaWlaX0FtcnU1a3RXc2h2SEtKMzcwZVJILUVuMDhmNUs5UHY2ZU9EVnRYV0h2c1R2SzF4MnBhQTNxaHZ2dFZ0bGNRZVE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "SS8 Cros 2 results · Résultats ES8 – Rallye National Cigalois 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T13:50:05+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHJVZVo2d3gxVEZyMTVFSVlvcjhldnlGRXlvTzNLczl3N294YXl5Y05scXlsOUxWYVZlSDNqdDZrN3FVbUJMaWlaX0FtcnU1a3RXc2h2SEtKMzcwZVJILUVuMDhmNUs5UHY2ZU9EVnRYV0h2c1R2SzF4MnBhQTNxaHZ2dFZ0bGNRZVE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T13:50:05+00:00",
+          "title": "SS8 Cros 2 results · Résultats ES8 – Rallye National Cigalois 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cce2c7593a23cb9eaa62c1ad",
+      "topic": "WRC",
+      "title": "Szepieniec Andrzej / Grzelka Adam | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUxqUDNaYWkyZ3Y3QUVGaFVTR0NUdTFMMFYzbjQ4bWpsX2p5NThzb0dqSGdHbnJpRGIxNjJ3bjVMUFR2RU52aDNCeW9GS1BkaTFLNnNENmNGTDhEQWtlMTlsbmlReTI5amRDekU1cm9UZElpQWRqNXRzN0hlcDJjMzZjM2pqMTQwU1preXRVSVpfYURtMm40MkV0c1lKRVY0?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Szepieniec Andrzej / Grzelka Adam | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T07:03:59+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUxqUDNaYWkyZ3Y3QUVGaFVTR0NUdTFMMFYzbjQ4bWpsX2p5NThzb0dqSGdHbnJpRGIxNjJ3bjVMUFR2RU52aDNCeW9GS1BkaTFLNnNENmNGTDhEQWtlMTlsbmlReTI5amRDekU1cm9UZElpQWRqNXRzN0hlcDJjMzZjM2pqMTQwU1preXRVSVpfYURtMm40MkV0c1lKRVY0?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T07:03:59+00:00",
+          "title": "Szepieniec Andrzej / Grzelka Adam | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a1edbb50a46adad8ec7727f9",
+      "topic": "WRC",
+      "title": "Manresa Joaquim / Armero Espin Cristina Elia | 7 Rallysprint RACC - Circuit de Barcelona - Catalunya 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXJ3aVRYdmJZY3ZOM19xOHh1eUVNdGRxdTdpb1Z0S3RpZUdFZVoxejFLRnZxLVdiY3lHMUd0eTFfS05OeFQya0pPVjRlWW1ELS02OHRreVQydGkzbnktYVJqRUx5SUhVLWNCR0dLY0lZRWROQ0NPV0RudlVMX3Q0VmcyekNmUTJLdDFPRkUxWWo5UWpVeWp0QjJkTGJkdjZZandIdHBFUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Manresa Joaquim / Armero Espin Cristina Elia | 7 Rallysprint RACC - Circuit de Barcelona - Catalunya 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T08:00:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXJ3aVRYdmJZY3ZOM19xOHh1eUVNdGRxdTdpb1Z0S3RpZUdFZVoxejFLRnZxLVdiY3lHMUd0eTFfS05OeFQya0pPVjRlWW1ELS02OHRreVQydGkzbnktYVJqRUx5SUhVLWNCR0dLY0lZRWROQ0NPV0RudlVMX3Q0VmcyekNmUTJLdDFPRkUxWWo5UWpVeWp0QjJkTGJkdjZZandIdHBFUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:00:00+00:00",
+          "title": "Manresa Joaquim / Armero Espin Cristina Elia | 7 Rallysprint RACC - Circuit de Barcelona - Catalunya 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "65ff1b4e2a24160d14d39806",
+      "topic": "WRC",
+      "title": "Sroka Adam / Kielar Patryk | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFc2VXhTMlNIWktEZnE3QmdKalE4LWFQRFJobXFzR1dtQl9sc3FSUHQ5LWNIczFybVRYN3NfOEx0bDFVcGlZMjJwa0lGbmFWd2xfZGRkVWI3M3BHYmtXbUFxNUNzcXBhblVDOTVTc25JbnB5anhHUHFKTUFPM01yUEU2TjVJdmlXalhKRG5kemlLSHp5bDRaZU5qbUk4V3ZM?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Sroka Adam / Kielar Patryk | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T02:37:40+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFc2VXhTMlNIWktEZnE3QmdKalE4LWFQRFJobXFzR1dtQl9sc3FSUHQ5LWNIczFybVRYN3NfOEx0bDFVcGlZMjJwa0lGbmFWd2xfZGRkVWI3M3BHYmtXbUFxNUNzcXBhblVDOTVTc25JbnB5anhHUHFKTUFPM01yUEU2TjVJdmlXalhKRG5kemlLSHp5bDRaZU5qbUk4V3ZM?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T02:37:40+00:00",
+          "title": "Sroka Adam / Kielar Patryk | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a8e22bfe8c202fd6a61ffbac",
+      "topic": "WRC",
+      "title": "Pawarski Bartosz / Kozdroń Marek | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlhycy0wZVRfQ0VtMGhRWWVqNDl5dlVuNEhpb19CM3ZIemx2MGthZWxzelJDQjR1SFBSMlVfYUhCOUhXcHdNYmluaDNYaERiQ1dzb01EN2pTUWtzcFdLejVpa2RKTmdSNDlSTXNza1c4VnJWQi1ZYjZvN010NUdWbENGVThsZUxuZzNra2F4TVlSNDVkcFVjUUVwdG5KX0RX?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pawarski Bartosz / Kozdroń Marek | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T06:36:49+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlhycy0wZVRfQ0VtMGhRWWVqNDl5dlVuNEhpb19CM3ZIemx2MGthZWxzelJDQjR1SFBSMlVfYUhCOUhXcHdNYmluaDNYaERiQ1dzb01EN2pTUWtzcFdLejVpa2RKTmdSNDlSTXNza1c4VnJWQi1ZYjZvN010NUdWbENGVThsZUxuZzNra2F4TVlSNDVkcFVjUUVwdG5KX0RX?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T06:36:49+00:00",
+          "title": "Pawarski Bartosz / Kozdroń Marek | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "fd22cfd4c36c283a25f50ee7",
+      "topic": "WRC",
+      "title": "FIA Season RRWC - Master 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Wb3BFS2dxYXVDLXpyX0c0a1FpUmJCMmEyUEUyTVdHNTB5VDdDa3ZKZnlEMFBjVFo4Z0NPZ0M4eGtQMl9ZdTd0LUY0bXdLcWczSWIwSHFNYnJfaS1zNHhtLTd3MlhIbXg2YUdRSVpSWQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season RRWC - Master 2027 eWRC-results.com",
+      "published_utc": "2026-12-12T21:53:40+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "103bc1223679",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Wb3BFS2dxYXVDLXpyX0c0a1FpUmJCMmEyUEUyTVdHNTB5VDdDa3ZKZnlEMFBjVFo4Z0NPZ0M4eGtQMl9ZdTd0LUY0bXdLcWczSWIwSHFNYnJfaS1zNHhtLTd3MlhIbXg2YUdRSVpSWQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T21:53:40+00:00",
+          "title": "FIA Season RRWC - Master 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "396c45daede8846ce221cc77",
+      "topic": "WRC",
+      "title": "FIA Season RRWC 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS3lUUjI3bnI4UEJncVFvbUJTczdYc3FhOXpKVkVHZlg1NmU2TC1kZHd2MWNXZFVZaUVRZXFjd3ZFNmhSa1FOdENUWGFEdHpTSGxpT3MzbzFCU3pTV3Qw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season RRWC 2027 eWRC-results.com",
+      "published_utc": "2026-12-12T21:53:40+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS3lUUjI3bnI4UEJncVFvbUJTczdYc3FhOXpKVkVHZlg1NmU2TC1kZHd2MWNXZFVZaUVRZXFjd3ZFNmhSa1FOdENUWGFEdHpTSGxpT3MzbzFCU3pTV3Qw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T21:53:40+00:00",
+          "title": "FIA Season RRWC 2027 - eWRC-results.com"
         }
       ]
     }

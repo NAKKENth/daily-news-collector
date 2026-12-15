@@ -1,4 +1,4 @@
-# wired / 2026-12-15 / 候補 1–48
+# wired / 2026-12-15 / 候補 1–49
 
 - [JAPAEAR、ブランド初のUSB Type-Cイヤホン「JE-Strong Bass」。響き／音場／豊かな低音を最適化](https://www.phileweb.com/news/d-av/202612/15/66636.html) — PHILE WEB｜優先｜2026-12-15T04:25:12+00:00 UTC｜article_metadata
 - [HEDDphone D1 (brand new!) - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE5HUFpHWlNmV29qdkNwSlNROVh3Y1F6WUhXMzZEYUpxcURjdGFJSll4c3VQZE5pckpMN1BDZE83SnFsaHI4WjBDOE5lYWw1aDJ4NlZHWEd0UDNoY1BBSzEtUUh1WWQyV0tZVFNiMTZKUGk5RkVF?oc=5) — Head-Fi｜優先｜2026-12-14T19:00:54+00:00 UTC｜discovery_index
@@ -15,6 +15,7 @@
 - [【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ](https://e-earphone.blog/?p=1564430) — e earphone｜要確認｜2026-12-15T02:00:00+00:00 UTC｜feed_published
 - [【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定](https://www.phileweb.com/news/audio/202612/15/28521.html) — PHILE WEB｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata｜同一話題候補 25aa17578d65
 - [ウェルフロートの新世代オーディオボード「TYPE II」。パワーアンプやネットワークプレーヤーにて効果を徹底検証！](http://www.phileweb.com/review/article/202612/15/6761.html) — PHILE WEB｜要確認｜2026-12-14T17:15:50+00:00 UTC｜feed_published
+- [ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】](http://www.phileweb.com/review/article/202612/16/6782.html) — PHILE WEB｜要確認｜2026-12-15T08:05:31+00:00 UTC｜feed_published
 - [ローム、小型DACに混載ワイヤーボンディングなど最上位の技術凝縮。「BD34353MWV」を聴いた](https://av.watch.impress.co.jp/docs/topic/2164342.html) — AV Watch Audio｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata
 - [仕舞い込んだCDが復活！マランツの一体型オーディオ「MCR 60n」で、懐かしのアルバム再生や推し活が捗った](https://av.watch.impress.co.jp/docs/topic/special/2164350.html) — AV Watch Audio｜要確認｜2026-12-14T23:00:00+00:00 UTC｜article_metadata
 - [山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能 - PHILE WEB](https://www.phileweb.com/news/audio/202612/15/28531.html) — PHILE WEB｜要確認｜2026-12-15T08:40:19+00:00 UTC｜feed_published

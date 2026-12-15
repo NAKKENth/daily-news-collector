@@ -4,6 +4,7 @@
 - [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools) — TechCrunch｜要確認｜2026-12-15T14:00:00+00:00 UTC｜feed_published
 - [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent) — The Verge｜要確認｜2026-12-14T17:00:00+00:00 UTC｜feed_published
 - [Google prepares Immersive Audio Overviews on Gemini Notebook](https://www.testingcatalog.com/google-prepares-immersive-audio-overviews-on-gemini-notebook) — TestingCatalog｜要確認｜2026-12-15T01:07:42+00:00 UTC｜feed_published
+- [Google prepares Lyria 4 music model and Gemini Decision 2](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2) — TestingCatalog｜要確認｜2026-12-15T08:41:11+00:00 UTC｜article_metadata
 - [Google’s Gemini agent could win because it’s already everywhere](https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere) — 9to5Google｜要確認｜2026-12-15T12:00:00+00:00 UTC｜feed_published
 - [Google、Gemini アプリの音声設定に速度調整スライダーを追加。音声選択画面もスワイプ形式に変更](https://helentech.jp/news-google-gemini-app-adds-voice-speed-slider-swipe-ui-94807) — HelenTech｜要確認｜2026-12-15T04:56:00+00:00 UTC｜feed_published
 - [Grok Bot can now build and deploy hosted web apps](https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in) — TestingCatalog｜要確認｜2026-12-14T22:15:24+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [iOS 27.4 will expand this Siri AI feature to more users, per leak](https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak) — 9to5Mac｜要確認｜2026-12-14T16:34:59+00:00 UTC｜feed_published
 - [tvOS 27.3 available now with these new Apple TV 4K features](https://9to5mac.com/2026/12/14/tvos-27-3-available-now-with-these-new-apple-tv-4k-features) — 9to5Mac｜要確認｜2026-12-14T18:18:13+00:00 UTC｜feed_published
 - [watchOS 27.3 available now for Apple Watch, here’s what’s new](https://9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new) — 9to5Mac｜要確認｜2026-12-14T18:16:53+00:00 UTC｜feed_published
-- [一部の Chromebook でギャラリーアプリの画像表示中に読み込みアイコンが消えない問題が報告。一時的な回避策も](https://helentech.jp/issue-chromeos-gallery-app-loading-icon-stuck-94820) — HelenTech｜要確認｜2026-12-15T13:15:44+00:00 UTC｜feed_published

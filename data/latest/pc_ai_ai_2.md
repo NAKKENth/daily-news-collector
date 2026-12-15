@@ -1,5 +1,7 @@
 # ai / 2026-12-15 / 候補 51–100
 
+- [Apple TV announces new psychological thriller starring and directed by Idris Elba](https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba) — 9to5Mac｜要確認｜2026-12-14T22:49:57+00:00 UTC｜feed_published
+- [Apple Watch blood oxygen workaround will remain after Supreme Court decision](https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision) — 9to5Mac｜要確認｜2026-12-14T15:27:49+00:00 UTC｜feed_published
 - [Apple asked to explain White House ballroom donation in potential corruption investigation](https://9to5mac.com/2026/12/15/apple-asked-to-explain-white-house-ballroom-donation-in-potential-corruption-investigation) — 9to5Mac｜要確認｜2026-12-15T12:48:57+00:00 UTC｜feed_published
 - [Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch](https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch) — 9to5Mac｜要確認｜2026-12-14T18:15:51+00:00 UTC｜feed_published
 - [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind) — The Verge｜要確認｜2026-12-14T18:16:12+00:00 UTC｜feed_published
@@ -20,6 +22,7 @@
 - [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools) — TechCrunch｜要確認｜2026-12-15T14:00:00+00:00 UTC｜feed_published
 - [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent) — The Verge｜要確認｜2026-12-14T17:00:00+00:00 UTC｜feed_published
 - [Google prepares Immersive Audio Overviews on Gemini Notebook](https://www.testingcatalog.com/google-prepares-immersive-audio-overviews-on-gemini-notebook) — TestingCatalog｜要確認｜2026-12-15T01:07:42+00:00 UTC｜feed_published
+- [Google prepares Lyria 4 music model and Gemini Decision 2](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2) — TestingCatalog｜要確認｜2026-12-15T08:41:11+00:00 UTC｜article_metadata
 - [Google’s Gemini agent could win because it’s already everywhere](https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere) — 9to5Google｜要確認｜2026-12-15T12:00:00+00:00 UTC｜feed_published
 - [Google、Gemini アプリの音声設定に速度調整スライダーを追加。音声選択画面もスワイプ形式に変更](https://helentech.jp/news-google-gemini-app-adds-voice-speed-slider-swipe-ui-94807) — HelenTech｜要確認｜2026-12-15T04:56:00+00:00 UTC｜feed_published
 - [Grok Bot can now build and deploy hosted web apps](https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in) — TestingCatalog｜要確認｜2026-12-14T22:15:24+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [R.I.P. Lee Majors: Remembering our Six Million Dollar Man](https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man) — Ars Technica｜要確認｜2026-12-14T21:00:25+00:00 UTC｜feed_published
 - [Shine Fusion raises over $300M for its unorthodox path to fusion power](https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power) — TechCrunch｜要確認｜2026-12-15T11:00:00+00:00 UTC｜feed_published
 - [SpaceX's next Starship flight will shut main engines down 1 second earlier](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster) — Ars Technica｜要確認｜2026-12-14T21:28:02+00:00 UTC｜feed_published
-- [Stack Overflow’s boss insists it isn’t dying](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex) — The Verge｜要確認｜2026-12-14T15:00:00+00:00 UTC｜feed_published
-- [The Nissan Sentra review: Someone remembered how to make a good car](https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise) — Ars Technica｜要確認｜2026-12-14T17:20:58+00:00 UTC｜feed_published
-- [The PlayStation 5 and PS5 Pro are back in stock (update: sold out)](https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026) — The Verge｜要確認｜2026-12-14T15:59:39+00:00 UTC｜feed_published
