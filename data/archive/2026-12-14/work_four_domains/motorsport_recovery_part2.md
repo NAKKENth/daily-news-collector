@@ -1,4 +1,4 @@
-# motorsport_recovery | 2026-12-14 JST | 2026-12-15T01:57:59+00:00 | 候補のみ
+# motorsport_recovery | 2026-12-14 JST | 2026-12-15T08:15:37+00:00 | 候補のみ
 ## audit (184)
 ### WRC
 R0363 Castelletto Circuit 1 (6 laps) (9.87km) - 6 Pavia Rally Circuit - Storico/Classico 2026 | eWRC-results.com | 12/07 11:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07 | legacy_motorsport_index
@@ -109,7 +109,7 @@ R0215 Krištofovič Michal | eWRC-results.com | 12/10 17:48 discovery_index | �
 R0231 Lamberg Tapio | eWRC-results.com | 12/10 18:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0226 Lugn Harry | eWRC-results.com | 12/10 01:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0220 Lukkariniemi J | eWRC-results.com | 12/10 19:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
-R0137 Lumsden Craig | 59 SCORE Baja 1000 - 4-Wheel 2026 | eWRC-results.com | 12/10 21:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
+R0138 Lumsden Craig | 59 SCORE Baja 1000 - 4-Wheel 2026 | eWRC-results.com | 12/10 21:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0208 Marcos Craievich - Gastón Gagliardi - Rally 114o Anniversario Ciudad de Cervantes 2024 | eWRC-results.com | 12/10 00:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0188 Mašátová Naděžda | eWRC-results.com | 12/10 17:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0212 Montaizin Jean-Louis | eWRC-results.com | 12/10 22:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
@@ -117,7 +117,7 @@ R0213 Nechvátalová Eva | eWRC-results.com | 12/10 17:02 discovery_index | 見�
 R0216 Neumann Rosemarie | eWRC-results.com | 12/10 11:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0179 Pesmazoglou Johnny / Vourdoubakis Minas | 26 Rallye Automobile Monte-Carlo 1956 | eWRC-results.com | 12/10 22:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0193 Pála Miloslav | eWRC-results.com | 12/10 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
-R0138 Ramqvist P. | eWRC-results.com | 12/10 07:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
+R0139 Ramqvist P. | eWRC-results.com | 12/10 07:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0207 Schoeller Jean-Michel / Louis Jean-Hervé | 11 Tour de Corse 1966 | eWRC-results.com | 12/10 20:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0222 Sitenko Petr | eWRC-results.com | 12/10 17:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0192 Smutek Zdeněk | eWRC-results.com | 12/10 16:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
@@ -132,36 +132,36 @@ R0195 Černý Karel | eWRC-results.com | 12/10 16:51 discovery_index | 見出し
 R0196 Čulík Jiří | eWRC-results.com | 12/10 16:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0191 Štolbová Monika | eWRC-results.com | 12/10 14:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0214 Študantová Irena | eWRC-results.com | 12/10 09:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
-R0082 Grosgogeat Michel / Biagini Pierre | 24 Rallye Automobile Monte-Carlo 1954 | eWRC-results.com | 12/11 02:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
-R0086 Jonasson Peter | eWRC-results.com | 12/11 22:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
-R0084 Larsson Nyberg Johannes | eWRC-results.com | 12/11 06:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
-R0081 Schnell J. | 11 Rallye Automobile Monte-Carlo 1932 | eWRC-results.com | 12/11 01:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
-R0064 Sprongl Frank / Sprongl Dan | 14 Ojibwe Forests Pro Rally 1999 | eWRC-results.com | 12/11 12:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
-R0033 Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 | eWRC-results.com | 12/12 14:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0040 Argentina Season Argentina 2026 | eWRC-results.com | 12/12 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0056 Bachelin Lucien | eWRC-results.com | 12/12 14:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0046 Bouttier Jean-Pierre / Peleyras Jean-Louis | 33 Rallye Automobile Monte-Carlo 1964 | eWRC-results.com | 12/12 01:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0052 Bozalanlar Cagkan / Evrensel Hasan | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0058 Catchpole P. | eWRC-results.com | 12/12 01:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0044 Claes Johnny | 26 Rallye Automobile Monte-Carlo 1956 | eWRC-results.com | 12/12 03:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0045 Conopissopoulos A. | 15 Rallye Automobile Monte-Carlo 1936 | eWRC-results.com | 12/12 01:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0024 Dejoie René / Michel André | 26 Rallye Automobile Monte-Carlo 1956 | eWRC-results.com | 12/12 02:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0059 Duckworth H. | eWRC-results.com | 12/12 00:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0027 FIA Season W2RC - Masters 2027 | eWRC-results.com | 12/12 20:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index | 調査束 v03:909db3b13da5
-R0026 Final results · Resultados – Rallye Villa de Teror 2026 | eWRC-results.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0062 Hobbs K. | eWRC-results.com | 12/12 01:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0043 Khaled Ahmad / Mazkour Omar | 1 Cyprus Motorsport Restart in Memory of Dimis Mavropoulos 2026 | eWRC-results.com | 12/12 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0048 Lamaye A. / Brix M. | 20 Rallye Automobile Monte-Carlo 1950 | eWRC-results.com | 12/12 02:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0047 Maranzana Giuseppe / Tacconis Camillo | 24 Rallye Automobile Monte-Carlo 1954 | eWRC-results.com | 12/12 02:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0039 Merceano José / Pereira Francisco | 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/12 07:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0060 Novotný Pavel | eWRC-results.com | 12/12 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0025 Novák Miloslav / Michálek Jaromír | 43 Kowax Valašská Rally ValMez 2026 | eWRC-results.com | 12/12 00:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0061 Phillips G. | eWRC-results.com | 12/12 00:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0054 Rodríguez Albizuri Erika | eWRC-results.com | 12/12 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0057 Starak Jerzy | eWRC-results.com | 12/12 14:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0051 Turkmen Hasan Piro / Noroglu Baran Bozok | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0050 Ucaner Erdas / Zeki Berke | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0049 Wood James D. / Wilkinson Donald | 30 Rallye Automobile Monte-Carlo 1961 | eWRC-results.com | 12/12 02:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0083 Grosgogeat Michel / Biagini Pierre | 24 Rallye Automobile Monte-Carlo 1954 | eWRC-results.com | 12/11 02:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
+R0087 Jonasson Peter | eWRC-results.com | 12/11 22:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
+R0085 Larsson Nyberg Johannes | eWRC-results.com | 12/11 06:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
+R0082 Schnell J. | 11 Rallye Automobile Monte-Carlo 1932 | eWRC-results.com | 12/11 01:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
+R0065 Sprongl Frank / Sprongl Dan | 14 Ojibwe Forests Pro Rally 1999 | eWRC-results.com | 12/11 12:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
+R0034 Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 | eWRC-results.com | 12/12 14:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0041 Argentina Season Argentina 2026 | eWRC-results.com | 12/12 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0057 Bachelin Lucien | eWRC-results.com | 12/12 14:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0047 Bouttier Jean-Pierre / Peleyras Jean-Louis | 33 Rallye Automobile Monte-Carlo 1964 | eWRC-results.com | 12/12 01:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0053 Bozalanlar Cagkan / Evrensel Hasan | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0059 Catchpole P. | eWRC-results.com | 12/12 01:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0045 Claes Johnny | 26 Rallye Automobile Monte-Carlo 1956 | eWRC-results.com | 12/12 03:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0046 Conopissopoulos A. | 15 Rallye Automobile Monte-Carlo 1936 | eWRC-results.com | 12/12 01:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0025 Dejoie René / Michel André | 26 Rallye Automobile Monte-Carlo 1956 | eWRC-results.com | 12/12 02:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0060 Duckworth H. | eWRC-results.com | 12/12 00:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0028 FIA Season W2RC - Masters 2027 | eWRC-results.com | 12/12 20:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index | 調査束 v03:909db3b13da5
+R0027 Final results · Resultados – Rallye Villa de Teror 2026 | eWRC-results.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0063 Hobbs K. | eWRC-results.com | 12/12 01:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0044 Khaled Ahmad / Mazkour Omar | 1 Cyprus Motorsport Restart in Memory of Dimis Mavropoulos 2026 | eWRC-results.com | 12/12 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0049 Lamaye A. / Brix M. | 20 Rallye Automobile Monte-Carlo 1950 | eWRC-results.com | 12/12 02:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0048 Maranzana Giuseppe / Tacconis Camillo | 24 Rallye Automobile Monte-Carlo 1954 | eWRC-results.com | 12/12 02:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0040 Merceano José / Pereira Francisco | 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/12 07:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0061 Novotný Pavel | eWRC-results.com | 12/12 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0026 Novák Miloslav / Michálek Jaromír | 43 Kowax Valašská Rally ValMez 2026 | eWRC-results.com | 12/12 00:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0062 Phillips G. | eWRC-results.com | 12/12 00:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0055 Rodríguez Albizuri Erika | eWRC-results.com | 12/12 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0058 Starak Jerzy | eWRC-results.com | 12/12 14:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0052 Turkmen Hasan Piro / Noroglu Baran Bozok | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0051 Ucaner Erdas / Zeki Berke | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0050 Wood James D. / Wilkinson Donald | 30 Rallye Automobile Monte-Carlo 1961 | eWRC-results.com | 12/12 02:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0009 Aguzzi Tony / Padovani René | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
 R0008 Godard Ludovic / Bôle-Richard Matthieu | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
 R0003 Hountas Sotiris | eWRC-results.com | 12/13 06:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
@@ -176,8 +176,8 @@ R0417 48 Dakar - Ultimate 2026 | eWRC-results.com | 12/07 15:09 discovery_index 
 R0185 48 Dakar - Trucks 2026 | eWRC-results.com | 12/10 22:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0184 Boudros Vasileios | 48 Dakar - Bikes 2026 | eWRC-results.com | 12/10 23:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0209 Entry list · Inscritos – Dakar - Challenger 2027 | eWRC-results.com | 12/10 22:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
-R0150 Entry list · Inscritos – Dakar - SSV 2027 | eWRC-results.com | 12/10 22:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
+R0151 Entry list · Inscritos – Dakar - SSV 2027 | eWRC-results.com | 12/10 22:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0186 Entry list · Inscritos – Dakar - Trucks 2027 | eWRC-results.com | 12/10 22:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0205 Zhang Biaobiao / Ma Wenke | 48 Dakar - Ultimate 2026 | eWRC-results.com | 12/10 21:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
-R0121 48 Dakar - Challenger 2026 | eWRC-results.com | 12/11 20:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
+R0122 48 Dakar - Challenger 2026 | eWRC-results.com | 12/11 20:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
 R0013 48 Dakar - Bikes 2026 | eWRC-results.com | 12/13 13:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index

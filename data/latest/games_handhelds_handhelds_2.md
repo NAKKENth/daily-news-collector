@@ -1,5 +1,6 @@
-# handhelds / 2026-12-14 / 候補 51–67
+# handhelds / 2026-12-14 / 候補 51–69
 
+- [SANDHOME - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TQ1FFUmc5RC1pUnBObnp2aHBUSVRDTzE0MGdpc3JSc2pMUnd2QTg3eXhqM2xuQlExQ29QbjNtS1VEcUxKSFBpd1NvT3VPbHU4eW00OXNnd3pCQ1ZTS0VraG1B?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T23:26:24+00:00 UTC｜discovery_index
 - [SILENT HILL: Townfall - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTFBFTkFkRHVmV3RYQWk1eUdYYWI5aURKUENXZmVWcTNjcHplUVlFekpReDFrWXZ5YWJYcTUxdlhtdF9TVTBTTzlKR1JmOXlxS09BVGlwa0k1Ymo2Y2lraXlsUXNPbnRYcVhKYndNU09UcG9Hdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T20:15:05+00:00 UTC｜discovery_index
 - [SOULCALIBUR VI - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iYXVJRFZQY19ST05CX3hWZVAwMWQ0SjNZYzdYQXhHZWtLWjhuLUZQQ0FWOHRJeVByc2ZOdEhianJVSF9jUzlvaGduRmplZ0IzaXBZVEZacld6MnRYbE1HQ2dZeTdoU0pF?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T18:47:03+00:00 UTC｜discovery_index
 - [Save 30% on Phasmophobia on Steam - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16MEwxNDE4ZlFmZURoSWsxMVM1OTVmQVVNOE9TVFBrcEtvV21xUWZ3b3dnZ1p5N3RkQnVjWXpXcmhLMGhLVkptMm1POXZ6R0tucjFSRVBGVERnNmR5RjVjd1g2RUpRdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T18:16:18+00:00 UTC｜discovery_index
@@ -15,5 +16,6 @@
 - [Tiny Glade - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Ui1TUVUybEJPajRYVHBnOHZOUVMycjdMVE1Dd256eWtjRnlIWWpVV0NOSGM4QVM4OUhuSmFudlFhd1g1N3ZHU2VIRlVTVlM0dmdtVjk5N1M1Ul96LWZnd1l6Ums?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T17:14:34+00:00 UTC｜discovery_index
 - [V Rising - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qaHBka3E3Q2ZqT1I5N3dhelluV2k5RDhfQUN0Wi1WMTlMamstWC0yeW1iNFhvMUxjMEFtdnhyemVjLWx0TDFLWk5PRFRHaGd3T0dsTmNKS3VWYXBxOHJTb0tR?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T18:39:43+00:00 UTC｜discovery_index
 - [Vampire Survivors - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T19:13:36+00:00 UTC｜discovery_index
+- [ANBERNIC RG353PS](https://anbernic.com/products/rg353ps) — ANBERNIC｜要確認｜日時不明 UTC｜unknown
 - [AYANEO CONTROLLER FLEX +](https://www.ayaneo.com/product/AYANEO-AC01) — AYANEO｜要確認｜日時不明 UTC｜unknown
 - [AYANEO CONTROLLER FLEX +](https://www.ayaneo.com/product/AYANEO_Controller_FLEX) — AYANEO｜要確認｜日時不明 UTC｜unknown

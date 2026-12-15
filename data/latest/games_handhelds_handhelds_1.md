@@ -1,5 +1,6 @@
 # handhelds / 2026-12-14 / 候補 1–50
 
+- [Choose Your Handheld Console](https://anbernic.com/pages/handheld-console-guide) — ANBERNIC｜優先｜日時不明 UTC｜unknown
 - [ArkTac Ultra vs. ArkPro Ultra EDC flashlight review: The ArkPro still has its place](https://www.notebookcheck.net/ArkTac-Ultra-vs-ArkPro-Ultra-EDC-flashlight-review-The-ArkPro-still-has-its-place.1477585.0.html) — Notebookcheck Handheld｜要確認｜2026-12-13T19:58:00+00:00 UTC｜article_metadata
 - [Interview: RESET COLLECTION with Javier Arboleda](https://retrohandhelds.gg/interview-reset-collection-with-javier-arboleda) — Retro Handhelds｜要確認｜2026-12-13T15:02:08+00:00 UTC｜article_metadata
 - [Merged PR #3746: S922X: reinstate sub-1GHz CPU opps, default to schedutil governor](https://github.com/ROCKNIX/distribution/pull/3746) — ROCKNIX merged PR｜要確認｜2026-12-14T06:20:05+00:00 UTC｜github_event
@@ -49,4 +50,3 @@
 - [Prince of Persia The Lost Crown - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXczMVgxWGZMaGxHSEw4M1BQdmFyWS1ZM1dYbVd6RGN3Z2g4N2Q3SDY0QUJlbFd3eGdzcW05OXhXcVhZTUZTSzhIVXJ2R1AzRnVzS0tqVnZwa3hRdGV3M2JtbVEwYTZyN3duNnhvS1YxWTRSRlRlQUwwXzN0SzdCZQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T20:25:44+00:00 UTC｜discovery_index
 - [Professor Layton and the New World of Steam on Steam - Steam](https://news.google.com/rss/articles/CBMikAFBVV95cUxORGpiajlEYmtMazc3V2F2cWZiSGVvQVNTWkhhRXYtcmJqSmczTENtQUJ6SktRQ19DTUQyTlEtV3BsaC1ENlRYMjNPemZ2VFJ4RktfY2J2MThqT0kxV1FLb0xCRmhMRGFRQUE4WllacVphQjVfeGN0M20wbGF4UGsyRVh3UnBwT2Y1bnpnQTFzUWg?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T21:05:44+00:00 UTC｜discovery_index
 - [S.T.A.L.K.E.R. 2: Heart of Chornobyl - Steam](https://news.google.com/rss/articles/CBMifEFVX3lxTE0tSWpvN3lRZVN1VTFIRW9XdUxlbmM3VzVZTE1rNHZTbnRxMTFmZWEtOS05S3g3cThVRlZiWmZXbGVsNWdIclNUNG1aQVUwdXdkeUJ1bWJwNFd5bjJhXzVFNG1wVndWSjBvOFNvaU4yR2Vya2ZXM09BVUUzWV8?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T18:39:43+00:00 UTC｜discovery_index
-- [SANDHOME - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TQ1FFUmc5RC1pUnBObnp2aHBUSVRDTzE0MGdpc3JSc2pMUnd2QTg3eXhqM2xuQlExQ29QbjNtS1VEcUxKSFBpd1NvT3VPbHU4eW00OXNnd3pCQ1ZTS0VraG1B?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T23:26:24+00:00 UTC｜discovery_index

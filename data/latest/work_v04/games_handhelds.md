@@ -1,12 +1,12 @@
 # games_handhelds preflight v0.4 | 2026-12-14 JST
-生成: 2026-12-15T01:57:59+00:00
-候補 167行 / 見出しグループ 160 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-15T08:15:37+00:00
+候補 171行 / 見出しグループ 164 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-gtplanet:partial, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-yostar-jp:skipped
 
-## priority (18)
+## priority (20)
 ### racing_games
 C0105 Perasma Platani - WRC Greece 1 | overtake.gg | 12/14 08:59 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:92d7e4dba775
 C0155 [WIP / Open Source] ac2evo — Free AC1 to Assetto Corsa EVO (0.10.0+) Car Mod Converter (Official .kspkg / SDK Pipeline) | GTPlanet | 12/14 11:54 discovery_index | 見出し検索
@@ -26,7 +26,9 @@ C0095 Azahar 2127.1.1 | azahar-emu/azahar | 12/14 09:16 github_event | https://g
 C0113 Merged PR #15043: UICommon: contain resource pack texture paths | dolphin-emu/dolphin | 12/14 06:08 github_event | https://github.com/dolphin-emu/dolphin/pull/15043
 C0111 Merged PR #15074: Externals: Make mGBA use FetchContent and clean up build system files a bit. | dolphin-emu/dolphin | 12/14 06:43 github_event | https://github.com/dolphin-emu/dolphin/pull/15074
 ### handhelds
-C0166 AYANEO CONTROLLER FLEX + | AYANEO | 日時不明 unknown | 2候補・直接URL 2本 | https://www.ayaneo.com/product/AYANEO-AC01 | 別候補はaudit参照
+C0170 ANBERNIC RG353PS | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg353ps
+C0168 AYANEO CONTROLLER FLEX + | AYANEO | 日時不明 unknown | 2候補・直接URL 2本 | https://www.ayaneo.com/product/AYANEO-AC01 | 別候補はaudit参照
+C0171 Choose Your Handheld Console | ANBERNIC | 日時不明 unknown | https://anbernic.com/pages/handheld-console-guide
 ### peripherals
 C0096 Fanatec’s Boxing Week Sale includes new ClubSport DD+ and Podium Pedals Sport bundle | Traxion | 12/14 17:00 article_metadata | https://traxion.gg/fanatecs-boxing-week-sale-2026
 
@@ -45,7 +47,7 @@ C0114 Merged PR #3751: dsperate-sa: bump to v4.6.0 | ROCKNIX/distribution | 12/1
 C0117 Merged PR #3752: linux: disable unused 'userspace' devfreq governor | ROCKNIX/distribution | 12/14 11:05 github_event | https://github.com/ROCKNIX/distribution/pull/3752
 C0116 Merged PR #3753: Update kernel configs/device documentation | ROCKNIX/distribution | 12/14 13:15 github_event | https://github.com/ROCKNIX/distribution/pull/3753
 
-## discovery (132)
+## discovery (134)
 ### racing_games
 C0089 Albon Cadillac helmet 2026-12-13 | overtake.gg | 12/14 00:31 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:4edd695508d5
 C0094 Hot Wheels Infinite Rush Revealed And It Launches This September | Steam | 12/14 02:10 discovery_index | 4候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:5d21760661a2
@@ -56,6 +58,7 @@ C0121 1935 - Maserati 8CM v1.00 | overtake.gg | 12/14 01:58 discovery_index | �
 C0163 1935 - Mercedes-Benz W25 A-B Grands prix v1.00 | overtake.gg | 12/14 05:16 discovery_index | 見出し検索
 C0001 9 Kings | Steam | 12/14 08:47 discovery_index | 見出し検索
 C0149 ACEVO Boundary Break - Freeroam Boundary Removal 1.0.0 | overtake.gg | 12/14 19:31 discovery_index | 見出し検索
+C0166 AED Race Engineer & Telemetry HUD - Setup Helper & Shift Light [SimHub / AMS2] | overtake.gg | 12/14 03:44 discovery_index | 見出し検索
 C0147 AeroWings 0.5 | overtake.gg | 12/14 14:26 discovery_index | 見出し検索
 C0150 AeroWings 0.5 | overtake.gg | 12/14 14:26 discovery_index | 見出し検索
 C0016 Ahorra un 75 % en «Resident Evil 5 | Steam | 12/14 00:37 discovery_index | 見出し検索
@@ -96,6 +99,7 @@ C0099 Notícias de curadores em destaque | Steam | 12/14 07:06 discovery_index |
 C0123 Polo R5 - FranHS Cuidad de Telde 0.5 | overtake.gg | 12/14 22:01 discovery_index | 見出し検索
 C0029 RaceRoom Racing Experience | Steam | 12/14 20:10 discovery_index | 見出し検索
 C0127 RC Motorsport Experience Racing System (Beta) v0.9.430 | overtake.gg | 12/14 18:20 discovery_index | 見出し検索
+C0167 rF2OldTires.dll – Enable Old Tire Model (OTM) Alongside TGM 1.3 | overtake.gg | 12/14 02:50 discovery_index | 見出し検索
 C0069 Road To Zero | Steam | 12/14 18:25 discovery_index | 見出し検索
 C0129 Rushcremental - Tyre Bytes is making a Post-Apocalyptic Incremental Racing Game! | Steam | 12/14 21:29 discovery_index | 見出し検索
 C0072 Save 50% on Teardown on Steam | Steam | 12/14 10:41 discovery_index | 見出し検索

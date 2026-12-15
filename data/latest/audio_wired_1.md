@@ -11,6 +11,7 @@
 - [Nothing Headphone (1) Pro review](https://www.gsmarena.com/nothing_headphone_1_pro_review-news-75801.php) — GSMArena｜要確認｜2026-12-14T08:11:02+00:00 UTC｜article_metadata
 - [Prime Videoや配送特典などを家族と共有可能に。「Amazonファミリー」日本でも提供開始](https://www.phileweb.com/news/hobby/202612/14/8806.html) — PHILE WEB｜要確認｜2026-12-14T06:18:39+00:00 UTC｜article_metadata
 - [amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中](http://www.phileweb.com/news/hobby/202612/13/8804.html) — PHILE WEB｜要確認｜2026-12-14T08:39:18+00:00 UTC｜feed_published
+- [e☆イヤホン、最高価格100万円の「福耳袋2027」の抽選受付を開始。全20種類をラインナップ](http://www.phileweb.com/news/d-av/202612/15/66633.html) — PHILE WEB｜要確認｜2026-12-14T10:06:42+00:00 UTC｜feed_published
 - [“プロデューサー気分”も味わえるBluetoothスピーカー。JBL「BandBox Solo」のAI機能で遊ぼう！](https://www.phileweb.com/review/article/202612/14/6781.html) — PHILE WEB｜要確認｜2026-12-13T21:30:00+00:00 UTC｜article_metadata
 - [『5 - 嵐という時間 -』はなぜ「1本の映画」として必見なのか。是枝裕和×分福が映し出す“人間の記録”](https://www.phileweb.com/review/column/202612/14/3270.html) — PHILE WEB｜要確認｜2026-12-14T08:00:00+00:00 UTC｜article_metadata
 - [【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定](http://www.phileweb.com/news/audio/202612/15/28521.html) — PHILE WEB｜要確認｜2026-12-14T11:05:20+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Shure SRH1540 (Bal Cable; Spare Pads) - Head-Fi.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2ZsR0NyTGRWSmx6MXdfcG82LUFCM0o4TTRhbnoyMlAyZVdUVVAwMXUwOURLWFpSbUU3d2xwaUFaN0NvT2thX1Y5TWhXT042em53OXkwbUZLOHptb3Rnd2h0NnJHU0ZoQTZFN21tR3VrOHFuT0tZSXh4MnlyTHFFRWc1OEY?oc=5) — Head-Fi｜要確認｜2026-12-14T07:28:56+00:00 UTC｜discovery_index
 - [Sony IER-Z1R - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZUVY4LVotQ09nRTdFLUZEQXYwT3lKN1RpbU5XMUZSN1VBWGhqeGtsXzg3Qk91UEc5SklxcUFtSWEwREd5akxKZkJNQkQxbUc1clItbkt5NHVobmpzRFFZOXdZTldEcG8?oc=5) — Head-Fi｜要確認｜2026-12-13T21:35:57+00:00 UTC｜discovery_index
 - [The Great Leap Forward to the past! Audio Alchemy DACs. - Head-Fi.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGUxNjB1NTdtcmI3THVDbEYwOWJtOHlsOW5NUy01ZTFNSWpWODNmdUtZRHRTOVpyby1uTjZKdzN2Ykc3LWFDTUlMS2dBLXhQaHJ0eGVCVDMxc21NeFpacVhqTXVxOERYZHJkNlVxZU9DcWhjdHVuSEduOVpIQzZyVmlRX05EZzhqV3oyN01ZMHpfV3F2OGdFaA?oc=5) — Head-Fi｜要確認｜2026-12-13T20:31:16+00:00 UTC｜discovery_index
-- [Weiss dac501 4ch mk2 - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9SMzQwYVVhYkVlVy1UWVhoRjZaaUMtZldZeHRqMXYwUDgyMEItOHIwZE5Jem5LWHBrVTBiOGU3QnNmSGxpcEZxUko4Mkk1QXFqOHZYUzVJUkVPby1CTjJBMmk0eWZJYlYzYnpFN3hMZUNOUQ?oc=5) — Head-Fi｜要確認｜2026-12-14T01:24:56+00:00 UTC｜discovery_index

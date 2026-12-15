@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-14 JST | 対象日と日時不明
-生成 2026-12-15T01:57:59+00:00 / 候補 177件
+生成 2026-12-15T08:15:37+00:00 / 候補 177件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -16,7 +16,7 @@ C0070 Grafikkarten-Treiber im Test: So viel schneller ist die Radeon RX 9070 XT 
 C0084 Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license | Tom’s Hardware | 12/14 19:05 feed_published | https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance
 C0097 Sapphire Japan Hints Radeon Prices May Keep Rising, Advises Not to Wait | TechPowerUp | 12/14 23:42 feed_published | https://www.techpowerup.com/355791/sapphire-japan-hints-radeon-prices-may-keep-rising-advises-not-to-wait
 C0079 Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon | Tom’s Hardware | 12/14 21:26 feed_published | https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team
-C0129 Sapphire Tells Gamers Not To “Wait Too Long” For A Radeon RX 9000 GPU As GPU And Memory Costs Keep Climbing | Wccftech | 12/14 20:41 feed_published | https://wccftech.com/sapphire-says-dont-wait-too-long-for-a-radeon-gpu
+C0129 Sapphire Tells Gamers Not To “Wait Too Long” For A Radeon RX 9000 GPU As GPU And Memory Costs Keep Climbing | Wccftech | 12/14 20:41 article_metadata | https://wccftech.com/sapphire-says-dont-wait-too-long-for-a-radeon-gpu
 ### memory_storage
 C0132 [News] Korean Giants Cautious on NAND Capex; Samsung Reportedly Eyes Limited Wafer Expansion for 18–24 Months | TrendForce | 12/14 18:05 discovery_index | 見出し検索・詳細JSON参照
 C0063 [News] Rapidus Advances 600mm Panel-Level Packaging, Unveils Prototype with Eight HBM Stacks Reportedly from Micron | TrendForce | 12/14 11:37 discovery_index | 見出し検索・詳細JSON参照
@@ -53,7 +53,7 @@ C0022 A Dead Proprietary SSD Gets an Open-Source Replacement, and Sony’s VAIO 
 C0027 Despite DDR5 Spot Prices Dropping By 10%, Retail RAM Prices Continue To Soar With 64 GB Kit Jumping By $124 In Japan | Wccftech | 12/14 03:17 article_metadata | https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar
 C0029 Google’s Antigravity AI Coding Tool Is Reportedly Wearing Down SSDs, With One User Recording A Staggering 210TB Of Writes | Wccftech | 12/14 00:08 article_metadata | https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes
 C0130 Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake’s 6400 MT/s On Mainstream Q970 Boards | Wccftech | 12/14 20:40 article_metadata | https://wccftech.com/intel-nova-lake-s-desktop-cpus-natively-support-ddr5-8000-csodimm-memory
-C0126 OCZ Vertex 3 240 GB SSD Survives Over 14 Years With 33 TB Of Writes And 756 Days Of Operation; Still Reports 100% Health | Wccftech | 12/14 21:52 feed_published | https://wccftech.com/ocz-vertex-3-240-gb-ssd-survives-14-years-with-33-tb-of-writes
+C0126 OCZ Vertex 3 240 GB SSD Survives Over 14 Years With 33 TB Of Writes And 756 Days Of Operation; Still Reports 100% Health | Wccftech | 12/14 21:52 article_metadata | https://wccftech.com/ocz-vertex-3-240-gb-ssd-survives-14-years-with-33-tb-of-writes
 ### semiconductors
 C0118 SMIC Co-Founder Puts China Five to Six Years Behind TSMC, and Says the Gap Is Still Growing | Hardware Busters | 12/14 04:08 article_metadata | https://hwbusters.com/news/smic-co-founder-puts-china-five-to-six-years-behind-tsmc-and-says-the-gap-is-still-growing
 C0120 半導体を「供給される国」にならないために 甘利氏と小林氏が語る日本の戦略：SEMICON Japan 2026で対談（1/2 ページ） | ITmedia Mobile | 12/14 12:00 article_metadata | https://eetimes.itmedia.co.jp/ee/articles/2612/14/news048.html
@@ -72,7 +72,7 @@ C0040 REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミ�
 C0099 “バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」 | AKIBA PC Hotline | 12/14 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163813.html
 C0105 タッチパッド搭載で折りたたみデザインの薄型Bluetoothキーボード、カラーは2色 | AKIBA PC Hotline | 12/14 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164268.html
 ### pc_technology
-C0033 30万円台でVRAM 32GBのArc Pro B70、NAS全文検索で価値を検証 | PC Watch | 12/14 06:14 feed_published | https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html
+C0033 30万円台でVRAM 32GBのArc Pro B70、NAS全文検索で価値を検証 | PC Watch | 12/14 06:14 article_metadata | https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html
 C0107 3面パノラマガラス採用のピラーレスケース「KING 95 3D PRO」がMONTECHから | AKIBA PC Hotline | 12/14 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164318.html
 C0025 50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中 | NichePCGamer | 12/14 14:07 feed_published | https://www.nichepcgamer.com/archives/post-134875.html
 C0051 80Whで最大24時間！8型携帯ゲーミングPC「Predator Atlas 8」 | PC Watch | 12/14 14:33 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164560.html
@@ -91,15 +91,15 @@ C0061 Facebook, Instagram e WhatsApp em baixo: falha mundial trava feeds e mensa
 C0117 FastFileSync vs FreeFileSync — Why I Built My Own Sync Tool | Hardware Busters | 12/14 04:51 article_metadata | https://hwbusters.com/software/fastfilesync-vs-freefilesync
 C0043 Fenris Creations Confirms EVE Online and EVE Vanguard Account Data Breach | TechPowerUp | 12/14 08:28 feed_published | https://www.techpowerup.com/355779/fenris-creations-confirms-eve-online-and-eve-vanguard-account-data-breach
 C0054 GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も | PC Watch | 12/14 11:53 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164456.html
-C0059 GTA 6 já foi terminado num PC de gama média com versão criada pela comunidade | VideoCardz | 12/14 15:53 feed_published | https://tugatech.com.pt/t95915-gta-6-ja-foi-terminado-num-pc-de-gama-media-com-versao-criada-pela-comunidade
+C0059 GTA 6 já foi terminado num PC de gama média com versão criada pela comunidade | TugaTech | VideoCardz | 12/14 15:53 feed_published | https://tugatech.com.pt/t95915-gta-6-ja-foi-terminado-num-pc-de-gama-media-com-versao-criada-pela-comunidade
 C0036 GTA 6 unter Windows: Spieler will Kampagne auf Mit­telklasse-PC beendet haben | ComputerBase | 12/14 07:37 feed_published | https://www.computerbase.de/news/gaming/gta-6-unter-windows-spieler-will-kampagne-auf-mittelklasse-pc-beendet-haben.100799
 C0018 Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing | TugaTech | VideoCardz | 12/14 00:27 feed_published | https://tugatech.com.pt/t95903-gumtree-sofre-intrusao-dados-de-contas-foram-copiados-e-ha-alerta-de-phishing
 C0071 Honor Tablet X10 Note to debut soon with a 7.5-inch display, pre-orders go live | GSMArena | 12/14 19:16 article_metadata | https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php
 C0048 Hörbert 3.0 Review: A Sustainable Labor of Love for Christmas and an Alternative to Throwaway Culture | Igor’sLAB | 12/14 13:30 feed_published | https://www.igorslab.de/en/hoerbert-3-0-review-sustainable-christmas-gift
-C0092 IndiGo cancela 287 voos e afeta mais de 51 mil passageiros após falha no Azure | VideoCardz | 12/14 18:47 feed_published | https://tugatech.com.pt/t95927-indigo-cancela-287-voos-e-afeta-mais-de-51-mil-passageiros-apos-falha-no-azure
+C0092 IndiGo cancela 287 voos e afeta mais de 51 mil passageiros após falha no Azure | TugaTech | VideoCardz | 12/14 18:47 feed_published | https://tugatech.com.pt/t95927-indigo-cancela-287-voos-e-afeta-mais-de-51-mil-passageiros-apos-falha-no-azure
 C0076 Intel "Arrow Lake" Sales Jump 578.9% in November, Shows Amazon Data | TechPowerUp | 12/14 19:12 feed_published | https://www.techpowerup.com/355786/intel-arrow-lake-sales-jump-578-9-in-november-shows-amazon-data
 C0038 JPRSの一部サーバー証明書が12月19日から順次失効。セコムの番号生成に不備 | PC Watch | 12/14 09:54 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164403.html
-C0093 Kaspersky: abuso digital em Portugal altera a vida de 54% das vítimas e 41% não agem | VideoCardz | 12/14 18:45 feed_published | https://tugatech.com.pt/t95926-kaspersky-abuso-digital-em-portugal-altera-a-vida-de-54-das-vitimas-e-41-nao-agem
+C0093 Kaspersky: abuso digital em Portugal altera a vida de 54% das vítimas e 41% não agem | TugaTech | VideoCardz | 12/14 18:45 feed_published | https://tugatech.com.pt/t95926-kaspersky-abuso-digital-em-portugal-altera-a-vida-de-54-das-vitimas-e-41-nao-agem
 C0008 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/14 00:59 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
 C0111 Logitech 攜手三麗鷗跨界聯名，四大人氣角色陪你打造療癒工作桌面 | BenchLife | 12/14 12:55 article_metadata | https://benchlife.info/logitech-sanrio-2026
 C0069 Magenta AI Assistant: Telekom integriert KI-Dolmetscher direkt ins Netz | ComputerBase | 12/14 19:33 feed_published | https://www.computerbase.de/news/apps/magenta-ai-assistant-telekom-integriert-ki-dolmetscher-direkt-ins-netz.100806
@@ -107,20 +107,20 @@ C0060 Microsoft Azure recupera após falha global de 11 horas causada por corrup
 C0050 Muse、応答しろ！ずっと「ウォーミングアップ中」で障害発生か | PC Watch | 12/14 14:40 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164573.html
 C0021 NAS向け2.5インチSSD「SANDISK NAS 600」に2TBモデル | AKIBA PC Hotline | 12/14 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164258.html
 C0016 Netflix tira o Mundial masculino à Fox nos EUA: todos os jogos passam para o streaming | TugaTech | VideoCardz | 12/14 00:36 feed_published | https://tugatech.com.pt/t95906-netflix-tira-o-mundial-masculino-a-fox-nos-eua-todos-os-jogos-passam-para-o-streaming
-C0128 Nioh 3 Will Conclude With The 10-Hour-Long Bloody Insurrection Expansion, But A Sequel Would Need A New Turning Point Within Its FromSoftware-Inspired Roots | Wccftech | 12/14 21:22 feed_published | https://wccftech.com/nioh-3-10-hour-long-bloody-insurrection-sequel-turning-point-fromsoftware-roots
+C0128 Nioh 3 Will Conclude With The 10-Hour-Long Bloody Insurrection Expansion, But A Sequel Would Need A New Turning Point Within Its FromSoftware-Inspired Roots | Wccftech | 12/14 21:22 article_metadata | https://wccftech.com/nioh-3-10-hour-long-bloody-insurrection-sequel-turning-point-fromsoftware-roots
 C0047 Nvidia schloss es aus: Modder vereint Reflex 2 und Frame Generation in Cyberpunk 2077 | ComputerBase | 12/14 14:00 feed_published | https://www.computerbase.de/news/gaming/cyberpunk-2077-modder-vereint-reflex-2-und-dlss-frame-generation.100797
 C0019 Palavras-passe roubadas que expiram em minutos? VERIMORPH quer travar ataques com IA | TugaTech | VideoCardz | 12/14 00:25 feed_published | https://tugatech.com.pt/t95902-palavras-passe-roubadas-que-expiram-em-minutos-verimorph-quer-travar-ataques-com-ia
 C0015 Popular biblioteca orjson do Python acumula falhas críticas sem correção há meses | TugaTech | VideoCardz | 12/14 00:37 feed_published | https://tugatech.com.pt/t95905-popular-biblioteca-orjson-do-python-acumula-falhas-criticas-sem-correcao-ha-meses
 C0085 Programadores mostram ecrã traseiro do Xiaomi YU7 com root e chip Helio G81-Ultra | VideoCardz | 12/14 19:50 feed_published | https://tugatech.com.pt/t95935-programadores-mostram-ecra-traseiro-do-xiaomi-yu7-com-root-e-chip-helio-g81-ultra
 C0020 Rato de bolso da Nakabayashi pesa menos do que modelos gaming e dura mais de dois meses | TugaTech | VideoCardz | 12/14 00:24 feed_published | https://tugatech.com.pt/t95904-rato-de-bolso-da-nakabayashi-pesa-menos-do-que-modelos-gaming-e-dura-mais-de-dois-meses
-C0127 Researchers Discover A Hilarious Way To Disrupt AI-Powered Cyberattacks: Distract AI Agents With Video Games | Wccftech | 12/14 21:23 feed_published | https://wccftech.com/researchers-discover-a-hilarious-way-to-disrupt-ai-powered-cyberattacks-distract-ai-agents-with-video-games
-C0053 RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL∞の2モデル [Sponsored] | PC Watch | 12/14 12:16 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2163897.html
-C0091 Ryanair, Jet2 e Virgin Atlantic: fuga de dados na APEXX expõe mais de 575.000 clientes | VideoCardz | 12/14 18:54 feed_published | https://tugatech.com.pt/t95928-ryanair-jet2-e-virgin-atlantic-fuga-de-dados-na-apexx-expoe-mais-de-575-000-clientes
+C0127 Researchers Discover A Hilarious Way To Disrupt AI-Powered Cyberattacks: Distract AI Agents With Video Games | Wccftech | 12/14 21:23 article_metadata | https://wccftech.com/researchers-discover-a-hilarious-way-to-disrupt-ai-powered-cyberattacks-distract-ai-agents-with-video-games
+C0053 RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL∞の2モデル | PC Watch | 12/14 12:16 article_metadata | https://pc.watch.impress.co.jp/docs/topic/special/2163897.html
+C0091 Ryanair, Jet2 e Virgin Atlantic: fuga de dados na APEXX expõe mais de 575.000 clientes | TugaTech | VideoCardz | 12/14 18:54 feed_published | https://tugatech.com.pt/t95928-ryanair-jet2-e-virgin-atlantic-fuga-de-dados-na-apexx-expoe-mais-de-575-000-clientes
 C0056 Seagate Sold Out Its 2027 HDD Production, Sees Room for Higher Prices | TechPowerUp | 12/14 16:54 feed_published | https://www.techpowerup.com/355785/seagate-sold-out-its-2027-hdd-production-sees-room-for-higher-prices
 C0041 Sega Lets Fans Vote on Which Classics Return to the Spotlight in 2027 | TechPowerUp | 12/14 10:06 feed_published | https://www.techpowerup.com/355782/sega-lets-fans-vote-on-which-classics-return-to-the-spotlight-in-2027
 C0131 Square Enix Never Gave Final Fantasy VII Rebirth Dynamic Weather on Any Platform, but a Free PC Mod Now Adds Storms and Sandstorms That Affect Magic | Wccftech | 12/14 20:32 feed_published | https://wccftech.com/square-enix-final-fantasy-vii-rebirth-dynamic-weather-mod
 C0013 Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch | Tom’s Hardware | 12/14 00:53 feed_published | https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff
-C0058 Tetris e jogos clássicos enganam agentes de IA e atrasam ciberataques na cloud | VideoCardz | 12/14 15:58 feed_published | https://tugatech.com.pt/t95916-tetris-e-jogos-classicos-enganam-agentes-de-ia-e-atrasam-ciberataques-na-cloud
+C0058 Tetris e jogos clássicos enganam agentes de IA e atrasam ciberataques na cloud | TugaTech | VideoCardz | 12/14 15:58 feed_published | https://tugatech.com.pt/t95916-tetris-e-jogos-classicos-enganam-agentes-de-ia-e-atrasam-ciberataques-na-cloud
 C0035 The Simpsons: Hit & Run Remaster Revealed at TGA, First Look Set for April 19 | TechPowerUp | 12/14 06:46 feed_published | https://www.techpowerup.com/355776/the-simpsons-hit-run-remaster-revealed-at-tga-first-look-set-for-april-19
 C0125 The Witcher 4 Won’t Let Players Control Geralt, as Production Director Gosia Mitręga Says “His Story Has Ended in a Way” | Wccftech | 12/14 23:00 feed_published | https://wccftech.com/the-witcher-4-geralt-not-playable-his-story-has-ended
 C0095 This is what Samsung's rollable/slidable display phone will probably be called | GSMArena | 12/14 23:24 feed_published | https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php

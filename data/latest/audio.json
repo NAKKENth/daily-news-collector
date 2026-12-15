@@ -2762,6 +2762,32 @@
           "title": "Can I control my JBL Cove A1 with a home automation system, like Control4 or Crestron ? - JBL"
         }
       ]
+    },
+    {
+      "id": "c150c140195a2cdd2fc10491",
+      "topic": "wired",
+      "title": "e☆イヤホン、最高価格100万円の「福耳袋2027」の抽選受付を開始。全20種類をラインナップ",
+      "url": "http://www.phileweb.com/news/d-av/202612/15/66633.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "e☆イヤホンは、毎年恒例の福袋企画「福耳袋2027」の抽選応募受付を、本日12月14日より順次開始する。オンラインストアでは11時から、実店舗では12時から受付開始となる。",
+      "published_utc": "2026-12-14T10:06:42+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/15/66633.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-14T10:06:42+00:00",
+          "title": "e☆イヤホン、最高価格100万円の「福耳袋2027」の抽選受付を開始。全20種類をラインナップ"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2857,9 +2883,9 @@
     }
   ],
   "health": {
-    "partial": 24,
-    "ok": 8,
-    "deferred": 4,
+    "partial": 15,
+    "ok": 9,
+    "deferred": 12,
     "empty": 1,
     "skipped": 5,
     "manual": 2

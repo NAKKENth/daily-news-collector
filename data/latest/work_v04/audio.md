@@ -1,15 +1,16 @@
 # audio preflight v0.4 | 2026-12-14 JST
-生成: 2026-12-15T01:57:59+00:00
-候補 102行 / 見出しグループ 93 / 同一見出し整理 9行。候補のみ。
+生成: 2026-12-15T08:15:37+00:00
+候補 103行 / 見出しグループ 94 / 同一見出し整理 9行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:deferred, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (16)
+## priority (17)
 ### wired
 C0082 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 3候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:94276f2c2916
 C0033 Drop + HiFiMan HE4XX Planar Magnetic Headphones | Head-Fi.org | 12/14 07:22 discovery_index | 見出し検索
+C0100 e☆イヤホン、最高価格100万円の「福耳袋2027」の抽選受付を開始。全20種類をラインナップ | PHILE WEB | 12/14 19:06 feed_published | http://www.phileweb.com/news/d-av/202612/15/66633.html
 C0052 Feliks Audio Envy Performance – Oak – Excellent Condition | Head-Fi.org | 12/14 07:22 discovery_index | 見出し検索
 C0036 Feliks Elise MKII OTL Tube Headphones Amplifier- Schiit IMP Impedance multiplier included! | Head-Fi.org | 12/14 06:54 discovery_index | 見出し検索
 C0044 New Xenns Top Pro IEMs 8BA+2DD | Head-Fi.org | 12/14 09:34 discovery_index | 見出し検索
@@ -19,13 +20,13 @@ C0017 Nothing Headphone (1) Pro review | GSMArena | 12/14 17:11 article_metadata
 ### portable_dac
 C0059 オーディオ福袋「MUSIN福袋2027」12/18から販売。ポータブルDACアンプが当たるキャンペーンも | PHILE WEB | 12/14 18:32 article_metadata | 2候補・直接URL 1本 | https://www.phileweb.com/news/d-av/202612/14/66635.html | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:9f294ec34012
 C0005 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 12/14 00:01 discovery_index | 見出し検索
-C0102 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155829.html
+C0103 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155829.html
 ### tws
 C0055 AirPods 5 on Sale for $89 All-Time Low Price at Amazon | MacRumors | 12/14 22:57 article_metadata | https://www.macrumors.com/2026/12/14/airpods-5-on-sale-for-89
 C0012 Feature Request: Enable Voice Focus with Bluetooth Earbuds – Please Prioritise T | samsung.com | 12/14 02:36 discovery_index | 見出し検索
 C0072 Galaxy Buds 3 Pro, Buds 4 Pro get new software updates | SamMobile | 12/14 19:13 article_metadata | https://www.sammobile.com/news/galaxy-buds-3-pro-buds-4-pro-get-new-software-updates
 ### bluetooth_dac
-C0100 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
+C0101 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! 2026-12-11 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155579.html
 C0029 HiBy W4 - Bluetooth/USB-C DAC & Amplifier | Audio Science Review (ASR) Forum | 12/14 16:01 discovery_index | 見出し検索
 
 ## direct (17)
@@ -37,7 +38,7 @@ C0020 AIAIAI、USB-C充電対応／カラバリ追加のポータブルワイヤ
 C0057 【動画】令和に「ポータブルCDプレーヤー」が人気再燃!? 個性派ぞろいの10機種を大検証｜動画シリーズ「オーディオ聴き記」 | PHILE WEB | 12/14 18:00 article_metadata | 2候補・直接URL 1本 | https://www.phileweb.com/news/d-av/202612/14/66634.html | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:706f88d5d93c
 C0016 AIに相談して音をカスタムする時代に!? Westone復活、伝説のヘッドフォン開発者も来日。ポタフェス佐々木的注目展示 | AV Watch Audio | 12/14 08:00 article_metadata | https://av.watch.impress.co.jp/docs/topic/2164346.html
 C0006 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/14 17:39 feed_published | http://www.phileweb.com/news/hobby/202612/13/8804.html
-C0101 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/d-a-omega-t-pro-cd-transport
+C0102 D&A Omega T PRO CD Transport | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/d-a-omega-t-pro-cd-transport
 C0023 Prime Videoや配送特典などを家族と共有可能に。「Amazonファミリー」日本でも提供開始 | PHILE WEB | 12/14 15:18 article_metadata | https://www.phileweb.com/news/hobby/202612/14/8806.html
 C0014 “プロデューサー気分”も味わえるBluetoothスピーカー。JBL「BandBox Solo」のAI機能で遊ぼう！ | PHILE WEB | 12/14 06:30 article_metadata | https://www.phileweb.com/review/article/202612/14/6781.html
 C0019 『5 - 嵐という時間 -』はなぜ「1本の映画」として必見なのか。是枝裕和×分福が映し出す“人間の記録” | PHILE WEB | 12/14 17:00 article_metadata | https://www.phileweb.com/review/column/202612/14/3270.html

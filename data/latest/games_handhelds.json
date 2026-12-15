@@ -4339,6 +4339,58 @@
           "title": "Save 75% on F1® Manager 2024 on Steam - Steam"
         }
       ]
+    },
+    {
+      "id": "e256cbf1d7de9f17bf488d5f",
+      "topic": "racing_games",
+      "title": "AED Race Engineer & Telemetry HUD - Setup Helper & Shift Light [SimHub / AMS2] - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2dUZE41cVFpVVJjaW1YY2NFenRLcnE2aVFzT1phZkp3SzhsNGNuazJIV2UyYzRGSmdwdFlMb0FJTy1qUXh6eGpha2tZVDJSU1N3OGY2eHhjeDFsaWZwenlpRlYyYzh3RGpTd0g1RnhvYlhKZGVYdFlnNXFXOExfRFNHbGtQR1p1dnM5cnJHUktSY2I1LUJuTTRvT2J1S2xIa1dacU00SUxpbjZNdlE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AED Race Engineer & Telemetry HUD - Setup Helper & Shift Light [SimHub / AMS2] overtake.gg",
+      "published_utc": "2026-12-13T18:44:33+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2dUZE41cVFpVVJjaW1YY2NFenRLcnE2aVFzT1phZkp3SzhsNGNuazJIV2UyYzRGSmdwdFlMb0FJTy1qUXh6eGpha2tZVDJSU1N3OGY2eHhjeDFsaWZwenlpRlYyYzh3RGpTd0g1RnhvYlhKZGVYdFlnNXFXOExfRFNHbGtQR1p1dnM5cnJHUktSY2I1LUJuTTRvT2J1S2xIa1dacU00SUxpbjZNdlE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T18:44:33+00:00",
+          "title": "AED Race Engineer & Telemetry HUD - Setup Helper & Shift Light [SimHub / AMS2] - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "42b7ead821afd8182f3d73ae",
+      "topic": "racing_games",
+      "title": "rF2OldTires.dll – Enable Old Tire Model (OTM) Alongside TGM 1.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHRKaExHOEpTQkFJVnNkRUVOd2x2LU5LSEhNbHlKSkYzbXF6OFRBak9DLUdpVTE2ajBLVkVEU3JXTlYxeXlBYnJlQ0RKak80MTI4UWJiYlJwdTZBZWpjeGhtMDZ3OXoxazVlUEc1Z0dOaUxOQ2pGTHBGeE1wakprTFhXcE45Z2prUi16MUg5cWRPejR1SzZPa1lXVTFoUnQtc2VGY210MDJ3dw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "rF2OldTires.dll – Enable Old Tire Model (OTM) Alongside TGM 1.3 overtake.gg",
+      "published_utc": "2026-12-13T17:50:59+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHRKaExHOEpTQkFJVnNkRUVOd2x2LU5LSEhNbHlKSkYzbXF6OFRBak9DLUdpVTE2ajBLVkVEU3JXTlYxeXlBYnJlQ0RKak80MTI4UWJiYlJwdTZBZWpjeGhtMDZ3OXoxazVlUEc1Z0dOaUxOQ2pGTHBGeE1wakprTFhXcE45Z2prUi16MUg5cWRPejR1SzZPa1lXVTFoUnQtc2VGY210MDJ3dw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T17:50:59+00:00",
+          "title": "rF2OldTires.dll – Enable Old Tire Model (OTM) Alongside TGM 1.3 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -4401,11 +4453,72 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "dd6f20d97e7879c8bdb46b0a",
+      "topic": "handhelds",
+      "title": "ANBERNIC RG353PS",
+      "url": "https://anbernic.com/products/rg353ps",
+      "source": "ANBERNIC",
+      "publisher": "ANBERNIC",
+      "description": "RG353PS TECHNICAL SPECIFICATION Color Gray/ Transparent white/ Transparent purple Screen 3.5-inch IPS full viewing angle, zero distance OCA full fit/ 640*480 CPU RK3566 Quad-Core 64 bit Cortex-A55, Main frequency up to 1.8GHz RAM LPDDR4 1GB Memory Linux 16GB TF WIFI/Bluetooth 2.4/5G WIFI 802.11a/b/g/n/ac,Bluetooth 4.2 OS LINUX SD Card 16G (no game)",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://anbernic.com/products/rg353ps",
+          "source": "ANBERNIC",
+          "publisher": "ANBERNIC",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "ANBERNIC RG353PS"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "04a3d7fa9a7b9a294b6adb04",
+      "topic": "handhelds",
+      "title": "Choose Your Handheld Console",
+      "url": "https://anbernic.com/pages/handheld-console-guide",
+      "source": "ANBERNIC",
+      "publisher": "ANBERNIC",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://anbernic.com/pages/handheld-console-guide",
+          "source": "ANBERNIC",
+          "publisher": "ANBERNIC",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Choose Your Handheld Console"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 9,
-    "ok": 14,
+    "partial": 8,
+    "ok": 12,
+    "deferred": 3,
     "empty": 9,
     "skipped": 9,
     "manual": 4

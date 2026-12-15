@@ -4193,12 +4193,12 @@
     {
       "id": "9de9623c3da3a00e5191a465",
       "topic": "racing_games",
-      "title": "Rewind HUD 0.7.1 - overtake.gg",
+      "title": "Rewind HUD 0.8.0 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QWFpNWkYtYWZIQ3BaVnlMRHMyUmhSdDJqQXdwcF9LT0ZkUTd3cFVsa1Jkd3hYNEJTNVBVV1FvUTlSWDV5YmdIb1pKWXgtc1VhWkdLd0lyVGp4WGRRWkRmMQ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Rewind HUD 0.7.1 overtake.gg",
-      "published_utc": "2026-12-11T10:11:35+00:00",
+      "description": "Rewind HUD 0.8.0 overtake.gg",
+      "published_utc": "2026-12-11T09:12:50+00:00",
       "date_jst": "2026-12-11",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4211,8 +4211,8 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T10:11:35+00:00",
-          "title": "Rewind HUD 0.7.1 - overtake.gg"
+          "published_utc": "2026-12-11T09:12:50+00:00",
+          "title": "Rewind HUD 0.8.0 - overtake.gg"
         }
       ]
     },
@@ -5442,6 +5442,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T11:52:10+00:00",
           "title": "STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards - Steam"
+        }
+      ]
+    },
+    {
+      "id": "06f00fdfd7d69fea4eeec4bb",
+      "topic": "racing_games",
+      "title": "Verstappen Racing Red Bull livery for 24 Hours of Daytona - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2ViUEN4Zk9iWWxHVG9ZdGJjb1NzSUV1em9LYmFvYlVDRnlnVGpMODczWHpCZjlnTmJubnF6VmM3QVpuNFJOVlBvc1QtaEdpWkNHY0pybU11dVpPWEprQ2NpVGpuVDdwUEFMYmhZNWpua18ybDg5ZGFiOWlzYUxCd252M0NWUkFKZ1l0Vml1ZFBDbmFldElWd3FuUGRGX2xiMC1fVWIwMFk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Verstappen Racing Red Bull livery for 24 Hours of Daytona - Reviews overtake.gg",
+      "published_utc": "2026-12-11T11:24:48+00:00",
+      "date_jst": "2026-12-11",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2ViUEN4Zk9iWWxHVG9ZdGJjb1NzSUV1em9LYmFvYlVDRnlnVGpMODczWHpCZjlnTmJubnF6VmM3QVpuNFJOVlBvc1QtaEdpWkNHY0pybU11dVpPWEprQ2NpVGpuVDdwUEFMYmhZNWpua18ybDg5ZGFiOWlzYUxCd252M0NWUkFKZ1l0Vml1ZFBDbmFldElWd3FuUGRGX2xiMC1fVWIwMFk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-11T11:24:48+00:00",
+          "title": "Verstappen Racing Red Bull livery for 24 Hours of Daytona - Reviews - overtake.gg"
         }
       ]
     }

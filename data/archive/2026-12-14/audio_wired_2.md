@@ -1,5 +1,6 @@
-# wired / 2026-12-14 / 候補 51–60
+# wired / 2026-12-14 / 候補 51–61
 
+- [Weiss dac501 4ch mk2 - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTE9SMzQwYVVhYkVlVy1UWVhoRjZaaUMtZldZeHRqMXYwUDgyMEItOHIwZE5Jem5LWHBrVTBiOGU3QnNmSGxpcEZxUko4Mkk1QXFqOHZYUzVJUkVPby1CTjJBMmk0eWZJYlYzYnpFN3hMZUNOUQ?oc=5) — Head-Fi｜要確認｜2026-12-14T01:24:56+00:00 UTC｜discovery_index
 - [ZMF Atrium Closed - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE1aQktJeW41YTJEVUdoSEhac2k1dldsY05ad2tDVHh5ejJ0XzRIV1BIcE15VEhLSUdVVEJPcWkzMFNSd2pMZlltUWVnNWhoalR2OW93TUVCUTItd28zZmxOT19OYnp5TE5WNjZEdGh3?oc=5) — Head-Fi｜要確認｜2026-12-13T16:16:43+00:00 UTC｜discovery_index
 - [ZMF Auteur Classic — Limited African Blackwood w/ Brass Accents + Upgraded Cable & 3 Pad Sets - Head-Fi.org](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYmlnOXNPNVN0WWpUcnNzTEszMTNiSnZ4RTJDUjgxTWppQ2gyejZaSEZaZmdObGQybDIxOVkwZW1OR3hBVXVYMDNZSEJTcjhvSHFkQmcxck9LUVotaXpnREZFRXdPRnd1Q29KeUdVNlppcU95bWRlOGFQdktYVmd6cEZ4UWthUk50SUY2bjFMTlhXSUZGTjRBUmR4TThoNmNvZXduR25DNFNZc2dRNWpaUXhVSUF3U2NacHJJWXBMVlozOWdsTi16SmxCN2hHOUdsMjZwbTZIMA?oc=5) — Head-Fi｜要確認｜2026-12-14T02:47:23+00:00 UTC｜discovery_index
 - [iFi iDSD GR2 MT w/ Leather Case - Head-Fi.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZXkzZkVLR09qSXdmUEgyVHJTbmk2WVZYaGNvUDlsc3Z4T2hQa1dIOW5hazlRSEN3S2ZEWFJQQTRLb3dNSWhHY0pLeEtMVUF2UmxERGFkRjdpUVZFRU5SMFc4TVJIcGpzX2trV2llSi1OeWt4MUlKVXI3LTJ2dG8?oc=5) — Head-Fi｜要確認｜2026-12-14T06:54:49+00:00 UTC｜discovery_index
