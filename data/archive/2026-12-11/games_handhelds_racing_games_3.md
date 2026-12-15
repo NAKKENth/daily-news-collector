@@ -1,6 +1,5 @@
-# racing_games / 2026-12-11 / 候補 101–113
+# racing_games / 2026-12-11 / 候補 101–112
 
-- [The Bus - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JMEhDSTFkVUNzbnYzRXc2Y0wzTXBKNGRWRXNEU29sbjdSX0psbUNfZkhVVlhmMktpWl9od0RuUUhVb08wZ0VRdFAtemdwazFRY0RNQk11ZnBGM1UzbXVv?oc=5) — Steam racing updates｜要確認｜2026-12-11T08:00:00+00:00 UTC｜discovery_index
 - [Tokyo Xtreme Racer - Steam](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1VYeV9UYmlSX0NZNmlXQ3hVRTg0T1l6Uzk1SHJma0djcmRzQ2ZMNFYxa0NXTXg3WUtYeU9YSXFEajFYZUhfaXVCTDRIVkhXRWJyLUdteEt1VklsTW8tWVZxa01kY1ctd1NkUUtNLUlxeW1NX0pwWGZLcmNaWDYxbDBoSU5BcUlZQTdLRGs2SGkwT203ZGoyNUdBMTdCVnpaeVR2VXhTamJ3dw?oc=5) — Steam racing updates｜要確認｜2026-12-11T12:59:29+00:00 UTC｜discovery_index
 - [Toyota Racing v1.1 - overtake.gg](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlVWZMN0dBZ3N3czJxWUJNTTFsMlljZktzUmZLU0ZRaUg4X2pmMUhhTkZkbW8zZTQ0THhPSjZvUTV6aDhGTXB6SXBhcDkwNTVTRFhFX2pfbDJHbWdOT2FZV052Smc?oc=5) — OverTake｜要確認｜2026-12-11T04:26:02+00:00 UTC｜discovery_index
 - [Verstappen Racing Red Bull livery for 24 Hours of Daytona - Reviews - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2ViUEN4Zk9iWWxHVG9ZdGJjb1NzSUV1em9LYmFvYlVDRnlnVGpMODczWHpCZjlnTmJubnF6VmM3QVpuNFJOVlBvc1QtaEdpWkNHY0pybU11dVpPWEprQ2NpVGpuVDdwUEFMYmhZNWpua18ybDg5ZGFiOWlzYUxCd252M0NWUkFKZ1l0Vml1ZFBDbmFldElWd3FuUGRGX2xiMC1fVWIwMFk?oc=5) — OverTake｜要確認｜2026-12-11T11:24:48+00:00 UTC｜discovery_index

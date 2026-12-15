@@ -1,6 +1,5 @@
-# handhelds / 2026-12-14 / 候補 51–69
+# handhelds / 2026-12-14 / 候補 51–68
 
-- [SANDHOME - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TQ1FFUmc5RC1pUnBObnp2aHBUSVRDTzE0MGdpc3JSc2pMUnd2QTg3eXhqM2xuQlExQ29QbjNtS1VEcUxKSFBpd1NvT3VPbHU4eW00OXNnd3pCQ1ZTS0VraG1B?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T23:26:24+00:00 UTC｜discovery_index
 - [SILENT HILL: Townfall - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTFBFTkFkRHVmV3RYQWk1eUdYYWI5aURKUENXZmVWcTNjcHplUVlFekpReDFrWXZ5YWJYcTUxdlhtdF9TVTBTTzlKR1JmOXlxS09BVGlwa0k1Ymo2Y2lraXlsUXNPbnRYcVhKYndNU09UcG9Hdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T20:15:05+00:00 UTC｜discovery_index
 - [SOULCALIBUR VI - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iYXVJRFZQY19ST05CX3hWZVAwMWQ0SjNZYzdYQXhHZWtLWjhuLUZQQ0FWOHRJeVByc2ZOdEhianJVSF9jUzlvaGduRmplZ0IzaXBZVEZacld6MnRYbE1HQ2dZeTdoU0pF?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T18:47:03+00:00 UTC｜discovery_index
 - [Save 30% on Phasmophobia on Steam - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16MEwxNDE4ZlFmZURoSWsxMVM1OTVmQVVNOE9TVFBrcEtvV21xUWZ3b3dnZ1p5N3RkQnVjWXpXcmhLMGhLVkptMm1POXZ6R0tucjFSRVBGVERnNmR5RjVjd1g2RUpRdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T18:16:18+00:00 UTC｜discovery_index

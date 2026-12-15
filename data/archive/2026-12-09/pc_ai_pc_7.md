@@ -1,6 +1,5 @@
-# pc / 2026-12-09 / 候補 301–335
+# pc / 2026-12-09 / 候補 301–334
 
-- [Security Update Guide - Microsoft Security Research](https://news.google.com/rss/articles/CBMieEFVX3lxTE5PMXB0OTFNMFNZZHdvTDZsWEtsWXE2U0Q0ZDJJZDc3LXl1Q3pzRWNNeXpNUGpKdkktcFVPVnRIb1NpdmM2UkZaQTd0MmgxQmVtMWtNdFpFUjEtcEtjMDZXYWE1NXpRQ0JXOEZ6dHBsc2xNdVU2bUVrMA?oc=5) — Microsoft Windows｜要確認｜2026-12-08T19:12:41+00:00 UTC｜discovery_index
 - [Security Update Guide - Microsoft Security Research](https://news.google.com/rss/articles/CBMieEFVX3lxTFBaQ0tneFR3WThZa1llYVJ3VmFHaGpydWNHWGFZTjlhSGdRdHZlN0pORlZET3FFejA2TVgzWTlUYTJvdG04ZDNRMnVTNV80dU9laV9mNmtpR0NES2I4WXl0Rjk4NXlfcWFMR3F6SGM2bjc4WkVJaTBOZg?oc=5) — Microsoft Windows｜要確認｜2026-12-08T18:31:34+00:00 UTC｜discovery_index
 - [Security Update Guide - Microsoft Security Research](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Fb3RYekxkLXlWQU9zaF9mell3STFXWE41ZjN4cUVzSGVDYVBhZERNbk85NmdPcWtKSEFKZ2NUZFBlMEt2QlgxODMzMXJMWE1rTnBGYzA1OHpTWkozazBvY1VDWGVUcm9XVkFkR3B6NXY4MS1TUVlIZQ?oc=5) — Microsoft Windows｜要確認｜2026-12-08T20:59:52+00:00 UTC｜discovery_index
 - [Security Update for Exchange Server SE RTM SU13 (KB5133455) - Microsoft](https://news.google.com/rss/articles/CBMicEFVX3lxTE10aUlFcC1zclZSVVFtS2hITnBqbjBSdTdjY0RmWXRSUzUyZzVCZHQybjNTcC1ZUU03cXdwRmxxZDdUYlJaSjJOT2dxbUlEakVrV25mTGFTUUZBeFQ3M3MtNWhndEQtQU9oRDBxTGlGZ04?oc=5) — Microsoft Windows｜要確認｜2026-12-08T19:11:07+00:00 UTC｜discovery_index

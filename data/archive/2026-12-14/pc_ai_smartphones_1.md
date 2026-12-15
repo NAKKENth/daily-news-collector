@@ -1,4 +1,4 @@
-# smartphones / 2026-12-14 / 候補 1–33
+# smartphones / 2026-12-14 / 候補 1–32
 
 - [OnePlus Nord 5 and Nord CE5 are receiving stable ColorOS 17 update ahead of schedule](https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php) — GSMArena｜優先｜2026-12-14T06:01:02+00:00 UTC｜article_metadata
 - [思わず買ってしまった「Xbox Nano コントローラー」　ポータブルPCやスマホで“どこでもゲーム”にピッタリ（1/2 ページ）](https://www.itmedia.co.jp/pcuser/articles/2612/14/news052.html) — ITmedia Mobile｜優先｜2026-12-14T03:30:00+00:00 UTC｜article_metadata
@@ -29,7 +29,6 @@
 - [品質を高めるはずの治具／装置が、逆に品質不良を生む理由：製品リコールを生む品質不良の原因と対策（9）（1/2 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/14/news003.html) — ITmedia Mobile｜要確認｜2026-12-14T00:00:00+00:00 UTC｜article_metadata
 - [多重下請けはもう必要ない 人月商売をやめたSHIFT、AI駆動開発で「プログラマー不要」と言い切る理由](https://www.itmedia.co.jp/business/articles/2612/14/news014.html) — ITmedia Mobile｜要確認｜2026-12-13T23:30:00+00:00 UTC｜feed_published
 - [経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは](https://www.itmedia.co.jp/business/articles/2612/14/news017.html) — ITmedia Mobile｜要確認｜2026-12-13T22:00:00+00:00 UTC｜feed_published
-- [EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5pVnVWX015ZVdLQ1RTdWE2MGhRTUdXREpDbTZvY0RtWU9hSnJCdkJ4WXdJaDRCMEhZckd2Ykh2Q2x6X3doRC05aU9YYnYzZ0ZMQjhBVDhhNnN3bDFEb3lzY0hfTGZEVWVhWUZfUzFuYmlCOTM4dnVaWUVwLTRKTkJsSGRrRWIwVzJxSnF6dXJKeFR4blpzbDI2SEtWeGZxMDFLVnkwS20?oc=5) — OverTake｜要確認｜2026-12-14T02:10:51+00:00 UTC｜discovery_index
 - [Galaxy S27 Pro leak reveals how far its cameras could stick out - Android Authority](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUFVOHREWlhMYl9pb2pQSFk4RXhiZjFFZVRZUnotMEFuNm1RRGgyMmRCaWdqTlRQU2RUQ0gtZ3JaYWVmUFlMOXZLcmh5MnJqTmhXZm5JX2VRRm9OelVhMjlXZWx5MXZzVjVqcFh0Sms3eHoyS3ZHbVRzdWt1Yl9iQ0RDajEtcmpT?oc=5) — Android Authority TWS｜要確認｜2026-12-14T09:10:00+00:00 UTC｜discovery_index
 - [Samsung’s Privacy Display could get 40% brighter on the Galaxy S27 Ultra - Android Authority](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWk1UlpoS19rbG1xZ0twWjllSFp6MExWR1RCUVRBLVE4OTRtT1F0c3JscHg2VF9SdTFEaE5FOWRUTkJLdXhzbklWRHZRXzFRRmtsM0lzc0Noci1MMGNfZ3lqeW81QjhiekVlWkF3SWlnY1hycnYtUmFkbkhvRGhyZlJSUVBydmMxRER3?oc=5) — Android Authority TWS｜要確認｜2026-12-14T08:00:00+00:00 UTC｜discovery_index
 - [iOS 28 could help the iPhone Duo close the multitasking gap with the Galaxy Z Fold 8 - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFF6LWg1MWtadVdFcTAtcDlPSGFpb0ZYVzRhWTNiWmFtSkE1OW5NSzU2b0NNUXAyV2YyLUVrSGZvZGFwRTAwZEN5bklxWXN5N0lWMzdEQXZ5MV9wSk5WQUtFQWh1N3JMRFJpeDk2TGtQOUJxZ2s5dWRjWXpzYW1keDVoQnNNN1U?oc=5) — Android Authority TWS｜要確認｜2026-12-14T12:30:00+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
-# racing_games / 2026-12-10 / 候補 101–123
+# racing_games / 2026-12-10 / 候補 101–122
 
-- [Save 30% on STAR WARS: Galactic Racer™ on Steam - Steam](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EUGw5bkZ6dHBGUWNKU3BpODhJdVlvcEhzVi02WkRkamhKU1VpWmZVRHdNUC1idUZzekxWUFJvUlQ2TlJNUEhzMUliY05oMXU1VXNKMw?oc=5) — Steam racing updates｜要確認｜2026-12-10T12:26:25+00:00 UTC｜discovery_index
 - [Setup Assistant 1.29 - overtake.gg](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnUF8wS0ZJT2s2SzBEZUlueHZuSnl1WG44YVNvMUFRLVZaQ2hOY3VKWEw3VWN5ZWxDWkhYQ1ZBSGdZSVRIX1FVenowbm9LQlliazBqblFpbncySXhVM1owN3dlWUw1WUE?oc=5) — OverTake｜要確認｜2026-12-10T10:52:55+00:00 UTC｜discovery_index
 - [Sign In To Get Personalized News - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3c5d3JzanNYUFphWmJCQ3M4RUxqdWxuTXc2SlRPUWljdWQxemU5WEU3UjNrZXNSQTN1YW5KbGtQdEZSdWphZ3U2X1BXWFZzbkdaTzNkak1EdnUtVTB1RWtIcU5HdC01ZElydGtjY1BTaERvVHNxdXZWRTE4QVpmTERudTlfS1ZFRVE4?oc=5) — Steam racing updates｜要確認｜2026-12-10T08:00:00+00:00 UTC｜discovery_index
 - [Slow Roads on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5) — Steam racing updates｜要確認｜2026-12-09T23:49:22+00:00 UTC｜discovery_index

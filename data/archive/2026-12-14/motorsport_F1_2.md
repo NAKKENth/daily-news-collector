@@ -1,5 +1,6 @@
 # F1 / 2026-12-14 / 候補 51–100
 
+- [Aston Martin splits with F1 sponsor after staff boycott report](https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report) — The Race｜要確認｜2026-12-13T19:40:08+00:00 UTC｜article_metadata
 - [Aston Martin terminates multi-year partnership after just 26 DAYS following shock report](https://racingnews365.com/aston-martin-terminates-multi-year-partnership-after-just-26-days-following-shock-report) — RacingNews365｜要確認｜2026-12-13T19:15:00+00:00 UTC｜article_metadata
 - [Aston Martin: termina con effetto immediato la partnership con Ondas](https://autoracer.it/aston-martin-termina-con-effetto-immediato-la-partnership-con-ondas) — AutoRacer｜要確認｜2026-12-13T18:56:59+00:00 UTC｜feed_published
 - [Cadillac's American F1 driver problem could have a natural solution](https://racingnews365.com/the-solution-to-cadillacs-f1-driver-problem-may-be-solving-itself) — RacingNews365｜要確認｜2026-12-13T19:00:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [World champion Antonelli adds TV pundit to his inner circle for 2027](https://www.gpblog.com/en/news/world-champion-antonelli-adds-tv-pundit-to-his-inner-circle-for-2027) — GPblog｜要確認｜2026-12-13T15:45:00+00:00 UTC｜article_metadata
 - [”第2回”A1市街地を制した笹原右京「これを機会に、もっと多くの方にモータースポーツを楽しんでもらいたい」](https://jp.motorsport.com/general/news/general-a1-street-circuit-grandprix-gotsu-2026/10882585) — Motorsport JP｜要確認｜2026-12-14T03:16:29+00:00 UTC｜feed_published
 - [アストンマーティン、米軍事関連企業とのスポンサー契約を解除。イスラエルへのドローン供給巡り批判受ける](https://jp.motorsport.com/f1/news/aston-martin-terminates-controversial-f1-sponsorship-deal-with-military-contractor/10882662) — Motorsport JP｜要確認｜2026-12-14T02:25:00+00:00 UTC｜feed_published
-- [ノリス、最年少F1王者アントネッリとヘルメットを交換「君が成し遂げたことは本当にすごい！」と称える](https://jp.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882661) — Motorsport JP｜要確認｜2026-12-13T23:20:06+00:00 UTC｜feed_published

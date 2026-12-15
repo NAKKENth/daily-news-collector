@@ -214,32 +214,6 @@
       ]
     },
     {
-      "id": "ac47a00e2f06d4c72fb320dd",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-      "source": "Sennheiser",
-      "publisher": "uk.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
-      "published_utc": "2026-12-12T20:11:43+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-          "source": "Sennheiser",
-          "publisher": "uk.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T20:11:43+00:00",
-          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
       "id": "05cd53b50c46257150072ac1",
       "topic": "tws",
       "title": "JBL Tour One M3 - JBL",
@@ -2274,6 +2248,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T01:25:30+00:00",
           "title": "Bundle: ETA Headphones and ifi Signature DAC/Amp - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0999fb1b5ad03fcf12c47a26",
+      "topic": "tws",
+      "title": "Media Kit: JBL Quantum 850 - JBL Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KVllvMjlLbmhXTzY4Y3YzM2RpWV9Qcm1ZYWpUdk40ZlZqRUhyaFpmYmJXODhnWGVPX1hXOFlRMnR4SmJEdHFCVXF5ek85eVlET3FN?oc=5",
+      "source": "JBL",
+      "publisher": "JBL Newsroom",
+      "description": "Media Kit: JBL Quantum 850 JBL Newsroom",
+      "published_utc": "2026-12-12T21:09:30+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KVllvMjlLbmhXTzY4Y3YzM2RpWV9Qcm1ZYWpUdk40ZlZqRUhyaFpmYmJXODhnWGVPX1hXOFlRMnR4SmJEdHFCVXF5ek85eVlET3FN?oc=5",
+          "source": "JBL",
+          "publisher": "JBL Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-12T21:09:30+00:00",
+          "title": "Media Kit: JBL Quantum 850 - JBL Newsroom"
         }
       ]
     }

@@ -1,11 +1,11 @@
 # pc_hardware | 2026-12-14 JST | 対象日と日時不明
-生成 2026-12-15T08:15:37+00:00 / 候補 177件
+生成 2026-12-15T13:58:29+00:00 / 候補 177件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
 収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (29)
+## priority (30)
 ### processors
 C0123 AMD Radeon RX 9000シリーズ、値上げが少し延期 ［Update 1］ | NichePCGamer | 12/14 14:08 feed_published | https://www.nichepcgamer.com/archives/post-134904.html
 C0024 AMD Software: Adrenalin Edition 26.10.60公開。Ryzen 8000G / 8000GEシリーズの新モデルをサポート | NichePCGamer | 12/14 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134885.html
@@ -23,7 +23,7 @@ C0063 [News] Rapidus Advances 600mm Panel-Level Packaging, Unveils Prototype wit
 C0057 Colorful iGame X870E VULCAN X OC Brings DDR5-10600+ Support to the Black Vulcan | TechPowerUp | 12/14 10:56 feed_published | https://www.techpowerup.com/355783/colorful-igame-x870e-vulcan-x-oc-brings-ddr5-10600-support-to-the-black-vulcan
 C0074 Samsung to Start HBM4E Mass Production in March 2027, Months Ahead of Schedule | TechPowerUp | 12/14 22:15 feed_published | https://www.techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule
 C0083 Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs | Tom’s Hardware | 12/14 19:35 feed_published | https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds
-C0068 Teurer HBM4E-Speicher: Samsung startet Massenproduktion drei Monate früher | ComputerBase | 12/14 21:11 feed_published | https://www.computerbase.de/news/arbeitsspeicher/teurer-hbm4e-speicher-samsung-startet-massenproduktion-drei-monate-frueher.100805
+C0068 Teurer HBM4E-Speicher: Samsung startet Massenproduktion drei Monate früher | ComputerBase | 12/14 21:11 article_metadata | https://www.computerbase.de/news/arbeitsspeicher/teurer-hbm4e-speicher-samsung-startet-massenproduktion-drei-monate-frueher.100805
 ### displays
 C0109 ASUSの540Hz駆動24.5インチTandem WOLEDゲーミングモニター「ROG Strix OLED XG259QWPG Ace」が入荷 | AKIBA PC Hotline | 12/14 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164308.html
 C0077 TCL Unleash the FFALCON 32U8B, a 32″ Mini-LED 4K Display with Dual-Mode | TFTCentral | 12/14 21:33 article_metadata | https://tftcentral.co.uk/news/tcl-unleash-the-ffalcon-32u8b-a-32-mini-led-4k-display-with-dual-mode
@@ -38,10 +38,11 @@ C0039 GMKtecのRyzen搭載ミニPCがAmazonで約1万9千円オフ | PC Watch | 
 C0072 Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から | PC Watch | 12/14 19:14 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164712.html
 C0032 GUNNIR Puts Intel's Arc Pro B70 on an MXM Board for Compact Systems | TechPowerUp | 12/14 06:03 feed_published | https://www.techpowerup.com/355775/gunnir-puts-intels-arc-pro-b70-on-an-mxm-board-for-compact-systems
 C0157 Looking for Intel SS4000-E Firmware 1.4 Build 710 – BCFv14b710.zip | Intel Community | 12/14 16:13 discovery_index | 見出し検索・詳細JSON参照
+C0131 Square Enix Never Gave Final Fantasy VII Rebirth Dynamic Weather on Any Platform, but a Free PC Mod Now Adds Storms and Sandstorms That Affect Magic | Wccftech | 12/14 20:32 article_metadata | https://wccftech.com/square-enix-final-fantasy-vii-rebirth-dynamic-weather-mod
 C0158 Update driver pc restart loop | Intel Community | 12/14 08:21 discovery_index | 見出し検索・詳細JSON参照
 C0119 Windows 11に臨時更新 Bluetoothヘッドセットの不具合で | ITmedia Mobile | 12/14 13:30 article_metadata | https://www.itmedia.co.jp/pcuser/articles/2612/14/news062.html
 
-## direct (96)
+## direct (95)
 ### processors
 C0082 Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC | Tom’s Hardware | 12/14 20:05 feed_published | https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare
 C0044 FIA Lets F1 Teams Bring GPUs Into Aero Simulations From 2028 | TechPowerUp | 12/14 07:20 feed_published | https://www.techpowerup.com/355777/fia-lets-f1-teams-bring-gpus-into-aero-simulations-from-2028
@@ -59,11 +60,11 @@ C0118 SMIC Co-Founder Puts China Five to Six Years Behind TSMC, and Says the Gap
 C0120 半導体を「供給される国」にならないために 甘利氏と小林氏が語る日本の戦略：SEMICON Japan 2026で対談（1/2 ページ） | ITmedia Mobile | 12/14 12:00 article_metadata | https://eetimes.itmedia.co.jp/ee/articles/2612/14/news048.html
 C0121 半導体後工程の超精密接続技術 「ワイヤボンディング」と「フリップチップ」：いまさら聞けない 半導体後工程（5）（1/2 ページ） | ITmedia Mobile | 12/14 08:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/14/news011.html
 ### ai_hardware
-C0089 Counter-Strike 2 recriado de raiz atinge 944.606 fps numa RTX PRO 6000 Blackwell | VideoCardz | 12/14 19:28 feed_published | https://tugatech.com.pt/t95930-counter-strike-2-recriado-de-raiz-atinge-944-606-fps-numa-rtx-pro-6000-blackwell
+C0089 Counter-Strike 2 recriado de raiz atinge 944.606 fps numa RTX PRO 6000 Blackwell | TugaTech | VideoCardz | 12/14 19:28 feed_published | https://tugatech.com.pt/t95930-counter-strike-2-recriado-de-raiz-atinge-944-606-fps-numa-rtx-pro-6000-blackwell
 ### windows
-C0009 Bloom-Ableger: Windows 11 erhält einen Schwung neuer Wallpaper | ComputerBase | 12/14 03:51 feed_published | https://www.computerbase.de/news/betriebssysteme/bloom-ableger-windows-11-erhaelt-einen-schwung-neuer-wallpaper.100795
-C0090 Windows 10 LTSC 2021 e Server 2016 perdem suporte a 13 de janeiro de 2027 | VideoCardz | 12/14 19:07 feed_published | https://tugatech.com.pt/t95929-windows-10-ltsc-2021-e-server-2016-perdem-suporte-a-13-de-janeiro-de-2027
-C0087 Windows 11: como apagar a pasta Windows.old para recuperar vários GB de espaço | VideoCardz | 12/14 19:39 feed_published | https://tugatech.com.pt/t95932-windows-11-como-apagar-a-pasta-windows-old-para-recuperar-varios-gb-de-espaco
+C0009 Bloom-Ableger: Windows 11 erhält einen Schwung neuer Wallpaper | ComputerBase | 12/14 03:51 article_metadata | https://www.computerbase.de/news/betriebssysteme/bloom-ableger-windows-11-erhaelt-einen-schwung-neuer-wallpaper.100795
+C0090 Windows 10 LTSC 2021 e Server 2016 perdem suporte a 13 de janeiro de 2027 | TugaTech | VideoCardz | 12/14 19:07 feed_published | https://tugatech.com.pt/t95929-windows-10-ltsc-2021-e-server-2016-perdem-suporte-a-13-de-janeiro-de-2027
+C0087 Windows 11: como apagar a pasta Windows.old para recuperar vários GB de espaço | TugaTech | VideoCardz | 12/14 19:39 feed_published | https://tugatech.com.pt/t95932-windows-11-como-apagar-a-pasta-windows-old-para-recuperar-varios-gb-de-espaco
 ### displays
 C0055 15.6型モバイルモニターが保護カバー付きで6,999円！ | PC Watch | 12/14 11:44 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html
 C0176 AIAIAI、USB-C充電対応／カラバリ追加のポータブルワイヤレスモニタースピーカー「UNIT-4」 | PHILE WEB | 12/14 13:16 article_metadata | https://www.phileweb.com/news/audio/202612/14/28526.html | 調査束 v03:6470509d5fd6
@@ -80,7 +81,7 @@ C0028 AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randoml
 C0042 Alienware Teases New Thin-and-Light Gaming Laptop, Full Reveal in January | TechPowerUp | 12/14 08:58 feed_published | https://www.techpowerup.com/355781/alienware-teases-new-thin-and-light-gaming-laptop-full-reveal-in-january
 C0046 Apple Watch: Series 13, Ultra 5 und SE erhalten wohl neue Designs | ComputerBase | 12/14 15:30 feed_published | https://www.computerbase.de/news/wearables/apple-watch-series-13-ultra-5-und-se-erhalten-wohl-neue-designs.100798
 C0004 Audible 3か月分4500円が297円！さらに500円分のアマギフ付き | NichePCGamer | 12/14 00:02 feed_published | https://www.nichepcgamer.com/archives/post-134114.html
-C0094 Character.AI insolvent: Wenn intimste Gesprä­che mit der KI zum Verkauf stehen | ComputerBase | 12/14 23:40 feed_published | https://www.computerbase.de/news/apps/character-ai-insolvent-wenn-intimste-gespraeche-mit-der-ki-zum-verkauf-stehen.100810
+C0094 Character.AI insolvent: Wenn intimste Gesprä­che mit der KI zum Verkauf stehen | ComputerBase | 12/14 23:40 article_metadata | https://www.computerbase.de/news/apps/character-ai-insolvent-wenn-intimste-gespraeche-mit-der-ki-zum-verkauf-stehen.100810
 C0017 Como consegue a Xiaomi vender de panelas de arroz a carros elétricos sem fabricar tudo? | TugaTech | VideoCardz | 12/14 00:35 feed_published | https://tugatech.com.pt/t95907-como-consegue-a-xiaomi-vender-de-panelas-de-arroz-a-carros-eletricos-sem-fabricar-tudo
 C0080 Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit | Tom’s Hardware | 12/14 20:45 feed_published | https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot
 C0045 Drupal 11.5 troca o tema de administração e leva o ramo 11 para suporte de longo prazo | TugaTech | VideoCardz | 12/14 08:06 feed_published | https://tugatech.com.pt/t95910-drupal-11-5-troca-o-tema-de-administracao-e-leva-o-ramo-11-para-suporte-de-longo-prazo
@@ -102,7 +103,7 @@ C0038 JPRSの一部サーバー証明書が12月19日から順次失効。セコ
 C0093 Kaspersky: abuso digital em Portugal altera a vida de 54% das vítimas e 41% não agem | TugaTech | VideoCardz | 12/14 18:45 feed_published | https://tugatech.com.pt/t95926-kaspersky-abuso-digital-em-portugal-altera-a-vida-de-54-das-vitimas-e-41-nao-agem
 C0008 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/14 00:59 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
 C0111 Logitech 攜手三麗鷗跨界聯名，四大人氣角色陪你打造療癒工作桌面 | BenchLife | 12/14 12:55 article_metadata | https://benchlife.info/logitech-sanrio-2026
-C0069 Magenta AI Assistant: Telekom integriert KI-Dolmetscher direkt ins Netz | ComputerBase | 12/14 19:33 feed_published | https://www.computerbase.de/news/apps/magenta-ai-assistant-telekom-integriert-ki-dolmetscher-direkt-ins-netz.100806
+C0069 Magenta AI Assistant: Telekom integriert KI-Dolmetscher direkt ins Netz | ComputerBase | 12/14 19:33 article_metadata | https://www.computerbase.de/news/apps/magenta-ai-assistant-telekom-integriert-ki-dolmetscher-direkt-ins-netz.100806
 C0060 Microsoft Azure recupera após falha global de 11 horas causada por corrupção de memória | TugaTech | VideoCardz | 12/14 15:47 feed_published | https://tugatech.com.pt/t95912-microsoft-azure-recupera-apos-falha-global-de-11-horas-causada-por-corrupcao-de-memoria
 C0050 Muse、応答しろ！ずっと「ウォーミングアップ中」で障害発生か | PC Watch | 12/14 14:40 article_metadata | https://pc.watch.impress.co.jp/docs/news/2164573.html
 C0021 NAS向け2.5インチSSD「SANDISK NAS 600」に2TBモデル | AKIBA PC Hotline | 12/14 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164258.html
@@ -118,11 +119,10 @@ C0053 RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL�
 C0091 Ryanair, Jet2 e Virgin Atlantic: fuga de dados na APEXX expõe mais de 575.000 clientes | TugaTech | VideoCardz | 12/14 18:54 feed_published | https://tugatech.com.pt/t95928-ryanair-jet2-e-virgin-atlantic-fuga-de-dados-na-apexx-expoe-mais-de-575-000-clientes
 C0056 Seagate Sold Out Its 2027 HDD Production, Sees Room for Higher Prices | TechPowerUp | 12/14 16:54 feed_published | https://www.techpowerup.com/355785/seagate-sold-out-its-2027-hdd-production-sees-room-for-higher-prices
 C0041 Sega Lets Fans Vote on Which Classics Return to the Spotlight in 2027 | TechPowerUp | 12/14 10:06 feed_published | https://www.techpowerup.com/355782/sega-lets-fans-vote-on-which-classics-return-to-the-spotlight-in-2027
-C0131 Square Enix Never Gave Final Fantasy VII Rebirth Dynamic Weather on Any Platform, but a Free PC Mod Now Adds Storms and Sandstorms That Affect Magic | Wccftech | 12/14 20:32 feed_published | https://wccftech.com/square-enix-final-fantasy-vii-rebirth-dynamic-weather-mod
 C0013 Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch | Tom’s Hardware | 12/14 00:53 feed_published | https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff
 C0058 Tetris e jogos clássicos enganam agentes de IA e atrasam ciberataques na cloud | TugaTech | VideoCardz | 12/14 15:58 feed_published | https://tugatech.com.pt/t95916-tetris-e-jogos-classicos-enganam-agentes-de-ia-e-atrasam-ciberataques-na-cloud
 C0035 The Simpsons: Hit & Run Remaster Revealed at TGA, First Look Set for April 19 | TechPowerUp | 12/14 06:46 feed_published | https://www.techpowerup.com/355776/the-simpsons-hit-run-remaster-revealed-at-tga-first-look-set-for-april-19
-C0125 The Witcher 4 Won’t Let Players Control Geralt, as Production Director Gosia Mitręga Says “His Story Has Ended in a Way” | Wccftech | 12/14 23:00 feed_published | https://wccftech.com/the-witcher-4-geralt-not-playable-his-story-has-ended
+C0125 The Witcher 4 Won’t Let Players Control Geralt, as Production Director Gosia Mitręga Says “His Story Has Ended in a Way” | Wccftech | 12/14 23:00 article_metadata | https://wccftech.com/the-witcher-4-geralt-not-playable-his-story-has-ended
 C0095 This is what Samsung's rollable/slidable display phone will probably be called | GSMArena | 12/14 23:24 feed_published | https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php
 C0113 Tracebit Hid NetHack in a Vulnerable AWS Account, and AI Attack Agents Burned Hours Trying to Win | Hardware Busters | 12/14 22:08 article_metadata | https://hwbusters.com/news/tracebit-hid-nethack-in-a-vulnerable-aws-account-and-ai-attack-agents-burned-hours-trying-to-win
 C0081 U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes | Tom’s Hardware | 12/14 20:35 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers
@@ -130,10 +130,10 @@ C0012 Uniformation S10 resin 3D printer review: Less mess with automated washing
 C0116 US Computer Prices Climb 10.5% in a Year, the Steepest Rise on Record, as AI Soaks Up Memory | Hardware Busters | 12/14 16:08 article_metadata | https://hwbusters.com/news/us-computer-prices-climb-10-5-in-a-year-the-steepest-rise-on-record-as-ai-soaks-up-memory
 C0101 USB電源で動く「USBポータブル冷蔵庫」があきばお～に入荷、保冷・保温対応 | AKIBA PC Hotline | 12/14 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164263.html
 C0067 Vice City statt Büro: AOK zählte zum GTA-VI-Launch mehr Krankmeldungen | ComputerBase | 12/14 22:39 feed_published | https://www.computerbase.de/news/gaming/vice-city-statt-buero-aok-zaehlte-zum-gta-vi-launch-mehr-krankmeldungen.100809
-C0088 Wi-Fi público: 10 erros de segurança a evitar para proteger dados e contas | VideoCardz | 12/14 19:35 feed_published | https://tugatech.com.pt/t95933-wi-fi-publico-10-erros-de-seguranca-a-evitar-para-proteger-dados-e-contas
+C0088 Wi-Fi público: 10 erros de segurança a evitar para proteger dados e contas | TugaTech | VideoCardz | 12/14 19:35 feed_published | https://tugatech.com.pt/t95933-wi-fi-publico-10-erros-de-seguranca-a-evitar-para-proteger-dados-e-contas
 C0098 Wikipedia owner says hardware costs have tripled in one year, pushing $13 million | Tom’s Hardware | 12/14 23:47 feed_published | https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers
 C0049 Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正 | PC Watch | 12/14 16:28 feed_published | https://pc.watch.impress.co.jp/docs/news/2164609.html
-C0086 WooCommerce 11.3.2 corrige falhas de segurança nas versões 9.8.7 a 11.3.1 | VideoCardz | 12/14 19:49 feed_published | https://tugatech.com.pt/t95934-woocommerce-11-3-2-corrige-falhas-de-seguranca-nas-versoes-9-8-7-a-11-3-1
+C0086 WooCommerce 11.3.2 corrige falhas de segurança nas versões 9.8.7 a 11.3.1 | TugaTech | VideoCardz | 12/14 19:49 feed_published | https://tugatech.com.pt/t95934-woocommerce-11-3-2-corrige-falhas-de-seguranca-nas-versoes-9-8-7-a-11-3-1
 C0122 WordやExcelなどMicrosoft 365アプリが勝手にサインアウトされる不具合。対処方法・回避策あり | NichePCGamer | 12/14 15:00 feed_published | https://www.nichepcgamer.com/archives/post-134911.html
 C0023 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 | NichePCGamer | 12/14 01:00 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
 C0108 ふもコレ×VTuber「甘狼このみ・小廻こま」コラボアイテムの予約受付中、サンプル展示もスタート | AKIBA PC Hotline | 12/14 09:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163638.html

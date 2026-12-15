@@ -1,5 +1,6 @@
-# WRC / 2026-12-14 / 候補 101–108
+# WRC / 2026-12-14 / 候補 101–109
 
+- [Succi Andrea / Graffieti Fabio | 5 Rally Show Quadruvium 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2REZURJeVZfSExSZ19DUXRTZ1NGT1VsX3RlUHJLQ2d0YlBPYmo5OUR6UE0xeXc1YnhMdjJYdERycXlGRVNTV2p3dTd4R09UcmFxaGxFVVZBcVJ2a3BvMjQxUzVUWlI1emFKMTVYVDNDOTB0RjB2NE1KRndCaUJwTGJBRV8?oc=5) — eWRC results｜要確認｜2026-12-13T21:48:49+00:00 UTC｜discovery_index
 - [Tessier Maryse - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1scC01dFRLOHpIcFYxc3lYdHVBVno1MzQ3T3I5TF96dkN5ZWUyOUZyajRCUlpBSkFyQmNLcWlmSXFtV3BvNF9TRGQwbllaUk45OE9PeWo4ZWFITm1sY1NvMzRHZFkwLWc?oc=5) — eWRC results｜要確認｜2026-12-14T06:57:37+00:00 UTC｜discovery_index
 - [Tremmel Thimo / Seidl Anna-Maria | 5 Rally Show Quadruvium 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0xYVzB3R1FFUzM1cWZFbVVjU1ZXc1VxZl9nZHJmcUwyS3dGVWpfby14QkJLVm0zMkNsdndydS1oQWotaVNWQkNFZkNUMzFMSEpaLURjM2tEUEtQTE05UHJxRjJZdl9mMmRhOFQyd1pyS3I3VW9oVHYtUktOVGlBVEdjQVU?oc=5) — eWRC results｜要確認｜2026-12-13T21:48:48+00:00 UTC｜discovery_index
 - [Viarengo Gianni - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gbl9zcVZ5Vm8wR3d4TGVReUdxT3MtVGFzOGZLQUpfcEpOZE1Wdzlib3p1QXplRDJyYUFudE1xS1lGTXBGZkxiTTBqSFBXNWhyWGRKQ2ktc1IzZGpGU3Y2RVVHc3NGR0lq?oc=5) — eWRC results｜要確認｜2026-12-14T10:22:13+00:00 UTC｜discovery_index

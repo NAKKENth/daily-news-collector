@@ -1,11 +1,11 @@
 # games_mobile_audio | 2026-12-14 JST | 見逃し回収
-生成 2026-12-15T08:15:37+00:00 / 候補 593件
+生成 2026-12-15T13:58:29+00:00 / 候補 595件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (108)
+## priority (107)
 ### racing_games
 R0345 Dijon-Prenois and new Super Tourer teased for RaceRoom’s Winter Update | Traxion.GG | 12/07 20:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07 | 調査束 v03:ebacd3e1a5df
 R0343 Morgan Super 3 and Mercedes G-Wagen confirmed for next Assetto Corsa EVO update | Traxion.GG | 12/07 21:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07 | 調査束 v03:1054ef8f0faa
@@ -35,107 +35,106 @@ R0144 Gran Turismo 5 Helmets For VRC-RHP - Updates | overtake.gg | 12/11 07:04 d
 R0119 MOZA’s PS5 Wheels Launch at $469 With PUREFORCE in Gran Turismo 7 | GTPlanet | 12/11 11:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:72053686eea3
 R0135 Need for Speed, Forza Horizon Mash-Up Clutch Release Date Confirmed | Steam | 12/11 12:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0098 ACF Race Control – Advanced Race Management for Assetto Corsa 3.0 | overtake.gg | 12/12 09:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0091 F1 2026 Track Sponsor REWORK - MEXICO GP - Updates | overtake.gg | 12/12 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0092 F1 2026 Track Sponsor REWORK - MEXICO GP - Updates | overtake.gg | 12/12 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0105 Forza Horizon 5 | Steam | 12/12 23:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0100 Game Over Assetto Corsa 2.2.1 | overtake.gg | 12/12 22:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0096 Game Over Assetto Corsa EVO 2.2.1 | overtake.gg | 12/12 22:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0062 Gran Turismo 7 Holiday Login Bonuses Return for 2026 | GTPlanet | 12/12 06:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:890f068ffa69
-R0068 Gran Turismo 7 Holiday Login Bonuses Return for 2026 | GTPlanet | 12/12 06:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:890f068ffa69
-R0063 Gran Turismo™ 7_Weekly Races 11122026.webp | GTPlanet | 12/12 04:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0080 GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode - Updates | overtake.gg | 12/12 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0097 GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode 6.56 | overtake.gg | 12/12 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0059 ImJayden14K's Gran Turismo 4 Spec-II HD Expansion Textures Mod v1.0 | GTPlanet | 12/12 22:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0017 Gran Turismo 7 - GTPlanet | GTPlanet | 12/13 22:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0015 Gran Turismo 7 Livery Editor - GTPlanet | GTPlanet | 12/13 01:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0018 Yamauchi Wants to Keep Wheel Tuning Simple in Gran Turismo | GTPlanet | 12/13 04:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:e85052c35574
+R0097 Game Over Assetto Corsa EVO 2.2.1 | overtake.gg | 12/12 22:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0063 Gran Turismo 7 Holiday Login Bonuses Return for 2026 | GTPlanet | 12/12 06:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:890f068ffa69
+R0069 Gran Turismo 7 Holiday Login Bonuses Return for 2026 | GTPlanet | 12/12 06:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:890f068ffa69
+R0064 Gran Turismo™ 7_Weekly Races 11122026.webp | GTPlanet | 12/12 04:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0081 GT Life - Gran Turismo like external launcher with car upgrades, economy and career mode - Updates | overtake.gg | 12/12 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0060 ImJayden14K's Gran Turismo 4 Spec-II HD Expansion Textures Mod v1.0 | GTPlanet | 12/12 22:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0018 Gran Turismo 7 - GTPlanet | GTPlanet | 12/13 22:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0016 Gran Turismo 7 Livery Editor - GTPlanet | GTPlanet | 12/13 01:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0019 Yamauchi Wants to Keep Wheel Tuning Simple in Gran Turismo | GTPlanet | 12/13 04:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:e85052c35574
 ### smartphones
-R0574 GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug | Android Authority | 12/07 16:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
-R0009 New Galaxy S27 Ultra leak points to welcome brightness upgrade | Android Authority | 12/07 15:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0576 GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug | Android Authority | 12/07 16:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
+R0008 New Galaxy S27 Ultra leak points to welcome brightness upgrade | Android Authority | 12/07 15:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
 ### azur_lane
 R0167 アズールレーン | azurlane.jp | 12/11 20:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 ### game_peripherals
 R0344 Simagic’s KTM X-Bow GT2 steering wheel replica set for pre-Christmas release | Traxion.GG | 12/07 22:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07 | 調査束 v03:bc0d2426c36a
 R0316 A new affordable direct drive sim racing wheel has launched for Xbox and PC | Traxion.GG | 12/08 00:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
-R0028 Improved Force Feedback for F1 25 / 26 DLC - Reviews | overtake.gg | 12/13 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0048 Improved Force Feedback for F1 25 / 26 DLC - Reviews | overtake.gg | 12/12 02:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 ### wired
-R0547 A Noble Affair - New IEMS In Stock Now @HeadAmp | Head-Fi.org | 12/09 12:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0534 My headphones respond on their own or don't respond to touch controls (phantom touches or no response) | Sony | 12/09 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0541 Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones | eu.sennheiser-hearing.com | 12/09 15:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0555 欧米で爆売れ中のヘッドホン、aune audio「AR3000」「AR5000MK2」をレビュー｜佐々木喜洋「この価格で、そこまでやる？」 | PHILE WEB | 12/09 12:46 feed_published | https://headphone.phileweb.com/2026/12/11/auneaudio-ar3000-ar5000mk2 | 元の日付 2026-12-09
-R0506 Norne Audio Silvergarde S5 – Flagship Pure Silver Headphone Cable | Head-Fi.org | 12/10 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0419 Campfire Audio、初代の5BA構成に回帰したイヤホン「Andromeda 5」。最新の音響設計でブラッシュアップ | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0424 Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」 | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:071ca55b499c
-R0481 headphone amp | Audio Science Review (ASR) Forum | 12/11 20:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0443 Hi-Unit、シリーズ初のハイブリッドイヤホン「有線ピヤホン7」。1ダイナミック+4BDで音質を追求 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0433 iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:f2d92f4b852a
-R0445 NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念 | PHILE WEB | 12/11 10:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:dd7fdb0fbf02
-R0438 Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」 | PHILE WEB | 12/11 13:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:ba74f516423a
-R0437 XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定 | PHILE WEB | 12/11 12:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:b7d9c0fde0fc
-R0432 クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売 | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:37f7da1270b4
-R0446 ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」 | PHILE WEB | 12/11 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:eb99ffc13969
-R0429 ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も | PHILE WEB | 12/11 19:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:25d0352c2d7c
-R0450 ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能 | PHILE WEB | 12/11 17:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:ee9d86de6f50
-R0434 ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場 | PHILE WEB | 12/11 20:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:c85f21d731c3
-R0422 ポタフェス＞元AKGメンバーのブランドから「プロの現場で使える」ワイヤレスヘッドホン／カナルワークス、加賀の職人が手がけた「蒔絵」イヤモニ | PHILE WEB | 12/11 21:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:f314c1531482
-R0411 欧米で爆売れ中のヘッドホン、aune audio「AR3000」「AR5000MK2」をレビュー｜佐々木喜洋「この価格で、そこまでやる？」 | PHILE WEB | 12/11 07:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0421 ＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示 | PHILE WEB | 12/11 17:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:0d3dd2d99d67
-R0378 *SOLD* Rare NOS Mazda 807 Vacuum Tubes Pair (Made in France) - 2 Pair Available | Head-Fi.org | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0401 IEMs, which ones do you think are beautiful? | Head-Fi.org | 12/12 04:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:ecf7da6a8935
-R0395 LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 | PHILE WEB | 12/12 00:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0387 ポタフェス＞Campfire Audioの今冬発売新製品がスタンバイ／Unique Melodyの旗艦ポータブルシステム「PP6 Pro」が来日 | PHILE WEB | 12/12 17:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:fbe6c575a30a
-R0396 ポタフェス＞JBL、有名プロゲーマー大集合。豪華賞品も／AKG、EC販売限定ヘッドホンが実機体験できる | PHILE WEB | 12/12 16:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:473488b1179d
-R0392 ポタフェス＞LETSHUOER、開発中イヤホン「Orbit」「Serenade6」参考出展／GRADO展示ラインナップ拡充 | PHILE WEB | 12/12 17:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:4325d99eb48d
-R0391 ポタフェス＞Skullcandyは“震える”最新作「Crusher 1080 ANC」／YBAのDACをZMF headphonesのヘッドホンで味わう | PHILE WEB | 12/12 18:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:9d29eabc8d14
-R0386 ポタフェス＞ブリスオーディオ、試作機の参考展示多数。「FUGAKU」も試聴可能／ラディウス、NC搭載USB-Cイヤホン「HP-NE40C」が登場 | PHILE WEB | 12/12 21:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:202b263fdb07
-R0390 ポタフェス＞ヤマハ、FOSTEX、SHURE、クロスゾーンの個性豊かなヘッドホン・イヤホンをじっくり試聴 | PHILE WEB | 12/12 16:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:d394621d7a20
-R0388 ポタフェス＞北欧デザインのヘッドホンブランド「KAIKU」日本上陸へ／ddHiFiが提案するキューブ型アンプ＆USBコンディショナー | PHILE WEB | 12/12 21:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:9fe32ae43cd4
-R0397 ポタフェス＞水月雨、13ドライバー超旗艦イヤホン「世界樹」世界初披露／EDIFIERの新旗艦ヘッドホンやパイオニアのゲーミングスピーカーも | PHILE WEB | 12/12 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:5fa14d52e7bb
-R0398 ＜ポタフェス＞ソニー最新ウォークマン3機種が集結。復刻ヘッドホン「MDR-3R」展示も | PHILE WEB | 12/12 15:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:66e89ee5bbb7
+R0549 A Noble Affair - New IEMS In Stock Now @HeadAmp | Head-Fi.org | 12/09 12:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0536 My headphones respond on their own or don't respond to touch controls (phantom touches or no response) | Sony | 12/09 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0543 Sennheiser MOMENTUM 4 Denim – Over-Ear ANC Headphones | eu.sennheiser-hearing.com | 12/09 15:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0557 欧米で爆売れ中のヘッドホン、aune audio「AR3000」「AR5000MK2」をレビュー｜佐々木喜洋「この価格で、そこまでやる？」 | PHILE WEB | 12/09 12:46 feed_published | https://headphone.phileweb.com/2026/12/11/auneaudio-ar3000-ar5000mk2 | 元の日付 2026-12-09
+R0508 Norne Audio Silvergarde S5 – Flagship Pure Silver Headphone Cable | Head-Fi.org | 12/10 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0421 Campfire Audio、初代の5BA構成に回帰したイヤホン「Andromeda 5」。最新の音響設計でブラッシュアップ | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0426 Campfire Audio、最上位モデルからガラス振動板を受け継いだ5ドライバーハイブリッドイヤホン「Solaris Eclipse」 | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:071ca55b499c
+R0483 headphone amp | Audio Science Review (ASR) Forum | 12/11 20:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0445 Hi-Unit、シリーズ初のハイブリッドイヤホン「有線ピヤホン7」。1ダイナミック+4BDで音質を追求 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0435 iFi audio、ESS製DAC内蔵のUSB-Cイヤホンケーブル「GO cable」。ダイナミックレンジ拡張／歪み低減機能を搭載 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:f2d92f4b852a
+R0447 NUARL、有線イヤホン「NX1 Chapter2」を値下げ。VGP2027金賞受賞を記念 | PHILE WEB | 12/11 10:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:dd7fdb0fbf02
+R0440 Westone、ダイナミック／BA／ESTのトライブリッドイヤホン「SUMMIT ANTERO」 | PHILE WEB | 12/11 13:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:ba74f516423a
+R0439 XREAL、ARグラスが必ず入る「XREAL福袋2027」を12/14発売。計300セット限定 | PHILE WEB | 12/11 12:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:b7d9c0fde0fc
+R0434 クリストファー・ノーラン監督作『オデュッセイア』4K UHD＋ブルーレイ、2027/1/9発売 | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:37f7da1270b4
+R0448 ポタフェス＞Questyle、スケルトンDAC「MEX」／Pentaconn、開発中イヤホンの聴き比べ／Fosi Audio、超小型CDプレーヤー「DISC NANO」 | PHILE WEB | 12/11 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:eb99ffc13969
+R0431 ポタフェス＞THIEAUDIO「Clairvoyance MKII」、ORIVETI「OT600」を世界初展示。LINSOUL初オリジナル機やGRADO新作も | PHILE WEB | 12/11 19:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:25d0352c2d7c
+R0452 ポタフェス＞Westone、約3年ぶりの新作イヤホン「SUMMIT ANTERO」が本邦初公開！世界に1台のみの試作機を試聴可能 | PHILE WEB | 12/11 17:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:ee9d86de6f50
+R0436 ポタフェス＞ティアック「UD-701N-X」がイベント初出展／NUARLはフラグシップTWS「Inovator II」が登場 | PHILE WEB | 12/11 20:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:c85f21d731c3
+R0424 ポタフェス＞元AKGメンバーのブランドから「プロの現場で使える」ワイヤレスヘッドホン／カナルワークス、加賀の職人が手がけた「蒔絵」イヤモニ | PHILE WEB | 12/11 21:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:f314c1531482
+R0413 欧米で爆売れ中のヘッドホン、aune audio「AR3000」「AR5000MK2」をレビュー｜佐々木喜洋「この価格で、そこまでやる？」 | PHILE WEB | 12/11 07:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0423 ＜ポタフェス＞Luxsin audioはR2R DAC搭載機「B9」を初公開。FIIOは未発売モデルも展示 | PHILE WEB | 12/11 17:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:0d3dd2d99d67
+R0380 *SOLD* Rare NOS Mazda 807 Vacuum Tubes Pair (Made in France) - 2 Pair Available | Head-Fi.org | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0403 IEMs, which ones do you think are beautiful? | Head-Fi.org | 12/12 04:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:ecf7da6a8935
+R0397 LOOB AUDIO、PU+バイオセラミック振動板の有線イヤホン「Cascade」と「Grace」を12/12より発売 | PHILE WEB | 12/12 00:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0389 ポタフェス＞Campfire Audioの今冬発売新製品がスタンバイ／Unique Melodyの旗艦ポータブルシステム「PP6 Pro」が来日 | PHILE WEB | 12/12 17:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:fbe6c575a30a
+R0398 ポタフェス＞JBL、有名プロゲーマー大集合。豪華賞品も／AKG、EC販売限定ヘッドホンが実機体験できる | PHILE WEB | 12/12 16:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:473488b1179d
+R0394 ポタフェス＞LETSHUOER、開発中イヤホン「Orbit」「Serenade6」参考出展／GRADO展示ラインナップ拡充 | PHILE WEB | 12/12 17:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:4325d99eb48d
+R0393 ポタフェス＞Skullcandyは“震える”最新作「Crusher 1080 ANC」／YBAのDACをZMF headphonesのヘッドホンで味わう | PHILE WEB | 12/12 18:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:9d29eabc8d14
+R0388 ポタフェス＞ブリスオーディオ、試作機の参考展示多数。「FUGAKU」も試聴可能／ラディウス、NC搭載USB-Cイヤホン「HP-NE40C」が登場 | PHILE WEB | 12/12 21:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:202b263fdb07
+R0392 ポタフェス＞ヤマハ、FOSTEX、SHURE、クロスゾーンの個性豊かなヘッドホン・イヤホンをじっくり試聴 | PHILE WEB | 12/12 16:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:d394621d7a20
+R0390 ポタフェス＞北欧デザインのヘッドホンブランド「KAIKU」日本上陸へ／ddHiFiが提案するキューブ型アンプ＆USBコンディショナー | PHILE WEB | 12/12 21:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:9fe32ae43cd4
+R0399 ポタフェス＞水月雨、13ドライバー超旗艦イヤホン「世界樹」世界初披露／EDIFIERの新旗艦ヘッドホンやパイオニアのゲーミングスピーカーも | PHILE WEB | 12/12 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:5fa14d52e7bb
+R0400 ＜ポタフェス＞ソニー最新ウォークマン3機種が集結。復刻ヘッドホン「MDR-3R」展示も | PHILE WEB | 12/12 15:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:66e89ee5bbb7
 R0374 ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 | PHILE WEB | 12/13 23:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:5646fee05e2e
 ### portable_dac
-R0522 Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) | MusicTeck | 12/10 06:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:e56fb57e365c
-R0531 Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) | MusicTeck | 12/10 06:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:e56fb57e365c
-R0436 Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」 | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:4d863421461d
-R0369 Bundle: ETA Headphones and ifi Signature DAC/Amp | Head-Fi.org | 12/13 10:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0524 Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) | MusicTeck | 12/10 06:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:e56fb57e365c
+R0533 Jomo Audio INVICTUS In-Ear Monitor (Includes a Free Invictus Magnetic Portable DAC/Amp) | MusicTeck | 12/10 06:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:e56fb57e365c
+R0438 Campfire Audio、音質カスタマイズに対応した第2世代ポータブルDAC／アンプ「Relay 2」 | PHILE WEB | 12/11 11:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:4d863421461d
+R0370 Bundle: ETA Headphones and ifi Signature DAC/Amp | Head-Fi.org | 12/13 10:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 ### bluetooth_dac
-R0407 SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 | Audio Science Review (ASR) Forum | 12/11 12:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:91aaa7d2abaf
+R0409 SMSL D150 Audio DAC & AMP – Dual CS4308P, 32-Band PEQ and Bluetooth 5.1 | Audio Science Review (ASR) Forum | 12/11 12:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:91aaa7d2abaf
 ### tws
-R0567 Bose QuietComfort Ultra Earbuds (2nd Gen) | Bose | 12/08 04:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
-R0565 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/08 14:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
-R0546 Google’s Year in Search 2026 highlights World Cup fever, GTA VI, and hockey romance | Android Authority | 12/09 17:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0549 JBL Live Beam 4 | True wireless Noise Cancelling earbuds | JBL UK | 12/09 11:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0532 JBL Tour Pro 3 | True Wireless Noise Cancelling earbuds with Smart Charging Case™ | JBL | 12/09 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0548 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/09 02:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0497 JBL Tour Pro 3 | True Wireless Noise Cancelling earbuds with Smart Charging Case™ | JBL | 12/10 04:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0501 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/10 08:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:f046bfd904f7
-R0523 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/10 06:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:f046bfd904f7
-R0529 WhatsApp is working on letting users schedule status updates up to 27 days in advance | Android Authority | 12/10 06:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0504 Wireless on-ear Noise Cancelling headphones | JBL | 12/10 00:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0442 NUARL、聴覚補正システムに対応したバイアンプ完全ワイヤレスイヤホン「Inovator II」 | PHILE WEB | 12/11 12:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:065665942c04
-R0484 Samsung's noise-cancelling Galaxy Buds Core are a solid buy at the discounted $37 price | SamMobile | 12/11 03:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0473 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/11 15:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6750b4d2b03d
-R0482 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/11 07:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6750b4d2b03d
-R0382 JBL Endurance Race 2 | JBL UK | 12/12 09:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0383 TANCHJIM REVO Open-Ear Wireless Hi-Fi Earphones - Reviews | Head-Fi.org | 12/12 14:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0393 ポタフェス＞オーディオテクニカ、完全ワイヤレス「ATH-TWX9MK3」や密閉型ヘッドホン「ATH-AWX7000」などフラグシップ製品をプッシュ | PHILE WEB | 12/12 13:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:1127c84c9809
-R0394 ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール | PHILE WEB | 12/12 15:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:22dc668c1862
+R0569 Bose QuietComfort Ultra Earbuds (2nd Gen) | Bose | 12/08 04:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0567 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/08 14:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
+R0548 Google’s Year in Search 2026 highlights World Cup fever, GTA VI, and hockey romance | Android Authority | 12/09 17:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0551 JBL Live Beam 4 | True wireless Noise Cancelling earbuds | JBL UK | 12/09 11:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0534 JBL Tour Pro 3 | True Wireless Noise Cancelling earbuds with Smart Charging Case™ | JBL | 12/09 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0550 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/09 02:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
+R0499 JBL Tour Pro 3 | True Wireless Noise Cancelling earbuds with Smart Charging Case™ | JBL | 12/10 04:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0503 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/10 08:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:f046bfd904f7
+R0525 True Adaptive Noise Cancelling 2.0, real time calibration | JBL | 12/10 06:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:f046bfd904f7
+R0531 WhatsApp is working on letting users schedule status updates up to 27 days in advance | Android Authority | 12/10 06:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0506 Wireless on-ear Noise Cancelling headphones | JBL | 12/10 00:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0444 NUARL、聴覚補正システムに対応したバイアンプ完全ワイヤレスイヤホン「Inovator II」 | PHILE WEB | 12/11 12:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:065665942c04
+R0486 Samsung's noise-cancelling Galaxy Buds Core are a solid buy at the discounted $37 price | SamMobile | 12/11 03:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0475 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/11 15:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6750b4d2b03d
+R0484 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/11 07:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6750b4d2b03d
+R0384 JBL Endurance Race 2 | JBL UK | 12/12 09:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0378 JBL Endurance Race 2 | Waterproof sports true wireless earbuds | JBL | 12/12 11:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0385 TANCHJIM REVO Open-Ear Wireless Hi-Fi Earphones - Reviews | Head-Fi.org | 12/12 14:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0395 ポタフェス＞オーディオテクニカ、完全ワイヤレス「ATH-TWX9MK3」や密閉型ヘッドホン「ATH-AWX7000」などフラグシップ製品をプッシュ | PHILE WEB | 12/12 13:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:1127c84c9809
+R0396 ポタフェス＞フィリップス、日本未発売ヘッドホン／AVIOT、開発中の新ピッドホン／ゼンハイザーは旗艦TWSやイヤーカフ型アピール | PHILE WEB | 12/12 15:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:22dc668c1862
 R0372 Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan | samsung.com | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0370 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/13 05:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0375 Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 | OnePlus Community | 12/13 08:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 
 ## direct (8)
 ### handhelds
 R0305 Joey64 Setup Guide | Joey Retro Handhelds | 12/08 05:39 feed_published | https://www.joeysretrohandhelds.com/guides/joey64-setup-guide | 元の日付 2026-12-08
 ### wired
-R0572 6畳に100型＆5.1.4ch！ 投写距離と床の段差を工夫した、映画館のような専用シアター | PHILE WEB | 12/08 19:30 feed_published | http://www.phileweb.com/review/column/202612/10/3241.html | 元の日付 2026-12-08
-R0552 The Tiny Chips That Could Make AI Glasses Something You Actually Want to Wear | xMEMS | 12/09 23:44 article_metadata | https://www.cnet.com/paid-content/the-tiny-chips-that-could-make-ai-glasses-something-you-actually-want-to-wear | 元の日付 2026-12-09
-R0478 BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか | PHILE WEB | 12/11 19:45 feed_published | http://www.phileweb.com/review/column/202612/14/3253.html | 元の日付 2026-12-11
-R0487 ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? | Linsoul | 12/11 16:37 article_metadata | https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels | 元の日付 2026-12-11 | 調査束 v03:6a9977a978d4
-R0479 【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感 | PHILE WEB | 12/11 19:36 feed_published | http://www.phileweb.com/review/article/202612/14/6779.html | 元の日付 2026-12-11
-R0402 【特別対談】タオック×ビクタースタジオ、キーマン達が語る、その音作りとTAOC製品の魅力 | PHILE WEB | 12/12 20:58 feed_published | http://www.phileweb.com/interview/article/202612/14/1146.html | 元の日付 2026-12-12
+R0574 6畳に100型＆5.1.4ch！ 投写距離と床の段差を工夫した、映画館のような専用シアター | PHILE WEB | 12/08 19:30 feed_published | http://www.phileweb.com/review/column/202612/10/3241.html | 元の日付 2026-12-08
+R0554 The Tiny Chips That Could Make AI Glasses Something You Actually Want to Wear | xMEMS | 12/09 23:44 article_metadata | https://www.cnet.com/paid-content/the-tiny-chips-that-could-make-ai-glasses-something-you-actually-want-to-wear | 元の日付 2026-12-09
+R0480 BD『デッドゾーン』、日本初BD化の傑作サイコスリラー。超能力者の哀しい目はどんな未来を見たのか | PHILE WEB | 12/11 19:45 feed_published | http://www.phileweb.com/review/column/202612/14/3253.html | 元の日付 2026-12-11
+R0489 ZiiGaat x Jay Audio Seraphim – Little Aural Angels?? | Linsoul | 12/11 16:37 article_metadata | https://www.linsoul.com/blogs/reviews/ziigaat-x-jay-audio-seraphim-little-aural-angels | 元の日付 2026-12-11 | 調査束 v03:6a9977a978d4
+R0481 【ミニレビュー】南部鉄器の重量が音を引き締める。ゾノトーンのケーブルインシュレーター「ZI-C10」が引き出す確かな実在感 | PHILE WEB | 12/11 19:36 feed_published | http://www.phileweb.com/review/article/202612/14/6779.html | 元の日付 2026-12-11
+R0404 【特別対談】タオック×ビクタースタジオ、キーマン達が語る、その音作りとTAOC製品の魅力 | PHILE WEB | 12/12 20:58 feed_published | http://www.phileweb.com/interview/article/202612/14/1146.html | 元の日付 2026-12-12
 R0371 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 article_metadata | https://www.phileweb.com/news/hobby/202612/13/8804.html | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
 
-## discovery (477)
+## discovery (480)
 ### racing_games
 R0353 2000 CBA Fórmula Júnior skins for reg_f4ng2021 0.2.1 | overtake.gg | 12/07 07:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
 R0348 AfterZero: The Last Drive Archives | Traxion.GG | 12/07 23:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-07
@@ -302,3 +301,4 @@ R0108 Verstappen Racing Red Bull livery for 24 Hours of Daytona - Reviews | over
 R0159 Wreckreation 2 | Steam | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0163 星球大战：银河赛车手™ - STAR WARS: Galactic Racer™ Takes Home Gold at The Game Awards | Steam | 12/11 20:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0103 #10 Skoda Fabia Rally2 Roger Hodenius | Louis Louka v1.01 | overtake.gg | 12/12 21:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0061 A third transmission option: Automatic with Manual Override | GTPlanet | 12/12 09:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
